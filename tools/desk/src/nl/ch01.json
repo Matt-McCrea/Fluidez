@@ -15,7 +15,7 @@
    "id": "a1-01-l1",
    "title": "Say who you are",
    "canDo": "Greet people at any time of day and say goodbye; Say your name and where you come from",
-   "intro": "In this lesson you learn to greet people, say your name and say where you come from. A Dutch sentence starts with the person and puts the verb second, as English does, so Ik ben Clare matches I am Clare. The verb changes with the person, so you learn three verbs together with their persons: zijn (to be), heten (to be called) and komen (to come).",
+   "intro": "How to greet people, say your name and say where you come from. You need three verbs: zijn (to be), heten (to be called) and komen (to come).",
    "words": [
     {
      "x": "hallo",
@@ -80,8 +80,15 @@
      "text": "Greetings"
     },
     {
-     "t": "p",
-     "html": "<b>Hoi</b> and <b>hallo</b> are for friends, colleagues and people your age. <b>Goedemorgen</b> is for the morning, <b>goedemiddag</b> for the afternoon and <b>goedenavond</b> for the evening. <b>Dag</b> works at any time, as hello and as goodbye. Add <b>mevrouw</b> (Mrs, madam) or <b>meneer</b> (Mr, sir) and a surname for an older person you do not know."
+     "t": "list",
+     "items": [
+      "<b>hoi</b>, <b>hallo</b>: hi, hello, to friends, colleagues and people your age",
+      "<b>goedemorgen</b>: good morning",
+      "<b>goedemiddag</b>: good afternoon",
+      "<b>goedenavond</b>: good evening",
+      "<b>dag</b>: hello or goodbye, at any time of day",
+      "<b>mevrouw</b>: Mrs, madam; <b>meneer</b>: Mr, sir. Use them with a surname for an older person you don't know."
+     ]
     },
     {
      "t": "ex",
@@ -106,11 +113,11 @@
     },
     {
      "t": "h",
-     "text": "Three verbs, one pattern"
+     "text": "zijn, heten and komen"
     },
     {
      "t": "p",
-     "html": "The verb changes with the person. Learn each form together with the person who uses it."
+     "html": "The verb changes with the person:"
     },
     {
      "t": "table",
@@ -160,8 +167,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>Je</b> is the everyday form of <b>jij</b> (you), and <b>ze</b> of <b>zij</b> (she). Say <b>jij</b> or <b>zij</b> when you want to stress the person. <b>U</b> is the polite you, for older people and strangers, and it takes the same verb form as jij. <b>Heet</b> already ends in t, so no second t is added."
+     "t": "list",
+     "items": [
+      "<b>Je</b> (you) and <b>ze</b> (she) are the everyday forms. Use <b>jij</b> and <b>zij</b> to stress the person.",
+      "<b>U</b> is the polite you, for older people and strangers. It takes the same verb form as <i>jij</i>.",
+      "<b>Heet</b> already ends in t, so it stays the same."
+     ]
     },
     {
      "t": "h",
@@ -169,7 +180,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Komen uit</b> means to come from, and <b>uit</b> goes in front of the place. Towns and most countries take no article. <b>Dit is</b> (this is) introduces someone."
+     "html": "<b>komen uit + place</b>. <i>Uit</i> means from. Towns and most countries have no word for the. <b>Dit is</b> means this is."
     },
     {
      "t": "ex",
@@ -193,15 +204,21 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> <i>Ik heet ben Clare</i> mixes two sentences. Say <i>Ik heet Clare</i> or <i>Ik ben Clare</i>. For where you come from say <i>uit</i>, never <i>van</i>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik kom van Ierland</i> is wrong. From a town or a country is <i>uit</i>: <i>Ik kom uit Ierland</i>."
+     ]
     }
    ],
    "rules": [
-    "Subject first, verb second: Ik ben Clare.",
-    "ik ben, jij bent, hij is. ik heet, hij heet. ik kom, jij komt.",
-    "Where from: komen uit + place, usually no article.",
-    "U is polite and takes the jij form."
+    "I am, you are, he is: ik ben, jij bent, hij is",
+    "My name is, his name is: ik heet, hij heet",
+    "I come from: ik kom uit + place",
+    "He comes from: hij komt uit + place"
    ],
    "sets": [
     {
@@ -216,7 +233,7 @@
         "Goedenavond"
        ],
        "answer": 1,
-       "why": "Goedemorgen is the morning greeting."
+       "why": "Goedemorgen = good morning."
       },
       {
        "q": "It is evening. Samir comes into the kitchen. He says:",
@@ -226,7 +243,7 @@
         "Goedemiddag"
        ],
        "answer": 0,
-       "why": "Goedenavond is for the evening."
+       "why": "Goedenavond = good evening."
       },
       {
        "q": "It is three in the afternoon. Clare says to Joost:",
@@ -236,17 +253,17 @@
         "Goedemiddag"
        ],
        "answer": 2,
-       "why": "Goedemiddag is for the afternoon."
+       "why": "Goedemiddag = good afternoon."
       },
       {
-       "q": "Which sentence says where Clare comes from?",
+       "q": "\"I come from Ireland\": which one?",
        "options": [
         "Ik heet uit Ierland.",
         "Ik kom van Ierland.",
         "Ik kom uit Ierland."
        ],
        "answer": 2,
-       "why": "Komen uit is the pattern: Ik kom uit Ierland."
+       "why": "Komen uit = to come from."
       },
       {
        "q": "Hij ___ uit Zwolle.",
@@ -266,7 +283,7 @@
         "komt"
        ],
        "answer": 1,
-       "why": "Heten is to be called, and heet has no extra t."
+       "why": "Zij heet = her name is."
       },
       {
        "q": "Jij ___ Clare.",
@@ -279,14 +296,14 @@
        "why": "Jij goes with bent."
       },
       {
-       "q": "You meet a new person. You say you are pleased to meet them:",
+       "q": "You meet someone for the first time. What do you say?",
        "options": [
         "Tot ziens",
         "Aangenaam",
         "Goedenavond"
        ],
        "answer": 1,
-       "why": "Aangenaam is said when you meet someone."
+       "why": "Aangenaam = pleased to meet you."
       }
      ]
     },
@@ -337,13 +354,13 @@
        "q": "___ ziens, mevrouw Bos.",
        "x": "Tot",
        "en": "Goodbye, Mrs Bos.",
-       "why": "Tot ziens is the fixed phrase for goodbye."
+       "why": "Tot ziens = goodbye."
       },
       {
        "q": "Dit ___ mevrouw Bos.",
        "x": "is",
        "en": "This is Mrs Bos.",
-       "why": "Dit is introduces a person."
+       "why": "Dit is = this is."
       }
      ]
     },
@@ -364,7 +381,7 @@
       {
        "en": "I come from Ireland.",
        "x": "Ik kom uit Ierland.",
-       "why": "Uit goes before the place."
+       "why": "Uit = from."
       },
       {
        "en": "He comes from the Netherlands.",
@@ -393,7 +410,7 @@
        "alts": [
         "Goedemorgen mevrouw Bos."
        ],
-       "why": "Greeting first, then mevrouw and the surname."
+       "why": "Mevrouw + surname."
       },
       {
        "en": "She comes from Zwolle.",
@@ -441,7 +458,7 @@
    "id": "a1-01-l2",
    "title": "Sounds and spelling 1: the vowels and the g",
    "canDo": "Hear and say the Dutch vowels and the g; Read most Dutch words aloud",
-   "intro": "Dutch spelling is regular once you know the sounds. In this lesson you learn what each vowel and the famous g sound like, and why maan (moon) has two a's while man (man) has one. You will be able to read most Dutch words aloud and to hear the difference between pairs that look almost the same on the page.",
+   "intro": "How the Dutch vowels and the g sound, and how the spelling shows whether a vowel is long or short.",
    "words": [
     {
      "x": "de man",
@@ -499,7 +516,7 @@
     },
     {
      "t": "p",
-     "html": "Dutch has short and long vowels, and the spelling tells you which. In a word that ends in a consonant a single vowel is short and a double vowel is long: <b>man</b> has a short a and <b>maan</b> a long aa. Say the long ones without the little glide that English adds."
+     "html": "In a word that ends in a consonant, one vowel is short and a double vowel is long: <b>man</b> (man) has a short a, <b>maan</b> (moon) a long one. English adds a little glide to the long vowels in say and go. Dutch doesn't."
     },
     {
      "t": "table",
@@ -608,15 +625,25 @@
     },
     {
      "t": "h",
-     "text": "The g and the rest"
+     "text": "Consonants"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>g</b> and <b>ch</b> are the same sound: a rasp at the back of the mouth, like ch in Scottish loch. In the south it is softer. A hard g as in go sounds foreign, but people understand it.",
+      "<b>sch</b> is s plus that rasp: <i>school</i> (school).",
+      "<b>j</b> is the English y: <i>ja</i> (yes) sounds like yah.",
+      "<b>r</b> is always pronounced.",
+      "<b>d</b> at the end of a word sounds like t: <i>stad</i> (town) sounds like stat."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Stress and the weak e"
     },
     {
      "t": "p",
-     "html": "<b>G</b> and <b>ch</b> are one sound: a rasp at the back of the mouth, like ch in Scottish loch. In the south it is softer. A hard g as in go is understood, but it sounds foreign. <b>Sch</b> is s plus that rasp: school. <b>J</b> is English y, so <b>ja</b> sounds like yah. <b>R</b> is always pronounced. At the end of a word <b>d</b> sounds like t, so stad ends like stat."
-    },
-    {
-     "t": "p",
-     "html": "Most words are stressed on the first syllable: DEventer. The weak <b>e</b> in <b>de</b>, <b>een</b> (a) and <b>je</b> sounds like the a in about. With accents, <b>één</b> means one and is long."
+     "html": "Most words are stressed on the first syllable: DEventer. The e in <b>de</b> (the), <b>een</b> (a) and <b>je</b> (you) sounds like the a in about. With accents, <b>één</b> means one, and it's long."
     },
     {
      "t": "ex",
@@ -645,10 +672,10 @@
     }
    ],
    "rules": [
-    "A single vowel before the end is short, a double one is long: man, maan.",
-    "oe is oo as in food. ij and ei are one sound. ou and au are one sound.",
-    "G and ch are a rasp at the back of the mouth.",
-    "Final d sounds like t."
+    "One vowel before a final consonant is short, two are long: man, maan",
+    "oe = oo in food; ij = ei; ou = au",
+    "g and ch = ch in Scottish loch",
+    "Final d = t: stad"
    ],
    "sets": [
     {
@@ -656,14 +683,14 @@
      "title": "Sounds and spelling",
      "items": [
       {
-       "q": "Why is maan written with aa and man with one a?",
+       "q": "Which word has a long vowel?",
        "options": [
-        "aa shows a plural",
-        "aa shows the stress",
-        "aa shows a long vowel"
+        "stad",
+        "man",
+        "maan"
        ],
        "answer": 2,
-       "why": "A double vowel at the end of a word is long."
+       "why": "Two a's = a long a."
       },
       {
        "q": "What does the final d in stad sound like?",
@@ -683,7 +710,7 @@
         "oy in boy"
        ],
        "answer": 0,
-       "why": "Ij and ei are one sound, never ee."
+       "why": "Ij and ei are the same sound."
       },
       {
        "q": "The oe in boek sounds like:",
@@ -703,7 +730,7 @@
         "a rasp like ch in loch"
        ],
        "answer": 2,
-       "why": "The Dutch g is a rasp at the back of the mouth."
+       "why": "G sounds like ch in Scottish loch."
       },
       {
        "q": "Which word has a short vowel?",
@@ -713,14 +740,14 @@
         "nee"
        ],
        "answer": 0,
-       "why": "Man has one a before the end, so it is short."
+       "why": "Man has one a before the final n, so it's short."
       },
       {
-       "q": "Where is the stress in Deventer?",
+       "q": "Which syllable do you stress in Deventer?",
        "options": [
-        "on the second syllable",
-        "on the first syllable",
-        "on the last syllable"
+        "deVENter",
+        "DEventer",
+        "devenTER"
        ],
        "answer": 1,
        "why": "Most words are stressed on the first syllable."
@@ -733,7 +760,7 @@
         "de maan"
        ],
        "answer": 2,
-       "why": "Maan is the moon and man is the man."
+       "why": "De maan = the moon, de man = the man."
       }
      ]
     },
@@ -801,7 +828,7 @@
        "q": "___, ik ben Clare.",
        "x": "Hoi",
        "en": "Hi, I am Clare.",
-       "why": "Hoi is the informal hello.",
+       "why": "Hoi = hi.",
        "alts": [
         "Hallo",
         "Dag"
@@ -865,7 +892,7 @@
    "id": "a1-01-l3",
    "title": "Ask a question",
    "canDo": "Ask a name and a place, with jij and with u; Answer with ja, nee and a short reply",
-   "intro": "In this lesson you learn to ask for a name and a place, and to ask questions that can be answered with ja or nee. Dutch has no word like do: to ask a yes or no question you simply put the verb first. You also learn when to say jij and when to say u, so that you sound friendly to a colleague and polite to an older stranger.",
+   "intro": "How to ask someone's name and where they come from, with je to a friend and u to be polite. For a yes or no question, put the verb first.",
    "words": [
     {
      "x": "wie",
@@ -927,7 +954,7 @@
     },
     {
      "t": "p",
-     "html": "Put the verb first and keep the rest in the same order. There is no word for do."
+     "html": "<b>verb + person + rest</b>. Dutch has no word for do here."
     },
     {
      "t": "table",
@@ -960,7 +987,7 @@
     },
     {
      "t": "p",
-     "html": "After the verb, <b>jij</b> and <b>je</b> lose the t: <i>jij komt</i> but <i>Kom jij?</i> and <i>Kom je uit Ierland?</i>. <i>Jij bent</i> becomes <i>Ben jij?</i> and <i>Ben je Clare?</i>. <b>U</b> keeps its form: <i>Komt u? Bent u?</i>"
+     "html": "<b>Jij</b> and <b>je</b> lose the t when the verb comes first: <i>jij komt</i>, but <i>Kom je uit Ierland?</i> (Do you come from Ireland?); <i>jij bent</i>, but <i>Ben je Clare?</i> (Are you Clare?). <b>U</b> keeps it: <i>Komt u uit Ierland?</i>"
     },
     {
      "t": "h",
@@ -968,7 +995,17 @@
     },
     {
      "t": "p",
-     "html": "A question word comes first, then the verb, then the person: <b>Hoe heet je?</b> <b>Wie is dit?</b> <b>Wat is dit?</b> <b>Waar kom je vandaan?</b> In the last one <b>vandaan</b> stays at the end. To answer, add <b>en jij?</b> or <b>en u?</b> to ask the same back."
+     "html": "<b>question word + verb + person</b>:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Hoe heet je?</b>: What's your name? (<i>hoe</i> is how)",
+      "<b>Wie is dit?</b>: Who is this?",
+      "<b>Wat is dit?</b>: What is this?",
+      "<b>Waar kom je vandaan?</b>: Where do you come from? (<i>waar ... vandaan</i> is where ... from, as in English)",
+      "<b>En jij? En u?</b>: And you?"
+     ]
     },
     {
      "t": "ex",
@@ -1000,19 +1037,19 @@
      "text": "Jij or u?"
     },
     {
-     "t": "p",
-     "html": "Use <b>u</b> with older people, strangers, shop staff and anyone in a formal place, until they say je. U is not cold: it is simply careful. Use <b>je</b> with colleagues, people your age and children. When you are not sure, start with u. Say <b>sorry</b> when you did not understand, and <b>Ik weet het niet</b> when you do not know."
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap.</b> There is no do: <i>Doe jij komen</i> is English in Dutch words. Say <i>Kom jij?</i>. After a question word the t of jij also goes: <i>Waar kom je vandaan?</i>, not <i>komt je</i>."
+     "t": "list",
+     "items": [
+      "<b>u</b>: older people, strangers, shop staff and formal places, until they say <i>je</i>. If you're not sure, start with <i>u</i>.",
+      "<b>je</b>: colleagues, people your age and children.",
+      "<b>Dank je wel</b> and <b>Dank u wel</b>: thank you, with the same difference."
+     ]
     }
    ],
    "rules": [
-    "Yes or no question: verb first. Ben jij Samir?",
-    "Question word, verb, person: Hoe heet je?",
-    "After the verb, jij and je lose the t. U keeps it.",
-    "Use u until they say je."
+    "Are you Samir?: Ben jij Samir?",
+    "What's your name?: Hoe heet je? Hoe heet u?",
+    "Where do you come from?: Waar kom je vandaan? Waar komt u vandaan?",
+    "No t before jij or je: kom je, ben je"
    ],
    "sets": [
     {
@@ -1020,37 +1057,37 @@
      "title": "Choose the right question",
      "items": [
       {
-       "q": "Which is a correct question?",
+       "q": "\"Do you come from Ireland?\" (to a friend): which one?",
        "options": [
         "Kom jij uit Ierland?",
         "Komt jij uit Ierland?",
         "Doe jij komen uit Ierland?"
        ],
        "answer": 0,
-       "why": "There is no do, and jij loses its t after the verb."
+       "why": "No word for do, and no t before jij."
       },
       {
-       "q": "You ask mevrouw Bos her name. You say:",
+       "q": "You ask mevrouw Bos, an older woman you don't know, her name. What do you say?",
        "options": [
         "Hoe heet je?",
         "Hoe ben je?",
         "Hoe heet u?"
        ],
        "answer": 2,
-       "why": "Use u with an older stranger."
+       "why": "U is polite."
       },
       {
-       "q": "You ask Samir, who is your age, where he comes from:",
+       "q": "Samir is your age. How do you ask where he comes from?",
        "options": [
         "Waar komt je vandaan?",
         "Waar kom je vandaan?",
         "Waar je kom vandaan?"
        ],
        "answer": 1,
-       "why": "Jij and je lose the t after the verb."
+       "why": "No t before je: kom je."
       },
       {
-       "q": "Make a question: Hij komt uit Zwolle.",
+       "q": "\"Does he come from Zwolle?\": which one?",
        "options": [
         "Komt hij uit Zwolle?",
         "Doet hij komen uit Zwolle?",
@@ -1060,37 +1097,37 @@
        "why": "The verb goes first."
       },
       {
-       "q": "Which reply fits Hoe heet je?",
+       "q": "Someone asks: Hoe heet je? What do you answer?",
        "options": [
         "Ik kom uit Ierland.",
         "Ik heet Clare.",
         "Dank je wel."
        ],
        "answer": 1,
-       "why": "The question asks for a name."
+       "why": "Hoe heet je? = What's your name?"
       },
       {
-       "q": "Which reply fits Waar kom je vandaan?",
+       "q": "Someone asks: Waar kom je vandaan? What do you answer?",
        "options": [
         "Ik heet Clare.",
         "Dank je wel.",
         "Ik kom uit Cork."
        ],
        "answer": 2,
-       "why": "The question asks for a place."
+       "why": "Waar kom je vandaan? = Where do you come from?"
       },
       {
-       "q": "You thank an older stranger:",
+       "q": "You thank an older person you don't know. What do you say?",
        "options": [
         "Dank je wel.",
         "Tot ziens.",
         "Dank u wel."
        ],
        "answer": 2,
-       "why": "Use u with an older stranger."
+       "why": "U is polite."
       },
       {
-       "q": "Samir asks: Ben jij Clare? You answer:",
+       "q": "Samir asks: Ben jij Clare? What do you answer?",
        "options": [
         "Ja, ik ben Clare.",
         "Ja, ik bent Clare.",
@@ -1112,12 +1149,12 @@
         "Hoe heet jij?",
         "Wat is je naam?"
        ],
-       "why": "Je is the light form of jij."
+       "why": "Hoe heet je? = What's your name?"
       },
       {
        "en": "What is your name? (to Mrs Bos)",
        "x": "Hoe heet u?",
-       "why": "Use u with an older stranger.",
+       "why": "U is polite.",
        "alts": [
         "Wat is uw naam?"
        ]
@@ -1128,7 +1165,7 @@
        "alts": [
         "Waar kom jij vandaan?"
        ],
-       "why": "Je loses the t after the verb."
+       "why": "No t before je."
       },
       {
        "en": "Where do you come from? (to Mrs Bos)",
@@ -1154,12 +1191,12 @@
       {
        "en": "Does he come from Zwolle?",
        "x": "Komt hij uit Zwolle?",
-       "why": "There is no do."
+       "why": "The verb goes first, with no word for do."
       },
       {
        "en": "Who is this?",
        "x": "Wie is dit?",
-       "why": "Wie is who."
+       "why": "Wie = who."
       }
      ]
     },
@@ -1171,19 +1208,19 @@
        "q": "___ je Clare?",
        "x": "Ben",
        "en": "Are you Clare?",
-       "why": "Je goes with ben after the verb comes first."
+       "why": "Jij bent, but ben je."
       },
       {
        "q": "___ heet u?",
        "x": "Hoe",
        "en": "What is your name?",
-       "why": "Hoe heet u? is the question for a name."
+       "why": "Hoe heet u? = What's your name? (polite)"
       },
       {
        "q": "___ is dit? Dit is Samir.",
        "x": "Wie",
        "en": "Who is this? This is Samir.",
-       "why": "Wie asks for a person."
+       "why": "Wie = who."
       },
       {
        "q": "Waar ___ u vandaan?",
@@ -1195,7 +1232,7 @@
        "q": "Waar ___ je vandaan?",
        "x": "kom",
        "en": "Where do you come from? (to a friend)",
-       "why": "Je loses the t."
+       "why": "No t before je."
       },
       {
        "q": "Kom ___ uit Ierland?",
@@ -1210,13 +1247,13 @@
        "q": "Ik ben Clare. En ___?",
        "x": "jij",
        "en": "I am Clare. And you? (to a friend)",
-       "why": "En jij? asks the same back."
+       "why": "En jij? = And you?"
       },
       {
        "q": "___ u wel, mevrouw.",
        "x": "Dank",
        "en": "Thank you, madam.",
-       "why": "Dank u wel is the polite thanks."
+       "why": "Dank u wel = thank you (polite)."
       }
      ]
     },
@@ -2093,7 +2130,7 @@
   {
    "en": "I come from Ireland.",
    "x": "Ik kom uit Ierland.",
-   "why": "Uit goes before the place.",
+   "why": "Uit = from.",
    "kind": "type",
    "lesson": "a1-01-l1"
   },
@@ -2104,7 +2141,7 @@
     "Hoe heet jij?",
     "Wat is je naam?"
    ],
-   "why": "Je is the light form of jij.",
+   "why": "Hoe heet je? = What's your name?",
    "kind": "type",
    "lesson": "a1-01-l3"
   },
@@ -2173,18 +2210,24 @@
   {
    "en": "Where do you come from? (to a friend)",
    "x": "Waar kom je vandaan?",
+   "alts": [
+    "Waar kom jij vandaan?"
+   ],
+   "why": "No t before je.",
    "kind": "order",
    "lesson": "a1-01-l3"
   },
   {
    "en": "I come from Ireland.",
    "x": "Ik kom uit Ierland.",
+   "why": "Uit = from.",
    "kind": "order",
    "lesson": "a1-01-l1"
   },
   {
    "en": "Does he come from Zwolle?",
    "x": "Komt hij uit Zwolle?",
+   "why": "The verb goes first, with no word for do.",
    "kind": "order",
    "lesson": "a1-01-l3"
   }

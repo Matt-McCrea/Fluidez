@@ -1,0 +1,1557 @@
+{
+ "gr-interrogativos-exclamativos-a2": {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "title": "Qué or cuál, and exclaiming (¡qué bonito!)",
+  "canDo": "ask questions with qué and cuál, and say things like How lovely! and So many people!",
+  "intro": "What can be qué or cuál in Spanish. This lesson shows which one to use, and how to say how lovely! and what a lovely house!",
+  "words": [
+   {
+    "x": "qué",
+    "en": "what"
+   },
+   {
+    "x": "cuál / cuáles",
+    "en": "which (one / ones)"
+   },
+   {
+    "x": "cómo",
+    "en": "how"
+   },
+   {
+    "x": "¡Qué difícil!",
+    "en": "How hard it is!"
+   },
+   {
+    "x": "¡Qué bonitas!",
+    "en": "How lovely they are!"
+   },
+   {
+    "x": "el nombre",
+    "en": "the name"
+   },
+   {
+    "x": "el fin de semana",
+    "en": "the weekend"
+   },
+   {
+    "x": "el carro",
+    "en": "the car"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Qué"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>qué</b> + noun: <i>¿Qué documentos necesito?</i>, What documents do I need?",
+     "<b>qué</b> + verb, what in general: <i>¿Qué haces los fines de semana?</i>, What do you do at weekends?",
+     "<b>¿qué es…?</b>, when you don't know what something is: <i>¿Qué es esto?</i>, What is this? <i>¿Qué es una cédula?</i>, What's a <i>cédula</i>? (the Colombian ID card)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cuál, cuáles"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>which one, which ones</b>: <i>¿Cuál quieres?</i>, Which one do you want? <i>¿Cuáles prefieres?</i>, Which ones do you prefer?",
+     "<b>cuál de</b>: <i>¿Cuál de los dos te gusta más?</i>, Which of the two do you like more?",
+     "<b>¿cuál es…?</b>, for names, numbers, favourites: <i>¿Cuál es tu nombre?</i>, What's your name? <i>¿Cuál es tu número?</i>, What's your number?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How lovely!"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>qué</b> + adjective: <i>¡Qué bonito!</i>, How lovely! <i>¡Qué bonitas!</i>, for several feminine things",
+     "<b>qué</b> + noun + <b>tan</b> + adjective: <i>¡Qué casa tan bonita!</i>, What a lovely house!",
+     "<b>qué bien</b> + verb: <i>¡Qué bien cocinas!</i>, You cook so well!",
+     "<b>cuánto, cuánta</b> + noun: <i>¡Cuánta gente!</i>, So many people!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué es tu nombre?</i> is wrong: <i>¿Cuál es tu nombre?</i>",
+     "<i>¡Qué una casa bonita!</i> is wrong. No <i>una</i>: <i>¡Qué casa tan bonita!</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Cuál de estos dos carros te gusta más?",
+      "en": "Which of these two cars do you like more?"
+     },
+     {
+      "x": "¡Qué difícil es este examen!",
+      "en": "This exam is so hard!"
+     },
+     {
+      "x": "¿Qué haces los fines de semana?",
+      "en": "What do you do on weekends?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "what + noun: ¿Qué documentos necesito?",
+   "What is it?: ¿Qué es esto?",
+   "which one: ¿Cuál quieres?",
+   "What's your name, number?: ¿Cuál es tu…?",
+   "How lovely!: ¡Qué bonito! What a lovely house!: ¡Qué casa tan bonita!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does the person at the counter want?",
+      "options": [
+       "Your ID number",
+       "Your phone number",
+       "Your full name"
+      ],
+      "answer": 0,
+      "x": "¿Cuál es su número de cédula?",
+      "why": "La cédula = the Colombian ID card."
+     },
+     {
+      "q": "What does Sam want to know?",
+      "options": [
+       "What it is",
+       "Where to get it",
+       "How much it costs"
+      ],
+      "answer": 0,
+      "x": "¿Qué es una cédula?",
+      "why": "¿Qué es…? = What is…?"
+     },
+     {
+      "q": "What does Laura say?",
+      "options": [
+       "So many people!",
+       "How many people?",
+       "Which people?"
+      ],
+      "answer": 0,
+      "x": "¡Cuánta gente!",
+      "why": "¡Cuánta gente! = So many people!"
+     },
+     {
+      "q": "What does Diego ask?",
+      "options": [
+       "Which ones do you prefer?",
+       "Which one do you prefer?",
+       "Who do you prefer?"
+      ],
+      "answer": 0,
+      "x": "¿Cuáles prefieres?",
+      "why": "Cuáles = which ones."
+     },
+     {
+      "q": "What does Ana think of the house?",
+      "options": [
+       "It's lovely",
+       "It's very big",
+       "It's very old"
+      ],
+      "answer": 0,
+      "x": "¡Qué casa tan bonita!",
+      "why": "¡Qué casa tan bonita! = What a lovely house!"
+     },
+     {
+      "q": "What does Laura think of Sam's cooking?",
+      "options": [
+       "It's very good",
+       "It's very bad",
+       "It's very simple"
+      ],
+      "answer": 0,
+      "x": "¡Qué bien cocinas!",
+      "why": "¡Qué bien cocinas! = You cook so well!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "What's your phone number? (to a friend)",
+      "x": "¿Cuál es tu número de celular?",
+      "alts": [
+       "¿Cuál es tu número?",
+       "¿Cuál es tu celular?"
+      ]
+     },
+     {
+      "en": "What documents do I need?",
+      "x": "¿Qué documentos necesito?"
+     },
+     {
+      "en": "Which one do you want? (to a friend, choosing between two)",
+      "x": "¿Cuál quieres?"
+     },
+     {
+      "en": "What a lovely house!",
+      "x": "¡Qué casa tan bonita!",
+      "alts": [
+       "¡Qué casa [tan|más] [bonita|linda]!",
+       "¡Qué bonita casa!"
+      ]
+     },
+     {
+      "en": "So many people!",
+      "x": "¡Cuánta gente!",
+      "alts": [
+       "¡Cuánta gente hay!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "What's your address? (polite)",
+      "x": "¿Cuál es su dirección?"
+     },
+     {
+      "en": "What is a cédula?",
+      "x": "¿Qué es una cédula?"
+     },
+     {
+      "en": "You cook so well! (to a friend)",
+      "x": "¡Qué bien cocinas!"
+     },
+     {
+      "en": "Which ones do you prefer? (to a friend)",
+      "x": "¿Cuáles prefieres?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Ask a new friend two questions, one with ¿Cuál es…? and one with ¿Qué…? and a noun. Then react to an answer with ¡Qué…!",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "¿\\s*cu[aá]l(es)?\\s+(es|son)\\b",
+        "label": "a question with ¿Cuál es…?"
+       },
+       {
+        "type": "regex",
+        "pattern": "¿\\s*qu[eé]\\s+\\S+",
+        "label": "a question with ¿Qué…? and a noun"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡\\s*(qu[eé]|cu[aá]nt)",
+        "label": "¡Qué…!"
+       }
+      ],
+      "model": "¿Cuál es tu comida favorita? ¿Qué música escuchas? ¡Qué chévere!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"What's your name?\": which one?",
+      "options": [
+       "¿Qué es tu nombre?",
+       "¿Cuál es tu nombre?",
+       "¿Quién es tu nombre?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Which of the two do you like?\": ¿___ de los dos te gusta?",
+      "options": [
+       "Qué",
+       "Cuál",
+       "Cómo"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Interrogativos y exclamativos: qué, cuál, cómo",
+  "_test": [
+   [
+    "What does the clerk want?|Your card number|What the card is|Your full name",
+    {
+     "q": "What does the person at the counter want?",
+     "options": [
+      "Your ID number",
+      "Your phone number",
+      "Your full name"
+     ],
+     "answer": 0,
+     "x": "¿Cuál es su número de cédula?",
+     "why": "La cédula = the Colombian ID card."
+    }
+   ],
+   [
+    "What does Sam want to know?|What it is|Where to get it|How much it costs",
+    {
+     "q": "What does Sam want to know?",
+     "options": [
+      "What it is",
+      "Where to get it",
+      "How much it costs"
+     ],
+     "answer": 0,
+     "x": "¿Qué es una cédula?",
+     "why": "¿Qué es…? = What is…?"
+    }
+   ],
+   [
+    "Is Laura asking or reacting?|Reacting to a crowd|Asking how many|Counting the people",
+    {
+     "q": "What does Laura say?",
+     "options": [
+      "So many people!",
+      "How many people?",
+      "Which people?"
+     ],
+     "answer": 0,
+     "x": "¡Cuánta gente!",
+     "why": "¡Cuánta gente! = So many people!"
+    }
+   ],
+   [
+    "How many things does Diego expect you to pick?|More than one|Just one|None at all",
+    {
+     "q": "What does Diego ask?",
+     "options": [
+      "Which ones do you prefer?",
+      "Which one do you prefer?",
+      "Who do you prefer?"
+     ],
+     "answer": 0,
+     "x": "¿Cuáles prefieres?",
+     "why": "Cuáles = which ones."
+    }
+   ],
+   [
+    "What does Ana think of the house?|It's lovely|It's very big|It isn't hers",
+    {
+     "q": "What does Ana think of the house?",
+     "options": [
+      "It's lovely",
+      "It's very big",
+      "It's very old"
+     ],
+     "answer": 0,
+     "x": "¡Qué casa tan bonita!",
+     "why": "¡Qué casa tan bonita! = What a lovely house!"
+    }
+   ],
+   [
+    "What does Laura think of Sam's cooking?|It's very good|It's too salty|It's quick",
+    {
+     "q": "What does Laura think of Sam's cooking?",
+     "options": [
+      "It's very good",
+      "It's very bad",
+      "It's very simple"
+     ],
+     "answer": 0,
+     "x": "¡Qué bien cocinas!",
+     "why": "¡Qué bien cocinas! = You cook so well!"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Ask a new friend two questions, one with ¿Cuál es…? and one with ¿Qué…? and a noun. Then react to an answer with ¡Qué…!",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "¿\\s*cu[aá]l(es)?\\s+(es|son)\\b",
+       "label": "a question with ¿Cuál es…?"
+      },
+      {
+       "type": "regex",
+       "pattern": "¿\\s*qu[eé]\\s+\\S+",
+       "label": "a question with ¿Qué…? and a noun"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡\\s*(qu[eé]|cu[aá]nt)",
+       "label": "¡Qué…!"
+      }
+     ],
+     "model": "¿Cuál es tu comida favorita? ¿Qué música escuchas? ¡Qué chévere!"
+    }
+   ],
+   [
+    "\"What's your name?\" en español:|¿Qué es tu nombre?|¿Cuál es tu nombre?|¿Quién es tu nombre?",
+    {
+     "q": "\"What's your name?\": which one?",
+     "options": [
+      "¿Qué es tu nombre?",
+      "¿Cuál es tu nombre?",
+      "¿Quién es tu nombre?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"___ prefieres, este o aquel?\" (choosing between two)|Qué|Cuál|Cómo",
+    {
+     "q": "\"Which of the two do you like?\": ¿___ de los dos te gusta?",
+     "options": [
+      "Qué",
+      "Cuál",
+      "Cómo"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-describir-persona-a1": {
+  "id": "gn-describir-persona-a1",
+  "title": "Describing what a person looks like",
+  "canDo": "describe a person so someone else recognises them",
+  "intro": "To describe a person, use ser for what someone is, tener for features like eyes and hair, and llevar for what they are wearing.",
+  "words": [
+   {
+    "x": "ser",
+    "en": "to be (lasting qualities: es alto)"
+   },
+   {
+    "x": "tener",
+    "en": "to have (features: tiene los ojos azules)"
+   },
+   {
+    "x": "llevar",
+    "en": "to wear (today: lleva una chaqueta)"
+   },
+   {
+    "x": "alto / bajo",
+    "en": "tall / short"
+   },
+   {
+    "x": "el pelo",
+    "en": "the hair"
+   },
+   {
+    "x": "rizado",
+    "en": "curly"
+   },
+   {
+    "x": "liso",
+    "en": "straight"
+   },
+   {
+    "x": "los ojos",
+    "en": "the eyes"
+   },
+   {
+    "x": "simpático",
+    "en": "nice, friendly"
+   },
+   {
+    "x": "la chaqueta",
+    "en": "the jacket"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Three verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser</b>, what someone is like: <i>Es alto</i>, He's tall. <i>Es simpática</i>, She's nice.",
+     "<b>tener</b>, eyes, hair and so on: <i>Tiene los ojos negros</i>, He has dark eyes. <i>Tiene el pelo rizado</i>, She has curly hair.",
+     "<b>llevar</b>, clothes: <i>Lleva una camiseta roja</i>, He's wearing a red T-shirt."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Adjectives go after the noun: <i>una camiseta roja</i>, a red T-shirt. They match it: <i>un chico alto</i>, <i>una chica alta</i>."
+   },
+   {
+    "t": "h",
+    "text": "Writing a description"
+   },
+   {
+    "t": "p",
+    "html": "Start with who the person is, then what they look like, then what they are wearing."
+   },
+   {
+    "t": "model",
+    "title": "Mi compañero de clase",
+    "html": "Carlinhos es un estudiante brasileño. Él y yo estamos en la clase de español. Es moreno, alto y tiene ojos negros. Hoy lleva unos pantalones blancos y una camiseta roja. Es muy guapo y simpático."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ella es alta y tiene el pelo rizado.",
+      "en": "She is tall and has curly hair."
+     },
+     {
+      "x": "Hoy lleva una chaqueta azul.",
+      "en": "Today he/she is wearing a blue jacket."
+     },
+     {
+      "x": "Es un chico muy simpático.",
+      "en": "He is a very nice guy."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser, what someone is like: Es alto.",
+   "tener, features: Tiene los ojos negros.",
+   "llevar, clothes: Lleva una camiseta roja.",
+   "The adjective goes after the noun: una camiseta roja"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this say about her?",
+      "options": [
+       "What she is wearing",
+       "What she likes",
+       "What she is buying"
+      ],
+      "answer": 0,
+      "x": "Lleva una chaqueta azul.",
+      "why": "Lleva = she is wearing."
+     },
+     {
+      "q": "What does Diego tell you about his brother?",
+      "options": [
+       "His eye colour",
+       "He wears green glasses",
+       "He likes green"
+      ],
+      "answer": 0,
+      "x": "Tiene los ojos verdes.",
+      "why": "Tiene los ojos verdes = he has green eyes."
+     },
+     {
+      "q": "What kind of person is Carlos?",
+      "options": [
+       "A kind person",
+       "A popular person",
+       "A very good worker"
+      ],
+      "answer": 0,
+      "x": "Carlos es muy buena gente.",
+      "why": "Buena gente = a good, kind person."
+     },
+     {
+      "q": "Who is being described?",
+      "options": [
+       "A man",
+       "A woman",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "Es alto y tiene el pelo largo.",
+      "why": "Alto, so a man. A woman is alta."
+     },
+     {
+      "q": "What does Ana have on?",
+      "options": [
+       "A white shirt, black shoes",
+       "A black shirt, white shoes",
+       "A white dress, black shoes"
+      ],
+      "answer": 0,
+      "x": "Lleva una camisa blanca y unos zapatos negros.",
+      "why": "The colour goes after the noun: camisa blanca, zapatos negros."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He's tall and has short hair.",
+      "x": "Es alto y tiene el pelo corto."
+     },
+     {
+      "en": "She has blue eyes.",
+      "x": "Tiene los ojos azules.",
+      "alts": [
+       "Tiene ojos azules."
+      ]
+     },
+     {
+      "en": "Today she's wearing a red jacket.",
+      "x": "Hoy lleva una chaqueta roja."
+     },
+     {
+      "en": "My aunt is a really nice person.",
+      "x": "Mi tía es muy buena gente.",
+      "alts": [
+       "Mi tía es muy buena persona."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe someone you know: what they are like, their hair or eyes, and what they usually wear.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bes\\b",
+        "label": "what they are like, with es"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btiene\\b",
+        "label": "what they have, with tiene"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\blleva\\b",
+        "label": "what they wear, with lleva"
+       }
+      ],
+      "model": "Mi jefe es alto y muy simpático. Tiene el pelo gris y siempre lleva una chaqueta negra."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He has green eyes\": which one?",
+      "options": [
+       "Es los ojos verdes.",
+       "Tiene los ojos verdes.",
+       "Lleva los ojos verdes."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He's wearing a red T-shirt\": Hoy ___ una camiseta roja.",
+      "options": [
+       "es",
+       "tiene",
+       "lleva"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Describir a una persona",
+  "_test": [
+   [
+    "Is this about today, or always?|Today|Always|Every workday",
+    {
+     "q": "What does this say about her?",
+     "options": [
+      "What she is wearing",
+      "What she likes",
+      "What she is buying"
+     ],
+     "answer": 0,
+     "x": "Lleva una chaqueta azul.",
+     "why": "Lleva = she is wearing."
+    }
+   ],
+   [
+    "What does Diego tell you about his brother?|His eye colour|He wears green glasses|He likes green",
+    {
+     "q": "What does Diego tell you about his brother?",
+     "options": [
+      "His eye colour",
+      "He wears green glasses",
+      "He likes green"
+     ],
+     "answer": 0,
+     "x": "Tiene los ojos verdes.",
+     "why": "Tiene los ojos verdes = he has green eyes."
+    }
+   ],
+   [
+    "What kind of person is Carlos?|A kind person|A popular person|A very good worker",
+    {
+     "q": "What kind of person is Carlos?",
+     "options": [
+      "A kind person",
+      "A popular person",
+      "A very good worker"
+     ],
+     "answer": 0,
+     "x": "Carlos es muy buena gente.",
+     "why": "Buena gente = a good, kind person."
+    }
+   ],
+   [
+    "Who is being described?|A man|A woman|We can't tell",
+    {
+     "q": "Who is being described?",
+     "options": [
+      "A man",
+      "A woman",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "Es alto y tiene el pelo largo.",
+     "why": "Alto, so a man. A woman is alta."
+    }
+   ],
+   [
+    "What does Ana have on?|A white shirt, black shoes|A black shirt, white shoes|A white dress, black shoes",
+    {
+     "q": "What does Ana have on?",
+     "options": [
+      "A white shirt, black shoes",
+      "A black shirt, white shoes",
+      "A white dress, black shoes"
+     ],
+     "answer": 0,
+     "x": "Lleva una camisa blanca y unos zapatos negros.",
+     "why": "The colour goes after the noun: camisa blanca, zapatos negros."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe someone you know: what they are like, their hair or eyes, and what they usually wear.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bes\\b",
+       "label": "what they are like, with es"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btiene\\b",
+       "label": "what they have, with tiene"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\blleva\\b",
+       "label": "what they wear, with lleva"
+      }
+     ],
+     "model": "Mi jefe es alto y muy simpático. Tiene el pelo gris y siempre lleva una chaqueta negra."
+    }
+   ],
+   [
+    "Clothes someone has on today: \"Hoy ___ una camiseta roja.\"|es|tiene|lleva",
+    {
+     "q": "\"He's wearing a red T-shirt\": Hoy ___ una camiseta roja.",
+     "options": [
+      "es",
+      "tiene",
+      "lleva"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "How does a description of a person normally open?|With what they are wearing today|With who they are and where they are from|With their personality",
+    {
+     "q": "\"He has green eyes\": which one?",
+     "options": [
+      "Es los ojos verdes.",
+      "Tiene los ojos verdes.",
+      "Lleva los ojos verdes."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-describir-objeto-a1": {
+  "id": "gn-describir-objeto-a1",
+  "title": "Describing an object and its use",
+  "canDo": "describe an object and say what it's made of and what it's for",
+  "intro": "Use ser for what an object is like, ser de for what it's made of, and sirve para for what it's for.",
+  "words": [
+   {
+    "x": "ser de",
+    "en": "to be made of"
+   },
+   {
+    "x": "la madera",
+    "en": "the wood"
+   },
+   {
+    "x": "el plástico",
+    "en": "the plastic"
+   },
+   {
+    "x": "grande / pequeño",
+    "en": "big / small"
+   },
+   {
+    "x": "nuevo / viejo",
+    "en": "new / old"
+   },
+   {
+    "x": "hay",
+    "en": "there is, there are"
+   },
+   {
+    "x": "costar",
+    "en": "to cost"
+   },
+   {
+    "x": "la estantería",
+    "en": "the shelf"
+   },
+   {
+    "x": "el teléfono",
+    "en": "the phone"
+   },
+   {
+    "x": "sirve para",
+    "en": "it's for"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Describing it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>es</b> + adjective: <i>Es grande</i>, It's big. <i>Es redondo</i>, It's round.",
+     "<b>es de color</b>…: <i>Es de color café</i>, It's brown.",
+     "<b>es de</b> + material: <i>Es de madera</i>, It's made of wood. <i>Es de vidrio, de plástico</i>, It's made of glass, plastic.",
+     "<b>está</b>, how it is now: <i>El tomate está maduro</i>, The tomato is ripe.",
+     "<b>cuesta</b>: <i>Cuesta cien euros</i>, It costs a hundred euros.",
+     "<b>funciona</b>: <i>Es vieja, pero funciona</i>, It's old, but it works."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What it's for"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>sirve para</b> + infinitive: <i>Sirve para cortar pan</i>, It's for cutting bread.",
+     "when you don't know the word: <i>Es una cosa para abrir la puerta</i>, It's a thing for opening the door."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "There is, there are"
+   },
+   {
+    "t": "p",
+    "html": "<i>Hay</i> is for one or several: <i>Hay un libro en la mesa</i>, There's a book on the table. <i>Hay tomates en el mercado</i>, There are tomatoes at the market."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Está de madera</i> is wrong: <i>Es de madera</i> (it's made of wood).",
+     "<i>Sirve para cortando pan</i> is wrong. Use the infinitive: <i>para cortar pan</i> (for cutting bread)."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "El tomate",
+    "html": "El tomate es rojo. Es redondo y bastante grande. En mi supermercado 1 kg cuesta 2 euros. Es un ingrediente muy común en la cocina española."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La mesa es de madera y es muy grande.",
+      "en": "The table is made of wood and is very big."
+     },
+     {
+      "x": "Hay un libro nuevo en la estantería.",
+      "en": "There's a new book on the shelf."
+     },
+     {
+      "x": "Este teléfono es pequeño y cuesta cien euros.",
+      "en": "This phone is small and costs a hundred euros."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "what it's like: Es pequeño y redondo.",
+   "made of: es de + material",
+   "for: sirve para + infinitive",
+   "there is, there are: hay"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the table made of?",
+      "options": [
+       "Glass",
+       "Wood",
+       "Metal"
+      ],
+      "answer": 0,
+      "x": "Es una mesa de vidrio.",
+      "why": "El vidrio = glass."
+     },
+     {
+      "q": "What is it for?",
+      "options": [
+       "Cutting bread",
+       "Buying bread",
+       "Keeping bread fresh"
+      ],
+      "answer": 0,
+      "x": "Sirve para cortar pan.",
+      "why": "Sirve para = it's for. Cortar = to cut."
+     },
+     {
+      "q": "What does this say about it?",
+      "options": [
+       "It's brown",
+       "It's made of coffee",
+       "It's from a café"
+      ],
+      "answer": 0,
+      "x": "Es de color café.",
+      "why": "In Colombia café is also brown."
+     },
+     {
+      "q": "Laura doesn't know a word. What does she want?",
+      "options": [
+       "A key",
+       "A door",
+       "A window"
+      ],
+      "answer": 0,
+      "x": "Es una cosa para abrir la puerta.",
+      "why": "Una cosa para abrir la puerta = a thing for opening the door."
+     },
+     {
+      "q": "What does this say about the lamp?",
+      "options": [
+       "It's old, but it works",
+       "It's old, and it's broken",
+       "It's new, and it works"
+      ],
+      "answer": 0,
+      "x": "La lámpara es vieja, pero funciona.",
+      "why": "Vieja = old. Funciona = it works."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The table is made of wood.",
+      "x": "La mesa es de madera."
+     },
+     {
+      "en": "It's for opening bottles.",
+      "x": "Sirve para abrir botellas.",
+      "alts": [
+       "Es para abrir botellas."
+      ]
+     },
+     {
+      "en": "It's a small, cheap phone.",
+      "x": "Es un celular pequeño y barato."
+     },
+     {
+      "en": "It's a thing for cutting bread.",
+      "x": "Es una cosa para cortar pan.",
+      "alts": [
+       "Es una cosa para cortar el pan."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something on your table without saying its name: what it's like, what it's made of and what it's for.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bes de\\b",
+        "label": "what it's made of: es de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "sirve para",
+         "es para"
+        ],
+        "label": "what it's for: sirve para or es para"
+       }
+      ],
+      "model": "Es pequeño y es de plástico. Sirve para escribir."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"There are tomatoes at the market\": ___ tomates en el mercado.",
+      "options": [
+       "Son",
+       "Hay",
+       "Tienen"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"It's for cutting bread\": which one?",
+      "options": [
+       "Sirve para cortando pan.",
+       "Sirve para cortar pan.",
+       "Sirve a cortar el pan."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describir un objeto",
+  "_test": [
+   [
+    "What is the table made of?|Glass|Wood|Metal",
+    {
+     "q": "What is the table made of?",
+     "options": [
+      "Glass",
+      "Wood",
+      "Metal"
+     ],
+     "answer": 0,
+     "x": "Es una mesa de vidrio.",
+     "why": "El vidrio = glass."
+    }
+   ],
+   [
+    "What is it for?|Cutting bread|Buying bread|Keeping bread fresh",
+    {
+     "q": "What is it for?",
+     "options": [
+      "Cutting bread",
+      "Buying bread",
+      "Keeping bread fresh"
+     ],
+     "answer": 0,
+     "x": "Sirve para cortar pan.",
+     "why": "Sirve para = it's for. Cortar = to cut."
+    }
+   ],
+   [
+    "Is this about what it's made of, or its colour?|Its colour|What it's made of|Where it's from",
+    {
+     "q": "What does this say about it?",
+     "options": [
+      "It's brown",
+      "It's made of coffee",
+      "It's from a café"
+     ],
+     "answer": 0,
+     "x": "Es de color café.",
+     "why": "In Colombia café is also brown."
+    }
+   ],
+   [
+    "Laura doesn't know a word. What is she describing?|A key|A door|A window",
+    {
+     "q": "Laura doesn't know a word. What does she want?",
+     "options": [
+      "A key",
+      "A door",
+      "A window"
+     ],
+     "answer": 0,
+     "x": "Es una cosa para abrir la puerta.",
+     "why": "Una cosa para abrir la puerta = a thing for opening the door."
+    }
+   ],
+   [
+    "Is the lamp new?|No, but it works|Yes, and it works|No, and it's broken",
+    {
+     "q": "What does this say about the lamp?",
+     "options": [
+      "It's old, but it works",
+      "It's old, and it's broken",
+      "It's new, and it works"
+     ],
+     "answer": 0,
+     "x": "La lámpara es vieja, pero funciona.",
+     "why": "Vieja = old. Funciona = it works."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe something on your table without saying its name: what it's like, what it's made of and what it's for.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bes de\\b",
+       "label": "what it's made of: es de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "sirve para",
+        "es para"
+       ],
+       "label": "what it's for: sirve para or es para"
+      }
+     ],
+     "model": "Es pequeño y es de plástico. Sirve para escribir."
+    }
+   ],
+   [
+    "Which verb says that something exists in a place?|Ser|Hay|Tener",
+    {
+     "q": "\"There are tomatoes at the market\": ___ tomates en el mercado.",
+     "options": [
+      "Son",
+      "Hay",
+      "Tienen"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "What comes first when you describe an object?|A concrete detail like the price|What it is, and its main quality|The name of the shop",
+    {
+     "q": "\"It's for cutting bread\": which one?",
+     "options": [
+      "Sirve para cortando pan.",
+      "Sirve para cortar pan.",
+      "Sirve a cortar el pan."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-describir": {
+  "id": "task-describir",
+  "title": "Practice: describe a person or an object",
+  "canDo": "describe a person or an object well enough that someone can identify it",
+  "intro": "Describe a person everybody knows, without the name, so that someone can guess who it is.",
+  "words": [
+   {
+    "x": "Es alto / alta.",
+    "en": "He/She is tall."
+   },
+   {
+    "x": "Tiene el pelo largo.",
+    "en": "He/She has long hair."
+   },
+   {
+    "x": "Lleva…",
+    "en": "He/She is wearing…"
+   },
+   {
+    "x": "su / sus",
+    "en": "his, her"
+   },
+   {
+    "x": "al lado de",
+    "en": "next to"
+   },
+   {
+    "x": "la ventana",
+    "en": "the window"
+   },
+   {
+    "x": "los zapatos",
+    "en": "the shoes"
+   },
+   {
+    "x": "adivinar",
+    "en": "to guess"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write about six sentences. Say what they look like, what they're like, something they wear or own, and where they usually are. Then do the same for an object, if you like."
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es alta, alto</i>: She's tall, he's tall.",
+     "<i>Tiene el pelo largo</i>: She has long hair.",
+     "<i>Tiene barba</i>: He has a beard.",
+     "<i>Siempre lleva una gorra</i>: He always wears a cap.",
+     "<i>Sus zapatos son rojos</i>: Her shoes are red.",
+     "<i>Está en la cocina</i>: She's in the kitchen.",
+     "<i>Está al lado de la ventana</i>: He's next to the window.",
+     "<i>¿Es la profesora?</i>: Is it the teacher?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Su</i> and <i>sus</i> mean his or her: <i>su</i> with one thing, <i>sus</i> with several."
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "Es alta y tiene el pelo largo. Es muy simpática, pero un poco tímida. Sus zapatos son rojos y siempre lleva una chaqueta negra. Su mesa está al lado de la ventana. No es española, es de Portugal. Es profesora de inglés."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es alta y tiene el pelo largo.",
+      "en": "She is tall and has long hair."
+     },
+     {
+      "x": "Sus zapatos son rojos.",
+      "en": "Her shoes are red."
+     },
+     {
+      "x": "Su mesa está al lado de la ventana.",
+      "en": "Her desk is next to the window."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "what they're like: es. where they are: está",
+   "features: tiene. clothes: lleva",
+   "his, her: su mochila, sus zapatos"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is Diego?",
+      "options": [
+       "In the kitchen",
+       "In the bathroom",
+       "In the living room"
+      ],
+      "answer": 0,
+      "x": "Está en la cocina.",
+      "why": "La cocina = the kitchen."
+     },
+     {
+      "q": "Which things are red?",
+      "options": [
+       "The shoes",
+       "The backpack",
+       "Both"
+      ],
+      "answer": 0,
+      "x": "Su mochila es negra y sus zapatos son rojos.",
+      "why": "Sus zapatos = her shoes. Mochila = backpack."
+     },
+     {
+      "q": "Who is being described?",
+      "options": [
+       "A man",
+       "A woman",
+       "Two people"
+      ],
+      "answer": 0,
+      "x": "Es alto, tiene barba y es muy simpático.",
+      "why": "Alto, so a man. Barba = beard."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "He always wears a cap.",
+       "He has a cap at home.",
+       "He sometimes wears a cap."
+      ],
+      "answer": 0,
+      "x": "Siempre lleva una gorra.",
+      "why": "Siempre = always. Lleva = he wears."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She's tall and has long hair.",
+      "x": "Es alta y tiene el pelo largo."
+     },
+     {
+      "en": "Her shoes are red.",
+      "x": "Sus zapatos son rojos."
+     },
+     {
+      "en": "He's next to the window.",
+      "x": "Está al lado de la ventana."
+     },
+     {
+      "en": "Is it the teacher? (a woman)",
+      "x": "¿Es la profesora?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe someone you and your friends know, without the name: how they look, what they're like, something they wear, and where they usually are.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\btiene\\b",
+        "label": "how they look, with tiene"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bes\\b",
+        "label": "what they are like, with es"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\blleva\\b|\\bsus?\\s",
+        "label": "something they wear or own: lleva, su"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\best[aá](?![a-záéíóúñ])",
+        "label": "where they usually are, with está"
+       }
+      ],
+      "model": "Es bajita y tiene el pelo blanco. Es muy buena gente. Siempre lleva un sombrero y está en la panadería en la mañana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Her shoes are red\": which one?",
+      "options": [
+       "Sus zapatos son rojos.",
+       "Sus zapatos son rojas.",
+       "Su zapatos son rojos."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Es simpática\": who is it about?",
+      "options": [
+       "a woman",
+       "a man",
+       "two women"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Describe a alguien hasta que lo adivinen",
+  "_test": [
+   [
+    "Is this about where Diego is, or what he is like?|Where he is|What he's like|What he's wearing",
+    {
+     "q": "Where is Diego?",
+     "options": [
+      "In the kitchen",
+      "In the bathroom",
+      "In the living room"
+     ],
+     "answer": 0,
+     "x": "Está en la cocina.",
+     "why": "La cocina = the kitchen."
+    }
+   ],
+   [
+    "Which things are red?|The shoes|The backpack|Both",
+    {
+     "q": "Which things are red?",
+     "options": [
+      "The shoes",
+      "The backpack",
+      "Both"
+     ],
+     "answer": 0,
+     "x": "Su mochila es negra y sus zapatos son rojos.",
+     "why": "Sus zapatos = her shoes. Mochila = backpack."
+    }
+   ],
+   [
+    "Who is being described?|A man|A woman|Two people",
+    {
+     "q": "Who is being described?",
+     "options": [
+      "A man",
+      "A woman",
+      "Two people"
+     ],
+     "answer": 0,
+     "x": "Es alto, tiene barba y es muy simpático.",
+     "why": "Alto, so a man. Barba = beard."
+    }
+   ],
+   [
+    "What does this clue say?|He always wears a cap|He has a cap at home|He sometimes wears a cap",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "He always wears a cap.",
+      "He has a cap at home.",
+      "He sometimes wears a cap."
+     ],
+     "answer": 0,
+     "x": "Siempre lleva una gorra.",
+     "why": "Siempre = always. Lleva = he wears."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe someone you and your friends know, without the name: how they look, what they're like, something they wear, and where they usually are.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\btiene\\b",
+       "label": "how they look, with tiene"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bes\\b",
+       "label": "what they are like, with es"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\blleva\\b|\\bsus?\\s",
+       "label": "something they wear or own: lleva, su"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\best[aá](?![a-záéíóúñ])",
+       "label": "where they usually are, with está"
+      }
+     ],
+     "model": "Es bajita y tiene el pelo blanco. Es muy buena gente. Siempre lleva un sombrero y está en la panadería en la mañana."
+    }
+   ],
+   [
+    "zapatos is masculine plural: everything round it has to match. Which one?|Sus zapatos son rojos.|Sus zapatos son rojas.|Su zapatos son rojos.",
+    {
+     "q": "\"Her shoes are red\": which one?",
+     "options": [
+      "Sus zapatos son rojos.",
+      "Sus zapatos son rojas.",
+      "Su zapatos son rojos."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Es simpática\" describes a...|woman|man|place",
+    {
+     "q": "\"Es simpática\": who is it about?",
+     "options": [
+      "a woman",
+      "a man",
+      "two women"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "People and things",
+  "goal": "I can describe a person or an object.",
+  "canDo": [
+   "describe what a person looks like",
+   "describe an object and say what it is for",
+   "ask what or which, with qué and cuál",
+   "say how nice or how big something is, with ¡qué bonito! and ¡qué grande!"
+  ]
+ }
+}

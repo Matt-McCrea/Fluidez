@@ -1,0 +1,1111 @@
+{
+ "gr-articulo-definido-c1": {
+  "id": "gr-articulo-definido-c1",
+  "title": "Definite article for emphasis (lo mal que)",
+  "canDo": "",
+  "intro": "Use el, la and lo in exclamations: ¡La cara que puso! (The face he pulled!), ¡Lo mal que cantó! (He sang so badly!). They also make nouns of adverbs, infinitives and que clauses.",
+  "words": [
+   {
+    "x": "¡La cara que puso!",
+    "en": "The face he pulled!"
+   },
+   {
+    "x": "lo mal que cantó",
+    "en": "how badly he sang"
+   },
+   {
+    "x": "lo + adjetivo + que",
+    "en": "how … (something) is"
+   },
+   {
+    "x": "el + noun + que",
+    "en": "the sheer … that"
+   },
+   {
+    "x": "lo bueno",
+    "en": "the good thing"
+   },
+   {
+    "x": "el concierto",
+    "en": "the concert"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Exclamations"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>el / la + noun + que</b>: <i>¡La cara que puso!</i>, The face he pulled!",
+     "<b>lo + adjective or adverb + que</b>: <i>¡Lo mal que cantó!</i>, stronger than <i>¡Qué mal cantó!</i> (How badly he sang!)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Before adverbs, infinitives and que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lo antes que puedas</i>: as soon as you can",
+     "Infinitive as subject, optional: <i>el ser de otro país</i> or <i>ser de otro país</i>, being from another country",
+     "Infinitive with <i>de</i> + its subject, always: <i>el florecer de las plantas</i>, the flowering of the plants",
+     "<i>que</i> clause as subject, optional: <i>Me preocupa (el) que no me lo haya dicho todavía</i>, It worries me that he hasn't told me yet",
+     "<i>el que</i>, whoever, always: <i>El que sea listo lo conseguirá</i>, Whoever is clever will manage it"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With pocos, muchos and hay"
+   },
+   {
+    "t": "p",
+    "html": "<i>Los pocos</i> and <i>los muchos</i> need something after the noun: <i>va con los pocos amigos que tiene</i> (he goes with the few friends he has). In informal Spanish <i>hay</i> can take <i>el</i> when it's the usual thing: <i>en esta clase hay el lío de siempre</i> (there's the usual chaos in this class)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Florecer de las plantas</i> is wrong as a subject: <i>El florecer de las plantas</i>.",
+     "<i>Va con los pocos amigos</i> is wrong on its own: <i>Va con los pocos amigos que tiene</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ven lo antes que puedas, es urgente.",
+      "en": "Come as soon as you can, it's urgent."
+     },
+     {
+      "x": "El que hayas llegado tarde no cambia nada.",
+      "en": "The fact that you arrived late changes nothing."
+     },
+     {
+      "x": "El florecer de los almendros anuncia la primavera.",
+      "en": "The blossoming of the almond trees announces spring."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "¡La cara que puso!, ¡Lo mal que cantó!",
+   "as soon as you can: lo antes que puedas",
+   "optional before a que subject: Me preocupa (el) que no llame.",
+   "los pocos amigos + que tiene"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're telling a friend how badly someone sang. What do you say?",
+      "options": [
+       "¡Lo mal que cantó!",
+       "¡El mal que cantó!",
+       "¡Lo que mal cantó!"
+      ],
+      "answer": 0,
+      "why": "lo + adverb + que"
+     },
+     {
+      "q": "\"Whoever is clever will manage it\": which one?",
+      "options": [
+       "Que sea listo lo conseguirá.",
+       "Lo que sea listo lo conseguirá.",
+       "El que sea listo lo conseguirá."
+      ],
+      "answer": 2,
+      "why": "El que = whoever. Here the article is needed."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ que queda cerca del trabajo.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that it's close to work."
+     },
+     {
+      "q": "___ que el arriendo es barato.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that the rent is cheap."
+     },
+     {
+      "q": "___ que Vale cocina en casa.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that Vale cooks at home."
+     },
+     {
+      "q": "___ que la sala tiene mucha luz.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that the living room gets lots of light."
+     },
+     {
+      "q": "___ que Hernando vive en la esquina.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that Hernando lives on the corner."
+     },
+     {
+      "q": "___ que ya conocemos a los vecinos.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that we already know the neighbors."
+     },
+     {
+      "q": "___ que el café sigue abierto.",
+      "x": "Lo bueno es",
+      "en": "The good thing is that the café is still open."
+     },
+     {
+      "q": "El concierto ___, según me dicen.",
+      "x": "era el sábado",
+      "en": "The concert was on Saturday, according to what I'm told."
+     }
+    ]
+   }
+  ],
+  "te": "El artículo definido en C1: valor enfático y sustantivador",
+  "_test": [
+   [
+    "\"La cara que puso\": ¿identifica una cara ya conocida?|Sí, se refiere a una cara mencionada antes|No, construye una exclamación con valor enfático|Es ambiguo sin más contexto",
+    {
+     "q": "You're telling a friend how badly someone sang. What do you say?",
+     "options": [
+      "¡Lo mal que cantó!",
+      "¡El mal que cantó!",
+      "¡Lo que mal cantó!"
+     ],
+     "answer": 0,
+     "why": "lo + adverb + que"
+    }
+   ],
+   [
+    "¿Cuándo es obligatorio el artículo ante \"que\"?|Es obligatorio siempre|En una relativa sin antecedente: el que sea listo|Siempre que la oración es sujeto",
+    {
+     "q": "\"Whoever is clever will manage it\": which one?",
+     "options": [
+      "Que sea listo lo conseguirá.",
+      "Lo que sea listo lo conseguirá.",
+      "El que sea listo lo conseguirá."
+     ],
+     "answer": 2,
+     "why": "El que = whoever. Here the article is needed."
+    }
+   ]
+  ]
+ },
+ "gr-articulo-indefinido-c1": {
+  "id": "gr-articulo-indefinido-c1",
+  "title": "Indefinite article with names (un Dalí)",
+  "canDo": "",
+  "intro": "Use un and una with names, as in un Dalí (a work by Dalí) and un tal García (a certain García), and in phrases like un encanto de persona (a lovely person).",
+  "words": [
+   {
+    "x": "un Dalí",
+    "en": "a Dalí (a work by him)"
+   },
+   {
+    "x": "un tal García",
+    "en": "a certain García"
+   },
+   {
+    "x": "una especie de",
+    "en": "a sort of"
+   },
+   {
+    "x": "un Picasso auténtico",
+    "en": "a genuine Picasso"
+   },
+   {
+    "x": "alcanzar precios altos",
+    "en": "to fetch high prices"
+   },
+   {
+    "x": "el nombre propio",
+    "en": "the proper noun"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Un, una + noun + que"
+   },
+   {
+    "t": "p",
+    "html": "With a <i>que</i> clause it can be strong praise or criticism: <i>Tiene una cara que impresiona</i> (She has a really striking face)."
+   },
+   {
+    "t": "h",
+    "text": "With names"
+   },
+   {
+    "t": "list",
+    "items": [
+     "a work by someone: <i>tiene un Picasso en casa</i>, he has a Picasso at home",
+     "someone as good: <i>Un Buñuel solo puede aparecer una vez</i>, a Buñuel can only come along once",
+     "someone in a particular state: <i>escuchamos a un Carreras pletórico</i>, we heard Carreras at his very best",
+     "someone you don't know: <i>vino un tal José Durán</i>, a certain José Durán came. Said of someone everyone knows, <i>un tal</i> sounds rude."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Un encanto de persona"
+   },
+   {
+    "t": "p",
+    "html": "<b>un / una + noun + de + noun</b>, with no article after <i>de</i>: <i>un encanto de persona</i> (a lovely person), <i>un lujo de casa</i> (a gorgeous house)."
+   },
+   {
+    "t": "h",
+    "text": "Definitions and topics"
+   },
+   {
+    "t": "p",
+    "html": "You can define with <i>un</i>: <i>un gato es un felino</i> (a cat is a feline). <i>El gato</i> is more usual. You can also name the topic first: <i>Un carro, mejor que sea eléctrico</i> (A car? Better an electric one)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Un dinosaurio se extinguió</i> is wrong. For the whole species: <i>El dinosaurio se extinguió</i> (Dinosaurs died out)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Compró un Miró auténtico en una subasta.",
+      "en": "He bought a genuine Miró at an auction."
+     },
+     {
+      "x": "Llamó un tal Ramírez preguntando por ti.",
+      "en": "A certain Ramírez called asking for you."
+     },
+     {
+      "x": "Es un lujo de casa, con vistas al mar.",
+      "en": "It's a gorgeous house, with sea views."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "un + artist: Tiene un Picasso en casa.",
+   "a certain: un tal José Durán",
+   "un / una + noun + de + noun: un encanto de persona",
+   "the whole species: El dinosaurio se extinguió."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What does he have at home?",
+      "options": [
+       "A painting by Picasso",
+       "A friend called Picasso",
+       "A poster of Picasso's face"
+      ],
+      "answer": 0,
+      "x": "Tiene un Picasso en casa.",
+      "why": "un + artist = a work by that artist."
+     },
+     {
+      "q": "Someone called Ramírez phoned for your sister. You don't know him. What do you tell her?",
+      "options": [
+       "Llamó el Ramírez tal.",
+       "Llamó un tal Ramírez.",
+       "Llamó un Ramírez de tal."
+      ],
+      "answer": 1,
+      "why": "un tal + name = a certain"
+     }
+    ]
+   }
+  ],
+  "te": "El artículo indefinido en C1: convertir un nombre propio en un tipo",
+  "_test": [
+   [
+    "\"Tiene un Picasso en casa.\" ¿Qué significa \"un Picasso\" aquí?|Un hombre desconocido llamado Picasso|Una obra genuina hecha por Picasso|Un estilo de decoración",
+    {
+     "q": "What does he have at home?",
+     "options": [
+      "A painting by Picasso",
+      "A friend called Picasso",
+      "A poster of Picasso's face"
+     ],
+     "answer": 0,
+     "x": "Tiene un Picasso en casa.",
+     "why": "un + artist = a work by that artist."
+    }
+   ],
+   [
+    "¿Qué marca \"un tal\" delante de un nombre?|Que el nombre es muy conocido|Que el nombre es desconocido para el oyente|Que se trata de un apodo",
+    {
+     "q": "Someone called Ramírez phoned for your sister. You don't know him. What do you tell her?",
+     "options": [
+      "Llamó el Ramírez tal.",
+      "Llamó un tal Ramírez.",
+      "Llamó un Ramírez de tal."
+     ],
+     "answer": 1,
+     "why": "un tal + name = a certain"
+    }
+   ]
+  ]
+ },
+ "gr-genero-sustantivos-c1": {
+  "id": "gr-genero-sustantivos-c1",
+  "title": "Gender that changes meaning (el/la orden)",
+  "canDo": "",
+  "intro": "Some nouns change meaning with el or la: el orden is order or sequence, la orden is a command. There is no general rule, so learn each pair.",
+  "words": [
+   {
+    "x": "el fruto / la fruta",
+    "en": "the result / the fruit (to eat)"
+   },
+   {
+    "x": "el orden / la orden",
+    "en": "the order (sequence) / the order (command)"
+   },
+   {
+    "x": "el capital / la capital",
+    "en": "the capital (money) / the capital (city)"
+   },
+   {
+    "x": "el cura / la cura",
+    "en": "the priest / the cure"
+   },
+   {
+    "x": "el corte / la corte",
+    "en": "the cut / the court"
+   },
+   {
+    "x": "el esfuerzo",
+    "en": "the effort"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "One, or the whole group"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el leño</i>: a log; <i>la leña</i>: firewood",
+     "<i>el fruto</i>: the result (<i>el fruto de su trabajo</i>, the fruit of her work), or the fruit of a plant in botany; <i>la fruta</i>: fruit you eat"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Different size or kind"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el huerto</i>: a small vegetable garden; <i>la huerta</i>: a larger plot or farming area (in Colombia also the home plot)",
+     "<i>el cuchillo</i>: a knife; <i>la cuchilla</i>: a blade",
+     "<i>el jarro</i>: a jug; <i>la jarra</i>: a jug, usually bigger"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Different meanings"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el orden</i>: order, sequence; <i>la orden</i>: a command, or a religious order",
+     "<i>el capital</i>: capital (money); <i>la capital</i>: capital (city)",
+     "<i>el cura</i>: a priest; <i>la cura</i>: a cure",
+     "<i>el corte</i>: a cut; <i>la corte</i>: a court",
+     "<i>el frente</i>: a front (war or weather); <i>la frente</i>: the forehead",
+     "<i>el coma</i>: a coma; <i>la coma</i>: a comma"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "El or la with the same meaning"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el mar</i>, <i>la mar</i>: the sea. <i>La mar</i> is literary, or how sailors talk.",
+     "<i>el azúcar</i>, <i>la azúcar</i>: sugar. <i>El azúcar blanco</i>, <i>la azúcar blanca</i> and also <i>el azúcar blanca</i> are right."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La azúcar blanco</i> is wrong: <i>la azúcar blanca</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La orden llegó a última hora: había que evacuar el edificio.",
+      "en": "The order arrived at the last minute: the building had to be evacuated."
+     },
+     {
+      "x": "El paciente entró en coma tras el accidente.",
+      "en": "The patient went into a coma after the accident."
+     },
+     {
+      "x": "Los marineros llevan toda la vida faenando en la mar.",
+      "en": "The sailors have spent their whole lives working the sea."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "el orden: sequence; la orden: command",
+   "el capital: money; la capital: city",
+   "el cura: priest; la cura: cure",
+   "el fruto: result; la fruta: fruit you eat",
+   "el azúcar blanco, la azúcar blanca"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The general gives a command. Which one?",
+      "options": [
+       "El general da un orden.",
+       "El general da una orden.",
+       "El general da el orden."
+      ],
+      "answer": 1,
+      "why": "la orden = a command; el orden = order, sequence"
+     },
+     {
+      "q": "Which one is wrong?",
+      "options": [
+       "el azúcar blanco",
+       "la azúcar blanca",
+       "la azúcar blanco"
+      ],
+      "answer": 2,
+      "why": "After la the adjective is feminine."
+     }
+    ]
+   }
+  ],
+  "te": "El género que cambia el significado: el fruto / la fruta",
+  "_test": [
+   [
+    "¿Qué distingue \"el orden\" de \"la orden\"?|Nada, son variantes libres|Significados completamente distintos: secuencia vs. mandato/orden religiosa|Solo el registro, formal frente a coloquial",
+    {
+     "q": "The general gives a command. Which one?",
+     "options": [
+      "El general da un orden.",
+      "El general da una orden.",
+      "El general da el orden."
+     ],
+     "answer": 1,
+     "why": "la orden = a command; el orden = order, sequence"
+    }
+   ],
+   [
+    "Con \"la azúcar\", ¿cómo debe concordar el adjetivo?|Siempre en masculino, sea cual sea el artículo|Con el género que tenga el artículo en esa frase|Da igual, se puede mezclar",
+    {
+     "q": "Which one is wrong?",
+     "options": [
+      "el azúcar blanco",
+      "la azúcar blanca",
+      "la azúcar blanco"
+     ],
+     "answer": 2,
+     "why": "After la the adjective is feminine."
+    }
+   ]
+  ]
+ },
+ "gr-numero-sustantivos-c1": {
+  "id": "gr-numero-sustantivos-c1",
+  "title": "Plurals: accent changes and different meanings",
+  "canDo": "",
+  "intro": "Plurals that move the stress (régimen, regímenes), plurals of foreign words and surnames, and plurals with a meaning of their own, like los celos (jealousy).",
+  "words": [
+   {
+    "x": "el régimen / los regímenes",
+    "en": "the regime / the regimes (stress moves)"
+   },
+   {
+    "x": "el carácter / los caracteres",
+    "en": "the character / the characters"
+   },
+   {
+    "x": "el espécimen / los especímenes",
+    "en": "the specimen / the specimens"
+   },
+   {
+    "x": "las esposas",
+    "en": "handcuffs (not just wives)"
+   },
+   {
+    "x": "los celos",
+    "en": "jealousy"
+   },
+   {
+    "x": "suceder",
+    "en": "to follow one another"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The stress moves"
+   },
+   {
+    "t": "p",
+    "html": "Most nouns keep the stress on the same syllable. These move it one syllable along:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el régimen</i>, <i>los regímenes</i>: regime, regimes",
+     "<i>el espécimen</i>, <i>los especímenes</i>: specimen, specimens",
+     "<i>el carácter</i>, <i>los caracteres</i>: character, characters"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Foreign words"
+   },
+   {
+    "t": "p",
+    "html": "Learn each one with its plural:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el carné</i> (from carnet), <i>los carnés</i>: ID card",
+     "<i>el mitin</i> (from meeting), <i>los mítines</i>: political rally",
+     "<i>el club</i>, <i>los clubes</i>: club",
+     "<i>el estándar</i> (from standard), <i>los estándares</i>: standard"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Surnames"
+   },
+   {
+    "t": "p",
+    "html": "An ordinary surname stays singular: <i>los García</i> (the Garcías). Royal and historic families take a plural: <i>los Borbones</i> (the Bourbons), <i>los Escipiones</i> (the Scipios)."
+   },
+   {
+    "t": "h",
+    "text": "One object, plural word"
+   },
+   {
+    "t": "p",
+    "html": "<i>Las tenazas</i> (pincers), <i>los alicates</i> (pliers), <i>los tirantes</i> (braces), <i>las esposas</i> (handcuffs). <i>Unos alicates</i> can be one pair. <i>La tenaza</i> and <i>el alicate</i> are also right, and <i>el alicate</i> is common in Latin America."
+   },
+   {
+    "t": "h",
+    "text": "A different meaning in the plural"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el celo</i>: zeal, or an animal's heat; <i>los celos</i>: jealousy",
+     "<i>el resto</i>: the rest; <i>los restos</i>: remains (of a body, a ruin or a meal)",
+     "<i>la esposa</i>: wife; <i>las esposas</i>: wives, or handcuffs"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Los Garcías</i> for a family is wrong in standard Spanish: <i>los García</i>.",
+     "<i>Régimenes</i> is wrong: <i>regímenes</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El espécimen recogido resultó ser una especie nueva para la ciencia.",
+      "en": "The specimen collected turned out to be a species new to science."
+     },
+     {
+      "x": "Los Borbones han reinado en España durante varios siglos, con interrupciones.",
+      "en": "The Bourbons have reigned in Spain for several centuries, with interruptions."
+     },
+     {
+      "x": "Encontraron los restos del barco hundido décadas después.",
+      "en": "They found the remains of the sunken ship decades later."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "régimen, regímenes; carácter, caracteres",
+   "carné, carnés; mitin, mítines; estándar, estándares",
+   "los García, but los Borbones",
+   "los celos: jealousy; los restos: remains"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Which plural is right?",
+      "options": [
+       "los régimenes",
+       "los regímenes",
+       "los regimenes"
+      ],
+      "answer": 1,
+      "why": "The stress moves one syllable along."
+     },
+     {
+      "q": "\"We had dinner with the Garcías\": which one?",
+      "options": [
+       "Cenamos con los García.",
+       "Cenamos con los Garcíaes.",
+       "Cenamos con las García."
+      ],
+      "answer": 0,
+      "why": "An ordinary surname stays singular."
+     }
+    ]
+   }
+  ],
+  "te": "El número en C1: dónde se mueve el acento, qué cambia de sentido",
+  "_test": [
+   [
+    "¿Dónde recae el acento en \"regímenes\"?|En la misma sílaba que en \"régimen\"|Una sílaba más allá que en \"régimen\"|En la última sílaba",
+    {
+     "q": "Which plural is right?",
+     "options": [
+      "los régimenes",
+      "los regímenes",
+      "los regimenes"
+     ],
+     "answer": 1,
+     "why": "The stress moves one syllable along."
+    }
+   ],
+   [
+    "¿Qué son \"las tenazas\" o \"los alicates\"?|Varios objetos distintos|Un solo objeto, gramaticalmente plural|El plural irregular de \"tenaz\"",
+    {
+     "q": "\"We had dinner with the Garcías\": which one?",
+     "options": [
+      "Cenamos con los García.",
+      "Cenamos con los Garcíaes.",
+      "Cenamos con las García."
+     ],
+     "answer": 0,
+     "why": "An ordinary surname stays singular."
+    }
+   ]
+  ]
+ },
+ "gr-demostrativos-c1": {
+  "id": "gr-demostrativos-c1",
+  "title": "Demonstratives: este, aquel and eso que",
+  "canDo": "",
+  "intro": "Use este and aquel for the latter and the former, eso que to dismiss what someone says, and a demonstrative after the noun in exclamations.",
+  "words": [
+   {
+    "x": "este… aquel…",
+    "en": "the latter… the former…"
+   },
+   {
+    "x": "Eso que insinúas…",
+    "en": "What you're implying…"
+   },
+   {
+    "x": "ese",
+    "en": "that one (rude about a person)"
+   },
+   {
+    "x": "esto",
+    "en": "this (the thing just said)"
+   },
+   {
+    "x": "aquello",
+    "en": "that (distant in time)"
+   },
+   {
+    "x": "insinuar",
+    "en": "to imply"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The latter and the former"
+   },
+   {
+    "t": "p",
+    "html": "<i>Este</i> is the last one named, <i>aquel</i> the first. They agree with their nouns: <i>Vi lagos y montañas. Estas eran majestuosas y aquellos apacibles.</i> (I saw lakes and mountains. The latter were majestic and the former peaceful.)"
+   },
+   {
+    "t": "h",
+    "text": "Eso que + verb"
+   },
+   {
+    "t": "p",
+    "html": "What you..., to disagree or dismiss it: <i>Eso que dices es una tontería</i> (What you're saying is nonsense). <i>Eso que insinúas no es cierto</i> (What you're implying isn't true)."
+   },
+   {
+    "t": "h",
+    "text": "Unfinished sentences"
+   },
+   {
+    "t": "p",
+    "html": "<i>Este chico...</i> (That boy...) with a sigh means there's nothing you can do about him. <i>Ese</i> alone about a person is rude."
+   },
+   {
+    "t": "h",
+    "text": "After the noun"
+   },
+   {
+    "t": "p",
+    "html": "In exclamations it can follow the noun, for surprise, nostalgia or annoyance: <i>¡Qué hombre este!</i> (What a man!), <i>¡Qué tiempos aquellos!</i> (Those were the days!). Outside exclamations you need the article too: <i>el hombre este</i> (this man, informal)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué aquellos tiempos!</i> is wrong: <i>¡Qué tiempos aquellos!</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Hablamos de ciencia y de arte. Este siempre despierta más pasiones que aquella.",
+      "en": "We talked about science and art. The latter always stirs more passion than the former."
+     },
+     {
+      "x": "¡Qué ideas estas, de verdad!",
+      "en": "What ideas, honestly!"
+     },
+     {
+      "x": "Este hombre... siempre metiéndose en líos.",
+      "en": "This man... always getting into trouble."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "este: the latter; aquel: the former",
+   "Eso que dices…: What you're saying…",
+   "¡Qué tiempos aquellos!: Those were the days!",
+   "el hombre este: this man (informal)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What was majestic?",
+      "options": [
+       "The lakes",
+       "The mountains",
+       "Both"
+      ],
+      "answer": 1,
+      "x": "Vi lagos y montañas. Estas eran majestuosas.",
+      "why": "Estas = the last named, montañas."
+     },
+     {
+      "q": "You're looking at old school photos with a friend. What do you say?",
+      "options": [
+       "¡Qué aquellos tiempos!",
+       "¡Aquellos qué tiempos!",
+       "¡Qué tiempos aquellos!"
+      ],
+      "answer": 2,
+      "why": "Those were the days!"
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ es que Rosa no vio esto.",
+      "x": "Lo triste",
+      "en": "The sad thing is that Rosa didn't see this."
+     },
+     {
+      "q": "___ es que el periodista no cobra por esto.",
+      "x": "Lo interesante",
+      "en": "The interesting thing is that the journalist isn't paid for this."
+     },
+     {
+      "q": "Estás muy callado hoy.\nEs que estoy ___ todo esto.",
+      "x": "harto de",
+      "en": "You're very quiet today.\nIt's just that I'm fed up with all of this. (to a friend)"
+     },
+     {
+      "q": "¿Por qué te quedas?\nPorque ___ esto.",
+      "x": "formo parte de",
+      "en": "Why are you staying? (to a friend)\nBecause I'm part of this."
+     },
+     {
+      "q": "Actúas ___ esto no te importara.",
+      "x": "como si",
+      "en": "You act as if this did not matter to you. (to a friend)"
+     }
+    ]
+   }
+  ],
+  "te": "Los demostrativos en C1: proximidad discursiva, condescendencia",
+  "_test": [
+   [
+    "\"Vi lagos y montañas. Estas eran majestuosas.\" ¿A qué se refiere \"estas\"?|A \"lagos\", lo primero mencionado|A \"montañas\", lo último mencionado|A ambos por igual",
+    {
+     "q": "What was majestic?",
+     "options": [
+      "The lakes",
+      "The mountains",
+      "Both"
+     ],
+     "answer": 1,
+     "x": "Vi lagos y montañas. Estas eran majestuosas.",
+     "why": "Estas = the last named, montañas."
+    }
+   ],
+   [
+    "¿Dónde va el demostrativo en \"¡qué tiempos aquellos!\"?|Antes del sustantivo, como siempre|Después del sustantivo, posición marcada de la exclamación|No puede aparecer en exclamaciones",
+    {
+     "q": "You're looking at old school photos with a friend. What do you say?",
+     "options": [
+      "¡Qué aquellos tiempos!",
+      "¡Aquellos qué tiempos!",
+      "¡Qué tiempos aquellos!"
+     ],
+     "answer": 2,
+     "why": "Those were the days!"
+    }
+   ]
+  ]
+ },
+ "gr-posesivos-c1": {
+  "id": "gr-posesivos-c1",
+  "title": "Possessives in idioms (lo tuyo)",
+  "canDo": "",
+  "intro": "Phrases with a possessive where nobody owns anything: tener su dificultad (to be quite difficult), lo tuyo (your thing), pasar lo suyo (to have a hard time).",
+  "words": [
+   {
+    "x": "tener su complicación",
+    "en": "to be quite complicated"
+   },
+   {
+    "x": "lo tuyo",
+    "en": "your thing, what you're good at"
+   },
+   {
+    "x": "¡Madre mía!",
+    "en": "Good heavens!"
+   },
+   {
+    "x": "a lo suyo",
+    "en": "minding his own business"
+   },
+   {
+    "x": "de los míos",
+    "en": "one of my sort"
+   },
+   {
+    "x": "el trámite",
+    "en": "the procedure"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Tener su + noun"
+   },
+   {
+    "t": "p",
+    "html": "It means quite a lot of: <i>Esto tiene su dificultad</i> (This is quite difficult), <i>Tiene su complicación</i> (It's quite complicated)."
+   },
+   {
+    "t": "h",
+    "text": "Lo mío, lo tuyo, lo suyo"
+   },
+   {
+    "t": "list",
+    "items": [
+     "your thing, what you're good at: <i>Esto es lo tuyo</i>, This is your thing",
+     "with <i>pasar</i>, a hard time: <i>Pasé lo mío</i>, I had a hard time of it",
+     "<i>estar a lo suyo</i>: to be minding his or her own business"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>De los míos</i> is one of my sort: <i>Es de los míos</i> (He's one of my sort)."
+   },
+   {
+    "t": "h",
+    "text": "Addressing someone"
+   },
+   {
+    "t": "p",
+    "html": "<i>Hija mía</i> (my girl) and <i>cariño mío</i> (my darling) have the possessive after the noun. In Colombia <i>mi amor</i> and <i>mija, mijo</i> (from <i>mi hija, mi hijo</i>) are more usual. <i>¡Madre mía!</i> is Good heavens!"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mía hija</i> is wrong: <i>hija mía</i> or <i>mi hija</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Este proyecto tiene su ciencia, no es tan sencillo como parece.",
+      "en": "This project has its complexities, it's not as simple as it looks."
+     },
+     {
+      "x": "Bailar salsa, eso sí que es lo suyo.",
+      "en": "Dancing salsa, now that's really her thing."
+     },
+     {
+      "x": "Cada uno ha pasado lo suyo durante estos años difíciles.",
+      "en": "Everyone has been through their own hardships during these difficult years."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "quite difficult: Tiene su dificultad.",
+   "your thing: Esto es lo tuyo.",
+   "a hard time: Pasé lo mío.",
+   "my girl: hija mía, mija (Colombia)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What does this mean?",
+      "options": [
+       "It's quite difficult",
+       "It's his problem",
+       "It's not difficult at all"
+      ],
+      "answer": 0,
+      "x": "Esto tiene su dificultad.",
+      "why": "tener su + noun = quite a lot of"
+     },
+     {
+      "q": "You had a hard time last year. What do you say?",
+      "options": [
+       "Pasé el mío.",
+       "Pasé mi mío.",
+       "Pasé lo mío."
+      ],
+      "answer": 2,
+      "why": "pasar lo mío, lo tuyo, lo suyo = to have a hard time"
+     }
+    ]
+   }
+  ],
+  "te": "Los posesivos en C1: cuantificador, sufrimiento, y el \"mío\" que apela",
+  "_test": [
+   [
+    "\"Esto tiene su dificultad.\" ¿Qué significa \"su\" aquí?|Pertenece a alguien mencionado antes|Funciona como intensificador, \"bastante dificultad\"|Es un error gramatical",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "It's quite difficult",
+      "It's his problem",
+      "It's not difficult at all"
+     ],
+     "answer": 0,
+     "x": "Esto tiene su dificultad.",
+     "why": "tener su + noun = quite a lot of"
+    }
+   ],
+   [
+    "\"Pasé lo mío.\" ¿Qué comunica esta frase?|Detalla exactamente qué pasó|Alude a una experiencia difícil, sin especificar cuál|Habla de un objeto que perdió",
+    {
+     "q": "You had a hard time last year. What do you say?",
+     "options": [
+      "Pasé el mío.",
+      "Pasé mi mío.",
+      "Pasé lo mío."
+     ],
+     "answer": 2,
+     "why": "pasar lo mío, lo tuyo, lo suyo = to have a hard time"
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Articles, gender and plurals",
+  "goal": "I can use articles, gender, plurals and possessives in their less common meanings.",
+  "canDo": [
+   "use lo, el and la for emphasis",
+   "use un with names, as in un Dalí",
+   "use nouns that change meaning with gender or in the plural",
+   "show distance or contempt, with demonstratives",
+   "use possessives in idioms, such as lo tuyo"
+  ]
+ }
+}

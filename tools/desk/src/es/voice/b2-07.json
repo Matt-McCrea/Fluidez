@@ -1,0 +1,3883 @@
+{
+ "dc-rematizacion-tematizacion-b2": {
+  "id": "dc-rematizacion-tematizacion-b2",
+  "title": "It was María who…, and lo de",
+  "canDo": "stress one part of a sentence, and bring up something you both know about",
+  "intro": "To stress one part of a sentence, use fue … quien, cuando or donde (it was … who, when, where). To put the object first, repeat it with lo, la, los or las.",
+  "words": [
+   {
+    "x": "Fue María quien…",
+    "en": "It was María who…"
+   },
+   {
+    "x": "El libro lo compró Juan.",
+    "en": "The book, Juan bought it."
+   },
+   {
+    "x": "lo de…",
+    "en": "that business with…"
+   },
+   {
+    "x": "Lo que pasa es que…",
+    "en": "The thing is that…"
+   },
+   {
+    "x": "en cuanto a",
+    "en": "as for"
+   },
+   {
+    "x": "la financiación",
+    "en": "the funding"
+   },
+   {
+    "x": "el lío",
+    "en": "the mess"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "It was … who"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Person: <i>Fue María quien llamó</i>, It was María who called. Also <i>la que llamó</i>",
+     "Person as object, with <b>a</b>: <i>A María fue a quien Juan vio</i>, It was María that Juan saw",
+     "Time: <i>Fue en marzo cuando lo pagamos</i>, It was in March that we paid it",
+     "Place: <i>Fue en el cine donde la vio</i>, It was at the cinema that he saw her"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can also start with <i>lo que</i> (what): <i>Lo que no entiendo es por qué</i>, What I don't understand is why."
+   },
+   {
+    "t": "h",
+    "text": "Object first"
+   },
+   {
+    "t": "p",
+    "html": "Repeat the object with a pronoun:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El libro lo compró Juan la semana pasada.",
+      "en": "It was Juan who bought the book last week."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "There's no pronoun when the object has no article (<i>Plata no tengo</i>, I haven't got any money) or in exclamations (<i>¡Qué regalo compraste!</i>, What a present you bought!)."
+   },
+   {
+    "t": "h",
+    "text": "Lo de, eso de, en cuanto a"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>lo de + noun</b>: that business with. <i>¿Y lo del depósito?</i>, And what about the deposit?",
+     "<b>eso de + infinitive</b>: that business of",
+     "<b>en cuanto a</b>: as for",
+     "<b>lo que pasa es que</b>: the thing is that"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lo de la financiación es un lío que no se resuelve.",
+      "en": "That business with the financing is a mess that won't get sorted out."
+     },
+     {
+      "x": "En cuanto a lo que comentabas ayer, tengo mis dudas.",
+      "en": "As for what you were saying yesterday, I have my doubts."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In a question, the topic can go first: <i>Esa palabra, ¿cómo se pronuncia?</i>, How do you pronounce that word?"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El libro compró Juan</i> is wrong. Add the pronoun: <i>El libro lo compró Juan.</i>",
+     "<i>Fue en marzo que lo pagamos</i> is common in speech, but in writing use <i>cuando</i>: <i>Fue en marzo cuando lo pagamos.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Fue ayer cuando lo vi por última vez.",
+      "en": "It was yesterday that I last saw him."
+     },
+     {
+      "x": "A mi hermana la llamé anoche.",
+      "en": "I called my sister last night."
+     },
+     {
+      "x": "Eso de madrugar todos los días no me gusta nada.",
+      "en": "I don't like that business of getting up early every day at all."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It was María who: Fue María quien llamó.",
+   "When, where: fue en marzo cuando, fue en el cine donde",
+   "Object first + pronoun: El libro lo compró Juan.",
+   "That business with: lo de la plata",
+   "What I don't understand is: Lo que no entiendo es"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Pablo says this. Who signed the contract?",
+      "options": [
+       "Pablo",
+       "Someone Pablo works with",
+       "Nobody"
+      ],
+      "answer": 0,
+      "x": "El contrato lo firmé yo.",
+      "why": "Lo firmé yo = I signed it."
+     },
+     {
+      "q": "When did they pay?",
+      "options": [
+       "In April",
+       "In March",
+       "We don't know"
+      ],
+      "answer": 1,
+      "x": "Fue en marzo cuando lo pagamos, no en abril.",
+      "why": "Fue en marzo cuando = it was in March that."
+     },
+     {
+      "q": "What does she want to know about?",
+      "options": [
+       "The contract",
+       "The house",
+       "The deposit"
+      ],
+      "answer": 2,
+      "x": "¿Y lo del depósito? No entiendo nada.",
+      "why": "¿Y lo del depósito? = and what about the deposit?"
+     },
+     {
+      "q": "Who forgot?",
+      "options": [
+       "He did",
+       "She did",
+       "Nobody forgot"
+      ],
+      "answer": 1,
+      "x": "Fue ella quien se olvidó.",
+      "why": "Fue ella quien = it was she who."
+     },
+     {
+      "q": "What does Camila want to know?",
+      "options": [
+       "Why nobody told her",
+       "What nobody told her",
+       "When somebody told her"
+      ],
+      "answer": 0,
+      "x": "Lo que no entiendo es por qué nadie me avisó.",
+      "why": "Lo que no entiendo es por qué = what I don't understand is why."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "It isn't made of silver",
+       "I haven't got any money",
+       "I don't want the money"
+      ],
+      "answer": 1,
+      "x": "Plata no tengo.",
+      "why": "Plata = money in Colombia. There's no article, so no pronoun."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm the one who signed the contract. (put the contract first)",
+      "x": "El contrato lo firmé yo."
+     },
+     {
+      "en": "I called my sister last night. (put your sister first)",
+      "x": "A mi hermana la llamé anoche."
+     },
+     {
+      "en": "It was María who found the letter.",
+      "x": "Fue María quien encontró la carta.",
+      "alts": [
+       "Fue María la que encontró la carta."
+      ]
+     },
+     {
+      "en": "What I don't understand is why.",
+      "x": "Lo que no entiendo es por qué."
+     },
+     {
+      "en": "That business with the money is a mess.",
+      "x": "Lo de la plata es un lío.",
+      "alts": [
+       "Lo [de la plata|del dinero] es un lío."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The book, Juan bought it last week.",
+      "x": "El libro lo compró Juan la semana pasada."
+     },
+     {
+      "en": "It was yesterday that I last saw him.",
+      "x": "Fue ayer cuando lo vi por última vez."
+     },
+     {
+      "en": "This is where it all began.",
+      "x": "Es aquí donde todo empezó.",
+      "alts": [
+       "Fue aquí donde todo empezó.",
+       "Aquí fue donde todo empezó."
+      ]
+     },
+     {
+      "en": "That word, how is it pronounced?",
+      "x": "Esa palabra, ¿cómo se pronuncia?"
+     },
+     {
+      "en": "The report, Laura finished it. The slides, I'm doing them. And the meeting business, nobody understands it.",
+      "x": "El informe lo terminó Laura. Las diapositivas las estoy haciendo yo. Y lo de la reunión no lo entiende nadie.",
+      "alts": [
+       "El informe lo terminó Laura. Las diapositivas las [estoy haciendo|hago] yo. Y lo de la reunión no lo entiende nadie."
+      ]
+     },
+     {
+      "en": "As for what you said yesterday, I have my doubts.",
+      "x": "En cuanto a lo que dijiste ayer, tengo mis dudas.",
+      "alts": [
+       "En cuanto a lo que [dijiste|comentabas] ayer, tengo mis dudas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three sentences about a mix-up at home or at work: one with the object first, one with fue... quien to say who did it, and one with lo de.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?] )(el|la|los|las) [a-záéíóúñ]+( [a-záéíóúñ]+)? (lo|la|los|las) [a-záéíóúñ]+",
+        "label": "the object first: el contrato lo firmé yo"
+       },
+       {
+        "type": "regex",
+        "pattern": "(fue|es|fueron|son) [a-záéíóúñ ]+ (quien|quienes|el que|la que|los que|las que|cuando|donde)",
+        "label": "who did it: fue ella quien..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "lo de ",
+         "lo del ",
+         "eso de "
+        ],
+        "label": "lo de or eso de"
+       }
+      ],
+      "model": "Las llaves las dejé en la oficina. Fue mi jefe quien cerró la puerta con todo adentro. Y lo de la alarma mejor no te lo cuento."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "El libro ___ compró Juan.",
+      "options": [
+       "le",
+       "lo",
+       "que"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone thinks they met at work, but they met at the cinema. What do you say?",
+      "options": [
+       "Fue en el cine donde se conocieron.",
+       "Fueron ellos quienes se conocieron en el cine.",
+       "Lo del cine se conoció."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Rematización y tematización en B2: ecuacionales y \"lo de\"",
+  "_test": [
+   [
+    "Who signed the contract?|Pablo himself|Camila's own mother|Nobody",
+    {
+     "q": "Pablo says this. Who signed the contract?",
+     "options": [
+      "Pablo",
+      "Someone Pablo works with",
+      "Nobody"
+     ],
+     "answer": 0,
+     "x": "El contrato lo firmé yo.",
+     "why": "Lo firmé yo = I signed it."
+    }
+   ],
+   [
+    "What is Pablo highlighting?|Who paid it|When they paid it: March|How much they paid",
+    {
+     "q": "When did they pay?",
+     "options": [
+      "In April",
+      "In March",
+      "We don't know"
+     ],
+     "answer": 1,
+     "x": "Fue en marzo cuando lo pagamos, no en abril.",
+     "why": "Fue en marzo cuando = it was in March that."
+    }
+   ],
+   [
+    "What does lo del depósito point at?|Something brand new to both|A shop|The deposit matter",
+    {
+     "q": "What does she want to know about?",
+     "options": [
+      "The contract",
+      "The house",
+      "The deposit"
+     ],
+     "answer": 2,
+     "x": "¿Y lo del depósito? No entiendo nada.",
+     "why": "¿Y lo del depósito? = and what about the deposit?"
+    }
+   ],
+   [
+    "Who forgot?|Pablo, as always|Camila's mom|Camila",
+    {
+     "q": "Who forgot?",
+     "options": [
+      "He did",
+      "She did",
+      "Nobody forgot"
+     ],
+     "answer": 1,
+     "x": "Fue ella quien se olvidó.",
+     "why": "Fue ella quien = it was she who."
+    }
+   ],
+   [
+    "What is Camila's main point?|Why nobody told her about it|What a deposit is for|When",
+    {
+     "q": "What does Camila want to know?",
+     "options": [
+      "Why nobody told her",
+      "What nobody told her",
+      "When somebody told her"
+     ],
+     "answer": 0,
+     "x": "Lo que no entiendo es por qué nadie me avisó.",
+     "why": "Lo que no entiendo es por qué = what I don't understand is why."
+    }
+   ],
+   [
+    "Why is there no repeated la here?|It's a typo|Plata comes first without an article|Questions never take one at all",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "It isn't made of silver",
+      "I haven't got any money",
+      "I don't want the money"
+     ],
+     "answer": 1,
+     "x": "Plata no tengo.",
+     "why": "Plata = money in Colombia. There's no article, so no pronoun."
+    }
+   ],
+   [
+    "The contract, I signed it.|El contrato lo firmé yo.",
+    {
+     "en": "I'm the one who signed the contract. (put the contract first)",
+     "x": "El contrato lo firmé yo."
+    }
+   ],
+   [
+    "My sister, I called her last night.|A mi hermana la llamé anoche.",
+    {
+     "en": "I called my sister last night. (put your sister first)",
+     "x": "A mi hermana la llamé anoche."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three sentences about a mix-up at home or at work: one with the object first, one with fue... quien to say who did it, and one with lo de.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?] )(el|la|los|las) [a-záéíóúñ]+( [a-záéíóúñ]+)? (lo|la|los|las) [a-záéíóúñ]+",
+       "label": "the object first: el contrato lo firmé yo"
+      },
+      {
+       "type": "regex",
+       "pattern": "(fue|es|fueron|son) [a-záéíóúñ ]+ (quien|quienes|el que|la que|los que|las que|cuando|donde)",
+       "label": "who did it: fue ella quien..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "lo de ",
+        "lo del ",
+        "eso de "
+       ],
+       "label": "lo de or eso de"
+      }
+     ],
+     "model": "Las llaves las dejé en la oficina. Fue mi jefe quien cerró la puerta con todo adentro. Y lo de la alarma mejor no te lo cuento."
+    }
+   ],
+   [
+    "\"El libro ___ compró Juan.\" ¿Qué falta al anteponer el objeto directo?|Nada, ya está completo|El pronombre doblado \"lo\"|Un artículo",
+    {
+     "q": "El libro ___ compró Juan.",
+     "options": [
+      "le",
+      "lo",
+      "que"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Fue en el cine donde Juan vio a María.\" ¿Qué elemento aísla como nuevo?|El lugar|La persona|El tiempo",
+    {
+     "q": "Someone thinks they met at work, but they met at the cinema. What do you say?",
+     "options": [
+      "Fue en el cine donde se conocieron.",
+      "Fueron ellos quienes se conocieron en el cine.",
+      "Lo del cine se conoció."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "dc-focalizacion-b2": {
+  "id": "dc-focalizacion-b2",
+  "title": "Incluso, precisamente and surprised questions",
+  "canDo": "say even, especially and precisely, and repeat a question in surprise",
+  "intro": "These words let you say even, especially, precisely and somewhat. This lesson also has questions like You're getting married when? and exclamations with cuánto.",
+  "words": [
+   {
+    "x": "incluso",
+    "en": "even"
+   },
+   {
+    "x": "especialmente",
+    "en": "especially"
+   },
+   {
+    "x": "sobre todo",
+    "en": "above all"
+   },
+   {
+    "x": "algo + adjetivo",
+    "en": "somewhat…"
+   },
+   {
+    "x": "La carta se la di.",
+    "en": "The letter, I gave it to him."
+   },
+   {
+    "x": "en persona",
+    "en": "in person"
+   },
+   {
+    "x": "pesado",
+    "en": "tedious, heavy going"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Even, especially, precisely"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>incluso</i>: even",
+     "<i>especialmente, particularmente</i>: especially, particularly",
+     "<i>sobre todo</i>: above all",
+     "<i>precisamente, justamente</i>: precisely, exactly",
+     "<i>concretamente</i>: specifically"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es un hotel impresionante, incluso tiene televisor en el baño.",
+      "en": "It's a stunning hotel, it even has a TV in the bathroom."
+     },
+     {
+      "x": "Me interesa la historia, especialmente la de este siglo.",
+      "en": "I'm interested in history, especially this century's."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Somewhat"
+   },
+   {
+    "t": "p",
+    "html": "<b>algo + adjective</b>, somewhat, a bit. It's a little more formal than <i>un poco</i>."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es algo pesado este libro, pero se deja leer.",
+      "en": "This book is a bit heavy going, but it's readable."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Object first"
+   },
+   {
+    "t": "p",
+    "html": "Repeat the object with <i>lo, la, los</i> or <i>las</i>. With <i>le</i> or <i>les</i> you get <i>se lo, se la</i>:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La carta se la di a María en persona.",
+      "en": "I gave the letter to María in person."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Surprised questions"
+   },
+   {
+    "t": "p",
+    "html": "Repeat what you heard and put the question word last. You can start with <i>que</i> or not: <i>¿Te casas cuándo?</i>, <i>¿Que te casas cuándo?</i> (You're getting married when?)"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vi a Carlos en el banco. ¿Que viste a quién?",
+      "en": "\"I saw Carlos at the bank.\" \"You saw who?\""
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exclamations"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Cuánto sabe este chico de historia!",
+      "en": "This kid knows so much about history!"
+     },
+     {
+      "x": "¡Cuántos amigos tiene!",
+      "en": "He has so many friends!"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Justamente por eso decidimos esperar un poco más.",
+      "en": "That's precisely why we decided to wait a bit longer."
+     },
+     {
+      "x": "Me caso el mes que viene. ¿Que te casas cuándo?",
+      "en": "\"I'm getting married next month.\" \"You're getting married WHEN?\""
+     },
+     {
+      "x": "¡Cuánta paciencia hay que tener con este niño!",
+      "en": "What a lot of patience you need with this kid!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "even: incluso",
+   "precisely: precisamente, justamente",
+   "a bit: algo + adjective",
+   "Object first + pronoun: La carta se la di a María.",
+   "You're getting married when?: ¿Te casas cuándo?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What can't Ana believe?",
+      "options": [
+       "Where the wedding is",
+       "When the wedding is",
+       "Who is coming to the wedding"
+      ],
+      "answer": 1,
+      "x": "¿Te casas cuándo?",
+      "why": "¿Te casas cuándo? = you're getting married when?"
+     },
+     {
+      "q": "Why is the party in Leticia?",
+      "options": [
+       "It's cheap there",
+       "Ana's mum lives there now",
+       "They met there"
+      ],
+      "answer": 2,
+      "x": "La fiesta es en Leticia, precisamente porque allá nos conocimos.",
+      "why": "Precisamente porque = precisely because."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "It's really far, even for you",
+       "It's really far, except for you",
+       "It's really far, but not for you"
+      ],
+      "answer": 0,
+      "x": "Eso queda lejísimos, incluso para ti.",
+      "why": "Incluso = even."
+     },
+     {
+      "q": "Does she like the idea?",
+      "options": [
+       "No, it's far too crazy",
+       "Yes",
+       "She isn't sure yet"
+      ],
+      "answer": 1,
+      "x": "La idea es algo loca, pero me encanta.",
+      "why": "Algo loca = a bit crazy. Me encanta = I love it."
+     },
+     {
+      "q": "What did she send to your mum?",
+      "options": [
+       "An invitation",
+       "A cake for the party",
+       "The wedding rings"
+      ],
+      "answer": 0,
+      "x": "La invitación se la mandé a tu mamá también.",
+      "why": "La invitación se la mandé = I sent the invitation to her."
+     },
+     {
+      "q": "What does the hotel have?",
+      "options": [
+       "A terrace but no pool",
+       "A pool in the garden",
+       "A pool on the terrace"
+      ],
+      "answer": 2,
+      "x": "Es un hotel impresionante; incluso tiene piscina en la terraza.",
+      "why": "Incluso tiene = it even has."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "That's precisely why we decided to wait.",
+      "x": "Precisamente por eso decidimos esperar.",
+      "alts": [
+       "[Precisamente|Justamente] por eso decidimos esperar."
+      ]
+     },
+     {
+      "en": "You're getting married WHEN? (to a friend)",
+      "x": "¿Te casas cuándo?"
+     },
+     {
+      "en": "I'm interested in history, especially this century's.",
+      "x": "Me interesa la historia, sobre todo la de este siglo.",
+      "alts": [
+       "Me interesa la historia, [sobre todo|especialmente] la de este siglo."
+      ]
+     },
+     {
+      "en": "I gave the letter to María in person. (put the letter first)",
+      "x": "La carta se la di a María en persona."
+     },
+     {
+      "en": "This book is a bit heavy going.",
+      "x": "Este libro es algo pesado.",
+      "alts": [
+       "Este libro es un poco pesado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's a stunning hotel; it even has a TV in the bathroom.",
+      "x": "Es un hotel impresionante; incluso tiene televisor en el baño.",
+      "alts": [
+       "Es un hotel impresionante[;|,|.] incluso tiene [televisor|televisión|tele] en el baño."
+      ]
+     },
+     {
+      "en": "Hernando lives WHERE?",
+      "x": "¿Hernando vive dónde?"
+     },
+     {
+      "en": "Specifically, I need the March figures.",
+      "x": "Concretamente, necesito las cifras de marzo."
+     },
+     {
+      "en": "The keys, I left them with the doorman.",
+      "x": "Las llaves se las dejé al portero.",
+      "alts": [
+       "Las llaves se las dejé [al portero|al celador]."
+      ]
+     },
+     {
+      "en": "I love the city, above all the old town. The food is a bit expensive, but it's worth it. Even the coffee is excellent.",
+      "x": "Me encanta la ciudad, sobre todo el centro histórico. La comida es algo cara, pero vale la pena. Incluso el café es excelente.",
+      "alts": [
+       "Me encanta la ciudad, [sobre todo|especialmente] el centro histórico. La comida es algo cara, pero vale la pena. Incluso el [café|tinto] es excelente."
+      ]
+     },
+     {
+      "en": "Juana bought HOW many?",
+      "x": "¿Juana compró cuántos?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend gives you surprising news. Ask two surprised questions, like ¿te casas cuándo?, and add a sentence with incluso or precisamente.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "¿[^?¿]*\\b(cuándo|dónde|quién|quiénes|cuántos|cuántas|cuánto|qué|cómo)\\?",
+        "label": "a surprised question: ¿te casas cuándo?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "incluso",
+         "precisamente",
+         "justamente",
+         "sobre todo",
+         "concretamente"
+        ],
+        "label": "incluso or precisamente"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "three sentences or more"
+       }
+      ],
+      "model": "¿Te vas a vivir dónde? ¿Y te vas con quién? Precisamente ayer te dije que no te fueras sin avisarme. Incluso tu mamá lo sabía antes que yo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "La carta ___ di a María.",
+      "options": [
+       "le",
+       "se la",
+       "la se"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend says he's moving to Leticia tomorrow, and you can't believe the place. What do you say?",
+      "options": [
+       "¿Te vas cuándo?",
+       "¿Te vas adónde?",
+       "¿Te vas con quién?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Focalizar en B2: reduplicación del pronombre y ecos",
+  "_test": [
+   [
+    "What surprises Ana?|Where the wedding is|When the wedding will be|Who the guests are",
+    {
+     "q": "What can't Ana believe?",
+     "options": [
+      "Where the wedding is",
+      "When the wedding is",
+      "Who is coming to the wedding"
+     ],
+     "answer": 1,
+     "x": "¿Te casas cuándo?",
+     "why": "¿Te casas cuándo? = you're getting married when?"
+    }
+   ],
+   [
+    "Why Leticia, of all places?|It's cheap|Ana's mom lives there now|That's where the two of them met",
+    {
+     "q": "Why is the party in Leticia?",
+     "options": [
+      "It's cheap there",
+      "Ana's mum lives there now",
+      "They met there"
+     ],
+     "answer": 2,
+     "x": "La fiesta es en Leticia, precisamente porque allá nos conocimos.",
+     "why": "Precisamente porque = precisely because."
+    }
+   ],
+   [
+    "What does incluso do here?|Adds one more, surprising, case|Leaves Juana out of it|Turns it into a long question",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "It's really far, even for you",
+      "It's really far, except for you",
+      "It's really far, but not for you"
+     ],
+     "answer": 0,
+     "x": "Eso queda lejísimos, incluso para ti.",
+     "why": "Incluso = even."
+    }
+   ],
+   [
+    "How crazy is the idea?|Totally, utterly mad|A little crazy, she likes it|Not crazy",
+    {
+     "q": "Does she like the idea?",
+     "options": [
+      "No, it's far too crazy",
+      "Yes",
+      "She isn't sure yet"
+     ],
+     "answer": 1,
+     "x": "La idea es algo loca, pero me encanta.",
+     "why": "Algo loca = a bit crazy. Me encanta = I love it."
+    }
+   ],
+   [
+    "What did Juana send to Ana's mom?|The invitation|A cake|The rings for the wedding",
+    {
+     "q": "What did she send to your mum?",
+     "options": [
+      "An invitation",
+      "A cake for the party",
+      "The wedding rings"
+     ],
+     "answer": 0,
+     "x": "La invitación se la mandé a tu mamá también.",
+     "why": "La invitación se la mandé = I sent the invitation to her."
+    }
+   ],
+   [
+    "Is the hotel just fine?|Yes, very average|It has no pool at all, sadly|Better than expected, with a pool",
+    {
+     "q": "What does the hotel have?",
+     "options": [
+      "A terrace but no pool",
+      "A pool in the garden",
+      "A pool on the terrace"
+     ],
+     "answer": 2,
+     "x": "Es un hotel impresionante; incluso tiene piscina en la terraza.",
+     "why": "Incluso tiene = it even has."
+    }
+   ],
+   [
+    "The letter, I gave it to María in person.|La carta se la di a María en persona.",
+    {
+     "en": "I gave the letter to María in person. (put the letter first)",
+     "x": "La carta se la di a María en persona."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend gives you surprising news. Ask two surprised questions, like ¿te casas cuándo?, and add a sentence with incluso or precisamente.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "¿[^?¿]*\\b(cuándo|dónde|quién|quiénes|cuántos|cuántas|cuánto|qué|cómo)\\?",
+       "label": "a surprised question: ¿te casas cuándo?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "incluso",
+        "precisamente",
+        "justamente",
+        "sobre todo",
+        "concretamente"
+       ],
+       "label": "incluso or precisamente"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "three sentences or more"
+      }
+     ],
+     "model": "¿Te vas a vivir dónde? ¿Y te vas con quién? Precisamente ayer te dije que no te fueras sin avisarme. Incluso tu mamá lo sabía antes que yo."
+    }
+   ],
+   [
+    "\"La carta ___ di a María.\" ¿Qué falta al anteponer \"la carta\"?|Nada, ya está completo|El pronombre doblado \"la\"|Un artículo",
+    {
+     "q": "La carta ___ di a María.",
+     "options": [
+      "le",
+      "se la",
+      "la se"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Es algo pesado\": ¿qué hace \"algo\" aquí?|Intensifica al máximo|Minimiza, reduce al grado mínimo perceptible|No aporta nada",
+    {
+     "q": "Your friend says he's moving to Leticia tomorrow, and you can't believe the place. What do you say?",
+     "options": [
+      "¿Te vas cuándo?",
+      "¿Te vas adónde?",
+      "¿Te vas con quién?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-intensificacion-b2": {
+  "id": "dc-intensificacion-b2",
+  "title": "Superbonito, te juro que, café café",
+  "canDo": "make what you say stronger in speech",
+  "intro": "These are ways to make what you say stronger in speech: prefixes like super, saying a word twice, te juro que (I swear), and que before an order.",
+  "words": [
+   {
+    "x": "super- / archi- / mega-",
+    "en": "super-, ultra- (intensifying prefixes)"
+   },
+   {
+    "x": "café café",
+    "en": "real coffee (the word doubled)"
+   },
+   {
+    "x": "Le aseguro que…",
+    "en": "I assure you that…"
+   },
+   {
+    "x": "hasta el último centavo",
+    "en": "every last cent"
+   },
+   {
+    "x": "de una vez",
+    "en": "once and for all"
+   },
+   {
+    "x": "¡Que te calles!",
+    "en": "Will you be quiet!"
+   },
+   {
+    "x": "Te juro que…",
+    "en": "I swear…"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Prefixes"
+   },
+   {
+    "t": "p",
+    "html": "<b>super, archi, ultra, extra, re, requete + adjective</b>, written as one word. They all mean very, and they're informal."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>superguapo</i>: really good looking",
+     "<i>archimoderno</i>: ultra modern",
+     "<i>extrafino</i>: extra fine",
+     "<i>rebueno</i>: really good",
+     "<i>requeteinteligente</i>: super smart"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying a word twice"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es listo listo</i>: He's really clever",
+     "<i>café café</i>: real coffee"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Aquí ponen café café, no esa aguachirla de las máquinas.",
+      "en": "Here they serve real coffee, not that watered-down machine stuff."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I swear, I assure you"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te juro que</i>: I swear",
+     "<i>Te aseguro que, le aseguro que</i>: I assure you (<i>le</i> is formal)",
+     "<i>Está claro que, está clarísimo que</i>: It's clear, it's crystal clear that",
+     "<i>de verdad</i>: really, honestly"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Le aseguro que le devolvió hasta el último centavo.",
+      "en": "I assure you he paid back every last cent."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Repeating an order"
+   },
+   {
+    "t": "p",
+    "html": "<b>que + subjunctive</b>, when you've already said it and the person didn't do it. <i>De una vez</i> is once and for all."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Que te calles de una vez!",
+      "en": "Will you just be quiet already!"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With your voice"
+   },
+   {
+    "t": "p",
+    "html": "In speech and in messages to friends, people stretch a vowel or say each syllable separately: <i>YO NO LO TENGO</i> (I DON'T HAVE IT)."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No estaba bueno; estaba bueníiisimo.",
+      "en": "It wasn't just good; it was amaaazing."
+     },
+     {
+      "x": "Tú lo que pasa es que tienes miedo. ¿¡Miedo, yo!?",
+      "en": "\"The thing is, you're scared.\" \"Scared, me?!\""
+     },
+     {
+      "x": "Estoy preparado para salir. ¿TÚ CREES?",
+      "en": "\"I'm ready to go.\" \"You think so?\""
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es un chico requeteinteligente, seguro que aprueba.",
+      "en": "He's a super-smart kid, he's sure to pass."
+     },
+     {
+      "x": "Está clarísimo que no le interesa el trabajo.",
+      "en": "It's crystal clear he's not interested in the job."
+     },
+     {
+      "x": "¡Que no lo toques, te he dicho mil veces!",
+      "en": "Don't touch it, I've told you a thousand times!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "really good: superbueno, rebueno",
+   "real coffee: café café",
+   "I swear: te juro que",
+   "I assure you: te aseguro que, le aseguro que",
+   "An order for the second time: ¡Que te calles!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What do they serve there?",
+      "options": [
+       "Two cups of coffee each",
+       "Real coffee",
+       "Instant coffee"
+      ],
+      "answer": 1,
+      "x": "Allá sí sirven café café.",
+      "why": "Café café = real coffee."
+     },
+     {
+      "q": "How good was the pandebono?",
+      "options": [
+       "Amazing",
+       "Just fine",
+       "Far too dry to eat"
+      ],
+      "answer": 0,
+      "x": "Te juro que el pandebono estaba bueníiisimo.",
+      "why": "Buenísimo = really good. Te juro que = I swear."
+     },
+     {
+      "q": "Does he think he's exaggerating?",
+      "options": [
+       "Yes, a bit",
+       "He isn't sure",
+       "No"
+      ],
+      "answer": 2,
+      "x": "¿Exagerar, yo? Te aseguro que es el mejor de Bogotá.",
+      "why": "¿Exagerar, yo? = exaggerate, me?"
+     },
+     {
+      "q": "Has she asked for it before?",
+      "options": [
+       "No, it's the first time",
+       "Yes",
+       "No, it's not her umbrella"
+      ],
+      "answer": 1,
+      "x": "¡Que me devuelvas el paraguas de una vez!",
+      "why": "¡Que me devuelvas…! = give me back…, I said!"
+     },
+     {
+      "q": "You're telling a friend about a café. \"It's super good\": which one?",
+      "options": [
+       "Es poco bueno.",
+       "Es superbueno.",
+       "Es bueno superior."
+      ],
+      "answer": 1,
+      "why": "Super goes on the front of the adjective."
+     },
+     {
+      "q": "How much did he pay back?",
+      "options": [
+       "Everything",
+       "Only one peso",
+       "All except the last peso"
+      ],
+      "answer": 0,
+      "x": "Le aseguro que le devolvió hasta el último peso.",
+      "why": "Hasta el último peso = every last peso."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This place is super good.",
+      "x": "Este sitio es superbueno.",
+      "alts": [
+       "Este [sitio|lugar] es [superbueno|súper bueno]."
+      ]
+     },
+     {
+      "en": "I swear it's true.",
+      "x": "Te juro que es verdad.",
+      "alts": [
+       "Te juro que es [verdad|cierto]."
+      ]
+     },
+     {
+      "en": "Be quiet, I said! (to a sibling)",
+      "x": "¡Que te calles!",
+      "alts": [
+       "¡Que te calles ya!",
+       "¡Que te calles de una vez!"
+      ]
+     },
+     {
+      "en": "Don't touch it, I said!",
+      "x": "¡Que no lo toques!"
+     },
+     {
+      "en": "Here they serve real coffee.",
+      "x": "Aquí sirven café café.",
+      "alts": [
+       "Acá sirven café café."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I assure you he paid back every last peso. (formal)",
+      "x": "Le aseguro que devolvió hasta el último peso.",
+      "alts": [
+       "Le aseguro que le devolvió hasta el último peso."
+      ]
+     },
+     {
+      "en": "It's crystal clear that he isn't interested in the job.",
+      "x": "Está clarísimo que no le interesa el trabajo."
+     },
+     {
+      "en": "Scared, ME?",
+      "x": "¿Miedo, yo?"
+     },
+     {
+      "en": "He's a super clever kid; he's sure to pass.",
+      "x": "Es un muchacho superinteligente; seguro que pasa.",
+      "alts": [
+       "Es un [muchacho|niño] [superinteligente|súper inteligente|muy inteligente][;|,|.] seguro que pasa."
+      ]
+     },
+     {
+      "en": "The food was amazing. I swear it's the best restaurant in the city. And give me back my book, I said!",
+      "x": "La comida estaba buenísima. Te juro que es el mejor restaurante de la ciudad. ¡Y que me devuelvas el libro!",
+      "alts": [
+       "La comida estaba [buenísima|superbuena|deliciosa]. Te juro que es el mejor restaurante de la ciudad. ¡Y que me devuelvas el libro!"
+      ]
+     },
+     {
+      "en": "It wasn't just good; it was amazing.",
+      "x": "No estaba bueno; estaba buenísimo.",
+      "alts": [
+       "No estaba bueno[;|,|.] estaba buenísimo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend about a place you love. Then tell someone off because they haven't done what you asked.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "super",
+         "súper",
+         "rebueno",
+         "rebuena",
+         "archi",
+         "ultra",
+         "ísimo",
+         "ísima"
+        ],
+        "label": "very: superbueno, rebueno or -ísimo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "te juro",
+         "te aseguro",
+         "le aseguro",
+         "está claro que",
+         "de verdad"
+        ],
+        "label": "I swear or I assure you: te juro que"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡que [a-záéíóúñ ]+!",
+        "label": "an order for the second time: ¡que me devuelvas...!"
+       }
+      ],
+      "model": "Ayer fui a una panadería en Usaquén. ¡Te juro que el pan estaba buenísimo! Sirven café café, y la dueña es superamable. Ah, y Carlos: ¡que me devuelvas el cargador de una vez!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You've told your brother twice to be quiet. What do you say now?",
+      "options": [
+       "¿Te callas, por favor?",
+       "¡Que te calles!",
+       "Te juro que te callas."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend doesn't believe your story. \"I swear it's true\": which one?",
+      "options": [
+       "Le aseguro verdad.",
+       "Te juro que es verdad.",
+       "Está claro de verdad."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Intensificar en B2: prefijos, verbos performativos, alargamientos",
+  "_test": [
+   [
+    "What does café café mean?|Two cups of it, always|Real coffee, the proper kind|Coffee",
+    {
+     "q": "What do they serve there?",
+     "options": [
+      "Two cups of coffee each",
+      "Real coffee",
+      "Instant coffee"
+     ],
+     "answer": 1,
+     "x": "Allá sí sirven café café.",
+     "why": "Café café = real coffee."
+    }
+   ],
+   [
+    "How good was the pandebono?|Amazing, really delicious|So-so|Far too dry to eat",
+    {
+     "q": "How good was the pandebono?",
+     "options": [
+      "Amazing",
+      "Just fine",
+      "Far too dry to eat"
+     ],
+     "answer": 0,
+     "x": "Te juro que el pandebono estaba bueníiisimo.",
+     "why": "Buenísimo = really good. Te juro que = I swear."
+    }
+   ],
+   [
+    "What is Andrés doing with ¿Exagerar, yo?|Admitting it all|Asking a genuine question about it|Rejecting it, outraged",
+    {
+     "q": "Does he think he's exaggerating?",
+     "options": [
+      "Yes, a bit",
+      "He isn't sure",
+      "No"
+     ],
+     "answer": 2,
+     "x": "¿Exagerar, yo? Te aseguro que es el mejor de Bogotá.",
+     "why": "¿Exagerar, yo? = exaggerate, me?"
+    }
+   ],
+   [
+    "What does the que in front tell you?|The first time she's asked|She already asked|Polite",
+    {
+     "q": "Has she asked for it before?",
+     "options": [
+      "No, it's the first time",
+      "Yes",
+      "No, it's not her umbrella"
+     ],
+     "answer": 1,
+     "x": "¡Que me devuelvas el paraguas de una vez!",
+     "why": "¡Que me devuelvas…! = give me back…, I said!"
+    }
+   ],
+   [
+    "How sure is the speaker?|Completely sure he paid|Not very sure|Only half sure of it",
+    {
+     "q": "How much did he pay back?",
+     "options": [
+      "Everything",
+      "Only one peso",
+      "All except the last peso"
+     ],
+     "answer": 0,
+     "x": "Le aseguro que le devolvió hasta el último peso.",
+     "why": "Hasta el último peso = every last peso."
+    }
+   ],
+   [
+    "Where does superbueno belong?|A legal contract|With friends|News",
+    {
+     "q": "You're telling a friend about a café. \"It's super good\": which one?",
+     "options": [
+      "Es poco bueno.",
+      "Es superbueno.",
+      "Es bueno superior."
+     ],
+     "answer": 1,
+     "why": "Super goes on the front of the adjective."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend about a place you love. Then tell someone off because they haven't done what you asked.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "super",
+        "súper",
+        "rebueno",
+        "rebuena",
+        "archi",
+        "ultra",
+        "ísimo",
+        "ísima"
+       ],
+       "label": "very: superbueno, rebueno or -ísimo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "te juro",
+        "te aseguro",
+        "le aseguro",
+        "está claro que",
+        "de verdad"
+       ],
+       "label": "I swear or I assure you: te juro que"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡que [a-záéíóúñ ]+!",
+       "label": "an order for the second time: ¡que me devuelvas...!"
+      }
+     ],
+     "model": "Ayer fui a una panadería en Usaquén. ¡Te juro que el pan estaba buenísimo! Sirven café café, y la dueña es superamable. Ah, y Carlos: ¡que me devuelvas el cargador de una vez!"
+    }
+   ],
+   [
+    "\"¡Que te calles!\" ¿qué presupone el \"que\" delante de la orden?|Que es la primera vez que se pide|Que la orden ya se dio antes sin éxito|Nada especial",
+    {
+     "q": "You've told your brother twice to be quiet. What do you say now?",
+     "options": [
+      "¿Te callas, por favor?",
+      "¡Que te calles!",
+      "Te juro que te callas."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿El alargamiento fónico (bueníiisimo) tiene equivalente natural en un texto formal escrito?|Sí, siempre|No, es estrictamente oral|Solo en cartas",
+    {
+     "q": "Your friend doesn't believe your story. \"I swear it's true\": which one?",
+     "options": [
+      "Le aseguro verdad.",
+      "Te juro que es verdad.",
+      "Está claro de verdad."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-orden-interrogativos-b2": {
+  "id": "gr-orden-interrogativos-b2",
+  "title": "Question word order",
+  "canDo": "ask questions with two question words, por qué and surprised questions",
+  "intro": "In a question, use question word + verb + subject: ¿Dónde vive Juana? (Where does Juana live?) This lesson shows what else can change places.",
+  "words": [
+   {
+    "x": "¿Por qué Luis no dijo nada?",
+    "en": "Why didn't Luis say anything?"
+   },
+   {
+    "x": "¿Dónde y cuándo…?",
+    "en": "Where and when…?"
+   },
+   {
+    "x": "¿Vas adónde?",
+    "en": "You're going WHERE? (echo question)"
+   },
+   {
+    "x": "a menudo",
+    "en": "often"
+   },
+   {
+    "x": "conocerse",
+    "en": "to meet each other"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Order"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>question word + verb + subject</b>: <i>¿Cuándo llegan los clientes?</i>, When do the customers arrive?",
+     "With <b>por qué</b>, the subject can go before the verb: <i>¿Por qué Luis no dijo nada?</i>, Why didn't Luis say anything?",
+     "Words like often and usually normally go after the verb: <i>¿Quién hace ejercicio a menudo?</i>, Who exercises often? Before the verb is also possible.",
+     "After the verb, the rest can change places: <i>¿De quién habla mal la gente?</i> or <i>¿De quién habla la gente mal?</i>, Who do people speak badly of?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In the answer, the new information goes last: <i>¿Quién propuso abrir el restaurante? Lo propuso Simón</i> (Who suggested opening the restaurant? Simón did)."
+   },
+   {
+    "t": "h",
+    "text": "Two question words"
+   },
+   {
+    "t": "p",
+    "html": "Join them with <i>y</i> at the start: <i>¿Dónde y cuándo se conocieron?</i> (Where and when did you meet?) Or add one at the end: <i>¿Dónde se conocieron, y cuándo?</i>"
+   },
+   {
+    "t": "h",
+    "text": "Surprised questions"
+   },
+   {
+    "t": "p",
+    "html": "When you didn't hear, or can't believe it, put the question word last: <i>¿Ella dijo qué?</i> (She said what?), <i>¿Vas adónde?</i> (You're going where?)"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Dónde Juana vive?</i> is wrong. The verb comes first: <i>¿Dónde vive Juana?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Quién normalmente llega primero?",
+      "en": "Who usually arrives first?"
+     },
+     {
+      "x": "¿Cómo y por qué cambió de opinión?",
+      "en": "How and why did he change his mind?"
+     },
+     {
+      "x": "Se casa el sábado. ¿Se casa cuándo?",
+      "en": "She's getting married Saturday. She's getting married WHEN?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "question word + verb + subject: ¿Dónde vive Juana?",
+   "por qué + subject + verb is fine: ¿Por qué Luis no dijo nada?",
+   "Two question words: ¿Dónde y cuándo…?",
+   "Surprise, question word last: ¿Vas adónde?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does the presenter want to know?",
+      "options": [
+       "Only where they met",
+       "Where and when they met",
+       "Why they met"
+      ],
+      "answer": 1,
+      "x": "¿Dónde y cuándo se conocieron ustedes dos?",
+      "why": "Dónde y cuándo = where and when."
+     },
+     {
+      "q": "\"Where does Juana live?\": which one?",
+      "options": [
+       "¿Dónde vive Juana?",
+       "¿Dónde Juana vive?",
+       "¿Vive dónde Juana?"
+      ],
+      "answer": 0,
+      "why": "Question word + verb + subject."
+     },
+     {
+      "q": "Someone says he cooks better than a famous chef, and you hear this. What does it mean?",
+      "options": [
+       "Does he cook better than you?",
+       "Who cooks better?",
+       "He cooks better than who?"
+      ],
+      "answer": 2,
+      "x": "¿Cocina mejor que quién?",
+      "why": "The question word is last, so it's a surprised question."
+     },
+     {
+      "q": "Who suggested the restaurant?",
+      "options": [
+       "The customers did",
+       "Simón",
+       "We don't know"
+      ],
+      "answer": 1,
+      "x": "¿Quién propuso abrir el restaurante? Lo propuso Simón.",
+      "why": "Lo propuso Simón = Simón suggested it."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Why didn't Simón want to cook?",
+       "Why didn't they want Simón to cook?",
+       "Why did Simón want to cook?"
+      ],
+      "answer": 0,
+      "x": "¿Por qué Simón no quería cocinar?",
+      "why": "After por qué, the subject can come before the verb."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Where does Juana live?",
+      "x": "¿Dónde vive Juana?"
+     },
+     {
+      "en": "When do the customers arrive?",
+      "x": "¿Cuándo llegan los clientes?"
+     },
+     {
+      "en": "Where and when did you two meet?",
+      "x": "¿Dónde y cuándo se conocieron ustedes dos?",
+      "alts": [
+       "¿Dónde y cuándo se conocieron?"
+      ]
+     },
+     {
+      "en": "Who usually arrives first?",
+      "x": "¿Quién llega primero normalmente?",
+      "alts": [
+       "¿Quién llega normalmente primero?",
+       "¿Quién suele llegar primero?",
+       "¿Normalmente quién llega primero?"
+      ]
+     },
+     {
+      "en": "You're going WHERE? (to a friend)",
+      "x": "¿Vas adónde?",
+      "alts": [
+       "¿Vas para dónde?",
+       "¿Te vas para dónde?",
+       "¿Vas a dónde?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Who often does exercise?",
+      "x": "¿Quién hace ejercicio a menudo?",
+      "alts": [
+       "¿Quién hace ejercicio [con frecuencia|seguido]?"
+      ]
+     },
+     {
+      "en": "How and why did he change his mind?",
+      "x": "¿Cómo y por qué cambió de opinión?"
+     },
+     {
+      "en": "Why didn't Luis say anything?",
+      "x": "¿Por qué Luis no dijo nada?",
+      "alts": [
+       "¿Por qué no dijo nada Luis?"
+      ]
+     },
+     {
+      "en": "Does Juana live here?",
+      "x": "¿Juana vive aquí?",
+      "alts": [
+       "¿Vive Juana aquí?",
+       "¿Juana vive acá?"
+      ]
+     },
+     {
+      "en": "Who opened the café? Rosa opened it. And when did she open it? She opened it in 2010.",
+      "x": "¿Quién abrió el café? Lo abrió Rosa. ¿Y cuándo lo abrió? Lo abrió en 2010.",
+      "alts": [
+       "¿Quién abrió el café? Lo abrió Rosa. ¿Y cuándo lo abrió? Lo abrió en el 2010."
+      ]
+     },
+     {
+      "en": "She bought HOW many?",
+      "x": "¿Compró cuántos?",
+      "alts": [
+       "¿Compró cuántas?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're interviewing someone about their business for a local paper. Write four questions or more: one with two question words, one with por qué, and one surprised question like ¿vas adónde?",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "¿(dónde|cuándo|cómo|por qué|quién|qué) y (dónde|cuándo|cómo|por qué|quién|qué)",
+        "label": "two question words together: ¿dónde y cuándo...?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "¿por qué"
+        ],
+        "label": "a question with por qué"
+       },
+       {
+        "type": "regex",
+        "pattern": "¿[^?¿]*\\b(cuándo|dónde|quién|quiénes|cuántos|cuántas|cuánto|qué|cómo)\\?",
+        "label": "a surprised question: ¿cocina mejor que quién?"
+       },
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four questions or more"
+       }
+      ],
+      "model": "¿Dónde y cuándo abrió su primera panadería? ¿Por qué decidió vender solo pan de maíz? ¿Cuántos clientes tiene al día? ¿Vende quinientas arepas? ¿Y las hace quién?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend says he's going to Antarctica and you can't believe it. What do you say?",
+      "options": [
+       "¿Dónde vas y cuándo?",
+       "¿Vas adónde?",
+       "¿Quién va?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to know the place and the time. What do you ask?",
+      "options": [
+       "¿Dónde y cuándo se conocieron?",
+       "¿Cómo y por qué se conocieron?",
+       "¿Quién y cómo los conoció?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "El orden en las preguntas: lo que puede moverse",
+  "_test": [
+   [
+    "What does the presenter want to know?|Only the place it was|Where and when|Why they met",
+    {
+     "q": "What does the presenter want to know?",
+     "options": [
+      "Only where they met",
+      "Where and when they met",
+      "Why they met"
+     ],
+     "answer": 1,
+     "x": "¿Dónde y cuándo se conocieron ustedes dos?",
+     "why": "Dónde y cuándo = where and when."
+    }
+   ],
+   [
+    "What is the presenter doing at the end?|Asking a normal question|Change|Showing surprise",
+    {
+     "q": "Someone says he cooks better than a famous chef, and you hear this. What does it mean?",
+     "options": [
+      "Does he cook better than you?",
+      "Who cooks better?",
+      "He cooks better than who?"
+     ],
+     "answer": 2,
+     "x": "¿Cocina mejor que quién?",
+     "why": "The question word is last, so it's a surprised question."
+    }
+   ],
+   [
+    "Where does the new information sit?|Right at the very start|At the end of the answer: Simón|Nowhere",
+    {
+     "q": "Who suggested the restaurant?",
+     "options": [
+      "The customers did",
+      "Simón",
+      "We don't know"
+     ],
+     "answer": 1,
+     "x": "¿Quién propuso abrir el restaurante? Lo propuso Simón.",
+     "why": "Lo propuso Simón = Simón suggested it."
+    }
+   ],
+   [
+    "Is this order possible?|Yes, it can follow por qué directly|No, never|Only in old poems and songs",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Why didn't Simón want to cook?",
+      "Why didn't they want Simón to cook?",
+      "Why did Simón want to cook?"
+     ],
+     "answer": 0,
+     "x": "¿Por qué Simón no quería cocinar?",
+     "why": "After por qué, the subject can come before the verb."
+    }
+   ],
+   [
+    "What comes right after dónde?|The verb next|The person|Nothing",
+    {
+     "q": "\"Where does Juana live?\": which one?",
+     "options": [
+      "¿Dónde vive Juana?",
+      "¿Dónde Juana vive?",
+      "¿Vive dónde Juana?"
+     ],
+     "answer": 0,
+     "why": "Question word + verb + subject."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're interviewing someone about their business for a local paper. Write four questions or more: one with two question words, one with por qué, and one surprised question like ¿vas adónde?",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "¿(dónde|cuándo|cómo|por qué|quién|qué) y (dónde|cuándo|cómo|por qué|quién|qué)",
+       "label": "two question words together: ¿dónde y cuándo...?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "¿por qué"
+       ],
+       "label": "a question with por qué"
+      },
+      {
+       "type": "regex",
+       "pattern": "¿[^?¿]*\\b(cuándo|dónde|quién|quiénes|cuántos|cuántas|cuánto|qué|cómo)\\?",
+       "label": "a surprised question: ¿cocina mejor que quién?"
+      },
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four questions or more"
+      }
+     ],
+     "model": "¿Dónde y cuándo abrió su primera panadería? ¿Por qué decidió vender solo pan de maíz? ¿Cuántos clientes tiene al día? ¿Vende quinientas arepas? ¿Y las hace quién?"
+    }
+   ],
+   [
+    "No oíste bien y repites la pregunta con el interrogativo al final. ¿Cómo se llama esto?|Pregunta directa|Pregunta eco|Pregunta retórica",
+    {
+     "q": "A friend says he's going to Antarctica and you can't believe it. What do you say?",
+     "options": [
+      "¿Dónde vas y cuándo?",
+      "¿Vas adónde?",
+      "¿Quién va?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál pregunta por DOS cosas a la vez?|¿Dónde y cuándo se conocieron?|¿Dónde se conocieron?|¿Cuándo se conocieron?",
+    {
+     "q": "You want to know the place and the time. What do you ask?",
+     "options": [
+      "¿Dónde y cuándo se conocieron?",
+      "¿Cómo y por qué se conocieron?",
+      "¿Quién y cómo los conoció?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "dc-negacion-b2": {
+  "id": "dc-negacion-b2",
+  "title": "Strong and polite ways to say no",
+  "canDo": "say no strongly, or say not as far as I know",
+  "intro": "These are phrases for saying no: strong ones like ni hablar (no way) and careful ones like que yo sepa (as far as I know).",
+  "words": [
+   {
+    "x": "de ninguna manera",
+    "en": "in no way, absolutely not"
+   },
+   {
+    "x": "de ningún modo",
+    "en": "by no means"
+   },
+   {
+    "x": "¡Que no!",
+    "en": "No, I said!"
+   },
+   {
+    "x": "que yo sepa",
+    "en": "as far as I know"
+   },
+   {
+    "x": "No me da la gana.",
+    "en": "I just don't feel like it."
+   },
+   {
+    "x": "en absoluto",
+    "en": "not at all"
+   },
+   {
+    "x": "ni hablar",
+    "en": "no way"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Not at all, no way"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>De ninguna manera</i>: Not at all, absolutely not",
+     "<i>De ningún modo</i>: By no means, no way",
+     "<i>En absoluto</i>: Not at all",
+     "<i>¡Ni hablar!</i>: No way!",
+     "<i>¡Ni loco! ¡Ni loca!</i>: No way! (a man, a woman; informal)",
+     "<i>¡Claro que no!</i>: Of course not!",
+     "<i>No me da la gana</i>: I just don't feel like it (rude)"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿No te enojas por lo que pasó? No, de ninguna manera.",
+      "en": "\"Aren't you upset about what happened?\" \"No, not at all.\""
+     },
+     {
+      "x": "De ningún modo pienso disculparme, no me da la gana.",
+      "en": "There's no way I'm apologising, I just don't feel like it."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Insisting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Que no!</i>: No, I said!",
+     "<i>¡Claro que no voy a ir!</i>: Of course I'm not going to go! Also <i>naturalmente que</i>",
+     "<b>¡Si + indicative!</b>, but: <i>¡Si ni siquiera me cae bien!</i>, But I don't even like him!"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Que no, hombre, que no, no voy a ir!",
+      "en": "No, come on, no, I'm not going!"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not as far as I know"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Ha llegado alguna carta para mí? No, que yo sepa.",
+      "en": "\"Has any letter arrived for me?\" \"Not as far as I know.\""
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not a single"
+   },
+   {
+    "t": "p",
+    "html": "<b>no + verb + noun + alguno, alguna</b>: not a single, no … at all. It's formal and stronger than <i>ningún libro, ninguna carta</i> (no book, no letter)."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No hay libro alguno que me convenza de eso.",
+      "en": "There is not a single book that convinces me of that."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En absoluto</i> means not at all, the opposite of absolutely.",
+     "<i>Hay libro alguno</i> is wrong. It needs <i>no</i>, <i>nunca</i> or <i>sin</i> before it: <i>No hay libro alguno.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No, que yo sepa no hay ningún motivo para cambiar de opinión.",
+      "en": "Not as far as I know, there's no reason to change our minds."
+     },
+     {
+      "x": "No vino turista alguno a pesar de la publicidad.",
+      "en": "Not a single tourist came despite the advertising."
+     },
+     {
+      "x": "¡Naturalmente que no pienso aceptar esas condiciones!",
+      "en": "Of course I'm not going to accept those conditions!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Not at all: de ninguna manera, en absoluto",
+   "No way!: ¡Ni hablar!",
+   "No, I said!: ¡Que no!",
+   "Not as far as I know: No, que yo sepa.",
+   "Not a single tourist: no … turista alguno"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is Tomás going?",
+      "options": [
+       "Perhaps",
+       "No",
+       "Yes, but later"
+      ],
+      "answer": 1,
+      "x": "¡Ni hablar! De ningún modo pienso ir.",
+      "why": "¡Ni hablar! = no way! De ningún modo pienso ir = there's no way I'm going."
+     },
+     {
+      "q": "Will he be angry?",
+      "options": [
+       "No",
+       "Yes, very angry",
+       "Yes, but only a bit"
+      ],
+      "answer": 0,
+      "x": "¿No te pones bravo? No, de ninguna manera.",
+      "why": "De ninguna manera = not at all."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "If he didn't like me",
+       "Yes, I like him",
+       "But I don't even like him"
+      ],
+      "answer": 2,
+      "x": "¡Si ni siquiera me cae bien!",
+      "why": "Si here = but. Me cae bien = I like him."
+     },
+     {
+      "q": "Someone asks if they're invited, and Tomás says this. What does he mean?",
+      "options": [
+       "Definitely not",
+       "Not as far as I know",
+       "I know, but I won't say"
+      ],
+      "answer": 1,
+      "x": "No, que yo sepa.",
+      "why": "Que yo sepa = as far as I know."
+     },
+     {
+      "q": "How many tourists came?",
+      "options": [
+       "None",
+       "A handful",
+       "Some of them, on Sunday only"
+      ],
+      "answer": 0,
+      "x": "No vino turista alguno en todo el fin de semana.",
+      "why": "No vino turista alguno = not a single tourist came."
+     },
+     {
+      "q": "Has his mum already asked him to go?",
+      "options": [
+       "No, it's the first time",
+       "No, he asked her",
+       "Yes"
+      ],
+      "answer": 2,
+      "x": "¡Que no, mamá, que no voy!",
+      "why": "¡Que no…, que no voy! = no, I said, I'm not going!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "No way! (to a friend)",
+      "x": "¡Ni hablar!",
+      "alts": [
+       "¡Ni loco!",
+       "¡Ni loca!"
+      ]
+     },
+     {
+      "en": "Not as far as I know.",
+      "x": "No, que yo sepa.",
+      "alts": [
+       "Que yo sepa, no."
+      ]
+     },
+     {
+      "en": "Of course I'm not going to accept!",
+      "x": "¡Claro que no voy a aceptar!",
+      "alts": [
+       "¡[Claro que|Pues claro que|Por supuesto que] no voy a aceptar!"
+      ]
+     },
+     {
+      "en": "I just don't feel like it. (blunt)",
+      "x": "No me da la gana."
+     },
+     {
+      "en": "There's no reason at all to change.",
+      "x": "No hay motivo alguno para cambiar.",
+      "alts": [
+       "No hay [motivo alguno|ningún motivo|razón alguna|ninguna razón] para cambiar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Did any letter come for me?",
+      "x": "¿Llegó alguna carta para mí?"
+     },
+     {
+      "en": "No, not at all, it doesn't bother me.",
+      "x": "No, de ninguna manera, no me molesta.",
+      "alts": [
+       "No, [de ninguna manera|para nada|en absoluto], no me molesta."
+      ]
+     },
+     {
+      "en": "There's no way I'm apologising.",
+      "x": "De ningún modo pienso disculparme.",
+      "alts": [
+       "De [ningún modo|ninguna manera] pienso [disculparme|pedir perdón]."
+      ]
+     },
+     {
+      "en": "But I already told you!",
+      "x": "¡Si ya te lo dije!"
+     },
+     {
+      "en": "Are you going to the party? No way. I don't even like Andrés. And as far as I know, my sister isn't going either.",
+      "x": "¿Vas a ir a la fiesta? Ni hablar. Ni siquiera me cae bien Andrés. Y que yo sepa, mi hermana tampoco va.",
+      "alts": [
+       "¿Vas a ir a la fiesta? [Ni hablar|Ni loco|Ni loca]. Ni siquiera me cae bien Andrés. Y que yo sepa, mi hermana tampoco va."
+      ]
+     },
+     {
+      "en": "Not a single tourist came, despite the advertising.",
+      "x": "No vino turista alguno, a pesar de la publicidad.",
+      "alts": [
+       "No vino [turista alguno|ningún turista|ni un turista], a pesar de la publicidad."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone keeps asking you to do something you don't want to do. Write the conversation: say no in three different ways, and use que yo sepa once.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "ni hablar",
+         "de ningún modo",
+         "de ninguna manera",
+         "no me da la gana",
+         "claro que no",
+         "ni loco",
+         "ni loca",
+         "ni de vainas"
+        ],
+        "label": "a strong no: ni hablar or de ningún modo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "que yo sepa"
+        ],
+        "label": "as far as I know: que yo sepa"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡que no|que no,|no, no",
+        "label": "no, I said: ¡que no, que no voy!"
+       }
+      ],
+      "model": "¿Vas a prestarle el carro a tu primo? Ni hablar. ¿Y si te lo pide tu tía? No, de ninguna manera. ¿Él ya tiene licencia? No, que yo sepa. ¡Que no, mamá, que no se lo presto!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone asks if there's a pharmacy nearby. You don't think so, but you aren't sure. What do you say?",
+      "options": [
+       "¡Ni hablar!",
+       "No, que yo sepa.",
+       "De ninguna manera."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There isn't a single reason\": which one?",
+      "options": [
+       "Hay motivo alguno.",
+       "No hay motivo alguno.",
+       "Alguno motivo no hay."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Matices de la negación: reiterada, enfática, artificiosa",
+  "_test": [
+   [
+    "How firmly does Tomás refuse?|He might still go after all|As firmly as he can|Politely",
+    {
+     "q": "Is Tomás going?",
+     "options": [
+      "Perhaps",
+      "No",
+      "Yes, but later"
+     ],
+     "answer": 1,
+     "x": "¡Ni hablar! De ningún modo pienso ir.",
+     "why": "¡Ni hablar! = no way! De ningún modo pienso ir = there's no way I'm going."
+    }
+   ],
+   [
+    "What does no, de ninguna manera do here?|Confirms he won't be upset|Says he will be upset|Changes the subject",
+    {
+     "q": "Will he be angry?",
+     "options": [
+      "No",
+      "Yes, very angry",
+      "Yes, but only a bit"
+     ],
+     "answer": 0,
+     "x": "¿No te pones bravo? No, de ninguna manera.",
+     "why": "De ninguna manera = not at all."
+    }
+   ],
+   [
+    "What is the si doing?|Meaning if, as it usually does|Yes|Protesting with a reason",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "If he didn't like me",
+      "Yes, I like him",
+      "But I don't even like him"
+     ],
+     "answer": 2,
+     "x": "¡Si ni siquiera me cae bien!",
+     "why": "Si here = but. Me cae bien = I like him."
+    }
+   ],
+   [
+    "How sure is Tomás about the invitation?|Completely, totally sure|Only as far as he knows, no|He has no idea",
+    {
+     "q": "Someone asks if they're invited, and Tomás says this. What does he mean?",
+     "options": [
+      "Definitely not",
+      "Not as far as I know",
+      "I know, but I won't say"
+     ],
+     "answer": 1,
+     "x": "No, que yo sepa.",
+     "why": "Que yo sepa = as far as I know."
+    }
+   ],
+   [
+    "How many tourists came?|Not a single tourist all weekend long|A handful|Some of them, on Sunday only",
+    {
+     "q": "How many tourists came?",
+     "options": [
+      "None",
+      "A handful",
+      "Some of them, on Sunday only"
+     ],
+     "answer": 0,
+     "x": "No vino turista alguno en todo el fin de semana.",
+     "why": "No vino turista alguno = not a single tourist came."
+    }
+   ],
+   [
+    "Why does Tomás repeat que no?|He's unsure|He's making a joke out of it|She won't take no",
+    {
+     "q": "Has his mum already asked him to go?",
+     "options": [
+      "No, it's the first time",
+      "No, he asked her",
+      "Yes"
+     ],
+     "answer": 2,
+     "x": "¡Que no, mamá, que no voy!",
+     "why": "¡Que no…, que no voy! = no, I said, I'm not going!"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone keeps asking you to do something you don't want to do. Write the conversation: say no in three different ways, and use que yo sepa once.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "ni hablar",
+        "de ningún modo",
+        "de ninguna manera",
+        "no me da la gana",
+        "claro que no",
+        "ni loco",
+        "ni loca",
+        "ni de vainas"
+       ],
+       "label": "a strong no: ni hablar or de ningún modo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "que yo sepa"
+       ],
+       "label": "as far as I know: que yo sepa"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡que no|que no,|no, no",
+       "label": "no, I said: ¡que no, que no voy!"
+      }
+     ],
+     "model": "¿Vas a prestarle el carro a tu primo? Ni hablar. ¿Y si te lo pide tu tía? No, de ninguna manera. ¿Él ya tiene licencia? No, que yo sepa. ¡Que no, mamá, que no se lo presto!"
+    }
+   ],
+   [
+    "\"No, que yo sepa\": ¿qué tipo de negación es?|Rotunda y absoluta|Suavizada, limitada al propio conocimiento|Reiterada",
+    {
+     "q": "Someone asks if there's a pharmacy nearby. You don't think so, but you aren't sure. What do you say?",
+     "options": [
+      "¡Ni hablar!",
+      "No, que yo sepa.",
+      "De ninguna manera."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"No hay libro alguno\": ¿puede aparecer \"alguno\" sin \"no\" antes del verbo?|Sí, siempre|No, sería agramatical|Solo por escrito",
+    {
+     "q": "\"There isn't a single reason\": which one?",
+     "options": [
+      "Hay motivo alguno.",
+      "No hay motivo alguno.",
+      "Alguno motivo no hay."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-exclamativos-b2": {
+  "id": "gr-exclamativos-b2",
+  "title": "Exclamations with qué, cómo and cuánto",
+  "canDo": "exclaim with qué, cómo, cuánto and quién",
+  "intro": "To exclaim, use qué for what something is like, cómo for how someone does something, cuánto for how much, and quién + subjunctive for a wish.",
+  "words": [
+   {
+    "x": "¡Qué + adjetivo!",
+    "en": "How …!"
+   },
+   {
+    "x": "¡Qué bien que…!",
+    "en": "How great that… (+ subjunctive)"
+   },
+   {
+    "x": "¡Cuánto sabe!",
+    "en": "How much he knows!"
+   },
+   {
+    "x": "¡Cuántos amigos!",
+    "en": "How many friends!"
+   },
+   {
+    "x": "¡Cómo llueve!",
+    "en": "How it's raining!"
+   },
+   {
+    "x": "¡Quién pudiera…!",
+    "en": "If only I could…!"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Qué"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>qué + adjective, adverb or noun</b>: <i>¡Qué bien canta!</i>, How well she sings! <i>¡Qué sorpresa!</i>, What a surprise!",
+     "<b>qué + noun + tan + adjective</b>: <i>¡Qué sorpresa tan bonita!</i>, What a lovely surprise!",
+     "<b>qué bien que, qué maravilla que + subjunctive</b>: <i>¡Qué bien que estés aquí!</i>, How great that you're here!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cómo"
+   },
+   {
+    "t": "p",
+    "html": "<b>cómo + verb</b>: <i>¡Cómo canta!</i>, How she sings! <i>¡Cómo han crecido!</i>, How they've grown!"
+   },
+   {
+    "t": "h",
+    "text": "Cuánto"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>cuánto + verb</b>: <i>¡Cuánto sabe!</i>, He knows so much!",
+     "<b>cuánto, cuánta, cuántos, cuántas + noun</b>: <i>¡Cuántos amigos tiene!</i>, He has so many friends!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Wishes and surprise"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>quién + imperfect subjunctive</b>, if only I: <i>¡Quién tuviera tu edad!</i>, If only I were your age!",
+     "<b>si + past perfect subjunctive</b>, if only: <i>¡Si lo hubiera sabido!</i>, If only I'd known!",
+     "<i>¡Quién lo hubiera dicho!</i>: Who would have thought it!",
+     "<i>¡Quién podía imaginarlo!</i>: Who could have imagined it! (<i>quién</i>, also for several people)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué un día bonito!</i> is wrong. Qué has no <i>un</i> after it: <i>¡Qué día tan bonito!</i> (What a lovely day!)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Qué maravilla que hayas venido!",
+      "en": "How wonderful that you've come!"
+     },
+     {
+      "x": "¡Cómo llueve hoy!",
+      "en": "How it's raining today!"
+     },
+     {
+      "x": "¡Quién pudiera estar allí!",
+      "en": "If only I could be there!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "How well she sings!: ¡Qué bien canta! ¡Cómo canta!",
+   "How great that: qué bien que + subjunctive",
+   "cuánto + verb: ¡Cuánto sabe!",
+   "cuánta, cuántos, cuántas + noun: ¡Cuántos amigos!",
+   "If only I: quién + imperfect subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the grandmother happy about?",
+      "options": [
+       "The good weather outside",
+       "Someone has come to see her",
+       "Someone gave her a present"
+      ],
+      "answer": 1,
+      "x": "¡Qué bien que hayas venido, mija!",
+      "why": "¡Qué bien que hayas venido! = how great that you've come!"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "You know so much about music now!",
+       "How much music do you know?",
+       "You don't know much about music!"
+      ],
+      "answer": 0,
+      "x": "¡Cuánto sabes ya de música!",
+      "why": "¡Cuánto sabes! = you know so much!"
+     },
+     {
+      "q": "Can the child play now?",
+      "options": [
+       "No, not a note",
+       "No, but he could a year ago",
+       "Yes"
+      ],
+      "answer": 2,
+      "x": "¡Quién lo hubiera dicho! Hace un año no sabías ni tocar una nota.",
+      "why": "¡Quién lo hubiera dicho! = who would have thought it!"
+     },
+     {
+      "q": "What does she wish?",
+      "options": [
+       "To be young again",
+       "To know who is that age",
+       "To have a party"
+      ],
+      "answer": 0,
+      "x": "¡Ay, quién tuviera tu edad otra vez!",
+      "why": "¡Quién tuviera tu edad! = if only I were your age!"
+     },
+     {
+      "q": "\"And so many people!\": ¡Y ___ gente!",
+      "options": [
+       "cuánto",
+       "cuánta",
+       "cuántas"
+      ],
+      "answer": 1,
+      "why": "Gente is feminine singular."
+     },
+     {
+      "q": "Did she know in time?",
+      "options": [
+       "Yes, and she bought tickets",
+       "No",
+       "She'll know on Sunday"
+      ],
+      "answer": 1,
+      "x": "¡Si lo hubiera sabido! Habría comprado los tiquetes para el domingo.",
+      "why": "¡Si lo hubiera sabido! = if only I'd known!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "What a lovely surprise!",
+      "x": "¡Qué sorpresa tan bonita!",
+      "alts": [
+       "¡Qué bonita sorpresa!",
+       "¡Qué sorpresa tan linda!",
+       "¡Qué linda sorpresa!"
+      ]
+     },
+     {
+      "en": "How well your sister sings! (to a friend)",
+      "x": "¡Qué bien canta tu hermana!",
+      "alts": [
+       "¡Cómo canta tu hermana!"
+      ]
+     },
+     {
+      "en": "So many people!",
+      "x": "¡Cuánta gente!"
+     },
+     {
+      "en": "How lovely that you're here! (to a friend)",
+      "x": "¡Qué bien que estés aquí!",
+      "alts": [
+       "¡Qué bien que estés acá!",
+       "¡Qué bueno que estés [aquí|acá]!"
+      ]
+     },
+     {
+      "en": "If only I had your energy!",
+      "x": "¡Quién tuviera tu energía!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "How much he knows about history!",
+      "x": "¡Cuánto sabe de historia!"
+     },
+     {
+      "en": "It's really pouring today!",
+      "x": "¡Cómo llueve hoy!",
+      "alts": [
+       "¡Cómo está lloviendo hoy!"
+      ]
+     },
+     {
+      "en": "How wonderful that you've come!",
+      "x": "¡Qué maravilla que hayas venido!",
+      "alts": [
+       "¡Qué maravilla que vinieras!"
+      ]
+     },
+     {
+      "en": "Who would have thought it!",
+      "x": "¡Quién lo hubiera dicho!",
+      "alts": [
+       "¡Quién lo iba a decir!",
+       "¡Quién lo hubiera pensado!"
+      ]
+     },
+     {
+      "en": "What a long day! So many meetings and so little coffee! If only I had known, I would have stayed at home.",
+      "x": "¡Qué día tan largo! ¡Cuántas reuniones y qué poco café! Si lo hubiera sabido, me habría quedado en la casa.",
+      "alts": [
+       "¡Qué día tan largo! ¡Cuántas reuniones y qué poco café! Si lo hubiera sabido, me [habría|hubiera] quedado en [la casa|casa]."
+      ]
+     },
+     {
+      "en": "How you've grown! (to a child)",
+      "x": "¡Cómo has crecido!",
+      "alts": [
+       "¡Cómo creciste!",
+       "¡Qué grande estás!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're at a family reunion. Write what you say about a person, about the food and about how much has changed, and add a wish.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "¡qu[ée] [a-záéíóúñ]+",
+        "label": "a sentence with ¡qué...!"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡(cómo|cuánto|cuánta|cuántos|cuántas) ",
+        "label": "a sentence with ¡cómo...! or ¡cuánto...!"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡(ay, )?(quién|si|ojalá) [a-záéíóúñ ]*(tuviera|pudiera|fuera|estuviera|supiera|hubiera)",
+        "label": "a wish: ¡quién tuviera...! or ¡si lo hubiera sabido!"
+       }
+      ],
+      "model": "¡Qué bien que vinieron todos! ¡Cómo han crecido los sobrinos! ¡Y cuánta comida trajo mi tía! ¡Quién tuviera la energía de mi abuela!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend's sister has an amazing voice. What do you say?",
+      "options": [
+       "¡Cuánta canta!",
+       "¡Cómo canta!",
+       "¡Qué canta!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He has so many friends!\": which one?",
+      "options": [
+       "¡Cuánto amigos tiene!",
+       "¡Cuántos amigos tiene!",
+       "¡Cuánta amigos tiene!"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Los exclamativos: qué, cómo, cuánto y quién",
+  "_test": [
+   [
+    "What is the grandmother reacting to?|The good weather outside|The visit itself|A gift",
+    {
+     "q": "What is the grandmother happy about?",
+     "options": [
+      "The good weather outside",
+      "Someone has come to see her",
+      "Someone gave her a present"
+     ],
+     "answer": 1,
+     "x": "¡Qué bien que hayas venido, mija!",
+     "why": "¡Qué bien que hayas venido! = how great that you've come!"
+    }
+   ],
+   [
+    "What amazes her about the music?|How much she knows|How loudly she plays it|Little",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "You know so much about music now!",
+      "How much music do you know?",
+      "You don't know much about music!"
+     ],
+     "answer": 0,
+     "x": "¡Cuánto sabes ya de música!",
+     "why": "¡Cuánto sabes! = you know so much!"
+    }
+   ],
+   [
+    "What does ¡quién lo hubiera dicho! express?|Bitter regret|A real question|Happy surprise",
+    {
+     "q": "Can the child play now?",
+     "options": [
+      "No, not a note",
+      "No, but he could a year ago",
+      "Yes"
+     ],
+     "answer": 2,
+     "x": "¡Quién lo hubiera dicho! Hace un año no sabías ni tocar una nota.",
+     "why": "¡Quién lo hubiera dicho! = who would have thought it!"
+    }
+   ],
+   [
+    "What does she wish?|To be young again|To know who is that age|To have a party",
+    {
+     "q": "What does she wish?",
+     "options": [
+      "To be young again",
+      "To know who is that age",
+      "To have a party"
+     ],
+     "answer": 0,
+     "x": "¡Ay, quién tuviera tu edad otra vez!",
+     "why": "¡Quién tuviera tu edad! = if only I were your age!"
+    }
+   ],
+   [
+    "What does ¡Si lo hubiera sabido! say?|She knew all along|She didn't know, sadly|She'll find out next week, she says",
+    {
+     "q": "Did she know in time?",
+     "options": [
+      "Yes, and she bought tickets",
+      "No",
+      "She'll know on Sunday"
+     ],
+     "answer": 1,
+     "x": "¡Si lo hubiera sabido! Habría comprado los tiquetes para el domingo.",
+     "why": "¡Si lo hubiera sabido! = if only I'd known!"
+    }
+   ],
+   [
+    "Why cuánta and not cuánto?|It sits before a verb|It matches gente|It's a question",
+    {
+     "q": "\"And so many people!\": ¡Y ___ gente!",
+     "options": [
+      "cuánto",
+      "cuánta",
+      "cuántas"
+     ],
+     "answer": 1,
+     "why": "Gente is feminine singular."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're at a family reunion. Write what you say about a person, about the food and about how much has changed, and add a wish.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "¡qu[ée] [a-záéíóúñ]+",
+       "label": "a sentence with ¡qué...!"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡(cómo|cuánto|cuánta|cuántos|cuántas) ",
+       "label": "a sentence with ¡cómo...! or ¡cuánto...!"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡(ay, )?(quién|si|ojalá) [a-záéíóúñ ]*(tuviera|pudiera|fuera|estuviera|supiera|hubiera)",
+       "label": "a wish: ¡quién tuviera...! or ¡si lo hubiera sabido!"
+      }
+     ],
+     "model": "¡Qué bien que vinieron todos! ¡Cómo han crecido los sobrinos! ¡Y cuánta comida trajo mi tía! ¡Quién tuviera la energía de mi abuela!"
+    }
+   ],
+   [
+    "¿Cuál reacciona a CÓMO se hace la acción, no a una cualidad?|¡Qué bien!|¡Cómo canta!|¡Cuánto sabe!",
+    {
+     "q": "Your friend's sister has an amazing voice. What do you say?",
+     "options": [
+      "¡Cuánta canta!",
+      "¡Cómo canta!",
+      "¡Qué canta!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es correcta?|¡Cuánto amigos tiene!|¡Cuántos amigos tiene!|¡Cuánta amigos tiene!",
+    {
+     "q": "\"He has so many friends!\": which one?",
+     "options": [
+      "¡Cuánto amigos tiene!",
+      "¡Cuántos amigos tiene!",
+      "¡Cuánta amigos tiene!"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-entonacion-b2": {
+  "id": "dc-entonacion-b2",
+  "title": "Intonation in questions and requests",
+  "canDo": "understand what intonation adds to a sentence, and use it yourself",
+  "intro": "The same words can mean different things depending on your intonation: whether your voice falls or rises, which vowels you stretch, and whether you say each syllable separately.",
+  "words": [
+   {
+    "x": "Pueees…",
+    "en": "Weeell…"
+   },
+   {
+    "x": "No se lo preeestes.",
+    "en": "Don't you dare lend it to him."
+   },
+   {
+    "x": "¿Vendrás?",
+    "en": "Will you come?"
+   },
+   {
+    "x": "¿Quieres que te acompañe?",
+    "en": "Shall I come with you?"
+   },
+   {
+    "x": "el tono",
+    "en": "the tone"
+   },
+   {
+    "x": "despistarse",
+    "en": "to lose the thread"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Yes/no questions"
+   },
+   {
+    "t": "p",
+    "html": "If your voice falls at the end, you expect a yes. If it rises, it's a real question."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Quieres que te acompañe?",
+      "en": "You'd like me to come with you, right? (voice falling)"
+     },
+     {
+      "x": "¿Quieres que te acompañe?",
+      "en": "Shall I come with you? (voice rising)"
+     },
+     {
+      "x": "¿Vendrás a la boda?",
+      "en": "Will you come to the wedding? (voice rising)"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Telling a story"
+   },
+   {
+    "t": "p",
+    "html": "Repeat the verb, with your voice rising each time, for something that went on and on: <i>y buscando, y buscando, y no los encontrábamos</i> (and searching and searching, and we couldn't find them)."
+   },
+   {
+    "t": "h",
+    "text": "Stretched vowels"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué te parece la profesora? Pueees, bien, aunque a veces se despista.",
+      "en": "\"What do you think of the teacher?\" \"Weeell, fine, though she loses the thread sometimes.\""
+     },
+     {
+      "x": "Bueeeno, está bien.",
+      "en": "Oh, all right then."
+     },
+     {
+      "x": "No se lo preeestes, que luego no te lo devuelve.",
+      "en": "Don't you dare lend it to him, he never gives it back."
+     },
+     {
+      "x": "Porfaaa, ayúdame con esto.",
+      "en": "Pleeease help me with this. (informal)"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Repeating an order"
+   },
+   {
+    "t": "p",
+    "html": "When someone has ignored an order, people say it again one syllable at a time, or with <i>que</i> in front."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Te he dicho que NO-LO-TO-QUES.",
+      "en": "I told you: DO. NOT. TOUCH. IT."
+     },
+     {
+      "x": "¡Que no lo toques!",
+      "en": "I said don't touch it!"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vienes con nosotros, ¿verdad?",
+      "en": "You're coming with us, right?"
+     },
+     {
+      "x": "Y seguíamos caminando y caminando sin ver el final.",
+      "en": "And we kept walking and walking without seeing the end."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Voice falling: you expect a yes",
+   "Voice rising: a real question",
+   "Pueees… = Weeell…; Porfaaa = Pleeease",
+   "An order for the second time: NO-LO-TO-QUES, ¡Que no lo toques!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does Carlos really think of the talk?",
+      "options": [
+       "It was brilliant",
+       "It wasn't so good",
+       "He missed the whole talk"
+      ],
+      "answer": 1,
+      "x": "Pueees, bien... aunque a veces se perdía.",
+      "why": "Pueees, bien… = weeell, fine… He isn't convinced."
+     },
+     {
+      "q": "What answer does Laura expect?",
+      "options": [
+       "A yes",
+       "A no",
+       "She has no idea"
+      ],
+      "answer": 0,
+      "x": "Vienes a la reunión, ¿verdad?",
+      "why": "¿Verdad? = right?"
+     },
+     {
+      "q": "What does she want?",
+      "options": [
+       "To send you a file",
+       "To see you before work",
+       "To get the file sooner"
+      ],
+      "answer": 2,
+      "x": "Y porfaaa, mándame el archivo antes.",
+      "why": "Porfaaa = pleeease. Mándame el archivo antes = send me the file sooner."
+     },
+     {
+      "q": "Is this the first time she says it?",
+      "options": [
+       "Yes, it's the first time",
+       "No, she's said it before",
+       "We can't tell from this"
+      ],
+      "answer": 1,
+      "x": "Te dije que NO-LO-TO-QUES sin avisarme.",
+      "why": "Te dije que… = I told you… She is repeating an order."
+     },
+     {
+      "q": "Is Carlos keen?",
+      "options": [
+       "Not very",
+       "Yes, very",
+       "He says no"
+      ],
+      "answer": 0,
+      "x": "Bueeeno, está bien.",
+      "why": "Bueeeno, está bien = oh, all right then."
+     },
+     {
+      "q": "Did they find the way out quickly?",
+      "options": [
+       "Yes, straight away",
+       "No, they kept walking",
+       "They weren't looking for it"
+      ],
+      "answer": 1,
+      "x": "Y caminábamos y caminábamos, y no encontrábamos la salida.",
+      "why": "Caminábamos y caminábamos = we walked and walked."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You're coming with us, right? (to a friend)",
+      "x": "Vienes con nosotros, ¿verdad?",
+      "alts": [
+       "Vienes con nosotros, ¿[verdad|no|cierto]?"
+      ]
+     },
+     {
+      "en": "Don't lend it to him; he never gives it back.",
+      "x": "No se lo prestes; nunca lo devuelve.",
+      "alts": [
+       "No se lo prestes[;|,|.] nunca lo devuelve.",
+       "No se lo prestes, que nunca te lo devuelve."
+      ]
+     },
+     {
+      "en": "Well, fine, though she lost the thread at times.",
+      "x": "Pues, bien, aunque a veces se perdía.",
+      "alts": [
+       "Pues, bien, aunque a veces se enredaba."
+      ]
+     },
+     {
+      "en": "Please help me with this. (to a friend)",
+      "x": "Por favor, ayúdame con esto.",
+      "alts": [
+       "Porfa, ayúdame con esto.",
+       "Ayúdame con esto, por favor."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Do you want me to come with you?",
+      "x": "¿Quieres que te acompañe?"
+     },
+     {
+      "en": "Will you come to the wedding? (to a friend)",
+      "x": "¿Vienes al matrimonio?",
+      "alts": [
+       "¿Vas a venir al matrimonio?",
+       "¿Vienes a la boda?",
+       "¿Vendrás al matrimonio?"
+      ]
+     },
+     {
+      "en": "And we kept walking and walking without seeing the end.",
+      "x": "Y seguíamos caminando y caminando sin ver el final."
+     },
+     {
+      "en": "I told you not to touch it.",
+      "x": "Te dije que no lo tocaras."
+     },
+     {
+      "en": "What did you think of the teacher? Well, fine, although sometimes she gets distracted. But she's very kind.",
+      "x": "¿Qué te pareció la profesora? Pues, bien, aunque a veces se distrae. Pero es muy amable.",
+      "alts": [
+       "¿Qué te pareció la profesora? Pues, bien, aunque a veces se [distrae|despista]. Pero es muy [amable|querida|buena gente]."
+      ]
+     },
+     {
+      "en": "She's coming tomorrow, isn't she?",
+      "x": "Viene mañana, ¿no?",
+      "alts": [
+       "Viene mañana, ¿[no|verdad|cierto]?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a few lines to a friend: a question you expect a yes to, a stretched word like pueees or porfaaa, and an order you've already given once.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": ", ¿(verdad|no|cierto)\\?",
+        "label": "a question that expects a yes: ..., ¿verdad?"
+       },
+       {
+        "type": "regex",
+        "pattern": "([aeiou])\\1\\1",
+        "label": "a stretched word: pueees or porfaaa"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡que (no )?[a-záéíóúñ]+|[a-záéíóúñ]{2,}-[a-záéíóúñ]{2,}-[a-záéíóúñ]{2,}",
+        "label": "a repeated order: ¡que no lo toques!"
+       }
+      ],
+      "model": "Vienes el sábado, ¿verdad? Porfaaa, no me dejes sola con mis primos. Y ¡que me devuelvas la chaqueta de una vez!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You told your brother not to touch your phone and he's doing it again. What do you say?",
+      "options": [
+       "Bueeeno, está bien.",
+       "¿Quieres tocarlo?",
+       "¡Que no lo toques!"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "A friend asks about a film. You didn't like it much, but you want to be polite. What do you say?",
+      "options": [
+       "Pueees, bien…",
+       "¡Buenísima!",
+       "Porfaaa…"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Entonación y alargamientos: lo que dice el tono",
+  "_test": [
+   [
+    "What does Carlos really think of the talk?|It was simply brilliant|Not so good, politely|He missed it",
+    {
+     "q": "What does Carlos really think of the talk?",
+     "options": [
+      "It was brilliant",
+      "It wasn't so good",
+      "He missed the whole talk"
+     ],
+     "answer": 1,
+     "x": "Pueees, bien... aunque a veces se perdía.",
+     "why": "Pueees, bien… = weeell, fine… He isn't convinced."
+    }
+   ],
+   [
+    "What does Laura expect?|A yes|A no|Any answer at all",
+    {
+     "q": "What answer does Laura expect?",
+     "options": [
+      "A yes",
+      "A no",
+      "She has no idea"
+     ],
+     "answer": 0,
+     "x": "Vienes a la reunión, ¿verdad?",
+     "why": "¿Verdad? = right?"
+    }
+   ],
+   [
+    "What does porfaaa do?|Gives a sharp order|Thanks|Pleads, softly",
+    {
+     "q": "What does she want?",
+     "options": [
+      "To send you a file",
+      "To see you before work",
+      "To get the file sooner"
+     ],
+     "answer": 2,
+     "x": "Y porfaaa, mándame el archivo antes.",
+     "why": "Porfaaa = pleeease. Mándame el archivo antes = send me the file sooner."
+    }
+   ],
+   [
+    "Why the capitals and beats?|It's the first request|She already said it|She's joking",
+    {
+     "q": "Is this the first time she says it?",
+     "options": [
+      "Yes, it's the first time",
+      "No, she's said it before",
+      "We can't tell from this"
+     ],
+     "answer": 1,
+     "x": "Te dije que NO-LO-TO-QUES sin avisarme.",
+     "why": "Te dije que… = I told you… She is repeating an order."
+    }
+   ],
+   [
+    "How does Carlos agree?|Reluctantly|Happily, at once|He doesn't",
+    {
+     "q": "Is Carlos keen?",
+     "options": [
+      "Not very",
+      "Yes, very",
+      "He says no"
+     ],
+     "answer": 0,
+     "x": "Bueeeno, está bien.",
+     "why": "Bueeeno, está bien = oh, all right then."
+    }
+   ],
+   [
+    "What does the string of y do?|Ends it|Builds the tension|Lists every shop they passed",
+    {
+     "q": "Did they find the way out quickly?",
+     "options": [
+      "Yes, straight away",
+      "No, they kept walking",
+      "They weren't looking for it"
+     ],
+     "answer": 1,
+     "x": "Y caminábamos y caminábamos, y no encontrábamos la salida.",
+     "why": "Caminábamos y caminábamos = we walked and walked."
+    }
+   ],
+   [
+    "Well, fine, though she lost her way at times.|Pues, bien, aunque a veces se perdía.",
+    {
+     "en": "Well, fine, though she lost the thread at times.",
+     "x": "Pues, bien, aunque a veces se perdía.",
+     "alts": [
+      "Pues, bien, aunque a veces se enredaba."
+     ]
+    }
+   ],
+   [
+    "Please help me with this. (pleading, to a friend)|Por favor, ayúdame con esto.",
+    {
+     "en": "Please help me with this. (to a friend)",
+     "x": "Por favor, ayúdame con esto.",
+     "alts": [
+      "Porfa, ayúdame con esto.",
+      "Ayúdame con esto, por favor."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a few lines to a friend: a question you expect a yes to, a stretched word like pueees or porfaaa, and an order you've already given once.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": ", ¿(verdad|no|cierto)\\?",
+       "label": "a question that expects a yes: ..., ¿verdad?"
+      },
+      {
+       "type": "regex",
+       "pattern": "([aeiou])\\1\\1",
+       "label": "a stretched word: pueees or porfaaa"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡que (no )?[a-záéíóúñ]+|[a-záéíóúñ]{2,}-[a-záéíóúñ]{2,}-[a-záéíóúñ]{2,}",
+       "label": "a repeated order: ¡que no lo toques!"
+      }
+     ],
+     "model": "Vienes el sábado, ¿verdad? Porfaaa, no me dejes sola con mis primos. Y ¡que me devuelvas la chaqueta de una vez!"
+    }
+   ],
+   [
+    "¿Qué pide un tonema descendente en una pregunta total?|Información real, sin presuponer nada|Confirmación de algo ya supuesto|Nada, no cambia el sentido",
+    {
+     "q": "You told your brother not to touch your phone and he's doing it again. What do you say?",
+     "options": [
+      "Bueeeno, está bien.",
+      "¿Quieres tocarlo?",
+      "¡Que no lo toques!"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Cuándo se usa la pronunciación silabeada (NO-LO-TO-QUES)?|La primera vez que se da una orden|Cuando la orden ya se dio antes sin éxito|Solo en textos escritos",
+    {
+     "q": "A friend asks about a film. You didn't like it much, but you want to be polite. What do you say?",
+     "options": [
+      "Pueees, bien…",
+      "¡Buenísima!",
+      "Porfaaa…"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-b2-enfasis": {
+  "id": "task-b2-enfasis",
+  "title": "Practice emphasis in a sentence",
+  "canDo": "put the emphasis on different parts of a sentence",
+  "intro": "In Spanish you can put the emphasis on who, what or when by changing the word order or using fue … quien, fue … cuando or lo de. In this task you do it with your own sentences.",
+  "words": [
+   {
+    "x": "Fue X quien…",
+    "en": "It was X who…"
+   },
+   {
+    "x": "Lo que pasa es que…",
+    "en": "The thing is that…"
+   },
+   {
+    "x": "lo de…",
+    "en": "that business with…"
+   },
+   {
+    "x": "incluso",
+    "en": "even"
+   },
+   {
+    "x": "sobre todo",
+    "en": "above all"
+   },
+   {
+    "x": "de ninguna manera",
+    "en": "absolutely not"
+   },
+   {
+    "x": "el énfasis",
+    "en": "the emphasis"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Take six plain sentences you've written. Rewrite each one three ways, with the emphasis on a different part, and note which question each version answers. Use at least one sentence with <i>fue … quien</i>, one with the object first, and one with <i>lo de</i> or <i>lo que pasa es que</i>."
+   },
+   {
+    "t": "h",
+    "text": "Ways to change the emphasis"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>fue + person + quien</b> (or <i>el que, la que</i>): it was … who",
+     "<b>fue + time + cuando</b>: it was on … that",
+     "<b>object + lo, la, los, las + verb</b>: <i>A Marta no la he visto</i>, I haven't seen Marta. A person takes <i>a</i>.",
+     "<b>lo que … fue</b>: <i>Lo que envió fue el informe</i>, What she sent was the report.",
+     "<b>lo de + person or thing</b>: that business with …",
+     "<b>lo que pasa es que</b>: the thing is that …"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "One sentence, four other ways",
+    "html": "<b>Plain sentence:</b> Marta envió el informe el viernes.<br><br><b>Who?</b> Fue Marta quien envió el informe el viernes.<br><br><b>And the report?</b> El informe lo envió Marta el viernes.<br><br><b>When?</b> Fue el viernes cuando Marta envió el informe.<br><br><b>What about Marta?</b> Lo de Marta se resolvió el viernes."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Fue Marta quien envió el informe.",
+      "en": "It was Marta who sent the report."
+     },
+     {
+      "x": "El informe lo envió Marta.",
+      "en": "The report: Marta sent it."
+     },
+     {
+      "x": "Lo de Marta se resolvió el viernes.",
+      "en": "The Marta business was settled on Friday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Who: Fue Marta quien envió el informe.",
+   "When: Fue el viernes cuando lo envió.",
+   "Object first + pronoun: El informe lo envió Marta.",
+   "lo de Marta: that business with Marta",
+   "lo que pasa es que: the thing is that"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Someone asks who sent the report. What do you say?",
+      "options": [
+       "Fue el viernes cuando lo envió.",
+       "Fue Marta quien lo envió.",
+       "Lo de Marta se resolvió."
+      ],
+      "answer": 1,
+      "why": "Fue Marta quien… = it was Marta who…"
+     },
+     {
+      "q": "Who sent the report?",
+      "options": [
+       "Marta",
+       "Someone sent it to Marta",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "El informe lo envió Marta el viernes.",
+      "why": "The report comes first and lo repeats it. Marta is the subject."
+     },
+     {
+      "q": "Someone thinks the report was sent on Monday. What do you say?",
+      "options": [
+       "Fue Marta quien lo envió.",
+       "El informe lo envió Marta.",
+       "Fue el viernes cuando lo envió."
+      ],
+      "answer": 2,
+      "why": "Fue el viernes cuando… = it was on Friday that…"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "That business with Marta was settled on Monday",
+       "Marta settled into her new house on Monday",
+       "Marta's house was sold on Monday"
+      ],
+      "answer": 0,
+      "x": "Lo de Marta se resolvió el lunes.",
+      "why": "Lo de Marta = that business with Marta."
+     },
+     {
+      "q": "Which word is missing? El informe ___ envió Marta.",
+      "options": [
+       "se",
+       "lo",
+       "que"
+      ],
+      "answer": 1,
+      "why": "The object comes first, so lo repeats it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It was Marta who sent the report.",
+      "x": "Fue Marta quien envió el informe.",
+      "alts": [
+       "Fue Marta la que envió el informe."
+      ]
+     },
+     {
+      "en": "The report, Marta sent it.",
+      "x": "El informe lo envió Marta."
+     },
+     {
+      "en": "It was on Friday that she sent it.",
+      "x": "Fue el viernes cuando lo envió."
+     },
+     {
+      "en": "What she sent was the report.",
+      "x": "Lo que envió fue el informe."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The Marta business was settled on Friday.",
+      "x": "Lo de Marta se resolvió el viernes."
+     },
+     {
+      "en": "It was my brother who paid the bill.",
+      "x": "Fue mi hermano quien pagó la cuenta.",
+      "alts": [
+       "Fue mi hermano el que pagó la cuenta."
+      ]
+     },
+     {
+      "en": "The cake, my grandmother made it.",
+      "x": "La torta la hizo mi abuela."
+     },
+     {
+      "en": "What I need is a week off.",
+      "x": "Lo que necesito es una semana de descanso.",
+      "alts": [
+       "Lo que necesito es una semana [de descanso|libre|de vacaciones]."
+      ]
+     },
+     {
+      "en": "Marta didn't send the report; it was Pablo who sent it. And the slides, I made them. The thing is, nobody asked me.",
+      "x": "Marta no envió el informe; fue Pablo quien lo envió. Y las diapositivas las hice yo. Lo que pasa es que nadie me preguntó.",
+      "alts": [
+       "Marta no envió el informe[;|,|.] fue Pablo [quien|el que] lo envió. Y las diapositivas las hice yo. Lo que pasa es que nadie me preguntó."
+      ]
+     },
+     {
+      "en": "It was here that it all started.",
+      "x": "Fue aquí donde todo empezó.",
+      "alts": [
+       "Fue acá donde todo empezó.",
+       "Aquí fue donde todo empezó."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one plain sentence about something that happened this week. Then rewrite it three ways: with the emphasis on who, with the emphasis on when, and with the object first.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(fue|es|fueron) [a-záéíóúñ ]+ (quien|quienes|el que|la que|los que|las que)",
+        "label": "who: fue Marta quien..."
+       },
+       {
+        "type": "regex",
+        "pattern": "(fue|es) [a-záéíóúñ ]+ (cuando|donde)",
+        "label": "when or where: fue el viernes cuando..."
+       },
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?] )(el|la|los|las) [a-záéíóúñ]+( [a-záéíóúñ]+)? (lo|la|los|las) [a-záéíóúñ]+",
+        "label": "the object first: el informe lo envió Marta"
+       }
+      ],
+      "model": "Mi hermana compró la torta el sábado. Fue mi hermana quien compró la torta. Fue el sábado cuando la compró. La torta la compró mi hermana, no yo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The thing is that I don't have time\": ___ no tengo tiempo.",
+      "options": [
+       "Lo que pasa es que",
+       "Fue que",
+       "Lo de que"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I haven't seen Marta\": A Marta no ___ he visto.",
+      "options": [
+       "lo",
+       "se",
+       "la"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Pon el peso donde quieras",
+  "_test": [
+   [
+    "What is treated as known here?|The report|Marta herself|Friday",
+    {
+     "q": "Who sent the report?",
+     "options": [
+      "Marta",
+      "Someone sent it to Marta",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "El informe lo envió Marta el viernes.",
+     "why": "The report comes first and lo repeats it. Marta is the subject."
+    }
+   ],
+   [
+    "What does lo de Marta point at?|A matter both know about|Marta's new house in Chía|News",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "That business with Marta was settled on Monday",
+      "Marta settled into her new house on Monday",
+      "Marta's house was sold on Monday"
+     ],
+     "answer": 0,
+     "x": "Lo de Marta se resolvió el lunes.",
+     "why": "Lo de Marta = that business with Marta."
+    }
+   ],
+   [
+    "Which question does this version answer?|When it happened|Who did it|What",
+    {
+     "q": "Someone asks who sent the report. What do you say?",
+     "options": [
+      "Fue el viernes cuando lo envió.",
+      "Fue Marta quien lo envió.",
+      "Lo de Marta se resolvió."
+     ],
+     "answer": 1,
+     "why": "Fue Marta quien… = it was Marta who…"
+    }
+   ],
+   [
+    "What is the news in this version?|The report|Marta|The day",
+    {
+     "q": "Someone thinks the report was sent on Monday. What do you say?",
+     "options": [
+      "Fue Marta quien lo envió.",
+      "El informe lo envió Marta.",
+      "Fue el viernes cuando lo envió."
+     ],
+     "answer": 2,
+     "why": "Fue el viernes cuando… = it was on Friday that…"
+    }
+   ],
+   [
+    "What is missing from el informe envió Marta?|Nothing at all|The repeated lo|A question mark at the end",
+    {
+     "q": "Which word is missing? El informe ___ envió Marta.",
+     "options": [
+      "se",
+      "lo",
+      "que"
+     ],
+     "answer": 1,
+     "why": "The object comes first, so lo repeats it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one plain sentence about something that happened this week. Then rewrite it three ways: with the emphasis on who, with the emphasis on when, and with the object first.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(fue|es|fueron) [a-záéíóúñ ]+ (quien|quienes|el que|la que|los que|las que)",
+       "label": "who: fue Marta quien..."
+      },
+      {
+       "type": "regex",
+       "pattern": "(fue|es) [a-záéíóúñ ]+ (cuando|donde)",
+       "label": "when or where: fue el viernes cuando..."
+      },
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?] )(el|la|los|las) [a-záéíóúñ]+( [a-záéíóúñ]+)? (lo|la|los|las) [a-záéíóúñ]+",
+       "label": "the object first: el informe lo envió Marta"
+      }
+     ],
+     "model": "Mi hermana compró la torta el sábado. Fue mi hermana quien compró la torta. Fue el sábado cuando la compró. La torta la compró mi hermana, no yo."
+    }
+   ],
+   [
+    "\"Fue Marta quien lo envió\" answers which question?|Who sent it?|When was it sent?|What was sent?",
+    {
+     "q": "\"The thing is that I don't have time\": ___ no tengo tiempo.",
+     "options": [
+      "Lo que pasa es que",
+      "Fue que",
+      "Lo de que"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Fronting an object usually requires:|a doubled pronoun|the subjunctive|a question mark",
+    {
+     "q": "\"I haven't seen Marta\": A Marta no ___ he visto.",
+     "options": [
+      "lo",
+      "se",
+      "la"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Adding emphasis",
+  "goal": "I can emphasise part of a sentence, exclaim and say no strongly or gently.",
+  "canDo": [
+   "emphasise part of a sentence, with fue Ana quien",
+   "make something stronger with prefixes and repetition",
+   "exclaim with qué, cómo and cuánto",
+   "say no in stronger and softer ways",
+   "change the word order of a question"
+  ]
+ }
+}

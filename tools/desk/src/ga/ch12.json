@@ -15,7 +15,7 @@
    "id": "a1-12-l1",
    "title": "The future: beidh and regular verbs",
    "canDo": "say what you will do and ask about plans",
-   "intro": "To talk about tomorrow, Irish puts the future in the ending of the verb. There is one word for will be, beidh, and it stands where tá and bhí stand. Other verbs take an ending that sounds much the same for everyone: short verbs add faidh or fidh, longer verbs end in óidh or eoidh. Not and questions work as they do in the present.",
+   "intro": "Will be is beidh. Other verbs have a future ending: short verbs -faidh or -fidh, longer verbs -óidh or -eoidh.",
    "words": [
     {
      "x": "beidh",
@@ -81,7 +81,7 @@
     },
     {
      "t": "p",
-     "html": "Put <b>beidh</b> where <b>tá</b> stands. It sounds like <i>bay</i>. Having, feeling and <b>ag</b> with a verb all work as before. Only <i>we</i> is different: <b>beimid</b>."
+     "html": "Put <b>beidh</b> where <b>tá</b> stands. It sounds like <i>bay</i>. We will be is <b>beimid</b>."
     },
     {
      "t": "ex",
@@ -114,12 +114,12 @@
     },
     {
      "t": "p",
-     "html": "Add <b>faidh</b> when the last vowel is a, o or u, and <b>fidh</b> when it is i. In everyday speech the f is usually said as <i>h</i>, or hardly heard, but it is always written. For <i>we</i> use <b>faimid, fimid</b>."
+     "html": "Add <b>-faidh</b> when the last vowel is a, o or u, and <b>-fidh</b> when it's i. We is <b>-faimid</b>, <b>-fimid</b>. The f is usually said as <i>h</i>, or hardly heard, but it's always written."
     },
     {
      "t": "table",
      "head": [
-      "Short form",
+      "Root",
       "He will",
       "We will",
       "Meaning"
@@ -168,12 +168,12 @@
     },
     {
      "t": "p",
-     "html": "<b>Aigh</b> turns into <b>óidh</b>, and <b>igh</b> into <b>eoidh</b>. <b>Oscail</b> and <b>labhair</b> lose a vowel on the way."
+     "html": "<b>-aigh</b> becomes <b>-óidh</b> and <b>-igh</b> becomes <b>-eoidh</b>. <i>Oscail</i> and <i>labhair</i> lose a vowel."
     },
     {
      "t": "table",
      "head": [
-      "Short form",
+      "Root",
       "He will",
       "We will",
       "Meaning"
@@ -224,11 +224,11 @@
     },
     {
      "t": "h",
-     "text": "Not, questions, question words"
+     "text": "Negative and questions"
     },
     {
      "t": "p",
-     "html": "<b>Ní</b> puts a séimhiú on the verb, <b>an</b> and <b>cá</b> an urú. <b>Cad a</b> and <b>cathain a</b> put a séimhiú. The answer repeats the verb."
+     "html": "<b>ní</b> + séimhiú, <b>an</b> and <b>cá</b> (where) + urú, <b>cad a</b> (what) and <b>cathain a</b> (when) + séimhiú. Answer with the verb."
     },
     {
      "t": "ex",
@@ -253,14 +253,14 @@
     },
     {
      "t": "note",
-     "html": "Three traps. Longer verbs do not take faidh: <b>ceannóidh</b>, not <i>ceannfaidh</i>. The question needs its urú: <b>an mbeidh</b>, not <i>an beidh</i>. And one verb is enough: I will stay is <b>fanfaidh mé</b>, never <i>beidh mé fanfaidh</i>."
+     "html": "<b>Watch out.</b> <i>Beidh mé fanfaidh</i> is wrong. I will stay is <i>fanfaidh mé</i>. <i>Ceannfaidh</i> is wrong too: I will buy is <i>ceannóidh mé</i>."
     }
    ],
    "rules": [
-    "will be = beidh; we: beimid. ní bheidh, an mbeidh?",
-    "Short verbs: fanfaidh, cuirfidh; we: fanfaimid, cuirfimid.",
-    "Longer verbs: ceannóidh, oibreoidh; we: ceannóimid, oibreoimid.",
-    "ní + séimhiú; an, cá + urú; cad a, cathain a + séimhiú."
+    "will be: beidh; we: beimid; ní bheidh, an mbeidh?",
+    "Short verbs: fanfaidh, cuirfidh; we: fanfaimid, cuirfimid",
+    "Longer verbs: ceannóidh, oibreoidh; we: ceannóimid, oibreoimid",
+    "ní + séimhiú; an, cá + urú; cad a, cathain a + séimhiú"
    ],
    "sets": [
     {
@@ -498,7 +498,7 @@
        "alts": [
         "Amárach ní oibreoidh sí."
        ],
-       "why": "A vowel stays plain after ní."
+       "why": "A vowel does not change after ní."
       },
       {
        "en": "I will meet Seán tonight.",
@@ -511,7 +511,7 @@
       {
        "en": "When will you start? (one person)",
        "x": "Cathain a thosóidh tú?",
-       "why": "Cathain a puts a séimhiú.",
+       "why": "Cathain a + séimhiú.",
        "alts": [
         "Cén uair a thosóidh tú?",
         "Cén t-am a thosóidh tú?"
@@ -520,7 +520,7 @@
       {
        "en": "He will not be working.",
        "x": "Ní bheidh sé ag obair.",
-       "why": "Ní bheidh, the person, ag obair."
+       "why": "Will not be = ní bheidh."
       }
      ]
     }
@@ -530,7 +530,7 @@
    "id": "a1-12-l2",
    "title": "Irregular futures and invitations",
    "canDo": "invite someone and answer an invitation",
-   "intro": "The irregular verbs have futures of their own, but the endings are the ones you know. Learn them in the small sentences you will use most: I will come, I will see, I will do. Then you can invite a friend with will you come? or would you like to come?, and say yes warmly, or no without sounding cold.",
+   "intro": "The irregular futures, such as rachaidh mé (I will go) and tiocfaidh mé (I will come). With them you can invite people and answer an invitation.",
    "words": [
     {
      "x": "rachaidh mé",
@@ -592,11 +592,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Nine futures"
+     "text": "Irregular futures"
     },
     {
      "t": "p",
-     "html": "After <b>ní</b> comes a séimhiú and after <b>an</b> an urú, as usual. <b>R</b> and vowels do not change, and <b>déarfaidh</b> takes no séimhiú."
+     "html": "<b>ní</b> + séimhiú, <b>an</b> + urú. r and vowels don't change, and <b>déarfaidh</b> takes no séimhiú."
     },
     {
      "t": "table",
@@ -670,11 +670,11 @@
     },
     {
      "t": "p",
-     "html": "<b>Faigh</b> is the only one with two forms: <b>gheobhaidh</b> for a statement, <b>bhfaighidh</b> after ní and an."
+     "html": "<i>Faigh</i> (get) has two forms: <b>gheobhaidh</b>, but <b>bhfaighidh</b> after ní and an."
     },
     {
      "t": "p",
-     "html": "<i>We</i> ends in <b>imid</b>: <b>rachaimid, tiocfaimid, déanfaimid, feicfimid, íosfaimid, tabharfaimid, gheobhaimid</b>."
+     "html": "We ends in <b>-imid</b>: <i>rachaimid</i> (we will go), <i>tiocfaimid</i> (we will come), <i>déanfaimid</i> (we will do), <i>feicfimid</i> (we will see), <i>íosfaimid</i> (we will eat), <i>tabharfaimid</i> (we will give), <i>gheobhaimid</i> (we will get)."
     },
     {
      "t": "ex",
@@ -695,11 +695,11 @@
     },
     {
      "t": "h",
-     "text": "Inviting and answering"
+     "text": "Invitations"
     },
     {
      "t": "p",
-     "html": "Two ways to invite: <b>An dtiocfaidh tú?</b> (will you come?) and <b>Ar mhaith leat teacht?</b> (would you like to come?). Each has its own answer."
+     "html": "<i>An dtiocfaidh tú?</i> is Will you come? <i>Ar mhaith leat teacht?</i> is Would you like to come?"
     },
     {
      "t": "table",
@@ -727,8 +727,11 @@
      ]
     },
     {
-     "t": "p",
-     "html": "A bare no is cold. Say thanks and give the reason: <b>Ba mhaith liom, ach beidh mé ag obair</b>. <b>Tá fáilte romhat</b> welcomes a guest, and it also answers <b>go raibh maith agat</b>."
+     "t": "list",
+     "items": [
+      "<i>Ba mhaith liom, ach beidh mé ag obair</i>: I'd like to, but I'll be working",
+      "<i>Tá fáilte romhat</i>: You're welcome (to a guest, or after <i>go raibh maith agat</i>, thank you)"
+     ]
     },
     {
      "t": "ex",
@@ -749,15 +752,15 @@
     },
     {
      "t": "note",
-     "html": "Three traps. <i>Téfaidh, tagfaidh</i> and <i>ithfidh</i> do not exist: say <b>rachaidh, tiocfaidh, íosfaidh</b>. I will not get is <b>ní bhfaighidh mé</b>, not <i>ní gheobhaidh</i>. And keep the urú in the question: <b>an dtiocfaidh</b>."
+     "html": "<b>Watch out.</b> <i>Téfaidh, tagfaidh, ithfidh</i> are wrong. Say <i>rachaidh</i> (will go), <i>tiocfaidh</i> (will come), <i>íosfaidh</i> (will eat)."
     }
    ],
    "rules": [
-    "rachaidh, tiocfaidh, déanfaidh, feicfidh, íosfaidh, tabharfaidh.",
-    "get: gheobhaidh, but ní bhfaighidh and an bhfaighidh.",
-    "An dtiocfaidh tú? Tiocfaidh. / Ní thiocfaidh.",
-    "Ar mhaith leat teacht? Ba mhaith. / Níor mhaith.",
-    "A kind no: Ba mhaith liom, ach ..."
+    "rachaidh, tiocfaidh, déanfaidh, feicfidh, íosfaidh, tabharfaidh",
+    "will get: gheobhaidh, but ní bhfaighidh and an bhfaighidh",
+    "Will you come?: An dtiocfaidh tú? Tiocfaidh. / Ní thiocfaidh.",
+    "Would you like to come?: Ar mhaith leat teacht? Ba mhaith. / Níor mhaith.",
+    "I'd like to, but ...: Ba mhaith liom, ach ..."
    ],
    "sets": [
     {
@@ -827,7 +830,7 @@
        "why": "The future of eat is íosfaidh, and we adds imid."
       },
       {
-       "q": "What does it say?",
+       "q": "What does this mean?",
        "x": "Ní déarfaidh mé é.",
        "options": [
         "I do not say it.",
@@ -838,15 +841,15 @@
        "why": "Déarfaidh is the future; ní dúirt is did not say."
       },
       {
-       "q": "Which is a kind way to say no?",
+       "q": "You would like to come, but you have to work. What do you answer?",
        "x": "Ar mhaith leat teacht?",
        "options": [
-        "Níor mhaith liom, beidh mé ag obair.",
-        "Ní thiocfaidh mé, beidh mé sa bhaile.",
+        "Níor mhaith liom, ach beidh mé ag obair.",
+        "Tiocfaidh mé, ach ní bheidh mé ag obair.",
         "Ba mhaith liom, ach beidh mé ag obair."
        ],
        "answer": 2,
-       "why": "Say that you would like to, then give the reason."
+       "why": "Ba mhaith liom, ach = I would like to, but."
       }
      ]
     },
@@ -888,13 +891,13 @@
        "q": "Ar ___ leat teacht go dtí an chóisir?",
        "x": "mhaith",
        "en": "Would you like to come to the party?",
-       "why": "Ar mhaith leat is would you like."
+       "why": "Would you like = ar mhaith leat."
       },
       {
        "q": "Tá fáilte ___, a Liam.",
        "x": "romhat",
        "en": "You are welcome, Liam.",
-       "why": "Tá fáilte romhat is a set phrase."
+       "why": "Tá fáilte romhat = you are welcome."
       },
       {
        "q": "Cad a ___ tú amárach?",
@@ -977,7 +980,7 @@
       {
        "en": "Would you like to come? (one person)",
        "x": "Ar mhaith leat teacht?",
-       "why": "Ar mhaith leat is would you like."
+       "why": "Would you like = ar mhaith leat."
       },
       {
        "en": "I will give him a present.",
@@ -1008,7 +1011,7 @@
    "id": "a1-12-l3",
    "title": "Months, dates and birthdays",
    "canDo": "give a date and your birthday",
-   "intro": "You can already name the days of the week; now you can give a date. Irish says the twentieth day of June: first an ordinal such as third or tenth, then lá (day), then de (of) and the month. De changes the front of the month, so it is worth learning the two together. At the end there is the birthday wish that everyone needs.",
+   "intro": "To say a date, use an + ordinal (first, second) + lá (day) + de (of) + month. Also how to say your birthday and wish someone a happy birthday.",
    "words": [
     {
      "x": "an chéad lá",
@@ -1074,7 +1077,7 @@
     },
     {
      "t": "p",
-     "html": "The ordinal stands between <b>an</b> and <b>lá</b>. <b>Céad</b> takes a séimhiú and <b>ochtú</b> takes <b>t-</b>; the others do not change. <b>Lá</b> never changes."
+     "html": "<b>Céad</b> takes a séimhiú after <i>an</i> and <b>ochtú</b> takes <b>t-</b>. The others don't change, and neither does <b>lá</b>."
     },
     {
      "t": "table",
@@ -1129,7 +1132,7 @@
     },
     {
      "t": "p",
-     "html": "The ones in between are for the next level. Until then write a figure: <b>15 Iúil</b>."
+     "html": "You can also write a figure: <i>15 Iúil</i>, 15 July."
     },
     {
      "t": "h",
@@ -1137,7 +1140,7 @@
     },
     {
      "t": "p",
-     "html": "<b>De</b> puts a séimhiú on the month. Before a vowel it becomes <b>d'</b>, and before <b>fh</b> as well. <b>L</b> and <b>n</b> do not change."
+     "html": "<b>de</b> + séimhiú. Before a vowel or <b>fh</b> it's <b>d'</b>. L and n don't change."
     },
     {
      "t": "table",
@@ -1219,7 +1222,7 @@
     },
     {
      "t": "p",
-     "html": "Ask <b>Cén dáta atá ann?</b> The answer is <b>inniu</b> and the date, with no verb. For a plan, put the date right after the day."
+     "html": "The answer to <i>Cén dáta atá ann inniu?</i> is <b>inniu</b> (today) + date, with no verb. With a day of the week, the date comes right after the day."
     },
     {
      "t": "ex",
@@ -1248,19 +1251,15 @@
     },
     {
      "t": "p",
-     "html": "To several people say <b>Lá breithe sona daoibh!</b>"
-    },
-    {
-     "t": "note",
-     "html": "Three traps. Say <b>an chéad lá</b>, not <i>an céad lá</i>. Say <b>de Mheitheamh</b>, not <i>de Meitheamh</i>, and <b>d'Iúil</b>, not <i>de Iúil</i>. For in June people use the word <b>mí</b> (month) and a special form of the name, which comes later: for now use the date pattern."
+     "html": "Happy birthday to several people is <b>Lá breithe sona daoibh!</b>"
     }
    ],
    "rules": [
-    "an + ordinal + lá + de + month: an tríú lá de Bhealtaine.",
-    "an chéad lá, but an ceathrú lá, an cúigiú lá.",
-    "de + séimhiú; d' before a vowel or fh: de Mheitheamh, d'Iúil, d'Fheabhra.",
+    "an + ordinal + lá + de + month: an tríú lá de Bhealtaine",
+    "an chéad lá, but an ceathrú lá, an cúigiú lá",
+    "de + séimhiú; d' before a vowel or fh: de Mheitheamh, d'Iúil, d'Fheabhra",
     "Today is ...: Inniu an ...",
-    "Lá breithe sona duit! To several: daoibh."
+    "Happy birthday!: Lá breithe sona duit! (to several: daoibh)"
    ],
    "sets": [
     {
@@ -1364,10 +1363,10 @@
         "Lá breithe sona duit!"
        ],
        "answer": 2,
-       "why": "The wish goes to the person: duit."
+       "why": "duit = to you."
       },
       {
-       "q": "Which question asks for the date?",
+       "q": "You want to know the date. What do you ask?",
        "options": [
         "Cén dáta atá ann inniu?",
         "Cén lá atá ann inniu?",
@@ -1485,7 +1484,7 @@
        "alts": [
         "Breithlá sona duit!"
        ],
-       "why": "The wish goes to the person: duit."
+       "why": "duit = to you."
       },
       {
        "en": "What date is it today?",
@@ -1495,7 +1494,7 @@
         "Cad é an dáta inniu?",
         "Cén dáta atá inniu ann?"
        ],
-       "why": "Cén dáta atá ann asks for the date."
+       "why": "dáta = date; inniu = today."
       },
       {
        "en": "Today is the tenth of September.",
@@ -1515,7 +1514,7 @@
         "Beidh mo lá breithe amárach.",
         "Beidh mo bhreithlá ann amárach."
        ],
-       "why": "Beidh, because it is still to come."
+       "why": "Beidh = will be."
       }
      ]
     }

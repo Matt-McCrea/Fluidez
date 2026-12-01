@@ -15,7 +15,7 @@
    "id": "a1-01-l1",
    "title": "Hello and your name",
    "canDo": "greet one person or several, say your name and ask for theirs",
-   "intro": "After this lesson you can greet one person or a group, say your name, ask for theirs, and say thank you and goodbye. Irish greetings work as a call and an answer: the second person adds something to what the first one said. To give a name you use one of two fixed patterns. Learn each phrase as a whole for now; later chapters take them apart.",
+   "intro": "Hello, please, thank you and goodbye, and two ways to say your name. The answer to hello is a little longer than the hello itself.",
    "words": [
     {
      "x": "Dia duit",
@@ -63,17 +63,17 @@
     },
     {
      "x": "a chara",
-     "en": "friend (when you call someone friend)"
+     "en": "friend (speaking to someone)"
     }
    ],
    "blocks": [
     {
      "t": "h",
-     "text": "Hello, and hello back"
+     "text": "Hello and goodbye"
     },
     {
      "t": "p",
-     "html": "The first person says <b>Dia duit</b>, which once meant God to you and is now simply hello. The second person does not repeat it. The answer is <b>Dia is Muire duit</b>, God and Mary to you. To more than one person you say <b>Dia daoibh</b>."
+     "html": "The first person says <b>Dia duit</b> (literally God to you). The answer is <b>Dia is Muire duit</b> (God and Mary to you)."
     },
     {
      "t": "table",
@@ -110,15 +110,15 @@
     },
     {
      "t": "p",
-     "html": "The sounds are only a rough guide, because regions differ. You will also hear and see <i>Dia dhuit</i> and <i>Dia dhaoibh</i>, where dh is a soft g in the throat."
+     "html": "The sounds are a rough guide, because regions differ. People also say and write <i>Dia dhuit</i> and <i>Dia dhaoibh</i>, where dh is a soft g in the throat."
     },
     {
      "t": "h",
-     "text": "Two ways to give a name"
+     "text": "Your name"
     },
     {
      "t": "p",
-     "html": "<b>Is mise</b> means I am, and your name follows it. Or put the name first and add <b>is ainm dom</b>, is the name to me. Only the last little word changes with the person: <b>dom</b> to me, <b>duit</b> to you, <b>dó</b> to him, <b>di</b> to her."
+     "html": "<b>Is mise</b> + name: <i>Is mise Nina</i>, I'm Nina. Or name + <b>is ainm dom</b>, literally Nina is the name to me. Only the last word changes: <b>dom</b> to me, <b>duit</b> to you, <b>dó</b> to him, <b>di</b> to her."
     },
     {
      "t": "table",
@@ -158,10 +158,6 @@
       {
        "x": "Nóra is ainm dom.",
        "en": "My name is Nóra."
-      },
-      {
-       "x": "Seán is ainm dó.",
-       "en": "His name is Seán."
       }
      ]
     },
@@ -171,7 +167,7 @@
     },
     {
      "t": "p",
-     "html": "When you call someone or speak to them by name, a small <b>a</b> goes in front: <b>a Nina</b>, <b>a Nóra</b>, <b>a Róisín</b>. It has no English meaning. The same <b>a</b> is in <b>a chara</b>, friend. Some names change after it; chapter 2 shows how."
+     "html": "Put <b>a</b> before the name of the person you are speaking to. It has no English. <b>A chara</b> (friend) has the same <b>a</b>. Some names change after it: <i>Máire</i>, <i>a Mháire</i>."
     },
     {
      "t": "ex",
@@ -192,14 +188,14 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> Do not answer <i>Dia duit</i> with <i>Dia duit</i>. And do not use <i>tá mé</i>, which you meet in lesson 3, with a name: a name takes <b>Is mise</b>."
+     "html": "<b>Watch out.</b> <i>Tá mé Nina</i> is wrong. <i>Tá mé</i> also means I am, but a name takes <b>Is mise</b>: <i>Is mise Nina</i>."
     }
    ],
    "rules": [
-    "Dia duit is answered with Dia is Muire duit. To several people: Dia daoibh.",
-    "A name: Is mise Nina, or Nina is ainm dom.",
-    "dom to me, duit to you, dó to him, di to her.",
-    "Speaking to someone: a before the name, a Nina."
+    "Hello: Dia duit. In reply: Dia is Muire duit. To several people: Dia daoibh.",
+    "I'm Nina: Is mise Nina. My name is Nina: Nina is ainm dom.",
+    "dom to me, duit to you, dó to him, di to her",
+    "Speaking to someone: a + name, a Nina"
    ],
    "sets": [
     {
@@ -311,7 +307,7 @@
        "q": "Is ___ Nina.",
        "x": "mise",
        "en": "I am Nina.",
-       "why": "I am, before a name, is Is mise."
+       "why": "Is mise = I am, before a name."
       },
       {
        "q": "Cad is ainm ___?",
@@ -338,13 +334,13 @@
        "q": "Go raibh maith ___.",
        "x": "agat",
        "en": "Thank you. (to one person)",
-       "why": "The last word is agat, at you."
+       "why": "agat = at you."
       },
       {
        "q": "Nina is ainm dom. Agus ___?",
        "x": "tusa",
        "en": "My name is Nina. And you?",
-       "why": "tusa is you, said with weight."
+       "why": "Agus tusa? = and you?"
       }
      ]
     },
@@ -394,7 +390,7 @@
        "alts": [
         "Dia dhuit."
        ],
-       "why": "Dia duit opens the greeting."
+       "why": "Dia duit = hello, said first."
       },
       {
        "en": "Hello. (in reply)",
@@ -470,7 +466,7 @@
    "id": "a1-01-l2",
    "title": "Sounds 1: long and short vowels",
    "canDo": "read Irish vowels aloud, with and without a fada",
-   "intro": "Irish spelling looks strange to an English speaker, but it is far more regular than English spelling. After this lesson you can read the vowels aloud. The slanting mark over a letter is called a fada, which means long. It makes a different, longer vowel, and it can change the whole meaning of a word, so a fada is never left out.",
+   "intro": "How to read the Irish vowels. The slanting mark over a letter is called a fada. It makes the vowel long and can change the meaning of the word, so always write it.",
    "words": [
     {
      "x": "fear",
@@ -528,7 +524,7 @@
     },
     {
      "t": "p",
-     "html": "Each of the five vowels has a short sound and, with a fada, a long one. Say the long one with no slide at the end."
+     "html": "Each vowel has a short sound and, with a fada, a long one. Keep the long sound steady, with no slide at the end."
     },
     {
      "t": "table",
@@ -577,11 +573,11 @@
     },
     {
      "t": "p",
-     "html": "The fada does not show which part to stress. In nearly every word the stress is on the first part: <b>FÁIL</b>te, <b>MUI</b>re, <b>MI</b>se."
+     "html": "The fada doesn't show the stress. Nearly every word is stressed at the start: <b>FÁIL</b>te (welcome), <b>MUI</b>re (Mary), <b>MI</b>se (I, me)."
     },
     {
      "t": "h",
-     "text": "Pairs that differ"
+     "text": "Same letters, with and without a fada"
     },
     {
      "t": "table",
@@ -632,7 +628,7 @@
     },
     {
      "t": "p",
-     "html": "Several vowels written together often make a single sound. Learn these five groups as units."
+     "html": "Two vowels together often make a single sound:"
     },
     {
      "t": "table",
@@ -674,19 +670,24 @@
     },
     {
      "t": "h",
-     "text": "c, g, s and the last letter"
+     "text": "c, g, s and the last e"
     },
     {
-     "t": "p",
-     "html": "<b>c</b> is always k and <b>g</b> is always as in get, even before e and i: <b>cé</b> is kay. <b>s</b> beside e or i is sh, as in <b>sean</b>; the little word <b>is</b> is the exception, with a plain s. A final <b>e</b> is always said: <b>fáilte</b> is FAWL-cha and <b>mise</b> is MISH-a."
+     "t": "list",
+     "items": [
+      "<b>c</b> is always k, also before e and i: <i>cé</i> (who) is kay.",
+      "<b>g</b> is always as in get.",
+      "<b>s</b> beside e or i is sh: <i>sean</i> (old). Only <i>is</i> (is, am, are) has a plain s.",
+      "A final <b>e</b> is always said: <i>fáilte</i> is FAWL-cha, <i>mise</i> is MISH-a."
+     ]
     },
     {
      "t": "h",
-     "text": "A word that describes"
+     "text": "Adjectives"
     },
     {
      "t": "p",
-     "html": "In Irish the describing word comes after the thing: food cold, not cold food. There is no word for <i>a</i>. The word <b>maith</b>, which you know from thank you, means good."
+     "html": "Adjectives (words like good or cold) go after the noun. There is no word for <i>a</i>. <b>Maith</b> is good."
     },
     {
      "t": "ex",
@@ -712,18 +713,14 @@
        "en": "a good day"
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Watch out.</b> English speakers tend to read <i>ce</i> as s, drop the last <i>e</i>, and hit the part with the fada hardest. Do none of the three."
     }
    ],
    "rules": [
-    "A fada makes a long, different vowel. It does not show stress.",
-    "Stress is nearly always on the first part of the word.",
-    "c is always k, g is always hard, s beside e or i is sh (but not in is).",
-    "A final e is always said: fáilte, mise.",
-    "A describing word follows its noun: bia fuar."
+    "A fada makes a long, different vowel.",
+    "Stress: nearly always at the start of the word.",
+    "c is k, g is hard, s beside e or i is sh (but not in is).",
+    "A final e is always said: fáilte, mise",
+    "noun + adjective: bia fuar = cold food"
    ],
    "sets": [
     {
@@ -880,7 +877,7 @@
        "q": "lá ___",
        "x": "fuar",
        "en": "a cold day",
-       "why": "The describing word comes second."
+       "why": "The adjective comes second."
       },
       {
        "q": "fear ___",
@@ -941,7 +938,7 @@
       {
        "en": "cold food",
        "x": "bia fuar",
-       "why": "The describing word comes second."
+       "why": "The adjective comes second."
       },
       {
        "en": "a cold day",
@@ -951,7 +948,7 @@
       {
        "en": "a strange man",
        "x": "fear ait",
-       "why": "The describing word comes second."
+       "why": "The adjective comes second."
       },
       {
        "en": "Who?",
@@ -966,7 +963,7 @@
    "id": "a1-01-l3",
    "title": "How are you?",
    "canDo": "say how you and others are, ask, and answer without yes or no",
-   "intro": "After this lesson you can say how you are, ask other people, and say that someone is or is not here. Everything hangs on one small verb, tá, which means am, are or is. In Irish the verb comes first, before the person. Irish also has no word for yes or no: you answer with the verb, so Are you tired? is answered with Am or Am not.",
+   "intro": "To say how you are, use tá (am, are, is). The verb comes first, then the person. Irish has no word for yes or no: you answer with the verb.",
    "words": [
     {
      "x": "Conas atá tú?",
@@ -1020,18 +1017,18 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The verb first"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "Say <b>tá</b>, then the person, then the rest. Only we is different: <b>táimid</b> has the person inside it."
+     "html": "<b>tá</b> + person + the rest. <i>We are</i> is one word: <b>táimid</b>."
     },
     {
      "t": "table",
      "head": [
-      "Is",
-      "Is not",
-      "Is it so?"
+      "Positive",
+      "Negative",
+      "Question"
      ],
      "rows": [
       [
@@ -1078,7 +1075,7 @@
     },
     {
      "t": "p",
-     "html": "<i>An bhfuil</i> sounds like <i>an will</i>. You will also meet <i>tá muid</i> for <i>táimid</i> and <i>táim</i> for <i>tá mé</i>; all are right."
+     "html": "<i>An bhfuil</i> sounds like <i>an will</i>. <i>Tá muid</i> for <i>táimid</i> (we are) and <i>táim</i> for <i>tá mé</i> (I am) are also right."
     },
     {
      "t": "ex",
@@ -1103,15 +1100,15 @@
     },
     {
      "t": "p",
-     "html": "With no person in it, <b>tá</b> can also mean there is: <b>Tá bia anseo</b>, there is food here."
+     "html": "The adjective doesn't change: <i>tá sé sásta</i> (he is happy), <i>tá siad sásta</i> (they are happy). <b>Tá</b> also means there is: <i>Tá bia anseo</i>, there is food here."
     },
     {
      "t": "h",
-     "text": "No yes, no no"
+     "text": "Yes and no"
     },
     {
      "t": "p",
-     "html": "Repeat the verb of the question. <b>Tá</b> does the work of yes and <b>Níl</b> the work of no."
+     "html": "Repeat the verb: <b>Tá</b> for yes, <b>Níl</b> for no."
     },
     {
      "t": "ex",
@@ -1131,8 +1128,16 @@
      "text": "How are you?"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>Conas atá tú?</b>: How are you? (Munster)",
+      "<i>Cén chaoi a bhfuil tú?</i>: the same (Connacht)",
+      "<i>Cad é mar atá tú?</i>: the same (Ulster)"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>Conas atá tú?</b> asks how you are; other regions say <i>Cén chaoi a bhfuil tú?</i> or <i>Cad é mar atá tú?</i> Answer with <b>tá mé</b>. Good and bad take a small <b>go</b> before them: <b>go maith</b>, <b>go dona</b>. The other describing words here take nothing."
+     "html": "<b>Maith</b> (good) and <b>dona</b> (bad) take <b>go</b> after <i>tá</i>: <i>tá mé go maith</i>, I'm well. <i>Tuirseach</i> (tired), <i>sásta</i> (happy) and <i>gnóthach</i> (busy) don't."
     },
     {
      "t": "ex",
@@ -1150,17 +1155,13 @@
        "en": "I am busy, but I am happy."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Watch out.</b> Not <i>mé tá</i>: the verb comes first. Not <i>an tá tú</i>: the question form is <b>an bhfuil</b>. The describing word never changes here: <b>tá sé sásta, tá siad sásta</b>."
     }
    ],
    "rules": [
-    "The verb comes first: Tá Nóra anseo.",
-    "Not: níl. Question: an bhfuil? We: táimid.",
-    "No yes or no: answer Tá or Níl.",
-    "go maith and go dona take go; tuirseach, sásta and gnóthach do not."
+    "tá + person + the rest: Tá Nóra anseo.",
+    "not: níl; question: an bhfuil?; we are: táimid",
+    "Yes: Tá. No: Níl.",
+    "go maith (well) and go dona (badly), but tuirseach, sásta, gnóthach without go"
    ],
    "sets": [
     {
@@ -1176,7 +1177,7 @@
         "Go maith."
        ],
        "answer": 1,
-       "why": "Tá does the work of yes."
+       "why": "Tá is yes here: repeat the verb."
       },
       {
        "q": "She is somewhere else. What do you answer?",
@@ -1187,7 +1188,7 @@
         "Níl."
        ],
        "answer": 2,
-       "why": "Níl does the work of no."
+       "why": "Níl is no here."
       },
       {
        "q": "Is Máire busy?",
@@ -1295,7 +1296,7 @@
         "Tá muid"
        ],
        "en": "We are busy.",
-       "why": "Táimid holds the word we inside it."
+       "why": "Táimid = we are."
       },
       {
        "q": "Tá ___ sásta.",

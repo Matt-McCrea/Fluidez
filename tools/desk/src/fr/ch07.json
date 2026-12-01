@@ -14,8 +14,8 @@
   {
    "id": "a1-07-l1",
    "title": "Getting up, going to bed",
-   "canDo": "Describe the start and the end of your day with reflexive verbs.",
-   "intro": "A reflexive verb is one where the action comes back to the person doing it: I get myself up, I put myself to bed. French uses many more of these than English, and the everyday ones are about your morning and your night. After this lesson you can say when you get up, get dressed and go to bed. The small word before the verb (me, te, se) changes with the person, and you already know one: je m'appelle.",
+   "canDo": "describe the start and the end of your day with reflexive verbs",
+   "intro": "Use reflexive verbs, like se lever (to get up) and se coucher (to go to bed), for your morning and evening. They have an extra pronoun before the verb: je me lève, I get up.",
    "words": [
     {
      "x": "se lever",
@@ -77,11 +77,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A little word before the verb"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "With a reflexive verb the pronoun goes <b>before</b> the verb and changes with the subject. <i>Je m'appelle</i> was one all along: it means \"I call myself\". In the dictionary the verb carries <b>se</b>: <i>se lever</i>, to get oneself up."
+     "html": "<b>me, te, se, nous, vous, se + verb</b>. The infinitive has <b>se</b>: <i>se lever</i>, to get up (word for word, to get oneself up)."
     },
     {
      "t": "table",
@@ -129,7 +129,7 @@
     },
     {
      "t": "p",
-     "html": "<b>me, te, se</b> become <b>m', t', s'</b> before a vowel or a silent h, just as <i>je</i> becomes <i>j'</i>. The e of <i>lever</i> takes an accent in four of the forms; chapter 8 explains why, so copy it for now."
+     "html": "Before a vowel or a silent h, <b>me, te, se</b> become <b>m', t', s'</b>. <i>Lever</i> and <i>promener</i> have è in all the forms except <i>nous</i> and <i>vous</i>."
     },
     {
      "t": "ex",
@@ -154,30 +154,34 @@
     },
     {
      "t": "h",
-     "text": "No, and with a second verb"
+     "text": "Not, and with an infinitive"
     },
     {
      "t": "p",
-     "html": "In a negative sentence <i>ne</i> goes before the pronoun and <i>pas</i> after the verb: <i>je ne me lève pas tôt</i>. When another verb comes first, the pronoun stays with the infinitive and still matches the subject: <i>je veux me reposer</i>, <i>tu peux te lever</i>."
+     "html": "Not: <b>ne + pronoun + verb + pas</b>. With <i>vouloir</i> (to want) or <i>pouvoir</i> (can), the pronoun goes before the infinitive."
     },
     {
      "t": "table",
      "head": [
       "Yes",
-      "No"
+      "No",
+      "The no means"
      ],
      "rows": [
       [
        "Je me couche tôt.",
-       "Je ne me couche pas tôt."
+       "Je ne me couche pas tôt.",
+       "I don't go to bed early."
       ],
       [
        "Elle s'habille tôt.",
-       "Elle ne s'habille pas tôt."
+       "Elle ne s'habille pas tôt.",
+       "She doesn't get dressed early."
       ],
       [
        "Je veux me reposer.",
-       "Je ne veux pas me reposer."
+       "Je ne veux pas me reposer.",
+       "I don't want to rest."
       ]
      ],
      "targetCols": [
@@ -187,11 +191,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> French does not say \"my hands\". It says <i>je me lave les mains</i>, \"I wash the hands\", because the pronoun already says whose they are. And the parts of the day take no word for \"in\": <i>le matin</i> already means \"in the morning\", never <i>dans le matin</i>."
+     "html": "<b>Watch out:</b> <i>je lave mes mains</i> isn't what people say. I wash my hands is <i>je me lave les mains.</i>"
     },
     {
      "t": "h",
-     "text": "The order of the day"
+     "text": "Parts of the day"
+    },
+    {
+     "t": "p",
+     "html": "There is no word for in: <i>le matin</i> is the morning or in the morning, and <i>le soir</i> the evening or in the evening. To put things in order, use <i>d'abord</i> (first), <i>ensuite</i> (next), <i>puis</i> (then) and <i>enfin</i> (finally)."
     },
     {
      "t": "ex",
@@ -212,11 +220,11 @@
     }
    ],
    "rules": [
-    "Reflexive pronoun before the verb: me, te, se, nous, vous, se.",
-    "me, te, se become m', t', s' before a vowel or silent h.",
-    "No: je ne me lève pas. With an infinitive: je veux me reposer.",
-    "le matin, le soir, la nuit: no word for \"in\".",
-    "d'abord, ensuite, puis (then), enfin put the day in order."
+    "I get up: je me lève",
+    "me, te, se before a vowel: m', t', s'",
+    "I don't get up: je ne me lève pas",
+    "I want to rest: je veux me reposer",
+    "in the morning: le matin"
    ],
    "sets": [
     {
@@ -231,7 +239,7 @@
         "Je me lève à 6 heures.",
         "Je me lève à 6 h."
        ],
-       "why": "je me lève: the pronoun me comes before the verb."
+       "why": "je me lève = I get up."
       },
       {
        "en": "She goes to bed at midnight.",
@@ -249,10 +257,10 @@
         "Le matin, nous nous habillons.",
         "Le matin, on s'habille."
        ],
-       "why": "nous nous: the first is the subject, the second the pronoun."
+       "why": "nous nous habillons = we get dressed."
       },
       {
-       "en": "They (the neighbours) wake up early.",
+       "en": "They wake up early. (the neighbours)",
        "x": "Ils se réveillent tôt.",
        "alts": [
         "Elles se réveillent tôt."
@@ -262,20 +270,20 @@
       {
        "en": "I do not get up early.",
        "x": "Je ne me lève pas tôt.",
-       "why": "ne goes before me, pas after the verb."
+       "why": "ne + me + verb + pas."
       },
       {
-       "en": "Do you (to a friend) get up at seven?",
+       "en": "Do you get up at seven? (to a friend)",
        "x": "Tu te lèves à sept heures ?",
        "alts": [
         "Est-ce que tu te lèves à sept heures ?"
        ],
-       "why": "tu te: the pronoun te goes with tu."
+       "why": "tu goes with te."
       },
       {
        "en": "He wants to rest.",
        "x": "Il veut se reposer.",
-       "why": "the pronoun stays with the infinitive and matches the subject: il, so se."
+       "why": "The pronoun goes before the infinitive: se reposer."
       },
       {
        "en": "I get dressed, then I eat.",
@@ -285,13 +293,13 @@
         "Je m'habille et ensuite je mange.",
         "Je m'habille et puis je mange."
        ],
-       "why": "me becomes m' before the h of habille."
+       "why": "me becomes m' before a silent h."
       }
      ]
     },
     {
      "kind": "gap",
-     "title": "Which little word?",
+     "title": "Which pronoun?",
      "items": [
       {
        "q": "Je ___ lève à huit heures.",
@@ -306,7 +314,7 @@
       {
        "q": "Samia ___ repose le dimanche.",
        "x": "se",
-       "why": "a name is il or elle, so se."
+       "why": "Samia is elle, so se."
       },
       {
        "q": "Nous ___ réveillons à six heures.",
@@ -326,7 +334,7 @@
       {
        "q": "Je ne ___ lève pas tôt.",
        "x": "me",
-       "why": "the pronoun stays between ne and the verb."
+       "why": "ne + me + verb + pas."
       },
       {
        "q": "On ___ promène le dimanche.",
@@ -348,7 +356,7 @@
         "Je t'habille."
        ],
        "answer": 2,
-       "why": "me becomes m' before the vowel sound of habille."
+       "why": "me becomes m' before a silent h."
       },
       {
        "q": "He wakes up.",
@@ -359,10 +367,10 @@
         "Il s'réveille."
        ],
        "answer": 0,
-       "why": "il takes se, and the verb ends in -e."
+       "why": "il goes with se, and the verb ends in -e."
       },
       {
-       "q": "You (a friend) go for a walk.",
+       "q": "You go for a walk. (to a friend)",
        "options": [
         "Tu se promènes.",
         "Tu me promènes.",
@@ -370,7 +378,7 @@
         "Tu te promènes."
        ],
        "answer": 3,
-       "why": "tu takes te before the verb."
+       "why": "tu goes with te, before the verb."
       },
       {
        "q": "We rest.",
@@ -381,7 +389,7 @@
         "Nous me reposons."
        ],
        "answer": 1,
-       "why": "both nous are needed: subject and pronoun."
+       "why": "nous nous reposons = we rest."
       },
       {
        "q": "She does not go to bed early.",
@@ -392,7 +400,7 @@
         "Elle se couche ne pas tôt."
        ],
        "answer": 0,
-       "why": "ne goes before the pronoun and pas after the verb."
+       "why": "ne + se + verb + pas."
       },
       {
        "q": "In the morning, I wash.",
@@ -403,7 +411,7 @@
         "En matin, je me lave."
        ],
        "answer": 1,
-       "why": "le matin already means in the morning."
+       "why": "le matin = in the morning."
       }
      ]
     },
@@ -442,8 +450,8 @@
   {
    "id": "a1-07-l2",
    "title": "Other verb families",
-   "canDo": "Use verbs in -ir and -re, and faire, voir, lire and écrire, in the present.",
-   "intro": "So far almost every verb ended in -er and followed one pattern. Many of the most useful verbs do not: they end in -ir or -re, or they are simply irregular. This lesson gives you the ones you need every day, to say what you finish, wait for, see, read, write and make. Each comes in a small group with its own pattern, so learn the group, not the single word.",
+   "canDo": "use verbs in -ir and -re, and faire, voir, lire and écrire, in the present",
+   "intro": "Here are some common verbs that don't follow the -er pattern. Some end in -ir or -re and come in groups. Faire (to do), voir (to see), lire (to read) and écrire (to write) are irregular.",
    "words": [
     {
      "x": "faire",
@@ -505,11 +513,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Three groups and a few loners"
-    },
-    {
-     "t": "p",
-     "html": "<b>finir</b> and <b>choisir</b> add <i>-iss-</i> in the plural. <b>partir, sortir, dormir</b> drop the last letter of the stem in the singular. <b>attendre, entendre, répondre</b> keep a <i>d</i> that you hear in the plural and not in the singular."
+     "text": "Verbs in -ir and -re"
     },
     {
      "t": "table",
@@ -564,12 +568,24 @@
      ]
     },
     {
+     "t": "list",
+     "items": [
+      "Like <i>finir</i> (to finish): <i>choisir</i> (to choose). The plural has <i>-iss-</i>.",
+      "Like <i>partir</i> (to leave): <i>sortir</i> (to go out), <i>dormir</i> (to sleep). In the singular the t or m goes: <i>je sors, je dors</i>.",
+      "Like <i>attendre</i> (to wait for): <i>entendre</i> (to hear), <i>répondre</i> (to answer). You hear the d only in the plural."
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>répondre</b> takes <i>à</i> before the person or thing: <i>je réponds à Nina</i>. <b>attendre</b> takes nothing: <i>j'attends le tram</i>, never <i>attendre pour</i>."
+     "html": "<i>Répondre</i> takes <b>à</b>: <i>je réponds à Nina</i>, I answer Nina."
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>J'attends pour le tram</i> is wrong. <i>Attendre</i> already means to wait for: <i>J'attends le tram.</i>"
     },
     {
      "t": "h",
-     "text": "The ones that must be learnt"
+     "text": "Faire, voir, lire, écrire"
     },
     {
      "t": "table",
@@ -624,8 +640,17 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> <i>faisons</i> is spelt with <i>ai</i> but said \"fuh-zon\". And it is <i>vous faites</i> and <i>ils font</i>, never <i>vous faisez</i>. <i>écrire</i> works like <i>lire</i> with a v in the plural: <i>j'écris, nous écrivons</i>."
+     "t": "p",
+     "html": "<i>Écrire</i> is like <i>lire</i>, with a v in the plural: <i>j'écris, nous écrivons</i> (I write, we write). <i>Faisons</i> is said <i>fuh-zon</i>."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>faire la cuisine</i>: to cook",
+      "<i>faire le ménage</i>: to do the housework",
+      "<i>faire du vélo</i>: to cycle",
+      "<i>faire du sport</i>: to do sport"
+     ]
     },
     {
      "t": "ex",
@@ -658,11 +683,11 @@
     }
    ],
    "rules": [
-    "finir, choisir: je finis, nous finissons, ils finissent.",
-    "partir, sortir, dormir: je pars, nous partons.",
-    "attendre, entendre, répondre: j'attends, il attend, nous attendons.",
-    "faire: fais, fait, faisons, faites, font.",
-    "voir: vois, voyons. lire: lis, lisons. répondre à, attendre sans à."
+    "finish, choose: je finis, nous finissons",
+    "leave, go out, sleep: je pars, je sors, je dors, nous partons",
+    "wait for, hear, answer: j'attends, il attend, nous attendons",
+    "to do: fais, fais, fait, faisons, faites, font",
+    "see: je vois, nous voyons. read: je lis, nous lisons"
    ],
    "sets": [
     {
@@ -677,12 +702,12 @@
       {
        "q": "Nous ___ (choisir) un gâteau.",
        "x": "choisissons",
-       "why": "the plural of the -ir group adds -iss-."
+       "why": "The plural has -iss-: choisissons."
       },
       {
        "q": "Il ___ (partir) à huit heures.",
        "x": "part",
-       "why": "partir: the stem is par, plus the ending -t."
+       "why": "partir: il part."
       },
       {
        "q": "Vous ___ (dormir) bien ?",
@@ -697,17 +722,17 @@
       {
        "q": "J'___ (attendre) le tram.",
        "x": "attends",
-       "why": "attendre: j'attends, no preposition."
+       "why": "attendre: j'attends."
       },
       {
        "q": "Ils ___ (répondre) à Nina.",
        "x": "répondent",
-       "why": "répondre: the d is heard in the plural."
+       "why": "répondre: ils répondent."
       },
       {
        "q": "Elle ___ (entendre) la musique.",
        "x": "entend",
-       "why": "entendre: il, elle and on end in -d."
+       "why": "entendre: elle entend."
       }
      ]
     },
@@ -738,12 +763,12 @@
        "alts": [
         "Tu fais quoi ?"
        ],
-       "why": "tu fais, with s."
+       "why": "tu fais = you do."
       },
       {
-       "en": "They (the women) do sport.",
+       "en": "They do sport. (women)",
        "x": "Elles font du sport.",
-       "why": "ils and elles: font."
+       "why": "elles font = they do."
       },
       {
        "en": "I see the bridge.",
@@ -764,12 +789,12 @@
        "alts": [
         "Elle écrit une carte."
        ],
-       "why": "écrire: il and elle écrit."
+       "why": "écrire: elle écrit."
       },
       {
-       "en": "You (polite) do the housework.",
+       "en": "You do the housework. (polite)",
        "x": "Vous faites le ménage.",
-       "why": "vous faites, never vous faisez."
+       "why": "vous faites = you do."
       }
      ]
     },
@@ -808,7 +833,7 @@
      "title": "Which form?",
      "items": [
       {
-       "q": "You (plural) do the cooking.",
+       "q": "You do the cooking. (to several people)",
        "options": [
         "Vous faisez la cuisine.",
         "Vous faisons la cuisine.",
@@ -838,7 +863,7 @@
         "J'attend Samia."
        ],
        "answer": 2,
-       "why": "attendre takes no preposition, and j'attends has an s."
+       "why": "attendre = to wait for, and j'attends has an s."
       },
       {
        "q": "They answer the letter.",
@@ -852,7 +877,7 @@
        "why": "répondre is followed by à."
       },
       {
-       "q": "You (friend) go out tonight.",
+       "q": "You're going out tonight. (to a friend)",
        "options": [
         "Tu sorts ce soir.",
         "Tu sort ce soir.",
@@ -860,7 +885,7 @@
         "Tu sortis ce soir."
        ],
        "answer": 0,
-       "why": "sortir: tu sors, with s."
+       "why": "sortir: tu sors."
       },
       {
        "q": "We choose a table.",
@@ -871,7 +896,7 @@
         "Nous choisissent une table."
        ],
        "answer": 1,
-       "why": "nous choisissons: -iss- with two s."
+       "why": "choisir: nous choisissons."
       }
      ]
     }
@@ -880,8 +905,8 @@
   {
    "id": "a1-07-l3",
    "title": "Must, may, always, never",
-   "canDo": "Say what you have to do and how often you do things.",
-   "intro": "This lesson gives you two ways to say \"must\", plus the little words that tell how often: always, often, sometimes, never. Frequency words go right after the verb, which is not where English puts them. You will also learn the three negatives that replace pas: never, no longer and nothing. With these you can talk about habits and rules for a house or a week.",
+   "canDo": "say what you have to do and how often you do things",
+   "intro": "For must, use devoir + infinitive, or il faut + infinitive for a general rule. For how often, put toujours (always), souvent (often) or parfois (sometimes) after the verb.",
    "words": [
     {
      "x": "devoir",
@@ -943,52 +968,37 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Two ways to say must"
+     "text": "Must"
     },
     {
      "t": "p",
-     "html": "<b>devoir</b> says that a person has to do something. <b>il faut</b> says it in general, with no person, and is always followed by an infinitive. Both mean the same in English, but for a rule you use <i>il faut</i>, and for yourself <i>je dois</i>."
+     "html": "<b>devoir + infinitive</b>: a person has to do something."
     },
     {
-     "t": "table",
-     "head": [
-      "devoir",
-      "il faut"
-     ],
-     "rows": [
-      [
-       "je dois",
-       "Il faut dormir."
-      ],
-      [
-       "tu dois",
-       "Il ne faut pas parler."
-      ],
-      [
-       "il / elle / on doit",
-       "Il faut finir avant midi."
-      ],
-      [
-       "nous devons",
-       ""
-      ],
-      [
-       "vous devez",
-       ""
-      ],
-      [
-       "ils / elles doivent",
-       ""
-      ]
-     ],
-     "targetCols": [
-      0,
-      1
+     "t": "list",
+     "items": [
+      "<i>je dois</i>: I must, I have to",
+      "<i>tu dois</i>: you must",
+      "<i>il / elle / on doit</i>: he, she must; we must (<i>on</i>)",
+      "<i>nous devons</i>: we must",
+      "<i>vous devez</i>: you must",
+      "<i>ils / elles doivent</i>: they must"
      ]
     },
     {
      "t": "p",
-     "html": "<i>Il ne faut pas</i> means \"you must not\". It does not mean \"you do not need to\". For permission use <i>on peut</i> (\"one can\") and <i>je ne peux pas</i> (\"I cannot\")."
+     "html": "<b>il faut + infinitive</b>: a rule, or something that needs doing. It has no person and never changes."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Il faut finir avant midi</i>: You have to finish before noon.",
+      "<i>Il ne faut pas parler</i>: You must not speak."
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>il ne faut pas</i> is must not. It isn't don't have to."
     },
     {
      "t": "h",
@@ -997,39 +1007,70 @@
     {
      "t": "table",
      "head": [
-      "Always to never",
+      "Word",
+      "Means",
       "Example"
      ],
      "rows": [
       [
        "toujours",
+       "always",
        "Théo est toujours en retard."
       ],
       [
        "souvent",
+       "often",
        "Je lis souvent le soir."
       ],
       [
        "parfois",
+       "sometimes",
        "Samia dort parfois le matin."
       ],
       [
        "d'habitude",
+       "usually",
        "D'habitude, je me lève à sept heures."
       ],
       [
-       "ne ... jamais",
-       "Il ne dort jamais l'après-midi."
+       "tous les jours, chaque jour",
+       "every day",
+       "Je travaille tous les jours."
+      ],
+      [
+       "une fois par semaine",
+       "once a week",
+       "Il lit une fois par semaine."
       ]
      ],
      "targetCols": [
       0,
-      1
+      2
      ]
     },
     {
      "t": "p",
-     "html": "The word goes <b>after</b> the verb: <i>il est toujours en retard</i>. Only <i>d'habitude</i> usually opens the sentence. In a negative with <i>ne</i> the second part does the same job as <i>pas</i>: <i>il ne mange jamais</i>, <i>elle ne travaille plus</i>, <i>je ne vois rien</i>. Do not add <i>pas</i> to them."
+     "html": "<i>Toujours, souvent</i> and <i>parfois</i> go after the verb. <i>D'habitude</i> usually goes first."
+    },
+    {
+     "t": "h",
+     "text": "Never, no longer, nothing"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ne + verb + jamais</b>, never: <i>il ne mange jamais</i>, he never eats",
+      "<b>ne + verb + plus</b>, no longer: <i>elle ne travaille plus</i>, she no longer works",
+      "<b>ne + verb + rien</b>, nothing: <i>je ne vois rien</i>, I see nothing"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "There is no <i>pas</i> with these."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -1058,15 +1099,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Say <i>tous les jours</i> or <i>chaque jour</i>, never <i>tout les jours</i>. And <i>avant de</i> is followed by an infinitive: <i>avant de partir</i>."
+     "html": "Before doing something is <b>avant de + infinitive</b>: <i>avant de partir</i>, before leaving."
     }
    ],
    "rules": [
-    "je dois, tu dois, il doit, nous devons, ils doivent + infinitive.",
-    "il faut + infinitive for a general rule; il ne faut pas.",
-    "toujours, souvent, parfois go after the verb.",
-    "ne ... jamais, ne ... plus, ne ... rien: no pas.",
-    "tous les jours, chaque jour, une fois par semaine."
+    "I have to: je dois + infinitive",
+    "you must, you must not (a rule): il faut, il ne faut pas",
+    "always, often, sometimes: toujours, souvent, parfois, after the verb",
+    "never, no longer, nothing: ne ... jamais, ne ... plus, ne ... rien",
+    "every day: tous les jours, chaque jour"
    ],
    "sets": [
     {
@@ -1076,7 +1117,7 @@
       {
        "en": "I have to leave at eight.",
        "x": "Je dois partir à huit heures.",
-       "why": "devoir, then an infinitive."
+       "why": "devoir + infinitive."
       },
       {
        "en": "You must not speak. (a general rule)",
@@ -1084,7 +1125,7 @@
        "alts": [
         "On ne doit pas parler."
        ],
-       "why": "il ne faut pas for a rule."
+       "why": "il ne faut pas = you must not."
       },
       {
        "en": "He is always late.",
@@ -1104,7 +1145,7 @@
       {
        "en": "She never sleeps in the afternoon.",
        "x": "Elle ne dort jamais l'après-midi.",
-       "why": "ne ... jamais goes round the verb.",
+       "why": "ne + verb + jamais.",
        "alts": [
         "L'après-midi, elle ne dort jamais."
        ]
@@ -1112,17 +1153,17 @@
       {
        "en": "I see nothing.",
        "x": "Je ne vois rien.",
-       "why": "ne ... rien goes round the verb."
+       "why": "ne + verb + rien."
       },
       {
        "en": "He no longer works at the lycée.",
        "x": "Il ne travaille plus au lycée.",
-       "why": "ne ... plus goes round the verb."
+       "why": "ne + verb + plus."
       },
       {
-       "en": "They (the men) have to wait.",
+       "en": "They have to wait. (men)",
        "x": "Ils doivent attendre.",
-       "why": "ils doivent: a different stem from the singular."
+       "why": "devoir: ils doivent."
       }
      ]
     },
@@ -1153,22 +1194,22 @@
       {
        "q": "Il ne mange ___ le matin. (never)",
        "x": "jamais",
-       "why": "ne ... jamais means never."
+       "why": "ne ... jamais = never."
       },
       {
        "q": "Elle ne travaille ___ la nuit. (no longer)",
        "x": "plus",
-       "why": "ne ... plus means no longer."
+       "why": "ne ... plus = no longer."
       },
       {
        "q": "Nous mangeons ensemble tous les ___.",
        "x": "jours",
-       "why": "tous les jours: jours takes an s."
+       "why": "tous les jours = every day."
       },
       {
        "q": "Il est ___ en retard. (always)",
        "x": "toujours",
-       "why": "toujours means always."
+       "why": "toujours = always."
       }
      ]
     },
@@ -1221,7 +1262,7 @@
         "Je me lève ne jamais tôt."
        ],
        "answer": 1,
-       "why": "ne goes before the pronoun and jamais after the verb, with no pas."
+       "why": "ne + me + verb + jamais, with no pas."
       },
       {
        "q": "You must not speak. (a general rule)",
@@ -1232,7 +1273,7 @@
         "Tu faut ne pas parler."
        ],
        "answer": 0,
-       "why": "il ne faut pas + infinitive, and ne stays when you write."
+       "why": "il ne faut pas + infinitive."
       },
       {
        "q": "Samia sometimes sleeps in the morning.",
@@ -1265,7 +1306,7 @@
         "Il ne répond rien."
        ],
        "answer": 3,
-       "why": "ne ... rien with no pas."
+       "why": "ne + verb + rien, with no pas."
       },
       {
        "q": "Every day at noon.",
@@ -1276,7 +1317,7 @@
         "Tous le jour à midi."
        ],
        "answer": 1,
-       "why": "tous les jours: agreement with the plural."
+       "why": "tous les jours = every day."
       }
      ]
     }
@@ -2076,10 +2117,10 @@
    "lesson": "a1-07-l3"
   },
   {
-   "kind": "gap",
    "q": "Elle ne travaille ___ la nuit. (no longer)",
    "x": "plus",
-   "why": "ne ... plus.",
+   "why": "ne ... plus = no longer.",
+   "kind": "gap",
    "lesson": "a1-07-l3"
   },
   {

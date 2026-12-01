@@ -1,0 +1,1660 @@
+{
+ "gr-relativo-que-a1": {
+  "id": "gr-relativo-que-a1",
+  "title": "Relative que: who, which, that",
+  "canDo": "use que for who, which and that",
+  "intro": "Que means who, which or that: el chico que vive al lado, the boy who lives next door. It is the same for people and things, singular and plural.",
+  "words": [
+   {
+    "x": "que",
+    "en": "that, which, who"
+   },
+   {
+    "x": "la casa que tiene…",
+    "en": "the house that has…"
+   },
+   {
+    "x": "la profesora que tengo",
+    "en": "the teacher I have"
+   },
+   {
+    "x": "el libro que leo",
+    "en": "the book I'm reading"
+   },
+   {
+    "x": "la habitación",
+    "en": "the room"
+   },
+   {
+    "x": "leer",
+    "en": "to read"
+   },
+   {
+    "x": "interesante",
+    "en": "interesting"
+   },
+   {
+    "x": "la amiga que viene",
+    "en": "the friend who is coming"
+   },
+   {
+    "x": "el chico que vive al lado",
+    "en": "the boy who lives next door"
+   },
+   {
+    "x": "explicar",
+    "en": "to explain"
+   },
+   {
+    "x": "conmigo",
+    "en": "with me"
+   },
+   {
+    "x": "al lado",
+    "en": "next door"
+   },
+   {
+    "x": "la playa",
+    "en": "the beach"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "noun + que + verb"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el libro que está en la mesa</i>: the book that is on the table",
+     "<i>la amiga que viene conmigo</i>: the friend who is coming with me",
+     "<i>el libro que leo</i>: the book I'm reading",
+     "<i>la profesora que tengo</i>: the teacher I have",
+     "<i>las casas que veo</i>: the houses I see"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "English can leave out that: the book I'm reading. Spanish can't leave out <i>que</i>."
+   },
+   {
+    "t": "h",
+    "text": "Joining two sentences"
+   },
+   {
+    "t": "p",
+    "html": "<i>Tengo una profesora. La profesora es muy buena.</i> (I have a teacher. The teacher is very good.)"
+   },
+   {
+    "t": "p",
+    "html": "<i>La profesora que tengo es muy buena.</i> (The teacher I have is very good.)"
+   },
+   {
+    "t": "p",
+    "html": "There is no comma before <i>que</i> here."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*El libro leo</i> is wrong. Say <i>el libro que leo</i>, the book I'm reading.",
+     "<i>*La amiga quien viene</i> is wrong. For people too, say <i>que</i>: <i>la amiga que viene</i>, the friend who is coming."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La profesora que tengo me gusta mucho.",
+      "en": "I really like the teacher I have."
+     },
+     {
+      "x": "Vivo en una casa que tiene tres habitaciones.",
+      "en": "I live in a house that has three rooms."
+     },
+     {
+      "x": "El libro que lee es muy interesante.",
+      "en": "The book he is reading is very interesting."
+     },
+     {
+      "x": "El chico que vive al lado es simpático.",
+      "en": "The boy who lives next door is nice."
+     },
+     {
+      "x": "Me gusta la casa que tienen en la playa.",
+      "en": "I like the house they have at the beach."
+     },
+     {
+      "x": "Es un profesor que explica muy bien.",
+      "en": "He is a teacher who explains very well."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "who, which, that: que",
+   "Always the same: el libro que leo, las casas que veo",
+   "Never leave it out: la profesora que tengo, the teacher I have"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Ana says this. What does she say about her teacher?",
+      "options": [
+       "She's very good",
+       "She's very strict",
+       "She's new"
+      ],
+      "answer": 0,
+      "x": "La profesora que tengo es muy buena.",
+      "why": "La profesora que tengo = the teacher I have."
+     },
+     {
+      "q": "Who is reading the book?",
+      "options": [
+       "Diego",
+       "Laura",
+       "Diego and Laura"
+      ],
+      "answer": 0,
+      "x": "El libro que lee Diego es de Laura.",
+      "why": "El libro que lee Diego = the book Diego is reading."
+     },
+     {
+      "q": "Who is Colombian?",
+      "options": [
+       "The boy next door",
+       "The girl next door",
+       "Everyone next door"
+      ],
+      "answer": 0,
+      "x": "El chico que vive al lado es colombiano.",
+      "why": "El chico que vive al lado = the boy who lives next door."
+     },
+     {
+      "q": "Which house does Sam like?",
+      "options": [
+       "Their house at the beach",
+       "Your house at the beach",
+       "His own house"
+      ],
+      "answer": 0,
+      "x": "Me gusta la casa que tienen en la playa.",
+      "why": "La casa que tienen = the house they have."
+     },
+     {
+      "q": "Laura says this. Who found the letter?",
+      "options": [
+       "Laura",
+       "Her grandmother",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "La carta que encontré es de mi abuela.",
+      "why": "La carta que encontré = the letter I found."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I have a friend who lives in Medellín.",
+      "x": "Tengo una amiga que vive en Medellín.",
+      "alts": [
+       "Tengo un amigo que vive en Medellín."
+      ]
+     },
+     {
+      "en": "The book I'm reading is really good.",
+      "x": "El libro que leo es muy bueno.",
+      "alts": [
+       "El libro que estoy leyendo es muy bueno."
+      ]
+     },
+     {
+      "en": "The man who sells arepas is my neighbour.",
+      "x": "El señor que vende arepas es mi vecino.",
+      "alts": [
+       "El hombre que vende arepas es mi vecino."
+      ]
+     },
+     {
+      "en": "The teacher I have is from Cali.",
+      "x": "La profesora que tengo es de Cali.",
+      "alts": [
+       "El profesor que tengo es de Cali."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a person and a place you like, with que: a friend who…, the café that…",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(el|la|los|las|un|una|unos|unas|mi|mis)\\s+[a-záéíóúñ]+\\s+que\\s+[a-záéíóúñ]+",
+        "label": "a person or thing + que: un amigo que vive…"
+       },
+       {
+        "type": "minWords",
+        "n": 6,
+        "label": "at least six words"
+       }
+      ],
+      "model": "Tengo un vecino que cocina muy bien. El café que me gusta queda al lado del parque."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The houses I see\": which one?",
+      "options": [
+       "las casas ques veo",
+       "las casas que veo",
+       "las casas quien veo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The book I'm reading is good\": which one?",
+      "options": [
+       "El libro leo es bueno.",
+       "El libro que leo es bueno.",
+       "El libro el que leo es bueno."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The friend who is coming with me\": which one?",
+      "options": [
+       "la amiga quien viene conmigo",
+       "la amiga viene conmigo",
+       "la amiga que viene conmigo"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "La casa ___ tiene tres habitaciones es cara.",
+      "x": "que"
+     },
+     {
+      "q": "La amiga ___ viene conmigo se llama Ana.",
+      "x": "que"
+     }
+    ]
+   }
+  ],
+  "te": "El relativo que: una palabra, tres trabajos",
+  "_test": [
+   [
+    "Which teacher does Ana mean?|The one she has|A new one|The one she wants",
+    {
+     "q": "Ana says this. What does she say about her teacher?",
+     "options": [
+      "She's very good",
+      "She's very strict",
+      "She's new"
+     ],
+     "answer": 0,
+     "x": "La profesora que tengo es muy buena.",
+     "why": "La profesora que tengo = the teacher I have."
+    }
+   ],
+   [
+    "Who is reading the book?|Diego|Laura|The speaker",
+    {
+     "q": "Who is reading the book?",
+     "options": [
+      "Diego",
+      "Laura",
+      "Diego and Laura"
+     ],
+     "answer": 0,
+     "x": "El libro que lee Diego es de Laura.",
+     "why": "El libro que lee Diego = the book Diego is reading."
+    }
+   ],
+   [
+    "Who lives next door?|The boy|The speaker|A whole family",
+    {
+     "q": "Who is Colombian?",
+     "options": [
+      "The boy next door",
+      "The girl next door",
+      "Everyone next door"
+     ],
+     "answer": 0,
+     "x": "El chico que vive al lado es colombiano.",
+     "why": "El chico que vive al lado = the boy who lives next door."
+    }
+   ],
+   [
+    "Which house does Sam like?|Their beach house|A house he saw|His own house",
+    {
+     "q": "Which house does Sam like?",
+     "options": [
+      "Their house at the beach",
+      "Your house at the beach",
+      "His own house"
+     ],
+     "answer": 0,
+     "x": "Me gusta la casa que tienen en la playa.",
+     "why": "La casa que tienen = the house they have."
+    }
+   ],
+   [
+    "Who found the letter?|The speaker|Her grandmother|Someone else",
+    {
+     "q": "Laura says this. Who found the letter?",
+     "options": [
+      "Laura",
+      "Her grandmother",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "La carta que encontré es de mi abuela.",
+     "why": "La carta que encontré = the letter I found."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a person and a place you like, with que: a friend who…, the café that…",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(el|la|los|las|un|una|unos|unas|mi|mis)\\s+[a-záéíóúñ]+\\s+que\\s+[a-záéíóúñ]+",
+       "label": "a person or thing + que: un amigo que vive…"
+      },
+      {
+       "type": "minWords",
+       "n": 6,
+       "label": "at least six words"
+      }
+     ],
+     "model": "Tengo un vecino que cocina muy bien. El café que me gusta queda al lado del parque."
+    }
+   ],
+   [
+    "\"the houses that I see\": which one?|las casas ques veo|las casas que veo|las casas quien veo",
+    {
+     "q": "\"The houses I see\": which one?",
+     "options": [
+      "las casas ques veo",
+      "las casas que veo",
+      "las casas quien veo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "English can drop \"that\". Spanish cannot. Which one is right?|El libro leo es bueno.|El libro que leo es bueno.|El libro el que leo es bueno.",
+    {
+     "q": "\"The book I'm reading is good\": which one?",
+     "options": [
+      "El libro leo es bueno.",
+      "El libro que leo es bueno.",
+      "El libro el que leo es bueno."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "The relative \"que\": what can it refer back to?|things only|people only|both people and things",
+    {
+     "q": "\"The friend who is coming with me\": which one?",
+     "options": [
+      "la amiga quien viene conmigo",
+      "la amiga viene conmigo",
+      "la amiga que viene conmigo"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-subordinadas-sustantivas-a1": {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "title": "Verb + infinitive or que (creo que)",
+  "canDo": "",
+  "intro": "Use a verb + infinitive for what you want or like to do: Quiero viajar. Use que + a full sentence for what you think, know or say: Creo que es caro.",
+  "words": [
+   {
+    "x": "Estudiar por la mañana es mejor para mí.",
+    "en": "Studying in the morning is better for me."
+   },
+   {
+    "x": "Quiero aprender a cocinar.",
+    "en": "I want to learn to cook."
+   },
+   {
+    "x": "Creo que este libro es interesante.",
+    "en": "I think this book is interesting."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Verb + infinitive"
+   },
+   {
+    "t": "p",
+    "html": "The infinitive is the basic form of a verb (<i>ir</i>, <i>estudiar</i>). Use it when the same person does both things:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quiero ir a España</i>: I want to go to Spain.",
+     "<i>Me gusta estudiar español</i>: I like studying Spanish."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verb + que + sentence"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Creo que es muy caro</i>: I think it's very expensive.",
+     "<i>Sé que tienes razón</i>: I know you're right.",
+     "<i>Diego dice que viene mañana</i>: Diego says he's coming tomorrow."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Infinitive first"
+   },
+   {
+    "t": "p",
+    "html": "An infinitive can start the sentence, where English uses -ing. The verb after it is singular:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hablar español es útil</i>: Speaking Spanish is useful.",
+     "<i>Hablar idiomas es útil</i>: Speaking languages is useful."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Creo es caro</i> is wrong. Always say <i>que</i>: <i>Creo que es caro</i>.",
+     "<i>*Me gusta estudiando</i> is wrong. After <i>gustar</i> use the infinitive: <i>Me gusta estudiar</i>, I like studying.",
+     "<i>*Hablando español es útil</i> is wrong. Say <i>Hablar español es útil</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Estudiar por la mañana es mejor para mí.",
+      "en": "Studying in the morning is better for me."
+     },
+     {
+      "x": "Quiero aprender a cocinar.",
+      "en": "I want to learn to cook."
+     },
+     {
+      "x": "Creo que este libro es interesante.",
+      "en": "I think this book is interesting."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "querer + infinitive: Quiero ir a España.",
+   "gustar + infinitive: Me gusta estudiar español.",
+   "creer, saber, decir + que: Creo que es muy caro.",
+   "Infinitive first, singular verb: Hablar idiomas es útil."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "To learn to cook",
+       "To teach cooking",
+       "To eat out more"
+      ],
+      "answer": 0,
+      "x": "Quiero aprender a cocinar.",
+      "why": "Aprender a cocinar = to learn to cook."
+     },
+     {
+      "q": "What does Laura think of the restaurant?",
+      "options": [
+       "It's very expensive",
+       "It's very good",
+       "It's closed"
+      ],
+      "answer": 0,
+      "x": "Creo que el restaurante es muy caro.",
+      "why": "Creo que = I think that. Muy caro = very expensive."
+     },
+     {
+      "q": "Who is coming at eight?",
+      "options": [
+       "Diego",
+       "Diego's mum",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Diego dice que viene a las ocho.",
+      "why": "Dice que viene = he says he's coming."
+     },
+     {
+      "q": "What is true about your week?",
+      "options": [
+       "You have a lot of work",
+       "You're free",
+       "You're on holiday"
+      ],
+      "answer": 0,
+      "x": "Sé que tienes mucho trabajo esta semana.",
+      "why": "Tienes mucho trabajo = you have a lot of work."
+     },
+     {
+      "q": "Sam says this. Who likes dancing?",
+      "options": [
+       "His sister",
+       "Sam",
+       "Sam and his sister"
+      ],
+      "answer": 0,
+      "x": "A mi hermana le gusta bailar.",
+      "why": "A mi hermana le gusta = my sister likes."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I want to travel in January.",
+      "x": "Quiero viajar en enero.",
+      "alts": [
+       "(Yo) quiero viajar en enero.",
+       "En enero (yo) quiero viajar.",
+       "Quiero ir de viaje en enero."
+      ]
+     },
+     {
+      "en": "I think it's late.",
+      "x": "Creo que es tarde.",
+      "alts": [
+       "(Yo) creo que (ya) es tarde.",
+       "Me parece que (ya) es tarde.",
+       "Creo que ya es muy tarde."
+      ]
+     },
+     {
+      "en": "I know you're right. (to a friend)",
+      "x": "Sé que tienes razón.",
+      "alts": [
+       "(Yo) sé que (tú) tienes razón.",
+       "Ya sé que tienes razón.",
+       "Sé que tú tienes razón."
+      ]
+     },
+     {
+      "en": "Laura says she's coming tomorrow.",
+      "x": "Laura dice que viene mañana.",
+      "alts": [
+       "Laura dice que mañana viene.",
+       "Laura dice que va a venir mañana.",
+       "Laura dice que mañana va a venir."
+      ]
+     },
+     {
+      "en": "I like cooking on Sundays.",
+      "x": "Me gusta cocinar los domingos.",
+      "alts": [
+       "Los domingos me gusta cocinar.",
+       "A mí me gusta cocinar los domingos.",
+       "Los domingos a mí me gusta cocinar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences: something you want to do this year, with quiero, and what you think of it, with creo que.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bquiero\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+        "label": "quiero + infinitive: quiero viajar"
+       },
+       {
+        "type": "containsWord",
+        "word": "creo que",
+        "label": "creo que + a sentence"
+       }
+      ],
+      "model": "Este año quiero aprender a bailar salsa. Creo que es difícil, pero muy divertido."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I want to go to Spain\": which one?",
+      "options": [
+       "Quiero que voy a España.",
+       "Quiero ir a España.",
+       "Quiero que ir a España."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I think it's very expensive\": which one?",
+      "options": [
+       "Creo es muy caro.",
+       "Creo que es muy caro.",
+       "Creo ser muy caro."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Oraciones subordinadas sustantivas: infinitivo y \"que\"",
+  "_test": [
+   [
+    "What does Sam want?|To learn to cook|To teach cooking|To eat out more",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "To learn to cook",
+      "To teach cooking",
+      "To eat out more"
+     ],
+     "answer": 0,
+     "x": "Quiero aprender a cocinar.",
+     "why": "Aprender a cocinar = to learn to cook."
+    }
+   ],
+   [
+    "What does Laura think?|It's too expensive|The food is very good|It's closed today",
+    {
+     "q": "What does Laura think of the restaurant?",
+     "options": [
+      "It's very expensive",
+      "It's very good",
+      "It's closed"
+     ],
+     "answer": 0,
+     "x": "Creo que el restaurante es muy caro.",
+     "why": "Creo que = I think that. Muy caro = very expensive."
+    }
+   ],
+   [
+    "Who is coming at eight?|Diego, so he says|The one who's speaking|Diego's mom",
+    {
+     "q": "Who is coming at eight?",
+     "options": [
+      "Diego",
+      "Diego's mum",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Diego dice que viene a las ocho.",
+     "why": "Dice que viene = he says he's coming."
+    }
+   ],
+   [
+    "What does the speaker know?|You're busy this week|You're free this week|You lost your job",
+    {
+     "q": "What is true about your week?",
+     "options": [
+      "You have a lot of work",
+      "You're free",
+      "You're on holiday"
+     ],
+     "answer": 0,
+     "x": "Sé que tienes mucho trabajo esta semana.",
+     "why": "Tienes mucho trabajo = you have a lot of work."
+    }
+   ],
+   [
+    "Who likes dancing?|The sister, only|The speaker|The whole family",
+    {
+     "q": "Sam says this. Who likes dancing?",
+     "options": [
+      "His sister",
+      "Sam",
+      "Sam and his sister"
+     ],
+     "answer": 0,
+     "x": "A mi hermana le gusta bailar.",
+     "why": "A mi hermana le gusta = my sister likes."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences: something you want to do this year, with quiero, and what you think of it, with creo que.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bquiero\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+       "label": "quiero + infinitive: quiero viajar"
+      },
+      {
+       "type": "containsWord",
+       "word": "creo que",
+       "label": "creo que + a sentence"
+      }
+     ],
+     "model": "Este año quiero aprender a bailar salsa. Creo que es difícil, pero muy divertido."
+    }
+   ],
+   [
+    "One person doing both (I want, and I go). Which one is right?|Quiero que voy a España.|Quiero ir a España.|Quiero que ir a España.",
+    {
+     "q": "\"I want to go to Spain\": which one?",
+     "options": [
+      "Quiero que voy a España.",
+      "Quiero ir a España.",
+      "Quiero que ir a España."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "How do you introduce an opinion about something?|Creo estudiar español.|Creo que es muy caro.|Creo a ser caro.",
+    {
+     "q": "\"I think it's very expensive\": which one?",
+     "options": [
+      "Creo es muy caro.",
+      "Creo que es muy caro.",
+      "Creo ser muy caro."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-adverbios-lugar-tiempo-cantidad-a1": {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "title": "Adverbs: where, when, how much",
+  "canDo": "say where, when and how much",
+  "intro": "Words for where, when, how much and how. Muy means very and mucho means a lot: muy bonito (very pretty), estudio mucho (I study a lot).",
+  "words": [
+   {
+    "x": "aquí / ahí / allí",
+    "en": "here / there / over there"
+   },
+   {
+    "x": "hoy",
+    "en": "today"
+   },
+   {
+    "x": "mañana",
+    "en": "tomorrow"
+   },
+   {
+    "x": "ayer",
+    "en": "yesterday"
+   },
+   {
+    "x": "muy",
+    "en": "very (before an adjective)"
+   },
+   {
+    "x": "mucho",
+    "en": "a lot (with a verb)"
+   },
+   {
+    "x": "poco",
+    "en": "little, not much"
+   },
+   {
+    "x": "bastante",
+    "en": "quite"
+   },
+   {
+    "x": "bien",
+    "en": "well"
+   },
+   {
+    "x": "descansar",
+    "en": "to rest"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Where"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aquí</i>: here",
+     "<i>ahí</i>: there, near you",
+     "<i>allí</i>: over there",
+     "<i>cerca, muy cerca</i>: near, very near",
+     "<i>lejos, muy lejos</i>: far, very far"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ahora</i>: now",
+     "<i>hoy</i>: today",
+     "<i>mañana</i>: tomorrow",
+     "<i>ayer</i>: yesterday",
+     "<i>temprano</i>: early"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How much"
+   },
+   {
+    "t": "p",
+    "html": "<b>muy</b> + adjective or adverb:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>muy bonito</i>: very pretty",
+     "<i>muy bien</i>: very well"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<b>mucho, poco, bastante</b> after a verb:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estudio mucho</i>: I study a lot.",
+     "<i>Duermo poco</i>: I don't sleep much.",
+     "<i>Trabajo bastante</i>: I work quite a lot."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<b>mucho, mucha, muchos, muchas</b> before a noun: <i>mucho café</i>, a lot of coffee. <i>mucha hambre</i>, very hungry."
+   },
+   {
+    "t": "h",
+    "text": "How"
+   },
+   {
+    "t": "p",
+    "html": "<i>bien</i> (well) and <i>mal</i> (badly) go after the verb: <i>Canta mal</i>, He sings badly. <i>Está bien</i>, He's well, or It's fine."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Mucho bonito</i> is wrong. Say <i>muy bonito</i>.",
+     "<i>*Sí, muy</i> is wrong. For Yes, very much, say <i>Sí, mucho</i>.",
+     "<i>*Canta bueno</i> is wrong. After a verb use <i>bien</i>: <i>Canta bien</i>, She sings well."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vivo muy cerca de aquí.",
+      "en": "I live very close to here."
+     },
+     {
+      "x": "Hoy trabajo mucho, pero mañana descanso.",
+      "en": "Today I'm working a lot, but tomorrow I'm resting."
+     },
+     {
+      "x": "Canta muy bien y toca la guitarra bastante bien también.",
+      "en": "She sings very well and plays the guitar quite well too."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "here, there, over there: aquí, ahí, allí",
+   "muy + adjective or adverb: muy bonito, muy bien",
+   "verb + mucho: Estudio mucho.",
+   "mucho, mucha + noun: mucho café, mucha hambre",
+   "verb + bien or mal: Canta bien."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How much does Diego sleep?",
+      "options": [
+       "Not much",
+       "A lot",
+       "Very well"
+      ],
+      "answer": 0,
+      "x": "Diego duerme poco.",
+      "why": "Duerme poco = he doesn't sleep much."
+     },
+     {
+      "q": "Is the bakery far?",
+      "options": [
+       "No, very near",
+       "Yes, quite far",
+       "Yes, very far"
+      ],
+      "answer": 0,
+      "x": "La panadería está muy cerca.",
+      "why": "Muy cerca = very near."
+     },
+     {
+      "q": "Does Laura like the café?",
+      "options": [
+       "Yes, a lot",
+       "Not much",
+       "A little"
+      ],
+      "answer": 0,
+      "x": "¿Te gusta el café?\nSí, mucho.",
+      "why": "Sí, mucho = yes, a lot."
+     },
+     {
+      "q": "Is Sam hungry?",
+      "options": [
+       "Yes, very",
+       "A bit",
+       "No"
+      ],
+      "answer": 0,
+      "x": "Tengo mucha hambre.",
+      "why": "Mucha hambre = very hungry."
+     },
+     {
+      "q": "When does Ana get to work?",
+      "options": [
+       "Early, every day",
+       "Late, every day",
+       "Early, some days"
+      ],
+      "answer": 0,
+      "x": "Llego temprano todos los días.",
+      "why": "Temprano = early. Todos los días = every day."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I work a lot.",
+      "x": "Trabajo mucho."
+     },
+     {
+      "en": "I'm very tired.",
+      "x": "Estoy muy cansado.",
+      "alts": [
+       "Estoy muy cansada."
+      ]
+     },
+     {
+      "en": "Yes, a lot. (answer to ¿Te gusta la ciudad?)",
+      "x": "Sí, mucho.",
+      "alts": [
+       "Sí, me gusta mucho."
+      ]
+     },
+     {
+      "en": "I'm very hungry.",
+      "x": "Tengo mucha hambre."
+     },
+     {
+      "en": "She sings very well.",
+      "x": "Canta muy bien.",
+      "alts": [
+       "Ella canta muy bien."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences about your week: something you do a lot or not much, and something with muy.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "[a-záéíóúñ]+\\s+(mucho|poco)\\b",
+        "label": "a verb + mucho or poco"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bmuy\\s+[a-záéíóúñ]+",
+        "label": "muy + adjective"
+       }
+      ],
+      "model": "Esta semana trabajo mucho y duermo poco. Mi oficina está muy lejos de mi casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It's very interesting\": which one?",
+      "options": [
+       "Es mucho interesante.",
+       "Es muy interesante.",
+       "Es muy mucho interesante."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Sit here, next to me\": Siéntate ___, a mi lado.",
+      "options": [
+       "allí",
+       "aquí",
+       "allá"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Adverbios de lugar, tiempo y cantidad",
+  "_test": [
+   [
+    "How much does Diego sleep?|Not much|A lot|Very well",
+    {
+     "q": "How much does Diego sleep?",
+     "options": [
+      "Not much",
+      "A lot",
+      "Very well"
+     ],
+     "answer": 0,
+     "x": "Diego duerme poco.",
+     "why": "Duerme poco = he doesn't sleep much."
+    }
+   ],
+   [
+    "How far is the bakery?|Very close|Quite far away|Next door",
+    {
+     "q": "Is the bakery far?",
+     "options": [
+      "No, very near",
+      "Yes, quite far",
+      "Yes, very far"
+     ],
+     "answer": 0,
+     "x": "La panadería está muy cerca.",
+     "why": "Muy cerca = very near."
+    }
+   ],
+   [
+    "Does Laura like the café?|Yes, a lot|Not very much|Only a little",
+    {
+     "q": "Does Laura like the café?",
+     "options": [
+      "Yes, a lot",
+      "Not much",
+      "A little"
+     ],
+     "answer": 0,
+     "x": "¿Te gusta el café?\nSí, mucho.",
+     "why": "Sí, mucho = yes, a lot."
+    }
+   ],
+   [
+    "How hungry is Sam?|Very hungry|A bit hungry|Not hungry",
+    {
+     "q": "Is Sam hungry?",
+     "options": [
+      "Yes, very",
+      "A bit",
+      "No"
+     ],
+     "answer": 0,
+     "x": "Tengo mucha hambre.",
+     "why": "Mucha hambre = very hungry."
+    }
+   ],
+   [
+    "When does Ana get to work?|Early, every day|Late, every day|Early, some days",
+    {
+     "q": "When does Ana get to work?",
+     "options": [
+      "Early, every day",
+      "Late, every day",
+      "Early, some days"
+     ],
+     "answer": 0,
+     "x": "Llego temprano todos los días.",
+     "why": "Temprano = early. Todos los días = every day."
+    }
+   ],
+   [
+    "A friend asks if you like the city. Answer: Yes, a lot.|Sí, mucho.",
+    {
+     "en": "Yes, a lot. (answer to ¿Te gusta la ciudad?)",
+     "x": "Sí, mucho.",
+     "alts": [
+      "Sí, me gusta mucho."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences about your week: something you do a lot or not much, and something with muy.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "[a-záéíóúñ]+\\s+(mucho|poco)\\b",
+       "label": "a verb + mucho or poco"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bmuy\\s+[a-záéíóúñ]+",
+       "label": "muy + adjective"
+      }
+     ],
+     "model": "Esta semana trabajo mucho y duermo poco. Mi oficina está muy lejos de mi casa."
+    }
+   ],
+   [
+    "\"It is very interesting\": which one?|Es mucho interesante.|Es muy interesante.|Es muy mucho interesante.",
+    {
+     "q": "\"It's very interesting\": which one?",
+     "options": [
+      "Es mucho interesante.",
+      "Es muy interesante.",
+      "Es muy mucho interesante."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You point at the chair right beside your friend and tell them to sit there:|Siéntate aquí.|Siéntate ahí.|Siéntate allí.",
+    {
+     "q": "\"Sit here, next to me\": Siéntate ___, a mi lado.",
+     "options": [
+      "allí",
+      "aquí",
+      "allá"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-contar": {
+  "id": "task-contar",
+  "title": "Practice: join short sentences together",
+  "canDo": "join short sentences with y, pero, porque and que",
+  "intro": "Join short sentences with y (and), pero (but), porque (because), también (also) and que (who, which, that).",
+  "words": [
+   {
+    "x": "y",
+    "en": "and"
+   },
+   {
+    "x": "pero",
+    "en": "but"
+   },
+   {
+    "x": "porque",
+    "en": "because"
+   },
+   {
+    "x": "también",
+    "en": "also"
+   },
+   {
+    "x": "que",
+    "en": "that, who, which"
+   },
+   {
+    "x": "primero",
+    "en": "first"
+   },
+   {
+    "x": "después",
+    "en": "then, afterwards"
+   },
+   {
+    "x": "al final",
+    "en": "in the end"
+   },
+   {
+    "x": "contar",
+    "en": "to tell (a story)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Joining words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la chica que trabaja aquí</i>: the girl who works here",
+     "<i>el libro que quiero</i>: the book I want (<i>que</i> is never left out)",
+     "<i>Mi papá es médico y mi hermano también</i>: My dad is a doctor and so is my brother.",
+     "<i>Mi novia no come carne y yo tampoco</i>: My girlfriend doesn't eat meat and neither do I."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Take a short description you wrote in another lesson and rewrite it in fewer sentences."
+   },
+   {
+    "t": "model",
+    "title": "An example",
+    "html": "<b>Before:</b> Tengo una hermana. Vive en Bilbao. Es profesora. No la veo mucho. Trabaja mucho.<br><br><b>After:</b> Tengo una hermana que vive en Bilbao y es profesora. No la veo mucho porque trabaja muchísimo, pero hablamos por teléfono casi todos los días."
+   },
+   {
+    "t": "p",
+    "html": "After: I have a sister who lives in Bilbao and is a teacher. I don't see her much because she works a lot, but we talk on the phone almost every day."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Fewer sentences than before.",
+     "<i>Y</i>, <i>pero</i> and <i>porque</i>.",
+     "At least one <i>que</i> after a noun.",
+     "Nothing is missing."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tengo una hermana que vive en Bilbao.",
+      "en": "I have a sister who lives in Bilbao."
+     },
+     {
+      "x": "No la veo mucho porque trabaja muchísimo.",
+      "en": "I don't see her much because she works a lot."
+     },
+     {
+      "x": "Es profesora, pero quiere cambiar de trabajo.",
+      "en": "She is a teacher, but she wants to change jobs."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "and, but, because: y, pero, porque",
+   "me too, me neither: yo también, yo tampoco",
+   "noun + que: Tengo una hermana que vive en Cali."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why does Laura talk to her sister so often?",
+      "options": [
+       "Because she lives far away",
+       "Because she's lonely",
+       "Because she's ill"
+      ],
+      "answer": 0,
+      "x": "Hablo con mi hermana casi todos los días porque vive lejos.",
+      "why": "Porque vive lejos = because she lives far away."
+     },
+     {
+      "q": "Does Diego like his job?",
+      "options": [
+       "Yes, but it doesn't pay much",
+       "No, but it pays really well",
+       "No, and it doesn't pay much"
+      ],
+      "answer": 0,
+      "x": "Tengo un trabajo que me gusta, pero gano poco.",
+      "why": "Que me gusta = that I like. Gano poco = I don't earn much."
+     },
+     {
+      "q": "Sam says this. Who cooks well?",
+      "options": [
+       "His friend",
+       "Sam",
+       "Sam and his friend"
+      ],
+      "answer": 0,
+      "x": "Tengo un amigo que cocina muy bien.",
+      "why": "Un amigo que cocina = a friend who cooks."
+     },
+     {
+      "q": "Is Ana's brother a doctor?",
+      "options": [
+       "Yes",
+       "No",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Mi papá es médico y mi hermano también.",
+      "why": "Mi hermano también = my brother too."
+     },
+     {
+      "q": "Sam says this. Does he eat meat?",
+      "options": [
+       "No",
+       "Yes",
+       "Sometimes"
+      ],
+      "answer": 0,
+      "x": "Mi novia no come carne y yo tampoco.",
+      "why": "Yo tampoco = me neither."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I have a sister who lives in Cali.",
+      "x": "Tengo una hermana que vive en Cali."
+     },
+     {
+      "en": "I like my job, but I don't earn much.",
+      "x": "Me gusta mi trabajo, pero gano poco.",
+      "alts": [
+       "Me gusta mi trabajo, pero no gano mucho."
+      ]
+     },
+     {
+      "en": "We talk every day because she lives far away.",
+      "x": "Hablamos todos los días porque vive lejos.",
+      "alts": [
+       "Hablamos todos los días porque ella vive lejos."
+      ]
+     },
+     {
+      "en": "My dad is a doctor and my brother is too.",
+      "x": "Mi papá es médico y mi hermano también."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two sentences about someone in your life. Use que, and pero or porque.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "[a-záéíóúñ]+\\s+que\\s+[a-záéíóúñ]+",
+        "label": "noun + que: un amigo que vive…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(pero|porque)\\b",
+        "label": "pero or porque"
+       }
+      ],
+      "model": "Tengo un amigo que vive en Montreal y trabaja en un hospital. Hablamos poco porque trabaja muchísimo, pero nos vemos en diciembre."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The girl who works here\": which one?",
+      "options": [
+       "la chica que trabaja aquí",
+       "la chica y trabaja aquí",
+       "la chica pero trabaja aquí"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I'm tired because I work a lot\": Estoy cansado ___ trabajo mucho.",
+      "options": [
+       "porque",
+       "pero",
+       "también"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Une las frases",
+  "_test": [
+   [
+    "Why does Laura talk to her sister so often?|She lives far away|She's lonely in the city|She's not well",
+    {
+     "q": "Why does Laura talk to her sister so often?",
+     "options": [
+      "Because she lives far away",
+      "Because she's lonely",
+      "Because she's ill"
+     ],
+     "answer": 0,
+     "x": "Hablo con mi hermana casi todos los días porque vive lejos.",
+     "why": "Porque vive lejos = because she lives far away."
+    }
+   ],
+   [
+    "Does Diego like his job?|Yes, but it pays little|No, but it pays really well|No, and it pays little",
+    {
+     "q": "Does Diego like his job?",
+     "options": [
+      "Yes, but it doesn't pay much",
+      "No, but it pays really well",
+      "No, and it doesn't pay much"
+     ],
+     "answer": 0,
+     "x": "Tengo un trabajo que me gusta, pero gano poco.",
+     "why": "Que me gusta = that I like. Gano poco = I don't earn much."
+    }
+   ],
+   [
+    "Who cooks well?|A friend of the speaker|The speaker, at home|The speaker's whole family",
+    {
+     "q": "Sam says this. Who cooks well?",
+     "options": [
+      "His friend",
+      "Sam",
+      "Sam and his friend"
+     ],
+     "answer": 0,
+     "x": "Tengo un amigo que cocina muy bien.",
+     "why": "Un amigo que cocina = a friend who cooks."
+    }
+   ],
+   [
+    "Is Ana's brother a doctor?|Yes, like their father|No, only their father|We aren't told",
+    {
+     "q": "Is Ana's brother a doctor?",
+     "options": [
+      "Yes",
+      "No",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Mi papá es médico y mi hermano también.",
+     "why": "Mi hermano también = my brother too."
+    }
+   ],
+   [
+    "Does Sam eat meat?|No, he doesn't either|Yes, but she doesn't|Only sometimes",
+    {
+     "q": "Sam says this. Does he eat meat?",
+     "options": [
+      "No",
+      "Yes",
+      "Sometimes"
+     ],
+     "answer": 0,
+     "x": "Mi novia no come carne y yo tampoco.",
+     "why": "Yo tampoco = me neither."
+    }
+   ],
+   [
+    "Join them: Tengo una hermana. Vive en Cali. I have a sister who lives in Cali.|Tengo una hermana que vive en Cali.",
+    {
+     "en": "I have a sister who lives in Cali.",
+     "x": "Tengo una hermana que vive en Cali."
+    }
+   ],
+   [
+    "Join them with pero: I like my job, but I don't earn much.|Me gusta mi trabajo, pero gano poco.",
+    {
+     "en": "I like my job, but I don't earn much.",
+     "x": "Me gusta mi trabajo, pero gano poco.",
+     "alts": [
+      "Me gusta mi trabajo, pero no gano mucho."
+     ]
+    }
+   ],
+   [
+    "Join them with porque: We talk every day because she lives far away.|Hablamos todos los días porque vive lejos.",
+    {
+     "en": "We talk every day because she lives far away.",
+     "x": "Hablamos todos los días porque vive lejos.",
+     "alts": [
+      "Hablamos todos los días porque ella vive lejos."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two sentences about someone in your life. Use que, and pero or porque.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "[a-záéíóúñ]+\\s+que\\s+[a-záéíóúñ]+",
+       "label": "noun + que: un amigo que vive…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(pero|porque)\\b",
+       "label": "pero or porque"
+      }
+     ],
+     "model": "Tengo un amigo que vive en Montreal y trabaja en un hospital. Hablamos poco porque trabaja muchísimo, pero nos vemos en diciembre."
+    }
+   ],
+   [
+    "Which joins a noun to a whole clause?|la chica que trabaja aquí|la chica y trabaja aquí|la chica pero trabaja aquí",
+    {
+     "q": "\"The girl who works here\": which one?",
+     "options": [
+      "la chica que trabaja aquí",
+      "la chica y trabaja aquí",
+      "la chica pero trabaja aquí"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which word gives a reason?|porque|pero|también",
+    {
+     "q": "\"I'm tired because I work a lot\": Estoy cansado ___ trabajo mucho.",
+     "options": [
+      "porque",
+      "pero",
+      "también"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Join short sentences",
+  "goal": "I can join short sentences with que, and say where, when and how much.",
+  "canDo": [
+   "say who, which and that, with que",
+   "say what you think or believe, with creo que",
+   "say where, when and how much, with adverbs",
+   "join short sentences into longer ones"
+  ]
+ }
+}

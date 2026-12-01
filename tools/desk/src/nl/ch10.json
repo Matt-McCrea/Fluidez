@@ -15,7 +15,7 @@
    "id": "a1-10-l1",
    "title": "How do you feel?",
    "canDo": "Say what hurts, how you feel and what someone should do.",
-   "intro": "Here you learn to say what hurts, how you feel and what to do about it. Dutch says I have pain in my head as ik heb hoofdpijn, with no article, and body parts take mijn. Feeling uses zich voelen, a verb with a little word (me, je, zich) that points back to the person. Last come two ways to give advice: je moet and je kunt beter.",
+   "intro": "How to say what hurts and how you feel, and give advice with je moet (you must) and je kunt beter (you had better).",
    "words": [
     {
      "x": "ziek",
@@ -77,11 +77,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Pain has no article"
+     "text": "What hurts"
     },
     {
-     "t": "p",
-     "html": "English says <i>a headache</i>. Dutch says <b>ik heb hoofdpijn</b>, with no <i>een</i>. The same goes for <b>keelpijn</b> (de keel + de pijn, sore throat) and <b>koorts</b>. For other parts of the body say that the part does pain: <b>mijn rug doet pijn</b>. The body part takes <b>mijn</b>, never <i>de</i>."
+     "t": "list",
+     "items": [
+      "<b>ik heb + -pijn</b> or <b>koorts</b>, with no word for a",
+      "<b>mijn + body part + doet pijn</b>, plural <b>doen pijn</b>",
+      "<b>ik heb pijn in mijn + body part</b>"
+     ]
     },
     {
      "t": "table",
@@ -121,11 +125,11 @@
     },
     {
      "t": "h",
-     "text": "How do you feel?"
+     "text": "How you feel"
     },
     {
      "t": "p",
-     "html": "<b>Zich voelen</b> always carries a little pointer back to the person who feels. For ik it is <b>me</b>, for jij it is <b>je</b>, for wij it is <b>ons</b>, and for u, hij, zij and they it is <b>zich</b>."
+     "html": "<b>zich voelen</b> is to feel. <i>Zich</i> (oneself) changes with the person:"
     },
     {
      "t": "table",
@@ -197,7 +201,7 @@
     },
     {
      "t": "p",
-     "html": "Give advice with <b>je moet</b> or <b>je kunt beter</b> (you had better). The second verb is an infinitive at the very end, as with all modals."
+     "html": "<b>je moet</b> (you must) or <b>je kunt beter</b> (you had better) <b>+ infinitive at the end</b>:"
     },
     {
      "t": "ex",
@@ -217,14 +221,33 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Wat mankeert u?</b> is what a doctor asks, politely: what is wrong with you? Recognise it, you will not need to say it. The trap: <i>ik voel ziek</i> has lost its <b>me</b>, and <i>een hoofdpijn</i> has an article it does not want. A <b>drogist</b> sells soap and plasters, not medicine on prescription."
+     "t": "h",
+     "text": "At the doctor's and the chemist's"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Wat mankeert u?</b>: What's wrong with you? A doctor may ask this, politely.",
+      "<b>de drogist</b>: the chemist's shop, for soap and plasters, but not for medicine on prescription"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik voel ziek</i> is wrong. Say <i>Ik voel me ziek</i>.",
+      "<i>Ik heb een hoofdpijn</i> is wrong. Say <i>Ik heb hoofdpijn</i>."
+     ]
     }
    ],
    "rules": [
-    "Pain: ik heb hoofdpijn (no article); mijn rug doet pijn",
-    "Feeling: ik voel me, jij voelt je, u/hij/zij voelt zich, wij voelen ons",
-    "Advice: je moet / je kunt beter + infinitive at the end"
+    "I have a headache: Ik heb hoofdpijn.",
+    "My back hurts: Mijn rug doet pijn.",
+    "I feel ill: Ik voel me ziek.",
+    "You must ..., you had better ...: Je moet ..., je kunt beter ..."
    ],
    "sets": [
     {
@@ -241,7 +264,7 @@
         "Ik heb pijn keel."
        ],
        "answer": 1,
-       "why": "Pain words take heb and no article."
+       "why": "Ik heb, with no word for a."
       },
       {
        "q": "Hij voelt ___ ziek.",
@@ -274,7 +297,7 @@
         "Mijn rug heeft pijn."
        ],
        "answer": 0,
-       "why": "The body part takes mijn and does pain."
+       "why": "Doet pijn = hurts."
       },
       {
        "q": "You had better stay at home.",
@@ -299,7 +322,7 @@
        "why": "Jij goes with je."
       },
       {
-       "q": "Which one means get well soon?",
+       "q": "A friend is ill. What do you say?",
        "options": [
         "Graag gedaan!",
         "Goed idee!",
@@ -307,7 +330,7 @@
         "Tot ziens!"
        ],
        "answer": 2,
-       "why": "Beterschap is what you say to someone who is ill."
+       "why": "Beterschap = get well soon."
       },
       {
        "q": "Je moet naar de huisarts ___.",
@@ -318,7 +341,7 @@
         "ga"
        ],
        "answer": 0,
-       "why": "After je moet the infinitive stands last, with no te."
+       "why": "The infinitive goes last, with no te."
       }
      ]
     },
@@ -335,7 +358,7 @@
       {
        "en": "My legs hurt.",
        "x": "Mijn benen doen pijn.",
-       "why": "Plural benen takes doen.",
+       "why": "Plural: doen pijn.",
        "alts": [
         "Ik heb pijn in mijn benen."
        ]
@@ -346,7 +369,7 @@
        "why": "Ik goes with me."
       },
       {
-       "en": "Do you (formal) feel ill?",
+       "en": "Do you feel ill? (formal)",
        "x": "Voelt u zich ziek?",
        "why": "U takes zich."
       },
@@ -356,7 +379,7 @@
        "alts": [
         "We voelen ons goed."
        ],
-       "why": "Wij and we both take ons."
+       "why": "Wij goes with ons."
       },
       {
        "en": "You had better go to sleep.",
@@ -366,7 +389,7 @@
         "Je kan beter gaan slapen.",
         "U kunt beter gaan slapen."
        ],
-       "why": "Gaan slapen stands at the end."
+       "why": "The infinitive goes last."
       },
       {
        "en": "I have a sore throat and a fever.",
@@ -375,12 +398,12 @@
         "Ik heb keelpijn en ik heb koorts.",
         "Ik heb koorts en keelpijn."
        ],
-       "why": "Both pain words go without an article."
+       "why": "No word for a."
       },
       {
        "en": "My stomach hurts.",
        "x": "Mijn buik doet pijn.",
-       "why": "Buik is singular, so doet.",
+       "why": "Doet pijn = hurts.",
        "alts": [
         "Ik heb buikpijn.",
         "Ik heb pijn in mijn buik."
@@ -397,7 +420,7 @@
        "q": "Ik heb ___ in mijn buik.",
        "x": "pijn",
        "en": "I have pain in my stomach.",
-       "why": "Pijn goes with heb."
+       "why": "Ik heb pijn = I have pain."
       },
       {
        "q": "Jij voelt ___ niet lekker.",
@@ -415,13 +438,13 @@
        "q": "Mijn been doet ___.",
        "x": "pijn",
        "en": "My leg hurts.",
-       "why": "Doen pijn means to hurt."
+       "why": "Doet pijn = hurts."
       },
       {
        "q": "Je moet veel water ___.",
        "x": "drinken",
        "en": "You must drink a lot of water.",
-       "why": "The infinitive stands last."
+       "why": "The infinitive goes last."
       },
       {
        "q": "Wij voelen ___ ziek.",
@@ -433,7 +456,7 @@
        "q": "Je kunt beter thuis ___.",
        "x": "blijven",
        "en": "You had better stay at home.",
-       "why": "Infinitive at the end."
+       "why": "The infinitive goes last."
       }
      ]
     },
@@ -483,7 +506,7 @@
    "id": "a1-10-l2",
    "title": "Weather, already, not yet",
    "canDo": "Talk about the weather and say already, not yet and no longer.",
-   "intro": "Here you talk about the weather and about time and amount: already, not yet, no longer, no more. The weather uses het as an empty subject, as English does: het regent. Then come a few small words that sit near niet and change the meaning a great deal: al, nog niet, niet meer, geen ... meer and pas. A last look puts niet and geen in their places.",
+   "intro": "The weather, the words for already, not yet, no longer and only, and where to put niet.",
    "words": [
     {
      "x": "het weer",
@@ -549,7 +572,7 @@
     },
     {
      "t": "p",
-     "html": "Dutch uses <b>het</b> for the weather: <b>het regent</b>, <b>het waait</b>, <b>het sneeuwt</b> (snows), <b>het vriest</b> (freezes). When the sun shines, the sun is the subject: <b>de zon schijnt</b>. To say how you feel, Dutch has it cold: <b>ik heb het koud</b>. <i>Ik ben koud</i> is not how you say it."
+     "html": "<b>het + verb</b>, like it in English:"
     },
     {
      "t": "table",
@@ -565,6 +588,10 @@
       [
        "Het waait.",
        "It is windy."
+      ],
+      [
+       "Het sneeuwt.",
+       "It is snowing."
       ],
       [
        "Het vriest.",
@@ -613,10 +640,6 @@
      "text": "Already, not yet, no longer"
     },
     {
-     "t": "p",
-     "html": "<b>Al</b> means already, and with a length of time it means for ... now: <b>ik woon al twee jaar hier</b>. Dutch keeps the present tense, where English says <i>have lived</i>. These little words sit with <b>niet</b> and decide what you say about time and amount."
-    },
-    {
      "t": "table",
      "head": [
       "Word",
@@ -657,16 +680,24 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>Nog een</b> is another one: <i>wil je nog een kopje koffie?</i> <b>Nog geen</b> is not any yet. They are not the same."
+     "t": "list",
+     "items": [
+      "<b>al</b> + a length of time is for, with the present tense: <i>Ik woon al twee jaar hier</i>, I've lived here for two years.",
+      "<b>nog een</b>: another. <i>Wil je nog een kopje koffie?</i>, Would you like another cup of coffee?",
+      "<b>pas</b> + a length of time is only: <i>pas twee weken</i>, only two weeks"
+     ]
     },
     {
      "t": "h",
-     "text": "Where niet stands"
+     "text": "Niet and geen"
     },
     {
-     "t": "p",
-     "html": "<b>Niet</b> goes after the object and the time, and before an adjective, a place, a split part, an infinitive or a participle. <b>Geen</b> replaces <i>een</i> and stands before a noun with no article: <i>ik heb geen koorts</i>. For <i>de</i> and <i>het</i> words use niet: <i>ik zie de zee niet</i>."
+     "t": "list",
+     "items": [
+      "<b>niet</b> goes after the object and the time.",
+      "<b>niet</b> goes before an adjective, a place, an infinitive, a participle, or the last part of a verb in two parts.",
+      "<b>geen</b> goes with a noun that has <i>een</i> or no article: <i>Ik heb geen koorts</i>, I have no fever."
+     ]
     },
     {
      "t": "ex",
@@ -696,12 +727,24 @@
        "en": "I did not work."
       }
      ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik ben koud</i> is wrong. I'm cold is <i>Ik heb het koud</i>."
+     ]
     }
    ],
    "rules": [
-    "Weather: het regent, het waait; de zon schijnt; ik heb het koud",
-    "al = already or for ... now; nog niet = not yet; niet meer / geen ... meer = no longer",
-    "Niet goes after the object, before adjective, place, split part, infinitive and participle"
+    "It's raining, I'm cold: Het regent. Ik heb het koud.",
+    "already, not yet: al, nog niet",
+    "no longer, no more: niet meer, geen ... meer",
+    "only, not until: pas",
+    "niet before an adjective, a place, an infinitive or a participle"
    ],
    "sets": [
     {
@@ -710,7 +753,7 @@
      "help": "",
      "items": [
       {
-       "q": "Which one means not yet?",
+       "q": "\"Not yet\": which one?",
        "options": [
         "niet meer",
         "nog niet",
@@ -718,10 +761,10 @@
         "al"
        ],
        "answer": 1,
-       "why": "Nog niet is not yet."
+       "why": "Nog niet = not yet."
       },
       {
-       "q": "She no longer lives in Cork. Zij woont ___ in Cork.",
+       "q": "\"She no longer lives in Cork\": Zij woont ___ in Cork.",
        "options": [
         "niet meer",
         "nog niet",
@@ -729,10 +772,10 @@
         "meer niet"
        ],
        "answer": 0,
-       "why": "Niet meer is no longer."
+       "why": "Niet meer = no longer."
       },
       {
-       "q": "There is no more milk. Er is ___ melk meer.",
+       "q": "\"There is no more milk\": Er is ___ melk meer.",
        "options": [
         "niet",
         "nog",
@@ -740,10 +783,10 @@
         "pas"
        ],
        "answer": 2,
-       "why": "Geen goes with a noun that has no article."
+       "why": "Geen ... meer = no more."
       },
       {
-       "q": "Hij komt pas om acht uur means",
+       "q": "What does this mean?",
        "options": [
         "He always comes at eight.",
         "He no longer comes at eight.",
@@ -751,10 +794,11 @@
         "He is not coming until eight."
        ],
        "answer": 3,
-       "why": "Pas means only, not until."
+       "why": "Pas = not until.",
+       "x": "Hij komt pas om acht uur."
       },
       {
-       "q": "How you feel when it is cold:",
+       "q": "You're cold. What do you say?",
        "options": [
         "Ik ben koud.",
         "Ik heb het koud.",
@@ -762,7 +806,7 @@
         "Ik voel koud."
        ],
        "answer": 1,
-       "why": "Dutch has it cold."
+       "why": "Ik heb het koud = I'm cold."
       },
       {
        "q": "It is raining.",
@@ -776,7 +820,7 @@
        "why": "The weather takes het."
       },
       {
-       "q": "Which is right?",
+       "q": "\"I'm not getting up\": which one?",
        "options": [
         "Ik niet sta op.",
         "Ik sta op niet.",
@@ -784,7 +828,7 @@
         "Niet ik sta op."
        ],
        "answer": 2,
-       "why": "Niet goes before the split part."
+       "why": "Opstaan splits, and niet goes before op."
       },
       {
        "q": "Heb je al gegeten? Nee, ___.",
@@ -795,7 +839,7 @@
         "nog geen"
        ],
        "answer": 0,
-       "why": "Nog niet is the answer to already."
+       "why": "Nog niet = not yet."
       }
      ]
     },
@@ -807,35 +851,35 @@
       {
        "en": "It is raining.",
        "x": "Het regent.",
-       "why": "Het is the weather subject."
+       "why": "Het regent = it's raining."
       },
       {
        "en": "The sun is shining.",
        "x": "De zon schijnt.",
-       "why": "Zon is the subject here."
+       "why": "De zon schijnt, with no het."
       },
       {
        "en": "I am cold.",
        "x": "Ik heb het koud.",
-       "why": "Dutch has it cold."
+       "why": "Ik heb het koud = I'm cold."
       },
       {
-       "en": "I have not eaten yet.",
+       "en": "I haven't eaten yet.",
        "x": "Ik heb nog niet gegeten.",
-       "why": "Nog niet and the participle at the end."
+       "why": "Nog niet = not yet."
       },
       {
        "en": "There is no more coffee.",
        "x": "Er is geen koffie meer.",
-       "why": "Geen ... meer."
+       "why": "Geen ... meer = no more."
       },
       {
-       "en": "She does not live here any more.",
+       "en": "She doesn't live here any more.",
        "x": "Zij woont hier niet meer.",
        "alts": [
         "Ze woont hier niet meer."
        ],
-       "why": "Niet meer."
+       "why": "Niet meer = not any more."
       },
       {
        "en": "We have lived here for two years now.",
@@ -845,7 +889,7 @@
         "Wij wonen hier nu twee jaar.",
         "We wonen hier nu twee jaar."
        ],
-       "why": "Present tense with al."
+       "why": "Al + present tense."
       },
       {
        "en": "It is not cold today.",
@@ -854,7 +898,7 @@
         "Vandaag is het niet koud.",
         "Het is niet koud vandaag."
        ],
-       "why": "Niet before the adjective."
+       "why": "Niet goes before the adjective."
       }
      ]
     },
@@ -867,13 +911,13 @@
        "q": "Het ___ vandaag.",
        "x": "waait",
        "en": "It is windy today.",
-       "why": "Het waait is the weather verb."
+       "why": "Het waait = it's windy."
       },
       {
        "q": "Samir woont ___ drie jaar in Deventer.",
        "x": "al",
        "en": "Samir has lived in Deventer for three years now.",
-       "why": "Al with a length of time.",
+       "why": "Al twee jaar, al drie jaar = for two years, for three years.",
        "alts": [
         "nu"
        ]
@@ -882,31 +926,31 @@
        "q": "Ik heb ___ geen tijd.",
        "x": "nog",
        "en": "I do not have any time yet.",
-       "why": "Nog geen is not any yet."
+       "why": "Nog geen = not any yet."
       },
       {
        "q": "Zij werkt hier ___ meer.",
        "x": "niet",
        "en": "She no longer works here.",
-       "why": "Niet meer is no longer."
+       "why": "Niet meer = no longer."
       },
       {
        "q": "Er zijn ___ eieren meer.",
        "x": "geen",
        "en": "There are no more eggs.",
-       "why": "Geen ... meer."
+       "why": "Geen ... meer = no more."
       },
       {
        "q": "Hij is ___ twee weken in Deventer.",
        "x": "pas",
        "en": "He has only been in Deventer for two weeks.",
-       "why": "Pas means only."
+       "why": "Pas = only."
       },
       {
        "q": "Ik ben ___ ziek, ik ben moe.",
        "x": "niet",
        "en": "I am not ill, I am tired.",
-       "why": "Niet before an adjective."
+       "why": "Niet goes before the adjective."
       }
      ]
     },
@@ -951,7 +995,7 @@
    "id": "a1-10-l3",
    "title": "Because, and I think that",
    "canDo": "Give a reason, report a thought and ask inside a sentence, with the verb last.",
-   "intro": "A clause that starts with omdat (because), dat (that) or of (whether) sends its verb to the very end. This is the biggest change of order so far. After this lesson you can give a reason (ik blijf thuis omdat ik ziek ben), say what you think (ik denk dat ze komt) and ask a question inside a sentence (ik weet niet of hij thuis is).",
+   "intro": "After omdat (because), dat (that) and of (whether), the verb goes to the very end. The same after question words inside a sentence.",
    "words": [
     {
      "x": "omdat",
@@ -1017,12 +1061,12 @@
     },
     {
      "t": "p",
-     "html": "In a main sentence the verb is second. After <b>omdat</b>, <b>dat</b> and <b>of</b> the subject follows the joining word at once and the verb goes to the very end. So <i>ik ben ziek</i> becomes <b>omdat ik ziek ben</b>. The same holds after a question word such as waar, wie or hoe laat."
+     "html": "<b>omdat, dat, of, waar ... + subject + rest + verb</b>:"
     },
     {
      "t": "table",
      "head": [
-      "Joiner",
+      "Word",
       "Dutch",
       "English"
      ],
@@ -1059,7 +1103,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Want</b> also means because, but it joins two main sentences, so nothing moves: <i>ik blijf thuis want ik ben ziek</i>. After <b>omdat</b> the verb goes last."
+     "html": "<b>Want</b> also means because, but the order stays the same:"
     },
     {
      "t": "ex",
@@ -1084,11 +1128,15 @@
     },
     {
      "t": "h",
-     "text": "Split verbs, modals and the perfect"
+     "text": "Two verbs at the end"
     },
     {
-     "t": "p",
-     "html": "A split verb comes back together at the end. A modal and its infinitive stand together at the end, in the order you know. In the perfect the participle comes first and the helper last: <i>dat zij gebeld heeft</i>. You will also hear <i>dat zij heeft gebeld</i>, which is fine, but practise the first."
+     "t": "list",
+     "items": [
+      "Verbs in two parts are one word again: <i>opbelt</i>.",
+      "With <i>kunnen, moeten</i> and so on, both verbs go to the end: <i>niet kan slapen</i> (can't sleep).",
+      "In the perfect, both <i>dat zij gebeld heeft</i> and <i>dat zij heeft gebeld</i> (that she has called) are right."
+     ]
     },
     {
      "t": "table",
@@ -1120,14 +1168,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "English drops <i>that</i>: <i>I think he is coming</i>. Dutch does not: <b>ik denk dat hij komt</b>. <i>Ik denk hij komt</i> is wrong. The trap with <b>omdat ik ben ziek</b> is the same: after the joining word the verb must go last, whatever you feel."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik denk hij komt</i> is wrong. You can't leave out <i>dat</i>: <i>Ik denk dat hij komt</i>.",
+      "<i>Omdat ik ben ziek</i> is wrong. Say <i>omdat ik ziek ben</i>."
+     ]
     }
    ],
    "rules": [
-    "After omdat, dat, of and question words the verb goes last",
-    "Split verbs are whole: omdat ze opbelt; modal + infinitive at the end",
-    "Dat cannot be dropped; want keeps the normal order"
+    "because: omdat ik ziek ben",
+    "I think that: Ik denk dat zij morgen komt.",
+    "I don't know whether: Ik weet niet of hij thuis is.",
+    "want, normal order: want ik ben ziek",
+    "Verbs in two parts: omdat ze opbelt"
    ],
    "sets": [
     {
@@ -1136,7 +1193,7 @@
      "help": "",
      "items": [
       {
-       "q": "I stay at home because I am ill.",
+       "q": "\"I'm staying at home because I'm ill\": which one?",
        "options": [
         "Ik blijf thuis omdat ik ben ziek.",
         "Ik blijf thuis omdat ik ziek ben.",
@@ -1144,7 +1201,7 @@
         "Ik blijf thuis omdat ben ik ziek."
        ],
        "answer": 1,
-       "why": "Omdat sends the verb to the end."
+       "why": "After omdat the verb goes last."
       },
       {
        "q": "I think that she is coming tomorrow.",
@@ -1169,7 +1226,7 @@
        "why": "Of works like dat."
       },
       {
-       "q": "Which one is right?",
+       "q": "\"I'm staying at home because I'm ill\" (with want): which one?",
        "options": [
         "Ik blijf thuis want ik ziek ben.",
         "Ik blijf thuis want ben ik ziek.",
@@ -1177,7 +1234,7 @@
         "Ik blijf thuis want ik ben ziek."
        ],
        "answer": 3,
-       "why": "Want does not move the verb."
+       "why": "After want the order stays the same."
       },
       {
        "q": "Ik weet dat zij om acht uur ___.",
@@ -1188,7 +1245,7 @@
         "opbellen"
        ],
        "answer": 2,
-       "why": "The split verb is whole at the end."
+       "why": "Opbellen is one word at the end."
       },
       {
        "q": "Ik denk ___ het morgen regent.",
@@ -1199,10 +1256,10 @@
         "maar"
        ],
        "answer": 1,
-       "why": "Dat reports a thought."
+       "why": "Ik denk dat = I think that."
       },
       {
-       "q": "Ik weet niet ___ ze woont.",
+       "q": "\"I don't know where she lives\": Ik weet niet ___ ze woont.",
        "options": [
         "wat",
         "wie",
@@ -1210,10 +1267,10 @@
         "wanneer"
        ],
        "answer": 2,
-       "why": "Waar asks where."
+       "why": "Waar = where."
       },
       {
-       "q": "Ik denk dat hij ___.",
+       "q": "\"I think he has worked\": Ik denk dat hij ___.",
        "options": [
         "gewerkt heeft",
         "heeft werkt",
@@ -1221,7 +1278,7 @@
         "gewerkt hebben"
        ],
        "answer": 0,
-       "why": "Participle first, helper last."
+       "why": "Both verbs go to the end."
       }
      ]
     },
@@ -1231,9 +1288,9 @@
      "help": "",
      "items": [
       {
-       "en": "I stay at home because I am ill. (use omdat)",
+       "en": "I'm staying at home because I'm ill. (with omdat)",
        "x": "Ik blijf thuis omdat ik ziek ben.",
-       "why": "Verb last after omdat."
+       "why": "After omdat the verb goes last."
       },
       {
        "en": "I think that she is coming tomorrow.",
@@ -1241,30 +1298,30 @@
        "alts": [
         "Ik denk dat ze morgen komt."
        ],
-       "why": "Verb last after dat."
+       "why": "After dat the verb goes last."
       },
       {
        "en": "I do not know whether he is at home.",
        "x": "Ik weet niet of hij thuis is.",
-       "why": "Verb last after of."
+       "why": "After of the verb goes last."
       },
       {
-       "en": "I do not know where she lives.",
+       "en": "I don't know where she lives.",
        "x": "Ik weet niet waar ze woont.",
        "alts": [
         "Ik weet niet waar zij woont."
        ],
-       "why": "Verb last after a question word."
+       "why": "After waar the verb goes last."
       },
       {
-       "en": "She is sad because nobody calls. (use omdat)",
+       "en": "She is sad because nobody calls. (with omdat)",
        "x": "Zij is verdrietig omdat niemand opbelt.",
        "alts": [
         "Ze is verdrietig omdat niemand opbelt.",
         "Zij is verdrietig omdat niemand belt.",
         "Ze is verdrietig omdat niemand belt."
        ],
-       "why": "Opbelt is whole at the end."
+       "why": "Opbellen is one word at the end."
       },
       {
        "en": "I hope that the sun shines tomorrow.",
@@ -1272,12 +1329,12 @@
        "alts": [
         "Ik hoop dat morgen de zon schijnt."
        ],
-       "why": "Schijnt goes last."
+       "why": "After dat the verb goes last."
       },
       {
-       "en": "He stays at home because he cannot sleep. (use omdat)",
+       "en": "He stays at home because he can't sleep. (with omdat)",
        "x": "Hij blijft thuis omdat hij niet kan slapen.",
-       "why": "Modal and infinitive at the end.",
+       "why": "Both verbs go to the end.",
        "alts": [
         "Hij blijft thuis omdat hij niet slapen kan."
        ]
@@ -1294,7 +1351,7 @@
         "Ik denk dat zij heeft opgebeld.",
         "Ik denk dat ze heeft opgebeld."
        ],
-       "why": "Participle and helper at the end."
+       "why": "Both verbs go to the end."
       }
      ]
     },
@@ -1307,31 +1364,31 @@
        "q": "Ik ben blij ___ jij beter bent.",
        "x": "dat",
        "en": "I am glad that you are better.",
-       "why": "Dat joins a fact to the main sentence."
+       "why": "Blij dat = glad that."
       },
       {
        "q": "Ik blijf thuis ___ ik moe ben.",
        "x": "omdat",
        "en": "I stay at home because I am tired.",
-       "why": "Verb last, so omdat."
+       "why": "The verb is last, so omdat."
       },
       {
        "q": "Weet je ___ hij thuis is?",
        "x": "of",
        "en": "Do you know whether he is at home?",
-       "why": "Of means whether."
+       "why": "Of = whether."
       },
       {
        "q": "Ik weet niet ___ hij woont.",
        "x": "waar",
        "en": "I do not know where he lives.",
-       "why": "Waar asks where."
+       "why": "Waar = where."
       },
       {
        "q": "Omdat zij altijd om acht uur ___, blijft Willemien thuis.",
        "x": "opbelt",
        "en": "Because she always calls at eight, Willemien stays at home.",
-       "why": "The split verb is whole.",
+       "why": "Opbellen is one word at the end.",
        "alts": [
         "belt"
        ]
@@ -1340,13 +1397,13 @@
        "q": "Ik denk dat hij vandaag niet ___.",
        "x": "werkt",
        "en": "I think that he is not working today.",
-       "why": "Verb last."
+       "why": "After dat the verb goes last."
       },
       {
        "q": "Ik hoop ___ de zon schijnt.",
        "x": "dat",
        "en": "I hope that the sun shines.",
-       "why": "Dat after hopen."
+       "why": "Ik hoop dat = I hope that."
       }
      ]
     },
@@ -2219,15 +2276,15 @@
    "lesson": "a1-10-l3"
   },
   {
-   "kind": "type",
    "en": "My stomach hurts.",
    "x": "Mijn buik doet pijn.",
-   "why": "The body part takes mijn.",
-   "lesson": "a1-10-l1",
+   "why": "Doet pijn = hurts.",
    "alts": [
     "Ik heb buikpijn.",
     "Ik heb pijn in mijn buik."
-   ]
+   ],
+   "kind": "type",
+   "lesson": "a1-10-l1"
   },
   {
    "kind": "type",

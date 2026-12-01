@@ -1,0 +1,3098 @@
+{
+ "gr-causales-a2": {
+  "id": "gr-causales-a2",
+  "title": "Giving reasons (porque, como, por)",
+  "canDo": "give a reason with porque, como and por",
+  "intro": "To give a reason, use porque (because), como (since, at the start of the sentence) or por + noun (because of).",
+  "words": [
+   {
+    "x": "porque",
+    "en": "because (after the result)"
+   },
+   {
+    "x": "como",
+    "en": "since, as (before the result)"
+   },
+   {
+    "x": "por + noun",
+    "en": "because of, out of"
+   },
+   {
+    "x": "el accidente",
+    "en": "the accident"
+   },
+   {
+    "x": "el concierto",
+    "en": "the concert"
+   },
+   {
+    "x": "el amor",
+    "en": "love"
+   },
+   {
+    "x": "la obligación",
+    "en": "the obligation"
+   },
+   {
+    "x": "el mal tiempo",
+    "en": "the bad weather"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Because, since, because of"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>porque</b>, because: <i>No vine porque estaba enfermo</i>, I didn't come because I was ill.",
+     "<b>como</b>, since or as. It goes first: <i>Como estaba enfermo, no vine</i>, Since I was ill, I didn't come.",
+     "<b>por + noun</b>, because of, for: <i>No vino por el mal tiempo</i>, He didn't come because of the bad weather. <i>Trabajo por dinero</i>, I work for money.",
+     "<b>por + infinitive</b>, for doing: <i>Llegué tarde por dormir tanto</i>, I was late because I slept so much."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Why and so"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Por qué?</i>: Why? Two words, with an accent.",
+     "<i>por eso</i>: that's why. <i>No tenía plata, por eso no fui</i>, I had no money, that's why I didn't go.",
+     "<i>así que</i>: so. <i>Estoy cansado, así que me voy a la casa</i>, I'm tired, so I'm going home."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Como</i> also means like: <i>Habla como un experto</i>, He speaks like an expert."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Voy a comer, como tengo hambre</i> is wrong. In second place use <i>porque</i>: <i>Voy a comer porque tengo hambre</i>, I'm going to eat because I'm hungry."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Como no tenía dinero, no fui al concierto.",
+      "en": "Since I didn't have money, I didn't go to the concert."
+     },
+     {
+      "x": "Llegamos tarde porque hubo un accidente.",
+      "en": "We arrived late because there was an accident."
+     },
+     {
+      "x": "Lo hizo por amor, no por obligación.",
+      "en": "She did it out of love, not obligation."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "because: porque, No vine porque estaba enfermo.",
+   "since, first in the sentence: Como estaba enfermo, no vine.",
+   "because of: por + noun, por la lluvia",
+   "that's why, so: por eso, así que"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why didn't Diego come?",
+      "options": [
+       "He had to work",
+       "He was ill",
+       "He forgot"
+      ],
+      "answer": 0,
+      "x": "Diego no vino porque tenía que trabajar.",
+      "why": "Porque = because."
+     },
+     {
+      "q": "Why did they stay in?",
+      "options": [
+       "It was raining",
+       "They were tired",
+       "It was late"
+      ],
+      "answer": 0,
+      "x": "Como llovía, no salimos.",
+      "why": "Como llovía = since it was raining."
+     },
+     {
+      "q": "Why didn't he go?",
+      "options": [
+       "He had no money",
+       "He was ill",
+       "He had no time"
+      ],
+      "answer": 0,
+      "x": "No tenía plata, por eso no fui.",
+      "why": "Plata = money, in Latin America. Por eso = that's why."
+     },
+     {
+      "q": "Why were they late?",
+      "options": [
+       "The traffic",
+       "The rain",
+       "Their car"
+      ],
+      "answer": 0,
+      "x": "Llegamos tarde por el trancón.",
+      "why": "Trancón = traffic jam, in Colombia."
+     },
+     {
+      "q": "Someone asks you this. Which answer fits?",
+      "options": [
+       "Porque trabajé mucho.",
+       "Como trabajé mucho.",
+       "Por eso trabajé mucho."
+      ],
+      "answer": 0,
+      "x": "¿Por qué estás tan cansado?",
+      "why": "¿Por qué? = Why? Porque = because."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I didn't go because I was ill.",
+      "x": "No fui porque estaba enfermo.",
+      "alts": [
+       "No fui porque estaba enferma."
+      ]
+     },
+     {
+      "en": "Since it was raining, we didn't go out.",
+      "x": "Como llovía, no salimos."
+     },
+     {
+      "en": "I didn't go because of the rain.",
+      "x": "No fui por la lluvia."
+     },
+     {
+      "en": "I'm tired, so I'm going home.",
+      "x": "Estoy cansado, así que me voy a la casa.",
+      "alts": [
+       "Estoy cansada, así que me voy a la casa.",
+       "Estoy cansado, así que me voy a casa.",
+       "Estoy cansada, así que me voy a casa."
+      ]
+     },
+     {
+      "en": "I didn't have any money, that's why I didn't go.",
+      "x": "No tenía plata, por eso no fui.",
+      "alts": [
+       "No tenía dinero, por eso no fui."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We were late because there was a lot of traffic.",
+      "x": "Llegamos tarde porque había mucho trancón.",
+      "alts": [
+       "Llegamos tarde porque había mucho [trancón|tráfico]."
+      ]
+     },
+     {
+      "en": "Since I didn't have your number, I couldn't call you. (to a friend)",
+      "x": "Como no tenía tu número, no te pude llamar.",
+      "alts": [
+       "Como no tenía tu número, no pude llamarte."
+      ]
+     },
+     {
+      "en": "Why are you so tired? (to a friend)",
+      "x": "¿Por qué estás tan cansado?",
+      "alts": [
+       "¿Por qué estás tan [cansado|cansada]?"
+      ]
+     },
+     {
+      "en": "Diego didn't come because he had to work.",
+      "x": "Diego no vino porque tenía que trabajar."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write why you didn't go to something lately: once with porque, and once starting with como.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "porque",
+        "label": "a reason with porque"
+       },
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?]\\s*)como\\s+[^.?!]+,",
+        "label": "a sentence that starts with como, with a comma"
+       }
+      ],
+      "model": "No fui al gimnasio porque estaba cansado. Como llovía, me quedé en la casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Since I'm hungry, I'm going to eat\": which one?",
+      "options": [
+       "Voy a comer, como tengo hambre.",
+       "Como tengo hambre, voy a comer.",
+       "Tengo hambre como voy a comer."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We arrived late because there was an accident\": Llegamos tarde ___ hubo un accidente.",
+      "options": [
+       "como",
+       "porque",
+       "por"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Causales: porque, como, por",
+  "_test": [
+   [
+    "Why didn't Diego come?|He had to work|He was ill|He forgot",
+    {
+     "q": "Why didn't Diego come?",
+     "options": [
+      "He had to work",
+      "He was ill",
+      "He forgot"
+     ],
+     "answer": 0,
+     "x": "Diego no vino porque tenía que trabajar.",
+     "why": "Porque = because."
+    }
+   ],
+   [
+    "What is the result?|He didn't go|He had no money|He went",
+    {
+     "q": "Why didn't he go?",
+     "options": [
+      "He had no money",
+      "He was ill",
+      "He had no time"
+     ],
+     "answer": 0,
+     "x": "No tenía plata, por eso no fui.",
+     "why": "Plata = money, in Latin America. Por eso = that's why."
+    }
+   ],
+   [
+    "What made the speakers late?|The traffic|The rain|Their car",
+    {
+     "q": "Why were they late?",
+     "options": [
+      "The traffic",
+      "The rain",
+      "Their car"
+     ],
+     "answer": 0,
+     "x": "Llegamos tarde por el trancón.",
+     "why": "Trancón = traffic jam, in Colombia."
+    }
+   ],
+   [
+    "Is Laura asking or answering?|Asking why|Giving a reason|Saying so",
+    {
+     "q": "Someone asks you this. Which answer fits?",
+     "options": [
+      "Porque trabajé mucho.",
+      "Como trabajé mucho.",
+      "Por eso trabajé mucho."
+     ],
+     "answer": 0,
+     "x": "¿Por qué estás tan cansado?",
+     "why": "¿Por qué? = Why? Porque = because."
+    }
+   ],
+   [
+    "Which line is right?|The first|The second|Both of them",
+    {
+     "q": "Why did they stay in?",
+     "options": [
+      "It was raining",
+      "They were tired",
+      "It was late"
+     ],
+     "answer": 0,
+     "x": "Como llovía, no salimos.",
+     "why": "Como llovía = since it was raining."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write why you didn't go to something lately: once with porque, and once starting with como.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "porque",
+       "label": "a reason with porque"
+      },
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?]\\s*)como\\s+[^.?!]+,",
+       "label": "a sentence that starts with como, with a comma"
+      }
+     ],
+     "model": "No fui al gimnasio porque estaba cansado. Como llovía, me quedé en la casa."
+    }
+   ],
+   [
+    "\"como\" for a reason has to come first in the sentence. Which one?|Voy a comer, como tengo hambre.|Como tengo hambre, voy a comer.|Tengo hambre como voy a comer.",
+    {
+     "q": "\"Since I'm hungry, I'm going to eat\": which one?",
+     "options": [
+      "Voy a comer, como tengo hambre.",
+      "Como tengo hambre, voy a comer.",
+      "Tengo hambre como voy a comer."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Llegamos tarde ___ hubo un accidente.\"|como|porque|si",
+    {
+     "q": "\"We arrived late because there was an accident\": Llegamos tarde ___ hubo un accidente.",
+     "options": [
+      "como",
+      "porque",
+      "por"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "por-para": {
+  "id": "por-para",
+  "title": "Por and para",
+  "canDo": "use por and para",
+  "intro": "Both can mean for. Para is for who gets it, where you are going, when it is due and what you want to do. Por is for the reason, the price, how long, and through a place.",
+  "words": [
+   {
+    "x": "para",
+    "en": "for, in order to (purpose, destination, deadline)"
+   },
+   {
+    "x": "por",
+    "en": "because of, in exchange for, through (cause, swap, movement)"
+   },
+   {
+    "x": "para ti",
+    "en": "for you"
+   },
+   {
+    "x": "por amor",
+    "en": "out of love"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "por supuesto",
+    "en": "of course"
+   },
+   {
+    "x": "para siempre",
+    "en": "forever"
+   },
+   {
+    "x": "el parque",
+    "en": "the park"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Para"
+   },
+   {
+    "t": "list",
+    "items": [
+     "in order to, <b>para + infinitive</b>: <i>Estudio para aprender</i>, I study in order to learn.",
+     "who it is for: <i>Es para ti</i>, It's for you.",
+     "where you are going: <i>Salgo para Madrid</i>, I'm leaving for Madrid.",
+     "when it is due: <i>para el lunes</i>, by Monday."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Por"
+   },
+   {
+    "t": "list",
+    "items": [
+     "because of, out of: <i>Lo hago por amor</i>, I do it out of love.",
+     "in exchange for: <i>Pagué diez euros por el libro</i>, I paid ten euros for the book.",
+     "how long: <i>Estudié por dos horas</i>, I studied for two hours.",
+     "through, along: <i>Camino por el parque</i>, I walk through the park.",
+     "per: <i>treinta mil por persona</i>, thirty thousand per person."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Set phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>por favor</i>: please",
+     "<i>por supuesto</i>: of course",
+     "<i>por fin</i>: at last",
+     "<i>para siempre</i>: forever",
+     "<i>gracias por</i>: thanks for"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Gracias para tu ayuda</i> is wrong. It's <i>Gracias por tu ayuda</i>, Thanks for your help.",
+     "<i>Estudio español por trabajar en Bogotá</i> is wrong. In order to is <i>para</i>: <i>Estudio español para trabajar en Bogotá</i>, I'm studying Spanish to work in Bogotá."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Este regalo es para mi madre.",
+      "en": "This gift is for my mother."
+     },
+     {
+      "x": "Gracias por tu ayuda.",
+      "en": "Thanks for your help."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "para: who it's for, where to, by when, in order to",
+   "por: because of, in exchange for, how long, through",
+   "Thanks for: gracias por"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who gets the present?",
+      "options": [
+       "Laura",
+       "Laura's mum",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Este regalo es para Laura.",
+      "why": "Para Laura = for Laura."
+     },
+     {
+      "q": "Does the bus go through Honda?",
+      "options": [
+       "Yes, on its way",
+       "No, it stops before",
+       "No, another way"
+      ],
+      "answer": 0,
+      "x": "El bus pasa por Honda.",
+      "why": "Por Honda = through Honda."
+     },
+     {
+      "q": "When is the report due?",
+      "options": [
+       "By Friday",
+       "Every Friday",
+       "Since last Friday"
+      ],
+      "answer": 0,
+      "x": "Necesito el informe para el viernes.",
+      "why": "Para el viernes = by Friday."
+     },
+     {
+      "q": "Why didn't Ana come?",
+      "options": [
+       "It was raining",
+       "She was tired",
+       "She forgot"
+      ],
+      "answer": 0,
+      "x": "Ana no vino por la lluvia.",
+      "why": "Por la lluvia = because of the rain."
+     },
+     {
+      "q": "How much is it for two people?",
+      "options": [
+       "Sixty thousand",
+       "Thirty thousand",
+       "Fifteen thousand"
+      ],
+      "answer": 0,
+      "x": "Son treinta mil por persona.",
+      "why": "Por persona = per person."
+     },
+     {
+      "q": "Why is Sam studying Spanish?",
+      "options": [
+       "To work in Bogotá",
+       "Because he lives in Bogotá",
+       "To travel to Bogotá"
+      ],
+      "answer": 0,
+      "x": "Estudio español para trabajar en Bogotá.",
+      "why": "Para trabajar = in order to work."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Thanks for the present.",
+      "x": "Gracias por el regalo."
+     },
+     {
+      "en": "This present is for you. (to a friend)",
+      "x": "Este regalo es para ti."
+     },
+     {
+      "en": "I'm leaving for Medellín on Friday.",
+      "x": "Salgo para Medellín el viernes.",
+      "alts": [
+       "Me voy para Medellín el viernes."
+      ]
+     },
+     {
+      "en": "I paid fifty thousand pesos for the ticket.",
+      "x": "Pagué cincuenta mil pesos por el tiquete."
+     },
+     {
+      "en": "I need it by Monday.",
+      "x": "Lo necesito para el lunes."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Thanks for everything, Diego!",
+      "x": "¡Gracias por todo, Diego!"
+     },
+     {
+      "en": "The bus goes through Honda.",
+      "x": "El bus pasa por Honda."
+     },
+     {
+      "en": "It's thirty thousand per person.",
+      "x": "Son treinta mil por persona.",
+      "alts": [
+       "Son treinta mil (pesos) por persona."
+      ]
+     },
+     {
+      "en": "I'm studying Spanish to work in Bogotá.",
+      "x": "Estudio español para trabajar en Bogotá."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something you bought for someone: who it was for, and what you paid for it.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bpara\\s+\\S+",
+        "label": "who it was for, with para"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpor\\s+\\S+",
+        "label": "what you paid for it, with por"
+       }
+      ],
+      "model": "Compré un libro para mi hermana. Pagué cuarenta mil pesos por él."
+     }
+    ]
+   }
+  ],
+  "te": "Por y para",
+  "_test": [
+   [
+    "Who gets the present?|Laura|The speaker|Laura's mom",
+    {
+     "q": "Who gets the present?",
+     "options": [
+      "Laura",
+      "Laura's mum",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Este regalo es para Laura.",
+     "why": "Para Laura = for Laura."
+    }
+   ],
+   [
+    "Is the bus going to Honda, or through it?|Through it|To it|Away from it",
+    {
+     "q": "Does the bus go through Honda?",
+     "options": [
+      "Yes, on its way",
+      "No, it stops before",
+      "No, another way"
+     ],
+     "answer": 0,
+     "x": "El bus pasa por Honda.",
+     "why": "Por Honda = through Honda."
+    }
+   ],
+   [
+    "When is the report due?|By Friday|Every Friday|Since last Friday",
+    {
+     "q": "When is the report due?",
+     "options": [
+      "By Friday",
+      "Every Friday",
+      "Since last Friday"
+     ],
+     "answer": 0,
+     "x": "Necesito el informe para el viernes.",
+     "why": "Para el viernes = by Friday."
+    }
+   ],
+   [
+    "Why didn't Ana come?|Because of the rain|To rest at home|She forgot",
+    {
+     "q": "Why didn't Ana come?",
+     "options": [
+      "It was raining",
+      "She was tired",
+      "She forgot"
+     ],
+     "answer": 0,
+     "x": "Ana no vino por la lluvia.",
+     "why": "Por la lluvia = because of the rain."
+    }
+   ],
+   [
+    "How much is it for two people?|Sixty thousand|Thirty thousand|Fifteen thousand",
+    {
+     "q": "How much is it for two people?",
+     "options": [
+      "Sixty thousand",
+      "Thirty thousand",
+      "Fifteen thousand"
+     ],
+     "answer": 0,
+     "x": "Son treinta mil por persona.",
+     "why": "Por persona = per person."
+    }
+   ],
+   [
+    "Why is Sam studying Spanish?|To work in Bogotá|Because of work|While in Bogotá",
+    {
+     "q": "Why is Sam studying Spanish?",
+     "options": [
+      "To work in Bogotá",
+      "Because he lives in Bogotá",
+      "To travel to Bogotá"
+     ],
+     "answer": 0,
+     "x": "Estudio español para trabajar en Bogotá.",
+     "why": "Para trabajar = in order to work."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something you bought for someone: who it was for, and what you paid for it.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bpara\\s+\\S+",
+       "label": "who it was for, with para"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpor\\s+\\S+",
+       "label": "what you paid for it, with por"
+      }
+     ],
+     "model": "Compré un libro para mi hermana. Pagué cuarenta mil pesos por él."
+    }
+   ]
+  ]
+ },
+ "gr-condicionales-a2": {
+  "id": "gr-condicionales-a2",
+  "title": "If clauses: si + present",
+  "canDo": "use if sentences about real possibilities",
+  "intro": "For something that may really happen, use si (if) + present: si llueve (if it rains).",
+  "words": [
+   {
+    "x": "si",
+    "en": "if"
+   },
+   {
+    "x": "Si quieres…",
+    "en": "If you want…"
+   },
+   {
+    "x": "Si tienes tiempo…",
+    "en": "If you have time…"
+   },
+   {
+    "x": "Si hace buen tiempo…",
+    "en": "If the weather's good…"
+   },
+   {
+    "x": "llamar",
+    "en": "to call"
+   },
+   {
+    "x": "preguntar",
+    "en": "to ask"
+   },
+   {
+    "x": "entender",
+    "en": "to understand"
+   },
+   {
+    "x": "la entrada",
+    "en": "the ticket"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>si + present, present</b>: <i>Si llueve, no salgo</i>, If it rains, I'm not going out.",
+     "<b>si + present, ir a + infinitive</b>: <i>Si hace sol, vamos a ir a la playa</i>, If it's sunny, we're going to go to the beach.",
+     "<b>si + present, command</b>: <i>Si no entiendes, pregúntame</i>, If you don't understand, ask me."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The <i>si</i> part can also go second, with no comma: <i>Te llamo si llego tarde</i>, I'll call you if I'm late."
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>si quieres</i>: if you want",
+     "<i>si puedes</i>: if you can",
+     "<i>si tienes tiempo</i>: if you have time",
+     "<i>si hace buen tiempo</i>: if the weather's good"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Si</i> with no accent is if. <i>Sí</i> with an accent is yes: <i>Sí, si quieres vamos mañana</i>, Yes, if you like we'll go tomorrow.",
+     "<i>Si llueva</i> and <i>si lloverá</i> are wrong. It's the present: <i>si llueve</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Si no entiendes, pregúntame.",
+      "en": "If you don't understand, ask me."
+     },
+     {
+      "x": "Si tienes tiempo esta tarde, llámame.",
+      "en": "If you have time this afternoon, call me."
+     },
+     {
+      "x": "Si hace buen tiempo, vamos a la playa.",
+      "en": "If the weather's good, we're going to the beach."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "si + present, present: Si llueve, no salgo.",
+   "si + present, command: Si no entiendes, pregúntame.",
+   "if: si. yes: sí."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Are they going to the farm?",
+      "options": [
+       "Only if it doesn't rain",
+       "Yes, even if it rains",
+       "No, it's raining"
+      ],
+      "answer": 0,
+      "x": "Si llueve, no vamos a la finca.",
+      "why": "Si llueve, no vamos = if it rains, we're not going."
+     },
+     {
+      "q": "What does Diego want Sam to do if he has time?",
+      "options": [
+       "Come to the park",
+       "Call him later",
+       "Stay at home"
+      ],
+      "answer": 0,
+      "x": "Si tienes tiempo, ven al parque.",
+      "why": "Ven = come."
+     },
+     {
+      "q": "Sam says this. Does he want to go?",
+      "options": [
+       "Yes, tomorrow",
+       "No",
+       "Yes, today"
+      ],
+      "answer": 0,
+      "x": "Sí, si quieres vamos mañana.",
+      "why": "Sí = yes. Si = if."
+     },
+     {
+      "q": "When will Laura call?",
+      "options": [
+       "If she's late",
+       "When she gets there",
+       "Every night"
+      ],
+      "answer": 0,
+      "x": "Te llamo si llego tarde.",
+      "why": "Si llego tarde = if I'm late."
+     },
+     {
+      "q": "Are they definitely going to the beach?",
+      "options": [
+       "No, only if it's sunny",
+       "Yes, they've decided",
+       "No, they can't go"
+      ],
+      "answer": 0,
+      "x": "Si hace sol, vamos a ir a la playa.",
+      "why": "Si hace sol = if it's sunny."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "If you want, we'll go to the cinema. (to a friend)",
+      "x": "Si quieres, vamos a cine.",
+      "alts": [
+       "Si quieres, vamos al cine.",
+       "Si quieres, vamos a ir a cine.",
+       "Si quieres, vamos a ir al cine."
+      ]
+     },
+     {
+      "en": "If it rains, we'll stay at home.",
+      "x": "Si llueve, nos quedamos en la casa.",
+      "alts": [
+       "Si llueve, nos quedamos en casa."
+      ]
+     },
+     {
+      "en": "If you don't understand, ask me. (to a friend)",
+      "x": "Si no entiendes, pregúntame.",
+      "alts": [
+       "Si no entiendes, me preguntas."
+      ]
+     },
+     {
+      "en": "I'll call you if I'm late. (to a friend)",
+      "x": "Te llamo si llego tarde."
+     },
+     {
+      "en": "If you have time, come to the café. (to a friend)",
+      "x": "Si tienes tiempo, ven al café."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If it rains, we're not going to the farm.",
+      "x": "Si llueve, no vamos a la finca."
+     },
+     {
+      "en": "If it's sunny, we're going to go to the beach.",
+      "x": "Si hace sol, vamos a ir a la playa."
+     },
+     {
+      "en": "If you have time this afternoon, call me. (to a friend)",
+      "x": "Si tienes tiempo esta tarde, llámame."
+     },
+     {
+      "en": "If it rains, I stay at home and read.",
+      "x": "Si llueve, me quedo en la casa y leo.",
+      "alts": [
+       "Si llueve, me quedo en (la) casa y leo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two plans for this weekend that depend on the weather, money or time.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bsi\\s+\\S+",
+        "label": "si + present"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two plans, two sentences"
+       }
+      ],
+      "model": "Si hace sol, voy a caminar por el parque. Si llueve, me quedo en la casa y leo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"If you have time, call me\": which one?",
+      "options": [
+       "Sí tienes tiempo, llámame.",
+       "Si tienes tiempo, llámame.",
+       "Si tendrás tiempo, llámame."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"If it rains, we're not going out\": Si ___, no salimos.",
+      "options": [
+       "llueve",
+       "llueva",
+       "lloverá"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Condicionales: si + presente",
+  "_test": [
+   [
+    "Are the speakers going to the farm?|Only if it's dry|Yes, rain or shine|No, not at all",
+    {
+     "q": "Are they going to the farm?",
+     "options": [
+      "Only if it doesn't rain",
+      "Yes, even if it rains",
+      "No, it's raining"
+     ],
+     "answer": 0,
+     "x": "Si llueve, no vamos a la finca.",
+     "why": "Si llueve, no vamos = if it rains, we're not going."
+    }
+   ],
+   [
+    "What does Diego want Sam to do if he has time?|Come to the park|Call him later|Stay at home",
+    {
+     "q": "What does Diego want Sam to do if he has time?",
+     "options": [
+      "Come to the park",
+      "Call him later",
+      "Stay at home"
+     ],
+     "answer": 0,
+     "x": "Si tienes tiempo, ven al parque.",
+     "why": "Ven = come."
+    }
+   ],
+   [
+    "Which word means yes?|The first one|The second|Neither of them",
+    {
+     "q": "Sam says this. Does he want to go?",
+     "options": [
+      "Yes, tomorrow",
+      "No",
+      "Yes, today"
+     ],
+     "answer": 0,
+     "x": "Sí, si quieres vamos mañana.",
+     "why": "Sí = yes. Si = if."
+    }
+   ],
+   [
+    "When will Laura call?|If she's late|When she gets there|Every night",
+    {
+     "q": "When will Laura call?",
+     "options": [
+      "If she's late",
+      "When she gets there",
+      "Every night"
+     ],
+     "answer": 0,
+     "x": "Te llamo si llego tarde.",
+     "why": "Si llego tarde = if I'm late."
+    }
+   ],
+   [
+    "Is the beach trip certain?|No, it depends|Yes, they've decided|No, it's off",
+    {
+     "q": "Are they definitely going to the beach?",
+     "options": [
+      "No, only if it's sunny",
+      "Yes, they've decided",
+      "No, they can't go"
+     ],
+     "answer": 0,
+     "x": "Si hace sol, vamos a ir a la playa.",
+     "why": "Si hace sol = if it's sunny."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two plans for this weekend that depend on the weather, money or time.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bsi\\s+\\S+",
+       "label": "si + present"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two plans, two sentences"
+      }
+     ],
+     "model": "Si hace sol, voy a caminar por el parque. Si llueve, me quedo en la casa y leo."
+    }
+   ],
+   [
+    "\"Si ___ (llover), no salimos.\" (real condition, present)|llueve|llover|llovería",
+    {
+     "q": "\"If it rains, we're not going out\": Si ___, no salimos.",
+     "options": [
+      "llueve",
+      "llueva",
+      "lloverá"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"si\" meaning \"if\": does it take a written accent?|yes, always|no, never: that is sí, \"yes\"|only in questions",
+    {
+     "q": "\"If you have time, call me\": which one?",
+     "options": [
+      "Sí tienes tiempo, llámame.",
+      "Si tienes tiempo, llámame.",
+      "Si tendrás tiempo, llámame."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-concesivas-b1": {
+  "id": "gr-concesivas-b1",
+  "title": "Although and even though: aunque",
+  "canDo": "say although and even though with aunque",
+  "intro": "Aunque means although or even though. For a fact, the verb stays in the indicative: aunque está lloviendo (although it's raining).",
+  "words": [
+   {
+    "x": "aunque + indicativo",
+    "en": "although (a fact)"
+   },
+   {
+    "x": "aunque + subjuntivo",
+    "en": "even if (not settled)"
+   },
+   {
+    "x": "a pesar de",
+    "en": "in spite of"
+   },
+   {
+    "x": "sin embargo",
+    "en": "however"
+   },
+   {
+    "x": "seguir en pie",
+    "en": "to still stand (a plan)"
+   },
+   {
+    "x": "encontrarse mal",
+    "en": "to feel unwell"
+   },
+   {
+    "x": "aprobar",
+    "en": "to pass"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "p",
+    "html": "<b>aunque + indicative</b>, at the start or in the middle:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Aunque me encuentro mal, voy al trabajo</i>: Although I feel unwell, I'm going to work",
+     "<i>Voy al trabajo aunque me encuentro mal</i>: I'm going to work even though I feel unwell"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With the subjunctive it means even if: <i>aunque llueva</i>, even if it rains."
+   },
+   {
+    "t": "h",
+    "text": "Similar phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pero</i>: but. <i>Es caro, pero lo compro</i>, It's expensive, but I'm buying it.",
+     "<i>sin embargo</i>: however",
+     "<i>a pesar de</i> + noun: in spite of. <i>A pesar de la lluvia</i>, in spite of the rain."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Aunque es caro, pero lo compro</i> is wrong. Use <i>aunque</i> or <i>pero</i>: <i>Aunque es caro, lo compro</i>, Although it's expensive, I'm buying it."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Aunque no tengo mucho dinero, voy a hacer el viaje.",
+      "en": "Although I don't have much money, I'm going to take the trip."
+     },
+     {
+      "x": "El plan sigue en pie aunque hace mal tiempo.",
+      "en": "The plan still stands even though the weather's bad."
+     },
+     {
+      "x": "Aunque estudié mucho, no aprobé el examen.",
+      "en": "Although I studied a lot, I didn't pass the exam."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "although + fact: aunque + indicative, Aunque está lloviendo, voy a correr.",
+   "even if: aunque + subjunctive, aunque llueva",
+   "aunque or pero, never both in one sentence"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is it raining?",
+      "options": [
+       "Yes",
+       "No, but it might",
+       "No, it stopped"
+      ],
+      "answer": 0,
+      "x": "Aunque está lloviendo, vamos a caminar.",
+      "why": "Aunque está lloviendo = although it's raining."
+     },
+     {
+      "q": "Did she pass?",
+      "options": [
+       "Yes",
+       "She didn't take it",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Aunque estudió mucho, no pasó el examen.",
+      "why": "No pasó el examen = she didn't pass the exam."
+     },
+     {
+      "q": "Which says the same thing?",
+      "options": [
+       "Aunque es caro, lo compro.",
+       "Aunque es caro, pero lo compro.",
+       "Porque es caro, lo compro."
+      ],
+      "answer": 0,
+      "x": "Es caro, pero lo compro.",
+      "why": "Aunque or pero, never both."
+     },
+     {
+      "q": "Is she going to work?",
+      "options": [
+       "No, she's ill",
+       "Yes, but she feels ill",
+       "Yes, she feels better"
+      ],
+      "answer": 1,
+      "x": "Voy al trabajo aunque me siento mal.",
+      "why": "Aunque me siento mal = even though I feel ill."
+     },
+     {
+      "q": "How old is the grandfather?",
+      "options": [
+       "Nineteen",
+       "Seventy",
+       "Ninety"
+      ],
+      "answer": 2,
+      "x": "Mi abuelo camina una hora diaria, aunque tiene noventa años.",
+      "why": "Noventa = ninety."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Although I don't have much money, I'm going to take the trip.",
+      "x": "Aunque no tengo mucha plata, voy a hacer el viaje.",
+      "alts": [
+       "Aunque no tengo [mucha plata|mucho dinero], voy a hacer el viaje.",
+       "Voy a hacer el viaje aunque no tengo [mucha plata|mucho dinero]."
+      ]
+     },
+     {
+      "en": "We're going out even though it's raining.",
+      "x": "Salimos aunque está lloviendo.",
+      "alts": [
+       "Salimos aunque llueve.",
+       "Vamos a salir aunque [llueve|está lloviendo].",
+       "Aunque [llueve|está lloviendo], salimos."
+      ]
+     },
+     {
+      "en": "Although I studied a lot, I didn't pass the exam.",
+      "x": "Aunque estudié mucho, no pasé el examen.",
+      "alts": [
+       "Aunque estudié mucho, no [pasé|aprobé] el examen.",
+       "No [pasé|aprobé] el examen aunque estudié mucho."
+      ]
+     },
+     {
+      "en": "I'm going to work even though I feel ill.",
+      "x": "Voy a trabajar aunque me siento mal.",
+      "alts": [
+       "Voy al trabajo aunque me siento mal.",
+       "Aunque me siento mal, voy [a trabajar|al trabajo]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The plan's still on even though the weather's bad.",
+      "x": "El plan sigue en pie aunque hace mal tiempo.",
+      "alts": [
+       "El plan sigue en pie aunque está haciendo mal tiempo.",
+       "Aunque hace mal tiempo, el plan sigue en pie."
+      ]
+     },
+     {
+      "en": "It's expensive, but I'm buying it.",
+      "x": "Es caro, pero lo compro.",
+      "alts": [
+       "Es caro, pero lo voy a comprar."
+      ]
+     },
+     {
+      "en": "Even though it's late, there are lots of people in the café.",
+      "x": "Aunque es tarde, hay mucha gente en el café.",
+      "alts": [
+       "Hay mucha gente en el café aunque es tarde."
+      ]
+     },
+     {
+      "en": "Even though the flat is small, it has a wonderful view.",
+      "x": "Aunque el apartamento es pequeño, tiene una vista maravillosa.",
+      "alts": [
+       "Aunque el apartamento es pequeño, tiene una vista [maravillosa|espectacular|hermosa]."
+      ]
+     },
+     {
+      "en": "Are you working today even though it's Sunday? (to a friend)",
+      "x": "¿Trabajas hoy aunque es domingo?",
+      "alts": [
+       "¿Vas a trabajar hoy aunque es domingo?",
+       "¿Estás trabajando hoy aunque es domingo?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "What do you do even though it isn't easy? Write two true sentences with aunque: one that starts with it, and one with it in the middle.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?]\\s*)aunque\\b",
+        "label": "aunque at the start"
+       },
+       {
+        "type": "regex",
+        "pattern": "[a-záéíóúñ,]\\s+aunque\\b",
+        "label": "aunque in the middle"
+       }
+      ],
+      "model": "Aunque me levanto a las cinco, me gusta mi trabajo. Voy al gimnasio tres veces por semana aunque termino muy cansada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Although it's raining, I'm going out\": Aunque ___, voy a salir.",
+      "options": [
+       "llueve",
+       "lluvia",
+       "llover"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I studied a lot, but I didn't pass\": which one says the same?",
+      "options": [
+       "Como estudié mucho, no pasé.",
+       "Aunque estudié mucho, no pasé.",
+       "Si estudié mucho, no pasé."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Concesivas: aunque + indicativo",
+  "_test": [
+   [
+    "Is it raining?|Yes, it really is|No, but it might|It stopped an hour ago",
+    {
+     "q": "Is it raining?",
+     "options": [
+      "Yes",
+      "No, but it might",
+      "No, it stopped"
+     ],
+     "answer": 0,
+     "x": "Aunque está lloviendo, vamos a caminar.",
+     "why": "Aunque está lloviendo = although it's raining."
+    }
+   ],
+   [
+    "Did she pass?|Yes, easily|She didn't study|No, she didn't pass",
+    {
+     "q": "Did she pass?",
+     "options": [
+      "Yes",
+      "She didn't take it",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Aunque estudió mucho, no pasó el examen.",
+     "why": "No pasó el examen = she didn't pass the exam."
+    }
+   ],
+   [
+    "Which says the same thing?|Aunque es caro, lo compro.|Aunque es caro, pero lo compro.|Porque es caro, lo compro.",
+    {
+     "q": "Which says the same thing?",
+     "options": [
+      "Aunque es caro, lo compro.",
+      "Aunque es caro, pero lo compro.",
+      "Porque es caro, lo compro."
+     ],
+     "answer": 0,
+     "x": "Es caro, pero lo compro.",
+     "why": "Aunque or pero, never both."
+    }
+   ],
+   [
+    "Why aunque, not porque?|Feeling ill is the reason she goes|Feeling ill should stop her|She only feels ill at work",
+    {
+     "q": "Is she going to work?",
+     "options": [
+      "No, she's ill",
+      "Yes, but she feels ill",
+      "Yes, she feels better"
+     ],
+     "answer": 1,
+     "x": "Voy al trabajo aunque me siento mal.",
+     "why": "Aunque me siento mal = even though I feel ill."
+    }
+   ],
+   [
+    "How old is he?|Nineteen|Seventy|Ninety",
+    {
+     "q": "How old is the grandfather?",
+     "options": [
+      "Nineteen",
+      "Seventy",
+      "Ninety"
+     ],
+     "answer": 2,
+     "x": "Mi abuelo camina una hora diaria, aunque tiene noventa años.",
+     "why": "Noventa = ninety."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "What do you do even though it isn't easy? Write two true sentences with aunque: one that starts with it, and one with it in the middle.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?]\\s*)aunque\\b",
+       "label": "aunque at the start"
+      },
+      {
+       "type": "regex",
+       "pattern": "[a-záéíóúñ,]\\s+aunque\\b",
+       "label": "aunque in the middle"
+      }
+     ],
+     "model": "Aunque me levanto a las cinco, me gusta mi trabajo. Voy al gimnasio tres veces por semana aunque termino muy cansada."
+    }
+   ],
+   [
+    "\"Aunque ___ (llover), pienso salir.\" (a real, known fact: it IS raining)|llueve|llueva|lloverá",
+    {
+     "q": "\"Although it's raining, I'm going out\": Aunque ___, voy a salir.",
+     "options": [
+      "llueve",
+      "lluvia",
+      "llover"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Aunque\" introduce:|una causa|un obstáculo que no impide el resultado|una condición",
+    {
+     "q": "\"I studied a lot, but I didn't pass\": which one says the same?",
+     "options": [
+      "Como estudié mucho, no pasé.",
+      "Aunque estudié mucho, no pasé.",
+      "Si estudié mucho, no pasé."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-aconsejar-a2": {
+  "id": "fn-aconsejar-a2",
+  "title": "Giving advice and offering help",
+  "canDo": "give advice and offer to help",
+  "intro": "To give advice, use puedes (you could), debes (you should), tienes que (you have to) or hay que (you need to, for everyone). To offer help, ask ¿Te ayudo?",
+  "words": [
+   {
+    "x": "Tienes que…",
+    "en": "You have to…"
+   },
+   {
+    "x": "Puedes…",
+    "en": "You could…"
+   },
+   {
+    "x": "Hay que…",
+    "en": "One needs to…"
+   },
+   {
+    "x": "¿Por qué no…?",
+    "en": "Why don't you…?"
+   },
+   {
+    "x": "Es importante…",
+    "en": "It's important to…"
+   },
+   {
+    "x": "Es necesario…",
+    "en": "It's necessary to…"
+   },
+   {
+    "x": "descansar",
+    "en": "to rest"
+   },
+   {
+    "x": "el ejercicio",
+    "en": "the exercise"
+   },
+   {
+    "x": "delgado",
+    "en": "thin"
+   },
+   {
+    "x": "¿Te ayudo?",
+    "en": "Shall I help you?"
+   },
+   {
+    "x": "¿Puedo ayudarte?",
+    "en": "Can I help you?"
+   },
+   {
+    "x": "¿Necesitas ayuda?",
+    "en": "Do you need help?"
+   },
+   {
+    "x": "¿Quieres que…?",
+    "en": "Do you want me to…?"
+   },
+   {
+    "x": "la ayuda",
+    "en": "the help"
+   },
+   {
+    "x": "la maleta",
+    "en": "the suitcase"
+   },
+   {
+    "x": "Sí, gracias.",
+    "en": "Yes, please."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Advice"
+   },
+   {
+    "t": "p",
+    "html": "All of these take an infinitive:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Puedes escuchar la radio</i>: You could listen to the radio",
+     "<i>Debes ir al médico</i>: You should go to the doctor",
+     "<i>Tienes que trabajar menos</i>: You have to work less",
+     "<i>Hay que descansar</i>: You need to rest (people in general)",
+     "<i>Es importante dormir bien</i>: It's important to sleep well",
+     "<i>Es necesario hacer ejercicio</i>: It's necessary to exercise",
+     "<i>Lo mejor es esperar</i>: The best thing is to wait"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Por qué no…?</i> goes with <i>tú</i>: <i>¿Por qué no vas al médico?</i>, Why don't you go to the doctor?"
+   },
+   {
+    "t": "p",
+    "html": "You can also use a command and give the reason: <i>Come más. Estás muy delgado</i>, Eat more. You're very thin."
+   },
+   {
+    "t": "h",
+    "text": "Offering help"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Te ayudo?</i>: Shall I help you?",
+     "<i>¿Le ayudo?</i>: Shall I help you? (<i>usted</i>)",
+     "<i>¿Puedo ayudarte?</i>: Can I help you?",
+     "<i>¿Necesitas ayuda?</i>: Do you need help?",
+     "<i>¿Quieres que te ayude?</i>: Do you want me to help you?",
+     "<i>Sí, gracias</i>: Yes, please"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No tienes que venir</i> is you don't have to come. You mustn't come is <i>No debes venir</i>.",
+     "<i>Tienes descansar</i> is wrong. It's <i>tener que</i>: <i>Tienes que descansar</i>, You have to rest."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Por qué no vas al médico?",
+      "en": "Why don't you go to the doctor?"
+     },
+     {
+      "x": "Es importante dormir bien.",
+      "en": "It's important to sleep well."
+     },
+     {
+      "x": "Hay que estudiar más para aprobar.",
+      "en": "One needs to study more to pass."
+     },
+     {
+      "x": "¿Te ayudo con las maletas? Sí, gracias.",
+      "en": "Shall I help you with the suitcases? Yes, thanks."
+     },
+     {
+      "x": "¿Puedo ayudarte con algo?",
+      "en": "Can I help you with anything?"
+     },
+     {
+      "x": "Veo que tienes mucho trabajo. ¿Necesitas ayuda?",
+      "en": "I see you have a lot of work. Do you need help?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "You could: Puedes + infinitive",
+   "You should: Debes + infinitive",
+   "You have to: Tienes que + infinitive",
+   "You need to (everyone): Hay que + infinitive",
+   "Shall I help you?: ¿Te ayudo?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who has to rest?",
+      "options": [
+       "People in general",
+       "Only me",
+       "Only you"
+      ],
+      "answer": 0,
+      "x": "Después de comer hay que descansar.",
+      "why": "Hay que = you need to, for everyone."
+     },
+     {
+      "q": "Does Sam have to come?",
+      "options": [
+       "No, he doesn't need to",
+       "No, he mustn't",
+       "Yes, he has to"
+      ],
+      "answer": 0,
+      "x": "No tienes que venir.",
+      "why": "No tienes que = you don't have to."
+     },
+     {
+      "q": "How could you get there?",
+      "options": [
+       "By taxi",
+       "By bus",
+       "On foot"
+      ],
+      "answer": 0,
+      "x": "Puedes tomar un taxi.",
+      "why": "Puedes tomar = you could take."
+     },
+     {
+      "q": "How does Diego want to help?",
+      "options": [
+       "He'll carry the bags",
+       "He'll look for her bags",
+       "He'll lend her a bag"
+      ],
+      "answer": 0,
+      "x": "Señora, ¿le ayudo con las bolsas?",
+      "why": "¿Le ayudo? = Shall I help you?"
+     },
+     {
+      "q": "Why does Laura think you should eat?",
+      "options": [
+       "You look pale",
+       "It's late",
+       "She cooked"
+      ],
+      "answer": 0,
+      "x": "Come algo. Estás muy pálido.",
+      "why": "Estás muy pálido = you're very pale."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You have to rest. (to a friend)",
+      "x": "Tienes que descansar."
+     },
+     {
+      "en": "You should go to the doctor. (to a friend)",
+      "x": "Debes ir al médico."
+     },
+     {
+      "en": "You need to book in advance. (anyone)",
+      "x": "Hay que reservar antes.",
+      "alts": [
+       "Hay que reservar con tiempo."
+      ]
+     },
+     {
+      "en": "Shall I help you? (to a friend)",
+      "x": "¿Te ayudo?",
+      "alts": [
+       "¿Quieres que te ayude?"
+      ]
+     },
+     {
+      "en": "You don't need to come. (to a friend)",
+      "x": "No tienes que venir."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "You could take a few days off. (to a friend)",
+      "x": "Puedes tomar unos días libres."
+     },
+     {
+      "en": "Madam, shall I help you with the bags?",
+      "x": "Señora, ¿le ayudo con las bolsas?"
+     },
+     {
+      "en": "Eat something. You're very pale. (to a friend)",
+      "x": "Come algo. Estás muy pálido.",
+      "alts": [
+       "Come algo. Estás muy [pálido|pálida]."
+      ]
+     },
+     {
+      "en": "The best thing is to wait.",
+      "x": "Lo mejor es esperar."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend says: Estoy muy cansado y tengo mucho trabajo. Give two pieces of advice and offer to help.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "puedes",
+         "debes",
+         "lo mejor es"
+        ],
+        "label": "puedes, debes or lo mejor es"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "tienes que",
+         "hay que"
+        ],
+        "label": "tienes que or hay que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "te ayudo",
+         "le ayudo",
+         "que te ayude"
+        ],
+        "label": "an offer: ¿Te ayudo?"
+       }
+      ],
+      "model": "Puedes dormir un poco más. Tienes que trabajar menos. ¿Te ayudo con algo?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend has a high fever. What do you say?",
+      "options": [
+       "No tienes que ir al médico.",
+       "Debes ir al médico.",
+       "No debes ir al médico."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"You could take a taxi\": which one?",
+      "options": [
+       "Hay que tomar un taxi.",
+       "Puedes tomar un taxi.",
+       "Tienes que tomar un taxi."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend is carrying heavy suitcases. What do you say?",
+      "options": [
+       "¿Me ayudas?",
+       "¿Te ayudo?",
+       "¿Te ayudas?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"You don't have to come\": which one?",
+      "options": [
+       "No debes venir.",
+       "No tienes que venir.",
+       "No puedes venir."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ que descansar. (advice to no one in particular)",
+      "x": "Hay",
+      "alts": [
+       "hay"
+      ]
+     },
+     {
+      "q": "¿___ ayudarte?",
+      "x": "Puedo",
+      "alts": [
+       "puedo"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Aconsejar y ofrecerse",
+  "_test": [
+   [
+    "Does Sam have to come?|He doesn't need to|He mustn't come at all|Yes, he really must",
+    {
+     "q": "Does Sam have to come?",
+     "options": [
+      "No, he doesn't need to",
+      "No, he mustn't",
+      "Yes, he has to"
+     ],
+     "answer": 0,
+     "x": "No tienes que venir.",
+     "why": "No tienes que = you don't have to."
+    }
+   ],
+   [
+    "How firm is this advice?|Just an option|A firm push|A rule for all",
+    {
+     "q": "How could you get there?",
+     "options": [
+      "By taxi",
+      "By bus",
+      "On foot"
+     ],
+     "answer": 0,
+     "x": "Puedes tomar un taxi.",
+     "why": "Puedes tomar = you could take."
+    }
+   ],
+   [
+    "What is Diego offering the lady?|To carry her bags|To sell her bags|To find her bags",
+    {
+     "q": "How does Diego want to help?",
+     "options": [
+      "He'll carry the bags",
+      "He'll look for her bags",
+      "He'll lend her a bag"
+     ],
+     "answer": 0,
+     "x": "Señora, ¿le ayudo con las bolsas?",
+     "why": "¿Le ayudo? = Shall I help you?"
+    }
+   ],
+   [
+    "Why does Laura add the second line?|To show she cares|To give an order|To change the subject",
+    {
+     "q": "Why does Laura think you should eat?",
+     "options": [
+      "You look pale",
+      "It's late",
+      "She cooked"
+     ],
+     "answer": 0,
+     "x": "Come algo. Estás muy pálido.",
+     "why": "Estás muy pálido = you're very pale."
+    }
+   ],
+   [
+    "Which advice points at nobody?|The second|The first|Both of them",
+    {
+     "q": "Who has to rest?",
+     "options": [
+      "People in general",
+      "Only me",
+      "Only you"
+     ],
+     "answer": 0,
+     "x": "Después de comer hay que descansar.",
+     "why": "Hay que = you need to, for everyone."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend says: Estoy muy cansado y tengo mucho trabajo. Give two pieces of advice and offer to help.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "puedes",
+        "debes",
+        "lo mejor es"
+       ],
+       "label": "puedes, debes or lo mejor es"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "tienes que",
+        "hay que"
+       ],
+       "label": "tienes que or hay que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "te ayudo",
+        "le ayudo",
+        "que te ayude"
+       ],
+       "label": "an offer: ¿Te ayudo?"
+      }
+     ],
+     "model": "Puedes dormir un poco más. Tienes que trabajar menos. ¿Te ayudo con algo?"
+    }
+   ],
+   [
+    "Which advice avoids pointing at the listener directly?|Tienes que dormir más.|Hay que dormir más.|Duerme más.",
+    {
+     "q": "Your friend has a high fever. What do you say?",
+     "options": [
+      "No tienes que ir al médico.",
+      "Debes ir al médico.",
+      "No debes ir al médico."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which is the softest, barely more than a suggestion?|Tienes que ir.|Puedes ir.|Ve.",
+    {
+     "q": "\"You could take a taxi\": which one?",
+     "options": [
+      "Hay que tomar un taxi.",
+      "Puedes tomar un taxi.",
+      "Tienes que tomar un taxi."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which is the shortest, most direct offer of help?|¿Necesitas ayuda?|¿Te ayudo?|¿Puedo ayudarte con algo?",
+    {
+     "q": "A friend is carrying heavy suitcases. What do you say?",
+     "options": [
+      "¿Me ayudas?",
+      "¿Te ayudo?",
+      "¿Te ayudas?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one asks about THEIR situation first, instead of offering straight away?|¿Te ayudo?|¿Necesitas ayuda?|¿Puedo?",
+    {
+     "q": "\"You don't have to come\": which one?",
+     "options": [
+      "No debes venir.",
+      "No tienes que venir.",
+      "No puedes venir."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-proponer-sugerir-a2": {
+  "id": "fn-proponer-sugerir-a2",
+  "title": "Making suggestions and accepting invitations",
+  "canDo": "suggest a plan, accept one or turn one down",
+  "intro": "To suggest a plan, ask a question: ¿Vamos a…? (Shall we…?), ¿Por qué no…? (Why don't we…?) or ¿Qué tal si…? (How about…?).",
+  "words": [
+   {
+    "x": "¿Vamos a…?",
+    "en": "Shall we…?"
+   },
+   {
+    "x": "¿Nos vemos…?",
+    "en": "Shall we meet…?"
+   },
+   {
+    "x": "¿Por qué no…?",
+    "en": "Why don't we…?"
+   },
+   {
+    "x": "¿Qué tal si…?",
+    "en": "How about…?"
+   },
+   {
+    "x": "¿Vienes?",
+    "en": "Are you coming?"
+   },
+   {
+    "x": "bailar",
+    "en": "to dance"
+   },
+   {
+    "x": "el gimnasio",
+    "en": "the gym"
+   },
+   {
+    "x": "esta tarde",
+    "en": "this afternoon"
+   },
+   {
+    "x": "Vale.",
+    "en": "OK. (mostly Spain)"
+   },
+   {
+    "x": "¡Genial!",
+    "en": "Great!"
+   },
+   {
+    "x": "Me parece bien.",
+    "en": "Sounds good to me."
+   },
+   {
+    "x": "Claro que sí.",
+    "en": "Of course."
+   },
+   {
+    "x": "Lo siento, no puedo.",
+    "en": "Sorry, I can't."
+   },
+   {
+    "x": "Es que…",
+    "en": "The thing is…"
+   },
+   {
+    "x": "Otro día.",
+    "en": "Another day."
+   },
+   {
+    "x": "Listo.",
+    "en": "OK. (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Suggesting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Vamos a bailar?</i>: Shall we go dancing?",
+     "<i>¿Nos vemos el viernes?</i>: Shall we meet on Friday? In Spain also <i>¿Quedamos el viernes?</i>",
+     "<i>¿Tomamos algo?</i>: Shall we have a drink?",
+     "<i>¿Por qué no vamos a comer?</i>: Why don't we go and eat?",
+     "<i>¿Qué tal si vamos al cine?</i>: How about we go to the cinema?",
+     "<i>¿Y si pedimos una pizza?</i>: What if we order a pizza?",
+     "<i>¿Vienes al gimnasio?</i>: Are you coming to the gym?",
+     "<i>¿Qué plan para hoy?</i>: What are we doing today? (Colombia)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The verb is in the present, for we: <i>vamos, tomamos, nos vemos</i>. In the past, <i>¿por qué no…?</i> asks for a reason: <i>¿Por qué no viniste?</i>, Why didn't you come?"
+   },
+   {
+    "t": "h",
+    "text": "Saying yes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Listo</i> or <i>Dale</i>: OK (Colombia)",
+     "<i>Vale</i>: OK (mostly Spain)",
+     "<i>De acuerdo</i>: Agreed",
+     "<i>¡Genial!</i>: Great!",
+     "<i>Me parece bien</i>: Sounds good to me",
+     "<i>Claro que sí</i>: Of course",
+     "<i>Encantado</i>, or <i>Encantada</i> if you are a woman: I'd love to",
+     "<i>¿Por qué no?</i>: Why not?",
+     "<i>Sí, pero más tarde</i>: Yes, but later"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying no"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo siento, no puedo</i>: Sorry, I can't",
+     "<i>Es que tengo que trabajar</i>: The thing is I have to work",
+     "<i>Otro día</i>: Another day",
+     "<i>¡Qué pena!</i>: I'm so sorry! (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Nos vemos en tu casa a las ocho?",
+      "en": "Shall we meet at your place at eight?"
+     },
+     {
+      "x": "¿Por qué no cambias de trabajo?",
+      "en": "Why don't you change jobs?"
+     },
+     {
+      "x": "¿Tomamos algo después?",
+      "en": "Shall we grab a drink afterwards?"
+     },
+     {
+      "x": "¿Te apuntas al plan? ¡Encantado!",
+      "en": "Are you in on the plan? I'd love to!"
+     },
+     {
+      "x": "¿Vienes a la boda? Vale, ¿por qué no?",
+      "en": "Are you coming to the wedding? OK, why not?"
+     },
+     {
+      "x": "Sí, pero solo si terminamos pronto.",
+      "en": "Yes, but only if we finish early."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Shall we…?: ¿Vamos a…?",
+   "Why don't we…?: ¿Por qué no…?",
+   "How about…?: ¿Qué tal si…?",
+   "OK: Listo. Dale. Vale.",
+   "Yes, but…: Sí, pero…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who does Laura want to go dancing?",
+      "options": [
+       "Both of you",
+       "Only you",
+       "Only her"
+      ],
+      "answer": 0,
+      "x": "¿Vamos a bailar el sábado?",
+      "why": "Vamos = we."
+     },
+     {
+      "q": "What does Sam suggest?",
+      "options": [
+       "Having a coffee",
+       "Having a drink of wine",
+       "Having lunch"
+      ],
+      "answer": 0,
+      "x": "¿Por qué no tomamos un tinto?",
+      "why": "Tinto = black coffee, in Colombia."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "Why you weren't at the party",
+       "If you want to go to a party",
+       "Who was at the party"
+      ],
+      "answer": 0,
+      "x": "¿Por qué no viniste a la fiesta?",
+      "why": "¿Por qué no viniste? = Why didn't you come?"
+     },
+     {
+      "q": "You invite Ana and she says this. Is she coming?",
+      "options": [
+       "Yes, later",
+       "No",
+       "She doesn't know"
+      ],
+      "answer": 0,
+      "x": "Sí, pero más tarde.",
+      "why": "Sí, pero más tarde = yes, but later."
+     },
+     {
+      "q": "What does Diego want to know?",
+      "options": [
+       "What we're doing today",
+       "If you like plans",
+       "What day it is"
+      ],
+      "answer": 0,
+      "x": "¿Qué plan para hoy?",
+      "why": "¿Qué plan para hoy? = What are we doing today?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "How about we go to the cinema?",
+      "x": "¿Qué tal si vamos a cine?",
+      "alts": [
+       "¿Qué tal si vamos al cine?"
+      ]
+     },
+     {
+      "en": "Why don't we have a coffee?",
+      "x": "¿Por qué no tomamos un tinto?",
+      "alts": [
+       "¿Por qué no tomamos un café?"
+      ]
+     },
+     {
+      "en": "What if we order a pizza?",
+      "x": "¿Y si pedimos una pizza?"
+     },
+     {
+      "en": "Shall we meet on Friday?",
+      "x": "¿Nos vemos el viernes?"
+     },
+     {
+      "en": "Yes, but later.",
+      "x": "Sí, pero más tarde."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "And why don't we eat something first?",
+      "x": "¿Y por qué no comemos algo primero?"
+     },
+     {
+      "en": "Shall we meet at your place at eight? (to a friend)",
+      "x": "¿Nos vemos en tu casa a las ocho?"
+     },
+     {
+      "en": "Shall we go dancing on Saturday?",
+      "x": "¿Vamos a bailar el sábado?"
+     },
+     {
+      "en": "Why didn't you come to the party? (to a friend)",
+      "x": "¿Por qué no viniste a la fiesta?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Suggest a plan for this weekend to a friend with ¿Qué tal si…? or ¿Por qué no…?, and write their answer.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "qué tal si",
+         "por qué no",
+         "y si"
+        ],
+        "label": "¿Qué tal si…?, ¿Por qué no…? or ¿Y si…?"
+       },
+       {
+        "type": "question",
+        "label": "a question, with ¿ and ?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "listo",
+         "dale",
+         "me parece bien",
+         "claro",
+         "qué pena",
+         "pero"
+        ],
+        "label": "their answer: ¡Listo!, Sí, pero…, Qué pena…"
+       }
+      ],
+      "model": "¿Qué tal si vamos a Monserrate el domingo? ¡Listo, dale!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Shall we go to the cinema?\": which one?",
+      "options": [
+       "¿Vas al cine?",
+       "¿Vamos al cine?",
+       "¿Fuimos al cine?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend invites you to dinner and you want to go. What do you say?",
+      "options": [
+       "Otro día.",
+       "¡Listo, dale!",
+       "Es que no puedo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"How about we go to the cinema?\": ¿Qué tal si ___ al cine?",
+      "options": [
+       "vamos",
+       "ir",
+       "fuimos"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿___ tal si vamos al cine?",
+      "x": "Qué",
+      "alts": [
+       "qué"
+      ]
+     },
+     {
+      "q": "Bueno, vale, ___ a las seis volvemos.",
+      "x": "pero"
+     }
+    ]
+   }
+  ],
+  "te": "Proponer, sugerir y aceptar",
+  "_test": [
+   [
+    "Who is in Laura's plan?|Both of them|Only Laura|Only her friend",
+    {
+     "q": "Who does Laura want to go dancing?",
+     "options": [
+      "Both of you",
+      "Only you",
+      "Only her"
+     ],
+     "answer": 0,
+     "x": "¿Vamos a bailar el sábado?",
+     "why": "Vamos = we."
+    }
+   ],
+   [
+    "Is Sam asking why, or proposing?|Proposing|Asking why|Complaining",
+    {
+     "q": "What does Sam suggest?",
+     "options": [
+      "Having a coffee",
+      "Having a drink of wine",
+      "Having lunch"
+     ],
+     "answer": 0,
+     "x": "¿Por qué no tomamos un tinto?",
+     "why": "Tinto = black coffee, in Colombia."
+    }
+   ],
+   [
+    "Is this a real question, or a plan?|A real question|A plan for later|An invitation",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "Why you weren't at the party",
+      "If you want to go to a party",
+      "Who was at the party"
+     ],
+     "answer": 0,
+     "x": "¿Por qué no viniste a la fiesta?",
+     "why": "¿Por qué no viniste? = Why didn't you come?"
+    }
+   ],
+   [
+    "Did Ana say yes?|Yes, on her terms|No, politely|She didn't answer",
+    {
+     "q": "You invite Ana and she says this. Is she coming?",
+     "options": [
+      "Yes, later",
+      "No",
+      "She doesn't know"
+     ],
+     "answer": 0,
+     "x": "Sí, pero más tarde.",
+     "why": "Sí, pero más tarde = yes, but later."
+    }
+   ],
+   [
+    "What does Diego want to know?|What we're doing|If you like plans|What time it is",
+    {
+     "q": "What does Diego want to know?",
+     "options": [
+      "What we're doing today",
+      "If you like plans",
+      "What day it is"
+     ],
+     "answer": 0,
+     "x": "¿Qué plan para hoy?",
+     "why": "¿Qué plan para hoy? = What are we doing today?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Suggest a plan for this weekend to a friend with ¿Qué tal si…? or ¿Por qué no…?, and write their answer.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "qué tal si",
+        "por qué no",
+        "y si"
+       ],
+       "label": "¿Qué tal si…?, ¿Por qué no…? or ¿Y si…?"
+      },
+      {
+       "type": "question",
+       "label": "a question, with ¿ and ?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "listo",
+        "dale",
+        "me parece bien",
+        "claro",
+        "qué pena",
+        "pero"
+       ],
+       "label": "their answer: ¡Listo!, Sí, pero…, Qué pena…"
+      }
+     ],
+     "model": "¿Qué tal si vamos a Monserrate el domingo? ¡Listo, dale!"
+    }
+   ],
+   [
+    "Which one puts both of you in the plan?|¿Vienes al cine?|¿Vamos al cine?|Ve al cine.",
+    {
+     "q": "\"Shall we go to the cinema?\": which one?",
+     "options": [
+      "¿Vas al cine?",
+      "¿Vamos al cine?",
+      "¿Fuimos al cine?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one accepts with no strings attached?|Sí, pero más tarde.|Vale, ¿por qué no?|Bueno, vale, pero...",
+    {
+     "q": "A friend invites you to dinner and you want to go. What do you say?",
+     "options": [
+      "Otro día.",
+      "¡Listo, dale!",
+      "Es que no puedo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Vienes a tomar algo? Sí, pero más tarde. Did they accept or refuse?|Accepted, with a condition|Refused|Did not answer",
+    {
+     "q": "\"How about we go to the cinema?\": ¿Qué tal si ___ al cine?",
+     "options": [
+      "vamos",
+      "ir",
+      "fuimos"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-a2-razones": {
+  "id": "task-a2-razones",
+  "title": "Practice: explain a decision",
+  "canDo": "explain a decision, say what it was for, and give advice",
+  "intro": "Explain a decision with porque (because) for the reason and para (in order to) for what you wanted. Then give someone advice.",
+  "words": [
+   {
+    "x": "porque",
+    "en": "because"
+   },
+   {
+    "x": "como",
+    "en": "since, as"
+   },
+   {
+    "x": "por eso",
+    "en": "that's why"
+   },
+   {
+    "x": "si",
+    "en": "if"
+   },
+   {
+    "x": "Lo mejor es…",
+    "en": "The best thing is…"
+   },
+   {
+    "x": "Yo que tú…",
+    "en": "If I were you…"
+   },
+   {
+    "x": "Te aconsejo…",
+    "en": "I advise you…"
+   },
+   {
+    "x": "depende de",
+    "en": "it depends on"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Explain a real decision in ten to fourteen sentences. Give at least three reasons, and one thing that would change it, with <i>si</i> (if)."
+   },
+   {
+    "t": "h",
+    "text": "Reasons"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>porque</b>, because: <i>Estudio español porque me gusta</i>, I study Spanish because I like it.",
+     "<b>como</b>, since: <i>Como el apartamento era muy caro, buscamos otro</i>, Since the flat was very expensive, we looked for another one.",
+     "<b>para + infinitive</b>, in order to: <i>Estudio español para trabajar en Madrid</i>, I study Spanish to work in Madrid.",
+     "<b>por eso</b>, that's why.",
+     "<b>si + present</b>, if: <i>Si me ofrecen un buen trabajo, me quedo</i>, If they offer me a good job, I'll stay.",
+     "<b>depende de</b>, it depends on."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Advice"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo mejor es ahorrar</i>: The best thing is to save",
+     "<i>Yo que tú, lo pensaría</i>: If I were you, I'd think about it",
+     "<i>Si fuera tú</i>: If I were you",
+     "<i>Te aconsejo esperar</i>: I advise you to wait"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "El año pasado dejé mi trabajo. Lo dejé porque estaba agotado y porque no aprendía nada nuevo desde hacía dos años. También lo dejé para tener tiempo de estudiar. Si me hubieran subido el sueldo, quizá me habría quedado, pero la verdad es que el problema no era el dinero. Ahora gano menos, pero duermo mejor. Si alguien me pregunta, yo siempre digo lo mismo: si no aprendes nada en un año, cambia. Yo que tú, lo pensaría seis meses y luego lo haría sin mirar atrás."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Ten sentences or more.",
+     "At least three reasons with <i>porque</i> or <i>como</i>.",
+     "At least one <i>para</i> + infinitive.",
+     "One sentence with <i>si</i>.",
+     "It ends with advice for someone else."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lo dejé porque estaba agotado.",
+      "en": "I left because I was exhausted."
+     },
+     {
+      "x": "Lo dejé para tener tiempo de estudiar.",
+      "en": "I left in order to have time to study."
+     },
+     {
+      "x": "Yo que tú, lo pensaría seis meses.",
+      "en": "If I were you, I'd think about it for six months."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "because: porque estaba cansado",
+   "in order to: para + infinitive",
+   "if: si me ofrecen un trabajo, me quedo",
+   "The best thing is: Lo mejor es + infinitive",
+   "If I were you: Yo que tú"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why is he studying Spanish?",
+      "options": [
+       "To work in Bogotá",
+       "To study in Bogotá",
+       "To teach it"
+      ],
+      "answer": 0,
+      "x": "Estudio español para trabajar en Bogotá.",
+      "why": "Para trabajar = in order to work."
+     },
+     {
+      "q": "Why did he leave it?",
+      "options": [
+       "He was tired",
+       "He was bored",
+       "He was ill"
+      ],
+      "answer": 0,
+      "x": "Lo dejé porque estaba cansado.",
+      "why": "Porque estaba cansado = because I was tired."
+     },
+     {
+      "q": "Is Sam staying?",
+      "options": [
+       "Only if he gets a good job",
+       "Yes, he's decided",
+       "No, he's leaving"
+      ],
+      "answer": 0,
+      "x": "Si me ofrecen un buen trabajo aquí, me quedo.",
+      "why": "Si me ofrecen = if they offer me."
+     },
+     {
+      "q": "What does Laura say you should do first?",
+      "options": [
+       "Save money",
+       "Ask a friend",
+       "Wait"
+      ],
+      "answer": 0,
+      "x": "Lo mejor es ahorrar primero.",
+      "why": "Lo mejor es = the best thing is. Ahorrar = to save."
+     },
+     {
+      "q": "Why did they look for another apartment?",
+      "options": [
+       "It cost too much",
+       "It was too small",
+       "It was far away"
+      ],
+      "answer": 0,
+      "x": "Como el apartamento era muy caro, buscamos otro.",
+      "why": "Como era muy caro = since it was very expensive."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I left it because I was tired. (my job)",
+      "x": "Lo dejé porque estaba cansado.",
+      "alts": [
+       "Lo dejé porque estaba cansada."
+      ]
+     },
+     {
+      "en": "I came to Bogotá to study Spanish.",
+      "x": "Vine a Bogotá para estudiar español.",
+      "alts": [
+       "Vine a Bogotá a estudiar español."
+      ]
+     },
+     {
+      "en": "If they offer me a good job here, I'll stay.",
+      "x": "Si me ofrecen un buen trabajo aquí, me quedo.",
+      "alts": [
+       "Si me ofrecen un buen trabajo acá, me quedo."
+      ]
+     },
+     {
+      "en": "The best thing is to save first.",
+      "x": "Lo mejor es ahorrar primero."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Last year I left my job in Toronto.",
+      "x": "El año pasado dejé mi trabajo en Toronto."
+     },
+     {
+      "en": "I wasn't learning anything new.",
+      "x": "No aprendía nada nuevo."
+     },
+     {
+      "en": "Since the apartment was very expensive, we looked for another one.",
+      "x": "Como el apartamento era muy caro, buscamos otro."
+     },
+     {
+      "en": "I study because I like it.",
+      "x": "Estudio porque me gusta."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Explain a real decision: what you decided, why (porque), what for (para), and some advice for someone else.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "porque",
+        "label": "a reason with porque"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpara\\s+\\S+(ar|er|ir)\\b",
+        "label": "para + infinitive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "lo mejor es",
+         "tienes que",
+         "puedes",
+         "por qué no",
+         "hay que",
+         "debes"
+        ],
+        "label": "advice: lo mejor es…, hay que…"
+       }
+      ],
+      "model": "Hace dos años empecé a estudiar español. Empecé porque me gusta viajar y para hablar con mis vecinos. Lo mejor es practicar todos los días."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I'm studying Spanish to work in Madrid\": Estudio español ___ trabajar en Madrid.",
+      "options": [
+       "para",
+       "porque",
+       "por"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I left because I was exhausted\": Lo dejé ___ estaba agotado.",
+      "options": [
+       "porque",
+       "para",
+       "por eso"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Explica una decisión",
+  "_test": [
+   [
+    "Is this a reason, or a goal?|A goal|A reason|A condition",
+    {
+     "q": "Why is he studying Spanish?",
+     "options": [
+      "To work in Bogotá",
+      "To study in Bogotá",
+      "To teach it"
+     ],
+     "answer": 0,
+     "x": "Estudio español para trabajar en Bogotá.",
+     "why": "Para trabajar = in order to work."
+    }
+   ],
+   [
+    "Is this a reason, or a goal?|A reason|A goal|A condition",
+    {
+     "q": "Why did he leave it?",
+     "options": [
+      "He was tired",
+      "He was bored",
+      "He was ill"
+     ],
+     "answer": 0,
+     "x": "Lo dejé porque estaba cansado.",
+     "why": "Porque estaba cansado = because I was tired."
+    }
+   ],
+   [
+    "Will Sam stay?|Only with a job|Yes, he's decided|No, he's leaving",
+    {
+     "q": "Is Sam staying?",
+     "options": [
+      "Only if he gets a good job",
+      "Yes, he's decided",
+      "No, he's leaving"
+     ],
+     "answer": 0,
+     "x": "Si me ofrecen un buen trabajo aquí, me quedo.",
+     "why": "Si me ofrecen = if they offer me."
+    }
+   ],
+   [
+    "What is Laura doing in this line?|Giving advice|Giving a reason|Telling a story",
+    {
+     "q": "What does Laura say you should do first?",
+     "options": [
+      "Save money",
+      "Ask a friend",
+      "Wait"
+     ],
+     "answer": 0,
+     "x": "Lo mejor es ahorrar primero.",
+     "why": "Lo mejor es = the best thing is. Ahorrar = to save."
+    }
+   ],
+   [
+    "Why did the speakers look for another apartment?|It cost too much|It was too small|It was far away",
+    {
+     "q": "Why did they look for another apartment?",
+     "options": [
+      "It cost too much",
+      "It was too small",
+      "It was far away"
+     ],
+     "answer": 0,
+     "x": "Como el apartamento era muy caro, buscamos otro.",
+     "why": "Como era muy caro = since it was very expensive."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Explain a real decision: what you decided, why (porque), what for (para), and some advice for someone else.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "porque",
+       "label": "a reason with porque"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpara\\s+\\S+(ar|er|ir)\\b",
+       "label": "para + infinitive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "lo mejor es",
+        "tienes que",
+        "puedes",
+        "por qué no",
+        "hay que",
+        "debes"
+       ],
+       "label": "advice: lo mejor es…, hay que…"
+      }
+     ],
+     "model": "Hace dos años empecé a estudiar español. Empecé porque me gusta viajar y para hablar con mis vecinos. Lo mejor es practicar todos los días."
+    }
+   ],
+   [
+    "\"Estudio español ___ trabajar en Madrid.\" (purpose)|para|porque|por",
+    {
+     "q": "\"I'm studying Spanish to work in Madrid\": Estudio español ___ trabajar en Madrid.",
+     "options": [
+      "para",
+      "porque",
+      "por"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which gives a CAUSE rather than a purpose?|porque estaba agotado|para tener tiempo|para descansar",
+    {
+     "q": "\"I left because I was exhausted\": Lo dejé ___ estaba agotado.",
+     "options": [
+      "porque",
+      "para",
+      "por eso"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Reasons, conditions and advice",
+  "goal": "I can give reasons, use if sentences, give advice and make suggestions.",
+  "canDo": [
+   "give a reason with porque, como and por",
+   "choose between por and para",
+   "use if sentences about the present and the future",
+   "say although, with aunque",
+   "give advice, make a suggestion and answer one"
+  ]
+ }
+}

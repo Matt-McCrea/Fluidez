@@ -14,8 +14,8 @@
   {
    "id": "a1-01-l1",
    "title": "Hello and goodbye",
-   "canDo": "greet and take leave in French; ask someone their name and give yours; choose between tu and vous",
-   "intro": "This lesson gives you the first things anyone says in France: hello, goodbye, how are you, and your name. French has two words for 'you'. Tu is for one friend, a relative or a child. Vous is for one person you do not know well, and for any group. Picking the right one is the main skill here, and it shapes almost every sentence you will meet in this course.",
+   "canDo": "say hello and goodbye; ask someone their name and give yours; choose between tu and vous",
+   "intro": "These phrases let you say hello and goodbye, ask how someone is and give your name. French has two words for you: tu to a friend, a relative or a child, and vous to a stranger or to several people.",
    "words": [
     {
      "x": "bonjour",
@@ -77,11 +77,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Greeting and leaving"
+     "text": "Hello and goodbye"
     },
     {
      "t": "p",
-     "html": "Say <b>bonjour</b> to anyone during the day and <b>bonsoir</b> once evening begins. In France you greet first, even in a shop, and only then ask for something. Add <b>madame</b> or <b>monsieur</b> when you want to be polite."
+     "html": "In France people say <i>bonjour</i> (hello) first, even in a shop, and only then ask for something. <i>Madame</i> (madam) or <i>monsieur</i> (sir) makes it more polite."
     },
     {
      "t": "table",
@@ -139,7 +139,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>salut</i> sounds friendly, but to a shopkeeper or a teacher it is too casual. Use <i>bonjour</i> and <i>au revoir</i>."
+     "html": "<b>Watch out:</b> don't say <i>salut</i> (hi) to a shopkeeper or a teacher. Say <i>bonjour</i> and <i>au revoir</i> (goodbye)."
     },
     {
      "t": "h",
@@ -147,7 +147,7 @@
     },
     {
      "t": "p",
-     "html": "Use <b>tu</b> for one friend, a family member or a child. Use <b>vous</b> for one stranger, for an older person you do not know, and for several people, whoever they are. Everything polite changes with it."
+     "html": "<b>tu</b>: one friend, a relative or a child.<br><b>vous</b>: one stranger, an older person you don't know, or any group, even of friends."
     },
     {
      "t": "table",
@@ -184,16 +184,18 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> <i>vous</i> is not only plural. One polite person is also <i>vous</i>. And do not mix the pairs: <i>s'il te plaît</i> goes with <i>tu</i>, <i>s'il vous plaît</i> with <i>vous</i>."
-    },
-    {
      "t": "h",
      "text": "Your name and how you are"
     },
     {
-     "t": "p",
-     "html": "<b>Je m'appelle Nina</b> means 'my name is Nina'. Learn it as one piece for now, and the grammar will explain it later. To answer <b>Ça va ?</b>, say <b>Ça va bien</b>, then hand the question back with <b>et toi ?</b> or <b>et vous ?</b>. Say <b>merci</b> for thanks."
+     "t": "list",
+     "items": [
+      "<i>je m'appelle</i>: my name is",
+      "<i>ça va ?</i>: how are you?",
+      "<i>ça va bien</i>: I'm fine",
+      "<i>merci</i>: thank you",
+      "<i>enchanté</i> (a man), <i>enchantée</i> (a woman): pleased to meet you. The two sound the same."
+     ]
     },
     {
      "t": "ex",
@@ -215,17 +217,14 @@
        "en": "Pleased to meet you, madam. (a man speaking)"
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap:</b> a man writes <i>enchanté</i> and a woman writes <i>enchantée</i>. They sound the same, but the written word shows who is speaking."
     }
    ],
    "rules": [
-    "bonjour first, always, even in a shop",
-    "tu: one friend, relative or child. vous: one stranger or any group",
-    "s'il te plaît goes with tu, s'il vous plaît with vous",
-    "enchanté (man), enchantée (woman)"
+    "bonjour: hello. au revoir: goodbye",
+    "tu: a friend, a relative or a child. vous: a stranger or a group",
+    "please: s'il te plaît (tu), s'il vous plaît (vous)",
+    "my name is: je m'appelle",
+    "pleased to meet you: enchanté (man), enchantée (woman)"
    ],
    "sets": [
     {
@@ -267,84 +266,84 @@
      "title": "Tu or vous, and which word",
      "items": [
       {
-       "q": "You ask a stranger for help and add a polite please. Which one?",
+       "q": "You ask a stranger for help. How do you say please?",
        "options": [
         "s'il vous plaît",
         "s'il te plaît",
         "ça va bien"
        ],
        "answer": 0,
-       "why": "A stranger gets vous, so s'il vous plaît."
+       "why": "A stranger is vous, so s'il vous plaît."
       },
       {
-       "q": "You ask your friend Samia her name. Which question?",
+       "q": "You ask your friend Samia her name. What do you say?",
        "options": [
         "Vous vous appelez comment ?",
         "Tu t'appelles comment ?",
         "Je m'appelle comment ?"
        ],
        "answer": 1,
-       "why": "One friend gets tu. The first form goes with tu."
+       "why": "One friend is tu."
       },
       {
-       "q": "You ask a child her name. Which question?",
+       "q": "You ask a child her name. What do you say?",
        "options": [
         "Vous vous appelez comment ?",
         "Je m'appelle comment ?",
         "Tu t'appelles comment ?"
        ],
        "answer": 2,
-       "why": "A child is one of the people you call tu."
+       "why": "A child is tu."
       },
       {
-       "q": "You say hello to a shopkeeper. Which greeting?",
+       "q": "You say hello to a shopkeeper. What do you say?",
        "options": [
         "Bonjour, madame.",
         "Salut, madame.",
         "Au revoir, madame."
        ],
        "answer": 0,
-       "why": "Greet a shopkeeper with bonjour, never salut."
+       "why": "Bonjour to a shopkeeper, not salut."
       },
       {
-       "q": "You leave a teacher's office. Which goodbye?",
+       "q": "You leave a teacher's office. What do you say?",
        "options": [
         "Salut, monsieur.",
         "Au revoir, monsieur.",
         "Enchanté, monsieur."
        ],
        "answer": 1,
-       "why": "Au revoir works with everyone. Salut is too casual for a teacher."
+       "why": "Au revoir = goodbye, to anyone. Salut is for friends."
       },
       {
-       "q": "You are Lucien, a man, meeting a woman for the first time.",
+       "q": "A man meets a woman for the first time. What does he say?",
        "options": [
         "Enchantée, madame.",
         "Merci, madame.",
         "Enchanté, madame."
        ],
        "answer": 2,
-       "why": "A man writes enchanté, with no extra e."
+       "why": "A man writes enchanté."
       },
       {
-       "q": "Your friend asks Ça va ? You answer well and ask back. Which?",
+       "q": "A friend asks « Ça va ? ». You're fine, and you ask back. What do you say?",
        "options": [
         "Ça va bien, et toi ?",
         "Ça va bien, et vous ?",
         "Ça va bien, madame ?"
        ],
        "answer": 0,
-       "why": "You are talking to a friend, so the question back is et toi."
+       "why": "To a friend, and you? = et toi ?"
       },
       {
-       "q": "You meet two strangers at once. How do you ask their names?",
+       "q": "You ask two strangers their names. What do you say?",
        "options": [
         "Tu t'appelles comment ?",
         "Vous vous appelez comment ?",
         "Et toi, comment ?"
        ],
        "answer": 1,
-       "why": "Several people, even friends, always take vous."
+       "why": "Several people are always vous."
       }
      ],
      "help": "Pick the best French for each situation."
@@ -431,18 +430,18 @@
        "x": "m'appelle",
        "alts": [],
        "en": "My name is Nina.",
-       "why": "After je, the chunk is je m'appelle."
+       "why": "Je m'appelle = my name is."
       },
       {
        "q": "S'il ___ plaît, madame.",
        "x": "vous",
        "en": "Please, madam. (polite)",
-       "why": "A madam you do not know gets vous."
+       "why": "Madame is polite, so vous."
       },
       {
        "q": "Ça va bien, et ___ ? (to a friend)",
        "x": "toi",
-       "why": "A friend gets toi."
+       "why": "To a friend, and you? = et toi ?"
       },
       {
        "q": "Je m'appelle Lucien. ___, madame. (a man speaking)",
@@ -461,7 +460,7 @@
    "id": "a1-01-l2",
    "title": "Letters you don't hear",
    "canDo": "spell your name aloud in French; know which final letters are silent; write the accents é, è, ê and ç",
-   "intro": "French spelling and French sound are far apart, and this lesson shows where. Many letters at the end of a word are written but not said, so a word you can read is not always a word you can say. You will learn the alphabet well enough to spell a name, which letters you can ignore, and what the accents do. After it, you can read a short message aloud without saying letters that should be silent.",
+   "intro": "Many letters at the end of a French word are written but not said. Here are the letter names for spelling your name, the silent letters and the accents.",
    "words": [
     {
      "x": "un nom",
@@ -515,7 +514,7 @@
     },
     {
      "t": "p",
-     "html": "When you give your name, someone will say <b>Comment ça s'écrit ?</b> You answer with letter names. Say them in a row. For W, say <i>double vé</i>. The table gives each letter name in French, with a rough English guide."
+     "html": "<i>Comment ça s'écrit ?</i> means how do you spell it? Answer with the letter names:"
     },
     {
      "t": "table",
@@ -547,8 +546,8 @@
       ],
       [
        "Q R S T",
-       "qu, erre, esse, té",
-       "kü, air, with the r in the throat, ess, tay"
+       "cu, erre, esse, té",
+       "kü, air, ess, tay"
       ],
       [
        "U V W X",
@@ -564,15 +563,20 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> for the letter <b>u</b>, say <i>ee</i> and round your lips. It is not the <b>ou</b> of <i>vous</i>. Practise: <i>tu</i> against <i>vous</i>."
+     "html": "<b>Watch out:</b> French <b>u</b> isn't the <b>ou</b> of <i>vous</i>. Say <i>ee</i> and round your lips: <i>tu</i>, <i>salut</i>. This sound is written ü in the table."
     },
     {
      "t": "h",
-     "text": "Letters you write but do not say"
+     "text": "Silent letters"
     },
     {
-     "t": "p",
-     "html": "The last consonant of a word is usually silent: <i>salut</i>, <i>français</i>, <i>vous</i>, <i>anglais</i>, <i>plaît</i>. A final <b>e</b> is silent too, but it makes the consonant before it heard, as in <i>anglais</i> against <i>anglaise</i>. The letters <b>c, f, l, r</b> are often heard at the end (<i>avec</i> 'with', <i>neuf</i> 'nine', <i>bonjour</i>, <i>au revoir</i>), but the <b>r</b> of the ending <b>-er</b> is silent."
+     "t": "list",
+     "items": [
+      "The last consonant is usually silent: <i>salut</i> (hi), <i>vous</i> (you), <i>français</i> (French).",
+      "A final <b>e</b> is silent too, but you hear the consonant before it: <i>anglais</i> (English, a man) has a silent s, <i>anglaise</i> (a woman) ends in a z sound.",
+      "Final <b>c, f, l, r</b> are often heard: <i>avec</i> (with), <i>neuf</i> (nine), <i>bonjour</i> (hello).",
+      "The <b>r</b> of the ending <b>-er</b> is usually silent: <i>infirmier</i> (nurse)."
+     ]
     },
     {
      "t": "ex",
@@ -597,19 +601,19 @@
     },
     {
      "t": "h",
-     "text": "The accents"
+     "text": "Accents"
     },
     {
      "t": "table",
      "head": [
       "Accent",
       "Example",
-      "What it does"
+      "Sound"
      ],
      "rows": [
       [
        "é (acute)",
-       "prénom, enchanté",
+       "prénom (first name)",
        "the e sounds like <i>ay</i>"
       ],
       [
@@ -620,11 +624,11 @@
       [
        "ê (circumflex)",
        "êtes (are)",
-       "sounds like è, and often marks a lost s"
+       "sounds like è"
       ],
       [
        "ç (cedilla)",
-       "français",
+       "français (French)",
        "the c is said like s, before a, o or u"
       ]
      ],
@@ -634,27 +638,31 @@
     },
     {
      "t": "p",
-     "html": "An accent does not show stress. It changes the sound of the letter or keeps two words apart. Accents are part of the spelling, and capitals keep them: <i>Ça va ?</i> Without its cedilla, <i>français</i> is simply misspelt."
+     "html": "Accents are part of the spelling, not stress marks. Capitals keep them: <i>Ça va ?</i> (How are you?)"
     },
     {
      "t": "h",
-     "text": "Je and de lose their e"
+     "text": "je and de before a vowel"
     },
     {
      "t": "p",
-     "html": "When the next word begins with a vowel or a silent h, <b>je</b> and <b>de</b> shorten to <b>j'</b> and <b>d'</b>. You will meet <i>j'ai</i> ('I have') and <i>j'aime</i> ('I like') soon, and <i>d'Orléans</i> ('from Orléans'). The apostrophe joins the two words and they sound as one."
+     "html": "Before a vowel or a silent h, <b>je</b> (I) becomes <b>j'</b> and <b>de</b> (from) becomes <b>d'</b>:"
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> never write <i>je ai</i> or <i>de Angers</i>. Write <i>j'ai</i> and <i>d'Angers</i>. The shortening is not optional."
+     "t": "list",
+     "items": [
+      "<i>j'ai</i>: I have",
+      "<i>j'aime</i>: I like",
+      "<i>d'Orléans</i>: from Orléans"
+     ]
     }
    ],
    "rules": [
-    "final consonants are usually silent (salut, français, vous)",
-    "c, f, l, r are often heard at the end (avec, bonjour)",
-    "final -e is silent but makes the consonant before it heard",
-    "ç says s before a, o, u. Capitals keep accents: Ça",
-    "je and de become j' and d' before a vowel"
+    "a final consonant is usually silent: salut, français",
+    "c, f, l, r are often heard: avec, bonjour",
+    "a final e is silent, but you hear the consonant before it: anglaise",
+    "ç = s. Capitals keep accents: Ça",
+    "before a vowel: je = j', de = d'"
    ],
    "sets": [
     {
@@ -669,7 +677,7 @@
         "silent"
        ],
        "answer": 2,
-       "why": "The final t is silent: you say sa-lü."
+       "why": "The final t is silent: sa-lü."
       },
       {
        "q": "In « bonjour », the final r is...",
@@ -679,7 +687,7 @@
         "said like z"
        ],
        "answer": 0,
-       "why": "A final r is often heard. Only the -er ending is silent."
+       "why": "A final r is often heard. The r of -er is silent."
       },
       {
        "q": "In « vous », on its own, the final s is...",
@@ -689,7 +697,7 @@
         "heard as z"
        ],
        "answer": 1,
-       "why": "On its own, a final s is silent. It is only said before a vowel, as in vous êtes."
+       "why": "On its own, vous ends in a silent s."
       },
       {
        "q": "In « anglaise », the final e is...",
@@ -699,7 +707,7 @@
         "silent"
        ],
        "answer": 2,
-       "why": "Final e is silent, but it makes the s before it say z."
+       "why": "The e is silent, and the s before it sounds like z."
       },
       {
        "q": "In « français », the final s is...",
@@ -709,7 +717,7 @@
         "heard as s"
        ],
        "answer": 0,
-       "why": "The masculine form has a silent s. The feminine française does not."
+       "why": "Silent in français, but heard in française."
       },
       {
        "q": "In « au revoir », the final r is...",
@@ -719,7 +727,7 @@
         "said like z"
        ],
        "answer": 1,
-       "why": "The r is heard in revoir: it is not the -er ending."
+       "why": "The r is heard in revoir."
       },
       {
        "q": "In « plaît », the final t is...",
@@ -746,7 +754,7 @@
         "frençais"
        ],
        "answer": 0,
-       "why": "The ç needs its cedilla. Without it, the c would be said like k."
+       "why": "Without the cedilla, the c would sound like k."
       },
       {
        "q": "A first name: which spelling?",
@@ -756,7 +764,7 @@
         "prènom"
        ],
        "answer": 1,
-       "why": "Prénom has the acute accent, é."
+       "why": "Prénom has é."
       },
       {
        "q": "Please (polite): which spelling?",
@@ -766,7 +774,7 @@
         "s'il vous plaît"
        ],
        "answer": 2,
-       "why": "It has an apostrophe after s and a circumflex on the i."
+       "why": "S'il has an apostrophe and plaît has î."
       },
       {
        "q": "Pleased to meet you (a man): which spelling?",
@@ -776,7 +784,7 @@
         "enchantè"
        ],
        "answer": 0,
-       "why": "Enchanté ends in the acute accent."
+       "why": "Enchanté ends in é."
       },
       {
        "q": "How do you spell it? Which spelling?",
@@ -786,7 +794,7 @@
         "comment ça s'ecrit"
        ],
        "answer": 1,
-       "why": "It needs ç in ça and é in écrit."
+       "why": "Ç in ça and é in écrit."
       },
       {
        "q": "English (a woman): which spelling?",
@@ -796,7 +804,7 @@
         "anglaise"
        ],
        "answer": 2,
-       "why": "The feminine is anglaise: one s between two vowels sounds like z, and the e is silent."
+       "why": "One s between two vowels sounds like z: anglaise."
       }
      ],
      "help": "Pick the correct spelling."
@@ -809,13 +817,13 @@
        "q": "Un pr___nom",
        "x": "é",
        "en": "a first name",
-       "why": "First name is prénom, with an acute accent."
+       "why": "First name = prénom."
       },
       {
        "q": "Fran___ais",
        "x": "ç",
        "en": "French",
-       "why": "A cedilla keeps the c soft."
+       "why": "Ç sounds like s."
       },
       {
        "q": "Enchant___, madame. (a man)",
@@ -826,7 +834,7 @@
        "q": "Madame, s'il vous pla___t.",
        "x": "î",
        "en": "Please, madam.",
-       "why": "Plaît has a circumflex on the i."
+       "why": "Plaît has î."
       },
       {
        "q": "Comment ça s'___crit ?",
@@ -899,8 +907,8 @@
   {
    "id": "a1-01-l3",
    "title": "I am",
-   "canDo": "say who you are, where you are from and what you do; use the feminine form of a nationality or job; tell c'est from il est",
-   "intro": "The verb 'to be' is the most useful verb in French. With it you can say who you are, where you are from, your nationality and your job. Jobs and nationalities change when they describe a woman, and you will see how. You will also meet the two phrases that begin most introductions, c'est and il est, and learn which one to use.",
+   "canDo": "say who you are, where you are from and what you do; use the feminine form of a nationality or job; choose between c'est and il est",
+   "intro": "To say who you are, where you are from and what you do, use être (to be). Nationalities and jobs have a form for a man and a form for a woman.",
    "words": [
     {
      "x": "je suis",
@@ -965,10 +973,6 @@
      "text": "Être, to be"
     },
     {
-     "t": "p",
-     "html": "The verb <b>être</b> changes with the person. The forms are not guessable, so learn them. Spoken French often uses <b>on</b> ('we, one') with the same form as <b>il</b> and <b>elle</b>."
-    },
-    {
      "t": "table",
      "head": [
       "Who",
@@ -989,7 +993,7 @@
       [
        "il / elle / on",
        "est",
-       "he, she, it, one is"
+       "he, she, it is; we are (on)"
       ],
       [
        "vous",
@@ -1000,6 +1004,10 @@
      "targetCols": [
       1
      ]
+    },
+    {
+     "t": "p",
+     "html": "In speech, people often say <i>on</i> for we. It takes the same form as <i>il</i> (he) and <i>elle</i> (she): <i>On est ici</i>, We're here."
     },
     {
      "t": "ex",
@@ -1024,15 +1032,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>vous êtes</i> has a z sound in between: <i>voo-zet</i>. The s joins the next word, so it is said. Do not say <i>voo-set</i>."
+     "html": "<i>Vous êtes</i> (you are) is said <i>voo-zet</i>: the s of <i>vous</i> is heard as z."
     },
     {
      "t": "h",
-     "text": "Who you are and where you are from"
+     "text": "Nationalities and jobs"
     },
     {
      "t": "p",
-     "html": "Nationality and jobs change for a woman: she usually adds <b>-e</b>. The -e is silent, but the consonant before it is heard. Some endings change more: <i>infirmier</i> becomes <i>infirmière</i>, and <i>horloger</i> becomes <i>horlogère</i>. A nationality does not take a capital letter when it is an adjective."
+     "html": "For a woman, usually add <b>-e</b>. The e is silent, but you hear the consonant before it. Some endings change more: <i>infirmier</i>, <i>infirmière</i> (nurse). Nationalities have no capital letter here: <i>Je suis anglais</i>, I'm English."
     },
     {
      "t": "table",
@@ -1085,19 +1093,27 @@
     },
     {
      "t": "p",
-     "html": "Say where you are from with <b>de</b>, or <b>d'</b> before a vowel: <i>Je suis de Leeds</i>, <i>Elle est d'Angers</i>."
+     "html": "Where you are from: <b>de</b> + town, or <b>d'</b> before a vowel. <i>Je suis de Leeds</i>, I'm from Leeds. <i>Elle est d'Angers</i>, She's from Angers."
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> after <i>être</i> a job takes <b>no article</b>. Say <i>Je suis infirmière</i>, not <i>je suis une infirmière</i>. Use a woman's form for a woman."
+     "html": "<b>Watch out:</b> <i>Je suis une infirmière</i> is wrong for I'm a nurse. No <i>un</i> or <i>une</i> before a job after <i>être</i>: <i>Je suis infirmière.</i>"
     },
     {
      "t": "h",
      "text": "C'est or il est"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>c'est</b> + name: <i>C'est Samia</i>, It's Samia.",
+      "<b>il est</b> or <b>elle est</b> + job or description: <i>Elle est infirmière</i>, She's a nurse.",
+      "<i>Qui est-ce ?</i>: Who is it?"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>C'est</b> introduces a name or points at something: <i>C'est Samia.</i> <b>Il est</b> or <b>elle est</b> describes someone you have already named: <i>Elle est infirmière.</i> Ask <b>Qui est-ce ?</b> for 'who is it?'. A rising voice turns a statement into a question: <i>Vous êtes française ?</i>"
+     "html": "Any statement becomes a question if your voice goes up: <i>Vous êtes française ?</i>, Are you French?"
     },
     {
      "t": "ex",
@@ -1122,15 +1138,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>Il est Lucien</i> is wrong for 'it is Lucien'. Use <i>c'est</i> with a name: <i>C'est Lucien</i>."
+     "html": "<b>Watch out:</b> <i>Il est Lucien</i> is wrong for It's Lucien. With a name, say <i>C'est Lucien.</i>"
     }
    ],
    "rules": [
     "je suis, tu es, il / elle / on est, vous êtes",
-    "a woman takes the feminine: anglaise, infirmière, étudiante",
-    "no article after être with a job: je suis infirmière",
-    "de / d' + town for where you are from",
-    "c'est + name, il / elle est + description"
+    "a woman: anglaise, infirmière, étudiante",
+    "no un or une before a job: je suis infirmière",
+    "from a town: de Leeds, d'Angers",
+    "c'est + name; il / elle est + job or description"
    ],
    "sets": [
     {
@@ -1140,47 +1156,47 @@
       {
        "q": "Je ___ anglaise.",
        "x": "suis",
-       "why": "je goes with suis."
+       "why": "je suis = I am"
       },
       {
        "q": "Tu ___ ici.",
        "x": "es",
        "en": "You are here. (to a friend)",
-       "why": "tu goes with es."
+       "why": "tu es = you are"
       },
       {
        "q": "Samia ___ infirmière.",
        "x": "est",
-       "why": "Samia is she, so est."
+       "why": "elle est = she is"
       },
       {
        "q": "Vous ___ française ?",
        "x": "êtes",
        "en": "Are you French? (polite)",
-       "why": "vous goes with êtes."
+       "why": "vous êtes = you are"
       },
       {
        "q": "Lucien ___ horloger.",
        "x": "est",
-       "why": "Lucien is he, so est."
+       "why": "il est = he is"
       },
       {
        "q": "Je ___ étudiante.",
        "x": "suis",
        "en": "I am a student. (a woman)",
-       "why": "je goes with suis."
+       "why": "je suis = I am"
       },
       {
        "q": "On ___ ici.",
        "x": "est",
        "en": "We are here.",
-       "why": "on takes the il / elle form: est."
+       "why": "On takes the same form as il and elle: est."
       },
       {
        "q": "Et toi ? Tu ___ anglais ?",
        "x": "es",
        "en": "Are you English? (to a friend)",
-       "why": "tu goes with es."
+       "why": "tu es = you are"
       }
      ],
      "help": "Type the right form."
@@ -1197,7 +1213,7 @@
         "Elle est une infirmière."
        ],
        "answer": 0,
-       "why": "A woman takes infirmière, and the job has no article."
+       "why": "A woman is infirmière, with no une after être."
       },
       {
        "q": "Lucien is a watchmaker. Which sentence?",
@@ -1207,10 +1223,10 @@
         "Il est un horloger."
        ],
        "answer": 1,
-       "why": "A man takes horloger, with no article."
+       "why": "A man is horloger, with no un after être."
       },
       {
-       "q": "You point at someone and say her name. Which?",
+       "q": "You point at someone and say her name. What do you say?",
        "options": [
         "Elle est Nina.",
         "Il est Nina.",
@@ -1240,14 +1256,14 @@
        "why": "A man is français, with a cedilla."
       },
       {
-       "q": "You ask who is at the door. Which question?",
+       "q": "Someone is at the door. How do you ask who it is?",
        "options": [
         "Qui es-tu ?",
         "Qui êtes ?",
         "Qui est-ce ?"
        ],
        "answer": 2,
-       "why": "Qui est-ce ? is the set question for who is it."
+       "why": "Qui est-ce ? = who is it?"
       },
       {
        "q": "Samia is from Besançon. Which?",
@@ -1257,7 +1273,7 @@
         "Elle est dans Besançon."
        ],
        "answer": 0,
-       "why": "Say where someone is from with de."
+       "why": "From a town = de."
       },
       {
        "q": "Karim says he is a teacher. Which?",
@@ -1267,7 +1283,7 @@
         "Je suis le professeur."
        ],
        "answer": 1,
-       "why": "A job after être takes no article."
+       "why": "No un or le before a job after être."
       }
      ],
      "help": "Pick the best answer."

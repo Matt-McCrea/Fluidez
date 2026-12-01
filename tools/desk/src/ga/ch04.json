@@ -15,7 +15,7 @@
    "id": "a1-04-l1",
    "title": "The: an and gender",
    "canDo": "say the with the right change on the noun",
-   "intro": "Irish has no word for a: siopa can mean shop or a shop. The word for the is an, so an siopa is the shop. Every noun is either masculine or feminine, and an often changes the first sound of the noun to match. By the end you can put an in front of a noun, read the change it makes, and point things out with this and that.",
+   "intro": "The is an: an siopa, the shop. Every noun is masculine or feminine, and an often changes the first letter of the noun to match.",
    "words": [
     {
      "x": "an",
@@ -81,19 +81,23 @@
     },
     {
      "t": "p",
-     "html": "After <b>an</b>, a masculine noun keeps its consonant: <i>an fear</i>, <i>an siopa</i>, <i>an doras</i>. If it begins with a vowel, it takes <b>t-</b> in front: <i>uisce</i> becomes <i>an t-uisce</i>, said as one run, un TISH-ka."
+     "html": "A consonant doesn't change: <i>an fear</i> (the man), <i>an siopa</i> (the shop), <i>an doras</i> (the door). A vowel takes <b>t-</b>: <i>an t-uisce</i> (the water), said un TISH-ka."
     },
     {
      "t": "h",
      "text": "Feminine nouns"
     },
     {
-     "t": "p",
-     "html": "A feminine noun takes <b>séimhiú</b>, the extra h you met in <i>a Mháire</i>. So <i>bean</i> becomes <i>an bhean</i> (bh here is a v sound) and <i>fuinneog</i> becomes <i>an fhuinneog</i> (fh is silent). If the noun begins with s and then a vowel, l, n or r, it takes <b>t</b> instead, and the s goes silent: <i>an tsráid</i> begins with a t sound."
+     "t": "list",
+     "items": [
+      "Most consonants take a <b>séimhiú</b>: <i>an bhean</i> (the woman, bh is v), <i>an fhuinneog</i> (the window, fh is silent).",
+      "s + vowel, l, n or r takes <b>t</b>, and the s is silent: <i>an tsráid</i> (the street).",
+      "A vowel doesn't change: <i>an oifig</i> (the office)."
+     ]
     },
     {
      "t": "p",
-     "html": "Some openings never show a change: d, t, l, n, r, the groups sc, sp, st, sm, and, for feminine nouns, a vowel."
+     "html": "These never change: d, t, l, n, r, sc, sp, st, sm."
     },
     {
      "t": "table",
@@ -141,15 +145,15 @@
     },
     {
      "t": "p",
-     "html": "New here: <i>traein</i> (train) and <i>stad</i> (stop)."
+     "html": "In the table, <i>traein</i> is train and <i>stad</i> is stop."
     },
     {
      "t": "h",
-     "text": "How do I know the gender?"
+     "text": "Masculine or feminine?"
     },
     {
      "t": "p",
-     "html": "Learn each noun with <b>an</b>, and the change tells you. Two endings help: nouns in <b>-lann</b> and in <b>-óg</b> or <b>-eog</b> are feminine. Gender belongs to the word, not the person: <i>an cailín</i>, the girl, is masculine."
+     "html": "Learn each noun with <b>an</b>, and the change tells you. Nouns in <b>-lann</b>, <b>-óg</b> and <b>-eog</b> are feminine. The gender isn't always what you expect: <i>an cailín</i> (the girl) is masculine."
     },
     {
      "t": "h",
@@ -157,7 +161,7 @@
     },
     {
      "t": "p",
-     "html": "Put <b>seo</b> (this) or <b>sin</b> (that) after the noun and keep <b>an</b> in front."
+     "html": "<b>an</b> + noun + <b>seo</b> (this) or <b>sin</b> (that). The adjective after <i>tá</i> doesn't change."
     },
     {
      "t": "ex",
@@ -179,10 +183,6 @@
        "en": "The street is quiet."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "The adjective after <b>tá</b> does not change: <i>Tá an tsráid ciúin</i>. And a vowel only takes t- in a masculine noun: <i>an t-oileán</i>, but <i>an oifig</i>."
     }
    ],
    "rules": [
@@ -283,7 +283,7 @@
     {
      "kind": "gap",
      "title": "Put the noun in",
-     "help": "The plain noun is in brackets. Change it if it needs it.",
+     "help": "The noun without an is in brackets. Change it if it needs it.",
      "items": [
       {
        "q": "Tá an ___ fuar. (uisce)",
@@ -425,7 +425,7 @@
    "id": "a1-04-l2",
    "title": "Where is it?",
    "canDo": "say where something is and ask where a place is",
-   "intro": "To say where things are you need small words such as on, at, under and in. Joined to the, most of them put a new letter in front of the noun: urú, the change you know from i nGaillimh. In the is different: it takes séimhiú. By the end you can ask where a place is, say what it is beside, and say left and right.",
+   "intro": "To say where things are, use prepositions (words like on, at, under). With the, most of them put an urú on the noun: ar an mbord, on the table. In the is different: it takes a séimhiú.",
    "words": [
     {
      "x": "ar",
@@ -487,7 +487,7 @@
     },
     {
      "t": "p",
-     "html": "After <b>ar an</b>, <b>ag an</b>, <b>as an</b> and <b>leis an</b>, a noun in b, c, f, g or p takes <b>urú</b>, whatever its gender. You hear only the new sound: the two words <i>an mbord</i> sound like un mord. <b>le</b> + an is <b>leis an</b>, and <b>faoi</b> + an is <b>faoin</b>, with the same change."
+     "html": "After <b>ar an</b> (on the), <b>ag an</b> (at the), <b>as an</b> (from the), <b>leis an</b> (with the) and <b>faoin</b> (under the), a noun in b, c, f, g or p takes an <b>urú</b>. You hear only the new letter: <i>an mbord</i> sounds like un mord. <i>Leis an</i> is le + an, <i>faoin</i> is faoi + an."
     },
     {
      "t": "table",
@@ -540,19 +540,23 @@
     },
     {
      "t": "p",
-     "html": "d and t do not change, and a vowel takes nothing: the t- of <i>an t-oileán</i> goes away. A feminine s keeps its t."
+     "html": "d and t don't change. A vowel doesn't either: the t- of <i>an t-oileán</i> (the island) goes away. A feminine s keeps its t."
     },
     {
      "t": "h",
      "text": "In the"
     },
     {
-     "t": "p",
-     "html": "In the is <b>sa</b>, and it takes séimhiú: <i>sa bhosca</i>, <i>sa bhanc</i>, <i>sa pháirc</i>, <i>sa chathair</i>. Nothing happens to d, t or s (<i>sa teach</i>, <i>sa siopa</i>), except a feminine s: <i>sa tsráid</i>. Before a vowel, or fh and a vowel, use <b>san</b>: <i>san oifig</i>, <i>san fhuinneog</i>."
+     "t": "list",
+     "items": [
+      "<b>sa</b> + séimhiú: <i>sa bhosca</i> (in the box), <i>sa bhanc</i> (in the bank), <i>sa pháirc</i> (in the park), <i>sa chathair</i> (in the city)",
+      "No change on d, t, s: <i>sa teach</i> (in the house), <i>sa siopa</i> (in the shop). A feminine s takes t: <i>sa tsráid</i> (in the street)",
+      "<b>san</b> before a vowel, or fh + vowel: <i>san oifig</i> (in the office), <i>san fhuinneog</i> (in the window)"
+     ]
     },
     {
      "t": "p",
-     "html": "It also works for countries with <b>an</b>: <i>an Fhrainc</i> (France), <i>sa Fhrainc</i> (in France), <i>as an bhFrainc</i> (from France). fhr sounds like r, so it is sa, not san."
+     "html": "Countries with <b>an</b> work the same way: <i>an Fhrainc</i> (France), <i>sa Fhrainc</i> (in France), <i>as an bhFrainc</i> (from France). It's sa here because fhr sounds like r."
     },
     {
      "t": "h",
@@ -560,7 +564,7 @@
     },
     {
      "t": "p",
-     "html": "Beside the bank is <b>in aice leis an mbanc</b>. Left and right are fixed: <b>ar chlé</b>, <b>ar dheis</b>."
+     "html": "<b>in aice leis an mbanc</b> is beside the bank. <b>ar chlé</b> is on the left, <b>ar dheis</b> on the right."
     },
     {
      "t": "ex",
@@ -589,7 +593,7 @@
     },
     {
      "t": "note",
-     "html": "Never say i an: in the is always sa or san. And in the north you may hear séimhiú after ar an (<i>ar an bhord</i>); this course writes <i>ar an mbord</i>."
+     "html": "<b>Watch out.</b> <i>I an bosca</i> is wrong. In the is always sa or san: <i>sa bhosca</i>. In the north people also say a séimhiú after ar an: <i>ar an bhord</i> (on the table)."
     }
    ],
    "rules": [
@@ -603,7 +607,7 @@
     {
      "kind": "choose",
      "title": "Which change?",
-     "help": "Pick the form a careful writer uses.",
+     "help": "Pick the right form.",
      "items": [
       {
        "q": "on the table",
@@ -690,7 +694,7 @@
     {
      "kind": "gap",
      "title": "Change the noun",
-     "help": "The plain noun is in brackets.",
+     "help": "The noun without an is in brackets.",
      "items": [
       {
        "q": "Tá an leabhar ar an ___. (bord)",
@@ -859,7 +863,7 @@
    "id": "a1-04-l3",
    "title": "What are people doing?",
    "canDo": "say what someone is doing now",
-   "intro": "To say what somebody is doing at this moment, Irish says that the person is at it: Tá mé ag obair is, word for word, I am at working. The pattern never changes: tá, the person, ag, and a form of the verb called the verbal noun. You learn each verbal noun as a word. By the end you can say and ask what people are doing.",
+   "intro": "To say what someone is doing now, use tá + person + ag + verbal noun (the Irish for working, eating and so on). Word for word: Seán is at working.",
    "words": [
     {
      "x": "ag obair",
@@ -917,11 +921,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "tá + person + ag + action"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "Start with <b>tá</b>, then the person, then <b>ag</b> and the action. Question and negative are the ones you know: <b>an bhfuil</b>, <b>níl</b>. The answer is still <b>Tá</b> or <b>Níl</b>."
+     "html": "<b>tá</b> + person + <b>ag</b> + verbal noun. Not is <b>níl</b>, a question is <b>an bhfuil</b>, and you answer <b>Tá</b> or <b>Níl</b>. We is <b>táimid</b>: <i>Táimid ag siúl</i>, We are walking."
     },
     {
      "t": "table",
@@ -960,16 +964,21 @@
      ]
     },
     {
-     "t": "p",
-     "html": "For we, use <b>táimid</b>: <i>Táimid ag siúl</i>."
-    },
-    {
      "t": "h",
      "text": "Talking to, looking at, listening to"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>ag caint le</b>: talking to",
+      "<b>ag éisteacht le</b>: listening to",
+      "<b>ag fanacht le</b>: waiting for",
+      "<b>ag féachaint ar</b>: looking at"
+     ]
+    },
+    {
      "t": "p",
-     "html": "Some actions bring a small word with them: <b>ag caint le</b> (to), <b>ag éisteacht le</b> (to), <b>ag féachaint ar</b> (at), <b>ag fanacht le</b> (for). With <b>an</b> they follow lesson 2: <i>ag caint leis an mbean</i>, <i>ag féachaint ar an bpictiúr</i>. Before a name that begins with a vowel, <b>le</b> adds h: <i>le hEoin</i>. After <b>ar</b>, a name takes séimhiú: <i>ar Sheán</i>."
+     "html": "With <b>an</b> the noun takes an urú: <i>ag caint leis an mbean</i> (talking to the woman), <i>ag féachaint ar an bpictiúr</i> (looking at the picture). <b>Le</b> adds h to a name with a vowel: <i>le hEoin</i> (to Eoin). After <b>ar</b> a name takes a séimhiú: <i>ar Sheán</i> (at Seán)."
     },
     {
      "t": "h",
@@ -977,7 +986,7 @@
     },
     {
      "t": "p",
-     "html": "<b>go dtí</b> (to) is followed by <b>an</b> exactly as in lesson 1, with no urú: <i>go dtí an banc</i>, <i>go dtí an chathair</i>, <i>go dtí an t-oileán</i>."
+     "html": "<b>go dtí</b> is to. After <b>go dtí an</b> there is no urú: <i>go dtí an banc</i> (to the bank), <i>go dtí an chathair</i> (to the city), <i>go dtí an t-oileán</i> (to the island)."
     },
     {
      "t": "ex",
@@ -1006,23 +1015,23 @@
     },
     {
      "t": "h",
-     "text": "What you can put after it"
+     "text": "Drinking tea, learning Irish"
     },
     {
      "t": "p",
-     "html": "For now use <i>tae, caife, uisce, Gaeilge</i> after the action: <i>ag ól uisce</i>, <i>ag foghlaim Gaeilge</i>. With a word such as the book the noun changes its ending, and that comes much later. Say <i>Tá mé ag léamh</i> and stop there."
+     "html": "A noun without the goes straight after the verbal noun: <i>ag ól uisce</i> (drinking water), <i>ag foghlaim Gaeilge</i> (learning Irish). With <i>an</i> the noun changes to another form, the genitive."
     },
     {
      "t": "note",
-     "html": "Two slips to avoid: leaving out <b>ag</b> (it must be there), and starting with <b>is</b>. Is is for what somebody is: <i>Is cócaire é</i>, but <i>Tá sé ag obair</i>."
+     "html": "<b>Watch out.</b> <i>Is mé ag obair</i> is wrong. What someone is doing takes tá: <i>Tá mé ag obair</i>, I'm working."
     }
    ],
    "rules": [
-    "Tá + person + ag + action: Tá mé ag obair",
-    "Answer with Tá or Níl",
-    "caint le, éisteacht le, fanacht le; féachaint ar",
-    "le + vowel name adds h: le hEoin",
-    "go dtí an: no urú (go dtí an banc)"
+    "tá + person + ag + verbal noun: Tá mé ag obair = I am working",
+    "Yes and no: Tá, Níl",
+    "talking to, listening to, waiting for: le; looking at: ar",
+    "le + vowel adds h: le hEoin",
+    "going to the: ag dul go dtí an (no urú)"
    ],
    "sets": [
     {
@@ -1091,14 +1100,15 @@
        "why": "le adds h before a vowel."
       },
       {
-       "q": "An bhfuil tú ag fanacht?",
+       "q": "Someone asks if you are waiting, and you are. What do you answer?",
        "options": [
         "Is ea, anseo.",
         "Tá, anseo.",
         "Is mé, anseo."
        ],
        "answer": 1,
-       "why": "A question with an bhfuil is answered with Tá or Níl."
+       "why": "A question with an bhfuil is answered with Tá or Níl.",
+       "x": "An bhfuil tú ag fanacht?"
       },
       {
        "q": "We are coming.",
@@ -1181,7 +1191,7 @@
        "alts": [
         "Táim ag ól tae."
        ],
-       "why": "tá + person + ag + action."
+       "why": "tá + person + ag + verbal noun."
       },
       {
        "en": "What are you doing? (one person)",
@@ -1193,7 +1203,7 @@
         "Cad atá ar bun agat?",
         "Céard atá ar siúl agat?"
        ],
-       "why": "This question is learned as a whole."
+       "why": "ar siúl = going on; agat = at you."
       },
       {
        "en": "He is not working.",

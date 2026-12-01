@@ -15,7 +15,7 @@
    "id": "a1-02-l1",
    "title": "Sounds and spelling 2: one letter or two",
    "canDo": "Spell a name aloud and write one down; Know when a Dutch vowel is written once or twice",
-   "intro": "In this lesson you learn the Dutch alphabet, so you can spell your name aloud, and the spelling rule that makes a word change shape: ik woon but wij wonen. English speakers expect a word to keep its letters. In Dutch the letters follow the sound, and once you see the rule, you can spell most words you hear.",
+   "intro": "How to spell your name aloud, and when a vowel or a consonant is written once or twice: ik woon (I live), wij wonen (we live).",
    "words": [
     {
      "x": "de naam",
@@ -73,7 +73,7 @@
     },
     {
      "t": "p",
-     "html": "Dutch letters have their own names. To give your name you spell it: <b>Hoe spel je dat?</b> (How do you spell that?) The <b>ij</b> counts as one letter in names, so IJssel has two capitals. The letter y is called Griekse ij or ypsilon."
+     "html": "<b>Hoe spel je dat?</b> means How do you spell that? <b>IJ</b> counts as one letter in names, so IJssel has two capitals. The letter y is <i>ypsilon</i> or <i>Griekse ij</i> (Greek ij)."
     },
     {
      "t": "table",
@@ -119,34 +119,34 @@
     },
     {
      "t": "h",
-     "text": "One letter or two"
+     "text": "Long vowels"
     },
     {
      "t": "p",
-     "html": "A long vowel is written <b>double</b> when a consonant closes the syllable, and <b>single</b> when the syllable ends in the vowel. The sound stays the same. That is why one word changes shape when it grows:"
+     "html": "A long vowel is written <b>double</b> when a consonant closes the syllable and <b>single</b> when the syllable ends in the vowel. The sound is the same."
     },
     {
      "t": "table",
      "head": [
       "Closed syllable",
       "Open syllable",
-      "What happens"
+      "Sound"
      ],
      "rows": [
       [
        "ik woon",
        "wo-nen",
-       "long o: oo closed, o open"
+       "long o"
       ],
       [
        "het jaar",
        "ja-ren",
-       "long a: aa closed, a open"
+       "long a"
       ],
       [
        "ik leef",
        "le-ven",
-       "long e: ee closed, e open"
+       "long e"
       ]
      ],
      "targetCols": [
@@ -155,8 +155,12 @@
      ]
     },
     {
+     "t": "h",
+     "text": "Short vowels"
+    },
+    {
      "t": "p",
-     "html": "A short vowel needs a consonant after it to stay short. When the word grows another syllable, that consonant is written twice: <b>ik pak</b>, <b>pak-ken</b>. If you wrote pa-ken, a Dutch reader would say a long a. No Dutch word ends in two equal consonants, so at the end one letter drops: ik zeg, but zeg-gen."
+     "html": "After a short vowel the consonant is doubled when another syllable follows. At the end of a word it's always single."
     },
     {
      "t": "table",
@@ -189,18 +193,33 @@
     },
     {
      "t": "p",
-     "html": "<b>V</b> and <b>z</b> change to <b>f</b> and <b>s</b> at the end of a word, because Dutch does not say voiced consonants there: <i>ik leef</i>, <i>leven</i>; <i>ik reis</i>, <i>reizen</i>."
+     "html": "After <i>wij</i> (we) you use the infinitive, the basic form of the verb: <i>pakken</i> (to take), <i>wij pakken</i> (we take)."
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> Do not write <i>ik won</i>, <i>ik spell</i> or <i>ik leev</i>. Letter names e and i confuse English speakers: e is said ay, and i is said ee."
+     "t": "h",
+     "text": "v and z"
+    },
+    {
+     "t": "p",
+     "html": "At the end of a word <b>v</b> becomes <b>f</b> and <b>z</b> becomes <b>s</b>: <i>leven</i> (to live), <i>ik leef</i>; <i>reizen</i> (to travel), <i>ik reis</i>."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik won</i>, <i>ik spell</i> and <i>ik leev</i> are wrong. Write <i>ik woon</i>, <i>ik spel</i>, <i>ik leef</i>.",
+      "The letter e is said ay. The letter i is said ee."
+     ]
     }
    ],
    "rules": [
-    "Long vowel: double in a closed syllable (woon), single in an open one (wonen).",
-    "Short vowel: the consonant is written twice when the word grows (pak, pakken).",
-    "No Dutch word ends in two equal consonants.",
-    "At the end v becomes f and z becomes s."
+    "Long vowel: ik woon, wij wonen",
+    "Short vowel: ik pak, wij pakken",
+    "Never two of the same consonant at the end: ik zeg",
+    "v becomes f, z becomes s at the end: ik leef, ik reis"
    ],
    "sets": [
     {
@@ -235,7 +254,7 @@
         "zeggen"
        ],
        "answer": 2,
-       "why": "A short e keeps gg when the word grows."
+       "why": "The e is short, so the g is doubled."
       },
       {
        "q": "Which is the right spelling for I take?",
@@ -245,37 +264,38 @@
         "ik pak"
        ],
        "answer": 2,
-       "why": "No word ends in two equal consonants."
+       "why": "One k at the end."
       },
       {
-       "q": "Why does wonen have one o and ik woon two?",
+       "q": "Which is the right spelling for I live (in a place)?",
        "options": [
-        "Wonen has an open syllable, woon a closed one",
-        "Wonen is a plural form of woon",
-        "Woon is the stressed form of wonen"
-       ],
-       "answer": 0,
-       "why": "The long o is written double only in a closed syllable."
-      },
-      {
-       "q": "The ij in a name is counted as:",
-       "options": [
-        "two letters",
-        "one letter",
-        "a capital letter only"
+        "ik wonn",
+        "ik woon",
+        "ik won"
        ],
        "answer": 1,
-       "why": "Ij is one letter, so IJssel has two capitals."
+       "why": "Long o in a closed syllable: oo."
       },
       {
-       "q": "Hoe spel je dat? means:",
+       "q": "How do you write the name of this river?",
+       "options": [
+        "Ijssel",
+        "IJssel",
+        "ijssel"
+       ],
+       "answer": 1,
+       "why": "IJ is one letter, so both are capitals."
+      },
+      {
+       "q": "What does this mean?",
        "options": [
         "How do you spell that?",
         "How do you say that?",
         "How do you write that down?"
        ],
        "answer": 0,
-       "why": "Spellen is to spell."
+       "why": "Spellen is to spell.",
+       "x": "Hoe spel je dat?"
       },
       {
        "q": "Which letter name sounds like English ee?",
@@ -296,12 +316,12 @@
       {
        "en": "I say",
        "x": "ik zeg",
-       "why": "A short e needs a consonant after it."
+       "why": "One g at the end."
       },
       {
        "en": "I take",
        "x": "ik pak",
-       "why": "No word ends in two equal consonants."
+       "why": "One k at the end."
       },
       {
        "en": "I travel",
@@ -311,7 +331,7 @@
       {
        "en": "I spell",
        "x": "ik spel",
-       "why": "Spel is the stem of spellen."
+       "why": "One l at the end."
       },
       {
        "en": "We say",
@@ -319,7 +339,7 @@
        "alts": [
         "we zeggen"
        ],
-       "why": "The double g keeps the e short."
+       "why": "The e is short, so the g is doubled."
       },
       {
        "en": "We take",
@@ -327,7 +347,7 @@
        "alts": [
         "we pakken"
        ],
-       "why": "The double k keeps the a short."
+       "why": "The a is short, so the k is doubled."
       },
       {
        "en": "We travel",
@@ -335,7 +355,7 @@
        "alts": [
         "we reizen"
        ],
-       "why": "The z stays inside the word."
+       "why": "Wij takes the infinitive, reizen."
       },
       {
        "en": "How do you spell that? (to a friend)",
@@ -343,7 +363,7 @@
        "alts": [
         "Hoe spel jij dat?"
        ],
-       "why": "Je loses the t after the verb."
+       "why": "Hoe = how."
       }
      ]
     },
@@ -367,37 +387,37 @@
        "q": "Ik ___ (pakken).",
        "x": "pak",
        "en": "I take.",
-       "why": "No word ends in two equal consonants."
+       "why": "One k at the end."
       },
       {
        "q": "Ik ___ (zeggen).",
        "x": "zeg",
        "en": "I say.",
-       "why": "No word ends in two equal consonants."
+       "why": "One g at the end."
       },
       {
        "q": "Ik ___ (spellen).",
        "x": "spel",
        "en": "I spell.",
-       "why": "The stem has one l."
+       "why": "One l at the end."
       },
       {
        "q": "Wij ___ (zeggen).",
        "x": "zeggen",
        "en": "We say.",
-       "why": "Wij takes the whole infinitive."
+       "why": "Wij takes the infinitive."
       },
       {
        "q": "Wij ___ (pakken).",
        "x": "pakken",
        "en": "We take.",
-       "why": "Wij takes the whole infinitive."
+       "why": "Wij takes the infinitive."
       },
       {
        "q": "Hoe ___ je dat?",
        "x": "spel",
        "en": "How do you spell that?",
-       "why": "Je goes with the stem."
+       "why": "No t before je: spel je."
       }
      ]
     },
@@ -445,7 +465,7 @@
    "id": "a1-02-l2",
    "title": "I live, you work",
    "canDo": "Say where you live and what work you do; Say what is not so with niet",
-   "intro": "In this lesson you learn the present tense: how to say where you live, what work you do and which languages you speak. Almost every Dutch verb follows one pattern, and the ending depends on the person. You will also learn hebben (to have), jobs without a word for a, and where niet (not) goes in a sentence. One present tense covers both I work and I am working.",
+   "intro": "How to say where you live, what work you do and which languages you speak, in the present tense. Ik werk means both I work and I'm working.",
    "words": [
     {
      "x": "wonen",
@@ -507,11 +527,19 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One pattern for most verbs"
+     "text": "Present tense"
     },
     {
      "t": "p",
-     "html": "Take the infinitive (ending in en) and remove the en to get the stem. For <b>ik</b> the stem is enough. For <b>jij, u, hij</b> and <b>zij</b> add <b>t</b>. For <b>wij, jullie</b> and <b>zij</b> (they) keep the whole infinitive. Check the spelling: the stem of wonen is woon, because the syllable is now closed."
+     "html": "Take <i>en</i> off the infinitive (werken, wonen) to get the stem."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ik</i> (I): stem",
+      "<i>jij, u, hij, zij</i> (you, polite you, he, she): stem + <b>t</b>",
+      "<i>wij, jullie, zij</i> (we, you plural, they): infinitive"
+     ]
     },
     {
      "t": "table",
@@ -582,8 +610,13 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>Zij</b> means she and they, and the verb tells you which: zij werkt is she, zij werken is they. <b>Jullie</b> is you for more than one person. In a question the t of jij goes again: <i>Werk jij in de werkplaats?</i>"
+     "t": "list",
+     "items": [
+      "<i>Wonen</i> has one o, <i>ik woon</i> two, because the syllable is now closed.",
+      "<b>Zij</b> is she or they: <i>zij werkt</i>, she works; <i>zij werken</i>, they work.",
+      "No t before <i>jij</i> or <i>je</i>: <i>Werk jij in de werkplaats?</i> (Do you work in the workshop?)",
+      "Languages have a capital: <i>Nederlands</i> (Dutch), <i>Engels</i> (English)."
+     ]
     },
     {
      "t": "h",
@@ -631,15 +664,23 @@
     },
     {
      "t": "p",
-     "html": "After the verb the t of jij goes: <i>Heb je een kaart?</i> <i>Ben je meubelmaker?</i>"
+     "html": "No t before <i>je</i> here either: <i>Heb je een kaart?</i> (Do you have a card?) <i>Ben je meubelmaker?</i> (Are you a furniture maker?)"
     },
     {
      "t": "h",
-     "text": "Jobs and niet"
+     "text": "Jobs"
     },
     {
      "t": "p",
-     "html": "You say a job without a word for a: <i>Ik ben meubelmaker. Samir is verpleegkundige.</i> One present covers I work and I am working, so say <i>ik werk</i>, never <i>ik ben werken</i>. <b>Niet</b> comes at the end of the sentence, or in front of a place: <i>Ik werk niet. Ik woon niet in Zwolle.</i>"
+     "html": "Leave out the word for a: <i>Ik ben meubelmaker</i>, I'm a furniture maker. <i>Samir is verpleegkundige</i>, Samir is a nurse."
+    },
+    {
+     "t": "h",
+     "text": "Niet (not)"
+    },
+    {
+     "t": "p",
+     "html": "<b>Niet</b> goes at the end, or before a place: <i>Ik werk niet</i>, I don't work. <i>Ik woon niet in Zwolle</i>, I don't live in Zwolle."
     },
     {
      "t": "ex",
@@ -667,15 +708,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> <i>Zij werkt</i> (she) and <i>zij werken</i> (they) look alike, so read the ending. Names of languages keep their capital: <i>Nederlands</i>, <i>Engels</i>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik ben werken</i> is wrong. I'm working is <i>ik werk</i>."
+     ]
     }
    ],
    "rules": [
-    "Stem: remove en. ik + stem; jij, u, hij, zij + t; wij, jullie, zij = infinitive.",
-    "Zij werkt is she, zij werken is they.",
-    "ik heb, jij hebt, hij heeft, wij hebben. ik ben, jij bent, hij is, wij zijn.",
-    "Niet goes at the end or before a place."
+    "ik werk, jij werkt, hij werkt, wij werken",
+    "She works, they work: zij werkt, zij werken",
+    "ik heb, jij hebt, hij heeft, wij hebben",
+    "ik ben, jij bent, hij is, wij zijn",
+    "Not: Ik woon niet in Zwolle."
    ],
    "sets": [
     {
@@ -683,27 +731,27 @@
      "title": "Pick the form",
      "items": [
       {
-       "q": "She works in the workshop: Zij ___ in de werkplaats.",
+       "q": "\"She works in the workshop\": Zij ___ in de werkplaats.",
        "options": [
         "werken",
         "werk",
         "werkt"
        ],
        "answer": 2,
-       "why": "Zij (she) takes the form with t."
+       "why": "Zij (she): stem + t."
       },
       {
-       "q": "We live in Deventer: Wij ___ in Deventer.",
+       "q": "\"We live in Deventer\": Wij ___ in Deventer.",
        "options": [
         "woont",
         "wonen",
         "woon"
        ],
        "answer": 1,
-       "why": "Wij takes the whole infinitive."
+       "why": "Wij takes the infinitive."
       },
       {
-       "q": "You (all of you) learn Dutch: Jullie ___ Nederlands.",
+       "q": "\"You are learning Dutch\" (to several people): Jullie ___ Nederlands.",
        "options": [
         "leren",
         "leert",
@@ -720,10 +768,10 @@
         "Ik werken."
        ],
        "answer": 1,
-       "why": "The present covers I work and I am working."
+       "why": "Ik werk = I work, I'm working."
       },
       {
-       "q": "Where does niet go? I do not live in Zwolle.",
+       "q": "\"I don't live in Zwolle\": which one?",
        "options": [
         "Ik niet woon in Zwolle.",
         "Ik woon in niet Zwolle.",
@@ -750,7 +798,7 @@
         "werken"
        ],
        "answer": 1,
-       "why": "Jij takes the form with t."
+       "why": "Jij: stem + t."
       },
       {
        "q": "Ik ___ een beetje Nederlands.",
@@ -784,7 +832,7 @@
        "q": "Samir ___ niet in Zwolle.",
        "x": "woont",
        "en": "Samir does not live in Zwolle.",
-       "why": "Samir is hij, so add t."
+       "why": "Samir is he, so stem + t."
       },
       {
        "q": "Wij ___ Nederlands.",
@@ -796,7 +844,7 @@
        "q": "___ jij Nederlands?",
        "x": "Spreek",
        "en": "Do you speak Dutch?",
-       "why": "Jij loses its t after the verb."
+       "why": "No t before jij."
       },
       {
        "q": "Clare ___ een kaart.",
@@ -813,7 +861,7 @@
       {
        "q": "Jullie ___ in Deventer.",
        "x": "wonen",
-       "en": "You (all) live in Deventer.",
+       "en": "You live in Deventer. (to several people)",
        "why": "Jullie takes the infinitive."
       }
      ]
@@ -841,12 +889,12 @@
        "alts": [
         "Spreek jij Nederlands?"
        ],
-       "why": "Je loses the t."
+       "why": "No t before je."
       },
       {
        "en": "Samir is a nurse.",
        "x": "Samir is verpleegkundige.",
-       "why": "A job has no word for a."
+       "why": "No word for a before a job."
       },
       {
        "en": "I do not live in Zwolle.",
@@ -864,7 +912,7 @@
       {
        "en": "I speak a little English.",
        "x": "Ik spreek een beetje Engels.",
-       "why": "Capital letter on Engels."
+       "why": "Een beetje = a little."
       },
       {
        "en": "He has a card.",
@@ -909,7 +957,7 @@
    "id": "a1-02-l3",
    "title": "Numbers, ages, addresses",
    "canDo": "Use numbers to 100 for age, address and phone; Give and ask an address and a phone number",
-   "intro": "In this lesson you learn to count from nought to a hundred and to use numbers in real life: your age, your address and your phone number. Dutch says the units before the tens, so 31 is one-and-thirty, which looks strange until you hear it a few times. You will be able to answer how old you are, where you live and what your number is.",
+   "intro": "The numbers from 0 to 100, and how to give your age, address and phone number.",
    "words": [
     {
      "x": "nul",
@@ -971,7 +1019,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Counting to twenty"
+     "text": "0 to 20"
     },
     {
      "t": "table",
@@ -1056,11 +1104,11 @@
     },
     {
      "t": "h",
-     "text": "Twenty one and up"
+     "text": "21 to 100"
     },
     {
      "t": "p",
-     "html": "Say the units first, then <b>en</b>, then the tens: 21 is <b>eenentwintig</b> (one and twenty). After twee and drie the e of en gets two dots, which show that a new syllable starts: <b>tweeëntwintig</b>, <b>drieëndertig</b>."
+     "html": "<b>units + en + tens</b>, in one word: <b>eenentwintig</b> is 21, one and twenty. After <i>twee</i> and <i>drie</i> the e of <i>en</i> has two dots, because a new syllable starts: <b>tweeëntwintig</b> (22), <b>drieëndertig</b> (33)."
     },
     {
      "t": "table",
@@ -1123,11 +1171,23 @@
     },
     {
      "t": "h",
-     "text": "Age, address and phone"
+     "text": "Age"
     },
     {
      "t": "p",
-     "html": "<b>Hoe oud ben je?</b> Ik ben eenendertig. You may add <b>jaar</b>: <i>Ik ben eenendertig jaar.</i> After a number jaar stays singular. In an address the street comes first and the number after it: <b>Appelstraat 12</b>. A phone number is said in digits or in pairs: 06 12 34 56 78 is <i>nul zes, twaalf, vierendertig, zesenvijftig, achtenzeventig</i>. In an email address @ is the <b>apenstaartje</b> and the dot is <b>punt</b>."
+     "html": "<b>Hoe oud ben je?</b> means How old are you? Answer <i>Ik ben eenendertig</i> (I'm thirty-one) or <i>Ik ben eenendertig jaar</i>. <i>Jaar</i> (year) stays singular after a number."
+    },
+    {
+     "t": "h",
+     "text": "Address, phone and email"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Address: the street first, then the number. <i>Appelstraat 12</i>",
+      "Phone number: in single digits or in pairs. 06 12 34 56 78 is <i>nul zes, twaalf, vierendertig, zesenvijftig, achtenzeventig</i>.",
+      "Email: @ is <i>apenstaartje</i> (little monkey tail), dot is <i>punt</i>."
+     ]
     },
     {
      "t": "ex",
@@ -1149,17 +1209,13 @@
        "en": "What is your phone number? 06 12 34 56 78."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap.</b> The units come first: <i>eenendertig</i>, not <i>dertig een</i>. Say <i>Ik ben eenendertig</i>, not <i>ik heb</i>. Veertien and veertig, and vijftien and vijftig, sound close, so listen for the end."
     }
    ],
    "rules": [
-    "Units first, then en, then the tens: eenendertig.",
-    "Hoe oud ben je? Ik ben ... jaar. Jaar stays singular after a number.",
-    "Address: Appelstraat 12, street first.",
-    "Phone numbers: digits or pairs."
+    "31, one and thirty: eenendertig",
+    "How old are you?: Hoe oud ben je?",
+    "I'm 31: Ik ben eenendertig (jaar).",
+    "Street, then number: Appelstraat 12"
    ],
    "sets": [
     {
@@ -1184,27 +1240,27 @@
         "vijfenveertig"
        ],
        "answer": 2,
-       "why": "Units first: five and forty."
+       "why": "Five and forty."
       },
       {
-       "q": "How do you say how old you are?",
+       "q": "\"I'm thirty-one\": which one?",
        "options": [
         "Ik heb eenendertig jaar.",
         "Ik ben eenendertig jaar.",
         "Ik ben eenendertig jaren."
        ],
        "answer": 1,
-       "why": "Dutch uses ben, and jaar stays singular."
+       "why": "Ik ben, and jaar stays singular."
       },
       {
-       "q": "How do you ask a friend how old he is?",
+       "q": "\"How old are you?\" (to a friend): which one?",
        "options": [
         "Hoe oud ben je?",
         "Hoe jaar ben je?",
         "Wat oud ben je?"
        ],
        "answer": 0,
-       "why": "Hoe oud is how old."
+       "why": "Hoe oud = how old."
       },
       {
        "q": "Which is the right way to write an address?",
@@ -1244,7 +1300,7 @@
         "nummer"
        ],
        "answer": 0,
-       "why": "The apenstaartje is the little monkey tail."
+       "why": "Apenstaartje = little monkey tail."
       }
      ]
     },
@@ -1260,12 +1316,12 @@
       {
        "en": "31",
        "x": "eenendertig",
-       "why": "Units first."
+       "why": "One and thirty."
       },
       {
        "en": "22",
        "x": "tweeëntwintig",
-       "why": "After twee the e of en gets two dots."
+       "why": "Two and twenty, with two dots on the e."
       },
       {
        "en": "65",
@@ -1275,7 +1331,7 @@
       {
        "en": "14",
        "x": "veertien",
-       "why": "Veertien, not veertig."
+       "why": "Veertien is 14, veertig is 40."
       },
       {
        "en": "100",
@@ -1288,7 +1344,7 @@
        "alts": [
         "Hoe oud ben jij?"
        ],
-       "why": "Je loses the t after the verb."
+       "why": "Hoe oud = how old."
       },
       {
        "en": "I am thirty-one.",
@@ -1315,7 +1371,7 @@
        "q": "Ik ben ___ jaar.",
        "x": "eenendertig",
        "en": "I am thirty-one years old.",
-       "why": "Units first."
+       "why": "One and thirty."
       },
       {
        "q": "Wat is je ___? Appelstraat 12.",
@@ -2152,7 +2208,7 @@
     "Ik werken."
    ],
    "answer": 1,
-   "why": "The present covers I work and I am working.",
+   "why": "Ik werk = I work, I'm working.",
    "kind": "choose",
    "lesson": "a1-02-l2"
   },
@@ -2257,7 +2313,7 @@
    "alts": [
     "Hoe spel jij dat?"
    ],
-   "why": "Je loses the t.",
+   "why": "Hoe = how.",
    "kind": "type",
    "lesson": "a1-02-l1"
   },
@@ -2308,6 +2364,10 @@
   {
    "en": "How old are you? (to a friend)",
    "x": "Hoe oud ben je?",
+   "alts": [
+    "Hoe oud ben jij?"
+   ],
+   "why": "Hoe oud = how old.",
    "kind": "order",
    "lesson": "a1-02-l3"
   }

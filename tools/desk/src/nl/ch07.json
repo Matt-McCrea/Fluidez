@@ -14,7 +14,7 @@
    "id": "a1-07-l1",
    "title": "Straight on, then left",
    "canDo": "Ask the way and tell someone where to go.",
-   "intro": "You will ask the way and give directions. Dutch gives an order with the bare stem of the verb: nemen becomes neem and gaan becomes ga. With u you add t and say u. Small words such as maar, even and eens make an order friendly instead of sharp. You also learn left, right, straight on, and the first three ordinals for counting streets.",
+   "intro": "How to ask the way and tell someone where to go. The form for take, go and walk is the stem of the verb, the same as with ik: neem, ga, loop.",
    "words": [
     {
      "x": "rechtdoor",
@@ -76,11 +76,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "An order is the stem"
+     "text": "Telling someone what to do"
     },
     {
      "t": "p",
-     "html": "To tell someone what to do, use the bare stem, the same form as with ik. <i>Nemen</i> gives <b>neem</b>, <i>gaan</i> gives <b>ga</b>, <i>lopen</i> gives <b>loop</b>. The spelling rules from chapter 2 still apply, so the long vowel is doubled in a closed syllable. This form works for jij and for several people. With u, use the stem plus t, and say u."
+     "html": "To one friend or several people, use the <b>stem</b>. Politely, use <b>stem + t + u</b>. Verbs in two parts split: <i>oversteken</i> (to cross), <i>Steek hier over</i> (Cross here)."
     },
     {
      "t": "table",
@@ -117,16 +117,29 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not add jij: it is <i>Ga rechtdoor</i>, not <i>Ga jij rechtdoor</i>. A verb that splits puts its small part at the end, as in chapter 6: <i>steek hier over</i>, <i>loop door</i> (keep walking)."
+     "t": "p",
+     "html": "Add <b>even</b>, <b>eens</b> or <b>maar</b> to sound friendlier. English often has no word for them:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Wacht even.</b>: Wait a moment. Just <i>Wacht</i> sounds rude to a stranger.",
+      "<b>Kijk eens.</b>: Have a look.",
+      "<b>Ga maar rechtdoor.</b>: Just go straight on."
+     ]
     },
     {
      "t": "h",
-     "text": "Left, right and counting streets"
+     "text": "Left, right, first, second"
     },
     {
-     "t": "p",
-     "html": "<b>Links</b> and <b>rechts</b> say on which side something is. <b>Linksaf</b> and <b>rechtsaf</b> are the turns. Count streets with <b>eerste</b>, <b>tweede</b> and <b>derde</b> (first, second, third), placed before the noun."
+     "t": "list",
+     "items": [
+      "<b>links, rechts</b>: on the left, on the right",
+      "<b>linksaf, rechtsaf</b>: to the left, to the right, when you turn. <i>Ga linksaf</i>, Turn left.",
+      "<b>rechtdoor</b>: straight on",
+      "<b>eerste, tweede, derde</b>: first, second, third. They go before the noun: <i>de tweede straat</i>, the second street."
+     ]
     },
     {
      "t": "ex",
@@ -155,43 +168,6 @@
     },
     {
      "t": "h",
-     "text": "Friendly orders"
-    },
-    {
-     "t": "p",
-     "html": "A bare order can sound sharp, especially to someone you do not know. Dutch softens it with <b>maar</b>, <b>even</b> or <b>eens</b>. They do not translate word for word. They turn the order into a suggestion."
-    },
-    {
-     "t": "table",
-     "head": [
-      "Bare",
-      "Friendly",
-      "Feeling"
-     ],
-     "rows": [
-      [
-       "Wacht.",
-       "Wacht even.",
-       "wait a moment"
-      ],
-      [
-       "Kijk.",
-       "Kijk eens.",
-       "have a look"
-      ],
-      [
-       "Ga rechtdoor.",
-       "Ga maar rechtdoor.",
-       "just go straight on"
-      ]
-     ],
-     "targetCols": [
-      0,
-      1
-     ]
-    },
-    {
-     "t": "h",
      "text": "Asking the way"
     },
     {
@@ -202,17 +178,14 @@
       "<b>Is het ver?</b> Is it far?",
       "<b>Waar ga je naartoe?</b> Where are you going?"
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Links</b> is where something is, <b>linksaf</b> is the turn you make. People say <i>ga linksaf</i>. Lopen is the everyday word for walk. Directions are fine without a softener, but a bare <i>Wacht</i> or <i>Kijk</i> sounds rude to a stranger, so add even or eens."
     }
    ],
    "rules": [
-    "An order is the stem: neem, ga, loop. With u: stem + t + u.",
-    "A split verb splits: steek hier over.",
-    "Links and rechts are sides, linksaf and rechtsaf are turns.",
-    "Maar, even and eens soften an order."
+    "To a friend, the stem: Ga rechtdoor.",
+    "Politely, stem + t + u: Gaat u rechtdoor.",
+    "Cross here: Steek hier over.",
+    "on the left, turn left: links, linksaf",
+    "friendlier: Wacht even. Ga maar rechtdoor."
    ],
    "sets": [
     {
@@ -220,7 +193,7 @@
      "title": "Which order is right?",
      "items": [
       {
-       "q": "How do you tell a friend to take the bridge?",
+       "q": "\"Take the bridge\" (to a friend): which one?",
        "options": [
         "Neem de brug.",
         "Neemt de brug.",
@@ -228,10 +201,10 @@
         "Neemt je de brug."
        ],
        "answer": 0,
-       "why": "For jij the order is the bare stem: neem."
+       "why": "To a friend, the stem: neem."
       },
       {
-       "q": "You speak to a stranger. Which order is right?",
+       "q": "\"Go straight on\" (to a stranger): which one?",
        "options": [
         "Ga u rechtdoor.",
         "Gaan u rechtdoor.",
@@ -239,10 +212,10 @@
         "Gaat rechtdoor u."
        ],
        "answer": 2,
-       "why": "With u the stem takes a t and u follows the verb."
+       "why": "Stem + t + u."
       },
       {
-       "q": "Which tells a friend to turn left at the church?",
+       "q": "\"Turn left at the church\" (to a friend): which one?",
        "options": [
         "Ga bij de kerk rechtsaf.",
         "Ga bij de kerk linksaf.",
@@ -250,10 +223,10 @@
         "Ga bij de kerk links af."
        ],
        "answer": 1,
-       "why": "Linksaf is one word and means turn left."
+       "why": "Linksaf = to the left."
       },
       {
-       "q": "Tell a friend to cross here.",
+       "q": "\"Cross here\" (to a friend): which one?",
        "options": [
         "Oversteek hier.",
         "Steek over hier.",
@@ -261,10 +234,10 @@
         "Steek hier over."
        ],
        "answer": 3,
-       "why": "The small part over goes to the end."
+       "why": "Oversteken splits, and over goes last."
       },
       {
-       "q": "Which phrase means the third street?",
+       "q": "\"The third street\": which one?",
        "options": [
         "de drie straat",
         "de derde straten",
@@ -272,10 +245,10 @@
         "het derde straat"
        ],
        "answer": 2,
-       "why": "Derde comes before the noun and straat is a de word."
+       "why": "De straat, so de derde straat."
       },
       {
-       "q": "Which order sounds friendly, like just go straight on?",
+       "q": "\"Just go straight on\": which one?",
        "options": [
         "Ga ook rechtdoor.",
         "Ga maar rechtdoor.",
@@ -283,7 +256,7 @@
         "Ga erg rechtdoor."
        ],
        "answer": 1,
-       "why": "Maar softens an order into a suggestion."
+       "why": "Maar makes it friendlier."
       }
      ]
     },
@@ -298,7 +271,7 @@
         "Neem de eerste straat aan de rechterkant.",
         "Neemt u de eerste straat rechts."
        ],
-       "why": "Eerste goes before the noun."
+       "why": "Eerste = first."
       },
       {
        "en": "Go straight on.",
@@ -310,7 +283,7 @@
         "Loop rechtdoor.",
         "Loopt u rechtdoor."
        ],
-       "why": "The order is the bare stem."
+       "why": "Use the stem: ga."
       },
       {
        "en": "Cross the bridge. (to a stranger)",
@@ -319,17 +292,17 @@
         "Steekt u even de brug over.",
         "Gaat u de brug over."
        ],
-       "why": "With u: stem + t, then u, and the split part last."
+       "why": "Stem + t + u, and over goes last."
       },
       {
        "en": "Where is the church?",
        "x": "Waar is de kerk?",
-       "why": "Question word, verb, subject."
+       "why": "De kerk = the church."
       },
       {
        "en": "Is it far?",
        "x": "Is het ver?",
-       "why": "A yes or no question starts with the verb."
+       "why": "Ver = far."
       },
       {
        "en": "Turn right at the corner.",
@@ -343,7 +316,7 @@
         "Gaat u bij de hoek rechtsaf.",
         "Gaat u op de hoek rechtsaf."
        ],
-       "why": "Rechtsaf is the turn."
+       "why": "Rechtsaf = to the right."
       },
       {
        "en": "Walk to the square.",
@@ -353,7 +326,7 @@
         "Loop even naar het plein.",
         "Loopt u naar het plein."
        ],
-       "why": "Lopen gives loop."
+       "why": "The stem of lopen is loop."
       }
      ]
     },
@@ -365,43 +338,43 @@
        "q": "___ de tweede straat links.",
        "x": "Neem",
        "en": "Take the second street on the left.",
-       "why": "An order to a friend is the stem of nemen."
+       "why": "To a friend, the stem: neem."
       },
       {
        "q": "Waar ___ het station?",
        "x": "is",
        "en": "Where is the station?",
-       "why": "Het station is singular, so the verb is is."
+       "why": "Is = is."
       },
       {
        "q": "Gaat ___ rechtdoor.",
        "x": "u",
        "en": "Go straight on. (to a stranger)",
-       "why": "The polite order has stem + t, then u."
+       "why": "Politely, stem + t + u."
       },
       {
        "q": "Steek hier ___.",
        "x": "over",
        "en": "Cross here.",
-       "why": "Oversteken splits and over goes last."
+       "why": "Oversteken splits, and over goes last."
       },
       {
        "q": "Ga bij de kerk ___.",
        "x": "linksaf",
        "en": "Turn left at the church.",
-       "why": "Linksaf is the turn left."
+       "why": "Linksaf = to the left."
       },
       {
        "q": "Neem de ___ straat links.",
        "x": "eerste",
        "en": "Take the first street on the left.",
-       "why": "The ordinal for one is eerste."
+       "why": "Eerste = first."
       },
       {
        "q": "Het station is niet ___.",
        "x": "ver",
        "en": "The station is not far.",
-       "why": "Ver means far."
+       "why": "Ver = far."
       }
      ]
     }
@@ -411,7 +384,7 @@
    "id": "a1-07-l2",
    "title": "Can, must, may, want",
    "canDo": "Say what you can, must, may and want to do.",
-   "intro": "You will say what you can, must, may and want to do. These four verbs are called modal verbs. They sit in second place, and the verb that says what you do goes to the very end as a plain infinitive, with no word for to. You will use them to ask for help, say what you cannot do, and travel by train.",
+   "intro": "How to say what you can, must, may and want to do: kunnen, moeten, mogen or willen second, and an infinitive at the very end.",
    "words": [
     {
      "x": "kunnen",
@@ -469,11 +442,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Four verbs, one pattern"
+     "text": "kunnen, moeten, mogen, willen"
     },
     {
      "t": "p",
-     "html": "A modal verb takes second place and agrees with the subject. The second verb stays as an infinitive and goes to the very end of the sentence: <i>Ik moet morgen vroeg opstaan.</i> There is no word for <i>to</i>."
+     "html": "<b>subject + kan, moet, mag, wil + rest + infinitive</b>. There's no word for to: <i>Ik wil een kaartje kopen</i>, I want to buy a ticket."
     },
     {
      "t": "table",
@@ -529,16 +502,20 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Kunt and wilt lose the t before jij and je: <i>Kun je mij helpen?</i> but <i>Kunt u mij helpen?</i> The u form keeps the t, as in chapter 1."
+     "t": "p",
+     "html": "No t before <i>je</i>: <i>Kun je mij helpen?</i> (Can you help me?) With <i>u</i> it stays: <i>Kunt u mij helpen?</i>"
     },
     {
      "t": "h",
-     "text": "Where the rest of the sentence goes"
+     "text": "Word order"
     },
     {
-     "t": "p",
-     "html": "Time and place sit in the middle, <b>niet</b> sits just before the infinitive, and a verb that splits stays whole at the end."
+     "t": "list",
+     "items": [
+      "Time and place go in the middle.",
+      "<b>niet</b> goes just before the infinitive.",
+      "Verbs in two parts stay together at the end: <i>opstaan, opbellen</i>."
+     ]
     },
     {
      "t": "ex",
@@ -567,11 +544,11 @@
     },
     {
      "t": "h",
-     "text": "Must not, need not"
+     "text": "Must not, don't have to"
     },
     {
      "t": "p",
-     "html": "<b>Moeten</b> with niet is a warning. For not having to, use <b>hoeven</b>, which is the one verb here that takes <b>te</b> before the infinitive, and it is almost always used with niet."
+     "html": "Don't have to is <b>niet hoeven + te + infinitive</b>. Of these verbs only <i>hoeven</i> takes <i>te</i>: <i>ik hoef, hij hoeft</i>."
     },
     {
      "t": "table",
@@ -623,15 +600,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Never put the infinitive in the middle: <i>Ik kan spreken Nederlands</i> is the English order. Say <i>Ik kan Nederlands spreken</i>. And <i>Ik moet te gaan</i> is wrong: only hoeven takes te."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik kan spreken Nederlands</i> is wrong. Say <i>Ik kan Nederlands spreken</i>.",
+      "<i>Ik moet te gaan</i> is wrong. Say <i>Ik moet gaan</i>."
+     ]
     }
    ],
    "rules": [
-    "Modal in slot two, infinitive at the very end, no te.",
-    "Split verbs stay whole at the end: ik wil je opbellen.",
-    "Niet goes before the infinitive.",
-    "Hoeven takes te: je hoeft niet te wachten."
+    "can, must, may, want + infinitive at the end: Ik kan vandaag niet komen.",
+    "Verbs in two parts stay together: Ik wil je opbellen.",
+    "Kun je? but Kunt u?",
+    "don't have to: Je hoeft niet te wachten."
    ],
    "sets": [
     {
@@ -647,7 +631,7 @@
         "slaapt"
        ],
        "answer": 0,
-       "why": "After a modal the infinitive stands alone at the end.",
+       "why": "After kan the infinitive has no te.",
        "en": "I cannot sleep."
       },
       {
@@ -662,7 +646,7 @@
        "why": "The infinitive goes last and takes no te."
       },
       {
-       "q": "How do you say I do not have to wait?",
+       "q": "\"I don't have to wait\": which one?",
        "options": [
         "Ik hoef niet wachten.",
         "Ik hoef niet te wachten.",
@@ -670,7 +654,7 @@
         "Ik hoeft niet te wachten."
        ],
        "answer": 1,
-       "why": "Hoeven takes te, and the ik form has no t."
+       "why": "Ik hoef niet + te + infinitive."
       },
       {
        "q": "___ ik hier zitten?",
@@ -681,7 +665,7 @@
         "Wil"
        ],
        "answer": 0,
-       "why": "Mag ik is the way to ask permission.",
+       "why": "Mag ik = may I.",
        "en": "May I sit here?"
       },
       {
@@ -693,7 +677,7 @@
         "instappen"
        ],
        "answer": 2,
-       "why": "Overstappen means to change trains.",
+       "why": "Overstappen = to change trains.",
        "en": "Where do I have to change trains?"
       },
       {
@@ -719,7 +703,7 @@
        "alts": [
         "Vandaag kan ik niet komen."
        ],
-       "why": "Modal second, niet before the infinitive."
+       "why": "Niet goes before the infinitive."
       },
       {
        "en": "I have to get up early.",
@@ -727,7 +711,7 @@
        "alts": [
         "Ik moet vroeg op."
        ],
-       "why": "Opstaan stays whole after moeten."
+       "why": "Opstaan stays together after moeten."
       },
       {
        "en": "May I ask something?",
@@ -735,7 +719,7 @@
        "alts": [
         "Mag ik wat vragen?"
        ],
-       "why": "Mag ik opens a request."
+       "why": "Mag ik = may I."
       },
       {
        "en": "Can you help me? (to a stranger)",
@@ -743,7 +727,7 @@
        "alts": [
         "Kunt u me helpen?"
        ],
-       "why": "With u the verb keeps its t."
+       "why": "With u the t stays."
       },
       {
        "en": "I want to phone you. (to a friend)",
@@ -754,10 +738,10 @@
         "Ik wil je bellen.",
         "Ik wil jou bellen."
        ],
-       "why": "Opbellen stays whole."
+       "why": "Opbellen stays together."
       },
       {
-       "en": "You do not have to wait.",
+       "en": "You don't have to wait.",
        "x": "Je hoeft niet te wachten.",
        "alts": [
         "Jij hoeft niet te wachten.",
@@ -768,7 +752,7 @@
       {
        "en": "Where do I have to get off?",
        "x": "Waar moet ik uitstappen?",
-       "why": "Question word, modal, subject, infinitive last."
+       "why": "Uitstappen = to get off."
       }
      ]
     },
@@ -817,7 +801,7 @@
    "id": "a1-07-l3",
    "title": "Trains, and who you mean",
    "canDo": "Travel by train and refer to people and things with hem, haar, het and ze.",
-   "intro": "You will say how you travel and use the short words for him, her, it and them. Dutch picks the word for it by the noun: a de thing is hem, a het thing is het. You also learn the two Dutch verbs for know: kennen for people and places, weten for facts. Both are needed to follow the story of the swan.",
+   "intro": "How to say how you travel, the words for him, her, it and them, and the two verbs for to know: kennen and weten.",
    "words": [
     {
      "x": "de conducteur",
@@ -882,8 +866,12 @@
      "text": "Getting about"
     },
     {
-     "t": "p",
-     "html": "<b>Met</b> is the word for travelling by something: <i>met de trein</i>, <i>met de fiets</i>, <i>met de bus</i>. On foot is <b>te voet</b> or <b>lopend</b>. <b>Van</b> and <b>naar</b> give start and goal."
+     "t": "list",
+     "items": [
+      "<b>met</b>: by. <i>met de trein</i>, by train; <i>met de fiets</i>, by bike; <i>met de bus</i>, by bus",
+      "<b>te voet</b>, <b>lopend</b>: on foot",
+      "<b>van</b>: from; <b>naar</b>: to"
+     ]
     },
     {
      "t": "ex",
@@ -904,11 +892,11 @@
     },
     {
      "t": "h",
-     "text": "Who or what you mean"
+     "text": "Me, you, him, her"
     },
     {
      "t": "p",
-     "html": "After a verb, use the object form. Place it right after the verb and the subject, before <b>niet</b>."
+     "html": "These go after the verb and the subject, and before <b>niet</b>: <i>Ik zie hem niet</i>, I don't see him."
     },
     {
      "t": "table",
@@ -965,16 +953,20 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Use <b>mij</b> and <b>jou</b> when you stress them or after a preposition: <i>Het is voor mij.</i> (It is for me.)"
+     "t": "p",
+     "html": "Use <b>mij</b> and <b>jou</b> for stress and after a preposition: <i>Het is voor mij</i>, It's for me."
     },
     {
      "t": "h",
-     "text": "De things are hem, het things are het"
+     "text": "It and them"
     },
     {
-     "t": "p",
-     "html": "A de word is <b>hem</b> even when it is a thing, and a het word is <b>het</b>. Plural things are <b>ze</b>."
+     "t": "list",
+     "items": [
+      "de-word: <b>hem</b>",
+      "het-word: <b>het</b>",
+      "plural: <b>ze</b>"
+     ]
     },
     {
      "t": "ex",
@@ -999,7 +991,7 @@
     },
     {
      "t": "h",
-     "text": "Two verbs for know"
+     "text": "To know: kennen and weten"
     },
     {
      "t": "table",
@@ -1025,15 +1017,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Never say <i>ik weet hem</i> for a person: it is <i>ik ken hem</i>. And do not say <i>Ik zie niet hem</i>: the pronoun comes before niet, so <i>Ik zie hem niet</i>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik weet hem</i> is wrong. I know him is <i>ik ken hem</i>.",
+      "<i>Ik zie niet hem</i> is wrong. Say <i>Ik zie hem niet</i>."
+     ]
     }
    ],
    "rules": [
-    "Object forms: me, je, u, hem, haar, het, ons, jullie, ze.",
-    "De word: hem. Het word: het. Plural: ze.",
-    "The pronoun stands before niet: ik zie hem niet.",
-    "Kennen for people and places, weten for facts."
+    "me, you, him, her, us, them: me, je, u, hem, haar, ons, jullie, ze",
+    "it: hem for a de-word, het for a het-word",
+    "Before niet: Ik zie hem niet.",
+    "know a person or place, know a fact: kennen, weten",
+    "by train, on foot: met de trein, te voet"
    ],
    "sets": [
     {
@@ -1049,7 +1049,7 @@
         "ze"
        ],
        "answer": 2,
-       "why": "De sleutel is a de word, so it is hem."
+       "why": "De sleutel, so hem."
       },
       {
        "q": "Het kastje is mooi. Ik ken ___.",
@@ -1060,7 +1060,7 @@
         "ons"
        ],
        "answer": 0,
-       "why": "Het kastje is a het word."
+       "why": "Het kastje, so het."
       },
       {
        "q": "Waar zijn de kaartjes? Ik heb ___ niet.",
@@ -1071,7 +1071,7 @@
         "ze"
        ],
        "answer": 3,
-       "why": "Plural things are ze."
+       "why": "A plural, so ze."
       },
       {
        "q": "Ik ___ Zutphen niet.",
@@ -1082,7 +1082,7 @@
         "weten"
        ],
        "answer": 1,
-       "why": "Kennen is for places.",
+       "why": "For a place, kennen.",
        "en": "I do not know Zutphen."
       },
       {
@@ -1094,10 +1094,10 @@
         "Te"
        ],
        "answer": 0,
-       "why": "Met is the word for by with a vehicle."
+       "why": "Met de bus = by bus."
       },
       {
-       "q": "Dit is Hanneke. Ik ken ___ goed.",
+       "q": "Dit is Hanneke, mijn zus. Ik ken ___ goed.",
        "options": [
         "hem",
         "ze",
@@ -1105,7 +1105,7 @@
         "ons"
        ],
        "answer": 2,
-       "why": "Hanneke is a woman, so it is haar."
+       "why": "Haar = her."
       }
      ]
     },
@@ -1116,17 +1116,17 @@
       {
        "en": "I see him.",
        "x": "Ik zie hem.",
-       "why": "Hem is the object form of hij."
+       "why": "Hem = him."
       },
       {
        "en": "I know her.",
        "x": "Ik ken haar.",
-       "why": "People are known with kennen."
+       "why": "For a person, kennen."
       },
       {
        "en": "I do not know.",
        "x": "Ik weet het niet.",
-       "why": "Weet is the verb for facts.",
+       "why": "For a fact, weten.",
        "alts": [
         "Dat weet ik niet.",
         "Weet ik niet."
@@ -1139,12 +1139,12 @@
         "Ken jij Zutphen?",
         "Kent u Zutphen?"
        ],
-       "why": "Places go with kennen, and jij loses its t."
+       "why": "For a place, kennen. No t before je."
       },
       {
-       "en": "Where is my ticket? I do not see it.",
+       "en": "Where is my ticket? I don't see it.",
        "x": "Waar is mijn kaartje? Ik zie het niet.",
-       "why": "Het kaartje is a het word."
+       "why": "Het kaartje, so het."
       },
       {
        "en": "She walks to the station.",
@@ -1156,7 +1156,7 @@
         "Zij gaat lopend naar het station.",
         "Ze gaat lopend naar het station."
        ],
-       "why": "Te voet means on foot."
+       "why": "Te voet = on foot."
       },
       {
        "en": "The train leaves from platform two.",
@@ -1178,25 +1178,25 @@
        "q": "De sleutel? Ik heb ___ niet.",
        "x": "hem",
        "en": "The key? I do not have it.",
-       "why": "De sleutel is a de word."
+       "why": "De sleutel, so hem."
       },
       {
        "q": "Dit is Clare. Ken je ___?",
        "x": "haar",
        "en": "This is Clare. Do you know her?",
-       "why": "Haar is the object form for a woman."
+       "why": "Haar = her."
       },
       {
        "q": "Wij zijn nieuw hier. Kunt u ___ helpen?",
        "x": "ons",
        "en": "We are new here. Can you help us?",
-       "why": "Ons is the object form of wij."
+       "why": "Ons = us."
       },
       {
        "q": "Hanneke en Joost? Ik ken ___ goed.",
        "x": "ze",
        "en": "Hanneke and Joost? I know them well.",
-       "why": "Ze means them.",
+       "why": "Ze = them.",
        "alts": [
         "hen"
        ]
@@ -1205,13 +1205,13 @@
        "q": "Ik ___ het niet.",
        "x": "weet",
        "en": "I do not know. (a fact)",
-       "why": "A fact goes with weten."
+       "why": "For a fact, weten."
       },
       {
        "q": "De trein vertrekt ___ spoor drie.",
        "x": "van",
        "en": "The train leaves from platform three.",
-       "why": "Van gives the place you start from.",
+       "why": "Van = from.",
        "alts": [
         "vanaf"
        ]
@@ -1984,14 +1984,14 @@
    ]
   },
   {
-   "kind": "type",
-   "en": "You do not have to wait.",
+   "en": "You don't have to wait.",
    "x": "Je hoeft niet te wachten.",
    "alts": [
     "Jij hoeft niet te wachten.",
     "U hoeft niet te wachten."
    ],
    "why": "Hoeven takes te.",
+   "kind": "type",
    "lesson": "a1-07-l2"
   },
   {

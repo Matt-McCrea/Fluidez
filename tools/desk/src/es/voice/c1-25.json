@@ -1,0 +1,2747 @@
+{
+ "nt-cualidad-general-c1": {
+  "id": "nt-cualidad-general-c1",
+  "title": "Nature, appearance and composition",
+  "canDo": "say what something is like, what it looks like and what it is made of",
+  "intro": "Words for what something really is, how it looks, what it consists of and what is typical of it.",
+  "words": [
+   {
+    "x": "la naturaleza",
+    "en": "the nature"
+   },
+   {
+    "x": "la apariencia",
+    "en": "the appearance"
+   },
+   {
+    "x": "la composición",
+    "en": "the composition"
+   },
+   {
+    "x": "constar de",
+    "en": "to consist of"
+   },
+   {
+    "x": "presentar",
+    "en": "to display, to exhibit"
+   },
+   {
+    "x": "el rasgo",
+    "en": "the feature"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What it is"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la naturaleza</i>: nature, type. <i>Son de distinta naturaleza</i>, They are different in nature.",
+     "<i>la esencia, la sustancia, la identidad</i>: essence, substance, identity",
+     "<i>en esencia</i>: in essence, essentially. <i>Ambos proyectos son, en esencia, muy parecidos</i>, Both projects are, essentially, very similar.",
+     "<i>una variedad</i>: a variety. <i>Es una variedad muy escasa en Europa</i>, It's a very rare variety in Europe.",
+     "<i>el género</i>: kind, genre",
+     "<i>el rasgo</i>: feature",
+     "<i>el contenido, el fundamento</i>: content, basis (of an idea or argument)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How it looks"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la apariencia</i>: appearance",
+     "<i>tener pinta de</i>: to look like (informal). <i>Tiene pinta de artista</i>, He looks like an artist. <i>Tiene toda la pinta de ser un malentendido</i>, It really looks like a misunderstanding.",
+     "<i>presentar un aspecto</i> + adjective: to look (formal). <i>El lugar presentaba un aspecto extraño</i>, The place looked strange.",
+     "<i>presentar unas características</i>: to have certain features (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What it is made of"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la composición</i>: composition",
+     "<i>constar de</i>: to consist of (parts). <i>El examen consta de tres partes</i>, The exam consists of three parts.",
+     "<i>estar constituido por</i>: to be made up of (members, components). <i>El comité está constituido por siete miembros</i>, The committee is made up of seven members."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Typical of"
+   },
+   {
+    "t": "p",
+    "html": "<i>Propio de</i> means typical of. With <i>no</i>, it means that something isn't what you'd expect: <i>Esa actitud no es propia de alguien tan experimentado</i>, You wouldn't expect that attitude from someone so experienced."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Consiste de tres partes</i> is wrong. Use <i>constar de</i> or <i>consistir en</i>: <i>Consta de tres partes</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El curso consta de cuatro módulos.",
+      "en": "The course consists of four modules."
+     },
+     {
+      "x": "Su discurso tenía poco contenido y mucho estilo.",
+      "en": "His speech had little substance and a lot of style."
+     },
+     {
+      "x": "Esa reacción no es propia de ella.",
+      "en": "That reaction isn't like her."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "in essence: en esencia",
+   "to look like: tener pinta de",
+   "to consist of: constar de",
+   "to be made up of: estar constituido por",
+   "it isn't like her: no es propio de ella"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He looks like an artist\": which one?",
+      "options": [
+       "Consta de artista.",
+       "Tiene pinta de artista.",
+       "Es propio de artista."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The exam consists of three parts\": El examen ___ de tres partes.",
+      "options": [
+       "consta",
+       "presenta",
+       "tiene pinta"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ presentar la cédula en la ventanilla.",
+      "x": "Basta con",
+      "en": "All you need to do is show your ID at the counter."
+     },
+     {
+      "q": "No ___ querer, hay que presentar los papeles.",
+      "x": "basta con",
+      "en": "Wanting is not enough, you have to hand in the papers."
+     },
+     {
+      "q": "Estamos obligados a presentar las cuentas, y ___ una hoja clara.",
+      "x": "basta con",
+      "en": "We are obliged to submit the accounts, and one clear sheet is enough."
+     },
+     {
+      "q": "Estoy obligado a presentar la cédula, pero ___ una fotocopia.",
+      "x": "basta con",
+      "en": "I am obliged to show my ID, but a photocopy is enough. (a man speaking)"
+     }
+    ]
+   }
+  ],
+  "te": "Cualidad general en C1: naturaleza, apariencia y composición",
+  "_test": [
+   [
+    "\"El examen ___ de tres partes.\" ¿Qué verbo encaja?|consta|presenta|tiene pinta",
+    {
+     "q": "\"The exam consists of three parts\": El examen ___ de tres partes.",
+     "options": [
+      "consta",
+      "presenta",
+      "tiene pinta"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"En esencia\" introduce...|Una apariencia externa|Lo que algo es fundamentalmente|Una duda",
+    {
+     "q": "\"He looks like an artist\": which one?",
+     "options": [
+      "Consta de artista.",
+      "Tiene pinta de artista.",
+      "Es propio de artista."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-evaluacion-general-c1": {
+  "id": "nt-evaluacion-general-c1",
+  "title": "Evaluating: passable to catastrophic",
+  "canDo": "review something and say whether it was worth the price: sobresaliente, deja mucho que desear",
+  "intro": "Words for giving an opinion on how good something is, from excellent to terrible, and on whether it was worth the money.",
+  "words": [
+   {
+    "x": "pasable",
+    "en": "passable"
+   },
+   {
+    "x": "sobresaliente",
+    "en": "outstanding"
+   },
+   {
+    "x": "catastrófico",
+    "en": "catastrophic"
+   },
+   {
+    "x": "deficiente",
+    "en": "substandard"
+   },
+   {
+    "x": "la calificación",
+    "en": "the grade, the rating"
+   },
+   {
+    "x": "dejar mucho que desear",
+    "en": "to leave a lot to be desired"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Good"
+   },
+   {
+    "t": "p",
+    "html": "From acceptable to excellent:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pasable</i>: passable, barely acceptable",
+     "<i>satisfactorio</i>: satisfactory",
+     "<i>notable</i>: very good, remarkable",
+     "<i>sobresaliente</i>: outstanding. <i>El proyecto obtuvo una calificación sobresaliente</i>, The project received an outstanding grade.",
+     "<i>extraordinario, óptimo, insuperable</i>: extraordinary, ideal, unbeatable"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Also <i>admirable</i> (admirable), <i>recomendable</i> (recommended), <i>brillante</i> (brilliant)."
+   },
+   {
+    "t": "h",
+    "text": "Bad"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>deficiente</i>: poor",
+     "<i>dejar mucho que desear</i>: to leave a lot to be desired",
+     "<i>lamentable, penoso</i>: terrible, pitiful",
+     "<i>pésimo</i>: awful, very bad",
+     "<i>desastroso, catastrófico</i>: disastrous, catastrophic. <i>El resultado fue simplemente catastrófico</i>, The result was simply catastrophic."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Worth the price?"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estar regalado</i>: to be dirt cheap (informal, Colombia)",
+     "<i>un platal</i>: a fortune (informal, Colombia). <i>Me salió costando un platal</i>, It ended up costing me a fortune.",
+     "<i>No vale lo que cuesta.</i>: It isn't worth the price.",
+     "<i>a precio de costo</i>: at cost price (<i>a precio de coste</i> in Spain)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Evaluating"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la valoración, la evaluación, el juicio</i>: assessment, evaluation, judgement",
+     "<i>la apreciación</i>: opinion, assessment",
+     "<i>la calificación</i>: grade, rating. <i>poner una calificación</i>, to give a grade",
+     "<i>evaluar, calificar</i>: to evaluate, to grade. <i>calificar de</i>: to describe as",
+     "<i>someter a evaluación</i>: to submit for evaluation",
+     "<i>emitir un juicio, emitir un informe</i>: to give a verdict, to issue a report",
+     "<i>imparcial, parcial</i>: impartial, biased. <i>El informe fue evaluado imparcialmente por un comité externo</i>, The report was evaluated impartially by an external committee.",
+     "<i>favorable, desfavorable</i>: favourable, unfavourable",
+     "<i>justamente, injustamente, debidamente</i>: fairly, unfairly, properly",
+     "<i>resultar bien, mal, un desastre</i>: to turn out well, badly, a disaster"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Praising and rejecting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>elogiar, alabar</i>: to praise. <i>La crítica alabó su interpretación en la obra</i>, The critics praised his performance in the play.",
+     "<i>despreciar</i>: to despise, to look down on. <i>despreciar a una persona</i>",
+     "<i>rechazar</i>: to reject, to turn down. <i>Rechazaron la propuesta por falta de recursos</i>, They rejected the proposal due to lack of resources."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El jurado emitió un juicio unánime.",
+      "en": "The jury issued a unanimous verdict."
+     },
+     {
+      "x": "Su actuación fue calificada de brillante por la prensa.",
+      "en": "His performance was hailed as brilliant by the press."
+     },
+     {
+      "x": "El plan resultó un desastre desde el principio.",
+      "en": "The plan was a disaster from the start."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "passable / outstanding / unbeatable: pasable / sobresaliente / insuperable",
+   "poor / awful / catastrophic: deficiente / pésimo / catastrófico",
+   "to leave a lot to be desired: dejar mucho que desear",
+   "to praise: elogiar, alabar",
+   "to despise / to turn down: despreciar / rechazar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does he think of the screen?",
+      "options": [
+       "It's acceptable",
+       "It's excellent",
+       "It's poor"
+      ],
+      "answer": 1,
+      "x": "La pantalla es sobresaliente.",
+      "why": "Sobresaliente = outstanding."
+     },
+     {
+      "q": "What does she think of the repair service?",
+      "options": [
+       "It's good, but slow",
+       "It's excellent",
+       "It isn't good"
+      ],
+      "answer": 2,
+      "x": "El servicio técnico deja mucho que desear.",
+      "why": "Deja mucho que desear = it leaves a lot to be desired."
+     },
+     {
+      "q": "How much did he pay for the phone?",
+      "options": [
+       "Nothing",
+       "Half the price",
+       "The full price"
+      ],
+      "answer": 1,
+      "x": "Ese celular estaba regalado: lo compré a mitad de precio.",
+      "why": "Estaba regalado = it was dirt cheap. A mitad de precio = at half price."
+     },
+     {
+      "q": "Was it worth the money?",
+      "options": [
+       "Yes, it was",
+       "No, it wasn't",
+       "It was free"
+      ],
+      "answer": 1,
+      "x": "No vale lo que cuesta.",
+      "why": "No vale lo que cuesta = it isn't worth the price."
+     },
+     {
+      "q": "Was it expensive in the end?",
+      "options": [
+       "No, quite cheap",
+       "About as expected",
+       "Yes, very"
+      ],
+      "answer": 2,
+      "x": "Al final, me salió costando un platal.",
+      "why": "Me salió costando = it ended up costing me. Un platal = a fortune."
+     },
+     {
+      "q": "Is the shop making money on these?",
+      "options": [
+       "No, it isn't",
+       "Yes, a little",
+       "Yes, a lot"
+      ],
+      "answer": 0,
+      "x": "Venden los equipos a precio de costo para salir del inventario.",
+      "why": "A precio de costo = at cost price."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The screen is outstanding, but the battery is poor.",
+      "x": "La pantalla es sobresaliente, pero la batería es deficiente."
+     },
+     {
+      "en": "The service leaves a lot to be desired.",
+      "x": "El servicio deja mucho que desear."
+     },
+     {
+      "en": "It was dirt cheap.",
+      "x": "Estaba regalado.",
+      "alts": [
+       "Estaba [regalado|regalada]."
+      ]
+     },
+     {
+      "en": "It cost me a fortune.",
+      "x": "Me costó un platal.",
+      "alts": [
+       "Me costó un [platal|ojo de la cara|dineral]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The keyboard is passable, but the touchpad is of doubtful quality: it stops working every so often.",
+      "x": "El teclado es pasable, pero el touchpad es de calidad dudosa: deja de funcionar cada tanto.",
+      "alts": [
+       "El teclado es pasable, pero el touchpad es de calidad dudosa: deja de funcionar [cada tanto|a cada rato]."
+      ]
+     },
+     {
+      "en": "The technical support leaves a lot to be desired. They took a month to answer, and the answer was useless.",
+      "x": "El servicio técnico deja mucho que desear. Tardaron un mes en contestar, y la respuesta no sirvió para nada.",
+      "alts": [
+       "El servicio técnico deja mucho que desear. [Tardaron|Se demoraron] un mes en contestar, y la respuesta no sirvió para nada."
+      ]
+     },
+     {
+      "en": "At San Andresito I haggled for half an hour and they let me have it at cost price.",
+      "x": "En San Andresito regateé media hora y me lo dejaron a precio de costo."
+     },
+     {
+      "en": "Compared with the new model, it was dirt cheap: it cost less than half and came with a guarantee.",
+      "x": "Comparado con el modelo nuevo, estaba regalado: costaba menos de la mitad y traía garantía."
+     },
+     {
+      "en": "Overall, the result is disappointing. It isn't a disaster, but it isn't worth what it costs either.",
+      "x": "En general, el resultado es decepcionante. No es una catástrofe, pero tampoco vale lo que cuesta."
+     },
+     {
+      "en": "A new computer costs an arm and a leg, and in two years it's worth half.",
+      "x": "Un computador nuevo cuesta un ojo de la cara, y en dos años vale la mitad.",
+      "alts": [
+       "Un [computador|portátil] nuevo cuesta un ojo de la cara, y en dos años vale la mitad."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Review something you bought recently in three or four sentences: say how good two things about it are, and whether it was worth the price.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "sobresaliente",
+         "pasable",
+         "aceptable",
+         "notable",
+         "deficiente",
+         "lamentable",
+         "catastrófic",
+         "deja mucho que desear",
+         "calidad dudosa",
+         "insuperable"
+        ],
+        "label": "how good: sobresaliente, deficiente, deja mucho que desear"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "regalad",
+         "ganga",
+         "precio de costo",
+         "ojo de la cara",
+         "platal",
+         "vale lo que cuesta",
+         "valió la pena",
+         "vale la pena",
+         "calidad precio"
+        ],
+        "label": "the price: estaba regalado, no vale lo que cuesta"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "three sentences or more"
+       }
+      ],
+      "model": "Compré unos audífonos en una tienda del centro. El sonido es sobresaliente, pero el micrófono es deficiente: nadie me oye en las llamadas. Estaban casi regalados, así que, en general, valió la pena."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The service was bad and you want to say so politely. What do you say?",
+      "options": [
+       "El servicio es insuperable.",
+       "El servicio deja mucho que desear.",
+       "El servicio es notable."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"She turned down the job offer\": ___ la oferta de trabajo.",
+      "options": [
+       "Alabó",
+       "Despreció",
+       "Rechazó"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Evaluación general en C1: de \"pasable\" a \"catastrófico\"",
+  "_test": [
+   [
+    "How good is the screen?|Just about acceptable|Outstanding|Poor",
+    {
+     "q": "What does he think of the screen?",
+     "options": [
+      "It's acceptable",
+      "It's excellent",
+      "It's poor"
+     ],
+     "answer": 1,
+     "x": "La pantalla es sobresaliente.",
+     "why": "Sobresaliente = outstanding."
+    }
+   ],
+   [
+    "How good is the after-sales service?|Quite good, overall|Excellent and fast|Bad, but said politely",
+    {
+     "q": "What does she think of the repair service?",
+     "options": [
+      "It's good, but slow",
+      "It's excellent",
+      "It isn't good"
+     ],
+     "answer": 2,
+     "x": "El servicio técnico deja mucho que desear.",
+     "why": "Deja mucho que desear = it leaves a lot to be desired."
+    }
+   ],
+   [
+    "How cheap was it?|Given to him free|Dirt cheap|Far too dear",
+    {
+     "q": "How much did he pay for the phone?",
+     "options": [
+      "Nothing",
+      "Half the price",
+      "The full price"
+     ],
+     "answer": 1,
+     "x": "Ese celular estaba regalado: lo compré a mitad de precio.",
+     "why": "Estaba regalado = it was dirt cheap. A mitad de precio = at half price."
+    }
+   ],
+   [
+    "Was it worth the money?|Yes, absolutely, every peso|No, it's overpriced|It was free in the end",
+    {
+     "q": "Was it worth the money?",
+     "options": [
+      "Yes, it was",
+      "No, it wasn't",
+      "It was free"
+     ],
+     "answer": 1,
+     "x": "No vale lo que cuesta.",
+     "why": "No vale lo que cuesta = it isn't worth the price."
+    }
+   ],
+   [
+    "What happened to the total cost?|It came down a great deal|It stayed the same in the end|It ended up very high",
+    {
+     "q": "Was it expensive in the end?",
+     "options": [
+      "No, quite cheap",
+      "About as expected",
+      "Yes, very"
+     ],
+     "answer": 2,
+     "x": "Al final, me salió costando un platal.",
+     "why": "Me salió costando = it ended up costing me. Un platal = a fortune."
+    }
+   ],
+   [
+    "How does the shop sell its stock?|With no profit|At double the price|Only on credit",
+    {
+     "q": "Is the shop making money on these?",
+     "options": [
+      "No, it isn't",
+      "Yes, a little",
+      "Yes, a lot"
+     ],
+     "answer": 0,
+     "x": "Venden los equipos a precio de costo para salir del inventario.",
+     "why": "A precio de costo = at cost price."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Review something you bought recently in three or four sentences: say how good two things about it are, and whether it was worth the price.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "sobresaliente",
+        "pasable",
+        "aceptable",
+        "notable",
+        "deficiente",
+        "lamentable",
+        "catastrófic",
+        "deja mucho que desear",
+        "calidad dudosa",
+        "insuperable"
+       ],
+       "label": "how good: sobresaliente, deficiente, deja mucho que desear"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "regalad",
+        "ganga",
+        "precio de costo",
+        "ojo de la cara",
+        "platal",
+        "vale lo que cuesta",
+        "valió la pena",
+        "vale la pena",
+        "calidad precio"
+       ],
+       "label": "the price: estaba regalado, no vale lo que cuesta"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "three sentences or more"
+      }
+     ],
+     "model": "Compré unos audífonos en una tienda del centro. El sonido es sobresaliente, pero el micrófono es deficiente: nadie me oye en las llamadas. Estaban casi regalados, así que, en general, valió la pena."
+    }
+   ],
+   [
+    "¿Qué tipo de valoración es \"pasable\"?|La más alta posible|Apenas aceptable, el escalón más bajo de lo positivo|Negativa",
+    {
+     "q": "The service was bad and you want to say so politely. What do you say?",
+     "options": [
+      "El servicio es insuperable.",
+      "El servicio deja mucho que desear.",
+      "El servicio es notable."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"despreciar\" y \"rechazar\"?|Ninguna|Despreciar implica desdén; rechazar es simplemente no aceptar algo|Rechazar es más fuerte",
+    {
+     "q": "\"She turned down the job offer\": ___ la oferta de trabajo.",
+     "options": [
+      "Alabó",
+      "Despreció",
+      "Rechazó"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-valor-precio-c1": {
+  "id": "nt-valor-precio-c1",
+  "title": "Bargains, haggling and cost price",
+  "canDo": "talk about prices, bargains and what something is worth",
+  "intro": "Words for costs and fees, for cheap and expensive prices, and for haggling.",
+  "words": [
+   {
+    "x": "estar tirado de precio",
+    "en": "to be dirt cheap"
+   },
+   {
+    "x": "a precio de costo",
+    "en": "at cost price"
+   },
+   {
+    "x": "a precio de fábrica",
+    "en": "at factory price"
+   },
+   {
+    "x": "costar un ojo de la cara",
+    "en": "to cost an arm and a leg"
+   },
+   {
+    "x": "la ganga",
+    "en": "the bargain"
+   },
+   {
+    "x": "el desembolso",
+    "en": "the outlay"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Costs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el importe</i>: amount to pay",
+     "<i>el costo</i>: cost (<i>el coste</i> in Spain)",
+     "<i>la tarifa</i>: rate, fare (services)",
+     "<i>la tasa</i>: fee (official paperwork)",
+     "<i>el desembolso</i>: outlay",
+     "<i>el crédito</i>: credit, loan",
+     "<i>costear, cubrir los gastos</i>: to pay for, to cover the expenses",
+     "<i>calcular el total</i>: to work out the total"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cheap and expensive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una ganga</i>: a bargain",
+     "<i>una oportunidad</i>: a special offer",
+     "<i>asequible, inasequible</i>: affordable, out of reach",
+     "<i>económico, módico</i>: cheap, modest",
+     "<i>un precio simbólico</i>: a token price, almost nothing. <i>La entrada tiene un precio simbólico de mil pesos</i>, The ticket has a token price of a thousand pesos.",
+     "<i>estar regalado</i>: to be dirt cheap (informal, Colombia)",
+     "<i>estar tirado (de precio)</i>: the same in Spain. <i>Ese apartamento está tirado de precio para la zona en la que está</i>, That apartment is dirt cheap for the area it's in.",
+     "<i>a precio de costo</i>: at cost price",
+     "<i>a precio de fábrica</i>: at factory price. <i>Compraron los muebles a precio de fábrica</i>, They bought the furniture at factory price.",
+     "<i>costoso</i>: expensive, costly",
+     "<i>costar un ojo de la cara</i>: to cost an arm and a leg (informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What it is worth"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>valorado en</i>: valued at. <i>El retrato fue valorado en 5.000 dólares</i>, The portrait was valued at 5,000 dollars.",
+     "<i>ganar valor, perder valor</i>: to go up in value, to lose value",
+     "<i>un valor aproximado, exacto</i>: an approximate value, an exact value",
+     "<i>a la baja</i>: downwards, on the low side",
+     "<i>un valor incalculable, extraordinario</i>: an incalculable value, an extraordinary value",
+     "<i>un valor insignificante</i>: a negligible value"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Agreeing a price"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>regatear</i>: to haggle (in a market, with a private seller). <i>Intentó regatear el precio del carro de segunda mano</i>, He tried to haggle over the price of the used car.",
+     "<i>negociar un precio</i>: to negotiate a price (business)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El costo total del proyecto superó las previsiones.",
+      "en": "The total cost of the project exceeded projections."
+     },
+     {
+      "x": "La empresa cubrió los gastos del viaje.",
+      "en": "The company covered the trip expenses."
+     },
+     {
+      "x": "Encontró una verdadera ganga en el mercado de las pulgas.",
+      "en": "He found a real bargain at the flea market."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "amount / rate / official fee: el importe / la tarifa / la tasa",
+   "a bargain: una ganga",
+   "to be dirt cheap: estar regalado (Colombia), estar tirado (Spain)",
+   "at cost price: a precio de costo",
+   "to haggle / to negotiate: regatear / negociar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They sold it at cost price\": Lo vendieron a precio ___.",
+      "options": [
+       "de fábrica",
+       "simbólico",
+       "de costo"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"She haggled at the market\": which one?",
+      "options": [
+       "Regateó en el mercado.",
+       "Costeó en el mercado.",
+       "Cubrió los gastos en el mercado."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Valor y precio en C1: de \"estar tirado\" a \"precio de costo\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"precio simbólico\" y \"precio módico\"?|Ninguna|Simbólico es casi nulo/representativo; módico es bajo pero real|Módico es más caro",
+    {
+     "q": "\"They sold it at cost price\": Lo vendieron a precio ___.",
+     "options": [
+      "de fábrica",
+      "simbólico",
+      "de costo"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿En qué contexto es habitual \"regatear\"?|Negociaciones empresariales formales|Mercados o compras entre particulares|Trámites administrativos",
+    {
+     "q": "\"She haggled at the market\": which one?",
+     "options": [
+      "Regateó en el mercado.",
+      "Costeó en el mercado.",
+      "Cubrió los gastos en el mercado."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-exito-logro-c1": {
+  "id": "nt-exito-logro-c1",
+  "title": "Winning, booming and narrow victories",
+  "canDo": "talk about success, competition and failure: estar en pleno auge, ganar por un pelo",
+  "intro": "Words for winning and losing, for doing well over time and for getting through hard times.",
+  "words": [
+   {
+    "x": "estar en pleno auge",
+    "en": "to be booming"
+   },
+   {
+    "x": "ganar por los pelos",
+    "en": "to win by a whisker"
+   },
+   {
+    "x": "el logro",
+    "en": "the achievement"
+   },
+   {
+    "x": "fracasar",
+    "en": "to fail"
+   },
+   {
+    "x": "salir adelante",
+    "en": "to come through"
+   },
+   {
+    "x": "la carrera",
+    "en": "the career"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Success and failure"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un logro, una conquista</i>: an achievement",
+     "<i>lograr</i> + infinitive: to manage to",
+     "<i>un reto, una aspiración</i>: a challenge, an aspiration",
+     "<i>el reconocimiento, la reputación, el prestigio</i>: recognition, reputation, prestige. <i>Adquirió un gran prestigio en su campo</i>, He gained great prestige in his field.",
+     "<i>un fracaso, una derrota</i>: a failure, a defeat",
+     "<i>fracasar</i>: to fail",
+     "<i>la frustración</i>: frustration"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Competing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un competidor, un rival, un adversario</i>: a competitor, a rival, an opponent",
+     "<i>competir, concursar</i>: to compete, to enter a contest",
+     "<i>combatir, rendirse</i>: to fight, to give up",
+     "<i>empatar a cero</i>: to draw nil nil",
+     "<i>llevar ventaja, sacar ventaja</i>: to be ahead, to get ahead",
+     "<i>aspirar al premio, aspirar a más</i>: to aim for the prize, to aim higher",
+     "<i>invencible</i>: unbeatable"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Winning"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una victoria aplastante, abrumadora</i>: a crushing victory, an overwhelming victory. <i>Consiguió una victoria aplastante en las elecciones</i>, He won the elections by a landslide.",
+     "<i>un éxito rotundo, apoteósico</i>: a resounding success, a huge success",
+     "<i>triunfalmente, victoriosamente</i>: triumphantly, victoriously",
+     "<i>ganar por un pelo</i>: to win by a whisker (Latin America)",
+     "<i>ganar por los pelos</i>: the same in Spain. <i>El equipo local ganó por los pelos en el último minuto</i>, The home team won by the skin of their teeth in the last minute.",
+     "<i>pasar raspando</i>: to scrape through, to only just pass (informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Doing well"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estar en (pleno) auge</i>: to be booming, on the rise. <i>Su carrera está en pleno auge desde hace dos años</i>, His career has been on the rise for the past two years.",
+     "<i>prosperar, progresar</i>: to prosper, to make progress",
+     "<i>ascender de categoría</i>: to move up a category",
+     "<i>llegar a la cima, llegar a lo más alto</i>: to reach the top",
+     "<i>tener dominio de</i>: to have a good command of"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Getting through difficulties"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>salir adelante</i>: to come through, to get by",
+     "<i>superar las dificultades</i>: to overcome difficulties",
+     "<i>hacer frente a</i>: to face. <i>Supo hacer frente a todas las adversidades sin rendirse</i>, He managed to face every setback without giving up."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Tener razón</i> is to be right: <i>Tienes toda la razón</i>, You're completely right. In Spain people also say <i>llevar razón</i>."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Su mayor logro fue terminar la carrera siendo madre soltera.",
+      "en": "Her greatest achievement was finishing her degree as a single mother."
+     },
+     {
+      "x": "El equipo empató a uno en el último partido.",
+      "en": "The team drew one-all in the last match."
+     },
+     {
+      "x": "Tenía toda la razón sobre lo que iba a pasar.",
+      "en": "He was completely right about what was going to happen."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to come through: salir adelante",
+   "to be booming: estar en pleno auge",
+   "to win by a whisker: ganar por un pelo (Spain: por los pelos)",
+   "a crushing victory: una victoria aplastante",
+   "to face: hacer frente a"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What happened to the shop?",
+      "options": [
+       "It closed for good",
+       "It doubled its sales",
+       "It nearly closed, but survived"
+      ],
+      "answer": 2,
+      "x": "Casi quiebra, pero salió adelante.",
+      "why": "Salir adelante = to come through."
+     },
+     {
+      "q": "How is the business doing now?",
+      "options": [
+       "Booming",
+       "Struggling",
+       "Closed"
+      ],
+      "answer": 0,
+      "x": "Hoy está en pleno auge.",
+      "why": "Estar en pleno auge = to be booming."
+     },
+     {
+      "q": "Was it close?",
+      "options": [
+       "No, they won easily",
+       "We don't know",
+       "Yes, very close"
+      ],
+      "answer": 2,
+      "x": "Ganaron el concurso por un pelo.",
+      "why": "Por un pelo = by a whisker."
+     },
+     {
+      "q": "How did her cousin do on the course?",
+      "options": [
+       "He came top",
+       "He only just passed",
+       "He failed"
+      ],
+      "answer": 1,
+      "x": "Mi primo pasó raspando el curso de contabilidad.",
+      "why": "Pasar raspando = to scrape through."
+     },
+     {
+      "q": "Was it close?",
+      "options": [
+       "Yes, very close",
+       "No, they won easily",
+       "It was a draw"
+      ],
+      "answer": 1,
+      "x": "Fue una victoria aplastante: ganaron con el doble de votos.",
+      "why": "Una victoria aplastante = a crushing victory."
+     },
+     {
+      "q": "Do they have their own premises now?",
+      "options": [
+       "No, they gave up",
+       "Yes, they've always had them",
+       "Yes, after ten years"
+      ],
+      "answer": 2,
+      "x": "Después de diez años, lograron abrir su propio local.",
+      "why": "Lograr + infinitive = to manage to."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It came through. (a shop, after a hard year)",
+      "x": "Salió adelante."
+     },
+     {
+      "en": "The business is booming.",
+      "x": "El negocio está en pleno auge."
+     },
+     {
+      "en": "They won by a whisker.",
+      "x": "Ganaron por un pelo."
+     },
+     {
+      "en": "My cousin scraped through the exam.",
+      "x": "Mi primo pasó raspando el examen.",
+      "alts": [
+       "Mi primo pasó [raspando el examen|el examen raspando]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In 2010 they opened with four tables and a griddle, and nobody gave them a year.",
+      "x": "En 2010 abrieron con cuatro mesas y una plancha, y nadie les daba un año."
+     },
+     {
+      "en": "In the pandemic they almost went bust. They faced the crisis with deliveries, and they came through.",
+      "x": "En la pandemia casi quiebran. Le hicieron frente a la crisis con domicilios, y salieron adelante.",
+      "alts": [
+       "En la pandemia casi [quiebran|quebraron]. [Le hicieron frente|Hicieron frente] a la crisis con domicilios, y salieron adelante."
+      ]
+     },
+     {
+      "en": "The business is booming, and the paper called it one of the city's success stories.",
+      "x": "El negocio está en pleno auge, y el periódico lo llamó uno de los éxitos de la ciudad."
+     },
+     {
+      "en": "They won the year's contest by a whisker: one point ahead of a place that's fifty years old.",
+      "x": "Ganaron el concurso del año por un pelo: un punto por encima de un local con cincuenta años."
+     },
+     {
+      "en": "My cousin scraped through accounting. Even so, he's the one who keeps the books, and he never makes a mistake.",
+      "x": "Mi primo pasó raspando contabilidad. Aun así, es el que lleva las cuentas, y nunca se equivoca.",
+      "alts": [
+       "Mi primo pasó raspando contabilidad. Aun así, es [el que|quien] lleva las cuentas, y nunca se equivoca."
+      ]
+     },
+     {
+      "en": "Their greatest achievement isn't the prize: it's having managed to keep all their employees during the crisis.",
+      "x": "Su mayor logro no es el premio: es haber logrado mantener a todos sus empleados durante la crisis.",
+      "alts": [
+       "Su mayor logro no es el premio: es haber [logrado|conseguido] mantener a todos sus empleados durante la crisis."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a success, yours or someone else's: a hard time they came through, how well things are going, and something they only just achieved.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "salió adelante",
+         "salieron adelante",
+         "salimos adelante",
+         "hacer frente",
+         "hicieron frente",
+         "superó",
+         "superaron",
+         "superamos"
+        ],
+        "label": "the hard time: salió adelante"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en pleno auge",
+         "rotundo",
+         "aplastante",
+         "lo más alto",
+         "prosper",
+         "logro",
+         "logró",
+         "lograron"
+        ],
+        "label": "the success: en pleno auge, un logro"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "por un pelo",
+         "raspando",
+         "de milagro",
+         "justo a tiempo"
+        ],
+        "label": "only just: por un pelo, pasar raspando"
+       }
+      ],
+      "model": "Mi hermana montó una tienda de ropa en 2019 y casi la cierra en la pandemia. Salió adelante vendiendo por Instagram. Hoy la tienda está en pleno auge, y el mes pasado ganó un premio de emprendimiento por un pelo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We won by a whisker\": which one?",
+      "options": [
+       "Empatamos a uno.",
+       "Ganamos por un pelo.",
+       "Fue un éxito rotundo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The company is booming\": La empresa está en pleno ___.",
+      "options": [
+       "auge",
+       "reto",
+       "logro"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Éxito y logro en C1: de \"estar en pleno auge\" a \"ganar por los pelos\"",
+  "_test": [
+   [
+    "How did the shop do in the pandemic?|It shut down for good|It doubled its sales|It pulled through",
+    {
+     "q": "What happened to the shop?",
+     "options": [
+      "It closed for good",
+      "It doubled its sales",
+      "It nearly closed, but survived"
+     ],
+     "answer": 2,
+     "x": "Casi quiebra, pero salió adelante.",
+     "why": "Salir adelante = to come through."
+    }
+   ],
+   [
+    "How is the business doing now?|Booming|Struggling|Closed",
+    {
+     "q": "How is the business doing now?",
+     "options": [
+      "Booming",
+      "Struggling",
+      "Closed"
+     ],
+     "answer": 0,
+     "x": "Hoy está en pleno auge.",
+     "why": "Estar en pleno auge = to be booming."
+    }
+   ],
+   [
+    "How did they win?|By a mile|On a technicality|Only just",
+    {
+     "q": "Was it close?",
+     "options": [
+      "No, they won easily",
+      "We don't know",
+      "Yes, very close"
+     ],
+     "answer": 2,
+     "x": "Ganaron el concurso por un pelo.",
+     "why": "Por un pelo = by a whisker."
+    }
+   ],
+   [
+    "How did her cousin do on the course?|Top of the class|Only just passed|He failed it",
+    {
+     "q": "How did her cousin do on the course?",
+     "options": [
+      "He came top",
+      "He only just passed",
+      "He failed"
+     ],
+     "answer": 1,
+     "x": "Mi primo pasó raspando el curso de contabilidad.",
+     "why": "Pasar raspando = to scrape through."
+    }
+   ],
+   [
+    "What kind of win was it?|A narrow win|A crushing win|A disputed win",
+    {
+     "q": "Was it close?",
+     "options": [
+      "Yes, very close",
+      "No, they won easily",
+      "It was a draw"
+     ],
+     "answer": 1,
+     "x": "Fue una victoria aplastante: ganaron con el doble de votos.",
+     "why": "Una victoria aplastante = a crushing victory."
+    }
+   ],
+   [
+    "What does lograron add?|They tried, but failed in the end|Someone else did it for them|They managed it, with effort",
+    {
+     "q": "Do they have their own premises now?",
+     "options": [
+      "No, they gave up",
+      "Yes, they've always had them",
+      "Yes, after ten years"
+     ],
+     "answer": 2,
+     "x": "Después de diez años, lograron abrir su propio local.",
+     "why": "Lograr + infinitive = to manage to."
+    }
+   ],
+   [
+    "It came through.|Salió adelante.",
+    {
+     "en": "It came through. (a shop, after a hard year)",
+     "x": "Salió adelante."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a success, yours or someone else's: a hard time they came through, how well things are going, and something they only just achieved.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "salió adelante",
+        "salieron adelante",
+        "salimos adelante",
+        "hacer frente",
+        "hicieron frente",
+        "superó",
+        "superaron",
+        "superamos"
+       ],
+       "label": "the hard time: salió adelante"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en pleno auge",
+        "rotundo",
+        "aplastante",
+        "lo más alto",
+        "prosper",
+        "logro",
+        "logró",
+        "lograron"
+       ],
+       "label": "the success: en pleno auge, un logro"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "por un pelo",
+        "raspando",
+        "de milagro",
+        "justo a tiempo"
+       ],
+       "label": "only just: por un pelo, pasar raspando"
+      }
+     ],
+     "model": "Mi hermana montó una tienda de ropa en 2019 y casi la cierra en la pandemia. Salió adelante vendiendo por Instagram. Hoy la tienda está en pleno auge, y el mes pasado ganó un premio de emprendimiento por un pelo."
+    }
+   ],
+   [
+    "\"Ganó por los pelos.\" ¿Qué implica sobre el mérito de la victoria?|Que no cuenta como victoria real|Que el margen fue mínimo, pero la victoria es igual de válida|Que perdió",
+    {
+     "q": "\"We won by a whisker\": which one?",
+     "options": [
+      "Empatamos a uno.",
+      "Ganamos por un pelo.",
+      "Fue un éxito rotundo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"prosperar\" y \"ganar\"?|Ninguna|Prosperar describe un avance sostenido; ganar es un triunfo puntual|Ganar es siempre a largo plazo",
+    {
+     "q": "\"The company is booming\": La empresa está en pleno ___.",
+     "options": [
+      "auge",
+      "reto",
+      "logro"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-utilidad-uso-c1": {
+  "id": "nt-utilidad-uso-c1",
+  "title": "Making use of things, useless junk",
+  "canDo": "say that something is useful, useless or in the way: aprovechar, no servir para nada",
+  "intro": "Words for useful and useless things, and verbs for making good use of something or wasting it.",
+  "words": [
+   {
+    "x": "hacer uso de",
+    "en": "to make use of"
+   },
+   {
+    "x": "ser un trasto",
+    "en": "to be a useless piece of junk"
+   },
+   {
+    "x": "no servir para nada",
+    "en": "to be no use at all"
+   },
+   {
+    "x": "la aplicación",
+    "en": "the application, the use"
+   },
+   {
+    "x": "aprovechar",
+    "en": "to make the most of"
+   },
+   {
+    "x": "desechar",
+    "en": "to discard"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Useful"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>útil, la utilidad</i>: useful, usefulness",
+     "<i>valioso, válido</i>: valuable, valid",
+     "<i>conveniente, aprovechable</i>: advisable, usable",
+     "<i>vital, crucial</i>: vital, crucial",
+     "<i>eficaz</i>: effective (it works)",
+     "<i>eficiente</i>: efficient (without wasting time or money)",
+     "<i>hacer falta</i>: to be needed. <i>No nos hace falta</i>, We don't need it.",
+     "<i>servir de</i>: to serve as. <i>Me sirve de mesa</i>, I use it as a table.",
+     "<i>la función, la aplicación</i>: function, use. <i>Este manual tiene aplicaciones muy prácticas</i>, This manual has very practical applications.",
+     "<i>una herramienta, un utensilio, un instrumento</i>: a tool, a utensil, an instrument"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useless"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>inútil, la inutilidad</i>: useless, uselessness",
+     "<i>ineficaz, inservible</i>: ineffective, unusable",
+     "<i>innecesario, perjudicial</i>: unnecessary, harmful",
+     "<i>no servir para nada, no valer para nada</i>: to be no use at all. <i>Ese trasto ya no sirve para nada, tíralo</i>, That piece of junk is no use any more, throw it out.",
+     "<i>un trasto, un cacharro</i>: a piece of junk",
+     "<i>los chécheres</i>: odds and ends (Colombia)",
+     "<i>ser un estorbo, una molestia</i>: to be in the way, to be a nuisance",
+     "<i>inútilmente</i>: in vain"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Using"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>hacer uso de, servirse de</i>: to make use of",
+     "<i>aprovechar</i>: to make the most of, to make good use of",
+     "<i>sacar provecho de, obtener beneficio de</i>: to benefit from",
+     "<i>recurrir a</i>: to turn to. <i>recurrir al diccionario</i>, to turn to the dictionary",
+     "<i>disponer de</i>: to have available",
+     "<i>aplicar las medidas</i>: to apply the measures",
+     "<i>poner en práctica, llevar a la práctica</i>: to put into practice",
+     "<i>poner a disposición de</i>: to make available to. <i>La empresa puso a disposición de todos el nuevo software</i>, The company made the new software available to everyone.",
+     "<i>rendir</i>: to perform. <i>El motor rinde al máximo en condiciones óptimas</i>, The engine performs at its best under optimal conditions."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Wasting or doing without"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>malgastar</i>: to waste (money, time)",
+     "<i>desaprovechar</i>: to waste (a chance). <i>Desaprovecharon una oportunidad única</i>, They wasted a unique opportunity.",
+     "<i>abusar de</i>: to overuse. <i>abusar de los recursos</i>, to overuse resources",
+     "<i>explotar</i>: to exploit",
+     "<i>desechar, botar</i>: to discard, to throw away (<i>botar</i> is everyday in Colombia; Spain says <i>tirar</i>)",
+     "<i>prescindir de</i>: to do without",
+     "<i>despreciar una oferta</i>: to turn up your nose at an offer"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Recurrió a un especialista para resolver el problema.",
+      "en": "He turned to a specialist to solve the problem."
+     },
+     {
+      "x": "Prescindieron del carro y usan solo transporte público.",
+      "en": "They gave up the car and use only public transportation."
+     },
+     {
+      "x": "Esa vieja aspiradora ya solo es un estorbo.",
+      "en": "That old vacuum cleaner is just a nuisance now."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to make the most of: aprovechar",
+   "to be no use at all: no servir para nada",
+   "to serve as: servir de",
+   "to be needed: hacer falta",
+   "effective / efficient: eficaz / eficiente"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does she like the blender?",
+      "options": [
+       "Yes, it still works well",
+       "No, it's useless",
+       "She hasn't used it yet"
+      ],
+      "answer": 1,
+      "x": "Esa licuadora no sirve para nada: es un cacharro.",
+      "why": "No sirve para nada = it's no use at all. Un cacharro = a piece of junk."
+     },
+     {
+      "q": "What is in the drawer?",
+      "options": [
+       "Old jewellery",
+       "Odds and ends",
+       "Important papers"
+      ],
+      "answer": 1,
+      "x": "El cajón de abajo está lleno de chécheres.",
+      "why": "Chécheres = odds and ends."
+     },
+     {
+      "q": "What does she use the old cabinet as?",
+      "options": [
+       "A desk",
+       "A wardrobe",
+       "A bedside table"
+      ],
+      "answer": 2,
+      "x": "Ese mueble viejo me sirve de mesa de noche.",
+      "why": "Me sirve de = I use it as."
+     },
+     {
+      "q": "What are they going to do with the boxes?",
+      "options": [
+       "Throw them away",
+       "Give them away",
+       "Use them for the move"
+      ],
+      "answer": 2,
+      "x": "Las cajas del supermercado las podemos aprovechar para el trasteo.",
+      "why": "Aprovechar = to make good use of. El trasteo = the move."
+     },
+     {
+      "q": "Do they need the second sofa?",
+      "options": [
+       "Yes, very much",
+       "No, it's in the way",
+       "Only for guests"
+      ],
+      "answer": 1,
+      "x": "Ese sofá no nos hace falta; es más un estorbo que otra cosa.",
+      "why": "No nos hace falta = we don't need it. Un estorbo = something in the way."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "That blender is no use at all.",
+      "x": "Esa licuadora no sirve para nada."
+     },
+     {
+      "en": "The drawer is full of odds and ends.",
+      "x": "El cajón está lleno de chécheres.",
+      "alts": [
+       "El cajón está lleno de [chécheres|cachivaches]."
+      ]
+     },
+     {
+      "en": "We can use this box for the move.",
+      "x": "Podemos aprovechar esta caja para el trasteo.",
+      "alts": [
+       "[Podemos aprovechar esta caja|Esta caja la podemos aprovechar] para el trasteo."
+      ]
+     },
+     {
+      "en": "We don't need it.",
+      "x": "No nos hace falta."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We've had that exercise bike for six years, and it has only served as a clothes rack.",
+      "x": "Llevamos seis años con esa bicicleta estática, y solo ha servido de perchero."
+     },
+     {
+      "en": "Let's throw out what doesn't work. What works but we don't use, we'll give to the doorman.",
+      "x": "Botemos lo que no sirve. Lo que sirve pero no usamos, se lo regalamos al portero."
+     },
+     {
+      "en": "This old pot is no good for cooking any more, but it can serve as a plant pot.",
+      "x": "Esta olla vieja ya no sirve para cocinar, pero puede servir de matera."
+     },
+     {
+      "en": "My mother never throws anything away. She says everything can be put to use sooner or later.",
+      "x": "Mi mamá nunca bota nada. Dice que a todo se le puede sacar provecho tarde o temprano.",
+      "alts": [
+       "Mi mamá nunca bota nada. Dice que [a todo se le puede sacar provecho|todo se puede aprovechar] tarde o temprano."
+      ]
+     },
+     {
+      "en": "It's a shame to waste so much space on things we don't need.",
+      "x": "Es una lástima desperdiciar tanto espacio en cosas que no nos hacen falta.",
+      "alts": [
+       "Es una [lástima|pena] desperdiciar tanto espacio en cosas que no nos hacen falta."
+      ]
+     },
+     {
+      "en": "Residents are asked to make proper use of the rubbish bins.",
+      "x": "Se solicita a los residentes hacer buen uso de las canecas de basura."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You are clearing out a room. Write three or four sentences: something that is no use, something you use as something else, and what you'll do with the rest.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "no sirve para nada",
+         "no sirven para nada",
+         "cacharro",
+         "chécheres",
+         "estorbo",
+         "no nos hace falta",
+         "no me hace falta"
+        ],
+        "label": "what's no use: no sirve para nada, un cacharro"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(sirve|sirven|sirvió|servir) de\\b",
+        "label": "what it is used as: me sirve de..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "aprovech",
+         "provecho",
+         "botar",
+         "boto",
+         "botamos",
+         "regal",
+         "vend",
+         "desech",
+         "darle uso"
+        ],
+        "label": "the rest: aprovechar, botar, regalar"
+       }
+      ],
+      "model": "En el cuarto de atrás hay un televisor viejo que no sirve para nada. Una caja de vinos me sirve de mesa para la planta. Lo demás lo vamos a regalar, y las cajas las aprovechamos para el trasteo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They wasted a great opportunity\": ___ una gran oportunidad.",
+      "options": [
+       "Aprovecharon",
+       "Desaprovecharon",
+       "Recurrieron"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend offers you an old sofa and you don't need it. What do you say?",
+      "options": [
+       "Gracias, pero no me hace falta.",
+       "Gracias, pero no me sirve de sofá.",
+       "Gracias, pero soy un estorbo."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Utilidad y uso en C1: de \"hacer uso de\" a \"ser un trasto\"",
+  "_test": [
+   [
+    "Is the blender any good?|It works fine, still|It's useless junk|It's brand new, unused",
+    {
+     "q": "Does she like the blender?",
+     "options": [
+      "Yes, it still works well",
+      "No, it's useless",
+      "She hasn't used it yet"
+     ],
+     "answer": 1,
+     "x": "Esa licuadora no sirve para nada: es un cacharro.",
+     "why": "No sirve para nada = it's no use at all. Un cacharro = a piece of junk."
+    }
+   ],
+   [
+    "What is in the drawer?|Old jewellery of value|Odds and ends|Papers",
+    {
+     "q": "What is in the drawer?",
+     "options": [
+      "Old jewellery",
+      "Odds and ends",
+      "Important papers"
+     ],
+     "answer": 1,
+     "x": "El cajón de abajo está lleno de chécheres.",
+     "why": "Chécheres = odds and ends."
+    }
+   ],
+   [
+    "What does the cabinet do?|It is waiting to be sold|It is broken beyond repair|Acts as a bedside table",
+    {
+     "q": "What does she use the old cabinet as?",
+     "options": [
+      "A desk",
+      "A wardrobe",
+      "A bedside table"
+     ],
+     "answer": 2,
+     "x": "Ese mueble viejo me sirve de mesa de noche.",
+     "why": "Me sirve de = I use it as."
+    }
+   ],
+   [
+    "What will they do with the boxes?|Throw them all away|Sell them on to a neighbour|Make use of them",
+    {
+     "q": "What are they going to do with the boxes?",
+     "options": [
+      "Throw them away",
+      "Give them away",
+      "Use them for the move"
+     ],
+     "answer": 2,
+     "x": "Las cajas del supermercado las podemos aprovechar para el trasteo.",
+     "why": "Aprovechar = to make good use of. El trasteo = the move."
+    }
+   ],
+   [
+    "Do they need the second sofa?|Yes, very badly|No, it's in the way|Only when guests come",
+    {
+     "q": "Do they need the second sofa?",
+     "options": [
+      "Yes, very much",
+      "No, it's in the way",
+      "Only for guests"
+     ],
+     "answer": 1,
+     "x": "Ese sofá no nos hace falta; es más un estorbo que otra cosa.",
+     "why": "No nos hace falta = we don't need it. Un estorbo = something in the way."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You are clearing out a room. Write three or four sentences: something that is no use, something you use as something else, and what you'll do with the rest.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "no sirve para nada",
+        "no sirven para nada",
+        "cacharro",
+        "chécheres",
+        "estorbo",
+        "no nos hace falta",
+        "no me hace falta"
+       ],
+       "label": "what's no use: no sirve para nada, un cacharro"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(sirve|sirven|sirvió|servir) de\\b",
+       "label": "what it is used as: me sirve de..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "aprovech",
+        "provecho",
+        "botar",
+        "boto",
+        "botamos",
+        "regal",
+        "vend",
+        "desech",
+        "darle uso"
+       ],
+       "label": "the rest: aprovechar, botar, regalar"
+      }
+     ],
+     "model": "En el cuarto de atrás hay un televisor viejo que no sirve para nada. Una caja de vinos me sirve de mesa para la planta. Lo demás lo vamos a regalar, y las cajas las aprovechamos para el trasteo."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"eficaz\" y \"eficiente\"?|Ninguna|Eficaz logra el objetivo; eficiente lo logra con menos recursos|Eficiente es menos técnico",
+    {
+     "q": "\"They wasted a great opportunity\": ___ una gran oportunidad.",
+     "options": [
+      "Aprovecharon",
+      "Desaprovecharon",
+      "Recurrieron"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"desaprovechar\" y \"malgastar\"?|Ninguna|Desaprovechar es no sacar provecho de una oportunidad; malgastar es desperdiciar algo que ya se tenía|Malgastar es positivo",
+    {
+     "q": "Your friend offers you an old sofa and you don't need it. What do you say?",
+     "options": [
+      "Gracias, pero no me hace falta.",
+      "Gracias, pero no me sirve de sofá.",
+      "Gracias, pero soy un estorbo."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-capacidad-competencia-c1": {
+  "id": "nt-capacidad-competencia-c1",
+  "title": "Talented or clumsy: ability words",
+  "canDo": "say what people are good and bad at: estar capacitado para, ser un duro",
+  "intro": "Formal and informal ways of saying that someone is good or bad at something. In a job interview, use the formal ones.",
+  "words": [
+   {
+    "x": "ser un hacha",
+    "en": "to be a whiz"
+   },
+   {
+    "x": "ser un manazas",
+    "en": "to be all thumbs (Spain)"
+   },
+   {
+    "x": "ser un manitas",
+    "en": "to be handy (Spain)"
+   },
+   {
+    "x": "ser competente",
+    "en": "to be competent"
+   },
+   {
+    "x": "estar capacitado para",
+    "en": "to be qualified to"
+   },
+   {
+    "x": "gestionar",
+    "en": "to manage"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Formal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ser competente</i>: to be competent",
+     "<i>estar capacitado para</i>: to be qualified to. <i>El curso lo capacitó para trabajar en el extranjero</i>, The course qualified him to work abroad.",
+     "<i>formado, instruido</i>: trained, educated",
+     "<i>entrenado</i>: trained (through practice)",
+     "<i>dotado, superdotado</i>: gifted, exceptionally gifted",
+     "<i>eficaz, la eficacia</i>: effective, effectiveness",
+     "<i>la aptitud, el talento</i>: aptitude, talent",
+     "<i>la vocación</i>: calling",
+     "<i>formarse, instruirse</i>: to train, to learn",
+     "<i>ser la persona indicada para</i>: to be the right person for",
+     "<i>tener facilidad para</i>: to have a gift for, to pick up easily"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Good at it, informal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>se me facilita</i>: it comes easily to me (Colombia). <i>Se me facilitan los idiomas</i>, Languages come easily to me.",
+     "<i>ser un duro para, ser una dura para</i>: to be brilliant at (Colombia)",
+     "<i>ser todero</i>: to be able to do a bit of everything (Colombia)",
+     "<i>no hay quien le gane</i>: nobody can beat him or her",
+     "<i>ser un hacha, un fiera, una máquina</i>: to be brilliant at (mainly Spain). <i>Es un hacha en matemáticas</i>, He's brilliant at maths.",
+     "<i>ser un manitas</i>: to be handy (Spain). <i>Es un manitas, arregla cualquier cosa en casa</i>, He's very handy, he can fix anything at home.",
+     "<i>tener buena mano para</i>: to have a knack for. <i>Tiene buena mano para la repostería</i>, She has a knack for baking.",
+     "<i>tener buen oído</i>: to have a good ear"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Bad at it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ser malo para, ser mala para</i>: to be bad at",
+     "<i>torpe</i>: clumsy",
+     "<i>tener manos de mantequilla</i>: to have butterfingers",
+     "<i>ser un manazas</i>: to be all thumbs (Spain). <i>Es un manazas, siempre rompe algo</i>, He's all thumbs, he always breaks something.",
+     "<i>tener mal oído</i>: to have a bad ear"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Easy and difficult"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>fácil de</i> + infinitive: easy to. <i>Es fácil de entender</i>, It's easy to understand.",
+     "<i>difícil de</i> + infinitive: hard to",
+     "<i>agilizar</i>: to speed up",
+     "<i>gestionar</i>: to manage"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Un manitas</i> and <i>un manazas</i> are opposites: good with your hands, and all thumbs."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tiene verdadera vocación por la enseñanza.",
+      "en": "She has a real calling for teaching."
+     },
+     {
+      "x": "Es la persona indicada para liderar el proyecto.",
+      "en": "He is the right person to lead the project."
+     },
+     {
+      "x": "Está muy bien entrenado para este tipo de pruebas.",
+      "en": "He is very well trained for this kind of test."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to be qualified to: estar capacitado para",
+   "it comes easily to me: se me facilita",
+   "to be brilliant at: ser un duro para (Colombia), ser un hacha (Spain)",
+   "nobody can beat him: no hay quien le gane",
+   "to be bad at: ser malo para"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does she find English easy?",
+      "options": [
+       "Yes, she does",
+       "No, it's hard for her",
+       "She hasn't started yet"
+      ],
+      "answer": 0,
+      "x": "A mí se me facilita el inglés.",
+      "why": "Se me facilita = it comes easily to me."
+     },
+     {
+      "q": "Was her old boss good at negotiating?",
+      "options": [
+       "No, not really",
+       "Yes, the best",
+       "Yes, but too aggressive"
+      ],
+      "answer": 1,
+      "x": "Era un duro para las negociaciones: no había quien le ganara.",
+      "why": "Ser un duro = to be brilliant at something. No había quien le ganara = nobody could beat him."
+     },
+     {
+      "q": "What is her uncle like?",
+      "options": [
+       "He doesn't help at home",
+       "He only fixes cars",
+       "He can fix anything"
+      ],
+      "answer": 2,
+      "x": "Mi tío es todero: arregla todo lo que se daña en la casa.",
+      "why": "Todero = someone who can do a bit of everything."
+     },
+     {
+      "q": "Why shouldn't he carry the dishes?",
+      "options": [
+       "They're dirty",
+       "They're too heavy",
+       "He'll drop them"
+      ],
+      "answer": 2,
+      "x": "No lo dejes cargar la vajilla: tiene manos de mantequilla.",
+      "why": "Tener manos de mantequilla = to have butterfingers."
+     },
+     {
+      "q": "Is the paperwork faster now?",
+      "options": [
+       "Yes, it is",
+       "No, it's slower",
+       "It's the same"
+      ],
+      "answer": 0,
+      "x": "El sistema nuevo agiliza los trámites: ahora tardan un día.",
+      "why": "Agilizar = to speed up."
+     },
+     {
+      "q": "What is hard about the manual?",
+      "options": [
+       "Finding a copy",
+       "Doing what it says",
+       "Understanding it"
+      ],
+      "answer": 1,
+      "x": "El manual es fácil de entender, pero difícil de aplicar.",
+      "why": "Fácil de entender = easy to understand. Difícil de aplicar = hard to apply."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Numbers come easily to me.",
+      "x": "Se me facilitan los números.",
+      "alts": [
+       "(A mí) se me facilitan los números.",
+       "Se me dan bien los números."
+      ]
+     },
+     {
+      "en": "I'm qualified to coordinate teams. (a woman speaking)",
+      "x": "Estoy capacitada para coordinar equipos."
+     },
+     {
+      "en": "He's brilliant at negotiating. (Colombia)",
+      "x": "Es un duro para negociar.",
+      "alts": [
+       "Es un duro [para negociar|para las negociaciones]."
+      ]
+     },
+     {
+      "en": "Nobody can beat her.",
+      "x": "No hay quien le gane."
+     },
+     {
+      "en": "It's easy to understand.",
+      "x": "Es fácil de entender."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I trained as a social worker, and for five years I coordinated teams in three regions. (a woman speaking)",
+      "x": "Me formé como trabajadora social, y durante cinco años coordiné equipos en tres regiones."
+     },
+     {
+      "en": "Numbers come easily to me. Drawing, on the other hand, I'm terrible at: I can't even draw a straight line.",
+      "x": "Se me facilitan los números. Para dibujar, en cambio, soy malísima: no hago ni una línea recta.",
+      "alts": [
+       "Se me facilitan los números. Para dibujar, en cambio, soy [malísima|malísimo]: no hago ni una línea recta."
+      ]
+     },
+     {
+      "en": "My old boss was an ace at negotiating; nobody in the sector could beat him.",
+      "x": "Mi jefe anterior era un duro para negociar; no había quien le ganara en el sector.",
+      "alts": [
+       "[Mi jefe anterior|Mi antiguo jefe] era un duro para negociar; no había quien le ganara en el sector."
+      ]
+     },
+     {
+      "en": "My uncle is a jack of all trades, but in the kitchen he's all butterfingers.",
+      "x": "Mi tío es todero, pero en la cocina tiene manos de mantequilla."
+     },
+     {
+      "en": "The new platform speeds up the paperwork. Even so, it is hard to explain to older people.",
+      "x": "La nueva plataforma agiliza los trámites. Aun así, es difícil de explicar a las personas mayores.",
+      "alts": [
+       "La nueva plataforma agiliza los trámites. Aun así, es difícil de explicar a las personas mayores.",
+       "La nueva plataforma agiliza los trámites. Aun así, es difícil explicársela a las personas mayores."
+      ]
+     },
+     {
+      "en": "She has a real gift with people: within a week she had the whole team on her side.",
+      "x": "Tiene muy buena mano para la gente: en una semana tenía a todo el equipo de su lado."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two or three lines about your skills: one the way you'd say it in an interview, one the way you'd say it to a Colombian friend, and something you're bad at.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "capacitad",
+         "competente",
+         "tengo facilidad",
+         "tengo buena mano",
+         "experiencia en"
+        ],
+        "label": "in the interview: estoy capacitado para, tengo facilidad para"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se me facilita",
+         "se me facilitan",
+         "un duro",
+         "una dura",
+         "berrac",
+         "todero",
+         "no hay quien me gane"
+        ],
+        "label": "to a friend: se me facilita, soy un duro"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "soy malo para",
+         "soy mala para",
+         "malísim",
+         "torpe",
+         "manos de mantequilla",
+         "no se me da",
+         "no se me facilita"
+        ],
+        "label": "what you're bad at: soy malo para, manos de mantequilla"
+       }
+      ],
+      "model": "En la entrevista: estoy capacitado para manejar presupuestos y tengo facilidad para el inglés. Con mi amigo: se me facilitan los números, pero para cocinar soy malísimo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're in a job interview. What do you say?",
+      "options": [
+       "Soy un duro para los equipos.",
+       "Estoy capacitado para coordinar equipos.",
+       "No hay quien me gane coordinando equipos."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend drops everything. What do you say about him?",
+      "options": [
+       "Es un manitas.",
+       "Es todero.",
+       "Tiene manos de mantequilla."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Capacidad y competencia en C1: ser \"un hacha\" o \"un manazas\"",
+  "_test": [
+   [
+    "What is she saying?|English comes easily to her|She is learning English now|She finds English hard",
+    {
+     "q": "Does she find English easy?",
+     "options": [
+      "Yes, she does",
+      "No, it's hard for her",
+      "She hasn't started yet"
+     ],
+     "answer": 0,
+     "x": "A mí se me facilita el inglés.",
+     "why": "Se me facilita = it comes easily to me."
+    }
+   ],
+   [
+    "How good was her old boss at negotiating?|Rather weak at it|Simply unbeatable|Too aggressive by far",
+    {
+     "q": "Was her old boss good at negotiating?",
+     "options": [
+      "No, not really",
+      "Yes, the best",
+      "Yes, but too aggressive"
+     ],
+     "answer": 1,
+     "x": "Era un duro para las negociaciones: no había quien le ganara.",
+     "why": "Ser un duro = to be brilliant at something. No había quien le ganara = nobody could beat him."
+    }
+   ],
+   [
+    "What is her uncle like?|Lazy about the house|Expert in just one trade|Good at fixing anything at all",
+    {
+     "q": "What is her uncle like?",
+     "options": [
+      "He doesn't help at home",
+      "He only fixes cars",
+      "He can fix anything"
+     ],
+     "answer": 2,
+     "x": "Mi tío es todero: arregla todo lo que se daña en la casa.",
+     "why": "Todero = someone who can do a bit of everything."
+    }
+   ],
+   [
+    "What happens when he carries plates?|He polishes them|He carries ten at once|He drops them",
+    {
+     "q": "Why shouldn't he carry the dishes?",
+     "options": [
+      "They're dirty",
+      "They're too heavy",
+      "He'll drop them"
+     ],
+     "answer": 2,
+     "x": "No lo dejes cargar la vajilla: tiene manos de mantequilla.",
+     "why": "Tener manos de mantequilla = to have butterfingers."
+    }
+   ],
+   [
+    "What does the new system do?|Speeds them up|Makes them harder|Cancels them",
+    {
+     "q": "Is the paperwork faster now?",
+     "options": [
+      "Yes, it is",
+      "No, it's slower",
+      "It's the same"
+     ],
+     "answer": 0,
+     "x": "El sistema nuevo agiliza los trámites: ahora tardan un día.",
+     "why": "Agilizar = to speed up."
+    }
+   ],
+   [
+    "How hard is the manual?|Hard to read, easy to use|Easy to read, hard to use|Easy all round",
+    {
+     "q": "What is hard about the manual?",
+     "options": [
+      "Finding a copy",
+      "Doing what it says",
+      "Understanding it"
+     ],
+     "answer": 1,
+     "x": "El manual es fácil de entender, pero difícil de aplicar.",
+     "why": "Fácil de entender = easy to understand. Difícil de aplicar = hard to apply."
+    }
+   ],
+   [
+    "He's an ace at negotiating.|Es un duro para negociar.",
+    {
+     "en": "He's brilliant at negotiating. (Colombia)",
+     "x": "Es un duro para negociar.",
+     "alts": [
+      "Es un duro [para negociar|para las negociaciones]."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two or three lines about your skills: one the way you'd say it in an interview, one the way you'd say it to a Colombian friend, and something you're bad at.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "capacitad",
+        "competente",
+        "tengo facilidad",
+        "tengo buena mano",
+        "experiencia en"
+       ],
+       "label": "in the interview: estoy capacitado para, tengo facilidad para"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se me facilita",
+        "se me facilitan",
+        "un duro",
+        "una dura",
+        "berrac",
+        "todero",
+        "no hay quien me gane"
+       ],
+       "label": "to a friend: se me facilita, soy un duro"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "soy malo para",
+        "soy mala para",
+        "malísim",
+        "torpe",
+        "manos de mantequilla",
+        "no se me da",
+        "no se me facilita"
+       ],
+       "label": "what you're bad at: soy malo para, manos de mantequilla"
+      }
+     ],
+     "model": "En la entrevista: estoy capacitado para manejar presupuestos y tengo facilidad para el inglés. Con mi amigo: se me facilitan los números, pero para cocinar soy malísimo."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"un manitas\" y \"un manazas\"?|Ninguna, son sinónimos|Manitas es hábil con las manos; manazas es justo lo contrario|Manazas es más formal",
+    {
+     "q": "You're in a job interview. What do you say?",
+     "options": [
+      "Soy un duro para los equipos.",
+      "Estoy capacitado para coordinar equipos.",
+      "No hay quien me gane coordinando equipos."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"capacitado\" y \"dotado\"?|Ninguna|Capacitado es una capacidad adquirida por formación; dotado es un talento natural|Dotado es siempre profesional",
+    {
+     "q": "Your friend drops everything. What do you say about him?",
+     "options": [
+      "Es un manitas.",
+      "Es todero.",
+      "Tiene manos de mantequilla."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-facilidad-c1": {
+  "id": "nt-facilidad-c1",
+  "title": "Making things easier or harder",
+  "canDo": "say that something is easy or hard to do, or makes things easier: fácil de entender, agilizar",
+  "intro": "Use fácil de or difícil de + infinitive for easy to and hard to. There are also verbs for making things easier, harder or faster.",
+  "words": [
+   {
+    "x": "fácil de entender",
+    "en": "easy to understand"
+   },
+   {
+    "x": "agilizar",
+    "en": "to speed up"
+   },
+   {
+    "x": "dificultar",
+    "en": "to hinder"
+   },
+   {
+    "x": "facilitar",
+    "en": "to make easier"
+   },
+   {
+    "x": "complicarse",
+    "en": "to get complicated"
+   },
+   {
+    "x": "el trámite",
+    "en": "the procedure, the paperwork"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Fácil de, difícil de"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>fácil de explicar</i>: easy to explain",
+     "<i>difícil de entender</i>: hard to understand",
+     "<i>difícil de conseguir</i>: hard to get",
+     "<i>Sus instrucciones eran difíciles de seguir</i>: His instructions were hard to follow."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The adjective agrees with the thing: <i>un problema difícil de resolver</i> (a problem that's hard to solve), <i>unas reglas fáciles de explicar</i> (rules that are easy to explain)."
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>comprensible, incomprensible</i>: understandable, impossible to understand",
+     "<i>confuso</i>: confusing. <i>Recibimos unas instrucciones un poco confusas</i>, We got some rather confusing instructions.",
+     "<i>problemático</i>: problematic",
+     "<i>asequible, inasequible</i>: within reach, out of reach",
+     "<i>realizable, irrealizable</i>: feasible, unfeasible. <i>El proyecto resultó irrealizable con el presupuesto actual</i>, The project turned out to be unfeasible with the current budget."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>facilitar</i>: to make easier",
+     "<i>dificultar</i>: to make harder, to hinder. <i>La avería dificultó el tráfico durante horas</i>, The breakdown held up traffic for hours.",
+     "<i>posibilitar</i>: to make possible. <i>La nueva ley posibilita el acceso a la vivienda</i>, The new law makes access to housing possible.",
+     "<i>agilizar</i>: to speed up. <i>El nuevo sistema agiliza mucho los trámites</i>, The new system speeds up the paperwork a lot.",
+     "<i>complicarse</i>: to get complicated"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es fácil de entender el plan</i> is wrong. Say <i>El plan es fácil de entender</i> (The plan is easy to understand) or, without <i>de</i>, <i>Es fácil entender el plan</i> (It's easy to understand the plan)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El plan es fácil de explicar pero difícil de ejecutar.",
+      "en": "The plan is easy to explain but hard to execute."
+     },
+     {
+      "x": "La burocracia dificultó todo el proceso de solicitud.",
+      "en": "The bureaucracy hindered the entire application process."
+     },
+     {
+      "x": "La reforma posibilitó nuevas oportunidades laborales.",
+      "en": "The reform made new job opportunities possible."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "easy to / hard to: fácil de / difícil de + infinitive",
+   "It's easy to understand the plan: Es fácil entender el plan (no de).",
+   "to make easier / harder: facilitar / dificultar",
+   "to make possible: posibilitar",
+   "to speed up: agilizar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The new system speeds up the paperwork\": El nuevo sistema ___ los trámites.",
+      "options": [
+       "dificulta",
+       "agiliza",
+       "complica"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The manual is hard to understand\": which one?",
+      "options": [
+       "El manual es difícil entendiendo.",
+       "El manual es difícil de entendimiento.",
+       "El manual es difícil de entender."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Facilidad en C1: \"fácil de entender\" y los verbos que facilitan o dificultan",
+  "_test": [
+   [
+    "¿Qué hace \"agilizar\" un proceso?|Lo hace más simple de entender|Lo hace más rápido o fluido|Lo hace más difícil",
+    {
+     "q": "\"The new system speeds up the paperwork\": El nuevo sistema ___ los trámites.",
+     "options": [
+      "dificulta",
+      "agiliza",
+      "complica"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué forma verbal exige \"fácil/difícil de\"?|Un sustantivo|El infinitivo|El gerundio",
+    {
+     "q": "\"The manual is hard to understand\": which one?",
+     "options": [
+      "El manual es difícil entendiendo.",
+      "El manual es difícil de entendimiento.",
+      "El manual es difícil de entender."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "fn-habilidad-c1": {
+  "id": "fn-habilidad-c1",
+  "title": "Boasting and admitting clumsiness",
+  "canDo": "say what you are good and bad at: no hay quien me gane, soy torpe para",
+  "intro": "Ways of saying that you, or other people, are very good or very bad at something. Most are informal.",
+  "words": [
+   {
+    "x": "Soy un hacha en…",
+    "en": "I'm a whiz at…"
+   },
+   {
+    "x": "Soy patoso para…",
+    "en": "I'm clumsy at… (Spain; torpe in America)"
+   },
+   {
+    "x": "No hay quien le gane.",
+    "en": "Nobody can beat him."
+   },
+   {
+    "x": "dársele bien a alguien",
+    "en": "to be good at"
+   },
+   {
+    "x": "ser competente en",
+    "en": "to be competent at"
+   },
+   {
+    "x": "el ajedrez",
+    "en": "chess"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Formal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ser competente en</i>: to be competent at",
+     "<i>ser competente</i> + gerund (the -ando, -iendo form): <i>Es muy competente gestionando equipos grandes</i>, He is very competent at managing large teams.",
+     "<i>ser incompetente</i>: to be incompetent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Very good, informal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>se me da bien</i>: I'm good at. <i>Se me dan bien los números</i>, I'm good with numbers.",
+     "<i>no hay quien me gane</i>: nobody can beat me. <i>No hay quien le gane jugando al ajedrez</i>, No one can beat him at chess.",
+     "<i>ser un duro</i>: to be brilliant at something (Colombia)",
+     "<i>ser un hacha, un fiera</i>: the same (mainly Spain). <i>Es un hacha resolviendo problemas complejos</i>, He's brilliant at solving complex problems.",
+     "<i>ser un as de</i>: to be an ace at. <i>Soy todo un as de la informática</i>, I'm a real ace with computers.",
+     "<i>ser un fenómeno</i>: to be amazing",
+     "<i>ser un manitas</i>: to be handy, good at fixing things (Spain). <i>Soy un auténtico manitas, arreglo lo que sea</i>, I'm really handy, I can fix anything."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Spain people also say <i>estar hecho</i> instead of <i>ser</i>: <i>Estás hecho un manitas</i>, You've become really handy."
+   },
+   {
+    "t": "h",
+    "text": "Bad at it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ser torpe para</i>: to be clumsy at, no good at",
+     "<i>ser patoso para</i>: the same in Spain, for sport, dancing and things done by hand. <i>Soy muy patoso para los juegos de pelota</i>, I'm very clumsy at ball games."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es un fenómeno organizando eventos.",
+      "en": "He's amazing at organizing events."
+     },
+     {
+      "x": "Soy un poco patoso en la cocina, mejor cocina tú.",
+      "en": "I'm a bit clumsy in the kitchen, you'd better cook."
+     },
+     {
+      "x": "Es muy competente resolviendo conflictos entre compañeros.",
+      "en": "He is very competent at resolving conflicts among colleagues."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to be competent at: ser competente en",
+   "nobody can beat me at chess: no hay quien me gane al ajedrez",
+   "to be brilliant: ser un duro (Colombia), ser un hacha (Spain)",
+   "to be clumsy at: ser torpe para (Spain: patoso para)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your aunt can fix anything in the house. What do you say about her in Spain?",
+      "options": [
+       "Es una patosa.",
+       "Es una manitas.",
+       "Es incompetente."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Nobody can beat me at chess\": which one?",
+      "options": [
+       "No hay quien me gane al ajedrez.",
+       "No se me da bien el ajedrez.",
+       "Soy torpe para el ajedrez."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Expresar habilidad en C1: de \"soy un hacha\" a \"soy patoso para...\"",
+  "_test": [
+   [
+    "¿A qué se aplica \"patoso\"?|A cualquier tipo de incompetencia|A la torpeza en un ámbito concreto|Solo al trabajo intelectual",
+    {
+     "q": "Your aunt can fix anything in the house. What do you say about her in Spain?",
+     "options": [
+      "Es una patosa.",
+      "Es una manitas.",
+      "Es incompetente."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Para qué tipo de habilidad se reserva \"ser un manitas\"?|Habilidad social|Habilidad manual|Habilidad intelectual",
+    {
+     "q": "\"Nobody can beat me at chess\": which one?",
+     "options": [
+      "No hay quien me gane al ajedrez.",
+      "No se me da bien el ajedrez.",
+      "Soy torpe para el ajedrez."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Judging with precise words, part 2",
+  "goal": "I can talk about value, success, usefulness and ability with precise words and idioms.",
+  "canDo": [
+   "judge something, from passable to catastrophic",
+   "talk about bargains and haggling",
+   "talk about winning and success",
+   "say something is useful or useless, easier or harder",
+   "say someone is talented or clumsy"
+  ]
+ }
+}

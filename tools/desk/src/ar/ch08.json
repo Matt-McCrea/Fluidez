@@ -15,7 +15,7 @@
    "id": "a1-08-1",
    "title": "Days and the clock",
    "canDo": "Name the days, tell the time and say when something happens.",
-   "intro": "You will name the days, ask the time and say at what time something happens. Arabic does not say it is three o'clock with the number three. It says the hour is the third, with a feminine form, because the word for hour is feminine. Days are easier: the word day, then the name, and there is no word for on. Friday is the day off and the week starts on Sunday.",
+   "intro": "Say the days, tell the time and say when something happens. It is three o'clock is word for word the hour is the third: السَّاعَةُ الثَّالِثَةُ (as-sāʿatu th-thālitha). A day is يَوْم (yawm) + its name.",
    "words": [
     {
      "x": "سَاعَة",
@@ -95,7 +95,7 @@
     },
     {
      "t": "p",
-     "html": "From Sunday to Thursday the names are old number words, so you can hear أَرْبَعَة in Wednesday and خَمْسَة in Thursday."
+     "html": "The names from Sunday to Thursday come from the numbers one to five: you can hear <b>أَرْبَعَة</b> (arbaʿa), four, in Wednesday and <b>خَمْسَة</b> (khamsa), five, in Thursday. The week starts on Sunday, and Friday is a day off."
     },
     {
      "t": "table",
@@ -138,7 +138,16 @@
     },
     {
      "t": "p",
-     "html": "For <i>on Friday</i> say <b>يَوْمَ الْجُمُعَةِ</b>. The -a on يَوْمَ already means <i>on</i>. Other time words also have a fixed -a or -an: <b>الْيَوْمَ</b> today, <b>غَدًا</b> tomorrow, <b>صَبَاحًا</b> in the morning, <b>مَسَاءً</b> in the evening."
+     "html": "On Friday is <b>يَوْمَ الْجُمُعَةِ</b> (yawma l-jumuʿa). The -a on yawma means <i>on</i>. Other time words end in -a or -an too:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>الْيَوْمَ</b> (al-yawma): today",
+      "<b>غَدًا</b> (ghadan): tomorrow",
+      "<b>صَبَاحًا</b> (ṣabāḥan): in the morning",
+      "<b>مَسَاءً</b> (masāʾan): in the evening"
+     ]
     },
     {
      "t": "ex",
@@ -162,11 +171,11 @@
     },
     {
      "t": "h",
-     "text": "The clock"
+     "text": "The time"
     },
     {
      "t": "p",
-     "html": "Ask <b>كَمِ السَّاعَةُ؟</b> The answer is <b>السَّاعَةُ</b> and the ordinal (third, fifth) with الْ and ة."
+     "html": "<b>كَمِ السَّاعَةُ؟</b> (kami s-sāʿa?) is What time is it? Answer with <b>السَّاعَةُ</b> (as-sāʿatu) + third, fourth and so on, with الْ and ة."
     },
     {
      "t": "table",
@@ -221,7 +230,7 @@
     },
     {
      "t": "p",
-     "html": "Half and quarter are added with وَ, and <b>إِلَّا</b> (except) takes a quarter away."
+     "html": "وَ (wa) adds a half or a quarter. <b>إِلَّا</b> (illā), except, is to:"
     },
     {
      "t": "table",
@@ -263,11 +272,11 @@
     },
     {
      "t": "note",
-     "html": "<i>السَّاعَةُ ثَلَاثَة</i> is how people talk at home, not fuṣḥā. <i>الثَّالِثُ</i> is wrong too: hour is feminine. One is simply <b>الْوَاحِدَةُ</b>."
+     "html": "<i>السَّاعَةُ ثَلَاثَة</i> is not fuṣḥā; people say it at home. <i>الثَّالِثُ</i> is wrong because hour is feminine: <b>الثَّالِثَةُ</b> (ath-thālitha)."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -317,10 +326,11 @@
     }
    ],
    "rules": [
-    "On a day: يَوْمَ and the name, with no word for on.",
-    "The clock uses the ordinal with الْ and ة: السَّاعَةُ الثَّالِثَةُ. One is الْوَاحِدَةُ.",
-    "At: فِي السَّاعَةِ. Half past: وَالنِّصْفُ. Quarter to: إِلَّا رُبْعًا.",
-    "Today is الْيَوْمَ, tomorrow غَدًا, in the evening مَسَاءً."
+    "on Friday: يَوْمَ الْجُمُعَةِ",
+    "It's three o'clock: السَّاعَةُ الثَّالِثَةُ",
+    "at five: فِي السَّاعَةِ الْخَامِسَةِ",
+    "half past: وَالنِّصْفُ, quarter to: إِلَّا رُبْعًا",
+    "today, tomorrow, in the evening: الْيَوْمَ, غَدًا, مَسَاءً"
    ],
    "sets": [
     {
@@ -336,7 +346,7 @@
         "بِكَمِ السَّاعَةُ؟"
        ],
        "answer": 0,
-       "why": "The clock is asked with كَمْ. With بِ it would ask for a price."
+       "why": "كَمْ for the time. بِكَمْ is for a price."
       },
       {
        "q": "It is three o'clock.",
@@ -347,7 +357,7 @@
         "سَاعَةُ الثَّالِثَةِ."
        ],
        "answer": 2,
-       "why": "The ordinal, with الْ and the ة of the feminine."
+       "why": "الثَّالِثَةُ, third, with الْ and ة."
       },
       {
        "q": "What time is it?",
@@ -358,7 +368,7 @@
         "a quarter past five"
        ],
        "answer": 1,
-       "why": "إِلَّا رُبْعًا takes a quarter away from six.",
+       "why": "إِلَّا رُبْعًا = quarter to.",
        "x": "السَّاعَةُ السَّادِسَةُ إِلَّا رُبْعًا.",
        "tr": "as-sāʿatu s-sādisatu illā rubʿan."
       },
@@ -371,7 +381,7 @@
         "half past ten"
        ],
        "answer": 3,
-       "why": "الْعَاشِرَة is ten, and the half is added.",
+       "why": "الْعَاشِرَة = ten, وَالنِّصْف = half past.",
        "x": "السَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ.",
        "tr": "as-sāʿatu l-ʿāshiratu wa n-niṣf."
       },
@@ -384,7 +394,7 @@
         "يَوْمُ الْأَرْبِعَاءِ"
        ],
        "answer": 1,
-       "why": "Sunday is يَوْم الْأَحَد; Monday follows it."
+       "why": "Sunday = يَوْم الْأَحَد."
       },
       {
        "q": "On Friday I go to the café.",
@@ -395,7 +405,7 @@
         "يَوْمَ الْجُمُعَةِ أَذْهَبُ إِلَى الْمَقْهَى."
        ],
        "answer": 3,
-       "why": "There is no word for on; يَوْمَ does the work."
+       "why": "On Friday = يَوْمَ الْجُمُعَةِ."
       },
       {
        "q": "at one o'clock",
@@ -417,7 +427,7 @@
         "every evening"
        ],
        "answer": 2,
-       "why": "غَدًا is tomorrow and مَسَاءً in the evening.",
+       "why": "غَدًا = tomorrow, مَسَاءً = in the evening.",
        "x": "مَوْعِدِي غَدًا مَسَاءً.",
        "tr": "mawʿidī ghadan masāʾan."
       }
@@ -432,7 +442,7 @@
        "q": "السَّاعَةُ ___.",
        "x": "الْخَامِسَةُ",
        "en": "It is five o'clock.",
-       "why": "The ordinal of five, feminine, with الْ.",
+       "why": "Fifth, with الْ and ة.",
        "tr": "as-sāʿatu l-khāmisa.",
        "alts": [
         "al-khāmisa",
@@ -462,7 +472,7 @@
        "q": "السَّاعَةُ الثَّانِيَةُ ___.",
        "x": "وَالنِّصْفُ",
        "en": "It is half past two.",
-       "why": "And the half: وَ plus النِّصْفُ.",
+       "why": "Half past = وَالنِّصْفُ.",
        "tr": "as-sāʿatu th-thāniyatu wa n-niṣf.",
        "alts": [
         "وَنِصْفٌ",
@@ -480,7 +490,7 @@
        "q": "السَّاعَةُ الرَّابِعَةُ ___ رُبْعًا.",
        "x": "إِلَّا",
        "en": "It is quarter to four.",
-       "why": "إِلَّا means except: four except a quarter.",
+       "why": "إِلَّا = except: four except a quarter.",
        "tr": "as-sāʿatu r-rābiʿatu illā rubʿan.",
        "alts": [
         "illā",
@@ -491,7 +501,7 @@
        "q": "___ السَّبْتِ أَعْمَلُ فِي الْبَيْتِ.",
        "x": "يَوْمَ",
        "en": "On Saturday I work at home.",
-       "why": "The word day, with no word for on.",
+       "why": "On Saturday = يَوْمَ السَّبْتِ.",
        "tr": "yawma s-sabti aʿmalu fī l-bayt.",
        "alts": [
         "yawm",
@@ -502,7 +512,7 @@
        "q": "عِنْدِي مَوْعِدٌ فِي السَّاعَةِ ___.",
        "x": "الثَّالِثَةِ",
        "en": "I have an appointment at three.",
-       "why": "The ordinal of three, feminine, with الْ.",
+       "why": "Third, with الْ and ة.",
        "tr": "ʿindī mawʿidun fī s-sāʿati th-thālitha.",
        "alts": [
         "ath-thālitha",
@@ -517,7 +527,7 @@
        "q": "أَذْهَبُ إِلَى الْمَكْتَبَةِ كُلَّ ___.",
        "x": "أُسْبُوعٍ",
        "en": "I go to the library every week.",
-       "why": "Every week is كُلَّ أُسْبُوعٍ, with no الْ.",
+       "why": "Every week = كُلَّ أُسْبُوعٍ, with no الْ.",
        "tr": "adhhabu ilā l-maktabati kulla usbūʿ.",
        "alts": [
         "usbūʿ",
@@ -529,7 +539,7 @@
        "q": "يَوْمَ ___ لَا أَذْهَبُ إِلَى الْعَمَلِ.",
        "x": "الْجُمُعَةِ",
        "en": "On Friday I do not go to work.",
-       "why": "Friday is يَوْم الْجُمُعَة.",
+       "why": "Friday = يَوْم الْجُمُعَة.",
        "tr": "yawma l-jumuʿati lā adhhabu ilā l-ʿamal.",
        "alts": [
         "al-jumuʿa",
@@ -567,7 +577,7 @@
       {
        "en": "It is four o'clock.",
        "x": "السَّاعَةُ الرَّابِعَةُ.",
-       "why": "The ordinal of four with الْ and ة.",
+       "why": "Fourth, with الْ and ة.",
        "tr": "as-sāʿatu r-rābiʿa.",
        "alts": [
         "السَّاعَةُ الْآنَ الرَّابِعَةُ",
@@ -590,7 +600,7 @@
       {
        "en": "It is half past seven.",
        "x": "السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ.",
-       "why": "Seven, and the half.",
+       "why": "Half past = وَالنِّصْفُ.",
        "tr": "as-sāʿatu s-sābiʿatu wa n-niṣf.",
        "alts": [
         "السَّاعَةُ الْآنَ السَّابِعَةُ وَالنِّصْفُ",
@@ -624,7 +634,7 @@
       {
        "en": "It is quarter past six.",
        "x": "السَّاعَةُ السَّادِسَةُ وَالرُّبْعُ.",
-       "why": "Six, and the quarter.",
+       "why": "Quarter past = وَالرُّبْعُ.",
        "tr": "as-sāʿatu s-sādisatu wa r-rubʿ.",
        "alts": [
         "السَّاعَةُ الْآنَ السَّادِسَةُ وَالرُّبْعُ",
@@ -658,7 +668,7 @@
       {
        "en": "at nine in the evening",
        "x": "فِي السَّاعَةِ التَّاسِعَةِ مَسَاءً",
-       "why": "مَسَاءً has no extra alif after the hamza.",
+       "why": "مَسَاءً has no alif after the hamza.",
        "tr": "fī s-sāʿati t-tāsiʿati masāʾan",
        "alts": [
         "فِي السَّاعَةِ التَّاسِعَةِ فِي الْمَسَاءِ",
@@ -686,7 +696,7 @@
       {
        "en": "I have an appointment tomorrow.",
        "x": "عِنْدِي مَوْعِدٌ غَدًا.",
-       "why": "غَدًا keeps its -an and its alif.",
+       "why": "Tomorrow = غَدًا.",
        "tr": "ʿindī mawʿidun ghadan.",
        "alts": [
         "غَدًا عِنْدِي مَوْعِدٌ",
@@ -733,7 +743,7 @@
       {
        "en": "On Friday I read a book.",
        "x": "يَوْمَ الْجُمُعَةِ أَقْرَأُ كِتَابًا.",
-       "why": "The day may come first or last.",
+       "why": "The day can go first or last.",
        "tr": "yawma l-jumuʿati aqraʾu kitāban.",
        "alts": [
         "أَقْرَأُ كِتَابًا يَوْمَ الْجُمُعَةِ",
@@ -767,7 +777,7 @@
    "id": "a1-08-2",
    "title": "We, you all, they",
    "canDo": "Say what we, you all and they do, and what belongs to us, you and them.",
-   "intro": "So far you have spoken about one person at a time. Now you can say what we do, what a group of you does and what they do. We changes only the front of the verb. You all and they add an ending as well. There is one surprise: when the verb comes before the people who do it, Arabic leaves the verb in the singular, however many people there are.",
+   "intro": "Say what we, you (a group) and they do. We is نَـ (na-). You and they have تَـ and يَـ in front and ـُونَ (-ūna) at the end. If the verb comes before its subject, it stays singular.",
    "words": [
     {
      "x": "نَحْنُ",
@@ -838,11 +848,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The whole present"
-    },
-    {
-     "t": "p",
-     "html": "We begins with <b>نَـ</b> na-. You all and they use the fronts you know, <b>تَـ</b> and <b>يَـ</b>, and add <b>ـُونَ</b>."
+     "text": "The present"
     },
     {
      "t": "table",
@@ -899,15 +905,15 @@
     },
     {
      "t": "p",
-     "html": "Verbs with u in front keep it: <b>نُرِيدُ</b> we want, <b>يُحِبُّونَ</b> they like. Not is لَا as before: <b>لَا نَعْرِفُ</b> we do not know."
+     "html": "Verbs with u in the prefix keep it: <b>نُرِيدُ</b> (nurīdu), we want; <b>يُحِبُّونَ</b> (yuḥibbūna), they like. Not is لَا (lā): <b>لَا نَعْرِفُ</b> (lā naʿrif), we don't know."
     },
     {
      "t": "h",
-     "text": "Verb first: no plural"
+     "text": "Verb before the subject"
     },
     {
      "t": "p",
-     "html": "If the verb comes before its subject, it stays in the singular. If the subject comes first, the verb is plural."
+     "html": "Verb first: singular. Subject first: plural."
     },
     {
      "t": "ex",
@@ -936,7 +942,7 @@
     },
     {
      "t": "note",
-     "html": "In the third example the people are already known when the second verb comes, so that verb is plural. And do not say <i>يَسْكُنُونَ الْجِيرَانُ</i>."
+     "html": "<i>يَسْكُنُونَ الْجِيرَانُ</i> is wrong. Say <b>يَسْكُنُ الْجِيرَانُ</b> (yaskunu l-jīrān), the neighbours live.<br>A second verb, after the subject, is plural: يَخْرُجُ الْأَصْدِقَاءُ، ثُمَّ يَجْلِسُونَ (yakhruju l-aṣdiqāʾ, thumma yajlisūn), the friends go out, then they sit."
     },
     {
      "t": "h",
@@ -978,26 +984,30 @@
     },
     {
      "t": "p",
-     "html": "After an -i sound <b>ـهُمْ</b> becomes <b>ـهِمْ</b>, just as ـهُ becomes ـهِ: <b>فِي بَيْتِهِمْ</b> in their house. <b>أَصْدِقَاء</b> writes its hamza on a seat before <i>my</i>, <b>أَصْدِقَائِي</b>, and after -u: <b>أَصْدِقَاؤُنَا</b> our friends."
+     "html": "After -i, <b>ـهُمْ</b> (-hum) becomes <b>ـهِمْ</b> (-him): <b>فِي بَيْتِهِمْ</b> (fī baytihim), in their house. The hamza of <b>أَصْدِقَاء</b> (aṣdiqāʾ) changes its spelling: <b>أَصْدِقَائِي</b> (aṣdiqāʾī), my friends; <b>أَصْدِقَاؤُنَا</b> (aṣdiqāʾunā), our friends."
     },
     {
      "t": "h",
      "text": "All and every"
     },
     {
-     "t": "p",
-     "html": "<b>كُلّ</b> before a word with الْ means all: <b>كُلُّ النَّاسِ</b> all the people. Before a single thing without الْ it means every: <b>كُلَّ أُسْبُوعٍ</b> every week."
+     "t": "list",
+     "items": [
+      "<b>كُلّ</b> (kull) + a word with الْ is all: <b>كُلُّ النَّاسِ</b> (kullu n-nās), all the people",
+      "<b>كُلّ</b> + a singular without الْ is every: <b>كُلَّ أُسْبُوعٍ</b> (kulla usbūʿ), every week"
+     ]
     },
     {
      "t": "note",
-     "html": "<b>أَنْتُمْ</b> and <b>هُمْ</b> are for people only. One friend is still <b>أَنْتَ</b> or <b>أَنْتِ</b>. A plural <i>you</i> for politeness to one person is not needed here."
+     "html": "<b>أَنْتُمْ</b> (antum) and <b>هُمْ</b> (hum) are only for people, not things. One person is <b>أَنْتَ</b> (anta) or <b>أَنْتِ</b> (anti), also when you're polite."
     }
    ],
    "rules": [
-    "We: نَسْكُنُ. You all: تَسْكُنُونَ. They: يَسْكُنُونَ.",
-    "A verb before its subject stays singular: يَسْكُنُ الْجِيرَانُ هُنَا.",
-    "Our, your, their: ـنَا, ـكُمْ, ـهُمْ. After -i it is ـهِمْ.",
-    "كُلّ with الْ is all; without الْ it is every."
+    "we live: نَسْكُنُ",
+    "you (a group) live: تَسْكُنُونَ",
+    "they live: يَسْكُنُونَ",
+    "Verb first, singular: يَسْكُنُ الْجِيرَانُ هُنَا",
+    "our, your, their: ـنَا, ـكُمْ, ـهُمْ"
    ],
    "sets": [
     {
@@ -1013,7 +1023,7 @@
         "أَسْكُنُ فِي هٰذِهِ الْبِنَايَةِ."
        ],
        "answer": 1,
-       "why": "We begins with نَـ."
+       "why": "we = نَـ."
       },
       {
        "q": "They work every day.",
@@ -1024,7 +1034,7 @@
         "يَعْمَلُونَ كُلَّ يَوْمٍ."
        ],
        "answer": 3,
-       "why": "They is يَـ in front and ـُونَ at the end."
+       "why": "they = يَـ + ـُونَ."
       },
       {
        "q": "The neighbours live here.",
@@ -1035,7 +1045,7 @@
         "نَسْكُنُ الْجِيرَانُ هُنَا."
        ],
        "answer": 0,
-       "why": "The verb comes first, so it stays singular."
+       "why": "Verb first, so singular."
       },
       {
        "q": "الْجِيرَانُ ___ هُنَا. Which verb fits?",
@@ -1046,7 +1056,7 @@
         "تَسْكُنِينَ"
        ],
        "answer": 2,
-       "why": "The subject comes first, so the verb is plural: they."
+       "why": "Subject first, so plural."
       },
       {
        "q": "You ask a group where they work.",
@@ -1057,7 +1067,7 @@
         "أَيْنَ يَعْمَلُونَ؟"
        ],
        "answer": 1,
-       "why": "To a group: تَـ and ـُونَ."
+       "why": "you, a group = تَـ + ـُونَ."
       },
       {
        "q": "in their house",
@@ -1068,7 +1078,7 @@
         "فِي بَيْتِهِمْ"
        ],
        "answer": 3,
-       "why": "After the -i of the preposition ـهُمْ becomes ـهِمْ, and there is no الْ."
+       "why": "After -i, ـهُمْ becomes ـهِمْ, and there is no الْ."
       },
       {
        "q": "What does this mean?",
@@ -1107,7 +1117,7 @@
        "q": "نَحْنُ ___ عَنْ مِفْتَاحٍ.",
        "x": "نَبْحَثُ",
        "en": "We are looking for a key.",
-       "why": "We begins with نَـ; to look for is بَحَثَ عَنْ.",
+       "why": "we = نَـ.",
        "tr": "naḥnu nabḥathu ʿan miftāḥ.",
        "alts": [
         "nabḥath",
@@ -1119,7 +1129,7 @@
        "q": "هُمْ ___ كُلَّ مَسَاءٍ.",
        "x": "يَخْرُجُونَ",
        "en": "They go out every evening.",
-       "why": "They: يَـ and ـُونَ.",
+       "why": "they = يَـ + ـُونَ.",
        "tr": "hum yakhrujūna kulla masāʾ.",
        "alts": [
         "yakhrujūna",
@@ -1131,7 +1141,7 @@
        "q": "مَاذَا ___ فِي الْمَسَاءِ؟",
        "x": "تَفْعَلُونَ",
        "en": "What do you do in the evening? (to a group)",
-       "why": "A group: تَـ and ـُونَ. To do is فَعَلَ.",
+       "why": "you, a group = تَـ + ـُونَ.",
        "tr": "mādhā tafʿalūna fī l-masāʾ?",
        "alts": [
         "تَعْمَلُونَ",
@@ -1147,7 +1157,7 @@
        "q": "___ الْأَصْدِقَاءُ مَعًا فِي الْمَقْهَى.",
        "x": "يَجْلِسُ",
        "en": "The friends sit together in the café.",
-       "why": "The verb comes first, so it stays singular.",
+       "why": "Verb first, so singular.",
        "tr": "yajlisu l-aṣdiqāʾu maʿan fī l-maqhā.",
        "alts": [
         "yajlis",
@@ -1158,7 +1168,7 @@
        "q": "النَّاسُ ___ الْعُنْوَانَ.",
        "x": "يَعْرِفُونَ",
        "en": "The people know the address.",
-       "why": "The subject comes first, so the verb is plural.",
+       "why": "Subject first, so plural.",
        "tr": "an-nāsu yaʿrifūna l-ʿunwān.",
        "alts": [
         "yaʿrifūna",
@@ -1170,7 +1180,7 @@
        "q": "هٰذَا ___.",
        "x": "بَيْتُنَا",
        "en": "This is our house.",
-       "why": "Our is ـنَا on the noun.",
+       "why": "our = ـنَا.",
        "tr": "hādhā baytunā.",
        "alts": [
         "baytunā",
@@ -1181,7 +1191,7 @@
        "q": "سَامِي ___ وَيُحِبُّهُمْ.",
        "x": "يَعْرِفُهُمْ",
        "en": "Sami knows them and likes them.",
-       "why": "Them is ـهُمْ on the verb.",
+       "why": "them = ـهُمْ.",
        "tr": "Sāmī yaʿrifuhum wa yuḥibbuhum.",
        "alts": [
         "yaʿrifuhum",
@@ -1192,7 +1202,7 @@
        "q": "هَلْ ___ مِنْ عَمَّانَ؟",
        "x": "أَنْتُمْ",
        "en": "Are you from Amman? (to a group)",
-       "why": "You to a group of people.",
+       "why": "you, a group = أَنْتُمْ.",
        "tr": "hal antum min ʿAmmān?",
        "alts": [
         "antum"
@@ -1207,7 +1217,7 @@
       {
        "en": "We live here.",
        "x": "نَسْكُنُ هُنَا.",
-       "why": "The front نَـ says we.",
+       "why": "we = نَـ.",
        "tr": "naskunu hunā.",
        "alts": [
         "نَحْنُ نَسْكُنُ هُنَا",
@@ -1222,7 +1232,7 @@
       {
        "en": "They do not understand.",
        "x": "لَا يَفْهَمُونَ.",
-       "why": "Not before a present verb is لَا.",
+       "why": "لَا before the verb.",
        "tr": "lā yafhamūna.",
        "alts": [
         "هُمْ لَا يَفْهَمُونَ",
@@ -1237,7 +1247,7 @@
       {
        "en": "What do you want? (to a group)",
        "x": "مَاذَا تُرِيدُونَ؟",
-       "why": "Want keeps its u in front.",
+       "why": "To want has u in the prefix.",
        "tr": "mādhā turīdūna?",
        "alts": [
         "mādhā turīdūna",
@@ -1259,7 +1269,7 @@
       {
        "en": "I am looking for my friends.",
        "x": "أَبْحَثُ عَنْ أَصْدِقَائِي.",
-       "why": "To look for is بَحَثَ عَنْ; before my the hamza sits on ئ.",
+       "why": "To look for = بَحَثَ عَنْ. My friends is written with ئ.",
        "tr": "abḥathu ʿan aṣdiqāʾī.",
        "alts": [
         "أَنَا أَبْحَثُ عَنْ أَصْدِقَائِي",
@@ -1274,7 +1284,7 @@
       {
        "en": "Where is your house? (to a group)",
        "x": "أَيْنَ بَيْتُكُمْ؟",
-       "why": "Your, of a group, is ـكُمْ.",
+       "why": "your, of a group = ـكُمْ.",
        "tr": "ayna baytukum?",
        "alts": [
         "ayna baytukum"
@@ -1384,7 +1394,7 @@
    "id": "a1-08-3",
    "title": "I will, I will not",
    "canDo": "Say what you will and will not do, and make a plan with someone.",
-   "intro": "You will say what is going to happen and what is not, and fix a time with somebody. The future is the present verb with sa- stuck to the front, or the separate word sawfa. For will not, use lan and the verb shape you already know from I want to. Two endings lose their n after lan, and a silent alif appears in the spelling. You will use both for making plans.",
+   "intro": "Say what you will and won't do, and make a plan. Will is سَ (sa-) joined to the present verb, or the separate word سَوْفَ (sawfa). Will not is لَنْ (lan).",
    "words": [
     {
      "x": "سَ",
@@ -1459,7 +1469,7 @@
     },
     {
      "t": "p",
-     "html": "Join <b>سَ</b> to the present and change nothing else: <b>أَذْهَبُ</b> I go, <b>سَأَذْهَبُ</b> I will go. <b>سَوْفَ أَذْهَبُ</b> means the same and is a little more formal. Use one or the other, never both."
+     "html": "Join <b>سَ</b> (sa-) to the present: <b>أَذْهَبُ</b> (adhhabu), I go; <b>سَأَذْهَبُ</b> (sa-adhhabu), I will go. <b>سَوْفَ أَذْهَبُ</b> (sawfa adhhabu) means the same and is a little more formal. Use one or the other, never both."
     },
     {
      "t": "h",
@@ -1467,7 +1477,7 @@
     },
     {
      "t": "p",
-     "html": "After <b>لَنْ</b> the verb takes the form it has after أَنْ: -u becomes -a, and <b>ـِينَ</b> and <b>ـُونَ</b> lose their ن. When ـُونَ loses it, Arabic writes an alif that nobody says: <b>لَنْ يَذْهَبُوا</b>. The same happens after أَنْ: <b>يُرِيدُونَ أَنْ يَذْهَبُوا</b>."
+     "html": "After <b>لَنْ</b> (lan) the verb has the same form as after أَنْ (an): -u becomes -a, and <b>ـِينَ</b> (-īna) and <b>ـُونَ</b> (-ūna) lose their ن. In the place of that ن after ū you write an alif that isn't said: <b>لَنْ يَذْهَبُوا</b> (lan yadhhabū), they won't go; <b>يُرِيدُونَ أَنْ يَذْهَبُوا</b> (yurīdūna an yadhhabū), they want to go."
     },
     {
      "t": "table",
@@ -1525,7 +1535,11 @@
     },
     {
      "t": "note",
-     "html": "سَ never meets لَا or لَنْ. Will not is <b>لَنْ أَذْهَبَ</b>, not <i>لَا سَأَذْهَبُ</i>. Verb first still counts: <b>سَيَصِلُ الْأَصْدِقَاءُ</b>."
+     "html": "<i>لَا سَأَذْهَبُ</i> is wrong. Will not is <b>لَنْ أَذْهَبَ</b> (lan adhhab).<br>Verb first is still singular: <b>سَيَصِلُ الْأَصْدِقَاءُ</b> (sa-yaṣilu l-aṣdiqāʾ), the friends will arrive."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -1558,7 +1572,7 @@
     },
     {
      "t": "p",
-     "html": "In the present there is no word for is, but the future needs one: <b>يَكُونُ</b>. The word that describes then takes -an, as after لَيْسَ."
+     "html": "There is no word for is, but will be is <b>سَيَكُونُ</b> (sa-yakūnu). The word after it ends in -an, as after لَيْسَ (laysa)."
     },
     {
      "t": "table",
@@ -1595,12 +1609,16 @@
     {
      "t": "list",
      "items": [
-      "<b>هَلْ يُمْكِنُكِ أَنْ تَزُورِينَا يَوْمَ السَّبْتِ؟</b> Can you visit us on Saturday? (to a woman)",
-      "<b>هَلْ هٰذَا مُمْكِنٌ؟</b> Is that possible?",
-      "<b>طَبْعًا، فِكْرَةٌ جَيِّدَةٌ.</b> Of course, good idea.",
-      "<b>هَيَّا بِنَا!</b> Let us go!",
-      "<b>لَنْ أَكُونَ هُنَا، لٰكِنْ يَوْمُ الْأَحَدِ مُمْكِنٌ.</b> I will not be here, but Sunday is possible."
+      "<b>هَلْ يُمْكِنُكِ أَنْ تَزُورِينَا يَوْمَ السَّبْتِ؟</b> (hal yumkinuki an tazūrīnā yawma s-sabt?): Can you visit us on Saturday? (to a woman)",
+      "<b>هَلْ هٰذَا مُمْكِنٌ؟</b> (hal hādhā mumkin?): Is that possible?",
+      "<b>طَبْعًا، فِكْرَةٌ جَيِّدَةٌ.</b> (ṭabʿan, fikratun jayyida): Of course, good idea.",
+      "<b>هَيَّا بِنَا!</b> (hayyā binā!): Let's go!",
+      "<b>لَنْ أَكُونَ هُنَا، لٰكِنْ يَوْمُ الْأَحَدِ مُمْكِنٌ.</b> (lan akūna hunā, lākin yawmu l-aḥadi mumkin): I won't be here, but Sunday is possible."
      ]
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1644,10 +1662,10 @@
     }
    ],
    "rules": [
-    "Will: سَ joined to the present, or سَوْفَ before it, never both.",
-    "Will not: لَنْ and the form after أَنْ; ـِينَ and ـُونَ lose ن.",
-    "ـُوا is written with a silent alif: لَنْ يَذْهَبُوا.",
-    "Will be is سَيَكُونُ, and the describing word takes -an."
+    "I will go: سَأَذْهَبُ or سَوْفَ أَذْهَبُ",
+    "I won't go: لَنْ أَذْهَبَ",
+    "they won't go: لَنْ يَذْهَبُوا (the alif isn't said)",
+    "It will be open: سَيَكُونُ مَفْتُوحًا"
    ],
    "sets": [
     {
@@ -1663,7 +1681,7 @@
         "لَنْ أُسَافِرَ غَدًا."
        ],
        "answer": 2,
-       "why": "سَ is joined to the front of the verb and said once."
+       "why": "سَ joined to the verb, with no سَوْفَ."
       },
       {
        "q": "I will not go.",
@@ -1674,7 +1692,7 @@
         "سَلَا أَذْهَبُ."
        ],
        "answer": 0,
-       "why": "Will not is لَنْ alone, with the -a form."
+       "why": "will not = لَنْ + the form in -a."
       },
       {
        "q": "They will not arrive today.",
@@ -1685,7 +1703,7 @@
         "لَنْ يَصِلَ الْيَوْمَ."
        ],
        "answer": 1,
-       "why": "After لَنْ the ن of ـُونَ drops and a silent alif is written."
+       "why": "After لَنْ, ـُونَ becomes ـُوا."
       },
       {
        "q": "You will not find the book. (to a woman)",
@@ -1696,7 +1714,7 @@
         "لَنْ تَجِدِي الْكِتَابَ."
        ],
        "answer": 3,
-       "why": "To a woman the ending is ـِينَ, and after لَنْ its ن drops."
+       "why": "To a woman, no ن after لَنْ."
       },
       {
        "q": "What does this mean?",
@@ -1720,10 +1738,10 @@
         "سَيَكُونُ الْمَحَلَّ مَفْتُوحٌ."
        ],
        "answer": 2,
-       "why": "After يَكُونُ the describing word takes -an and has no الْ; the shop keeps its -u."
+       "why": "After يَكُونُ: -an and no الْ. The shop keeps -u."
       },
       {
-       "q": "Which answer turns the plan down?",
+       "q": "A friend asks you this. Which answer means you can't come?",
        "options": [
         "طَبْعًا، هَيَّا بِنَا!",
         "فِكْرَةٌ جَيِّدَةٌ!",
@@ -1731,7 +1749,7 @@
         "لَنْ أَكُونَ هُنَا."
        ],
        "answer": 3,
-       "why": "لَنْ أَكُونَ هُنَا means I will not be here.",
+       "why": "لَنْ أَكُونَ هُنَا = I won't be here.",
        "x": "هَلْ يُمْكِنُكَ أَنْ تَزُورَنَا غَدًا؟",
        "tr": "hal yumkinuka an tazūranā ghadan?"
       },
@@ -1744,7 +1762,7 @@
         "يُرِيدُونَ لَنْ يَخْرُجُوا."
        ],
        "answer": 0,
-       "why": "After أَنْ the ن of ـُونَ drops too."
+       "why": "After أَنْ, ـُونَ becomes ـُوا."
       }
      ]
     },
@@ -1756,8 +1774,8 @@
       {
        "q": "___ غَدًا إِلَى الْعَمَلِ.",
        "x": "سَأَذْهَبُ",
-       "en": "I will go to work tomorrow. (use the short will)",
-       "why": "سَ joined to the I form.",
+       "en": "I will go to work tomorrow. (with سَ)",
+       "why": "سَ + أَذْهَبُ.",
        "tr": "sa-adhhabu ghadan ilā l-ʿamal.",
        "alts": [
         "sa-adhhab",
@@ -1768,7 +1786,7 @@
        "q": "___ أُسَافِرَ هٰذَا الْأُسْبُوعَ.",
        "x": "لَنْ",
        "en": "I will not travel this week.",
-       "why": "Will not is لَنْ.",
+       "why": "will not = لَنْ.",
        "tr": "lan usāfira hādhā l-usbūʿ.",
        "alts": [
         "lan"
@@ -1778,7 +1796,7 @@
        "q": "لَنْ ___ إِلَى الْمَقْهَى.",
        "x": "يَذْهَبُوا",
        "en": "They will not go to the café.",
-       "why": "The ن drops and a silent alif is written.",
+       "why": "After لَنْ, ـُونَ becomes ـُوا.",
        "tr": "lan yadhhabū ilā l-maqhā.",
        "alts": [
         "yadhhabū",
@@ -1789,7 +1807,7 @@
        "q": "___ نَصِلُ فِي السَّاعَةِ الْخَامِسَةِ.",
        "x": "سَوْفَ",
        "en": "We will arrive at five.",
-       "why": "The separate word for will.",
+       "why": "will = سَوْفَ, as a separate word.",
        "tr": "sawfa naṣilu fī s-sāʿati l-khāmisa.",
        "alts": [
         "sawfa"
@@ -1799,7 +1817,7 @@
        "q": "سَيَكُونُ الْبَابُ ___.",
        "x": "مَفْتُوحًا",
        "en": "The door will be open.",
-       "why": "After يَكُونُ the describing word takes -an, with alif.",
+       "why": "After يَكُونُ: -an, with alif.",
        "tr": "sa-yakūnu l-bābu maftūḥan.",
        "alts": [
         "maftūḥan",
@@ -1810,7 +1828,7 @@
        "q": "هَلْ يُمْكِنُكِ أَنْ ___ السَّيِّدَةَ هُدَى؟",
        "x": "تَزُورِي",
        "en": "Can you visit Mrs Huda? (to a woman)",
-       "why": "After أَنْ the ن of ـِينَ drops.",
+       "why": "To a woman, no ن after أَنْ.",
        "tr": "hal yumkinuki an tazūrī s-sayyidata Hudā?",
        "alts": [
         "tazūrī",
@@ -1821,7 +1839,7 @@
        "q": "___ سَنَجِدُهُ قَرِيبًا.",
        "x": "رُبَّمَا",
        "en": "Maybe we will find him soon.",
-       "why": "Maybe is رُبَّمَا.",
+       "why": "Maybe = رُبَّمَا.",
        "tr": "rubbamā sa-najiduhu qarīban.",
        "alts": [
         "rubbamā",
@@ -1898,7 +1916,7 @@
       {
        "en": "I will not go out today.",
        "x": "لَنْ أَخْرُجَ الْيَوْمَ.",
-       "why": "لَنْ and the -a form.",
+       "why": "will not = لَنْ + the form in -a.",
        "tr": "lan akhruja l-yawm.",
        "alts": [
         "الْيَوْمَ لَنْ أَخْرُجَ",
@@ -1918,7 +1936,7 @@
       {
        "en": "They will not travel.",
        "x": "لَنْ يُسَافِرُوا.",
-       "why": "The ن drops, the silent alif comes.",
+       "why": "After لَنْ, ـُونَ becomes ـُوا.",
        "tr": "lan yusāfirū.",
        "alts": [
         "هُمْ لَنْ يُسَافِرُوا",
@@ -1967,7 +1985,7 @@
       {
        "en": "The library will be open.",
        "x": "سَتَكُونُ الْمَكْتَبَةُ مَفْتُوحَةً.",
-       "why": "The library is she: تَكُونُ, and -an on ة has no alif.",
+       "why": "The library is feminine: تَكُونُ. No alif after ة.",
        "tr": "sa-takūnu l-maktabatu maftūḥa.",
        "alts": [
         "سَوْفَ تَكُونُ الْمَكْتَبَةُ مَفْتُوحَةً",

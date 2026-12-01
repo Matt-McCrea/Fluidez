@@ -1,0 +1,2593 @@
+{
+ "nt-proporcion-c1": {
+  "id": "nt-proporcion-c1",
+  "title": "Proportions, shares and fractions",
+  "canDo": "say how something is shared and give proportions: a partes iguales, tres de cada diez",
+  "intro": "Words for parts of a whole, and phrases for splitting things and giving proportions.",
+  "words": [
+   {
+    "x": "a partes iguales",
+    "en": "in equal shares"
+   },
+   {
+    "x": "en proporción a",
+    "en": "in proportion to"
+   },
+   {
+    "x": "la cuota",
+    "en": "the quota, the share"
+   },
+   {
+    "x": "tres de cada diez",
+    "en": "three out of ten"
+   },
+   {
+    "x": "la fracción",
+    "en": "the fraction"
+   },
+   {
+    "x": "repartirse",
+    "en": "to be split"
+   },
+   {
+    "x": "proporcional",
+    "en": "proportional"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Parts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la mitad de</b>: half of; <b>un tercio</b>: a third; <b>la cuarta parte</b>: a quarter",
+     "<b>el doble de</b>: twice as much as; <b>el triple</b>: three times as much",
+     "<b>la fracción</b>: fraction. <i>Una fracción de segundo</i> (a split second)",
+     "<b>la participación</b>: share, stake. <i>Una participación en una empresa</i> (a stake in a company)",
+     "<b>la cuota</b>: payment, instalment, quota. <i>Una cuota mensual</i> (a monthly payment)",
+     "<b>un décimo de lotería</b>: a tenth share of a lottery ticket, Spain"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sharing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a partes iguales</b>: in equal shares. <i>Dividir a partes iguales</i> (to split equally)",
+     "<b>en proporción a</b>: in proportion to. <i>Los socios cobrarán intereses en proporción a su capital.</i> (The partners will earn interest in proportion to their capital.)",
+     "<b>equitativo</b>: fair; <b>proporcionado</b>: in proportion; <b>proporcional</b>: proportional",
+     "<b>lo justo sería que + imperfect subjunctive</b>: it would be fair for... to. <i>Lo justo sería que pagaran más.</i> (It would be fair for them to pay more.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Proportions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>tres de cada diez</b>: three out of ten",
+     "<b>una por cada 4.000 habitantes</b>: one for every 4,000 inhabitants"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los beneficios se repartieron a partes iguales.",
+      "en": "The profits were split equally."
+     },
+     {
+      "x": "Su sueldo aumentó en proporción a su experiencia acumulada.",
+      "en": "His salary increased in proportion to his accumulated experience."
+     },
+     {
+      "x": "Uno de cada cinco encuestados apoya la medida.",
+      "en": "One in five respondents supports the measure."
+     },
+     {
+      "x": "Compró una participación en el negocio de su primo.",
+      "en": "He bought a stake in his cousin's business."
+     },
+     {
+      "x": "Dividieron la herencia a partes iguales entre los tres hermanos.",
+      "en": "They divided the inheritance equally among the three siblings."
+     },
+     {
+      "x": "Dos de cada tres estudiantes aprobaron el examen.",
+      "en": "Two out of three students passed the exam."
+     },
+     {
+      "x": "El impuesto se calcula en proporción a los ingresos.",
+      "en": "The tax is calculated in proportion to income."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a partes iguales = in equal shares",
+   "en proporción a = in proportion to",
+   "tres de cada diez = three out of ten",
+   "una por cada mil = one for every thousand",
+   "una fracción de segundo = a split second"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How do they split the bill?",
+      "options": [
+       "By what each person ordered",
+       "In four equal parts",
+       "The host pays half of it"
+      ],
+      "answer": 1,
+      "x": "Dividimos la cuenta a partes iguales entre los cuatro.",
+      "why": "A partes iguales = in equal shares."
+     },
+     {
+      "q": "How many young people share housing?",
+      "options": [
+       "Thirty per cent",
+       "Three in a hundred",
+       "Three hundred in all"
+      ],
+      "answer": 0,
+      "x": "Tres de cada diez jóvenes comparten vivienda.",
+      "why": "Tres de cada diez = three out of ten."
+     },
+     {
+      "q": "How much interest does each partner get?",
+      "options": [
+       "The same as the others",
+       "More if they put in more",
+       "Whatever they can negotiate"
+      ],
+      "answer": 1,
+      "x": "Los socios cobran intereses en proporción a su capital.",
+      "why": "En proporción a = in proportion to."
+     },
+     {
+      "q": "How long did it take?",
+      "options": [
+       "Most of an hour",
+       "Exactly ten seconds",
+       "A split second"
+      ],
+      "answer": 2,
+      "x": "Todo pasó en una fracción de segundo.",
+      "why": "Una fracción de segundo = a split second."
+     },
+     {
+      "q": "Was it shared out fairly?",
+      "options": [
+       "No, one man took half",
+       "Yes, by what each put in",
+       "Yes, all got the same"
+      ],
+      "answer": 0,
+      "x": "El reparto no fue equitativo: él se quedó con la mitad y nosotros tres con el resto.",
+      "why": "Equitativo = fair."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My room is half the size of yours.",
+      "x": "Mi cuarto es la mitad del tuyo.",
+      "alts": [
+       "Mi cuarto es la mitad del tuyo.",
+       "Mi cuarto mide la mitad que el tuyo."
+      ]
+     },
+     {
+      "en": "Three in ten young people share housing.",
+      "x": "Tres de cada diez jóvenes comparten vivienda.",
+      "alts": [
+       "Tres de cada diez jóvenes [comparten|comparte] vivienda."
+      ]
+     },
+     {
+      "en": "Let's split it equally.",
+      "x": "Dividámoslo a partes iguales.",
+      "alts": [
+       "[Dividámoslo|Repartámoslo] a partes iguales.",
+       "Vamos a [dividirlo|repartirlo] a partes iguales."
+      ]
+     },
+     {
+      "en": "Each one pays in proportion to his room.",
+      "x": "Cada uno paga en proporción a su cuarto."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If we pay equally, I'm paying the same as you for a room that is half the size.",
+      "x": "Si pagamos a partes iguales, pago lo mismo que tú por un cuarto que es la mitad.",
+      "alts": [
+       "Si pagamos a partes iguales, (yo) pago lo mismo que tú por un cuarto que es la mitad (del tuyo)."
+      ]
+     },
+     {
+      "en": "The fair thing would be for each of us to pay in proportion to the size of our room.",
+      "x": "Lo justo sería que cada uno pagara en proporción al tamaño de su cuarto.",
+      "alts": [
+       "Lo justo sería que cada uno pagara en proporción al tamaño de su [cuarto|habitación]."
+      ]
+     },
+     {
+      "en": "According to the survey, three in ten young people share housing. A third of them do it with strangers.",
+      "x": "Según la encuesta, tres de cada diez jóvenes comparten vivienda. Un tercio de ellos lo hace con desconocidos.",
+      "alts": [
+       "Según la encuesta, tres de cada diez jóvenes comparten vivienda. [Un tercio|La tercera parte] de ellos lo [hace|hacen] con desconocidos."
+      ]
+     },
+     {
+      "en": "Tomás earns twice as much as I do, so he should pay two thirds of the electricity bill.",
+      "x": "Tomás gana el doble que yo, así que debería pagar dos terceras partes del recibo de la luz.",
+      "alts": [
+       "Tomás gana el doble que yo, así que debería pagar [dos terceras partes|dos tercios] del recibo de la luz."
+      ]
+     },
+     {
+      "en": "In that municipality there is barely one doctor for every four thousand inhabitants.",
+      "x": "En ese municipio hay apenas un médico por cada cuatro mil habitantes.",
+      "alts": [
+       "En ese municipio hay apenas un médico por cada cuatro mil habitantes.",
+       "Hay apenas un médico por cada cuatro mil habitantes en ese municipio."
+      ]
+     },
+     {
+      "en": "The goalkeeper reacted in a fraction of a second. Even so, the ball went in.",
+      "x": "El arquero reaccionó en una fracción de segundo. Aun así, el balón entró.",
+      "alts": [
+       "El arquero reaccionó en una fracción de segundo. Aun así, [el balón|la pelota] entró."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Something is shared where you live or work: the rent, a bill, the chores. Say how it is split now, with one proportion, and how you think it should be split.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a partes iguales",
+         "mitad y mitad",
+         "en proporción a",
+         "proporcional",
+         "equitativ"
+        ],
+        "label": "how it is split: a partes iguales, en proporción a"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bde cada\\b|\\bpor cada\\b|la mitad|un tercio|tercera parte|cuarta parte|el doble|el triple",
+        "label": "one proportion: la mitad, el doble, tres de cada diez"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "sería que",
+        "label": "your opinion: lo justo sería que + subjunctive"
+       }
+      ],
+      "model": "En mi casa pagamos el mercado a partes iguales, aunque mi hermano come el doble que yo. Lo justo sería que cada uno pagara en proporción a lo que come."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Three friends each pay a third of the bill. What do you say?",
+      "options": [
+       "Pagan en proporción a su sueldo.",
+       "Pagan a partes iguales.",
+       "Pagan una fracción."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In a survey, 300 out of 1,000 people said yes. How many is that?",
+      "options": [
+       "tres de cada diez",
+       "tres de cada cien",
+       "una de cada tres mil"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Proporción en C1: fracciones, cuotas y \"tres de cada diez\"",
+  "_test": [
+   [
+    "How do they split it?|By what each person ordered|Exactly the same for each one|The host pays half of it",
+    {
+     "q": "How do they split the bill?",
+     "options": [
+      "By what each person ordered",
+      "In four equal parts",
+      "The host pays half of it"
+     ],
+     "answer": 1,
+     "x": "Dividimos la cuenta a partes iguales entre los cuatro.",
+     "why": "A partes iguales = in equal shares."
+    }
+   ],
+   [
+    "How many young people share housing?|Thirty per cent|Three in a hundred|Three hundred in all",
+    {
+     "q": "How many young people share housing?",
+     "options": [
+      "Thirty per cent",
+      "Three in a hundred",
+      "Three hundred in all"
+     ],
+     "answer": 0,
+     "x": "Tres de cada diez jóvenes comparten vivienda.",
+     "why": "Tres de cada diez = three out of ten."
+    }
+   ],
+   [
+    "What does each partner earn?|Equal amounts each|More if they put in more|Whatever each one negotiates",
+    {
+     "q": "How much interest does each partner get?",
+     "options": [
+      "The same as the others",
+      "More if they put in more",
+      "Whatever they can negotiate"
+     ],
+     "answer": 1,
+     "x": "Los socios cobran intereses en proporción a su capital.",
+     "why": "En proporción a = in proportion to."
+    }
+   ],
+   [
+    "How long did it take?|Most of an hour|Exactly one second|Barely an instant at all",
+    {
+     "q": "How long did it take?",
+     "options": [
+      "Most of an hour",
+      "Exactly ten seconds",
+      "A split second"
+     ],
+     "answer": 2,
+     "x": "Todo pasó en una fracción de segundo.",
+     "why": "Una fracción de segundo = a split second."
+    }
+   ],
+   [
+    "Is the deal fair?|No, one man took half|Yes, by what each put in|Yes, everyone got the same",
+    {
+     "q": "Was it shared out fairly?",
+     "options": [
+      "No, one man took half",
+      "Yes, by what each put in",
+      "Yes, all got the same"
+     ],
+     "answer": 0,
+     "x": "El reparto no fue equitativo: él se quedó con la mitad y nosotros tres con el resto.",
+     "why": "Equitativo = fair."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Something is shared where you live or work: the rent, a bill, the chores. Say how it is split now, with one proportion, and how you think it should be split.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a partes iguales",
+        "mitad y mitad",
+        "en proporción a",
+        "proporcional",
+        "equitativ"
+       ],
+       "label": "how it is split: a partes iguales, en proporción a"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bde cada\\b|\\bpor cada\\b|la mitad|un tercio|tercera parte|cuarta parte|el doble|el triple",
+       "label": "one proportion: la mitad, el doble, tres de cada diez"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "sería que",
+       "label": "your opinion: lo justo sería que + subjunctive"
+      }
+     ],
+     "model": "En mi casa pagamos el mercado a partes iguales, aunque mi hermano come el doble que yo. Lo justo sería que cada uno pagara en proporción a lo que come."
+    }
+   ],
+   [
+    "\"A partes iguales\" implica...|Un reparto proporcional pero desigual|Un reparto exactamente igual entre todos|Ningún reparto",
+    {
+     "q": "Three friends each pay a third of the bill. What do you say?",
+     "options": [
+      "Pagan en proporción a su sueldo.",
+      "Pagan a partes iguales.",
+      "Pagan una fracción."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Tres de cada diez\" expresa...|Una cantidad absoluta|Una proporción o frecuencia relativa|Un número exacto de personas",
+    {
+     "q": "In a survey, 300 out of 1,000 people said yes. How many is that?",
+     "options": [
+      "tres de cada diez",
+      "tres de cada cien",
+      "una de cada tres mil"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-cantidad-numerica-c1": {
+  "id": "nt-cantidad-numerica-c1",
+  "title": "Calculating and rounding figures",
+  "canDo": "estimate numbers and amounts: por lo alto, por lo bajo, como mucho",
+  "intro": "Phrases for calculating and estimating, and a few words for small and large amounts.",
+  "words": [
+   {
+    "x": "calcular por lo alto",
+    "en": "to estimate on the high side"
+   },
+   {
+    "x": "calcular por lo bajo",
+    "en": "to estimate on the low side"
+   },
+   {
+    "x": "un cálculo aproximado",
+    "en": "a rough estimate"
+   },
+   {
+    "x": "la cifra",
+    "en": "the figure"
+   },
+   {
+    "x": "redondear",
+    "en": "to round off"
+   },
+   {
+    "x": "el total",
+    "en": "the total"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Calculating"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>hacer un cálculo exacto</b>: to make an exact calculation",
+     "<b>hacer un cálculo aproximado</b>: to make a rough estimate",
+     "<b>calcular por lo alto</b>: to estimate on the high side",
+     "<b>calcular por lo bajo</b>: to estimate on the low side",
+     "<b>redondear</b>: to round off",
+     "<b>la cifra</b>: figure; <b>el total</b>: total; <b>el múltiplo</b>: multiple",
+     "<b>enumerar</b>: to list one by one"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Limits and amounts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>como mucho</b>: at most; <b>como poco</b>: at least",
+     "<b>una pizca de sal</b>: a pinch of salt",
+     "<b>un puñado de</b>: a handful of",
+     "<b>un montón de</b>: loads of, informal",
+     "<b>la mayoría de</b>: most of",
+     "<b>un rebaño de ovejas</b>: a flock of sheep"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Calculando por lo alto, seríamos unas cien personas.",
+      "en": "At a high estimate, we'd be about a hundred people."
+     },
+     {
+      "x": "Hizo un cálculo aproximado del costo total.",
+      "en": "He made a rough estimate of the total cost."
+     },
+     {
+      "x": "Doce es múltiplo de tres.",
+      "en": "Twelve is a multiple of three."
+     },
+     {
+      "x": "El presupuesto se calculó por lo alto, para no llevarnos sorpresas.",
+      "en": "The budget was estimated on the high side, to avoid surprises."
+     },
+     {
+      "x": "Enumeró uno por uno los motivos de su decisión.",
+      "en": "He listed one by one the reasons for his decision."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "calcular por lo alto = to estimate on the high side",
+   "calcular por lo bajo = to estimate on the low side",
+   "un cálculo aproximado = a rough estimate",
+   "como mucho = at most; como poco = at least"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why does she want to estimate high?",
+      "options": [
+       "So that nothing runs short",
+       "Because the guests eat little",
+       "To save as much money as possible"
+      ],
+      "answer": 0,
+      "x": "Calculemos por lo alto, que es mejor que sobre a que falte.",
+      "why": "Por lo alto = on the high side."
+     },
+     {
+      "q": "How much salt?",
+      "options": [
+       "A spoonful",
+       "A handful",
+       "A pinch"
+      ],
+      "answer": 2,
+      "x": "Échale una pizca de sal, nada más.",
+      "why": "Una pizca = a pinch."
+     },
+     {
+      "q": "How many will come?",
+      "options": [
+       "At least thirty-five",
+       "At most thirty-five",
+       "Exactly thirty-five"
+      ],
+      "answer": 1,
+      "x": "Como mucho vendrán treinta y cinco.",
+      "why": "Como mucho = at most."
+     },
+     {
+      "q": "How many people came?",
+      "options": [
+       "At most a hundred",
+       "At least a hundred",
+       "Exactly a hundred"
+      ],
+      "answer": 1,
+      "x": "Calculando por lo bajo, vinieron unas cien personas.",
+      "why": "Por lo bajo = on the low side, so there were probably more."
+     },
+     {
+      "q": "How many neighbours turned up?",
+      "options": [
+       "Loads",
+       "None",
+       "Just a few"
+      ],
+      "answer": 0,
+      "x": "Se apareció un montón de vecinos sin invitación.",
+      "why": "Un montón de = loads of."
+     },
+     {
+      "q": "What was blocking the road?",
+      "options": [
+       "A herd of cows",
+       "A flock of sheep",
+       "A crowd of people"
+      ],
+      "answer": 1,
+      "x": "En la carretera nos tocó esperar a que pasara un rebaño de ovejas.",
+      "why": "Un rebaño de ovejas = a flock of sheep."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Let's round up, just in case.",
+      "x": "Calculemos por lo alto, por si acaso."
+     },
+     {
+      "en": "A pinch of salt and a handful of coriander.",
+      "x": "Una pizca de sal y un puñado de cilantro."
+     },
+     {
+      "en": "At most, thirty-five will come.",
+      "x": "Como mucho, vendrán treinta y cinco.",
+      "alts": [
+       "Como mucho, [vendrán|van a venir] treinta y cinco.",
+       "Como mucho [vendrán|van a venir] treinta y cinco."
+      ]
+     },
+     {
+      "en": "Most of the cousins arrived late.",
+      "x": "La mayoría de los primos llegó tarde.",
+      "alts": [
+       "La mayoría de los primos [llegó|llegaron] tarde."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If forty are coming, let's round up and buy potatoes and cassava for fifty.",
+      "x": "Si vienen cuarenta, calculemos por lo alto y compremos papa y yuca para cincuenta.",
+      "alts": [
+       "Si vienen cuarenta, calculemos por lo alto y compremos papa y yuca para cincuenta (personas)."
+      ]
+     },
+     {
+      "en": "My aunt doesn't measure anything. A pinch of this, a handful of that, and her sancocho comes out perfect.",
+      "x": "Mi tía no mide nada. Una pizca de esto, un puñado de aquello, y el sancocho le queda perfecto.",
+      "alts": [
+       "Mi tía no mide nada. Una pizca de esto, un puñado de [aquello|eso], y el sancocho le [queda|sale] perfecto."
+      ]
+     },
+     {
+      "en": "At a conservative estimate, a hundred people came, and the food ran out at three.",
+      "x": "Calculando por lo bajo, vinieron unas cien personas, y la comida se acabó a las tres.",
+      "alts": [
+       "Calculando por lo bajo, [vinieron|llegaron] unas cien personas, y la comida se acabó a las tres."
+      ]
+     },
+     {
+      "en": "Put a slice of lemon in each glass and serve the drinks very cold.",
+      "x": "Ponle una rodaja de limón a cada vaso y sirve las bebidas bien frías.",
+      "alts": [
+       "Ponle una rodaja de limón a cada vaso y sirve las bebidas bien frías.",
+       "Pon una rodaja de limón en cada vaso y sirve las bebidas bien frías."
+      ]
+     },
+     {
+      "en": "My grandfather only had a sip of aguardiente. Then he danced with my grandmother until midnight.",
+      "x": "Mi abuelo solo se tomó un sorbo de aguardiente. Después bailó con mi abuela hasta la medianoche.",
+      "alts": [
+       "Mi abuelo solo se tomó un sorbo de aguardiente. [Después|Luego] bailó con mi abuela hasta (la) medianoche."
+      ]
+     },
+     {
+      "en": "On the way to the farm we had to wait for a herd of cows to cross the road.",
+      "x": "Camino a la finca nos tocó esperar a que una manada de vacas cruzara la carretera.",
+      "alts": [
+       "Camino a la finca nos tocó esperar a que [una manada de vacas|el ganado] cruzara la carretera."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You are cooking for a lot of people. Write two or three sentences: how many you think are coming, and two amounts that go into the dish.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "por lo alto",
+         "por lo bajo",
+         "redonde",
+         "como mucho",
+         "como poco",
+         "a ojo"
+        ],
+        "label": "how many: por lo alto, como mucho"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "pizca",
+         "puñado",
+         "rodaja",
+         "sorbo",
+         "trago",
+         "chorrito",
+         "montón"
+        ],
+        "label": "amounts: una pizca, un puñado"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two sentences or more"
+       }
+      ],
+      "model": "Para el cumpleaños de mi papá calculé por lo alto: vienen veinte y compré para veinticinco. El ajiaco lleva un montón de papa, un puñado de guascas y una pizca de sal."
+     }
+    ]
+   }
+  ],
+  "te": "Cantidad numérica en C1: calcular \"por lo alto\" o \"por lo bajo\"",
+  "_test": [
+   [
+    "Why does she round up?|So that nothing runs short|Because the guests eat little|To save as much money as possible",
+    {
+     "q": "Why does she want to estimate high?",
+     "options": [
+      "So that nothing runs short",
+      "Because the guests eat little",
+      "To save as much money as possible"
+     ],
+     "answer": 0,
+     "x": "Calculemos por lo alto, que es mejor que sobre a que falte.",
+     "why": "Por lo alto = on the high side."
+    }
+   ],
+   [
+    "How much salt?|A whole spoonful|A big handful|A tiny amount indeed",
+    {
+     "q": "How much salt?",
+     "options": [
+      "A spoonful",
+      "A handful",
+      "A pinch"
+     ],
+     "answer": 2,
+     "x": "Échale una pizca de sal, nada más.",
+     "why": "Una pizca = a pinch."
+    }
+   ],
+   [
+    "How many will come?|Thirty-five, at the very least|No more than thirty-five|Exactly thirty-five",
+    {
+     "q": "How many will come?",
+     "options": [
+      "At least thirty-five",
+      "At most thirty-five",
+      "Exactly thirty-five"
+     ],
+     "answer": 1,
+     "x": "Como mucho vendrán treinta y cinco.",
+     "why": "Como mucho = at most."
+    }
+   ],
+   [
+    "How many people came?|A hundred at the very most|At least a hundred|Exactly a hundred",
+    {
+     "q": "How many people came?",
+     "options": [
+      "At most a hundred",
+      "At least a hundred",
+      "Exactly a hundred"
+     ],
+     "answer": 1,
+     "x": "Calculando por lo bajo, vinieron unas cien personas.",
+     "why": "Por lo bajo = on the low side, so there were probably more."
+    }
+   ],
+   [
+    "Who turned up?|Loads and loads of neighbours|No neighbours at all|A few neighbours",
+    {
+     "q": "How many neighbours turned up?",
+     "options": [
+      "Loads",
+      "None",
+      "Just a few"
+     ],
+     "answer": 0,
+     "x": "Se apareció un montón de vecinos sin invitación.",
+     "why": "Un montón de = loads of."
+    }
+   ],
+   [
+    "What is un rebaño?|A whole flock of sheep|A herd of cattle|A crowd of people",
+    {
+     "q": "What was blocking the road?",
+     "options": [
+      "A herd of cows",
+      "A flock of sheep",
+      "A crowd of people"
+     ],
+     "answer": 1,
+     "x": "En la carretera nos tocó esperar a que pasara un rebaño de ovejas.",
+     "why": "Un rebaño de ovejas = a flock of sheep."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You are cooking for a lot of people. Write two or three sentences: how many you think are coming, and two amounts that go into the dish.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "por lo alto",
+        "por lo bajo",
+        "redonde",
+        "como mucho",
+        "como poco",
+        "a ojo"
+       ],
+       "label": "how many: por lo alto, como mucho"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "pizca",
+        "puñado",
+        "rodaja",
+        "sorbo",
+        "trago",
+        "chorrito",
+        "montón"
+       ],
+       "label": "amounts: una pizca, un puñado"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two sentences or more"
+      }
+     ],
+     "model": "Para el cumpleaños de mi papá calculé por lo alto: vienen veinte y compré para veinticinco. El ajiaco lleva un montón de papa, un puñado de guascas y una pizca de sal."
+    }
+   ]
+  ]
+ },
+ "nt-cantidad-relativa-c1": {
+  "id": "nt-cantidad-relativa-c1",
+  "title": "Crowds, pinches and loads",
+  "canDo": "talk about groups and amounts with the exact word",
+  "intro": "Nouns for groups and portions, and words for a lot, a little, too much and too little.",
+  "words": [
+   {
+    "x": "la muchedumbre",
+    "en": "the crowd"
+   },
+   {
+    "x": "una pizca de",
+    "en": "a pinch of"
+   },
+   {
+    "x": "un montón de",
+    "en": "loads of"
+   },
+   {
+    "x": "la mayoría",
+    "en": "the majority"
+   },
+   {
+    "x": "un puñado de",
+    "en": "a handful of"
+   },
+   {
+    "x": "escaso",
+    "en": "scant"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Groups"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la muchedumbre</b>: crowd. <i>Una muchedumbre de fieles</i> (a crowd of worshippers)",
+     "<b>el colectivo</b>: group. <i>El colectivo de trabajadores</i> (the workers as a group)",
+     "<b>el clan</b>: clan; <b>la pandilla</b>: gang, group of friends",
+     "<b>el rebaño</b>: flock (sheep, goats); <b>la manada</b>: herd, pack",
+     "<b>una serie de ejemplos</b>: a series of examples",
+     "<b>una flota de barcos</b>: a fleet of ships"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Portions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>una rodaja de merluza</b>: a slice of hake (round slices: fish, lemon, tomato)",
+     "<b>un trago de vino</b>: a drink of wine; <b>un sorbo de agua</b>: a sip of water",
+     "<b>un puñado de caramelos</b>: a handful of sweets",
+     "<b>una pizca de sal</b>: a pinch of salt",
+     "<b>un copo de nieve</b>: a snowflake",
+     "<b>una dosis de paciencia</b>: a dose of patience",
+     "<b>un lote de productos</b>: a batch of products"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A lot"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>un montón de</b>: loads of; <b>montañas de papeles</b>: mountains of paper; <b>toneladas de residuos</b>: tons of waste",
+     "<b>la mayoría</b>: the majority",
+     "<b>el exceso de</b>: too much; <b>la abundancia de</b>: plenty of",
+     "<b>numeroso</b>: numerous; <b>considerable</b>: considerable; <b>excesivo</b>: excessive",
+     "<b>incontable</b>: countless; <b>incalculable</b>: incalculable",
+     "<b>abundar</b>: to be plentiful; <b>abundantemente</b>: plentifully",
+     "<b>en cantidad, en abundancia</b>: in large amounts; <b>en exceso</b>: too much. <i>Comer en exceso</i> (to eat too much)",
+     "<b>costar, valer una millonada</b>: to cost a fortune, informal"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A little"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la carencia de</b>: lack of",
+     "<b>moderado</b>: moderate; <b>reducido</b>: small, limited; <b>escaso</b>: scant, scarce",
+     "<b>ridículo</b>: ridiculously small. <i>Un descuento ridículo</i> (a laughable discount)",
+     "<b>escasear</b>: to be scarce; <b>escasamente</b>: barely",
+     "<b>como mucho</b>: at most. <i>Había como mucho diez personas.</i> (There were ten people at most.)",
+     "<b>por lo menos, como poco</b>: at least"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Había una muchedumbre esperando a la puerta.",
+      "en": "There was a crowd waiting at the door."
+     },
+     {
+      "x": "Añade solo una pizca de sal.",
+      "en": "Add just a pinch of salt."
+     },
+     {
+      "x": "Ese carro le costó una millonada.",
+      "en": "That car cost him a fortune."
+     },
+     {
+      "x": "La región sufre una carencia grave de recursos.",
+      "en": "The region suffers a severe shortage of resources."
+     },
+     {
+      "x": "Compró un lote entero de camisetas para la tienda.",
+      "en": "He bought a whole batch of t-shirts for the store."
+     },
+     {
+      "x": "El agua escasea en esa región durante el verano.",
+      "en": "Water is scarce in that region during the summer."
+     },
+     {
+      "x": "Necesito solo un trago de café para despertarme.",
+      "en": "I just need a sip of coffee to wake up."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "una muchedumbre = a crowd; un rebaño = a flock; una manada = a herd, a pack",
+   "una rodaja = a slice; un sorbo = a sip; un puñado = a handful; una pizca = a pinch",
+   "abundar = to be plentiful; escasear = to be scarce",
+   "costar una millonada = to cost a fortune",
+   "como mucho = at most; por lo menos = at least"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The soup needs a tiny bit of salt. What do you say?",
+      "options": [
+       "Échale una rodaja de sal.",
+       "Échale un sorbo de sal.",
+       "Échale una pizca de sal."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What does she think of the discount?",
+      "options": [
+       "It's much too small",
+       "It's very generous",
+       "It's about right"
+      ],
+      "answer": 0,
+      "x": "Nos ofrecieron un descuento ridículo.",
+      "why": "Ridículo = ridiculously small."
+     }
+    ]
+   }
+  ],
+  "te": "Cantidad relativa en C1: colectivos, porciones y cantidades hiperbólicas",
+  "_test": [
+   [
+    "¿Qué porción se usa típicamente con la sal?|Puñado|Pizca|Rodaja",
+    {
+     "q": "The soup needs a tiny bit of salt. What do you say?",
+     "options": [
+      "Échale una rodaja de sal.",
+      "Échale un sorbo de sal.",
+      "Échale una pizca de sal."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Un descuento ridículo.\" ¿Qué connotación tiene?|Neutra, sin más|Despectiva: decepcionantemente pequeño|Positiva",
+    {
+     "q": "What does she think of the discount?",
+     "options": [
+      "It's much too small",
+      "It's very generous",
+      "It's about right"
+     ],
+     "answer": 0,
+     "x": "Nos ofrecieron un descuento ridículo.",
+     "why": "Ridículo = ridiculously small."
+    }
+   ]
+  ]
+ },
+ "nt-aumento-disminucion-c1": {
+  "id": "nt-aumento-disminucion-c1",
+  "title": "Rises and falls",
+  "canDo": "say how figures rise and fall: ir en aumento, dispararse, caer en picada",
+  "intro": "Nouns, adjectives and verbs for rises, falls and things getting worse.",
+  "words": [
+   {
+    "x": "ir en aumento",
+    "en": "to be on the rise"
+   },
+   {
+    "x": "dispararse",
+    "en": "to shoot up"
+   },
+   {
+    "x": "caer en picado",
+    "en": "to plummet (Spain)"
+   },
+   {
+    "x": "duplicarse",
+    "en": "to double"
+   },
+   {
+    "x": "reducirse a la mitad",
+    "en": "to halve"
+   },
+   {
+    "x": "el trimestre",
+    "en": "the quarter"
+   },
+   {
+    "x": "el descenso",
+    "en": "the drop"
+   },
+   {
+    "x": "caer en picada",
+    "en": "to plummet"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>el ascenso, el incremento</b>: rise, increase. <i>Un ascenso de temperaturas</i> (a rise in temperatures), <i>un incremento del IPC</i> (a rise in the consumer price index)",
+     "<b>el descenso, la caída</b>: fall, drop. <i>Una caída de las exportaciones</i> (a fall in exports)",
+     "<b>la devaluación</b>: devaluation, for currencies",
+     "<b>sufrir, experimentar un aumento / un descenso</b>: to see a rise, a fall, formal"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>moderado</b>: moderate; <b>gradual</b>: gradual; <b>espectacular</b>: spectacular; <b>generalizado</b>: across the board",
+     "<b>creciente</b>: growing. <i>De importancia creciente</i> (of growing importance)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Rising"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>incrementar(se)</b>: to increase",
+     "<b>ir en aumento</b>: to be on the rise. <i>La tensión en la zona va en aumento.</i> (Tension in the area is rising.)",
+     "<b>dispararse</b>: to shoot up. <i>Se dispararon los costos.</i> (Costs shot up.)",
+     "<b>duplicarse</b>: to double",
+     "<b>ascender a</b>: to come to, to total (a figure)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Falling"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ir en disminución</b>: to be falling",
+     "<b>caer en picada</b>: to plummet (Spain: <i>en picado</i>)",
+     "<b>reducirse a la mitad</b>: to halve",
+     "<b>recortar</b>: to cut. <i>Recortar presupuesto</i> (to cut the budget)",
+     "<b>descontar</b>: to deduct. <i>Descontar tiempo</i> (to deduct time)",
+     "<b>devaluarse</b>: to lose value, for currencies. For other things: <i>depreciarse</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Getting worse"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>agravarse</b>: to get worse, for a crisis or an illness",
+     "<b>agudizarse</b>: to become more acute, for symptoms or a conflict"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los precios se dispararon tras el anuncio.",
+      "en": "Prices shot up after the announcement."
+     },
+     {
+      "x": "Las ventas cayeron en picada el último trimestre.",
+      "en": "Sales plummeted in the last quarter."
+     },
+     {
+      "x": "La empresa decidió recortar gastos.",
+      "en": "The company decided to cut costs."
+     },
+     {
+      "x": "La preocupación por el tema va en aumento.",
+      "en": "Concern about the issue is growing."
+     },
+     {
+      "x": "La moneda se devaluó un quince por ciento.",
+      "en": "The currency devalued by fifteen percent."
+     },
+     {
+      "x": "La crisis se agravó durante el invierno.",
+      "en": "The crisis worsened during the winter."
+     },
+     {
+      "x": "El desempleo experimentó un descenso moderado este trimestre.",
+      "en": "Unemployment saw a moderate decline this quarter."
+     },
+     {
+      "x": "Su interés por la música fue creciendo con los años.",
+      "en": "His interest in music grew over the years."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ir en aumento = to be on the rise",
+   "dispararse = to shoot up; caer en picada = to plummet",
+   "duplicarse = to double; reducirse a la mitad = to halve",
+   "ascender a = to come to (a figure)",
+   "agravarse, agudizarse = to get worse"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How did cold drink sales change?",
+      "options": [
+       "They shot up",
+       "They stayed the same",
+       "They rose a little"
+      ],
+      "answer": 0,
+      "x": "Las ventas de bebidas frías se dispararon en el trimestre.",
+      "why": "Dispararse = to shoot up."
+     },
+     {
+      "q": "What happened to pandebono sales?",
+      "options": [
+       "They recovered",
+       "They plummeted",
+       "They dipped a little"
+      ],
+      "answer": 1,
+      "x": "Las ventas de pandebono cayeron en picada.",
+      "why": "Caer en picada = to plummet."
+     },
+     {
+      "q": "What is happening to the rent?",
+      "options": [
+       "It keeps rising",
+       "It went up once",
+       "It is falling"
+      ],
+      "answer": 0,
+      "x": "El arriendo va en aumento año tras año.",
+      "why": "Va en aumento = it's on the rise."
+     },
+     {
+      "q": "How many customers came in January?",
+      "options": [
+       "Four thousand",
+       "Just one thousand",
+       "Two thousand"
+      ],
+      "answer": 1,
+      "x": "En diciembre vinieron dos mil clientes; en enero, la cifra se redujo a la mitad.",
+      "why": "Se redujo a la mitad = it halved."
+     },
+     {
+      "q": "What did they do about advertising?",
+      "options": [
+       "They spent more on it",
+       "They stopped paying for it",
+       "They cut what they spent"
+      ],
+      "answer": 2,
+      "x": "Recortamos gastos en publicidad para compensar la caída.",
+      "why": "Recortar = to cut."
+     },
+     {
+      "q": "What are the sales for the quarter?",
+      "options": [
+       "120 million pesos",
+       "120 million more than before",
+       "Under 100 million pesos"
+      ],
+      "answer": 0,
+      "x": "Las ventas del trimestre ascienden a ciento veinte millones de pesos.",
+      "why": "Ascender a = to come to."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Sales shot up in December.",
+      "x": "Las ventas se dispararon en diciembre."
+     },
+     {
+      "en": "The number of customers doubled.",
+      "x": "El número de clientes se duplicó.",
+      "alts": [
+       "El número de clientes se [duplicó|ha duplicado]."
+      ]
+     },
+     {
+      "en": "The rent keeps rising.",
+      "x": "El arriendo va en aumento.",
+      "alts": [
+       "El arriendo [va en aumento|sigue subiendo|sigue aumentando]."
+      ]
+     },
+     {
+      "en": "Sales plummeted.",
+      "x": "Las ventas cayeron en picada.",
+      "alts": [
+       "Las ventas [cayeron en picada|se desplomaron]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In the last quarter, income rose by twelve per cent, while costs went up by thirty.",
+      "x": "En el último trimestre, los ingresos aumentaron un doce por ciento, mientras que los costos subieron un treinta.",
+      "alts": [
+       "En el último trimestre, los ingresos [aumentaron|subieron] un doce por ciento, mientras (que) los costos subieron un treinta."
+      ]
+     },
+     {
+      "en": "Pandebono sales plummeted. A bakery opened on the corner that sells them at half the price.",
+      "x": "Las ventas de pandebono cayeron en picada. Abrió una panadería en la esquina que los vende a mitad de precio.",
+      "alts": [
+       "Las ventas de pandebono [cayeron en picada|se desplomaron]. Abrió una panadería en la esquina que los vende a mitad de precio."
+      ]
+     },
+     {
+      "en": "The price of fertiliser tripled in two years, and the crisis among small coffee growers is getting worse.",
+      "x": "El precio del abono se triplicó en dos años, y la crisis de los pequeños caficultores se agrava.",
+      "alts": [
+       "El precio del abono se [triplicó|ha triplicado] en dos años, y la crisis de los pequeños caficultores se [agrava|está agravando]."
+      ]
+     },
+     {
+      "en": "We cut advertising costs to make up for the drop in sales.",
+      "x": "Recortamos los gastos de publicidad para compensar la caída de las ventas.",
+      "alts": [
+       "Recortamos los gastos [de|en] publicidad para compensar la caída [de las|en las] ventas."
+      ]
+     },
+     {
+      "en": "Sales for the quarter come to a hundred and twenty million pesos. It's a moderate increase, but it's an increase.",
+      "x": "Las ventas del trimestre ascienden a ciento veinte millones de pesos. Es un aumento moderado, pero es un aumento.",
+      "alts": [
+       "Las ventas del trimestre ascienden a ciento veinte millones de pesos. Es un [aumento|incremento] moderado, pero es un [aumento|incremento]."
+      ]
+     },
+     {
+      "en": "Unemployment has fallen gradually since March, although it is still above ten per cent.",
+      "x": "El desempleo ha bajado de forma gradual desde marzo, aunque sigue por encima del diez por ciento.",
+      "alts": [
+       "El desempleo ha [bajado|disminuido] [de forma gradual|gradualmente] desde marzo, aunque sigue por encima del diez por ciento."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "What changed over the last year in your life or your work? Write about one thing that shot up or plummeted and one that changed slowly, with a figure.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "se disparó",
+         "se dispararon",
+         "cayó en picada",
+         "cayeron en picada",
+         "se desplomó",
+         "se desplomaron",
+         "se duplicó",
+         "se triplicó",
+         "se redujo a la mitad"
+        ],
+        "label": "a sudden change: se disparó, cayó en picada, se duplicó"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en aumento",
+         "gradual",
+         "poco a poco",
+         "moderad",
+         "aumentó",
+         "bajó",
+         "subió",
+         "disminuyó"
+        ],
+        "label": "a slow change: va en aumento, de forma gradual"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\d|por ciento|mitad|doble|millones|\\bmil\\b",
+        "label": "a figure: un veinte por ciento, la mitad"
+       }
+      ],
+      "model": "Este año el arriendo en mi barrio se disparó: subió un veinte por ciento. Mi sueldo, en cambio, va en aumento de forma muy gradual."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Rice cost 2,000 pesos last week and now it's 6,000. What do you say?",
+      "options": [
+       "El precio cayó en picada.",
+       "El precio se disparó.",
+       "El precio se devaluó."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Her symptoms got worse\": Se ___ los síntomas.",
+      "options": [
+       "agudizaron",
+       "descontaron",
+       "recortaron"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Aumento y disminución en C1: de \"ir en aumento\" a \"dispararse\"",
+  "_test": [
+   [
+    "How did cold drink sales change?|They rose slowly, bit by bit|They stayed level|They shot up suddenly",
+    {
+     "q": "How did cold drink sales change?",
+     "options": [
+      "They shot up",
+      "They stayed the same",
+      "They rose a little"
+     ],
+     "answer": 0,
+     "x": "Las ventas de bebidas frías se dispararon en el trimestre.",
+     "why": "Dispararse = to shoot up."
+    }
+   ],
+   [
+    "What happened to pandebono sales?|They plummeted|They recovered|They dipped very slightly",
+    {
+     "q": "What happened to pandebono sales?",
+     "options": [
+      "They recovered",
+      "They plummeted",
+      "They dipped a little"
+     ],
+     "answer": 1,
+     "x": "Las ventas de pandebono cayeron en picada.",
+     "why": "Caer en picada = to plummet."
+    }
+   ],
+   [
+    "How is the rent changing?|It keeps rising|It went up once|It is falling",
+    {
+     "q": "What is happening to the rent?",
+     "options": [
+      "It keeps rising",
+      "It went up once",
+      "It is falling"
+     ],
+     "answer": 0,
+     "x": "El arriendo va en aumento año tras año.",
+     "why": "Va en aumento = it's on the rise."
+    }
+   ],
+   [
+    "How many customers came in January?|Four thousand|Just one thousand|Two thousand",
+    {
+     "q": "How many customers came in January?",
+     "options": [
+      "Four thousand",
+      "Just one thousand",
+      "Two thousand"
+     ],
+     "answer": 1,
+     "x": "En diciembre vinieron dos mil clientes; en enero, la cifra se redujo a la mitad.",
+     "why": "Se redujo a la mitad = it halved."
+    }
+   ],
+   [
+    "What did the owners do with costs?|Saw them rise sharply|Ignored them entirely|Cut them on purpose",
+    {
+     "q": "What did they do about advertising?",
+     "options": [
+      "They spent more on it",
+      "They stopped paying for it",
+      "They cut what they spent"
+     ],
+     "answer": 2,
+     "x": "Recortamos gastos en publicidad para compensar la caída.",
+     "why": "Recortar = to cut."
+    }
+   ],
+   [
+    "What does ascienden a give?|The exact total they reached|A rough guess only|How much they went up by",
+    {
+     "q": "What are the sales for the quarter?",
+     "options": [
+      "120 million pesos",
+      "120 million more than before",
+      "Under 100 million pesos"
+     ],
+     "answer": 0,
+     "x": "Las ventas del trimestre ascienden a ciento veinte millones de pesos.",
+     "why": "Ascender a = to come to."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "What changed over the last year in your life or your work? Write about one thing that shot up or plummeted and one that changed slowly, with a figure.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "se disparó",
+        "se dispararon",
+        "cayó en picada",
+        "cayeron en picada",
+        "se desplomó",
+        "se desplomaron",
+        "se duplicó",
+        "se triplicó",
+        "se redujo a la mitad"
+       ],
+       "label": "a sudden change: se disparó, cayó en picada, se duplicó"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en aumento",
+        "gradual",
+        "poco a poco",
+        "moderad",
+        "aumentó",
+        "bajó",
+        "subió",
+        "disminuyó"
+       ],
+       "label": "a slow change: va en aumento, de forma gradual"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\d|por ciento|mitad|doble|millones|\\bmil\\b",
+       "label": "a figure: un veinte por ciento, la mitad"
+      }
+     ],
+     "model": "Este año el arriendo en mi barrio se disparó: subió un veinte por ciento. Mi sueldo, en cambio, va en aumento de forma muy gradual."
+    }
+   ],
+   [
+    "\"Los precios se dispararon.\" ¿Qué tipo de cambio describe?|Lento y gradual|Brusco e intenso|Prácticamente nulo",
+    {
+     "q": "Rice cost 2,000 pesos last week and now it's 6,000. What do you say?",
+     "options": [
+      "El precio cayó en picada.",
+      "El precio se disparó.",
+      "El precio se devaluó."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Con qué tipo de situaciones se usa \"agravarse\"?|Situaciones positivas|Situaciones negativas (crisis, síntomas)|Cualquier situación neutra",
+    {
+     "q": "\"Her symptoms got worse\": Se ___ los síntomas.",
+     "options": [
+      "agudizaron",
+      "descontaron",
+      "recortaron"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-grado-c1": {
+  "id": "nt-grado-c1",
+  "title": "Degree: how much and how far",
+  "canDo": "say how much or to what extent: lo grande que es, hasta cierto punto, por todo lo alto",
+  "intro": "Use lo + adjective or adverb + que for how big, how hard, how much. Other phrases say how far something is true or how it is done.",
+  "words": [
+   {
+    "x": "¡Lo que ha llovido!",
+    "en": "You wouldn't believe how much it's rained!"
+   },
+   {
+    "x": "lo grande que es",
+    "en": "how big it is"
+   },
+   {
+    "x": "por todo lo alto",
+    "en": "in grand style"
+   },
+   {
+    "x": "en la medida de mis posibilidades",
+    "en": "as far as I'm able"
+   },
+   {
+    "x": "hasta cierto punto",
+    "en": "up to a point"
+   },
+   {
+    "x": "en absoluto",
+    "en": "not at all"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Lo grande que es"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>lo + adjective or adverb + que + verb</b>: how. <i>Ni te imaginas lo grande que es.</i> (You can't imagine how big it is.) <i>No sabes lo mucho que te quiero.</i> (You don't know how much I love you.)",
+     "<b>lo que + verb</b>: how much. <i>¡Lo que nos reímos!</i> (How we laughed!)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The adjective agrees, but <i>lo</i> never changes: <i>lo grandes que son</i> (how big they are)."
+   },
+   {
+    "t": "h",
+    "text": "Very, rather, half"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>verdaderamente</b>: really. <i>Es verdaderamente complicado.</i> (It's really complicated.)",
+     "<b>medio + adjective</b>: half, a bit. <i>Estaría medio borracho.</i> (He must have been a bit drunk.) <i>Medio</i> doesn't change: <i>Está medio loca.</i> (She's a bit mad.)",
+     "<b>-ón, -ote</b>: endings that make an adjective stronger, informal. <i>Mi hermana es muy guapetona.</i> (My sister is really good-looking.) <i>Es un bebé grandote.</i> (He's a great big baby.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "To the full"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>odiar a muerte</b>: to hate with a passion",
+     "<b>a lo grande</b>: in a big way. <i>Disfrutar a lo grande</i> (to have a fantastic time), <i>pasarla a lo grande</i> (the same)",
+     "<b>por todo lo alto</b>: in grand style. <i>Celebrar por todo lo alto</i> (to celebrate in style)",
+     "<b>por completo</b>: completely. <i>Confiar por completo</i> (to trust completely)",
+     "<b>en absoluto</b>: not at all"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "To what extent"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a grandes rasgos, en líneas generales</b>: broadly, in outline; <b>en detalle</b>: in detail",
+     "<b>hasta cierto punto</b>: up to a point",
+     "<b>en gran medida</b>: to a large extent",
+     "<b>en qué medida, en qué grado</b>: to what extent. <i>Es preciso saber en qué medida estamos preparados para este nuevo reto.</i> (We need to know to what extent we are ready for this new challenge.)",
+     "<b>en la medida de mis posibilidades</b>: as far as I can (<i>de sus posibilidades</i>: as far as he, she or they can)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En absoluto</i> does not mean absolutely. <i>¿Te molestó? En absoluto.</i> (Did it bother you? Not at all.) For absolutely, say <i>por supuesto</i> or <i>totalmente</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Lo que ha llovido esta semana!",
+      "en": "You wouldn't believe how much it's rained this week!"
+     },
+     {
+      "x": "Te ayudaré en la medida de mis posibilidades.",
+      "en": "I'll help you as much as I'm able to."
+     },
+     {
+      "x": "Celebraron su aniversario por todo lo alto.",
+      "en": "They celebrated their anniversary in style."
+     },
+     {
+      "x": "Explícamelo a grandes rasgos, no hace falta el detalle.",
+      "en": "Explain it to me in broad strokes, no need for detail."
+     },
+     {
+      "x": "El proyecto depende en gran medida de la financiación.",
+      "en": "The project depends to a large extent on funding."
+     },
+     {
+      "x": "No sabes lo difícil que fue conseguirlo.",
+      "en": "You don't know how hard it was to get it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "lo + adjective or adverb + que: lo grandes que son",
+   "lo que + verb = how much: ¡Lo que llovió!",
+   "medio + adjective = half, a bit: Está medio loca.",
+   "por todo lo alto = in grand style",
+   "hasta cierto punto = up to a point; en absoluto = not at all"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How big are the whales?",
+      "options": [
+       "Smaller than she expected",
+       "Really enormous",
+       "About the size of the boat"
+      ],
+      "answer": 1,
+      "x": "¡No te imaginas lo grandes que son!",
+      "why": "Lo grandes que son = how big they are."
+     },
+     {
+      "q": "How much did it rain?",
+      "options": [
+       "A little",
+       "Hardly at all",
+       "A huge amount"
+      ],
+      "answer": 2,
+      "x": "¡Lo que llovió esa semana!",
+      "why": "¡Lo que llovió! = how much it rained!"
+     },
+     {
+      "q": "Does he agree?",
+      "options": [
+       "Completely",
+       "Not at all",
+       "Partly"
+      ],
+      "answer": 2,
+      "x": "Tienes razón hasta cierto punto.",
+      "why": "Hasta cierto punto = up to a point."
+     },
+     {
+      "q": "Did it bother him?",
+      "options": [
+       "Yes, a lot",
+       "A bit, at first",
+       "No, not at all"
+      ],
+      "answer": 2,
+      "x": "¿Te molestó? En absoluto.",
+      "why": "En absoluto = not at all."
+     },
+     {
+      "q": "How did they celebrate?",
+      "options": [
+       "Quietly, at home",
+       "In grand style",
+       "On top of a mountain"
+      ],
+      "answer": 1,
+      "x": "Celebraron los setenta años por todo lo alto.",
+      "why": "Por todo lo alto = in grand style."
+     },
+     {
+      "q": "Was she asleep?",
+      "options": [
+       "Half asleep",
+       "Fast asleep",
+       "Wide awake"
+      ],
+      "answer": 0,
+      "x": "Estaba medio dormida cuando llamaste.",
+      "why": "Medio = half. It doesn't change: medio dormida."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You can't imagine how big they are!",
+      "x": "¡No te imaginas lo grandes que son!"
+     },
+     {
+      "en": "How much it rained!",
+      "x": "¡Lo que llovió!"
+     },
+     {
+      "en": "Up to a point, you're right.",
+      "x": "Hasta cierto punto, tienes razón.",
+      "alts": [
+       "Hasta cierto punto, tienes razón.",
+       "Tienes razón hasta cierto punto."
+      ]
+     },
+     {
+      "en": "We had a fantastic time.",
+      "x": "La pasamos a lo grande.",
+      "alts": [
+       "La pasamos [a lo grande|de maravilla]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "You can't imagine how seasick I was on the boat, even though I had taken the pill. (a woman speaking)",
+      "x": "No te imaginas lo mareada que estaba en la lancha, aunque me había tomado la pastilla.",
+      "alts": [
+       "No te imaginas lo mareada que estaba en la lancha, [aunque|y eso que] me había tomado la pastilla."
+      ]
+     },
+     {
+      "en": "How we laughed with the guide! He told stories the whole way, and nobody noticed the rain.",
+      "x": "¡Lo que nos reímos con el guía! Contó historias todo el camino, y nadie se dio cuenta de la lluvia.",
+      "alts": [
+       "¡Lo que nos reímos con el guía! Contó historias (durante) todo el camino, y nadie [se dio cuenta de|notó] la lluvia."
+      ]
+     },
+     {
+      "en": "We'll help you with the move as far as we can, but we're both working on Saturday.",
+      "x": "Te ayudamos con el trasteo en la medida de lo posible, pero los dos trabajamos el sábado.",
+      "alts": [
+       "[Te ayudamos|Te vamos a ayudar] con el trasteo en la medida de lo posible, pero los dos trabajamos el sábado."
+      ]
+     },
+     {
+      "en": "You don't know how hard it was to get tickets for that concert in December.",
+      "x": "No sabes lo difícil que fue conseguir boletas para ese concierto en diciembre.",
+      "alts": [
+       "No sabes lo difícil que fue conseguir [boletas|entradas] para ese concierto en diciembre."
+      ]
+     },
+     {
+      "en": "Did the noise bother you? Not at all. I was half asleep and didn't hear a thing.",
+      "x": "¿Te molestó el ruido? En absoluto. Estaba medio dormida y no oí nada.",
+      "alts": [
+       "¿Te molestó el ruido? [En absoluto|Para nada]. Estaba medio [dormida|dormido] y no oí nada."
+      ]
+     },
+     {
+      "en": "Broadly speaking, the trip was perfect; I'll tell you about the boat in detail another day.",
+      "x": "A grandes rasgos, el viaje fue perfecto; lo de la lancha te lo cuento en detalle otro día.",
+      "alts": [
+       "A grandes rasgos, el viaje fue perfecto; lo de la lancha te lo cuento [en detalle|con detalle] otro día."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a trip or a party: how big, how tired, how much it rained or you danced. Add one thing that was only partly true.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\blo [a-záéíóúñ]+ que (es|son|era|eran|estaba|estábamos|estaban|estuve|estuvimos|fue|fueron|estoy|está|están|quedé|quedamos)\\b",
+        "label": "lo + adjective + que: lo grandes que son"
+       },
+       {
+        "type": "regex",
+        "pattern": "¡lo que [a-záéíóúñ]+",
+        "label": "how much: ¡lo que llovió!"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "hasta cierto punto",
+         "en cierta medida",
+         "medio ",
+         "en absoluto",
+         "en la medida de lo posible"
+        ],
+        "label": "partly or not at all: hasta cierto punto, medio, en absoluto"
+       }
+      ],
+      "model": "No te imaginas lo cansados que estábamos después del matrimonio de mi prima. ¡Lo que bailamos! Hasta cierto punto, valió la pena el dolor de pies."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You only want the main points. What do you say?",
+      "options": [
+       "Explícamelo en detalle.",
+       "Explícamelo a muerte.",
+       "Explícamelo a grandes rasgos."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"You can't imagine how tired they are\": Ni te imaginas ___ que están.",
+      "options": [
+       "lo cansados",
+       "los cansados",
+       "lo cansado"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Grado en C1: de \"lo grande que es\" a \"por todo lo alto\"",
+  "_test": [
+   [
+    "How big are the whales?|Smaller than she expected|Enormous, hard to describe|About the size of the boat",
+    {
+     "q": "How big are the whales?",
+     "options": [
+      "Smaller than she expected",
+      "Really enormous",
+      "About the size of the boat"
+     ],
+     "answer": 1,
+     "x": "¡No te imaginas lo grandes que son!",
+     "why": "Lo grandes que son = how big they are."
+    }
+   ],
+   [
+    "How much did it rain?|A little, now and then|Hardly at all|A tremendous amount",
+    {
+     "q": "How much did it rain?",
+     "options": [
+      "A little",
+      "Hardly at all",
+      "A huge amount"
+     ],
+     "answer": 2,
+     "x": "¡Lo que llovió esa semana!",
+     "why": "¡Lo que llovió! = how much it rained!"
+    }
+   ],
+   [
+    "Does he agree?|Completely, without reservations|Not in the slightest|Partly, with limits",
+    {
+     "q": "Does he agree?",
+     "options": [
+      "Completely",
+      "Not at all",
+      "Partly"
+     ],
+     "answer": 2,
+     "x": "Tienes razón hasta cierto punto.",
+     "why": "Hasta cierto punto = up to a point."
+    }
+   ],
+   [
+    "Was she bothered?|Yes, a great deal|A little, at first|Not in the least bit",
+    {
+     "q": "Did it bother him?",
+     "options": [
+      "Yes, a lot",
+      "A bit, at first",
+      "No, not at all"
+     ],
+     "answer": 2,
+     "x": "¿Te molestó? En absoluto.",
+     "why": "En absoluto = not at all."
+    }
+   ],
+   [
+    "How did they celebrate?|Quietly, at home with the family|In grand style|On top of a mountain",
+    {
+     "q": "How did they celebrate?",
+     "options": [
+      "Quietly, at home",
+      "In grand style",
+      "On top of a mountain"
+     ],
+     "answer": 1,
+     "x": "Celebraron los setenta años por todo lo alto.",
+     "why": "Por todo lo alto = in grand style."
+    }
+   ],
+   [
+    "What does medio do here?|Half asleep|Asleep for hours already|Wide awake",
+    {
+     "q": "Was she asleep?",
+     "options": [
+      "Half asleep",
+      "Fast asleep",
+      "Wide awake"
+     ],
+     "answer": 0,
+     "x": "Estaba medio dormida cuando llamaste.",
+     "why": "Medio = half. It doesn't change: medio dormida."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a trip or a party: how big, how tired, how much it rained or you danced. Add one thing that was only partly true.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\blo [a-záéíóúñ]+ que (es|son|era|eran|estaba|estábamos|estaban|estuve|estuvimos|fue|fueron|estoy|está|están|quedé|quedamos)\\b",
+       "label": "lo + adjective + que: lo grandes que son"
+      },
+      {
+       "type": "regex",
+       "pattern": "¡lo que [a-záéíóúñ]+",
+       "label": "how much: ¡lo que llovió!"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "hasta cierto punto",
+        "en cierta medida",
+        "medio ",
+        "en absoluto",
+        "en la medida de lo posible"
+       ],
+       "label": "partly or not at all: hasta cierto punto, medio, en absoluto"
+      }
+     ],
+     "model": "No te imaginas lo cansados que estábamos después del matrimonio de mi prima. ¡Lo que bailamos! Hasta cierto punto, valió la pena el dolor de pies."
+    }
+   ],
+   [
+    "\"A grandes rasgos\" significa...|Con todo detalle|De forma esquemática, con poco detalle|De forma incorrecta",
+    {
+     "q": "You only want the main points. What do you say?",
+     "options": [
+      "Explícamelo en detalle.",
+      "Explícamelo a muerte.",
+      "Explícamelo a grandes rasgos."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Está medio loca.\" ¿Qué grado expresa \"medio\" aquí?|Grado completo|Grado parcial, no completo|Ningún grado",
+    {
+     "q": "\"You can't imagine how tired they are\": Ni te imaginas ___ que están.",
+     "options": [
+      "lo cansados",
+      "los cansados",
+      "lo cansado"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-referencias-generales-c1": {
+  "id": "nt-referencias-generales-c1",
+  "title": "Around nine, early in the month",
+  "canDo": "say roughly when something happens: a eso de las nueve, a principios de mes, hoy por hoy",
+  "intro": "Phrases for rough times, parts of the month, and how things stand now.",
+  "words": [
+   {
+    "x": "a primeros de mes",
+    "en": "at the beginning of the month (Spain)"
+   },
+   {
+    "x": "a últimos de mes",
+    "en": "at the end of the month (Spain)"
+   },
+   {
+    "x": "a eso de las nueve",
+    "en": "around nine"
+   },
+   {
+    "x": "entre horas",
+    "en": "between meals (Spain)"
+   },
+   {
+    "x": "a mediados de",
+    "en": "in the middle of"
+   },
+   {
+    "x": "ajustar los gastos",
+    "en": "to cut back on spending"
+   },
+   {
+    "x": "a principios de mes",
+    "en": "at the beginning of the month"
+   },
+   {
+    "x": "entre comidas",
+    "en": "between meals"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The time"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a eso de las cinco</b>: at around five",
+     "<b>van a dar las cuatro</b>: it's nearly four",
+     "<b>acaban de dar las cuatro</b>: it has just struck four",
+     "<b>la hora oficial</b>: official time; <b>la hora solar</b>: solar time; <b>la hora peninsular, insular</b>: mainland time, Canary Islands time, Spain",
+     "<b>cronometrar</b>: to time"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The month and the year"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a principios de mes</b>: at the beginning of the month (Spain also <i>a primeros de mes</i>). <i>Estamos a principios de mes y ya no tengo un peso.</i> (It's the beginning of the month and I'm already broke.)",
+     "<b>a mediados de</b>: in the middle of",
+     "<b>a finales de mes, a fines de mes, a fin de mes</b>: at the end of the month (Spain also <i>a últimos de mes</i>)",
+     "<b>a lo largo del día, de la semana, del año</b>: in the course of the day, throughout the week, the year. <i>Recibiremos noticias a lo largo del día.</i> (We'll get news in the course of the day.)",
+     "<b>poner fecha a, fechar</b>: to date, to set a date for",
+     "<b>la festividad</b>: holiday, feast day; <b>la conmemoración</b>: commemoration",
+     "<b>la era, la edad</b>: age. <i>La era de la información</i> (the information age), <i>la Edad de Piedra</i> (the Stone Age)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Now and always"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>hoy por hoy</b>: as things stand, for the time being",
+     "<b>hasta la fecha</b>: to date",
+     "<b>estar al día</b>: to be up to date",
+     "<b>en todo momento</b>: at all times. <i>Me sentí apoyado en todo momento.</i> (I felt supported at all times.)",
+     "<b>nunca en mi vida</b>: never in my life; <b>jamás</b>: never, ever",
+     "<b>entre comidas</b>: between meals (Spain: <i>entre horas</i>)",
+     "<b>cronológico</b>: chronological; <b>instantáneo</b>: instant"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Llegaremos a eso de las nueve de la noche.",
+      "en": "We'll arrive around nine at night."
+     },
+     {
+      "x": "Estamos a últimos de mes, así que hay que ajustar los gastos.",
+      "en": "We're near the end of the month, so we need to cut back on spending. (Spain)"
+     },
+     {
+      "x": "No pica entre horas para no perder el apetito.",
+      "en": "He doesn't snack between meals so as not to lose his appetite. (Spain)"
+     },
+     {
+      "x": "Nunca en mi vida había visto algo tan sorprendente.",
+      "en": "I had never in my life seen anything so surprising."
+     },
+     {
+      "x": "El comité la apoyó en todo momento durante el proceso.",
+      "en": "The committee supported her throughout the entire process."
+     },
+     {
+      "x": "A primeros de año siempre nos proponemos hacer ejercicio.",
+      "en": "At the start of the year we always resolve to exercise. (Spain)"
+     },
+     {
+      "x": "Trabajaron sin descanso a lo largo de toda la semana.",
+      "en": "They worked non-stop throughout the whole week."
+     },
+     {
+      "x": "El reloj marcaba que iban a dar las doce.",
+      "en": "The clock showed it was almost twelve."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a eso de las cinco = at around five",
+   "a principios, a mediados, a finales de mes = at the beginning, in the middle, at the end of the month",
+   "van a dar las cuatro = it's nearly four",
+   "hoy por hoy = as things stand; hasta la fecha = to date",
+   "nunca en mi vida = never in my life"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "When do most of her clients pay her?",
+      "options": [
+       "At the end of the month",
+       "At the beginning of the month",
+       "In the middle of the month"
+      ],
+      "answer": 1,
+      "x": "A principios de mes me pagan casi todos los clientes.",
+      "why": "A principios de mes = at the beginning of the month."
+     },
+     {
+      "q": "What time did he call?",
+      "options": [
+       "At exactly nine",
+       "Just after midnight",
+       "At around nine"
+      ],
+      "answer": 2,
+      "x": "Me llamó a eso de las nueve.",
+      "why": "A eso de = at around."
+     },
+     {
+      "q": "Is she behind with her bills?",
+      "options": [
+       "Yes, months behind",
+       "She has no bills",
+       "No, she's up to date"
+      ],
+      "answer": 2,
+      "x": "Hoy por hoy estoy al día con todos los pagos.",
+      "why": "Estar al día = to be up to date."
+     },
+     {
+      "q": "Has anyone claimed the prize?",
+      "options": [
+       "Yes, yesterday",
+       "Not so far",
+       "Yes, two people"
+      ],
+      "answer": 1,
+      "x": "Hasta la fecha, nadie ha reclamado el premio.",
+      "why": "Hasta la fecha = to date, so far."
+     },
+     {
+      "q": "Has she been this embarrassed before?",
+      "options": [
+       "No, never",
+       "Yes, once or twice",
+       "Yes, all the time"
+      ],
+      "answer": 0,
+      "x": "Nunca en mi vida había pasado tanta vergüenza.",
+      "why": "Nunca en mi vida = never in my life."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "By the end of the month I'm short.",
+      "x": "A fin de mes no me alcanza.",
+      "alts": [
+       "[A fin de mes|A finales de mes] no me alcanza (la plata)."
+      ]
+     },
+     {
+      "en": "He called me at around nine.",
+      "x": "Me llamó a eso de las nueve.",
+      "alts": [
+       "Me llamó [a eso de|hacia|como a] las nueve."
+      ]
+     },
+     {
+      "en": "As things stand, I'm up to date with everything.",
+      "x": "Hoy por hoy estoy al día con todo.",
+      "alts": [
+       "Hoy por hoy, estoy al día con todo.",
+       "Hoy por hoy estoy al día con todo."
+      ]
+     },
+     {
+      "en": "To date, nobody has complained.",
+      "x": "Hasta la fecha, nadie se ha quejado.",
+      "alts": [
+       "[Hasta la fecha|Hasta el momento|Hasta ahora], nadie se ha quejado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In the middle of the month the bills arrive, and by the end of it I'm counting coins.",
+      "x": "A mediados de mes llegan las facturas, y a fin de mes ya estoy contando monedas.",
+      "alts": [
+       "A mediados de mes llegan las facturas, y a [fin|finales] de mes ya estoy contando monedas."
+      ]
+     },
+     {
+      "en": "As things stand, I work from home. Even so, the trend in my sector is to go back to the office.",
+      "x": "Hoy por hoy trabajo desde la casa. Aun así, la tendencia en mi sector es volver a la oficina.",
+      "alts": [
+       "[Hoy por hoy|En la actualidad] trabajo desde (la) casa. Aun así, la tendencia en mi sector es volver a la oficina."
+      ]
+     },
+     {
+      "en": "To date the client has paid nothing, although he says he will pay before the end of the year.",
+      "x": "Hasta la fecha el cliente no ha pagado nada, aunque dice que pagará antes de finales de año.",
+      "alts": [
+       "[Hasta la fecha|Hasta el momento], el cliente no ha pagado nada, aunque dice que [pagará|va a pagar] antes de [finales de año|fin de año].",
+       "[Hasta la fecha|Hasta el momento] el cliente no ha pagado nada, aunque dice que [pagará|va a pagar] antes de [finales de año|fin de año]."
+      ]
+     },
+     {
+      "en": "I spent all of January catching up on the work left over from December.",
+      "x": "Me pasé todo enero poniéndome al día con el trabajo pendiente de diciembre."
+     },
+     {
+      "en": "He called me at around nine at night. Never in my life had I been told off like that.",
+      "x": "Me llamó a eso de las nueve de la noche. Nunca en mi vida me habían regañado así.",
+      "alts": [
+       "Me llamó a eso de las nueve de la noche. Nunca en mi vida me habían regañado [así|de esa manera]."
+      ]
+     },
+     {
+      "en": "Throughout the day I'll keep sending you the files, as I finish translating them.",
+      "x": "A lo largo del día te voy mandando los archivos, a medida que los termine de traducir.",
+      "alts": [
+       "A lo largo del día te voy [mandando|enviando] los archivos, a medida que [los termine de traducir|termine de traducirlos]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a normal month: when money comes in, when it runs out, and how things are at the moment.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a principios de",
+         "a mediados de",
+         "a finales de",
+         "a fin de mes",
+         "a comienzos de"
+        ],
+        "label": "part of the month: a principios de mes, a fin de mes"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "hoy por hoy",
+         "en la actualidad",
+         "de momento",
+         "hasta la fecha",
+         "hasta el momento",
+         "al día"
+        ],
+        "label": "how things are now: hoy por hoy, hasta la fecha, al día"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two sentences or more"
+       }
+      ],
+      "model": "A principios de mes pago el arriendo y hago mercado, y a fin de mes como arroz con huevo. Hoy por hoy estoy al día con todo, pero no me sobra nada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "It's two minutes to four. What do you say?",
+      "options": [
+       "Acaban de dar las cuatro.",
+       "Van a dar las cuatro.",
+       "Ya dieron las cuatro."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I never eat between meals\" (Colombia): Nunca como ___.",
+      "options": [
+       "entre comidas",
+       "entre días",
+       "a lo largo de la comida"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Referencias temporales generales en C1: de \"a primeros de mes\" a \"entre horas\"",
+  "_test": [
+   [
+    "When does she get paid?|At the very end of each month|In the first days of it|Around the middle",
+    {
+     "q": "When do most of her clients pay her?",
+     "options": [
+      "At the end of the month",
+      "At the beginning of the month",
+      "In the middle of the month"
+     ],
+     "answer": 1,
+     "x": "A principios de mes me pagan casi todos los clientes.",
+     "why": "A principios de mes = at the beginning of the month."
+    }
+   ],
+   [
+    "What time did he call?|At exactly nine o'clock|Just after midnight|At about nine",
+    {
+     "q": "What time did he call?",
+     "options": [
+      "At exactly nine",
+      "Just after midnight",
+      "At around nine"
+     ],
+     "answer": 2,
+     "x": "Me llamó a eso de las nueve.",
+     "why": "A eso de = at around."
+    }
+   ],
+   [
+    "Is she behind with her bills?|Yes, several months behind|She doesn't have any bills|No, she's up to date",
+    {
+     "q": "Is she behind with her bills?",
+     "options": [
+      "Yes, months behind",
+      "She has no bills",
+      "No, she's up to date"
+     ],
+     "answer": 2,
+     "x": "Hoy por hoy estoy al día con todos los pagos.",
+     "why": "Estar al día = to be up to date."
+    }
+   ],
+   [
+    "Could that change?|No, the matter is closed now|Yes, someone still might|No, the prize has gone",
+    {
+     "q": "Has anyone claimed the prize?",
+     "options": [
+      "Yes, yesterday",
+      "Not so far",
+      "Yes, two people"
+     ],
+     "answer": 1,
+     "x": "Hasta la fecha, nadie ha reclamado el premio.",
+     "why": "Hasta la fecha = to date, so far."
+    }
+   ],
+   [
+    "How often has she been this embarrassed?|Never before, ever|Once or twice before|Every single week, more or less",
+    {
+     "q": "Has she been this embarrassed before?",
+     "options": [
+      "No, never",
+      "Yes, once or twice",
+      "Yes, all the time"
+     ],
+     "answer": 0,
+     "x": "Nunca en mi vida había pasado tanta vergüenza.",
+     "why": "Nunca en mi vida = never in my life."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a normal month: when money comes in, when it runs out, and how things are at the moment.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a principios de",
+        "a mediados de",
+        "a finales de",
+        "a fin de mes",
+        "a comienzos de"
+       ],
+       "label": "part of the month: a principios de mes, a fin de mes"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "hoy por hoy",
+        "en la actualidad",
+        "de momento",
+        "hasta la fecha",
+        "hasta el momento",
+        "al día"
+       ],
+       "label": "how things are now: hoy por hoy, hasta la fecha, al día"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two sentences or more"
+      }
+     ],
+     "model": "A principios de mes pago el arriendo y hago mercado, y a fin de mes como arroz con huevo. Hoy por hoy estoy al día con todo, pero no me sobra nada."
+    }
+   ],
+   [
+    "\"A eso de las cinco\" indica...|Una hora exacta|Una hora aproximada|Un periodo largo",
+    {
+     "q": "It's two minutes to four. What do you say?",
+     "options": [
+      "Acaban de dar las cuatro.",
+      "Van a dar las cuatro.",
+      "Ya dieron las cuatro."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Comer entre horas\" significa...|Comer en las comidas principales|Comer fuera de las comidas principales|No comer nunca",
+    {
+     "q": "\"I never eat between meals\" (Colombia): Nunca como ___.",
+     "options": [
+      "entre comidas",
+      "entre días",
+      "a lo largo de la comida"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Quantity and degree",
+  "goal": "I can give proportions, figures and approximate amounts, and describe rises and falls.",
+  "canDo": [
+   "give proportions and fractions",
+   "calculate and round figures",
+   "give approximate amounts",
+   "describe rises and falls",
+   "say to what degree something is true"
+  ]
+ }
+}

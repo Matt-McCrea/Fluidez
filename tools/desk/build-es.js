@@ -4,6 +4,7 @@
 const fs = require('fs');
 const { makeSandbox, R } = require('./lib-es');
 const { writeAll } = require('./lib-out');
+const { applyTest } = require('./voice');
 
 const B = ['a1', 'a2', 'b1', 'b2', 'c1'], BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const sb = makeSandbox(['data/lessons/index.js', 'data/taxonomy.js', 'data/connectors.js', 'data/rubrics.js', 'data/verbs.js', 'data/vocab.js', 'data/idioms.js',
@@ -578,7 +579,7 @@ function buildLesson(c, L) {
   const sc = SCRIPTS[L.id] || SCRIPTS[Lessons.canon(L.id)];
   const sets = [];
   if (sc) {
-    if (sc.readAndPick && sc.readAndPick.length) sets.push({ kind: 'choose', title: 'Read and pick', help: 'Choose the answer the Spanish supports.',
+    if (sc.readAndPick && sc.readAndPick.length) sets.push({ kind: 'choose', title: 'Read and pick', help: 'Read the Spanish and choose the answer.',
       items: sc.readAndPick.filter(r => r.options && r.answer >= 0 && r.answer < r.options.length && new Set(r.options.map(plain)).size === r.options.length).map(r => { const o = { q: plain(r.q), options: r.options.map(plain), answer: r.answer }; if (r.es) o.x = plainNL(r.es); if (r.why) o.why = plain(r.why); return o; }) });
     if (sc.yourTurn && sc.yourTurn.length) sets.push({ kind: 'type', title: 'Your turn', help: 'Write it in Spanish.', items: sc.yourTurn.map(y => { const o = { en: plain(y.en), x: plain(y.es) }; if (y.accept && y.accept.length) o.alts = y.accept.map(plain); return o; }) });
     if (sc.translate && sc.translate.length) sets.push({ kind: 'type', title: 'Translate', help: 'Put the English into Spanish.', items: sc.translate.map(y => { const o = { en: plain(y.en), x: plain(y.es) }; if (y.accept && y.accept.length) o.alts = y.accept.map(plain); return o; }) });
@@ -794,7 +795,12 @@ ordered.forEach(c => {
     scenes: c.scenes.sort((a, b) => (a.id < b.id ? -1 : 1)).map(sceneItem), writing: writing, test: testFor(c, lessons)
   };
   if (c.deep) ch.optional = true;
-  chapterOut.push(deepClean(ch));
+  const out = deepClean(ch), V = jread('voice/' + c.id + '.json');   // the voice pass: whole lessons rewritten (tools/desk/voice.js, docs/desktop/VOICE-GUIDE.md)
+  if (V) {
+    const tm = []; out.lessons = out.lessons.map(l => { const v = V[l.id]; if (!v) return l; (v._test || []).forEach(x => tm.push(x)); const o = Object.assign({}, v); delete o._test; return o; });
+    applyTest(out, tm); if (V._unit) Object.assign(out, V._unit);
+  }
+  chapterOut.push(out);
 });
 // the rest of the passages: library shelves by band and theme
 (() => {

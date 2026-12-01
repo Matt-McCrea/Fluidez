@@ -14,8 +14,8 @@
   {
    "id": "a1-10-l1",
    "title": "Him, her, it and them",
-   "canDo": "Replace a noun by le, la, l' or les, and choose between connaître and savoir.",
-   "intro": "You will be able to say him, her, it and them without repeating the noun: Tu connais Lucien ? Oui, je le connais. French puts this small word straight before the verb, the opposite of English. You will also meet the two verbs for to know: connaître for people and places, savoir for facts and skills.",
+   "canDo": "replace a noun with le, la, l' or les, and choose between connaître and savoir",
+   "intro": "Him, her, it and them are le, la, l' and les, and they go before the verb: je le connais, I know him. To know is connaître for people and places, savoir for facts and skills.",
    "words": [
     {
      "x": "connaître",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A small word before the verb"
-    },
-    {
-     "t": "p",
-     "html": "In English you say <i>I know him</i>. In French the small word goes <b>before</b> the verb: <b>je le connais</b>. It saves you from repeating a name. These words replace a person or a thing that is the direct object of the verb."
+     "text": "Pronouns before the verb"
     },
     {
      "t": "table",
@@ -142,7 +138,16 @@
     },
     {
      "t": "p",
-     "html": "<b>le</b> and <b>la</b> also mean <i>it</i>, because French has no neutral word. A masculine thing is <b>le</b>, a feminine thing is <b>la</b>: la clé, je la cherche. Before a vowel, le and la become <b>l'</b>: Samia ? Je l'aide."
+     "html": "For a thing, it is <b>le</b> (masculine) or <b>la</b> (feminine): <i>la clé, je la cherche</i> (the key, I'm looking for it). Before a vowel or a silent h both become <b>l'</b>: <i>Samia ? Je l'aide</i> (Samia? I help her)."
+    },
+    {
+     "t": "list",
+     "items": [
+      "not: <i>je ne le vois pas</i>, I don't see him",
+      "with two verbs, before the second one: <i>je vais les lire</i>, I'm going to read them",
+      "in an order, after the verb: <i>regarde-le !</i>, look at him! <i>attends-moi !</i>, wait for me!",
+      "in the past: <i>je l'ai vu</i>, I saw him"
+     ]
     },
     {
      "t": "ex",
@@ -170,12 +175,8 @@
      ]
     },
     {
-     "t": "p",
-     "html": "With <b>ne ... pas</b> the pronoun stays next to the verb: <b>je ne le vois pas</b>. With two verbs it goes before the <b>second</b> one: <b>je vais les lire</b>. In an order you will only meet two chunks for now: <b>regarde-le !</b> and <b>attends-moi !</b>"
-    },
-    {
      "t": "note",
-     "html": "<b>Trap.</b> English needs a little word where French needs none: <i>wait for, look for, listen to, look at</i>. In French attendre, chercher, écouter and regarder take the object directly: <b>je l'attends, je la cherche, je l'écoute, je le regarde</b>."
+     "html": "<b>Watch out:</b> <i>Attendre</i> (to wait for), <i>chercher</i> (to look for), <i>écouter</i> (to listen to) and <i>regarder</i> (to look at) have no preposition: <i>je l'attends</i>, I'm waiting for him."
     },
     {
      "t": "h",
@@ -227,25 +228,26 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>connaître</b> means to be familiar with a person or a place: je connais Nina, je connais Besançon. <b>savoir</b> means to know a fact or a skill: je sais où elle habite, je sais lire. Use le for the fact: <b>je le sais</b>, I know it."
-    },
-    {
-     "t": "note",
-     "html": "For the past you only need one chunk now: <b>je l'ai vu</b>, I saw him or it. The full rule comes later."
+     "t": "list",
+     "items": [
+      "<b>connaître</b>, a person or a place: <i>je connais Nina, je connais Besançon</i>, I know Nina, I know Besançon",
+      "<b>savoir</b>, a fact or a skill: <i>je sais où elle habite</i>, I know where she lives; <i>je sais lire</i>, I can read",
+      "<i>je le sais</i>: I know (a fact already mentioned)"
+     ]
     }
    ],
    "rules": [
-    "le, la, l', les stand right before the verb: je le vois.",
-    "With two verbs, the pronoun goes before the second: je vais les lire.",
-    "connaître: people and places. savoir: facts and skills.",
-    "attendre, chercher, écouter, regarder take no preposition: je l'attends."
+    "I see him, her, them: je le vois, je la vois, je les vois",
+    "I don't see him: je ne le vois pas",
+    "I'm going to read them: je vais les lire",
+    "know a person or place: connaître",
+    "know a fact, know how to: savoir"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Which small word?",
-     "help": "Pick the pronoun that replaces the noun.",
+     "title": "Which pronoun?",
+     "help": "Pick the pronoun that fits.",
      "items": [
       {
        "q": "Tu connais Lucien ? Oui, je ___ connais.",
@@ -267,7 +269,7 @@
         "l'"
        ],
        "answer": 1,
-       "why": "La clé is feminine, and cherche starts with a consonant, so la."
+       "why": "La clé is feminine, so la."
       },
       {
        "q": "Les cartes sont belles. Nina ___ regarde.",
@@ -289,7 +291,7 @@
         "l'"
        ],
        "answer": 3,
-       "why": "Before a vowel le and la both become l'."
+       "why": "Before a vowel, la becomes l'."
       },
       {
        "q": "Tu m'attends ? Oui, je ___ attends.",
@@ -300,7 +302,7 @@
         "vous"
        ],
        "answer": 0,
-       "why": "Tu m'attends asks about me. In the answer you are the one waited for: te, which becomes t' before a vowel."
+       "why": "Yes, I'm waiting for you: te, t' before a vowel."
       },
       {
        "q": "Madame, je ___ aide ?",
@@ -311,7 +313,7 @@
         "me"
        ],
        "answer": 2,
-       "why": "You speak politely to a stranger, so vous."
+       "why": "To a stranger, you is vous."
       },
       {
        "q": "Nina et Samia sont là. Je ___ vois.",
@@ -333,7 +335,7 @@
         "le"
        ],
        "answer": 0,
-       "why": "Lucien is waiting for us."
+       "why": "Us = nous."
       }
      ]
     },
@@ -382,13 +384,13 @@
        "q": "Elle ___ cette rue. (connaître)",
        "x": "connaît",
        "en": "She knows this street.",
-       "why": "A place, so connaître. Mind the accent."
+       "why": "A place, so connaître: elle connaît."
       },
       {
        "q": "Je ne ___ pas où est la gare. (savoir)",
        "x": "sais",
        "en": "I do not know where the station is.",
-       "why": "Where something is, is a fact."
+       "why": "A fact, so savoir."
       }
      ]
     },
@@ -398,14 +400,14 @@
      "help": "Type the French. Use le, la, l' or les.",
      "items": [
       {
-       "en": "I know him (Lucien).",
+       "en": "I know him. (Lucien)",
        "x": "Je le connais.",
-       "why": "Lucien is a person, so connaître, and him is le."
+       "why": "A person, so connaître. Him = le."
       },
       {
-       "en": "She is looking for it (the key).",
+       "en": "She is looking for it. (the key)",
        "x": "Elle la cherche.",
-       "why": "No preposition after chercher; la key is feminine."
+       "why": "The key is feminine, so la."
       },
       {
        "en": "We are waiting for them.",
@@ -413,10 +415,10 @@
        "alts": [
         "On les attend."
        ],
-       "why": "Them is les, before the verb."
+       "why": "Them = les, before the verb."
       },
       {
-       "en": "Do you (a friend) understand me?",
+       "en": "Do you understand me? (to a friend)",
        "x": "Tu me comprends ?",
        "alts": [
         "Est-ce que tu me comprends ?"
@@ -426,12 +428,12 @@
       {
        "en": "I do not see him.",
        "x": "Je ne le vois pas.",
-       "why": "The pronoun stays next to the verb, inside ne ... pas."
+       "why": "ne + le + verb + pas."
       },
       {
-       "en": "I am going to read it (the letter).",
+       "en": "I am going to read it. (the letter)",
        "x": "Je vais la lire.",
-       "why": "With two verbs the pronoun goes before the second."
+       "why": "The letter is feminine, so la, before the infinitive."
       },
       {
        "en": "Can I help you? (to a stranger)",
@@ -439,12 +441,12 @@
        "alts": [
         "Est-ce que je peux vous aider ?"
        ],
-       "why": "Polite you is vous."
+       "why": "Polite you = vous."
       },
       {
-       "en": "He is keeping them (the letters).",
+       "en": "He is keeping them. (the letters)",
        "x": "Il les garde.",
-       "why": "Them is les."
+       "why": "Them = les."
       }
      ]
     },
@@ -483,8 +485,8 @@
   {
    "id": "a1-10-l2",
    "title": "More, less, as much",
-   "canDo": "Compare two people or things, and say which one is the best.",
-   "intro": "You will be able to compare: Jeanne est plus rapide que Lucien. You will say more, less and as much, name the best of a group, and use the two irregular words for better: meilleur for a thing or a person, mieux for the way something is done.",
+   "canDo": "compare two people or things, and say which one is the best",
+   "intro": "To compare, use plus (more), moins (less) or aussi (as) + adjective + que. Better is meilleur or mieux.",
    "words": [
     {
      "x": "plus ... que",
@@ -546,11 +548,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Plus, moins, aussi"
-    },
-    {
-     "t": "p",
-     "html": "To compare, put <b>plus</b> (more), <b>moins</b> (less) or <b>aussi</b> (as) before the adjective, then <b>que</b> (than, as). The adjective agrees with the first person or thing."
+     "text": "More, less and as"
     },
     {
      "t": "table",
@@ -582,51 +580,71 @@
     },
     {
      "t": "p",
-     "html": "After que you use a stressed pronoun, never je or il: <b>plus grand que moi</b>, not que je. Que becomes <b>qu'</b> before a vowel: qu'elle, qu'eux."
+     "html": "The adjective agrees with the first person or thing."
+    },
+    {
+     "t": "p",
+     "html": "After <i>que</i> (<i>qu'</i> before a vowel), use these pronouns:"
     },
     {
      "t": "table",
      "head": [
       "Subject",
-      "After que"
+      "After que",
+      "Means"
      ],
      "rows": [
       [
        "je",
-       "moi"
+       "moi",
+       "me"
       ],
       [
        "tu",
-       "toi"
+       "toi",
+       "you"
       ],
       [
        "il",
-       "lui"
+       "lui",
+       "him"
       ],
       [
        "elle",
-       "elle"
+       "elle",
+       "her"
       ],
       [
        "nous",
-       "nous"
+       "nous",
+       "us"
       ],
       [
        "vous",
-       "vous"
+       "vous",
+       "you"
       ],
       [
        "ils",
-       "eux"
+       "eux",
+       "them"
       ],
       [
        "elles",
-       "elles"
+       "elles",
+       "them (women)"
       ]
      ],
      "targetCols": [
       0,
       1
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "with a noun: <i>plus de</i> (more), <i>moins de</i> (less, fewer), <i>autant de</i> (as much, as many)",
+      "after a verb: <i>plus que, moins que</i>. <i>Il travaille plus que moi</i>, He works more than me."
      ]
     },
     {
@@ -655,8 +673,8 @@
      ]
     },
     {
-     "t": "p",
-     "html": "With a noun use <b>plus de, moins de, autant de</b>. With a verb the word comes after it: il travaille <b>plus que</b> moi. Note the s of plus: silent before a consonant (plus rapide), a z sound before a vowel (plus ouvert), and usually a clear s after a verb (plus que moi)."
+     "t": "note",
+     "html": "The s of <i>plus</i>: silent before a consonant (<i>plus rapide</i>, faster), z before a vowel (<i>plus ouvert</i>, more open), and usually said after a verb (<i>il travaille plus que moi</i>)."
     },
     {
      "t": "h",
@@ -665,25 +683,29 @@
     {
      "t": "table",
      "head": [
-      "Plain",
-      "Better",
-      "Example"
+      "Word",
+      "Better or worse",
+      "Example",
+      "Means"
      ],
      "rows": [
       [
        "bon (good)",
        "meilleur",
-       "Ce gâteau est meilleur que la tarte."
+       "Ce gâteau est meilleur que la tarte.",
+       "This cake is better than the tart."
       ],
       [
        "bien (well)",
        "mieux",
-       "Elle travaille mieux que moi."
+       "Elle travaille mieux que moi.",
+       "She works better than me."
       ],
       [
        "mauvais (bad)",
        "pire",
-       "Ce café est pire que le thé."
+       "Ce café est pire que le thé.",
+       "This coffee is worse than the tea."
       ]
      ],
      "targetCols": [
@@ -693,18 +715,28 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Never say <i>plus bon</i> or <i>plus bien</i>. Meilleur is an adjective and agrees (meilleure, meilleurs). Mieux never changes."
+     "html": "<b>Watch out:</b> <i>plus bon</i> and <i>plus bien</i> are wrong. <i>Meilleur</i> goes with a noun and agrees (<i>meilleure, meilleurs</i>). <i>Mieux</i> goes with a verb and never changes."
     },
     {
-     "t": "p",
-     "html": "For the best, put the article before plus: <b>le plus petit</b>, <b>la plus belle</b>, <b>les plus grands</b>. Then say where with <b>de</b>: <b>le plus jeune de la maison</b>. After the noun, repeat the article: la clé la plus petite. For good, use le meilleur: c'est le meilleur gâteau du magasin."
+     "t": "h",
+     "text": "The most and the best"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>le, la, les + plus + adjective</b>: <i>le plus petit</i>, the smallest",
+      "in a place or group, use <b>de</b>: <i>le plus jeune de la maison</i>, the youngest in the house",
+      "after the noun, repeat the article: <i>la clé la plus petite</i>, the smallest key",
+      "<b>le meilleur</b>, the best: <i>le meilleur gâteau du magasin</i>, the best cake in the shop"
+     ]
     }
    ],
    "rules": [
-    "plus / moins / aussi + adjective + que.",
-    "After que: moi, toi, lui, elle, nous, vous, eux, elles.",
-    "bon: meilleur. bien: mieux. Never plus bon, plus bien.",
-    "The best: le plus, la plus, le meilleur, then de."
+    "more, less, as ... than: plus, moins, aussi + adjective + que",
+    "than me, than him, than them: que moi, que lui, qu'eux",
+    "more keys: plus de clés. as many keys: autant de clés",
+    "better: meilleur (noun), mieux (verb)",
+    "the youngest in the house: le plus jeune de la maison"
    ],
    "sets": [
     {
@@ -720,7 +752,7 @@
         "bien"
        ],
        "answer": 1,
-       "why": "It describes gâteau, so bon becomes meilleur."
+       "why": "It goes with gâteau, a noun, so meilleur."
       },
       {
        "q": "Lucien travaille ___ que Théo.",
@@ -731,7 +763,7 @@
         "bon"
        ],
        "answer": 0,
-       "why": "It says how he works, so the adverb mieux."
+       "why": "It goes with the verb, so mieux."
       },
       {
        "q": "Nina est ___ que Samia. (as tall)",
@@ -742,7 +774,7 @@
         "autant grand"
        ],
        "answer": 2,
-       "why": "Aussi goes with an adjective, and grande agrees with Nina."
+       "why": "As + adjective = aussi, and Nina is a woman, so grande."
       },
       {
        "q": "Tu es plus rapide que ___.",
@@ -753,7 +785,7 @@
         "moi"
        ],
        "answer": 3,
-       "why": "After que you use moi, never je."
+       "why": "After que, I or me = moi."
       },
       {
        "q": "Ils sont moins calmes que ___.",
@@ -764,7 +796,7 @@
         "leur"
        ],
        "answer": 1,
-       "why": "After que they becomes eux."
+       "why": "After que, they or them = eux."
       },
       {
        "q": "Samia est la ___ infirmière de la ville.",
@@ -786,7 +818,7 @@
         "mieux"
        ],
        "answer": 2,
-       "why": "More keys than doors is plus de."
+       "why": "More + noun = plus de."
       },
       {
        "q": "Théo est le plus jeune ___ la maison.",
@@ -797,7 +829,7 @@
         "en"
        ],
        "answer": 1,
-       "why": "After a superlative the group comes with de."
+       "why": "The youngest in the house = le plus jeune de la maison."
       }
      ]
     },
@@ -812,22 +844,22 @@
        "why": "More is plus."
       },
       {
-       "q": "Samia dort ___ que moi : elle travaille la nuit.",
+       "q": "Samia dort ___ que moi : elle travaille la nuit. (less)",
        "x": "moins",
        "en": "Samia sleeps less than I do: she works at night.",
-       "why": "She works at night and sleeps less."
+       "why": "Less = moins."
       },
       {
-       "q": "Théo est ___ grand que Nina. (same height)",
+       "q": "Théo est ___ grand que Nina. (as)",
        "x": "aussi",
        "en": "Théo is as tall as Nina.",
-       "why": "Equal height is aussi."
+       "why": "As + adjective = aussi."
       },
       {
        "q": "J'ai ___ de cartes que toi : dix et dix.",
        "x": "autant",
        "en": "I have as many maps as you: ten and ten.",
-       "why": "Ten and ten is as many."
+       "why": "As many + noun = autant de."
       },
       {
        "q": "Lucien est plus lent ___ Jeanne.",
@@ -842,16 +874,16 @@
        "why": "Soupe is feminine, so meilleure."
       },
       {
-       "q": "Il est moins fort que ___. (you, a friend)",
+       "q": "Il est moins fort que ___. (you, to a friend)",
        "x": "toi",
        "en": "He is less strong than you.",
-       "why": "After que, you (friend) is toi."
+       "why": "After que, you = toi."
       },
       {
        "q": "C'est le ___ vélo de la rue. (the best)",
        "x": "meilleur",
        "en": "It is the best bicycle in the street.",
-       "why": "Vélo is masculine."
+       "why": "The best = le meilleur."
       }
      ]
     },
@@ -867,17 +899,17 @@
       {
        "en": "She is as strong as him.",
        "x": "Elle est aussi forte que lui.",
-       "why": "After que, him is lui."
+       "why": "After que, him = lui."
       },
       {
-       "en": "I have fewer keys than you (a friend).",
+       "en": "I have fewer keys than you. (to a friend)",
        "x": "J'ai moins de clés que toi.",
-       "why": "Fewer with a noun is moins de."
+       "why": "Fewer + noun = moins de."
       },
       {
        "en": "Théo is the youngest in the house.",
        "x": "Théo est le plus jeune de la maison.",
-       "why": "The best or the most takes le plus, then de."
+       "why": "The youngest = le plus jeune, then de."
       },
       {
        "en": "It is the best cake in the shop.",
@@ -885,12 +917,12 @@
        "alts": [
         "Ce gâteau est le meilleur du magasin."
        ],
-       "why": "Meilleur is the one for gâteau."
+       "why": "The best = le meilleur."
       },
       {
        "en": "Nina works better than me.",
        "x": "Nina travaille mieux que moi.",
-       "why": "It describes how she works, so mieux."
+       "why": "Better, with a verb = mieux."
       },
       {
        "en": "We have as many problems as them.",
@@ -903,7 +935,7 @@
       {
        "en": "The train is not faster than the bicycle.",
        "x": "Le train n'est pas plus rapide que le vélo.",
-       "why": "Ne ... pas goes round the verb."
+       "why": "ne + est + pas."
       }
      ]
     },
@@ -941,10 +973,10 @@
   },
   {
    "id": "a1-10-l3",
-   "title": "Pairs that fool the ear",
-   "canDo": "Choose the right spelling for words that sound alike, and write silent endings on participles after être.",
+   "title": "Words that sound alike",
+   "canDo": "choose the right spelling for words that sound alike, and write silent endings on participles after être",
    "room": "sound and spelling",
-   "intro": "French has many words that sound exactly alike but are spelled differently: ses, ces and c'est are one sound. You will learn a quick swap test for each pair, so you can pick the right spelling when you write. You will also learn how to write the silent endings of a participle after être, which is where most dictation mistakes come from.",
+   "intro": "Many French words sound the same but are spelled differently, like ses, ces and c'est. For each group, here is how to choose. The silent endings after être are here too.",
    "words": [
     {
      "x": "se souvenir: je me souviens",
@@ -1001,56 +1033,67 @@
      "text": "Same sound, different word"
     },
     {
-     "t": "p",
-     "html": "Your ear cannot tell these apart, so your head has to. For each pair, ask one small question. Do not guess."
-    },
-    {
      "t": "table",
      "head": [
-      "Pair",
-      "Ask yourself",
-      "Example"
+      "Words",
+      "How to choose",
+      "Example",
+      "Means"
      ],
      "rows": [
       [
        "ce / se",
-       "Noun after it: ce (this). Verb after it: se.",
-       "Ce matin, il se lève."
+       "ce (this) goes before a noun, se before a verb",
+       "Ce matin, il se lève.",
+       "This morning he gets up."
       ],
       [
        "ces / ses / c'est",
-       "These? His or her, several things? It is?",
-       "C'est Jeanne. Ses lettres sont dans ces boîtes."
+       "ces: these. ses: his, her (several things). c'est: it is",
+       "C'est Jeanne. Ses lettres sont dans ces boîtes.",
+       "It's Jeanne. Her letters are in these boxes."
       ],
       [
        "la / l'a / là",
-       "Does ici fit? Then là. Does nous l'avons fit? Then l'a.",
-       "La clé est là. Il l'a."
+       "la: the. là: there, like ici (here). l'a: has it",
+       "La clé est là. Il l'a.",
+       "The key is there. He has it."
       ],
       [
        "mes / mais",
-       "My, several things, or but?",
-       "Mes clés, mais pas ma carte."
+       "mes: my (several things). mais: but",
+       "Mes clés, mais pas ma carte.",
+       "My keys, but not my map."
       ],
       [
        "on a / on n'a",
-       "Is there a pas? Then n'a.",
-       "On a une clé. On n'a pas de clé."
+       "with pas, write n'a",
+       "On a une clé. On n'a pas de clé.",
+       "We have a key. We don't have a key."
       ],
       [
        "quel / qu'elle",
-       "Change elle to il: qu'il fits.",
-       "Quel jour ? Je sais qu'elle vient."
+       "quel: which, what. qu'elle: that she",
+       "Quel jour ? Je sais qu'elle vient.",
+       "Which day? I know that she's coming."
       ],
       [
        "leur / leurs",
-       "One thing or several?",
-       "leur clé, leurs clés"
+       "leur: their, one thing. leurs: several",
+       "leur clé, leurs clés",
+       "their key, their keys"
       ],
       [
        "sa / ça",
-       "Does ta fit? Then sa.",
-       "Sa clé ? Ça va."
+       "sa: his, her. ça: it, that",
+       "Sa clé ? Ça va.",
+       "Her key? It's fine."
+      ],
+      [
+       "ma / m'a",
+       "ma: my. m'a: has ... me",
+       "Ma clé. Il m'a vu.",
+       "My key. He saw me."
       ]
      ],
      "targetCols": [
@@ -1059,37 +1102,12 @@
      ]
     },
     {
-     "t": "ex",
-     "items": [
-      {
-       "x": "C'est Jeanne. Ses lettres sont dans ces boîtes.",
-       "en": "It is Jeanne. Her letters are in these boxes."
-      },
-      {
-       "x": "La clé est là, mais Lucien ne la voit pas.",
-       "en": "The key is there, but Lucien does not see it."
-      },
-      {
-       "x": "Je sais qu'elle vient. Quel jour ?",
-       "en": "I know she is coming. Which day?"
-      },
-      {
-       "x": "On n'a pas leurs cartes.",
-       "en": "We do not have their maps."
-      }
-     ]
-    },
-    {
-     "t": "note",
-     "html": "<b>ma / m'a.</b> Ma is my and has a noun after it: ma clé. M'a goes with a past participle: il m'a vu, he saw me. Learn it as a chunk for now."
-    },
-    {
      "t": "h",
      "text": "Silent endings after être"
     },
     {
      "t": "p",
-     "html": "After être the participle agrees with the subject, but <b>arrivé, arrivée, arrivés, arrivées</b> sound the same. Follow four steps: what does the sentence mean, how many people, man or woman, and only then write the ending. A group with one man in it takes the masculine."
+     "html": "After <i>être</i> the participle agrees with the subject. <i>Arrivé, arrivée, arrivés</i> and <i>arrivées</i> (arrived) all sound the same."
     },
     {
      "t": "table",
@@ -1126,14 +1144,39 @@
     },
     {
      "t": "note",
-     "html": "<b>s'est</b> is se + est, the perfect of reflexive verbs: elle s'est levée, she got up. Just recognise it for now. It comes in chapter 11."
+     "html": "<i>s'est</i> is <i>se + est</i>, in the past of reflexive verbs: <i>elle s'est levée</i>, she got up."
+    },
+    {
+     "t": "h",
+     "text": "In use"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "C'est Jeanne. Ses lettres sont dans ces boîtes.",
+       "en": "It is Jeanne. Her letters are in these boxes."
+      },
+      {
+       "x": "La clé est là, mais Lucien ne la voit pas.",
+       "en": "The key is there, but Lucien does not see it."
+      },
+      {
+       "x": "Je sais qu'elle vient. Quel jour ?",
+       "en": "I know she is coming. Which day?"
+      },
+      {
+       "x": "On n'a pas leurs cartes.",
+       "en": "We do not have their maps."
+      }
+     ]
     }
    ],
    "rules": [
-    "ce + noun, se + verb.",
-    "ces = these, ses = his or her, c'est = it is.",
-    "là: ici fits. l'a: nous l'avons fits. on n'a: there is a pas.",
-    "After être: one, a woman, several, a mixed group: -, -e, -s, -es."
+    "this, himself: ce + noun, se + verb",
+    "these: ces. his, her: ses. it is: c'est",
+    "there: là. has it: l'a. doesn't have: n'a pas",
+    "after être: arrivé, arrivée, arrivés, arrivées"
    ],
    "sets": [
     {
@@ -1149,7 +1192,7 @@
         "s'est"
        ],
        "answer": 1,
-       "why": "His or her letters: ses."
+       "why": "ses = his or her, several things."
       },
       {
        "q": "___ matin, il pleut.",
@@ -1171,7 +1214,7 @@
         "ça"
        ],
        "answer": 2,
-       "why": "There is là, with the accent."
+       "why": "là = there."
       },
       {
        "q": "Samia cherche la clé. Elle ___ dans son sac.",
@@ -1182,7 +1225,7 @@
         "l'a"
        ],
        "answer": 3,
-       "why": "She has it: nous l'avons fits."
+       "why": "l'a = has it."
       },
       {
        "q": "Je sais ___ elle est fatiguée.",
@@ -1193,7 +1236,7 @@
         "qu'il"
        ],
        "answer": 0,
-       "why": "Que + elle: qu'il fits."
+       "why": "qu'elle = that she."
       },
       {
        "q": "Ils ont ___ clés dans la boîte. (their)",
@@ -1215,7 +1258,7 @@
         "as"
        ],
        "answer": 2,
-       "why": "The sentence has pas, so on n'a."
+       "why": "With pas, write n'a."
       },
       {
        "q": "Théo est en retard, ___ il est content.",
@@ -1226,7 +1269,7 @@
         "mais"
        ],
        "answer": 3,
-       "why": "But, so mais."
+       "why": "mais = but."
       }
      ]
     },
@@ -1257,7 +1300,7 @@
        "q": "Théo et Samia sont ___ (rentrer) tard.",
        "x": "rentrés",
        "en": "Théo and Samia came home late.",
-       "why": "A man and a woman: masculine plural."
+       "why": "A man and a woman: -s."
       },
       {
        "q": "Jeanne est ___ (naître) à Dole.",
@@ -1292,12 +1335,12 @@
       {
        "en": "These are her keys.",
        "x": "Ce sont ses clés.",
-       "why": "Ce sont (these are), ses (her, several)."
+       "why": "ce sont = these are, ses = her."
       },
       {
        "en": "The letter is there.",
        "x": "La lettre est là.",
-       "why": "La is the, là is there."
+       "why": "là = there."
       },
       {
        "en": "This morning she gets up early.",
@@ -1318,7 +1361,7 @@
       {
        "en": "I know that she is coming.",
        "x": "Je sais qu'elle vient.",
-       "why": "Que + elle becomes qu'elle."
+       "why": "qu'elle = that she."
       },
       {
        "en": "He has it in a drawer. (the photo)",
@@ -1328,7 +1371,7 @@
       {
        "en": "Théo and Nina arrived together.",
        "x": "Théo et Nina sont arrivés ensemble.",
-       "why": "A man and a woman: masculine plural."
+       "why": "A man and a woman: -s."
       },
       {
        "en": "Nina and Samia went out.",

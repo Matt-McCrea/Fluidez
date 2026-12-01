@@ -1,0 +1,666 @@
+{
+ "gr-articulo-definido-valores-b2": {
+  "id": "gr-articulo-definido-valores-b2",
+  "title": "Definite article: general statements and lo",
+  "canDo": "",
+  "intro": "To talk about things in general, Spanish uses the article: el bolígrafo (pens in general). Lo + adjective means the ... thing: lo interesante (the interesting thing).",
+  "words": [
+   {
+    "x": "el bolígrafo",
+    "en": "the pen (or pens in general)"
+   },
+   {
+    "x": "lo + adjective",
+    "en": "the … thing"
+   },
+   {
+    "x": "lo interesante",
+    "en": "the interesting thing"
+   },
+   {
+    "x": "lo peor",
+    "en": "the worst thing"
+   },
+   {
+    "x": "usarse para",
+    "en": "to be used for"
+   },
+   {
+    "x": "madrugar",
+    "en": "to get up early"
+   },
+   {
+    "x": "el viaje",
+    "en": "the trip"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Things in general"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El bolígrafo se usa para escribir. Un bolígrafo se usa para escribir.</i> A pen is used for writing.",
+     "<i>Los perros son muy fieles</i>: Dogs are very loyal.",
+     "<i>El perro es el mejor amigo del hombre</i>: The dog is man's best friend."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Lo"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lo interesante</i>: the interesting thing",
+     "<i>lo mejor, lo peor</i>: the best thing, the worst thing",
+     "<i>lo de ayer</i>: yesterday's business, that thing yesterday"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Lo</i> has no plural and the adjective stays masculine singular."
+   },
+   {
+    "t": "h",
+    "text": "El + question word"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No comprendo el porqué de tu decisión</i>: I don't understand the reason for your decision.",
+     "<i>No sabemos el cuándo ni el dónde</i>: We don't know when or where."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>El porqué</i> (the reason) is one word with an accent. <i>¿Por qué?</i> (why?) is two."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me gustan perros</i> is wrong. Dogs in general: <i>Me gustan los perros.</i>",
+     "<i>El mejor es que…</i> is wrong. The best thing is that: <i>Lo mejor es que…</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lo peor fue tener que madrugar tanto.",
+      "en": "The worst part was having to get up so early."
+     },
+     {
+      "x": "Todavía no sabemos el cuándo del viaje.",
+      "en": "We still don't know the when of the trip."
+     },
+     {
+      "x": "El teléfono ha cambiado nuestra forma de comunicarnos.",
+      "en": "The telephone has changed the way we communicate."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "pens in general: el bolígrafo, los bolígrafos",
+   "the interesting thing: lo interesante",
+   "that thing yesterday: lo de ayer",
+   "the reason: el porqué"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Dogs are man's best friend\": which one?",
+      "options": [
+       "Perro es el mejor amigo del hombre.",
+       "El perro es el mejor amigo del hombre.",
+       "Perros son el mejor amigo del hombre."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does \"lo de ayer\" mean?",
+      "options": [
+       "Since yesterday",
+       "That thing yesterday",
+       "Yesterday morning"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿Ya pasó lo peor?\n___.",
+      "x": "Eso espero",
+      "en": "Is the worst over?\nI hope so."
+     },
+     {
+      "q": "___ peor, Tomás.",
+      "x": "Ya pasó lo",
+      "en": "The worst is over, Tomás."
+     },
+     {
+      "q": "Madrugar a las cinco me ___.",
+      "x": "pone de mal humor",
+      "en": "Getting up at five puts me in a bad mood."
+     },
+     {
+      "q": "Odio las mañanas, ___ si hay que madrugar.",
+      "x": "sobre todo",
+      "en": "I hate mornings, especially if I have to get up early."
+     },
+     {
+      "q": "Mañana me toca madrugar otra vez.\n¡___ pudiera quedarse en la cama!",
+      "x": "Quién",
+      "en": "I have to get up early again tomorrow.\nIf only one could stay in bed!"
+     },
+     {
+      "q": "Mi celular ___ mal desde el viaje.",
+      "x": "anda",
+      "en": "My phone has been acting up since the trip."
+     },
+     {
+      "q": "___ el viaje sea tan corto.",
+      "x": "Es una lástima que",
+      "en": "It's a pity the trip is so short."
+     },
+     {
+      "q": "A Hernando ___ el viaje a Medellín.",
+      "x": "le salió bien",
+      "en": "Hernando's trip to Medellín went well."
+     }
+    ]
+   }
+  ],
+  "te": "El artículo definido: valor genérico y \"lo\" sustantivador",
+  "_test": [
+   [
+    "¿Qué significa \"lo de ayer\"?|El día de ayer, literalmente|Ese asunto/tema de ayer|Nada en particular",
+    {
+     "q": "What does \"lo de ayer\" mean?",
+     "options": [
+      "Since yesterday",
+      "That thing yesterday",
+      "Yesterday morning"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál de estas es una generalización, no una referencia específica?|El perro de mi vecino ladra mucho.|El perro es el mejor amigo del hombre.|El perro está en el jardín ahora mismo.",
+    {
+     "q": "\"Dogs are man's best friend\": which one?",
+     "options": [
+      "Perro es el mejor amigo del hombre.",
+      "El perro es el mejor amigo del hombre.",
+      "Perros son el mejor amigo del hombre."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-articulo-indefinido-valores-b2": {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "title": "Indefinite article: when to use un",
+  "canDo": "",
+  "intro": "Un and una go with a substance only when you describe it (un agua muy clara) or mean a serving (un agua). They also make exclamations stronger: ¡Hacía un calor!",
+  "words": [
+   {
+    "x": "un / una",
+    "en": "a, an"
+   },
+   {
+    "x": "un agua muy clara",
+    "en": "a very clear water"
+   },
+   {
+    "x": "hacer calor",
+    "en": "to be hot (weather)"
+   },
+   {
+    "x": "horrible",
+    "en": "horrible, awful"
+   },
+   {
+    "x": "alguien",
+    "en": "someone"
+   },
+   {
+    "x": "el valle",
+    "en": "the valley"
+   },
+   {
+    "x": "buscar",
+    "en": "to look for"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Substances"
+   },
+   {
+    "t": "list",
+    "items": [
+     "No article: <i>Bebo agua</i>, I drink water.",
+     "Described: <i>un agua muy clara</i>, very clear water. <i>una paciencia infinita</i>, infinite patience",
+     "A serving: <i>un agua, por favor</i>, a water, please. <i>un café</i>, a coffee"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exclamations"
+   },
+   {
+    "t": "p",
+    "html": "You can leave the adjective out:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Hacía un calor horrible!</i>: It was horribly hot!",
+     "<i>¡Hacía un calor!</i>: It was so hot!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Uno que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>uno que sea de otro país</i>: one from another country (subjunctive, you don't know who or which)",
+     "<i>uno que es de otro país</i>: one from another country (you know which one)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "El with the object"
+   },
+   {
+    "t": "p",
+    "html": "A noun made from a verb, followed by its object, takes <i>el</i> or <i>la</i>: <i>el descubrimiento del culpable</i>, the discovery of the culprit."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hacía calor horrible</i> is wrong. With an adjective you need <i>un</i>: <i>Hacía un calor horrible.</i>",
+     "<i>Busco uno que es…</i> is wrong if you haven't found one yet: <i>Busco uno que sea…</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Buscamos a alguien que hable alemán, uno que ya haya vivido allí.",
+      "en": "We're looking for someone who speaks German, one who has already lived there."
+     },
+     {
+      "x": "¡Hacía un frío tremendo aquella noche!",
+      "en": "It was tremendously cold that night!"
+     },
+     {
+      "x": "Necesito un café bien cargado.",
+      "en": "I need a really strong coffee."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "substance, no article: Bebo agua.",
+   "described: un agua muy clara",
+   "It was so hot!: ¡Hacía un calor!",
+   "one that (not known yet): uno que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It was a very hot night\": Hacía ___ horrible.",
+      "options": [
+       "calor",
+       "un calor",
+       "el calor"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm looking for one from another country\" (you haven't found one): Busco uno que ___ de otro país.",
+      "options": [
+       "es",
+       "sea",
+       "será"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Fue una semana horrible. ___, aprendí mucho.",
+      "x": "Sin embargo",
+      "en": "It was a horrible week. However, I learned a lot."
+     },
+     {
+      "q": "___ horrible.\nRespira, que ya pasa.",
+      "x": "Me entró una rabia",
+      "en": "A horrible anger came over me.\nBreathe, it's passing."
+     },
+     {
+      "q": "Parece que alguien ___ en la cocina.",
+      "x": "está",
+      "en": "It seems that someone is in the kitchen."
+     },
+     {
+      "q": "Necesito que alguien del gobierno ___ este papel.",
+      "x": "firme",
+      "en": "I need someone from the government to sign this paper."
+     },
+     {
+      "q": "¿___ alguien en especial?\nExtraño a mi abuela, sobre todo.",
+      "x": "Extrañas a",
+      "en": "Do you miss anyone in particular?\nI miss my grandmother, above all."
+     },
+     {
+      "q": "La puerta estaba cerrada con llave. ___, alguien entró.",
+      "x": "Aun así",
+      "en": "The door was locked. Even so, somebody got in."
+     },
+     {
+      "q": "La ley ___ se despida a alguien por estar enfermo.",
+      "x": "prohíbe que",
+      "en": "The law forbids dismissing someone for being ill."
+     },
+     {
+      "q": "___, voy a buscar al encargado.",
+      "x": "Permítame un momento",
+      "en": "One moment, please, I'll go and find the manager."
+     }
+    ]
+   }
+  ],
+  "te": "El artículo indefinido: restricciones sutiles",
+  "_test": [
+   [
+    "\"Busco uno que ___ (ser) de otro país.\" (aún no identificado)|es|sea|será",
+    {
+     "q": "\"I'm looking for one from another country\" (you haven't found one): Busco uno que ___ de otro país.",
+     "options": [
+      "es",
+      "sea",
+      "será"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Hablando de la sustancia, no de un vaso o una botella, ¿cuál es correcta?|Bebí un agua.|Bebí un agua muy fría.|Bebí un aguas.",
+    {
+     "q": "\"It was a very hot night\": Hacía ___ horrible.",
+     "options": [
+      "calor",
+      "un calor",
+      "el calor"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-nombres-escuetos-b2": {
+  "id": "gr-nombres-escuetos-b2",
+  "title": "Nouns with no article",
+  "canDo": "",
+  "intro": "Spanish usually needs an article, but there are four cases without one: some subjects, phrases like tener lugar, jobs in notices, and noun + alguno for a strong no.",
+  "words": [
+   {
+    "x": "sin artículo",
+    "en": "with no article"
+   },
+   {
+    "x": "tener hambre",
+    "en": "to be hungry"
+   },
+   {
+    "x": "dar miedo",
+    "en": "to be frightening"
+   },
+   {
+    "x": "hacer ruido",
+    "en": "to make a noise"
+   },
+   {
+    "x": "buscar apartamento",
+    "en": "to look for a flat"
+   },
+   {
+    "x": "con ganas",
+    "en": "willingly, keenly"
+   },
+   {
+    "x": "el ruido",
+    "en": "the noise"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Subject before the verb"
+   },
+   {
+    "t": "p",
+    "html": "A plural subject can go without an article if an adjective comes before it, or if two nouns are joined:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fuertes tempestades asolaron la comarca</i>: Strong storms devastated the region.",
+     "<i>Agua y vino se combinan mal</i>: Water and wine don't mix well."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verb + noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener lugar</i>: to take place",
+     "<i>hacer noche</i>: to stay overnight",
+     "<i>dar clase</i>: to teach",
+     "<i>poner fecha</i>: to set a date",
+     "<i>hacer ruido</i>: to make a noise",
+     "<i>dar miedo</i>: to be frightening",
+     "<i>tener carro</i>: to have a car",
+     "<i>buscar apartamento</i>: to look for a flat"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Jobs in notices"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se necesita mesero</i>: Waiter needed.",
+     "<i>Se busca profesor de español</i>: Spanish teacher wanted."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Noun + alguno"
+   },
+   {
+    "t": "p",
+    "html": "After a negative verb, <i>alguno</i> after the noun means none at all: <i>No tiene pudor alguno</i>, He has no shame at all. <i>Ninguno</i> can go there too: <i>pudor ninguno</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Niños juegan en el parque</i> is wrong. Say <i>Los niños juegan en el parque</i> or <i>Hay niños jugando en el parque.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Grandes cambios se avecinan en la empresa.",
+      "en": "Big changes are coming at the company."
+     },
+     {
+      "x": "La boda tendrá lugar en junio.",
+      "en": "The wedding will take place in June."
+     },
+     {
+      "x": "Se busca profesor de español.",
+      "en": "Spanish teacher wanted."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "adjective + plural subject: Fuertes tempestades asolaron la comarca.",
+   "to take place: tener lugar",
+   "Waiter needed: Se necesita mesero.",
+   "no shame at all: No tiene pudor alguno."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Which one is right?",
+      "options": [
+       "Tempestades asolaron la comarca.",
+       "Fuertes tempestades asolaron la comarca.",
+       "Tempestades fuerte asolaron la comarca."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The wedding will take place in June\": La boda tendrá ___ en junio.",
+      "options": [
+       "lugar",
+       "el lugar",
+       "un lugar"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Me molesta el ruido, ___ de noche.",
+      "x": "sobre todo",
+      "en": "The noise bothers me, especially at night."
+     },
+     {
+      "q": "¿Qué te molesta más?\nEl ruido, ___ en la noche.",
+      "x": "sobre todo",
+      "en": "What bothers you most?\nThe noise, especially at night."
+     },
+     {
+      "q": "___ el ruido de la obra.",
+      "x": "No soporto",
+      "en": "I can't stand the noise from the construction."
+     },
+     {
+      "q": "Simón ___ el ruido de la máquina de café.",
+      "x": "no soporta",
+      "en": "Simón can't stand the noise of the coffee machine."
+     },
+     {
+      "q": "El ruido ___ Simón grite más.",
+      "x": "hace que",
+      "en": "The noise makes Simón scream more."
+     },
+     {
+      "q": "Oímos el ruido ___ de la madrugada.",
+      "x": "como a la una",
+      "en": "We heard the noise at about one in the morning."
+     }
+    ]
+   }
+  ],
+  "te": "Nombres escuetos: sin artículo, con reglas propias",
+  "_test": [
+   [
+    "¿Qué licencia el sujeto preverbal escueto en \"Fuertes tempestades asolaron la comarca\"?|Nada en especial|El adjetivo delante del nombre|El verbo en pasado",
+    {
+     "q": "Which one is right?",
+     "options": [
+      "Tempestades asolaron la comarca.",
+      "Fuertes tempestades asolaron la comarca.",
+      "Tempestades fuerte asolaron la comarca."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es una combinación fija con verbo semiauxiliar?|tener lugar|tener una casa|tener miedo mucho",
+    {
+     "q": "\"The wedding will take place in June\": La boda tendrá ___ en junio.",
+     "options": [
+      "lugar",
+      "el lugar",
+      "un lugar"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "With or without the article, part 2",
+  "goal": "I can use or leave out el, la and un when it changes the meaning.",
+  "canDo": [
+   "talk about things in general, with el and la",
+   "say the best thing or the bad thing, with lo",
+   "decide when to use un and una",
+   "leave out the article"
+  ]
+ }
+}

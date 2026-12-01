@@ -15,7 +15,7 @@
    "id": "a1-11-l1",
    "title": "When we arrive, if it rains",
    "canDo": "Say what happens if or when something else happens, and buy a ferry ticket.",
-   "intro": "Here you say what happens if or when something else happens: als het regent, gaan we met de bus. The als clause sends its verb to the end, as omdat did. When the clause opens the sentence it counts as one piece, so the main verb follows straight after the comma. You also get the words for a journey with a ferry: tickets, harbour, delay.",
+   "intro": "How to use als (if, when) and buy a ferry ticket. The verb goes to the end after als. If the sentence starts with als, the main verb comes right after the comma.",
    "words": [
     {
      "x": "als",
@@ -80,8 +80,12 @@
      "text": "Als and wanneer"
     },
     {
-     "t": "p",
-     "html": "<b>Als</b> means if, and also when something happens again or has not happened yet: <i>als het regent, blijven we thuis</i>. <b>Wanneer</b> asks at what time, and joins a clause the same way: <i>ik weet niet wanneer de boot vertrekt</i>. The verb goes to the end of the clause in both. <b>Als</b> does not fit one event in the past. That is <b>toen</b>, next chapter."
+     "t": "list",
+     "items": [
+      "<b>als</b>: if, and also when, for the future or something that happens again",
+      "<b>wanneer</b>: when, at what time",
+      "For one time in the past, when is <b>toen</b>."
+     ]
     },
     {
      "t": "table",
@@ -121,11 +125,11 @@
     },
     {
      "t": "h",
-     "text": "The clause first, then the verb at once"
+     "text": "Starting with als"
     },
     {
      "t": "p",
-     "html": "When the <b>als</b> clause opens the sentence, the whole clause is the first piece. The main verb comes right after the comma, then the subject. <i>Als het regent, we gaan</i> is wrong. The same holds for <b>omdat</b> at the start."
+     "html": "<b>als + subject + rest + verb, main verb + subject</b>. The same when a sentence starts with <i>omdat</i> (because):"
     },
     {
      "t": "table",
@@ -156,6 +160,14 @@
       1,
       2
      ]
+    },
+    {
+     "t": "h",
+     "text": "While, before, after, until"
+    },
+    {
+     "t": "p",
+     "html": "<b>terwijl</b> is while, <b>voordat</b> before, <b>nadat</b> after and <b>totdat</b> until. The verb goes last after all of them."
     },
     {
      "t": "ex",
@@ -200,14 +212,21 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Terwijl</b> (while) and <b>voordat</b> (before) work like als: the verb goes last. So do <b>nadat</b> (after) and <b>totdat</b> (until), which you only need to recognise. The traps: <i>als het regent, we gaan</i> has the verb in third place, and <i>wanneer</i> does not mean if."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Als het regent, we gaan</i> is wrong. Say <i>Als het regent, gaan we</i>."
+     ]
     }
    ],
    "rules": [
-    "Als = if, when (now or later); wanneer = when, at what time",
-    "Clause first: als het regent, gaan we (main verb straight after the comma)",
-    "Tickets: een retourtje, een enkele reis"
+    "if: Als het regent, gaan we met de bus.",
+    "at what time: Ik weet niet wanneer de boot vertrekt.",
+    "while, before: terwijl, voordat",
+    "return, single: een retourtje, een enkele reis"
    ],
    "sets": [
     {
@@ -235,10 +254,10 @@
         "aankomen"
        ],
        "answer": 3,
-       "why": "The split verb is whole in the clause."
+       "why": "Aankomen is one word at the end."
       },
       {
-       "q": "Ik weet niet ___ de boot vertrekt. (when)",
+       "q": "\"I don't know when the boat leaves\": Ik weet niet ___ de boot vertrekt.",
        "options": [
         "omdat",
         "wanneer",
@@ -246,10 +265,10 @@
         "dat"
        ],
        "answer": 1,
-       "why": "Wanneer asks at what time."
+       "why": "Wanneer = when, at what time."
       },
       {
-       "q": "Which one means a return ticket?",
+       "q": "\"A return ticket\": which one?",
        "options": [
         "een veerboot",
         "een vertraging",
@@ -257,7 +276,7 @@
         "een retourtje"
        ],
        "answer": 3,
-       "why": "Een retourtje is a return ticket."
+       "why": "Een retourtje = a return ticket."
       },
       {
        "q": "If you like, I will come along.",
@@ -279,7 +298,7 @@
         "thuis we blijven"
        ],
        "answer": 1,
-       "why": "After the first piece the verb comes next."
+       "why": "The main verb comes right after the comma."
       },
       {
        "q": "Wij wachten in de haven ___ de boot vertraging heeft.",
@@ -293,15 +312,14 @@
        "why": "Als means if."
       },
       {
-       "q": "Why is Als het regent, we gaan wrong?",
+       "q": "\"If you come, we'll go to the beach\": which one?",
        "options": [
-        "The main verb must follow the comma.",
-        "Als is not Dutch here.",
-        "Regent must stand at the end.",
-        "We must stand before the comma."
+        "Als je komt, we gaan naar het strand.",
+        "Als je komt, gaan we naar het strand.",
+        "Als kom je, gaan we naar het strand."
        ],
-       "answer": 0,
-       "why": "The als clause is one piece, so the verb is next."
+       "answer": 1,
+       "why": "The main verb comes right after the comma."
       }
      ]
     },
@@ -335,9 +353,9 @@
        "why": "Aankomen is whole at the end."
       },
       {
-       "en": "I do not know when the boat leaves.",
+       "en": "I don't know when the boat leaves.",
        "x": "Ik weet niet wanneer de boot vertrekt.",
-       "why": "Verb last after wanneer.",
+       "why": "After wanneer the verb goes last.",
        "alts": [
         "Ik weet niet hoe laat de boot vertrekt.",
         "Ik weet niet wanneer de boot weggaat."
@@ -350,7 +368,7 @@
         "Twee retourtjes, alsjeblieft.",
         "Twee retourtjes graag."
        ],
-       "why": "Retourtje is a little word, plural retourtjes."
+       "why": "One retourtje, two retourtjes."
       },
       {
        "en": "If you like, I will come along.",
@@ -368,7 +386,7 @@
        "alts": [
         "Omdat het regent, blijven wij thuis."
        ],
-       "why": "Verb straight after the comma."
+       "why": "The main verb comes right after the comma."
       },
       {
        "en": "While we wait, Samir drinks coffee.",
@@ -376,12 +394,12 @@
        "alts": [
         "Terwijl we wachten, drinkt Samir koffie."
        ],
-       "why": "Terwijl sends the verb to the end."
+       "why": "After terwijl the verb goes last."
       },
       {
        "en": "The ferry has a delay.",
        "x": "De veerboot heeft vertraging.",
-       "why": "No een before vertraging here.",
+       "why": "No word for a here.",
        "alts": [
         "De boot heeft vertraging."
        ]
@@ -397,31 +415,31 @@
        "q": "Als het regent, ___ we thuis.",
        "x": "blijven",
        "en": "If it rains, we stay at home.",
-       "why": "The verb follows the comma."
+       "why": "The main verb comes right after the comma."
       },
       {
        "q": "Ik weet niet ___ de boot vertrekt.",
        "x": "wanneer",
        "en": "I do not know when the boat leaves.",
-       "why": "Wanneer asks at what time."
+       "why": "Wanneer = when, at what time."
       },
       {
        "q": "Als we ___, bel ik je op.",
        "x": "aankomen",
        "en": "When we arrive, I will call you.",
-       "why": "Whole at the end of the clause."
+       "why": "Aankomen is one word at the end."
       },
       {
        "q": "Een ___ reis naar Terschelling, alstublieft.",
        "x": "enkele",
        "en": "A single to Terschelling, please.",
-       "why": "Enkele reis is a one way ticket."
+       "why": "Een enkele reis = a single ticket."
       },
       {
        "q": "Voordat we ___, pak ik mijn tas.",
        "x": "vertrekken",
        "en": "Before we leave, I pack my bag.",
-       "why": "Verb last after voordat.",
+       "why": "After voordat the verb goes last.",
        "alts": [
         "weggaan",
         "gaan"
@@ -431,7 +449,7 @@
        "q": "Als je wilt, ___ ik mee.",
        "x": "ga",
        "en": "If you like, I will come along.",
-       "why": "Verb right after the comma.",
+       "why": "The main verb comes right after the comma.",
        "alts": [
         "kom"
        ]
@@ -481,7 +499,7 @@
    "id": "a1-11-l2",
    "title": "In order to",
    "canDo": "Say what you do something for, with om ... te, and use te after some verbs.",
-   "intro": "Here you say what something is for: ik ga naar het eiland om haar te bezoeken, I go to the island to visit her. In Dutch the infinitive goes to the end, with te in front of it. Split verbs take te in the middle: op te bellen. A few verbs take te without om, and after a modal or gaan there is no te at all.",
+   "intro": "To say what something is for, use om ... te + infinitive: om haar te bezoeken, to visit her. Some verbs take te without om.",
    "words": [
     {
      "x": "om ... te",
@@ -543,11 +561,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Om ... te"
+     "text": "om ... te"
     },
     {
      "t": "p",
-     "html": "<b>Om ... te</b> means in order to. <b>Om</b> opens the little clause, the rest sits in the middle, and the infinitive stands at the very end with <b>te</b> in front of it."
+     "html": "<b>om + rest + te + infinitive</b>. It means to, in order to."
     },
     {
      "t": "table",
@@ -579,7 +597,7 @@
     },
     {
      "t": "p",
-     "html": "A split verb opens up for <b>te</b>: te goes between the part and the verb, and you write three separate words."
+     "html": "In verbs in two parts, <b>te</b> goes between the parts, as a separate word:"
     },
     {
      "t": "table",
@@ -611,11 +629,16 @@
     },
     {
      "t": "h",
-     "text": "Te without om"
+     "text": "With om, without om, without te"
     },
     {
-     "t": "p",
-     "html": "A few verbs take <b>te</b> and an infinitive without <b>om</b>: <b>proberen</b>, <b>vergeten</b>, <b>beloven</b>, <b>beginnen</b>, <b>hoeven</b>. After a modal (kunnen, moeten, willen, mogen) and after <b>gaan</b>, <b>zien</b> and <b>horen</b> there is no te at all: <i>ik kan zwemmen</i>, <i>ik ga slapen</i>. With <b>zin hebben</b> and with adjectives such as <b>leuk</b>, <b>moeilijk</b> and <b>makkelijk</b>, use <b>om ... te</b>."
+     "t": "list",
+     "items": [
+      "<b>te</b> without om: <i>proberen</i> (to try), <i>vergeten</i> (to forget), <i>beloven</i> (to promise), <i>beginnen</i> (to begin), <i>niet hoeven</i> (not to have to)",
+      "<b>om ... te</b>: <i>zin hebben</i> (to feel like), <i>leuk</i> (nice), <i>moeilijk</i> (difficult), <i>makkelijk</i> (easy)",
+      "<b>zonder te</b>: without doing something",
+      "no te: after <i>kunnen, moeten, willen, mogen, gaan, zien, horen</i>. <i>Ik kan zwemmen</i>, I can swim."
+     ]
     },
     {
      "t": "ex",
@@ -651,14 +674,27 @@
      ]
     },
     {
-     "t": "note",
-     "html": "The traps: <i>voor te gaan</i> instead of <b>om te gaan</b>, <i>ik wil te gaan</i> with a te that a modal does not want, and <i>om opbellen te</i> instead of <b>om op te bellen</b>. <b>Nodig hebben</b> takes its object in the middle: <b>ik heb geld nodig</b>."
+     "t": "p",
+     "html": "<b>Nodig hebben</b> is to need. The object goes before <i>nodig</i>: <i>Ik heb geld nodig</i>."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Voor te slapen</i> is wrong. To sleep is <i>om te slapen</i>.",
+      "<i>Om te opbellen</i> is wrong. Say <i>om op te bellen</i>."
+     ]
     }
    ],
    "rules": [
-    "Om ... te + infinitive at the end; split verb: om op te bellen",
-    "Te without om after proberen, vergeten, beloven, beginnen, hoeven",
-    "No te after modals, gaan, zien, horen; zin hebben om te; nodig hebben"
+    "to visit her: om haar te bezoeken",
+    "Verbs in two parts: om op te bellen",
+    "I'm trying to sleep: Ik probeer te slapen.",
+    "I feel like swimming: Ik heb zin om te zwemmen.",
+    "I need money: Ik heb geld nodig."
    ],
    "sets": [
     {
@@ -686,10 +722,10 @@
         "te zwemmen"
        ],
        "answer": 0,
-       "why": "An infinitive follows te."
+       "why": "Om te + infinitive."
       },
       {
-       "q": "To call her:",
+       "q": "\"To call her\": which one?",
        "options": [
         "om haar opbellen te",
         "om haar te op bellen",
@@ -697,7 +733,7 @@
         "om haar te opbellen"
        ],
        "answer": 2,
-       "why": "Te goes between the part and the verb."
+       "why": "Te goes between op and bellen."
       },
       {
        "q": "Ik kan ___ zwemmen.",
@@ -708,7 +744,7 @@
         "(no word)"
        ],
        "answer": 3,
-       "why": "No te after a modal."
+       "why": "No te after kunnen."
       },
       {
        "q": "Ik heb zin ___ te zwemmen.",
@@ -719,7 +755,7 @@
         "met"
        ],
        "answer": 1,
-       "why": "Zin hebben om te."
+       "why": "Zin hebben om te = to feel like."
       },
       {
        "q": "Hij vertrekt ___ te zeggen waarom.",
@@ -730,7 +766,7 @@
         "zonder"
        ],
        "answer": 3,
-       "why": "Zonder te means without.",
+       "why": "Zonder te = without.",
        "en": "He leaves without saying why."
       },
       {
@@ -742,10 +778,10 @@
         "Ik nodig geld heb."
        ],
        "answer": 2,
-       "why": "Nodig hebben puts the object in the middle."
+       "why": "The object goes before nodig."
       },
       {
-       "q": "Which one is right?",
+       "q": "\"I'm going home to sleep\": which one?",
        "options": [
         "Ik ga naar huis voor te slapen.",
         "Ik ga naar huis om te slapen.",
@@ -775,7 +811,7 @@
         "Hij neemt de telefoon om haar op te bellen.",
         "Hij neemt de telefoon om haar te bellen."
        ],
-       "why": "Te goes inside the split verb."
+       "why": "Te goes between op and bellen."
       },
       {
        "en": "She goes to bed early to get up early.",
@@ -783,12 +819,12 @@
        "alts": [
         "Zij gaat vroeg naar bed om vroeg op te staan."
        ],
-       "why": "Op te staan."
+       "why": "Te goes between op and staan."
       },
       {
        "en": "I am trying to sleep.",
        "x": "Ik probeer te slapen.",
-       "why": "Proberen takes te.",
+       "why": "Proberen + te.",
        "alts": [
         "Ik probeer om te slapen."
        ]
@@ -796,7 +832,7 @@
       {
        "en": "I feel like swimming.",
        "x": "Ik heb zin om te zwemmen.",
-       "why": "Zin hebben om te.",
+       "why": "Zin hebben om te = to feel like.",
        "alts": [
         "Ik heb zin in zwemmen."
        ]
@@ -804,7 +840,7 @@
       {
        "en": "I need a ticket.",
        "x": "Ik heb een kaartje nodig.",
-       "why": "Nodig stands at the end."
+       "why": "Nodig hebben = to need."
       },
       {
        "en": "I forgot to call her.",
@@ -814,7 +850,7 @@
         "Ik ben vergeten haar te bellen.",
         "Ik ben vergeten om haar te bellen."
        ],
-       "why": "Vergeten takes te."
+       "why": "Vergeten + te."
       },
       {
        "en": "He leaves without saying why.",
@@ -822,7 +858,7 @@
        "alts": [
         "Hij gaat weg zonder te zeggen waarom."
        ],
-       "why": "Zonder te."
+       "why": "Zonder te = without."
       }
      ]
     },
@@ -835,43 +871,43 @@
        "q": "Ik neem een boek mee om te ___.",
        "x": "lezen",
        "en": "I take a book along to read.",
-       "why": "An infinitive follows te."
+       "why": "Om te + infinitive."
       },
       {
        "q": "Ik ga naar Zutphen om Kees ___ bezoeken.",
        "x": "te",
        "en": "I go to Zutphen to visit Kees.",
-       "why": "Om ... te."
+       "why": "Om ... te = to."
       },
       {
        "q": "Ik heb geld ___.",
        "x": "nodig",
        "en": "I need money.",
-       "why": "Nodig hebben."
+       "why": "Nodig hebben = to need."
       },
       {
        "q": "Ik pak de telefoon om haar op ___ bellen.",
        "x": "te",
        "en": "I take the phone to call her.",
-       "why": "Te sits inside the split verb."
+       "why": "Te goes between op and bellen."
       },
       {
        "q": "Ik ben vergeten haar op te ___.",
        "x": "bellen",
        "en": "I forgot to call her.",
-       "why": "The infinitive ends the sentence."
+       "why": "Opbellen = to call."
       },
       {
        "q": "Het is makkelijk ___ de boot te nemen.",
        "x": "om",
        "en": "It is easy to take the boat.",
-       "why": "Om ... te after makkelijk."
+       "why": "Makkelijk om te = easy to."
       },
       {
        "q": "Hij heeft zin ___ te zwemmen.",
        "x": "om",
        "en": "He feels like swimming.",
-       "why": "Zin hebben om te."
+       "why": "Zin hebben om te = to feel like."
       }
      ]
     },
@@ -912,7 +948,7 @@
    "id": "a1-11-l3",
    "title": "Er, hier and daar",
    "canDo": "Use er for a place already known and for a number or amount.",
-   "intro": "Er is a small word with several jobs. Here you learn two of them: er for a place that is already known (ben je er geweest? ik woon er al drie jaar) and er with a number when the thing counted is left out (ik heb er twee). You also see hier, here near you, and daar, there with a point of the finger.",
+   "intro": "Er means there, for a place you have already named, and of them, with a number. Hier is here and daar is there, with stress.",
    "words": [
     {
      "x": "er",
@@ -974,11 +1010,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Er for a place you already know"
+     "text": "Er for a place"
     },
     {
-     "t": "p",
-     "html": "When the place has been named, Dutch does not say it again. It uses the light word <b>er</b>, which sits right after the verb and subject: <b>ik woon er</b>, <b>ik ben er geweest</b>. <b>Hier</b> is here, near you. <b>Daar</b> is there, said with stress, pointing: <b>daar woont mijn zus</b>. A light er never opens the sentence to mean over there."
+     "t": "list",
+     "items": [
+      "<b>er</b>: there, after the verb and the subject, with no stress",
+      "<b>hier</b>: here",
+      "<b>daar</b>: there, with stress, often pointing. To start a sentence with there, for a place, use <i>daar</i>."
+     ]
     },
     {
      "t": "table",
@@ -1018,7 +1058,7 @@
     },
     {
      "t": "p",
-     "html": "When you count something already named, leave the thing out but keep <b>er</b>. It stands for <i>of them</i>. Without it the sentence feels unfinished: <i>ik heb twee</i> is not enough. Er stands before <b>niet</b>, <b>geen</b> and the participle."
+     "html": "With a number, <i>genoeg</i> (enough) or <i>geen</i> (none), use <b>er</b> for the thing you leave out. It goes before the number, <i>niet</i>, <i>geen</i> and the participle."
     },
     {
      "t": "table",
@@ -1053,6 +1093,18 @@
      ]
     },
     {
+     "t": "h",
+     "text": "Somewhere, nowhere, everywhere"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ergens</b>: somewhere",
+      "<b>nergens</b>: nowhere",
+      "<b>overal</b>: everywhere"
+     ]
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -1074,14 +1126,34 @@
      ]
     },
     {
-     "t": "note",
-     "html": "You will also see <b>erop</b>, <b>ermee</b>, <b>erover</b>: er with a preposition. Recognise them, you do not need to say them yet. The traps: <i>ik heb twee</i> without er, <i>daar</i> for everything when a light er is wanted, and <i>ik woon hier voor drie jaar</i> instead of <b>ik woon hier al drie jaar</b>."
+     "t": "h",
+     "text": "Er with a preposition"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>erop</b>: on it",
+      "<b>ermee</b>: with it",
+      "<b>erover</b>: about it"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik heb twee</i> is wrong. I have two is <i>Ik heb er twee</i>.",
+      "<i>Ik woon hier voor drie jaar</i> is wrong. Say <i>Ik woon hier al drie jaar</i>."
+     ]
     }
    ],
    "rules": [
-    "Er = a place already known, light: ik woon er al drie jaar",
-    "Counting: ik heb er twee, ik heb er geen; er before niet, geen",
-    "Hier near, daar there with stress; overal, nergens, ergens"
+    "I have lived there for three years: Ik woon er al drie jaar.",
+    "I have two, I have none: Ik heb er twee. Ik heb er geen.",
+    "here, there: hier, daar",
+    "everywhere, nowhere, somewhere: overal, nergens, ergens"
    ],
    "sets": [
     {
@@ -1098,7 +1170,7 @@
         "wel"
        ],
        "answer": 2,
-       "why": "Er stands for the place."
+       "why": "Er = there."
       },
       {
        "q": "Hoeveel kinderen heb je? Ik heb ___ twee.",
@@ -1109,10 +1181,10 @@
         "het"
        ],
        "answer": 0,
-       "why": "Er stands for of them."
+       "why": "Er = of them."
       },
       {
-       "q": "Hoeveel sleutels heb je?",
+       "q": "Someone asks: Hoeveel sleutels heb je? What do you answer?",
        "options": [
         "Ik heb twee.",
         "Ik heb er twee.",
@@ -1120,10 +1192,10 @@
         "Ik heb twee er."
        ],
        "answer": 1,
-       "why": "Er sits after the verb and subject."
+       "why": "Er = of them, after the verb and the subject."
       },
       {
-       "q": "Heb je een zus? Nee, ...",
+       "q": "Someone asks: Heb je een zus? You don't. What do you answer: Nee, ...",
        "options": [
         "ik heb geen er.",
         "ik er heb geen.",
@@ -1131,10 +1203,10 @@
         "ik heb er geen."
        ],
        "answer": 3,
-       "why": "Er comes before geen."
+       "why": "Er goes before geen."
       },
       {
-       "q": "My sister lives there! (pointing)",
+       "q": "\"My sister lives there\" (you're pointing): which one?",
        "options": [
         "Mijn zus woont er.",
         "Daar woont mijn zus.",
@@ -1142,10 +1214,10 @@
         "Er woont mijn zus."
        ],
        "answer": 1,
-       "why": "Daar is stressed and points."
+       "why": "Daar = there, with stress."
       },
       {
-       "q": "I have lived here for three years now.",
+       "q": "\"I have lived here for three years now\": which one?",
        "options": [
         "Ik woon hier voor drie jaar.",
         "Ik woon hier drie jaar al.",
@@ -1153,10 +1225,10 @@
         "Ik woon hier al voor drie jaar."
        ],
        "answer": 2,
-       "why": "Al with a length of time."
+       "why": "Al drie jaar = for three years now."
       },
       {
-       "q": "Overal means",
+       "q": "What does overal mean?",
        "options": [
         "nowhere",
         "somewhere",
@@ -1164,10 +1236,10 @@
         "everywhere"
        ],
        "answer": 3,
-       "why": "Overal is everywhere."
+       "why": "Overal = everywhere."
       },
       {
-       "q": "Genoeg means",
+       "q": "What does genoeg mean?",
        "options": [
         "both",
         "enough",
@@ -1175,7 +1247,7 @@
         "so many"
        ],
        "answer": 1,
-       "why": "Genoeg is enough."
+       "why": "Genoeg = enough."
       }
      ]
     },
@@ -1187,35 +1259,35 @@
       {
        "en": "I have lived there for three years now.",
        "x": "Ik woon er al drie jaar.",
-       "why": "Er stands for the place.",
+       "why": "Er = there.",
        "alts": [
         "Ik woon daar al drie jaar."
        ]
       },
       {
-       "en": "Have you been there? (informal)",
+       "en": "Have you been there? (to a friend)",
        "x": "Ben je er geweest?",
        "alts": [
         "Ben jij er geweest?",
         "Ben je daar geweest?",
         "Ben jij daar geweest?"
        ],
-       "why": "Er stands before the participle."
+       "why": "Er goes before the participle."
       },
       {
        "en": "I have two of them.",
        "x": "Ik heb er twee.",
-       "why": "Er counts of them."
+       "why": "Er = of them."
       },
       {
-       "en": "I do not have any.",
+       "en": "I don't have any.",
        "x": "Ik heb er geen.",
-       "why": "Er before geen."
+       "why": "Er goes before geen."
       },
       {
        "en": "There are none left.",
        "x": "Er zijn er geen meer.",
-       "why": "Geen ... meer, with er."
+       "why": "Er geen meer = none left."
       },
       {
        "en": "My sister lives there.",
@@ -1224,12 +1296,12 @@
         "Daar woont mijn zus.",
         "Mijn zus woont er."
        ],
-       "why": "Daar is stressed, er is light."
+       "why": "Daar = there, with stress."
       },
       {
        "en": "I have enough of them.",
        "x": "Ik heb er genoeg.",
-       "why": "Er stands before genoeg."
+       "why": "Er goes before genoeg."
       },
       {
        "en": "We have been there twice.",
@@ -1239,7 +1311,7 @@
         "Wij zijn daar twee keer geweest.",
         "We zijn daar twee keer geweest."
        ],
-       "why": "Er stands before twee keer."
+       "why": "Er goes before twee keer."
       }
      ]
     },
@@ -1255,43 +1327,43 @@
        "alts": [
         "daar"
        ],
-       "why": "Er stands for the place."
+       "why": "Er = there."
       },
       {
        "q": "Hoeveel eieren heb je? Ik heb ___ zes.",
        "x": "er",
        "en": "How many eggs do you have? I have six.",
-       "why": "Er stands for of them."
+       "why": "Er = of them."
       },
       {
        "q": "Heb je een broer? Nee, ik heb ___ geen.",
        "x": "er",
        "en": "Do you have a brother? No, I do not have one.",
-       "why": "Er before geen."
+       "why": "Er goes before geen."
       },
       {
        "q": "Ik zoek mijn sleutel ___.",
        "x": "overal",
        "en": "I am looking for my key everywhere.",
-       "why": "Overal is everywhere."
+       "why": "Overal = everywhere."
       },
       {
        "q": "Ik kan hem ___ vinden.",
        "x": "nergens",
        "en": "I cannot find him anywhere.",
-       "why": "Nergens is nowhere."
+       "why": "Nergens = nowhere."
       },
       {
        "q": "Wij hebben ___ geld.",
        "x": "genoeg",
        "en": "We have enough money.",
-       "why": "Genoeg is enough."
+       "why": "Genoeg = enough."
       },
       {
        "q": "Zij gaan ___ naar het eiland.",
        "x": "samen",
        "en": "They go to the island together.",
-       "why": "Samen is together."
+       "why": "Samen = together."
       }
      ]
     },
@@ -2153,10 +2225,10 @@
    "lesson": "a1-11-l1"
   },
   {
-   "kind": "type",
    "en": "I have two of them.",
    "x": "Ik heb er twee.",
-   "why": "Er counts of them.",
+   "why": "Er = of them.",
+   "kind": "type",
    "lesson": "a1-11-l3"
   },
   {

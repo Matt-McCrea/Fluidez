@@ -15,7 +15,7 @@
    "id": "a1-10-1",
    "title": "I went, you went, he went",
    "canDo": "Say what one person did and where they went.",
-   "intro": "By the end of this lesson you can say what you did yesterday, ask someone what they did, and tell what he or she did. The past is the plainest form of an Arabic verb: the word you find in the dictionary, ذَهَبَ, already means he went. For the others you change the end, not the beginning. The end says who, so you need no word for I or you.",
+   "intro": "Say what you did, ask someone what they did, and say what he or she did. The past has an ending for the person and no prefix: ذَهَبْتُ (dhahabtu), I went. Verbs are listed in the he form: ذَهَبَ (dhahaba), he went.",
    "words": [
     {
      "x": "أَمْسِ",
@@ -86,11 +86,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One verb, five endings"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "Take ذَهَبَ and keep its three letters. The present put a letter in front (أَذْهَبُ, تَذْهَبُ). The past puts the person at the end. The small words I, you and he are already inside."
+     "html": "The three letters of ذَهَبَ (dhahaba) stay and the ending changes. You don't need a word for I, you or he."
     },
     {
      "t": "table",
@@ -138,11 +138,11 @@
     },
     {
      "t": "p",
-     "html": "He has no ending, only a final <b>a</b>. She adds <b>at</b>. The other three close the third letter and add <b>tu</b>, <b>ta</b> or <b>ti</b>. These last vowels are part of the verb, so careful speakers keep them even at a pause."
+     "html": "He ends in <b>-a</b>, she in <b>-at</b>. I, you (man) and you (woman) have no vowel after the third letter: <b>-tu</b>, <b>-ta</b>, <b>-ti</b>. Say these last vowels, so it's clear who you mean."
     },
     {
      "t": "h",
-     "text": "Asking and answering"
+     "text": "In a sentence"
     },
     {
      "t": "ex",
@@ -181,15 +181,15 @@
     },
     {
      "t": "p",
-     "html": "A past verb likes to stand first: <b>got on</b> Sami, came back Salma. There is no word for did. Before الْ, she has a helping <b>i</b>: ذَهَبَتِ الْبِنْتُ (dhahabati l-bint)."
+     "html": "The verb usually comes before the subject: <b>رَكِبَ سَامِي</b> (rakiba Sāmī), Sami got on. There is no word for did. Before الْ, the she form has an extra <b>-i</b>: <b>ذَهَبَتِ الْبِنْتُ</b> (dhahabati l-bint), the girl went."
     },
     {
      "t": "h",
-     "text": "Two verbs to learn whole"
+     "text": "Saw and came"
     },
     {
      "t": "p",
-     "html": "رَأَى (he saw) and جَاءَ (he came) have a weak letter inside, so their shape moves. Learn these forms as words."
+     "html": "<b>رَأَى</b> (raʾā), he saw, and <b>جَاءَ</b> (jāʾa), he came, are irregular:"
     },
     {
      "t": "table",
@@ -232,7 +232,7 @@
     },
     {
      "t": "h",
-     "text": "When it happened"
+     "text": "Last week, two days ago"
     },
     {
      "t": "ex",
@@ -251,15 +251,15 @@
     },
     {
      "t": "p",
-     "html": "قَبْلَ means before, and with a length of time it means ago: قَبْلَ يَوْمَيْنِ, two days ago."
+     "html": "<b>قَبْلَ</b> (qabla) is before, and with a length of time it means ago."
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Without vowel marks ذهبت can be I went, you went or she went. The sentence tells you which. And ذَهَبَ أَنَا is never right, and أَذْهَبْتُ mixes two tenses: in the past nothing stands in front."
+     "html": "Without vowel marks, ذهبت can be dhahabtu, dhahabta, dhahabti or dhahabat: I, you or she went.<br><i>أَذْهَبْتُ</i> is wrong for I went. There is no prefix in the past: <b>ذَهَبْتُ</b> (dhahabtu)."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -291,10 +291,10 @@
     }
    ],
    "rules": [
-    "The past puts the person at the end: ذَهَبْتُ, ذَهَبْتَ, ذَهَبْتِ, ذَهَبَ, ذَهَبَتْ.",
-    "The dictionary form is he: ذَهَبَ, he went.",
-    "She before الْ takes a helping i: ذَهَبَتِ الْبِنْتُ.",
-    "قَبْلَ with a length of time means ago: قَبْلَ يَوْمَيْنِ."
+    "I, you, you (woman), he, she went: ذَهَبْتُ, ذَهَبْتَ, ذَهَبْتِ, ذَهَبَ, ذَهَبَتْ",
+    "The girl went: ذَهَبَتِ الْبِنْتُ",
+    "I saw, I came: رَأَيْتُ, جِئْتُ",
+    "two days ago: قَبْلَ يَوْمَيْنِ"
    ],
    "sets": [
     {
@@ -311,7 +311,7 @@
         "ذَهَبْتِ إِلَى الْمَحَطَّةِ"
        ],
        "answer": 2,
-       "why": "I is ـْتُ, said tu."
+       "why": "I = -tu, ـْتُ."
       },
       {
        "q": "You ask a woman: did you hear? Which one?",
@@ -322,7 +322,7 @@
         "هَلْ سَمِعَتْ؟"
        ],
        "answer": 0,
-       "why": "To a woman the ending is ـْتِ, said ti."
+       "why": "You, to a woman = -ti, ـْتِ."
       },
       {
        "q": "Who came back?",
@@ -334,7 +334,7 @@
         "she"
        ],
        "answer": 3,
-       "why": "ـَتْ, said at, is she."
+       "why": "She = -at, ـَتْ."
       },
       {
        "q": "Who laughed?",
@@ -346,7 +346,7 @@
         "she"
        ],
        "answer": 1,
-       "why": "ـْتَ, said ta, is you to a man."
+       "why": "You, to a man = -ta, ـْتَ."
       },
       {
        "q": "Which one is right for: the girl went in?",
@@ -357,7 +357,7 @@
         "تَدْخُلَتِ الْبِنْتُ"
        ],
        "answer": 2,
-       "why": "She is ـَتْ, and before الْ the helping vowel i joins them."
+       "why": "She = ـَتْ, with -i before الْ."
       },
       {
        "q": "Which one means: he saw the station?",
@@ -384,7 +384,7 @@
         "dhahabtu"
        ],
        "en": "I went to as-Salt yesterday.",
-       "why": "I adds ت, said tu.",
+       "why": "I = -tu.",
        "tr": "dhahabtu"
       },
       {
@@ -394,7 +394,7 @@
         "rakibti"
        ],
        "en": "Did you get on the bus? (to a woman)",
-       "why": "You to a woman adds ت, said ti.",
+       "why": "You, to a woman = -ti.",
        "tr": "rakibti"
       },
       {
@@ -404,7 +404,7 @@
         "rajaʿat"
        ],
        "en": "Salma came back from school.",
-       "why": "She adds ت, said at.",
+       "why": "She = -at.",
        "tr": "rajaʿat"
       },
       {
@@ -414,7 +414,7 @@
         "dakhala"
        ],
        "en": "Sami went into the room.",
-       "why": "He is the dictionary form, with no ending.",
+       "why": "The he form has no ending.",
        "tr": "dakhala"
       },
       {
@@ -424,7 +424,7 @@
         "raʾaytu"
        ],
        "en": "I saw the sea in Alexandria.",
-       "why": "I saw is رَأَيْتُ: the weak letter turns into ي.",
+       "why": "I saw = رَأَيْتُ.",
        "tr": "raʾaytu"
       },
       {
@@ -444,7 +444,7 @@
         "jiʾta"
        ],
        "en": "Hani, when did you come here?",
-       "why": "You came is جِئْتَ: جَا turns into جِئْ.",
+       "why": "You came, to a man = جِئْتَ.",
        "tr": "jiʾta"
       }
      ]
@@ -474,7 +474,7 @@
         "ana dhahabtu ila l-mahatta amsi",
         "ana dhahabtu ila al-mahatta amsi"
        ],
-       "why": "The verb comes first, with no word for I.",
+       "why": "I = -tu. No word for I.",
        "tr": "dhahabtu ilā l-maḥaṭṭati amsi."
       },
       {
@@ -493,7 +493,7 @@
         "hal anta samita l-baba",
         "hal anta samita al-bab"
        ],
-       "why": "هَلْ asks, and there is no word for did.",
+       "why": "There is no word for did.",
        "tr": "hal samiʿta l-bāb?"
       },
       {
@@ -504,7 +504,7 @@
         "ḍaḥikat Hudā",
         "huda dahikat"
        ],
-       "why": "Huda is a woman, so the verb ends in ت.",
+       "why": "She = -at.",
        "tr": "ḍaḥikat Hudā."
       },
       {
@@ -549,7 +549,7 @@
         "al-bintu rakibati l-hafilata",
         "al-bint rakibat al-hafila"
        ],
-       "why": "The verb first, with ت for she.",
+       "why": "She = -at, with -i before الْ.",
        "tr": "rakibati l-bintu l-ḥāfila."
       },
       {
@@ -657,11 +657,11 @@
    "id": "a1-10-2",
    "title": "We were, they were",
    "canDo": "Say what we and they did, and how something was.",
-   "intro": "Now you can tell a story with more than one person in it, and say how things were. First come the endings for we, you all and they. Then comes كَانَ, was. Arabic has no word for is, but it does have a word for was, and it does one thing to the word that describes: that word takes ـًا, so كَانَ الطَّقْسُ حَارًّا, the weather was hot.",
+   "intro": "Say what we and they did, and how something was. Was is كَانَ (kāna), and the adjective after it ends in -an: كَانَ الطَّقْسُ حَارًّا (kāna ṭ-ṭaqsu ḥārran), the weather was hot.",
    "words": [
     {
      "x": "كَانَ",
-     "en": "he was",
+     "en": "he was, it was",
      "tr": "kāna"
     },
     {
@@ -728,7 +728,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "We, you all, they"
+     "text": "We, you (a group), they"
     },
     {
      "t": "table",
@@ -744,7 +744,7 @@
        "we went"
       ],
       [
-       "you all",
+       "you (a group)",
        "ذَهَبْتُمْ",
        "you went"
       ],
@@ -760,7 +760,7 @@
     },
     {
      "t": "p",
-     "html": "The alif at the end of ذَهَبُوا is written and never said: dhahabū. When the verb stands before its subject it stays single, just as in the present: ذَهَبَ الْجِيرَانُ, the neighbours went. After the subject it is plural: الْجِيرَانُ ذَهَبُوا."
+     "html": "The alif at the end of ذَهَبُوا (dhahabū) isn't said. As in the present, a verb before its subject is singular: <b>ذَهَبَ الْجِيرَانُ</b> (dhahaba l-jīrān), the neighbours went. After it, it's plural: <b>الْجِيرَانُ ذَهَبُوا</b> (al-jīrānu dhahabū)."
     },
     {
      "t": "h",
@@ -800,7 +800,7 @@
        "kunnā"
       ],
       [
-       "you all",
+       "you (a group)",
        "كُنْتُمْ",
        "kuntum"
       ],
@@ -816,7 +816,15 @@
     },
     {
      "t": "p",
-     "html": "The long <b>ā</b> lives in he, she and they. With I, you and we it shrinks to <b>u</b>. The describing word takes ـًا, with its alif; a feminine word in ة takes ـً and no alif, and people in the plural take ـِينَ: كُنَّا مُتْعَبِينَ."
+     "html": "He, she and they have ā; the others have u. The adjective after it:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "masculine: ـًا (-an), with an alif: <b>كَبِيرًا</b> (kabīran)",
+      "feminine: ـَةً, with no alif: <b>رَائِعَةً</b> (rāʾiʿa)",
+      "several people: ـِينَ (-īna): <b>كُنَّا مُتْعَبِينَ</b> (kunnā mutʿabīn), we were tired"
+     ]
     },
     {
      "t": "ex",
@@ -860,7 +868,7 @@
     },
     {
      "t": "p",
-     "html": "A place needs no change: كُنَّا فِي الْبَيْتِ. For I had, put كَانَ before عِنْدِي. The thing you had keeps ـٌ, because it is what there was."
+     "html": "A place doesn't change: <b>كُنَّا فِي الْبَيْتِ</b> (kunnā fī l-bayt), we were at home. I had is <b>كَانَ عِنْدِي</b> (kāna ʿindī), and the thing ends in -un."
     },
     {
      "t": "h",
@@ -868,7 +876,7 @@
     },
     {
      "t": "p",
-     "html": "Verbs with a long ā in the middle all shrink in the same places. Verbs with و inside, like قَالَ and زَارَ, shrink to u; نَامَ shrinks to i."
+     "html": "Other verbs with ā in the middle lose it in the same forms. <b>قَالَ</b> (qāla), to say, and <b>زَارَ</b> (zāra), to visit, get u; <b>نَامَ</b> (nāma), to sleep, gets i."
     },
     {
      "t": "table",
@@ -898,7 +906,7 @@
        "نِمْنَا"
       ],
       [
-       "ذَهَبَ (strong)",
+       "ذَهَبَ (regular)",
        "ذَهَبْتُ",
        "ذَهَبَتْ",
        "ذَهَبْنَا"
@@ -913,11 +921,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> Not كَانْتُ: the long ā is gone, كُنْتُ. Not كَانَ الْبَيْتُ كَبِيرٌ: after was you need the alif, كَبِيرًا. Say it once: كَانَ الطَّقْسُ حَارًّا has one was and nothing for is."
+     "html": "<i>كَانْتُ</i> is wrong. I was is <b>كُنْتُ</b> (kuntu).<br><i>كَانَ الْبَيْتُ كَبِيرٌ</i> is wrong. After was, write the alif: <b>كَبِيرًا</b> (kabīran)."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -949,17 +957,17 @@
     }
    ],
    "rules": [
-    "We ـنَا, you all ـتُمْ, they ـُوا (the last alif is silent).",
-    "كُنْتُ, كُنْتَ, كُنْتِ, كَانَ, كَانَتْ, كُنَّا, كُنْتُمْ, كَانُوا.",
-    "After كَانَ the describing word takes ـًا: كَانَ الْبَيْتُ كَبِيرًا.",
-    "I had: كَانَ عِنْدِي.",
-    "A verb before its subject stays single: ذَهَبَ الْجِيرَانُ."
+    "we, you (a group), they went: ذَهَبْنَا, ذَهَبْتُمْ, ذَهَبُوا",
+    "I was, he was, we were, they were: كُنْتُ, كَانَ, كُنَّا, كَانُوا",
+    "The house was big: كَانَ الْبَيْتُ كَبِيرًا",
+    "I had: كَانَ عِنْدِي",
+    "I said, I visited, I slept: قُلْتُ, زُرْتُ, نِمْتُ"
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Which one is right?",
-     "help": "Look at the ending of the verb and of the describing word.",
+     "help": "Look at the ending of the verb and of the adjective.",
      "items": [
       {
        "q": "Which one means: the weather was hot?",
@@ -970,7 +978,7 @@
         "الطَّقْسُ حَارًّا"
        ],
        "answer": 1,
-       "why": "After كَانَ the describing word takes ـًا, and طَقْس is masculine."
+       "why": "After كَانَ, ـًا. Weather is masculine."
       },
       {
        "q": "Which one means: the neighbours came back?",
@@ -981,19 +989,19 @@
         "رَجَعَ الْجِيرَانُ"
        ],
        "answer": 3,
-       "why": "Before its subject the verb stays single."
+       "why": "Verb first, so singular."
       },
       {
-       "q": "Who were in the garden?",
+       "q": "Who was in the garden?",
        "x": "كُنَّا فِي الْحَدِيقَةِ.",
        "options": [
         "we",
         "they",
-        "you all",
+        "you (a group)",
         "she"
        ],
        "answer": 0,
-       "why": "كُنَّا is we were."
+       "why": "كُنَّا = we were."
       },
       {
        "q": "Nora says she was tired. Which one?",
@@ -1004,7 +1012,7 @@
         "كَانَتْ أَنَا مُتْعَبَةً"
        ],
        "answer": 2,
-       "why": "I was is كُنْتُ, and Nora uses the feminine word."
+       "why": "I was = كُنْتُ. A woman says مُتْعَبَةً."
       },
       {
        "q": "Which one means: I had a question?",
@@ -1015,7 +1023,7 @@
         "كُنْتُ سُؤَالًا"
        ],
        "answer": 0,
-       "why": "I had is كَانَ عِنْدِي, and the thing keeps ـٌ."
+       "why": "I had = كَانَ عِنْدِي, and the thing ends in ـٌ."
       },
       {
        "q": "What did they do?",
@@ -1027,7 +1035,7 @@
         "They visited the place."
        ],
        "answer": 3,
-       "why": "زَارَ is he visited, زَارُوا they visited."
+       "why": "زَارُوا = they visited."
       }
      ]
     },
@@ -1043,7 +1051,7 @@
         "dhahabnā"
        ],
        "en": "We went to as-Salt on Friday.",
-       "why": "We is ـنَا.",
+       "why": "we = ـنَا.",
        "tr": "dhahabnā"
       },
       {
@@ -1053,7 +1061,7 @@
         "rajaʿū"
        ],
        "en": "The neighbours came back together.",
-       "why": "After its subject the verb is plural, with the silent alif.",
+       "why": "Subject first, so plural, with the silent alif.",
        "tr": "rajaʿū"
       },
       {
@@ -1064,7 +1072,7 @@
         "jamilatan"
        ],
        "en": "The trip was beautiful.",
-       "why": "رِحْلَة is feminine, so the word has ة.",
+       "why": "رِحْلَة is feminine, so ةً.",
        "tr": "jamīla"
       },
       {
@@ -1074,7 +1082,7 @@
         "hādiʾan"
        ],
        "en": "The place was quiet.",
-       "why": "After كَانَ the word takes ـًا, and the alif is written.",
+       "why": "After كَانَ, ـًا with the alif.",
        "tr": "hādiʾan"
       },
       {
@@ -1084,7 +1092,7 @@
         "kuntu"
        ],
        "en": "I was at school yesterday.",
-       "why": "The long ā shrinks: كُنْتُ.",
+       "why": "I was = كُنْتُ.",
        "tr": "kuntu"
       },
       {
@@ -1094,7 +1102,7 @@
         "zurnā"
        ],
        "en": "We visited an old city last week.",
-       "why": "زَارَ shrinks to زُرْ before ـنَا.",
+       "why": "We visited = زُرْنَا.",
        "tr": "zurnā"
       },
       {
@@ -1103,8 +1111,8 @@
        "alts": [
         "kuntum"
        ],
-       "en": "Were you all at home together?",
-       "why": "You all is ـتُمْ, so كُنْتُمْ.",
+       "en": "Were you at home together? (to a group)",
+       "why": "you, a group = كُنْتُمْ.",
        "tr": "kuntum"
       }
      ]
@@ -1154,7 +1162,7 @@
         "kunna mutabat",
         "kunna mutabatin"
        ],
-       "why": "More than one person: the plural after كَانَ is ـِينَ.",
+       "why": "Several people = ـِينَ.",
        "tr": "kunnā mutʿabīna."
       },
       {
@@ -1169,7 +1177,7 @@
         "qultu li-huda sabahu l-khayri",
         "qultu li-huda sabah al-khayr"
        ],
-       "why": "قَالَ becomes قُلْتُ, and to is لِ.",
+       "why": "I said = قُلْتُ, to = لِ.",
        "tr": "qultu ṣabāḥu l-khayri li-Hudā."
       },
       {
@@ -1182,7 +1190,7 @@
         "kana ladayya sual",
         "kana ladayya sualun"
        ],
-       "why": "I had is كَانَ عِنْدِي.",
+       "why": "I had = كَانَ عِنْدِي.",
        "tr": "kāna ʿindī suʾāl."
       },
       {
@@ -1205,7 +1213,7 @@
         "maan dhahabu ila l-mahattati",
         "maan dhahabu ila al-mahatta"
        ],
-       "why": "They is ـُوا with a silent alif.",
+       "why": "They = ـُوا, with a silent alif.",
        "tr": "dhahabū ilā l-maḥaṭṭati maʿan."
       },
       {
@@ -1231,7 +1239,7 @@
         "at-taqsu kana harran amsi",
         "at-taqs kana harran amsi"
        ],
-       "why": "طَقْس is masculine, and حَارّ takes ـًا.",
+       "why": "After كَانَ, ـًا.",
        "tr": "kāna ṭ-ṭaqsu ḥārran amsi."
       }
      ]
@@ -1284,7 +1292,7 @@
    "id": "a1-10-3",
    "title": "Because, before, after",
    "canDo": "Give a reason and tell events in order.",
-   "intro": "A list of past verbs is not yet a story. In this lesson you learn the words that tie it together: why and because, so, when, after that, finally, suddenly. You will be able to say not only what happened but in what order and for what reason. The one that needs care is لِأَنَّ, because: it never stands straight before a verb.",
+   "intro": "Give a reason and tell things in order: why, because, so, when, after that, finally, suddenly. Because is لِأَنَّ (li-anna) + an ending or a name.",
    "words": [
     {
      "x": "لِمَاذَا",
@@ -1350,11 +1358,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Why? Because"
+     "text": "Why, because, so"
     },
     {
      "t": "p",
-     "html": "لِمَاذَا asks why. The answer starts with لِأَنَّ, which must be followed by a person: a name, or an ending. The endings are nearly the ones you know from أَعْرِفُهُ."
+     "html": "Why is <b>لِمَاذَا</b> (limādhā). After <b>لِأَنَّ</b> (li-anna), because, you need a name, a noun or an ending:"
     },
     {
      "t": "table",
@@ -1426,15 +1434,15 @@
     },
     {
      "t": "p",
-     "html": "لِذٰلِكَ looks the other way, from the reason to the result: كَانَ مُتْعَبًا، لِذٰلِكَ نَامَ, he was tired, so he slept."
+     "html": "So is <b>لِذٰلِكَ</b> (li-dhālika): <b>كَانَ مُتْعَبًا، لِذٰلِكَ نَامَ</b> (kāna mutʿaban, li-dhālika nāma), he was tired, so he slept."
     },
     {
      "t": "h",
-     "text": "When, without a question"
+     "text": "When"
     },
     {
      "t": "p",
-     "html": "مَتَى only asks. In the middle of a story, when is عِنْدَمَا with a past verb."
+     "html": "In a question it's <b>مَتَى</b> (matā). If it isn't a question, it's <b>عِنْدَمَا</b> (ʿindamā), here with a past verb."
     },
     {
      "t": "ex",
@@ -1453,12 +1461,12 @@
     },
     {
      "t": "h",
-     "text": "Telling it in order"
+     "text": "First, then, finally"
     },
     {
      "t": "table",
      "head": [
-      "Step",
+      "English",
       "Arabic",
       "Said"
      ],
@@ -1518,8 +1526,11 @@
      "text": "Ago and since"
     },
     {
-     "t": "p",
-     "html": "قَبْلَ سَنَةٍ is a year ago: the thing is over. مُنْذُ سَنَةٍ is for a year now: the thing still goes on, so Arabic uses the present where English says have lived."
+     "t": "list",
+     "items": [
+      "<b>قَبْلَ سَنَةٍ</b> (qabla sana): a year ago, with the past",
+      "<b>مُنْذُ سَنَةٍ</b> (mundhu sana): for a year, until now, with the present"
+     ]
     },
     {
      "t": "ex",
@@ -1538,11 +1549,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> Not لِأَنَّ ذَهَبْتُ but لِأَنَّنِي ذَهَبْتُ. Not لِأَنَّ أَنَا: the ending is already I. After بَعْدَ and قَبْلَ you put a noun or ذٰلِكَ, not a verb: بَعْدَ الدَّرْسِ, after the lesson."
+     "html": "<i>لِأَنَّ ذَهَبْتُ</i> and <i>لِأَنَّ أَنَا</i> are wrong. Because I went is <b>لِأَنَّنِي ذَهَبْتُ</b> (li-annanī dhahabtu).<br>After بَعْدَ (baʿda) and قَبْلَ (qabla) use a noun, not a verb: <b>بَعْدَ الدَّرْسِ</b> (baʿda d-dars), after the lesson."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1568,10 +1579,11 @@
     }
    ],
    "rules": [
-    "لِأَنَّ needs a person after it: لِأَنَّنِي, لِأَنَّهُ, لِأَنَّ سَامِي.",
-    "لِأَنَّ gives the reason, لِذٰلِكَ gives the result.",
-    "مَتَى asks; عِنْدَمَا is when inside a story.",
-    "قَبْلَ سَنَةٍ a year ago; مُنْذُ سَنَةٍ for a year now, with the present."
+    "because I, because he: لِأَنَّنِي, لِأَنَّهُ",
+    "so: لِذٰلِكَ",
+    "when: مَتَى (question), عِنْدَمَا (no question)",
+    "a year ago: قَبْلَ سَنَةٍ",
+    "for a year, until now: مُنْذُ سَنَةٍ + present"
    ],
    "sets": [
     {
@@ -1588,7 +1600,7 @@
         "لِأَنَّهُ كُنْتُ مُتْعَبًا"
        ],
        "answer": 2,
-       "why": "لِأَنَّ takes the ending ـنِي for I, and never stands straight before the verb."
+       "why": "Because I = لِأَنَّنِي."
       },
       {
        "q": "كَانَ الطَّقْسُ حَارًّا، ___ ذَهَبْنَا إِلَى الْبَحْرِ.",
@@ -1599,7 +1611,7 @@
         "مَتَى"
        ],
        "answer": 1,
-       "why": "The heat is the reason and the sea is the result, so لِذٰلِكَ."
+       "why": "It was hot, so we went to the sea."
       },
       {
        "q": "___ دَخَلْنَا، ضَحِكَ سَامِي.",
@@ -1610,10 +1622,10 @@
         "لِأَنَّ"
        ],
        "answer": 0,
-       "why": "Not a question, so when is عِنْدَمَا."
+       "why": "When, without a question = عِنْدَمَا."
       },
       {
-       "q": "Which one still goes on?",
+       "q": "\"He has lived here for a year.\" Which one?",
        "options": [
         "سَكَنَ هُنَا قَبْلَ سَنَةٍ",
         "زَارَ عَمَّانَ أَمْسِ",
@@ -1621,10 +1633,10 @@
         "يَسْكُنُ هُنَا مُنْذُ سَنَةٍ"
        ],
        "answer": 3,
-       "why": "مُنْذُ with the present is for a year, until now."
+       "why": "مُنْذُ + present = for a year, until now."
       },
       {
-       "q": "Which word says it was a surprise?",
+       "q": "Which one means: suddenly?",
        "options": [
         "أَخِيرًا",
         "عَادَةً",
@@ -1661,7 +1673,7 @@
         "li-anni"
        ],
        "en": "I laughed because I heard his voice.",
-       "why": "Because I is لِأَنَّنِي.",
+       "why": "Because I = لِأَنَّنِي.",
        "tr": "li-annanī"
       },
       {
@@ -1671,7 +1683,7 @@
         "li-annahu"
        ],
        "en": "He is not working today because he is tired.",
-       "why": "Because he is لِأَنَّهُ.",
+       "why": "Because he = لِأَنَّهُ.",
        "tr": "li-annahu"
       },
       {
@@ -1685,7 +1697,7 @@
         "li-hadha"
        ],
        "en": "The bus was old, so we got in a car.",
-       "why": "The second part is the result: لِذٰلِكَ.",
+       "why": "So = لِذٰلِكَ.",
        "tr": "li-dhālika"
       },
       {
@@ -1699,7 +1711,7 @@
         "lamma"
        ],
        "en": "When I saw the place, I said: wonderful!",
-       "why": "When inside a story is عِنْدَمَا.",
+       "why": "When, without a question = عِنْدَمَا.",
        "tr": "ʿindamā"
       },
       {
@@ -1709,7 +1721,7 @@
         "mundhu"
        ],
        "en": "He has lived here for a year.",
-       "why": "It still goes on, so مُنْذُ.",
+       "why": "For a year, until now = مُنْذُ.",
        "tr": "mundhu"
       },
       {
@@ -1729,7 +1741,7 @@
         "limādhā"
        ],
        "en": "Why did you go to as-Salt? (to a man)",
-       "why": "Why is لِمَاذَا.",
+       "why": "Why = لِمَاذَا.",
        "tr": "limādhā"
       }
      ]
@@ -1756,7 +1768,7 @@
         "nimtu li-annanī kuntu mutʿaban",
         "nimtu li-anni kuntu mutaban"
        ],
-       "why": "لِأَنَّ takes the ending for I.",
+       "why": "Because I = لِأَنَّنِي.",
        "tr": "nimtu li-annanī kuntu mutʿaban."
       },
       {
@@ -1779,7 +1791,7 @@
         "lamma wasalna raayna l-bahra",
         "lamma wasalna raayna al-bahr"
        ],
-       "why": "When inside a story is عِنْدَمَا.",
+       "why": "When, without a question = عِنْدَمَا.",
        "tr": "ʿindamā waṣalnā, raʾaynā l-baḥr."
       },
       {
@@ -1841,7 +1853,7 @@
         "samina fajatan sawtan",
         "samina faja sawtan"
        ],
-       "why": "The object takes ـًا, with its alif.",
+       "why": "The object ends in ـًا, with its alif.",
        "tr": "fajʾatan samiʿnā ṣawtan."
       }
      ]
@@ -1852,15 +1864,15 @@
      "help": "Write your own answer and read the model.",
      "items": [
       {
-       "prompt": "Write three sentences about something you did last week, one after the other. Use ثُمَّ and لِأَنَّ with an ending.",
+       "prompt": "Write three sentences about what you did last week. Use ثُمَّ and لِأَنَّ with an ending.",
        "checks": [
         {
-         "label": "at least 3 sentences",
+         "label": "at least three sentences",
          "type": "minSentences",
          "n": 3
         },
         {
-         "label": "uses ثُمَّ",
+         "label": "then, with ثُمَّ",
          "type": "contains",
          "any": [
           "ثُمَّ",
@@ -1869,7 +1881,7 @@
          ]
         },
         {
-         "label": "uses لِأَنَّ with a person",
+         "label": "because, with لِأَنَّ",
          "type": "regex",
          "pattern": "ل[ً-ْ]*أ[ً-ْ]*ن|(^|\\s)li[-ʾ']?ann",
          "flags": ""

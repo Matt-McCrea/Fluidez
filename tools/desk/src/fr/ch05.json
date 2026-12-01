@@ -14,8 +14,8 @@
   {
    "id": "a1-05-l1",
    "title": "Going and coming",
-   "canDo": "Say where you go, where you come from and how you travel.",
-   "intro": "You will say where you are going and where you have come from, and how you travel: on foot, by tram, to a friend's house. Three very common verbs do the work, aller, venir and prendre, and all three are irregular, so you learn them as they are. You will also learn how to, to and from, join with le and les: au, aux, du and des.",
+   "canDo": "say where you are going, where you come from and how you travel",
+   "intro": "Use aller (to go), venir (to come) and prendre (to take) to say where you go and how. À (to, at) and de (from, of) join with le and les.",
    "words": [
     {
      "x": "aller",
@@ -77,7 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Three verbs you cannot guess"
+     "text": "Aller, venir, prendre"
     },
     {
      "t": "table",
@@ -133,15 +133,24 @@
     },
     {
      "t": "p",
-     "html": "<i>Tu vas</i> and <i>il va</i> sound the same, but <i>je vais</i> has another vowel, the one in <i>j'ai</i>. <i>Je viens, tu viens, il vient</i> all sound the same, through the nose. In <i>ils viennent</i> and <i>ils prennent</i> the -ent is silent but the n is heard, so you can hear that there are several people."
+     "html": "<i>Je viens, tu viens</i> and <i>il vient</i> all sound the same, with a nasal vowel. In <i>ils viennent</i> (they come) and <i>ils prennent</i> (they take) you hear the n, but the -ent is silent. Both have two ns; <i>venons</i> and <i>prenons</i> have one."
     },
     {
      "t": "h",
      "text": "To and from a place"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>à</b>: to, at",
+      "<b>de</b>: from, of",
+      "<b>à + le = au</b>, <b>à + les = aux</b>",
+      "<b>de + le = du</b>, <b>de + les = des</b>"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>À</b> means to or at, and <b>de</b> means from or of. Before <i>le</i> and <i>les</i> they melt together. Before <i>la</i> and <i>l'</i> they stay as they are."
+     "html": "Before <i>la</i> and <i>l'</i> nothing changes."
     },
     {
      "t": "table",
@@ -152,22 +161,22 @@
      ],
      "rows": [
       [
-       "le musée",
+       "le musée (the museum)",
        "au musée",
        "du musée"
       ],
       [
-       "la gare",
+       "la gare (the station)",
        "à la gare",
        "de la gare"
       ],
       [
-       "l'hôpital",
+       "l'hôpital (the hospital)",
        "à l'hôpital",
        "de l'hôpital"
       ],
       [
-       "les magasins",
+       "les magasins (the shops)",
        "aux magasins",
        "des magasins"
       ]
@@ -200,23 +209,29 @@
     },
     {
      "t": "h",
-     "text": "Going to a person, and how you travel"
+     "text": "Someone's home, and how you travel"
     },
     {
-     "t": "p",
-     "html": "To go to someone's home, use <b>chez</b>, never <b>à</b>: <i>on va chez Claire</i>. You <i>prendre</i> a vehicle: <i>je prends le tram</i>. You go <b>en</b> tram or train, <b>à</b> pied, <b>à</b> vélo."
+     "t": "list",
+     "items": [
+      "<b>chez</b> + person: at or to their home. <i>On va chez Claire</i>, We're going to Claire's.",
+      "<b>prendre</b> + vehicle: <i>je prends le tram</i>, I take the tram",
+      "<i>en tram, en train</i>: by tram, by train",
+      "<i>à pied</i>: on foot",
+      "<i>à vélo</i>: by bicycle"
+     ]
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> say <i>à pied</i>, never <i>en pied</i>, for on foot, and never <i>je vais à Samia</i>. Also <i>vient</i> (one person) ends in a nasal vowel and <i>viennent</i> (several) ends in a heard n. Write nn in <i>viennent</i> and <i>prennent</i>, but one n in <i>venons</i> and <i>prenons</i>."
+     "html": "<b>Watch out:</b> <i>je vais à Samia</i> is wrong for I'm going to Samia's. Say <i>je vais <b>chez</b> Samia.</i>"
     }
    ],
    "rules": [
-    "aller: vais, vas, va, allons, allez, vont",
-    "venir: viens, viens, vient, venons, venez, viennent",
-    "à + le = au, à + les = aux; de + le = du, de + les = des",
-    "chez + a person",
-    "on foot: à pied; by tram: en tram"
+    "to go: vais, vas, va, allons, allez, vont",
+    "to come: viens, viens, vient, venons, venez, viennent",
+    "à + le = au, à + les = aux, de + le = du, de + les = des",
+    "at or to someone's home: chez",
+    "on foot: à pied. by tram: en tram"
    ],
    "sets": [
     {
@@ -231,7 +246,7 @@
         "aux"
        ],
        "answer": 1,
-       "why": "à + le becomes au."
+       "why": "à + le = au."
       },
       {
        "q": "Elle vient ___ gare.",
@@ -241,7 +256,7 @@
         "de la"
        ],
        "answer": 2,
-       "why": "la stays: de la."
+       "why": "de + la doesn't change."
       },
       {
        "q": "Nous allons ___ hôpital.",
@@ -251,7 +266,7 @@
         "à la"
        ],
        "answer": 0,
-       "why": "Before a vowel: à l'."
+       "why": "à + l' doesn't change."
       },
       {
        "q": "Ils viennent ___ magasins.",
@@ -261,7 +276,7 @@
         "des"
        ],
        "answer": 2,
-       "why": "de + les becomes des."
+       "why": "de + les = des."
       },
       {
        "q": "Tu vas ___ Samia ?",
@@ -271,7 +286,7 @@
         "au"
        ],
        "answer": 0,
-       "why": "A person's home takes chez."
+       "why": "chez = to someone's home."
       },
       {
        "q": "On va au musée ___ pied.",
@@ -281,7 +296,7 @@
         "sur"
        ],
        "answer": 1,
-       "why": "On foot is à pied."
+       "why": "on foot = à pied."
       },
       {
        "q": "Vous ___ le tram ?",
@@ -360,8 +375,7 @@
        "x": "Elles vont aux magasins.",
        "alts": [
         "Elles vont au magasin."
-       ],
-       "why": "Subject, verb, à + article and noun all change."
+       ]
       },
       {
        "en": "Make it plural: Le voisin vient de la gare.",
@@ -442,8 +456,8 @@
   {
    "id": "a1-05-l2",
    "title": "Left, right, straight on",
-   "canDo": "Ask the way, follow directions and say where something is.",
-   "intro": "You will ask the way in a town and understand the answer: turn left, go straight on, it is next to the station. Giving directions uses the command form, which in French is simply the verb with no subject. You will learn it for a stranger (vous) and for a friend (tu), plus the small words that say where things stand.",
+   "canDo": "ask the way, follow directions and say where something is",
+   "intro": "To give directions, use the verb without tu or vous: tournez (turn). This lesson also has the words for where things are.",
    "words": [
     {
      "x": "à gauche",
@@ -558,15 +572,15 @@
     },
     {
      "t": "p",
-     "html": "The words that end in <i>de</i> take <i>du</i>, <i>des</i> and <i>de la</i> just like in the last lesson: <i>près du pont, loin des magasins, à côté de la poste</i>."
+     "html": "The <i>de</i> in <i>à côté de, en face de, près de</i> and <i>loin de</i> joins with <i>le</i> and <i>les</i>: <i>près <b>du</b> pont</i> (near the bridge), <i>loin <b>des</b> magasins</i> (far from the shops)."
     },
     {
      "t": "h",
-     "text": "Telling someone what to do"
+     "text": "Giving directions"
     },
     {
      "t": "p",
-     "html": "A command is the verb with no <i>vous</i> or <i>tu</i> in front. With a stranger use the <i>vous</i> form. With a friend use the <i>tu</i> form, and for verbs that end in <i>-er</i> and for <i>aller</i> drop the final <i>s</i>."
+     "html": "Use the verb without <i>vous</i> or <i>tu</i>. In the <i>tu</i> form, <i>-er</i> verbs and <i>aller</i> have no <b>s</b>: <i>tu tournes</i> (you turn), but <i>tourne</i> (turn)."
     },
     {
      "t": "table",
@@ -603,8 +617,28 @@
      ]
     },
     {
-     "t": "p",
-     "html": "To ask the way, begin with <b>Excusez-moi</b> (to a friend, <i>excuse-moi</i>), then <i>je cherche la gare</i>. <i>Puis</i> means then: <i>allez tout droit, puis tournez à droite</i>. Count streets with <b>première</b> (first), <b>deuxième</b> (second): <i>la deuxième rue à gauche</i>."
+     "t": "list",
+     "items": [
+      "<i>la première rue</i>: the first street",
+      "<i>la deuxième rue</i>: the second street",
+      "<i>puis</i>: then"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Asking the way"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Excusez-moi</i>: Excuse me",
+      "<i>Excuse-moi</i>: Excuse me (to a friend)",
+      "<i>je cherche la gare</i>: I'm looking for the station"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -629,15 +663,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>droit</i> (straight) and <i>droite</i> (right) are different words, and <i>première</i> is feminine because <i>rue</i> is. <i>Tu tournes</i> is a statement; as a command it is <i>tourne</i>."
+     "html": "<b>Watch out:</b> <i>tout droit</i> is straight on. <i>À droite</i> is to the right."
     }
    ],
    "rules": [
-    "command = the verb without the subject",
-    "friend: tourne, prends, va (no s on -er and aller)",
-    "stranger: tournez, prenez, allez",
-    "près de, loin de, à côté de + du, des, de la",
-    "first = première, second = deuxième"
+    "to a friend: tourne, prends, va",
+    "to a stranger: tournez, prenez, allez",
+    "don't turn: ne tournez pas",
+    "near the bridge: près du pont",
+    "first, second: première, deuxième"
    ],
    "sets": [
     {
@@ -672,7 +706,7 @@
         "Le musée est en face de la gare"
        ],
        "answer": 2,
-       "why": "en face de + la gare."
+       "why": "opposite = en face de."
       },
       {
        "q": "near the bridge",
@@ -682,7 +716,7 @@
         "près de pont"
        ],
        "answer": 0,
-       "why": "de + le becomes du."
+       "why": "near = près de, and de + le = du."
       },
       {
        "q": "To a friend: 'Go straight on'",
@@ -692,7 +726,7 @@
         "Va tout droit"
        ],
        "answer": 2,
-       "why": "A friend is tu: va, no s."
+       "why": "To a friend, aller is va, with no s."
       },
       {
        "q": "the second street",
@@ -712,7 +746,7 @@
         "loin à la poste"
        ],
        "answer": 1,
-       "why": "loin de + la poste."
+       "why": "far from = loin de."
       },
       {
        "q": "To a stranger: 'Don't turn right'",
@@ -722,7 +756,7 @@
         "Tournez ne pas à droite"
        ],
        "answer": 0,
-       "why": "ne goes before the verb and pas after it."
+       "why": "ne + verb + pas."
       }
      ]
     },
@@ -733,7 +767,7 @@
       {
        "q": "Le musée est ___ du pont. (near)",
        "x": "près",
-       "why": "près de + du.",
+       "why": "near = près de.",
        "alts": [
         "proche"
        ]
@@ -741,7 +775,7 @@
       {
        "q": "La poste est ___ la gare. (opposite)",
        "x": "en face de",
-       "why": "en face de."
+       "why": "opposite = en face de."
       },
       {
        "q": "Excusez-moi, je ___ la gare. (am looking for)",
@@ -751,12 +785,12 @@
       {
        "q": "Va tout ___ ! (straight)",
        "x": "droit",
-       "why": "droit means straight."
+       "why": "tout droit = straight on."
       },
       {
        "q": "Tournez à ___, puis à droite. (left)",
        "x": "gauche",
-       "why": "gauche is left."
+       "why": "à gauche = to the left."
       },
       {
        "q": "Le café est ___ la poste et la gare. (between)",
@@ -780,11 +814,11 @@
      "title": "Say it in French",
      "items": [
       {
-       "en": "Turn left (to a stranger).",
+       "en": "Turn left. (to a stranger)",
        "x": "Tournez à gauche."
       },
       {
-       "en": "Go straight on (to a friend).",
+       "en": "Go straight on. (to a friend)",
        "x": "Va tout droit.",
        "alts": [
         "Continue tout droit."
@@ -795,7 +829,7 @@
        "x": "La gare est loin du musée."
       },
       {
-       "en": "Take the first street on the right (to a stranger).",
+       "en": "Take the first street on the right. (to a stranger)",
        "x": "Prenez la première rue à droite."
       },
       {
@@ -803,7 +837,7 @@
        "x": "La poste est à côté de la gare."
       },
       {
-       "en": "Don't turn left (to a stranger).",
+       "en": "Don't turn left. (to a stranger)",
        "x": "Ne tournez pas à gauche."
       },
       {
@@ -851,8 +885,8 @@
   {
    "id": "a1-05-l3",
    "title": "What time is it?",
-   "canDo": "Tell the time, name the days and count to a hundred.",
-   "intro": "You will tell the time, say at what time something happens, name the days of the week and count from 70 to 100. French reads the clock much like English: it is two o'clock, quarter past, half past. In timetables it uses the 24 hour clock, so 4 pm is 16 h. The numbers from 70 to 100 are built in an unusual way, and you will see how.",
+   "canDo": "tell the time, name the days and count to a hundred",
+   "intro": "For the time, use il est + number + heures. The days of the week and the numbers from 70 to 100 are here too.",
    "words": [
     {
      "x": "il est quelle heure ?",
@@ -914,7 +948,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The clock"
+     "text": "The time"
     },
     {
      "t": "table",
@@ -948,8 +982,12 @@
        "Il est quatre heures dix."
       ],
       [
-       "12:00",
-       "Il est midi. Il est minuit."
+       "12:00, noon",
+       "Il est midi."
+      ],
+      [
+       "12:00, midnight",
+       "Il est minuit."
       ]
      ],
      "targetCols": [
@@ -957,29 +995,55 @@
      ]
     },
     {
+     "t": "list",
+     "items": [
+      "<i>à quelle heure ?</i>: at what time?",
+      "<i>à huit heures</i>: at eight o'clock",
+      "<i>de huit heures à midi</i>: from eight to noon",
+      "<i>en retard</i>: late",
+      "<i>à l'heure</i>: on time"
+     ]
+    },
+    {
      "t": "p",
-     "html": "Only <i>une heure</i> is singular. From two on, write <i>heures</i> with an s. <i>Midi</i> and <i>minuit</i> stand alone. To say <i>at</i> a time, use <b>à</b>: <i>à quelle heure ?</i> and <i>à huit heures</i>. From and to are <i>de huit heures à midi</i>. Trains and timetables use the 24 hour clock, written 16 h 10 and said <i>seize heures dix</i>."
+     "html": "Timetables use the 24 hour clock: 4:10 pm is 16 h 10, said <i>seize heures dix</i>."
     },
     {
      "t": "h",
-     "text": "Days and numbers above 70"
+     "text": "Days"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>lundi</i>: Monday",
+      "<i>mardi</i>: Tuesday",
+      "<i>mercredi</i>: Wednesday",
+      "<i>jeudi</i>: Thursday",
+      "<i>vendredi</i>: Friday",
+      "<i>samedi</i>: Saturday",
+      "<i>dimanche</i>: Sunday"
+     ]
     },
     {
      "t": "p",
-     "html": "Days have no capital: <i>lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche</i>. <i>Lundi</i> alone is this Monday. <i>Le lundi</i> is every Monday. For opening days say <i>du lundi au vendredi</i>. And you are <i>en retard</i> if you are late, <i>à l'heure</i> if you are on time."
+     "html": "Days have no capital letter. <i>Lundi</i> alone is this Monday or next Monday. <i>Le lundi</i> is every Monday. <i>Du lundi au vendredi</i> is from Monday to Friday, every week."
+    },
+    {
+     "t": "h",
+     "text": "Numbers from 70 to 100"
     },
     {
      "t": "table",
      "head": [
       "number",
       "French",
-      "how it is built"
+      "word for word"
      ],
      "rows": [
       [
        "70",
        "soixante-dix",
-       "sixty-ten"
+       "sixty ten"
       ],
       [
        "71",
@@ -994,22 +1058,30 @@
       [
        "81",
        "quatre-vingt-un",
-       "no s, no et"
+       "four twenty one"
       ],
       [
        "90",
        "quatre-vingt-dix",
-       "four twenties ten"
+       "four twenty ten"
       ],
       [
        "100",
        "cent",
-       "one hundred"
+       "hundred"
       ]
      ],
      "targetCols": [
       1
      ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Quatre-vingts</i> loses its s before another number: <i>quatre-vingt-deux</i> (82). 81 and 91 have no <i>et</i>."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -1031,17 +1103,13 @@
        "en": "Today is Tuesday. Tomorrow is Wednesday."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap:</b> <i>quatre-vingts</i> has an s on its own but loses it before another number: <i>quatre-vingt-un</i>. Do not write <i>heure</i> for two o'clock or put a capital on <i>lundi</i>."
     }
    ],
    "rules": [
-    "il est + number + heure(s)",
-    "et quart, et demie, moins le quart",
-    "at a time: à; from, to: de ... à; du lundi au vendredi",
-    "le lundi = every Monday; lundi = this Monday",
+    "It is two o'clock: il est deux heures",
+    "quarter past, half past, quarter to: et quart, et demie, moins le quart",
+    "at eight: à huit heures",
+    "every Monday: le lundi",
     "70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix"
    ],
    "sets": [
@@ -1057,7 +1125,7 @@
         "trois heures et demie"
        ],
        "answer": 1,
-       "why": "A quarter past is et quart."
+       "why": "Quarter past = et quart."
       },
       {
        "q": "3:45",
@@ -1067,7 +1135,7 @@
         "quatre heures moins le quart"
        ],
        "answer": 2,
-       "why": "A quarter to four is quatre heures moins le quart."
+       "why": "Quarter to = moins le quart."
       },
       {
        "q": "5:30",
@@ -1077,7 +1145,7 @@
         "six heures moins le quart"
        ],
        "answer": 1,
-       "why": "Half past is et demie."
+       "why": "Half past = et demie."
       },
       {
        "q": "every Monday",
@@ -1087,7 +1155,7 @@
         "le lundi"
        ],
        "answer": 2,
-       "why": "The article means every."
+       "why": "Le + day = every."
       },
       {
        "q": "75",
@@ -1107,7 +1175,7 @@
         "quatre-vingts"
        ],
        "answer": 2,
-       "why": "Four twenties."
+       "why": "80 = quatre-vingts."
       },
       {
        "q": "Elle n'est pas à l'heure : elle est ___.",
@@ -1117,7 +1185,7 @@
         "à tard"
        ],
        "answer": 0,
-       "why": "Late is en retard."
+       "why": "Late = en retard. À l'heure = on time."
       },
       {
        "q": "16 h 10",
@@ -1127,7 +1195,7 @@
         "seize heure dix"
        ],
        "answer": 1,
-       "why": "Heures takes an s."
+       "why": "Seize = 16, and heures has an s."
       }
      ]
     },
@@ -1163,7 +1231,7 @@
       {
        "q": "Le lycée est ouvert du lundi ___ vendredi. (to)",
        "x": "au",
-       "why": "Every week takes the article, and à + le becomes au: du lundi au vendredi."
+       "why": "du lundi au vendredi = from Monday to Friday."
       },
       {
        "q": "Je travaille ___ lundi. (every Monday)",

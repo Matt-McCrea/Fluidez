@@ -14,8 +14,8 @@
   {
    "id": "a1-05-l1",
    "title": "What do you see?",
-   "canDo": "I can say what I see, read and listen to, using the thing in its new form.",
-   "intro": "In Russian the ending of a noun shows what the verb is doing to it. When you read, see or listen to something, the word for the thing changes: Я чита́ю кни́гу. In this lesson you learn the simplest part of this change, for words that end in а or я, and you meet the verbs ви́деть, to see, and слу́шать, to listen to. All other words stay as they are.",
+   "canDo": "say what you see, read and listen to",
+   "intro": "After verbs like see, read and listen to, nouns in а or я change: Я чита́ю кни́гу, I'm reading a book. This form is called the accusative.",
    "words": [
     {
      "x": "ви́деть",
@@ -79,18 +79,18 @@
     },
     {
      "x": "мою́",
-     "en": "my (with a she-word, after a verb)",
+     "en": "my (accusative of моя́)",
      "tr": "mayú"
     }
    ],
    "blocks": [
     {
      "t": "h",
-     "text": "A thing, and what happens to it"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "When a verb acts on a thing, the ending <b>а</b> becomes <b>у</b> and the ending <b>я</b> becomes <b>ю</b>. You need this form after <b>чита́ть</b>, <b>ви́деть</b>, <b>слу́шать</b> and <b>де́лать</b>. The question it answers is <b>что?</b>"
+     "html": "<b>а</b> becomes <b>у</b>, and <b>я</b> becomes <b>ю</b>:"
     },
     {
      "t": "table",
@@ -148,15 +148,24 @@
     },
     {
      "t": "p",
-     "html": "Watch the stress: <b>вода́</b> becomes <b>во́ду</b>, and the stress moves to the front."
+     "html": "In <b>вода́, во́ду</b> the stress moves too."
     },
     {
      "t": "h",
      "text": "What stays the same"
     },
     {
+     "t": "list",
+     "items": [
+      "words in a consonant or й: <b>сыр</b> (cheese), <b>чай</b> (tea)",
+      "words in о or е: <b>мя́со</b> (meat), <b>окно́</b> (window)",
+      "words in ь: <b>дверь</b> (door)",
+      "plurals of things: <b>цветы́</b> (flowers)"
+     ]
+    },
+    {
      "t": "p",
-     "html": "Everything else keeps its basic form after the verb: words like <b>чай</b> and <b>сыр</b>, it-words like <b>мя́со</b> and <b>окно́</b>, words ending in a soft sign like <b>дверь</b>, and every plural of things like <b>цветы́</b>. So you say <b>Я ви́жу сыр</b> but <b>Я ви́жу ры́бу</b>."
+     "html": "So: <b>Я ви́жу сыр</b> (I see cheese), but <b>Я ви́жу ры́бу</b> (I see fish). Masculine words for men and animals have another form."
     },
     {
      "t": "ex",
@@ -195,7 +204,7 @@
     },
     {
      "t": "h",
-     "text": "Two verbs, and my and your"
+     "text": "ви́деть and слу́шать"
     },
     {
      "t": "table",
@@ -242,19 +251,33 @@
      ]
     },
     {
-     "t": "p",
-     "html": "With a she-word, <b>моя́</b> becomes <b>мою́</b>, <b>твоя́</b> becomes <b>твою́</b>, <b>на́ша</b> becomes <b>на́шу</b> and <b>ва́ша</b> becomes <b>ва́шу</b>: <b>Ты ви́дишь мою́ кни́гу?</b> Women’s names change too: <b>Э́мма</b> becomes <b>Э́мму</b>, <b>Ве́ра</b> becomes <b>Ве́ру</b>, and <b>Ни́на Па́вловна</b> becomes <b>Ни́ну Па́вловну</b>."
+     "t": "h",
+     "text": "My, your, our and names"
     },
     {
-     "t": "note",
-     "html": "<b>слу́шать</b> and <b>смотре́ть</b> take the thing with no little word: <b>слу́шать му́зыку</b>, <b>смотре́ть фильм</b>. The word order does not tell you who does what, the ending does. Men and animals follow a different rule, which comes later."
+     "t": "list",
+     "items": [
+      "<b>моя́</b> becomes <b>мою́</b>, and <b>твоя́</b> becomes <b>твою́</b>: <b>Ты ви́дишь мою́ кни́гу?</b>, Do you see my book?",
+      "<b>на́ша</b> becomes <b>на́шу</b>, and <b>ва́ша</b> becomes <b>ва́шу</b>",
+      "Women's names change like nouns: <b>Э́мму</b>, <b>Ве́ру</b>, <b>Ни́ну Па́вловну</b>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "There is no word for to in listen to: <b>слу́шать му́зыку</b> (to listen to music)."
+     ]
     }
    ],
    "rules": [
-    "After чита́ть, ви́деть, слу́шать: а becomes у, я becomes ю (кни́гу, ку́хню).",
-    "Unchanged: чай, сыр, окно́, мя́со, дверь, фильм, and every plural of things.",
-    "мою́, твою́, на́шу, ва́шу go with she-words. Women’s names change too: Э́мму, Ве́ру.",
-    "The stress can move: вода́, во́ду. The ending, not the word order, shows the thing."
+    "Accusative: а becomes у (кни́гу), я becomes ю (ку́хню)",
+    "No change: сыр, чай, мя́со, дверь, plurals of things",
+    "my, your, our: мою́, твою́, на́шу, ва́шу",
+    "Names: Э́мму, Ве́ру"
    ],
    "sets": [
     {
@@ -270,7 +293,7 @@
         "кни́гю"
        ],
        "answer": 1,
-       "why": "The thing read ends in у: а becomes у.",
+       "why": "а becomes у.",
        "en": "I am reading a book."
       },
       {
@@ -282,7 +305,7 @@
         "му́зыку"
        ],
        "answer": 3,
-       "why": "а becomes у after слу́шать.",
+       "why": "а becomes у.",
        "en": "You are listening to music."
       },
       {
@@ -294,7 +317,7 @@
         "ку́хня"
        ],
        "answer": 2,
-       "why": "я becomes ю after ви́деть.",
+       "why": "я becomes ю.",
        "en": "We see the kitchen."
       },
       {
@@ -330,7 +353,7 @@
         "Ве́ры"
        ],
        "answer": 2,
-       "why": "A woman’s name changes too: Ве́ра becomes Ве́ру.",
+       "why": "Women's names change too: Ве́ра, Ве́ру.",
        "en": "I see Vera."
       },
       {
@@ -342,7 +365,7 @@
         "моё"
        ],
        "answer": 1,
-       "why": "моя́ becomes мою́ with a she-word after a verb.",
+       "why": "моя́ becomes мою́.",
        "en": "Do you see my book?"
       },
       {
@@ -362,7 +385,7 @@
     },
     {
      "kind": "gap",
-     "title": "Put the thing in its new form",
+     "title": "Fill the gap",
      "items": [
       {
        "q": "Я чита́ю ___ (газе́та).",
@@ -389,7 +412,7 @@
        "q": "Э́мма ви́дит ___ (Ве́ра).",
        "x": "Ве́ру",
        "en": "Emma sees Vera.",
-       "why": "A woman’s name changes: а becomes у.",
+       "why": "Women's names change too: Ве́ру.",
        "tr": "Véru"
       },
       {
@@ -421,7 +444,7 @@
        "tr": "filʹm"
       }
      ],
-     "help": "Write the word in brackets in the form that follows the verb. Some words do not change."
+     "help": "Write the word in brackets in the right form. Some words do not change."
     },
     {
      "kind": "type",
@@ -436,7 +459,7 @@
        "tr": "Ya chitáyu gazétu."
       },
       {
-       "en": "Do you (friend) see the fish?",
+       "en": "Do you see the fish? (to a friend)",
        "x": "Ты ви́дишь ры́бу?",
        "alts": [
         "Ви́дишь ры́бу?"
@@ -478,7 +501,7 @@
        "tr": "Ya vízhu klyuch."
       },
       {
-       "en": "Do you (polite) see the kitchen?",
+       "en": "Do you see the kitchen? (polite)",
        "x": "Вы ви́дите ку́хню?",
        "alts": [
         "Ви́дите ку́хню?"
@@ -493,7 +516,7 @@
      "title": "Put the words in order",
      "items": [
       {
-       "en": "I see your (polite) note.",
+       "en": "I see your note. (polite)",
        "x": "Я ви́жу ва́шу запи́ску.",
        "tr": "Ya vízhu váshu zapísku."
       },
@@ -530,8 +553,8 @@
   {
    "id": "a1-05-l2",
    "title": "I want, I love, I can",
-   "canDo": "I can say what I want, like and can do, and how often I do things.",
-   "intro": "Three small verbs open up much of daily life: хоте́ть, to want, люби́ть, to love or like, and мочь, to be able. Each has a quirk of its own, and each can be followed by an infinitive. In this lesson you say what you want, what you like doing and what you can do, you ask politely with мо́жно, and you learn the words for how often.",
+   "canDo": "say what you want, like and can do, and how often you do things",
+   "intro": "These verbs say what you want (хоте́ть), like (люби́ть) and can do (мочь). You also ask for things with мо́жно and say how often you do things.",
    "words": [
     {
      "x": "хоте́ть",
@@ -657,8 +680,16 @@
      ]
     },
     {
+     "t": "list",
+     "items": [
+      "<b>хоте́ть</b> or <b>люби́ть</b> + a thing in the accusative: <b>Я хочу́ чай</b>, I want tea.",
+      "<b>хоте́ть</b> or <b>люби́ть</b> + infinitive: <b>Я люблю́ чита́ть</b>, I like reading.",
+      "<b>мочь</b> + infinitive only: <b>Я могу́ рабо́тать</b>, I can work."
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>хоте́ть</b> and <b>люби́ть</b> can be followed by a thing in its new form or by an infinitive: <b>Я хочу́ чай.</b> <b>Я люблю́ чита́ть.</b> <b>мочь</b> takes only an infinitive: <b>Вы мо́жете говори́ть ме́дленно?</b> Mind the stress: <b>люблю́</b> but <b>лю́бишь</b>, <b>могу́</b> but <b>мо́жешь</b>."
+     "html": "The stress moves: <b>люблю́</b> but <b>лю́бишь</b>, <b>могу́</b> but <b>мо́жешь</b>. For not, put <b>не</b> before the verb: <b>Я не люблю́ ка́шу</b>, I don't like porridge."
     },
     {
      "t": "ex",
@@ -697,11 +728,18 @@
     },
     {
      "t": "h",
-     "text": "May I, and not wanting"
+     "text": "May I"
     },
     {
      "t": "p",
-     "html": "<b>Мо́жно</b> means may I, or one may. Add a thing or an infinitive to ask politely: <b>Мо́жно чай?</b> <b>Здесь мо́жно гуля́ть?</b> To refuse, put <b>не</b> before the verb: <b>Я не хочу́.</b> <b>Я не люблю́ ка́шу.</b>"
+     "html": "<b>Мо́жно + a thing or an infinitive</b>. It means may I, can I, or is it allowed:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Мо́жно чай?</b>: May I have tea?",
+      "<b>Здесь мо́жно гуля́ть?</b>: Can you walk here?"
+     ]
     },
     {
      "t": "h",
@@ -742,7 +780,11 @@
     },
     {
      "t": "p",
-     "html": "With <b>никогда́</b> the verb needs <b>не</b> as well: <b>Я никогда́ не гото́влю.</b> Russian wants the double no. <b>гото́вить</b> (to cook) adds an л in the я form: <b>я гото́влю</b>, <b>ты гото́вишь</b>, <b>они́ гото́вят</b>."
+     "html": "With <b>никогда́</b> (never) the verb needs <b>не</b> too: <b>Я никогда́ не гото́влю</b>, I never cook."
+    },
+    {
+     "t": "p",
+     "html": "<b>гото́вить</b> (to cook) adds an л after я: <b>я гото́влю</b>, <b>ты гото́вишь</b>, <b>они́ гото́вят</b>."
     },
     {
      "t": "ex",
@@ -766,10 +808,11 @@
     }
    ],
    "rules": [
-    "хоте́ть: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т. люби́ть: люблю́, лю́бишь. мочь: могу́, мо́жешь, мо́гут.",
-    "After хоте́ть and люби́ть use a thing (Я хочу́ чай) or an infinitive (Я люблю́ чита́ть). мочь takes only an infinitive.",
-    "Мо́жно + a thing or an infinitive asks politely: Мо́жно чай?",
-    "никогда́ needs не too: Я никогда́ не гото́влю."
+    "want: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т",
+    "like: люблю́, лю́бишь, лю́бит, лю́бим, лю́бите, лю́бят",
+    "can: могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут",
+    "May I have tea?: Мо́жно чай?",
+    "never: никогда́ не + verb"
    ],
    "sets": [
     {
@@ -883,7 +926,7 @@
        "tr": "Ya khachú chay."
       },
       {
-       "en": "Do you (friend) like music?",
+       "en": "Do you like music? (to a friend)",
        "x": "Ты лю́бишь му́зыку?",
        "alts": [
         "Лю́бишь му́зыку?"
@@ -1063,8 +1106,8 @@
   {
    "id": "a1-05-l3",
    "title": "In the cafe",
-   "canDo": "I can order food and drink politely, ask for the menu and the bill, and say it is tasty.",
-   "intro": "This lesson takes you into a cafe. You learn to say what you eat and drink with есть and пить, two verbs with odd forms of their own, and the polite phrases for ordering: Да́йте, пожа́луйста, and Мне, пожа́луйста. You also learn to ask for the menu and the bill, to say with milk and without sugar, and to say that something is tasty.",
+   "canDo": "order food and drink politely, ask for the menu and the bill, and say something is tasty",
+   "intro": "These phrases are for ordering in a cafe. You also learn есть (to eat) and пить (to drink), which are both irregular.",
    "words": [
     {
      "x": "есть",
@@ -1187,8 +1230,12 @@
      ]
     },
     {
+     "t": "p",
+     "html": "The thing you eat or drink is in the accusative: <b>Я ем ры́бу</b>, I eat fish. <b>Я пью чай</b>, I drink tea."
+    },
+    {
      "t": "note",
-     "html": "<b>есть</b> also means there is: <b>В кафе́ есть суп.</b> The sentence tells you which meaning. To eat is <b>Я ем суп</b>. Both verbs take the thing in its new form: <b>Я ем ры́бу</b>, <b>Я пью чай</b>."
+     "html": "<b>есть</b> also means there is: <b>В кафе́ есть суп</b>, There is soup in the cafe."
     },
     {
      "t": "h",
@@ -1244,11 +1291,15 @@
     },
     {
      "t": "p",
-     "html": "<b>пожа́луйста</b> is not only please. It also means here you are and you are welcome. Say <b>Извини́те</b> to get the waiter’s attention. <b>с молоко́м</b> and <b>без са́хара</b> are phrases to learn as they are, because the endings come later. <b>счёт</b> is said <i>shchot</i>."
+     "html": "<b>Да́йте</b> (give) and <b>Мне</b> (for me) are both polite with <b>пожа́луйста</b>. The thing is in the accusative: <b>Да́йте ры́бу</b>, <b>Мне ры́бу</b>."
     },
     {
-     "t": "p",
-     "html": "<b>Да́йте</b> is a command form, and with <b>пожа́луйста</b> it is polite. <b>Мне, пожа́луйста</b> means for me, please, and it is just as common. Both are followed by the thing: <b>Да́йте ры́бу</b> and <b>Мне ры́бу</b>."
+     "t": "list",
+     "items": [
+      "<b>пожа́луйста</b>: please, here you are, you're welcome",
+      "<b>извини́те</b>: excuse me, for example to the waiter",
+      "<b>счёт</b> (bill) is said <i>shchot</i>"
+     ]
     },
     {
      "t": "ex",
@@ -1287,10 +1338,11 @@
     }
    ],
    "rules": [
-    "есть: ем, ешь, ест, еди́м, еди́те, едя́т. пить: пью, пьёшь, пьёт, пьём, пьёте, пьют.",
-    "есть also means there is. The sentence tells you which.",
-    "Order with Да́йте, пожа́луйста, + thing; Мне, пожа́луйста, + thing; Мо́жно меню́?",
-    "Learn as phrases: с молоко́м, без са́хара. Счёт is said shchot."
+    "eat: ем, ешь, ест, еди́м, еди́те, едя́т",
+    "drink: пью, пьёшь, пьёт, пьём, пьёте, пьют",
+    "Give me…, please: Да́йте, пожа́луйста, …",
+    "For me…, please: Мне, пожа́луйста, …",
+    "with milk: с молоко́м / without sugar: без са́хара"
    ],
    "sets": [
     {
@@ -1353,7 +1405,7 @@
         "Вку́сно!"
        ],
        "answer": 0,
-       "why": "Мо́жно меню́? asks to see the menu."
+       "why": "Мо́жно меню́? = May I see the menu?"
       },
       {
        "q": "You want the bill. What do you say?",
@@ -1364,7 +1416,7 @@
         "Счёт, пожа́луйста."
        ],
        "answer": 3,
-       "why": "Счёт, пожа́луйста asks for the bill."
+       "why": "Счёт, пожа́луйста = the bill, please."
       },
       {
        "q": "The waiter brings your soup. What does he say?",
@@ -1375,10 +1427,10 @@
         "Спаси́бо!"
        ],
        "answer": 1,
-       "why": "Прия́тного аппети́та! is enjoy your meal."
+       "why": "Прия́тного аппети́та! = Enjoy your meal!"
       },
       {
-       "q": "Which form fits? Ты ___ чай?",
+       "q": "Ты ___ чай?",
        "options": [
         "пью",
         "пьют",
@@ -1389,7 +1441,7 @@
        "why": "ты takes ёшь: пьёшь."
       },
       {
-       "q": "Which form fits? Мы ___ суп.",
+       "q": "Мы ___ суп.",
        "options": [
         "ем",
         "ешь",
@@ -1397,7 +1449,7 @@
         "ест"
        ],
        "answer": 2,
-       "why": "мы takes им: еди́м."
+       "why": "мы еди́м."
       },
       {
        "q": "You want another cup. What do you say?",
@@ -1408,10 +1460,10 @@
         "Счёт, пожа́луйста."
        ],
        "answer": 0,
-       "why": "Ещё ча́шку asks for another cup."
+       "why": "Ещё ча́шку = another cup."
       },
       {
-       "q": "Which form fits? Они́ ___ ры́бу.",
+       "q": "Они́ ___ ры́бу.",
        "options": [
         "ест",
         "ем",
@@ -1419,10 +1471,10 @@
         "едя́т"
        ],
        "answer": 3,
-       "why": "они́ takes ят: едя́т."
+       "why": "они́ едя́т."
       },
       {
-       "q": "Which form fits? Ве́ра ___ ко́фе.",
+       "q": "Ве́ра ___ ко́фе.",
        "options": [
         "пьют",
         "пьёт",
@@ -1462,7 +1514,7 @@
        "tr": "Dáyti, pazhálsta, sup i salát."
       },
       {
-       "en": "For me, please, tea with milk.",
+       "en": "Tea with milk for me, please.",
        "x": "Мне, пожа́луйста, чай с молоко́м.",
        "alts": [
         "Мне чай с молоко́м, пожа́луйста.",
@@ -1557,7 +1609,7 @@
        "q": "Извини́те, ___ меню́?",
        "x": "мо́жно",
        "en": "Excuse me, may I see the menu?",
-       "why": "мо́жно asks permission.",
+       "why": "мо́жно = may I.",
        "tr": "mózhna"
       },
       {

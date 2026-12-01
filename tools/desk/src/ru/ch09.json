@@ -34,8 +34,8 @@
   {
    "id": "a1-09-l1",
    "title": "What did you do?",
-   "canDo": "say what happened in the past; say where you were and what you had; say that something was not there; say when something happened",
-   "intro": "Russian has one past tense, and it is simple: take the infinitive, drop ть and add л. The ending shows who did it by gender, so a woman says Я рабо́тала and a man says Я рабо́тал. Быть, to be, comes back in the past, so you can finally say where you were and what you had. You will also say when: yesterday, recently, long ago.",
+   "canDo": "say what happened in the past, where you were, what you had, and when something happened",
+   "intro": "For the past tense, take the infinitive, drop ть and add л. The ending depends on whether the person is a man, a woman or several people.",
    "words": [
     {
      "x": "вчера́",
@@ -106,19 +106,18 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Drop ть, add л"
-    },
-    {
-     "t": "p",
-     "html": "The past tense ending does not follow I, you or they. It follows whether the doer is he, she, it or they. Take рабо́тать: remove ть and add л, ла, ло or ли."
+     "text": "Form"
     },
     {
      "t": "table",
      "head": [
-      "The doer is...",
+      "Who",
       "Ending",
       "Russian",
       "English"
+     ],
+     "targetCols": [
+      2
      ],
      "rows": [
       [
@@ -140,27 +139,43 @@
        "It worked."
       ],
       [
-       "they, we, or you (polite or several)",
+       "they, we, or you (вы)",
        "ли",
        "Они́ рабо́тали.",
        "They worked."
       ]
-     ],
-     "targetCols": [
-      2
      ]
     },
     {
      "t": "p",
-     "html": "So the past tells you if the speaker is a man or a woman: Я рабо́тал or Я рабо́тала. Вы takes ли even for one person: Вы рабо́тали."
-    },
-    {
-     "t": "h",
-     "text": "To be"
+     "html": "So I worked is <b>Я рабо́тал</b> for a man and <b>Я рабо́тала</b> for a woman. <b>Вы</b> takes ли even for one person: <b>Вы рабо́тали</b>, You worked."
     },
     {
      "t": "p",
-     "html": "The present has no verb to be, but the past does: был (he), была́ (she), бы́ло (it), бы́ли (they). It matches the thing or person you talk about, not the place."
+     "html": "Irregular, or with a stress that changes:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>жить</b> (to live): жил, жила́, жи́ли",
+      "<b>пить</b> (to drink): пил, пила́, пи́ли",
+      "<b>есть</b> (to eat): ел, е́ла, е́ли",
+      "<b>мочь</b> (can): мог, могла́, могли́",
+      "<b>ждать</b> (to wait): ждал, ждала́, жда́ли"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Was and were"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>он был</b>: he was",
+      "<b>она́ была́</b>: she was",
+      "<b>оно́ бы́ло</b>: it was",
+      "<b>они́ бы́ли</b>: they were"
+     ]
     },
     {
      "t": "ex",
@@ -188,7 +203,7 @@
     },
     {
      "t": "p",
-     "html": "To say I had, use у меня́ and быть: у меня́ был ключ, у меня́ была́ кни́га, у меня́ бы́ло вре́мя. To say you had none, use не́ было with the form after нет, whatever the thing. Say не́ было as one word, with the stress on не."
+     "html": "<b>у меня́ + был, была́, бы́ло or бы́ли</b>, matching the thing. For I didn't have: <b>у меня́ не́ было + genitive</b>."
     },
     {
      "t": "table",
@@ -217,15 +232,22 @@
     },
     {
      "t": "p",
-     "html": "Some verbs move the stress or change more. Жить is жил, жила́, жи́ли. Пить is пил, пила́, пи́ли. Есть, to eat, is ел, е́ла, е́ли. Мочь is мог, могла́, могли́. Ждать is ждал, ждала́, жда́ли."
+     "html": "The stress in <b>не́ было</b> is on не."
     },
     {
      "t": "h",
      "text": "When"
     },
     {
-     "t": "p",
-     "html": "These words say when something happened. Вчера́ is yesterday, неда́вно is recently, давно́ is a long time ago. Снача́ла and пото́м put events in order: first, then."
+     "t": "list",
+     "items": [
+      "<b>вчера́</b>: yesterday",
+      "<b>неда́вно</b>: recently",
+      "<b>давно́</b>: a long time ago",
+      "<b>мно́го лет наза́д</b>: many years ago",
+      "<b>снача́ла</b>: first",
+      "<b>пото́м</b>: then"
+     ]
     },
     {
      "t": "ex",
@@ -244,16 +266,17 @@
     }
    ],
    "rules": [
-    "Past: infinitive minus ть, plus л (he), ла (she), ло (it), ли (they, we, polite you).",
-    "A man says я рабо́тал, a woman says я рабо́тала.",
-    "Быть: был, была́, бы́ло, бы́ли. У меня́ был ключ, была́ кни́га.",
-    "Не́ было + the form after нет: у меня́ не́ было вре́мени."
+    "Past: drop ть, add л (he), ла (she), ло (it), ли (we, you, they)",
+    "I worked: Я рабо́тал. (a man) / Я рабо́тала. (a woman)",
+    "was, were: был, была́, бы́ло, бы́ли",
+    "I had a key: У меня́ был ключ.",
+    "I had no time: У меня́ не́ было вре́мени."
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Which is right?",
-     "help": "Choose the sentence a Russian would say.",
+     "help": "Choose the right Russian.",
      "items": [
       {
        "q": "She worked.",
@@ -264,7 +287,7 @@
         "Она́ рабо́тали."
        ],
        "answer": 1,
-       "why": "A she doer takes ла."
+       "why": "She takes ла."
       },
       {
        "q": "I (a man) lived in Dublin.",
@@ -297,7 +320,7 @@
         "У меня́ бы́ли ключ."
        ],
        "answer": 2,
-       "why": "Ключ is a he word, so был."
+       "why": "Ключ is masculine: был."
       },
       {
        "q": "I had no key.",
@@ -308,7 +331,7 @@
         "У меня́ не́ были ключа́."
        ],
        "answer": 1,
-       "why": "Не́ было goes with the form after нет."
+       "why": "не́ было + genitive."
       },
       {
        "q": "You (polite, one person) worked.",
@@ -375,7 +398,7 @@
        "x": "бы́ло",
        "alts": [],
        "en": "I had time.",
-       "why": "Вре́мя is an it word: бы́ло."
+       "why": "Вре́мя is neuter: бы́ло."
       },
       {
        "q": "Они́ ___ письмо́. (писа́ть)",
@@ -428,7 +451,7 @@
        "en": "I had a ticket.",
        "x": "У меня́ был биле́т.",
        "alts": [],
-       "why": "Биле́т is a he word.",
+       "why": "Биле́т is masculine: был.",
        "tr": "U minyá byl bilét."
       },
       {
@@ -438,7 +461,7 @@
         "У меня́ вре́мени не́ было.",
         "Вре́мени у меня́ не́ было."
        ],
-       "why": "Не́ было + the form after нет.",
+       "why": "не́ было + genitive.",
        "tr": "U minyá né byla vrémini."
       },
       {
@@ -509,8 +532,8 @@
   {
    "id": "a1-09-l2",
    "title": "Doing and done",
-   "canDo": "tell the action from the result; ask what someone was doing and whether they finished; say that you read, wrote or did something to the end; use words like at last and suddenly with the right verb",
-   "intro": "Most Russian verbs come in pairs. One names the action itself, going on or repeated. The other says the action reached its end: there is a result. English hides this difference, so Russian feels strange here at first. This lesson shows three pairs side by side in the past, with the little words that point to each. Perfective verbs have no present.",
+   "canDo": "say what you were doing and what you finished, and ask other people",
+   "intro": "Most Russian verbs come in pairs. The imperfective (чита́ть) is for an action going on or repeated, and the perfective (прочита́ть) is for something finished.",
    "words": [
     {
      "x": "прочита́ть",
@@ -534,17 +557,17 @@
     },
     {
      "x": "купи́ть",
-     "en": "to buy (once, done)",
+     "en": "to buy (perfective)",
      "tr": "kupítʹ"
     },
     {
      "x": "сказа́ть",
-     "en": "to say, tell (once)",
+     "en": "to say (perfective)",
      "tr": "skazátʹ"
     },
     {
      "x": "откры́ть",
-     "en": "to open (done)",
+     "en": "to open (perfective)",
      "tr": "atkrýtʹ"
     },
     {
@@ -581,40 +604,65 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Two verbs for one idea"
-    },
-    {
-     "t": "p",
-     "html": "The first verb of a pair, the imperfective, names the action: it was going on, it happened again and again, or you simply say it happened. The second, the perfective, says one finished result. So Я чита́л кни́гу is I was reading the book, and Я прочита́л кни́гу is I read the book through: it is done."
+     "text": "Pairs"
     },
     {
      "t": "table",
      "head": [
-      "The action",
-      "The result",
+      "Imperfective",
+      "Perfective",
       "English"
+     ],
+     "targetCols": [
+      0,
+      1
      ],
      "rows": [
       [
        "чита́ть",
        "прочита́ть",
-       "to read, to read through"
+       "to read"
       ],
       [
        "писа́ть",
        "написа́ть",
-       "to write, to finish writing"
+       "to write"
       ],
       [
        "де́лать",
        "сде́лать",
-       "to do, to get done"
+       "to do"
+      ],
+      [
+       "смотре́ть",
+       "посмотре́ть",
+       "to watch, to have a look"
+      ],
+      [
+       "покупа́ть",
+       "купи́ть",
+       "to buy"
+      ],
+      [
+       "говори́ть",
+       "сказа́ть",
+       "to say"
+      ],
+      [
+       "открыва́ть",
+       "откры́ть",
+       "to open"
+      ],
+      [
+       "находи́ть",
+       "найти́",
+       "to find"
       ]
-     ],
-     "targetCols": [
-      0,
-      1
      ]
+    },
+    {
+     "t": "p",
+     "html": "The past of <b>найти́</b> is irregular: <b>нашёл, нашла́, нашли́</b>."
     },
     {
      "t": "ex",
@@ -643,17 +691,28 @@
     },
     {
      "t": "h",
-     "text": "Which one do I need?"
+     "text": "Which one?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Что вы де́лали?</b> (What were you doing? What did you do?) Answer with the imperfective.",
+      "<b>Вы прочита́ли?</b> (Have you read it? Did you finish it?) Answer with the perfective."
+     ]
     },
     {
      "t": "p",
-     "html": "Ask yourself what the question is. Что вы де́лали? asks for the action, so answer with the first verb. Вы прочита́ли? asks for the result, so answer with the second. Some little words also point to one or the other."
+     "html": "These words often go with one or the other:"
     },
     {
      "t": "table",
      "head": [
-      "Points to the action",
-      "Points to the result"
+      "With the imperfective",
+      "With the perfective"
+     ],
+     "targetCols": [
+      0,
+      1
      ],
      "rows": [
       [
@@ -668,10 +727,6 @@
        "весь день (all day)",
        "вдруг (suddenly)"
       ]
-     ],
-     "targetCols": [
-      0,
-      1
      ]
     },
     {
@@ -701,23 +756,19 @@
     },
     {
      "t": "note",
-     "html": "English have read can be either. Russian chooses: finished is the second verb. A perfective has no present: я прочита́ю is a real form, but it looks to the future and comes later. In this chapter use the perfective in the past only."
-    },
-    {
-     "t": "p",
-     "html": "The same split works for other pairs you will meet: посмотре́ть is to have a look, купи́ть is to buy once, сказа́ть is to say something once, откры́ть is to open, and найти́ is to find. Their partners are смотре́ть, покупа́ть, говори́ть and открыва́ть (to open). The partner of найти́ comes later."
+     "html": "A perfective verb has no present. <b>Я прочита́ю</b> is I will read."
     }
    ],
    "rules": [
-    "The action: чита́л, писа́л, де́лал. The result: прочита́л, написа́л, сде́лал.",
-    "До́лго, ча́сто, весь день point to the action. Уже́, наконе́ц, вдруг point to the result.",
-    "Что вы де́лали? asks for the action. Вы прочита́ли? asks for the result.",
-    "A perfective verb has no present: for now use it in the past only."
+    "Imperfective, going on or repeated: чита́л, писа́л, де́лал",
+    "Perfective, finished: прочита́л, написа́л, сде́лал",
+    "Imperfective with до́лго, ча́сто, весь день",
+    "Perfective with уже́, наконе́ц, вдруг"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Action or result?",
+     "title": "Which verb?",
      "help": "Choose the verb that fits.",
      "items": [
       {
@@ -729,7 +780,7 @@
         "Вчера́ я до́лго чита́л."
        ],
        "answer": 3,
-       "why": "До́лго points to the action."
+       "why": "до́лго goes with the imperfective."
       },
       {
        "q": "At last I wrote the postcard. (a woman speaking)",
@@ -740,10 +791,10 @@
         "Наконе́ц я пишу́ откры́тку."
        ],
        "answer": 2,
-       "why": "Наконе́ц points to the result."
+       "why": "It's finished, so the perfective."
       },
       {
-       "q": "Which answer fits Что ты де́лал вчера́?",
+       "q": "A friend asks: Что ты де́лал вчера́? Which answer fits?",
        "options": [
         "Я прочита́л.",
         "Я чита́л.",
@@ -751,10 +802,10 @@
         "Я написа́л."
        ],
        "answer": 1,
-       "why": "The question asks for the action."
+       "why": "Де́лал is imperfective, so answer with the imperfective."
       },
       {
-       "q": "Which verb goes with до́лго?",
+       "q": "Он до́лго ___ фильм. (He watched a film for a long time.)",
        "options": [
         "смотре́л",
         "посмотре́л",
@@ -762,10 +813,10 @@
         "сказа́л"
        ],
        "answer": 0,
-       "why": "До́лго points to the action."
+       "why": "до́лго goes with the imperfective."
       },
       {
-       "q": "Which verb goes with вдруг (suddenly)?",
+       "q": "Вдруг он ___: да! (Suddenly he said: yes!)",
        "options": [
         "говори́л",
         "чита́л",
@@ -773,10 +824,10 @@
         "сказа́л"
        ],
        "answer": 3,
-       "why": "Вдруг points to the result."
+       "why": "вдруг goes with the perfective."
       },
       {
-       "q": "What does Вы прочита́ли письмо́? ask?",
+       "q": "What does this mean?",
        "options": [
         "Were you reading the letter?",
         "Will you read the letter?",
@@ -784,7 +835,8 @@
         "Can you read the letter?"
        ],
        "answer": 2,
-       "why": "Прочита́ли asks for the result."
+       "why": "Прочита́ли is perfective, so it's finished.",
+       "x": "Вы прочита́ли письмо́?"
       }
      ]
     },
@@ -798,42 +850,42 @@
        "x": "чита́л",
        "alts": [],
        "en": "Yesterday I read all day.",
-       "why": "Весь день points to the action."
+       "why": "весь день goes with the imperfective."
       },
       {
        "q": "Наконе́ц я ___ письмо́. (прочита́ть, a man)",
        "x": "прочита́л",
        "alts": [],
        "en": "At last I read the letter through.",
-       "why": "Наконе́ц points to the result."
+       "why": "It's finished: прочита́л."
       },
       {
        "q": "Она́ до́лго ___ откры́тку. (писа́ть)",
        "x": "писа́ла",
        "alts": [],
        "en": "She was writing the postcard for a long time.",
-       "why": "До́лго points to the action."
+       "why": "до́лго goes with the imperfective."
       },
       {
        "q": "Она́ уже́ ___ откры́тку. (написа́ть)",
        "x": "написа́ла",
        "alts": [],
        "en": "She has already written the postcard.",
-       "why": "Уже́ points to the result."
+       "why": "It's finished: написа́ла."
       },
       {
        "q": "Что вы ___ вчера́? (де́лать)",
        "x": "де́лали",
        "alts": [],
        "en": "What did you do yesterday?",
-       "why": "The question asks for the action."
+       "why": "вы takes ли."
       },
       {
        "q": "Мы всё ___. (сде́лать)",
        "x": "сде́лали",
        "alts": [],
        "en": "We got it all done.",
-       "why": "Getting it all done is a result."
+       "why": "It's finished: сде́лали."
       },
       {
        "q": "Он ___ ключ. (найти́)",
@@ -860,24 +912,24 @@
        "en": "I was reading the book. (a man speaking)",
        "x": "Я чита́л кни́гу.",
        "alts": [],
-       "why": "The action: чита́л.",
+       "why": "Going on: чита́л.",
        "tr": "Ya chitál knígu."
       },
       {
        "en": "I read the book through. (a man speaking)",
        "x": "Я прочита́л кни́гу.",
        "alts": [],
-       "why": "The result: прочита́л.",
+       "why": "Finished: прочита́л.",
        "tr": "Ya prachitál knígu."
       },
       {
-       "en": "Yesterday she wrote a postcard, and it is done.",
+       "en": "Yesterday she wrote a postcard. (finished)",
        "x": "Вчера́ она́ написа́ла откры́тку.",
        "alts": [
         "Она́ вчера́ написа́ла откры́тку.",
         "Она́ написа́ла откры́тку вчера́."
        ],
-       "why": "The result: написа́ла.",
+       "why": "Finished: написа́ла.",
        "tr": "Fchirá aná napisála atkrýtku."
       },
       {
@@ -906,7 +958,7 @@
        "alts": [
         "До́лго он чита́л."
        ],
-       "why": "До́лго points to the action.",
+       "why": "до́лго goes with the imperfective.",
        "tr": "On dólga chitál."
       },
       {
@@ -915,7 +967,7 @@
        "alts": [
         "Он вдруг купи́л биле́т."
        ],
-       "why": "Вдруг points to the result: купи́л.",
+       "why": "вдруг goes with the perfective.",
        "tr": "Vdruk on kupíl bilét."
       }
      ]
@@ -975,13 +1027,13 @@
   },
   {
    "id": "a1-09-l3",
-   "title": "Whom did you see?",
-   "canDo": "say whom you see, know, love and wait for; ask Кого́?; use me, you, him, her, us and them after a verb; understand why they say Меня́ зову́т",
-   "intro": "In chapter 5 the thing you see changed its ending. People work a little differently. With a he word for a person or an animal, the form after the verb is the one you know from нет: я ви́жу Анто́на. The question is Кого́? (whom?). The same forms for me, you, him, her, us and them finally explain Меня́ зову́т: they call me.",
+   "title": "Who did you see?",
+   "canDo": "say who you see, know, love and wait for, ask who with Кого́?, and use me, you, him, her, us and them",
+   "intro": "After verbs like see, know and wait for, people change too. Masculine names and words for people and animals take the genitive form: я ви́жу Анто́на.",
    "words": [
     {
      "x": "кого́",
-     "en": "whom",
+     "en": "who, whom (after a verb like see)",
      "tr": "kavó"
     },
     {
@@ -1053,83 +1105,90 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Seeing a person"
-    },
-    {
-     "t": "p",
-     "html": "With a he word for a person or an animal, whom is the same form as after нет. With a she word it is the form you already know from chapter 5. Men whose names end in а change like she words: Ти́ма, Ти́му. Things keep their old form: Я ви́дел стол, but Я ви́дел бра́та. The question is Кого́? for people and Что? for things."
+     "text": "People and animals"
     },
     {
      "t": "tabs",
      "tabs": [
       {
-       "label": "He words",
+       "label": "Masculine",
        "blocks": [
         {
          "t": "table",
          "head": [
-          "Who",
-          "I see..."
-         ],
-         "rows": [
-          [
-           "Анто́н",
-           "Я ви́жу Анто́на."
-          ],
-          [
-           "Лев",
-           "Я ви́жу Льва."
-          ],
-          [
-           "Ива́н Серге́евич",
-           "Я ви́жу Ива́на Серге́евича."
-          ],
-          [
-           "Кекс",
-           "Я ви́жу Ке́кса."
-          ],
-          [
-           "брат, врач",
-           "Я ви́жу бра́та, врача́."
-          ]
+          "Basic form",
+          "After I see",
+          "English"
          ],
          "targetCols": [
           0,
           1
+         ],
+         "rows": [
+          [
+           "Анто́н",
+           "Я ви́жу Анто́на.",
+           "I see Anton."
+          ],
+          [
+           "Лев",
+           "Я ви́жу Льва.",
+           "I see Lev."
+          ],
+          [
+           "Ива́н Серге́евич",
+           "Я ви́жу Ива́на Серге́евича.",
+           "I see Ivan Sergeyevich."
+          ],
+          [
+           "Кекс",
+           "Я ви́жу Ке́кса.",
+           "I see Keks."
+          ],
+          [
+           "брат, врач",
+           "Я ви́жу бра́та, врача́.",
+           "I see my brother, the doctor."
+          ]
          ]
         }
        ]
       },
       {
-       "label": "She words",
+       "label": "Feminine",
        "blocks": [
         {
          "t": "table",
          "head": [
-          "Who",
-          "I see..."
-         ],
-         "rows": [
-          [
-           "Ве́ра",
-           "Я ви́жу Ве́ру."
-          ],
-          [
-           "Э́мма",
-           "Я ви́жу Э́мму."
-          ],
-          [
-           "Ни́на Па́вловна",
-           "Я ви́жу Ни́ну Па́вловну."
-          ],
-          [
-           "же́нщина",
-           "Я ви́жу же́нщину."
-          ]
+          "Basic form",
+          "After I see",
+          "English"
          ],
          "targetCols": [
           0,
           1
+         ],
+         "rows": [
+          [
+           "Ве́ра",
+           "Я ви́жу Ве́ру.",
+           "I see Vera."
+          ],
+          [
+           "Э́мма",
+           "Я ви́жу Э́мму.",
+           "I see Emma."
+          ],
+          [
+           "Ни́на Па́вловна",
+           "Я ви́жу Ни́ну Па́вловну.",
+           "I see Nina Pavlovna."
+          ],
+          [
+           "же́нщина",
+           "Я ви́жу же́нщину.",
+           "I see a woman."
+          ]
          ]
         }
        ]
@@ -1137,68 +1196,83 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Men's names in а change like feminine words: <b>Ти́ма, Ти́му</b>. Masculine things don't change: <b>Я ви́жу стол</b>, I see a table."
+    },
+    {
+     "t": "p",
+     "html": "The question is <b>Кого́?</b> (Who?) for people and animals, and <b>Что?</b> (What?) for things."
+    },
+    {
      "t": "h",
      "text": "Me, you, him"
     },
     {
-     "t": "p",
-     "html": "The pronouns are the ones you know from у and нет. Without a little word in front they have no н: Он ви́дел его́."
-    },
-    {
      "t": "table",
      "head": [
-      "Who",
-      "Whom",
-      "Example"
+      "Basic form",
+      "After a verb",
+      "Example",
+      "English"
+     ],
+     "targetCols": [
+      2
      ],
      "rows": [
       [
        "я",
        "меня́",
-       "Он ви́дел меня́."
+       "Он ви́дел меня́.",
+       "He saw me."
       ],
       [
        "ты",
        "тебя́",
-       "Я ви́дел тебя́."
+       "Я ви́дел тебя́.",
+       "I saw you."
       ],
       [
        "он",
        "его́",
-       "Я ви́дела его́."
+       "Я ви́дела его́.",
+       "I saw him."
       ],
       [
        "она́",
        "её",
-       "Я зна́ю её."
+       "Я зна́ю её.",
+       "I know her."
       ],
       [
        "мы",
        "нас",
-       "Они́ ви́дели нас."
+       "Они́ ви́дели нас.",
+       "They saw us."
       ],
       [
        "вы",
        "вас",
-       "Я жду вас."
+       "Я жду вас.",
+       "I'm waiting for you."
       ],
       [
        "они́",
        "их",
-       "Мы зна́ем их."
+       "Мы зна́ем их.",
+       "We know them."
       ]
-     ],
-     "targetCols": [
-      2
      ]
     },
     {
      "t": "h",
-     "text": "Waiting and asking"
+     "text": "To wait for and to ask"
     },
     {
-     "t": "p",
-     "html": "Ждать, to wait for, takes a person with no little word: я жду Ве́ру, I wait for Vera. It goes жду, ждёшь, ждёт, ждём, ждёте, ждут, and in the past ждал, ждала́, жда́ли. Спроси́ть means to ask once."
+     "t": "list",
+     "items": [
+      "<b>ждать</b> (to wait for): жду, ждёшь, ждёт, ждём, ждёте, ждут. Past: ждал, ждала́, жда́ли. There is no word for for: <b>Я жду Ве́ру</b>, I'm waiting for Vera.",
+      "<b>спроси́ть</b> (to ask, perfective): past спроси́л, спроси́ла, спроси́ли"
+     ]
     },
     {
      "t": "ex",
@@ -1227,22 +1301,29 @@
     },
     {
      "t": "h",
-     "text": "They call me"
+     "text": "Names"
     },
     {
      "t": "p",
-     "html": "Now you can see why Russians say Меня́ зову́т Э́мма. It is word for word they call me Emma: меня́ is whom they call, and зову́т is they call. Как вас зову́т? is how do they call you? Learn the pattern and you can ask about anyone: Как его́ зову́т? What is his name?"
+     "html": "<b>Меня́ зову́т Э́мма</b> (My name is Emma) is word for word they call me Emma. <b>Как его́ зову́т?</b> is What is his name?"
     },
     {
-     "t": "note",
-     "html": "Do not change things as if they were alive: я ви́жу стол, not я ви́жу стола́. And do not say я ви́дел Анто́н: after the verb the name changes."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я ви́дел Анто́н</b> is wrong. The name changes: <b>Я ви́дел Анто́на</b>, I saw Anton."
+     ]
     }
    ],
    "rules": [
-    "Кого́? for people and animals; что? for things.",
-    "He words for people and animals: the form after нет: Анто́на, Льва, бра́та.",
-    "She words: Ве́ру, Э́мму. Things stay as they were: стол.",
-    "Меня́ зову́т: they call me."
+    "Masculine people and animals = genitive: Анто́на, Льва, бра́та",
+    "Feminine: а becomes у (Ве́ру, Э́мму)",
+    "Masculine things don't change: стол",
+    "me, you, him, her, us, you, them: меня́, тебя́, его́, её, нас, вас, их",
+    "Who did you see?: Кого́ вы ви́дели?"
    ],
    "sets": [
     {
@@ -1259,7 +1340,7 @@
         "Я ви́дел Анто́не."
        ],
        "answer": 1,
-       "why": "He words for people take the form after нет."
+       "why": "A masculine person takes а."
       },
       {
        "q": "I saw Vera.",
@@ -1270,7 +1351,7 @@
         "Я ви́дела Ве́ре."
        ],
        "answer": 0,
-       "why": "She words take у."
+       "why": "а becomes у."
       },
       {
        "q": "He saw me.",
@@ -1281,10 +1362,10 @@
         "Он ви́дел меня́."
        ],
        "answer": 3,
-       "why": "Me after a verb is меня́."
+       "why": "меня́ = me."
       },
       {
-       "q": "Which question asks whom?",
+       "q": "\"Who did you see?\": which one?",
        "options": [
         "Кто вы ви́дели?",
         "Что вы ви́дели?",
@@ -1292,7 +1373,7 @@
         "Где вы ви́дели?"
        ],
        "answer": 2,
-       "why": "Кого́ asks about a person."
+       "why": "Кого́ = who, after a verb like see."
       },
       {
        "q": "We were waiting for Lev.",
@@ -1303,7 +1384,7 @@
         "Мы жда́ли Льву."
        ],
        "answer": 1,
-       "why": "Лев becomes Льва."
+       "why": "Лев, Льва."
       },
       {
        "q": "I saw a table.",
@@ -1314,7 +1395,7 @@
         "Я ви́дел столе́."
        ],
        "answer": 0,
-       "why": "Things keep their old form."
+       "why": "Masculine things don't change."
       }
      ]
     },
@@ -1328,7 +1409,7 @@
        "x": "Анто́на",
        "alts": [],
        "en": "I see Anton.",
-       "why": "He words add а."
+       "why": "A masculine person takes а."
       },
       {
        "q": "Он ви́дел ___. (Кекс)",
@@ -1342,7 +1423,7 @@
        "x": "Ве́ру",
        "alts": [],
        "en": "We are waiting for Vera.",
-       "why": "А becomes у."
+       "why": "а becomes у."
       },
       {
        "q": "Она́ ви́дела ___. (Ни́на Па́вловна)",
@@ -1356,28 +1437,28 @@
        "x": "меня́",
        "alts": [],
        "en": "Did you see me?",
-       "why": "Me after a verb is меня́."
+       "why": "меня́ = me."
       },
       {
        "q": "Я жду ___. (он)",
        "x": "его́",
        "alts": [],
        "en": "I am waiting for him.",
-       "why": "Him is его́, with no н."
+       "why": "его́ = him, with no н."
       },
       {
        "q": "Они́ ви́дели ___. (мы)",
        "x": "нас",
        "alts": [],
        "en": "They saw us.",
-       "why": "Us is нас."
+       "why": "нас = us."
       },
       {
        "q": "Вы ви́дели ___? (она́)",
        "x": "её",
        "alts": [],
        "en": "Did you see her? (polite)",
-       "why": "Her is её."
+       "why": "её = her."
       }
      ]
     },
@@ -1387,26 +1468,26 @@
      "help": "English is shown. Type the Russian.",
      "items": [
       {
-       "en": "Whom did you see? (polite)",
+       "en": "Who did you see? (polite)",
        "x": "Кого́ вы ви́дели?",
        "alts": [
         "Вы кого́ ви́дели?"
        ],
-       "why": "Кого́ asks about people.",
+       "why": "Кого́ = who, after a verb like see.",
        "tr": "Kavó vy vídili?"
       },
       {
        "en": "I saw Anton. (a man speaking)",
        "x": "Я ви́дел Анто́на.",
        "alts": [],
-       "why": "He words add а.",
+       "why": "A masculine person takes а.",
        "tr": "Ya vídil Antóna."
       },
       {
        "en": "We were waiting for Vera.",
        "x": "Мы жда́ли Ве́ру.",
        "alts": [],
-       "why": "Ждать takes the person directly.",
+       "why": "There is no word for for.",
        "tr": "My zhdáli Véru."
       },
       {
@@ -1415,7 +1496,7 @@
        "alts": [
         "Я его́ зна́ю."
        ],
-       "why": "Him is его́.",
+       "why": "его́ = him.",
        "tr": "Ya znáyu yivó."
       },
       {
@@ -1424,21 +1505,21 @@
        "alts": [
         "Она́ лю́бит меня́."
        ],
-       "why": "Me is меня́, before the verb or after it.",
+       "why": "меня́ = me.",
        "tr": "Aná minyá lyúbit."
       },
       {
-       "en": "I asked the doctor. (once, a man speaking)",
+       "en": "I asked the doctor. (a man speaking)",
        "x": "Я спроси́л врача́.",
        "alts": [],
-       "why": "Врач becomes врача́.",
+       "why": "врач, врача́.",
        "tr": "Ya sprasíl vrachá."
       },
       {
        "en": "My name is Emma.",
        "x": "Меня́ зову́т Э́мма.",
        "alts": [],
-       "why": "They call me Emma.",
+       "why": "Word for word: they call me Emma.",
        "tr": "Minyá zavút Émma."
       }
      ]
@@ -1449,7 +1530,7 @@
      "help": "Tap the words in the right order.",
      "items": [
       {
-       "en": "I am waiting for you. (friend)",
+       "en": "I am waiting for you. (to a friend)",
        "x": "Я жду тебя́.",
        "tr": "Ya zhdu tibyá.",
        "alts": [
@@ -1467,7 +1548,7 @@
        "tr": "Véra znáyit Tímu."
       },
       {
-       "en": "Whom do you know? (polite)",
+       "en": "Who do you know? (polite)",
        "x": "Кого́ вы зна́ете?",
        "tr": "Kavó vy znáyiti?",
        "alts": [
@@ -1483,7 +1564,7 @@
        ]
       },
       {
-       "en": "Do you know Lev? (friend)",
+       "en": "Do you know Lev? (to a friend)",
        "x": "Ты зна́ешь Льва?",
        "tr": "Ty znáyishʹ Lʹva?",
        "alts": [
@@ -2324,8 +2405,7 @@
    "lesson": "a1-09-l3"
   },
   {
-   "kind": "choose",
-   "q": "Which question asks whom?",
+   "q": "\"Who did you see?\": which one?",
    "options": [
     "Кто вы ви́дели?",
     "Что вы ви́дели?",
@@ -2333,7 +2413,8 @@
     "Где вы ви́дели?"
    ],
    "answer": 2,
-   "why": "Кого́ asks about people.",
+   "why": "Кого́ = who, after a verb like see.",
+   "kind": "choose",
    "lesson": "a1-09-l3"
   },
   {
@@ -2403,15 +2484,15 @@
    "lesson": "a1-09-l1"
   },
   {
-   "kind": "type",
    "en": "I had no time.",
    "x": "У меня́ не́ было вре́мени.",
    "alts": [
     "У меня́ вре́мени не́ было.",
     "Вре́мени у меня́ не́ было."
    ],
-   "why": "Не́ было + the form after нет.",
+   "why": "не́ было + genitive.",
    "tr": "U minyá né byla vrémini.",
+   "kind": "type",
    "lesson": "a1-09-l1"
   },
   {

@@ -14,8 +14,8 @@
   {
    "id": "a1-06-l1",
    "title": "Some, any and how much",
-   "canDo": "Talk about food and drink, and say how much of it.",
-   "intro": "You will talk about what you eat and drink and how much of it. English lets you say I eat bread. French does not: you must say some, with du, de la, de l' or des. You will also learn to say none, a lot, a little and a kilo of, and two new verbs, boire (to drink) and manger (to eat).",
+   "canDo": "talk about food and drink, and say how much",
+   "intro": "To say you eat or drink some of something, use du, de la, de l' or des. English can leave some out, but French can't. After an amount, like a kilo, use de.",
    "words": [
     {
      "x": "du pain",
@@ -77,41 +77,45 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The, some, and none"
+     "text": "Some, and not any"
     },
     {
-     "t": "p",
-     "html": "With a verb like <i>aimer</i> you speak about a thing in general, so you use <b>le, la, les</b>. When you eat, drink or take some of it, you use <b>du, de la, de l', des</b>. After <b>pas</b>, <i>du, de la, de l'</i> and <i>des</i> all become <b>de</b> (or <b>d'</b>), but <i>le, la, les</i> stay: <i>je n'aime pas le pain</i>."
+     "t": "list",
+     "items": [
+      "<b>in general</b> (aimer, to like): <i>le, la, les</i>",
+      "<b>some</b>: <i>du, de la, de l', des</i>",
+      "<b>not any</b>, after <i>pas</i>: <i>de</i> or <i>d'</i>. But <i>le, la, les</i> stay: <i>je n'aime pas le pain</i>, I don't like bread."
+     ]
     },
     {
      "t": "table",
      "head": [
       "noun",
-      "in general",
-      "some",
-      "none"
+      "I like",
+      "I have some",
+      "I don't have any"
      ],
      "rows": [
       [
-       "le pain",
+       "bread",
        "j'aime le pain",
        "je mange du pain",
        "je ne mange pas de pain"
       ],
       [
-       "la soupe",
+       "soup",
        "j'aime la soupe",
        "je prends de la soupe",
        "je ne prends pas de soupe"
       ],
       [
-       "l'eau",
+       "water",
        "j'aime l'eau",
        "je bois de l'eau",
        "je ne bois pas d'eau"
       ],
       [
-       "les légumes",
+       "vegetables",
        "j'aime les légumes",
        "je mange des légumes",
        "je ne mange pas de légumes"
@@ -125,11 +129,26 @@
     },
     {
      "t": "h",
-     "text": "How much: always de"
+     "text": "How much"
     },
     {
      "t": "p",
-     "html": "Words for amounts are followed by <b>de</b> and nothing else, with no article: <i>beaucoup de pain, un peu de fromage, trop de gâteau, assez de légumes, un kilo de pommes, une bouteille d'eau</i>."
+     "html": "After an amount, use <b>de</b> (<b>d'</b> before a vowel) with no article:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>beaucoup de pain</i>: a lot of bread",
+      "<i>un peu de fromage</i>: a little cheese",
+      "<i>trop de gâteau</i>: too much cake",
+      "<i>assez de légumes</i>: enough vegetables",
+      "<i>un kilo de pommes</i>: a kilo of apples",
+      "<i>une bouteille d'eau</i>: a bottle of water"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Boire and manger"
     },
     {
      "t": "table",
@@ -176,6 +195,14 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<i>Mangeons</i> has an e so that the g keeps its soft sound. You hear the f in <i>un œuf</i> (an egg), but not in <i>des œufs</i> (eggs)."
+    },
+    {
+     "t": "h",
+     "text": "In use"
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -198,15 +225,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>je mange pain</i> is wrong, and so is <i>je ne mange pas du pain</i>. And <i>un œuf</i> is said with the f, but <i>des œufs</i> loses it. Say <i>nous mangeons</i> with an e to keep the g soft."
+     "html": "<b>Watch out:</b> <i>je mange pain</i> is wrong. Say <i>je mange <b>du</b> pain</i>, I eat bread."
     }
    ],
    "rules": [
-    "in general: le, la, les; some: du, de la, de l', des",
-    "after pas: de or d'",
-    "after an amount: de, never du or des",
-    "boire: bois, bois, boit, buvons, buvez, boivent",
-    "nous mangeons"
+    "I like bread: j'aime le pain",
+    "I eat (some) bread: je mange du pain",
+    "I don't eat bread: je ne mange pas de pain",
+    "a lot of bread: beaucoup de pain",
+    "to drink: bois, bois, boit, buvons, buvez, boivent"
    ],
    "sets": [
     {
@@ -221,7 +248,7 @@
         "Je mange pain"
        ],
        "answer": 1,
-       "why": "Some takes du with pain."
+       "why": "Pain is masculine, so some = du."
       },
       {
        "q": "I like cheese (in general).",
@@ -231,7 +258,7 @@
         "J'aime le fromage"
        ],
        "answer": 2,
-       "why": "Liking uses the plain article."
+       "why": "Aimer + le, la, les."
       },
       {
        "q": "She does not eat meat.",
@@ -291,7 +318,7 @@
         "une bouteille de eau"
        ],
        "answer": 1,
-       "why": "After an amount: de, which shortens to d'."
+       "why": "After an amount: de, or d' before a vowel."
       }
      ]
     },
@@ -332,12 +359,12 @@
       {
        "q": "Nous ___ du pain. (eat)",
        "x": "mangeons",
-       "why": "The e keeps the g soft."
+       "why": "nous mangeons, with an e."
       },
       {
        "q": "J'aime ___ pain. (the, in general)",
        "x": "le",
-       "why": "Liking uses le."
+       "why": "Aimer + le, la, les."
       }
      ]
     },
@@ -379,7 +406,7 @@
        ]
       },
       {
-       "en": "Do you (tu) eat eggs?",
+       "en": "Do you eat eggs? (to a friend)",
        "x": "Tu manges des œufs ?",
        "alts": [
         "Est-ce que tu manges des œufs ?"
@@ -422,8 +449,8 @@
   {
    "id": "a1-06-l2",
    "title": "I would like",
-   "canDo": "Order and buy politely, ask a price and say what you want or can do.",
-   "intro": "You will order in a café and buy in a shop: I would like a coffee, how much is it, I can pay. Je voudrais is the polite way to ask, and you can use it as it is. You will also learn vouloir (to want) and pouvoir (to be able to), the words this and these, and the numbers from 100 to 1000 for prices.",
+   "canDo": "order and buy politely, ask a price and say what you want or can do",
+   "intro": "To order or buy something, say je voudrais (I would like). You can also use vouloir (to want) and pouvoir (can), ce and cette (this), and numbers up to 1000.",
    "words": [
     {
      "x": "je voudrais",
@@ -485,11 +512,22 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Asking politely"
+     "text": "Ordering and paying"
     },
     {
-     "t": "p",
-     "html": "<b>Je voudrais</b> means I would like and sounds polite. <i>Je veux</i> means I want and sounds blunt, so do not use it with a waiter. In a shop the seller asks <i>Vous désirez ?</i> (what would you like?) and you answer <i>Je voudrais un kilo de pommes, s'il vous plaît</i>. At the end say <i>c'est tout</i>."
+     "t": "list",
+     "items": [
+      "<i>Vous désirez ?</i>: What would you like? (in a shop or café)",
+      "<i>Je voudrais un café</i>: I would like a coffee. <i>Je veux</i> (I want) isn't polite with a waiter.",
+      "<i>C'est tout</i>: That's all",
+      "<i>C'est combien ?</i>: How much is it?",
+      "<i>Ça fait douze euros cinquante</i>: That comes to twelve euros fifty",
+      "<i>L'addition, s'il vous plaît</i>: The bill, please"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Vouloir and pouvoir"
     },
     {
      "t": "table",
@@ -537,11 +575,11 @@
     },
     {
      "t": "p",
-     "html": "Both are followed by a plain infinitive, with no <i>à</i> and no <i>de</i>: <i>je peux payer, nous voulons manger</i>. Note the t: <i>je peux</i> has no t but <i>il peut</i> does."
+     "html": "Both take the infinitive, with no <i>à</i> or <i>de</i>: <i>je peux payer</i> (I can pay), <i>nous voulons manger</i> (we want to eat)."
     },
     {
      "t": "h",
-     "text": "This, these, and prices"
+     "text": "This and these"
     },
     {
      "t": "table",
@@ -554,9 +592,9 @@
      "rows": [
       [
        "this",
-       "ce gâteau",
-       "cet œuf",
-       "cette tarte"
+       "ce gâteau (cake)",
+       "cet œuf (egg)",
+       "cette tarte (tart)"
       ],
       [
        "these",
@@ -573,11 +611,26 @@
     },
     {
      "t": "p",
-     "html": "To say <i>that one</i> or to point, add <b>-là</b>: <i>cette tarte-là</i>. For prices say <i>Ça fait douze euros cinquante</i> or ask <i>C'est combien ?</i> Numbers: <b>100 cent, 200 deux cents, 201 deux cent un, 1000 mille</b>. <i>Cents</i> loses its s before another number."
+     "html": "<b>-là</b> after the noun makes it that: <i>cette tarte-là</i>, that tart. <i>Ces</i> (these) and <i>ses</i> (his, her) sound the same."
     },
     {
-     "t": "p",
-     "html": "A cup and a glass are amounts too, so they take <i>de</i>: <i>une tasse de thé, un verre d'eau</i>. To get the bill, ask <i>L'addition, s'il vous plaît</i>."
+     "t": "h",
+     "text": "Numbers and amounts"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>cent</i>: 100",
+      "<i>deux cents</i>: 200",
+      "<i>deux cent un</i>: 201 (no s before another number)",
+      "<i>mille</i>: 1000",
+      "<i>une tasse de thé</i>: a cup of tea",
+      "<i>un verre d'eau</i>: a glass of water"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -602,15 +655,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>ce œuf</i> is wrong; say <i>cet œuf</i> before a vowel. <i>Ces</i> (these) and <i>ses</i> (his, her) sound identical. And <i>je voudrais de manger</i> is wrong: <i>je voudrais manger</i>."
+     "html": "<b>Watch out:</b> <i>je voudrais de manger</i> is wrong. I would like to eat is <i>je voudrais manger.</i>"
     }
    ],
    "rules": [
-    "je voudrais = polite; je veux = blunt",
-    "vouloir: veux, veux, veut, voulons, voulez, veulent",
-    "pouvoir: peux, peux, peut, pouvons, pouvez, peuvent",
-    "ce, cet, cette, ces",
-    "200 deux cents; 201 deux cent un"
+    "I would like: je voudrais",
+    "to want: veux, veux, veut, voulons, voulez, veulent",
+    "can: peux, peux, peut, pouvons, pouvez, peuvent",
+    "this, these: ce, cet, cette, ces",
+    "How much is it?: C'est combien ?"
    ],
    "sets": [
     {
@@ -625,7 +678,7 @@
         "Je voudrais un café"
        ],
        "answer": 2,
-       "why": "Je voudrais is polite."
+       "why": "Je voudrais = I would like."
       },
       {
        "q": "They want",
@@ -685,7 +738,7 @@
         "Ça font dix euros"
        ],
        "answer": 1,
-       "why": "ça fait."
+       "why": "Ça fait = that comes to."
       },
       {
        "q": "200",
@@ -695,7 +748,7 @@
         "deux centes"
        ],
        "answer": 0,
-       "why": "Alone, cents takes an s."
+       "why": "Cents has an s in 200, with no number after it."
       }
      ]
     },
@@ -706,7 +759,7 @@
       {
        "q": "Je ___ un thé, s'il vous plaît. (would like)",
        "x": "voudrais",
-       "why": "Polite: voudrais."
+       "why": "I would like = je voudrais."
       },
       {
        "q": "Tu ___ payer ? (can)",
@@ -739,7 +792,7 @@
       {
        "q": "Un kilo de pommes, et c'est ___. (that's all)",
        "x": "tout",
-       "why": "c'est tout."
+       "why": "c'est tout = that's all, in a shop."
       },
       {
        "q": "Vous ___ payer ici. (can)",
@@ -823,9 +876,9 @@
   },
   {
    "id": "a1-06-l3",
-   "title": "One letter, two sounds",
-   "canDo": "Read and spell c, g, s, qu and ch correctly.",
-   "intro": "French spelling is easier than it looks once you know a few rules. The letters c, g and s each have two sounds, and the next letter tells you which one. You will learn the rules, the little marks that keep a sound steady, and why nous mangeons has an e and nous commençons has a cedilla.",
+   "title": "Spelling c, g, s, qu and ch",
+   "canDo": "read and spell c, g, s, qu and ch correctly",
+   "intro": "The letters c, g and s each have two sounds. The next letter tells you which one, or for s, the letters on both sides.",
    "words": [
     {
      "x": "un poisson",
@@ -883,7 +936,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "c and g: look at the next letter"
+     "text": "c and g"
     },
     {
      "t": "table",
@@ -937,7 +990,7 @@
     },
     {
      "t": "p",
-     "html": "To keep a sound when the next letter would change it, French adds a mark. A cedilla (ç) makes the c soft before a, o, u. An <b>e</b> after the g makes it soft: <i>nous mangeons</i>. A <b>u</b> after the g keeps it hard before e or i: <i>longue</i>."
+     "html": "For the same reason, some <i>nous</i> forms add an <b>e</b> after g or a <b>ç</b>, so that the sound stays the same:"
     },
     {
      "t": "table",
@@ -968,10 +1021,6 @@
      "text": "s, qu and ch"
     },
     {
-     "t": "p",
-     "html": "A single <b>s</b> between two vowels is a <b>z</b>: <i>maison, cuisine</i>. A double <b>ss</b> is an s: <i>poisson</i> (fish) against <i>poison</i> (poison), <i>dessert</i> against <i>désert</i> (desert). <b>qu</b> is always k: <i>qui, quand, quel</i>. <b>ch</b> is like English sh: <i>chez, chercher, chat</i>. <b>gn</b> is like ny in canyon: <i>gagner</i>."
-    },
-    {
      "t": "table",
      "head": [
       "letters",
@@ -984,25 +1033,31 @@
        "s",
        "between two vowels",
        "z",
-       "maison, cuisine"
+       "maison (house), cuisine (kitchen)"
       ],
       [
        "ss",
        "between two vowels",
        "s",
-       "poisson, dessert"
+       "poisson (fish), dessert (dessert)"
       ],
       [
        "qu",
        "anywhere",
        "k",
-       "qui, quel"
+       "qui (who), quel (which)"
       ],
       [
        "ch",
-       "anywhere",
+       "usually",
        "sh",
-       "chez, chercher"
+       "chez (at someone's), chercher (to look for)"
+      ],
+      [
+       "gn",
+       "usually",
+       "ny, as in canyon",
+       "gagner (to win)"
       ]
      ],
      "targetCols": [
@@ -1011,7 +1066,11 @@
     },
     {
      "t": "p",
-     "html": "Because final consonants are silent, you often meet these letters only inside a word. Look at the next letter, and say the word aloud before you write it."
+     "html": "One s or two can change the word: <i>poisson</i> (fish), <i>poison</i> (poison); <i>dessert</i> (dessert), <i>désert</i> (desert)."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -1037,18 +1096,14 @@
        "en": "We change places."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap:</b> <i>garcon</i> without the cedilla would be read as <i>gar-kon</i>. <i>Nous mangons</i> is wrong too. <i>Ch</i> is not the English church sound, and <i>qu</i> is never kw."
     }
    ],
    "rules": [
-    "c before e, i, y = s; before a, o, u = k; ç = s",
-    "g before e, i, y is soft; before a, o, u hard; gu = hard",
+    "c before e, i, y: s. Before a, o, u: k. ç: s",
+    "g before e, i, y: soft. Before a, o, u: hard. gu before e, i: hard",
     "nous mangeons, nous commençons",
-    "s between vowels = z, ss = s",
-    "qu = k, ch = sh"
+    "s between vowels: z. ss: s",
+    "qu: k. ch: sh"
    ],
    "sets": [
     {
@@ -1063,7 +1118,7 @@
         "manjons"
        ],
        "answer": 1,
-       "why": "The e keeps the g soft."
+       "why": "Add e so that the g stays soft."
       },
       {
        "q": "nous (commencer)",
@@ -1073,7 +1128,7 @@
         "commençons"
        ],
        "answer": 2,
-       "why": "The cedilla keeps the c soft."
+       "why": "ç before o sounds like s."
       },
       {
        "q": "a fish",
@@ -1083,7 +1138,7 @@
         "un poissan"
        ],
        "answer": 1,
-       "why": "ss gives the s sound."
+       "why": "ss sounds like s. Poison is poison."
       },
       {
        "q": "a boy",
@@ -1093,7 +1148,7 @@
         "un garçon"
        ],
        "answer": 2,
-       "why": "ç before o."
+       "why": "ç before o sounds like s."
       },
       {
        "q": "a dessert",
@@ -1103,7 +1158,7 @@
         "un déssert"
        ],
        "answer": 0,
-       "why": "ss between vowels gives s; désert means desert."
+       "why": "ss sounds like s. Un désert is a desert."
       },
       {
        "q": "a lesson",
@@ -1113,7 +1168,7 @@
         "une leçon"
        ],
        "answer": 2,
-       "why": "ç before o."
+       "why": "ç before o sounds like s."
       },
       {
        "q": "long (feminine)",
@@ -1123,7 +1178,7 @@
         "longu"
        ],
        "answer": 0,
-       "why": "gu keeps the g hard."
+       "why": "gu before e is a hard g."
       },
       {
        "q": "a lemon",
@@ -1133,7 +1188,7 @@
         "un kitron"
        ],
        "answer": 1,
-       "why": "c before i is s, and it is written c."
+       "why": "c before i sounds like s."
       }
      ]
     },

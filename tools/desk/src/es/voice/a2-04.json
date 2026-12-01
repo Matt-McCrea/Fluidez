@@ -1,0 +1,2776 @@
+{
+ "gr-comparativos-a2": {
+  "id": "gr-comparativos-a2",
+  "title": "Comparatives: more, less, as (más que)",
+  "canDo": "compare two things with más que, menos que and tan como",
+  "intro": "To compare two things, use más… que (more than), menos… que (less than) and tan… como (as… as). Good, bad, older and younger have their own words.",
+  "words": [
+   {
+    "x": "más… que",
+    "en": "more… than"
+   },
+   {
+    "x": "menos… que",
+    "en": "less… than"
+   },
+   {
+    "x": "tan… como",
+    "en": "as… as"
+   },
+   {
+    "x": "tanto / tanta… como",
+    "en": "as much… as"
+   },
+   {
+    "x": "tantos / tantas… como",
+    "en": "as many… as"
+   },
+   {
+    "x": "mejor",
+    "en": "better"
+   },
+   {
+    "x": "peor",
+    "en": "worse"
+   },
+   {
+    "x": "el examen",
+    "en": "the exam"
+   },
+   {
+    "x": "el dinero",
+    "en": "the money"
+   },
+   {
+    "x": "mayor / menor",
+    "en": "older / younger"
+   },
+   {
+    "x": "el centro",
+    "en": "the centre, downtown"
+   },
+   {
+    "x": "antes",
+    "en": "before"
+   },
+   {
+    "x": "el apartamento",
+    "en": "the flat"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "More and less"
+   },
+   {
+    "t": "p",
+    "html": "<b>más or menos + adjective, adverb or noun + que</b>"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Juan es más alto que yo</i>: Juan is taller than me",
+     "<i>El bus es menos caro que el taxi</i>: The bus is less expensive than the taxi",
+     "<i>Tengo menos tiempo que tú</i>: I have less time than you"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "As… as"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>tan + adjective or adverb + como</b>: <i>Juan es tan alto como yo</i>, Juan is as tall as me. <i>Tan</i> never changes.",
+     "<b>tanto + noun + como</b>, as much or as many: <i>tanto dinero como</i> (as much money as), <i>tanta gente como</i> (as many people as), <i>tantos libros como</i> (as many books as), <i>tantas casas como</i> (as many houses as). It matches the noun.",
+     "<b>verb + tanto como</b>, as much as: <i>Juan corre tanto como yo</i>, Juan runs as much as I do. Here <i>tanto</i> never changes."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Better, worse, older, younger"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mejor</i>: better",
+     "<i>peor</i>: worse",
+     "<i>mayor</i>: older (people). <i>Mi hermano mayor</i>, my older brother.",
+     "<i>menor</i>: younger (people). <i>Mi hermana menor</i>, my younger sister."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For size, use <i>más grande</i> (bigger) and <i>más pequeño</i> (smaller): <i>Esta casa es más grande</i>, This house is bigger."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Este café es más bueno que el otro</i> is wrong. Better is <i>mejor</i>: <i>Este café es mejor que el otro.</i>",
+     "<i>No hay tan gente como ayer</i> is wrong. With a noun, use <i>tanto</i>: <i>No hay tanta gente como ayer</i>, There aren't as many people as yesterday."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Este examen es más difícil que el anterior.",
+      "en": "This exam is harder than the previous one."
+     },
+     {
+      "x": "No tengo tanto dinero como pensaba.",
+      "en": "I don't have as much money as I thought."
+     },
+     {
+      "x": "Ella trabaja tanto como su hermano.",
+      "en": "She works as much as her brother."
+     },
+     {
+      "x": "Este apartamento es tan caro como el del centro.",
+      "en": "This flat is as expensive as the one downtown."
+     },
+     {
+      "x": "Tengo menos tiempo que antes.",
+      "en": "I have less time than before."
+     },
+     {
+      "x": "Ella es mayor que yo, pero yo soy más alto.",
+      "en": "She is older than me, but I am taller."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "more, less: más / menos… que",
+   "as + adjective + as: tan… como",
+   "as much, as many + noun: tanto, tanta, tantos, tantas… como",
+   "verb + as much as: tanto como",
+   "better, worse, older, younger: mejor, peor, mayor, menor"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is taller?",
+      "options": [
+       "Diego",
+       "Sam",
+       "Neither of them"
+      ],
+      "answer": 0,
+      "x": "Diego es más alto que Sam.",
+      "why": "Más alto que = taller than."
+     },
+     {
+      "q": "Which apartment costs less?",
+      "options": [
+       "The new one",
+       "The other one",
+       "They cost the same"
+      ],
+      "answer": 0,
+      "x": "El apartamento nuevo no es tan caro como el otro.",
+      "why": "No es tan caro como = it's not as expensive as."
+     },
+     {
+      "q": "Who lives in Cali?",
+      "options": [
+       "My older brother",
+       "My taller brother",
+       "My younger brother"
+      ],
+      "answer": 0,
+      "x": "Mi hermano mayor vive en Cali.",
+      "why": "Mayor = older."
+     },
+     {
+      "q": "How many people came this year?",
+      "options": [
+       "Fewer than last year",
+       "More than last year",
+       "The same number"
+      ],
+      "answer": 0,
+      "x": "No había tanta gente como el año pasado.",
+      "why": "No había tanta gente como = there weren't as many people as."
+     },
+     {
+      "q": "Which is better there, the coffee or the tea?",
+      "options": [
+       "The coffee",
+       "The tea",
+       "They're the same"
+      ],
+      "answer": 0,
+      "x": "El café de aquí es mucho mejor que el té.",
+      "why": "Mucho mejor que = much better than."
+     },
+     {
+      "q": "Who works more?",
+      "options": [
+       "They work the same",
+       "Ana works more",
+       "Ana's boss works more"
+      ],
+      "answer": 0,
+      "x": "Ana trabaja tanto como su jefe.",
+      "why": "Tanto como = as much as."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Bogotá is colder than Medellín.",
+      "x": "Bogotá es más fría que Medellín."
+     },
+     {
+      "en": "This coffee is better than the other one.",
+      "x": "Este café es mejor que el otro."
+     },
+     {
+      "en": "My sister is as tall as me.",
+      "x": "Mi hermana es tan alta como yo."
+     },
+     {
+      "en": "There aren't as many cars as before.",
+      "x": "No hay tantos carros como antes."
+     },
+     {
+      "en": "My younger brother lives in Cali.",
+      "x": "Mi hermano menor vive en Cali."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's warmer in Medellín than in Bogotá.",
+      "x": "En Medellín hace más calor que en Bogotá."
+     },
+     {
+      "en": "My brother is less serious than me.",
+      "x": "Mi hermano es menos serio que yo."
+     },
+     {
+      "en": "I don't have as much time as before.",
+      "x": "No tengo tanto tiempo como antes."
+     },
+     {
+      "en": "Ana works as much as her boss.",
+      "x": "Ana trabaja tanto como su jefe.",
+      "alts": [
+       "Ana trabaja tanto como su [jefe|jefa]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Compare yourself with someone in your family: one thing where you are different, and one where you are the same.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(m[aá]s|menos|mejor|peor|mayor|menor)\\b[^.?!]*\\bque\\b",
+        "label": "más… que, menos… que or mejor que"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btan\\b[^.?!]*\\bcomo\\b|\\btant[oa]s?\\b[^.?!]*\\bcomo\\b",
+        "label": "tan… como or tanto… como"
+       }
+      ],
+      "model": "Mi hermana es más alta que yo, pero yo soy tan paciente como ella."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"There aren't as many people as yesterday\": No hay ___ como ayer.",
+      "options": [
+       "tan gente",
+       "tanta gente",
+       "tanto gente"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Juan runs as much as I do\": Juan corre ___ como yo.",
+      "options": [
+       "tanto",
+       "tan",
+       "tantos"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"This restaurant is better than the other one\": Este restaurante es ___ que el otro.",
+      "options": [
+       "más bueno",
+       "mejor",
+       "más bien"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My older brother lives in Lima\": Mi hermano ___ vive en Lima.",
+      "options": [
+       "más alto",
+       "mayor",
+       "mejor"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Juan es ___ yo. (as tall as)",
+      "x": "tan alto como",
+      "alts": [
+       "tan...como"
+      ]
+     },
+     {
+      "q": "Soy ___ alto como tú.",
+      "x": "tan"
+     }
+    ]
+   }
+  ],
+  "te": "Comparativos: los tres marcos y los irregulares",
+  "_test": [
+   [
+    "Who is taller?|Diego|Sam|Neither of them",
+    {
+     "q": "Who is taller?",
+     "options": [
+      "Diego",
+      "Sam",
+      "Neither of them"
+     ],
+     "answer": 0,
+     "x": "Diego es más alto que Sam.",
+     "why": "Más alto que = taller than."
+    }
+   ],
+   [
+    "Is the new apartment cheaper?|Yes, it's cheaper|No, it costs more|They cost the same",
+    {
+     "q": "Which apartment costs less?",
+     "options": [
+      "The new one",
+      "The other one",
+      "They cost the same"
+     ],
+     "answer": 0,
+     "x": "El apartamento nuevo no es tan caro como el otro.",
+     "why": "No es tan caro como = it's not as expensive as."
+    }
+   ],
+   [
+    "Is Laura's brother older, or bigger?|Older than her|Taller|Younger than her",
+    {
+     "q": "Who lives in Cali?",
+     "options": [
+      "My older brother",
+      "My taller brother",
+      "My younger brother"
+     ],
+     "answer": 0,
+     "x": "Mi hermano mayor vive en Cali.",
+     "why": "Mayor = older."
+    }
+   ],
+   [
+    "How many people came this year?|Fewer than last year|More than last year|The same number",
+    {
+     "q": "How many people came this year?",
+     "options": [
+      "Fewer than last year",
+      "More than last year",
+      "The same number"
+     ],
+     "answer": 0,
+     "x": "No había tanta gente como el año pasado.",
+     "why": "No había tanta gente como = there weren't as many people as."
+    }
+   ],
+   [
+    "Which is better, the coffee or the tea?|The coffee|The tea, by far|Neither",
+    {
+     "q": "Which is better there, the coffee or the tea?",
+     "options": [
+      "The coffee",
+      "The tea",
+      "They're the same"
+     ],
+     "answer": 0,
+     "x": "El café de aquí es mucho mejor que el té.",
+     "why": "Mucho mejor que = much better than."
+    }
+   ],
+   [
+    "Who works more?|Neither, the same|Ana works more|Her boss does",
+    {
+     "q": "Who works more?",
+     "options": [
+      "They work the same",
+      "Ana works more",
+      "Ana's boss works more"
+     ],
+     "answer": 0,
+     "x": "Ana trabaja tanto como su jefe.",
+     "why": "Tanto como = as much as."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Compare yourself with someone in your family: one thing where you are different, and one where you are the same.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(m[aá]s|menos|mejor|peor|mayor|menor)\\b[^.?!]*\\bque\\b",
+       "label": "más… que, menos… que or mejor que"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btan\\b[^.?!]*\\bcomo\\b|\\btant[oa]s?\\b[^.?!]*\\bcomo\\b",
+       "label": "tan… como or tanto… como"
+      }
+     ],
+     "model": "Mi hermana es más alta que yo, pero yo soy tan paciente como ella."
+    }
+   ],
+   [
+    "Before a noun it is tanto/tanta, agreeing. Which one?|tan gente|tanta gente|tanto gente",
+    {
+     "q": "\"There aren't as many people as yesterday\": No hay ___ como ayer.",
+     "options": [
+      "tan gente",
+      "tanta gente",
+      "tanto gente"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Juan corre ___ como yo.\" (as much)|tanto|tan|tantos",
+    {
+     "q": "\"Juan runs as much as I do\": Juan corre ___ como yo.",
+     "options": [
+      "tanto",
+      "tan",
+      "tantos"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Este restaurante es ___ que el otro.\" (better)|más bueno|mejor|más bien",
+    {
+     "q": "\"This restaurant is better than the other one\": Este restaurante es ___ que el otro.",
+     "options": [
+      "más bueno",
+      "mejor",
+      "más bien"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Mi hermano ___ vive en Lima.\" (older, age)|más grande|mayor|más viejo",
+    {
+     "q": "\"My older brother lives in Lima\": Mi hermano ___ vive en Lima.",
+     "options": [
+      "más alto",
+      "mayor",
+      "mejor"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-posesivos-tonicos-a2": {
+  "id": "gr-posesivos-tonicos-a2",
+  "title": "Possessive pronouns: mine, yours (mío, tuyo)",
+  "canDo": "say mine, yours and his with mío, tuyo, suyo",
+  "intro": "Mine, yours, his, hers, ours and theirs are mío, tuyo, suyo and nuestro. They match the thing: las llaves son mías (the keys are mine).",
+  "words": [
+   {
+    "x": "mío / mía",
+    "en": "mine"
+   },
+   {
+    "x": "tuyo / tuya",
+    "en": "yours"
+   },
+   {
+    "x": "suyo / suya",
+    "en": "his, hers, theirs"
+   },
+   {
+    "x": "nuestro / nuestra",
+    "en": "ours"
+   },
+   {
+    "x": "el mío / la mía",
+    "en": "mine (standing alone)"
+   },
+   {
+    "x": "¿De quién es?",
+    "en": "Whose is it?"
+   },
+   {
+    "x": "las llaves",
+    "en": "the keys"
+   },
+   {
+    "x": "enorme",
+    "en": "huge"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Forms"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mío, mía, míos, mías</i>: mine",
+     "<i>tuyo, tuya, tuyos, tuyas</i>: yours (<i>tú</i>)",
+     "<i>suyo, suya, suyos, suyas</i>: his, hers, theirs, or yours (<i>usted, ustedes</i>)",
+     "<i>nuestro, nuestra, nuestros, nuestras</i>: ours"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "After ser"
+   },
+   {
+    "t": "p",
+    "html": "<b>ser + mío</b>, with no article: <i>¿La maleta? Es mía</i>, The suitcase? It's mine. Short answers have no article either: <i>¿De quién es este libro? Mío.</i> (Whose book is this? Mine.)"
+   },
+   {
+    "t": "h",
+    "text": "Instead of the noun"
+   },
+   {
+    "t": "p",
+    "html": "<b>el, la, los or las + mío</b>: <i>Ese abrigo no está mal, pero prefiero el mío</i>, That coat isn't bad, but I prefer mine."
+   },
+   {
+    "t": "h",
+    "text": "A friend of mine"
+   },
+   {
+    "t": "p",
+    "html": "<b>un or una + noun + mío</b>: <i>un amigo mío</i>, a friend of mine. <i>Una amiga tuya</i>, a friend of yours."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Prefiero mío</i> is wrong. It needs the article: <i>Prefiero el mío</i>, I prefer mine.",
+     "<i>Un amigo de mí</i> is wrong. A friend of mine is <i>un amigo mío</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mi carro es azul; el tuyo es rojo.",
+      "en": "My car is blue; yours is red."
+     },
+     {
+      "x": "¿Estas llaves son tuyas? Sí, son mías.",
+      "en": "Are these keys yours? Yes, they're mine."
+     },
+     {
+      "x": "Nuestra casa es pequeña, pero la suya es enorme.",
+      "en": "Our house is small, but theirs is huge."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "mine, yours, his/hers/theirs, ours: mío, tuyo, suyo, nuestro",
+   "They match the thing: las llaves son mías.",
+   "Instead of a noun, with an article: Prefiero el mío.",
+   "a friend of mine: un amigo mío"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Laura is asked about some keys and says this. Whose are they?",
+      "options": [
+       "Hers",
+       "Her brother's",
+       "Ours"
+      ],
+      "answer": 0,
+      "x": "Sí, son mías.",
+      "why": "Mías = mine. It matches las llaves."
+     },
+     {
+      "q": "Who lives in Cali?",
+      "options": [
+       "A friend of mine",
+       "My best friend",
+       "My friend's family"
+      ],
+      "answer": 0,
+      "x": "Un amigo mío vive en Cali.",
+      "why": "Un amigo mío = a friend of mine."
+     },
+     {
+      "q": "Which car is red?",
+      "options": [
+       "Yours",
+       "Mine",
+       "Both cars"
+      ],
+      "answer": 0,
+      "x": "Mi carro es azul; el tuyo es rojo.",
+      "why": "El tuyo = yours, here your car."
+     },
+     {
+      "q": "What is the man asked?",
+      "options": [
+       "If the suitcase is his",
+       "If the suitcase is mine",
+       "Where his suitcase is"
+      ],
+      "answer": 0,
+      "x": "Señor, ¿esta maleta es suya?",
+      "why": "Suya = yours, with usted."
+     },
+     {
+      "q": "What is mine?",
+      "options": [
+       "The suitcase",
+       "The car",
+       "The key"
+      ],
+      "answer": 0,
+      "x": "¿La maleta? Es mía.",
+      "why": "Mía matches la maleta, so a man says it too."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Are these keys yours? (to a friend)",
+      "x": "¿Estas llaves son tuyas?",
+      "alts": [
+       "¿Son tuyas estas llaves?"
+      ]
+     },
+     {
+      "en": "Yes, they're mine. (the keys)",
+      "x": "Sí, son mías."
+     },
+     {
+      "en": "A friend of mine lives in Cali.",
+      "x": "Un amigo mío vive en Cali.",
+      "alts": [
+       "Una amiga mía vive en Cali."
+      ]
+     },
+     {
+      "en": "My car is blue; yours is red. (to a friend)",
+      "x": "Mi carro es azul; el tuyo es rojo.",
+      "alts": [
+       "Mi carro es azul y el tuyo es rojo."
+      ]
+     },
+     {
+      "en": "Sir, is this suitcase yours?",
+      "x": "Señor, ¿esta maleta es suya?",
+      "alts": [
+       "¿Esta maleta es suya, señor?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "No, mine is the red one. (the suitcase)",
+      "x": "No, la mía es la roja."
+     },
+     {
+      "en": "Our house is small, but theirs is huge.",
+      "x": "Nuestra casa es pequeña, pero la suya es enorme.",
+      "alts": [
+       "Nuestra casa es pequeña, pero la de ellos es enorme."
+      ]
+     },
+     {
+      "en": "The suitcase? It's mine.",
+      "x": "¿La maleta? Es mía."
+     },
+     {
+      "en": "Whose is it? Mine. (the book)",
+      "x": "¿De quién es? Mío.",
+      "alts": [
+       "¿De quién es? Es mío."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Compare something of yours with a friend's (Mi celular es… y el tuyo es…), or write about a friend who lives far away (Un amigo mío vive en…).",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(m[ií]os?|m[ií]as?|tuy[oa]s?|suy[oa]s?|nuestr[oa]s?)\\b",
+        "label": "mío, tuyo, suyo or nuestro"
+       },
+       {
+        "type": "minWords",
+        "n": 5,
+        "label": "at least five words"
+       }
+      ],
+      "model": "Mi celular es viejo y el tuyo es nuevo. Una amiga mía vive en Londres."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"That coat isn't bad, but I prefer mine\": Ese abrigo no está mal, pero prefiero ___.",
+      "options": [
+       "mi",
+       "el mío",
+       "mío"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone holds up a book and asks: ¿De quién es este libro? It's yours. What do you say?",
+      "options": [
+       "Mi.",
+       "Mío.",
+       "De mí."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Los posesivos tónicos: mío, tuyo, suyo",
+  "_test": [
+   [
+    "Whose keys are they?|The speaker's|The listener's|Someone else's",
+    {
+     "q": "Laura is asked about some keys and says this. Whose are they?",
+     "options": [
+      "Hers",
+      "Her brother's",
+      "Ours"
+     ],
+     "answer": 0,
+     "x": "Sí, son mías.",
+     "why": "Mías = mine. It matches las llaves."
+    }
+   ],
+   [
+    "Who lives in Cali?|A friend of mine|My best friend|My friend's family",
+    {
+     "q": "Who lives in Cali?",
+     "options": [
+      "A friend of mine",
+      "My best friend",
+      "My friend's family"
+     ],
+     "answer": 0,
+     "x": "Un amigo mío vive en Cali.",
+     "why": "Un amigo mío = a friend of mine."
+    }
+   ],
+   [
+    "Which car is red?|Yours|Mine|Both cars",
+    {
+     "q": "Which car is red?",
+     "options": [
+      "Yours",
+      "Mine",
+      "Both cars"
+     ],
+     "answer": 0,
+     "x": "Mi carro es azul; el tuyo es rojo.",
+     "why": "El tuyo = yours, here your car."
+    }
+   ],
+   [
+    "Is the man asked politely, or as a friend?|In a polite way|As a friend|As one of a group",
+    {
+     "q": "What is the man asked?",
+     "options": [
+      "If the suitcase is his",
+      "If the suitcase is mine",
+      "Where his suitcase is"
+     ],
+     "answer": 0,
+     "x": "Señor, ¿esta maleta es suya?",
+     "why": "Suya = yours, with usted."
+    }
+   ],
+   [
+    "Is the speaker a man or a woman?|No way to tell|A woman, surely|A man, surely",
+    {
+     "q": "What is mine?",
+     "options": [
+      "The suitcase",
+      "The car",
+      "The key"
+     ],
+     "answer": 0,
+     "x": "¿La maleta? Es mía.",
+     "why": "Mía matches la maleta, so a man says it too."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Compare something of yours with a friend's (Mi celular es… y el tuyo es…), or write about a friend who lives far away (Un amigo mío vive en…).",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(m[ií]os?|m[ií]as?|tuy[oa]s?|suy[oa]s?|nuestr[oa]s?)\\b",
+       "label": "mío, tuyo, suyo or nuestro"
+      },
+      {
+       "type": "minWords",
+       "n": 5,
+       "label": "at least five words"
+      }
+     ],
+     "model": "Mi celular es viejo y el tuyo es nuevo. Una amiga mía vive en Londres."
+    }
+   ],
+   [
+    "\"Ese abrigo no está mal, pero prefiero ___.\" (mine)|mi|el mío|mío",
+    {
+     "q": "\"That coat isn't bad, but I prefer mine\": Ese abrigo no está mal, pero prefiero ___.",
+     "options": [
+      "mi",
+      "el mío",
+      "mío"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Answering ¿de quién? (the short answer drops the article): ¿De quién es este libro? ___|El mío.|Mío.|Mi.",
+    {
+     "q": "Someone holds up a book and asks: ¿De quién es este libro? It's yours. What do you say?",
+     "options": [
+      "Mi.",
+      "Mío.",
+      "De mí."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-modificadores-adverbios-b1": {
+  "id": "gr-modificadores-adverbios-b1",
+  "title": "Twice as much, adverbs in -mente, and words like enorme",
+  "canDo": "say twice as much, very easy in one word, and how someone does something",
+  "intro": "This lesson has el doble (twice as much), words that already mean very, like enorme (huge) and facilísimo (very easy), and adverbs in -mente (perfectamente, perfectly).",
+  "words": [
+   {
+    "x": "El nuevo modelo cuesta el doble.",
+    "en": "The new model costs twice as much."
+   },
+   {
+    "x": "Nos explicó todo lenta y claramente.",
+    "en": "He explained everything slowly and clearly."
+   },
+   {
+    "x": "Fue una experiencia realmente increíble.",
+    "en": "It was a truly incredible experience."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Twice, three times, half"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el doble</i>: twice as much. <i>Cuesta el doble</i>, It costs twice as much.",
+     "<i>el triple</i>: three times as much",
+     "<i>la mitad</i>: half. <i>Cuesta la mitad</i>, It costs half as much.",
+     "<b>el doble de lo que</b> + verb: <i>Cuesta el doble de lo que pensaba</i>, It costs twice what I thought."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Very, in one word"
+   },
+   {
+    "t": "p",
+    "html": "Add <b>-ísimo</b> to an adjective, without its last vowel. It matches the noun: <i>facilísimo</i> (very easy), <i>carísimos</i> (very expensive, plural), <i>buenísima</i> (very good, feminine)."
+   },
+   {
+    "t": "p",
+    "html": "These already mean very, so they don't take <i>muy</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>enorme</i>: huge",
+     "<i>gigantesco</i>: gigantic",
+     "<i>precioso</i>: beautiful",
+     "<i>magnífico</i>: magnificent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adverbs in -mente"
+   },
+   {
+    "t": "p",
+    "html": "<b>feminine adjective + mente</b>: <i>rápida, rápidamente</i> (quickly); <i>cuidadosa, cuidadosamente</i> (carefully). With two together, only the last one usually has <i>-mente</i>: <i>Habló clara y directamente</i>, She spoke clearly and directly."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>rápidomente</i> is wrong. Use the feminine: <i>rápidamente</i>.",
+     "<i>muy facilísimo</i> is wrong. It's <i>facilísimo</i> or <i>muy fácil</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El nuevo modelo cuesta el doble.",
+      "en": "The new model costs twice as much."
+     },
+     {
+      "x": "Nos explicó todo lenta y claramente.",
+      "en": "He explained everything slowly and clearly."
+     },
+     {
+      "x": "Fue una experiencia realmente increíble.",
+      "en": "It was a truly incredible experience."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "twice as much: el doble",
+   "adjective + ísimo = very: facilísimo",
+   "No muy with enorme, precioso, magnífico.",
+   "feminine adjective + mente: rápidamente",
+   "Two together: clara y directamente"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How much does the new one cost?",
+      "options": [
+       "Twice as much",
+       "Half as much",
+       "The same"
+      ],
+      "answer": 0,
+      "x": "El nuevo cuesta el doble.",
+      "why": "El doble = twice as much."
+     },
+     {
+      "q": "How was the exam?",
+      "options": [
+       "Very easy",
+       "Quite hard",
+       "Very long"
+      ],
+      "answer": 0,
+      "x": "El examen fue facilísimo.",
+      "why": "Facilísimo = very easy."
+     },
+     {
+      "q": "What is their house like?",
+      "options": [
+       "Huge",
+       "Beautiful",
+       "Expensive"
+      ],
+      "answer": 0,
+      "x": "Tienen una casa enorme.",
+      "why": "Enorme = huge."
+     },
+     {
+      "q": "How does she speak English?",
+      "options": [
+       "Perfectly",
+       "Badly",
+       "Only a little"
+      ],
+      "answer": 0,
+      "x": "Habla inglés perfectamente.",
+      "why": "Perfectamente = perfectly."
+     },
+     {
+      "q": "What does Diego say about the shoes?",
+      "options": [
+       "They cost a lot",
+       "They're very cheap",
+       "They're lovely"
+      ],
+      "answer": 0,
+      "x": "¡Están carísimos!",
+      "why": "Carísimos = very expensive. It matches los zapatos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This phone costs twice as much as the other one.",
+      "x": "Este celular cuesta el doble que el otro.",
+      "alts": [
+       "Este celular cuesta el doble que el otro.",
+       "Este celular es el doble de caro que el otro.",
+       "Este celular cuesta el doble del otro."
+      ]
+     },
+     {
+      "en": "The exam was really easy.",
+      "x": "El examen fue facilísimo.",
+      "alts": [
+       "El examen [fue|estuvo] facilísimo.",
+       "El examen [fue|estuvo] muy fácil.",
+       "El examen [fue|estuvo] súper fácil."
+      ]
+     },
+     {
+      "en": "Their house is huge.",
+      "x": "Su casa es enorme.",
+      "alts": [
+       "Su casa es enorme.",
+       "La casa de [ellos|ellas] es enorme.",
+       "Su casa es grandísima."
+      ]
+     },
+     {
+      "en": "She speaks English perfectly.",
+      "x": "Habla inglés perfectamente.",
+      "alts": [
+       "(Ella) habla inglés perfectamente.",
+       "(Ella) habla perfectamente (el) inglés.",
+       "(Ella) habla el inglés perfectamente."
+      ]
+     },
+     {
+      "en": "She explained it clearly and simply.",
+      "x": "Lo explicó clara y sencillamente.",
+      "alts": [
+       "(Ella) lo explicó clara y sencillamente.",
+       "(Ella) lo explicó de forma clara y sencilla.",
+       "(Ella) lo explicó de manera clara y sencilla."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Today everything is half price.",
+      "x": "Hoy todo está a mitad de precio.",
+      "alts": [
+       "Hoy todo está a mitad de precio.",
+       "Todo está a mitad de precio hoy.",
+       "Hoy todo cuesta la mitad."
+      ]
+     },
+     {
+      "en": "The shoes are really expensive.",
+      "x": "Los zapatos están carísimos.",
+      "alts": [
+       "Los zapatos [están|son] carísimos.",
+       "Los zapatos están muy caros.",
+       "Los zapatos están carísimos."
+      ]
+     },
+     {
+      "en": "The neighbourhood is gorgeous.",
+      "x": "El barrio es precioso.",
+      "alts": [
+       "El barrio es precioso.",
+       "El barrio es lindísimo.",
+       "El barrio es bellísimo."
+      ]
+     },
+     {
+      "en": "Fortunately, the bus came quickly.",
+      "x": "Afortunadamente, el bus pasó rápido.",
+      "alts": [
+       "Afortunadamente, el bus [pasó|llegó|vino] rápido.",
+       "Afortunadamente, el bus [pasó|llegó|vino] rápidamente.",
+       "Por suerte, el bus [pasó|llegó|vino] rápido."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Compare two prices or two places you know, with el doble, la mitad or a word in -ísimo.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "el doble",
+         "el triple",
+         "la mitad",
+         "ísimo",
+         "ísima",
+         "ísimos",
+         "ísimas"
+        ],
+        "label": "el doble, la mitad or -ísimo"
+       },
+       {
+        "type": "minWords",
+        "n": 8,
+        "label": "at least eight words"
+       }
+      ],
+      "model": "En Toronto un café cuesta el doble que en Bogotá, y el de Bogotá es buenísimo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They have a huge house\": which one?",
+      "options": [
+       "Tienen una casa muy enorme.",
+       "Tienen una casa enorme.",
+       "Tienen una casa enormemente."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He explained everything slowly and clearly\": Nos explicó todo ___.",
+      "options": [
+       "lento y claramente",
+       "lenta y claramente",
+       "lentamente y clara"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Modificadores: el doble de, -mente, elativos",
+  "_test": [
+   [
+    "How much does the new one cost?|Twice the price|Half the price|Almost the same price",
+    {
+     "q": "How much does the new one cost?",
+     "options": [
+      "Twice as much",
+      "Half as much",
+      "The same"
+     ],
+     "answer": 0,
+     "x": "El nuevo cuesta el doble.",
+     "why": "El doble = twice as much."
+    }
+   ],
+   [
+    "How easy was the exam?|Very, very easy|A bit easy|Not that easy",
+    {
+     "q": "How was the exam?",
+     "options": [
+      "Very easy",
+      "Quite hard",
+      "Very long"
+     ],
+     "answer": 0,
+     "x": "El examen fue facilísimo.",
+     "why": "Facilísimo = very easy."
+    }
+   ],
+   [
+    "How does she speak English?|Perfectly|Badly|Only a little",
+    {
+     "q": "How does she speak English?",
+     "options": [
+      "Perfectly",
+      "Badly",
+      "Only a little"
+     ],
+     "answer": 0,
+     "x": "Habla inglés perfectamente.",
+     "why": "Perfectamente = perfectly."
+    }
+   ],
+   [
+    "What does Diego think of the shoes?|They cost a lot|They're cheap|They're lovely shoes",
+    {
+     "q": "What does Diego say about the shoes?",
+     "options": [
+      "They cost a lot",
+      "They're very cheap",
+      "They're lovely"
+     ],
+     "answer": 0,
+     "x": "¡Están carísimos!",
+     "why": "Carísimos = very expensive. It matches los zapatos."
+    }
+   ],
+   [
+    "Which line sounds wrong?|The middle one|The very first|The one at the end",
+    {
+     "q": "What is their house like?",
+     "options": [
+      "Huge",
+      "Beautiful",
+      "Expensive"
+     ],
+     "answer": 0,
+     "x": "Tienen una casa enorme.",
+     "why": "Enorme = huge."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Compare two prices or two places you know, with el doble, la mitad or a word in -ísimo.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "el doble",
+        "el triple",
+        "la mitad",
+        "ísimo",
+        "ísima",
+        "ísimos",
+        "ísimas"
+       ],
+       "label": "el doble, la mitad or -ísimo"
+      },
+      {
+       "type": "minWords",
+       "n": 8,
+       "label": "at least eight words"
+      }
+     ],
+     "model": "En Toronto un café cuesta el doble que en Bogotá, y el de Bogotá es buenísimo."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|muy enorme|enorme|muy muy enorme",
+    {
+     "q": "\"They have a huge house\": which one?",
+     "options": [
+      "Tienen una casa muy enorme.",
+      "Tienen una casa enorme.",
+      "Tienen una casa enormemente."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Slowly and clearly\" (dos adverbios en -mente, la forma preferida):|lentamente y claramente|lenta y claramente|lento y claramente",
+    {
+     "q": "\"He explained everything slowly and clearly\": Nos explicó todo ___.",
+     "options": [
+      "lento y claramente",
+      "lenta y claramente",
+      "lentamente y clara"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-cualidad-material-a2": {
+  "id": "nt-cualidad-material-a2",
+  "title": "Materials, texture and cambiar",
+  "canDo": "say what something is made of, and change or exchange things",
+  "intro": "Made of is ser de + material. To change is cambiar: cambiar por to exchange one thing for another, cambiar de to change job, flat or mind.",
+  "words": [
+   {
+    "x": "ser de",
+    "en": "to be made of"
+   },
+   {
+    "x": "la madera",
+    "en": "the wood"
+   },
+   {
+    "x": "el plástico",
+    "en": "the plastic"
+   },
+   {
+    "x": "el metal",
+    "en": "the metal"
+   },
+   {
+    "x": "la plata",
+    "en": "the silver"
+   },
+   {
+    "x": "el oro",
+    "en": "the gold"
+   },
+   {
+    "x": "¿De qué color es?",
+    "en": "What colour is it?"
+   },
+   {
+    "x": "seco",
+    "en": "dry"
+   },
+   {
+    "x": "rico",
+    "en": "delicious"
+   },
+   {
+    "x": "el ruido",
+    "en": "the noise"
+   },
+   {
+    "x": "extraño",
+    "en": "strange"
+   },
+   {
+    "x": "cambiar por",
+    "en": "to exchange for"
+   },
+   {
+    "x": "cambiar de",
+    "en": "to change (job, flat, mind)"
+   },
+   {
+    "x": "cambiar de opinión",
+    "en": "to change your mind"
+   },
+   {
+    "x": "el dinero",
+    "en": "the money"
+   },
+   {
+    "x": "el trabajo",
+    "en": "the job"
+   },
+   {
+    "x": "quedar bien",
+    "en": "to fit, to suit"
+   },
+   {
+    "x": "otro",
+    "en": "another"
+   },
+   {
+    "x": "el apartamento",
+    "en": "the flat"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What it's made of"
+   },
+   {
+    "t": "p",
+    "html": "<b>ser de + material</b>, with no article: <i>La mesa es de madera</i>, The table is made of wood. Also <i>una mesa de madera</i>, a wooden table."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>de madera</i>: wood",
+     "<i>de plástico</i>: plastic",
+     "<i>de metal</i>: metal",
+     "<i>de algodón</i>: cotton",
+     "<i>de plata</i>: silver",
+     "<i>de oro</i>: gold"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To ask: <i>¿De qué es?</i>, What is it made of? <i>¿De qué color es?</i>, What colour is it?"
+   },
+   {
+    "t": "h",
+    "text": "Shape, texture, taste and sound"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es redondo</i>: It's round",
+     "<i>Es cuadrado</i>: It's square",
+     "<i>Es suave</i>: It's soft",
+     "<i>Es duro</i>: It's hard",
+     "<i>Está seco</i>: It's dry. <i>Este pan está muy seco</i>, This bread is very dry.",
+     "<i>Está mojado</i>: It's wet",
+     "<i>Está rico</i>: It's delicious",
+     "<i>Oí un ruido extraño</i>: I heard a strange noise"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cambiar por"
+   },
+   {
+    "t": "p",
+    "html": "<b>cambiar + thing + por + thing</b> is to exchange: <i>Quería cambiar euros por pesos</i>, I wanted to change euros into pesos."
+   },
+   {
+    "t": "h",
+    "text": "Cambiar de"
+   },
+   {
+    "t": "p",
+    "html": "<b>cambiar de + noun</b> is to change from one to another, with no article or <i>mi</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cambiar de trabajo</i>: to change jobs",
+     "<i>cambiar de casa</i>: to move house",
+     "<i>cambiar de país</i>: to move to another country",
+     "<i>cambiar de opinión</i>: to change your mind"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cambié mi opinión</i>, for I changed my mind, sounds wrong. Say <i>Cambié de opinión.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Esta silla es de plástico y aquella es de metal.",
+      "en": "This chair is plastic and that one is metal."
+     },
+     {
+      "x": "El anillo es de plata, no de oro.",
+      "en": "The ring is silver, not gold."
+     },
+     {
+      "x": "La sopa está muy rica.",
+      "en": "The soup is delicious."
+     },
+     {
+      "x": "¿Dónde puedo cambiar dinero por aquí?",
+      "en": "Where can I exchange money around here?"
+     },
+     {
+      "x": "Mi hermana cambió de trabajo en enero.",
+      "en": "My sister changed jobs in January."
+     },
+     {
+      "x": "Si no te queda bien, puedes cambiarlo por otro.",
+      "en": "If it does not fit you, you can exchange it for another one."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "made of: ser de + material, La camisa es de algodón.",
+   "to exchange: cambiar dólares por pesos",
+   "to change jobs, house, mind: cambiar de trabajo, de casa, de opinión",
+   "What's it made of?: ¿De qué es?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the table made of?",
+      "options": [
+       "Wood",
+       "Metal",
+       "Plastic"
+      ],
+      "answer": 0,
+      "x": "La mesa es de madera.",
+      "why": "De madera = made of wood."
+     },
+     {
+      "q": "What did Diego do?",
+      "options": [
+       "He moved to a new flat",
+       "He painted his flat",
+       "He sold his flat"
+      ],
+      "answer": 0,
+      "x": "Diego cambió de apartamento.",
+      "why": "Cambiar de apartamento = to move to another flat."
+     },
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "A different pair",
+       "Two pairs of shoes",
+       "His money back"
+      ],
+      "answer": 0,
+      "x": "Quiero cambiar estos zapatos por otros.",
+      "why": "Cambiar por otros = to exchange for others."
+     },
+     {
+      "q": "What does Laura want to know?",
+      "options": [
+       "What it's made of",
+       "Whose shirt it is",
+       "What it costs"
+      ],
+      "answer": 0,
+      "x": "¿De qué es esta camisa?",
+      "why": "¿De qué es? = What is it made of?"
+     },
+     {
+      "q": "What did Ana change?",
+      "options": [
+       "Her mind",
+       "Her job",
+       "Her clothes"
+      ],
+      "answer": 0,
+      "x": "Ana cambió de opinión.",
+      "why": "Cambiar de opinión = to change your mind."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The shirt is cotton.",
+      "x": "La camisa es de algodón."
+     },
+     {
+      "en": "I want a wooden table.",
+      "x": "Quiero una mesa de madera."
+     },
+     {
+      "en": "I changed jobs last year.",
+      "x": "Cambié de trabajo el año pasado."
+     },
+     {
+      "en": "Where can I change dollars into pesos?",
+      "x": "¿Dónde puedo cambiar dólares por pesos?"
+     },
+     {
+      "en": "Can I exchange it for a bigger one? (the jacket)",
+      "x": "¿La puedo cambiar por una más grande?",
+      "alts": [
+       "¿Puedo cambiarla por una más grande?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The table is wooden and the chairs are plastic.",
+      "x": "La mesa es de madera y las sillas son de plástico."
+     },
+     {
+      "en": "What's this ring made of? It's silver.",
+      "x": "¿De qué es este anillo? Es de plata."
+     },
+     {
+      "en": "Laura changed jobs in January.",
+      "x": "Laura cambió de trabajo en enero."
+     },
+     {
+      "en": "Ana changed her mind.",
+      "x": "Ana cambió de opinión."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something you own and love, and say what it is made of. Then write one thing you changed in the last few years, with cambiar de.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(es|son|era|eran)\\s+de\\s+\\S+|\\s+de\\s+(madera|cuero|lana|algod[oó]n|plata|oro|pl[aá]stico|metal|vidrio)\\b",
+        "label": "what it is made of: es de…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bcambi\\S*\\s+de\\s+\\S+",
+        "label": "what you changed: cambié de…"
+       }
+      ],
+      "model": "Mi reloj favorito es de plata. Hace dos años cambié de apartamento."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The shirt is made of cotton\": La camisa ___.",
+      "options": [
+       "es del algodón",
+       "es de algodón",
+       "es algodón"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The ring is silver\": which one?",
+      "options": [
+       "El anillo es de plata.",
+       "El anillo está de plata.",
+       "El anillo es de la plata."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I exchanged my old car for a new one\": Cambié mi carro viejo ___ uno nuevo.",
+      "options": [
+       "de",
+       "por",
+       "a"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm going to change jobs\": Voy a cambiar ___ trabajo.",
+      "options": [
+       "por",
+       "de",
+       "con"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El anillo es de ___. (silver)",
+      "x": "plata"
+     },
+     {
+      "q": "Cambiamos ___ piso el mes pasado. (de)",
+      "x": "de"
+     }
+    ]
+   }
+  ],
+  "te": "De qué es y cambiarlo por otro",
+  "_test": [
+   [
+    "What is the table made of?|Wood|Metal|Plastic",
+    {
+     "q": "What is the table made of?",
+     "options": [
+      "Wood",
+      "Metal",
+      "Plastic"
+     ],
+     "answer": 0,
+     "x": "La mesa es de madera.",
+     "why": "De madera = made of wood."
+    }
+   ],
+   [
+    "Is Diego swapping something, or just switching?|A new home|A house swap|Home repairs",
+    {
+     "q": "What did Diego do?",
+     "options": [
+      "He moved to a new flat",
+      "He painted his flat",
+      "He sold his flat"
+     ],
+     "answer": 0,
+     "x": "Diego cambió de apartamento.",
+     "why": "Cambiar de apartamento = to move to another flat."
+    }
+   ],
+   [
+    "What does Sam want at the counter?|A different pair|Two pairs of shoes|His money back",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "A different pair",
+      "Two pairs of shoes",
+      "His money back"
+     ],
+     "answer": 0,
+     "x": "Quiero cambiar estos zapatos por otros.",
+     "why": "Cambiar por otros = to exchange for others."
+    }
+   ],
+   [
+    "What is Laura asking?|What it's made of|Whose shirt it is|Where it's from",
+    {
+     "q": "What does Laura want to know?",
+     "options": [
+      "What it's made of",
+      "Whose shirt it is",
+      "What it costs"
+     ],
+     "answer": 0,
+     "x": "¿De qué es esta camisa?",
+     "why": "¿De qué es? = What is it made of?"
+    }
+   ],
+   [
+    "What did Ana change?|Her mind|Her job|Her clothes",
+    {
+     "q": "What did Ana change?",
+     "options": [
+      "Her mind",
+      "Her job",
+      "Her clothes"
+     ],
+     "answer": 0,
+     "x": "Ana cambió de opinión.",
+     "why": "Cambiar de opinión = to change your mind."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe something you own and love, and say what it is made of. Then write one thing you changed in the last few years, with cambiar de.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(es|son|era|eran)\\s+de\\s+\\S+|\\s+de\\s+(madera|cuero|lana|algod[oó]n|plata|oro|pl[aá]stico|metal|vidrio)\\b",
+       "label": "what it is made of: es de…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bcambi\\S*\\s+de\\s+\\S+",
+       "label": "what you changed: cambié de…"
+      }
+     ],
+     "model": "Mi reloj favorito es de plata. Hace dos años cambié de apartamento."
+    }
+   ],
+   [
+    "What a thing is made of: ser de + the material, no article. Which one?|es de un algodón|es de algodón|es un algodón",
+    {
+     "q": "\"The shirt is made of cotton\": La camisa ___.",
+     "options": [
+      "es del algodón",
+      "es de algodón",
+      "es algodón"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Cambié mi coche viejo ___ uno nuevo.\" (exchange)|de|por|a",
+    {
+     "q": "\"I exchanged my old car for a new one\": Cambié mi carro viejo ___ uno nuevo.",
+     "options": [
+      "de",
+      "por",
+      "a"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Voy a cambiar ___ trabajo.\" (just switching)|por|de|con",
+    {
+     "q": "\"I'm going to change jobs\": Voy a cambiar ___ trabajo.",
+     "options": [
+      "por",
+      "de",
+      "con"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"La mesa es de madera\" is built the same way as:|Soy de México.|Estoy en México.|Tengo madera.",
+    {
+     "q": "\"The ring is silver\": which one?",
+     "options": [
+      "El anillo es de plata.",
+      "El anillo está de plata.",
+      "El anillo es de la plata."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gn-describir-persona-a2": {
+  "id": "gn-describir-persona-a2",
+  "title": "Describing a person",
+  "canDo": "describe someone, say who they look like and tell something you remember about them",
+  "intro": "Describe a person in the present. Then say who they look like with parecerse a (to look like), and tell one thing from the past.",
+  "words": [
+   {
+    "x": "parecerse a",
+    "en": "to look like"
+   },
+   {
+    "x": "llevar el pelo…",
+    "en": "to wear one's hair…"
+   },
+   {
+    "x": "tan… como",
+    "en": "as… as"
+   },
+   {
+    "x": "cuando la conocí",
+    "en": "when I met her"
+   },
+   {
+    "x": "aunque",
+    "en": "although"
+   },
+   {
+    "x": "los ojos",
+    "en": "the eyes"
+   },
+   {
+    "x": "corto / largo",
+    "en": "short / long"
+   },
+   {
+    "x": "simpático",
+    "en": "nice"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "To look like"
+   },
+   {
+    "t": "p",
+    "html": "<b>parecerse a + person</b>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me parezco a mi mamá</i>: I look like my mum",
+     "<i>¿A quién te pareces?</i>: Who do you look like?",
+     "<i>Se parece mucho a su papá</i>: He looks a lot like his dad",
+     "<i>Nos parecemos</i>: We look alike",
+     "<i>No se parecen nada</i>: They don't look alike at all"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can also use <i>más… que</i> and <i>tan… como</i>: <i>Es más seria que mi mamá</i>, She's more serious than my mum."
+   },
+   {
+    "t": "h",
+    "text": "What they're like"
+   },
+   {
+    "t": "p",
+    "html": "<i>Es un pan de Dios</i>: He or she has a heart of gold."
+   },
+   {
+    "t": "h",
+    "text": "Something from the past"
+   },
+   {
+    "t": "p",
+    "html": "Use the imperfect for how things were and the preterite for what happened: <i>Cuando la conocí, tenía el pelo corto</i>, When I met her, she had short hair. <i>Una vez me llevó al mar</i>, Once she took me to the sea."
+   },
+   {
+    "t": "h",
+    "text": "Writing a description"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Who the person is: name, where they are from, where they live.",
+     "What they look like and what they are like.",
+     "Something you remember about them, in the past.",
+     "Who they look like."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Carla",
+    "html": "Me llamo Carla, soy italiana y estudio español en La Coruña. Soy alta, rubia, delgada y un poco tímida, pero tengo muchos amigos en la escuela. Siempre llevo pantalones y chaqueta porque aquí llueve bastante y tengo frío (cuando llegué hacía frío y mis compañeros de apartamento me regalaron una chaqueta muy bonita). Me parezco un poco a Shakira, pero ella es más guapa."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You describe the person in the present.",
+     "You say who they look like, or compare them with someone.",
+     "You tell one thing from the past, with the preterite for what happened and the imperfect for how things were."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se parece mucho a su padre, aunque tiene los ojos de su madre.",
+      "en": "He looks a lot like his father, though he has his mother's eyes."
+     },
+     {
+      "x": "Cuando la conocí, llevaba el pelo mucho más corto.",
+      "en": "When I met her, she had much shorter hair."
+     },
+     {
+      "x": "Es tan simpático como parece en las fotos.",
+      "en": "He's as nice as he seems in photos."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to look like: parecerse a, Me parezco a mi mamá.",
+   "They're not alike at all: No se parecen nada.",
+   "The description is in the present: Es alta y alegre.",
+   "How things were, imperfect: hacía frío. What happened, preterite: llegué."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who does Diego look like?",
+      "options": [
+       "His dad",
+       "His older brother",
+       "No one"
+      ],
+      "answer": 0,
+      "x": "Diego se parece mucho a su papá.",
+      "why": "Se parece a = he looks like."
+     },
+     {
+      "q": "Do the two sisters look alike?",
+      "options": [
+       "Not at all",
+       "Very much",
+       "Only a little"
+      ],
+      "answer": 0,
+      "x": "Las dos hermanas no se parecen nada.",
+      "why": "No… nada = not at all."
+     },
+     {
+      "q": "When did she have short hair?",
+      "options": [
+       "When he met her",
+       "When she was a girl",
+       "She has it now"
+      ],
+      "answer": 0,
+      "x": "Cuando la conocí, tenía el pelo corto.",
+      "why": "Cuando la conocí = when I met her."
+     },
+     {
+      "q": "What is Doña Marta like?",
+      "options": [
+       "Very kind",
+       "Very religious",
+       "Very old"
+      ],
+      "answer": 0,
+      "x": "Doña Marta es un pan de Dios.",
+      "why": "Un pan de Dios = a heart of gold."
+     },
+     {
+      "q": "Where does she live now?",
+      "options": [
+       "In Cali",
+       "By the sea",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Es alta y alegre. Una vez me llevó al mar. Ahora vive en Cali.",
+      "why": "Ahora vive en Cali = now she lives in Cali."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I look a lot like my mom.",
+      "x": "Me parezco mucho a mi mamá.",
+      "alts": [
+       "Me parezco mucho a mi madre."
+      ]
+     },
+     {
+      "en": "My brother and I aren't alike at all.",
+      "x": "Mi hermano y yo no nos parecemos nada."
+     },
+     {
+      "en": "When I met her, she had short hair.",
+      "x": "Cuando la conocí, tenía el pelo corto."
+     },
+     {
+      "en": "She's more serious than my mom.",
+      "x": "Es más seria que mi mamá.",
+      "alts": [
+       "Ella es más seria que mi mamá.",
+       "Es más seria que mi madre."
+      ]
+     },
+     {
+      "en": "Who do you look like? (to a friend)",
+      "x": "¿A quién te pareces?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I look like my dad, but I have my mom's eyes.",
+      "x": "Me parezco a mi papá, pero tengo los ojos de mi mamá.",
+      "alts": [
+       "Me parezco a mi [papá|padre], pero tengo los ojos de mi [mamá|madre]."
+      ]
+     },
+     {
+      "en": "Diego looks a lot like his dad.",
+      "x": "Diego se parece mucho a su papá.",
+      "alts": [
+       "Diego se parece mucho a su [papá|padre]."
+      ]
+     },
+     {
+      "en": "The two sisters aren't alike at all.",
+      "x": "Las dos hermanas no se parecen nada."
+     },
+     {
+      "en": "Once, when I was eight, she took me to see the sea.",
+      "x": "Una vez, cuando yo tenía ocho años, me llevó a ver el mar.",
+      "alts": [
+       "Una vez, cuando (yo) tenía ocho años, me llevó a ver el mar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe someone you love: what they are like, who they look like, and something you remember about them.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(me parezco|te pareces|se parece|nos parecemos|se parecen)\\b|\\b(m[aá]s|menos|tan)\\b[^.?!]*\\b(que|como)\\b",
+        "label": "who they look like, or a comparison: se parece a…, más… que"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "something from the past: una vez me llevó…"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "at least three sentences"
+       }
+      ],
+      "model": "Mi hermana es alta y muy divertida. Se parece a mi papá. Una vez, cuando éramos niños, me enseñó a nadar."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I look like my mum\": which one?",
+      "options": [
+       "Me parezco como mi mamá.",
+       "Me parezco a mi mamá.",
+       "Parezco mi mamá."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"When I arrived, it was cold\": Cuando llegué, ___ frío.",
+      "options": [
+       "hace",
+       "hacía",
+       "era"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describir a una persona: comparar y narrar un momento",
+  "_test": [
+   [
+    "Who does Diego look like?|His father|His older brother|No one",
+    {
+     "q": "Who does Diego look like?",
+     "options": [
+      "His dad",
+      "His older brother",
+      "No one"
+     ],
+     "answer": 0,
+     "x": "Diego se parece mucho a su papá.",
+     "why": "Se parece a = he looks like."
+    }
+   ],
+   [
+    "Are the two sisters alike?|Not at all|Very much so|Only a little",
+    {
+     "q": "Do the two sisters look alike?",
+     "options": [
+      "Not at all",
+      "Very much",
+      "Only a little"
+     ],
+     "answer": 0,
+     "x": "Las dos hermanas no se parecen nada.",
+     "why": "No… nada = not at all."
+    }
+   ],
+   [
+    "Which verb sets the scene?|tenía|conocí|Both of them",
+    {
+     "q": "When did she have short hair?",
+     "options": [
+      "When he met her",
+      "When she was a girl",
+      "She has it now"
+     ],
+     "answer": 0,
+     "x": "Cuando la conocí, tenía el pelo corto.",
+     "why": "Cuando la conocí = when I met her."
+    }
+   ],
+   [
+    "What is Laura saying about her neighbour?|She's very kind|She bakes bread|She goes to church",
+    {
+     "q": "What is Doña Marta like?",
+     "options": [
+      "Very kind",
+      "Very religious",
+      "Very old"
+     ],
+     "answer": 0,
+     "x": "Doña Marta es un pan de Dios.",
+     "why": "Un pan de Dios = a heart of gold."
+    }
+   ],
+   [
+    "Is this mostly about now, or about then?|Now, with a memory|All about the past|A plan for later",
+    {
+     "q": "Where does she live now?",
+     "options": [
+      "In Cali",
+      "By the sea",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Es alta y alegre. Una vez me llevó al mar. Ahora vive en Cali.",
+     "why": "Ahora vive en Cali = now she lives in Cali."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe someone you love: what they are like, who they look like, and something you remember about them.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(me parezco|te pareces|se parece|nos parecemos|se parecen)\\b|\\b(m[aá]s|menos|tan)\\b[^.?!]*\\b(que|como)\\b",
+       "label": "who they look like, or a comparison: se parece a…, más… que"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "something from the past: una vez me llevó…"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "at least three sentences"
+      }
+     ],
+     "model": "Mi hermana es alta y muy divertida. Se parece a mi papá. Una vez, cuando éramos niños, me enseñó a nadar."
+    }
+   ],
+   [
+    "You have described the person. What closes the description well?|repeating their name|comparing them to someone the listener knows|saying what their clothes cost",
+    {
+     "q": "\"I look like my mum\": which one?",
+     "options": [
+      "Me parezco como mi mamá.",
+      "Me parezco a mi mamá.",
+      "Parezco mi mamá."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "In \"cuando llegué hacía frío\", which verb sets the scene rather than moving the story?|llegué|hacía|neither: both are events",
+    {
+     "q": "\"When I arrived, it was cold\": Cuando llegué, ___ frío.",
+     "options": [
+      "hace",
+      "hacía",
+      "era"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-comparar": {
+  "id": "task-a2-comparar",
+  "title": "Practice: compare two options and choose",
+  "canDo": "compare two things and say which one you would choose and why",
+  "intro": "Compare two things, choose one and say why.",
+  "words": [
+   {
+    "x": "más… que",
+    "en": "more… than"
+   },
+   {
+    "x": "menos… que",
+    "en": "less… than"
+   },
+   {
+    "x": "tan… como",
+    "en": "as… as"
+   },
+   {
+    "x": "mejor / peor",
+    "en": "better / worse"
+   },
+   {
+    "x": "parecido a",
+    "en": "similar to"
+   },
+   {
+    "x": "la diferencia",
+    "en": "the difference"
+   },
+   {
+    "x": "en cambio",
+    "en": "on the other hand"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Pick two real things: two cities, two phones, two flats. Compare them on four points, then choose one and give your reason."
+   },
+   {
+    "t": "h",
+    "text": "Comparing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>más caro que</i>: more expensive than",
+     "<i>menos caro que</i>: less expensive than",
+     "<i>tan caro como</i>: as expensive as",
+     "<i>igual de caro que</i>: just as expensive as",
+     "<i>el más caro de todos</i>: the most expensive of all",
+     "<i>mejor que</i>: better than",
+     "<i>peor que</i>: worse than",
+     "<i>mayor, menor</i>: older, younger (people)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>El</i> or <i>la de…</i> is the one: <i>el del centro</i> (the one downtown), <i>el de las afueras</i> (the one on the outskirts)."
+   },
+   {
+    "t": "h",
+    "text": "Choosing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en cambio</i>: on the other hand",
+     "<i>Me quedo con el de Chapinero</i>: I'll take the one in Chapinero",
+     "<i>Me quedaría con el del centro</i>: I'd take the one downtown",
+     "<i>porque</i>: because"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "El apartamento del centro es más caro que el de las afueras, pero es mucho más pequeño. El de las afueras tiene dos habitaciones y una terraza; el del centro solo tiene una habitación. En cambio, el del centro está mejor comunicado: hay metro a dos minutos. El de las afueras es igual de luminoso, pero está peor comunicado: necesitas carro. Yo me quedaría con el del centro, aunque sea más caro, porque para mí el tiempo vale más que el espacio."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You compare two things on at least four points.",
+     "You use <i>más que</i>, <i>menos que</i>, and <i>tan… como</i> or <i>igual de… que</i>.",
+     "You use at least two of <i>mejor</i>, <i>peor</i>, <i>mayor</i>, <i>menor</i>.",
+     "You choose one, and say why with <i>porque</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es más caro que el otro, pero más pequeño.",
+      "en": "It is more expensive than the other, but smaller."
+     },
+     {
+      "x": "Es igual de luminoso que el otro.",
+      "en": "It is just as bright as the other one."
+     },
+     {
+      "x": "El del centro está mejor comunicado.",
+      "en": "The one in the centre has better transport links."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "more, less: más caro que, menos caro que",
+   "just as: tan caro como, igual de caro que",
+   "the most: el más caro de todos",
+   "better, worse: mejor, peor",
+   "I'll take: Me quedo con…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which apartment is cheaper?",
+      "options": [
+       "The one downtown",
+       "The one in Chapinero",
+       "They cost the same"
+      ],
+      "answer": 0,
+      "x": "El de Chapinero es más caro que el del centro.",
+      "why": "Más caro que = more expensive than."
+     },
+     {
+      "q": "Is the new phone faster?",
+      "options": [
+       "No, it's just as fast",
+       "Yes, it's much faster",
+       "No, it's slower"
+      ],
+      "answer": 0,
+      "x": "El celular nuevo es igual de rápido que el viejo.",
+      "why": "Igual de rápido que = just as fast as."
+     },
+     {
+      "q": "Which apartment has more light?",
+      "options": [
+       "The one on the outskirts",
+       "The one downtown",
+       "They have the same light"
+      ],
+      "answer": 0,
+      "x": "El de las afueras tiene más luz.",
+      "why": "El de las afueras = the one on the outskirts."
+     },
+     {
+      "q": "Why does Sam want the Chapinero apartment?",
+      "options": [
+       "It's close",
+       "It's cheap",
+       "It's big"
+      ],
+      "answer": 0,
+      "x": "Me quedo con el de Chapinero porque está cerca.",
+      "why": "Está cerca = it's close."
+     },
+     {
+      "q": "Are any of the others cheaper?",
+      "options": [
+       "No",
+       "Yes, one of them",
+       "Yes, all of them"
+      ],
+      "answer": 0,
+      "x": "Es el más barato de todos.",
+      "why": "El más barato de todos = the cheapest of all."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's more expensive than the other one, but it's better.",
+      "x": "Es más caro que el otro, pero es mejor."
+     },
+     {
+      "en": "The new one is just as fast as the old one.",
+      "x": "El nuevo es igual de rápido que el viejo.",
+      "alts": [
+       "El nuevo es tan rápido como el viejo."
+      ]
+     },
+     {
+      "en": "It's the cheapest of all.",
+      "x": "Es el más barato de todos."
+     },
+     {
+      "en": "I'll take the one in Chapinero because it's close.",
+      "x": "Me quedo con el de Chapinero porque está cerca."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "This neighbourhood is less noisy, but it's further away.",
+      "x": "Este barrio es menos ruidoso, pero queda más lejos.",
+      "alts": [
+       "Este barrio es menos ruidoso, pero [queda|está] más lejos."
+      ]
+     },
+     {
+      "en": "The one on the outskirts has more light.",
+      "x": "El de las afueras tiene más luz."
+     },
+     {
+      "en": "The Chapinero one is more expensive than the one downtown.",
+      "x": "El de Chapinero es más caro que el del centro."
+     },
+     {
+      "en": "The new job is more interesting than the old one, but it pays worse.",
+      "x": "El trabajo nuevo es más interesante que el viejo, pero paga peor.",
+      "alts": [
+       "El [trabajo nuevo|nuevo trabajo] es más interesante que el [viejo|anterior], pero paga peor."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Compare two real options you have: two places, two phones, two flats. Give at least two differences, then choose one and say why.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(m[aá]s|menos)\\b[^.?!]*\\bque\\b",
+        "label": "más… que or menos… que"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(mejor|peor|mayor|menor)\\b",
+        "label": "mejor, peor, mayor or menor"
+       },
+       {
+        "type": "containsWord",
+        "word": "porque",
+        "label": "your reason, with porque"
+       }
+      ],
+      "model": "El trabajo nuevo es más interesante que el viejo, pero paga peor. Me quedo con el nuevo porque aprendo más."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It's better than the other one\": Es ___ que el otro.",
+      "options": [
+       "mejor",
+       "más bueno",
+       "más mejor"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"It's just as bright as the other one\": Es ___ el otro.",
+      "options": [
+       "igual de luminoso que",
+       "más luminoso que",
+       "el más luminoso de"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Compara dos opciones y elige",
+  "_test": [
+   [
+    "Which apartment is cheaper?|The one downtown|The Chapinero one|They're the same",
+    {
+     "q": "Which apartment is cheaper?",
+     "options": [
+      "The one downtown",
+      "The one in Chapinero",
+      "They cost the same"
+     ],
+     "answer": 0,
+     "x": "El de Chapinero es más caro que el del centro.",
+     "why": "Más caro que = more expensive than."
+    }
+   ],
+   [
+    "Is the new phone faster?|No, just as fast|Yes, much faster|No, it's slower now",
+    {
+     "q": "Is the new phone faster?",
+     "options": [
+      "No, it's just as fast",
+      "Yes, it's much faster",
+      "No, it's slower"
+     ],
+     "answer": 0,
+     "x": "El celular nuevo es igual de rápido que el viejo.",
+     "why": "Igual de rápido que = just as fast as."
+    }
+   ],
+   [
+    "What does el de las afueras mean here?|The one on the outskirts|The edge of town|The light outside",
+    {
+     "q": "Which apartment has more light?",
+     "options": [
+      "The one on the outskirts",
+      "The one downtown",
+      "They have the same light"
+     ],
+     "answer": 0,
+     "x": "El de las afueras tiene más luz.",
+     "why": "El de las afueras = the one on the outskirts."
+    }
+   ],
+   [
+    "Has Sam decided?|Yes, Chapinero|No, not yet|Yes, the other one",
+    {
+     "q": "Why does Sam want the Chapinero apartment?",
+     "options": [
+      "It's close",
+      "It's cheap",
+      "It's big"
+     ],
+     "answer": 0,
+     "x": "Me quedo con el de Chapinero porque está cerca.",
+     "why": "Está cerca = it's close."
+    }
+   ],
+   [
+    "How cheap is it?|The cheapest of all|Cheaper than one|As cheap as the rest",
+    {
+     "q": "Are any of the others cheaper?",
+     "options": [
+      "No",
+      "Yes, one of them",
+      "Yes, all of them"
+     ],
+     "answer": 0,
+     "x": "Es el más barato de todos.",
+     "why": "El más barato de todos = the cheapest of all."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Compare two real options you have: two places, two phones, two flats. Give at least two differences, then choose one and say why.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(m[aá]s|menos)\\b[^.?!]*\\bque\\b",
+       "label": "más… que or menos… que"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(mejor|peor|mayor|menor)\\b",
+       "label": "mejor, peor, mayor or menor"
+      },
+      {
+       "type": "containsWord",
+       "word": "porque",
+       "label": "your reason, with porque"
+      }
+     ],
+     "model": "El trabajo nuevo es más interesante que el viejo, pero paga peor. Me quedo con el nuevo porque aprendo más."
+    }
+   ],
+   [
+    "Which is correct for \"better\"?|mejor|más bueno|más mejor",
+    {
+     "q": "\"It's better than the other one\": Es ___ que el otro.",
+     "options": [
+      "mejor",
+      "más bueno",
+      "más mejor"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which means \"just as bright as\"?|igual de luminoso que|más luminoso que|el más luminoso de",
+    {
+     "q": "\"It's just as bright as the other one\": Es ___ el otro.",
+     "options": [
+      "igual de luminoso que",
+      "más luminoso que",
+      "el más luminoso de"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Comparing",
+  "goal": "I can compare people and things and say which one I would choose.",
+  "canDo": [
+   "say more than, less than and as much as",
+   "say mine, yours and his",
+   "say what something is made of",
+   "exchange something in a shop",
+   "describe a person by comparing them with someone else"
+  ]
+ }
+}

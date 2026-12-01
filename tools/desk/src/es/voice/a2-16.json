@@ -1,0 +1,542 @@
+{
+ "gr-nucleo-verbal-tipos-a2": {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "title": "Helping verbs and ser, estar, parecer",
+  "canDo": "",
+  "intro": "Haber, estar and ir a can be helping verbs, as have, be and be going to are in English. After ser, estar and parecer comes a word that describes the subject.",
+  "words": [
+   {
+    "x": "Mi hermana trabaja en un banco.",
+    "en": "My sister works at a bank."
+   },
+   {
+    "x": "Vamos a viajar el mes que viene.",
+    "en": "We're going to travel next month."
+   },
+   {
+    "x": "Este plato parece delicioso.",
+    "en": "This dish looks delicious."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Helping verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>haber</i> + past participle (<i>-ado</i>, <i>-ido</i>): <i>he trabajado</i>, I have worked",
+     "<i>estar</i> + gerund (<i>-ando</i>, <i>-iendo</i>): <i>estoy trabajando</i>, I am working",
+     "<i>ir a</i> + infinitive: <i>voy a trabajar</i>, I am going to work"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ser, estar, parecer"
+   },
+   {
+    "t": "p",
+    "html": "The adjective after them matches the subject:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ana es simpática</i>: Ana is nice.",
+     "<i>Los niños están cansados</i>: The children are tired.",
+     "<i>Las casas parecen nuevas</i>: The houses look new."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo trabajado</i> is wrong. I have worked is <i>he trabajado</i>, with <i>haber</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mi hermana trabaja en un banco.",
+      "en": "My sister works at a bank."
+     },
+     {
+      "x": "Vamos a viajar el mes que viene.",
+      "en": "We're going to travel next month."
+     },
+     {
+      "x": "Este plato parece delicioso.",
+      "en": "This dish looks delicious."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "have worked: haber + -ado, -ido",
+   "am working: estar + -ando, -iendo",
+   "am going to work: ir a + infinitive",
+   "ser, estar, parecer + adjective that matches: Ana es simpática."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Ana is nice\": which one?",
+      "options": [
+       "Ana tiene simpática.",
+       "Ana es simpática.",
+       "Ana hace simpática."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I have worked\": which one?",
+      "options": [
+       "Tengo trabajado.",
+       "He trabajado.",
+       "Soy trabajado."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Tipos de verbo: predicativo, auxiliar, copulativo",
+  "_test": [
+   [
+    "An adjective describing Ana attaches with which verb?|Ana tiene simpática.|Ana es simpática.|Ana hace simpática.",
+    {
+     "q": "\"Ana is nice\": which one?",
+     "options": [
+      "Ana tiene simpática.",
+      "Ana es simpática.",
+      "Ana hace simpática."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "In \"he trabajado\", what is \"he\" doing?|carrying the meaning|helping the participle: an auxiliary|linking to an adjective",
+    {
+     "q": "\"I have worked\": which one?",
+     "options": [
+      "Tengo trabajado.",
+      "He trabajado.",
+      "Soy trabajado."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-oraciones-simples-a2": {
+  "id": "gr-oraciones-simples-a2",
+  "title": "Choices, exclamations, weather and time with hace",
+  "canDo": "",
+  "intro": "Here are four short patterns: a choice with o (or), an exclamation with qué, verbs with me, te, se, and hace for the weather and for how long.",
+  "words": [
+   {
+    "x": "¿Vienes en bus o en carro?",
+    "en": "Are you coming by bus or by car?"
+   },
+   {
+    "x": "¡Qué calor hace hoy!",
+    "en": "It's so hot today!"
+   },
+   {
+    "x": "Los niños se lavan las manos antes de comer.",
+    "en": "The children wash their hands before eating."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Or"
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Prefieres té o café?</i>: Do you prefer tea or coffee?"
+   },
+   {
+    "t": "h",
+    "text": "Exclamations with qué"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué difícil!</i>: How difficult!",
+     "<i>¡Qué calor hace hoy!</i>: It's so hot today!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Commands"
+   },
+   {
+    "t": "p",
+    "html": "The regular <i>tú</i> command is the same as the <i>él/ella</i> form of the present: <i>Habla con él</i> is Talk to him, or She talks to him. With <i>usted</i> it's <i>Hable con él</i>."
+   },
+   {
+    "t": "h",
+    "text": "Reflexive verbs"
+   },
+   {
+    "t": "p",
+    "html": "They have <i>me</i>, <i>te</i>, <i>se</i>, <i>nos</i> because you do it to yourself: <i>Me ducho por la mañana</i>, I shower in the morning."
+   },
+   {
+    "t": "h",
+    "text": "Hace"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Weather: <i>Hace frío</i>, It's cold.",
+     "How long: <i>Hace dos días que estoy aquí</i>, I've been here for two days.",
+     "Ago: <i>Llegué hace dos días</i>, I arrived two days ago."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hace</i> stays singular. Some people in Latin America say <i>hacen dos días</i>, but it isn't standard."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es frío</i> is wrong for the weather: <i>Hace frío</i>.",
+     "<i>He estado aquí para dos días</i> is wrong: <i>Hace dos días que estoy aquí</i>, with the present."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Vienes en bus o en carro?",
+      "en": "Are you coming by bus or by car?"
+     },
+     {
+      "x": "¡Qué calor hace hoy!",
+      "en": "It's so hot today!"
+     },
+     {
+      "x": "Los niños se lavan las manos antes de comer.",
+      "en": "The children wash their hands before eating."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "or: ¿Prefieres té o café?",
+   "how…!: ¡Qué difícil!",
+   "reflexive: Me ducho.",
+   "weather: Hace frío.",
+   "for two days: Hace dos días que + present"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It's so hot today!\": which one?",
+      "options": [
+       "¡Cómo calor es hoy!",
+       "¡Qué calor hace hoy!",
+       "¡Qué calor es hoy!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I've lived here for three years\": which one?",
+      "options": [
+       "Hacen tres años que vivo aquí.",
+       "Hace tres años que vivo aquí.",
+       "Hago tres años que vivo aquí."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Tipos de oraciones simples: disyuntivas, exclamativas, reflexivas, impersonales",
+  "_test": [
+   [
+    "For elapsed time, hacer stays in the singular whatever the number. Which one?|Hacen tres años que vivo aquí.|Hace tres años que vivo aquí.|Hago tres años que vivo aquí.",
+    {
+     "q": "\"I've lived here for three years\": which one?",
+     "options": [
+      "Hacen tres años que vivo aquí.",
+      "Hace tres años que vivo aquí.",
+      "Hago tres años que vivo aquí."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¿Prefieres té o café?\": what is this question doing?|exclaiming|offering a choice between two options|telling you to do something",
+    {
+     "q": "\"It's so hot today!\": which one?",
+     "options": [
+      "¡Cómo calor es hoy!",
+      "¡Qué calor hace hoy!",
+      "¡Qué calor es hoy!"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-tematizacion-a2": {
+  "id": "dc-tematizacion-a2",
+  "title": "Word order: what comes first and last",
+  "canDo": "",
+  "intro": "Spanish often puts what you're talking about first and the new information last. If a mí, a él and so on come first, you still need me, le: A mí me encanta, I love it.",
+  "words": [
+   {
+    "x": "A nosotros nos parece bien.",
+    "en": "It seems fine to us."
+   },
+   {
+    "x": "La llegada del avión se retrasó una hora.",
+    "en": "The plane's arrival was delayed an hour."
+   },
+   {
+    "x": "¿Dónde dejaste las llaves?",
+    "en": "Where did you leave the keys?"
+   },
+   {
+    "x": "¿De quién es este abrigo? Es de Marta.",
+    "en": "Whose coat is this? It's Marta's."
+   },
+   {
+    "x": "¿Para qué viaja Jaime a Barcelona?",
+    "en": "What is Jaime travelling to Barcelona for?"
+   },
+   {
+    "x": "¿Cuántos hay? Son quince.",
+    "en": "How many are there? Fifteen."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "A mí me"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>A mí me encanta bailar</i>: I love dancing.",
+     "<i>A nosotros nos parece bien</i>: It seems fine to us."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "An object that goes first also needs <i>lo</i>, <i>la</i>, <i>los</i> or <i>las</i>: <i>El libro lo tengo yo</i>, I've got the book."
+   },
+   {
+    "t": "h",
+    "text": "The answer goes last"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿De quién es este abrigo? Es de Marta</i>: Whose coat is this? It's Marta's.",
+     "<i>¿Qué es esto? Es mi libro</i>: What's this? It's my book.",
+     "<i>¿Cuántos hay? Son quince</i>: How many are there? Fifteen."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Questions"
+   },
+   {
+    "t": "p",
+    "html": "After a question word, the verb comes before the subject: <i>¿Cuándo llega María?</i>, When does María arrive?"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>A mí encanta bailar</i> is wrong: <i>A mí me encanta bailar</i>.",
+     "<i>¿Cuándo María llega?</i> is wrong: <i>¿Cuándo llega María?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "A nosotros nos parece bien.",
+      "en": "It seems fine to us."
+     },
+     {
+      "x": "La llegada del avión se retrasó una hora.",
+      "en": "The plane's arrival was delayed an hour."
+     },
+     {
+      "x": "¿Dónde dejaste las llaves?",
+      "en": "Where did you leave the keys?"
+     },
+     {
+      "x": "¿De quién es este abrigo? Es de Marta.",
+      "en": "Whose coat is this? It's Marta's."
+     },
+     {
+      "x": "¿Para qué viaja Jaime a Barcelona?",
+      "en": "What is Jaime travelling to Barcelona for?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "A mí first, and still me: A mí me encanta.",
+   "The answer goes last: Es de Marta.",
+   "question word + verb + subject: ¿Cuándo llega María?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I love dancing\": which one?",
+      "options": [
+       "A mí encanta bailar.",
+       "A mí me encanta bailar.",
+       "Mí me encanta bailar."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"It seems fine to us\": which one?",
+      "options": [
+       "A nosotros parece bien.",
+       "A nosotros nos parece bien.",
+       "Nosotros nos parece bien."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone points at your book and asks \"¿Qué es esto?\" What do you answer?",
+      "options": [
+       "Mi libro es esto.",
+       "Es mi libro.",
+       "Esto mi libro es."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"When does María arrive?\": which one?",
+      "options": [
+       "¿Cuándo María llega?",
+       "¿Cuándo llega María?",
+       "¿Cuándo hace María llega?"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "A nosotros ___ parece bien.",
+      "x": "nos"
+     },
+     {
+      "q": "¿Cuántos años tienes? ___ veinte.",
+      "x": "Son",
+      "alts": [
+       "son"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Tematización y rematización",
+  "_test": [
+   [
+    "Naming yourself up front does not replace the me. Which one is right?|A mí encanta bailar.|A mí me encanta bailar.|Mí me encanta bailar.",
+    {
+     "q": "\"I love dancing\": which one?",
+     "options": [
+      "A mí encanta bailar.",
+      "A mí me encanta bailar.",
+      "Mí me encanta bailar."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Answering \"¿De quién es esto?\" naturally:|Mi libro es esto.|Es mi libro.|Esto mi libro es.",
+    {
+     "q": "Someone points at your book and asks \"¿Qué es esto?\" What do you answer?",
+     "options": [
+      "Mi libro es esto.",
+      "Es mi libro.",
+      "Esto mi libro es."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "In a question, the subject follows the verb. Which one sounds natural?|¿Cuándo María llega?|¿Cuándo llega María?|¿María cuándo llega?",
+    {
+     "q": "\"When does María arrive?\": which one?",
+     "options": [
+      "¿Cuándo María llega?",
+      "¿Cuándo llega María?",
+      "¿Cuándo hace María llega?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Nobody has mentioned it before, yet it takes \"el\": \"el comienzo del curso\". Why?|It is a mistake|Both speakers already know which course it is|\"comienzo\" always takes el",
+    {
+     "q": "\"It seems fine to us\": which one?",
+     "options": [
+      "A nosotros parece bien.",
+      "A nosotros nos parece bien.",
+      "Nosotros nos parece bien."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Sentences and word order",
+  "goal": "I can use either or questions and exclamations, and start a sentence with the thing it is about.",
+  "canDo": [
+   "use linking verbs such as ser, estar and parecer",
+   "ask either or questions and use exclamations",
+   "start a sentence with the object, as in este libro ya lo leí"
+  ]
+ }
+}

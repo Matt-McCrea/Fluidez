@@ -15,7 +15,7 @@
    "id": "a1-12-l1",
    "title": "You are invited",
    "canDo": "Give a date, invite someone, congratulate and answer an invitation.",
-   "intro": "Here you give and read dates, invite people and answer an invitation. In speech a date is simply the number and the month (drie mei), and months are written with a small letter. You also learn to congratulate someone, and the family too, and a few fixed phrases for an invitation and its reply: ik kom graag, helaas kan ik niet.",
+   "intro": "How to say a date, invite someone, answer an invitation and wish someone a happy birthday.",
    "words": [
     {
      "x": "de verjaardag",
@@ -80,8 +80,14 @@
      "text": "Dates"
     },
     {
-     "t": "p",
-     "html": "Say a date with the plain number: <b>drie mei</b>, <b>op drie mei</b>. You will also read and hear an ordinal: <b>de derde mei</b>, or just <b>de derde</b>. Most ordinals add <b>-de</b> to the number (vierde, vijfde, zesde, twaalfde). Three are special: <b>eerste</b>, <b>derde</b>, <b>achtste</b>. From twintig on they add <b>-ste</b>. Months are written with a small letter."
+     "t": "list",
+     "items": [
+      "The normal way is number + month: <b>drie mei</b>, the third of May; <b>op drie mei</b>, on the third of May. Write <i>op 3 mei</i>.",
+      "You may also see <b>de derde mei</b>, or just <b>de derde</b>, the third.",
+      "Second, fourth, fifth and so on: <b>number + de</b> up to nineteen, <b>number + ste</b> from twenty.",
+      "Irregular: <b>eerste</b> (first), <b>derde</b> (third), <b>achtste</b> (eighth).",
+      "Months have small letters."
+     ]
     },
     {
      "t": "table",
@@ -181,11 +187,11 @@
     },
     {
      "t": "h",
-     "text": "Inviting, congratulating, answering"
+     "text": "Invitations and birthdays"
     },
     {
      "t": "p",
-     "html": "<b>Uitnodigen</b> splits: <b>ik nodig je uit</b>. For a birthday say <b>gefeliciteerd met je verjaardag</b>. Dutch people also congratulate the family: to a sister at her sister's birthday you say <b>gefeliciteerd met je zus</b>. <b>Van harte gefeliciteerd</b> is warmer."
+     "html": "<b>Uitnodigen</b> (to invite) splits: <b>ik nodig je uit</b>. On a birthday Dutch people congratulate the family too."
     },
     {
      "t": "table",
@@ -203,8 +209,12 @@
        "Happy birthday!"
       ],
       [
+       "Van harte gefeliciteerd!",
+       "Many congratulations!"
+      ],
+      [
        "Gefeliciteerd met je zus!",
-       "Congratulations on your sister! (said to her relative)"
+       "Congratulations on your sister's birthday!"
       ],
       [
        "Ik kom graag.",
@@ -220,18 +230,35 @@
      ]
     },
     {
-     "t": "p",
-     "html": "A friendly letter opens with <b>Beste Samir,</b> (or <b>Lieve</b> for someone close) and closes with <b>Groetjes</b> or, a little more formal, <b>Hartelijke groet</b>."
+     "t": "h",
+     "text": "Letters"
     },
     {
-     "t": "note",
-     "html": "The traps: <i>gelukkige verjaardag</i> is English dressed up, and <b>gefeliciteerd</b> is the word. Do not forget the relatives. Write <b>op 3 mei</b> and say <b>op drie mei</b>, never <i>op 3e van mei</i>. And <i>ik nodig uit je</i> has the part in the wrong place: <b>ik nodig je uit</b>."
+     "t": "list",
+     "items": [
+      "<b>Beste Samir,</b>: Dear Samir. To someone close: <b>Lieve Samir,</b>",
+      "<b>Groetjes</b>: best wishes. A little more formal: <b>Hartelijke groet</b>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "In the Netherlands, happy birthday isn't <i>gelukkige verjaardag</i>. Say <i>gefeliciteerd met je verjaardag</i>.",
+      "<i>Op 3e van mei</i> is wrong. Write <i>op 3 mei</i>, say <i>op drie mei</i>.",
+      "<i>Ik nodig uit je</i> is wrong. Say <i>Ik nodig je uit</i>."
+     ]
     }
    ],
    "rules": [
-    "Date: op drie mei (also: de derde mei); months with small letters",
-    "Ordinals: eerste, tweede, derde, vierde ... achtste ... twintigste",
-    "Gefeliciteerd met je verjaardag; ik nodig je uit; ik kom graag, helaas kan ik niet"
+    "on the third of May: op drie mei",
+    "first, second, third, eighth: eerste, tweede, derde, achtste",
+    "Happy birthday!: Gefeliciteerd met je verjaardag!",
+    "I invite you: Ik nodig je uit.",
+    "I'd love to come, unfortunately I can't come: Ik kom graag. Helaas kan ik niet komen."
    ],
    "sets": [
     {
@@ -240,7 +267,7 @@
      "help": "",
      "items": [
       {
-       "q": "The third of May:",
+       "q": "\"The third of May\": which one?",
        "options": [
         "de drieste mei",
         "de derde mei",
@@ -248,10 +275,10 @@
         "de drie mei"
        ],
        "answer": 1,
-       "why": "Derde is a special ordinal."
+       "why": "Third is derde."
       },
       {
-       "q": "The eighth:",
+       "q": "\"The eighth\": which one?",
        "options": [
         "de achtde",
         "de achtte",
@@ -259,10 +286,10 @@
         "de achtende"
        ],
        "answer": 2,
-       "why": "Achtste is special."
+       "why": "Eighth is achtste."
       },
       {
-       "q": "To someone on their birthday:",
+       "q": "It's a friend's birthday. What do you say?",
        "options": [
         "Gelukkige verjaardag!",
         "Gefeliciteerd je verjaardag!",
@@ -270,10 +297,10 @@
         "Gefeliciteerd met je verjaardag!"
        ],
        "answer": 3,
-       "why": "Gefeliciteerd met ..."
+       "why": "Gefeliciteerd met = congratulations on."
       },
       {
-       "q": "You say this to the sister of the birthday girl:",
+       "q": "It's Anna's birthday. What do you say to her sister?",
        "options": [
         "Gefeliciteerd met je zus!",
         "Gefeliciteerd met jouw!",
@@ -281,7 +308,7 @@
         "Tot ziens met je zus!"
        ],
        "answer": 0,
-       "why": "Congratulate the relatives too."
+       "why": "People congratulate the family too."
       },
       {
        "q": "Unfortunately I cannot come.",
@@ -295,7 +322,7 @@
        "why": "Verb second after helaas."
       },
       {
-       "q": "I invite you.",
+       "q": "\"I invite you\": which one?",
        "options": [
         "Ik uitnodig je.",
         "Ik nodig uit je.",
@@ -303,10 +330,10 @@
         "Ik je nodig uit."
        ],
        "answer": 2,
-       "why": "The split part goes last."
+       "why": "Uitnodigen splits, and uit goes last."
       },
       {
-       "q": "Which opens an informal letter?",
+       "q": "How do you start a letter to a friend?",
        "options": [
         "Beste Samir,",
         "Hallo Samir, tot ziens,",
@@ -314,10 +341,10 @@
         "Dank u wel Samir,"
        ],
        "answer": 0,
-       "why": "Beste opens, groetjes closes."
+       "why": "Beste = dear."
       },
       {
-       "q": "Which one closes a friendly letter?",
+       "q": "How do you end a letter to a friend?",
        "options": [
         "Beste",
         "Groetjes",
@@ -325,7 +352,7 @@
         "Gefeliciteerd"
        ],
        "answer": 1,
-       "why": "Groetjes closes a letter."
+       "why": "Groetjes = best wishes."
       }
      ]
     },
@@ -335,14 +362,14 @@
      "help": "",
      "items": [
       {
-       "en": "When is your birthday? (informal)",
+       "en": "When is your birthday? (to a friend)",
        "x": "Wanneer ben je jarig?",
        "alts": [
         "Wanneer ben jij jarig?",
         "Wanneer is je verjaardag?",
         "Wanneer is jouw verjaardag?"
        ],
-       "why": "Jarig sits at the end."
+       "why": "Jarig zijn = to have your birthday."
       },
       {
        "en": "My birthday is on the third of May.",
@@ -354,7 +381,7 @@
         "Mijn verjaardag is op drie mei.",
         "Mijn verjaardag is op de derde mei."
        ],
-       "why": "Op + date."
+       "why": "Op drie mei = on the third of May."
       },
       {
        "en": "I invite you to my party.",
@@ -374,15 +401,15 @@
         "Gefeliciteerd!",
         "Van harte gefeliciteerd!"
        ],
-       "why": "Gefeliciteerd is the word."
+       "why": "Gefeliciteerd = congratulations."
       },
       {
-       "en": "Congratulations on your sister.",
+       "en": "Congratulations on your sister's birthday.",
        "x": "Gefeliciteerd met je zus!",
        "alts": [
         "Gefeliciteerd met jouw zus!"
        ],
-       "why": "Congratulate the family."
+       "why": "Met je zus = on your sister."
       },
       {
        "en": "I would love to come.",
@@ -391,7 +418,7 @@
         "Ik kom heel graag.",
         "Ik wil graag komen."
        ],
-       "why": "Graag."
+       "why": "Graag = gladly."
       },
       {
        "en": "Unfortunately I cannot come.",
@@ -408,7 +435,7 @@
        "alts": [
         "Het feest is op de achtste juni."
        ],
-       "why": "Say the plain number: acht juni."
+       "why": "Op acht juni = on the eighth of June."
       }
      ]
     },
@@ -421,43 +448,43 @@
        "q": "Ik ben jarig op de ___ mei.",
        "x": "derde",
        "en": "My birthday is on the third of May.",
-       "why": "Derde is the ordinal for drie."
+       "why": "Third is derde."
       },
       {
        "q": "Ik nodig je ___.",
        "x": "uit",
        "en": "I invite you.",
-       "why": "The split part goes last."
+       "why": "Uitnodigen splits, and uit goes last."
       },
       {
        "q": "___ met je verjaardag!",
        "x": "Gefeliciteerd",
        "en": "Happy birthday!",
-       "why": "The word for congratulations."
+       "why": "Gefeliciteerd = congratulations."
       },
       {
        "q": "___ kan ik niet komen.",
        "x": "Helaas",
        "en": "Unfortunately I cannot come.",
-       "why": "Helaas is unfortunately."
+       "why": "Helaas = unfortunately."
       },
       {
        "q": "Mijn zus is jarig ___ acht augustus.",
        "x": "op",
        "en": "My sister's birthday is on the eighth of August.",
-       "why": "Op with a date."
+       "why": "Op + date."
       },
       {
        "q": "Ik kom ___.",
        "x": "graag",
        "en": "I would love to come.",
-       "why": "Graag."
+       "why": "Graag = gladly."
       },
       {
        "q": "Het ___ is zaterdag. (the party)",
        "x": "feest",
        "en": "The party is on Saturday.",
-       "why": "Het feest.",
+       "why": "Het feest = the party.",
        "alts": [
         "feestje"
        ]
@@ -505,9 +532,9 @@
   },
   {
    "id": "a1-12-l2",
-   "title": "Once upon a time: was, had, kon, wilde",
-   "canDo": "Say how things were and tell the line of a short story with a small set of past forms.",
-   "intro": "Here you meet the past tense, but only a small set: was and waren, had and hadden, ging, kwam, zei, zag, stond, kon, moest, wilde, wist and dacht. Dutch uses it to say how things were and to carry a story along. For news in a conversation it keeps the perfect. You also learn toen, the word that starts a line of a story.",
+   "title": "Simple past: was, had, kon, wilde",
+   "canDo": "Say how things were and tell a short story in the past.",
+   "intro": "The simple past of twelve common verbs, for how things were and for stories. In conversation, what you did is still in the perfect.",
    "words": [
     {
      "x": "toen",
@@ -569,79 +596,92 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A small set of past forms"
+     "text": "Past forms"
     },
     {
      "t": "p",
-     "html": "You know <b>was</b>, <b>waren</b>, <b>had</b> and <b>hadden</b>. Learn these as single words. They stand second in the main sentence, as the present does. For wij, jullie and zij the common ones add <b>-en</b>: <b>wij gingen</b>, <b>ze kwamen</b>, <b>wij konden</b>, <b>ze wilden</b>. Zei becomes <b>zeiden</b>."
+     "html": "The form is the same for <i>ik, jij, u, hij, zij</i>. For <i>wij, jullie, zij</i> (they) add <b>-en</b>: <b>gingen, kwamen, zagen, stonden, konden, moesten, wilden, wisten, dachten</b>. Irregular: <b>zei, zeiden</b>."
     },
     {
      "t": "table",
      "head": [
       "Infinitive",
       "Past",
-      "Example"
+      "Example",
+      "English"
      ],
      "rows": [
       [
        "zijn",
        "was, waren",
-       "Ik was klein."
+       "Ik was klein.",
+       "I was small."
       ],
       [
        "hebben",
        "had, hadden",
-       "Ze hadden een kast."
+       "Ze hadden een kast.",
+       "They had a cupboard."
       ],
       [
        "gaan",
        "ging",
-       "Hij ging weg."
+       "Hij ging weg.",
+       "He went away."
       ],
       [
        "komen",
        "kwam",
-       "Ze kwam om acht uur thuis."
+       "Ze kwam om acht uur thuis.",
+       "She came home at eight."
       ],
       [
        "zeggen",
        "zei",
-       "Ze zei niets."
+       "Ze zei niets.",
+       "She said nothing."
       ],
       [
        "zien",
        "zag",
-       "Ik zag de zee."
+       "Ik zag de zee.",
+       "I saw the sea."
       ],
       [
        "staan",
        "stond",
-       "Er stond een kast."
+       "Er stond een kast.",
+       "There was a cupboard."
       ],
       [
        "kunnen",
        "kon",
-       "Ik kon niet slapen."
+       "Ik kon niet slapen.",
+       "I couldn't sleep."
       ],
       [
        "moeten",
        "moest",
-       "Ze moest werken."
+       "Ze moest werken.",
+       "She had to work."
       ],
       [
        "willen",
        "wilde",
-       "Ik wilde blijven."
+       "Ik wilde blijven.",
+       "I wanted to stay."
       ],
       [
        "weten",
        "wist",
-       "Hij wist het niet."
+       "Hij wist het niet.",
+       "He didn't know."
       ],
       [
        "denken",
        "dacht",
-       "Ik dacht dat je ziek was."
+       "Ik dacht dat je ziek was.",
+       "I thought you were ill."
       ]
      ],
      "targetCols": [
@@ -651,19 +691,33 @@
     },
     {
      "t": "h",
-     "text": "When to use it"
+     "text": "Past or perfect"
+    },
+    {
+     "t": "list",
+     "items": [
+      "How things were, and stories: <b>past</b>. <i>Vroeger gingen we elke zomer naar zee</i>, In the past we went to the sea every summer.",
+      "What you did: <b>perfect</b>. <i>Ik heb gisteren gewerkt</i>, I worked yesterday."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Regular verbs"
     },
     {
      "t": "p",
-     "html": "Use the past to say how things were and to carry a story: <b>vroeger</b> <i>gingen we elke zomer naar zee</i>. For news in talk keep the perfect: <i>ik heb gisteren gewerkt</i>. Regular verbs add <b>-de</b> or <b>-te</b> in the past (<i>woonde</i>, <i>werkte</i>), with the same t or d rule as the participle, and <b>-den</b> or <b>-ten</b> for several people (<i>woonden</i>, <i>werkten</i>). Recognise them in stories."
+     "html": "<b>stem + te or de</b>, plural <b>-ten or -den</b>, with the same t or d as the participle: <i>werkte, werkten</i> (worked); <i>woonde, woonden</i> (lived)."
     },
     {
      "t": "h",
      "text": "Toen"
     },
     {
-     "t": "p",
-     "html": "<b>Toen</b> has two orders. <b>Toen ik klein was</b> means when I was small, and the verb goes last. <b>Toen ging ze weg</b> means then she went away, and the verb is second. Do not use <i>als</i> for one time in the past."
+     "t": "list",
+     "items": [
+      "<b>toen</b>, when, with the verb last: <i>toen ik klein was</i>, when I was small",
+      "<b>toen</b>, then, with the verb second: <i>Toen ging ze weg</i>, Then she went away."
+     ]
     },
     {
      "t": "ex",
@@ -691,14 +745,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "The traps: <i>als ik klein was</i> for one time in the past, and mixing up the two toens, <i>toen ik was klein</i>. In talk, <b>ik heb gedaan</b> is still the normal way to tell what you did yesterday. The past is for stories."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "For one time in the past, <i>als ik klein was</i> is wrong. Say <i>toen ik klein was</i>."
+     ]
     }
    ],
    "rules": [
-    "was, had, ging, kwam, zei, zag, stond, kon, moest, wilde, wist, dacht; plural adds -en",
-    "Past for how it was and the line of a story; perfect for news in talk",
-    "Toen ik klein was (verb last), toen ging ze weg (verb second)"
+    "was, had, ging, kwam, zei, zag, stond",
+    "could, had to, wanted, knew, thought: kon, moest, wilde, wist, dacht",
+    "we, you (plural), they: gingen, kwamen, konden, zeiden",
+    "when I was small: toen ik klein was",
+    "Then she went away: Toen ging ze weg."
    ],
    "sets": [
     {
@@ -718,7 +780,7 @@
        "why": "Ik takes was."
       },
       {
-       "q": "She saw the sea.",
+       "q": "\"She saw the sea\": which one?",
        "options": [
         "Ze zag de zee.",
         "Ze zeg de zee.",
@@ -726,10 +788,10 @@
         "Ze gezien de zee."
        ],
        "answer": 0,
-       "why": "Zag is the past of zien."
+       "why": "Zien, zag."
       },
       {
-       "q": "We went home. Wij ___ naar huis.",
+       "q": "\"We went home\": Wij ___ naar huis.",
        "options": [
         "gaan",
         "gegaan",
@@ -737,10 +799,10 @@
         "ging"
        ],
        "answer": 2,
-       "why": "Wij takes gingen."
+       "why": "Ik ging, wij gingen."
       },
       {
-       "q": "Ik ___ niet slapen. (could)",
+       "q": "\"I couldn't sleep\": Ik ___ niet slapen.",
        "options": [
         "kon",
         "kan",
@@ -748,10 +810,10 @@
         "konden"
        ],
        "answer": 0,
-       "why": "Ik kon."
+       "why": "Ik kon = I could."
       },
       {
-       "q": "Toen ___ ze weg. (then she went away)",
+       "q": "\"Then she went away\": Toen ___ ze weg.",
        "options": [
         "gaat",
         "gegaan",
@@ -759,10 +821,10 @@
         "gaan"
        ],
        "answer": 2,
-       "why": "Toen starts a main sentence with the verb second."
+       "why": "Gaan, ging."
       },
       {
-       "q": "When I was small, ...",
+       "q": "\"When I was small\": which one?",
        "options": [
         "Toen ik was klein, ...",
         "Toen was ik klein, ...",
@@ -770,10 +832,10 @@
         "Toen ik klein was, ..."
        ],
        "answer": 3,
-       "why": "Toen ik ... verb last."
+       "why": "After toen (when) the verb goes last."
       },
       {
-       "q": "Ik ___ dat het kastje blauw was. (thought)",
+       "q": "\"I thought the cupboard was blue\": Ik ___ dat het kastje blauw was.",
        "options": [
         "gedacht",
         "denken",
@@ -781,10 +843,10 @@
         "dacht"
        ],
        "answer": 3,
-       "why": "Dacht is the past of denken."
+       "why": "Denken, dacht."
       },
       {
-       "q": "Wij ___ niet komen. (could not)",
+       "q": "\"We couldn't come\": Wij ___ niet komen.",
        "options": [
         "kon",
         "kunt",
@@ -792,7 +854,7 @@
         "konden"
        ],
        "answer": 3,
-       "why": "Wij takes konden."
+       "why": "Ik kon, wij konden."
       }
      ]
     },
@@ -804,7 +866,7 @@
       {
        "en": "When I was small, I had a cat.",
        "x": "Toen ik klein was, had ik een kat.",
-       "why": "Verb last after toen ik."
+       "why": "After toen (when) the verb goes last."
       },
       {
        "en": "Then she went away.",
@@ -812,12 +874,12 @@
        "alts": [
         "Toen ging zij weg."
        ],
-       "why": "Verb second after toen."
+       "why": "After toen (then) the verb is second."
       },
       {
        "en": "I saw the sea.",
        "x": "Ik zag de zee.",
-       "why": "Zag."
+       "why": "Zien, zag."
       },
       {
        "en": "She said nothing.",
@@ -825,15 +887,15 @@
        "alts": [
         "Zij zei niets."
        ],
-       "why": "Zei."
+       "why": "Zeggen, zei."
       },
       {
-       "en": "We could not sleep.",
+       "en": "We couldn't sleep.",
        "x": "Wij konden niet slapen.",
        "alts": [
         "We konden niet slapen."
        ],
-       "why": "Konden for wij."
+       "why": "Ik kon, wij konden."
       },
       {
        "en": "He wanted to stay, but he had to go.",
@@ -842,7 +904,7 @@
         "Hij wilde blijven maar hij moest gaan.",
         "Hij wilde blijven, maar moest gaan."
        ],
-       "why": "Wilde and moest."
+       "why": "Willen, wilde; moeten, moest."
       },
       {
        "en": "I thought that you were ill.",
@@ -850,12 +912,12 @@
        "alts": [
         "Ik dacht dat jij ziek was."
        ],
-       "why": "Verb last after dat."
+       "why": "After dat the verb goes last."
       },
       {
        "en": "Suddenly Lida came in.",
        "x": "Plotseling kwam Lida binnen.",
-       "why": "Kwam binnen splits.",
+       "why": "Binnenkomen (to come in) splits.",
        "alts": [
         "Lida kwam plotseling binnen."
        ]
@@ -877,37 +939,37 @@
        "q": "Ze ___ de zee. (saw)",
        "x": "zag",
        "en": "She saw the sea.",
-       "why": "Zag."
+       "why": "Zien, zag."
       },
       {
        "q": "Wij ___ om acht uur thuis. (came)",
        "x": "kwamen",
        "en": "We came home at eight.",
-       "why": "Kwamen for wij."
+       "why": "Komen, kwam, kwamen."
       },
       {
        "q": "Ik ___ niet komen, want ik was ziek. (could)",
        "x": "kon",
        "en": "I could not come, because I was ill.",
-       "why": "Kon."
+       "why": "Kunnen, kon."
       },
       {
        "q": "Hij ___ het niet. (knew)",
        "x": "wist",
        "en": "He did not know it.",
-       "why": "Wist."
+       "why": "Weten, wist."
       },
       {
        "q": "Zij ___ niets. (said)",
        "x": "zei",
        "en": "She said nothing.",
-       "why": "Zei."
+       "why": "Zeggen, zei."
       },
       {
        "q": "___ woonden ze in een groot huis. (in the past)",
        "x": "Vroeger",
        "en": "In the past they lived in a big house.",
-       "why": "Vroeger."
+       "why": "Vroeger = in the past."
       }
      ]
     },
@@ -947,8 +1009,8 @@
   {
    "id": "a1-12-l3",
    "title": "The sister who, the list that",
-   "canDo": "Join a person or thing to a fact with die, dat and waar, and put a whole sentence together.",
-   "intro": "Here you join a person or a thing to a fact with die and dat: de zus die op Terschelling woont, het kastje dat Kees gemaakt heeft. Die goes with de words and plurals, dat with het words, and the verb goes last. You also meet waar for places and wat after alles and iets. At the end you build a whole sentence from everything in the course.",
+   "canDo": "Say who, that and where inside a sentence, with die, dat and waar.",
+   "intro": "Who and that are die for de-words and plurals, and dat for het-words: the sister who, the cupboard that. The verb goes last.",
    "words": [
     {
      "x": "die",
@@ -1014,7 +1076,7 @@
     },
     {
      "t": "p",
-     "html": "A relative clause adds a fact to a person or thing: the sister <i>who lives on Terschelling</i>. It starts with <b>die</b> for <b>de</b> words and all plurals, and with <b>dat</b> for <b>het</b> words, and the verb goes last, as after omdat. English can leave the word out (the cupboard I saw). Dutch cannot."
+     "html": "<b>de-word or plural + die + rest + verb</b>, <b>het-word + dat + rest + verb</b>:"
     },
     {
      "t": "table",
@@ -1072,15 +1134,15 @@
     },
     {
      "t": "p",
-     "html": "Put commas around the clause when it only adds an extra fact: <i>Willemien, die in de Appelstraat woont, is jarig</i>. Otherwise write just one comma, after the clause, to keep the two verbs apart: <i>De man die ik ken, heet Kees</i>. The trap is to keep the verb second inside: <i>de zus die woont op Terschelling</i>. Inside the clause the verb is last."
+     "html": "Put a comma at the end, between the two verbs: <i>De man die ik ken, heet Kees.</i> Use two commas when you only add an extra fact: <i>Willemien, die in de Appelstraat woont, is jarig</i>, It's the birthday of Willemien, who lives in the Appelstraat."
     },
     {
      "t": "h",
-     "text": "Where, everything, something"
+     "text": "Waar and wat"
     },
     {
      "t": "p",
-     "html": "For a place use <b>waar</b>. After <b>alles</b>, <b>iets</b> and <b>niets</b> use <b>wat</b>, not dat."
+     "html": "For a place use <b>waar</b>. After <b>alles</b> (everything), <b>iets</b> (something) and <b>niets</b> (nothing) use <b>wat</b>."
     },
     {
      "t": "table",
@@ -1112,11 +1174,11 @@
     },
     {
      "t": "h",
-     "text": "Building a whole sentence"
+     "text": "Longer sentences"
     },
     {
      "t": "p",
-     "html": "Add one piece at a time and check the verb at each step: second in the main clause, last in the die clause, split verbs apart in the main clause and whole in a clause."
+     "html": "The verb is second in the main sentence, and last after <i>die, dat, omdat</i> and so on:"
     },
     {
      "t": "ex",
@@ -1134,12 +1196,24 @@
        "en": "Because Clare sees the list that Willemien has brought, she calls Samir."
       }
      ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "English can leave out that, Dutch can't: the key I found is <i>de sleutel die ik gevonden heb</i>.",
+      "<i>De zus die woont op Terschelling</i> is wrong. Say <i>de zus die op Terschelling woont</i>."
+     ]
     }
    ],
    "rules": [
-    "die for de words and plurals, dat for het words; verb last in the clause",
-    "Place: waar; after alles, iets, niets: wat",
-    "Never leave the joining word out"
+    "the sister who: de zus die op Terschelling woont",
+    "the cupboard that: het kastje dat Kees gemaakt heeft",
+    "the house where: het huis waar zij wonen",
+    "everything that: alles wat ik zie"
    ],
    "sets": [
     {
@@ -1148,7 +1222,7 @@
      "help": "",
      "items": [
       {
-       "q": "the sister who lives on Terschelling",
+       "q": "\"The sister who lives on Terschelling\": which one?",
        "options": [
         "de zus dat op Terschelling woont",
         "de zus die op Terschelling woont",
@@ -1156,10 +1230,10 @@
         "de zus wie op Terschelling woont"
        ],
        "answer": 1,
-       "why": "Die for a de word, verb last."
+       "why": "De zus, so die, and the verb goes last."
       },
       {
-       "q": "the cupboard that Kees made",
+       "q": "\"The cupboard that Kees made\": which one?",
        "options": [
         "het kastje die Kees gemaakt heeft",
         "het kastje wat Kees gemaakt heeft",
@@ -1167,7 +1241,7 @@
         "het kastje dat gemaakt Kees heeft"
        ],
        "answer": 2,
-       "why": "Dat for a het word."
+       "why": "Het kastje, so dat."
       },
       {
        "q": "Het huis ___ zij wonen, is oud.",
@@ -1178,7 +1252,7 @@
         "wat"
        ],
        "answer": 2,
-       "why": "Waar for a place."
+       "why": "Waar = where."
       },
       {
        "q": "Alles ___ ik zie, is nieuw.",
@@ -1189,10 +1263,10 @@
         "wat"
        ],
        "answer": 3,
-       "why": "Wat after alles."
+       "why": "Alles wat = everything that."
       },
       {
-       "q": "Which one is right?",
+       "q": "\"The man I know is called Kees\": which one?",
        "options": [
         "De man die ik ken, heet Kees.",
         "De man dat ik ken, heet Kees.",
@@ -1200,7 +1274,7 @@
         "De man die ken ik, heet Kees."
        ],
        "answer": 0,
-       "why": "Die and the verb last."
+       "why": "De man, so die, and the verb goes last."
       },
       {
        "q": "De lijst ___ ik zoek, is oud.",
@@ -1211,7 +1285,7 @@
         "waar"
        ],
        "answer": 0,
-       "why": "Lijst is a de word."
+       "why": "De lijst, so die."
       },
       {
        "q": "Het cadeau ___ ik koop, is klein.",
@@ -1222,18 +1296,17 @@
         "wie"
        ],
        "answer": 1,
-       "why": "Cadeau is a het word."
+       "why": "Het cadeau, so dat."
       },
       {
-       "q": "In de zus die op Terschelling woont, the verb woont stands",
+       "q": "\"The guests who are at the party\": which one?",
        "options": [
-        "second in the clause",
-        "first in the clause",
-        "at the end of the clause",
-        "before die"
+        "de gasten die zijn op het feest",
+        "de gasten dat op het feest zijn",
+        "de gasten die op het feest zijn"
        ],
        "answer": 2,
-       "why": "The verb is last in a relative clause."
+       "why": "A plural, so die, and the verb goes last."
       }
      ]
     },
@@ -1245,7 +1318,7 @@
       {
        "en": "This is the sister who lives on Terschelling.",
        "x": "Dit is de zus die op Terschelling woont.",
-       "why": "Die, verb last."
+       "why": "De zus, so die, and the verb goes last."
       },
       {
        "en": "The cupboard that Kees made is blue.",
@@ -1253,7 +1326,7 @@
        "alts": [
         "Het kastje dat Kees heeft gemaakt, is blauw."
        ],
-       "why": "Dat for het kastje."
+       "why": "Het kastje, so dat."
       },
       {
        "en": "I know the man who lives there.",
@@ -1261,7 +1334,7 @@
        "alts": [
         "Ik ken de man die daar woont."
        ],
-       "why": "Die, verb last."
+       "why": "De man, so die, and the verb goes last."
       },
       {
        "en": "The house where they live is old.",
@@ -1271,7 +1344,7 @@
         "Het huis waarin zij wonen, is oud.",
         "Het huis waarin ze wonen, is oud."
        ],
-       "why": "Waar for a place."
+       "why": "Waar = where."
       },
       {
        "en": "I see everything that you see.",
@@ -1279,15 +1352,15 @@
        "alts": [
         "Ik zie alles wat je ziet."
        ],
-       "why": "Wat after alles."
+       "why": "Alles wat = everything that."
       },
       {
-       "en": "That is something that I do not know.",
+       "en": "That is something I don't know.",
        "x": "Dat is iets wat ik niet weet.",
        "alts": [
         "Dat is iets dat ik niet weet."
        ],
-       "why": "Wat after iets."
+       "why": "Iets wat = something that."
       },
       {
        "en": "Willemien, who is seventy-one, lives in the Appelstraat.",
@@ -1296,12 +1369,12 @@
         "Willemien, die 71 is, woont in de Appelstraat.",
         "Willemien, die eenenzeventig jaar is, woont in de Appelstraat."
        ],
-       "why": "A clause that adds a fact has commas."
+       "why": "An extra fact, so two commas."
       },
       {
        "en": "The list that Lida has is old.",
        "x": "De lijst die Lida heeft, is oud.",
-       "why": "Die for lijst."
+       "why": "De lijst, so die."
       }
      ]
     },
@@ -1314,31 +1387,31 @@
        "q": "De zus ___ op Terschelling woont, heet Lida.",
        "x": "die",
        "en": "The sister who lives on Terschelling is called Lida.",
-       "why": "Die for a de word."
+       "why": "De zus, so die."
       },
       {
        "q": "Het kastje ___ ik zoek, is blauw.",
        "x": "dat",
        "en": "The cupboard that I am looking for is blue.",
-       "why": "Dat for a het word."
+       "why": "Het kastje, so dat."
       },
       {
        "q": "Het huis ___ zij wonen, is groot.",
        "x": "waar",
        "en": "The house where they live is big.",
-       "why": "Waar for a place."
+       "why": "Waar = where."
       },
       {
        "q": "Alles ___ ik weet, staat in de brief.",
        "x": "wat",
        "en": "Everything that I know is in the letter.",
-       "why": "Wat after alles."
+       "why": "Alles wat = everything that."
       },
       {
        "q": "Ik heb ___ gezien. (nothing)",
        "x": "niets",
        "en": "I have seen nothing.",
-       "why": "Niets is nothing.",
+       "why": "Niets = nothing.",
        "alts": [
         "niks"
        ]
@@ -1347,13 +1420,13 @@
        "q": "Dit is iets ___ ik niet kan zeggen.",
        "x": "wat",
        "en": "This is something that I cannot say.",
-       "why": "Wat after iets."
+       "why": "Iets wat = something that."
       },
       {
        "q": "De kaas ___ ik koop, is lekker.",
        "x": "die",
        "en": "The cheese that I buy is good.",
-       "why": "Kaas is a de word."
+       "why": "De kaas, so die."
       }
      ]
     },
@@ -2202,17 +2275,16 @@
    ]
   },
   {
-   "kind": "type",
    "en": "Then she went away.",
    "x": "Toen ging ze weg.",
    "alts": [
     "Toen ging zij weg."
    ],
-   "why": "Verb second after toen.",
+   "why": "After toen (then) the verb is second.",
+   "kind": "type",
    "lesson": "a1-12-l2"
   },
   {
-   "kind": "type",
    "en": "My birthday is on the third of May.",
    "x": "Ik ben jarig op drie mei.",
    "alts": [
@@ -2222,17 +2294,18 @@
     "Mijn verjaardag is op drie mei.",
     "Mijn verjaardag is op de derde mei."
    ],
-   "why": "Op + date.",
+   "why": "Op drie mei = on the third of May.",
+   "kind": "type",
    "lesson": "a1-12-l1"
   },
   {
-   "kind": "type",
    "en": "I know the man who lives there.",
    "x": "Ik ken de man die er woont.",
    "alts": [
     "Ik ken de man die daar woont."
    ],
-   "why": "Die, verb last.",
+   "why": "De man, so die, and the verb goes last.",
+   "kind": "type",
    "lesson": "a1-12-l3"
   },
   {
@@ -2263,11 +2336,11 @@
    "lesson": "a1-12-l1"
   },
   {
-   "kind": "gap",
    "q": "Ze ___ de zee. (saw)",
    "x": "zag",
    "en": "She saw the sea.",
-   "why": "Zag.",
+   "why": "Zien, zag.",
+   "kind": "gap",
    "lesson": "a1-12-l2"
   },
   {
@@ -2279,9 +2352,13 @@
    "lesson": "a1-12-l1"
   },
   {
-   "kind": "order",
    "en": "The cupboard that Kees made is blue.",
    "x": "Het kastje dat Kees gemaakt heeft, is blauw.",
+   "alts": [
+    "Het kastje dat Kees heeft gemaakt, is blauw."
+   ],
+   "why": "Het kastje, so dat.",
+   "kind": "order",
    "lesson": "a1-12-l3"
   },
   {

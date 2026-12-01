@@ -1,0 +1,1100 @@
+{
+ "gr-nombres-propios-a1": {
+  "id": "gr-nombres-propios-a1",
+  "title": "Names and titles: with or without el",
+  "canDo": "",
+  "intro": "Names of people and most countries have no article. Titles like señor and señora take el or la when you talk about someone.",
+  "words": [
+   {
+    "x": "María es profesora.",
+    "en": "María is a teacher."
+   },
+   {
+    "x": "el señor Fernández",
+    "en": "Mr Fernández"
+   },
+   {
+    "x": "la señora García",
+    "en": "Mrs García"
+   },
+   {
+    "x": "El Salvador",
+    "en": "El Salvador (keeps its article)"
+   },
+   {
+    "x": "nacer",
+    "en": "to be born"
+   },
+   {
+    "x": "crecer",
+    "en": "to grow up"
+   },
+   {
+    "x": "llegar tarde",
+    "en": "to arrive late"
+   },
+   {
+    "x": "trabajar con",
+    "en": "to work with"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "People and countries"
+   },
+   {
+    "t": "p",
+    "html": "<i>María vive en España</i>: María lives in Spain. In some regions people say <i>la María</i>, but it isn't standard."
+   },
+   {
+    "t": "p",
+    "html": "<i>El Salvador</i> always keeps its article: <i>Vengo de El Salvador</i>, I come from El Salvador. With some countries it is optional: <i>(la) India</i>, <i>(el) Perú</i>."
+   },
+   {
+    "t": "h",
+    "text": "Titles"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Talking about someone, with an article: <i>El señor Fernández no está</i>, Mr Fernández isn't in. <i>La señora García vive aquí</i>, Mrs García lives here.",
+     "Talking to them, no article: <i>Buenos días, señor Fernández</i>, Good morning, Mr Fernández."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Señor Fernández no está</i> is wrong. When you talk about him, say <i>El señor Fernández no está</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Antonio trabaja con María en Madrid.",
+      "en": "Antonio works with María in Madrid."
+     },
+     {
+      "x": "Nací en El Salvador y crecí en México.",
+      "en": "I was born in El Salvador and grew up in Mexico."
+     },
+     {
+      "x": "La señora García todavía no ha llegado.",
+      "en": "Mrs García hasn't arrived yet."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "No article with names: María vive en España.",
+   "El Salvador keeps its article: Vengo de El Salvador.",
+   "About someone: El señor Fernández no está.",
+   "To someone: Buenos días, señor Fernández."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I come from El Salvador\": which one?",
+      "options": [
+       "Vengo de Salvador.",
+       "Vengo de El Salvador.",
+       "Vengo del Salvador."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Mr Fernández isn't in\": which one?",
+      "options": [
+       "Señor Fernández no está.",
+       "El señor Fernández no está.",
+       "Un señor Fernández no está."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Me ___ ver crecer este café.",
+      "x": "gustaría",
+      "en": "I'd like to see this café grow."
+     },
+     {
+      "q": "Siento llegar ___.\nTranquilo, no pasa nada.",
+      "x": "tarde",
+      "en": "Sorry I'm late.\nDon't worry, it's nothing."
+     },
+     {
+      "q": "Siento llegar ___, hay mucho trancón.",
+      "x": "tarde",
+      "en": "Sorry I'm late, there's a lot of traffic."
+     },
+     {
+      "q": "Siento llegar tarde, ___ las llaves.",
+      "x": "perdí",
+      "en": "Sorry I'm late, I lost my keys."
+     },
+     {
+      "q": "Siento llegar ___, estaba cansado.",
+      "x": "tarde",
+      "en": "Sorry I'm late, I was tired."
+     },
+     {
+      "q": "Mañana ___ con Tomás.",
+      "x": "voy a trabajar",
+      "en": "Tomorrow I'm going to work with Tomás."
+     },
+     {
+      "q": "Vale necesita un ___ para trabajar con el pan.",
+      "x": "sitio",
+      "en": "Vale needs a place to work with the bread."
+     },
+     {
+      "q": "No me gusta trabajar con un ___ tan corto.",
+      "x": "plazo",
+      "en": "I don't like working with such a short deadline."
+     }
+    ]
+   }
+  ],
+  "te": "Nombres propios: con o sin artículo",
+  "_test": [
+   [
+    "The country's name carries its own article. Which one is right?|Vengo de Salvador.|Vengo de El Salvador.|Vengo del Salvador.",
+    {
+     "q": "\"I come from El Salvador\": which one?",
+     "options": [
+      "Vengo de Salvador.",
+      "Vengo de El Salvador.",
+      "Vengo del Salvador."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A first name on its own takes no article. Which one is right?|La María vive aquí.|María vive aquí.|Una María vive aquí.",
+    {
+     "q": "\"Mr Fernández isn't in\": which one?",
+     "options": [
+      "Señor Fernández no está.",
+      "El señor Fernández no está.",
+      "Un señor Fernández no está."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-masculino-a2": {
+  "id": "gr-masculino-a2",
+  "title": "Masculine nouns: colours and words ending in ma",
+  "canDo": "",
+  "intro": "The names of colours are masculine: el rosa (pink), el azul (blue). So are many nouns ending in -ma, like el problema, and el día.",
+  "words": [
+   {
+    "x": "el color",
+    "en": "the colour"
+   },
+   {
+    "x": "el rosa",
+    "en": "pink (the colour)"
+   },
+   {
+    "x": "el naranja",
+    "en": "orange (the colour)"
+   },
+   {
+    "x": "el verde",
+    "en": "green (the colour)"
+   },
+   {
+    "x": "el azul",
+    "en": "blue (the colour)"
+   },
+   {
+    "x": "suave",
+    "en": "soft"
+   },
+   {
+    "x": "combinar",
+    "en": "to go together, to match"
+   },
+   {
+    "x": "el día",
+    "en": "the day"
+   },
+   {
+    "x": "el problema",
+    "en": "the problem"
+   },
+   {
+    "x": "favorito",
+    "en": "favourite"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Colours"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El rosa es un color muy suave</i>: Pink is a very soft colour.",
+     "<i>Prefiero el azul al verde</i>: I prefer blue to green."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "As an adjective, a colour follows its noun: <i>una camisa roja</i> (a red shirt), <i>una camisa azul</i> (a blue shirt)."
+   },
+   {
+    "t": "h",
+    "text": "Nouns in -ma"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el problema</i>: the problem",
+     "<i>el tema</i>: the topic",
+     "<i>el programa</i>: the programme",
+     "<i>el sistema</i>: the system"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>El día</i> (the day) is masculine too. Not every -ma noun is: <i>la cama</i> (the bed) and <i>la forma</i> (the shape) are feminine."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*La problema</i> is wrong. Say <i>el problema</i>.",
+     "<i>*Buenas días</i> is wrong. <i>Día</i> is masculine: <i>Buenos días</i>, Good morning.",
+     "<i>*Azul combina con verde</i> is wrong. The name of a colour takes <i>el</i>: <i>El azul combina con el verde</i>, Blue goes with green."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El naranja combina bien con el azul.",
+      "en": "Orange goes well with blue."
+     },
+     {
+      "x": "El problema no tiene una solución fácil.",
+      "en": "The problem doesn't have an easy solution."
+     },
+     {
+      "x": "Mi color favorito es el verde.",
+      "en": "My favourite colour is green."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "el + colour: el rosa, el azul, el naranja",
+   "el + -ma: el problema, el tema, el programa, el sistema",
+   "el día"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Pink is a soft colour\": which one?",
+      "options": [
+       "La rosa es un color suave.",
+       "El rosa es un color suave.",
+       "Los rosa es un color suave."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The problem\": which one?",
+      "options": [
+       "la problema",
+       "el problema",
+       "los problema"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El ___ del sillón es morado oscuro.",
+      "x": "color",
+      "en": "The armchair's colour is dark purple."
+     },
+     {
+      "q": "¿Cuál ___, el rojo o el verde?",
+      "x": "prefieres",
+      "en": "Which do you prefer, the red one or the green one? (to a friend)"
+     },
+     {
+      "q": "Me gusta el ___, ¿lo tiene en M?",
+      "x": "azul",
+      "en": "I like the blue one. Do you have it in M? (polite)"
+     },
+     {
+      "q": "El viento de la tarde es ___ y fresco.",
+      "x": "suave",
+      "en": "The evening wind is soft and cool."
+     },
+     {
+      "q": "Es ___ día uno del café de Tomás.",
+      "x": "el",
+      "en": "It's day one of Tomás's café."
+     },
+     {
+      "q": "___ a pasar el día con los amigos.",
+      "x": "Voy",
+      "en": "I'm going to spend the day with friends."
+     },
+     {
+      "q": "___, señor, el problema es el precio.",
+      "x": "Escuche",
+      "en": "Listen, sir, the problem is the price. (polite)"
+     },
+     {
+      "q": "___, mi juguete favorito era una pelota roja.",
+      "x": "Cuando era niño",
+      "en": "When I was a boy, my favorite toy was a red ball."
+     }
+    ]
+   }
+  ],
+  "te": "Más sustantivos masculinos: colores y casos aislados",
+  "_test": [
+   [
+    "Colours are masculine, whatever the word normally is. Which one?|la rosa es un color suave|el rosa es un color suave|los rosa es un color suave",
+    {
+     "q": "\"Pink is a soft colour\": which one?",
+     "options": [
+      "La rosa es un color suave.",
+      "El rosa es un color suave.",
+      "Los rosa es un color suave."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "It ends in -a but it is masculine. Which one?|la problema|el problema|los problema",
+    {
+     "q": "\"The problem\": which one?",
+     "options": [
+      "la problema",
+      "el problema",
+      "los problema"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-sustantivos-especiales-a2": {
+  "id": "gr-sustantivos-especiales-a2",
+  "title": "La Habana, Medicina, accidente: places, subjects, events",
+  "canDo": "",
+  "intro": "Some place names include el or la: La Habana (Havana). Events like un accidente or un concierto go with hubo (there was) and ser.",
+  "words": [
+   {
+    "x": "La Coruña / La Habana",
+    "en": "place names that keep their article"
+   },
+   {
+    "x": "la Universidad",
+    "en": "the university"
+   },
+   {
+    "x": "estudiar Medicina",
+    "en": "to study Medicine"
+   },
+   {
+    "x": "el accidente",
+    "en": "the accident"
+   },
+   {
+    "x": "el concierto",
+    "en": "the concert"
+   },
+   {
+    "x": "el martes por la tarde",
+    "en": "on Tuesday afternoon"
+   },
+   {
+    "x": "Hubo…",
+    "en": "There was…"
+   },
+   {
+    "x": "la sede",
+    "en": "the branch, the headquarters"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Places with an article"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La Habana</i>: Havana",
+     "<i>La Coruña</i>: a city in Spain",
+     "<i>El Escorial</i>: a town and palace near Madrid",
+     "<i>Vivo en La Habana</i>: I live in Havana."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Institutions, subjects and holidays"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Capitals for institutions: <i>Instituto Cervantes</i>, <i>Universidad Complutense</i>",
+     "A capital for a degree or course: <i>Estudio Medicina</i>, I study Medicine.",
+     "No capital for the subject in general: <i>Me gusta la física</i>, I like physics.",
+     "No article after <i>en</i>: <i>en Nochebuena</i> (on Christmas Eve), <i>en Nochevieja</i> (on New Year's Eve), <i>en Pascua</i> (at Easter)",
+     "An article with more detail: <i>la Nochevieja de 2020</i>, New Year's Eve 2020"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Events"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hubo un accidente ayer</i>: There was an accident yesterday.",
+     "<i>El concierto es el sábado</i>: The concert is on Saturday.",
+     "<i>El concierto tuvo lugar en el parque</i>: The concert took place in the park. (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Vivo en Habana</i> is wrong. Say <i>Vivo en La Habana</i>.",
+     "<i>*El concierto está en el parque</i> is wrong. For an event, use <i>ser</i>: <i>El concierto es en el parque</i>, The concert is in the park."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Nací en La Habana pero estudié en Madrid.",
+      "en": "I was born in Havana but studied in Madrid."
+     },
+     {
+      "x": "El Instituto Cervantes tiene sedes en muchos países.",
+      "en": "The Instituto Cervantes has branches in many countries."
+     },
+     {
+      "x": "Hubo un concierto muy bueno el viernes.",
+      "en": "There was a very good concert on Friday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The article stays: Vivo en La Habana.",
+   "Degree with a capital: Estudio Medicina.",
+   "there was: Hubo un accidente.",
+   "Events with ser: El concierto es el sábado."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I live in Havana\": which one?",
+      "options": [
+       "Vivo en Habana.",
+       "Vivo en La Habana.",
+       "Vivo en el Habana."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There was an accident yesterday\": ___ un accidente ayer.",
+      "options": [
+       "Estuvo",
+       "Hubo",
+       "Tuvo"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Llegamos a ___ universidad y leemos.",
+      "x": "la",
+      "en": "We get to the university and read."
+     },
+     {
+      "q": "Hay una ___ sobre el accidente.",
+      "x": "investigación",
+      "en": "There's an investigation into the accident."
+     },
+     {
+      "q": "Cuando lo ___ tú, el accidente suena menos grave.",
+      "x": "narras",
+      "en": "When you narrate it, the accident sounds less serious. (to a friend)"
+     },
+     {
+      "q": "¿Cuánto dura el ___?\nMás o menos dos horas.",
+      "x": "concierto",
+      "en": "How long is the concert?\nAbout two hours."
+     },
+     {
+      "q": "El ___ es hoy, pero todavía no tengo entrada.",
+      "x": "concierto",
+      "en": "The concert is today, but I still have no ticket."
+     },
+     {
+      "q": "Anoche hubo ___ gente en la escalera.",
+      "x": "demasiada",
+      "en": "Last night there were too many people on the staircase."
+     },
+     {
+      "q": "Después de la reunión hubo ___.",
+      "x": "paz",
+      "en": "After the meeting there was peace."
+     },
+     {
+      "q": "El cierre de la ___ ocasionó cientos de despidos.",
+      "x": "sede",
+      "en": "The closing of the office caused hundreds of layoffs."
+     }
+    ]
+   }
+  ],
+  "te": "Nombres propios con artículo fijo y nombres eventivos",
+  "_test": [
+   [
+    "The article is part of this city's name. Which one is right?|Vivo en Coruña.|Vivo en La Coruña.|Vivo en la Coruña, sin mayúscula.",
+    {
+     "q": "\"I live in Havana\": which one?",
+     "options": [
+      "Vivo en Habana.",
+      "Vivo en La Habana.",
+      "Vivo en el Habana."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which noun names something that HAPPENS rather than something that sits there?|mesa|accidente|ventana",
+    {
+     "q": "\"There was an accident yesterday\": ___ un accidente ayer.",
+     "options": [
+      "Estuvo",
+      "Hubo",
+      "Tuvo"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-nombres-propios-b1": {
+  "id": "gr-nombres-propios-b1",
+  "title": "Families, rivers, mountains and titles of works",
+  "canDo": "",
+  "intro": "A family is los + the surname, with no plural ending: los Machado, the Machados. Rivers and mountains take an article.",
+  "words": [
+   {
+    "x": "Los Machado eran una familia de escritores.",
+    "en": "The Machados were a family of writers."
+   },
+   {
+    "x": "Los Pirineos separan España de Francia.",
+    "en": "The Pyrenees separate Spain from France."
+   },
+   {
+    "x": "Leímos Don Quijote de la Mancha en clase.",
+    "en": "We read Don Quixote in class."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Families"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>los Fernández</i>: the Fernándezes",
+     "<i>los González</i>: the Gonzálezes",
+     "<i>los Borbones</i>: the Bourbons (royal families can have a plural ending)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Rivers, mountains and countries"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Always with an article: <i>el Ebro</i> (the river Ebro), <i>los Pirineos</i> (the Pyrenees), <i>el Teide</i> (Mount Teide)",
+     "With or without, more often without today: <i>(la) China</i>, <i>(el) Japón</i> (Japan), <i>(las) Canarias</i> (the Canary Islands)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Titles of books and paintings"
+   },
+   {
+    "t": "p",
+    "html": "The verb can agree with the title or with the work: <i>Las Meninas están en el Prado</i>, Las Meninas is in the Prado. <i>Las Meninas es un cuadro de Velázquez</i>, Las Meninas is a painting by Velázquez."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Los Garcías</i> is wrong for the family. Say <i>los García</i>, the Garcías."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los Machado eran una familia de escritores.",
+      "en": "The Machados were a family of writers."
+     },
+     {
+      "x": "Los Pirineos separan España de Francia.",
+      "en": "The Pyrenees separate Spain from France."
+     },
+     {
+      "x": "Leímos Don Quijote de la Mancha en clase.",
+      "en": "We read Don Quixote in class."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "los + surname: los Fernández",
+   "el, la, los + river or mountain: el Ebro, los Pirineos",
+   "With or without: (la) China, (el) Japón"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The García family\": which one?",
+      "options": [
+       "los Garcías",
+       "los García",
+       "las García"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The Ebro is a very long river\": which one?",
+      "options": [
+       "Ebro es un río muy largo.",
+       "La Ebro es un río muy largo.",
+       "El Ebro es un río muy largo."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Familias, accidentes geográficos y títulos de obras",
+  "_test": [
+   [
+    "¿Cuál es correcta para referirse a la familia García?|los Garcías|los García|las García",
+    {
+     "q": "\"The García family\": which one?",
+     "options": [
+      "los Garcías",
+      "los García",
+      "las García"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál lleva artículo SIEMPRE obligatorio?|el Teide|el Japón|la China",
+    {
+     "q": "\"The Ebro is a very long river\": which one?",
+     "options": [
+      "Ebro es un río muy largo.",
+      "La Ebro es un río muy largo.",
+      "El Ebro es un río muy largo."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-genero-especial-b1": {
+  "id": "gr-genero-especial-b1",
+  "title": "Nouns whose gender changes their meaning",
+  "canDo": "",
+  "intro": "Some nouns have one gender for men and women: la persona, la víctima. With others, the gender changes the meaning: el naranjo is the orange tree, la naranja the orange.",
+  "words": [
+   {
+    "x": "La persona que llamó no dejó su nombre.",
+    "en": "The person who called didn't leave their name."
+   },
+   {
+    "x": "En el jardín hay un naranjo enorme.",
+    "en": "There's a huge orange tree in the garden."
+   },
+   {
+    "x": "El testigo declaró ante el juez.",
+    "en": "The witness testified before the judge."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "One gender for everyone"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la persona</i>: the person",
+     "<i>la víctima</i>: the victim",
+     "<i>el delfín macho, el delfín hembra</i>: the male dolphin, the female dolphin"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tree and fruit"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el manzano, la manzana</i>: the apple tree, the apple",
+     "<i>el naranjo, la naranja</i>: the orange tree, the orange"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "el or la, same ending"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el guía, la guía</i>: the guide",
+     "<i>el colega, la colega</i>: the colleague",
+     "<i>el testigo, la testigo</i>: the witness"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*El víctima</i> is wrong, for a man too. Say <i>La víctima era un hombre</i>, The victim was a man.",
+     "The adjective agrees with the noun: <i>Juan es una persona simpática</i>, Juan is a nice person."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La persona que llamó no dejó su nombre.",
+      "en": "The person who called didn't leave their name."
+     },
+     {
+      "x": "En el jardín hay un naranjo enorme.",
+      "en": "There's a huge orange tree in the garden."
+     },
+     {
+      "x": "El testigo declaró ante el juez.",
+      "en": "The witness testified before the judge."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "For men and women: la persona, la víctima",
+   "Tree, fruit: el manzano, la manzana",
+   "Same ending: el testigo, la testigo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The victim was a man\": which one?",
+      "options": [
+       "El víctima era un hombre.",
+       "La víctima era un hombre.",
+       "El víctimo era un hombre."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "El naranjo: what is it?",
+      "options": [
+       "An orange",
+       "An orange tree",
+       "Orange juice"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Nombres epicenos y cambio de género con cambio de significado",
+  "_test": [
+   [
+    "¿Qué nombra \"el naranjo\"?|La fruta|El árbol|El color naranja",
+    {
+     "q": "El naranjo: what is it?",
+     "options": [
+      "An orange",
+      "An orange tree",
+      "Orange juice"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"La víctima era un hombre.\" ¿Por qué \"víctima\" es femenino?|Error del hablante|Es un nombre epiceno, género fijo|Porque el hombre parece mujer",
+    {
+     "q": "\"The victim was a man\": which one?",
+     "options": [
+      "El víctima era un hombre.",
+      "La víctima era un hombre.",
+      "El víctimo era un hombre."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-numero-sustantivos-b1": {
+  "id": "gr-numero-sustantivos-b1",
+  "title": "Nouns only singular or only plural",
+  "canDo": "",
+  "intro": "Some nouns are used only in the singular (la sed, thirst) and some only in the plural (las ganas, in tener ganas, to feel like).",
+  "words": [
+   {
+    "x": "Después de correr, tenía mucha sed.",
+    "en": "After running, I was very thirsty."
+   },
+   {
+    "x": "Se le notan las ojeras de no dormir.",
+    "en": "His under-eye circles from not sleeping are showing."
+   },
+   {
+    "x": "Los bueyes tiraban del carro.",
+    "en": "The oxen were pulling the cart."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Only singular"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la sed</i>: thirst",
+     "<i>la salud</i>: health",
+     "<i>el norte, el sur, el este, el oeste</i>: north, south, east, west"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Normally plural"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener ganas de</i>: to feel like. <i>Tengo ganas de un café</i>, I feel like a coffee.",
+     "<i>las ojeras</i>: dark circles under the eyes",
+     "<i>las facciones</i>: facial features"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Gana</i> is singular in <i>No me da la gana</i>, I don't feel like it (rude)."
+   },
+   {
+    "t": "h",
+    "text": "Plural of nouns in -y"
+   },
+   {
+    "t": "p",
+    "html": "Add <b>-es</b>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el rey, los reyes</i>: king, kings",
+     "<i>la ley, las leyes</i>: law, laws",
+     "<i>el buey, los bueyes</i>: ox, oxen"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Newer words taken from other languages add <i>-s</i> and change y to i: <i>el espray, los espráis</i> (spray, sprays)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Tengo gana de salir</i> is wrong. Say <i>Tengo ganas de salir</i>, I feel like going out.",
+     "<i>Sedes</i> is the plural of <i>sede</i> (headquarters). For thirst, say <i>sed</i>: <i>Tengo mucha sed</i>, I'm very thirsty."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Después de correr, tenía mucha sed.",
+      "en": "After running, I was very thirsty."
+     },
+     {
+      "x": "Se le notan las ojeras de no dormir.",
+      "en": "His under-eye circles from not sleeping are showing."
+     },
+     {
+      "x": "Los bueyes tiraban del carro.",
+      "en": "The oxen were pulling the cart."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Only singular: la sed, la salud, el norte",
+   "Normally plural: las ojeras, tener ganas",
+   "-y, -yes: rey, reyes; ley, leyes; buey, bueyes"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The laws\": which one?",
+      "options": [
+       "las leys",
+       "las leyes",
+       "los leyes"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I feel like going out\": Tengo ___ de salir.",
+      "options": [
+       "gana",
+       "ganas",
+       "una gana"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Singularia y pluralia tantum, y el plural en -y",
+  "_test": [
+   [
+    "¿Cuál NO tiene plural?|casa|salud|libro",
+    {
+     "q": "\"The laws\": which one?",
+     "options": [
+      "las leys",
+      "las leyes",
+      "los leyes"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál se usa normalmente solo en plural?|mesa|ganas (de hacer algo)|coche",
+    {
+     "q": "\"I feel like going out\": Tengo ___ de salir.",
+     "options": [
+      "gana",
+      "ganas",
+      "una gana"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "El or la?",
+  "goal": "I can tell whether a noun is masculine or feminine, and use el and la with names and places.",
+  "canDo": [
+   "tell the gender of many nouns from their ending",
+   "use common exceptions, such as el problema",
+   "use el and la with names, titles, rivers and places",
+   "use nouns that mean one thing with el and another with la",
+   "use nouns that are only singular or only plural"
+  ]
+ }
+}

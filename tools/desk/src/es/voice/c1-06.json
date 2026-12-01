@@ -1,0 +1,2749 @@
+{
+ "fn-pedir-informacion-c1": {
+  "id": "fn-pedir-informacion-c1",
+  "title": "Asking for information tactfully",
+  "canDo": "ask for information politely, with surprise or before a delicate subject",
+  "intro": "Ways to ask for information: indirect and polite, with surprise, and for a delicate subject.",
+  "words": [
+   {
+    "x": "¿Tienes idea de…?",
+    "en": "Do you have any idea…?"
+   },
+   {
+    "x": "¿Me permite preguntarle…?",
+    "en": "May I ask you…?"
+   },
+   {
+    "x": "¿Y eso?",
+    "en": "How come? / Why's that?"
+   },
+   {
+    "x": "¿A qué viene esa cara larga?",
+    "en": "What's with the long face?"
+   },
+   {
+    "x": "¿Qué es lo que…?",
+    "en": "What exactly is it that…?"
+   },
+   {
+    "x": "Te veo raro.",
+    "en": "You seem off."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Polite and exact questions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Tienes idea de si hay una oficina de correos por aquí?</i>: Do you have any idea if there's a post office around here? Also with <i>dónde</i>, <i>cómo</i>, <i>cuándo</i>.",
+     "<i>¿Me dice el precio del vestido de la vitrina?</i>: Could you tell me the price of the dress in the window? (<i>usted</i>)",
+     "<i>¿Qué es lo que quieres?</i>: What is it that you want? (more emphatic than <i>¿Qué quieres?</i>)",
+     "<i>¿Cuál de las que me mostró es la más barata?</i>: Which of the ones you showed me is the cheapest?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When, what for and why"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué día era cuando se fue?</i>: What day was it when he left?",
+     "<i>¿A qué fuiste?</i>: What did you go for?",
+     "<i>¿Escogiste el verde por algo?</i>: Did you choose the green one for a reason?",
+     "<i>¿A qué se debe tanta risa?</i>: What's all the laughter about?",
+     "<i>¿Debo cambiar los criterios o, por el contrario, seguir igual?</i>: Should I change the criteria or, on the contrary, carry on as before?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Showing surprise"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Y eso?</i>: How come?",
+     "<i>¿Cómo es eso?</i>: How is that?",
+     "<i>¿Cómo es que no viniste el sábado?</i>: How come you didn't come on Saturday?",
+     "<i>¿Cómo se explica que nadie avisara?</i>: How can it be that nobody warned us? <i>Que</i> is followed by the subjunctive; you can also say <i>¿Cómo se explica el hecho de que…?</i>",
+     "<i>¿A qué viene eso ahora?</i>: Why are you bringing that up now?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¿A qué se debe…?</i> is a neutral way to ask the reason. <i>¿A qué viene…?</i> often sounds annoyed, so don't use it with strangers."
+   },
+   {
+    "t": "h",
+    "text": "Before a delicate question or comment"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Puedo hacerte una pregunta un poco personal?</i>: Can I ask you a slightly personal question?",
+     "<i>¿Me permite preguntarle su edad?</i>: May I ask your age? (<i>usted</i>)",
+     "<i>¿Me permites darte un consejo?</i>: May I give you some advice? (<i>tú</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué es lo que realmente quieres conseguir con esto?",
+      "en": "What is it that you really want to achieve with this?"
+     },
+     {
+      "x": "¿Me dice a qué hora cierra la tienda?",
+      "en": "Could you tell me what time the shop closes?"
+     },
+     {
+      "x": "¿Cómo es que llegaste tan tarde anoche?",
+      "en": "How come you got home so late last night?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "¿Tienes idea de si / dónde / cómo…? = Do you have any idea if / where / how…?",
+   "¿Cómo es que…? = How come…?",
+   "¿A qué se debe…? = What's the reason for…?",
+   "¿Me permite…? = May I…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "Why he didn't come",
+       "How he got there that day",
+       "When he'll come"
+      ],
+      "answer": 0,
+      "x": "¿Cómo es que no viniste el sábado?",
+      "why": "¿Cómo es que…? = how come?"
+     },
+     {
+      "q": "Someone says this to you. How do you look?",
+      "options": [
+       "Calm and happy",
+       "Unhappy",
+       "Very elegant"
+      ],
+      "answer": 1,
+      "x": "¿A qué viene esa cara larga?",
+      "why": "Cara larga = long face."
+     },
+     {
+      "q": "Your flight is three hours late. What do you ask at the airline desk?",
+      "options": [
+       "¿A qué viene el retraso?",
+       "¿A qué se debe el retraso?",
+       "¿Y ese retraso tan largo?"
+      ],
+      "answer": 1,
+      "why": "¿A qué viene…? sounds annoyed. ¿A qué se debe…? is neutral."
+     },
+     {
+      "q": "What does he want to ask about?",
+      "options": [
+       "Something at work",
+       "The weather",
+       "Something personal"
+      ],
+      "answer": 2,
+      "x": "¿Puedo hacerte una pregunta un poco personal?",
+      "why": "¿Puedo hacerte una pregunta? = can I ask you a question?"
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "Nobody warned them",
+       "They were warned in time",
+       "Somebody will warn them"
+      ],
+      "answer": 0,
+      "x": "¿Cómo se explica que nadie avisara a tiempo?",
+      "why": "¿Cómo se explica que…? = how can it be that…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you have any idea whether the bank opens on Saturdays?",
+      "x": "¿Tienes idea de si el banco abre los sábados?",
+      "alts": [
+       "¿Tienes idea de si [el banco abre|abre el banco] los sábados?"
+      ]
+     },
+     {
+      "en": "How come you didn't come on Saturday?",
+      "x": "¿Cómo es que no viniste el sábado?"
+     },
+     {
+      "en": "What's the reason for the delay? (polite)",
+      "x": "¿A qué se debe el retraso?",
+      "alts": [
+       "¿A qué se debe [el retraso|la demora]?"
+      ]
+     },
+     {
+      "en": "Can I ask you a question? (to a friend)",
+      "x": "¿Puedo hacerte una pregunta?",
+      "alts": [
+       "¿[Puedo hacerte|Te puedo hacer] una pregunta?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Could you tell me, please, what time the notary's office closes on Friday afternoons? (to a stranger)",
+      "x": "¿Me dice, por favor, a qué hora cierra la notaría los viernes por la tarde?",
+      "alts": [
+       "¿Me [dice|podría decir], por favor, a qué hora cierra la notaría los viernes por la tarde?"
+      ]
+     },
+     {
+      "en": "How come nobody told me about the meeting if I'm on the list?",
+      "x": "¿Cómo es que nadie me avisó de la reunión si estoy en la lista?",
+      "alts": [
+       "¿Cómo es que nadie me [avisó de|dijo nada de] la reunión si estoy en la lista?"
+      ]
+     },
+     {
+      "en": "What's with that long face? Did something happen with your boss this morning?",
+      "x": "¿A qué viene esa cara larga? ¿Pasó algo con tu jefe esta mañana?",
+      "alts": [
+       "¿A qué viene esa cara larga? ¿(Te) pasó algo con tu [jefe|jefa] esta mañana?"
+      ]
+     },
+     {
+      "en": "How can it be explained that the company made so much money in so little time? (formal)",
+      "x": "¿Cómo se explica que la empresa ganara tanto dinero en tan poco tiempo?",
+      "alts": [
+       "¿Cómo se explica que la empresa [ganara|haya ganado] tanto dinero en tan poco tiempo?"
+      ]
+     },
+     {
+      "en": "Should I change the criteria or, on the contrary, carry on along the same lines?",
+      "x": "¿Debo cambiar los criterios o, por el contrario, seguir en la misma línea?",
+      "alts": [
+       "¿Debo [cambiar|modificar] los criterios o, por el contrario, seguir en la misma línea?"
+      ]
+     },
+     {
+      "en": "May I give you some advice? Don't sign anything until a lawyer has read it. (polite)",
+      "x": "¿Me permite darle un consejo? No firme nada hasta que lo lea un abogado.",
+      "alts": [
+       "¿Me permite [darle un consejo|un consejo]? No firme nada hasta que [lo lea un abogado|un abogado lo lea|lo haya leído un abogado]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Something strange is going on at your work or school. Write three questions: an indirect one, one that shows surprise, and a personal one, asking first if you can.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "tienes idea de",
+         "tiene idea de",
+         "sabes si",
+         "sabe si",
+         "me dice"
+        ],
+        "label": "indirect: ¿tienes idea de si…?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "cómo es que",
+         "a qué viene",
+         "cómo se explica"
+        ],
+        "label": "surprise: ¿cómo es que…?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "puedo hacerte",
+         "puedo hacerle",
+         "te puedo hacer",
+         "le puedo hacer",
+         "me permites",
+         "me permite"
+        ],
+        "label": "asking first: ¿puedo hacerte una pregunta?"
+       }
+      ],
+      "model": "¿Tienes idea de si el jefe viene hoy? ¿Cómo es que nadie sabe nada del proyecto nuevo? ¿Puedo hacerte una pregunta un poco personal? ¿Piensas renunciar?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend tells you she's leaving the party already and you're surprised. What do you say?",
+      "options": [
+       "¿Y eso?",
+       "¿Y tú?",
+       "¿Qué es lo que eso?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You want to give a friend some advice. What do you say first?",
+      "options": [
+       "¿Me permites dar te un consejo que doy?",
+       "¿Me permites darte un consejo?",
+       "¿Me permites que te doy un consejo?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Pedir información en C1: de \"¿qué es lo que...?\" a \"¿me permites...?\"",
+  "_test": [
+   [
+    "What does she want to know?|Why he didn't come|How he got there that day|When he'll come",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "Why he didn't come",
+      "How he got there that day",
+      "When he'll come"
+     ],
+     "answer": 0,
+     "x": "¿Cómo es que no viniste el sábado?",
+     "why": "¿Cómo es que…? = how come?"
+    }
+   ],
+   [
+    "How does this question sound?|Neutral and perfectly calm|Slightly reproachful|Very formal",
+    {
+     "q": "Someone says this to you. How do you look?",
+     "options": [
+      "Calm and happy",
+      "Unhappy",
+      "Very elegant"
+     ],
+     "answer": 1,
+     "x": "¿A qué viene esa cara larga?",
+     "why": "Cara larga = long face."
+    }
+   ],
+   [
+    "The flight is three hours late. Which is the calm, polite question?|¿A qué viene el retraso?|¿A qué se debe el retraso?|¿Y ese retraso tan largo?",
+    {
+     "q": "Your flight is three hours late. What do you ask at the airline desk?",
+     "options": [
+      "¿A qué viene el retraso?",
+      "¿A qué se debe el retraso?",
+      "¿Y ese retraso tan largo?"
+     ],
+     "answer": 1,
+     "why": "¿A qué viene…? sounds annoyed. ¿A qué se debe…? is neutral."
+    }
+   ],
+   [
+    "What is he doing before asking?|Refusing to answer|Ending the talk|Asking leave to ask",
+    {
+     "q": "What does he want to ask about?",
+     "options": [
+      "Something at work",
+      "The weather",
+      "Something personal"
+     ],
+     "answer": 2,
+     "x": "¿Puedo hacerte una pregunta un poco personal?",
+     "why": "¿Puedo hacerte una pregunta? = can I ask you a question?"
+    }
+   ],
+   [
+    "What does the speaker find hard to explain?|Why nobody warned them|How to warn people in time|Who will warn them",
+    {
+     "q": "What happened?",
+     "options": [
+      "Nobody warned them",
+      "They were warned in time",
+      "Somebody will warn them"
+     ],
+     "answer": 0,
+     "x": "¿Cómo se explica que nadie avisara a tiempo?",
+     "why": "¿Cómo se explica que…? = how can it be that…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Something strange is going on at your work or school. Write three questions: an indirect one, one that shows surprise, and a personal one, asking first if you can.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "tienes idea de",
+        "tiene idea de",
+        "sabes si",
+        "sabe si",
+        "me dice"
+       ],
+       "label": "indirect: ¿tienes idea de si…?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "cómo es que",
+        "a qué viene",
+        "cómo se explica"
+       ],
+       "label": "surprise: ¿cómo es que…?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "puedo hacerte",
+        "puedo hacerle",
+        "te puedo hacer",
+        "le puedo hacer",
+        "me permites",
+        "me permite"
+       ],
+       "label": "asking first: ¿puedo hacerte una pregunta?"
+      }
+     ],
+     "model": "¿Tienes idea de si el jefe viene hoy? ¿Cómo es que nadie sabe nada del proyecto nuevo? ¿Puedo hacerte una pregunta un poco personal? ¿Piensas renunciar?"
+    }
+   ],
+   [
+    "\"¿A qué viene eso ahora?\" ¿Qué matiz añade el contexto/tono aquí?|Pregunta neutra por la causa|Extrañeza o reproche|Felicitación",
+    {
+     "q": "A friend tells you she's leaving the party already and you're surprised. What do you say?",
+     "options": [
+      "¿Y eso?",
+      "¿Y tú?",
+      "¿Qué es lo que eso?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"¿Me permites darte un consejo?\" ¿Qué función cumple realmente?|Pedir permiso literal|Suavizar la crítica o el consejo que sigue|Pedir disculpas",
+    {
+     "q": "You want to give a friend some advice. What do you say first?",
+     "options": [
+      "¿Me permites dar te un consejo que doy?",
+      "¿Me permites darte un consejo?",
+      "¿Me permites que te doy un consejo?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-carta-reclamacion-c1": {
+  "id": "gn-carta-reclamacion-c1",
+  "title": "Writing a letter of complaint",
+  "canDo": "write a letter of complaint",
+  "intro": "In a complaint, say what you bought and when, what is wrong, and what you want: a refund, a replacement or a repair, with a deadline.",
+  "words": [
+   {
+    "x": "En relación con…",
+    "en": "Regarding…"
+   },
+   {
+    "x": "el pedido",
+    "en": "the order"
+   },
+   {
+    "x": "el desperfecto",
+    "en": "the damage, the defect"
+   },
+   {
+    "x": "el embalaje",
+    "en": "the packaging"
+   },
+   {
+    "x": "Solicito la sustitución de…",
+    "en": "I request the replacement of…"
+   },
+   {
+    "x": "en un plazo máximo de",
+    "en": "within a maximum of"
+   },
+   {
+    "x": "la unidad",
+    "en": "one unit of something, an item"
+   },
+   {
+    "x": "la reposición",
+    "en": "the replacement"
+   },
+   {
+    "x": "en su defecto",
+    "en": "failing that"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The order or service"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Asunto: Reclamación por pedido n.º 48213</i>: Subject: Complaint about order no. 48213",
+     "<i>En relación con el pedido n.º 48213, recibido el pasado 3 de marzo, me permito exponer lo siguiente.</i>: Regarding order no. 48213, received on 3 March, I am writing to set out the following."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The problem"
+   },
+   {
+    "t": "p",
+    "html": "Give facts the company can check:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Dos unidades llegaron con desperfectos.</i>: Two items arrived damaged.",
+     "<i>Resultó inservible.</i>: It turned out to be unusable.",
+     "<i>Si bien la entrega fue puntual, el embalaje era insuficiente.</i>: Although the delivery was on time, the packaging was inadequate.",
+     "<i>como consta en el extracto adjunto</i>: as the attached statement shows"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What you want"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Solicito la sustitución</i> or <i>la reposición de la unidad dañada.</i>: I request the replacement of the damaged item.",
+     "<i>en un plazo máximo de diez días</i>: within a maximum of ten days",
+     "<i>o, en su defecto, el reembolso correspondiente</i>: or, failing that, the corresponding refund",
+     "<i>Solicito la devolución del cobro duplicado.</i>: I request a refund of the double charge.",
+     "<i>Quedo atento</i>, <i>atenta a su respuesta</i> or <i>Quedo a la espera de su respuesta.</i>: I look forward to your reply."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Carta de reclamación (fragmento)",
+    "html": "Asunto: Reclamación por pedido n.º 48213<br><br>Estimados señores:<br><br>En relación con el pedido n.º 48213, recibido el pasado 3 de marzo, me pongo en contacto con ustedes para exponer lo siguiente.<br><br>De las cinco unidades solicitadas, dos llegaron con desperfectos visibles en el embalaje, y una de ellas resultó inservible al abrirla.<br><br>Por todo ello, solicito la sustitución de la unidad dañada en un plazo máximo de diez días, o en su defecto, el reembolso correspondiente.<br><br>Quedo a la espera de su respuesta.<br><br>Atentamente, Javier Roldán"
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "En relación con el pedido n.º 48213, recibido el pasado 3 de marzo.",
+      "en": "Regarding order no. 48213, received on March 3rd."
+     },
+     {
+      "x": "Dos unidades llegaron con desperfectos visibles en el embalaje.",
+      "en": "Two units arrived with visible damage to the packaging."
+     },
+     {
+      "x": "Solicito la sustitución de la unidad dañada en un plazo máximo de diez días.",
+      "en": "I request the replacement of the damaged unit within a maximum of ten days."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "En relación con el pedido… = Regarding the order…",
+   "Solicito la sustitución de… = I request the replacement of…",
+   "en un plazo máximo de diez días = within a maximum of ten days",
+   "en su defecto = failing that"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many chairs arrived in good condition?",
+      "options": [
+       "Two",
+       "Three",
+       "Five"
+      ],
+      "answer": 1,
+      "x": "Dos de las cinco sillas llegaron con el espaldar roto.",
+      "why": "Dos de las cinco = two of the five. Espaldar roto = broken back."
+     },
+     {
+      "q": "What does the writer want if there is no replacement?",
+      "options": [
+       "A refund",
+       "A repair",
+       "A second order for free"
+      ],
+      "answer": 0,
+      "x": "Solicito la reposición o, en su defecto, el reembolso.",
+      "why": "En su defecto = failing that. Reembolso = refund."
+     },
+     {
+      "q": "What happened on 3 March?",
+      "options": [
+       "They placed the order",
+       "They sent the complaint",
+       "The order arrived"
+      ],
+      "answer": 2,
+      "x": "En relación con el pedido número 48213, recibido el pasado 3 de marzo.",
+      "why": "Recibido el pasado 3 de marzo = received on 3 March."
+     },
+     {
+      "q": "What was wrong?",
+      "options": [
+       "The packaging",
+       "The delivery time",
+       "The price of the delivery"
+      ],
+      "answer": 0,
+      "x": "Si bien la entrega fue puntual, el embalaje era insuficiente.",
+      "why": "Si bien = although. Puntual = on time."
+     },
+     {
+      "q": "You're ending a letter of complaint. Which line do you write?",
+      "options": [
+       "Chao, nos estamos hablando.",
+       "Quedo atento a su respuesta.",
+       "Ya sabes dónde estoy si me necesitas."
+      ],
+      "answer": 1,
+      "why": "Quedo atento a su respuesta = I look forward to your reply."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Regarding order number 48213, I am writing to set out the following.",
+      "x": "En relación con el pedido número 48213, me permito exponer lo siguiente.",
+      "alts": [
+       "[En relación con el|Con relación al|Con respecto al] pedido número 48213, me permito exponer lo siguiente."
+      ]
+     },
+     {
+      "en": "I request the replacement of the damaged unit.",
+      "x": "Solicito la reposición de la unidad dañada.",
+      "alts": [
+       "Solicito [la reposición|el cambio|la sustitución] de la unidad dañada."
+      ]
+     },
+     {
+      "en": "Or, failing that, the corresponding refund.",
+      "x": "O, en su defecto, el reembolso correspondiente."
+     },
+     {
+      "en": "I look forward to your reply. (formal)",
+      "x": "Quedo atento a su respuesta.",
+      "alts": [
+       "Quedo [atento a|atenta a|a la espera de] su respuesta."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Of the five chairs ordered, two arrived with broken backs and one of them is unusable.",
+      "x": "De las cinco sillas solicitadas, dos llegaron con el espaldar roto y una de ellas es inservible.",
+      "alts": [
+       "De las cinco sillas [solicitadas|pedidas], dos llegaron con el espaldar roto y una de ellas [es|resultó] inservible."
+      ]
+     },
+     {
+      "en": "Although the delivery was on time, the packaging was clearly insufficient for this kind of product.",
+      "x": "Si bien la entrega fue puntual, el embalaje era claramente insuficiente para este tipo de producto.",
+      "alts": [
+       "Si bien la entrega fue puntual, el embalaje [era|fue] claramente insuficiente para este tipo de producto."
+      ]
+     },
+     {
+      "en": "For the above reasons, I request the replacement of both chairs within ten working days. Failing that, I request a full refund.",
+      "x": "Por lo anterior, solicito la reposición de las dos sillas en un plazo de diez días hábiles. En su defecto, solicito el reembolso total.",
+      "alts": [
+       "[Por lo anterior|Por todo lo anterior], solicito [la reposición|el cambio] de las dos sillas en un plazo de diez días hábiles. En su defecto, solicito el reembolso total."
+      ]
+     },
+     {
+      "en": "Attached to this letter are photographs of the damage and a copy of the invoice.",
+      "x": "Adjunto a esta carta fotografías de los daños y una copia de la factura.",
+      "alts": [
+       "[Adjunto|Anexo] a esta carta (las) fotografías de los daños y una copia de la factura."
+      ]
+     },
+     {
+      "en": "I called customer service three times last week, and nobody gave me a case number.",
+      "x": "Llamé tres veces a servicio al cliente la semana pasada y nadie me dio un número de radicado.",
+      "alts": [
+       "Llamé tres veces [a servicio al cliente|al servicio al cliente] la semana pasada(,) y nadie me dio un número de [radicado|referencia|caso]."
+      ]
+     },
+     {
+      "en": "Thank you in advance for your attention; I look forward to your prompt reply. Kind regards, Javier Roldán.",
+      "x": "Agradezco de antemano su atención y quedo atento a su pronta respuesta. Cordialmente, Javier Roldán.",
+      "alts": [
+       "Agradezco de antemano su atención y quedo [atento a|a la espera de] su pronta respuesta. Cordialmente, Javier Roldán."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the main part of a complaint about something you bought or paid for: what it was, what went wrong, and what you want, with a deadline.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "en relación con",
+         "con relación a",
+         "con respecto a"
+        ],
+        "label": "what it is about: en relación con…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "solicito",
+         "solicitamos"
+        ],
+        "label": "what you want: solicito…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "plazo",
+         "días hábiles",
+         "antes del"
+        ],
+        "label": "a deadline: en un plazo de…"
+       }
+      ],
+      "model": "En relación con la factura del mes de mayo, me permito exponer lo siguiente. Se me cobró dos veces el servicio de internet, como consta en el extracto adjunto. Por lo anterior, solicito la devolución del cobro duplicado en un plazo máximo de cinco días hábiles."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want a new one, or your money back if that isn't possible. What do you write?",
+      "options": [
+       "Solicito la reposición y, por su defecto, también el reembolso completo.",
+       "Solicito la reposición o, en su defecto, el reembolso.",
+       "Solicito el defecto o la reposición."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Solicito la sustitución ___ un plazo máximo de diez días.",
+      "options": [
+       "en",
+       "a",
+       "por"
+      ],
+      "answer": 0,
+      "why": "en un plazo de = within"
+     }
+    ]
+   }
+  ],
+  "te": "La carta de reclamación: motivo, argumento, solución",
+  "_test": [
+   [
+    "What makes this line strong in a complaint?|It's very polite|It can be checked|It's full of emotion",
+    {
+     "q": "How many chairs arrived in good condition?",
+     "options": [
+      "Two",
+      "Three",
+      "Five"
+     ],
+     "answer": 1,
+     "x": "Dos de las cinco sillas llegaron con el espaldar roto.",
+     "why": "Dos de las cinco = two of the five. Espaldar roto = broken back."
+    }
+   ],
+   [
+    "What does en su defecto bring in?|A fallback option|A second complaint|A legal threat",
+    {
+     "q": "What does the writer want if there is no replacement?",
+     "options": [
+      "A refund",
+      "A repair",
+      "A second order for free"
+     ],
+     "answer": 0,
+     "x": "Solicito la reposición o, en su defecto, el reembolso.",
+     "why": "En su defecto = failing that. Reembolso = refund."
+    }
+   ],
+   [
+    "Where does this line go?|In the closing lines|In the final request|At the very start",
+    {
+     "q": "What happened on 3 March?",
+     "options": [
+      "They placed the order",
+      "They sent the complaint",
+      "The order arrived"
+     ],
+     "answer": 2,
+     "x": "En relación con el pedido número 48213, recibido el pasado 3 de marzo.",
+     "why": "Recibido el pasado 3 de marzo = received on 3 March."
+    }
+   ],
+   [
+    "What does the writer grant?|It arrived on time|The packaging was fine|The chairs were good ones",
+    {
+     "q": "What was wrong?",
+     "options": [
+      "The packaging",
+      "The delivery time",
+      "The price of the delivery"
+     ],
+     "answer": 0,
+     "x": "Si bien la entrega fue puntual, el embalaje era insuficiente.",
+     "why": "Si bien = although. Puntual = on time."
+    }
+   ],
+   [
+    "How does this close sound?|Angry and curt|Correct and firm|Far too chatty and familiar",
+    {
+     "q": "You're ending a letter of complaint. Which line do you write?",
+     "options": [
+      "Chao, nos estamos hablando.",
+      "Quedo atento a su respuesta.",
+      "Ya sabes dónde estoy si me necesitas."
+     ],
+     "answer": 1,
+     "why": "Quedo atento a su respuesta = I look forward to your reply."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the main part of a complaint about something you bought or paid for: what it was, what went wrong, and what you want, with a deadline.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "en relación con",
+        "con relación a",
+        "con respecto a"
+       ],
+       "label": "what it is about: en relación con…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "solicito",
+        "solicitamos"
+       ],
+       "label": "what you want: solicito…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "plazo",
+        "días hábiles",
+        "antes del"
+       ],
+       "label": "a deadline: en un plazo de…"
+      }
+     ],
+     "model": "En relación con la factura del mes de mayo, me permito exponer lo siguiente. Se me cobró dos veces el servicio de internet, como consta en el extracto adjunto. Por lo anterior, solicito la devolución del cobro duplicado en un plazo máximo de cinco días hábiles."
+    }
+   ],
+   [
+    "¿Qué debe incluir el final de una carta de reclamación bien construida?|Solo una lista más larga de quejas|Una propuesta de solución concreta|Ninguna petición explícita",
+    {
+     "q": "You want a new one, or your money back if that isn't possible. What do you write?",
+     "options": [
+      "Solicito la reposición y, por su defecto, también el reembolso completo.",
+      "Solicito la reposición o, en su defecto, el reembolso.",
+      "Solicito el defecto o la reposición."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Por qué conviene mencionar el número de pedido al principio?|Para alargar la carta|Para que la otra parte localice el caso de inmediato|No es necesario mencionarlo",
+    {
+     "q": "Solicito la sustitución ___ un plazo máximo de diez días.",
+     "options": [
+      "en",
+      "a",
+      "por"
+     ],
+     "answer": 0,
+     "why": "en un plazo de = within"
+    }
+   ]
+  ]
+ },
+ "gn-composicion-escrita-c1": {
+  "id": "gn-composicion-escrita-c1",
+  "title": "Writing a composition",
+  "canDo": "write a long, well organised composition",
+  "intro": "A composition has a title that gives the topic, an introduction (context, aim and plan), the main part, and a conclusion that sums up without adding new ideas.",
+  "words": [
+   {
+    "x": "Este escrito se propone…",
+    "en": "This piece sets out to…"
+   },
+   {
+    "x": "En primer lugar se expondrán…",
+    "en": "First, … will be presented"
+   },
+   {
+    "x": "tanto… como…",
+    "en": "both… and…"
+   },
+   {
+    "x": "En conclusión",
+    "en": "In conclusion"
+   },
+   {
+    "x": "ni… ni…",
+    "en": "neither… nor…"
+   },
+   {
+    "x": "en sí mismo",
+    "en": "in itself"
+   },
+   {
+    "x": "la hoja de ruta",
+    "en": "the plan, the roadmap"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Title"
+   },
+   {
+    "t": "p",
+    "html": "Give the specific topic, for example as a question: <i>El teletrabajo, ¿libertad o aislamiento?</i> (Remote work: freedom or isolation?)"
+   },
+   {
+    "t": "h",
+    "text": "Introduction"
+   },
+   {
+    "t": "list",
+    "items": [
+     "context: <i>… se ha extendido enormemente en la última década</i>, … has spread enormously in the last decade",
+     "aim: <i>Este escrito se propone examinar tanto las ventajas como los riesgos</i>, This piece sets out to examine both the advantages and the risks",
+     "plan (<i>la hoja de ruta</i>): <i>En primer lugar se expondrán…; a continuación…; finalmente, se ofrecerá…</i>, First, … will be presented; next…; finally, … will be given"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Conclusion"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En conclusión, no es en sí mismo ni bueno ni malo.</i>: In conclusion, it is in itself neither good nor bad.",
+     "<i>Depende en gran medida de…</i>: It depends to a large extent on…"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Composición: \"El teletrabajo, ¿libertad o aislamiento?\"",
+    "html": "El teletrabajo se ha extendido enormemente en la última década, y con él ha surgido un debate sobre sus efectos reales en la vida de quienes lo practican.<br><br>Este escrito se propone examinar tanto las ventajas como los riesgos del teletrabajo para la vida personal y profesional. Para ello, en primer lugar se expondrán los beneficios más citados; a continuación, los riesgos menos visibles; finalmente, se ofrecerá una valoración conjunta.<br><br>[desarrollo...]<br><br>En conclusión, el teletrabajo no es en sí mismo ni liberador ni aislante: depende en gran medida de cómo cada persona organice los límites entre su vida laboral y personal."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Este escrito se propone examinar tanto las ventajas como los riesgos del teletrabajo.",
+      "en": "This piece sets out to examine both the benefits and the risks of remote work."
+     },
+     {
+      "x": "En primer lugar se expondrán los beneficios más citados.",
+      "en": "First, the most commonly cited benefits will be presented."
+     },
+     {
+      "x": "En conclusión, el teletrabajo no es en sí mismo ni liberador ni aislante.",
+      "en": "In conclusion, remote work is in itself neither liberating nor isolating."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Introduction: context, aim, plan",
+   "Este escrito se propone + infinitive = This piece sets out to…",
+   "tanto… como… = both… and…",
+   "ni… ni… = neither… nor…",
+   "No new ideas in the conclusion"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Your essay asks if working from home is good or bad for people. Which title fits?",
+      "options": [
+       "El tráfico y el teletrabajo en las grandes ciudades",
+       "El teletrabajo, ¿libertad o aislamiento?",
+       "Herramientas para el teletrabajo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What comes second in the essay?",
+      "options": [
+       "The benefits",
+       "The risks",
+       "The writer's overall view"
+      ],
+      "answer": 1,
+      "x": "En primer lugar se expondrán los beneficios; a continuación, los riesgos; finalmente, una valoración.",
+      "why": "A continuación = next."
+     },
+     {
+      "q": "You're ending an essay on the benefits and risks of working from home. Which sentence fits?",
+      "options": [
+       "En primer lugar, se expondrán los beneficios.",
+       "Este escrito se propone examinar los riesgos del teletrabajo.",
+       "En conclusión, todo depende de cómo se organice cada persona."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What does the essay look at?",
+      "options": [
+       "Advantages and risks",
+       "Mostly the advantages",
+       "Only the risks"
+      ],
+      "answer": 0,
+      "x": "El ensayo examina tanto las ventajas como los riesgos.",
+      "why": "Tanto… como… = both… and…"
+     },
+     {
+      "q": "What does the writer think of remote work?",
+      "options": [
+       "It isn't good or bad by itself",
+       "It's both good and bad for everyone",
+       "It's the same everywhere"
+      ],
+      "answer": 0,
+      "x": "El teletrabajo no es en sí mismo ni bueno ni malo.",
+      "why": "En sí mismo = in itself."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This essay sets out to examine both the advantages and the risks.",
+      "x": "Este escrito se propone examinar tanto las ventajas como los riesgos.",
+      "alts": [
+       "[Este escrito|Este ensayo] se propone examinar tanto las ventajas como los riesgos."
+      ]
+     },
+     {
+      "en": "First, the most cited benefits will be presented.",
+      "x": "En primer lugar, se expondrán los beneficios más citados.",
+      "alts": [
+       "En primer lugar(,) se expondrán los beneficios más citados."
+      ]
+     },
+     {
+      "en": "In conclusion, it is in itself neither good nor bad.",
+      "x": "En conclusión, no es en sí mismo ni bueno ni malo."
+     },
+     {
+      "en": "Remote work has spread enormously in the last decade.",
+      "x": "El teletrabajo se ha extendido enormemente en la última década.",
+      "alts": [
+       "El teletrabajo se [ha extendido|extendió] enormemente en la última década."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "This essay sets out to analyse both the benefits and the costs of living in a small town.",
+      "x": "Este ensayo se propone analizar tanto los beneficios como los costos de vivir en una ciudad pequeña.",
+      "alts": [
+       "[Este ensayo|Este escrito] se propone analizar tanto los beneficios como los costos de vivir en una ciudad pequeña."
+      ]
+     },
+     {
+      "en": "First, the most often cited benefits will be set out and, next, the less visible risks. Finally, an overall assessment will be offered.",
+      "x": "En primer lugar, se expondrán los beneficios más citados y, a continuación, los riesgos menos visibles. Finalmente, se ofrecerá una valoración conjunta.",
+      "alts": [
+       "En primer lugar, se expondrán los beneficios más citados y, a continuación, los riesgos menos visibles. [Finalmente|Por último], se ofrecerá una valoración [conjunta|general]."
+      ]
+     },
+     {
+      "en": "Remote work has spread enormously in the last decade. With it, a debate has arisen about its real effects on those who do it.",
+      "x": "El teletrabajo se ha extendido enormemente en la última década. Con él ha surgido un debate sobre sus efectos reales en quienes lo practican.",
+      "alts": [
+       "El teletrabajo se ha extendido enormemente en la última década. Con él(,) ha surgido un debate sobre sus efectos reales en quienes lo practican."
+      ]
+     },
+     {
+      "en": "Remote work is in itself neither liberating nor isolating: it depends on how each person sets limits.",
+      "x": "El teletrabajo no es en sí mismo ni liberador ni aislante: depende de cómo cada persona ponga límites.",
+      "alts": [
+       "El teletrabajo no es en sí mismo ni liberador ni aislante: depende de cómo cada persona [ponga|pone] (los) límites."
+      ]
+     },
+     {
+      "en": "Neither the company nor the worker comes out ahead if the working day never ends.",
+      "x": "Ni la empresa ni el trabajador salen ganando si la jornada no termina nunca.",
+      "alts": [
+       "Ni la empresa ni el trabajador [salen|sale] ganando si la jornada [no termina nunca|nunca termina]."
+      ]
+     },
+     {
+      "en": "Each of these points will be developed in a separate paragraph, with examples from Colombian companies.",
+      "x": "Cada uno de estos puntos se desarrollará en un párrafo aparte, con ejemplos de empresas colombianas."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the introduction to an essay on a question you care about: a title that asks the question, the context, the aim with tanto… como…, and the plan.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "a title that asks the question"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se propone",
+         "pretende",
+         "el objetivo"
+        ],
+        "label": "the aim: este escrito se propone…"
+       },
+       {
+        "type": "regex",
+        "pattern": "tanto\\s[^.]*\\scomo\\s",
+        "label": "both sides: tanto… como…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en primer lugar"
+        ],
+        "label": "the plan: en primer lugar…"
+       }
+      ],
+      "model": "Las redes sociales, ¿nos acercan o nos aíslan? En la última década, las redes se han convertido en el principal medio de comunicación de los jóvenes. Este escrito se propone examinar tanto sus beneficios como sus riesgos. En primer lugar, se expondrán los argumentos a favor; a continuación, los riesgos; finalmente, se ofrecerá una valoración."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Este escrito se propone ___ los riesgos del teletrabajo.",
+      "options": [
+       "examina",
+       "examinar",
+       "examinando"
+      ],
+      "answer": 1,
+      "why": "se propone + infinitive"
+     },
+     {
+      "q": "El teletrabajo no es ___ bueno ___ malo.",
+      "options": [
+       "tanto / como",
+       "o / o",
+       "ni / ni"
+      ],
+      "answer": 2,
+      "why": "ni… ni… = neither… nor…"
+     }
+    ]
+   }
+  ],
+  "te": "La composición escrita: título, hoja de ruta, síntesis",
+  "_test": [
+   [
+    "What does this sentence give the reader?|The conclusion of the essay|The map of the essay|The title",
+    {
+     "q": "What comes second in the essay?",
+     "options": [
+      "The benefits",
+      "The risks",
+      "The writer's overall view"
+     ],
+     "answer": 1,
+     "x": "En primer lugar se expondrán los beneficios; a continuación, los riesgos; finalmente, una valoración.",
+     "why": "A continuación = next."
+    }
+   ],
+   [
+    "What does tanto... como... do here?|Covers both sides|Compares two sizes|Prefers the risks",
+    {
+     "q": "What does the essay look at?",
+     "options": [
+      "Advantages and risks",
+      "Mostly the advantages",
+      "Only the risks"
+     ],
+     "answer": 0,
+     "x": "El ensayo examina tanto las ventajas como los riesgos.",
+     "why": "Tanto… como… = both… and…"
+    }
+   ],
+   [
+    "What does en sí mismo add?|By its own nature|In the same place|In the meantime",
+    {
+     "q": "What does the writer think of remote work?",
+     "options": [
+      "It isn't good or bad by itself",
+      "It's both good and bad for everyone",
+      "It's the same everywhere"
+     ],
+     "answer": 0,
+     "x": "El teletrabajo no es en sí mismo ni bueno ni malo.",
+     "why": "En sí mismo = in itself."
+    }
+   ],
+   [
+    "Which is the better title?|Ensayo de opinión sobre el trabajo en casa|El teletrabajo, ¿libertad o aislamiento?|Composición número dos para la clase",
+    {
+     "q": "Your essay asks if working from home is good or bad for people. Which title fits?",
+     "options": [
+      "El tráfico y el teletrabajo en las grandes ciudades",
+      "El teletrabajo, ¿libertad o aislamiento?",
+      "Herramientas para el teletrabajo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "What is wrong with this conclusion?|It's much too short|It's far too formal|It adds a new idea",
+    {
+     "q": "You're ending an essay on the benefits and risks of working from home. Which sentence fits?",
+     "options": [
+      "En primer lugar, se expondrán los beneficios.",
+      "Este escrito se propone examinar los riesgos del teletrabajo.",
+      "En conclusión, todo depende de cómo se organice cada persona."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "First, the most often cited benefits will be set out.|En primer lugar, se expondrán los beneficios más citados.",
+    {
+     "en": "First, the most cited benefits will be presented.",
+     "x": "En primer lugar, se expondrán los beneficios más citados.",
+     "alts": [
+      "En primer lugar(,) se expondrán los beneficios más citados."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the introduction to an essay on a question you care about: a title that asks the question, the context, the aim with tanto… como…, and the plan.",
+     "checks": [
+      {
+       "type": "question",
+       "label": "a title that asks the question"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se propone",
+        "pretende",
+        "el objetivo"
+       ],
+       "label": "the aim: este escrito se propone…"
+      },
+      {
+       "type": "regex",
+       "pattern": "tanto\\s[^.]*\\scomo\\s",
+       "label": "both sides: tanto… como…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en primer lugar"
+       ],
+       "label": "the plan: en primer lugar…"
+      }
+     ],
+     "model": "Las redes sociales, ¿nos acercan o nos aíslan? En la última década, las redes se han convertido en el principal medio de comunicación de los jóvenes. Este escrito se propone examinar tanto sus beneficios como sus riesgos. En primer lugar, se expondrán los argumentos a favor; a continuación, los riesgos; finalmente, se ofrecerá una valoración."
+    }
+   ],
+   [
+    "¿Qué debe incluir la introducción de una composición escrita, además del tema y el objetivo?|Nada más, basta con el tema|Una hoja de ruta explícita del desarrollo|Ya la conclusión completa",
+    {
+     "q": "Este escrito se propone ___ los riesgos del teletrabajo.",
+     "options": [
+      "examina",
+      "examinar",
+      "examinando"
+     ],
+     "answer": 1,
+     "why": "se propone + infinitive"
+    }
+   ],
+   [
+    "¿Qué NO debe hacer la conclusión de una composición?|Sintetizar lo desarrollado|Retomar la idea principal|Introducir ideas completamente nuevas",
+    {
+     "q": "El teletrabajo no es ___ bueno ___ malo.",
+     "options": [
+      "tanto / como",
+      "o / o",
+      "ni / ni"
+     ],
+     "answer": 2,
+     "why": "ni… ni… = neither… nor…"
+    }
+   ]
+  ]
+ },
+ "gn-presentacion-publica-c2": {
+  "id": "gn-presentacion-publica-c2",
+  "title": "Giving a talk to experts",
+  "canDo": "give a talk to people who know the subject",
+  "intro": "Phrases for a talk to people who know the subject: skip the basics, say how the parts connect, sum up and thank the audience.",
+  "words": [
+   {
+    "x": "Ustedes conocen sobradamente…",
+    "en": "You are all well aware of…"
+   },
+   {
+    "x": "Comenzaremos por…",
+    "en": "We will begin with…"
+   },
+   {
+    "x": "sintetizando lo anterior",
+    "en": "to sum up the above"
+   },
+   {
+    "x": "la postura",
+    "en": "the position, the stance"
+   },
+   {
+    "x": "en torno a",
+    "en": "around, concerning"
+   },
+   {
+    "x": "conducir a",
+    "en": "to lead to"
+   },
+   {
+    "x": "en suma",
+    "en": "in short"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Opening"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Antes que nada, quisiera agradecerles la invitación.</i>: First of all, I'd like to thank you for the invitation.",
+     "<i>Ustedes conocen sobradamente el debate, así que no me voy a detener en lo básico.</i>: You are all well aware of the debate, so I won't dwell on the basics.",
+     "<i>Muchos de ustedes seguramente conocerán la ciclovía.</i>: Many of you will probably know the ciclovía (the Sunday cycle route). The future here means probably.",
+     "<i>Quisiera que profundizáramos en…</i>: I'd like us to look more closely at…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The plan of the talk"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>A lo largo de esta charla veremos tres casos.</i>: Over the course of this talk we will see three cases.",
+     "<i>Comenzaremos por la historia, lo que nos llevará a…</i>: We will begin with the history, which will lead us to…",
+     "<i>que nos conducirá a las dos posturas principales</i>: which will lead us to the two main positions",
+     "<i>por un lado… por otro…</i>: on the one hand… on the other…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "During the talk"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Como pueden ver en la pantalla, los viajes se duplicaron.</i>: As you can see on the screen, trips doubled. (<i>ustedes</i>, also with people you call <i>tú</i> one by one)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Closing"
+   },
+   {
+    "t": "p",
+    "html": "Sum up first. A joke or a quotation goes after the summary."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En suma…</i>, <i>Sintetizando lo anterior…</i>: In short…, To sum up… One of them is enough.",
+     "<i>Como decía un colega…</i>: As a colleague used to say…",
+     "<i>Muchas gracias por su atención.</i>: Thank you very much for your attention."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Presentación ante expertos (fragmento)",
+    "html": "Ustedes conocen sobradamente el debate en torno a este tema, así que no me voy a detener en los aspectos más básicos. Quisiera que profundizáramos en algunos aspectos que suelen quedar fuera de la discusión habitual.<br><br>Comenzaremos por el contexto histórico, que nos conducirá a las dos posturas principales; por un lado, la de quienes defienden una regulación más estricta, por otro, la de quienes confían en la autorregulación del sector.<br><br>[...]<br><br>En suma, ninguna de las dos posturas resuelve el problema por sí sola. Y como decía un colega hace poco, \"las buenas preguntas duran más que las respuestas fáciles\". Muchas gracias por su atención y su paciencia esta tarde."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ustedes conocen sobradamente el debate en torno a este tema.",
+      "en": "You are all well aware of the debate around this topic."
+     },
+     {
+      "x": "Comenzaremos por el contexto histórico, que nos conducirá a las dos posturas principales.",
+      "en": "We will start with the historical context, which will lead us to the two main positions."
+     },
+     {
+      "x": "En suma, ninguna postura resuelve el problema por sí sola.",
+      "en": "In short, neither position solves the problem on its own."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Ustedes conocen sobradamente… = You are all well aware of…",
+   "Comenzaremos por… = We will begin with…",
+   "Como pueden ver… = As you can see…",
+   "En suma… = In short…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does \"conocerán\" mean here?",
+      "options": [
+       "They will get to know it",
+       "They probably know it",
+       "They knew it once"
+      ],
+      "answer": 1,
+      "x": "Muchos de ustedes seguramente conocerán la ciclovía.",
+      "why": "The future can mean probably: you probably know it."
+     },
+     {
+      "q": "Will she explain the basics?",
+      "options": [
+       "No",
+       "Yes, in detail",
+       "Yes, at the end"
+      ],
+      "answer": 0,
+      "x": "Ustedes conocen sobradamente el debate, así que no me voy a detener en lo básico.",
+      "why": "No me voy a detener en lo básico = I won't dwell on the basics."
+     },
+     {
+      "q": "What comes after the history?",
+      "options": [
+       "The end of the talk",
+       "A break before the questions",
+       "Today's positions"
+      ],
+      "answer": 2,
+      "x": "Comenzaremos por la historia, lo que nos llevará a las posturas actuales.",
+      "why": "Lo que nos llevará a = which will lead us to."
+     },
+     {
+      "q": "Is either position enough?",
+      "options": [
+       "Yes, the first one is",
+       "No, neither of them",
+       "Yes, both of them are"
+      ],
+      "answer": 1,
+      "x": "En suma, ninguna postura resuelve el problema por sí sola.",
+      "why": "Ninguna = neither. Por sí sola = on its own."
+     },
+     {
+      "q": "How many bicycle trips are there now?",
+      "options": [
+       "The same as before",
+       "Twice as many",
+       "Half as many as before"
+      ],
+      "answer": 1,
+      "x": "Como pueden ver en la gráfica, los viajes en bicicleta se duplicaron.",
+      "why": "Se duplicaron = they doubled."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Many of you will probably know the ciclovía.",
+      "x": "Muchos de ustedes seguramente conocerán la ciclovía.",
+      "alts": [
+       "Muchos de ustedes [seguramente|probablemente] conocerán la ciclovía."
+      ]
+     },
+     {
+      "en": "Over the course of this talk we will see three cases.",
+      "x": "A lo largo de esta charla veremos tres casos.",
+      "alts": [
+       "A lo largo de esta [charla|presentación|conferencia] veremos tres casos."
+      ]
+     },
+     {
+      "en": "As you can see on the screen, trips doubled.",
+      "x": "Como pueden ver en la pantalla, los viajes se duplicaron.",
+      "alts": [
+       "Como pueden ver en la pantalla, los viajes se [duplicaron|han duplicado]."
+      ]
+     },
+     {
+      "en": "Thank you very much for your attention.",
+      "x": "Muchas gracias por su atención."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "You all know this debate very well, so I won't dwell on the most basic points.",
+      "x": "Ustedes conocen sobradamente este debate, así que no me voy a detener en lo más básico.",
+      "alts": [
+       "Ustedes conocen sobradamente este debate, así que no me [voy a detener|detendré] en lo más básico."
+      ]
+     },
+     {
+      "en": "We will begin with the historical context, which will lead us to the two main positions.",
+      "x": "Comenzaremos por el contexto histórico, lo que nos llevará a las dos posturas principales.",
+      "alts": [
+       "[Comenzaremos|Empezaremos] por el contexto histórico, lo que nos llevará a las dos posturas principales."
+      ]
+     },
+     {
+      "en": "On the one hand, there are those who defend stricter rules. On the other, those who trust the sector to regulate itself.",
+      "x": "Por un lado, están quienes defienden una regulación más estricta. Por otro, quienes confían en que el sector se regule solo.",
+      "alts": [
+       "Por un lado, están quienes defienden una regulación más estricta. Por (el) otro, quienes confían en que el sector se [regule solo|autorregule]."
+      ]
+     },
+     {
+      "en": "In short, neither of the two positions solves the problem on its own.",
+      "x": "En suma, ninguna de las dos posturas resuelve el problema por sí sola.",
+      "alts": [
+       "[En suma|En resumen|En definitiva], ninguna de las dos posturas resuelve el problema por sí sola."
+      ]
+     },
+     {
+      "en": "First of all, I'd like to thank the organisers for the invitation and all of you for coming.",
+      "x": "Antes que nada, quisiera darles las gracias a los organizadores por la invitación y a ustedes por venir.",
+      "alts": [
+       "Antes que nada, quisiera darles las gracias a los organizadores por la invitación y a (todos) ustedes por venir.",
+       "Antes que nada, quisiera agradecer a los organizadores (por) la invitación y a (todos) ustedes por venir."
+      ]
+     },
+     {
+      "en": "To finish, I'll leave you with a question: what kind of city do we want in twenty years?",
+      "x": "Para terminar, les dejo una pregunta: ¿qué ciudad queremos tener dentro de veinte años?",
+      "alts": [
+       "Para terminar, les dejo una pregunta: ¿qué [ciudad|tipo de ciudad] queremos (tener) [dentro de|en] veinte años?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the opening and the plan of a talk on your own subject, for people who know the basics.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "conocen sobradamente",
+         "seguramente conocerán",
+         "ya conocen",
+         "conocerán"
+        ],
+        "label": "what they already know: ustedes conocen sobradamente…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a lo largo de",
+         "comenzaremos",
+         "empezaremos"
+        ],
+        "label": "the plan: a lo largo de esta charla, comenzaremos por"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "lo que nos llevará",
+         "por un lado"
+        ],
+        "label": "how the parts connect: lo que nos llevará a…"
+       }
+      ],
+      "model": "Antes que nada, quisiera agradecerles la invitación. Muchos de ustedes seguramente conocerán el café del Huila, así que no me voy a detener en lo básico. Comenzaremos por la historia de las fincas, lo que nos llevará a los retos que tienen hoy los pequeños productores."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're showing a chart to an audience in Bogotá. What do you say?",
+      "options": [
+       "Como pueden ver en la gráfica…",
+       "Como puedes ver en la gráfica…",
+       "Como pueden ver en la gráfica, señores…"
+      ],
+      "answer": 0,
+      "why": "To several people: ustedes, pueden."
+     },
+     {
+      "q": "Your audience knows the subject well. How do you start?",
+      "options": [
+       "Nadie aquí conoce este tema, así que empezaré por lo más básico.",
+       "Ustedes conocen sobradamente este tema.",
+       "En suma, este tema es muy básico."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "La presentación pública: el nivel más pulido",
+  "_test": [
+   [
+    "What does conocerán mean here?|They will get to know it|They probably know it|They knew it once",
+    {
+     "q": "What does \"conocerán\" mean here?",
+     "options": [
+      "They will get to know it",
+      "They probably know it",
+      "They knew it once"
+     ],
+     "answer": 1,
+     "x": "Muchos de ustedes seguramente conocerán la ciclovía.",
+     "why": "The future can mean probably: you probably know it."
+    }
+   ],
+   [
+    "What is the speaker doing?|Assuming what they know|Apologising for the delay|Asking them a question",
+    {
+     "q": "Will she explain the basics?",
+     "options": [
+      "No",
+      "Yes, in detail",
+      "Yes, at the end"
+     ],
+     "answer": 0,
+     "x": "Ustedes conocen sobradamente el debate, así que no me voy a detener en lo básico.",
+     "why": "No me voy a detener en lo básico = I won't dwell on the basics."
+    }
+   ],
+   [
+    "What does lo que nos llevará a show?|Where the nearest exit is|How long the whole talk will last|Why the order makes sense",
+    {
+     "q": "What comes after the history?",
+     "options": [
+      "The end of the talk",
+      "A break before the questions",
+      "Today's positions"
+     ],
+     "answer": 2,
+     "x": "Comenzaremos por la historia, lo que nos llevará a las posturas actuales.",
+     "why": "Lo que nos llevará a = which will lead us to."
+    }
+   ],
+   [
+    "Who is ustedes in a talk?|One person at the front|The whole audience|The organisers only",
+    {
+     "q": "How many bicycle trips are there now?",
+     "options": [
+      "The same as before",
+      "Twice as many",
+      "Half as many as before"
+     ],
+     "answer": 1,
+     "x": "Como pueden ver en la gráfica, los viajes en bicicleta se duplicaron.",
+     "why": "Se duplicaron = they doubled."
+    }
+   ],
+   [
+    "What is wrong with this closing?|It's far too short|It sums up three times|It's in the wrong language",
+    {
+     "q": "Is either position enough?",
+     "options": [
+      "Yes, the first one is",
+      "No, neither of them",
+      "Yes, both of them are"
+     ],
+     "answer": 1,
+     "x": "En suma, ninguna postura resuelve el problema por sí sola.",
+     "why": "Ninguna = neither. Por sí sola = on its own."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the opening and the plan of a talk on your own subject, for people who know the basics.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "conocen sobradamente",
+        "seguramente conocerán",
+        "ya conocen",
+        "conocerán"
+       ],
+       "label": "what they already know: ustedes conocen sobradamente…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a lo largo de",
+        "comenzaremos",
+        "empezaremos"
+       ],
+       "label": "the plan: a lo largo de esta charla, comenzaremos por"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "lo que nos llevará",
+        "por un lado"
+       ],
+       "label": "how the parts connect: lo que nos llevará a…"
+      }
+     ],
+     "model": "Antes que nada, quisiera agradecerles la invitación. Muchos de ustedes seguramente conocerán el café del Huila, así que no me voy a detener en lo básico. Comenzaremos por la historia de las fincas, lo que nos llevará a los retos que tienen hoy los pequeños productores."
+    }
+   ],
+   [
+    "En una presentación de nivel pulido, ¿qué se hace con el conocimiento básico del público?|Se explica en detalle igualmente|Se presupone, liberando tiempo para lo más matizado|Se evita mencionarlo",
+    {
+     "q": "You're showing a chart to an audience in Bogotá. What do you say?",
+     "options": [
+      "Como pueden ver en la gráfica…",
+      "Como puedes ver en la gráfica…",
+      "Como pueden ver en la gráfica, señores…"
+     ],
+     "answer": 0,
+     "why": "To several people: ustedes, pueden."
+    }
+   ],
+   [
+    "¿Cuándo funciona el humor o la cita en el cierre?|En cualquier momento, sin condición|Solo después de una síntesis sólida de lo expuesto|Nunca, hay que evitarlos",
+    {
+     "q": "Your audience knows the subject well. How do you start?",
+     "options": [
+      "Nadie aquí conoce este tema, así que empezaré por lo más básico.",
+      "Ustedes conocen sobradamente este tema.",
+      "En suma, este tema es muy básico."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-agradecer-pesame-c1": {
+  "id": "fn-agradecer-pesame-c1",
+  "title": "Thanks and condolences",
+  "canDo": "thank people warmly, answer thanks and offer condolences",
+  "intro": "Phrases to thank someone, to answer thanks, and to offer condolences.",
+  "words": [
+   {
+    "x": "No sabes cuánto te agradezco…",
+    "en": "You've no idea how grateful I am…"
+   },
+   {
+    "x": "¿Qué haría yo sin ti?",
+    "en": "What would I do without you?"
+   },
+   {
+    "x": "Mi más sentido pésame",
+    "en": "My deepest condolences"
+   },
+   {
+    "x": "Te acompaño en el sentimiento.",
+    "en": "You have my sympathy."
+   },
+   {
+    "x": "No tenías que haberte molestado.",
+    "en": "You shouldn't have gone to the trouble."
+   },
+   {
+    "x": "Faltaría más.",
+    "en": "Not at all / of course."
+   },
+   {
+    "x": "la pérdida",
+    "en": "the loss"
+   },
+   {
+    "x": "¡No te hubieras molestado!",
+    "en": "You shouldn't have!"
+   },
+   {
+    "x": "Cuenta conmigo para lo que necesites.",
+    "en": "Count on me for anything you need."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Thank you"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mil gracias</i>, <i>Un millón de gracias</i>: Thanks a million",
+     "<i>No sabes cuánto te agradezco que hayas venido.</i>: You've no idea how grateful I am that you came. <i>Agradecer que</i> takes the subjunctive.",
+     "<i>Muy amable de tu parte</i>, <i>de su parte</i>: Very kind of you",
+     "<i>Le estoy muy agradecido</i>, <i>agradecida</i>: I'm very grateful to you (quite formal)",
+     "<i>Gracias de antemano.</i>: Thanks in advance.",
+     "<i>¡No te hubieras molestado!</i>, <i>No tenías que haberte molestado.</i>: You shouldn't have gone to the trouble.",
+     "<i>¿Qué haría yo sin ti?</i>: What would I do without you?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Answering thanks"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No hay de qué.</i>: Don't mention it.",
+     "<i>No hay nada que agradecer. Para eso estamos.</i>: There's nothing to thank me for. That's what we're here for.",
+     "<i>Ni más faltaba.</i>: Not at all. (Colombia) <i>Faltaría más</i> is the same in Spain.",
+     "<i>Es mi deber</i>, <i>Es mi trabajo</i>: It's my duty, It's my job"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Condolences"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mi más sentido pésame.</i>: My deepest condolences.",
+     "<i>Quisiera expresarle mi más sentido pésame.</i>: I would like to express my deepest condolences. (very formal)",
+     "<i>Lo lamento profundamente.</i>: I am deeply sorry. (formal)",
+     "<i>Te acompaño en el sentimiento.</i>: You have my sympathy.",
+     "<i>Estoy contigo</i>, <i>Estoy a tu lado</i>: I'm here for you",
+     "<i>Cuenta conmigo para lo que necesites.</i>: Count on me for anything you need.",
+     "<i>Ya sabes dónde me tienes.</i>: You know where to find me."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué haría yo sin tu ayuda? Muchísimas gracias.",
+      "en": "What would I do without your help? Thank you so much."
+     },
+     {
+      "x": "No hay de qué, para eso están los amigos.",
+      "en": "No need to thank me, that's what friends are for."
+     },
+     {
+      "x": "Ya sabes dónde me tienes si necesitas hablar.",
+      "en": "You know where to find me if you need to talk."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "agradecer que + subjunctive: te agradezco que hayas venido",
+   "No te hubieras molestado = You shouldn't have",
+   "No hay de qué = Don't mention it",
+   "Mi más sentido pésame = My deepest condolences"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "When would you say this?",
+      "options": [
+       "At a wedding",
+       "At a funeral",
+       "At a birthday party"
+      ],
+      "answer": 1,
+      "x": "Mi más sentido pésame.",
+      "why": "Pésame = condolences."
+     },
+     {
+      "q": "You bring a friend a present and she says this. What does she mean?",
+      "options": [
+       "You shouldn't have, thank you",
+       "You've really annoyed me",
+       "Please don't bother me any more"
+      ],
+      "answer": 0,
+      "x": "¡Ay, no te hubieras molestado!",
+      "why": "No te hubieras molestado = you shouldn't have gone to the trouble."
+     },
+     {
+      "q": "Someone says this to you. Which answer fits?",
+      "options": [
+       "Mi más sentido pésame.",
+       "¿Qué haría yo sin ti, hermano?",
+       "No hay nada que agradecer."
+      ],
+      "answer": 2,
+      "x": "Mil gracias por tu ayuda.",
+      "why": "No hay nada que agradecer = there's nothing to thank me for."
+     },
+     {
+      "q": "What is she grateful for?",
+      "options": [
+       "That he came",
+       "That he phoned her",
+       "That he wrote to her"
+      ],
+      "answer": 0,
+      "x": "No sabes cuánto te agradezco que hayas venido.",
+      "why": "Que hayas venido = that you came."
+     },
+     {
+      "q": "What is he offering?",
+      "options": [
+       "Some money, nothing else",
+       "Help with anything",
+       "A ride home tonight"
+      ],
+      "answer": 1,
+      "x": "Cuenta conmigo para lo que necesites.",
+      "why": "Para lo que necesites = for whatever you need."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My deepest condolences.",
+      "x": "Mi más sentido pésame."
+     },
+     {
+      "en": "You don't know how grateful I am that you came.",
+      "x": "No sabes cuánto te agradezco que hayas venido.",
+      "alts": [
+       "No sabes cuánto te agradezco que [hayas venido|vinieras]."
+      ]
+     },
+     {
+      "en": "You shouldn't have gone to the trouble! (to a friend)",
+      "x": "¡No te hubieras molestado!",
+      "alts": [
+       "¡No te hubieras molestado!",
+       "¡No tenías que molestarte!"
+      ]
+     },
+     {
+      "en": "Count on me for anything you need.",
+      "x": "Cuenta conmigo para lo que necesites."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'm so very sorry about your father, Andrés. I'm with you at this difficult time.",
+      "x": "Siento muchísimo lo de tu papá, Andrés. Te acompaño en este momento tan difícil.",
+      "alts": [
+       "[Siento muchísimo|Lamento mucho] lo de tu [papá|padre], Andrés. Te acompaño en este momento tan difícil."
+      ]
+     },
+     {
+      "en": "I would like to express my deepest condolences on the loss of your mother. (formal)",
+      "x": "Quisiera expresarle mi más sentido pésame por la pérdida de su mamá.",
+      "alts": [
+       "Quisiera expresarle mi más sentido pésame por la pérdida de su [mamá|madre|señora madre]."
+      ]
+     },
+     {
+      "en": "What would I do without you? Thanks a million for looking after the children all week.",
+      "x": "¿Qué haría yo sin ti? Mil gracias por cuidar a los niños toda la semana.",
+      "alts": [
+       "¿Qué haría yo sin ti? [Mil gracias|Un millón de gracias] por cuidar a los niños toda la semana."
+      ]
+     },
+     {
+      "en": "You shouldn't have gone to the trouble! These are the flowers my mum liked best.",
+      "x": "¡No te hubieras molestado! Son las flores que más le gustaban a mi mamá.",
+      "alts": [
+       "¡No te hubieras molestado! Son las flores que más le gustaban a mi [mamá|madre]."
+      ]
+     },
+     {
+      "en": "Thank you in advance for all your help with the estate documents. (email)",
+      "x": "Le agradezco de antemano toda su ayuda con los documentos de la sucesión.",
+      "alts": [
+       "Le agradezco de antemano toda su ayuda con los documentos de la sucesión.",
+       "Gracias de antemano por toda su ayuda con los documentos de la sucesión."
+      ]
+     },
+     {
+      "en": "There's nothing to thank me for, Lucía. That's what friends are for, and I'm here for whatever you need.",
+      "x": "No hay nada que agradecer, Lucía. Para eso están los amigos, y aquí estoy para lo que necesites."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A colleague has lost someone close. Write what you say to them, and what you answer weeks later when they thank you.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "pésame",
+         "lo siento",
+         "lo lamento",
+         "condolencias",
+         "te acompaño"
+        ],
+        "label": "your condolences: mi más sentido pésame"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "cuenta conmigo",
+         "lo que necesites",
+         "aquí estoy"
+        ],
+        "label": "an offer of help: cuenta conmigo para lo que necesites"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "nada que agradecer",
+         "para eso estamos",
+         "para eso están",
+         "con mucho gusto"
+        ],
+        "label": "your answer to the thanks: no hay nada que agradecer"
+       }
+      ],
+      "model": "Camilo, mi más sentido pésame. Cuenta conmigo para lo que necesites. Y no hay nada que agradecer, para eso estamos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "At a funeral, you speak to your boss's widow. What do you say?",
+      "options": [
+       "Cuánto te agradezco que hayas venido a la ceremonia.",
+       "Ni más faltaba.",
+       "Quisiera expresarle mi más sentido pésame."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Te agradezco mucho que ___ venido.",
+      "options": [
+       "has",
+       "hayas",
+       "habías"
+      ],
+      "answer": 1,
+      "why": "agradecer que + subjunctive"
+     }
+    ]
+   }
+  ],
+  "te": "Agradecer y dar el pésame en C1: \"¿qué haría yo sin ti?\" y \"mi más sentido pésame\"",
+  "_test": [
+   [
+    "When would you say this?|At a wedding|At a funeral|At a birthday party",
+    {
+     "q": "When would you say this?",
+     "options": [
+      "At a wedding",
+      "At a funeral",
+      "At a birthday party"
+     ],
+     "answer": 1,
+     "x": "Mi más sentido pésame.",
+     "why": "Pésame = condolences."
+    }
+   ],
+   [
+    "What is she really saying?|Thank you, how kind|You've really annoyed me|Please leave now",
+    {
+     "q": "You bring a friend a present and she says this. What does she mean?",
+     "options": [
+      "You shouldn't have, thank you",
+      "You've really annoyed me",
+      "Please don't bother me any more"
+     ],
+     "answer": 0,
+     "x": "¡Ay, no te hubieras molestado!",
+     "why": "No te hubieras molestado = you shouldn't have gone to the trouble."
+    }
+   ],
+   [
+    "What is she grateful for?|That he came|That he phoned her|That he wrote to her",
+    {
+     "q": "What is she grateful for?",
+     "options": [
+      "That he came",
+      "That he phoned her",
+      "That he wrote to her"
+     ],
+     "answer": 0,
+     "x": "No sabes cuánto te agradezco que hayas venido.",
+     "why": "Que hayas venido = that you came."
+    }
+   ],
+   [
+    "What is he offering?|Some money, nothing else|Help of any kind|A ride home tonight",
+    {
+     "q": "What is he offering?",
+     "options": [
+      "Some money, nothing else",
+      "Help with anything",
+      "A ride home tonight"
+     ],
+     "answer": 1,
+     "x": "Cuenta conmigo para lo que necesites.",
+     "why": "Para lo que necesites = for whatever you need."
+    }
+   ],
+   [
+    "How does he answer her thanks?|He's offended by it|He wants a favour back|He plays it down",
+    {
+     "q": "Someone says this to you. Which answer fits?",
+     "options": [
+      "Mi más sentido pésame.",
+      "¿Qué haría yo sin ti, hermano?",
+      "No hay nada que agradecer."
+     ],
+     "answer": 2,
+     "x": "Mil gracias por tu ayuda.",
+     "why": "No hay nada que agradecer = there's nothing to thank me for."
+    }
+   ],
+   [
+    "You shouldn't have gone to the trouble! (Latin America)|¡No te hubieras molestado!",
+    {
+     "en": "You shouldn't have gone to the trouble! (to a friend)",
+     "x": "¡No te hubieras molestado!",
+     "alts": [
+      "¡No te hubieras molestado!",
+      "¡No tenías que molestarte!"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A colleague has lost someone close. Write what you say to them, and what you answer weeks later when they thank you.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "pésame",
+        "lo siento",
+        "lo lamento",
+        "condolencias",
+        "te acompaño"
+       ],
+       "label": "your condolences: mi más sentido pésame"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "cuenta conmigo",
+        "lo que necesites",
+        "aquí estoy"
+       ],
+       "label": "an offer of help: cuenta conmigo para lo que necesites"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "nada que agradecer",
+        "para eso estamos",
+        "para eso están",
+        "con mucho gusto"
+       ],
+       "label": "your answer to the thanks: no hay nada que agradecer"
+      }
+     ],
+     "model": "Camilo, mi más sentido pésame. Cuenta conmigo para lo que necesites. Y no hay nada que agradecer, para eso estamos."
+    }
+   ],
+   [
+    "\"No tenías que haberte molestado\" ¿es un reproche real?|Sí, un rechazo del favor|No, es una forma de agradecer con cariño|Es indiferencia",
+    {
+     "q": "At a funeral, you speak to your boss's widow. What do you say?",
+     "options": [
+      "Cuánto te agradezco que hayas venido a la ceremonia.",
+      "Ni más faltaba.",
+      "Quisiera expresarle mi más sentido pésame."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Es mi deber\" al responder a un agradecimiento...|Rechaza el reconocimiento|Enmarca la ayuda como obligación, no favor especial|Es un insulto",
+    {
+     "q": "Te agradezco mucho que ___ venido.",
+     "options": [
+      "has",
+      "hayas",
+      "habías"
+     ],
+     "answer": 1,
+     "why": "agradecer que + subjunctive"
+    }
+   ]
+  ]
+ },
+ "task-c1-formal": {
+  "id": "task-c1-formal",
+  "title": "Write to an institution",
+  "canDo": "write a formal letter and a short academic abstract",
+  "intro": "Write a sales letter and a short academic abstract, both in formal Spanish.",
+  "words": [
+   {
+    "x": "Les escribo en relación con…",
+    "en": "I am writing regarding…"
+   },
+   {
+    "x": "Solicito…",
+    "en": "I request…"
+   },
+   {
+    "x": "Sin otro particular",
+    "en": "With nothing further"
+   },
+   {
+    "x": "Le saluda atentamente",
+    "en": "Yours faithfully"
+   },
+   {
+    "x": "Quedo a la espera de su respuesta.",
+    "en": "I await your reply."
+   },
+   {
+    "x": "adjunto remito",
+    "en": "I enclose herewith"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write a sales letter (attention, interest, desire, action) and a short academic abstract on something you know. 200 words each."
+   },
+   {
+    "t": "h",
+    "text": "Formal forms to use"
+   },
+   {
+    "t": "list",
+    "items": [
+     "a noun in place of a verb: <i>la revisión del calendario</i> (the review of the schedule) for <i>revisar el calendario</i> (to review the schedule)",
+     "<i>si bien</i> (although), <i>pese a</i> (despite) or <i>por más que</i> (however much) as well as <i>aunque</i>",
+     "the passive with <i>se</i>: <i>Se analizaron cuarenta casos</i>, Forty cases were analysed",
+     "<i>Basta con que</i> + subjunctive: <i>Basta con que responda a este correo</i>, You need only reply to this email"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "a commercial letter",
+    "html": "Estimada Sra. Iriarte:<br><br>Pocas decisiones comprometen tanto el resultado de un proyecto editorial como la elección del proveedor de impresión, y pocas se toman con tan poca información comparada.<br><br>Nuestro catálogo reúne, por primera vez en el sector, los datos de rendimiento reales de once acabados distintos sobre seis gramajes, medidos en condiciones idénticas. No es un folleto comercial: es el resultado de dieciocho meses de pruebas, y se lo enviamos sin compromiso alguno.<br><br>Si considera que puede resultarle de utilidad, basta con que responda a este correo indicando una dirección de envío. Si no, no volveremos a molestarla.<br><br>Atentamente,<br>Dirección Comercial"
+   },
+   {
+    "t": "h",
+    "text": "Before you send it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "200 words in each text",
+     "formal from start to finish",
+     "at least three nouns in place of verbs: <i>la revisión</i>, <i>el aumento</i> (the increase)",
+     "<i>si bien</i>, <i>pese a</i> or <i>por más que</i> at least once"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La revisión del calendario resulta inaplazable.",
+      "en": "A review of the schedule cannot be postponed."
+     },
+     {
+      "x": "Se lo enviamos sin compromiso alguno.",
+      "en": "We send it to you with no obligation whatsoever."
+     },
+     {
+      "x": "Basta con que responda indicando una dirección.",
+      "en": "You need only reply with an address."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "noun in place of a verb: la revisión del calendario",
+   "si bien, pese a = although, despite",
+   "Se analizaron… = … were analysed",
+   "Basta con que + subjunctive = You need only…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Can the review wait?",
+      "options": [
+       "No",
+       "Yes, until next year",
+       "It doesn't say"
+      ],
+      "answer": 0,
+      "x": "La revisión del calendario resulta inaplazable.",
+      "why": "Inaplazable = that can't be put off."
+     },
+     {
+      "q": "How much does the catalogue cost?",
+      "options": [
+       "The cost of making it",
+       "Nothing",
+       "A month's salary"
+      ],
+      "answer": 1,
+      "x": "Si bien el catálogo es gratuito, su elaboración costó meses.",
+      "why": "Gratuito = free. Si bien = although."
+     },
+     {
+      "q": "What should the reader do next?",
+      "options": [
+       "Pay for the delivery first",
+       "Go to the office",
+       "Send an address"
+      ],
+      "answer": 2,
+      "x": "Basta con que responda indicando una dirección de envío.",
+      "why": "Basta con que responda = you need only reply."
+     },
+     {
+      "q": "Your letter starts with \"Estimada señora Iriarte\". Which line is too informal?",
+      "options": [
+       "Le enviamos el catálogo sin compromiso.",
+       "El catálogo está súper bueno.",
+       "Quedamos atentos a su respuesta."
+      ],
+      "answer": 1,
+      "why": "Súper bueno is for talking to friends."
+     },
+     {
+      "q": "What happens if she doesn't answer?",
+      "options": [
+       "They won't write again",
+       "They'll call her next week",
+       "She'll have to pay"
+      ],
+      "answer": 0,
+      "x": "Si no, no volveremos a molestarla.",
+      "why": "No volveremos a molestarla = we won't bother you again."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "A review of the schedule cannot be put off.",
+      "x": "La revisión del calendario resulta inaplazable.",
+      "alts": [
+       "La revisión del calendario [resulta|es] inaplazable."
+      ]
+     },
+     {
+      "en": "We send it to you with no obligation whatsoever.",
+      "x": "Se lo enviamos sin compromiso alguno.",
+      "alts": [
+       "Se lo enviamos sin [compromiso alguno|ningún compromiso]."
+      ]
+     },
+     {
+      "en": "You need only reply with an address.",
+      "x": "Basta con que responda indicando una dirección.",
+      "alts": [
+       "Basta con que [responda|conteste] [indicando|con] una dirección."
+      ]
+     },
+     {
+      "en": "Forty cases were analysed.",
+      "x": "Se analizaron cuarenta casos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Our catalogue brings together, for the first time, real performance data for eleven different finishes.",
+      "x": "Nuestro catálogo reúne, por primera vez, datos reales de rendimiento de once acabados distintos.",
+      "alts": [
+       "Nuestro catálogo reúne, por primera vez, (los) datos reales de rendimiento de once acabados [distintos|diferentes]."
+      ]
+     },
+     {
+      "en": "It is not a sales brochure: it is the result of eighteen months of testing. We send it to you with no obligation.",
+      "x": "No es un folleto comercial: es el resultado de dieciocho meses de pruebas. Se lo enviamos sin compromiso alguno.",
+      "alts": [
+       "No es un folleto comercial: es el resultado de dieciocho meses de pruebas. Se lo enviamos sin [compromiso alguno|ningún compromiso]."
+      ]
+     },
+     {
+      "en": "If you think it may be useful, you need only reply with a delivery address. If not, we will not bother you again.",
+      "x": "Si considera que puede resultarle útil, basta con que responda indicando una dirección de envío. Si no, no volveremos a molestarla.",
+      "alts": [
+       "Si considera que puede resultarle útil, basta con que responda indicando una dirección de envío. Si no, no volveremos a [molestarla|molestarlo]."
+      ]
+     },
+     {
+      "en": "The present study analyses the effect of error correction on forty adult learners in Medellín. (abstract)",
+      "x": "El presente estudio analiza el efecto de la corrección en cuarenta estudiantes adultos de Medellín.",
+      "alts": [
+       "[El presente estudio|Este estudio] analiza el efecto de la corrección (de errores) en cuarenta estudiantes adultos de Medellín."
+      ]
+     },
+     {
+      "en": "Although the sample is limited, the results suggest a clear pattern by level. (abstract)",
+      "x": "Si bien la muestra es limitada, los resultados sugieren un patrón claro según el nivel.",
+      "alts": [
+       "Si bien la muestra es [limitada|reducida|pequeña], los resultados sugieren un patrón claro según el nivel."
+      ]
+     },
+     {
+      "en": "Despite the fact that the project has progressed as planned, a review of the budget cannot be postponed.",
+      "x": "Pese a que el proyecto ha avanzado según lo previsto, la revisión del presupuesto resulta inaplazable.",
+      "alts": [
+       "[Pese a que|A pesar de que] el proyecto ha avanzado según lo previsto, la revisión del presupuesto [resulta|es] inaplazable."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the opening paragraph of your sales letter: something to catch the reader's attention, then why it matters to them. Use a noun in place of a verb, and si bien or pese a.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "[a-záéíóúñ]+(ción|sión|miento)\\b",
+        "label": "a noun in place of a verb: la revisión, la elaboración"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "si bien",
+         "pese a",
+         "a pesar de",
+         "aun cuando"
+        ],
+        "label": "although or despite: si bien, pese a"
+       },
+       {
+        "type": "avoidsAny",
+        "words": [
+         "aunque",
+         "súper"
+        ],
+        "label": "no aunque, no súper"
+       }
+      ],
+      "model": "Estimada señora Iriarte: Pocas decisiones afectan tanto la calidad de un libro como la elección de su papel. Si bien el precio suele ser el criterio decisivo, la resistencia del papel determina cuánto dura una edición. Nuestro catálogo reúne los resultados de un año de pruebas, y se lo enviamos sin compromiso alguno."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Which one uses a noun in place of the verb?",
+      "options": [
+       "la revisión del calendario",
+       "revisar el calendario",
+       "que revisemos el calendario"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Basta con que ___ a este correo.",
+      "options": [
+       "responde",
+       "responda",
+       "responderá"
+      ],
+      "answer": 1,
+      "why": "basta con que + subjunctive"
+     }
+    ]
+   }
+  ],
+  "te": "Escribe para una institución",
+  "_test": [
+   [
+    "What makes this line formal?|The action named as a thing|A long and very rare word|A polite, careful request",
+    {
+     "q": "Can the review wait?",
+     "options": [
+      "No",
+      "Yes, until next year",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "x": "La revisión del calendario resulta inaplazable.",
+     "why": "Inaplazable = that can't be put off."
+    }
+   ],
+   [
+    "What is si bien carrying here?|A cause|A concession|A condition for the offer",
+    {
+     "q": "How much does the catalogue cost?",
+     "options": [
+      "The cost of making it",
+      "Nothing",
+      "A month's salary"
+     ],
+     "answer": 1,
+     "x": "Si bien el catálogo es gratuito, su elaboración costó meses.",
+     "why": "Gratuito = free. Si bien = although."
+    }
+   ],
+   [
+    "What does basta con que make easy?|Refusing politely|Asking for a discount|Taking the next step",
+    {
+     "q": "What should the reader do next?",
+     "options": [
+      "Pay for the delivery first",
+      "Go to the office",
+      "Send an address"
+     ],
+     "answer": 2,
+     "x": "Basta con que responda indicando una dirección de envío.",
+     "why": "Basta con que responda = you need only reply."
+    }
+   ],
+   [
+    "In a letter that opened Estimada señora Iriarte, which line breaks the tone?|Le enviamos el catálogo sin compromiso.|El catálogo está súper bueno.|Quedamos atentos a su respuesta.",
+    {
+     "q": "Your letter starts with \"Estimada señora Iriarte\". Which line is too informal?",
+     "options": [
+      "Le enviamos el catálogo sin compromiso.",
+      "El catálogo está súper bueno.",
+      "Quedamos atentos a su respuesta."
+     ],
+     "answer": 1,
+     "why": "Súper bueno is for talking to friends."
+    }
+   ],
+   [
+    "What is the closing doing?|Promising not to insist|Threatening her politely|Asking for money up front",
+    {
+     "q": "What happens if she doesn't answer?",
+     "options": [
+      "They won't write again",
+      "They'll call her next week",
+      "She'll have to pay"
+     ],
+     "answer": 0,
+     "x": "Si no, no volveremos a molestarla.",
+     "why": "No volveremos a molestarla = we won't bother you again."
+    }
+   ],
+   [
+    "Forty cases were analysed. (abstract)|Se analizaron cuarenta casos.",
+    {
+     "en": "Forty cases were analysed.",
+     "x": "Se analizaron cuarenta casos."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the opening paragraph of your sales letter: something to catch the reader's attention, then why it matters to them. Use a noun in place of a verb, and si bien or pese a.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "[a-záéíóúñ]+(ción|sión|miento)\\b",
+       "label": "a noun in place of a verb: la revisión, la elaboración"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "si bien",
+        "pese a",
+        "a pesar de",
+        "aun cuando"
+       ],
+       "label": "although or despite: si bien, pese a"
+      },
+      {
+       "type": "avoidsAny",
+       "words": [
+        "aunque",
+        "súper"
+       ],
+       "label": "no aunque, no súper"
+      }
+     ],
+     "model": "Estimada señora Iriarte: Pocas decisiones afectan tanto la calidad de un libro como la elección de su papel. Si bien el precio suele ser el criterio decisivo, la resistencia del papel determina cuánto dura una edición. Nuestro catálogo reúne los resultados de un año de pruebas, y se lo enviamos sin compromiso alguno."
+    }
+   ],
+   [
+    "The failure mode of formal writing is:|sounding like a machine|being too short|using usted",
+    {
+     "q": "Basta con que ___ a este correo.",
+     "options": [
+      "responde",
+      "responda",
+      "responderá"
+     ],
+     "answer": 1,
+     "why": "basta con que + subjunctive"
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Formal Spanish, part 2",
+  "goal": "I can write a letter of complaint, write a long composition and speak in public.",
+  "canDo": [
+   "ask for information tactfully",
+   "write a letter of complaint",
+   "write a long composition",
+   "speak in public to experts",
+   "thank people and offer condolences"
+  ]
+ }
+}

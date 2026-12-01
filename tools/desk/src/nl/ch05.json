@@ -15,7 +15,7 @@
    "id": "a1-05-l1",
    "title": "I would like a coffee",
    "canDo": "Order a drink or a snack politely and ask for the bill.",
-   "intro": "You will be able to order in a cafe and ask for things politely. Dutch does it with a few short chunks: Mag ik ...? (may I have), Ik wil graag ... (I would like) and Ik neem ... (I will take). The small word graag is what makes a request polite. You also meet two new verbs, willen and mogen, and with and without: met and zonder.",
+   "intro": "How to order in a café and ask for the bill, with mag ik (may I have), ik wil graag (I would like) and ik neem (I'll take).",
    "words": [
     {
      "x": "de koffie",
@@ -77,11 +77,16 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Asking politely"
+     "text": "Ordering"
     },
     {
-     "t": "p",
-     "html": "Three chunks do most of the work in a cafe: <b>Mag ik een koffie?</b> (May I have a coffee?), <b>Ik wil graag een koffie.</b> (I would like a coffee.) and <b>Ik neem een koffie.</b> (I will take a coffee.) When you order for yourself you can also say <b>Voor mij een thee, graag.</b> (A tea for me, please.) Leave <b>graag</b> out and <em>Ik wil een koffie</em> sounds blunt."
+     "t": "list",
+     "items": [
+      "<b>Mag ik een koffie?</b>: May I have a coffee?",
+      "<b>Ik wil graag een koffie.</b>: I would like a coffee. Without <i>graag</i> it's I want a coffee.",
+      "<b>Ik neem een koffie.</b>: I'll take a coffee.",
+      "<b>Voor mij een thee, graag.</b>: A tea for me, please."
+     ]
     },
     {
      "t": "table",
@@ -143,15 +148,30 @@
     },
     {
      "t": "p",
-     "html": "Look at <b>wil</b> and <b>mag</b>: with hij and zij they take no t. In a question with jij the t drops: <em>Wil je thee?</em> With u the polite form keeps it: <em>Wilt u thee?</em>"
+     "html": "No t in <i>hij wil</i> and <i>hij mag</i>. In a question it's <em>Wil je thee?</em> (Would you like tea?), or politely <em>Wilt u thee?</em>"
     },
     {
      "t": "h",
-     "text": "Please, here you are, with and without"
+     "text": "Please and here you are"
     },
     {
-     "t": "p",
-     "html": "Dutch has no single word for please. <b>Graag</b> is please when you ask for something, and it also means yes please when someone offers: <em>Koffie? Graag!</em> <b>Alstublieft</b> is please in a polite request, and it means here you are when you hand something over. With a friend say <b>alsjeblieft</b>. Say <b>met</b> (with) and <b>zonder</b> (without) in front of the thing: <em>een koffie met melk</em>, <em>een thee zonder melk</em>. There is no word for of between a container and the drink: <em>een glas water</em>."
+     "t": "list",
+     "items": [
+      "<b>graag</b>: please, when you ask for something; yes please, when someone offers",
+      "<b>alstublieft</b>: please, and also here you are, when you give someone something. To a friend: <b>alsjeblieft</b>."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With, without, a glass of"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>met</b>: with. <em>een koffie met melk</em>, a coffee with milk",
+      "<b>zonder</b>: without. <em>een thee zonder melk</em>, a tea without milk",
+      "a glass of water: <b>een glas water</b>, with no word for of"
+     ]
     },
     {
      "t": "ex",
@@ -187,16 +207,24 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Hij wilt</b> is wrong: it is <em>hij wil</em>. Do not write <em>een glas van water</em>: it is <em>een glas water</em>. And answering <em>Koffie?</em> with <em>Dank je</em> usually means no thanks. Say <em>Graag</em> when you want it."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Hij wilt</em> is wrong. He wants is <em>hij wil</em>.",
+      "<em>Een glas van water</em> is wrong. Say <em>een glas water</em>.",
+      "If someone offers you coffee, <em>Dank je</em> usually means no thanks. If you want it, say <em>Graag</em>."
+     ]
     }
    ],
    "rules": [
-    "Mag ik ...? Ik wil graag ... Ik neem ... Voor mij ..., graag.",
-    "Hij wil, hij mag: no t. Hij neemt: with t.",
-    "Graag asks and accepts. Alstublieft asks politely and hands over.",
-    "Met and zonder go in front of the thing.",
-    "Een glas water: no word for of."
+    "May I have a coffee?: Mag ik een koffie?",
+    "I would like a coffee: Ik wil graag een koffie.",
+    "I'll take a coffee: Ik neem een koffie.",
+    "with, without: met, zonder",
+    "a glass of water: een glas water"
    ],
    "sets": [
     {
@@ -221,7 +249,7 @@
         "willen"
        ],
        "answer": 1,
-       "why": "Hij and zij take no t after wil."
+       "why": "No t: hij wil, Samir wil."
       },
       {
        "q": "Wij ___ graag twee thee.",
@@ -241,37 +269,37 @@
         "nemen"
        ],
        "answer": 1,
-       "why": "U takes the t: neemt u."
+       "why": "U neemt, so neemt u."
       },
       {
-       "q": "May I have a glass of water? ___ ik een glas water?",
+       "q": "\"May I have a glass of water?\": ___ ik een glas water?",
        "options": [
         "Mag",
         "Wil",
         "Neem"
        ],
        "answer": 0,
-       "why": "Mag ik is may I have."
+       "why": "Mag ik = may I have."
       },
       {
-       "q": "Someone asks: Wilt u koffie? You would like some. You say:",
+       "q": "Someone asks: Wilt u koffie? You'd like some. What do you say?",
        "options": [
         "Alstublieft.",
         "Sorry.",
         "Graag."
        ],
        "answer": 2,
-       "why": "Graag says yes please to an offer."
+       "why": "Graag = yes please."
       },
       {
-       "q": "You hand over the money. You say:",
+       "q": "You pay and hand over the money. What do you say?",
        "options": [
         "Graag.",
         "Alstublieft.",
         "Zonder."
        ],
        "answer": 1,
-       "why": "Alstublieft means here you are."
+       "why": "Alstublieft = here you are."
       }
      ]
     },
@@ -285,14 +313,14 @@
        "alts": [
         "mag"
        ],
-       "why": "Mag ik is may I have.",
+       "why": "Mag ik = may I have.",
        "en": "May I have a coffee?"
       },
       {
        "q": "Ik ___ een koffie met melk.",
        "x": "neem",
-       "why": "Ik neem is I will take.",
-       "en": "I will take a coffee with milk."
+       "why": "Ik neem = I'll take.",
+       "en": "I'll take a coffee with milk."
       },
       {
        "q": "Wij ___ graag twee koffie.",
@@ -303,20 +331,20 @@
       {
        "q": "Samir ___ een thee.",
        "x": "neemt",
-       "why": "Hij and zij take t: neemt.",
+       "why": "Samir is he: neemt.",
        "en": "Samir takes a tea."
       },
       {
        "q": "Ik wil een koffie ___ melk.",
        "x": "zonder",
        "en": "I want a coffee without milk.",
-       "why": "Zonder means without."
+       "why": "Zonder = without."
       },
       {
        "q": "Een thee ___ melk, graag.",
        "x": "met",
        "en": "A tea with milk, please.",
-       "why": "Met means with."
+       "why": "Met = with."
       },
       {
        "q": "De rekening, ___.",
@@ -326,13 +354,13 @@
         "alsjeblieft"
        ],
        "en": "The bill, please.",
-       "why": "Graag or alstublieft both work."
+       "why": "Graag and alstublieft are both right."
       },
       {
        "q": "Hij ___ geen melk.",
        "x": "wil",
-       "en": "He does not want milk.",
-       "why": "Hij takes no t after wil."
+       "en": "He doesn't want milk.",
+       "why": "No t: hij wil."
       }
      ]
     },
@@ -361,7 +389,7 @@
        ]
       },
       {
-       "en": "I will take a glass of milk.",
+       "en": "I'll take a glass of milk.",
        "x": "Ik neem een glas melk."
       },
       {
@@ -450,7 +478,7 @@
    "id": "a1-05-l2",
    "title": "A kilo of apples",
    "canDo": "Ask for amounts and prices at the market and understand the answer.",
-   "intro": "You will be able to ask what things cost, say how much you want and understand a price. Amounts are simple: the number, then the measure, then the thing, with no word for of: twee kilo appels. A price like 2,50 is said twee euro vijftig. You also meet the little ending -je, which makes things small and always makes them het words.",
+   "intro": "How to ask prices and buy things at the market. For an amount, use number + measure + thing, with no word for of: twee kilo appels, two kilos of apples.",
    "words": [
     {
      "x": "de kaas",
@@ -512,11 +540,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "What does it cost?"
+     "text": "Prices"
     },
     {
-     "t": "p",
-     "html": "Ask a price with <b>Hoeveel kost het?</b> (How much does it cost?) or <b>Wat kost het brood?</b> For more than one thing, the verb is <b>kosten</b>: <em>Wat kosten de appels?</em> The seller answers with the price and the verb, or just with the price."
+     "t": "list",
+     "items": [
+      "<b>Hoeveel kost het?</b>: How much does it cost?",
+      "<b>Wat kost het brood?</b>: What does the bread cost?",
+      "<b>Wat kosten de appels?</b>: What do the apples cost?"
+     ]
     },
     {
      "t": "table",
@@ -547,20 +579,37 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Euro, kilo, gram, pond and liter stay singular after a number: <em>drie euro</em>, <em>twee kilo</em>, <em>vijf liter</em> (five litres). Other words take their plural: <em>twee stukjes kaas</em>. A <b>pond</b> is half a kilo. Between the amount and the thing there is no word for of: <em>twee kilo appels</em>, <em>een pond kaas</em>, <em>een liter melk</em>. Food and drink in general take no article: <em>Ik wil graag kaas.</em>"
+     "t": "h",
+     "text": "Amounts"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Euro, kilo, gram, pond</i> and <i>liter</i> stay singular after a number: <em>drie euro</em>, three euros; <em>vijf liter</em>, five litres.",
+      "Other words take the plural: <em>twee stukjes kaas</em>, two pieces of cheese.",
+      "A <b>pond</b> is half a kilo, 500 grams: <em>een pond kaas</em>, half a kilo of cheese.",
+      "Food and drink in general have no article: <em>Ik wil graag kaas</em>, I'd like some cheese."
+     ]
     },
     {
      "t": "h",
-     "text": "Small things end in -je"
+     "text": "Small things: -je"
     },
     {
      "t": "p",
-     "html": "Add <b>-je</b> to a noun to make it little (some nouns take -tje, -pje, -kje or -etje, which you learn as you meet them): <b>brood</b> becomes <b>broodje</b>, <b>kop</b> becomes <b>kopje</b>, <b>stuk</b> becomes <b>stukje</b>. You already know <em>het kastje</em> and <em>het meisje</em>. These words are always <b>het</b> words, whatever the first noun was, and the plural is <b>-jes</b>: <em>twee broodjes</em>. At the market they are everywhere: <em>een stukje kaas</em>, <em>een kopje koffie</em>."
+     "html": "<b>noun + je</b> makes something small: <em>brood</em> (bread), <b>broodje</b> (roll); <em>kop</em> (cup), <b>kopje</b> (small cup); <em>stuk</em> (piece), <b>stukje</b> (little piece). Some nouns take -tje, -pje, -kje or -etje. These words are always het-words, with the plural in <b>-jes</b>: <em>twee broodjes</em>, two rolls."
     },
     {
-     "t": "p",
-     "html": "To finish, the seller asks <b>Anders nog iets?</b> (anything else?) and then says <b>Dat is dan ...</b> (that comes to ...). You answer <em>Nee, dank u wel</em> or add something."
+     "t": "h",
+     "text": "At the end"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Anders nog iets?</b>: Anything else?",
+      "<b>Nee, dank u wel.</b>: No, thank you.",
+      "<b>Dat is dan ...</b>: That comes to ..."
+     ]
     },
     {
      "t": "ex",
@@ -596,16 +645,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not write <em>drie euro's</em> or <em>twee kilo's</em> for a price or weight: it is <em>drie euro</em> and <em>twee kilo</em>. It is <em>het broodje</em>, never <em>de broodje</em>. And it is <em>hoeveel kost het</em>, not <em>hoeveel is het kosten</em>. A Dutch pond is 500 grams, not the English pound."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "For a price or a weight, <em>drie euro's</em> and <em>twee kilo's</em> are wrong. Say <em>drie euro</em>, <em>twee kilo</em>.",
+      "<em>De broodje</em> is wrong, because all words in -je take het: <em>het broodje</em>."
+     ]
     }
    ],
    "rules": [
-    "Hoeveel kost het? Wat kosten de appels?",
-    "Number, measure, thing: twee kilo appels. No word for of.",
-    "Euro, kilo and liter stay singular after a number.",
-    "-je makes a het word: het broodje, het kopje, het stukje.",
-    "Anders nog iets? Dat is dan ..."
+    "How much is it?: Hoeveel kost het?",
+    "two kilos of apples: twee kilo appels",
+    "€2,50: twee euro vijftig",
+    "words in -je: het broodje, het kopje, het stukje",
+    "Anything else?: Anders nog iets?"
    ],
    "sets": [
     {
@@ -637,7 +693,7 @@
         "kilo's"
        ],
        "answer": 0,
-       "why": "After a number the measure stays singular."
+       "why": "Kilo stays singular after a number."
       },
       {
        "q": "Het broodje kost drie ___.",
@@ -646,7 +702,7 @@
         "euro's"
        ],
        "answer": 0,
-       "why": "After a number euro stays singular."
+       "why": "Euro stays singular after a number."
       },
       {
        "q": "___ broodje is klein.",
@@ -655,7 +711,7 @@
         "Het"
        ],
        "answer": 1,
-       "why": "Every word with -je is a het word."
+       "why": "Words in -je are het-words."
       },
       {
        "q": "How do you say €2,50?",
@@ -665,7 +721,7 @@
         "vijftig euro twee"
        ],
        "answer": 0,
-       "why": "Euro comes after the first number."
+       "why": "Twee euro, then vijftig."
       },
       {
        "q": "How does the seller ask if you want more?",
@@ -675,7 +731,7 @@
         "Dat is dan twee euro."
        ],
        "answer": 0,
-       "why": "Anders nog iets? is anything else?"
+       "why": "Anders nog iets? = Anything else?"
       }
      ]
     },
@@ -697,14 +753,14 @@
       {
        "q": "Ik wil graag twee ___ appels.",
        "x": "kilo",
-       "why": "The measure stays singular.",
+       "why": "Kilo stays singular after a number.",
        "en": "I would like two kilos of apples."
       },
       {
        "q": "Ik wil graag een ___ met kaas.",
        "x": "broodje",
        "en": "I would like a roll with cheese.",
-       "why": "Brood plus je."
+       "why": "Het broodje = the roll."
       },
       {
        "q": "Een ___ koffie, graag.",
@@ -713,23 +769,23 @@
         "kop"
        ],
        "en": "A cup of coffee, please.",
-       "why": "Kop plus je."
+       "why": "Het kopje = the small cup."
       },
       {
        "q": "Dat is dan drie ___.",
        "x": "euro",
-       "why": "After a number euro stays singular.",
+       "why": "Euro stays singular after a number.",
        "en": "That comes to three euros."
       },
       {
        "q": "€4,50 is vier euro ___.",
        "x": "vijftig",
-       "why": "Fifty is vijftig."
+       "why": "Vijftig = fifty."
       },
       {
        "q": "Anders nog ___?",
        "x": "iets",
-       "why": "Anders nog iets? is a fixed chunk."
+       "why": "Anders nog iets? = Anything else?"
       }
      ]
     },
@@ -835,7 +891,7 @@
    "id": "a1-05-l3",
    "title": "Start where you like",
    "canDo": "Start a sentence with a time, a place or a thing and say what you eat, drink and like.",
-   "intro": "You will be able to put the time, the place or the thing first and still build a correct Dutch sentence. The rule is simple: the verb is always the second piece. If something other than the subject comes first, the subject goes after the verb: Vandaag koop ik kaas. You also learn the everyday verbs for shopping, eating and liking.",
+   "intro": "You can start a sentence with a time, a place or a thing. The verb stays second, and the subject comes after it.",
    "words": [
     {
      "x": "kopen",
@@ -897,11 +953,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The verb stays second"
+     "text": "The verb is second"
     },
     {
      "t": "p",
-     "html": "A Dutch statement has a fixed skeleton: <b>one piece, then the verb, then the rest</b>. The first piece can be the subject, but it can also be a time, a place or the thing itself. Then the verb still comes second, and the subject moves behind it. Read one sentence started four ways:"
+     "html": "<b>first part + verb + rest</b>. These four all mean I'm buying cheese at the market today:"
     },
     {
      "t": "table",
@@ -940,15 +996,33 @@
     },
     {
      "t": "p",
-     "html": "The first piece can be a few words, as long as they belong together: <em>Op vrijdag</em> or <em>Op de markt</em>. Put it in front of the verb and the sentence is correct: <em>Op vrijdag eet ik vis.</em> Never say <em>Vandaag ik koop kaas</em>. After a first piece such as <b>dan</b>, <b>nu</b> or <b>morgen</b> it is the same: <em>Dan drink ik koffie. Nu wil ik een broodje.</em>"
-    },
-    {
-     "t": "h",
-     "text": "Verbs, and little joiners"
+     "html": "The first part can be several words: <em>Op vrijdag eet ik vis</em>, On Fridays I eat fish. The same after <b>dan</b> (then), <b>nu</b> (now) and <b>morgen</b> (tomorrow): <em>Nu wil ik een broodje</em>, Now I want a roll. There's no comma after the first part."
     },
     {
      "t": "p",
-     "html": "<b>Kopen</b>, <b>eten</b>, <b>drinken</b> and <b>vinden</b> are regular in the present, like <b>lusten</b>, with one catch: a stem that already ends in t gets no second t, but a stem in d does add t. <em>Hij eet. Zij lust geen vis. Hij vindt vis lekker.</em> After a first piece the t of jij drops again: <em>Dan koop je brood</em>, but with u it stays: <em>Dan koopt u brood.</em> For liking, say <b>lekker vinden</b>: <em>Ik vind kaas lekker.</em> For food you do not like, say <b>lusten</b>: <em>Ik lust geen vis.</em> The joiners <b>en</b>, <b>maar</b>, <b>of</b> and <b>want</b> (because) change nothing: <em>Ik eet kaas, want ik vind kaas lekker.</em>"
+     "html": "No t before <i>je</i> or <i>jij</i>: <em>Dan koop je brood</em>, Then you buy bread. With <i>u</i> the t stays: <em>Dan koopt u brood</em>."
+    },
+    {
+     "t": "h",
+     "text": "Eating, drinking and liking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>eten</b> (to eat): <em>ik eet, hij eet</em>, with no second t",
+      "<b>lusten</b> (to like, for food): <em>zij lust</em>, with no second t. <em>Ik lust geen vis</em>, I don't like fish.",
+      "<b>vinden</b> (to find): <em>hij vindt</em>, d + t",
+      "<b>lekker vinden</b> (to like, for food): <em>Ik vind kaas lekker</em>, I like cheese.",
+      "<b>kopen</b> (to buy) and <b>drinken</b> (to drink): <em>hij koopt, hij drinkt</em>"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "And, but, or, because"
+    },
+    {
+     "t": "p",
+     "html": "The word order doesn't change after <b>en</b> (and), <b>maar</b> (but), <b>of</b> (or) and <b>want</b> (because): <em>Ik eet kaas, want ik vind kaas lekker</em>, I eat cheese, because I like cheese."
     },
     {
      "t": "ex",
@@ -984,16 +1058,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Vandaag ik koop kaas</b> is the great English mistake: the verb must be second. Do not put a comma after the first piece. And never keep the t before je: not <em>dan koopt je brood</em> but <em>dan koop je brood</em>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Vandaag ik koop kaas</em> is wrong. Say <em>Vandaag koop ik kaas</em>."
+     ]
     }
    ],
    "rules": [
-    "One piece first, then the verb, then the subject.",
-    "Vandaag koop ik kaas. Op de markt koop ik vis.",
-    "Stem in t gets no extra t: hij eet, zij lust.",
-    "En, maar, of, want change nothing.",
-    "Lekker vinden says you like it. Ik lust geen ... for food you do not like."
+    "first part + verb + subject: Vandaag koop ik kaas.",
+    "No t before je: Dan koop je brood.",
+    "No second t: hij eet, zij lust",
+    "I like cheese: Ik vind kaas lekker.",
+    "I don't like fish: Ik lust geen vis."
    ],
    "sets": [
     {
@@ -1058,7 +1138,7 @@
         "Morgen je koop brood."
        ],
        "answer": 0,
-       "why": "After morgen the verb comes next, and je takes no t."
+       "why": "The verb is second, with no t before je."
       }
      ]
     },
@@ -1091,7 +1171,7 @@
         "jij"
        ],
        "en": "Then you buy bread.",
-       "why": "Je and jij both fit here."
+       "why": "Koop has no t, so je or jij."
       },
       {
        "q": "___ eet ik vis.",
@@ -1100,25 +1180,25 @@
         "morgen"
        ],
        "en": "Tomorrow I eat fish.",
-       "why": "Morgen is tomorrow."
+       "why": "Morgen = tomorrow."
       },
       {
        "q": "Ik eet geen vis, ___ ik vind kaas lekker.",
        "x": "maar",
-       "en": "I do not eat fish, but I like cheese.",
-       "why": "Maar joins two statements."
+       "en": "I don't eat fish, but I like cheese.",
+       "why": "Maar = but."
       },
       {
        "q": "Ik eet kaas, ___ ik vind kaas lekker.",
        "x": "want",
        "en": "I eat cheese, because I like cheese.",
-       "why": "Want gives the reason."
+       "why": "Want = because."
       },
       {
        "q": "Ik ___ geen vis.",
        "x": "lust",
-       "en": "I do not like fish.",
-       "why": "Ik lust geen ... says you do not like a food."
+       "en": "I don't like fish.",
+       "why": "Lusten = to like (food)."
       }
      ]
     },
@@ -2009,7 +2089,6 @@
    "lesson": "a1-05-l1"
   },
   {
-   "kind": "choose",
    "q": "Mevrouw Bos, ___ u thee?",
    "options": [
     "neem",
@@ -2017,7 +2096,8 @@
     "nemen"
    ],
    "answer": 1,
-   "why": "U takes the t: neemt u.",
+   "why": "U neemt, so neemt u.",
+   "kind": "choose",
    "lesson": "a1-05-l1"
   },
   {
@@ -2055,11 +2135,11 @@
    "lesson": "a1-05-l1"
   },
   {
-   "kind": "gap",
    "q": "Ik wil een koffie ___ melk.",
    "x": "zonder",
    "en": "I want a coffee without milk.",
-   "why": "Zonder means without.",
+   "why": "Zonder = without.",
+   "kind": "gap",
    "lesson": "a1-05-l1"
   },
   {
@@ -2101,11 +2181,11 @@
    "lesson": "a1-05-l2"
   },
   {
-   "kind": "gap",
    "q": "Ik wil graag een ___ met kaas.",
    "x": "broodje",
    "en": "I would like a roll with cheese.",
-   "why": "Brood plus je, a het word.",
+   "why": "Het broodje = the roll.",
+   "kind": "gap",
    "lesson": "a1-05-l2"
   },
   {
@@ -2168,11 +2248,11 @@
    "lesson": "a1-05-l3"
   },
   {
-   "kind": "gap",
    "q": "Ik eet kaas, ___ ik vind kaas lekker.",
    "x": "want",
    "en": "I eat cheese, because I like cheese.",
-   "why": "Want gives the reason.",
+   "why": "Want = because.",
+   "kind": "gap",
    "lesson": "a1-05-l3"
   },
   {

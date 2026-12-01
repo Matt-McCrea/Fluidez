@@ -1,0 +1,3075 @@
+{
+ "nt-acabado-c1": {
+  "id": "nt-acabado-c1",
+  "title": "Finishes: sanded, varnished or raw",
+  "canDo": "say how something is finished: sanded, varnished, untreated",
+  "intro": "Words for finishes: lijar (to sand), barnizar (to varnish), tapizar (to upholster), and al natural (untreated).",
+  "words": [
+   {
+    "x": "en bruto",
+    "en": "rough, raw"
+   },
+   {
+    "x": "lijar",
+    "en": "to sand"
+   },
+   {
+    "x": "barnizar",
+    "en": "to varnish"
+   },
+   {
+    "x": "tapizar",
+    "en": "to upholster"
+   },
+   {
+    "x": "metalizado",
+    "en": "metallic"
+   },
+   {
+    "x": "al natural",
+    "en": "untreated"
+   },
+   {
+    "x": "el acabado",
+    "en": "the finish"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Wood and hard surfaces"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lijar, lijado</i>: to sand, sanded",
+     "<i>pulir, pulido</i>: to polish, polished",
+     "<i>barnizar, barnizado</i>: to varnish, varnished",
+     "<i>metalizado</i>: metallic"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Covering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tapizar, tapizado</i> (furniture): to upholster, upholstered",
+     "<i>empapelar, empapelado</i> (walls): to wallpaper, wallpapered",
+     "<i>forrar, forrado</i>: to line or cover, lined",
+     "<i>el forro</i>: the lining, the cover",
+     "<i>cubierto, recubierto</i>: covered, coated"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Protection"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>impermeabilizado</i>: waterproofed",
+     "<i>aislado</i>: insulated"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Finishing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el acabado, el remate</i>: the finish, the final touch",
+     "<i>rematar</i>: to finish off",
+     "<i>una madera al natural</i>: untreated wood",
+     "<i>un diamante en bruto</i>: a rough diamond, before it's cut"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El artesano remató la pieza con un detalle dorado.",
+      "en": "The craftsman finished the piece with a golden detail."
+     },
+     {
+      "x": "Van a empapelar el salón con un diseño floral.",
+      "en": "They're going to wallpaper the living room with a floral design."
+     },
+     {
+      "x": "El techo quedó completamente aislado del frío.",
+      "en": "The ceiling ended up completely insulated from the cold."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "wood: lijar, pulir, barnizar",
+   "furniture: tapizar; walls: empapelar; to line: forrar",
+   "untreated: al natural; rough: en bruto",
+   "to finish off: rematar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want the wood with no paint and no varnish. What do you say?",
+      "options": [
+       "La quiero al natural.",
+       "La quiero barnizada.",
+       "La quiero metalizada."
+      ],
+      "answer": 0,
+      "why": "al natural = untreated"
+     },
+     {
+      "q": "You want new fabric on your old armchair. What do you say?",
+      "options": [
+       "Voy a empapelar el sillón.",
+       "Voy a lijar el sillón.",
+       "Voy a tapizar el sillón."
+      ],
+      "answer": 2,
+      "why": "tapizar = to upholster"
+     }
+    ]
+   }
+  ],
+  "te": "Acabado en C1: de \"en bruto\" a \"metalizado\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"al natural\" y \"en bruto\"?|Ninguna|\"Al natural\" es sin tratamiento añadido; \"en bruto\" es un estado previo a cualquier refinado|\"En bruto\" es siempre más caro",
+    {
+     "q": "You want the wood with no paint and no varnish. What do you say?",
+     "options": [
+      "La quiero al natural.",
+      "La quiero barnizada.",
+      "La quiero metalizada."
+     ],
+     "answer": 0,
+     "why": "al natural = untreated"
+    }
+   ],
+   [
+    "¿Qué se tapiza y qué se empapela?|Se tapizan muebles con tela; se empapelan paredes|Ambos verbos son intercambiables|Se tapizan paredes",
+    {
+     "q": "You want new fabric on your old armchair. What do you say?",
+     "options": [
+      "Voy a empapelar el sillón.",
+      "Voy a lijar el sillón.",
+      "Voy a tapizar el sillón."
+     ],
+     "answer": 2,
+     "why": "tapizar = to upholster"
+    }
+   ]
+  ]
+ },
+ "nt-accesibilidad-limpieza-c1": {
+  "id": "nt-accesibilidad-limpieza-c1",
+  "title": "Access and cleanliness",
+  "canDo": "say whether a place is accessible or blocked, clean or filthy",
+  "intro": "Words for access, like accesible and obstruido (blocked), and for clean and dirty, from impecable (spotless) to hecho un asco (filthy).",
+  "words": [
+   {
+    "x": "obstruido",
+    "en": "blocked"
+   },
+   {
+    "x": "estar hecho un asco",
+    "en": "to be filthy (informal)"
+   },
+   {
+    "x": "impecable",
+    "en": "spotless"
+   },
+   {
+    "x": "la accesibilidad",
+    "en": "accessibility"
+   },
+   {
+    "x": "la tubería",
+    "en": "the pipe"
+   },
+   {
+    "x": "la silla de ruedas",
+    "en": "the wheelchair"
+   },
+   {
+    "x": "a fondo",
+    "en": "thoroughly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Access"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>accesible</i>: accessible",
+     "<i>la accesibilidad</i>: accessibility",
+     "<i>acceder a</i>: to get into, to reach",
+     "<i>la apertura, el cierre</i>: opening, closing",
+     "<i>obstruido, una obstrucción</i>: blocked, a blockage",
+     "<i>tapado</i>: blocked (a sink, a pipe), the everyday word in Colombia"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Clean"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>impecable</i>: spotless",
+     "<i>sacudir</i>: to shake out, to dust",
+     "<i>sanear</i>: to clean up, to make hygienic",
+     "<i>limpiar de arriba abajo</i>: to clean from top to bottom",
+     "<i>limpiar a fondo</i>: to clean thoroughly"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Dirty"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una porquería</i>: filth, rubbish (informal)",
+     "<i>estar hecho un asco, una porquería</i>: to be filthy (informal)",
+     "<i>estar hecho un desastre, un chiquero</i>: to be a mess, a pigsty (informal)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hecho</i> agrees: <i>La cocina está hecha un asco</i> (The kitchen is filthy)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sacudió la alfombra antes de guardarla.",
+      "en": "He shook out the rug before putting it away."
+     },
+     {
+      "x": "El almacén no es accesible para personas con movilidad reducida.",
+      "en": "The warehouse isn't accessible for people with reduced mobility."
+     },
+     {
+      "x": "Limpiaron la casa de arriba abajo antes de la visita.",
+      "en": "They cleaned the house from top to bottom before the visit."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "blocked: obstruido, tapado",
+   "to get into: acceder a",
+   "spotless: impecable",
+   "filthy (informal): hecho un asco, hecho un chiquero",
+   "from top to bottom: de arriba abajo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What state did they leave the kitchen in?",
+      "options": [
+       "Spotless",
+       "Half clean",
+       "Filthy"
+      ],
+      "answer": 0,
+      "x": "Dejaron la cocina impecable.",
+      "why": "impecable = spotless"
+     },
+     {
+      "q": "What's wrong with the sink?",
+      "options": [
+       "It is leaking",
+       "The water won't drain",
+       "It is too small"
+      ],
+      "answer": 1,
+      "x": "El lavaplatos está tapado otra vez.",
+      "why": "tapado = blocked"
+     },
+     {
+      "q": "What's the flat like after the party?",
+      "options": [
+       "Clean and tidy",
+       "Full of guests",
+       "A total pigsty"
+      ],
+      "answer": 2,
+      "x": "Después de la fiesta, el apartamento quedó hecho un chiquero.",
+      "why": "Hecho un chiquero = a pigsty."
+     },
+     {
+      "q": "What did they clean?",
+      "options": [
+       "Only the floors",
+       "Everything",
+       "Just the windows"
+      ],
+      "answer": 1,
+      "x": "Limpiamos de arriba abajo.",
+      "why": "De arriba abajo = from top to bottom."
+     },
+     {
+      "q": "Who can't get in?",
+      "options": [
+       "Visitors after six",
+       "Anyone without a key",
+       "Wheelchair users"
+      ],
+      "answer": 2,
+      "x": "La oficina no es accesible para personas en silla de ruedas.",
+      "why": "en silla de ruedas = in a wheelchair"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "His room is a total mess.",
+      "x": "Su cuarto está hecho un desastre.",
+      "alts": [
+       "Su cuarto está hecho un [desastre|chiquero]."
+      ]
+     },
+     {
+      "en": "We left the apartment spotless.",
+      "x": "Dejamos el apartamento impecable."
+     },
+     {
+      "en": "The bathroom sink is blocked.",
+      "x": "El lavamanos está tapado.",
+      "alts": [
+       "El lavamanos está [tapado|obstruido]."
+      ]
+     },
+     {
+      "en": "The kitchen ended up a total mess.",
+      "x": "La cocina quedó hecha un desastre.",
+      "alts": [
+       "La cocina quedó hecha un [desastre|chiquero]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The owner says the flat was left a mess, but we have photos where it looks spotless.",
+      "x": "La dueña dice que el apartamento quedó hecho un desastre, pero tenemos fotos donde se ve impecable.",
+      "alts": [
+       "[La dueña|El dueño] dice que el apartamento quedó hecho un desastre, pero tenemos fotos [donde|en las que] se ve impecable."
+      ]
+     },
+     {
+      "en": "After the party the living room was left a pigsty, with bottles everywhere.",
+      "x": "Después de la fiesta la sala quedó hecha un chiquero, con botellas por todas partes.",
+      "alts": [
+       "Después de la fiesta la sala quedó hecha un [chiquero|desastre], con botellas por todas partes."
+      ]
+     },
+     {
+      "en": "The kitchen has to be cleaned thoroughly before the new tenants arrive on Monday.",
+      "x": "Hay que limpiar la cocina a fondo antes de que lleguen los nuevos inquilinos el lunes.",
+      "alts": [
+       "[Hay que|Toca|Tenemos que] limpiar [la cocina a fondo|a fondo la cocina] antes de que lleguen los nuevos inquilinos el lunes."
+      ]
+     },
+     {
+      "en": "The new library has wheelchair access and lifts to every floor.",
+      "x": "La nueva biblioteca tiene acceso para silla de ruedas y ascensores a todos los pisos.",
+      "alts": [
+       "La nueva biblioteca tiene acceso para [silla|sillas] de ruedas y [ascensores|ascensor] a todos los pisos."
+      ]
+     },
+     {
+      "en": "The property was handed over in perfect condition, as the attached photographs show. (formal)",
+      "x": "El inmueble se entregó en perfecto estado, como lo demuestran las fotografías adjuntas.",
+      "alts": [
+       "El inmueble se entregó en perfecto estado, como (lo) [demuestran|muestran] las fotografías adjuntas."
+      ]
+     },
+     {
+      "en": "The shower drain is blocked again. Could you send someone this week, please? (polite)",
+      "x": "El desagüe de la ducha está tapado otra vez. ¿Podría mandar a alguien esta semana, por favor?",
+      "alts": [
+       "El desagüe de la ducha está tapado [otra vez|de nuevo]. ¿[Podría|Puede] [mandar|enviar] a alguien esta semana(, por favor)?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a place you once left very clean or very messy.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(dej[eéó]|dejamos|dejaron|qued[óo]|quedaron|qued[eé])(?![a-záéíóúñ])",
+        "label": "how you left it: dejé, quedó"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "impecable",
+         "hecho un",
+         "hecha un",
+         "como nuevo",
+         "como nueva",
+         "de arriba abajo",
+         "a fondo"
+        ],
+        "label": "what it was like: impecable, hecho un desastre, como nuevo"
+       }
+      ],
+      "model": "Cuando me fui de la residencia, dejé el cuarto impecable, pero la cocina común quedó hecha un desastre."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The water won't go down the sink. What do you say?",
+      "options": [
+       "El lavaplatos está impecable.",
+       "El lavaplatos está tapado.",
+       "El lavaplatos es accesible."
+      ],
+      "answer": 1,
+      "why": "tapado = blocked"
+     },
+     {
+      "q": "What's her room like?",
+      "options": [
+       "Spotless",
+       "Very small",
+       "Filthy"
+      ],
+      "answer": 2,
+      "x": "Su habitación está hecha un asco.",
+      "why": "Hecho un asco = filthy (informal)."
+     }
+    ]
+   }
+  ],
+  "te": "Accesibilidad y limpieza en C1: \"obstruido\" y \"estar hecho un asco\"",
+  "_test": [
+   [
+    "What state did they leave the kitchen in?|Not a mark on it|Clean on the surface|In a terrible state",
+    {
+     "q": "What state did they leave the kitchen in?",
+     "options": [
+      "Spotless",
+      "Half clean",
+      "Filthy"
+     ],
+     "answer": 0,
+     "x": "Dejaron la cocina impecable.",
+     "why": "impecable = spotless"
+    }
+   ],
+   [
+    "Why is the sink a problem?|It is leaking|The water won't drain|It is too small",
+    {
+     "q": "What's wrong with the sink?",
+     "options": [
+      "It is leaking",
+      "The water won't drain",
+      "It is too small"
+     ],
+     "answer": 1,
+     "x": "El lavaplatos está tapado otra vez.",
+     "why": "tapado = blocked"
+    }
+   ],
+   [
+    "How did the party leave the flat?|Clean and tidy|Full of guests|A total pigsty",
+    {
+     "q": "What's the flat like after the party?",
+     "options": [
+      "Clean and tidy",
+      "Full of guests",
+      "A total pigsty"
+     ],
+     "answer": 2,
+     "x": "Después de la fiesta, el apartamento quedó hecho un chiquero.",
+     "why": "Hecho un chiquero = a pigsty."
+    }
+   ],
+   [
+    "How thorough was the cleaning?|Only the floors|Every single corner|Just the windows",
+    {
+     "q": "What did they clean?",
+     "options": [
+      "Only the floors",
+      "Everything",
+      "Just the windows"
+     ],
+     "answer": 1,
+     "x": "Limpiamos de arriba abajo.",
+     "why": "De arriba abajo = from top to bottom."
+    }
+   ],
+   [
+    "Who can't get in?|Visitors after six|Anyone without a key|Wheelchair users",
+    {
+     "q": "Who can't get in?",
+     "options": [
+      "Visitors after six",
+      "Anyone without a key",
+      "Wheelchair users"
+     ],
+     "answer": 2,
+     "x": "La oficina no es accesible para personas en silla de ruedas.",
+     "why": "en silla de ruedas = in a wheelchair"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a place you once left very clean or very messy.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(dej[eéó]|dejamos|dejaron|qued[óo]|quedaron|qued[eé])(?![a-záéíóúñ])",
+       "label": "how you left it: dejé, quedó"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "impecable",
+        "hecho un",
+        "hecha un",
+        "como nuevo",
+        "como nueva",
+        "de arriba abajo",
+        "a fondo"
+       ],
+       "label": "what it was like: impecable, hecho un desastre, como nuevo"
+      }
+     ],
+     "model": "Cuando me fui de la residencia, dejé el cuarto impecable, pero la cocina común quedó hecha un desastre."
+    }
+   ],
+   [
+    "\"Su habitación está hecha un asco.\" ¿Qué registro es?|Formal|Coloquial|Técnico",
+    {
+     "q": "What's her room like?",
+     "options": [
+      "Spotless",
+      "Very small",
+      "Filthy"
+     ],
+     "answer": 2,
+     "x": "Su habitación está hecha un asco.",
+     "why": "Hecho un asco = filthy (informal)."
+    }
+   ],
+   [
+    "¿Qué implica \"sanear\" que una limpieza superficial no implica?|Nada, son iguales|Una limpieza a fondo, con connotación de salud/higiene|Solo pintar las paredes",
+    {
+     "q": "The water won't go down the sink. What do you say?",
+     "options": [
+      "El lavaplatos está impecable.",
+      "El lavaplatos está tapado.",
+      "El lavaplatos es accesible."
+     ],
+     "answer": 1,
+     "why": "tapado = blocked"
+    }
+   ]
+  ]
+ },
+ "nt-edad-vejez-c1": {
+  "id": "nt-edad-vejez-c1",
+  "title": "Age, experience and ageing",
+  "canDo": "talk about age, experience and ageing",
+  "intro": "Novato (beginner) and veterano (old hand) are about experience, not age. No pasan los años por ella means she hasn't aged.",
+  "words": [
+   {
+    "x": "el novato",
+    "en": "the beginner"
+   },
+   {
+    "x": "el veterano",
+    "en": "the old hand"
+   },
+   {
+    "x": "No pasan los años por ella.",
+    "en": "She hasn't aged a bit."
+   },
+   {
+    "x": "la antigüedad",
+    "en": "the age (of a thing); years in a job"
+   },
+   {
+    "x": "conservarse bien",
+    "en": "to be well preserved"
+   },
+   {
+    "x": "vencer",
+    "en": "to expire"
+   },
+   {
+    "x": "renovar",
+    "en": "to renew"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "People"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>crío, chaval</i>: kid (informal, Spain)",
+     "<i>pelado</i>: kid, young person (Colombia)",
+     "<i>estás hecho un abuelo</i>: you're like an old man",
+     "<i>novato</i>: beginner",
+     "<i>veterano</i>: old hand, experienced. A <i>veterano</i> can be young.",
+     "<i>mayor de edad</i>: of age (legally an adult)",
+     "<i>un conflicto generacional</i>: a conflict between generations"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Old and new"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una palabra arcaica</i>: an archaic word",
+     "<i>un pueblo primitivo</i>: a primitive people",
+     "<i>anticuado</i>: old-fashioned",
+     "<i>gastado, desgastado</i>: worn out",
+     "<i>innovador, novedoso</i>: innovative, new",
+     "<i>la antigüedad</i>: the age of a thing, or years in a job. <i>Tiene dos años de antigüedad en el puesto</i>, He has been in the job two years.",
+     "<i>el deterioro, el envejecimiento</i>: deterioration, ageing"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>envejecer, rejuvenecer</i>: to age, to look or feel younger",
+     "<i>estropearse, desgastarse</i>: to spoil, to wear out",
+     "<i>conservarse bien, mal</i>: to be well preserved, badly preserved (people and things)",
+     "<i>vencerse</i>: to expire. <i>Se me venció el pasaporte</i>, My passport has expired.",
+     "<i>renovar el pasaporte</i>: to renew your passport",
+     "<i>actualizar conocimientos</i>: to update your knowledge",
+     "<i>reformar la casa</i> (Spain), <i>remodelar la casa</i>: to renovate the house"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Someone who doesn't age"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No pasan los años por ella</i>: She hasn't aged a bit",
+     "<i>¡Por ti no pasan los años!</i>: You haven't aged a bit!",
+     "<i>¡Estás igualito!</i>, <i>¡Estás igualita!</i>: You haven't changed a bit!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es todavía un novato en este oficio.",
+      "en": "He's still a novice in this trade."
+     },
+     {
+      "x": "El edificio muestra signos evidentes de deterioro.",
+      "en": "The building shows clear signs of deterioration."
+     },
+     {
+      "x": "Actualizaron sus conocimientos con el nuevo curso.",
+      "en": "They updated their knowledge with the new course."
+     },
+     {
+      "x": "El carro se conserva muy bien pese a su antigüedad.",
+      "en": "The car is very well preserved despite its age."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "beginner: novato; old hand: veterano",
+   "She hasn't aged: No pasan los años por ella.",
+   "two years in the job: dos años de antigüedad en el puesto",
+   "My passport has expired: Se me venció el pasaporte.",
+   "of age: mayor de edad"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's true about her?",
+      "options": [
+       "She's close to retiring",
+       "She's young but experienced",
+       "She's young and new to the job"
+      ],
+      "answer": 1,
+      "x": "Tiene veintiocho años, pero es toda una veterana en el hospital.",
+      "why": "veterana = experienced"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "You haven't aged a bit!",
+       "You look much older!",
+       "Time flies!"
+      ],
+      "answer": 0,
+      "x": "¡Por ti no pasan los años!",
+      "why": "Por ti no pasan los años = you haven't aged."
+     },
+     {
+      "q": "What happened to the passport?",
+      "options": [
+       "I lost it on a trip",
+       "Someone took it",
+       "It's out of date"
+      ],
+      "answer": 2,
+      "x": "Se me venció el pasaporte.",
+      "why": "Se me venció = it expired."
+     },
+     {
+      "q": "Who is playing in the street?",
+      "options": [
+       "The bald men",
+       "The kids",
+       "The neighbours"
+      ],
+      "answer": 1,
+      "x": "Los pelados del barrio juegan fútbol en la calle.",
+      "why": "In Colombia pelado = kid, young person."
+     },
+     {
+      "q": "What do they want to do with the house?",
+      "options": [
+       "Do it up before selling",
+       "Sell it as it is",
+       "Rent it out for a year"
+      ],
+      "answer": 0,
+      "x": "Quieren remodelar la casa antes de venderla.",
+      "why": "remodelar = to renovate (Spain: reformar)"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My ID card has expired.",
+      "x": "Se me venció la cédula.",
+      "alts": [
+       "Se me venció la cédula.",
+       "La cédula se me venció."
+      ]
+     },
+     {
+      "en": "You haven't changed a bit! (to a male friend)",
+      "x": "¡Estás igualito!",
+      "alts": [
+       "¡Estás igualito!",
+       "¡Estás igual!"
+      ]
+     },
+     {
+      "en": "She's still a beginner in this job.",
+      "x": "Todavía es novata en este trabajo.",
+      "alts": [
+       "[Todavía|Aún] es (una) novata en este trabajo.",
+       "Sigue siendo (una) novata en este trabajo."
+      ]
+     },
+     {
+      "en": "The car is very well preserved for its age.",
+      "x": "El carro se conserva muy bien para su edad.",
+      "alts": [
+       "El carro se conserva muy bien para [su edad|los años que tiene]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "At the reunion everyone told Juliana that she hadn't changed at all in twenty years.",
+      "x": "En el reencuentro todos le dijeron a Juliana que no había cambiado nada en veinte años.",
+      "alts": [
+       "En [el reencuentro|la reunión] todos le dijeron a Juliana que no había cambiado nada en veinte años."
+      ]
+     },
+     {
+      "en": "He's only thirty, but he's a veteran at the company: he started there at eighteen.",
+      "x": "Solo tiene treinta años, pero es un veterano en la empresa: empezó allí a los dieciocho.",
+      "alts": [
+       "Solo tiene treinta (años), pero es un veterano en la empresa: empezó [allí|ahí] a los dieciocho (años)."
+      ]
+     },
+     {
+      "en": "My passport expired last month, so I have to renew it before the trip in June.",
+      "x": "Se me venció el pasaporte el mes pasado, así que tengo que renovarlo antes del viaje de junio.",
+      "alts": [
+       "[Se me venció el pasaporte|El pasaporte se me venció] el mes pasado, así que [tengo que renovarlo|lo tengo que renovar] antes del viaje [de|en] junio."
+      ]
+     },
+     {
+      "en": "My grandfather drives as if he were twenty, and the years don't seem to touch him.",
+      "x": "Mi abuelo maneja como si tuviera veinte, y por él no pasan los años.",
+      "alts": [
+       "Mi abuelo maneja como si tuviera veinte (años), y [por él no pasan los años|los años no pasan por él]."
+      ]
+     },
+     {
+      "en": "The house is a hundred years old, but it's very well preserved; we're only going to renovate the kitchen.",
+      "x": "La casa tiene cien años, pero se conserva muy bien; solo vamos a remodelar la cocina.",
+      "alts": [
+       "La casa tiene cien años, pero se conserva muy bien; solo [vamos a remodelar|remodelaremos] la cocina."
+      ]
+     },
+     {
+      "en": "There is a clear generational conflict in that family. The grandparents and the grandchildren hardly understand each other.",
+      "x": "En esa familia hay un claro conflicto generacional. Los abuelos y los nietos casi no se entienden.",
+      "alts": [
+       "[En esa familia hay un claro conflicto generacional|Hay un claro conflicto generacional en esa familia]. Los abuelos y los nietos [casi no|apenas] se entienden."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about someone you know who is young but very experienced, or who never seems to get older.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "veterano",
+         "veterana",
+         "novato",
+         "novata",
+         "no pasan los años",
+         "igualito",
+         "igualita",
+         "se conserva"
+        ],
+        "label": "experience or age: veterano, novato, no pasan los años"
+       },
+       {
+        "type": "minWords",
+        "n": 12,
+        "label": "at least twelve words"
+       }
+      ],
+      "model": "Mi tía Rosa tiene setenta años, pero por ella no pasan los años: sigue manejando su tienda y es toda una veterana en el barrio."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "It's your first week in the job. What do you say?",
+      "options": [
+       "Soy veterano.",
+       "Soy anticuado.",
+       "Soy novato."
+      ],
+      "answer": 2,
+      "why": "novato = beginner"
+     },
+     {
+      "q": "You see a friend after ten years and she looks the same. What do you say?",
+      "options": [
+       "¡Estás hecha una abuela!",
+       "¡Por ti no pasan los años!",
+       "¡Te venciste!"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Edad y vejez en C1: novato, veterano y \"no pasar los años por alguien\"",
+  "_test": [
+   [
+    "How old is the veteran?|Old, close to retiring|Young but experienced|Young and brand new",
+    {
+     "q": "What's true about her?",
+     "options": [
+      "She's close to retiring",
+      "She's young but experienced",
+      "She's young and new to the job"
+     ],
+     "answer": 1,
+     "x": "Tiene veintiocho años, pero es toda una veterana en el hospital.",
+     "why": "veterana = experienced"
+    }
+   ],
+   [
+    "What is she saying to her old friend?|You look just the same|You look much older|Time flies so fast",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "You haven't aged a bit!",
+      "You look much older!",
+      "Time flies!"
+     ],
+     "answer": 0,
+     "x": "¡Por ti no pasan los años!",
+     "why": "Por ti no pasan los años = you haven't aged."
+    }
+   ],
+   [
+    "What happened to the passport?|I lost it on a trip|Someone took it|It's out of date",
+    {
+     "q": "What happened to the passport?",
+     "options": [
+      "I lost it on a trip",
+      "Someone took it",
+      "It's out of date"
+     ],
+     "answer": 2,
+     "x": "Se me venció el pasaporte.",
+     "why": "Se me venció = it expired."
+    }
+   ],
+   [
+    "Who is playing in the street?|The bald men|The kids|The neighbours",
+    {
+     "q": "Who is playing in the street?",
+     "options": [
+      "The bald men",
+      "The kids",
+      "The neighbours"
+     ],
+     "answer": 1,
+     "x": "Los pelados del barrio juegan fútbol en la calle.",
+     "why": "In Colombia pelado = kid, young person."
+    }
+   ],
+   [
+    "What do they want to do with the house?|Do it up before selling|Sell it as it is|Rent it out for a year",
+    {
+     "q": "What do they want to do with the house?",
+     "options": [
+      "Do it up before selling",
+      "Sell it as it is",
+      "Rent it out for a year"
+     ],
+     "answer": 0,
+     "x": "Quieren remodelar la casa antes de venderla.",
+     "why": "remodelar = to renovate (Spain: reformar)"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about someone you know who is young but very experienced, or who never seems to get older.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "veterano",
+        "veterana",
+        "novato",
+        "novata",
+        "no pasan los años",
+        "igualito",
+        "igualita",
+        "se conserva"
+       ],
+       "label": "experience or age: veterano, novato, no pasan los años"
+      },
+      {
+       "type": "minWords",
+       "n": 12,
+       "label": "at least twelve words"
+      }
+     ],
+     "model": "Mi tía Rosa tiene setenta años, pero por ella no pasan los años: sigue manejando su tienda y es toda una veterana en el barrio."
+    }
+   ],
+   [
+    "¿A qué se refiere \"veterano\" principalmente?|A la edad biológica|A la experiencia en una actividad|A ser mayor de 65 años",
+    {
+     "q": "It's your first week in the job. What do you say?",
+     "options": [
+      "Soy veterano.",
+      "Soy anticuado.",
+      "Soy novato."
+     ],
+     "answer": 2,
+     "why": "novato = beginner"
+    }
+   ],
+   [
+    "\"Los años no pasan por ella.\" ¿Qué tipo de expresión es?|Una crítica|Un elogio|Una queja",
+    {
+     "q": "You see a friend after ten years and she looks the same. What do you say?",
+     "options": [
+      "¡Estás hecha una abuela!",
+      "¡Por ti no pasan los años!",
+      "¡Te venciste!"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-medidas-generales-tamano-c1": {
+  "id": "nt-medidas-generales-tamano-c1",
+  "title": "Measurements and sizes",
+  "canDo": "give measurements and say how big something is",
+  "intro": "Give a size with medir or tener: mide dos metros de largo (it's two metres long). A ojo is a rough guess. Talla is for clothes, tamaño for everything else.",
+  "words": [
+   {
+    "x": "a ojo",
+    "en": "by eye, roughly"
+   },
+   {
+    "x": "gigantesco",
+    "en": "gigantic"
+   },
+   {
+    "x": "encoger",
+    "en": "to shrink"
+   },
+   {
+    "x": "la magnitud",
+    "en": "the magnitude"
+   },
+   {
+    "x": "la talla",
+    "en": "the size (clothes)"
+   },
+   {
+    "x": "diminuto",
+    "en": "tiny"
+   },
+   {
+    "x": "de tamaño considerable",
+    "en": "of considerable size"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Giving a measurement"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>medir + number + de largo, de ancho, de alto</b>: <i>mide dos metros de largo por noventa de ancho</i>, it's two metres long by ninety centimetres wide",
+     "<b>tener + un tamaño, una longitud, una anchura, una altura, una profundidad + de</b>: <i>el cartel tiene un tamaño de 70 x 50 cm</i>, the poster measures 70 by 50 cm; <i>el pozo tiene una profundidad de 18 m</i>, the well is 18 m deep",
+     "<i>tiene una superficie de cuarenta y ocho metros cuadrados</i>: it has an area of forty-eight square metres",
+     "<i>medir, calcular a ojo</i>: to guess roughly",
+     "<i>a escala</i>: to scale",
+     "<i>las unidades de medida</i>: units of measurement",
+     "<i>la dimensión</i>: the dimension"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Weight and space"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pesa unos ochenta kilos</i>: it weighs about eighty kilos",
+     "<i>el peso bruto</i>: gross weight, with the packaging",
+     "<i>caber</i>: to fit. <i>La nevera no cabe en el ascensor</i>, The fridge doesn't fit in the lift.",
+     "<i>lleno hasta el tope</i>: full to the brim"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Clothes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la talla</i>: the size",
+     "<i>el patrón</i>: the pattern",
+     "<i>las medidas</i>: the measurements, <i>de cintura</i> (waist), <i>pecho</i> (chest), <i>cadera</i> (hips), <i>hombros</i> (shoulders), <i>espalda</i> (back), <i>manga</i> (sleeve), <i>contorno</i> (all round)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Big and small"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>considerable</i>: considerable",
+     "<i>reducido</i>: small, limited",
+     "<i>insignificante</i>: insignificant",
+     "<i>justo</i>: just right, tight",
+     "<i>exagerado</i>: much too big",
+     "<i>un insecto minúsculo</i>: a tiny insect; <i>diminuto</i>: tiny",
+     "<i>microscópico, gigantesco</i>: microscopic, gigantic",
+     "<i>un escándalo mayúsculo</i>: a huge scandal (not for physical size)",
+     "<i>un terremoto de gran magnitud</i>: a major earthquake",
+     "<i>un desastre de grandes proporciones</i>: a disaster on a large scale",
+     "<i>el formato</i>: the format. <i>Es difícil decidir el tamaño de las fotos, hay diferentes formatos</i>, It's hard to choose the size of the photos, there are different formats."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Changing size"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>alargar, acortar las mangas</i>: to lengthen, shorten the sleeves",
+     "<i>estrechar, ensanchar</i>: to make narrower, wider",
+     "<i>agrandar, empequeñecer</i>: to make bigger, smaller",
+     "<i>estirar, encoger</i>: to stretch, to shrink. <i>Lavé el suéter en la lavadora y se encogió</i>, I washed the jumper in the machine and it shrank."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El vestido necesita un patrón especial por la talla.",
+      "en": "The dress needs a special pattern for the size."
+     },
+     {
+      "x": "Es un formato de fotografía poco habitual.",
+      "en": "It's an unusual photo format."
+     },
+     {
+      "x": "El daño fue de proporciones insignificantes.",
+      "en": "The damage was of insignificant proportions."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "long, wide, high: Mide dos metros de largo.",
+   "roughly: a ojo",
+   "clothes: talla; other things: tamaño",
+   "to fit: caber. No cabe en el ascensor.",
+   "to shrink: encoger"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Will the sofa go through the door?",
+      "options": [
+       "Yes, with room to spare",
+       "Yes, but only just",
+       "No, it's too wide"
+      ],
+      "answer": 2,
+      "x": "El sofá mide dos metros de largo por noventa de ancho, y la puerta tiene ochenta.",
+      "why": "noventa de ancho = ninety wide"
+     },
+     {
+      "q": "How does he know the weight?",
+      "options": [
+       "He's guessing roughly",
+       "He read it on the label",
+       "He weighed it"
+      ],
+      "answer": 0,
+      "x": "Calculando a ojo, la nevera pesa unos ochenta kilos.",
+      "why": "a ojo = roughly"
+     },
+     {
+      "q": "What weighs eighty kilos?",
+      "options": [
+       "The fridge alone",
+       "The fridge and the trolley",
+       "The fridge and its packaging"
+      ],
+      "answer": 2,
+      "x": "El peso bruto de la nevera es de ochenta kilos.",
+      "why": "peso bruto = with the packaging"
+     },
+     {
+      "q": "Is there room in the truck?",
+      "options": [
+       "Yes, it's about half full",
+       "No, it's full",
+       "Yes, for one more thing"
+      ],
+      "answer": 1,
+      "x": "El camión va lleno hasta el tope.",
+      "why": "Lleno hasta el tope = full to the brim."
+     },
+     {
+      "q": "What does she want to know about the fridge?",
+      "options": [
+       "Is it too heavy?",
+       "Does it still work?",
+       "Does it fit in the lift?"
+      ],
+      "answer": 2,
+      "x": "¿Cabe la nevera en el ascensor?",
+      "why": "caber = to fit"
+     },
+     {
+      "q": "How big is the apartment?",
+      "options": [
+       "Forty-eight square metres",
+       "Forty-eight metres from end to end",
+       "Four rooms and eight windows"
+      ],
+      "answer": 0,
+      "x": "El apartamento tiene una superficie de cuarenta y ocho metros cuadrados.",
+      "why": "una superficie de = an area of"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The sofa is two metres long.",
+      "x": "El sofá mide dos metros de largo.",
+      "alts": [
+       "El sofá [mide|tiene] dos metros de largo."
+      ]
+     },
+     {
+      "en": "At a rough guess, it weighs eighty kilos.",
+      "x": "Calculando a ojo, pesa ochenta kilos.",
+      "alts": [
+       "[Calculando a ojo|A ojo], pesa (unos) ochenta kilos."
+      ]
+     },
+     {
+      "en": "The fridge doesn't fit in the lift.",
+      "x": "La nevera no cabe en el ascensor."
+     },
+     {
+      "en": "The truck is full to the brim.",
+      "x": "El camión va lleno hasta el tope.",
+      "alts": [
+       "El camión [va|está] lleno hasta el tope.",
+       "El camión [va|está] a reventar."
+      ]
+     },
+     {
+      "en": "The apartment has an area of forty-eight square metres.",
+      "x": "El apartamento tiene una superficie de cuarenta y ocho metros cuadrados.",
+      "alts": [
+       "El apartamento tiene una superficie de [cuarenta y ocho|48] metros cuadrados.",
+       "El apartamento [tiene|mide] [cuarenta y ocho|48] metros cuadrados."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The sofa is two metres long by ninety wide, so it won't go through the door.",
+      "x": "El sofá mide dos metros de largo por noventa de ancho, así que no cabe por la puerta.",
+      "alts": [
+       "El sofá mide dos metros de largo por noventa de ancho, así que [no cabe por la puerta|por la puerta no cabe]."
+      ]
+     },
+     {
+      "en": "The lift has room for six people or 450 kilos. With the fridge and two men, we're at the limit.",
+      "x": "El ascensor tiene capacidad para seis personas o 450 kilos. Con la nevera y dos señores, estamos en el límite.",
+      "alts": [
+       "El ascensor tiene capacidad para seis personas o 450 kilos. Con la nevera y dos [señores|hombres], estamos en el límite."
+      ]
+     },
+     {
+      "en": "If you put all the boxes on one side, the truck leans; you have to spread the weight.",
+      "x": "Si pones todas las cajas de un lado, el camión se ladea; hay que repartir el peso.",
+      "alts": [
+       "Si pones todas las cajas de un (solo) lado, el camión se [ladea|inclina]; hay que repartir el peso."
+      ]
+     },
+     {
+      "en": "The living room is about four metres wide, by eye; I didn't have a tape measure.",
+      "x": "La sala tiene unos cuatro metros de ancho, a ojo; no tenía metro.",
+      "alts": [
+       "La sala tiene unos cuatro metros de ancho, a ojo; no tenía [metro|cinta métrica]."
+      ]
+     },
+     {
+      "en": "That box is tiny and it weighs a ton. What have you got in there, bricks?",
+      "x": "Esa caja es diminuta y pesa una tonelada. ¿Qué tienes ahí adentro, ladrillos?",
+      "alts": [
+       "Esa caja es diminuta y pesa una tonelada. ¿Qué tienes ahí (adentro), ladrillos?"
+      ]
+     },
+     {
+      "en": "On Saturday the market was so packed that you couldn't fit another person in.",
+      "x": "El sábado la plaza de mercado estaba tan abarrotada que no cabía ni una persona más.",
+      "alts": [
+       "El sábado la plaza (de mercado) estaba tan [abarrotada|llena] que no cabía ni una persona más."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something big that you own or want to buy: how big it is, roughly how much it weighs, and where it fits or doesn't fit.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(mide|miden|medía|tiene|tienen)\\b[^.]*\\b(de largo|de ancho|de alto|de profundidad|metros|centímetros)",
+        "label": "how big: mide dos metros de largo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "pesa",
+         "pesan",
+         "peso"
+        ],
+        "label": "how heavy: pesa unos..."
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(cabe|caben|cabía|cupo|capacidad)\\b",
+        "label": "whether it fits: cabe, no cabe"
+       }
+      ],
+      "model": "Mi escritorio mide un metro y medio de largo por setenta de ancho. A ojo, pesa unos cuarenta kilos. Desarmado cabe en cualquier carro, pero armado no cabe ni por la puerta."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You don't have a tape measure, so you guess the distance. What do you say?",
+      "options": [
+       "La calculé a ojo.",
+       "La medí a escala.",
+       "La acorté a ojo."
+      ],
+      "answer": 0,
+      "why": "a ojo = roughly"
+     },
+     {
+      "q": "How bad was the mistake?",
+      "options": [
+       "Tiny",
+       "Huge",
+       "It was only a typing mistake"
+      ],
+      "answer": 1,
+      "x": "Fue un error mayúsculo.",
+      "why": "mayúsculo = huge"
+     }
+    ]
+   }
+  ],
+  "te": "Medidas generales, talla y tamaño en C1: de \"a ojo\" a \"gigantesco\"",
+  "_test": [
+   [
+    "Will the sofa go through the door?|Yes, with plenty of room to spare|Only on its side|No, it is too wide",
+    {
+     "q": "Will the sofa go through the door?",
+     "options": [
+      "Yes, with room to spare",
+      "Yes, but only just",
+      "No, it's too wide"
+     ],
+     "answer": 2,
+     "x": "El sofá mide dos metros de largo por noventa de ancho, y la puerta tiene ochenta.",
+     "why": "noventa de ancho = ninety wide"
+    }
+   ],
+   [
+    "How did he get the weight?|He just guessed it roughly|He read the label|He weighed it on a scale",
+    {
+     "q": "How does he know the weight?",
+     "options": [
+      "He's guessing roughly",
+      "He read it on the label",
+      "He weighed it"
+     ],
+     "answer": 0,
+     "x": "Calculando a ojo, la nevera pesa unos ochenta kilos.",
+     "why": "a ojo = roughly"
+    }
+   ],
+   [
+    "What does peso bruto include?|The fridge on its own, nothing else|The fridge and the trolley|The fridge and its packaging",
+    {
+     "q": "What weighs eighty kilos?",
+     "options": [
+      "The fridge alone",
+      "The fridge and the trolley",
+      "The fridge and its packaging"
+     ],
+     "answer": 2,
+     "x": "El peso bruto de la nevera es de ochenta kilos.",
+     "why": "peso bruto = with the packaging"
+    }
+   ],
+   [
+    "How full is the truck?|Completely full|Room for one more thing|About half full",
+    {
+     "q": "Is there room in the truck?",
+     "options": [
+      "Yes, it's about half full",
+      "No, it's full",
+      "Yes, for one more thing"
+     ],
+     "answer": 1,
+     "x": "El camión va lleno hasta el tope.",
+     "why": "Lleno hasta el tope = full to the brim."
+    }
+   ],
+   [
+    "What is she asking about?|Whether it fits in the lift|Whether it is too heavy|Whether it still works",
+    {
+     "q": "What does she want to know about the fridge?",
+     "options": [
+      "Is it too heavy?",
+      "Does it still work?",
+      "Does it fit in the lift?"
+     ],
+     "answer": 2,
+     "x": "¿Cabe la nevera en el ascensor?",
+     "why": "caber = to fit"
+    }
+   ],
+   [
+    "How big is the apartment?|Forty-eight square metres|Forty-eight metres from end to end|Four rooms and eight windows",
+    {
+     "q": "How big is the apartment?",
+     "options": [
+      "Forty-eight square metres",
+      "Forty-eight metres from end to end",
+      "Four rooms and eight windows"
+     ],
+     "answer": 0,
+     "x": "El apartamento tiene una superficie de cuarenta y ocho metros cuadrados.",
+     "why": "una superficie de = an area of"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe something big that you own or want to buy: how big it is, roughly how much it weighs, and where it fits or doesn't fit.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(mide|miden|medía|tiene|tienen)\\b[^.]*\\b(de largo|de ancho|de alto|de profundidad|metros|centímetros)",
+       "label": "how big: mide dos metros de largo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "pesa",
+        "pesan",
+        "peso"
+       ],
+       "label": "how heavy: pesa unos..."
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(cabe|caben|cabía|cupo|capacidad)\\b",
+       "label": "whether it fits: cabe, no cabe"
+      }
+     ],
+     "model": "Mi escritorio mide un metro y medio de largo por setenta de ancho. A ojo, pesa unos cuarenta kilos. Desarmado cabe en cualquier carro, pero armado no cabe ni por la puerta."
+    }
+   ],
+   [
+    "\"Un error mayúsculo.\" ¿Qué tipo de uso es este?|Literal, tamaño físico|Hiperbólico, para algo muy grave|Tipográfico",
+    {
+     "q": "How bad was the mistake?",
+     "options": [
+      "Tiny",
+      "Huge",
+      "It was only a typing mistake"
+     ],
+     "answer": 1,
+     "x": "Fue un error mayúsculo.",
+     "why": "mayúsculo = huge"
+    }
+   ],
+   [
+    "\"Calcular a ojo\" implica...|Medir con instrumento de precisión|Estimar sin instrumento|Un cálculo garantizado exacto",
+    {
+     "q": "You don't have a tape measure, so you guess the distance. What do you say?",
+     "options": [
+      "La calculé a ojo.",
+      "La medí a escala.",
+      "La acorté a ojo."
+     ],
+     "answer": 0,
+     "why": "a ojo = roughly"
+    }
+   ]
+  ]
+ },
+ "nt-peso-superficie-c1": {
+  "id": "nt-peso-superficie-c1",
+  "title": "Weight and area",
+  "canDo": "talk about weight and area",
+  "intro": "Words for weight, like peso bruto (gross) and peso neto (net), and for area, like tener una extensión de (to have an area of).",
+  "words": [
+   {
+    "x": "el peso bruto",
+    "en": "the gross weight"
+   },
+   {
+    "x": "el peso neto",
+    "en": "the net weight"
+   },
+   {
+    "x": "la sobrecarga",
+    "en": "the overload"
+   },
+   {
+    "x": "repartir el peso",
+    "en": "to distribute the weight"
+   },
+   {
+    "x": "volcarse",
+    "en": "to tip over"
+   },
+   {
+    "x": "de norte a sur",
+    "en": "from north to south"
+   },
+   {
+    "x": "la superficie",
+    "en": "the surface, the area"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Weight"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el peso bruto</i>: gross weight, with the packaging",
+     "<i>el peso neto</i>: net weight, the contents alone",
+     "<i>la sobrecarga, sobrecargar</i>: overload, to overload",
+     "<i>el exceso de peso</i>: excess weight",
+     "<i>leve</i>: light, slight",
+     "<i>equilibrar, desequilibrar</i>: to balance, to unbalance",
+     "<i>repartir el peso</i>: to spread the weight. <i>Es importante repartir el peso para asegurar la estabilidad del vehículo</i>, It's important to spread the weight so the vehicle is stable.",
+     "<i>volcarse</i>: to tip over",
+     "<i>pesar como el plomo</i>: to weigh a ton (literally, like lead)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Area"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una llanura extensa</i>: a vast plain",
+     "<i>un espacio reducido</i>: a small space",
+     "<i>el terreno tiene una extensión de 2.000 hectáreas</i>: the land has an area of 2,000 hectares",
+     "<i>ocupar una superficie de</i>: to cover an area of"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Across"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>recorrer el país de norte a sur</i>: to travel the country from north to south",
+     "<i>de arriba abajo</i>: from top to bottom, all over",
+     "<i>a lo largo de</i>: along the length of",
+     "<i>a lo ancho de</i>: across the width of"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El contenedor tenía un peso neto de tres toneladas.",
+      "en": "The container had a net weight of three tons."
+     },
+     {
+      "x": "Esta maleta pesa como el plomo.",
+      "en": "This suitcase weighs a ton."
+     },
+     {
+      "x": "El parque ocupa una extensión enorme en el centro de la ciudad.",
+      "en": "The park covers a huge area in the city centre."
+     },
+     {
+      "x": "Anduvieron la ciudad de arriba abajo buscando el hotel.",
+      "en": "They walked all over the city looking for the hotel."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "with the packaging: peso bruto; contents alone: peso neto",
+   "an area of: una extensión de, una superficie de",
+   "to weigh a ton: pesar como el plomo",
+   "from north to south: de norte a sur",
+   "along: a lo largo de; across: a lo ancho de"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Which weight is only the coffee, without the bag?",
+      "options": [
+       "el peso neto",
+       "el peso bruto",
+       "el exceso de peso"
+      ],
+      "answer": 0,
+      "why": "neto = net"
+     },
+     {
+      "q": "Your friend's suitcase is very heavy. What do you say?",
+      "options": [
+       "¡Pesa de norte a sur!",
+       "¡Pesa a lo ancho!",
+       "¡Pesa como el plomo!"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Peso y superficie en C1: de \"peso bruto\" a \"de norte a sur\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"peso bruto\" y \"peso neto\"?|Ninguna, son sinónimos|El bruto incluye envase/embalaje; el neto, solo el contenido|El neto siempre es mayor",
+    {
+     "q": "Which weight is only the coffee, without the bag?",
+     "options": [
+      "el peso neto",
+      "el peso bruto",
+      "el exceso de peso"
+     ],
+     "answer": 0,
+     "why": "neto = net"
+    }
+   ],
+   [
+    "\"Pesa como el plomo\" es...|Una medida técnica exacta|Una hipérbole coloquial|Un error de expresión",
+    {
+     "q": "Your friend's suitcase is very heavy. What do you say?",
+     "options": [
+      "¡Pesa de norte a sur!",
+      "¡Pesa a lo ancho!",
+      "¡Pesa como el plomo!"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-volumen-capacidad-presion-c1": {
+  "id": "nt-volumen-capacidad-presion-c1",
+  "title": "Volume, capacity and pressure",
+  "canDo": "say how full, bulky or thick something is",
+  "intro": "Words for volume and full spaces: voluminoso (bulky), abarrotado (packed), evacuar (to evacuate), dar volumen (to add volume).",
+  "words": [
+   {
+    "x": "estar a tope",
+    "en": "to be packed (Spain)"
+   },
+   {
+    "x": "dar volumen",
+    "en": "to add volume"
+   },
+   {
+    "x": "apelmazar",
+    "en": "to weigh down, to make clumpy"
+   },
+   {
+    "x": "la capacidad",
+    "en": "the capacity"
+   },
+   {
+    "x": "la presión",
+    "en": "the pressure"
+   },
+   {
+    "x": "el local",
+    "en": "the venue"
+   },
+   {
+    "x": "a presión",
+    "en": "pressurised"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Volume"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un centímetro cúbico, un metro cúbico</i>: a cubic centimetre, a cubic metre",
+     "<i>el grosor</i>: the thickness",
+     "<i>un bulto</i>: a lump, a bulge",
+     "<i>un hueco</i>: a hole, a hollow. <i>El tronco de aquel árbol tenía un hueco considerable</i>, The trunk of that tree had a big hollow in it.",
+     "<i>una pirámide, un cubo</i>: a pyramid, a cube",
+     "<i>voluminoso</i>: bulky",
+     "<i>inflado, hinchado</i>: inflated, swollen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Full and empty"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>abarrotar, abarrotado</i>: to pack, packed. <i>El público abarrotó el local</i>, The audience packed the venue.",
+     "<i>estar a reventar</i> (Colombia), <i>estar a tope</i> (Spain): to be packed (informal)",
+     "<i>estar completo</i>: to be full (formal)",
+     "<i>ocupar</i>: to take up. <i>Los libros ocupan toda la estantería</i>, The books take up the whole bookcase.",
+     "<i>desocupar</i>: to clear, to vacate",
+     "<i>evacuar el edificio</i>: to evacuate the building"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "More volume"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>adquirir volumen</i>: to gain volume",
+     "<i>dar volumen al cabello</i>: to give your hair volume",
+     "<i>aumentar de volumen</i>: to increase in volume",
+     "<i>aumentar la capacidad</i>: to increase the capacity"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Pressure"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la presión atmosférica</i>: atmospheric pressure",
+     "<i>altas presiones, bajas presiones</i>: high pressure, low pressure. <i>La radio anuncia bajas presiones para los próximos días</i>, The radio forecasts low pressure for the next few days.",
+     "<i>a presión</i>: under pressure"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El auditorio estaba abarrotado antes de que empezara la función.",
+      "en": "The auditorium was packed before the show started."
+     },
+     {
+      "x": "El grosor de la pared es de treinta centímetros.",
+      "en": "The wall is thirty centimetres thick."
+     },
+     {
+      "x": "La maleta es demasiado voluminosa para la cabina.",
+      "en": "The suitcase is too bulky for the cabin."
+     },
+     {
+      "x": "El globo se hinchó hasta casi explotar.",
+      "en": "The balloon inflated until it nearly burst."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "packed: abarrotado, a reventar (Colombia)",
+   "to evacuate: evacuar",
+   "to add volume: dar volumen; to gain it: adquirir volumen",
+   "thickness: el grosor; bulky: voluminoso",
+   "low pressure: bajas presiones"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There's a fire and everyone has to leave the building. What do you say?",
+      "options": [
+       "Hay que abarrotar el edificio.",
+       "Hay que evacuar el edificio.",
+       "Hay que ocupar el edificio."
+      ],
+      "answer": 1,
+      "why": "evacuar = to evacuate"
+     },
+     {
+      "q": "The club was so full that you couldn't move. What do you say?",
+      "options": [
+       "Estaba a presión.",
+       "Estaba voluminoso.",
+       "Estaba abarrotado."
+      ],
+      "answer": 2,
+      "why": "abarrotado = packed"
+     }
+    ]
+   }
+  ],
+  "te": "Volumen, capacidad y presión en C1: de \"dar volumen al cabello\" a \"estar a tope\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"adquirir volumen\" y \"dar volumen\"?|Ninguna, son sinónimos|Adquirir es un proceso propio; dar requiere un agente externo|Dar volumen es siempre negativo",
+    {
+     "q": "There's a fire and everyone has to leave the building. What do you say?",
+     "options": [
+      "Hay que abarrotar el edificio.",
+      "Hay que evacuar el edificio.",
+      "Hay que ocupar el edificio."
+     ],
+     "answer": 1,
+     "why": "evacuar = to evacuate"
+    }
+   ],
+   [
+    "¿Para qué contexto se reserva \"evacuar\"?|Vaciar cualquier recipiente|Sacar personas de un lugar por seguridad|Llenar un espacio",
+    {
+     "q": "The club was so full that you couldn't move. What do you say?",
+     "options": [
+      "Estaba a presión.",
+      "Estaba voluminoso.",
+      "Estaba abarrotado."
+     ],
+     "answer": 2,
+     "why": "abarrotado = packed"
+    }
+   ]
+  ]
+ },
+ "nt-formas-figuras-c1": {
+  "id": "nt-formas-figuras-c1",
+  "title": "Shapes",
+  "canDo": "describe the shape of something",
+  "intro": "Words for shapes, like ovalado (oval) and en espiral (spiral), and for shaping things, like dar forma (to shape) and aplastar (to squash).",
+  "words": [
+   {
+    "x": "la silueta",
+    "en": "the silhouette"
+   },
+   {
+    "x": "el zigzag",
+    "en": "the zigzag"
+   },
+   {
+    "x": "recortarse contra",
+    "en": "to stand out against"
+   },
+   {
+    "x": "la curva",
+    "en": "the curve"
+   },
+   {
+    "x": "puntiagudo",
+    "en": "pointed"
+   },
+   {
+    "x": "ovalado",
+    "en": "oval"
+   },
+   {
+    "x": "el contorno",
+    "en": "the outline"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la silueta</i>: the silhouette",
+     "<i>el contorno</i>: the outline",
+     "<i>la cara</i>: the face, the side (of a cube)",
+     "<i>una circunferencia, una elipse</i>: a circle, an ellipse",
+     "<i>un rombo, un pentágono, un hexágono</i>: a diamond shape, a pentagon, a hexagon",
+     "<i>una parábola</i>: a parabola",
+     "<i>el diámetro</i>: the diameter",
+     "<i>un molde, una plantilla, un patrón</i>: a mould, a template, a pattern"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ovalado</i>: oval",
+     "<i>redondeado</i>: rounded",
+     "<i>alargado</i>: long",
+     "<i>ondulado</i>: wavy",
+     "<i>curvado</i>: curved",
+     "<i>angular</i>: angular",
+     "<i>puntiagudo</i>: pointed",
+     "<i>aplastado</i>: squashed",
+     "<i>torcido</i>: crooked, bent",
+     "<i>macizo</i>: solid. <i>De madera maciza</i>, made of solid wood."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>dar forma a</i>: to shape",
+     "<i>moldear, modelar</i>: to mould, to model",
+     "<i>deformar</i>: to put out of shape, to warp",
+     "<i>aplastar</i>: to squash, to crush",
+     "<i>torcer</i>: to twist, to bend",
+     "<i>recortarse contra</i>: to stand out against. <i>La silueta del edificio se recorta contra el cielo</i>, The building's silhouette stands out against the sky.",
+     "<i>tapizado en</i>: upholstered in"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener forma de equis</i>: to be X-shaped",
+     "<i>terminado en punta, en pico</i>: ending in a point",
+     "<i>en espiral</i>: spiral. <i>El caracol tiene una concha en espiral</i>, The snail has a spiral shell.",
+     "<i>en zigzag</i>: zigzag. <i>Las hojas de este árbol tienen una forma en zigzag muy curiosa</i>, The leaves of this tree have a very curious zigzag shape."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El escultor modeló la figura con gran precisión.",
+      "en": "The sculptor modelled the figure with great precision."
+     },
+     {
+      "x": "El río forma una curva muy pronunciada en ese punto.",
+      "en": "The river forms a very pronounced bend at that point."
+     },
+     {
+      "x": "El camino sube en zigzag por la montaña.",
+      "en": "The path zigzags up the mountain."
+     },
+     {
+      "x": "La lata quedó completamente aplastada tras la caída.",
+      "en": "The can ended up completely crushed after the fall."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "X-shaped: tiene forma de equis",
+   "oval: ovalado; rounded: redondeado; pointed: puntiagudo",
+   "spiral: en espiral; zigzag: en zigzag",
+   "to shape: dar forma, moldear; to warp: deformar",
+   "squashed: aplastado; bent: torcido"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What shape does she want?",
+      "options": [
+       "A perfect circle",
+       "An oval",
+       "A square"
+      ],
+      "answer": 1,
+      "x": "La quiero ovalada, no redonda.",
+      "why": "ovalada = oval"
+     },
+     {
+      "q": "What do the legs look like?",
+      "options": [
+       "They cross like an X",
+       "They're very long and thin",
+       "They end in a point"
+      ],
+      "answer": 0,
+      "x": "Las patas tienen forma de equis.",
+      "why": "Tener forma de equis = to be X-shaped."
+     },
+     {
+      "q": "What is the table made of?",
+      "options": [
+       "Chipboard",
+       "Wood and metal",
+       "Solid wood"
+      ],
+      "answer": 2,
+      "x": "Es de madera maciza, nada de aglomerado.",
+      "why": "maciza = solid; aglomerado = chipboard"
+     },
+     {
+      "q": "What happened to the box?",
+      "options": [
+       "It got wet in the rain",
+       "It was crushed",
+       "It went missing"
+      ],
+      "answer": 1,
+      "x": "La caja de cartón quedó completamente aplastada.",
+      "why": "aplastada = squashed, crushed"
+     },
+     {
+      "q": "How does the staircase go up?",
+      "options": [
+       "Turning round and round",
+       "Back and forth in a zigzag",
+       "Straight up in one line"
+      ],
+      "answer": 0,
+      "x": "La escalera de la torre sube en espiral hasta el campanario.",
+      "why": "en espiral = in a spiral"
+     },
+     {
+      "q": "What are the chairs covered with?",
+      "options": [
+       "Green paint",
+       "Green plastic",
+       "Green velvet"
+      ],
+      "answer": 2,
+      "x": "Las sillas van tapizadas en terciopelo verde.",
+      "why": "tapizadas en terciopelo = upholstered in velvet"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I want it oval, with rounded edges.",
+      "x": "La quiero ovalada, con los bordes redondeados."
+     },
+     {
+      "en": "The legs are X-shaped.",
+      "x": "Las patas tienen forma de equis.",
+      "alts": [
+       "Las patas tienen forma de [equis|X]."
+      ]
+     },
+     {
+      "en": "It's made of solid wood.",
+      "x": "Es de madera maciza.",
+      "alts": [
+       "[Es|Está hecha|Está hecho] de madera maciza."
+      ]
+     },
+     {
+      "en": "The chairs are upholstered in leather.",
+      "x": "Las sillas van tapizadas en cuero.",
+      "alts": [
+       "Las sillas [van|están] tapizadas en cuero."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I want a round table for six, with a single leg in the middle, like my grandmother's.",
+      "x": "Quiero una mesa redonda para seis, con una sola pata en el centro, como la de mi abuela.",
+      "alts": [
+       "Quiero una mesa redonda para seis (personas), con una sola pata en el [centro|medio], como la de mi abuela."
+      ]
+     },
+     {
+      "en": "The top is oak and the legs are pine. In the photo you can't tell the difference.",
+      "x": "El tablero es de roble y las patas son de pino. En la foto no se nota la diferencia."
+     },
+     {
+      "en": "The bottle is pear-shaped and has a neck that ends in a point.",
+      "x": "La botella tiene forma de pera y un cuello que termina en punta."
+     },
+     {
+      "en": "With the heat inside the truck, the plastic chairs got bent out of shape.",
+      "x": "Con el calor que hacía dentro del camión, las sillas de plástico se deformaron.",
+      "alts": [
+       "Con el calor que hacía [dentro del|en el] camión, las sillas de plástico se deformaron."
+      ]
+     },
+     {
+      "en": "The path up to the farm goes in a zigzag. From below, the house looks like a white box.",
+      "x": "El camino a la finca sube en zigzag. Desde abajo, la casa parece una caja blanca.",
+      "alts": [
+       "El camino [a|hasta] la finca sube en zigzag. Desde abajo, la casa parece una caja blanca."
+      ]
+     },
+     {
+      "en": "The carpenter shaped the back of the chair by hand, with nothing but a chisel.",
+      "x": "El carpintero le dio forma al respaldo de la silla a mano, solo con un formón."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a piece of furniture or an object you'd like someone to make for you: its shape, its edges or ends, and what it's made of.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "redond",
+         "ovalad",
+         "alargad",
+         "rectangular",
+         "cuadrad",
+         "forma de"
+        ],
+        "label": "the shape: ovalada, tiene forma de..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "termina en",
+         "en espiral",
+         "en zigzag",
+         "bordes",
+         "en forma de"
+        ],
+        "label": "edges or ends: termina en punta, los bordes, en forma de"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(es|son|ser|hecho|hecha|hechos|hechas) de\\b",
+        "label": "the material: es de, está hecha de"
+       }
+      ],
+      "model": "Quiero una lámpara alargada, con la base en forma de espiral. La pantalla es de papel, y la base está hecha de madera oscura."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You left a plastic lunchbox in the sun and it's out of shape. What do you say?",
+      "options": [
+       "Se deformó.",
+       "Se modeló.",
+       "Se dio forma."
+      ],
+      "answer": 0,
+      "why": "deformar = to put out of shape"
+     },
+     {
+      "q": "The road up the mountain turns left, right, left, right. What do you say?",
+      "options": [
+       "Sube en espiral.",
+       "Sube en zigzag.",
+       "Sube en punta."
+      ],
+      "answer": 1,
+      "why": "en zigzag = in a zigzag"
+     }
+    ]
+   }
+  ],
+  "te": "Formas y figuras en C1: de la \"silueta\" al \"zigzag\"",
+  "_test": [
+   [
+    "What shape does she want?|A perfect circle, like a plate|Rounded and longer, like an egg|Square, with soft corners",
+    {
+     "q": "What shape does she want?",
+     "options": [
+      "A perfect circle",
+      "An oval",
+      "A square"
+     ],
+     "answer": 1,
+     "x": "La quiero ovalada, no redonda.",
+     "why": "ovalada = oval"
+    }
+   ],
+   [
+    "What do the legs look like?|They cross like a letter X|They are made of metal|They end in a point",
+    {
+     "q": "What do the legs look like?",
+     "options": [
+      "They cross like an X",
+      "They're very long and thin",
+      "They end in a point"
+     ],
+     "answer": 0,
+     "x": "Las patas tienen forma de equis.",
+     "why": "Tener forma de equis = to be X-shaped."
+    }
+   ],
+   [
+    "What is the table made of?|Pressed wood chips|Wood with a metal frame|Solid wood all the way through",
+    {
+     "q": "What is the table made of?",
+     "options": [
+      "Chipboard",
+      "Wood and metal",
+      "Solid wood"
+     ],
+     "answer": 2,
+     "x": "Es de madera maciza, nada de aglomerado.",
+     "why": "maciza = solid; aglomerado = chipboard"
+    }
+   ],
+   [
+    "What happened to the box in the move?|It was soaked in the rain|It got squashed flat|It went missing in transit",
+    {
+     "q": "What happened to the box?",
+     "options": [
+      "It got wet in the rain",
+      "It was crushed",
+      "It went missing"
+     ],
+     "answer": 1,
+     "x": "La caja de cartón quedó completamente aplastada.",
+     "why": "aplastada = squashed, crushed"
+    }
+   ],
+   [
+    "How does the staircase go up?|Turning round and round|Back and forth in a zigzag|Straight up in one line",
+    {
+     "q": "How does the staircase go up?",
+     "options": [
+      "Turning round and round",
+      "Back and forth in a zigzag",
+      "Straight up in one line"
+     ],
+     "answer": 0,
+     "x": "La escalera de la torre sube en espiral hasta el campanario.",
+     "why": "en espiral = in a spiral"
+    }
+   ],
+   [
+    "What are the chairs covered with?|Green paint|Green plastic covers|Soft, deep green velvet",
+    {
+     "q": "What are the chairs covered with?",
+     "options": [
+      "Green paint",
+      "Green plastic",
+      "Green velvet"
+     ],
+     "answer": 2,
+     "x": "Las sillas van tapizadas en terciopelo verde.",
+     "why": "tapizadas en terciopelo = upholstered in velvet"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a piece of furniture or an object you'd like someone to make for you: its shape, its edges or ends, and what it's made of.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "redond",
+        "ovalad",
+        "alargad",
+        "rectangular",
+        "cuadrad",
+        "forma de"
+       ],
+       "label": "the shape: ovalada, tiene forma de..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "termina en",
+        "en espiral",
+        "en zigzag",
+        "bordes",
+        "en forma de"
+       ],
+       "label": "edges or ends: termina en punta, los bordes, en forma de"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(es|son|ser|hecho|hecha|hechos|hechas) de\\b",
+       "label": "the material: es de, está hecha de"
+      }
+     ],
+     "model": "Quiero una lámpara alargada, con la base en forma de espiral. La pantalla es de papel, y la base está hecha de madera oscura."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"moldear\" y \"deformar\"?|Ninguna|Moldear es crear una forma deliberadamente; deformar es alterarla de manera no deseada|Deformar es siempre positivo",
+    {
+     "q": "You left a plastic lunchbox in the sun and it's out of shape. What do you say?",
+     "options": [
+      "Se deformó.",
+      "Se modeló.",
+      "Se dio forma."
+     ],
+     "answer": 0,
+     "why": "deformar = to put out of shape"
+    }
+   ],
+   [
+    "¿Qué tipo de forma describe \"en zigzag\"?|Una línea recta|Una trayectoria en ángulos alternos|Un círculo perfecto",
+    {
+     "q": "The road up the mountain turns left, right, left, right. What do you say?",
+     "options": [
+      "Sube en espiral.",
+      "Sube en zigzag.",
+      "Sube en punta."
+     ],
+     "answer": 1,
+     "why": "en zigzag = in a zigzag"
+    }
+   ]
+  ]
+ },
+ "nt-materia-c1": {
+  "id": "nt-materia-c1",
+  "title": "Materials: silk, velvet and cardboard",
+  "canDo": "say what something is made of",
+  "intro": "Say what things are made of with de: una cortina de terciopelo (a velvet curtain), un tapón de corcho (a cork stopper).",
+  "words": [
+   {
+    "x": "la seda",
+    "en": "the silk"
+   },
+   {
+    "x": "el terciopelo",
+    "en": "the velvet"
+   },
+   {
+    "x": "el cartón piedra",
+    "en": "the papier-mâché"
+   },
+   {
+    "x": "tapizar",
+    "en": "to upholster"
+   },
+   {
+    "x": "el decorado",
+    "en": "the set (theatre, film)"
+   },
+   {
+    "x": "la lona",
+    "en": "the canvas"
+   },
+   {
+    "x": "el hierro forjado",
+    "en": "the wrought iron"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Fabrics and precious materials"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la seda</i>: silk",
+     "<i>una cortina de terciopelo</i>: a velvet curtain",
+     "<i>la lona</i>: canvas",
+     "<i>un disco de platino</i>: a platinum record",
+     "<i>el diamante</i>: diamond",
+     "<i>el tejido</i>: the fabric"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cork and rubber"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un tapón de corcho</i>: a cork stopper",
+     "<i>un sello de caucho</i>: a rubber stamp",
+     "<i>unas botas de goma</i> (Spain), <i>unas botas de caucho</i> (Colombia): rubber boots"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Building and decoration"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el granito</i>: granite",
+     "<i>una baldosa de gres</i>: a stoneware tile",
+     "<i>el yeso</i>: plaster (in Spain also <i>la escayola</i>)",
+     "<i>el hierro forjado</i>: wrought iron",
+     "<i>un decorado de cartón piedra</i>: a papier-mâché set (theatre, film)",
+     "<i>una lámina</i>: a sheet, a thin layer"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Organic matter"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la materia orgánica, inorgánica</i>: organic, inorganic matter",
+     "<i>la composición</i>: the composition",
+     "<i>descomponerse</i>: to decompose, to rot. <i>La materia orgánica se descompone con el tiempo</i>, Organic matter decomposes over time. In Latin America also to break down (a machine).",
+     "<i>oxidarse, corroerse</i>: to rust, to corrode (metal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La estatua estaba hecha de yeso pintado.",
+      "en": "The statue was made of painted plaster."
+     },
+     {
+      "x": "El corcho se usa tanto para tapones como para aislamiento.",
+      "en": "Cork is used both for stoppers and insulation."
+     },
+     {
+      "x": "El sofá está tapizado en terciopelo verde.",
+      "en": "The sofa is upholstered in green velvet."
+     },
+     {
+      "x": "El tejido de esta chaqueta es cien por cien lana.",
+      "en": "This jacket's fabric is one hundred per cent wool."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "made of: de. una cortina de terciopelo",
+   "rubber: caucho (Colombia), goma (Spain)",
+   "papier-mâché: cartón piedra",
+   "to decompose: descomponerse; to rust: oxidarse"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What's the theatre set made of?",
+      "options": [
+       "Stone",
+       "Plastic",
+       "Papier-mâché"
+      ],
+      "answer": 2,
+      "x": "El decorado es de cartón piedra.",
+      "why": "cartón piedra = papier-mâché"
+     },
+     {
+      "q": "You left the iron gate out in the rain for years. What happened to it?",
+      "options": [
+       "Se oxidó.",
+       "Se tapizó.",
+       "Se forró."
+      ],
+      "answer": 0,
+      "why": "oxidarse = to rust"
+     }
+    ]
+   }
+  ],
+  "te": "Materia en C1: de la seda al cartón piedra",
+  "_test": [
+   [
+    "¿De qué está hecho realmente el \"cartón piedra\"?|De piedra auténtica|De pasta de papel o cartón endurecida|De plástico",
+    {
+     "q": "What's the theatre set made of?",
+     "options": [
+      "Stone",
+      "Plastic",
+      "Papier-mâché"
+     ],
+     "answer": 2,
+     "x": "El decorado es de cartón piedra.",
+     "why": "cartón piedra = papier-mâché"
+    }
+   ],
+   [
+    "¿De qué tipo de materia es típico \"descomponerse\", en el sentido de pudrirse?|De cualquier material|De la materia orgánica|Solo de los metales",
+    {
+     "q": "You left the iron gate out in the rain for years. What happened to it?",
+     "options": [
+      "Se oxidó.",
+      "Se tapizó.",
+      "Se forró."
+     ],
+     "answer": 0,
+     "why": "oxidarse = to rust"
+    }
+   ]
+  ]
+ },
+ "task-c1-idiom": {
+  "id": "task-c1-idiom",
+  "title": "Tell a bad day in idioms",
+  "canDo": "tell the story of a bad day with idioms",
+  "intro": "Tell the story of a very bad day with idioms, such as estoy hecho polvo (I'm worn out) where you could say estoy cansado (I'm tired).",
+  "words": [
+   {
+    "x": "un frío que pelaba",
+    "en": "a bitter cold"
+   },
+   {
+    "x": "estar hasta la coronilla",
+    "en": "to have had it up to here"
+   },
+   {
+    "x": "Se me fue el santo al cielo.",
+    "en": "I completely lost my thread."
+   },
+   {
+    "x": "estar hecho polvo",
+    "en": "to be wiped out"
+   },
+   {
+    "x": "de un humor de perros",
+    "en": "in a foul mood"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write eighteen to twenty-five sentences about a very bad day. Use an idiom for how you felt, what happened and what you thought of it. Don't write <i>estoy cansado</i> (I'm tired), <i>hace frío</i> (it's cold) or <i>está bien</i> (it's fine)."
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>para colmo, para completar</i> (Colombia): to top it all",
+     "<i>encima</i>: on top of that",
+     "<i>ir a reventar, ir repleto</i>: to be packed (a bus)",
+     "<i>por los pelos</i>: only just",
+     "<i>no pintar nada</i>: to have no business being there. In Colombia, <i>estar pintado</i> is to be there for show.",
+     "<i>de un humor de perros</i>: in a foul mood",
+     "<i>estar hasta la coronilla</i>: to have had it up to here",
+     "<i>quedarse en blanco</i>: for your mind to go blank",
+     "<i>se me fue el santo al cielo</i>: I lost my thread",
+     "<i>hecho polvo</i>: worn out",
+     "<i>es un cielo, es un amor</i>: she's a sweetheart",
+     "<i>soso no, lo siguiente</i>: beyond bland (Spain)"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "a bad day, idiomatically",
+    "html": "Me desperté con un frío que pelaba y la calefacción sin dar señales de vida. Salí sin desayunar y, para colmo, el metro iba a reventar. Llegué por los pelos a una reunión en la que no pintaba nada. El jefe estaba de un humor de perros y se dedicó a mirarnos por encima del hombro toda la mañana. A mediodía ya estaba hasta la coronilla. Comí un sándwich que estaba para tirarlo: soso no, lo siguiente. Por la tarde se me fue el santo al cielo en plena presentación y me quedé en blanco delante de treinta personas. Volví a casa hecho polvo. Mi vecina, que es un cielo, me había dejado una nota. Eso sí que me salvó el día."
+   },
+   {
+    "t": "h",
+    "text": "Before you send it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Eighteen sentences or more",
+     "At least eight different idioms",
+     "At least two about the body or the senses",
+     "Read it aloud. Would a friend say each sentence?"
+    ]
+   }
+  ],
+  "rules": [
+   "worn out: hecho polvo",
+   "had it up to here: hasta la coronilla",
+   "to top it all: para colmo, para completar",
+   "bitter cold: un frío que pelaba",
+   "I lost my thread: Se me fue el santo al cielo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What happened in the presentation?",
+      "options": [
+       "She lost her thread",
+       "She got very nervous",
+       "Someone interrupted her"
+      ],
+      "answer": 0,
+      "x": "Se me fue el santo al cielo en plena presentación.",
+      "why": "Se me fue el santo al cielo = I lost my thread."
+     },
+     {
+      "q": "How many bad things happened?",
+      "options": [
+       "One",
+       "Two",
+       "None"
+      ],
+      "answer": 1,
+      "x": "Llovía, y encima se me dañó el celular.",
+      "why": "encima = on top of that"
+     },
+     {
+      "q": "What was the bus like?",
+      "options": [
+       "Late",
+       "Almost empty",
+       "Packed"
+      ],
+      "answer": 2,
+      "x": "El bus iba repleto.",
+      "why": "repleto = packed"
+     },
+     {
+      "q": "Did he need to be at that meeting?",
+      "options": [
+       "Yes, he led it",
+       "Yes, he took notes",
+       "No, he was there for show"
+      ],
+      "answer": 2,
+      "x": "En esa reunión yo estaba pintado.",
+      "why": "In Colombia, estar pintado = to be there for show."
+     },
+     {
+      "q": "How was he when he got home?",
+      "options": [
+       "Covered in dust",
+       "Worn out",
+       "In a good mood"
+      ],
+      "answer": 1,
+      "x": "Llegué a la casa hecho polvo.",
+      "why": "hecho polvo = worn out"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "By midday I'd had it up to here.",
+      "x": "A mediodía ya estaba hasta la coronilla.",
+      "alts": [
+       "[A mediodía|Al mediodía] ya estaba hasta la coronilla."
+      ]
+     },
+     {
+      "en": "I got home completely worn out. (a man speaking)",
+      "x": "Llegué a la casa hecho polvo.",
+      "alts": [
+       "Llegué a (la) casa [hecho polvo|muerto|molido|rendido]."
+      ]
+     },
+     {
+      "en": "To top it all, my mind went blank in front of thirty people.",
+      "x": "Para completar, me quedé en blanco delante de treinta personas.",
+      "alts": [
+       "[Para completar|Para colmo|Encima], me quedé en blanco [delante de|frente a] treinta personas."
+      ]
+     },
+     {
+      "en": "My neighbour is a sweetheart. (about a woman)",
+      "x": "Mi vecina es un amor.",
+      "alts": [
+       "Mi vecina es un [amor|sol|ángel]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I woke up to a bone-chilling cold, and the water heater wouldn't come on.",
+      "x": "Me desperté con un frío que calaba los huesos, y el calentador no prendía.",
+      "alts": [
+       "Me desperté con un frío que (me) calaba (hasta) los huesos, y el calentador no [prendía|encendía|quería prender]."
+      ]
+     },
+     {
+      "en": "I left without breakfast and, to top it all, the bus was packed and I only just made it.",
+      "x": "Salí sin desayunar y, para completar, el bus iba repleto y llegué de milagro.",
+      "alts": [
+       "Salí sin desayunar y, [para completar|para colmo|encima], el bus iba [repleto|lleno] y llegué [de milagro|por un pelo]."
+      ]
+     },
+     {
+      "en": "The boss was in a foul mood and spent the whole morning looking down on us.",
+      "x": "El jefe estaba de mal genio y se pasó toda la mañana mirándonos por encima del hombro.",
+      "alts": [
+       "El jefe estaba de mal genio y se pasó [toda la mañana|la mañana entera] mirándonos por encima del hombro."
+      ]
+     },
+     {
+      "en": "Lunch was so bland that I left half of it, and by four I was starving.",
+      "x": "El almuerzo estaba tan simple que dejé la mitad, y a las cuatro me moría de hambre.",
+      "alts": [
+       "El almuerzo estaba tan [simple|desabrido] que dejé la mitad, y a las cuatro (ya) me moría de hambre."
+      ]
+     },
+     {
+      "en": "I got home worn out, had some soup and was asleep by eight. (a man speaking)",
+      "x": "Volví a la casa hecho polvo, me comí una sopa y a las ocho ya estaba dormido.",
+      "alts": [
+       "[Volví|Llegué] a (la) casa hecho polvo, me comí una sopa y a las ocho ya estaba dormido."
+      ]
+     },
+     {
+      "en": "That really did save my day. That night I went to bed feeling much better, and ready to laugh at it all.",
+      "x": "Eso sí que me salvó el día. Esa noche me acosté sintiéndome mucho mejor y con ganas de reírme de todo.",
+      "alts": [
+       "Eso sí (que) me salvó el día. Esa noche me acosté sintiéndome mucho mejor(,) y con ganas de reírme de todo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the start of your own bad day in four sentences or more. Use idioms for the weather, how you felt and what went wrong.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four sentences or more"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "hecho polvo",
+         "hecha polvo",
+         "hasta la coronilla",
+         "me moría de",
+         "me muero de",
+         "se me fue el santo",
+         "de mal genio",
+         "me quedé en blanco",
+         "un frío que",
+         "un calor que",
+         "para completar",
+         "encima"
+        ],
+        "label": "an idiom: hecho polvo, un frío que…, hasta la coronilla"
+       },
+       {
+        "type": "avoidsAny",
+        "words": [
+         "muy cansado",
+         "muy cansada",
+         "muy enojado",
+         "muy enojada",
+         "muy aburrido",
+         "muy aburrida"
+        ],
+        "label": "no muy cansado, muy enojado or muy aburrido"
+       }
+      ],
+      "model": "Me desperté con un frío que calaba los huesos. El calentador no prendía y me tocó bañarme con agua helada. Para completar, el bus iba repleto y llegué de milagro. A mediodía ya estaba hasta la coronilla."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You've worked all day and you're worn out. What do you say?",
+      "options": [
+       "Estoy hecho polvo.",
+       "Estoy de polvo.",
+       "Estoy en el polvo."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "How does she feel?",
+      "options": [
+       "Fed up",
+       "Proud",
+       "Well rested"
+      ],
+      "answer": 0,
+      "x": "Estoy hasta la coronilla.",
+      "why": "Hasta la coronilla = I've had it up to here."
+     }
+    ]
+   }
+  ],
+  "te": "Cuenta un mal día sin una sola palabra neutra",
+  "_test": [
+   [
+    "What happened in the presentation?|She lost her thread|She got very nervous|Someone interrupted her",
+    {
+     "q": "What happened in the presentation?",
+     "options": [
+      "She lost her thread",
+      "She got very nervous",
+      "Someone interrupted her"
+     ],
+     "answer": 0,
+     "x": "Se me fue el santo al cielo en plena presentación.",
+     "why": "Se me fue el santo al cielo = I lost my thread."
+    }
+   ],
+   [
+    "What does encima do here?|Says where the phone was|Adds one more bad thing|Brings in the ending",
+    {
+     "q": "How many bad things happened?",
+     "options": [
+      "One",
+      "Two",
+      "None"
+     ],
+     "answer": 1,
+     "x": "Llovía, y encima se me dañó el celular.",
+     "why": "encima = on top of that"
+    }
+   ],
+   [
+    "How was the bus?|Late, as usual|Almost empty|Packed full",
+    {
+     "q": "What was the bus like?",
+     "options": [
+      "Late",
+      "Almost empty",
+      "Packed"
+     ],
+     "answer": 2,
+     "x": "El bus iba repleto.",
+     "why": "repleto = packed"
+    }
+   ],
+   [
+    "What was he doing at the meeting?|Painting the walls|Leading the talk|Just sitting there",
+    {
+     "q": "Did he need to be at that meeting?",
+     "options": [
+      "Yes, he led it",
+      "Yes, he took notes",
+      "No, he was there for show"
+     ],
+     "answer": 2,
+     "x": "En esa reunión yo estaba pintado.",
+     "why": "In Colombia, estar pintado = to be there for show."
+    }
+   ],
+   [
+    "How did he get home?|Covered in dust|Completely worn out|Very late at night",
+    {
+     "q": "How was he when he got home?",
+     "options": [
+      "Covered in dust",
+      "Worn out",
+      "In a good mood"
+     ],
+     "answer": 1,
+     "x": "Llegué a la casa hecho polvo.",
+     "why": "hecho polvo = worn out"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the start of your own bad day in four sentences or more. Use idioms for the weather, how you felt and what went wrong.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four sentences or more"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "hecho polvo",
+        "hecha polvo",
+        "hasta la coronilla",
+        "me moría de",
+        "me muero de",
+        "se me fue el santo",
+        "de mal genio",
+        "me quedé en blanco",
+        "un frío que",
+        "un calor que",
+        "para completar",
+        "encima"
+       ],
+       "label": "an idiom: hecho polvo, un frío que…, hasta la coronilla"
+      },
+      {
+       "type": "avoidsAny",
+       "words": [
+        "muy cansado",
+        "muy cansada",
+        "muy enojado",
+        "muy enojada",
+        "muy aburrido",
+        "muy aburrida"
+       ],
+       "label": "no muy cansado, muy enojado or muy aburrido"
+      }
+     ],
+     "model": "Me desperté con un frío que calaba los huesos. El calentador no prendía y me tocó bañarme con agua helada. Para completar, el bus iba repleto y llegué de milagro. A mediodía ya estaba hasta la coronilla."
+    }
+   ],
+   [
+    "\"Estar hasta la coronilla\" means:|to be fed up|to be very tall|to be well dressed",
+    {
+     "q": "How does she feel?",
+     "options": [
+      "Fed up",
+      "Proud",
+      "Well rested"
+     ],
+     "answer": 0,
+     "x": "Estoy hasta la coronilla.",
+     "why": "Hasta la coronilla = I've had it up to here."
+    }
+   ],
+   [
+    "Which would a Spanish speaker actually say?|Estoy hecho polvo.|Estoy muy cansado físicamente.|Tengo mucho cansancio.",
+    {
+     "q": "You've worked all day and you're worn out. What do you say?",
+     "options": [
+      "Estoy hecho polvo.",
+      "Estoy de polvo.",
+      "Estoy en el polvo."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Shape, size and condition",
+  "goal": "I can describe the shape, size, age, material and condition of things with precise words and idioms.",
+  "canDo": [
+   "describe finishes and materials",
+   "say a place is dirty or blocked",
+   "talk about age and experience",
+   "give measurements, weights and volumes, and guess sizes",
+   "describe shapes"
+  ]
+ }
+}

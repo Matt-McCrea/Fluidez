@@ -14,7 +14,7 @@
    "id": "a1-09-l1",
    "title": "I have worked: the regular perfect",
    "canDo": "Say what you did, with hebben and a regular participle.",
-   "intro": "You will say what you did and what happened. Dutch speakers use the perfect for most of the past: a form of hebben in second place and a participle at the very end, as in Ik heb gisteren gewerkt. Regular verbs make the participle by a simple rule, which you will learn today. A one-word past like the English worked exists too, but it is not the everyday choice in talk.",
+   "intro": "How to say what you did, with the perfect: hebben + past participle at the very end. The participle (worked, made) is ge + stem + t or d. In conversation this is the usual past, for both I worked and I have worked.",
    "words": [
     {
      "x": "gisteren",
@@ -76,11 +76,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Hebben and the participle"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "<b>Hebben</b> takes second place, the participle goes to the very end, and everything else stands in between: <i>Ik heb gisteren gewerkt.</i> The participle is made from the stem: <b>ge</b> + stem + <b>t</b> or <b>d</b>."
+     "html": "<b>subject + hebben + rest + participle</b>: <i>Ik heb gisteren gewerkt</i>, I worked yesterday. The participle is <b>ge + stem + t or d</b>."
     },
     {
      "t": "table",
@@ -131,15 +131,24 @@
     },
     {
      "t": "p",
-     "html": "Take the sound just before <b>-en</b> in the infinitive. If it is <b>t, k, f, s, ch or p</b>, add <b>t</b>. Otherwise add <b>d</b>. So werken (k) gives gewerkt, but wonen (n) gives gewoond. Look at the infinitive, not the stem: <i>reizen</i> has a z, so it is <b>gereisd</b>, and <i>leven</i> has a v, so it is <b>geleefd</b>. A stem that already ends in t or d adds nothing: <i>gewacht</i>, <i>gepraat</i>."
+     "html": "Look at the letter before <b>-en</b> in the infinitive:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>t, k, f, s, ch, p</b>: add t. <i>werken</i> (to work), <i>gewerkt</i>",
+      "other letters: add d. <i>wonen</i> (to live), <i>gewoond</i>",
+      "v and z in the infinitive also take d: <i>leven</i> (to live), <i>geleefd</i>; <i>reizen</i> (to travel), <i>gereisd</i>",
+      "stem already in t or d: add nothing. <i>wachten</i> (to wait), <i>gewacht</i>"
+     ]
     },
     {
      "t": "h",
-     "text": "No ge, and split verbs"
+     "text": "No ge, and verbs in two parts"
     },
     {
      "t": "p",
-     "html": "Verbs that start with <b>be-</b>, <b>ver-</b>, <b>ge-</b>, <b>her-</b> or <b>ont-</b> take no ge. A split verb puts ge between the two parts."
+     "html": "No <i>ge</i> with <b>be-, ver-, ge-, her-, ont-</b>: <i>betalen</i> (to pay), <i>vertellen</i> (to tell). In verbs in two parts, <i>ge</i> goes between the parts: <i>opbellen</i> (to phone), <i>schoonmaken</i> (to clean)."
     },
     {
      "t": "table",
@@ -170,6 +179,10 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<b>Niet</b> goes before the participle."
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -195,15 +208,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Niet</b> stands before the participle. Keep the participle at the end: <i>ik heb gewerkt gisteren</i> copies English. A past that is over takes the perfect: <i>Ik heb hier drie jaar gewoond</i> means you do not live here now. Still living here is <i>ik woon hier al drie jaar</i>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik heb gewerkt gisteren</i> is wrong. Say <i>Ik heb gisteren gewerkt</i>.",
+      "<i>Ik heb hier drie jaar gewoond</i> means you don't live here now. I've lived here for three years is <i>Ik woon hier al drie jaar</i>."
+     ]
     }
    ],
    "rules": [
-    "Hebben second, participle last: ik heb gisteren gewerkt.",
-    "ge + stem + t or d. T if the infinitive has t, k, f, s, ch, p before -en.",
-    "No ge after be, ge, her, ont, ver. Split verbs: opgebeld.",
-    "Niet goes before the participle."
+    "hebben + participle last: Ik heb gisteren gewerkt.",
+    "ge + stem + t or d: gewerkt, gewoond",
+    "t after t, k, f, s, ch, p",
+    "No ge with be, ge, her, ont, ver: betaald",
+    "Verbs in two parts: opgebeld"
    ],
    "sets": [
     {
@@ -219,7 +240,7 @@
         "geworkt"
        ],
        "answer": 0,
-       "why": "Werken has a k before -en, so t."
+       "why": "K before -en, so t."
       },
       {
        "q": "Wij hebben in Deventer ___.",
@@ -230,7 +251,7 @@
         "gewoon"
        ],
        "answer": 1,
-       "why": "Wonen has an n before -en, so d."
+       "why": "N before -en, so d."
       },
       {
        "q": "Zij heeft de rekening ___.",
@@ -241,7 +262,7 @@
         "betaalt"
        ],
        "answer": 2,
-       "why": "Betalen takes no ge."
+       "why": "No ge with be-."
       },
       {
        "q": "Hij heeft haar ___.",
@@ -252,7 +273,7 @@
         "opgebeld"
        ],
        "answer": 3,
-       "why": "Ge goes between op and the verb."
+       "why": "Op + ge + beld."
       },
       {
        "q": "Which sentence is right?",
@@ -266,7 +287,7 @@
        "why": "Hebben second, participle last."
       },
       {
-       "q": "What is the participle of reizen?",
+       "q": "\"We have travelled a lot\": Wij hebben veel ___. (reizen)",
        "options": [
         "gereist",
         "gereizen",
@@ -274,7 +295,7 @@
         "gereisen"
        ],
        "answer": 2,
-       "why": "Look at the z in the infinitive: d."
+       "why": "Reizen has a z, so d."
       }
      ]
     },
@@ -296,7 +317,7 @@
        "alts": [
         "We hebben in Deventer gewoond."
        ],
-       "why": "Wonen has an n, so d."
+       "why": "N before -en, so d."
       },
       {
        "en": "She told a story.",
@@ -304,17 +325,17 @@
        "alts": [
         "Ze heeft een verhaal verteld."
        ],
-       "why": "Vertellen takes no ge."
+       "why": "No ge with ver-."
       },
       {
        "en": "I did not wait.",
        "x": "Ik heb niet gewacht.",
-       "why": "Niet stands before the participle."
+       "why": "Niet goes before the participle."
       },
       {
        "en": "He phoned her.",
        "x": "Hij heeft haar opgebeld.",
-       "why": "Opbellen takes ge in the middle.",
+       "why": "Op + ge + beld.",
        "alts": [
         "Hij heeft haar gebeld."
        ]
@@ -322,7 +343,7 @@
       {
        "en": "Clare has learnt Dutch.",
        "x": "Clare heeft Nederlands geleerd.",
-       "why": "Leren has an r, so d."
+       "why": "R before -en, so d."
       },
       {
        "en": "I paid the bill yesterday.",
@@ -331,7 +352,7 @@
         "Gisteren heb ik de rekening betaald.",
         "Ik heb de rekening gisteren betaald."
        ],
-       "why": "Betalen takes no ge."
+       "why": "No ge with be-."
       }
      ]
     },
@@ -343,37 +364,37 @@
        "q": "Ik heb de stoel ___.",
        "x": "gemaakt",
        "en": "I made the chair.",
-       "why": "Maken has a k before -en, so t."
+       "why": "K before -en, so t."
       },
       {
        "q": "Zij heeft lang ___.",
        "x": "gewacht",
        "en": "She waited a long time.",
-       "why": "The stem ends in t already."
+       "why": "The stem already ends in t."
       },
       {
        "q": "Hij heeft het ___.",
        "x": "gehoord",
        "en": "He heard it.",
-       "why": "Horen has an r, so d."
+       "why": "R before -en, so d."
       },
       {
        "q": "Wij hebben veel ___.",
        "x": "geleerd",
        "en": "We learnt a lot.",
-       "why": "Leren has an r, so d."
+       "why": "R before -en, so d."
       },
       {
        "q": "Zij heeft drie jaar in Cork ___.",
        "x": "gewoond",
        "en": "She lived in Cork for three years.",
-       "why": "Wonen has an n, so d."
+       "why": "N before -en, so d."
       },
       {
        "q": "Ik heb de kamer ___.",
        "x": "schoongemaakt",
        "en": "I cleaned the room.",
-       "why": "Ge goes between schoon and maakt."
+       "why": "Schoon + ge + maakt."
       }
      ]
     },
@@ -423,7 +444,7 @@
    "id": "a1-09-l2",
    "title": "Seen, done, written",
    "canDo": "Use the common irregular participles.",
-   "intro": "You will learn the participles that do not follow the rule. The most common Dutch verbs are the irregular ones, and you learn each participle together with its verb, in families. You also see where objects and time words go in the bracket, and how to ask whether someone has ever done something.",
+   "intro": "The irregular participles of common verbs, and the words for ever, never and not yet.",
    "words": [
     {
      "x": "gezien",
@@ -485,32 +506,32 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Learn them in families"
+     "text": "Irregular participles"
     },
     {
      "t": "p",
-     "html": "These verbs have no rule, but they fall into families. Learn them by heart with the infinitive. All the verbs in this table go with <b>hebben</b>. Some others, such as gaan, take zijn: they come in the next lesson."
+     "html": "All the verbs in this table take <b>hebben</b>."
     },
     {
      "t": "table",
      "head": [
-      "Family",
+      "Ending",
       "Infinitive",
       "Participle"
      ],
      "rows": [
       [
-       "ends in -n",
+       "-n",
        "zien, doen",
        "gezien, gedaan"
       ],
       [
-       "-en with new vowel",
+       "-en, new vowel",
        "schrijven, vinden, drinken",
        "geschreven, gevonden, gedronken"
       ],
       [
-       "-en with o",
+       "-en, with o",
        "spreken, nemen",
        "gesproken, genomen"
       ],
@@ -525,7 +546,7 @@
        "gekocht, gedacht, gebracht"
       ],
       [
-       "on their own",
+       "other",
        "zeggen, hebben",
        "gezegd, gehad"
       ]
@@ -537,15 +558,15 @@
     },
     {
      "t": "p",
-     "html": "A split verb that is strong keeps its pattern: <i>meenemen</i> gives <b>meegenomen</b>, <i>weggaan</i> gives <b>weggegaan</b>. Do not try to work these out from the sound of the verb. Say the infinitive and the participle together a few times, such as <i>zien, gezien</i> and <i>eten, gegeten</i>, until the pair feels like one word."
+     "html": "Verbs in two parts follow the short verb: <i>meenemen</i> (to take along), <b>meegenomen</b>; <i>weggaan</i> (to leave), <b>weggegaan</b>."
     },
     {
      "t": "h",
-     "text": "What stands inside the bracket"
+     "text": "Word order"
     },
     {
      "t": "p",
-     "html": "The participle is last. An object, a time word and <b>niet</b> go in the middle. A pronoun object comes before niet: <i>Ik heb hem niet gezien.</i>"
+     "html": "The participle is last. The object, the time and <b>niet</b> go before it. Words like <i>hem</i> (him) go before <i>niet</i>: <i>Ik heb hem niet gezien</i>, I haven't seen him."
     },
     {
      "t": "ex",
@@ -605,15 +626,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not put the participle in the middle: <i>ik heb gezien hem</i> is wrong, the object goes first: <i>ik heb hem gezien</i>. Do not make the irregular ones regular: <i>geschrijfd</i> and <i>gevind</i> do not exist. And nooit already means not ever, so it does not take niet."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik heb gezien hem</i> is wrong. Say <i>Ik heb hem gezien</i>.",
+      "<i>Geschrijfd</i> and <i>gevind</i> are wrong. Say <i>geschreven</i> and <i>gevonden</i>."
+     ]
     }
    ],
    "rules": [
-    "Learn irregular participles by family: gezien, gedaan, gegeten, gekocht.",
-    "The participle is last, objects and niet in the middle.",
-    "A pronoun object comes before niet.",
-    "Ooit in questions, nooit never, no niet with nooit."
+    "zien, gezien; doen, gedaan; eten, gegeten; kopen, gekocht",
+    "The participle is last: Ik heb hem niet gezien.",
+    "ever, never: ooit, nooit",
+    "not yet, before: nog niet, al eens"
    ],
    "sets": [
     {
@@ -621,7 +649,7 @@
      "title": "Pick the participle or the sentence",
      "items": [
       {
-       "q": "What is the participle of schrijven?",
+       "q": "\"She has written\": Zij heeft ___. (schrijven)",
        "options": [
         "geschreven",
         "geschrijfd",
@@ -629,10 +657,10 @@
         "geschrijven"
        ],
        "answer": 0,
-       "why": "It is irregular: geschreven."
+       "why": "Schrijven, geschreven."
       },
       {
-       "q": "What is the participle of vinden?",
+       "q": "\"I have found the key\": Ik heb de sleutel ___. (vinden)",
        "options": [
         "gevind",
         "gevonden",
@@ -640,10 +668,10 @@
         "gevindt"
        ],
        "answer": 1,
-       "why": "Vinden gives gevonden."
+       "why": "Vinden, gevonden."
       },
       {
-       "q": "What is the participle of kopen?",
+       "q": "\"He bought a bike\": Hij heeft een fiets ___. (kopen)",
        "options": [
         "gekoopt",
         "gekoopd",
@@ -651,7 +679,7 @@
         "gekopen"
        ],
        "answer": 2,
-       "why": "The -cht family: gekocht."
+       "why": "Kopen, gekocht."
       },
       {
        "q": "Which sentence is right?",
@@ -665,7 +693,7 @@
        "why": "The object goes before the participle."
       },
       {
-       "q": "Ik heb het boek ___.",
+       "q": "\"I have read the book\": Ik heb het boek ___.",
        "options": [
         "gelees",
         "geleest",
@@ -673,7 +701,7 @@
         "gelezend"
        ],
        "answer": 2,
-       "why": "Lezen is irregular: gelezen."
+       "why": "Lezen, gelezen."
       },
       {
        "q": "Wij hebben gisteren veel ___.",
@@ -684,7 +712,7 @@
         "geëten"
        ],
        "answer": 1,
-       "why": "Eten gives gegeten."
+       "why": "Eten, gegeten."
       }
      ]
     },
@@ -695,7 +723,7 @@
       {
        "en": "I have seen him.",
        "x": "Ik heb hem gezien.",
-       "why": "The object comes before the participle."
+       "why": "Zien, gezien."
       },
       {
        "en": "She has written a letter.",
@@ -703,7 +731,7 @@
        "alts": [
         "Ze heeft een brief geschreven."
        ],
-       "why": "Schrijven gives geschreven."
+       "why": "Schrijven, geschreven."
       },
       {
        "en": "We bought bread.",
@@ -711,7 +739,7 @@
        "alts": [
         "We hebben brood gekocht."
        ],
-       "why": "Kopen gives gekocht."
+       "why": "Kopen, gekocht."
       },
       {
        "en": "Have you ever seen Zutphen?",
@@ -724,7 +752,7 @@
         "Hebt u ooit Zutphen gezien?",
         "Heeft u ooit Zutphen gezien?"
        ],
-       "why": "Ooit is used in questions."
+       "why": "Ooit = ever."
       },
       {
        "en": "I never wrote her a letter.",
@@ -732,12 +760,12 @@
        "alts": [
         "Ik heb nooit een brief aan haar geschreven."
        ],
-       "why": "Nooit already means not ever."
+       "why": "Nooit = never."
       },
       {
        "en": "He took the photo along.",
        "x": "Hij heeft de foto meegenomen.",
-       "why": "Meenemen gives meegenomen."
+       "why": "Meenemen, meegenomen."
       },
       {
        "en": "What did you say? (to a friend)",
@@ -745,7 +773,7 @@
        "alts": [
         "Wat heb jij gezegd?"
        ],
-       "why": "Zeggen gives gezegd."
+       "why": "Zeggen, gezegd."
       }
      ]
     },
@@ -757,37 +785,37 @@
        "q": "Ik heb Kees ___.",
        "x": "gevonden",
        "en": "I found Kees.",
-       "why": "Vinden gives gevonden."
+       "why": "Vinden, gevonden."
       },
       {
        "q": "Wat heb je ___?",
        "x": "gedaan",
        "en": "What have you done?",
-       "why": "Doen gives gedaan."
+       "why": "Doen, gedaan."
       },
       {
        "q": "Zij heeft veel aan Lida ___.",
        "x": "gedacht",
        "en": "She has thought about Lida a lot.",
-       "why": "Denken is in the -cht family."
+       "why": "Denken, gedacht."
       },
       {
        "q": "Hij heeft Nederlands ___.",
        "x": "gesproken",
        "en": "He has spoken Dutch.",
-       "why": "Spreken gives gesproken."
+       "why": "Spreken, gesproken."
       },
       {
        "q": "Wij hebben haar de sleutel ___.",
        "x": "gegeven",
        "en": "We have given her the key.",
-       "why": "Geven gives gegeven."
+       "why": "Geven, gegeven."
       },
       {
        "q": "Ik heb de foto ___.",
        "x": "meegenomen",
        "en": "I have taken the photo along.",
-       "why": "Meenemen gives meegenomen."
+       "why": "Meenemen, meegenomen."
       }
      ]
     },
@@ -835,7 +863,7 @@
    "id": "a1-09-l3",
    "title": "Have or be: I have gone",
    "canDo": "Choose between hebben and zijn, and say how things were.",
-   "intro": "You will choose between hebben and zijn in the perfect, and say how things were. Verbs of going and changing take zijn: Ik ben naar huis gegaan. Most others take hebben. You also meet was and had, which describe a situation in the past, such as how big a house was or what you had.",
+   "intro": "Verbs of going, coming and changing take zijn in the perfect: Ik ben gegaan, I have gone. Was and had say how things were.",
    "words": [
     {
      "x": "gegaan",
@@ -897,59 +925,68 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Zijn for change"
+     "text": "Perfect with zijn"
     },
     {
      "t": "p",
-     "html": "Verbs that say someone goes, comes or changes use <b>zijn</b> in the perfect, not hebben. The participle is still last: <i>Ik ben naar huis gegaan.</i> Learn these by heart."
+     "html": "<b>subject + zijn + rest + participle</b>. These verbs, and also <i>beginnen</i> (to begin, <i>begonnen</i>), <i>stoppen</i> (to stop, <i>gestopt</i>) and <i>worden</i> (to become, <i>geworden</i>):"
     },
     {
      "t": "table",
      "head": [
       "Infinitive",
       "Participle",
-      "Example"
+      "Example",
+      "English"
      ],
      "rows": [
       [
        "gaan",
        "gegaan",
-       "Ik ben naar huis gegaan."
+       "Ik ben naar huis gegaan.",
+       "I went home."
       ],
       [
        "komen",
        "gekomen",
-       "Zij is gisteren gekomen."
+       "Zij is gisteren gekomen.",
+       "She came yesterday."
       ],
       [
        "blijven",
        "gebleven",
-       "Hij is thuis gebleven."
+       "Hij is thuis gebleven.",
+       "He stayed at home."
       ],
       [
        "vertrekken",
        "vertrokken",
-       "De trein is vertrokken."
+       "De trein is vertrokken.",
+       "The train has left."
       ],
       [
        "gebeuren",
        "gebeurd",
-       "Wat is er gebeurd?"
+       "Wat is er gebeurd?",
+       "What happened?"
       ],
       [
        "verhuizen",
        "verhuisd",
-       "Lida is verhuisd."
+       "Lida is verhuisd.",
+       "Lida has moved."
       ],
       [
        "sterven",
        "gestorven",
-       "Zijn vader is gestorven."
+       "Zijn vader is gestorven.",
+       "His father has died."
       ],
       [
        "zijn",
        "geweest",
-       "Wij zijn in Cork geweest."
+       "Wij zijn in Cork geweest.",
+       "We have been to Cork."
       ]
      ],
      "targetCols": [
@@ -957,8 +994,13 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<i>Ik heb gegaan</i> and <i>ik heb geweest</i> are wrong. <b>Blijven</b> takes zijn although nothing moves, and so do beginnen, stoppen and worden."
+     "t": "ex",
+     "items": [
+      {
+       "x": "Waarom ben je gebleven?",
+       "en": "Why did you stay?"
+      }
+     ]
     },
     {
      "t": "h",
@@ -966,7 +1008,7 @@
     },
     {
      "t": "p",
-     "html": "Verbs of travelling take <b>zijn</b> when there is a goal and <b>hebben</b> when there is not."
+     "html": "<b>zijn</b> when you say where to, <b>hebben</b> when you don't:"
     },
     {
      "t": "ex",
@@ -987,7 +1029,7 @@
     },
     {
      "t": "p",
-     "html": "For how things were, Dutch uses the old forms of zijn and hebben: <b>was</b> and <b>had</b> in the singular, <b>waren</b> and <b>hadden</b> in the plural. They describe a situation, not an event."
+     "html": "Use these for how things were. For what happened, use the perfect."
     },
     {
      "t": "table",
@@ -1032,23 +1074,26 @@
       {
        "x": "Wij hadden twee kastjes.",
        "en": "We had two cupboards."
-      },
-      {
-       "x": "Waarom ben je gebleven?",
-       "en": "Why did you stay?"
       }
      ]
     },
     {
-     "t": "note",
-     "html": "Do not say <i>ik was gewerkt</i> for I worked: that is ik heb gewerkt. Was and had set a scene, the perfect tells what happened."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik heb gegaan</i> and <i>ik heb geweest</i> are wrong. Say <i>ik ben gegaan</i>, <i>ik ben geweest</i>.",
+      "<i>Blijven</i> (to stay) takes zijn too: <i>ik ben gebleven</i>."
+     ]
     }
    ],
    "rules": [
-    "Zijn for going, coming, becoming, staying: ik ben gegaan.",
-    "With a goal zijn, without a goal hebben: ik ben gelopen, ik heb gelopen.",
-    "Was, waren; had, hadden for how things were.",
-    "Gebleven, begonnen, verhuisd, gestorven all take zijn."
+    "I have gone: Ik ben gegaan.",
+    "I walked to the station, I walked a lot: Ik ben naar het station gelopen. Ik heb veel gelopen.",
+    "was, were: was, waren",
+    "had: had, hadden"
    ],
    "sets": [
     {
@@ -1064,7 +1109,7 @@
         "hebben"
        ],
        "answer": 0,
-       "why": "Gaan changes place, so zijn."
+       "why": "Gaan takes zijn."
       },
       {
        "q": "Wat is er ___?",
@@ -1075,7 +1120,7 @@
         "gegebeurd"
        ],
        "answer": 1,
-       "why": "Gebeuren has no ge."
+       "why": "No extra ge with ge-."
       },
       {
        "q": "Lida ___ naar Terschelling verhuisd.",
@@ -1109,7 +1154,7 @@
         "zijn"
        ],
        "answer": 0,
-       "why": "Waren is the plural of was.",
+       "why": "Waren = were.",
        "en": "We were young."
       },
       {
@@ -1121,7 +1166,7 @@
         "was"
        ],
        "answer": 1,
-       "why": "Hadden is the plural of had.",
+       "why": "Wij hadden = we had.",
        "en": "We had two cupboards."
       }
      ]
@@ -1156,12 +1201,12 @@
        "alts": [
         "We zijn in Cork geweest."
        ],
-       "why": "Zijn has the participle geweest."
+       "why": "Zijn, geweest."
       },
       {
        "en": "Lida was younger than me.",
        "x": "Lida was jonger dan ik.",
-       "why": "Was describes how things were."
+       "why": "How she was, so was."
       },
       {
        "en": "Why did you stay? (to a friend)",
@@ -1204,19 +1249,19 @@
        "q": "Ik ___ veel gelopen.",
        "x": "heb",
        "en": "I have walked a lot.",
-       "why": "No goal, so hebben."
+       "why": "Not where to, so hebben."
       },
       {
        "q": "Het huis ___ groot.",
        "x": "was",
        "en": "The house was big.",
-       "why": "Was describes a situation."
+       "why": "Was = was."
       },
       {
        "q": "Wij ___ twee zussen.",
        "x": "hadden",
        "en": "We had two sisters.",
-       "why": "Hadden is the plural of had."
+       "why": "Wij hadden = we had."
       }
      ]
     },
@@ -1933,9 +1978,13 @@
    "lesson": "a1-09-l1"
   },
   {
-   "kind": "order",
    "en": "She told a story.",
    "x": "Zij heeft een verhaal verteld.",
+   "alts": [
+    "Ze heeft een verhaal verteld."
+   ],
+   "why": "No ge with ver-.",
+   "kind": "order",
    "lesson": "a1-09-l1"
   },
   {
@@ -2047,11 +2096,11 @@
    "en": "I have walked a lot."
   },
   {
-   "kind": "gap",
    "q": "Het huis ___ groot.",
    "x": "was",
    "en": "The house was big.",
-   "why": "Was describes a situation.",
+   "why": "Was = was.",
+   "kind": "gap",
    "lesson": "a1-09-l3"
   },
   {

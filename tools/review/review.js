@@ -48,7 +48,11 @@
   function ser(o) { return JSON.stringify(o, function (k, v) { return k.charAt(0) === '_' ? undefined : v; }); }
   function storeLocal() { try { localStorage.setItem(LSKEY, ser({ S: S, serverRev: serverRev, dirty: dirty })); } catch (e) { /* the disk copy still works */ } }
   function readLocal() { try { var v = JSON.parse(localStorage.getItem(LSKEY) || 'null'); return v && v.S && Array.isArray(v.S.marks) ? v : null; } catch (e) { return null; } }
+  /* a new round of reading starts on a clean sheet: whatever this browser still holds from an older round is dropped */
+  function newRound(srv) { if ((srv.round || 1) <= (S.round || 1)) return false; S = JSON.parse(JSON.stringify(srv)); S.lang = LANG; S.pages = S.pages || {}; S.marks = S.marks || []; S.general = S.general || ''; dirty = false; closeAll(); return true; }
+  function closeAll() { try { closePal(); } catch (e) { /* nothing open */ } }
   function mergeInto(a, b) {
+    if (a === S && newRound(b)) return;
     var byId = {}, i;
     a.marks.forEach(function (x) { byId[x.id] = x; });
     (b.marks || []).forEach(function (x) {
@@ -71,7 +75,7 @@
     if (!loaded) { schedule(300); return; }
     if (pushing) { again = true; return; }
     pushing = true; again = false; clearTimeout(retryT);
-    var stamp = S.saved, body = JSON.parse(ser(S)); body.rev = serverRev + 1; body.lang = LANG;
+    var stamp = S.saved, body = JSON.parse(ser(S)); body.rev = serverRev + 1; body.lang = LANG; body.round = S.round || 1;
     fetch('/__review/' + LANG, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) {
       if (r.status === 200) { serverRev = body.rev; S.rev = serverRev; if (S.saved === stamp) dirty = false; storeLocal(); setStatus(dirty || again ? 'saving' : 'saved'); if (dirty && !again) again = true; return; }
       if (r.status === 409) { return r.json().then(function (srv) { mergeInto(S, srv); serverRev = srv.rev || 0; S.rev = serverRev; S.saved = now(); dirty = true; storeLocal(); again = true; refreshAll(); }); }
@@ -91,7 +95,7 @@
     fetch('/__review/' + LANG).then(function (r) { if (!r.ok) throw new Error('load'); return r.json(); }).then(function (srv) {
       var ids = {}; (srv.marks || []).forEach(function (x) { ids[x.id] = x.edited || 0; });
       var ahead = S.marks.some(function (x) { return !(x.id in ids) || (x.edited || 0) > ids[x.id]; });
-      mergeInto(S, srv); serverRev = srv.rev || 0; S.rev = serverRev; loaded = true;
+      var fresh = (srv.round || 1) > (S.round || 1); mergeInto(S, srv); if (fresh) ahead = false; serverRev = srv.rev || 0; S.rev = serverRev; loaded = true;
       if (ahead || dirty) { dirty = true; storeLocal(); setStatus('saving'); schedule(0); } else { storeLocal(); setStatus('saved'); }
       refreshAll();
     }).catch(function () { loaded = true; setStatus('offline'); retryT = setTimeout(load2, 4000); refreshAll(); });

@@ -14,7 +14,7 @@
    "id": "a1-08-l1",
    "title": "Busy doing",
    "canDo": "Say what someone is busy doing right now.",
-   "intro": "You will say what you or someone else is in the middle of doing. Dutch builds it with zijn, then aan het, then the infinitive at the very end: Ik ben een stoel aan het maken. For habits and facts the plain present is still the normal choice. You also meet zitten, staan and liggen with te, for someone who is settled in an activity.",
+   "intro": "To say what someone is doing right now, use zijn + aan het + infinitive: Ik ben aan het lezen, I'm reading.",
    "words": [
     {
      "x": "maken",
@@ -72,11 +72,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Right now: aan het"
+     "text": "zijn + aan het + infinitive"
     },
     {
      "t": "p",
-     "html": "Dutch has one present for <i>I work</i> and <i>I am working</i>, so it does not need a special form. But when you want to stress that you are in the middle of something, use a form of <b>zijn</b>, then <b>aan het</b>, then the infinitive at the very end."
+     "html": "The plain present can mean the same: <i>ik lees</i> is I read and I'm reading. With <b>aan het</b> you're in the middle of it."
     },
     {
      "t": "table",
@@ -109,7 +109,7 @@
     },
     {
      "t": "p",
-     "html": "An object stands in the middle, before <b>aan het</b>. A verb that splits stays whole at the end."
+     "html": "The object goes before <b>aan het</b>. Verbs in two parts stay together at the end."
     },
     {
      "t": "ex",
@@ -137,16 +137,12 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Aan het is for something under way, not for states: <i>ik ben aan het wonen</i> is wrong, say <i>ik woon hier</i>. For a normal habit the plain present is better: <i>Clare werkt bij Hanneke.</i>"
-    },
-    {
      "t": "h",
-     "text": "Sitting, standing, lying"
+     "text": "zitten, staan, liggen + te + infinitive"
     },
     {
      "t": "p",
-     "html": "Instead of aan het, Dutch often uses <b>zitten</b>, <b>staan</b> or <b>liggen</b> plus <b>te</b> and an infinitive. It shows how the person is placed while doing it. Nothing is added in English: it simply means is reading."
+     "html": "This also means someone is in the middle of something, and that they sit, stand or lie while doing it. English usually just says he's reading."
     },
     {
      "t": "ex",
@@ -166,15 +162,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>De poot</b> is the leg of furniture or of an animal. A person's leg is <b>het been</b>. Never say <i>ik ben makend</i> or <i>ik ben aan maken</i>, and do not put the object after the infinitive."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik ben aan het wonen</i> is wrong. I'm living here is <i>ik woon hier</i>.",
+      "<i>Ik ben makend</i> is wrong. Say <i>ik ben aan het maken</i>.",
+      "The leg of a chair or an animal is <b>de poot</b>. A person's leg is <b>het been</b>."
+     ]
     }
    ],
    "rules": [
-    "Zijn + aan het + infinitive, object in the middle.",
-    "The plain present is still normal for habits.",
-    "Zitten, staan, liggen + te + infinitive.",
-    "De poot for furniture and animals, het been for people."
+    "I'm reading: Ik ben aan het lezen.",
+    "I'm making a chair: Ik ben een stoel aan het maken.",
+    "He's sitting reading: Hij zit te lezen.",
+    "leg of a chair, leg of a person: de poot, het been"
    ],
    "sets": [
     {
@@ -182,7 +186,7 @@
      "title": "Which sentence is right?",
      "items": [
       {
-       "q": "I am making a chair right now.",
+       "q": "\"I'm making a chair right now\": which one?",
        "options": [
         "Ik ben een stoel aan het maken.",
         "Ik ben aan het maken een stoel.",
@@ -190,7 +194,7 @@
         "Ik maak aan het een stoel."
        ],
        "answer": 0,
-       "why": "The object goes before aan het, the verb last."
+       "why": "The object goes before aan het."
       },
       {
        "q": "Samir is cooking.",
@@ -212,7 +216,7 @@
         "Ik ben de keuken aan het schoonmaken."
        ],
        "answer": 3,
-       "why": "Schoonmaken stays whole at the end."
+       "why": "Schoonmaken stays together at the end."
       },
       {
        "q": "He is sitting reading.",
@@ -226,7 +230,7 @@
        "why": "Zitten takes te and an infinitive."
       },
       {
-       "q": "Wat ben je aan het doen?",
+       "q": "What does this mean?",
        "options": [
         "What did you do?",
         "What can you do?",
@@ -234,15 +238,15 @@
         "What do you want?"
        ],
        "answer": 2,
-       "why": "Aan het doen asks what is going on now."
+       "why": "Doen = to do.",
+       "x": "Wat ben je aan het doen?"
       },
       {
-       "q": "Which word is the leg of a cupboard?",
+       "q": "\"The leg of the cupboard\": ___ van het kastje",
        "options": [
         "de poot",
         "het been",
-        "het hout",
-        "de kleur"
+        "het hout"
        ],
        "answer": 0,
        "why": "Furniture and animals have a poot."
@@ -268,7 +272,7 @@
        "alts": [
         "Clare schildert de poot."
        ],
-       "why": "The object stands before aan het."
+       "why": "The object goes before aan het."
       },
       {
        "en": "What are you doing? (to a friend)",
@@ -278,7 +282,7 @@
         "Wat doe je?",
         "Wat doe jij?"
        ],
-       "why": "Je is the light form of jij."
+       "why": "Doen = to do."
       },
       {
        "en": "We are cooking.",
@@ -290,7 +294,7 @@
         "Wij staan te koken.",
         "We staan te koken."
        ],
-       "why": "Wij zijn takes the plural form of zijn."
+       "why": "Zijn + aan het + infinitive."
       },
       {
        "en": "He is sitting reading.",
@@ -303,7 +307,7 @@
        "alts": [
         "Ik ben met de kleur bezig."
        ],
-       "why": "Bezig met + noun."
+       "why": "Bezig met = busy with."
       },
       {
        "en": "Joost is writing a letter.",
@@ -311,7 +315,7 @@
        "alts": [
         "Joost schrijft een brief."
        ],
-       "why": "The object comes before aan het."
+       "why": "The object goes before aan het."
       }
      ]
     },
@@ -323,31 +327,31 @@
        "q": "Ik ben een stoel aan het ___.",
        "x": "maken",
        "en": "I am making a chair.",
-       "why": "The infinitive goes at the very end."
+       "why": "Maken = to make."
       },
       {
        "q": "Wij zijn aan het ___.",
        "x": "praten",
        "en": "We are talking.",
-       "why": "The infinitive follows aan het."
+       "why": "Praten = to talk."
       },
       {
        "q": "Hij zit te ___.",
        "x": "lezen",
        "en": "He is sitting reading.",
-       "why": "Te is followed by the infinitive."
+       "why": "Te + infinitive."
       },
       {
        "q": "Zij is de keuken aan het ___.",
        "x": "schoonmaken",
        "en": "She is cleaning the kitchen.",
-       "why": "The split verb stays whole."
+       "why": "Schoonmaken stays together."
       },
       {
        "q": "Ik ben ___ met de poot.",
        "x": "bezig",
        "en": "I am busy with the leg.",
-       "why": "Bezig means busy.",
+       "why": "Bezig = busy.",
        "alts": [
         "druk"
        ]
@@ -356,7 +360,7 @@
        "q": "Wat ben je aan het ___?",
        "x": "doen",
        "en": "What are you doing?",
-       "why": "Doen is the infinitive."
+       "why": "Doen = to do."
       }
      ]
     }
@@ -366,7 +370,7 @@
    "id": "a1-08-l2",
    "title": "Better, bigger, best",
    "canDo": "Compare people and things and say what you like best.",
-   "intro": "You will compare things and say which you prefer. To say bigger, add -er to the adjective and use dan for than. To say biggest, add -st. A few common words are irregular, and you learn them as a family. You also learn the three ordinary ways to say you like something: graag, vinden with leuk, and houden van.",
+   "intro": "How to compare things, with -er + dan (bigger than) and -st (biggest), and how to say what you like.",
    "words": [
     {
      "x": "groter",
@@ -428,11 +432,18 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Bigger than"
+     "text": "Bigger and biggest"
     },
     {
-     "t": "p",
-     "html": "Add <b>-er</b> to the adjective to compare, and <b>dan</b> for than. Add <b>-st</b> for the biggest. Spelling follows the rules from chapter 2: a long vowel loses a letter (groot, groter), a short vowel doubles the consonant (dik, dikker), and after an r the ending is <b>-der</b> (duur, duurder)."
+     "t": "list",
+     "items": [
+      "<b>adjective + er + dan</b>: bigger than",
+      "<b>adjective + st</b>: biggest",
+      "<b>net zo ... als</b>: just as ... as",
+      "<b>niet zo ... als</b>: not as ... as",
+      "After r, <b>-er</b> becomes <b>-der</b>: <i>duur, duurder</i> (expensive, more expensive)",
+      "Spelling: <i>groot, groter; dik, dikker</i>"
+     ]
     },
     {
      "t": "table",
@@ -507,35 +518,40 @@
     },
     {
      "t": "h",
-     "text": "Irregular and before a noun"
+     "text": "Irregular"
     },
     {
      "t": "table",
      "head": [
       "Plain",
       "Comparative",
-      "Superlative"
+      "Superlative",
+      "English"
      ],
      "rows": [
       [
        "goed",
        "beter",
-       "best"
+       "best",
+       "good, better, best"
       ],
       [
        "veel",
        "meer",
-       "meest"
+       "meest",
+       "much, more, most"
       ],
       [
        "weinig",
        "minder",
-       "minst"
+       "minst",
+       "little, less, least"
       ],
       [
        "graag",
        "liever",
-       "het liefst"
+       "het liefst",
+       "gladly, rather, most of all"
       ]
      ],
      "targetCols": [
@@ -545,51 +561,49 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Before a noun the comparative takes an <b>e</b> like any adjective: <i>een grotere kamer</i>, but <i>een groter huis</i> (a het word with een takes no e). The superlative takes e after the article: <i>Dit is het mooiste kastje.</i> Alone it is bare: <i>Dit kastje is het mooist.</i>"
+     "t": "h",
+     "text": "Before a noun"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Comparative, the usual e: <i>een grotere kamer</i>, a bigger room; but <i>een groter huis</i>, a bigger house (het-word with een)",
+      "Superlative, e after de or het: <i>Dit is het mooiste kastje</i>, This is the prettiest cupboard.",
+      "With no noun, <b>het + -st</b>: <i>Dit kastje is het mooist</i>, This cupboard is the prettiest."
+     ]
     },
     {
      "t": "h",
      "text": "Saying what you like"
     },
     {
-     "t": "table",
-     "head": [
-      "Frame",
-      "Example"
-     ],
-     "rows": [
-      [
-       "graag after the verb",
-       "Ik lees graag."
-      ],
-      [
-       "vinden + leuk",
-       "Ik vind lezen leuk."
-      ],
-      [
-       "houden van",
-       "Ik hou van lezen."
-      ],
-      [
-       "liever, het liefst",
-       "Ik drink liever thee dan koffie. Thee drink ik het liefst."
-      ]
-     ],
-     "targetCols": [
-      1
+     "t": "list",
+     "items": [
+      "<b>verb + graag</b>: <i>Ik lees graag</i>, I like reading.",
+      "<b>vinden + leuk</b>: <i>Ik vind lezen leuk</i>, I like reading.",
+      "<b>houden van</b>: <i>Ik hou van lezen</i>, I love reading.",
+      "<b>liever</b>: <i>Ik drink liever thee dan koffie</i>, I'd rather drink tea than coffee.",
+      "<b>het liefst</b>: <i>Thee drink ik het liefst</i>, I like tea most of all."
      ]
     },
     {
-     "t": "note",
-     "html": "Never say <i>ik graag lezen</i> or <i>ik vind lezen graag</i>: graag follows the verb and goes with ordinary verbs only. Do not say <i>meer mooi</i> for <i>mooier</i>. And note that <i>lief</i> becomes <i>liever</i>, which looks like the liever of graag but means kinder."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Meer mooi</i> is wrong. Say <i>mooier</i>.",
+      "<i>Ik graag lezen</i> is wrong. Say <i>Ik lees graag</i>."
+     ]
     }
    ],
    "rules": [
-    "Comparative: adjective + er, with dan. Superlative: + st.",
-    "After r the ending is -der: duurder, donkerder.",
-    "Goed, beter, best; veel, meer, meest; graag, liever, het liefst.",
-    "Net zo ... als for equal, niet zo ... als for less."
+    "bigger than: groter dan",
+    "biggest: het grootst, het grootste huis",
+    "After r: duurder, donkerder",
+    "goed, beter, best; veel, meer, meest; graag, liever, het liefst",
+    "as ... as: net zo ... als, niet zo ... als"
    ],
    "sets": [
     {
@@ -605,7 +619,7 @@
         "mooist"
        ],
        "answer": 0,
-       "why": "Mooi takes -er, never meer."
+       "why": "Mooi + er."
       },
       {
        "q": "Joost is ___ dan Clare.",
@@ -616,7 +630,7 @@
         "grooter"
        ],
        "answer": 2,
-       "why": "The long vowel loses one letter."
+       "why": "Groot, groter: oo becomes o."
       },
       {
        "q": "Dit huis is ___ dan dat huis.",
@@ -651,7 +665,7 @@
         "graag"
        ],
        "answer": 2,
-       "why": "Liever means rather.",
+       "why": "Liever = rather.",
        "en": "I would rather drink tea than coffee."
       },
       {
@@ -663,7 +677,7 @@
         "als"
        ],
        "answer": 3,
-       "why": "Net zo ... als means just as ... as."
+       "why": "Net zo ... als = just as ... as."
       }
      ]
     },
@@ -675,7 +689,7 @@
        "q": "Dit kastje is ___ dan dat kastje.",
        "x": "kleiner",
        "en": "This cupboard is smaller than that cupboard.",
-       "why": "Klein takes -er."
+       "why": "Klein + er."
       },
       {
        "q": "Dit huis is ___ dan dat huis.",
@@ -687,25 +701,25 @@
        "q": "Hij is net zo groot ___ zijn vader.",
        "x": "als",
        "en": "He is just as big as his father.",
-       "why": "Equal is net zo ... als."
+       "why": "Net zo ... als = just as ... as."
       },
       {
        "q": "Mijn zus is ___ dan ik.",
        "x": "ouder",
        "en": "My sister is older than me.",
-       "why": "Oud takes -er."
+       "why": "Oud + er."
       },
       {
        "q": "Dit brood is ___ dan dat brood.",
        "x": "beter",
        "en": "This bread is better than that bread.",
-       "why": "Goed is irregular: beter."
+       "why": "Goed, beter."
       },
       {
        "q": "Ik heb ___ tijd dan jij.",
        "x": "meer",
        "en": "I have more time than you.",
-       "why": "Veel is irregular: meer."
+       "why": "Veel, meer."
       },
       {
        "q": "Dit is het ___ kastje.",
@@ -722,7 +736,7 @@
       {
        "en": "Joost is bigger than Clare.",
        "x": "Joost is groter dan Clare.",
-       "why": "Groot becomes groter."
+       "why": "Groot, groter."
       },
       {
        "en": "The blue cupboard is not as big as the green one.",
@@ -730,12 +744,12 @@
        "alts": [
         "Het blauwe kastje is niet zo groot als het groene kastje."
        ],
-       "why": "Niet zo ... als compares equals in the negative."
+       "why": "Niet zo ... als = not as ... as."
       },
       {
        "en": "I would rather drink tea.",
        "x": "Ik drink liever thee.",
-       "why": "Liever is the comparative of graag.",
+       "why": "Liever = rather.",
        "alts": [
         "Ik wil liever thee drinken."
        ]
@@ -746,7 +760,7 @@
        "alts": [
         "Ze is de oudste."
        ],
-       "why": "The superlative takes e after de."
+       "why": "De oudste = the oldest."
       },
       {
        "en": "I like reading.",
@@ -756,12 +770,12 @@
         "Ik vind lezen leuk.",
         "Ik houd van lezen."
        ],
-       "why": "Three frames mean the same."
+       "why": "Graag = gladly."
       },
       {
        "en": "This house is cheaper than that house.",
        "x": "Dit huis is goedkoper dan dat huis.",
-       "why": "Goedkoop becomes goedkoper."
+       "why": "Goedkoop, goedkoper."
       }
      ]
     },
@@ -801,7 +815,7 @@
    "id": "a1-08-l3",
    "title": "What are we going to do?",
    "canDo": "Make plans, suggestions and offers, and answer them.",
-   "intro": "You will make plans and agree on them. Dutch uses gaan with an infinitive at the end for what is going to happen, or just the plain present with a time word. Zullen we asks if the other person wants to do something together, and zal ik offers to do something. You also learn to say when: in May, in the summer, next week.",
+   "intro": "How to make plans, with gaan + infinitive (to be going to), zullen we (shall we) and zal ik (shall I).",
    "words": [
     {
      "x": "het plan",
@@ -867,7 +881,7 @@
     },
     {
      "t": "p",
-     "html": "For something you are going to do, use <b>gaan</b> in second place and the infinitive at the very end: <i>Ik ga morgen schilderen.</i> The plain present with a time word is just as normal: <i>Ik schilder morgen.</i>"
+     "html": "<b>gaan + infinitive at the end</b>: <i>Ik ga morgen schilderen</i>, I'm going to paint tomorrow. The plain present with a time word is just as normal:"
     },
     {
      "t": "table",
@@ -896,11 +910,15 @@
     },
     {
      "t": "h",
-     "text": "Shall we? Shall I?"
+     "text": "Shall we, shall I"
     },
     {
-     "t": "p",
-     "html": "<b>Zullen we</b> suggests something to do together. <b>Zal ik</b> offers to do something. <b>Ik zal</b> is a promise."
+     "t": "list",
+     "items": [
+      "<b>zullen we</b>: shall we",
+      "<b>zal ik</b>: shall I",
+      "<b>ik zal</b>: I will, as a promise"
+     ]
     },
     {
      "t": "ex",
@@ -918,10 +936,6 @@
        "en": "I will phone you."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "Zullen is not a general future: Dutch uses the present or gaan for that. And <i>wil</i> does not mean will: <i>ik wil komen</i> means I want to come."
     },
     {
      "t": "h",
@@ -948,7 +962,7 @@
       ],
       [
        "over twee weken",
-       "in two weeks, counting from now"
+       "in two weeks, from now"
       ],
       [
        "overmorgen",
@@ -961,33 +975,40 @@
     },
     {
      "t": "p",
-     "html": "Months and seasons are written with small letters. <i>Over twee weken</i> counts from now."
+     "html": "Months and seasons have small letters."
     },
     {
      "t": "h",
-     "text": "Saying yes, no or maybe"
+     "text": "Yes, no and maybe"
     },
     {
      "t": "list",
      "items": [
-      "<b>Goed idee.</b> Good idea.",
-      "<b>Afgesproken.</b> Agreed.",
-      "<b>Misschien wel.</b> Maybe so.",
-      "<b>Liever niet.</b> I would rather not.",
-      "<b>Dat kan niet.</b> That is not possible.",
-      "<b>Zeg maar je.</b> Just call me je (you can drop u)."
+      "<b>Goed idee.</b>: Good idea.",
+      "<b>Afgesproken.</b>: Agreed.",
+      "<b>Misschien wel.</b>: Maybe so.",
+      "<b>Liever niet.</b>: I'd rather not.",
+      "<b>Dat kan niet.</b>: That's not possible.",
+      "<b>Zeg maar je.</b>: Just call me <i>je</i>, so you don't need to say <i>u</i>."
      ]
     },
     {
-     "t": "note",
-     "html": "In Dutch you say <i>in mei</i> with no article, but <i>in de zomer</i> with one. Willemien's <i>zeg maar je</i> is the moment when u turns into je between two people."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik wil komen</i> means I want to come. I'll phone you is <i>Ik zal je opbellen</i>."
+     ]
     }
    ],
    "rules": [
-    "Gaan in slot two, infinitive last, for plans.",
-    "Zullen we: suggestion. Zal ik: offer.",
-    "In mei, in de zomer. Over twee weken = in two weeks.",
-    "Afgesproken, goed idee, liever niet, dat kan niet."
+    "I'm going to paint tomorrow: Ik ga morgen schilderen.",
+    "Shall we ...?: Zullen we ...?",
+    "Shall I ...?: Zal ik ...?",
+    "in May, in the summer, in two weeks: in mei, in de zomer, over twee weken",
+    "Agreed, good idea, I'd rather not: afgesproken, goed idee, liever niet"
    ],
    "sets": [
     {
@@ -995,7 +1016,7 @@
      "title": "Pick the best Dutch",
      "items": [
       {
-       "q": "You suggest having coffee together.",
+       "q": "You want to have coffee together. What do you say?",
        "options": [
         "Zullen we koffie drinken?",
         "Zal we koffie drinken?",
@@ -1003,10 +1024,10 @@
         "Zullen wij koffie drinken wij?"
        ],
        "answer": 0,
-       "why": "Zullen we starts the suggestion."
+       "why": "Zullen we = shall we."
       },
       {
-       "q": "You offer to open the door.",
+       "q": "You want to open the door for someone. What do you say?",
        "options": [
         "Zullen ik de deur opendoen?",
         "Zal de deur ik opendoen?",
@@ -1014,10 +1035,10 @@
         "Zal ik opendoen de deur?"
        ],
        "answer": 2,
-       "why": "Zal ik is the offer, the verb goes last."
+       "why": "Zal ik = shall I, and the infinitive goes last."
       },
       {
-       "q": "Which means in two weeks?",
+       "q": "\"In two weeks\": which one?",
        "options": [
         "voor twee weken",
         "van twee weken",
@@ -1025,10 +1046,10 @@
         "over twee weken"
        ],
        "answer": 3,
-       "why": "Over counts from now."
+       "why": "Over twee weken = in two weeks."
       },
       {
-       "q": "Which is right?",
+       "q": "\"In May\": which one?",
        "options": [
         "in de mei",
         "in mei",
@@ -1036,10 +1057,10 @@
         "aan mei"
        ],
        "answer": 1,
-       "why": "Months take in and no article."
+       "why": "Months take in, with no article."
       },
       {
-       "q": "Which reply agrees to a plan?",
+       "q": "You agree to a plan. What do you say?",
        "options": [
         "Afgesproken.",
         "Liever niet.",
@@ -1047,10 +1068,10 @@
         "Misschien wel."
        ],
        "answer": 0,
-       "why": "Afgesproken means agreed."
+       "why": "Afgesproken = agreed."
       },
       {
-       "q": "Which is a plan with gaan?",
+       "q": "\"I'm going to paint tomorrow\": which one?",
        "options": [
         "Ik ga schilderen morgen.",
         "Ik schilderen ga morgen.",
@@ -1058,7 +1079,7 @@
         "Ik ga morgen te schilderen."
        ],
        "answer": 2,
-       "why": "Gaan second, infinitive last, no te."
+       "why": "The infinitive goes last, with no te."
       }
      ]
     },
@@ -1070,25 +1091,25 @@
        "q": "___ we koffie drinken?",
        "x": "Zullen",
        "en": "Shall we have coffee?",
-       "why": "Zullen we starts a suggestion."
+       "why": "Zullen we = shall we."
       },
       {
        "q": "Ik ___ morgen schilderen.",
        "x": "ga",
        "en": "I am going to paint tomorrow.",
-       "why": "Gaan with ik is ga."
+       "why": "Ik ga = I'm going."
       },
       {
        "q": "___ ik de deur opendoen?",
        "x": "Zal",
        "en": "Shall I open the door?",
-       "why": "Zal ik is the offer."
+       "why": "Zal ik = shall I."
       },
       {
        "q": "Wij gaan ___ week naar huis.",
        "x": "volgende",
        "en": "We are going home next week.",
-       "why": "Volgende week means next week."
+       "why": "Volgende = next."
       },
       {
        "q": "___ mei is het mooi.",
@@ -1100,7 +1121,7 @@
        "q": "Wij spreken over twee ___ af.",
        "x": "weken",
        "en": "We are meeting in two weeks.",
-       "why": "Weken is the plural of week."
+       "why": "One week, two weken."
       }
      ]
     },
@@ -1115,7 +1136,7 @@
         "Zullen we op zaterdag gaan?",
         "Zullen wij zaterdag gaan?"
        ],
-       "why": "Zullen we, then the time, then the infinitive."
+       "why": "The infinitive goes last."
       },
       {
        "en": "Shall I phone you?",
@@ -1127,7 +1148,7 @@
         "Zal ik je even bellen?",
         "Zal ik u opbellen?"
        ],
-       "why": "A split verb stays whole after zal."
+       "why": "Opbellen stays together."
       },
       {
        "en": "I am going to paint tomorrow.",
@@ -1136,7 +1157,7 @@
         "Morgen ga ik schilderen.",
         "Ik schilder morgen."
        ],
-       "why": "Gaan second, infinitive last."
+       "why": "The infinitive goes last."
       },
       {
        "en": "We are going to cook on Friday.",
@@ -1150,12 +1171,12 @@
         "Wij koken vrijdag.",
         "We koken vrijdag."
        ],
-       "why": "Days are written with small letters."
+       "why": "The infinitive goes last."
       },
       {
        "en": "That is not possible.",
        "x": "Dat kan niet.",
-       "why": "Kunnen with niet."
+       "why": "Dat kan niet = that's not possible."
       },
       {
        "en": "In winter it is dark.",
@@ -1164,7 +1185,7 @@
         "In de winter is het hier donker.",
         "Het is donker in de winter."
        ],
-       "why": "Seasons take de."
+       "why": "In de winter = in winter."
       }
      ]
     },
@@ -1959,11 +1980,11 @@
    "lesson": "a1-08-l3"
   },
   {
-   "kind": "gap",
    "q": "___ ik de deur opendoen?",
    "x": "Zal",
    "en": "Shall I open the door?",
-   "why": "Zal ik is the offer.",
+   "why": "Zal ik = shall I.",
+   "kind": "gap",
    "lesson": "a1-08-l3"
   },
   {
@@ -2000,15 +2021,15 @@
    "lesson": "a1-08-l3"
   },
   {
-   "kind": "gap",
    "q": "Ik ben ___ met de poot.",
    "x": "bezig",
    "en": "I am busy with the leg.",
-   "why": "Bezig means busy.",
-   "lesson": "a1-08-l1",
+   "why": "Bezig = busy.",
    "alts": [
     "druk"
-   ]
+   ],
+   "kind": "gap",
+   "lesson": "a1-08-l1"
   },
   {
    "kind": "choose",

@@ -15,7 +15,7 @@
    "id": "a1-07-1",
    "title": "Adjectives that agree",
    "canDo": "Describe a person or a thing with adjectives, and name the colours.",
-   "intro": "After this lesson you can say a tall man, the blue door or a long, quiet street. An Arabic adjective stands after its noun and copies it: the same gender, the same choice between الْ and no الْ, the same ending. The colours red, blue, green and yellow work like white and black in chapter 6. Each has two shapes, one for masculine words and one for feminine words, and neither shape ever ends in -n.",
+   "intro": "Describe people and things: a tall man, the blue door, a long, quiet street. The adjective comes after the noun and has the same gender, the same الْ or no الْ, and the same ending.",
    "words": [
     {
      "x": "أَحْمَر / حَمْرَاء",
@@ -91,22 +91,22 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The adjective follows and copies"
+     "text": "Noun + adjective"
     },
     {
      "t": "p",
-     "html": "Put the adjective <b>after</b> the noun. It copies three things: masculine or feminine, الْ or no الْ, and the ending. When the noun moves to another place in the sentence, its ending changes, and the adjective changes with it."
+     "html": "When the ending of the noun changes, the ending of the adjective changes too:"
     },
     {
      "t": "table",
      "head": [
-      "Where the noun stands",
+      "",
       "a big house",
       "the big house"
      ],
      "rows": [
       [
-       "what the sentence is about",
+       "subject",
        "بَيْتٌ كَبِيرٌ",
        "الْبَيْتُ الْكَبِيرُ"
       ],
@@ -121,7 +121,7 @@
        "أُرِيدُ الْبَيْتَ الْكَبِيرَ"
       ],
       [
-       "feminine noun",
+       "feminine (a flat)",
        "شَقَّةٌ كَبِيرَةٌ",
        "الشَّقَّةُ الْكَبِيرَةُ"
       ]
@@ -133,11 +133,11 @@
     },
     {
      "t": "p",
-     "html": "In <i>a big house</i> as an object both words show the alif of -an, and you type both. With الْ there is no alif."
+     "html": "<i>A big house</i> as an object has the alif of -an on both words. With الْ there is no alif."
     },
     {
      "t": "note",
-     "html": "If only the noun has الْ you have made a sentence: <b>الْبَيْتُ كَبِيرٌ</b> means <i>the house is big</i>. For <i>the big house</i> both words carry الْ."
+     "html": "<b>الْبَيْتُ الْكَبِيرُ</b> (al-baytu l-kabīr), the big house, has الْ twice. With الْ only on the noun it is a sentence: <b>الْبَيْتُ كَبِيرٌ</b> (al-baytu kabīr), the house is big."
     },
     {
      "t": "h",
@@ -145,7 +145,11 @@
     },
     {
      "t": "p",
-     "html": "Put the second adjective after the first. You do not need a word for <i>and</i>."
+     "html": "Put one after the other, with no word for <i>and</i>: <b>شَارِعٌ طَوِيلٌ هَادِئٌ</b> (shāriʿun ṭawīlun hādiʾ), a long, quiet street."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -222,19 +226,25 @@
     },
     {
      "t": "p",
-     "html": "Colours take -u and -a but never -n: <b>قَمِيصٌ أَحْمَرُ</b> a red shirt, <b>سَيَّارَةٌ حَمْرَاءُ</b> a red car, <b>أُرِيدُ قَمِيصًا أَحْمَرَ</b> I want a red shirt. After a preposition they also end in -a, as long as there is no الْ: <b>فِي سَيَّارَةٍ حَمْرَاءَ</b>. To ask: <b>مَا لَوْنُ الْقَمِيصِ؟</b> What colour is the shirt?"
+     "html": "Colours never end in -n:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>قَمِيصٌ أَحْمَرُ</b> (qamīṣun aḥmar): a red shirt",
+      "<b>سَيَّارَةٌ حَمْرَاءُ</b> (sayyāratun ḥamrāʾ): a red car",
+      "<b>أُرِيدُ قَمِيصًا أَحْمَرَ</b> (urīdu qamīṣan aḥmar): I want a red shirt",
+      "<b>فِي سَيَّارَةٍ حَمْرَاءَ</b> (fī sayyāratin ḥamrāʾ): in a red car (after a preposition, -a if there is no الْ)",
+      "<b>مَا لَوْنُ الْقَمِيصِ؟</b> (mā lawnu l-qamīṣ?): What colour is the shirt?"
+     ]
     },
     {
      "t": "note",
-     "html": "<b>قَدِيم</b> is old for things. An old person is <b>كَبِير</b>: رَجُلٌ كَبِيرٌ is an old man. And a colour never takes ة."
+     "html": "<b>قَدِيم</b> (qadīm) is old for things. For people it is <b>كَبِير</b> (kabīr): <b>رَجُلٌ كَبِيرٌ</b> (rajulun kabīr), an old man.<br>A colour never takes ة: <b>سَيَّارَةٌ زَرْقَاءُ</b> (sayyāratun zarqāʾ), a blue car."
     },
     {
      "t": "h",
-     "text": "At home in Amman and Alexandria"
-    },
-    {
-     "t": "p",
-     "html": "How people say how they feel. You only need to recognise the last two columns."
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -284,10 +294,11 @@
     }
    ],
    "rules": [
-    "The adjective comes after the noun and copies its gender, its الْ and its ending.",
-    "الْبَيْتُ الْكَبِيرُ is the big house; الْبَيْتُ كَبِيرٌ is the house is big.",
-    "Colours have two shapes, أَحْمَر and حَمْرَاء, and never end in -n.",
-    "Old: قَدِيم for a thing, كَبِير for a person."
+    "noun + adjective: same gender, same الْ, same ending",
+    "the big house: الْبَيْتُ الْكَبِيرُ",
+    "The house is big: الْبَيْتُ كَبِيرٌ",
+    "red: أَحْمَر (m), حَمْرَاء (f), never -n",
+    "old: قَدِيم (things), كَبِير (people)"
    ],
    "sets": [
     {
@@ -303,7 +314,7 @@
         "رَجُلٌ الطَّوِيلُ"
        ],
        "answer": 2,
-       "why": "Both words carry الْ. Without it on the adjective you say: the man is tall."
+       "why": "Both words have الْ. الرَّجُلُ طَوِيلٌ is the man is tall."
       },
       {
        "q": "a blue car",
@@ -314,7 +325,7 @@
         "سَيَّارَةٌ أَزْرَقَةٌ"
        ],
        "answer": 1,
-       "why": "A car is feminine, so the colour has its feminine shape, which does not use ة."
+       "why": "A car is feminine: زَرْقَاء, with no ة."
       },
       {
        "q": "in a small room",
@@ -325,7 +336,7 @@
         "فِي غُرْفَةٍ صَغِيرَةٍ"
        ],
        "answer": 3,
-       "why": "The adjective follows, takes ة like the noun and has no الْ, because the noun has none."
+       "why": "Same as the noun: ة and no الْ."
       },
       {
        "q": "I want a white shirt.",
@@ -336,7 +347,7 @@
         "أُرِيدُ قَمِيصًا الْأَبْيَضَ."
        ],
        "answer": 0,
-       "why": "A shirt is masculine and has no الْ, so the colour is masculine without الْ."
+       "why": "A shirt is masculine and has no الْ, so أَبْيَضَ."
       },
       {
        "q": "an old man",
@@ -358,20 +369,20 @@
         "this quiet street"
        ],
        "answer": 2,
-       "why": "Only the noun has الْ, so it is a full sentence.",
+       "why": "Only the noun has الْ, so it's a sentence.",
        "x": "الشَّارِعُ هَادِئٌ",
        "tr": "ash-shāriʿu hādiʾ"
       },
       {
-       "q": "Read the endings. Where does this fit: الْبَيْتَ الْجَدِيدَ?",
+       "q": "Read the endings. Which one goes before الْبَيْتَ الْجَدِيدَ?",
        "options": [
-        "after أَسْكُنُ فِي",
-        "after أُحِبُّ",
-        "after بَابُ",
-        "after أَمَامَ"
+        "أَسْكُنُ فِي",
+        "أُحِبُّ",
+        "بَابُ",
+        "أَمَامَ"
        ],
        "answer": 1,
-       "why": "The -a is the ending of an object, so it follows a verb such as I like."
+       "why": "-a is the ending of an object: I like the new house."
       },
       {
        "q": "the green door",
@@ -382,7 +393,7 @@
         "الْبَابُ أَخْضَرُ"
        ],
        "answer": 0,
-       "why": "A door is masculine, and both words carry الْ."
+       "why": "A door is masculine, and both words have الْ."
       }
      ]
     },
@@ -431,7 +442,7 @@
        "q": "أُرِيدُ قَمِيصًا ___.",
        "x": "جَدِيدًا",
        "en": "I want a new shirt.",
-       "why": "The adjective copies the -an of the object, so it shows the alif.",
+       "why": "An object without الْ: both words end in -an.",
        "tr": "urīdu qamīṣan jadīdan.",
        "alts": [
         "jadīdan",
@@ -442,7 +453,7 @@
        "q": "عِنْدِي حَقِيبَةٌ ___.",
        "x": "صَفْرَاءُ",
        "en": "I have a yellow bag.",
-       "why": "A bag is feminine, so the colour has its feminine shape.",
+       "why": "A bag is feminine: صَفْرَاء.",
        "tr": "ʿindī ḥaqībatun ṣafrāʾ.",
        "alts": [
         "ṣafrāʾ",
@@ -454,7 +465,7 @@
        "q": "مَا ___ الْبَابِ؟",
        "x": "لَوْنُ",
        "en": "What colour is the door?",
-       "why": "The question is: what is the colour of the door?",
+       "why": "Word for word: what is the colour of the door?",
        "tr": "mā lawnu l-bāb?",
        "alts": [
         "lawn",
@@ -465,7 +476,7 @@
        "q": "دِينَا ___ جِدًّا.",
        "x": "سَعِيدَةٌ",
        "en": "Dina is very happy.",
-       "why": "Dina is a woman, so the word takes ة.",
+       "why": "Dina is a woman, so ة.",
        "tr": "Dīnā saʿīdatun jiddan.",
        "alts": [
         "مَسْرُورَةٌ",
@@ -514,7 +525,7 @@
       {
        "en": "the new car",
        "x": "السَّيَّارَةُ الْجَدِيدَةُ",
-       "why": "Both words carry الْ and ة.",
+       "why": "Both words have الْ and ة.",
        "tr": "as-sayyāratu l-jadīda",
        "alts": [
         "as-sayyāratu l-jadīda",
@@ -566,7 +577,7 @@
       {
        "en": "I want a small bag.",
        "x": "أُرِيدُ حَقِيبَةً صَغِيرَةً.",
-       "why": "After ة the -an needs no alif.",
+       "why": "No alif after ة.",
        "tr": "urīdu ḥaqībatan ṣaghīra.",
        "alts": [
         "أَنَا أُرِيدُ حَقِيبَةً صَغِيرَةً",
@@ -602,7 +613,7 @@
       {
        "en": "He lives in a beautiful house.",
        "x": "يَسْكُنُ فِي بَيْتٍ جَمِيلٍ.",
-       "why": "After a preposition both words end in -in, which is said but not typed.",
+       "why": "After a preposition both words end in -in.",
        "tr": "yaskunu fī baytin jamīl.",
        "alts": [
         "هُوَ يَسْكُنُ فِي بَيْتٍ جَمِيلٍ",
@@ -619,7 +630,7 @@
       {
        "en": "What colour is the car?",
        "x": "مَا لَوْنُ السَّيَّارَةِ؟",
-       "why": "Literally: what is the colour of the car?",
+       "why": "Word for word: what is the colour of the car?",
        "tr": "mā lawnu s-sayyāra?",
        "alts": [
         "مَا هُوَ لَوْنُ السَّيَّارَةِ",
@@ -687,7 +698,7 @@
    "id": "a1-07-2",
    "title": "My new flat, that old man",
    "canDo": "Say my new flat, that old man and which door.",
-   "intro": "You already say my flat and the door of the room. Now you describe them: my new flat, his old friend, the small door of the room. The trick is that a word with an owner already counts as if it had الْ, even though you see none on it. So its adjective takes الْ. You also learn that for things and people further away, and how to ask which one.",
+   "intro": "Say my new flat, his old friend, that old man, and ask which door. A noun with my, your or his never has الْ, but its adjective does: شَقَّتِي الْجَدِيدَةُ (shaqqatī l-jadīda).",
    "words": [
     {
      "x": "ذٰلِكَ / تِلْكَ",
@@ -762,7 +773,7 @@
     },
     {
      "t": "p",
-     "html": "A noun with my, your or his on it never takes الْ. Its adjective does. Leave الْ off the adjective and you have a full sentence instead."
+     "html": "my flat + الْ + adjective. Without الْ on the adjective it's a sentence."
     },
     {
      "t": "table",
@@ -804,11 +815,11 @@
     },
     {
      "t": "h",
-     "text": "An of phrase stays together"
+     "text": "The small door of the room"
     },
     {
      "t": "p",
-     "html": "Nothing may stand between the two nouns of an of phrase, so the adjective waits until the end. Gender and ending tell you which noun it belongs to."
+     "html": "In a phrase with of, nothing goes between the two nouns. The adjective goes at the end. Its gender and ending show which noun it describes:"
     },
     {
      "t": "table",
@@ -840,15 +851,22 @@
     },
     {
      "t": "note",
-     "html": "Not <i>بَابُ الصَّغِيرُ الْغُرْفَةِ</i>. First both nouns, then the adjective. A small door is masculine, a small room is feminine, so you can see which one is small."
+     "html": "<i>بَابُ الصَّغِيرُ الْغُرْفَةِ</i> is wrong. First both nouns, then the adjective: <b>بَابُ الْغُرْفَةِ الصَّغِيرُ</b> (bābu l-ghurfati ṣ-ṣaghīr), the small door of the room."
     },
     {
      "t": "h",
-     "text": "This and that before a noun"
+     "text": "This and that"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>هٰذَا</b> (hādhā), <b>هٰذِهِ</b> (hādhihi): this (m, f)",
+      "<b>ذٰلِكَ</b> (dhālika), <b>تِلْكَ</b> (tilka): that (m, f)"
+     ]
     },
     {
      "t": "p",
-     "html": "<b>هٰذَا</b> and <b>هٰذِهِ</b> are for what is here, <b>ذٰلِكَ</b> (m) and <b>تِلْكَ</b> (f) for what is over there. With الْ on the noun they make one phrase: this photo, that man."
+     "html": "With الْ on the noun you get this photo, that man:"
     },
     {
      "t": "table",
@@ -885,7 +903,7 @@
     },
     {
      "t": "p",
-     "html": "Woman has two faces: <b>اِمْرَأَة</b> for a woman, <b>الْمَرْأَة</b> for the woman."
+     "html": "Woman has two forms: <b>اِمْرَأَة</b> (imraʾa), a woman, and <b>الْمَرْأَة</b> (al-marʾa), the woman."
     },
     {
      "t": "h",
@@ -893,7 +911,7 @@
     },
     {
      "t": "p",
-     "html": "<b>أَيّ</b> which and <b>آخِر</b> last come before the noun, like the first half of an of phrase. The noun has no الْ and ends in -in."
+     "html": "<b>أَيّ</b> (ayy), which, and <b>آخِر</b> (ākhir), last, go before a noun without الْ, and the noun ends in -in."
     },
     {
      "t": "ex",
@@ -927,7 +945,11 @@
     },
     {
      "t": "p",
-     "html": "<b>نَظَّارَة</b> is one thing in Arabic, so it is <i>she</i>. <b>مَلَابِس</b> clothes also counts as <i>she</i>: مَلَابِسُ جَدِيدَةٌ."
+     "html": "<b>نَظَّارَة</b> (naẓẓāra), glasses, is feminine singular. <b>مَلَابِس</b> (malābis), clothes, also takes a feminine adjective: <b>مَلَابِسُ جَدِيدَةٌ</b> (malābisu jadīda), new clothes."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -959,10 +981,11 @@
     }
    ],
    "rules": [
-    "A noun with an owner has no الْ, but its adjective does: شَقَّتِي الْجَدِيدَةُ.",
-    "In an of phrase the adjective comes after both nouns.",
-    "That is ذٰلِكَ with a masculine word and تِلْكَ with a feminine one.",
-    "أَيّ and آخِر stand before a noun without الْ."
+    "my new flat: شَقَّتِي الْجَدِيدَةُ",
+    "My flat is new: شَقَّتِي جَدِيدَةٌ",
+    "the small door of the room: بَابُ الْغُرْفَةِ الصَّغِيرُ",
+    "that: ذٰلِكَ (m), تِلْكَ (f)",
+    "which, last + noun without الْ: أَيُّ بَابٍ, آخِرُ رَفٍّ"
    ],
    "sets": [
     {
@@ -978,7 +1001,7 @@
         "شَقَّتِي الْجَدِيدُ"
        ],
        "answer": 2,
-       "why": "The noun has an owner and no الْ; the adjective takes الْ and ة."
+       "why": "No الْ on my flat, but الْ and ة on the adjective."
       },
       {
        "q": "that girl",
@@ -989,7 +1012,7 @@
         "هٰذِهِ الْبِنْتُ"
        ],
        "answer": 0,
-       "why": "A girl is feminine, so تِلْكَ. Without الْ it means: that is a girl."
+       "why": "A girl is feminine, so تِلْكَ. تِلْكَ بِنْتٌ is that is a girl."
       },
       {
        "q": "the door of the small room",
@@ -1000,7 +1023,7 @@
         "بَابُ الْغُرْفَةِ الصَّغِيرَةِ"
        ],
        "answer": 3,
-       "why": "Small has ة and -i, so it belongs to the room."
+       "why": "Small has ة and -i, so it goes with the room."
       },
       {
        "q": "What does this mean?",
@@ -1011,7 +1034,7 @@
         "this old friend"
        ],
        "answer": 1,
-       "why": "الْ on the adjective shows it is one phrase, not a sentence.",
+       "why": "الْ on the adjective: my old friend.",
        "x": "صَدِيقِي الْقَدِيمُ",
        "tr": "ṣadīqī l-qadīm"
       },
@@ -1024,7 +1047,7 @@
         "أَيُّ بَابًا؟"
        ],
        "answer": 2,
-       "why": "After أَيّ the noun has no الْ and ends in -in."
+       "why": "أَيُّ + a noun without الْ, ending in -in."
       },
       {
        "q": "that man (over there)",
@@ -1035,7 +1058,7 @@
         "ذٰلِكَ الرَّجُلُ"
        ],
        "answer": 3,
-       "why": "ذٰلِكَ is for a masculine word further away, and the noun needs الْ."
+       "why": "ذٰلِكَ is for a masculine word, and the noun needs الْ."
       },
       {
        "q": "What is small here?",
@@ -1046,7 +1069,7 @@
         "nothing"
        ],
        "answer": 0,
-       "why": "The adjective ends in -u like بَيْتُ. The street ends in -i, and a word about Salma would take ة.",
+       "why": "الصَّغِيرُ ends in -u, like بَيْتُ.",
        "x": "بَيْتُ سَلْمَى الصَّغِيرُ فِي هٰذَا الشَّارِعِ.",
        "tr": "baytu Salmā ṣ-ṣaghīru fī hādhā sh-shāriʿ."
       },
@@ -1059,7 +1082,7 @@
         "الْمَلَابِسُهَا جَدِيدَةٌ."
        ],
        "answer": 1,
-       "why": "Clothes counts as she, and a full sentence has no الْ on the adjective."
+       "why": "Clothes takes a feminine adjective, with no الْ in a sentence."
       }
      ]
     },
@@ -1072,7 +1095,7 @@
        "q": "هٰذِهِ شَقَّتِي ___.",
        "x": "الْجَدِيدَةُ",
        "en": "This is my new flat.",
-       "why": "My flat counts as definite, so the adjective takes الْ.",
+       "why": "my flat + الْ + adjective.",
        "tr": "hādhihi shaqqatī l-jadīda.",
        "alts": [
         "al-jadīda",
@@ -1087,7 +1110,7 @@
        "q": "___ الرَّجُلُ جَارِي.",
        "x": "ذٰلِكَ",
        "en": "That man is my neighbour.",
-       "why": "A man is masculine and he is over there.",
+       "why": "A man is masculine: ذٰلِكَ.",
        "tr": "dhālika r-rajulu jārī.",
        "alts": [
         "ذَاكَ",
@@ -1101,7 +1124,7 @@
        "q": "___ الْبِنْتُ ذَكِيَّةٌ.",
        "x": "تِلْكَ",
        "en": "That girl is clever.",
-       "why": "A girl is feminine and she is over there.",
+       "why": "A girl is feminine: تِلْكَ.",
        "tr": "tilka l-bintu dhakiyya.",
        "alts": [
         "tilka"
@@ -1111,7 +1134,7 @@
        "q": "فِي ___ غُرْفَةٍ تَنَامُ سَلْمَى؟",
        "x": "أَيِّ",
        "en": "Which room does Salma sleep in?",
-       "why": "Which is أَيّ, before a noun without الْ.",
+       "why": "Which = أَيّ, and the noun has no الْ.",
        "tr": "fī ayyi ghurfatin tanāmu Salmā?",
        "alts": [
         "أَيَّةِ",
@@ -1125,7 +1148,7 @@
        "q": "بَيْتُهُ ___ فِي السَّلْطِ.",
        "x": "الْقَدِيمُ",
        "en": "His old house is in as-Salt.",
-       "why": "His house counts as definite, so the adjective takes الْ.",
+       "why": "his house + الْ + adjective.",
        "tr": "baytuhu l-qadīmu fī s-Salṭ.",
        "alts": [
         "al-qadīm",
@@ -1140,7 +1163,7 @@
        "q": "الْمِفْتَاحُ عَلَى ___ رَفٍّ.",
        "x": "آخِرِ",
        "en": "The key is on the last shelf.",
-       "why": "Last is آخِر, before the noun.",
+       "why": "Last = آخِر, before the noun.",
        "tr": "al-miftāḥu ʿalā ākhiri raff.",
        "alts": [
         "ākhir",
@@ -1152,7 +1175,7 @@
        "q": "___ سَلْمَى طَوِيلٌ وَأَسْوَدُ.",
        "x": "شَعْرُ",
        "en": "The hair of Salma is long and black.",
-       "why": "The word for hair, as the first half of an of phrase.",
+       "why": "Hair = شَعْر. Thing + owner, no الْ.",
        "tr": "shaʿru Salmā ṭawīlun wa aswad.",
        "alts": [
         "shaʿr",
@@ -1169,7 +1192,7 @@
       {
        "en": "my old friend (a man)",
        "x": "صَدِيقِي الْقَدِيمُ",
-       "why": "The adjective takes الْ because my friend is definite.",
+       "why": "my friend + الْ + adjective.",
        "tr": "ṣadīqī l-qadīm",
        "alts": [
         "ṣadīqī l-qadīm",
@@ -1181,7 +1204,7 @@
       {
        "en": "this old photo",
        "x": "هٰذِهِ الصُّورَةُ الْقَدِيمَةُ",
-       "why": "A photo is feminine; noun and adjective both take الْ.",
+       "why": "A photo is feminine, and both words have الْ.",
        "tr": "hādhihi ṣ-ṣūratu l-qadīma",
        "alts": [
         "hādhihi ṣ-ṣūratu l-qadīma",
@@ -1194,7 +1217,7 @@
       {
        "en": "That woman is a doctor.",
        "x": "تِلْكَ الْمَرْأَةُ طَبِيبَةٌ.",
-       "why": "The woman is الْمَرْأَة.",
+       "why": "The woman = الْمَرْأَة.",
        "tr": "tilka l-marʾatu ṭabība.",
        "alts": [
         "تِلْكَ الْمَرْأَةُ دُكْتُورَةٌ",
@@ -1228,7 +1251,7 @@
       {
        "en": "My house is small.",
        "x": "بَيْتِي صَغِيرٌ.",
-       "why": "A full sentence, so no الْ on the adjective.",
+       "why": "A sentence, so no الْ on the adjective.",
        "tr": "baytī ṣaghīr.",
        "alts": [
         "baytī ṣaghīr",
@@ -1239,7 +1262,7 @@
       {
        "en": "the small door of the room",
        "x": "بَابُ الْغُرْفَةِ الصَّغِيرُ",
-       "why": "Small goes with door, which is masculine, and stands at the end.",
+       "why": "Small goes with the door, which is masculine, at the end.",
        "tr": "bābu l-ghurfati ṣ-ṣaghīr",
        "alts": [
         "bābu l-ghurfati ṣ-ṣaghīr",
@@ -1271,7 +1294,7 @@
       {
        "en": "That young man is nice.",
        "x": "ذٰلِكَ الشَّابُّ لَطِيفٌ.",
-       "why": "That plus الْ is one phrase; the adjective has none.",
+       "why": "ذٰلِكَ + الْ = that young man. The adjective has no الْ.",
        "tr": "dhālika sh-shābbu laṭīf.",
        "alts": [
         "ذَاكَ الشَّابُّ لَطِيفٌ",
@@ -1346,7 +1369,7 @@
    "id": "a1-07-3",
    "title": "Root and pattern 1",
    "canDo": "See the root in a word and guess what a new word means.",
-   "intro": "Most Arabic words grow from three letters, called the root. The letters carry an idea, and the shape around them tells you what kind of word it is. The letters k t b are about writing. So kātib is a person who writes, maktab a place for it, and kitāba the activity. Learn four shapes and you can make a good guess at words you have never seen.",
+   "intro": "Most Arabic words are built on three letters, the root. K t b, for example, is about writing: kātib is a writer, maktab an office or desk, kitāba writing. With the root and four patterns you can guess many new words.",
    "words": [
     {
      "x": "كَاتِب",
@@ -1412,18 +1435,18 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Three letters, many words"
+     "text": "Roots"
     },
     {
      "t": "p",
-     "html": "Look for the same three letters, in the same order, in each line. The vowels change and other letters come in, but the three stay."
+     "html": "The words in each line have the same three letters in the same order. Only the vowels and extra letters change."
     },
     {
      "t": "table",
      "head": [
-      "Idea",
+      "About",
       "Root",
-      "Words you know"
+      "Words"
      ],
      "rows": [
       [
@@ -1458,23 +1481,23 @@
     },
     {
      "t": "h",
-     "text": "Four shapes"
+     "text": "Four patterns"
     },
     {
      "t": "p",
-     "html": "Grammar books write the shapes with the letters ف ع ل, which stand for any three root letters."
+     "html": "Grammar books write the patterns with ف ع ل, which stand for any three root letters."
     },
     {
      "t": "table",
      "head": [
-      "Shape",
+      "Pattern",
       "Means",
       "Examples"
      ],
      "rows": [
       [
        "فَاعِل",
-       "the one who does it",
+       "the person who does it",
        "كَاتِب، سَاكِن، طَالِب، لَاعِب، عَامِل"
       ],
       [
@@ -1484,7 +1507,7 @@
       ],
       [
        "مَفْعُول",
-       "it is done",
+       "done: written, open",
        "مَكْتُوب، مَفْتُوح، مَعْرُوف"
       ],
       [
@@ -1500,7 +1523,7 @@
     },
     {
      "t": "p",
-     "html": "<b>قِرَاءَة</b> is reading, from قَرَأَ. A woman who does it adds ة: كَاتِبَة, طَالِبَة, لَاعِبَة. Words of the done shape are adjectives, so they agree: الْبَابُ مَفْتُوحٌ, النَّافِذَةُ مَفْتُوحَةٌ."
+     "html": "<b>قِرَاءَة</b> (qirāʾa) is reading, from <b>قَرَأَ</b> (qaraʾa). For a woman add ة: <b>كَاتِبَة</b> (kātiba), <b>طَالِبَة</b> (ṭāliba), <b>لَاعِبَة</b> (lāʿiba). Words of the pattern مَفْعُول are adjectives, so they match the noun: <b>الْبَابُ مَفْتُوحٌ</b> (al-bābu maftūḥ), the door is open; <b>النَّافِذَةُ مَفْتُوحَةٌ</b> (an-nāfidhatu maftūḥa), the window is open."
     },
     {
      "t": "ex",
@@ -1540,25 +1563,21 @@
      "t": "list",
      "items": [
       "Take off الْ and a last ة.",
-      "Take off a first مَ, مُ or مِ if the word is a place, a doer, a tool or a thing done.",
-      "Take off the long vowel inside: the alif of كَاتِب, the و of مَكْتُوب.",
-      "Three letters should be left. Doubled letters count once: مُدَرِّس gives د ر س."
+      "Take off a first مَ, مُ or مِ if the word is a place, a person, a tool or means done.",
+      "Take off the long vowel inside: the alif of <b>كَاتِب</b> (kātib), the و of <b>مَكْتُوب</b> (maktūb).",
+      "Three letters should be left. A double letter counts once: <b>مُدَرِّس</b> (mudarris) gives د ر س."
      ]
     },
     {
      "t": "note",
-     "html": "It is a help, not a law. In <b>مِفْتَاح</b> the first م is extra, but a key is not a place. In <b>مَاء</b> and <b>مِئَة</b> the م belongs to the word itself. In <b>تِين</b> the first letter is a root letter too, not a prefix. Check your guess in the look-up."
-    },
-    {
-     "t": "p",
-     "html": "Do not mix <b>كَاتِب</b> the writer with <b>مَكْتُوب</b> written: one does it, the other has it done to it."
+     "html": "It doesn't always work, so look the word up to check. <b>مِفْتَاح</b> (miftāḥ), key, has an extra م but is not a place. In <b>مَاء</b> (māʾ), water, and <b>مِئَة</b> (miʾa), hundred, the م is part of the root.<br>Don't mix up <b>كَاتِب</b> (kātib), writer, and <b>مَكْتُوب</b> (maktūb), written."
     }
    ],
    "rules": [
-    "Three root letters carry the idea; the shape says what kind of word it is.",
-    "فَاعِل is the doer, مَفْعُول is the thing done.",
-    "مَفْعَل and مَفْعَلَة are places, فِعَالَة is an activity.",
-    "A first م is often extra, but not every word with م is a place."
+    "فَاعِل: the person, كَاتِب writer",
+    "مَفْعَل, مَفْعَلَة: the place, مَكْتَبَة library",
+    "مَفْعُول: done, مَكْتُوب written",
+    "فِعَالَة: the activity, كِتَابَة writing"
    ],
    "sets": [
     {
@@ -1574,7 +1593,7 @@
         "an oven door"
        ],
        "answer": 1,
-       "why": "مَفْعَل is the place for it.",
+       "why": "مَفْعَل is the place.",
        "x": "مَخْبَز",
        "tr": "makhbaz"
       },
@@ -1587,7 +1606,7 @@
         "a swimmer"
        ],
        "answer": 3,
-       "why": "فَاعِل is the one who does it.",
+       "why": "فَاعِل is the person who does it.",
        "x": "سَابِح",
        "tr": "sābiḥ"
       },
@@ -1600,7 +1619,7 @@
         "to break"
        ],
        "answer": 0,
-       "why": "مَفْعُول means it is done.",
+       "why": "مَفْعُول means done: broken.",
        "x": "مَكْسُور",
        "tr": "maksūr"
       },
@@ -1626,7 +1645,7 @@
         "ت ب ة"
        ],
        "answer": 1,
-       "why": "Take off the مَ in front and the ة at the end.",
+       "why": "Take off مَ and ة.",
        "x": "مَكْتَبَة",
        "tr": "maktaba"
       },
@@ -1639,7 +1658,7 @@
         "ر و ف"
        ],
        "answer": 0,
-       "why": "Take off the مَ and the long و.",
+       "why": "Take off مَ and the long و.",
        "x": "مَعْرُوف",
        "tr": "maʿrūf"
       },
@@ -1652,10 +1671,10 @@
         "عَامِل"
        ],
        "answer": 3,
-       "why": "عَامِل has the doer shape: a worker."
+       "why": "عَامِل is a worker. فَاعِل is the person who does it."
       },
       {
-       "q": "Which two belong to the same root?",
+       "q": "Which two have the same root?",
        "options": [
         "شَارِع and شَاي",
         "بَيْت and بِنْت",
@@ -1663,7 +1682,7 @@
         "مَاء and مَدِينَة"
        ],
        "answer": 2,
-       "why": "Both have د ر س, the idea of studying."
+       "why": "Both have د ر س, studying."
       }
      ]
     },
@@ -1676,7 +1695,7 @@
        "q": "الْبَابُ ___.",
        "x": "مَفْتُوحٌ",
        "en": "The door is open.",
-       "why": "The done shape of ف ت ح, masculine like the door.",
+       "why": "مَفْعُول of ف ت ح, masculine like the door.",
        "tr": "al-bābu maftūḥ.",
        "alts": [
         "maftūḥ",
@@ -1688,7 +1707,7 @@
        "q": "الرِّسَالَةُ ___.",
        "x": "مَكْتُوبَةٌ",
        "en": "The letter is written.",
-       "why": "The done shape of ك ت ب, with ة like the letter.",
+       "why": "مَفْعُول of ك ت ب, with ة like the letter.",
        "tr": "ar-risālatu maktūba.",
        "alts": [
         "maktūba",
@@ -1700,7 +1719,7 @@
        "q": "سَامِي لَيْسَ ___ ذَكِيًّا.",
        "x": "لَاعِبًا",
        "en": "Sami is not a clever player.",
-       "why": "The doer of ل ع ب; after لَيْسَ it ends in -an.",
+       "why": "فَاعِل of ل ع ب. After لَيْسَ it ends in -an.",
        "tr": "Sāmī laysa lāʿiban dhakiyyan.",
        "alts": [
         "lāʿiban",
@@ -1711,7 +1730,7 @@
        "q": "أَقْرَأُ فِي ___ كُلَّ يَوْمٍ.",
        "x": "الْمَكْتَبَةِ",
        "en": "I read in the library every day.",
-       "why": "The place shape of ك ت ب, with ة.",
+       "why": "مَفْعَلَة of ك ت ب.",
        "tr": "aqraʾu fī l-maktabati kulla yawm.",
        "alts": [
         "al-maktaba",
@@ -1724,7 +1743,7 @@
        "q": "يَلْعَبُ ابْنِي فِي ___.",
        "x": "الْمَلْعَبِ",
        "en": "My son plays on the playground.",
-       "why": "The place shape of ل ع ب.",
+       "why": "مَفْعَل of ل ع ب.",
        "tr": "yalʿabu bnī fī l-malʿab.",
        "alts": [
         "al-malʿab",
@@ -1739,7 +1758,7 @@
        "q": "مُوسَى رَجُلٌ ___.",
        "x": "مَعْرُوفٌ",
        "en": "Musa is a well known man.",
-       "why": "The done shape of ع ر ف.",
+       "why": "مَفْعُول of ع ر ف.",
        "tr": "Mūsā rajulun maʿrūf.",
        "alts": [
         "مَشْهُورٌ",
@@ -1772,7 +1791,7 @@
       {
        "en": "a well known writer (a man)",
        "x": "كَاتِبٌ مَعْرُوفٌ",
-       "why": "Doer shape, then the done shape as an adjective.",
+       "why": "كَاتِب = writer, مَعْرُوف = known.",
        "tr": "kātibun maʿrūf",
        "alts": [
         "كَاتِبٌ مَشْهُورٌ",
@@ -1789,7 +1808,7 @@
       {
        "en": "The library is open.",
        "x": "الْمَكْتَبَةُ مَفْتُوحَةٌ.",
-       "why": "The library is feminine, so open takes ة.",
+       "why": "مَكْتَبَة is feminine, so مَفْتُوحَة.",
        "tr": "al-maktabatu maftūḥa.",
        "alts": [
         "al-maktabatu maftūḥa",
@@ -1834,7 +1853,7 @@
       {
        "en": "The name is written on the door.",
        "x": "الِاسْمُ مَكْتُوبٌ عَلَى الْبَابِ.",
-       "why": "The done shape of ك ت ب.",
+       "why": "مَفْعُول of ك ت ب.",
        "tr": "al-ismu maktūbun ʿalā l-bāb.",
        "alts": [
         "al-ismu maktūbun ʿalā l-bāb",
@@ -1859,7 +1878,7 @@
       {
        "en": "Writing is useful.",
        "x": "الْكِتَابَةُ مُفِيدَةٌ.",
-       "why": "The activity is feminine because of ة.",
+       "why": "كِتَابَة ends in ة, so it's feminine.",
        "tr": "al-kitābatu mufīda.",
        "alts": [
         "al-kitābatu mufīda",
@@ -1871,7 +1890,7 @@
       {
        "en": "Where is the playground?",
        "x": "أَيْنَ الْمَلْعَبُ؟",
-       "why": "The place shape of ل ع ب.",
+       "why": "مَفْعَل of ل ع ب.",
        "tr": "ayna l-malʿab?",
        "alts": [
         "ayna l-malʿab",

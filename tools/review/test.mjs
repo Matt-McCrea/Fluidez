@@ -10,7 +10,7 @@ let pass = 0, fail = 0; const failures = [];
 const ok = (c, name, extra) => { if (c) pass++; else { fail++; failures.push(name + (extra !== undefined ? ' :: ' + (typeof extra === 'string' ? extra : JSON.stringify(extra)) : '')); console.log('FAIL', name, extra !== undefined ? extra : ''); } };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let srv = null;
-async function startServer(dir = DIR) { srv = spawn('node', [R + '/tools/review/serve.js', '--no-open'], { env: { ...process.env, REVIEW_PORT: PORT, REVIEW_DIR: dir }, stdio: ['ignore', 'pipe', 'inherit'] }); await new Promise(res => { srv.stdout.on('data', d => { if (/running at/.test(String(d))) res(); }); setTimeout(res, 4000); }); }
+async function startServer(dir = DIR) { srv = spawn('node', [R + '/tools/review/serve.js', '--no-open'], { env: { ...process.env, REVIEW_PORT: PORT, REVIEW_DIR: dir, REVIEW_FIXTURE: '1' }, stdio: ['ignore', 'pipe', 'inherit'] }); await new Promise(res => { srv.stdout.on('data', d => { if (/running at/.test(String(d))) res(); }); setTimeout(res, 4000); }); }
 async function stopServer() { if (!srv) return; const s = srv; srv = null; await new Promise(res => { s.on('exit', res); s.kill('SIGTERM'); setTimeout(res, 2000); }); }
 const disk = () => { try { return JSON.parse(fs.readFileSync(MARKS, 'utf8')); } catch (e) { return null; } };
 async function waitDisk(pred, ms = 4000) { const t = Date.now(); while (Date.now() - t < ms) { const d = disk(); if (d && pred(d)) return d; await sleep(120); } return disk(); }

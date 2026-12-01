@@ -13,9 +13,9 @@
  "lessons": [
   {
    "id": "a1-11-l1",
-   "title": "It seems cold to me",
-   "canDo": "say what you feel and like, and how old someone is",
-   "intro": "In Russian you do not feel something, it is felt to you. Instead of I am cold you say to me cold: Мне хо́лодно. The words for me, you, him and so on are a new set, the dative. This lesson gives you that set, then uses it for feelings, for liking things, and for saying how old someone is. In Мне хо́лодно there is no verb and no I.",
+   "title": "Feelings, likes and age",
+   "canDo": "say how you feel, what you like and how old someone is",
+   "intro": "To say how you feel, use the dative (to me, to you) and one word: Мне хо́лодно is I'm cold, word for word to me cold. The dative is also for liking things and for age.",
    "words": [
     {
      "x": "мне",
@@ -91,56 +91,64 @@
    "blocks": [
     {
      "t": "h",
-     "text": "To me, to you"
-    },
-    {
-     "t": "p",
-     "html": "A Russian says <b>Мне хо́лодно</b>, word for word <i>to me cold</i>. The person who feels is in a special form, the dative, the case that answers <b>кому́?</b> (to whom?). Here are the seven forms you need."
+     "text": "The dative"
     },
     {
      "t": "table",
      "head": [
-      "Who",
-      "To whom? (dative)"
-     ],
-     "rows": [
-      [
-       "я",
-       "мне"
-      ],
-      [
-       "ты",
-       "тебе́"
-      ],
-      [
-       "он, оно́",
-       "ему́"
-      ],
-      [
-       "она́",
-       "ей"
-      ],
-      [
-       "мы",
-       "нам"
-      ],
-      [
-       "вы",
-       "вам"
-      ],
-      [
-       "они́",
-       "им"
-      ]
+      "Basic form",
+      "Dative",
+      "English"
      ],
      "targetCols": [
       0,
       1
+     ],
+     "rows": [
+      [
+       "я",
+       "мне",
+       "to me"
+      ],
+      [
+       "ты",
+       "тебе́",
+       "to you (friend)"
+      ],
+      [
+       "он, оно́",
+       "ему́",
+       "to him, to it"
+      ],
+      [
+       "она́",
+       "ей",
+       "to her"
+      ],
+      [
+       "мы",
+       "нам",
+       "to us"
+      ],
+      [
+       "вы",
+       "вам",
+       "to you (polite, or several)"
+      ],
+      [
+       "они́",
+       "им",
+       "to them"
+      ]
      ]
     },
     {
+     "t": "h",
+     "text": "Feelings"
+    },
+    {
      "t": "p",
-     "html": "Feelings are short words you know from the weather: хо́лодно, жа́рко. Add <b>гру́стно</b> (sad), <b>ве́село</b> (fun), <b>интере́сно</b>, <b>ску́чно</b> (said skúshna)."
+     "html": "<b>dative + feeling</b>, with no verb:"
     },
     {
      "t": "ex",
@@ -178,33 +186,48 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<b>Ску́чно</b> (boring) is said <i>skúshna</i>. Another feeling is <b>гру́стно</b> (sad): <b>Мне гру́стно</b>, I'm sad."
+    },
+    {
      "t": "h",
-     "text": "Liking: нра́виться"
+     "text": "Liking things"
     },
     {
      "t": "p",
-     "html": "The thing you like is the subject, and you are the one it pleases. <b>Мне нра́вится сад</b> is the garden pleases me. So the verb agrees with the thing: one thing <b>нра́вится</b>, several things <b>нра́вятся</b>. In the past it is <b>нра́вился, нра́вилась, нра́вилось, нра́вились</b>, and <b>понра́вился</b> means I saw it and liked it."
+     "html": "<b>Мне нра́вится сад</b> (I like the garden) is word for word to me pleases the garden. With one thing the verb is <b>нра́вится</b>, and with several <b>нра́вятся</b>:"
     },
     {
      "t": "table",
      "head": [
-      "One thing",
-      "Several things"
+      "Russian",
+      "English"
+     ],
+     "targetCols": [
+      0
      ],
      "rows": [
       [
        "Мне нра́вится э́тот сад.",
-       "Мне нра́вятся цветы́."
+       "I like this garden."
       ],
       [
        "Ей нра́вится чай.",
-       "Ей нра́вятся кни́ги."
+       "She likes tea."
+      ],
+      [
+       "Мне нра́вятся цветы́.",
+       "I like flowers."
+      ],
+      [
+       "Ей нра́вятся кни́ги.",
+       "She likes books."
       ]
-     ],
-     "targetCols": [
-      0,
-      1
      ]
+    },
+    {
+     "t": "p",
+     "html": "In the past it is <b>нра́вился, нра́вилась, нра́вилось, нра́вились</b>. The perfective <b>понра́вился</b> is for when you saw or tried it and liked it."
     },
     {
      "t": "ex",
@@ -227,52 +250,68 @@
      ]
     },
     {
+     "t": "note",
+     "html": "<b>Люби́ть</b> is for people you love and things you always enjoy: <b>Я люблю́ чай</b>, I love tea. <b>Нра́виться</b> is for what you like, above all something new."
+    },
+    {
      "t": "h",
-     "text": "How old"
+     "text": "Age"
     },
     {
      "t": "p",
-     "html": "Age uses the dative too: <b>Мне два́дцать де́вять лет</b>. To ask: <b>Ско́лько вам лет?</b> The word for year follows the rule from chapter 8: <b>год</b> after one, <b>го́да</b> after two to four, <b>лет</b> after five to twenty. With bigger numbers look at the last word: два́дцать оди́н год, три́дцать четы́ре го́да."
+     "html": "<b>dative + number + год, го́да or лет</b> (year, years). To ask: <b>Ско́лько вам лет?</b>, How old are you?"
     },
     {
      "t": "table",
      "head": [
       "Number",
       "Word",
-      "Example"
-     ],
-     "rows": [
-      [
-       "21",
-       "год",
-       "Мне два́дцать оди́н год."
-      ],
-      [
-       "2, 3, 4, 34",
-       "го́да",
-       "Ей три́дцать четы́ре го́да."
-      ],
-      [
-       "5 to 20, 29",
-       "лет",
-       "Ему́ де́вять лет."
-      ]
+      "Example",
+      "English"
      ],
      "targetCols": [
       1,
       2
+     ],
+     "rows": [
+      [
+       "1, 21",
+       "год",
+       "Мне два́дцать оди́н год.",
+       "I am twenty-one."
+      ],
+      [
+       "2, 3, 4, 34",
+       "го́да",
+       "Ей три́дцать четы́ре го́да.",
+       "She is thirty-four."
+      ],
+      [
+       "5 to 20, 29",
+       "лет",
+       "Ему́ де́вять лет.",
+       "He is nine."
+      ]
      ]
     },
     {
-     "t": "note",
-     "html": "Use <b>люби́ть</b> for people you love and things you always enjoy (Я люблю́ Ти́му, Я люблю́ чай) and <b>нра́виться</b> for what pleases you, above all something new. Never say Я нра́влюсь чай, and never Я холо́дный for I am cold: that says what kind of person you are."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я холо́дный</b> is wrong for I'm cold. Say <b>Мне хо́лодно</b>.",
+      "<b>Я нра́влюсь чай</b> is wrong for I like tea. Say <b>Мне нра́вится чай</b>."
+     ]
     }
    ],
    "rules": [
-    "мне, тебе́, ему́, ей, нам, вам, им: to whom? The one who feels or is pleased.",
-    "Мне хо́лодно: no verb, no я.",
-    "Мне нра́вится one thing, мне нра́вятся several things. люби́ть is for lasting love.",
-    "Age: мне два́дцать лет. год, го́да, лет as with numbers in chapter 8."
+    "Dative: мне, тебе́, ему́, ей, нам, вам, им",
+    "I'm cold: Мне хо́лодно.",
+    "I like it: Мне нра́вится (one thing), Мне нра́вятся (several)",
+    "I'm twenty: Мне два́дцать лет.",
+    "How old are you?: Ско́лько вам лет?"
    ],
    "sets": [
     {
@@ -289,7 +328,7 @@
         "Меня́"
        ],
        "answer": 0,
-       "why": "The one who feels is in the dative: мне."
+       "why": "Feelings take the dative: мне."
       },
       {
        "q": "Ей ___ цветы́.",
@@ -300,7 +339,7 @@
         "нра́вишься"
        ],
        "answer": 1,
-       "why": "Цветы́ is several things: нра́вятся."
+       "why": "Цветы́ is plural: нра́вятся."
       },
       {
        "q": "Ти́ма, ___ жа́рко?",
@@ -311,7 +350,7 @@
         "тебе́"
        ],
        "answer": 2,
-       "why": "The one who feels is in the dative: тебе́."
+       "why": "Feelings take the dative: тебе́."
       },
       {
        "q": "Мне два́дцать де́вять ___.",
@@ -322,7 +361,7 @@
         "год"
        ],
        "answer": 0,
-       "why": "Де́вять takes лет, so два́дцать де́вять does too."
+       "why": "After де́вять: лет."
       },
       {
        "q": "Ей три́дцать четы́ре ___.",
@@ -333,7 +372,7 @@
         "го́да"
        ],
        "answer": 2,
-       "why": "The last word is четы́ре: го́да."
+       "why": "After четы́ре: го́да."
       },
       {
        "q": "___ ску́чно?",
@@ -344,7 +383,7 @@
         "Вас"
        ],
        "answer": 1,
-       "why": "The one who feels is in the dative: вам."
+       "why": "Feelings take the dative: вам."
       },
       {
        "q": "Мне ___ чай.",
@@ -369,49 +408,49 @@
        "x": "Ему́",
        "alts": [],
        "en": "He is sad.",
-       "why": "To him: ему́."
+       "why": "он, ему́."
       },
       {
        "q": "___ жа́рко? (вы)",
        "x": "Вам",
        "alts": [],
        "en": "Are you hot? (polite)",
-       "why": "To you, polite: вам."
+       "why": "вы, вам."
       },
       {
        "q": "___ ве́село. (мы)",
        "x": "Нам",
        "alts": [],
        "en": "We are having fun.",
-       "why": "To us: нам."
+       "why": "мы, нам."
       },
       {
        "q": "Ей ___ цветы́. (нра́виться)",
        "x": "нра́вятся",
        "alts": [],
        "en": "She likes flowers.",
-       "why": "Several things: нра́вятся."
+       "why": "Цветы́ is plural: нра́вятся."
       },
       {
        "q": "Ско́лько ___ лет? (ты)",
        "x": "тебе́",
        "alts": [],
-       "en": "How old are you? (friend)",
-       "why": "To you: тебе́."
+       "en": "How old are you? (to a friend)",
+       "why": "ты, тебе́."
       },
       {
        "q": "Ему́ де́вять ___.",
        "x": "лет",
        "alts": [],
        "en": "He is nine.",
-       "why": "After five to twenty: лет."
+       "why": "After де́вять: лет."
       },
       {
        "q": "Мне два́дцать оди́н ___.",
        "x": "год",
        "alts": [],
        "en": "I am twenty-one.",
-       "why": "The last word is оди́н: год."
+       "why": "After оди́н: год."
       }
      ]
     },
@@ -424,14 +463,14 @@
        "en": "I am cold.",
        "x": "Мне хо́лодно.",
        "alts": [],
-       "why": "To me cold: мне хо́лодно.",
+       "why": "Word for word: to me cold.",
        "tr": "Mne khóladna."
       },
       {
        "en": "Is she bored?",
        "x": "Ей ску́чно?",
        "alts": [],
-       "why": "To her bored: ей ску́чно.",
+       "why": "Word for word: to her boring.",
        "tr": "Yey skúshna?"
       },
       {
@@ -447,7 +486,7 @@
        "en": "How old are you? (polite)",
        "x": "Ско́лько вам лет?",
        "alts": [],
-       "why": "To you, polite: вам.",
+       "why": "вы, вам.",
        "tr": "Skólʹka vam let?"
       },
       {
@@ -456,7 +495,7 @@
        "alts": [
         "Ему́ 9 лет."
        ],
-       "why": "To him nine years: ему́ де́вять лет.",
+       "why": "Word for word: to him nine years.",
        "tr": "Yimú dévitʹ let."
       },
       {
@@ -466,7 +505,7 @@
         "Цветы́ мне нра́вятся.",
         "Я люблю́ цветы́."
        ],
-       "why": "Several things: нра́вятся.",
+       "why": "Цветы́ is plural: нра́вятся.",
        "tr": "Mne nrávitsa tsvitý."
       }
      ]
@@ -513,8 +552,8 @@
   {
    "id": "a1-11-l2",
    "title": "To Vera, to Ivan",
-   "canDo": "say to whom you give, write, ring or explain something",
-   "intro": "The dative is the case of the person who receives. You give a present to Vera, write to Ivan, ring Mum. In this lesson you learn the dative endings of names and nouns, a handful of verbs that take it, and the little word к for going to a person's place. The question to remember is кому́? to whom?",
+   "canDo": "say who you give, write, ring or explain something to",
+   "intro": "The dative is for the person you give, write, ring or say something to. Here are its endings for names and nouns. The question is кому́? (to who?).",
    "words": [
     {
      "x": "кому́",
@@ -590,18 +629,26 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Кому́? To whom?"
+     "text": "Form"
     },
     {
-     "t": "p",
-     "html": "Dative endings are short. Masculine and neuter nouns take <b>-у</b> or <b>-ю</b>. Feminine nouns take <b>-е</b> or <b>-и</b>. You have already seen one: <b>Ива́ну</b> on the letter in the greenhouse."
+     "t": "list",
+     "items": [
+      "masculine and neuter: <b>-у</b> or <b>-ю</b>",
+      "feminine: <b>-е</b>, or <b>-и</b> for words in ия and ь",
+      "Men's names in а take <b>-е</b> too: <b>Ти́ма, Ти́ме</b>"
+     ]
     },
     {
      "t": "table",
      "head": [
-      "Who",
+      "English",
       "Basic form",
-      "To whom? (кому́?)"
+      "Dative"
+     ],
+     "targetCols": [
+      1,
+      2
      ],
      "rows": [
       [
@@ -649,19 +696,15 @@
        "Ива́н Серге́евич",
        "Ива́ну Серге́евичу"
       ]
-     ],
-     "targetCols": [
-      1,
-      2
      ]
     },
     {
      "t": "p",
-     "html": "Words in -а or -я take -е (Ти́ма too: Ти́ме). Words in -ия and she-words in -ь take -и. For she-words the dative looks like the where-form (о Ве́ре): the question and the verb tell you which it is."
+     "html": "In feminine words the dative is the same as the prepositional: <b>Ве́ре</b> (to Vera), <b>о Ве́ре</b> (about Vera)."
     },
     {
      "t": "h",
-     "text": "Verbs that take the dative"
+     "text": "Verbs with the dative"
     },
     {
      "t": "table",
@@ -709,8 +752,11 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>звони́ть</b> (ring) and <b>помога́ть</b> (help) also take the dative, where English has a plain object: <b>Я звоню́ Ве́ре</b>, <b>Ти́ма помога́ет ма́ме</b>. In the present: звоню́, звони́шь, звоня́т and помога́ю, помога́ешь, помога́ют. Their finished partners are <b>позвони́ть</b> and <b>помо́чь</b>."
+     "t": "list",
+     "items": [
+      "<b>звони́ть</b> (to ring): звоню́, звони́шь, звоня́т. Perfective: <b>позвони́ть</b>. The stress is always on the ending.",
+      "<b>помога́ть</b> (to help): помога́ю, помога́ешь, помога́ют. Perfective: <b>помо́чь</b>."
+     ]
     },
     {
      "t": "ex",
@@ -744,18 +790,23 @@
     },
     {
      "t": "h",
-     "text": "К: going to a person"
+     "text": "Going to a person"
     },
     {
      "t": "p",
-     "html": "To go to see a person, use <b>к</b> and the dative. It is the people version of в and на, and it has partners for where and from."
+     "html": "To go to see a person, use <b>к + dative</b>. At their place is <b>у + genitive</b>, and from them is <b>от + genitive</b>."
     },
     {
      "t": "table",
      "head": [
-      "Where? (у)",
-      "Where to? (к)",
-      "From? (от)"
+      "Where?",
+      "Where to?",
+      "Where from?"
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
      ],
      "rows": [
       [
@@ -768,23 +819,25 @@
        "к Анто́ну",
        "от Анто́на"
       ]
-     ],
-     "targetCols": [
-      0,
-      1,
-      2
      ]
     },
     {
-     "t": "note",
-     "html": "Do not say Я звоню́ Ве́ру or в Ве́ру for going to see her: it is Ве́ре and к Ве́ре. And звони́т has the stress on the last syllable, never on the first."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я звоню́ Ве́ру</b> is wrong. Ring and help take the dative: <b>Я звоню́ Ве́ре</b>.",
+      "<b>Я иду́ в Ве́ру</b> is wrong for I'm going to Vera's. Say <b>Я иду́ к Ве́ре</b>."
+     ]
     }
    ],
    "rules": [
-    "Dative, кому́?: he and it words take -у or -ю, she words take -е or -и.",
-    "Ли́дия becomes Ли́дии. Ни́на Па́вловна becomes Ни́не Па́вловне.",
-    "звони́ть, помога́ть, отве́тить, дать, показа́ть, написа́ть, сказа́ть: the person is in the dative.",
-    "к + dative: going to a person. у + genitive: at a person's. от + genitive: from a person."
+    "Dative: -у, -ю (бра́ту, учи́телю) / -е, -и (Ве́ре, Ли́дии)",
+    "I'm ringing Vera: Я звоню́ Ве́ре.",
+    "I'm helping Mum: Я помога́ю ма́ме.",
+    "to Vera's: к Ве́ре / at Vera's: у Ве́ры / from Vera: от Ве́ры"
    ],
    "sets": [
     {
@@ -801,7 +854,7 @@
         "Ве́ры"
        ],
        "answer": 1,
-       "why": "Звони́ть takes the dative: Ве́ре."
+       "why": "звони́ть + dative."
       },
       {
        "q": "Э́мма идёт ___ Ве́ре.",
@@ -812,7 +865,7 @@
         "у"
        ],
        "answer": 0,
-       "why": "Going to a person is к and the dative."
+       "why": "Going to a person: к + dative."
       },
       {
        "q": "Ве́ра подари́ла ___ кни́гу.",
@@ -823,7 +876,7 @@
         "Ти́мы"
        ],
        "answer": 0,
-       "why": "The person who receives is in the dative: Ти́ме."
+       "why": "She gave it to Tima: dative."
       },
       {
        "q": "Мы написа́ли письмо́ ___.",
@@ -834,7 +887,7 @@
         "Ли́дии"
        ],
        "answer": 2,
-       "why": "The person written to is in the dative: Ли́дии."
+       "why": "To Lidiya: dative."
       },
       {
        "q": "Э́то письмо́ ___.",
@@ -845,7 +898,7 @@
         "Ве́ре"
        ],
        "answer": 1,
-       "why": "From a person is от and the genitive."
+       "why": "от + genitive = from a person."
       },
       {
        "q": "Ти́ма ___ ма́ме.",
@@ -874,42 +927,42 @@
     {
      "kind": "gap",
      "title": "Write the dative",
-     "help": "Write the name or noun in brackets in the form that answers кому́?",
+     "help": "Write the word in brackets in the dative.",
      "items": [
       {
        "q": "Я звоню́ ___. (Ве́ра)",
        "x": "Ве́ре",
        "alts": [],
        "en": "I am ringing Vera.",
-       "why": "Ending а becomes е."
+       "why": "а becomes е."
       },
       {
        "q": "Ти́ма показа́л ключ ___. (Ива́н)",
        "x": "Ива́ну",
        "alts": [],
        "en": "Tima showed the key to Ivan.",
-       "why": "A he-word takes у."
+       "why": "Ива́н, Ива́ну."
       },
       {
        "q": "Ве́ра помога́ет ___. (ма́ма)",
        "x": "ма́ме",
        "alts": [],
        "en": "Vera helps Mum.",
-       "why": "Ending а becomes е."
+       "why": "а becomes е."
       },
       {
        "q": "Мы идём к ___. (Анто́н)",
        "x": "Анто́ну",
        "alts": [],
        "en": "We are going to Anton's.",
-       "why": "К takes the dative: у."
+       "why": "Анто́н, Анто́ну."
       },
       {
        "q": "Я написа́ла письмо́ ___. (Ли́дия)",
        "x": "Ли́дии",
        "alts": [],
        "en": "I wrote a letter to Lidiya.",
-       "why": "Ending ия becomes ии."
+       "why": "ия becomes ии."
       },
       {
        "q": "Э́мма отве́тила ___. (Ни́на Па́вловна)",
@@ -938,14 +991,14 @@
        "alts": [
         "Звоню́ ма́ме."
        ],
-       "why": "Звони́ть takes the dative.",
+       "why": "звони́ть + dative.",
        "tr": "Ya zvanyú mámi."
       },
       {
        "en": "Vera helps Tima.",
        "x": "Ве́ра помога́ет Ти́ме.",
        "alts": [],
-       "why": "Помога́ть takes the dative.",
+       "why": "помога́ть + dative.",
        "tr": "Véra pamagáyit Tími."
       },
       {
@@ -964,7 +1017,7 @@
         "Идём к Ве́ре.",
         "Мы е́дем к Ве́ре."
        ],
-       "why": "К and the dative for a person.",
+       "why": "Going to a person: к + dative.",
        "tr": "My idyóm k Véri."
       },
       {
@@ -977,12 +1030,12 @@
        "tr": "Antón padaríl Lʹvu knígu."
       },
       {
-       "en": "Who are you ringing? (friend)",
+       "en": "Who are you ringing? (to a friend)",
        "x": "Кому́ ты звони́шь?",
        "alts": [
         "Кому́ звони́шь?"
        ],
-       "why": "Кому́ asks to whom.",
+       "why": "звони́ть + dative: кому́.",
        "tr": "Kamú ty zvaníshʹ?"
       }
      ]
@@ -1029,8 +1082,8 @@
   {
    "id": "a1-11-l3",
    "title": "Need, may, must not",
-   "canDo": "say what you need, may do and must not do",
-   "intro": "How do you say what you must do, may do and must not do? Russian uses the same pattern as feelings: the person is in the dative, then a short word, then the infinitive. Мне ну́жно, вам мо́жно, ему́ нельзя́. You will also say what you need, a key, a cup, time, and learn that the word for needed agrees with the thing.",
+   "canDo": "say what you need, what you may do and what you must not do",
+   "intro": "To say what you need to, may or must not do, use the dative + ну́жно, мо́жно or нельзя́ + infinitive. You also learn to say you need a thing.",
    "words": [
     {
      "x": "мне ну́жно",
@@ -1101,44 +1154,44 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Must, may, must not"
-    },
-    {
-     "t": "p",
-     "html": "Three short words, no verb and no I. The person goes in the dative, then comes the word, then the infinitive."
+     "text": "Need to, may, must not"
     },
     {
      "t": "table",
      "head": [
       "Word",
-      "Means",
-      "Example"
+      "Meaning",
+      "Example",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      2
      ],
      "rows": [
       [
        "ну́жно, на́до",
        "need to, have to",
-       "Мне ну́жно позвони́ть."
+       "Мне ну́жно позвони́ть.",
+       "I need to make a call."
       ],
       [
        "мо́жно",
-       "may, it is allowed",
-       "Вам мо́жно взять ключ."
+       "may",
+       "Вам мо́жно взять ключ.",
+       "You may take the key."
       ],
       [
        "нельзя́",
-       "must not, it is forbidden",
-       "Здесь нельзя́ кури́ть."
+       "must not",
+       "Здесь нельзя́ кури́ть.",
+       "You must not smoke here."
       ]
-     ],
-     "targetCols": [
-      0,
-      2
      ]
     },
     {
      "t": "p",
-     "html": "Without a person it is general: <b>Здесь нельзя́ кури́ть</b> means smoking is not allowed here. <b>Мо́жно?</b> alone is May I? <b>Нельзя́</b> is the word for forbidden: do not say не мо́жно."
+     "html": "Without a person it is for everyone: <b>Здесь нельзя́ кури́ть</b>. <b>Мо́жно?</b> alone is May I?"
     },
     {
      "t": "ex",
@@ -1171,61 +1224,82 @@
      ]
     },
     {
-     "t": "h",
-     "text": "Needed things"
+     "t": "p",
+     "html": "For the past, add <b>бы́ло</b>: <b>Мне ну́жно бы́ло позвони́ть</b>, I needed to make a call."
     },
     {
      "t": "p",
-     "html": "To say you need a thing, use the short word for needed, and it agrees with the thing. The person who needs is in the dative: the thing is the subject, as with нра́виться."
+     "html": "For one thing to get done, use the perfective: <b>Мне ну́жно позвони́ть</b>. For something you must not do, use the imperfective: <b>Здесь нельзя́ кури́ть</b>."
+    },
+    {
+     "t": "h",
+     "text": "Needing a thing"
+    },
+    {
+     "t": "p",
+     "html": "<b>dative + ну́жен + thing</b>. <b>Ну́жен</b> (needed) changes to match the thing:"
     },
     {
      "t": "table",
      "head": [
       "Thing",
       "Needed",
-      "Example"
-     ],
-     "rows": [
-      [
-       "ключ (he)",
-       "ну́жен",
-       "Ему́ ну́жен ключ."
-      ],
-      [
-       "ча́шка (she)",
-       "нужна́",
-       "Мне нужна́ ча́шка."
-      ],
-      [
-       "вре́мя (it)",
-       "ну́жно",
-       "Нам ну́жно вре́мя."
-      ],
-      [
-       "де́ньги (they)",
-       "нужны́",
-       "Им нужны́ де́ньги."
-      ]
+      "Example",
+      "English"
      ],
      "targetCols": [
       1,
       2
+     ],
+     "rows": [
+      [
+       "ключ (он)",
+       "ну́жен",
+       "Ему́ ну́жен ключ.",
+       "He needs a key."
+      ],
+      [
+       "ча́шка (она́)",
+       "нужна́",
+       "Мне нужна́ ча́шка.",
+       "I need a cup."
+      ],
+      [
+       "вре́мя (оно́)",
+       "ну́жно",
+       "Нам ну́жно вре́мя.",
+       "We need time."
+      ],
+      [
+       "де́ньги (они́)",
+       "нужны́",
+       "Им нужны́ де́ньги.",
+       "They need money."
+      ]
      ]
     },
     {
-     "t": "p",
-     "html": "For one task that must be done and finished, use the finished verb: <b>Мне ну́жно позвони́ть</b>. For a habit or a ban, use the unfinished verb: <b>Здесь нельзя́ кури́ть</b>. Learn them as model lines."
+     "t": "note",
+     "html": "<b>Коне́чно</b> (of course) is said <i>kanyéshna</i>, with sh."
     },
     {
-     "t": "note",
-     "html": "Do not say Я ну́жен чай: that says the tea needs you. Do not add есть: it is Мне ну́жно, not Мне есть ну́жно. For the past add бы́ло: Мне ну́жно бы́ло позвони́ть. Say коне́чно as kanyéshna."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>не мо́жно</b> is wrong for not allowed. Say <b>нельзя́</b>.",
+      "<b>Я ну́жен чай</b> is wrong for I need tea. Say <b>Мне ну́жен чай</b>."
+     ]
     }
    ],
    "rules": [
-    "Мне ну́жно or на́до + infinitive: I need to.",
-    "Вам мо́жно + infinitive: you may. Здесь нельзя́ + infinitive: it is forbidden.",
-    "Мне нужна́ ча́шка: ну́жен (he), нужна́ (she), ну́жно (it), нужны́ (they).",
-    "Past: add бы́ло: Мне ну́жно бы́ло позвони́ть."
+    "I need to: Мне ну́жно + infinitive / Мне на́до + infinitive",
+    "You may: Вам мо́жно + infinitive",
+    "must not: нельзя́ + infinitive",
+    "I need a cup: Мне нужна́ ча́шка. (ну́жен, нужна́, ну́жно, нужны́)",
+    "Past: Мне ну́жно бы́ло позвони́ть."
    ],
    "sets": [
     {
@@ -1242,7 +1316,7 @@
         "не мо́жно"
        ],
        "answer": 1,
-       "why": "Forbidden is нельзя́."
+       "why": "нельзя́ = not allowed."
       },
       {
        "q": "Мне ___ позвони́ть Ве́ре.",
@@ -1253,7 +1327,7 @@
         "ну́жно"
        ],
        "answer": 2,
-       "why": "I need to: мне ну́жно."
+       "why": "мне ну́жно = I need to."
       },
       {
        "q": "Ему́ ___ ключ.",
@@ -1264,7 +1338,7 @@
         "ну́жен"
        ],
        "answer": 2,
-       "why": "Ключ is he: ну́жен."
+       "why": "Ключ is masculine: ну́жен."
       },
       {
        "q": "Нам ___ де́ньги.",
@@ -1286,7 +1360,7 @@
         "ну́жен"
        ],
        "answer": 0,
-       "why": "Ча́шка is she: нужна́."
+       "why": "Ча́шка is feminine: нужна́."
       },
       {
        "q": "___ взять ключ?",
@@ -1297,7 +1371,7 @@
         "На́до"
        ],
        "answer": 0,
-       "why": "May I is мо́жно."
+       "why": "мо́жно = may I."
       },
       {
        "q": "Вчера́ мне ___ бы́ло позвони́ть.",
@@ -1308,7 +1382,7 @@
         "ну́жно"
        ],
        "answer": 2,
-       "why": "A task, not a thing: ну́жно бы́ло."
+       "why": "Before a verb it is ну́жно."
       }
      ]
     },
@@ -1324,34 +1398,34 @@
         "на́до"
        ],
        "en": "I need to ring Lida.",
-       "why": "I need to: ну́жно or на́до."
+       "why": "Both ну́жно and на́до are right."
       },
       {
        "q": "Здесь ___ фотографи́ровать.",
        "x": "нельзя́",
        "alts": [],
        "en": "You must not take photos here.",
-       "why": "Forbidden is нельзя́."
+       "why": "нельзя́ = must not."
       },
       {
        "q": "Ей ___ кни́га.",
        "x": "нужна́",
        "alts": [],
        "en": "She needs a book.",
-       "why": "Кни́га is she: нужна́."
+       "why": "Кни́га is feminine: нужна́."
       },
       {
        "q": "Им ___ вре́мя.",
        "x": "ну́жно",
        "alts": [],
        "en": "They need time.",
-       "why": "Вре́мя is it: ну́жно."
+       "why": "Вре́мя is neuter: ну́жно."
       },
       {
        "q": "Тебе́ ___ ключи́?",
        "x": "нужны́",
        "alts": [],
-       "en": "Do you need the keys? (friend)",
+       "en": "Do you need the keys? (to a friend)",
        "why": "Ключи́ is plural: нужны́."
       },
       {
@@ -1359,14 +1433,14 @@
        "x": "мо́жно",
        "alts": [],
        "en": "You may take the key. (polite)",
-       "why": "Allowed is мо́жно."
+       "why": "мо́жно = may."
       },
       {
        "q": "Анто́ну ___ по́мощь.",
        "x": "нужна́",
        "alts": [],
        "en": "Anton needs help.",
-       "why": "По́мощь is she: нужна́."
+       "why": "По́мощь is feminine: нужна́."
       }
      ]
     },
@@ -1383,7 +1457,7 @@
         "Мне ну́жно домо́й.",
         "Мне на́до домо́й."
        ],
-       "why": "Мне ну́жно and the infinitive.",
+       "why": "мне ну́жно + infinitive.",
        "tr": "Mne núzhna ittí damóy."
       },
       {
@@ -1393,7 +1467,7 @@
         "Мо́жно мне взять ключ?",
         "Мне мо́жно взять ключ?"
        ],
-       "why": "Мо́жно and the infinitive.",
+       "why": "мо́жно + infinitive.",
        "tr": "Mózhna vzyatʹ klyuch?"
       },
       {
@@ -1404,21 +1478,21 @@
         "Кури́ть здесь нельзя́.",
         "Здесь кури́ть нельзя́."
        ],
-       "why": "Нельзя́ is forbidden.",
+       "why": "нельзя́ + infinitive.",
        "tr": "Zdesʹ nilʹzyá kurítʹ."
       },
       {
        "en": "He needs a cup.",
        "x": "Ему́ нужна́ ча́шка.",
        "alts": [],
-       "why": "Ча́шка is she: нужна́.",
+       "why": "Ча́шка is feminine: нужна́.",
        "tr": "Yimú nuzhná cháshka."
       },
       {
        "en": "We need time.",
        "x": "Нам ну́жно вре́мя.",
        "alts": [],
-       "why": "Вре́мя is it: ну́жно.",
+       "why": "Вре́мя is neuter: ну́жно.",
        "tr": "Nam núzhna vrémya."
       },
       {
@@ -2320,13 +2394,13 @@
    "why": "To you: тебе́."
   },
   {
-   "kind": "gap",
-   "lesson": "a1-11-l2",
    "q": "Я звоню́ ___. (Ве́ра)",
    "x": "Ве́ре",
    "alts": [],
    "en": "I am ringing Vera.",
-   "why": "Ending а becomes е."
+   "why": "а becomes е.",
+   "kind": "gap",
+   "lesson": "a1-11-l2"
   },
   {
    "kind": "gap",
@@ -2356,17 +2430,17 @@
    "tr": "Yimú núzhyn klyuch."
   },
   {
-   "kind": "type",
-   "lesson": "a1-11-l3",
    "en": "You must not smoke here.",
    "x": "Здесь нельзя́ кури́ть.",
    "alts": [
     "Нельзя́ здесь кури́ть.",
-    "Здесь кури́ть нельзя́.",
-    "Кури́ть здесь нельзя́."
+    "Кури́ть здесь нельзя́.",
+    "Здесь кури́ть нельзя́."
    ],
-   "why": "Нельзя́ is forbidden.",
-   "tr": "Zdesʹ nilʹzyá kurítʹ."
+   "why": "нельзя́ + infinitive.",
+   "tr": "Zdesʹ nilʹzyá kurítʹ.",
+   "kind": "type",
+   "lesson": "a1-11-l3"
   },
   {
    "kind": "type",

@@ -1,0 +1,873 @@
+{
+ "gr-nombres-escuetos-c1": {
+  "id": "gr-nombres-escuetos-c1",
+  "title": "Nouns without an article",
+  "canDo": "",
+  "intro": "When to leave the article out: after nombrar and declarar, and in phrases like en tren (by train) and a mano (by hand).",
+  "words": [
+   {
+    "x": "La nombraron directora.",
+    "en": "They named her director."
+   },
+   {
+    "x": "comer bistec",
+    "en": "to eat steak"
+   },
+   {
+    "x": "tener carro",
+    "en": "to have a car"
+   },
+   {
+    "x": "buscar apartamento",
+    "en": "to look for a flat"
+   },
+   {
+    "x": "con permiso",
+    "en": "with permission"
+   },
+   {
+    "x": "el nombre escueto",
+    "en": "the bare noun (no article)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nombrar and declarar"
+   },
+   {
+    "t": "p",
+    "html": "No article before the post or title: <i>la nombraron embajadora</i> (they named her ambassador), <i>la declararon zona catastrófica</i> (it was declared a disaster area)."
+   },
+   {
+    "t": "h",
+    "text": "Comer and comerse"
+   },
+   {
+    "t": "p",
+    "html": "<i>Comer</i> can take a noun alone: <i>Luis comió bistec</i> (Luis ate steak). <i>Comerse</i> and <i>beberse</i> need to say how much: <i>Luis se comió un bistec</i> (Luis ate a whole steak). <i>Adorar</i> (to love) and <i>probar</i> (to taste) need an article too: <i>Adora el bistec</i> (He loves steak)."
+   },
+   {
+    "t": "h",
+    "text": "After a preposition"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ir en tren</i>: to go by train; <i>ir en el tren</i>: to go on that train",
+     "<i>jugar en campo contrario</i>: to play away; <i>jugar en el campo contrario</i>: to play in the other team's half",
+     "<i>cortar el pelo a navaja</i>: to cut hair with a razor",
+     "<i>escribir a mano</i>: to write by hand",
+     "<i>escribir con bolígrafo</i>: to write in pen",
+     "<i>con permiso</i>: with permission"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "After a name"
+   },
+   {
+    "t": "p",
+    "html": "No article when you describe: <i>Valencia, tierra de naranjos</i> (Valencia, a land of orange trees). An article when it's the only one: <i>Madrid, la capital de España</i> (Madrid, the capital of Spain)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La nombraron una directora</i> is wrong: <i>La nombraron directora</i>.",
+     "<i>Se comió bistec</i> is wrong: <i>Comió bistec</i> or <i>Se comió un bistec</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lo declararon persona non grata en el país.",
+      "en": "They declared him persona non grata in the country."
+     },
+     {
+      "x": "Le gusta escribir a máquina, no en computador.",
+      "en": "He likes to write on a typewriter, not with a computer."
+     },
+     {
+      "x": "Segovia, ciudad de iglesias románicas, recibe miles de turistas cada año.",
+      "en": "Segovia, city of Romanesque churches, receives thousands of tourists every year."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "nombrar, declarar + noun: La nombraron directora.",
+   "comerse, beberse + article: Se comió un bistec.",
+   "by train: en tren; on that train: en el tren",
+   "by hand: a mano; in pen: con bolígrafo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Which one is wrong?",
+      "options": [
+       "Luis se comió bistec.",
+       "Luis se comió un bistec.",
+       "Luis comió bistec."
+      ],
+      "answer": 0,
+      "why": "Comerse needs to say how much: un bistec."
+     },
+     {
+      "q": "How do you usually travel to work? You go by train. What do you say?",
+      "options": [
+       "Voy a tren.",
+       "Voy en tren.",
+       "Voy con el tren."
+      ],
+      "answer": 1,
+      "why": "en + transport, no article"
+     }
+    ]
+   }
+  ],
+  "te": "Nombres escuetos: sin artículo, aunque el verbo lo pida",
+  "_test": [
+   [
+    "¿Por qué \"*Luis se comió bistec\" es agramatical pero \"Luis comió bistec\" no?|El reflexivo exige un objeto delimitado que el nombre escueto no da|Falta el artículo en ambos casos por igual|El verbo \"comer\" no admite objeto directo",
+    {
+     "q": "Which one is wrong?",
+     "options": [
+      "Luis se comió bistec.",
+      "Luis se comió un bistec.",
+      "Luis comió bistec."
+     ],
+     "answer": 0,
+     "why": "Comerse needs to say how much: un bistec."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"ir en tren\" e \"ir en el tren\"?|Ninguna, son intercambiables|El primero es el medio en general; el segundo, un tren concreto|El segundo es incorrecto",
+    {
+     "q": "How do you usually travel to work? You go by train. What do you say?",
+     "options": [
+      "Voy a tren.",
+      "Voy en tren.",
+      "Voy con el tren."
+     ],
+     "answer": 1,
+     "why": "en + transport, no article"
+    }
+   ]
+  ]
+ },
+ "gr-clases-adjetivos-c1": {
+  "id": "gr-clases-adjetivos-c1",
+  "title": "Two word colours, familiar and cuyo",
+  "canDo": "",
+  "intro": "Colours of two words don't change in the plural (trajes azul marino), familiar has two meanings, and cuyo (whose) agrees with the noun after it.",
+  "words": [
+   {
+    "x": "azul marino",
+    "en": "navy blue"
+   },
+   {
+    "x": "cuyo / cuya",
+    "en": "whose"
+   },
+   {
+    "x": "a juego",
+    "en": "matching"
+   },
+   {
+    "x": "el adjetivo relacional",
+    "en": "adjective that says what type (política económica)"
+   },
+   {
+    "x": "calificativo",
+    "en": "describing"
+   },
+   {
+    "x": "precioso",
+    "en": "lovely"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Two word colours"
+   },
+   {
+    "t": "p",
+    "html": "They never change: <i>dos trajes azul marino</i> (two navy blue suits), <i>verde botella</i> (bottle green), <i>gris perla</i> (pearl grey), <i>azul turquesa</i> (turquoise blue)."
+   },
+   {
+    "t": "h",
+    "text": "Familiar"
+   },
+   {
+    "t": "p",
+    "html": "<i>Una empresa familiar</i> is a family business. <i>Una cara familiar</i> is a familiar face. <i>Una respuesta familiar</i> could be either, so you need the rest of the sentence."
+   },
+   {
+    "t": "h",
+    "text": "Cuyo"
+   },
+   {
+    "t": "p",
+    "html": "<b>cuyo, cuya, cuyos, cuyas + noun</b> is whose. It agrees with the thing owned, and that noun comes straight after it:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la chica cuyos padres viven al lado nuestro</i>: the girl whose parents live next door to us",
+     "<i>ese cantante, cuyos discos han sido criticados, sigue vendiendo mucho</i>: that singer, whose records have been criticised, still sells a lot"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La chica cuya padres viven al lado</i> is wrong: <i>cuyos padres</i>.",
+     "<i>Trajes azules marinos</i> is wrong: <i>trajes azul marino</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El escritor, cuyas novelas se han traducido a veinte idiomas, presentó su último libro.",
+      "en": "The writer, whose novels have been translated into twenty languages, presented his latest book."
+     },
+     {
+      "x": "Compró unas cortinas verde botella para la sala.",
+      "en": "She bought some bottle-green curtains for the living room."
+     },
+     {
+      "x": "El gesto era tan familiar que no pude evitar sonreír.",
+      "en": "The gesture was so familiar I couldn't help but smile."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "whose: cuyo + thing owned. la chica cuyos padres viven al lado",
+   "two word colours don't change: dos trajes azul marino",
+   "empresa familiar: family business; cara familiar: familiar face"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The girl whose parents live next door: la chica ___ padres viven al lado.",
+      "options": [
+       "cuya",
+       "cuyos",
+       "de quien"
+      ],
+      "answer": 1,
+      "why": "Cuyos agrees with padres."
+     },
+     {
+      "q": "\"Two navy blue suits\": which one?",
+      "options": [
+       "dos trajes azules marinos",
+       "dos trajes azul marinos",
+       "dos trajes azul marino"
+      ],
+      "answer": 2,
+      "why": "Two word colours don't change."
+     }
+    ]
+   }
+  ],
+  "te": "Cuyo, los adjetivos de color compuestos y el relacional que también califica",
+  "_test": [
+   [
+    "\"La chica cuyos padres viven al lado.\" ¿Con qué concuerda \"cuyos\"?|Con \"chica\" (el antecedente)|Con \"padres\" (lo poseído)|No concuerda con nada en particular",
+    {
+     "q": "The girl whose parents live next door: la chica ___ padres viven al lado.",
+     "options": [
+      "cuya",
+      "cuyos",
+      "de quien"
+     ],
+     "answer": 1,
+     "why": "Cuyos agrees with padres."
+    }
+   ],
+   [
+    "¿Cómo se dice el plural de \"un traje azul marino\"?|Trajes azules marinos|Trajes azul marino, sin variar|Trajes azulados marinos",
+    {
+     "q": "\"Two navy blue suits\": which one?",
+     "options": [
+      "dos trajes azules marinos",
+      "dos trajes azul marinos",
+      "dos trajes azul marino"
+     ],
+     "answer": 2,
+     "why": "Two word colours don't change."
+    }
+   ]
+  ]
+ },
+ "gr-cuantificadores-propios-c1": {
+  "id": "gr-cuantificadores-propios-c1",
+  "title": "Todo, cuanto, cada uno, cualquiera",
+  "canDo": "",
+  "intro": "How todo (every), cuanto (as much as), cada uno (each one) and cualquiera (any) agree, and when comparisons use de lo que.",
+  "words": [
+   {
+    "x": "cuanto / cuantos",
+    "en": "as much as / as many as"
+   },
+   {
+    "x": "cada uno",
+    "en": "each one"
+   },
+   {
+    "x": "cualquiera",
+    "en": "anyone; any (after the noun)"
+   },
+   {
+    "x": "de sobra",
+    "en": "more than enough"
+   },
+   {
+    "x": "sendos",
+    "en": "one each"
+   },
+   {
+    "x": "apetecer",
+    "en": "to feel like"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Todo and parts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Todo hombre necesita ayuda alguna vez</i>: Every man needs help sometimes",
+     "<i>sabe de todo</i>: he knows a bit about everything",
+     "<i>la mitad de la mitad</i>: half of a half",
+     "<i>la enésima parte</i>: a tiny fraction (literally, the nth part)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cuanto"
+   },
+   {
+    "t": "list",
+    "items": [
+     "It agrees with the noun after it: <i>Di cuantas mentiras quieras</i>, Tell as many lies as you like",
+     "About people, with no noun: <i>vengan cuantos quieran</i>, let everyone who wants to come",
+     "About things in general it doesn't change: <i>come cuanto quieras</i>, eat as much as you like"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cada uno, cada una"
+   },
+   {
+    "t": "p",
+    "html": "Always singular, and feminine for a group of women: <i>Cada una se fue por su lado</i> (Each one went her own way). When the group is we, the verb can be plural: <i>Cada una nos fuimos por nuestro lado</i> (We each went our own way). In general: <i>cada uno tiene su criterio</i> (everyone has their own view)."
+   },
+   {
+    "t": "h",
+    "text": "Cualquier, cualquiera"
+   },
+   {
+    "t": "list",
+    "items": [
+     "before the noun: <i>cualquier libro</i>, any book",
+     "after it: <i>un libro cualquiera</i>, any old book",
+     "alone: <i>uno cualquiera de esos</i>, any one of those"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "More than, and bien"
+   },
+   {
+    "t": "p",
+    "html": "Before a verb, than is <i>de lo que</i>: <i>sabe más de lo que esperaba</i> (he knows more than I expected)."
+   },
+   {
+    "t": "p",
+    "html": "<i>Bien</i> before an adjective: <i>un té bien caliente</i> (a nice hot tea). In Latin America it's also very: <i>bien caro</i> (very expensive)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Di mentiras cuantas quieras</i> is wrong: <i>Di cuantas mentiras quieras</i>.",
+     "<i>Sabe más que esperaba</i> is wrong: <i>Sabe más de lo que esperaba</i>.",
+     "<i>Cualquiera libro</i> is wrong: <i>cualquier libro</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sabe de todo un poco, aunque no domina nada a fondo.",
+      "en": "He knows a bit of everything, though he doesn't master anything in depth."
+     },
+     {
+      "x": "Cada uno tiene su forma de afrontar las dificultades.",
+      "en": "Everyone has their own way of facing difficulties."
+     },
+     {
+      "x": "El resultado fue mejor de lo que habíamos previsto.",
+      "en": "The result was better than we had anticipated."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "we each: Cada una nos fuimos por nuestro lado.",
+   "cuanto + noun agrees: Di cuantas mentiras quieras.",
+   "than + verb: Sabe más de lo que esperaba.",
+   "cualquier libro, un libro cualquiera",
+   "a bit about everything: Sabe de todo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Tell as many lies as you like\": which one?",
+      "options": [
+       "Di cuantas mentiras quieras.",
+       "Di mentiras cuantas quieras.",
+       "Di cuanto mentiras quieras."
+      ],
+      "answer": 0,
+      "why": "Cuantas goes before mentiras and agrees with it."
+     },
+     {
+      "q": "You were a group of women and each went home separately. What do you say?",
+      "options": [
+       "Cada unas nos fuimos por nuestro lado.",
+       "Cada una nos fuimos por nuestro lado.",
+       "Cada uno nos fuimos por nuestro lado."
+      ],
+      "answer": 1,
+      "why": "Cada una is singular; the verb can follow nosotras."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Que cada uno diga lo ___ piense.",
+      "x": "que",
+      "en": "Let everyone say what they think."
+     },
+     {
+      "q": "Que cada uno pague lo ___ consuma.",
+      "x": "que",
+      "en": "Let everyone pay for what they eat."
+     },
+     {
+      "q": "___ mañana cualquiera hasta que sonó el teléfono.",
+      "x": "Era una",
+      "en": "It was an ordinary morning until the phone rang."
+     },
+     {
+      "q": "Una tarde ___, en el patio, Vale se puso a cantar.",
+      "x": "cualquiera",
+      "en": "One ordinary afternoon, in the patio, Vale started to sing."
+     },
+     {
+      "q": "No te pongas ___, hace mucho frío.",
+      "x": "un abrigo cualquiera",
+      "en": "Don't put on just any coat, it's very cold. (to a friend)"
+     }
+    ]
+   }
+  ],
+  "te": "Cuantificadores propios en C1: cuanto, cada uno, cualquiera",
+  "_test": [
+   [
+    "¿Cuál es correcto?|Di mentiras cuantas quieras.|Di cuantas mentiras quieras.|Ambas son igual de correctas.",
+    {
+     "q": "\"Tell as many lies as you like\": which one?",
+     "options": [
+      "Di cuantas mentiras quieras.",
+      "Di mentiras cuantas quieras.",
+      "Di cuanto mentiras quieras."
+     ],
+     "answer": 0,
+     "why": "Cuantas goes before mentiras and agrees with it."
+    }
+   ],
+   [
+    "\"Cada una nos fuimos por nuestro lado.\" ¿Es un error de concordancia?|Sí, el verbo debería ir en singular|No, \"cada una\" concuerda en género, pero la acción conjunta va en plural|Sí, \"cada una\" debería ser \"cada uno\"",
+    {
+     "q": "You were a group of women and each went home separately. What do you say?",
+     "options": [
+      "Cada unas nos fuimos por nuestro lado.",
+      "Cada una nos fuimos por nuestro lado.",
+      "Cada uno nos fuimos por nuestro lado."
+     ],
+     "answer": 1,
+     "why": "Cada una is singular; the verb can follow nosotras."
+    }
+   ]
+  ]
+ },
+ "gr-exclamativos-c1": {
+  "id": "gr-exclamativos-c1",
+  "title": "Exclamations with cuánto, dónde and lo",
+  "canDo": "",
+  "intro": "Exclamations: question word + verb, then the subject. With the future perfect you guess about the past: ¡Cuántos le habrán creído! (How many must have believed him!)",
+  "words": [
+   {
+    "x": "¡Cuántas mentiras…!",
+    "en": "How many lies…!"
+   },
+   {
+    "x": "¡Dónde habremos…!",
+    "en": "Wherever have we…!"
+   },
+   {
+    "x": "¡Qué + adjetivo!",
+    "en": "How …!"
+   },
+   {
+    "x": "¡Cómo + verbo!",
+    "en": "How … (it rains, he sings)!"
+   },
+   {
+    "x": "¡Lo que ha llovido!",
+    "en": "How it's rained!"
+   },
+   {
+    "x": "la mentira",
+    "en": "the lie"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Cuánto"
+   },
+   {
+    "t": "p",
+    "html": "It agrees with the word after it, which can be an adjective used as a noun: <i>¡Cuántos inocentes le habrán creído!</i> (How many innocent people must have believed him!)"
+   },
+   {
+    "t": "h",
+    "text": "Dónde, cómo and lo que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Dónde nos hemos metido!</i>: What have we got ourselves into!",
+     "<i>¡Por dónde nos llevó!</i>: The way he took us!",
+     "<i>¡Cómo llueve!</i>: How it's raining!",
+     "<i>¡Lo que ha llovido!</i>: How it's rained!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Order"
+   },
+   {
+    "t": "p",
+    "html": "The verb comes right after the exclamation phrase. Only pronouns like <i>le</i> and <i>nos</i> can come between: <i>¡Qué golpe le dio en la cara!</i> (What a blow he gave him in the face!)"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué alta Ana es!</i> is wrong. The subject goes after the verb: <i>¡Qué alta es Ana!</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Cuántos problemas nos habrá ahorrado esta decisión!",
+      "en": "How many problems this decision must have spared us!"
+     },
+     {
+      "x": "¡Dónde se habrá metido el gato esta vez!",
+      "en": "Wherever can the cat have got to this time!"
+     },
+     {
+      "x": "¡Qué disgusto se llevó al enterarse!",
+      "en": "What a shock he got when he found out!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "qué… + verb + subject: ¡Qué golpe le dio Juan!",
+   "cuánto agrees: ¡Cuántos inocentes!",
+   "must have: ¡Cuántas mentiras habrá contado!",
+   "¡Por dónde nos llevó!: The way he took us!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Is this about the past or the future?",
+      "options": [
+       "The future",
+       "The past",
+       "Both"
+      ],
+      "answer": 1,
+      "x": "¡Cuántos inocentes le habrán creído!",
+      "why": "Habrán creído = must have believed."
+     },
+     {
+      "q": "\"How tall Ana is!\": which one?",
+      "options": [
+       "¡Qué Ana es alta!",
+       "¡Qué alta Ana es!",
+       "¡Qué alta es Ana!"
+      ],
+      "answer": 2,
+      "why": "The verb comes right after qué alta."
+     }
+    ]
+   }
+  ],
+  "te": "Los exclamativos en C1: cuánto + valorativo, dónde, y el orden fijo",
+  "_test": [
+   [
+    "\"¡Cuántos inocentes le habrán creído!\" ¿A qué tiempo se refiere realmente el futuro perfecto?|Al futuro, una predicción|A una conjetura sobre algo ya ocurrido|Al presente habitual",
+    {
+     "q": "Is this about the past or the future?",
+     "options": [
+      "The future",
+      "The past",
+      "Both"
+     ],
+     "answer": 1,
+     "x": "¡Cuántos inocentes le habrán creído!",
+     "why": "Habrán creído = must have believed."
+    }
+   ],
+   [
+    "¿Qué puede interponerse entre el exclamativo y el verbo?|El sujeto|Nada, salvo los clíticos que preceden al verbo|Cualquier complemento",
+    {
+     "q": "\"How tall Ana is!\": which one?",
+     "options": [
+      "¡Qué Ana es alta!",
+      "¡Qué alta Ana es!",
+      "¡Qué alta es Ana!"
+     ],
+     "answer": 2,
+     "why": "The verb comes right after qué alta."
+    }
+   ]
+  ]
+ },
+ "gr-interrogativos-c1": {
+  "id": "gr-interrogativos-c1",
+  "title": "Questions with two question words",
+  "canDo": "",
+  "intro": "How to ask two things at once, like who and what for, and how to say which of these with cuál and quién.",
+  "words": [
+   {
+    "x": "¿Quién de entre ustedes…?",
+    "en": "Which of you…?"
+   },
+   {
+    "x": "¿Cuál de todos…?",
+    "en": "Which of them all…?"
+   },
+   {
+    "x": "¿Dónde y cuándo…?",
+    "en": "Where and when…?"
+   },
+   {
+    "x": "¿Para qué…?",
+    "en": "What for…?"
+   },
+   {
+    "x": "¿Cómo es que…?",
+    "en": "How come…?"
+   },
+   {
+    "x": "el modelo",
+    "en": "the model"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Which of"
+   },
+   {
+    "t": "p",
+    "html": "You can put the group at the end, with <i>de</i> or <i>de entre</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuál prefieres de todas estas posibilidades?</i>: Which of all these options do you prefer?",
+     "<i>¿Quién es médico de entre los presentes?</i>: Which of the people here is a doctor?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Two question words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Where, when, how and why can be joined with <i>y</i>: <i>¿Dónde y cuándo nos vemos?</i>, Where and when shall we meet?",
+     "Who or what plus where, when or why: finish the first question, then add the second. <i>¿Quién te ha dado eso y para qué?</i>, Who gave you that, and what for?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quién y dónde ha guardado mis fotos?</i> is wrong: <i>¿Quién ha guardado mis fotos y dónde?</i>",
+     "<i>¿Cuál prefieres canciones de Serrat?</i> is wrong: <i>¿Cuál prefieres de las canciones de Serrat?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Quién llegó tarde de todo el grupo?",
+      "en": "Who from the whole group arrived late?"
+     },
+     {
+      "x": "¿Cuál eliges de las dos opciones?",
+      "en": "Which do you choose of the two options?"
+     },
+     {
+      "x": "¿Qué compraste y dónde?",
+      "en": "What did you buy and where?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "which of: ¿Cuál prefieres de todas estas?",
+   "¿Quién es médico de entre los presentes?",
+   "¿Dónde y cuándo nos vemos?",
+   "¿Quién te ha dado eso y para qué?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Which of Serrat's songs do you prefer?\": which one?",
+      "options": [
+       "¿Cuál prefieres de las canciones de Serrat?",
+       "¿Cuál prefieres canciones de Serrat?",
+       "¿Cuál prefieres las canciones de Serrat?"
+      ],
+      "answer": 0,
+      "why": "The group needs de."
+     },
+     {
+      "q": "\"Who has put away my photos, and where?\": which one?",
+      "options": [
+       "¿Dónde y quién ha guardado mis fotos?",
+       "¿Quién y dónde ha guardado mis fotos?",
+       "¿Quién ha guardado mis fotos y dónde?"
+      ],
+      "answer": 2,
+      "why": "Finish the quién question, then add dónde."
+     }
+    ]
+   }
+  ],
+  "te": "Los interrogativos en C1: cuándo se separan, cuándo se coordinan",
+  "_test": [
+   [
+    "¿Cuál de estas frases es correcta?|¿Cuál prefieres canciones de Serrat?|¿Cuál prefieres de las canciones de Serrat?|Ambas son correctas",
+    {
+     "q": "\"Which of Serrat's songs do you prefer?\": which one?",
+     "options": [
+      "¿Cuál prefieres de las canciones de Serrat?",
+      "¿Cuál prefieres canciones de Serrat?",
+      "¿Cuál prefieres las canciones de Serrat?"
+     ],
+     "answer": 0,
+     "why": "The group needs de."
+    }
+   ],
+   [
+    "¿Por qué \"*¿Quién y dónde ha guardado mis fotos?\" es agramatical?|Falta una preposición|No se pueden coordinar un interrogativo de sujeto y uno de lugar|El verbo está mal conjugado",
+    {
+     "q": "\"Who has put away my photos, and where?\": which one?",
+     "options": [
+      "¿Dónde y quién ha guardado mis fotos?",
+      "¿Quién y dónde ha guardado mis fotos?",
+      "¿Quién ha guardado mis fotos y dónde?"
+     ],
+     "answer": 2,
+     "why": "Finish the quién question, then add dónde."
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Nouns, adjectives and question words",
+  "goal": "I can use nouns without an article, choose precise adjectives, and ask and exclaim in more ways.",
+  "canDo": [
+   "use nouns without an article",
+   "use colour adjectives and adjectives that classify",
+   "say all, each and any, with todo, cada uno and cualquiera",
+   "exclaim with cuánto, dónde and lo",
+   "use two question words together"
+  ]
+ }
+}

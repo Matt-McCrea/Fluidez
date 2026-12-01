@@ -1,0 +1,965 @@
+{
+ "dc-deixis-b2": {
+  "id": "dc-deixis-b2",
+  "title": "Adding yo and tú, se me perdió, aquellos que",
+  "canDo": "",
+  "intro": "Adding yo or tú stresses the person: It wasn't me. Se me perdió says something happened to you by accident: I lost it, I didn't mean to.",
+  "words": [
+   {
+    "x": "aquí / ahí / allí",
+    "en": "here / there / over there"
+   },
+   {
+    "x": "este / ese / aquel",
+    "en": "this / that / that yonder"
+   },
+   {
+    "x": "ahora / entonces",
+    "en": "now / then"
+   },
+   {
+    "x": "hoy / aquel día",
+    "en": "today / that day"
+   },
+   {
+    "x": "yo / tú / él",
+    "en": "I / you / he"
+   },
+   {
+    "x": "la deixis",
+    "en": "pointing with words"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Adding yo, tú, él"
+   },
+   {
+    "t": "p",
+    "html": "Spanish normally leaves them out. Add them for emphasis or contrast:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Si yo no fui, fue él!</i>: It wasn't me, it was him! (<i>si</i> here adds protest; it doesn't mean if)",
+     "<i>Tú hazme caso, que yo sé lo que digo</i>: You listen to me, I know what I'm talking about."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Se me perdió"
+   },
+   {
+    "t": "p",
+    "html": "<b>se + me, te, le, nos, les + verb</b>, for accidents. The thing is the subject:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Perdí tu dinero</i>: I lost your money.",
+     "<i>Se me perdió tu dinero, no sé cómo pasó</i>: Your money got lost, I don't know how it happened.",
+     "<i>Se me perdieron las llaves</i>: I lost the keys. (plural)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Me, te, le for whose it is"
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Te tiendo la cama o prefieres tenderla tú?</i> Shall I make your bed, or would you rather do it yourself? Spanish doesn't need <i>tu cama</i> here."
+   },
+   {
+    "t": "h",
+    "text": "Aquellos que"
+   },
+   {
+    "t": "p",
+    "html": "It means those who and is formal. With people not known it takes the subjunctive: <i>Aquellos que no hayan entregado el trabajo deberán hacerlo antes del viernes</i>, Those who have not handed in the assignment must do so before Friday."
+   },
+   {
+    "t": "h",
+    "text": "Here, there, then"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aquí, ahí, allí</i>: here, there (near you), over there",
+     "<i>este, ese, aquel</i>: this, that, that over there",
+     "<i>hoy, aquel día</i>: today, that day",
+     "<i>ahora, entonces</i>: now, then"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se me rompió el jarrón sin querer.",
+      "en": "The vase broke on me, I didn't mean to."
+     },
+     {
+      "x": "¿Te preparo el café?",
+      "en": "Shall I make you your coffee?"
+     },
+     {
+      "x": "El libro estaba allí encima, no lo vi.",
+      "en": "The book was right there on top, I didn't see it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It wasn't me!: ¡Si yo no fui!",
+   "I lost it (by accident): Se me perdió.",
+   "Shall I make your bed?: ¿Te tiendo la cama?",
+   "those who (formal): aquellos que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You broke a vase by accident. What do you say?",
+      "options": [
+       "Se rompió yo el jarrón.",
+       "Se me rompió el jarrón.",
+       "Me rompí el jarrón."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone blames you. How do you say \"It wasn't me, it was him!\"?",
+      "options": [
+       "¡Si yo no fui, fue él!",
+       "¡Si no era mí, era él!",
+       "¡Si me no fui, fue él!"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "La deixis en B2: pronombre enfático, \"se\" mitigador",
+  "_test": [
+   [
+    "\"Se me perdió tu dinero\" frente a \"Perdí tu dinero\": ¿qué cambia?|Nada, son idénticas|La primera mitiga la responsabilidad del hablante|La primera es más formal",
+    {
+     "q": "You broke a vase by accident. What do you say?",
+     "options": [
+      "Se rompió yo el jarrón.",
+      "Se me rompió el jarrón.",
+      "Me rompí el jarrón."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¡Si yo no fui!\": ¿por qué aparece \"yo\" si no es obligatorio?|Por error|Para maximizar el propio papel al negar culpa|Por cortesía",
+    {
+     "q": "Someone blames you. How do you say \"It wasn't me, it was him!\"?",
+     "options": [
+      "¡Si yo no fui, fue él!",
+      "¡Si no era mí, era él!",
+      "¡Si me no fui, fue él!"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "dc-valores-ilocutivos-b2": {
+  "id": "dc-valores-ilocutivos-b2",
+  "title": "Echo questions and questions that expect a yes",
+  "canDo": "",
+  "intro": "To repeat a question or a statement back in surprise, start with que: ¿Que te compraste qué? (You bought what?). To get someone to agree, start with ¿No crees que…? or ¿Verdad que…?",
+  "words": [
+   {
+    "x": "¿Tienes la hora?",
+    "en": "Have you got the time?"
+   },
+   {
+    "x": "Hace frío aquí.",
+    "en": "It's cold in here."
+   },
+   {
+    "x": "Es que…",
+    "en": "The thing is…"
+   },
+   {
+    "x": "No sé si…",
+    "en": "I don't know whether…"
+   },
+   {
+    "x": "indirecto",
+    "en": "indirect"
+   },
+   {
+    "x": "dar a entender",
+    "en": "to imply"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Echo questions"
+   },
+   {
+    "t": "p",
+    "html": "<b>¿Que + what you heard + question word?</b> This <i>que</i> has no accent. The person changes as in English:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me compré un abrigo carísimo. ¿Que te compraste qué?</i> I bought a really expensive coat. You bought what?",
+     "<i>¿Cuándo te vas? ¿Que cuándo me voy adónde?</i> When are you leaving? When am I leaving for where?",
+     "<i>¿Adónde vas? ¿Que adónde voy?</i> Where are you going? Where am I going?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Expecting a yes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿No crees que se portaron muy mal con nosotros?</i>: Don't you think they treated us very badly?",
+     "<i>¿No te parece que deberíamos avisarle?</i>: Don't you think we should warn him?",
+     "<i>¿Verdad que esta película es buenísima?</i>: This film is great, isn't it?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Doubt and surprise"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Crees realmente que va a funcionar ese plan?</i>: Do you really think that plan is going to work?",
+     "<i>¿Quéee? ¡No me lo puedo creer!</i>: Whaat? I can't believe it!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Do you follow me?"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Me sigues?</i>: Are you following me?",
+     "<i>¿Ahora sí me entendiste?</i>: Have you got it now? (It can sound impatient.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Hints"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hace frío aquí</i>: It's cold in here. (perhaps asking you to close the window)",
+     "<i>Es que…</i>: The thing is…",
+     "<i>No sé si…</i>: I don't know whether…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdí el examen. ¿Que hiciste qué?",
+      "en": "\"I failed the exam.\" \"You did WHAT?\""
+     },
+     {
+      "x": "¿Verdad que esta película es buenísima?",
+      "en": "Isn't it true this film is great?"
+     },
+     {
+      "x": "¿Me sigues, o te has perdido?",
+      "en": "Are you following me, or have you gotten lost?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "You bought what?: ¿Que te compraste qué?",
+   "Where am I going?: ¿Que adónde voy?",
+   "Don't you think…?: ¿No crees que…? / ¿No te parece que…?",
+   "Do you really think…?: ¿Crees realmente que…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend says: Perdí el examen. You can't believe it. What do you say?",
+      "options": [
+       "¿Qué te hiciste?",
+       "¿Que hiciste qué?",
+       "¿Verdad que hiciste?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want a friend to agree that the film is great. What do you say?",
+      "options": [
+       "¿Crees realmente que es buenísima?",
+       "¿Verdad que es buenísima?",
+       "¿Que es qué?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Lo que hace una pregunta en B2: dudas, ecos y retóricas",
+  "_test": [
+   [
+    "\"¿Cuándo te casas? ¿Que cuándo me caso con quién?\" ¿Qué tipo de eco es?|Explicativa: repite todo el enunciado|Especificativa: repite solo la pregunta con otro interrogativo|Ninguna, es una pregunta nueva",
+    {
+     "q": "A friend says: Perdí el examen. You can't believe it. What do you say?",
+     "options": [
+      "¿Qué te hiciste?",
+      "¿Que hiciste qué?",
+      "¿Verdad que hiciste?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué espera una interrogativa retórica confirmativa como respuesta?|Información nueva|Confirmación de algo que el hablante ya asume|Un silencio",
+    {
+     "q": "You want a friend to agree that the film is great. What do you say?",
+     "options": [
+      "¿Crees realmente que es buenísima?",
+      "¿Verdad que es buenísima?",
+      "¿Que es qué?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-significados-interpretados-b2": {
+  "id": "dc-significados-interpretados-b2",
+  "title": "Comparisons with animals and other fixed phrases",
+  "canDo": "",
+  "intro": "Ser + adjective + como + animal describes what someone is like. Estar como + animal and verbs like ponerse and quedarse describe a state. These phrases are fixed, so learn them whole.",
+  "words": [
+   {
+    "x": "la ironía",
+    "en": "the irony"
+   },
+   {
+    "x": "dar a entender",
+    "en": "to imply"
+   },
+   {
+    "x": "la indirecta",
+    "en": "the hint"
+   },
+   {
+    "x": "por así decirlo",
+    "en": "so to speak"
+   },
+   {
+    "x": "tomar el pelo",
+    "en": "to pull someone's leg"
+   },
+   {
+    "x": "en sentido figurado",
+    "en": "figuratively"
+   },
+   {
+    "x": "la metáfora",
+    "en": "the metaphor"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Comparisons"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ser fuerte como un toro</i>: to be as strong as an ox",
+     "<i>ser lento como una tortuga</i>: to be as slow as a tortoise",
+     "<i>estar como una cabra</i>: to be off your rocker (literally, like a goat)",
+     "<i>ponerse como un tomate</i>: to go bright red, to blush",
+     "<i>quedarse de piedra</i>: to be stunned (literally, like stone)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Volverse, ponerse, quedarse"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>volverse</b>, a change that usually lasts: <i>Con los años mi tío se volvió muy desconfiado</i>, Over the years my uncle became very distrustful. <i>volverse loco</i>, to go mad",
+     "<b>ponerse</b>, for a moment: <i>Se puso pálido</i>, He went pale.",
+     "<b>quedarse</b>, how you're left: <i>Me quedé de piedra cuando me dieron la noticia</i>, I was stunned when I got the news."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not literally"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tomar el pelo a alguien</i>: to pull someone's leg",
+     "<i>por así decirlo</i>: so to speak",
+     "<i>en sentido figurado</i>: figuratively",
+     "<i>dar a entender</i>: to imply",
+     "<i>una indirecta</i>: a hint"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es como una cabra</i> is wrong for he's crazy: <i>Está como una cabra.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mi abuelo es fuerte como un toro, todavía carga los sacos él solo.",
+      "en": "My grandfather is as strong as an ox, he still carries the sacks himself."
+     },
+     {
+      "x": "No le hagas caso, está como una cabra.",
+      "en": "Don't listen to him, he's off his rocker."
+     },
+     {
+      "x": "Se puso como un tomate cuando le preguntaron por su novio.",
+      "en": "She went bright red when they asked her about her boyfriend."
+     },
+     {
+      "x": "Es lento como una tortuga para tomar decisiones.",
+      "en": "He's slow as a tortoise when it comes to making decisions."
+     },
+     {
+      "x": "Se puso pálido al ver el resultado.",
+      "en": "He went pale on seeing the result."
+     },
+     {
+      "x": "Nos quedamos de piedra con la noticia del despido.",
+      "en": "We were stunned by the news of the layoff."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "as strong as an ox: fuerte como un toro",
+   "off his rocker: Está como una cabra.",
+   "to go bright red: ponerse como un tomate",
+   "to be stunned: quedarse de piedra",
+   "to go mad: volverse loco"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He's off his rocker\": which one?",
+      "options": [
+       "Es como un tomate.",
+       "Está como una cabra.",
+       "Es lento como una tortuga."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We were stunned\": Nos ___ de piedra.",
+      "options": [
+       "pusimos",
+       "volvimos",
+       "quedamos"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Metáforas fijas: comparaciones con animales y verbos de cambio",
+  "_test": [
+   [
+    "\"Está como una cabra\": ¿cualidad permanente o estado?|Cualidad permanente|Un estado, no necesariamente fijo|Ninguna de las dos",
+    {
+     "q": "\"He's off his rocker\": which one?",
+     "options": [
+      "Es como un tomate.",
+      "Está como una cabra.",
+      "Es lento como una tortuga."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál implica el cambio MÁS duradero?|Ponerse como un tomate|Quedarse de piedra|Volverse loco",
+    {
+     "q": "\"We were stunned\": Nos ___ de piedra.",
+     "options": [
+      "pusimos",
+      "volvimos",
+      "quedamos"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "dc-deixis-personal-a2": {
+  "id": "dc-deixis-personal-a2",
+  "title": "A mí me, me duele, llevar and traer",
+  "canDo": "",
+  "intro": "Use a mí, a ti to stress the person, me duele la cabeza for my head hurts, traer for bring here and llevar for take there.",
+  "words": [
+   {
+    "x": "A mí me gusta el jazz, a él no.",
+    "en": "I like jazz, he doesn't."
+   },
+   {
+    "x": "Me rompí la pierna esquiando.",
+    "en": "I broke my leg skiing."
+   },
+   {
+    "x": "¿Has visto mi bolso?",
+    "en": "Have you seen my bag?"
+   },
+   {
+    "x": "¿Puedes llevar esto a la cocina?",
+    "en": "Can you take this to the kitchen?"
+   },
+   {
+    "x": "Tráeme el periódico, por favor.",
+    "en": "Bring me the newspaper, please."
+   },
+   {
+    "x": "¿Cuál te gusta? Ese de ahí.",
+    "en": "Which one do you like? That one there."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Stressing the person"
+   },
+   {
+    "t": "p",
+    "html": "Spanish usually leaves out <i>yo</i> and <i>tú</i>. Add them for contrast:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Yo hice la cena</i>: I made dinner (and not someone else).",
+     "<i>A ti te doy los ejercicios</i>: I'm giving the exercises to you. Keep <i>te</i> as well.",
+     "<i>A mí me gusta el jazz, a él no</i>: I like jazz, he doesn't."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Parts of the body"
+   },
+   {
+    "t": "p",
+    "html": "Use <i>el, la, los, las</i> and <i>me, te, le</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele la cabeza</i>: My head hurts.",
+     "<i>Me rompí la pierna</i>: I broke my leg."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For other things <i>mi</i> is fine: <i>¿Dónde está mi bolso?</i> Where is my bag?"
+   },
+   {
+    "t": "h",
+    "text": "Llevar and traer"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>traer</b>, bring here, to where I am: <i>¿Nos puede traer más pan, por favor?</i> Could you bring us more bread, please?",
+     "<b>llevar</b>, take there: <i>¿Puedes llevar esto a la cocina?</i> Can you take this to the kitchen?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "This one, that one"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aquí, ahí, allí</i>: here, there, over there",
+     "<i>este, esta</i>: this one, near me",
+     "<i>ese, esa</i>: that one, near you"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Puedo ver ese bolígrafo? ¿Este? Sí, ese.</i> Can I see that pen? This one? Yes, that one."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele mi cabeza</i> is wrong: <i>Me duele la cabeza.</i>",
+     "\"I'll bring it to you\", when you're going to the other person, is <i>Te lo llevo</i>. <i>Te lo traigo</i> is only for bringing it here."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "A mí me gusta el jazz, a él no.",
+      "en": "I like jazz, he doesn't."
+     },
+     {
+      "x": "Me rompí la pierna esquiando.",
+      "en": "I broke my leg skiing."
+     },
+     {
+      "x": "¿Has visto mi bolso?",
+      "en": "Have you seen my bag?"
+     },
+     {
+      "x": "¿Puedes llevar esto a la cocina?",
+      "en": "Can you take this to the kitchen?"
+     },
+     {
+      "x": "Tráeme el periódico, por favor.",
+      "en": "Bring me the newspaper, please."
+     },
+     {
+      "x": "¿Cuál te gusta? Ese de ahí.",
+      "en": "Which one do you like? That one there."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I like jazz, he doesn't: A mí me gusta el jazz, a él no.",
+   "My head hurts: Me duele la cabeza.",
+   "bring here: traer",
+   "take there: llevar",
+   "this one, that one: este, ese"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I like jazz, he doesn't\": which one?",
+      "options": [
+       "Yo gusto jazz, él no.",
+       "A mí me gusta el jazz, a él no.",
+       "A mí gusta el jazz, él no."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My head hurts\": Me duele ___ cabeza.",
+      "options": [
+       "mi",
+       "la",
+       "una"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're in the kitchen and want your friend to bring you something from the living room. What do you say?",
+      "options": [
+       "¿Me lo llevas?",
+       "¿Me lo traes?",
+       "¿Me lo vas?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend holds up a pen next to them: ¿Este? You say yes, that one: Sí, ___.",
+      "options": [
+       "este",
+       "ese",
+       "esto"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ hice la cena, no tú.",
+      "x": "Yo",
+      "alts": [
+       "yo"
+      ]
+     },
+     {
+      "q": "María vive ___ de aquí.",
+      "x": "cerca"
+     }
+    ]
+   }
+  ],
+  "te": "Deixis personal y espacial",
+  "_test": [
+   [
+    "Spanish normally uses no possessive with body parts: \"Me duele ___ cabeza.\"|mi|la|una",
+    {
+     "q": "\"My head hurts\": Me duele ___ cabeza.",
+     "options": [
+      "mi",
+      "la",
+      "una"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You are in the kitchen and want something fetched from the living room. What do you say?|¿Me lo llevas?|¿Me lo traes?|¿Me lo vas?",
+    {
+     "q": "You're in the kitchen and want your friend to bring you something from the living room. What do you say?",
+     "options": [
+      "¿Me lo llevas?",
+      "¿Me lo traes?",
+      "¿Me lo vas?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Puedo ver ese bolígrafo? ¿Este? You confirm it is the one: \"Sí, ___.\"|este|ese|aquel",
+    {
+     "q": "Your friend holds up a pen next to them: ¿Este? You say yes, that one: Sí, ___.",
+     "options": [
+      "este",
+      "ese",
+      "esto"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one doubles the person up, technically redundant, but emphatic?|Te doy los ejercicios.|A ti te doy los ejercicios.|Doy los ejercicios.",
+    {
+     "q": "\"I like jazz, he doesn't\": which one?",
+     "options": [
+      "Yo gusto jazz, él no.",
+      "A mí me gusta el jazz, a él no.",
+      "A mí gusta el jazz, él no."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-deixis-b1": {
+  "id": "dc-deixis-b1",
+  "title": "Place and time words in a story",
+  "canDo": "",
+  "intro": "Some words for place and time, and how ahora can also mean the now of a story. Also así de + adjective (this small) and esto for what just happened.",
+  "words": [
+   {
+    "x": "¡Siéntate atrás, por favor!",
+    "en": "Sit in the back, please!"
+   },
+   {
+    "x": "Anteriormente había trabajado en otra empresa.",
+    "en": "Previously he had worked at another company."
+   },
+   {
+    "x": "Esto no me gusta nada.",
+    "en": "I don't like this at all."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Place"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>afuera</i>: outside. <i>¡Quédate afuera!</i> Stay outside!",
+     "<i>atrás</i>: at the back",
+     "<i>acercarse</i>: to come or go closer",
+     "<i>alejarse</i>: to move away. <i>El tren se alejó rápidamente</i>, The train moved away quickly."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Time"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>dentro de dos días</i>: in two days",
+     "<i>últimamente</i>: lately. <i>Últimamente viene tarde a clase</i>, He's been coming to class late lately.",
+     "<i>anteriormente</i>: previously"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In a story, <i>ahora</i> can mean at that time: <i>Era 1990 y ahora vivíamos lejos de mis padres</i>, It was 1990 and now we lived far from my parents."
+   },
+   {
+    "t": "h",
+    "text": "Esto, así de"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>esto</i>: this, for a situation or something that just happened. <i>Esto no me gusta nada</i>, I don't like this at all.",
+     "<i>así de</i> + adjective, with a gesture: <i>Mi perro es así de pequeño</i>, My dog is this small."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Le and the person"
+   },
+   {
+    "t": "p",
+    "html": "<i>Le</i> is there even when you name the person, before or after: <i>A Luis le doy el libro. Le doy el libro a Luis.</i> I give the book to Luis."
+   },
+   {
+    "t": "h",
+    "text": "Me for my"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me preparo el desayuno</i>: I make my breakfast. (<i>Preparo mi desayuno</i> is fine too.)",
+     "<i>Me lavo las manos</i>: I wash my hands. With parts of the body, don't use <i>mis</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Siéntate atrás, por favor!",
+      "en": "Sit in the back, please!"
+     },
+     {
+      "x": "Anteriormente había trabajado en otra empresa.",
+      "en": "Previously he had worked at another company."
+     },
+     {
+      "x": "Esto no me gusta nada.",
+      "en": "I don't like this at all."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "in two days: dentro de dos días",
+   "lately, previously: últimamente, anteriormente",
+   "this small: así de pequeño",
+   "I give the book to Luis: Le doy el libro a Luis.",
+   "I wash my hands: Me lavo las manos."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He's coming in two days\": Viene ___ dos días.",
+      "options": [
+       "últimamente",
+       "dentro de",
+       "después"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Era 1990 y ahora vivíamos solos. When did they live alone?",
+      "options": [
+       "Today",
+       "In 1990",
+       "Before 1990"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "La deixis: espacial, temporal y personal",
+  "_test": [
+   [
+    "¿Cuál da una distancia temporal DEFINIDA?|Últimamente...|Dentro de dos días...|Anteriormente...",
+    {
+     "q": "\"He's coming in two days\": Viene ___ dos días.",
+     "options": [
+      "últimamente",
+      "dentro de",
+      "después"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Era 1990 y ahora vivíamos solos.\" ¿Desde dónde se sitúa \"ahora\"?|Desde el presente del hablante|Desde dentro del momento recordado|No tiene anclaje",
+    {
+     "q": "Era 1990 y ahora vivíamos solos. When did they live alone?",
+     "options": [
+      "Today",
+      "In 1990",
+      "Before 1990"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Emphasis, questions and comparisons",
+  "goal": "I can use pronouns for emphasis, ask questions that expect a yes, and compare people with animals.",
+  "canDo": [
+   "ask rhetorical, echo and indirect questions",
+   "use common comparisons with animals",
+   "use subject pronouns and a mí me for emphasis",
+   "choose between llevar and traer, and between aquí, ahí and allí",
+   "say here, there, then and now when you report a story"
+  ]
+ }
+}

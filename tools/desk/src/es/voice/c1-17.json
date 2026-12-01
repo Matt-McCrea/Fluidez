@@ -1,0 +1,3487 @@
+{
+ "nt-temperatura-c1": {
+  "id": "nt-temperatura-c1",
+  "title": "Temperature: freezing cold to red hot",
+  "canDo": "say how hot or cold it is, from lukewarm to freezing",
+  "intro": "Words for how hot or cold something is, from tibio (lukewarm) to al rojo vivo (red hot), and phrases like un frío que pela (bitter cold).",
+  "words": [
+   {
+    "x": "un frío que pela",
+    "en": "bitter cold (informal)"
+   },
+   {
+    "x": "al rojo vivo",
+    "en": "red hot; very tense (of a situation)"
+   },
+   {
+    "x": "hacer un calor sofocante",
+    "en": "to be stiflingly hot"
+   },
+   {
+    "x": "entrarle frío a alguien",
+    "en": "to come over cold"
+   },
+   {
+    "x": "templado",
+    "en": "mild, lukewarm"
+   },
+   {
+    "x": "elevado",
+    "en": "high (formal)"
+   },
+   {
+    "x": "el termómetro",
+    "en": "the thermometer"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Hot, cold and in between"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>bochorno</i>: muggy, sticky heat",
+     "<i>frío polar, frío invernal</i>: polar cold, winter cold",
+     "<i>calor agobiante, asfixiante, sofocante</i>: stifling heat",
+     "<i>temperatura primaveral, moderada, elevada, extrema</i>: spring-like, moderate, high, extreme temperature",
+     "<i>templado</i>: mild, lukewarm",
+     "<i>tibio</i>: lukewarm. <i>Un baño en agua tibia ayuda a reducir la temperatura corporal</i>, A lukewarm bath helps bring your temperature down.",
+     "<i>un invierno crudo</i>: a harsh winter"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tomarle la temperatura a alguien</i>: to take someone's temperature. <i>Parece que tiene fiebre, voy a tomarle la temperatura</i>, I think she has a fever, I'll take her temperature.",
+     "<i>ascender, descender</i>: to rise, to fall (formal)",
+     "<i>mantener la temperatura</i>: to keep the temperature steady",
+     "<i>despedir, emitir, generar calor</i>: to give off heat",
+     "<i>transmitir calor</i>: to conduct heat",
+     "<i>una fuente de calor</i>: a source of heat",
+     "<i>arder</i>: to be burning hot"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Feeling hot or cold"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>resistir, soportar el frío</i>: to stand the cold",
+     "<i>combatir el frío</i>: to fight the cold",
+     "<i>agarrar frío, quedarse frío</i>: to get cold",
+     "<i>morirse de frío, de calor</i>: to be freezing, to be boiling",
+     "<i>entrarle frío o calor a alguien</i>: to suddenly feel cold or hot. <i>De repente me entró un calor horroroso</i>, I suddenly felt terribly hot."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Extremes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hace un frío que pela</i>: It's freezing (informal)",
+     "<i>Hace un frío que cala los huesos</i>: It's bone-chillingly cold",
+     "<i>Hace un calor que no se aguanta</i>: It's unbearably hot",
+     "<i>al rojo vivo</i>: red hot (metal), or very tense. <i>La negociación está al rojo vivo</i>, The negotiation is at boiling point.",
+     "<i>al calor de la lumbre, de la hoguera</i>: by the warmth of the fire, the bonfire"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El bochorno de agosto hace difícil dormir.",
+      "en": "The muggy August heat makes it hard to sleep."
+     },
+     {
+      "x": "La chimenea generaba calor suficiente para toda la sala.",
+      "en": "The fireplace generated enough heat for the whole room."
+     },
+     {
+      "x": "Se sentaron al calor de la hoguera para contar historias.",
+      "en": "They sat by the warmth of the bonfire to tell stories."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "lukewarm: tibio",
+   "to suddenly feel cold: Me entró frío.",
+   "freezing (informal): un frío que pela",
+   "to give off heat: despedir, emitir, generar calor",
+   "red hot, very tense: al rojo vivo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How hot was it?",
+      "options": [
+       "Pleasantly warm",
+       "Unbearably hot",
+       "Hot indoors only"
+      ],
+      "answer": 1,
+      "x": "Hacía un calor que no se aguantaba.",
+      "why": "Que no se aguantaba = you couldn't stand it."
+     },
+     {
+      "q": "When did she feel cold?",
+      "options": [
+       "When she got off the plane",
+       "While she was on the plane",
+       "Before she boarded"
+      ],
+      "answer": 0,
+      "x": "Al bajar del avión me entró frío.",
+      "why": "Me entró frío = I suddenly felt cold."
+     },
+     {
+      "q": "How is the coffee?",
+      "options": [
+       "Too hot to drink",
+       "Too strong to drink",
+       "Neither hot nor cold"
+      ],
+      "answer": 2,
+      "x": "Este tinto ya está tibio.",
+      "why": "Tibio = lukewarm. In Colombia a tinto is a small black coffee."
+     },
+     {
+      "q": "What happened at the residents' meeting?",
+      "options": [
+       "A fire broke out",
+       "People argued about parking",
+       "The heating broke"
+      ],
+      "answer": 1,
+      "x": "En la asamblea de vecinos, el tema del parqueadero se puso al rojo vivo.",
+      "why": "Se puso al rojo vivo = it got very tense."
+     },
+     {
+      "q": "What will the weekend be like?",
+      "options": [
+       "Hot",
+       "Cold",
+       "Wet"
+      ],
+      "answer": 0,
+      "x": "Se esperan temperaturas elevadas durante todo el fin de semana.",
+      "why": "elevadas = high (formal)"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's bone-chillingly cold today.",
+      "x": "Hoy hace un frío que cala los huesos.",
+      "alts": [
+       "Hoy hace un frío que (te) cala (hasta) los huesos.",
+       "Hace un frío que (te) cala (hasta) los huesos hoy."
+      ]
+     },
+     {
+      "en": "It was unbearably hot in Cartagena.",
+      "x": "En Cartagena hacía un calor que no se aguantaba.",
+      "alts": [
+       "En Cartagena hacía un calor que no se [aguantaba|soportaba].",
+       "Hacía un calor que no se [aguantaba|soportaba] en Cartagena."
+      ]
+     },
+     {
+      "en": "When I opened the door I suddenly felt cold.",
+      "x": "Cuando abrí la puerta me entró frío.",
+      "alts": [
+       "[Cuando abrí|Al abrir] la puerta me [entró|dio] frío."
+      ]
+     },
+     {
+      "en": "The soup is lukewarm. Could you heat it up for me? (to a waiter)",
+      "x": "La sopa está tibia. ¿Me la puede calentar?",
+      "alts": [
+       "La sopa está tibia. ¿Me la [puede|podría] calentar(, por favor)?",
+       "La sopa está tibia. ¿[Puede|Podría] calentármela(, por favor)?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In Bogotá it gets cold at night, so always carry a jacket even if it's sunny. (to a friend)",
+      "x": "En Bogotá hace frío por la noche, así que siempre lleva una chaqueta aunque haga sol.",
+      "alts": [
+       "En Bogotá hace frío [por la noche|de noche|en la noche], así que siempre [lleva|carga] una chaqueta aunque haga sol."
+      ]
+     },
+     {
+      "en": "As soon as I got off the bus in Santa Marta I felt terribly hot and looked for some shade.",
+      "x": "Apenas me bajé del bus en Santa Marta me dio un calor horrible y busqué una sombra.",
+      "alts": [
+       "[Apenas|En cuanto|Tan pronto como] me bajé del bus en Santa Marta me [dio|entró] un calor [horrible|terrible] y busqué (una) sombra."
+      ]
+     },
+     {
+      "en": "The baby has a fever. The nurse is going to take her temperature again in an hour.",
+      "x": "La bebé tiene fiebre. La enfermera le va a tomar la temperatura otra vez en una hora.",
+      "alts": [
+       "La bebé tiene fiebre. La enfermera [le va a tomar|va a tomarle] la temperatura [otra vez|de nuevo] en una hora."
+      ]
+     },
+     {
+      "en": "The forecast says there will be high temperatures all week on the Caribbean coast.",
+      "x": "El pronóstico dice que habrá temperaturas elevadas toda la semana en la costa Caribe.",
+      "alts": [
+       "El pronóstico dice que [habrá|va a haber] temperaturas [elevadas|altas] (durante) toda la semana en la costa Caribe."
+      ]
+     },
+     {
+      "en": "The argument about the rent reached boiling point and the neighbours came out to see what was happening.",
+      "x": "La discusión por el arriendo se puso al rojo vivo y los vecinos salieron a ver qué pasaba.",
+      "alts": [
+       "La discusión [por el|sobre el|del] arriendo [se puso|estaba] al rojo vivo y los vecinos salieron a ver qué pasaba."
+      ]
+     },
+     {
+      "en": "To bring a child's fever down, the bath water should be lukewarm, never hot.",
+      "x": "Para bajarle la fiebre a un niño, el agua del baño debe estar tibia, nunca caliente.",
+      "alts": [
+       "Para bajarle la fiebre a un niño, el agua del baño [debe|tiene que|debería] estar tibia, nunca caliente.",
+       "El agua del baño [debe|tiene que|debería] estar tibia, nunca caliente, para bajarle la fiebre a un niño."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe the hottest or coldest place you've been, and when you suddenly felt hot or cold.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bun (fr[ií]o|calor) que\\b",
+        "label": "un frío que… or un calor que…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme (entr[oó]|dio|daba|entraba)(?![a-záéíóúñ])",
+        "label": "when you felt it: me entró or me dio"
+       }
+      ],
+      "model": "En Villa de Leyva hacía un frío que calaba los huesos. Por la noche me entró tanto frío que dormí con dos cobijas."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your soup isn't hot and isn't cold. What do you say?",
+      "options": [
+       "La sopa está ardiendo.",
+       "La sopa está cruda.",
+       "La sopa está tibia."
+      ],
+      "answer": 2,
+      "why": "tibia = lukewarm"
+     },
+     {
+      "q": "What's the meeting like?",
+      "options": [
+       "The room is very hot",
+       "It's very tense",
+       "It's almost over"
+      ],
+      "answer": 1,
+      "x": "La reunión está al rojo vivo.",
+      "why": "al rojo vivo = at boiling point"
+     }
+    ]
+   }
+  ],
+  "te": "Temperatura en C1: de \"un frío que pela\" a \"al rojo vivo\"",
+  "_test": [
+   [
+    "How hot was it?|Pleasantly warm|Unbearably hot|Hot indoors only",
+    {
+     "q": "How hot was it?",
+     "options": [
+      "Pleasantly warm",
+      "Unbearably hot",
+      "Hot indoors only"
+     ],
+     "answer": 1,
+     "x": "Hacía un calor que no se aguantaba.",
+     "why": "Que no se aguantaba = you couldn't stand it."
+    }
+   ],
+   [
+    "Did she do anything to get cold?|No, the cold came over her|Yes, she opened a window|Yes, she took off her heavy coat",
+    {
+     "q": "When did she feel cold?",
+     "options": [
+      "When she got off the plane",
+      "While she was on the plane",
+      "Before she boarded"
+     ],
+     "answer": 0,
+     "x": "Al bajar del avión me entró frío.",
+     "why": "Me entró frío = I suddenly felt cold."
+    }
+   ],
+   [
+    "How is the coffee?|Too hot to drink|Too strong to drink|Neither hot nor cold",
+    {
+     "q": "How is the coffee?",
+     "options": [
+      "Too hot to drink",
+      "Too strong to drink",
+      "Neither hot nor cold"
+     ],
+     "answer": 2,
+     "x": "Este tinto ya está tibio.",
+     "why": "Tibio = lukewarm. In Colombia a tinto is a small black coffee."
+    }
+   ],
+   [
+    "Was there a fire at the meeting?|Yes, a small one|No, tempers flared|No, the heating broke",
+    {
+     "q": "What happened at the residents' meeting?",
+     "options": [
+      "A fire broke out",
+      "People argued about parking",
+      "The heating broke"
+     ],
+     "answer": 1,
+     "x": "En la asamblea de vecinos, el tema del parqueadero se puso al rojo vivo.",
+     "why": "Se puso al rojo vivo = it got very tense."
+    }
+   ],
+   [
+    "Where would you read this?|In a weather report|In a text to a friend|In a children's story",
+    {
+     "q": "What will the weekend be like?",
+     "options": [
+      "Hot",
+      "Cold",
+      "Wet"
+     ],
+     "answer": 0,
+     "x": "Se esperan temperaturas elevadas durante todo el fin de semana.",
+     "why": "elevadas = high (formal)"
+    }
+   ],
+   [
+    "It's a bone-chilling cold today.|Hoy hace un frío que cala los huesos.",
+    {
+     "en": "It's bone-chillingly cold today.",
+     "x": "Hoy hace un frío que cala los huesos.",
+     "alts": [
+      "Hoy hace un frío que (te) cala (hasta) los huesos.",
+      "Hace un frío que (te) cala (hasta) los huesos hoy."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe the hottest or coldest place you've been, and when you suddenly felt hot or cold.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bun (fr[ií]o|calor) que\\b",
+       "label": "un frío que… or un calor que…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme (entr[oó]|dio|daba|entraba)(?![a-záéíóúñ])",
+       "label": "when you felt it: me entró or me dio"
+      }
+     ],
+     "model": "En Villa de Leyva hacía un frío que calaba los huesos. Por la noche me entró tanto frío que dormí con dos cobijas."
+    }
+   ],
+   [
+    "\"La reunión está al rojo vivo\" en sentido figurado significa...|Hace mucho calor en la sala|La situación está en máxima tensión|La reunión ha terminado",
+    {
+     "q": "What's the meeting like?",
+     "options": [
+      "The room is very hot",
+      "It's very tense",
+      "It's almost over"
+     ],
+     "answer": 1,
+     "x": "La reunión está al rojo vivo.",
+     "why": "al rojo vivo = at boiling point"
+    }
+   ],
+   [
+    "¿Qué temperatura describe \"tibio\"?|Muy fría|Templada, intermedia|Extremadamente caliente",
+    {
+     "q": "Your soup isn't hot and isn't cold. What do you say?",
+     "options": [
+      "La sopa está ardiendo.",
+      "La sopa está cruda.",
+      "La sopa está tibia."
+     ],
+     "answer": 2,
+     "why": "tibia = lukewarm"
+    }
+   ]
+  ]
+ },
+ "nt-sabor-c1": {
+  "id": "nt-sabor-c1",
+  "title": "Taste and smell",
+  "canDo": "talk about tastes and smells, and say food is delicious or awful",
+  "intro": "Catar is to taste in order to judge, saborear is to enjoy slowly. Saber a is to taste of, oler a is to smell of.",
+  "words": [
+   {
+    "x": "catar",
+    "en": "to taste professionally"
+   },
+   {
+    "x": "la cata",
+    "en": "the tasting"
+   },
+   {
+    "x": "saborear",
+    "en": "to savour"
+   },
+   {
+    "x": "estar para chuparse los dedos",
+    "en": "to be finger-licking good"
+   },
+   {
+    "x": "el bocado",
+    "en": "the mouthful"
+   },
+   {
+    "x": "un ligero sabor a",
+    "en": "a slight taste of"
+   },
+   {
+    "x": "insípido",
+    "en": "tasteless"
+   },
+   {
+    "x": "la bodega",
+    "en": "the winery"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Tasting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>catar un vino</i>: to taste a wine, to judge it",
+     "<i>una cata de vinos</i>: a wine tasting",
+     "<i>saborear cada bocado</i>: to savour every mouthful",
+     "<i>conservar el sabor</i>: to keep its flavour",
+     "<i>detectar un ligero sabor a roble</i>: to notice a slight taste of oak"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saber and oler"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>saber a, oler a + noun</b>: <i>Sabe a mango</i>, It tastes of mango. <i>Huele a quemado</i>, It smells of burning.",
+     "<i>No sabe a nada</i>: It doesn't taste of anything",
+     "good or bad, no <i>a</i>: <i>Huele rico</i>, It smells delicious. <i>Sabe maluco</i>, It tastes bad (Colombia).",
+     "<i>apestar</i>: to stink",
+     "<i>olfatear</i>: to sniff"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Delicious or bland"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Está para chuparse los dedos</i>: It's finger-licking good (informal)",
+     "<i>insípido</i>: tasteless",
+     "<i>simple, desabrido</i>: bland, needs salt"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El sumiller cató varios vinos antes de elegir el menú.",
+      "en": "The sommelier tasted several wines before choosing the menu."
+     },
+     {
+      "x": "Prefiero saborear la comida despacio.",
+      "en": "I prefer to savour food slowly."
+     },
+     {
+      "x": "Este pastel está para chuparse los dedos.",
+      "en": "This cake is finger-licking good."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to taste and judge: catar un vino",
+   "to savour: saborear cada bocado",
+   "to taste of, smell of: saber a, oler a",
+   "good or bad, no a: Huele rico. Sabe maluco.",
+   "delicious (informal): Está para chuparse los dedos."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does the kitchen smell of?",
+      "options": [
+       "Something burnt",
+       "Fresh bread",
+       "Cleaning stuff"
+      ],
+      "answer": 0,
+      "x": "La cocina huele a quemado.",
+      "why": "Huele a quemado = it smells of burning."
+     },
+     {
+      "q": "What's the soup like?",
+      "options": [
+       "It smells bad but tastes wonderful",
+       "It smells good but has no taste",
+       "It has no smell at all"
+      ],
+      "answer": 1,
+      "x": "La sopa huele rico, pero no sabe a nada.",
+      "why": "No sabe a nada = it doesn't taste of anything."
+     },
+     {
+      "q": "Why did the expert taste the coffees?",
+      "options": [
+       "To enjoy them with friends",
+       "To sell them in her shop",
+       "To judge their quality"
+      ],
+      "answer": 2,
+      "x": "La experta cató cinco cafés del Huila antes de elegir uno.",
+      "why": "Catar = to taste in order to judge."
+     },
+     {
+      "q": "Is the fish good?",
+      "options": [
+       "No, it tastes bad",
+       "Yes, it's delicious",
+       "Yes, but a bit salty"
+      ],
+      "answer": 0,
+      "x": "Ese pescado sabe maluco.",
+      "why": "Maluco = bad, unpleasant (Colombia)."
+     },
+     {
+      "q": "What did the dog do before lying down?",
+      "options": [
+       "It sniffed every corner",
+       "It dug in every corner",
+       "It ate something in a corner"
+      ],
+      "answer": 0,
+      "x": "El perro olfateó cada rincón del parque antes de echarse.",
+      "why": "olfatear = to sniff"
+     },
+     {
+      "q": "How good is the stew?",
+      "options": [
+       "Only just edible",
+       "Too spicy to finish",
+       "Really delicious"
+      ],
+      "answer": 2,
+      "x": "Ese sancocho está para chuparse los dedos.",
+      "why": "Para chuparse los dedos = finger-licking good."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This juice tastes of mango.",
+      "x": "Este jugo sabe a mango.",
+      "alts": [
+       "Este jugo [sabe a|tiene sabor a] mango."
+      ]
+     },
+     {
+      "en": "The whole apartment smells of paint.",
+      "x": "Todo el apartamento huele a pintura.",
+      "alts": [
+       "Todo el apartamento huele a pintura.",
+       "El apartamento entero huele a pintura."
+      ]
+     },
+     {
+      "en": "It smells delicious in your kitchen. (to a friend)",
+      "x": "Huele delicioso en tu cocina.",
+      "alts": [
+       "Huele [delicioso|rico|muy rico] en tu cocina.",
+       "Tu cocina huele [delicioso|rico|muy rico]."
+      ]
+     },
+     {
+      "en": "The rice is bland, it needs salt.",
+      "x": "El arroz está simple, le falta sal.",
+      "alts": [
+       "El arroz está [simple|desabrido|soso], le falta sal."
+      ]
+     },
+     {
+      "en": "My trainers stink after the game.",
+      "x": "Mis tenis apestan después del partido.",
+      "alts": [
+       "Mis [tenis|zapatillas] apestan después del partido."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "From the street it already smells of coconut rice, and it tastes even better than it smells.",
+      "x": "Desde la calle ya huele a arroz con coco, y sabe todavía mejor de lo que huele.",
+      "alts": [
+       "Desde la calle ya huele a arroz con coco, y sabe [todavía|aún|incluso] mejor de lo que huele."
+      ]
+     },
+     {
+      "en": "The fish was fresh, but it was a bit bland, and the rice needed salt.",
+      "x": "El pescado estaba fresco, pero un poco simple, y al arroz le faltaba sal.",
+      "alts": [
+       "El pescado estaba fresco, pero (estaba) un poco [simple|desabrido|soso], y al arroz le faltaba sal."
+      ]
+     },
+     {
+      "en": "Every Saturday they hold a coffee tasting where experts judge beans from all over Colombia.",
+      "x": "Todos los sábados hacen una cata de café donde los expertos califican granos de toda Colombia.",
+      "alts": [
+       "Todos los sábados hacen una cata de café [donde|en la que] (los) expertos [califican|evalúan|juzgan] granos de toda Colombia."
+      ]
+     },
+     {
+      "en": "I like to savour the first coffee of the day slowly, without looking at my phone.",
+      "x": "Me gusta saborear despacio el primer tinto del día, sin mirar el celular.",
+      "alts": [
+       "Me gusta saborear despacio el primer [tinto|café] del día, sin [mirar|ver] el celular.",
+       "Me gusta saborear el primer [tinto|café] del día despacio, sin [mirar|ver] el celular."
+      ]
+     },
+     {
+      "en": "The basement smelled of damp, and the dog wouldn't stop sniffing the corners.",
+      "x": "El sótano olía a humedad, y el perro no dejaba de olfatear las esquinas.",
+      "alts": [
+       "El sótano olía a humedad, y el perro no [dejaba|paraba] de olfatear las esquinas."
+      ]
+     },
+     {
+      "en": "That perfume gives off a very soft fragrance. I love it, but my sister thinks it stinks.",
+      "x": "Ese perfume desprende una fragancia muy suave. A mí me encanta, pero a mi hermana le parece que apesta.",
+      "alts": [
+       "Ese perfume [desprende|despide] una fragancia muy suave. (A mí) me encanta, pero a mi hermana le parece que apesta."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two lines about a place where you often eat: what it smells or tastes of, and whether it's good.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(huele|huelen|ol[ií]a|ol[ií]an|sabe|saben|sab[ií]a|sab[ií]an) a\\b",
+        "label": "what it smells or tastes of: huele a or sabe a"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(huele|huelen|ol[ií]a|sabe|saben|sab[ií]a) (rico|delicioso|feo|maluco|horrible|divino|bien|mal)\\b",
+        "label": "good or bad: huele rico, sabe maluco"
+       }
+      ],
+      "model": "En la panadería de mi barrio todo huele a pan recién hecho. Los buñuelos saben delicioso, pero el café sabe maluco."
+     }
+    ]
+   }
+  ],
+  "te": "Sabor en C1: catar, saborear y \"estar para chuparse los dedos\"",
+  "_test": [
+   [
+    "What does the kitchen smell of?|Something burnt|Fresh bread|Cleaning stuff",
+    {
+     "q": "What does the kitchen smell of?",
+     "options": [
+      "Something burnt",
+      "Fresh bread",
+      "Cleaning stuff"
+     ],
+     "answer": 0,
+     "x": "La cocina huele a quemado.",
+     "why": "Huele a quemado = it smells of burning."
+    }
+   ],
+   [
+    "What is she saying about the soup?|It smells off but it tastes wonderful|It smells good but has no flavour|It smells of nothing at all",
+    {
+     "q": "What's the soup like?",
+     "options": [
+      "It smells bad but tastes wonderful",
+      "It smells good but has no taste",
+      "It has no smell at all"
+     ],
+     "answer": 1,
+     "x": "La sopa huele rico, pero no sabe a nada.",
+     "why": "No sabe a nada = it doesn't taste of anything."
+    }
+   ],
+   [
+    "Why did the expert taste the coffees?|To enjoy them with friends|To sell them in her shop|To judge their quality",
+    {
+     "q": "Why did the expert taste the coffees?",
+     "options": [
+      "To enjoy them with friends",
+      "To sell them in her shop",
+      "To judge their quality"
+     ],
+     "answer": 2,
+     "x": "La experta cató cinco cafés del Huila antes de elegir uno.",
+     "why": "Catar = to taste in order to judge."
+    }
+   ],
+   [
+    "Is this good or bad?|Good, it's delicious|Bad, it tastes off|Fine, a bit salty",
+    {
+     "q": "Is the fish good?",
+     "options": [
+      "No, it tastes bad",
+      "Yes, it's delicious",
+      "Yes, but a bit salty"
+     ],
+     "answer": 0,
+     "x": "Ese pescado sabe maluco.",
+     "why": "Maluco = bad, unpleasant (Colombia)."
+    }
+   ],
+   [
+    "What is the dog doing?|Sniffing on purpose|Smelling bad himself|Sleeping in a corner",
+    {
+     "q": "What did the dog do before lying down?",
+     "options": [
+      "It sniffed every corner",
+      "It dug in every corner",
+      "It ate something in a corner"
+     ],
+     "answer": 0,
+     "x": "El perro olfateó cada rincón del parque antes de echarse.",
+     "why": "olfatear = to sniff"
+    }
+   ],
+   [
+    "How good is the stew?|Only just edible|Too spicy to finish|Really delicious",
+    {
+     "q": "How good is the stew?",
+     "options": [
+      "Only just edible",
+      "Too spicy to finish",
+      "Really delicious"
+     ],
+     "answer": 2,
+     "x": "Ese sancocho está para chuparse los dedos.",
+     "why": "Para chuparse los dedos = finger-licking good."
+    }
+   ],
+   [
+    "My sneakers stink after the game.|Mis tenis apestan después del partido.",
+    {
+     "en": "My trainers stink after the game.",
+     "x": "Mis tenis apestan después del partido.",
+     "alts": [
+      "Mis [tenis|zapatillas] apestan después del partido."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two lines about a place where you often eat: what it smells or tastes of, and whether it's good.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(huele|huelen|ol[ií]a|ol[ií]an|sabe|saben|sab[ií]a|sab[ií]an) a\\b",
+       "label": "what it smells or tastes of: huele a or sabe a"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(huele|huelen|ol[ií]a|sabe|saben|sab[ií]a) (rico|delicioso|feo|maluco|horrible|divino|bien|mal)\\b",
+       "label": "good or bad: huele rico, sabe maluco"
+      }
+     ],
+     "model": "En la panadería de mi barrio todo huele a pan recién hecho. Los buñuelos saben delicioso, pero el café sabe maluco."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"catar\" y \"saborear\"?|Ninguna|Catar es un análisis profesional; saborear es disfrutar sin necesariamente analizar|Saborear es más técnico",
+    null
+   ]
+  ]
+ },
+ "nt-olor-c1": {
+  "id": "nt-olor-c1",
+  "title": "Smells, good and bad",
+  "canDo": "describe good and bad smells",
+  "intro": "Words for smells, from fragancia (fragrance) to peste (stench). Olfatear is to sniff on purpose, oler is to smell, apestar is to stink.",
+  "words": [
+   {
+    "x": "la fragancia",
+    "en": "the fragrance"
+   },
+   {
+    "x": "la peste",
+    "en": "the stench"
+   },
+   {
+    "x": "apestar",
+    "en": "to stink"
+   },
+   {
+    "x": "desprender",
+    "en": "to give off"
+   },
+   {
+    "x": "olfatear",
+    "en": "to sniff"
+   },
+   {
+    "x": "el hedor",
+    "en": "the stink (formal)"
+   },
+   {
+    "x": "oler a",
+    "en": "to smell of"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la fragancia</i>: the fragrance",
+     "<i>la esencia</i>: the essence, the scent",
+     "<i>el aroma</i>: the aroma",
+     "<i>la peste</i>: the stench. <i>¡Qué peste!</i>, What a stink!",
+     "<i>el hedor</i>: the stench (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aromático</i>: aromatic",
+     "<i>oloroso</i>: fragrant",
+     "<i>penetrante</i>: strong, pungent, pleasant or not",
+     "<i>asfixiante</i>: suffocating",
+     "<i>apestoso</i>: stinking"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>oler</i>: to smell. <i>Oler a pintura</i>, to smell of paint.",
+     "<i>olfatear</i>: to sniff. <i>El perro olfateó el paquete</i>, The dog sniffed the package.",
+     "<i>despedir, desprender un olor</i>: to give off a smell, good or bad",
+     "<i>apestar</i>: to stink. <i>Esos zapatos apestan</i>, Those shoes stink. <i>Apestar a</i>, to reek of."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La cocina desprendía un aroma delicioso.",
+      "en": "The kitchen gave off a delicious aroma."
+     },
+     {
+      "x": "La sala desprendía un olor penetrante a pintura.",
+      "en": "The room gave off a pungent smell of paint."
+     },
+     {
+      "x": "El sótano apestaba a humedad.",
+      "en": "The basement reeked of damp."
+     },
+     {
+      "x": "Olfateó la leche antes de bebérsela.",
+      "en": "She sniffed the milk before drinking it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to sniff: olfatear",
+   "to stink, to reek of: apestar, apestar a",
+   "to give off a smell: despedir, desprender un olor",
+   "fragrance: la fragancia; stench: la peste"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What did the dog do?",
+      "options": [
+       "It sniffed the package",
+       "It chewed the package",
+       "It hid the package"
+      ],
+      "answer": 0,
+      "x": "El perro olfateó el paquete.",
+      "why": "olfatear = to sniff"
+     },
+     {
+      "q": "The rubbish bin smells terrible. What do you say?",
+      "options": [
+       "¡Qué fragancia!",
+       "¡Qué aroma!",
+       "¡Qué peste!"
+      ],
+      "answer": 2,
+      "why": "la peste = the stench"
+     }
+    ]
+   }
+  ],
+  "te": "Olor en C1: de \"fragancia\" a \"peste\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"olfatear\" y simplemente \"oler\"?|Ninguna|Olfatear es la acción activa y deliberada de oler algo|Oler es siempre activo",
+    {
+     "q": "What did the dog do?",
+     "options": [
+      "It sniffed the package",
+      "It chewed the package",
+      "It hid the package"
+     ],
+     "answer": 0,
+     "x": "El perro olfateó el paquete.",
+     "why": "olfatear = to sniff"
+    }
+   ],
+   [
+    "¿Se puede usar \"apestar\" para una fragancia agradable?|Sí, si es muy intensa|No, siempre implica olor desagradable|Solo en registro formal",
+    {
+     "q": "The rubbish bin smells terrible. What do you say?",
+     "options": [
+      "¡Qué fragancia!",
+      "¡Qué aroma!",
+      "¡Qué peste!"
+     ],
+     "answer": 2,
+     "why": "la peste = the stench"
+    }
+   ]
+  ]
+ },
+ "nt-textura-c1": {
+  "id": "nt-textura-c1",
+  "title": "Texture: silky, slippery and sticky",
+  "canDo": "say how things feel when you touch them",
+  "intro": "Words for how things feel: sedoso (silky), áspero (rough), pegajoso (sticky). Al tacto is to the touch, a simple vista is at first glance.",
+  "words": [
+   {
+    "x": "al tacto",
+    "en": "to the touch"
+   },
+   {
+    "x": "sedoso",
+    "en": "silky"
+   },
+   {
+    "x": "áspero",
+    "en": "rough"
+   },
+   {
+    "x": "rugoso",
+    "en": "rough, with ridges"
+   },
+   {
+    "x": "resbaladizo",
+    "en": "slippery"
+   },
+   {
+    "x": "pegajoso",
+    "en": "sticky"
+   },
+   {
+    "x": "liso",
+    "en": "smooth"
+   },
+   {
+    "x": "la perilla",
+    "en": "the doorknob"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Touch"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>al tacto</i>: to the touch. <i>Es muy agradable al tacto</i>, It's very pleasant to the touch.",
+     "<i>sentir, comprobar la textura</i>: to feel, to check the texture",
+     "<i>táctil</i>: tactile"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Smooth and rough"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sedoso</i>: silky",
+     "<i>liso</i>: smooth",
+     "<i>áspero</i>: rough",
+     "<i>rugoso</i>: rough, with ridges",
+     "<i>ondulado</i>: wavy. <i>Una superficie ondulada</i>, a wavy surface."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Greasy, sticky and slippery"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aceitoso</i>: oily",
+     "<i>jabonoso</i>: soapy",
+     "<i>arenoso</i>: sandy, gritty",
+     "<i>resbaladizo</i>: slippery. In Colombia people usually say <i>resbaloso</i> or <i>liso</i>.",
+     "<i>pegajoso</i>: sticky",
+     "<i>adhesivo, adherente</i>: adhesive"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Worn"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sobado</i>: worn from being touched a lot",
+     "<i>gastado, desgastado</i>: worn out with use"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El papel de lija es muy rugoso al tacto.",
+      "en": "Sandpaper is very rough to the touch."
+     },
+     {
+      "x": "La crema deja la piel sedosa.",
+      "en": "The cream leaves the skin silky."
+     },
+     {
+      "x": "El cuero del sillón está muy sobado por el uso.",
+      "en": "The leather on the armchair is very worn from use."
+     },
+     {
+      "x": "El pan viejo estaba duro y arenoso.",
+      "en": "The old bread was hard and gritty."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to the touch: al tacto",
+   "at first glance: a simple vista",
+   "slippery: resbaladizo, resbaloso (Colombia)",
+   "sticky: pegajoso",
+   "worn: gastado, sobado"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How does she know the fabric is soft?",
+      "options": [
+       "She saw it in a photo",
+       "She touched it",
+       "The label says so"
+      ],
+      "answer": 1,
+      "x": "La tela es suave al tacto.",
+      "why": "al tacto = to the touch"
+     },
+     {
+      "q": "What is the problem with the floor?",
+      "options": [
+       "It is sticky",
+       "It is dirty",
+       "It is slippery"
+      ],
+      "answer": 2,
+      "x": "Cuidado, que el piso está resbaloso.",
+      "why": "resbaloso = slippery"
+     },
+     {
+      "q": "What did the buyer find?",
+      "options": [
+       "It isn't leather",
+       "It's real leather",
+       "It's leather and plastic"
+      ],
+      "answer": 0,
+      "x": "A simple vista parecía de cuero, pero al tacto es plástico.",
+      "why": "a simple vista = at first glance; al tacto = to the touch"
+     },
+     {
+      "q": "What's the armchair like?",
+      "options": [
+       "New and shiny",
+       "Worn from use",
+       "Cleaner than before"
+      ],
+      "answer": 1,
+      "x": "El cuero del sillón está gastado de tanto uso.",
+      "why": "gastado = worn"
+     },
+     {
+      "q": "What's the door handle like?",
+      "options": [
+       "Slippery",
+       "Broken",
+       "Sticky"
+      ],
+      "answer": 2,
+      "x": "La manija de la puerta quedó pegajosa después de la fiesta.",
+      "why": "pegajosa = sticky"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The fabric is silky to the touch.",
+      "x": "La tela es sedosa al tacto."
+     },
+     {
+      "en": "Careful, the floor is slippery.",
+      "x": "Cuidado, el piso está resbaloso.",
+      "alts": [
+       "Cuidado, (que) el piso está [resbaloso|liso|resbaladizo]."
+      ]
+     },
+     {
+      "en": "At first glance it looks new, but it's very worn.",
+      "x": "A simple vista parece nuevo, pero está muy gastado.",
+      "alts": [
+       "A [simple|primera] vista parece nuevo, pero está muy gastado."
+      ]
+     },
+     {
+      "en": "His hands were rough from working in the fields.",
+      "x": "Tenía las manos ásperas de trabajar en el campo.",
+      "alts": [
+       "Tenía las manos ásperas [de|por] trabajar en el campo.",
+       "Sus manos estaban ásperas [de|por] trabajar en el campo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In the photo the bag looked like leather, but to the touch it's a hard, rough plastic.",
+      "x": "En la foto la cartera parecía de cuero, pero al tacto es un plástico duro y áspero.",
+      "alts": [
+       "En la foto [la cartera|el bolso] parecía de cuero, pero al tacto es (un) plástico duro y áspero."
+      ]
+     },
+     {
+      "en": "This cream leaves your skin soft and silky, and it isn't greasy at all.",
+      "x": "Esta crema deja la piel suave y sedosa, y no es nada grasosa.",
+      "alts": [
+       "Esta crema deja la piel suave y sedosa, y no es (para) nada [grasosa|aceitosa|grasienta]."
+      ]
+     },
+     {
+      "en": "After the rain the stairs were so slippery that two people fell on the way in.",
+      "x": "Después de la lluvia, las escaleras estaban tan resbalosas que dos personas se cayeron al entrar.",
+      "alts": [
+       "Después de la lluvia, las escaleras estaban tan [resbalosas|lisas|resbaladizas] que dos personas se cayeron al entrar."
+      ]
+     },
+     {
+      "en": "The old bread was hard and gritty, so we gave it to the pigeons in the park.",
+      "x": "El pan viejo estaba duro y arenoso, así que se lo dimos a las palomas del parque.",
+      "alts": [
+       "El pan viejo estaba duro y arenoso, así que se lo dimos a las palomas [del|en el] parque."
+      ]
+     },
+     {
+      "en": "Sandpaper is rough to the touch, but the wood ends up smooth after you sand it.",
+      "x": "La lija es áspera al tacto, pero la madera queda lisa después de lijarla.",
+      "alts": [
+       "La lija es áspera al tacto, pero la madera queda lisa después de lijarla.",
+       "El papel de lija es áspero al tacto, pero la madera queda lisa después de lijarla."
+      ]
+     },
+     {
+      "en": "I would like to return the sofa. The fabric is rough to the touch and doesn't look like the one in the photo.",
+      "x": "Quisiera devolver el sofá. La tela es áspera al tacto y no se parece a la de la foto.",
+      "alts": [
+       "[Quisiera|Me gustaría|Quiero] devolver el sofá. La tela es áspera al tacto y no se parece a la de la foto."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something you own that looks one way and feels another.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a simple vista",
+         "a primera vista"
+        ],
+        "label": "how it looks: a simple vista"
+       },
+       {
+        "type": "containsWord",
+        "word": "al tacto",
+        "label": "how it feels: al tacto"
+       }
+      ],
+      "model": "A simple vista mi saco parece de lana fina, pero al tacto es áspero y pica un montón."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There's honey all over the table. What's it like?",
+      "options": [
+       "Está rugosa.",
+       "Está pegajosa.",
+       "Está resbalosa."
+      ],
+      "answer": 1,
+      "why": "pegajosa = sticky"
+     },
+     {
+      "q": "You touch a scarf and it feels very soft. What do you say?",
+      "options": [
+       "Es muy suave al tacto.",
+       "Es muy suave a simple vista.",
+       "Es muy áspera al tacto."
+      ],
+      "answer": 0,
+      "why": "al tacto = to the touch"
+     }
+    ]
+   }
+  ],
+  "te": "Textura en C1: rugoso, sedoso y \"al tacto\"",
+  "_test": [
+   [
+    "How does she know the fabric is soft?|She saw it in a photo|She touched it|The label says so",
+    {
+     "q": "How does she know the fabric is soft?",
+     "options": [
+      "She saw it in a photo",
+      "She touched it",
+      "The label says so"
+     ],
+     "answer": 1,
+     "x": "La tela es suave al tacto.",
+     "why": "al tacto = to the touch"
+    }
+   ],
+   [
+    "What is the problem with the floor?|It is sticky|It is dirty|It is slippery",
+    {
+     "q": "What is the problem with the floor?",
+     "options": [
+      "It is sticky",
+      "It is dirty",
+      "It is slippery"
+     ],
+     "answer": 2,
+     "x": "Cuidado, que el piso está resbaloso.",
+     "why": "resbaloso = slippery"
+    }
+   ],
+   [
+    "What did the buyer find?|It looked like leather but isn't|It is real leather but it looks fake|It is plastic and looks it",
+    {
+     "q": "What did the buyer find?",
+     "options": [
+      "It isn't leather",
+      "It's real leather",
+      "It's leather and plastic"
+     ],
+     "answer": 0,
+     "x": "A simple vista parecía de cuero, pero al tacto es plástico.",
+     "why": "a simple vista = at first glance; al tacto = to the touch"
+    }
+   ],
+   [
+    "Why is the armchair soft now?|It was made that way|Years of use wore it|Someone cleaned it",
+    {
+     "q": "What's the armchair like?",
+     "options": [
+      "New and shiny",
+      "Worn from use",
+      "Cleaner than before"
+     ],
+     "answer": 1,
+     "x": "El cuero del sillón está gastado de tanto uso.",
+     "why": "gastado = worn"
+    }
+   ],
+   [
+    "What does the door handle do?|It slips right out of your hand|It is very cold|It sticks to your fingers",
+    {
+     "q": "What's the door handle like?",
+     "options": [
+      "Slippery",
+      "Broken",
+      "Sticky"
+     ],
+     "answer": 2,
+     "x": "La manija de la puerta quedó pegajosa después de la fiesta.",
+     "why": "pegajosa = sticky"
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"resbaladizo\" y \"pegajoso\"?|Ninguna|Resbaladizo hace deslizar; pegajoso se adhiere al contacto|Pegajoso es más peligroso",
+    {
+     "q": "There's honey all over the table. What's it like?",
+     "options": [
+      "Está rugosa.",
+      "Está pegajosa.",
+      "Está resbalosa."
+     ],
+     "answer": 1,
+     "why": "pegajosa = sticky"
+    }
+   ],
+   [
+    "\"Al tacto\" especifica que la valoración viene de...|La vista|El contacto físico|El oído",
+    {
+     "q": "You touch a scarf and it feels very soft. What do you say?",
+     "options": [
+      "Es muy suave al tacto.",
+      "Es muy suave a simple vista.",
+      "Es muy áspera al tacto."
+     ],
+     "answer": 0,
+     "why": "al tacto = to the touch"
+    }
+   ]
+  ]
+ },
+ "nt-visibilidad-vision-c1": {
+  "id": "nt-visibilidad-vision-c1",
+  "title": "Looking and seeing",
+  "canDo": "say how you look at something, and what's obvious or hidden",
+  "intro": "Verbs for looking, like examinar (to examine) and espiar (to spy on), and phrases like saltar a la vista (to be obvious).",
+  "words": [
+   {
+    "x": "saltar a la vista",
+    "en": "to be obvious"
+   },
+   {
+    "x": "mirar para otro lado",
+    "en": "to look the other way"
+   },
+   {
+    "x": "examinar con lupa",
+    "en": "to scrutinise"
+   },
+   {
+    "x": "salir a la luz",
+    "en": "to come to light"
+   },
+   {
+    "x": "mirar por encima del hombro",
+    "en": "to look down on someone"
+   },
+   {
+    "x": "a simple vista",
+    "en": "at first glance"
+   },
+   {
+    "x": "entrever",
+    "en": "to glimpse"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Visibility and pictures"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>visibilidad buena, escasa, nula</i>: good, poor, zero visibility. <i>A la hora del accidente la visibilidad era prácticamente nula</i>, At the time of the accident there was almost no visibility.",
+     "<i>una visión panorámica, de conjunto</i>: a panoramic view, an overall view",
+     "<i>borroso</i>: blurred",
+     "<i>nítido</i>: sharp, clear",
+     "<i>un gesto imperceptible</i>: a gesture you can hardly see",
+     "<i>con claridad, con dificultad</i>: clearly, with difficulty. <i>En esta foto se aprecian con claridad los detalles del vestido</i>, In this photo you can see the details of the dress clearly.",
+     "<i>percepción, desarrollo, examen visual</i>: visual perception, development, eye test (technical)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How someone looks"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tiene apariencia de intelectual</i>: he looks like an intellectual",
+     "<i>tiene pinta de estar cansada</i>: she looks tired (informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs for looking and hiding"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>contemplar el paisaje</i>: to gaze at the scenery",
+     "<i>examinar los resultados</i>: to examine the results",
+     "<i>echar una ojeada</i>: to have a quick look",
+     "<i>recorrer con la vista, con la mirada</i>: to run your eyes over",
+     "<i>entrever</i>: to glimpse",
+     "<i>vigilar</i>: to keep watch on",
+     "<i>espiar</i>: to spy on",
+     "<i>perder de vista</i>: to lose sight of",
+     "<i>notarse las marcas</i>: for marks to show",
+     "<i>disimular los defectos</i>: to hide the flaws",
+     "<i>tapar, ocultar</i>: to cover, to hide",
+     "<i>oscurecerse, nublarse</i>: to darken, to cloud over"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mirar de arriba abajo</i>: to look someone up and down",
+     "<i>mirar por encima del hombro</i>: to look down on someone",
+     "<i>mirar con lupa</i>: to go over in detail (with a magnifying glass)",
+     "<i>saltar a la vista</i>: to be obvious",
+     "<i>mirar para otro lado</i>: to look the other way",
+     "<i>hacerse el de la vista gorda</i>: to turn a blind eye. Change <i>el</i> for the person: <i>la policía se hizo la de la vista gorda</i>, the police turned a blind eye.",
+     "<i>está a la vista de todos</i>: it's there for everyone to see",
+     "<i>ha salido a la luz</i>: it has come to light"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Contemplaron el atardecer en silencio.",
+      "en": "They watched the sunset in silence."
+     },
+     {
+      "x": "La niebla ocultó por completo la carretera.",
+      "en": "The fog completely obscured the road."
+     },
+     {
+      "x": "No podía perder de vista al sospechoso.",
+      "en": "He couldn't afford to lose sight of the suspect."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to be obvious: saltar a la vista",
+   "to turn a blind eye: hacerse el de la vista gorda, mirar para otro lado",
+   "to look down on: mirar por encima del hombro",
+   "to come to light: salir a la luz",
+   "she looks tired: tiene pinta de estar cansada"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did people notice the problem?",
+      "options": [
+       "No, nobody could see it",
+       "Yes, but they ignored it",
+       "Yes, and they reported it"
+      ],
+      "answer": 1,
+      "x": "Todos se hicieron los de la vista gorda.",
+      "why": "Hacerse el de la vista gorda = to turn a blind eye."
+     },
+     {
+      "q": "Could people see she was nervous?",
+      "options": [
+       "Yes, it was obvious",
+       "No, she hid it well",
+       "Only her sister could"
+      ],
+      "answer": 0,
+      "x": "Su nerviosismo saltaba a la vista.",
+      "why": "Saltar a la vista = to be obvious."
+     },
+     {
+      "q": "What does the manager think of other people?",
+      "options": [
+       "They work hard",
+       "They can't be trusted",
+       "They're beneath him"
+      ],
+      "answer": 2,
+      "x": "El gerente mira a todo el mundo por encima del hombro.",
+      "why": "Mirar por encima del hombro = to look down on."
+     },
+     {
+      "q": "What did the lawyers do?",
+      "options": [
+       "Signed it without reading",
+       "Went over every detail",
+       "Lost it before signing"
+      ],
+      "answer": 1,
+      "x": "Revisaron el contrato con lupa antes de firmar.",
+      "why": "Con lupa = in great detail."
+     },
+     {
+      "q": "What happened to the truth?",
+      "options": [
+       "It became public",
+       "It was finally forgotten",
+       "It was hidden again"
+      ],
+      "answer": 0,
+      "x": "La verdad salió a la luz dos años después.",
+      "why": "Salir a la luz = to come to light."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It was obvious that he was lying.",
+      "x": "Saltaba a la vista que mentía.",
+      "alts": [
+       "Saltaba a la vista que (él) [mentía|estaba mintiendo]."
+      ]
+     },
+     {
+      "en": "The police turned a blind eye.",
+      "x": "La policía se hizo la de la vista gorda.",
+      "alts": [
+       "La policía [se hizo la de la vista gorda|hizo la vista gorda|miró para otro lado]."
+      ]
+     },
+     {
+      "en": "The truth came to light much later.",
+      "x": "La verdad salió a la luz mucho después.",
+      "alts": [
+       "La verdad salió a la luz mucho (tiempo) después.",
+       "La verdad salió a la luz mucho más tarde."
+      ]
+     },
+     {
+      "en": "We lost sight of him in the shopping centre.",
+      "x": "Lo perdimos de vista en el centro comercial.",
+      "alts": [
+       "Lo perdimos de vista en el centro comercial.",
+       "Le perdimos la pista en el centro comercial."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The problem was plain for all to see, but the mayor preferred to turn a blind eye until the elections.",
+      "x": "El problema saltaba a la vista, pero el alcalde prefirió hacer la vista gorda hasta las elecciones.",
+      "alts": [
+       "El problema saltaba a la vista, pero el alcalde prefirió [hacer la vista gorda|hacerse el de la vista gorda|mirar para otro lado] hasta las elecciones."
+      ]
+     },
+     {
+      "en": "A neighbour went over the accounts with a fine-tooth comb and found three payments nobody could explain.",
+      "x": "Una vecina revisó las cuentas con lupa y encontró tres pagos que nadie podía explicar.",
+      "alts": [
+       "[Una vecina|Un vecino] revisó las cuentas con lupa y encontró tres pagos que nadie [podía|pudo|sabía] explicar."
+      ]
+     },
+     {
+      "en": "On the surface the building was well run, but the truth came out in March.",
+      "x": "En apariencia el edificio estaba bien administrado, pero la verdad salió a la luz en marzo.",
+      "alts": [
+       "[En apariencia|A simple vista] el edificio estaba bien administrado, pero la verdad salió a la luz en marzo."
+      ]
+     },
+     {
+      "en": "I don't like people looking down on me just because I don't speak perfectly.",
+      "x": "No me gusta que me miren por encima del hombro solo porque no hablo perfecto.",
+      "alts": [
+       "No me gusta que me miren por encima del hombro solo porque no hablo [perfecto|perfectamente]."
+      ]
+     },
+     {
+      "en": "In the fog we lost sight of the car in front, and we had to stop on the hard shoulder.",
+      "x": "Con la neblina perdimos de vista el carro de adelante y tuvimos que parar en la berma.",
+      "alts": [
+       "Con la [neblina|niebla] perdimos de vista [el|al] carro de adelante y tuvimos que parar en la berma."
+      ]
+     },
+     {
+      "en": "She looked like she hadn't slept. Even so, she insisted that everything was fine and that she didn't need help.",
+      "x": "Tenía cara de no haber dormido. Aun así, insistía en que todo estaba bien y en que no necesitaba ayuda.",
+      "alts": [
+       "[Tenía cara|Tenía pinta|Tenía toda la pinta] de no haber dormido. Aun así, insistía en que todo estaba bien y (en) que no necesitaba ayuda."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something at work, at school or in your city that was obvious and that people chose to ignore.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "salta a la vista",
+         "saltaba a la vista",
+         "saltó a la vista"
+        ],
+        "label": "what was obvious: saltaba a la vista"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "vista gorda",
+         "para otro lado"
+        ],
+        "label": "who ignored it: la vista gorda or para otro lado"
+       }
+      ],
+      "model": "En mi barrio saltaba a la vista que el parque estaba abandonado, pero la alcaldía se hizo la de la vista gorda durante años."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Why don't people like him?",
+      "options": [
+       "He stares at them",
+       "He looks down on them",
+       "He's too curious"
+      ],
+      "answer": 1,
+      "x": "Mira a todos por encima del hombro.",
+      "why": "Mirar por encima del hombro = to look down on."
+     },
+     {
+      "q": "Your boss saw the mistake and chose to ignore it. What do you say?",
+      "options": [
+       "Miró para otro lado.",
+       "Miró con lupa.",
+       "Perdió de vista el error."
+      ],
+      "answer": 0,
+      "why": "Mirar para otro lado = to look the other way."
+     }
+    ]
+   }
+  ],
+  "te": "Visibilidad y visión en C1: \"saltar a la vista\" y \"mirar por encima del hombro\"",
+  "_test": [
+   [
+    "Did people notice the problem?|No, nobody could see it|Yes, but they ignored it|Yes, and they reported it",
+    {
+     "q": "Did people notice the problem?",
+     "options": [
+      "No, nobody could see it",
+      "Yes, but they ignored it",
+      "Yes, and they reported it"
+     ],
+     "answer": 1,
+     "x": "Todos se hicieron los de la vista gorda.",
+     "why": "Hacerse el de la vista gorda = to turn a blind eye."
+    }
+   ],
+   [
+    "How obvious was her nervousness?|Plain for anyone to see|Hidden behind a smile|Only her sister noticed",
+    {
+     "q": "Could people see she was nervous?",
+     "options": [
+      "Yes, it was obvious",
+      "No, she hid it well",
+      "Only her sister could"
+     ],
+     "answer": 0,
+     "x": "Su nerviosismo saltaba a la vista.",
+     "why": "Saltar a la vista = to be obvious."
+    }
+   ],
+   [
+    "How does he treat the staff?|He keeps a very close eye on them|He avoids looking at them|He thinks he's better than them",
+    {
+     "q": "What does the manager think of other people?",
+     "options": [
+      "They work hard",
+      "They can't be trusted",
+      "They're beneath him"
+     ],
+     "answer": 2,
+     "x": "El gerente mira a todo el mundo por encima del hombro.",
+     "why": "Mirar por encima del hombro = to look down on."
+    }
+   ],
+   [
+    "What did the lawyers do?|Signed it without reading|Went over every detail|Lost it before signing",
+    {
+     "q": "What did the lawyers do?",
+     "options": [
+      "Signed it without reading",
+      "Went over every detail",
+      "Lost it before signing"
+     ],
+     "answer": 1,
+     "x": "Revisaron el contrato con lupa antes de firmar.",
+     "why": "Con lupa = in great detail."
+    }
+   ],
+   [
+    "What happened to the truth?|It became public|It was finally forgotten|It was hidden again",
+    {
+     "q": "What happened to the truth?",
+     "options": [
+      "It became public",
+      "It was finally forgotten",
+      "It was hidden again"
+     ],
+     "answer": 0,
+     "x": "La verdad salió a la luz dos años después.",
+     "why": "Salir a la luz = to come to light."
+    }
+   ],
+   [
+    "\"Mirar por encima del hombro\" implica...|Una posición física concreta|Desprecio o sensación de superioridad|Curiosidad neutra",
+    {
+     "q": "Why don't people like him?",
+     "options": [
+      "He stares at them",
+      "He looks down on them",
+      "He's too curious"
+     ],
+     "answer": 1,
+     "x": "Mira a todos por encima del hombro.",
+     "why": "Mirar por encima del hombro = to look down on."
+    }
+   ],
+   [
+    "\"Mirar para otro lado\" implica que la persona...|No vio nada|Vio algo y decidió ignorarlo|Estaba distraída",
+    {
+     "q": "Your boss saw the mistake and chose to ignore it. What do you say?",
+     "options": [
+      "Miró para otro lado.",
+      "Miró con lupa.",
+      "Perdió de vista el error."
+     ],
+     "answer": 0,
+     "why": "Mirar para otro lado = to look the other way."
+    }
+   ]
+  ]
+ },
+ "nt-audibilidad-audicion-c1": {
+  "id": "nt-audibilidad-audicion-c1",
+  "title": "Sounds, from whispers to shouts",
+  "canDo": "describe sounds, noise and voices",
+  "intro": "Words for sounds and voices, from susurro (whisper) to ensordecedor (deafening), and phrases like levantar la voz (to raise your voice).",
+  "words": [
+   {
+    "x": "el susurro",
+    "en": "the whisper"
+   },
+   {
+    "x": "dar gritos",
+    "en": "to shout"
+   },
+   {
+    "x": "ensordecedor",
+    "en": "deafening"
+   },
+   {
+    "x": "guardar silencio",
+    "en": "to keep quiet"
+   },
+   {
+    "x": "saltar",
+    "en": "to go off (an alarm, Spain)"
+   },
+   {
+    "x": "tener buen oído",
+    "en": "to have a good ear"
+   },
+   {
+    "x": "el taladro",
+    "en": "the drill"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Sounds"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un murmullo, murmurar</i>: a murmur, to murmur",
+     "<i>un susurro, susurrar</i>: a whisper, to whisper",
+     "<i>un silbido</i>: a whistle",
+     "<i>un chillido, chillar</i>: a shriek, to shriek",
+     "<i>pitar</i>: to beep, to hoot",
+     "<i>bulla</i>: racket (Latin America)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Describing noises and voices"
+   },
+   {
+    "t": "list",
+    "items": [
+     "noises: <i>ensordecedor</i> (deafening), <i>estridente</i> (shrill), <i>sordo</i> (dull), <i>penetrante</i> (piercing), <i>armonioso</i> (harmonious)",
+     "voices: <i>ronca</i> (hoarse), <i>dulce</i> (sweet), <i>melodiosa</i> (melodious), <i>chillona</i> (shrill), <i>nasal</i> (nasal)",
+     "<i>este local tiene muy buena acústica</i>: this place has very good acoustics",
+     "<i>el canal auditivo</i>: the ear canal (technical)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Hearing and travelling sound"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>se oye todo</i>: you can hear everything",
+     "<i>ya no siento el ruido</i>: I don't notice the noise any more. In Latin America <i>sentir</i> is often just to hear.",
+     "<i>percibir</i>: to perceive (formal)",
+     "<i>emitir, transmitir un sonido</i>: to give out, to transmit a sound",
+     "<i>las ondas sonoras se propagan a gran velocidad</i>: sound waves travel very fast",
+     "<i>el sonido traspasaba las paredes</i>: the sound went through the walls",
+     "<i>resonar</i>: to echo",
+     "<i>insonorizar, aislar</i>: to soundproof, to insulate"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>guardar silencio</i>: to keep quiet",
+     "<i>levantar la voz</i>: to raise your voice",
+     "<i>dar voces</i>: to shout",
+     "<i>dar gritos, pegar gritos</i>: to scream and shout",
+     "<i>tocar el claxon, el pito</i>: to sound the horn (in Colombia, <i>pitar</i>)",
+     "<i>suena la sirena</i>: the siren sounds",
+     "<i>se dispara la alarma</i>: the alarm goes off",
+     "<i>tener buen oído, mal oído</i>: to have a good ear, to have no ear for music"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Instalaron paneles para insonorizar el estudio de grabación.",
+      "en": "They installed panels to soundproof the recording studio."
+     },
+     {
+      "x": "Su voz melodiosa cautivó al público.",
+      "en": "Her melodious voice captivated the audience."
+     },
+     {
+      "x": "El eco resonaba en la cueva vacía.",
+      "en": "The echo resounded in the empty cave."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "whisper: un susurro; shriek: un chillido",
+   "deafening: ensordecedor",
+   "to raise your voice: levantar la voz",
+   "to scream and shout: dar gritos, pegar gritos",
+   "you can hear: se oye"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How did he say it?",
+      "options": [
+       "He shouted it",
+       "He whispered it",
+       "He said it on the phone"
+      ],
+      "answer": 1,
+      "x": "Me lo dijo en un susurro.",
+      "why": "un susurro = a whisper"
+     },
+     {
+      "q": "What happened in the meeting?",
+      "options": [
+       "She started shouting",
+       "She started crying",
+       "She fell asleep"
+      ],
+      "answer": 0,
+      "x": "Empezó a pegar gritos en plena reunión.",
+      "why": "pegar gritos = to scream and shout"
+     },
+     {
+      "q": "What can you hear through the wall?",
+      "options": [
+       "Only loud noises",
+       "Nothing at all",
+       "Every word they say"
+      ],
+      "answer": 2,
+      "x": "Se oye todo lo que dicen los vecinos.",
+      "why": "Se oye todo = you can hear everything."
+     },
+     {
+      "q": "What is there a lot of in the street?",
+      "options": [
+       "Traffic police",
+       "Noise",
+       "Rubbish bins"
+      ],
+      "answer": 1,
+      "x": "Hay mucha bulla en la calle.",
+      "why": "Bulla = noise, a racket (Latin America)."
+     },
+     {
+      "q": "What's she good at?",
+      "options": [
+       "Keeping quiet",
+       "Making speeches",
+       "Music"
+      ],
+      "answer": 2,
+      "x": "Tiene muy buen oído para la música.",
+      "why": "Tener buen oído = to have a good ear."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You can hear everything through these walls.",
+      "x": "Se oye todo a través de estas paredes.",
+      "alts": [
+       "Se oye todo [a través de|por] estas paredes.",
+       "Con estas paredes se oye todo."
+      ]
+     },
+     {
+      "en": "Please don't raise your voice. (polite)",
+      "x": "Por favor, no levante la voz.",
+      "alts": [
+       "Por favor, no [levante|alce|suba] la voz.",
+       "No [levante|alce|suba] la voz, por favor."
+      ]
+     },
+     {
+      "en": "A car alarm went off at three in the morning.",
+      "x": "Sonó la alarma de un carro a las tres de la mañana.",
+      "alts": [
+       "[Sonó|Se disparó] la alarma de un carro a las tres de la mañana.",
+       "La alarma de un carro [sonó|se disparó] a las tres de la mañana."
+      ]
+     },
+     {
+      "en": "What a racket there is in this restaurant!",
+      "x": "¡Qué bulla hay en este restaurante!",
+      "alts": [
+       "¡Qué [bulla|ruido] hay en este restaurante!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The walls are so thin that you can hear the neighbour's television until midnight.",
+      "x": "Las paredes son tan delgadas que se oye el televisor del vecino hasta la medianoche.",
+      "alts": [
+       "Las paredes son tan delgadas que se oye [el televisor|la televisión|la tele] del vecino hasta (la) medianoche."
+      ]
+     },
+     {
+      "en": "The drill was making such a deafening noise that I couldn't even hear my own voice on the phone.",
+      "x": "El taladro hacía un ruido tan ensordecedor que no oía ni mi propia voz por teléfono.",
+      "alts": [
+       "El taladro hacía un ruido tan ensordecedor que no [oía|escuchaba] ni mi propia voz [por teléfono|en el teléfono]."
+      ]
+     },
+     {
+      "en": "He didn't shout, but he raised his voice enough for the whole office to turn around.",
+      "x": "No gritó, pero levantó la voz lo suficiente para que toda la oficina se volteara.",
+      "alts": [
+       "No gritó, pero [levantó|alzó|subió] la voz lo suficiente para que toda la oficina se [volteara|diera la vuelta]."
+      ]
+     },
+     {
+      "en": "We soundproofed the recording studio so that the music wouldn't go through the building's walls.",
+      "x": "Insonorizamos el estudio de grabación para que la música no traspasara las paredes del edificio.",
+      "alts": [
+       "Insonorizamos el estudio de grabación para que la música no [traspasara|atravesara|pasara] las paredes del edificio."
+      ]
+     },
+     {
+      "en": "After a month in the city I don't even notice the noise of the buses any more.",
+      "x": "Después de un mes en la ciudad ya ni noto el ruido de los buses.",
+      "alts": [
+       "Después de un mes en la ciudad ya [ni|no] [noto|siento|oigo] el ruido de los buses."
+      ]
+     },
+     {
+      "en": "Neighbours, the drilling starts at seven. Could we agree on a later time, please?",
+      "x": "Vecinos, el taladro empieza a las siete. ¿Podríamos acordar una hora más tarde, por favor?",
+      "alts": [
+       "Vecinos, el taladro [empieza|arranca] a las siete. ¿Podríamos [acordar|ponernos de acuerdo en] una hora más tarde, por favor?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short message to a neighbour about a noise that bothers you: what you can hear, and a polite request.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bse (oye|oyen|escucha|escuchan)\\b",
+        "label": "what you can hear: se oye"
+       },
+       {
+        "type": "question",
+        "label": "a polite request, as a question"
+       }
+      ],
+      "model": "Hola, vecino. Desde mi cuarto se oye la música hasta la una de la mañana. ¿Le podría bajar un poco entre semana?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone is getting a bit loud with you. What do you say?",
+      "options": [
+       "No me guarde silencio.",
+       "No me levante la voz.",
+       "No me tenga buen oído."
+      ],
+      "answer": 1,
+      "why": "levantar la voz = to raise your voice"
+     },
+     {
+      "q": "Does the noise bother him now?",
+      "options": [
+       "No, he's used to it",
+       "Yes, it gets worse every year",
+       "There was never any noise"
+      ],
+      "answer": 0,
+      "x": "Llevo años aquí y ya no siento el ruido.",
+      "why": "Ya no siento el ruido = I don't notice the noise any more."
+     }
+    ]
+   }
+  ],
+  "te": "Audibilidad y audición en C1: de \"susurro\" a \"dar gritos\"",
+  "_test": [
+   [
+    "How loud was he?|Shouting at her|Barely audible|In a normal voice",
+    {
+     "q": "How did he say it?",
+     "options": [
+      "He shouted it",
+      "He whispered it",
+      "He said it on the phone"
+     ],
+     "answer": 1,
+     "x": "Me lo dijo en un susurro.",
+     "why": "un susurro = a whisper"
+    }
+   ],
+   [
+    "How angry is she?|Very angry|Slightly annoyed|Not angry at all",
+    {
+     "q": "What happened in the meeting?",
+     "options": [
+      "She started shouting",
+      "She started crying",
+      "She fell asleep"
+     ],
+     "answer": 0,
+     "x": "Empezó a pegar gritos en plena reunión.",
+     "why": "pegar gritos = to scream and shout"
+    }
+   ],
+   [
+    "What can you hear through the wall?|Only loud noises|Nothing at all|Every word they say",
+    {
+     "q": "What can you hear through the wall?",
+     "options": [
+      "Only loud noises",
+      "Nothing at all",
+      "Every word they say"
+     ],
+     "answer": 2,
+     "x": "Se oye todo lo que dicen los vecinos.",
+     "why": "Se oye todo = you can hear everything."
+    }
+   ],
+   [
+    "What is there a lot of in the street?|Traffic police|Noise|Rubbish bins",
+    {
+     "q": "What is there a lot of in the street?",
+     "options": [
+      "Traffic police",
+      "Noise",
+      "Rubbish bins"
+     ],
+     "answer": 1,
+     "x": "Hay mucha bulla en la calle.",
+     "why": "Bulla = noise, a racket (Latin America)."
+    }
+   ],
+   [
+    "What is special about her?|She plays very loudly|She picks up tunes easily|She hears the neighbours",
+    {
+     "q": "What's she good at?",
+     "options": [
+      "Keeping quiet",
+      "Making speeches",
+      "Music"
+     ],
+     "answer": 2,
+     "x": "Tiene muy buen oído para la música.",
+     "why": "Tener buen oído = to have a good ear."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short message to a neighbour about a noise that bothers you: what you can hear, and a polite request.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bse (oye|oyen|escucha|escuchan)\\b",
+       "label": "what you can hear: se oye"
+      },
+      {
+       "type": "question",
+       "label": "a polite request, as a question"
+      }
+     ],
+     "model": "Hola, vecino. Desde mi cuarto se oye la música hasta la una de la mañana. ¿Le podría bajar un poco entre semana?"
+    }
+   ],
+   [
+    "\"Llevo años aquí y ya no siento el ruido.\" ¿Qué significa?|El ruido ha desaparecido|Me he acostumbrado y ya no lo noto conscientemente|Nunca hubo ruido",
+    {
+     "q": "Does the noise bother him now?",
+     "options": [
+      "No, he's used to it",
+      "Yes, it gets worse every year",
+      "There was never any noise"
+     ],
+     "answer": 0,
+     "x": "Llevo años aquí y ya no siento el ruido.",
+     "why": "Ya no siento el ruido = I don't notice the noise any more."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"levantar la voz\" y \"dar gritos\"?|Ninguna|Levantar la voz es un aumento moderado; dar gritos es el extremo|Dar gritos es más suave",
+    {
+     "q": "Someone is getting a bit loud with you. What do you say?",
+     "options": [
+      "No me guarde silencio.",
+      "No me levante la voz.",
+      "No me tenga buen oído."
+     ],
+     "answer": 1,
+     "why": "levantar la voz = to raise your voice"
+    }
+   ]
+  ]
+ },
+ "nt-color-c1": {
+  "id": "nt-color-c1",
+  "title": "Colours, dyeing and fading",
+  "canDo": "describe shades and say how a colour changed",
+  "intro": "Words for shades, like matiz (shade) and gama (range), and verbs for changing colour, like desteñirse (to fade) and teñir (to dye).",
+  "words": [
+   {
+    "x": "el matiz",
+    "en": "the shade"
+   },
+   {
+    "x": "la gama",
+    "en": "the range"
+   },
+   {
+    "x": "desteñirse",
+    "en": "to fade in the wash"
+   },
+   {
+    "x": "decolorar",
+    "en": "to bleach"
+   },
+   {
+    "x": "teñir",
+    "en": "to dye"
+   },
+   {
+    "x": "las mechas",
+    "en": "the highlights"
+   },
+   {
+    "x": "los colores pastel",
+    "en": "pastel colours"
+   },
+   {
+    "x": "chillón",
+    "en": "garish"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Shades"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la tonalidad, la coloración</i>: the tone, the colouring",
+     "<i>un matiz</i>: a shade",
+     "<i>una gama de colores, de grises</i>: a range of colours, of greys",
+     "<i>verde claro, gris claro</i>: light green, light grey. They don't change in the plural: <i>paredes verde claro</i>, light green walls.",
+     "<i>las mechas</i>: highlights (in Colombia also <i>los rayitos</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pálido</i>: pale",
+     "<i>pastel</i>: pastel. <i>Los colores pastel</i>, pastel colours.",
+     "<i>llamativo</i>: eye-catching",
+     "<i>chillón</i>: garish, too bright",
+     "<i>desteñido</i>: faded",
+     "<i>satinado</i>: with a satin finish"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>teñir</i>: to dye",
+     "<i>desteñirse</i>: to fade, in the wash or the sun. <i>Se me destiñó la camisa</i>, My shirt faded.",
+     "<i>decolorar</i>: to bleach, on purpose or by the sun",
+     "<i>blanquear</i>: to whiten",
+     "<i>enrojecer, ponerse rojo</i>: to go red, to blush",
+     "<i>aclarar</i>: to make lighter",
+     "<i>oscurecer</i>: to make darker",
+     "<i>colorear</i>: to colour in",
+     "<i>adquirir un color</i>: to take on a colour",
+     "<i>suavizar un color</i>: to tone down a colour",
+     "<i>dar color</i>: to add colour",
+     "<i>perder color</i>: to lose colour",
+     "<i>quedar</i> + colour: to end up. <i>La camisa quedó rosada</i>, The shirt came out pink."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El sol había decolorado las cortinas.",
+      "en": "The sun had bleached the curtains."
+     },
+     {
+      "x": "La pared tiene una gama de grises muy elegante.",
+      "en": "The wall has a very elegant range of greys."
+     },
+     {
+      "x": "El producto le decoloró el pelo más de lo esperado.",
+      "en": "The product bleached her hair more than expected."
+     },
+     {
+      "x": "El cielo se oscureció de repente antes de la tormenta.",
+      "en": "The sky suddenly darkened before the storm."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to fade: desteñirse; to bleach: decolorar",
+   "to blush: enrojecer, ponerse rojo",
+   "lighter: aclarar; darker: oscurecer",
+   "eye-catching: llamativo; garish: chillón",
+   "came out pink: quedó rosada"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did she bleach the shirt on purpose?",
+      "options": [
+       "Yes, she wanted it lighter",
+       "No, it faded by accident",
+       "Yes, she dyed it black"
+      ],
+      "answer": 1,
+      "x": "Se me destiñó la camisa negra.",
+      "why": "Se me destiñó = my shirt faded."
+     },
+     {
+      "q": "What colour are the walls?",
+      "options": [
+       "Light green",
+       "Clear glass",
+       "Bright green"
+      ],
+      "answer": 0,
+      "x": "Las paredes son verde claro.",
+      "why": "verde claro = light green"
+     },
+     {
+      "q": "What's the jacket like?",
+      "options": [
+       "A soft, pale yellow",
+       "A tasteful yellow",
+       "A garish yellow"
+      ],
+      "answer": 2,
+      "x": "Esa chaqueta es de un amarillo chillón.",
+      "why": "chillón = garish"
+     },
+     {
+      "q": "Why did his face change colour?",
+      "options": [
+       "He was embarrassed",
+       "He was in the sun",
+       "He was very cold"
+      ],
+      "answer": 0,
+      "x": "Se puso rojo cuando le preguntaron por su novia.",
+      "why": "ponerse rojo = to blush"
+     },
+     {
+      "q": "How did her highlights turn out?",
+      "options": [
+       "Too dark",
+       "Just right",
+       "Too light"
+      ],
+      "answer": 2,
+      "x": "Los rayitos le quedaron demasiado claros.",
+      "why": "Le quedaron demasiado claros = they came out too light."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My white shirt came out pink.",
+      "x": "Mi camisa blanca quedó rosada.",
+      "alts": [
+       "Mi camisa blanca quedó [rosada|rosa]."
+      ]
+     },
+     {
+      "en": "We want the walls light grey.",
+      "x": "Queremos las paredes gris claro.",
+      "alts": [
+       "Queremos las paredes (de) (color) gris claro."
+      ]
+     },
+     {
+      "en": "The sun bleached the curtains.",
+      "x": "El sol decoloró las cortinas.",
+      "alts": [
+       "El sol [decoloró|destiñó] las cortinas."
+      ]
+     },
+     {
+      "en": "She went red when she heard her name.",
+      "x": "Se puso roja cuando oyó su nombre.",
+      "alts": [
+       "Se puso roja [cuando oyó|al oír|cuando escuchó] su nombre.",
+       "Se sonrojó [cuando oyó|al oír|cuando escuchó] su nombre."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I washed a new pair of jeans with the white shirts, and now they have all come out light blue.",
+      "x": "Lavé un jean nuevo con las camisas blancas, y ahora todas quedaron azul claro.",
+      "alts": [
+       "Lavé [un jean|unos jeans|un bluyín] nuevo con las camisas blancas, y ahora todas [quedaron|han quedado] azul [claro|clarito].",
+       "Lavé unos jeans nuevos con las camisas blancas, y ahora todas [quedaron|han quedado] azul [claro|clarito]."
+      ]
+     },
+     {
+      "en": "The jacket faded after three washes, even though the label said it doesn't fade.",
+      "x": "La chaqueta se destiñó después de tres lavadas, aunque la etiqueta decía que no se destiñe.",
+      "alts": [
+       "La chaqueta se destiñó después de tres [lavadas|lavados], aunque la etiqueta decía que no se [destiñe|destiñía]."
+      ]
+     },
+     {
+      "en": "My cousin wanted soft highlights. They came out a garish orange, and now she doesn't want to leave the house.",
+      "x": "Mi prima quería unos rayitos suaves. Le quedaron de un naranja chillón, y ahora no quiere salir de la casa.",
+      "alts": [
+       "Mi prima quería unos [rayitos|reflejos] suaves. Le quedaron de un [naranja|anaranjado] chillón, y ahora no quiere salir de (la) casa.",
+       "Mi prima quería unas mechas suaves. Le quedaron de un [naranja|anaranjado] chillón, y ahora no quiere salir de (la) casa."
+      ]
+     },
+     {
+      "en": "For the baby's room we chose pastel colours: pale blue walls and white furniture.",
+      "x": "Para el cuarto del bebé escogimos colores pastel: paredes azul claro y muebles blancos.",
+      "alts": [
+       "Para el cuarto del bebé [escogimos|elegimos] colores pastel: paredes azul [claro|pálido|cielo] y muebles blancos."
+      ]
+     },
+     {
+      "en": "When the teacher read his poem out loud, he went red to the tips of his ears.",
+      "x": "Cuando la profesora leyó su poema en voz alta, se puso rojo hasta las orejas.",
+      "alts": [
+       "Cuando [la profesora|el profesor] leyó su poema en voz alta, se puso rojo hasta las orejas."
+      ]
+     },
+     {
+      "en": "In the afternoon the sky suddenly darkened, and a few minutes later there was a downpour.",
+      "x": "Por la tarde el cielo se oscureció de repente y a los pocos minutos cayó un aguacero.",
+      "alts": [
+       "[Por la tarde|En la tarde] el cielo se oscureció de repente y a los pocos minutos cayó un aguacero."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something that turned out the wrong colour: a shirt, a wall or your hair.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bse (me|te|le|nos|les) [a-záéíóúñ]+(ó|aron|ieron)(?![a-záéíóúñ])",
+        "label": "what happened: se me destiñó, se me manchó"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bqued(ó|aron|aba|aban)\\b",
+        "label": "how it ended up: quedó + colour"
+       }
+      ],
+      "model": "Se me destiñó un jean nuevo en la lavadora y todas mis medias blancas quedaron azules."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You washed your black T-shirt and now it's grey. What do you say?",
+      "options": [
+       "Se me destiñó la camiseta.",
+       "Se me enrojeció la camiseta.",
+       "Se me coloreó la camiseta."
+      ],
+      "answer": 0,
+      "why": "desteñirse = to fade"
+     },
+     {
+      "q": "You think the colour of that car is too bright, in bad taste. What do you say?",
+      "options": [
+       "Es un color muy pálido.",
+       "Es un color muy chillón.",
+       "Es un color muy satinado."
+      ],
+      "answer": 1,
+      "why": "chillón = garish"
+     }
+    ]
+   }
+  ],
+  "te": "Color en C1: matices, gamas y verbos que cambian el color",
+  "_test": [
+   [
+    "Did she bleach the shirt on purpose?|Yes, she wanted it lighter|No, it faded by accident|Yes, she dyed it black",
+    {
+     "q": "Did she bleach the shirt on purpose?",
+     "options": [
+      "Yes, she wanted it lighter",
+      "No, it faded by accident",
+      "Yes, she dyed it black"
+     ],
+     "answer": 1,
+     "x": "Se me destiñó la camisa negra.",
+     "why": "Se me destiñó = my shirt faded."
+    }
+   ],
+   [
+    "What colour are the walls?|Light green|Clear glass|Bright green",
+    {
+     "q": "What colour are the walls?",
+     "options": [
+      "Light green",
+      "Clear glass",
+      "Bright green"
+     ],
+     "answer": 0,
+     "x": "Las paredes son verde claro.",
+     "why": "verde claro = light green"
+    }
+   ],
+   [
+    "What does the speaker think of the jacket?|It is soft and pale|It is in good taste|It is loud and tacky",
+    {
+     "q": "What's the jacket like?",
+     "options": [
+      "A soft, pale yellow",
+      "A tasteful yellow",
+      "A garish yellow"
+     ],
+     "answer": 2,
+     "x": "Esa chaqueta es de un amarillo chillón.",
+     "why": "chillón = garish"
+    }
+   ],
+   [
+    "Why did his face change colour?|He was embarrassed|He was in the sun|He was very cold",
+    {
+     "q": "Why did his face change colour?",
+     "options": [
+      "He was embarrassed",
+      "He was in the sun",
+      "He was very cold"
+     ],
+     "answer": 0,
+     "x": "Se puso rojo cuando le preguntaron por su novia.",
+     "why": "ponerse rojo = to blush"
+    }
+   ],
+   [
+    "How did her hair turn out?|Too dark|Just right|Too light",
+    {
+     "q": "How did her highlights turn out?",
+     "options": [
+      "Too dark",
+      "Just right",
+      "Too light"
+     ],
+     "answer": 2,
+     "x": "Los rayitos le quedaron demasiado claros.",
+     "why": "Le quedaron demasiado claros = they came out too light."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something that turned out the wrong colour: a shirt, a wall or your hair.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bse (me|te|le|nos|les) [a-záéíóúñ]+(ó|aron|ieron)(?![a-záéíóúñ])",
+       "label": "what happened: se me destiñó, se me manchó"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bqued(ó|aron|aba|aban)\\b",
+       "label": "how it ended up: quedó + colour"
+      }
+     ],
+     "model": "Se me destiñó un jean nuevo en la lavadora y todas mis medias blancas quedaron azules."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"desteñir\" y \"decolorar\"?|Ninguna|Desteñir es una pérdida no deseada; decolorar puede ser una acción deliberada|Decolorar es siempre accidental",
+    {
+     "q": "You washed your black T-shirt and now it's grey. What do you say?",
+     "options": [
+      "Se me destiñó la camiseta.",
+      "Se me enrojeció la camiseta.",
+      "Se me coloreó la camiseta."
+     ],
+     "answer": 0,
+     "why": "desteñirse = to fade"
+    }
+   ],
+   [
+    "¿Qué connotación tiene \"chillón\" aplicado a un color?|Neutra|Negativa, de exceso o mal gusto|Siempre positiva",
+    {
+     "q": "You think the colour of that car is too bright, in bad taste. What do you say?",
+     "options": [
+      "Es un color muy pálido.",
+      "Es un color muy chillón.",
+      "Es un color muy satinado."
+     ],
+     "answer": 1,
+     "why": "chillón = garish"
+    }
+   ]
+  ]
+ },
+ "nt-consistencia-resistencia-c1": {
+  "id": "nt-consistencia-resistencia-c1",
+  "title": "Hard, soft, brittle and strong",
+  "canDo": "say how hard, soft or strong something is",
+  "intro": "Adjectives like poroso (porous) and quebradizo (brittle), verbs like derretirse (to melt), and fuerte como un roble (strong as an ox).",
+  "words": [
+   {
+    "x": "fuerte como un roble",
+    "en": "as strong as an ox"
+   },
+   {
+    "x": "duro como una piedra",
+    "en": "rock hard"
+   },
+   {
+    "x": "moldeable",
+    "en": "pliable"
+   },
+   {
+    "x": "derretirse",
+    "en": "to melt"
+   },
+   {
+    "x": "espesarse",
+    "en": "to thicken"
+   },
+   {
+    "x": "quebradizo",
+    "en": "brittle"
+   },
+   {
+    "x": "rendirse",
+    "en": "to give up"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la firmeza, la flacidez</i>: firmness, flabbiness",
+     "<i>la porosidad, la esponjosidad</i>: porousness, sponginess",
+     "<i>la plasticidad</i>: plasticity"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una piedra porosa</i>: a porous stone",
+     "<i>un polvo compacto</i>: a compact powder",
+     "<i>una madera maciza</i>: solid wood",
+     "<i>una pared hueca</i>: a hollow wall",
+     "<i>un árbol robusto</i>: a sturdy tree",
+     "<i>vigoroso</i>: vigorous",
+     "<i>unas uñas quebradizas</i>: brittle nails",
+     "<i>rompible, irrompible</i>: breakable, unbreakable",
+     "<i>tirante, tieso, flácido</i>: tight, stiff, flabby",
+     "<i>pastoso, esponjoso</i>: pasty, spongy",
+     "<i>moldeable</i>: easy to shape"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>deformarse</i>: to lose its shape",
+     "<i>ablandarse</i>: to soften",
+     "<i>espesarse</i>: to thicken",
+     "<i>fundirse, derretirse</i>: to melt",
+     "<i>adquirir consistencia</i>: to set, to firm up",
+     "<i>hincharse</i>: to swell",
+     "<i>quedar</i>: to end up. <i>El piso quedó lijado y barnizado</i>, The floor ended up sanded and varnished."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Damp and leaks"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>filtrarse</i>: to seep in",
+     "<i>una gotera</i>: a leak (in a roof or ceiling)",
+     "<i>quedar ensopado</i>: to get soaked (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Strength"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>soportar el peso, el calor, el frío</i>: to withstand weight, heat, cold. <i>Este nuevo material es capaz de soportar temperaturas extremas</i>, This new material can withstand extreme temperatures.",
+     "<i>fuerte como un roble, fuerte como un toro</i>: strong as an ox",
+     "<i>duro como una piedra, duro como una roca</i>: hard as a rock, also of a person's character",
+     "<i>al natural</i>: untreated",
+     "<i>un diamante en bruto</i>: a rough diamond, also someone with raw talent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Las uñas quebradizas suelen indicar falta de vitaminas.",
+      "en": "Brittle nails often indicate a vitamin deficiency."
+     },
+     {
+      "x": "El yeso adquiere consistencia al secarse.",
+      "en": "Plaster gains firmness as it dries."
+     },
+     {
+      "x": "Su carácter es duro como una piedra, nada lo conmueve.",
+      "en": "His character is hard as a rock, nothing moves him."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "brittle: quebradizo",
+   "solid: macizo; hollow: hueco",
+   "to melt: derretirse, fundirse; to thicken: espesarse",
+   "strong as an ox: fuerte como un roble",
+   "hard as a rock: duro como una piedra"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's inside the wall?",
+      "options": [
+       "Water",
+       "Nothing",
+       "Stone"
+      ],
+      "answer": 1,
+      "x": "Toque aquí: esta pared está hueca.",
+      "why": "hueca = hollow"
+     },
+     {
+      "q": "How is the water getting in?",
+      "options": [
+       "Slowly, through a crack",
+       "Through an open window",
+       "Through a hole in the floor"
+      ],
+      "answer": 0,
+      "x": "El agua se filtra por una grieta del techo.",
+      "why": "filtrarse = to seep in"
+     },
+     {
+      "q": "Is the wood treated?",
+      "options": [
+       "Yes, sanded and varnished",
+       "Yes, painted white",
+       "No, it is left as it is"
+      ],
+      "answer": 2,
+      "x": "Preferimos dejar la madera al natural.",
+      "why": "al natural = untreated"
+     },
+     {
+      "q": "What's the young man like?",
+      "options": [
+       "Talented but untrained",
+       "Too expensive",
+       "Very stubborn"
+      ],
+      "answer": 0,
+      "x": "Ese muchacho es un diamante en bruto.",
+      "why": "Un diamante en bruto = a rough diamond."
+     },
+     {
+      "q": "What happened to him in the rain?",
+      "options": [
+       "He stayed dry",
+       "He got soaked",
+       "He got lost"
+      ],
+      "answer": 1,
+      "x": "Salió sin paraguas y quedó ensopado.",
+      "why": "ensopado = soaked (Colombia)"
+     },
+     {
+      "q": "What's the grandfather like?",
+      "options": [
+       "Old and fragile",
+       "Stubborn as a mule",
+       "Strong and healthy"
+      ],
+      "answer": 2,
+      "x": "A sus ochenta años, mi abuelo sigue fuerte como un roble.",
+      "why": "Fuerte como un roble = strong as an ox."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This bread is as hard as a rock.",
+      "x": "Este pan está duro como una piedra."
+     },
+     {
+      "en": "There's a leak in the kitchen ceiling.",
+      "x": "Hay una gotera en el techo de la cocina.",
+      "alts": [
+       "El techo de la cocina tiene una gotera."
+      ]
+     },
+     {
+      "en": "I went out without an umbrella and got soaked.",
+      "x": "Salí sin paraguas y quedé ensopado.",
+      "alts": [
+       "Salí sin [paraguas|sombrilla] y (me) quedé [ensopado|ensopada|empapado|empapada].",
+       "Salí sin [paraguas|sombrilla] y me [ensopé|empapé]."
+      ]
+     },
+     {
+      "en": "The floor ended up sanded and varnished.",
+      "x": "El piso quedó lijado y barnizado."
+     },
+     {
+      "en": "The chocolate melted in the car.",
+      "x": "El chocolate se derritió en el carro.",
+      "alts": [
+       "El chocolate se derritió en el carro.",
+       "Se derritió el chocolate en el carro."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Every time it rains, water seeps in through a crack in the roof and drips onto the bed.",
+      "x": "Cada vez que llueve, el agua se filtra por una grieta del techo y gotea sobre la cama.",
+      "alts": [
+       "Cada vez que llueve, el agua se filtra por una grieta [del|en el] techo y gotea [sobre|en] la cama."
+      ]
+     },
+     {
+      "en": "The builder says this wall is hollow and that the beams are as hard as rock.",
+      "x": "El maestro dice que esta pared está hueca y que las vigas están duras como una piedra.",
+      "alts": [
+       "[El maestro de obra|El maestro|El constructor] dice que esta pared está hueca y que las vigas están duras como una piedra."
+      ]
+     },
+     {
+      "en": "Plaster gets firm as it dries, so you have to work quickly.",
+      "x": "El yeso adquiere consistencia al secarse, así que hay que trabajar rápido.",
+      "alts": [
+       "El yeso [adquiere consistencia|se endurece] al secarse, así que [hay que|toca|tienes que] trabajar rápido."
+      ]
+     },
+     {
+      "en": "If the wall is damp, the paint peels within a few weeks, however much you touch it up.",
+      "x": "Si la pared está húmeda, la pintura se descascara en pocas semanas, por mucho que la retoques.",
+      "alts": [
+       "Si la pared está húmeda, la pintura se [descascara|pela|cae] en pocas semanas, por mucho que la retoques."
+      ]
+     },
+     {
+      "en": "She has never studied music, but her teacher says she is a diamond in the rough.",
+      "x": "Nunca ha estudiado música, pero su profesor dice que es un diamante en bruto.",
+      "alts": [
+       "Nunca [ha estudiado|estudió] música, pero su [profesor|profesora] dice que es un diamante en bruto."
+      ]
+     },
+     {
+      "en": "On the way back from the farm we got caught in a downpour. We got home completely soaked and frozen stiff.",
+      "x": "De regreso de la finca nos agarró un aguacero. Llegamos a la casa completamente ensopados y muertos de frío.",
+      "alts": [
+       "[De regreso|Volviendo|De vuelta] de la finca nos agarró un aguacero. Llegamos a (la) casa completamente [ensopados|empapados] y muertos de frío."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a place you know that needs fixing: what's happening to it, and how something ended up.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bse [a-záéíóúñ]+(a|e|an|en|aba|ía|aban|ían)\\b",
+        "label": "what's happening, with se: el agua se filtra, la madera se hincha"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bqued(ó|aron|a|an)(?![a-záéíóúñ])",
+        "label": "how it ended up: quedó"
+       }
+      ],
+      "model": "En el baño de mi apartamento el agua se filtra por la pared, y la pintura quedó llena de manchas."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A hard biscuit that breaks very easily. What's it like?",
+      "options": [
+       "quebradiza",
+       "esponjosa",
+       "moldeable"
+      ],
+      "answer": 0,
+      "why": "quebradizo = brittle"
+     },
+     {
+      "q": "Your grandmother is ninety and lifts everything herself. What do you say?",
+      "options": [
+       "Es dura como una sopa.",
+       "Es flácida como un toro.",
+       "Es fuerte como un roble."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Consistencia y resistencia en C1: \"fuerte como un roble\", \"duro como una piedra\"",
+  "_test": [
+   [
+    "What is the problem with the wall?|It's soaking wet from the rain|There's nothing inside it|It's made of stone",
+    {
+     "q": "What's inside the wall?",
+     "options": [
+      "Water",
+      "Nothing",
+      "Stone"
+     ],
+     "answer": 1,
+     "x": "Toque aquí: esta pared está hueca.",
+     "why": "hueca = hollow"
+    }
+   ],
+   [
+    "What is the water doing?|Seeping in slowly|Pouring down in a stream|Drying on the roof",
+    {
+     "q": "How is the water getting in?",
+     "options": [
+      "Slowly, through a crack",
+      "Through an open window",
+      "Through a hole in the floor"
+     ],
+     "answer": 0,
+     "x": "El agua se filtra por una grieta del techo.",
+     "why": "filtrarse = to seep in"
+    }
+   ],
+   [
+    "Is the wood treated?|Yes, sanded and varnished|Yes, painted white|No, it is left as it is",
+    {
+     "q": "Is the wood treated?",
+     "options": [
+      "Yes, sanded and varnished",
+      "Yes, painted white",
+      "No, it is left as it is"
+     ],
+     "answer": 2,
+     "x": "Preferimos dejar la madera al natural.",
+     "why": "al natural = untreated"
+    }
+   ],
+   [
+    "What does the builder think of the young man?|He has raw talent|He costs too much|He is very stubborn",
+    {
+     "q": "What's the young man like?",
+     "options": [
+      "Talented but untrained",
+      "Too expensive",
+      "Very stubborn"
+     ],
+     "answer": 0,
+     "x": "Ese muchacho es un diamante en bruto.",
+     "why": "Un diamante en bruto = a rough diamond."
+    }
+   ],
+   [
+    "What happened to him in the rain?|He stayed dry|He got soaked|He got lost",
+    {
+     "q": "What happened to him in the rain?",
+     "options": [
+      "He stayed dry",
+      "He got soaked",
+      "He got lost"
+     ],
+     "answer": 1,
+     "x": "Salió sin paraguas y quedó ensopado.",
+     "why": "ensopado = soaked (Colombia)"
+    }
+   ],
+   [
+    "What is the grandfather like?|Old and fragile|Stubborn as a mule|Strong and healthy",
+    {
+     "q": "What's the grandfather like?",
+     "options": [
+      "Old and fragile",
+      "Stubborn as a mule",
+      "Strong and healthy"
+     ],
+     "answer": 2,
+     "x": "A sus ochenta años, mi abuelo sigue fuerte como un roble.",
+     "why": "Fuerte como un roble = strong as an ox."
+    }
+   ],
+   [
+    "There's a leak in the kitchen.|Hay una gotera en la cocina.",
+    {
+     "en": "There's a leak in the kitchen ceiling.",
+     "x": "Hay una gotera en el techo de la cocina.",
+     "alts": [
+      "El techo de la cocina tiene una gotera."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a place you know that needs fixing: what's happening to it, and how something ended up.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bse [a-záéíóúñ]+(a|e|an|en|aba|ía|aban|ían)\\b",
+       "label": "what's happening, with se: el agua se filtra, la madera se hincha"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bqued(ó|aron|a|an)(?![a-záéíóúñ])",
+       "label": "how it ended up: quedó"
+      }
+     ],
+     "model": "En el baño de mi apartamento el agua se filtra por la pared, y la pintura quedó llena de manchas."
+    }
+   ],
+   [
+    "¿Qué describe \"poroso\"?|Algo que absorbe aire o líquido|Algo completamente sólido|Algo muy blando",
+    {
+     "q": "A hard biscuit that breaks very easily. What's it like?",
+     "options": [
+      "quebradiza",
+      "esponjosa",
+      "moldeable"
+     ],
+     "answer": 0,
+     "why": "quebradizo = brittle"
+    }
+   ],
+   [
+    "¿Qué describe \"quebradizo\"?|Falta de firmeza en general|Fragilidad, se rompe con facilidad|Excesiva flexibilidad",
+    {
+     "q": "Your grandmother is ninety and lifts everything herself. What do you say?",
+     "options": [
+      "Es dura como una sopa.",
+      "Es flácida como un toro.",
+      "Es fuerte como un roble."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-humedad-sequedad-c1": {
+  "id": "nt-humedad-sequedad-c1",
+  "title": "Wet and dry",
+  "canDo": "talk about leaks, getting soaked and drying things",
+  "intro": "Verbs for liquids, like gotear (to drip) and filtrarse (to seep), words for very dry, and phrases like ponerse como una sopa (to get soaked).",
+  "words": [
+   {
+    "x": "ponerse como una sopa",
+    "en": "to get soaked (informal)"
+   },
+   {
+    "x": "filtrarse",
+    "en": "to seep through"
+   },
+   {
+    "x": "en remojo",
+    "en": "soaking"
+   },
+   {
+    "x": "al vapor",
+    "en": "steamed"
+   },
+   {
+    "x": "la grieta",
+    "en": "the crack"
+   },
+   {
+    "x": "reseco",
+    "en": "parched"
+   },
+   {
+    "x": "escurrir",
+    "en": "to drain, to wring out"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Very wet and very dry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>encharcado</i>: waterlogged, full of puddles",
+     "<i>jugoso</i>: juicy. <i>Una fruta jugosa</i>, a juicy piece of fruit.",
+     "<i>reseco</i>: parched, too dry",
+     "<i>un terreno árido</i>: arid land",
+     "<i>desértico</i>: desert, very dry"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Liquids"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>salpicar</i>: to splash",
+     "<i>gotear</i>: to drip",
+     "<i>chorrear</i>: to pour out, to stream",
+     "<i>encharcarse</i>: to fill with puddles",
+     "<i>filtrarse, infiltrarse</i>: to seep in",
+     "<i>traspasar</i>: to go right through",
+     "<i>verter</i>: to pour",
+     "<i>sumergir en el agua</i>: to put under water",
+     "<i>sumergirse en el mar</i>: to dive into the sea"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Drying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>escurrir los platos</i>: to drain the dishes; <i>escurrir la ropa</i>: to wring out the clothes",
+     "<i>centrifugar la ropa</i>: to spin the clothes",
+     "<i>resecarse</i>: to dry out",
+     "<i>el secado, el centrifugado</i>: drying, the spin cycle",
+     "<i>un escurridor de platos</i>: a dish rack",
+     "<i>un secador de pelo</i>: a hairdryer",
+     "<i>una secadora de ropa</i>: a tumble dryer",
+     "<i>la absorción</i>: absorption. <i>Este material tiene una gran capacidad de absorción</i>, This material is very absorbent."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ponerse como una sopa</i>: to get soaked to the skin (informal)",
+     "<i>cocinar al vapor</i>: to steam",
+     "<i>dejar las legumbres en remojo</i> (or <i>a remojo</i>): to leave the pulses to soak"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La llave goteó toda la noche.",
+      "en": "The tap dripped all night."
+     },
+     {
+      "x": "Escurrió bien la ropa antes de tenderla.",
+      "en": "She wrung out the clothes well before hanging them."
+     },
+     {
+      "x": "El agua se filtró por una grieta en el techo.",
+      "en": "Water seeped through a crack in the ceiling."
+     },
+     {
+      "x": "El desierto es una de las zonas más áridas del planeta.",
+      "en": "The desert is one of the most arid areas on the planet."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to drip: gotear; to splash: salpicar",
+   "to seep in: filtrarse; to go right through: traspasar",
+   "to get soaked (informal): ponerse como una sopa",
+   "steamed: al vapor; soaking: en remojo",
+   "parched: reseco; waterlogged: encharcado"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What happened to him?",
+      "options": [
+       "He made soup",
+       "He got soaked",
+       "He fell asleep"
+      ],
+      "answer": 1,
+      "x": "Se puso como una sopa.",
+      "why": "Ponerse como una sopa = to get soaked."
+     },
+     {
+      "q": "Water is coming in slowly through a crack. What do you say?",
+      "options": [
+       "El agua se filtra por la grieta.",
+       "El agua se escurre los platos.",
+       "El agua se vierte al vapor."
+      ],
+      "answer": 0,
+      "why": "filtrarse = to seep in"
+     }
+    ]
+   }
+  ],
+  "te": "Humedad y sequedad en C1: \"ponerse como una sopa\" y cocinar \"al vapor\"",
+  "_test": [
+   [
+    "\"Se puso como una sopa\" significa que...|Se mojó por completo|Cocinó una sopa|Se quedó dormido",
+    {
+     "q": "What happened to him?",
+     "options": [
+      "He made soup",
+      "He got soaked",
+      "He fell asleep"
+     ],
+     "answer": 1,
+     "x": "Se puso como una sopa.",
+     "why": "Ponerse como una sopa = to get soaked."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"filtrarse\" y \"traspasar\"?|Ninguna|Filtrarse es un paso gradual por un material poroso; traspasar es atravesar por completo|Traspasar es más lento",
+    {
+     "q": "Water is coming in slowly through a crack. What do you say?",
+     "options": [
+      "El agua se filtra por la grieta.",
+      "El agua se escurre los platos.",
+      "El agua se vierte al vapor."
+     ],
+     "answer": 0,
+     "why": "filtrarse = to seep in"
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "The senses",
+  "goal": "I can describe taste, smell, touch, sight and sound with precise words and idioms.",
+  "canDo": [
+   "talk about heat and cold",
+   "describe tastes and smells",
+   "describe textures and how hard or strong something is",
+   "talk about looking, and describe colours",
+   "describe sounds, from a whisper to a shout"
+  ]
+ }
+}

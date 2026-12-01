@@ -13,9 +13,9 @@
  "lessons": [
   {
    "id": "a1-09-l1",
-   "title": "I did it yesterday",
-   "canDo": "Tell what you did, with the perfect tense and avoir.",
-   "intro": "French has one everyday past tense for what happened: the perfect tense, le passé composé. It has two parts, the present of avoir and a form of the verb called the past participle. So j'ai trouvé means both \"I found\" and \"I have found\". For regular verbs the participle is easy to make: -er gives -é, -ir gives -i and -re gives -u. By the end you can say what you did yesterday, last week or this morning.",
+   "title": "The past with avoir",
+   "canDo": "say what you did, with the perfect tense and avoir",
+   "intro": "For the past, use avoir + past participle: j'ai trouvé, I found or I have found. This is the perfect tense (le passé composé). The past participle is like found or finished.",
    "words": [
     {
      "x": "hier",
@@ -77,39 +77,44 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Two parts"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "Take the present of <b>avoir</b> (<i>j'ai, tu as, il a, nous avons, vous avez, ils ont</i>) and add the participle. Both parts are always there. The participle is made from the infinitive."
+     "html": "<b>j'ai, tu as, il a, nous avons, vous avez, ils ont + past participle</b>"
     },
     {
      "t": "table",
      "head": [
       "Infinitive",
       "Participle",
-      "Example"
+      "Example",
+      "Means"
      ],
      "rows": [
       [
        "trouver (-er)",
        "trouvé",
-       "J'ai trouvé la clé."
+       "J'ai trouvé la clé.",
+       "I found the key."
       ],
       [
        "finir (-ir)",
        "fini",
-       "Il a fini son travail."
+       "Il a fini son travail.",
+       "He finished his work."
       ],
       [
        "attendre (-re)",
        "attendu",
-       "Nous avons attendu le tram."
+       "Nous avons attendu le tram.",
+       "We waited for the tram."
       ],
       [
        "perdre (-re)",
        "perdu",
-       "Tu as perdu ton calendrier."
+       "Tu as perdu ton calendrier.",
+       "You lost your calendar."
       ]
      ],
      "targetCols": [
@@ -119,15 +124,27 @@
     },
     {
      "t": "p",
-     "html": "In the sentences of this course the participle does not change after <b>avoir</b>. <i>Parler, parlé</i> and <i>parlez</i> sound the same, so use the test from chapter 8: if <i>vendu</i> fits, write -é."
+     "html": "The participle doesn't change with the subject: <i>elle a perdu</i> (she lost), <i>ils ont perdu</i> (they lost)."
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>J'ai trouver</i> is wrong. <i>Trouver</i> and <i>trouvé</i> sound the same, but after <i>avoir</i> write <i>trouvé.</i>"
     },
     {
      "t": "h",
-     "text": "Not, when and have you already"
+     "text": "Not, already and questions"
     },
     {
-     "t": "p",
-     "html": "In the negative <i>ne</i> and <i>pas</i> go round <b>avoir</b>, and the participle comes after: <i>je n'ai pas trouvé</i>. For a question use rising voice or <i>est-ce que</i>: <i>est-ce que tu as trouvé la clé ?</i> <i>déjà</i> goes between avoir and the participle: <i>tu as déjà fini ?</i>"
+     "t": "list",
+     "items": [
+      "not: <i>ne</i> and <i>pas</i> go around <i>avoir</i>. <i>Je n'ai pas trouvé</i>, I didn't find.",
+      "already: <i>déjà</i> goes before the participle. <i>Tu as déjà fini ?</i>, Have you already finished?",
+      "questions: there is no word for did. <i>Est-ce que tu as trouvé la clé ?</i>, Did you find the key?"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Time words"
     },
     {
      "t": "table",
@@ -156,12 +173,21 @@
        "la semaine dernière",
        "last week",
        "Elle a perdu la clé la semaine dernière."
+      ],
+      [
+       "le mois dernier",
+       "last month",
+       "J'ai fini le mois dernier."
       ]
      ],
      "targetCols": [
       0,
       2
      ]
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -183,18 +209,14 @@
        "en": "Have you already touched these tools?"
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap.</b> There is no \"did\" in French: <i>tu as trouvé ?</i> means both \"did you find?\" and \"have you found?\". And never <i>je suis trouvé</i> or <i>j'ai trouver</i>: the helper is avoir, and the participle ends in -é."
     }
    ],
    "rules": [
-    "Perfect = present of avoir + participle: j'ai trouvé.",
-    "-er gives -é, -ir gives -i, -re gives -u.",
-    "Negative: je n'ai pas trouvé. déjà between the two parts.",
-    "Test: if vendu fits, write -é; if vendre fits, -er.",
-    "hier, hier soir, ce matin, la semaine dernière, le mois dernier."
+    "perfect = avoir + past participle: j'ai trouvé",
+    "-er: -é. -ir: -i. -re: -u",
+    "I didn't find: je n'ai pas trouvé",
+    "already: j'ai déjà fini",
+    "yesterday, last night, last week: hier, hier soir, la semaine dernière"
    ],
    "sets": [
     {
@@ -204,7 +226,7 @@
       {
        "en": "I found a key.",
        "x": "J'ai trouvé une clé.",
-       "why": "avoir + the participle -é."
+       "why": "avoir + participle: j'ai trouvé."
       },
       {
        "en": "She finished the work.",
@@ -222,22 +244,22 @@
        "why": "attendre gives attendu."
       },
       {
-       "en": "They (the men) lost a box.",
+       "en": "They lost a box. (men)",
        "x": "Ils ont perdu une boîte.",
        "why": "perdre gives perdu."
       },
       {
        "en": "I did not find the label.",
        "x": "Je n'ai pas trouvé l'étiquette.",
-       "why": "ne ... pas round avoir."
+       "why": "ne and pas go around avoir."
       },
       {
-       "en": "Did you (polite) forget the key?",
+       "en": "Did you forget the key? (polite)",
        "x": "Vous avez oublié la clé ?",
        "alts": [
         "Est-ce que vous avez oublié la clé ?"
        ],
-       "why": "rising voice or est-ce que."
+       "why": "vous avez oublié = you forgot."
       },
       {
        "en": "Last night we looked at the calendar.",
@@ -252,7 +274,7 @@
       {
        "en": "I have already finished.",
        "x": "J'ai déjà fini.",
-       "why": "déjà goes between avoir and the participle."
+       "why": "déjà goes before the participle."
       }
      ]
     },
@@ -315,7 +337,7 @@
         "J'ai trouvée la boîte."
        ],
        "answer": 2,
-       "why": "avoir + -é, and no agreement with avoir."
+       "why": "avoir + trouvé, with no e."
       },
       {
        "q": "He did not find the label.",
@@ -326,7 +348,7 @@
         "Il n'a pas trouver l'étiquette."
        ],
        "answer": 0,
-       "why": "ne ... pas go round avoir."
+       "why": "ne and pas go around avoir."
       },
       {
        "q": "Last week.",
@@ -337,7 +359,7 @@
         "La semaine dernière"
        ],
        "answer": 3,
-       "why": "semaine is feminine, so dernière, after the noun."
+       "why": "semaine is feminine, so dernière."
       },
       {
        "q": "We lost the calendar.",
@@ -348,7 +370,7 @@
         "Nous sommes perdu le calendrier."
        ],
        "answer": 1,
-       "why": "perdre is a -re verb, so perdu, with avoir."
+       "why": "perdre gives perdu, with avoir."
       },
       {
        "q": "She forgot the key.",
@@ -370,7 +392,7 @@
         "Ils ont finir."
        ],
        "answer": 1,
-       "why": "finir gives fini, with no s."
+       "why": "finir gives fini, the same for ils."
       }
      ]
     },
@@ -414,9 +436,9 @@
   },
   {
    "id": "a1-09-l2",
-   "title": "Irregular forms and time past",
-   "canDo": "Use the fifteen common irregular participles and say how long ago and for how long.",
-   "intro": "Not every participle is regular. About fifteen of the commonest verbs have one you must simply learn, but they are short and you will meet them again and again: j'ai fait, j'ai vu, j'ai pris. Some end in -s or -t, some in -u. You will also learn to say \"two years ago\" and \"for two hours\", and how to use déjà, jamais and rien in the past.",
+   "title": "Irregular participles, ago and for",
+   "canDo": "use the fifteen common irregular participles and say how long ago and for how long",
+   "intro": "Fifteen common verbs have an irregular past participle. For ago, use il y a + time. For a length of time, use pendant (for).",
    "words": [
     {
      "x": "fait",
@@ -478,90 +500,106 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Fifteen to learn"
+     "text": "Irregular participles"
     },
     {
      "t": "table",
      "head": [
       "Infinitive",
       "Participle",
-      "Example"
+      "Example",
+      "Means"
      ],
      "rows": [
       [
        "faire",
        "fait",
-       "j'ai fait"
+       "j'ai fait",
+       "I did, I made"
       ],
       [
        "voir",
        "vu",
-       "j'ai vu"
+       "j'ai vu",
+       "I saw"
       ],
       [
        "prendre",
        "pris",
-       "j'ai pris"
+       "j'ai pris",
+       "I took"
       ],
       [
        "mettre",
        "mis",
-       "j'ai mis"
+       "j'ai mis",
+       "I put"
       ],
       [
        "dire",
        "dit",
-       "j'ai dit"
+       "j'ai dit",
+       "I said"
       ],
       [
        "écrire",
        "écrit",
-       "j'ai écrit"
+       "j'ai écrit",
+       "I wrote"
       ],
       [
        "lire",
        "lu",
-       "j'ai lu"
+       "j'ai lu",
+       "I read"
       ],
       [
        "avoir",
        "eu",
-       "j'ai eu"
+       "j'ai eu",
+       "I had"
       ],
       [
        "être",
        "été",
-       "j'ai été"
+       "j'ai été",
+       "I was"
       ],
       [
        "boire",
        "bu",
-       "j'ai bu"
+       "j'ai bu",
+       "I drank"
       ],
       [
        "pouvoir",
        "pu",
-       "j'ai pu"
+       "j'ai pu",
+       "I was able to"
       ],
       [
        "devoir",
        "dû",
-       "j'ai dû"
+       "j'ai dû",
+       "I had to"
       ],
       [
        "vouloir",
        "voulu",
-       "j'ai voulu"
+       "j'ai voulu",
+       "I wanted"
       ],
       [
        "ouvrir",
        "ouvert",
-       "j'ai ouvert"
+       "j'ai ouvert",
+       "I opened"
       ],
       [
        "recevoir",
        "reçu",
-       "j'ai reçu"
+       "j'ai reçu",
+       "I received"
       ]
      ],
      "targetCols": [
@@ -571,7 +609,7 @@
     },
     {
      "t": "p",
-     "html": "<b>eu</b> sounds like the letter u alone. <b>été</b> is the same word as the noun \"summer\". Forms like <i>j'ai faisé</i> or <i>j'ai lisé</i> do not exist."
+     "html": "<i>Eu</i> is said like the letter u."
     },
     {
      "t": "h",
@@ -607,8 +645,12 @@
      ]
     },
     {
+     "t": "h",
+     "text": "Already, never, nothing"
+    },
+    {
      "t": "p",
-     "html": "<b>il y a</b> followed by a length of time and a past verb means \"ago\". Followed by a thing it still means \"there is\". <i>déjà, jamais</i> and <i>rien</i> sit between avoir and the participle: <i>tu as déjà lu</i>, <i>il n'a jamais ouvert</i>, <i>je n'ai rien dit</i>."
+     "html": "<i>Déjà, jamais</i> and <i>rien</i> go between <i>avoir</i> and the participle:"
     },
     {
      "t": "ex",
@@ -633,15 +675,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Use <i>pendant</i>, not <i>pour</i>, for a length of time: <i>pendant deux heures</i>. And <i>rien</i> goes before the participle: <i>je n'ai rien dit</i>, never <i>je n'ai dit rien</i>."
+     "html": "<b>Watch out:</b> <i>J'ai attendu pour deux heures</i> is wrong. For two hours is <i><b>pendant</b> deux heures.</i>"
     }
    ],
    "rules": [
-    "faire fait, voir vu, prendre pris, mettre mis, dire dit.",
-    "écrire écrit, lire lu, avoir eu, être été, boire bu.",
-    "pouvoir pu, devoir dû, vouloir voulu, ouvrir ouvert, recevoir reçu.",
-    "il y a deux ans = ago. pendant deux heures = for. en 1994 = in.",
-    "je n'ai rien dit, il n'a jamais vu, tu as déjà lu."
+    "did, saw, took, put, said: fait, vu, pris, mis, dit",
+    "wrote, read, had, been, drank: écrit, lu, eu, été, bu",
+    "could, had to, wanted, opened, received: pu, dû, voulu, ouvert, reçu",
+    "two years ago: il y a deux ans. for two hours: pendant deux heures",
+    "I said nothing: je n'ai rien dit"
    ],
    "sets": [
     {
@@ -718,14 +760,14 @@
        "why": "mettre gives mis."
       },
       {
-       "en": "They (the men) read the letter.",
+       "en": "They have read the letter. (men)",
        "x": "Ils ont lu la lettre.",
        "why": "lire gives lu."
       },
       {
-       "en": "You (polite) received a card.",
+       "en": "You received a card. (polite)",
        "x": "Vous avez reçu une carte.",
-       "why": "recevoir gives reçu, with a cedilla."
+       "why": "recevoir gives reçu."
       },
       {
        "en": "I said nothing.",
@@ -826,7 +868,7 @@
         "Elle n'a rien dit."
        ],
        "answer": 3,
-       "why": "ne ... rien round avoir, rien before the participle, and ne stays when you write."
+       "why": "ne + avoir + rien + participle."
       },
       {
        "q": "In 1994.",
@@ -856,9 +898,9 @@
   },
   {
    "id": "a1-09-l3",
-   "title": "Gone, come, stayed, born",
-   "canDo": "Use the perfect tense with être and make the participle agree.",
-   "intro": "A small group of verbs, mostly about movement, make the perfect tense with être instead of avoir: je suis allé, elle est partie. With être the participle behaves like an adjective and agrees with the subject: an extra -e for a woman, an extra -s for several people. Most of these differences cannot be heard, so you have to see them. This lesson shows which verbs, and how the agreement works.",
+   "title": "The past with être",
+   "canDo": "use the perfect tense with être and make the participle agree",
+   "intro": "Some verbs, mostly of coming and going, use être in the perfect, not avoir: il est parti, he left. The participle then agrees with the subject: -e for feminine, -s for plural.",
    "words": [
     {
      "x": "entrer",
@@ -920,49 +962,64 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Which verbs use être"
+     "text": "Verbs with être"
     },
     {
-     "t": "p",
-     "html": "Mostly verbs of going, coming and changing: <b>aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, retourner, revenir, devenir, naître, mourir</b>. Almost every other verb, including all those in lessons 1 and 2, uses avoir."
+     "t": "list",
+     "items": [
+      "<i>aller</i>, to go; <i>venir</i>, to come",
+      "<i>arriver</i>, to arrive; <i>partir</i>, to leave",
+      "<i>entrer</i>, to go in; <i>sortir</i>, to go out",
+      "<i>monter</i>, to go up; <i>descendre</i>, to go down",
+      "<i>rester</i>, to stay; <i>tomber</i>, to fall",
+      "<i>rentrer</i>, to go home; <i>retourner</i>, to go back; <i>revenir</i>, to come back",
+      "<i>devenir</i>, to become; <i>naître</i>, to be born; <i>mourir</i>, to die"
+     ]
     },
     {
      "t": "table",
      "head": [
       "Infinitive",
       "Participle",
-      "Example"
+      "Example",
+      "Means"
      ],
      "rows": [
       [
        "aller",
        "allé",
-       "Il est allé à la gare."
+       "Il est allé à la gare.",
+       "He went to the station."
       ],
       [
        "venir",
        "venu",
-       "Elle est venue hier."
+       "Elle est venue hier.",
+       "She came yesterday."
       ],
       [
        "partir",
        "parti",
-       "Je suis parti à huit heures."
+       "Je suis parti à huit heures.",
+       "I left at eight."
       ],
       [
        "descendre",
        "descendu",
-       "Nous sommes descendus."
+       "Nous sommes descendus.",
+       "We went down."
       ],
       [
        "naître",
        "né",
-       "Elle est née en 1994."
+       "Elle est née en 1994.",
+       "She was born in 1994."
       ],
       [
        "mourir",
        "mort",
-       "Il est mort en mai."
+       "Il est mort en mai.",
+       "He died in May."
       ]
      ],
      "targetCols": [
@@ -972,7 +1029,7 @@
     },
     {
      "t": "h",
-     "text": "The participle agrees"
+     "text": "Agreement"
     },
     {
      "t": "table",
@@ -1004,7 +1061,11 @@
     },
     {
      "t": "p",
-     "html": "<b>je suis allé</b> if you are a man, <b>je suis allée</b> if you are a woman. <b>vous</b> agrees with the people you mean: one woman is <i>vous êtes partie</i>. You hear the agreement only when the participle ends in a consonant: <i>mort / morte</i>. Otherwise nothing changes: <i>parti / partie</i> sound the same, and so do <i>arrivé, arrivée, arrivés, arrivées</i>."
+     "html": "A man writes <i>je suis allé</i> and a woman <i>je suis allée</i> (I went). To one woman, <i>vous</i> is <i>vous êtes partie</i> (you left). You hear the -e only after a consonant: <i>mort, morte</i> (dead)."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -1029,15 +1090,14 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Verbs with avoir never agree with the subject: <i>elle a perdu</i>, not <i>elle a perdue</i>. And you cannot say <i>j'ai allé</i> or <i>je suis travaillé</i>: aller takes être, travailler takes avoir. Reflexive verbs also take être; you will meet them in chapter 11."
+     "html": "<b>Watch out:</b> <i>J'ai allé</i> is wrong. I went is <i>je suis allé.</i>"
     }
    ],
    "rules": [
-    "être + participle: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, naître, mourir.",
-    "Participle agrees: -e woman, -s several.",
-    "il est parti, elle est partie, ils sont partis, elles sont parties.",
-    "Men and women together: masculine plural.",
-    "Verbs with avoir do not agree."
+    "être + participle: il est parti, he left",
+    "a woman: elle est partie. several: ils sont partis, elles sont parties",
+    "men and women together: ils sont partis",
+    "didn't stay: il n'est pas resté"
    ],
    "sets": [
     {
@@ -1094,37 +1154,37 @@
       {
        "q": "Elle est parti___ à huit heures.",
        "x": "e",
-       "why": "a woman: add -e."
+       "why": "One woman: -e."
       },
       {
        "q": "Ils sont arrivé___ hier.",
        "x": "s",
-       "why": "several people: add -s."
+       "why": "Ils, several people: -s."
       },
       {
        "q": "Nina est rentré___ hier soir.",
        "x": "e",
-       "why": "Nina is a woman: add -e."
+       "why": "Nina is a woman: -e."
       },
       {
        "q": "Samia et Nina sont resté___ à la maison.",
        "x": "es",
-       "why": "several women: -es."
+       "why": "Two women: -es."
       },
       {
        "q": "Théo et Samia sont parti___.",
        "x": "s",
-       "why": "a man and a woman: masculine plural -s."
+       "why": "A man and a woman: -s."
       },
       {
        "q": "Claire est descendu___ dans la cour.",
        "x": "e",
-       "why": "Claire is a woman: add -e."
+       "why": "Claire is a woman: -e."
       },
       {
        "q": "Les voisins sont sorti___.",
        "x": "s",
-       "why": "plural: add -s."
+       "why": "Plural: -s."
       },
       {
        "q": "Claire et sa mère sont entré___.",
@@ -1140,35 +1200,35 @@
       {
        "en": "I went to the station. (a man)",
        "x": "Je suis allé à la gare.",
-       "why": "aller takes être; the participle agrees with the speaker."
+       "why": "aller takes être, and a man writes allé."
       },
       {
        "en": "She arrived at noon.",
        "x": "Elle est arrivée à midi.",
-       "why": "arrivée: a woman, so -e."
+       "why": "A woman: arrivée."
       },
       {
-       "en": "They (the men) came back.",
+       "en": "They came back. (men)",
        "x": "Ils sont revenus.",
-       "why": "revenir takes être; plural: -s."
+       "why": "revenir takes être, plural -s."
       },
       {
-       "en": "We (Nina and Samia) went up to the bedroom.",
+       "en": "We went up to the bedroom. (two women)",
        "x": "Nous sommes montées dans la chambre.",
        "alts": [
         "On est montées dans la chambre."
        ],
-       "why": "two women: -ées."
+       "why": "Two women: montées."
       },
       {
        "en": "He did not stay.",
        "x": "Il n'est pas resté.",
-       "why": "ne ... pas round être."
+       "why": "ne and pas go around être."
       },
       {
        "en": "I did not go out last night. (a woman)",
        "x": "Je ne suis pas sortie hier soir.",
-       "why": "a woman: sortie."
+       "why": "A woman: sortie."
       },
       {
        "en": "Théo fell.",
@@ -1182,7 +1242,7 @@
         "Elle est rentrée chez elle.",
         "Elle est rentrée."
        ],
-       "why": "rentrer takes être; she is a woman, so -ée."
+       "why": "A woman: rentrée."
       }
      ]
     },

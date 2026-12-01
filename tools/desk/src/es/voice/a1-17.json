@@ -1,0 +1,257 @@
+{
+ "gr-oraciones-actitud-hablante-a1": {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "title": "Statements, yes or no questions, question words",
+  "canDo": "",
+  "intro": "A yes or no question can have the same words as the statement: Hablas inglés (You speak English), ¿Hablas inglés? (Do you speak English?). Questions start with ¿.",
+  "words": [
+   {
+    "x": "¿Hablas inglés?",
+    "en": "Do you speak English?"
+   },
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?"
+   },
+   {
+    "x": "No trabajo los sábados.",
+    "en": "I don't work on Saturdays."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Yes and no"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Soy español</i>: I'm Spanish.",
+     "<i>No soy español</i>: I'm not Spanish. (<i>no</i> before the verb)",
+     "<i>No me llamo Ana</i>: My name isn't Ana. (<i>no</i> before <i>me, te, se</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Yes or no questions"
+   },
+   {
+    "t": "p",
+    "html": "There is no word for do or does. Your voice goes up: <i>¿Te llamas Ana?</i>, Is your name Ana?"
+   },
+   {
+    "t": "h",
+    "text": "Question words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué quieres?</i>: What do you want?",
+     "<i>¿Cuándo vienes?</i>: When are you coming?",
+     "<i>¿Dónde vives?</i>: Where do you live?",
+     "<i>¿Quién es?</i>: Who is it?",
+     "<i>¿De dónde eres?</i>: Where are you from? (<i>de</i> goes first)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*¿Dónde eres de?</i> is wrong. <i>De</i> goes before <i>dónde</i>: <i>¿De dónde eres?</i>",
+     "<i>*Dónde vives?</i> needs <i>¿</i> at the start: <i>¿Dónde vives?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Hablas inglés?",
+      "en": "Do you speak English?"
+     },
+     {
+      "x": "¿Dónde vives?",
+      "en": "Where do you live?"
+     },
+     {
+      "x": "No trabajo los sábados.",
+      "en": "I don't work on Saturdays."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "no + verb: No trabajo los sábados.",
+   "Same words as the statement: ¿Te llamas Ana?",
+   "Question word first: ¿Dónde vives?",
+   "¿ at the start and ? at the end"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You think someone's name is Ana and want to check. What do you say?",
+      "options": [
+       "¿Cómo se llama Ana?",
+       "¿Te llamas Ana?",
+       "¿Cómo te llamas?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Where are you from?\": which one?",
+      "options": [
+       "¿Dónde eres de?",
+       "¿De dónde eres?",
+       "¿Dónde eres?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Tipos de oración según la actitud del hablante",
+  "_test": [
+   [
+    "Which question can be answered with just sí or no?|¿Dónde vives?|¿Vives en Madrid?|¿Cómo te llamas?",
+    {
+     "q": "You think someone's name is Ana and want to check. What do you say?",
+     "options": [
+      "¿Cómo se llama Ana?",
+      "¿Te llamas Ana?",
+      "¿Cómo te llamas?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which question cannot be answered sí or no, because it asks for one specific fact?|¿Tienes hambre?|¿Dónde vives?|¿Eres español?",
+    {
+     "q": "\"Where are you from?\": which one?",
+     "options": [
+      "¿Dónde eres de?",
+      "¿De dónde eres?",
+      "¿Dónde eres?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-silencio-a1": {
+  "id": "fn-silencio-a1",
+  "title": "Asking people to be quiet",
+  "canDo": "",
+  "intro": "Say ¡Shhh! to friends and family, and Silencio, por favor (Quiet, please) to people you don't know.",
+  "words": [
+   {
+    "x": "¡Shhh! Está durmiendo el bebé.",
+    "en": "Shh! The baby is sleeping."
+   },
+   {
+    "x": "Silencio, por favor, va a empezar la película.",
+    "en": "Quiet, please, the film is about to start."
+   },
+   {
+    "x": "La profesora dice: \"Silencio, por favor.\"",
+    "en": "The teacher says: \"Quiet, please.\""
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Two ways"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Shhh!</i>: Shh! It can sound rude to strangers.",
+     "<i>Silencio, por favor</i>: Quiet, please. For a class, a library or a cinema."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Shhh! Está durmiendo el bebé.",
+      "en": "Shh! The baby is sleeping."
+     },
+     {
+      "x": "Silencio, por favor, va a empezar la película.",
+      "en": "Quiet, please, the film is about to start."
+     },
+     {
+      "x": "La profesora dice: \"Silencio, por favor.\"",
+      "en": "The teacher says: \"Quiet, please.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "With friends: ¡Shhh!",
+   "With strangers: Silencio, por favor."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You are in a library full of strangers. What do you say?",
+      "options": [
+       "¡Shhh!",
+       "Silencio, por favor.",
+       "¡Cállate!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend is talking loudly and the baby is asleep. What do you say?",
+      "options": [
+       "¡Shhh! Está comiendo el bebé.",
+       "¡Shhh! Está durmiendo el bebé.",
+       "¡Hola! ¿Cómo está el bebé?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Pedir silencio",
+  "_test": [
+   [
+    "Which of these is not really a word, just a sound?|Silencio|¡Shhh!|Por favor",
+    {
+     "q": "Your friend is talking loudly and the baby is asleep. What do you say?",
+     "options": [
+      "¡Shhh! Está comiendo el bebé.",
+      "¡Shhh! Está durmiendo el bebé.",
+      "¡Hola! ¿Cómo está el bebé?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Questions, statements and asking for quiet",
+  "goal": "I can make statements, ask questions and ask people to be quiet.",
+  "canDo": [
+   "say that something is or is not true",
+   "ask yes or no questions, and questions with a question word",
+   "ask people to be quiet politely"
+  ]
+ }
+}

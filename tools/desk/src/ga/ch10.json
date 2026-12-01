@@ -15,7 +15,7 @@
    "id": "a1-10-l1",
    "title": "I was: bhí",
    "canDo": "say where you were and how it was",
-   "intro": "To talk about the past, start with one word: bhí, which means was or were. It stands exactly where tá stands, so everything you can already say with tá (how you are, where you are, what you have, what you feel, what you are doing) moves into the past at once. Only the negative and the question have a different shape, raibh. A few time words tell people when.",
+   "intro": "The past of tá is bhí (was, were). Put it where tá stands. The negative and the question use raibh.",
    "words": [
     {
      "x": "bhí",
@@ -73,11 +73,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Bhí takes the place of tá"
+     "text": "bhí"
     },
     {
      "t": "p",
-     "html": "Take any sentence with <b>tá</b>, put <b>bhí</b> in its place, and you have the past. Nothing else moves: the verb still comes first and the person second. <b>Bhí</b> sounds like <i>vee</i>."
+     "html": "The order is the same as with <b>tá</b>: verb, person, the rest. <b>Bhí</b> sounds like <i>vee</i>."
     },
     {
      "t": "table",
@@ -125,15 +125,15 @@
     },
     {
      "t": "p",
-     "html": "Only <i>we</i> has an ending of its own, <b>bhíomar</b>. Many speakers say <b>bhí muid</b> instead, and that is accepted here too."
+     "html": "We were is <b>bhíomar</b>. Many people say <b>bhí muid</b>, which is right too."
     },
     {
      "t": "h",
-     "text": "Everything tá does, bhí does"
+     "text": "I had, I was hungry, I was working"
     },
     {
      "t": "p",
-     "html": "There is still no verb for <i>have</i>: what you had was <b>agat</b>, and what you felt was <b>ort</b>. Add <b>ag</b> and a verb for what was going on."
+     "html": "<b>bhí</b> also works with <i>agam</i>, <i>orm</i> and <i>ag obair</i>:"
     },
     {
      "t": "ex",
@@ -158,11 +158,11 @@
     },
     {
      "t": "h",
-     "text": "Not, and questions: raibh"
+     "text": "Negative and questions: raibh"
     },
     {
      "t": "p",
-     "html": "After <b>ní</b>, <b>an?</b> and <b>cá?</b> the word changes completely, just as <b>tá</b> becomes <b>bhfuil</b>. The answer repeats the verb: there is no word for yes or no."
+     "html": "After <b>ní</b>, <b>an</b> and <b>cá</b> (where) it's <b>raibh</b>. Answer with the verb."
     },
     {
      "t": "table",
@@ -204,15 +204,25 @@
     },
     {
      "t": "p",
-     "html": "For <i>we were not</i>, say <b>ní rabhamar</b> or <b>ní raibh muid</b>."
+     "html": "We were not is <b>ní rabhamar</b> or <b>ní raibh muid</b>."
     },
     {
      "t": "h",
-     "text": "When"
+     "text": "Time words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>inné</i>: yesterday",
+      "<i>aréir</i>: last night",
+      "<i>an tseachtain seo caite</i>: last week",
+      "<i>anuraidh</i>: last year",
+      "<i>dhá lá ó shin</i>: two days ago"
+     ]
     },
     {
      "t": "p",
-     "html": "Time words usually come at the end. <b>Ó shin</b> means <i>ago</i> and follows the time, as in English. <b>Inné</b> covers yesterday; for last night there is a word of its own, <b>aréir</b>."
+     "html": "They usually go at the end."
     },
     {
      "t": "ex",
@@ -229,15 +239,15 @@
     },
     {
      "t": "note",
-     "html": "Two traps. <b>Ní</b> and <b>an</b> never stand before <b>bhí</b>: it is <b>ní raibh</b> and <b>an raibh</b>. And with <b>inné</b> or <b>aréir</b> you need <b>bhí</b>: <b>Bhí mé sa bhaile inné</b>, never <i>Tá mé sa bhaile inné</i>."
+     "html": "<b>Watch out.</b> <i>Ní bhí</i> and <i>an bhí</i> are wrong. Say <i>ní raibh</i> (was not) and <i>an raibh</i> (was)."
     }
    ],
    "rules": [
-    "bhí = was, were; it stands where tá stands.",
-    "we were = bhíomar (or bhí muid).",
+    "was, were: bhí, in the place of tá",
+    "we were: bhíomar (or bhí muid)",
     "After ní, an and cá: raibh. Ní raibh, An raibh?, Cá raibh?",
-    "Answer with the verb: Bhí. / Ní raibh.",
-    "... ó shin = ... ago, after the time."
+    "Yes: Bhí. No: Ní raibh.",
+    "two days ago: dhá lá ó shin"
    ],
    "sets": [
     {
@@ -264,7 +274,7 @@
         "Tá"
        ],
        "answer": 0,
-       "why": "A plain statement about last night takes bhí."
+       "why": "Last night, so bhí."
       },
       {
        "q": "Which word fits?",
@@ -320,14 +330,15 @@
        "why": "Cá takes raibh in the past; cá bhfuil is where are you."
       },
       {
-       "q": "Which sentence can end with the word aréir?",
+       "q": "Which one fits?",
        "options": [
         "Tá mé tinn",
         "Bím tinn",
         "Bhí mé tinn"
        ],
        "answer": 2,
-       "why": "Aréir is last night, so the verb must be past."
+       "why": "Aréir is last night, so the verb must be past.",
+       "x": "___ aréir."
       }
      ]
     },
@@ -339,13 +350,13 @@
        "q": "___ mé tinn inné.",
        "x": "Bhí",
        "en": "I was sick yesterday.",
-       "why": "Bhí opens a statement in the past."
+       "why": "Yesterday, so bhí."
       },
       {
        "q": "Ní ___ sé te anuraidh.",
        "x": "raibh",
        "en": "It was not hot last year.",
-       "why": "Ní plus the past of tá is ní raibh."
+       "why": "Was not = ní raibh."
       },
       {
        "q": "Cá ___ tú Dé hAoine?",
@@ -378,7 +389,7 @@
        "alts": [
         "Bhí muid"
        ],
-       "why": "Bhíomar has we inside it."
+       "why": "Bhíomar = we were."
       },
       {
        "q": "Bhí an aimsir go dona dhá lá ó ___.",
@@ -413,7 +424,7 @@
       {
        "en": "Were you working last week? (one person)",
        "x": "An raibh tú ag obair an tseachtain seo caite?",
-       "why": "An raibh opens the question."
+       "why": "Were you = an raibh tú."
       },
       {
        "en": "She was not here two days ago.",
@@ -443,7 +454,7 @@
       {
        "en": "Where were you last night? (one person)",
        "x": "Cá raibh tú aréir?",
-       "why": "Cá raibh asks where in the past."
+       "why": "Where were = cá raibh."
       },
       {
        "en": "Seán was hungry.",
@@ -509,7 +520,7 @@
    "id": "a1-10-l2",
    "title": "The past of regular verbs",
    "canDo": "tell what happened yesterday",
-   "intro": "Now you can say what you did: I bought, she drank, we walked. The past of a regular verb is the shortest form of the verb, the one you use to tell somebody to do it, with a change at the front instead of an ending. A consonant takes a séimhiú; a vowel or f takes d'. The form is the same for every person except we.",
+   "intro": "To form the past, start from the root: dún (close), ól (drink). A consonant takes a séimhiú, a vowel or f takes d'. There is no ending, except for we.",
    "words": [
     {
      "x": "dhún mé",
@@ -571,16 +582,16 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A consonant: add a séimhiú"
+     "text": "A consonant: séimhiú"
     },
     {
      "t": "p",
-     "html": "Start from the short form, such as <b>dún</b> (close). Put <b>h</b> after the first letter and add the person. There is no ending, so <i>I, you, he, she</i> and <i>they</i> all share one form."
+     "html": "Séimhiú + person. I, you, he, she and they all have the same form."
     },
     {
      "t": "table",
      "head": [
-      "Short form",
+      "Root",
       "Past",
       "Meaning"
      ],
@@ -623,20 +634,20 @@
     },
     {
      "t": "p",
-     "html": "<b>L, n, r</b> never change, and neither do <b>sc, sm, sp, st</b>. There the past looks like the short form: <b>labhair sé</b> (he spoke), <b>léigh sí</b> (she read), <b>scríobh mé</b> (I wrote)."
+     "html": "<b>l, n, r</b> and <b>sc, sm, sp, st</b> don't change: <i>labhair sé</i> (he spoke), <i>léigh sí</i> (she read), <i>scríobh mé</i> (I wrote)."
     },
     {
      "t": "h",
-     "text": "A vowel or f: add d'"
+     "text": "A vowel or f: d'"
     },
     {
      "t": "p",
-     "html": "A vowel cannot take a séimhiú, so <b>d'</b> goes in front. <b>F</b> takes both. The <b>fh</b> is silent, so <b>d'fhan</b> sounds like <i>dan</i>."
+     "html": "<b>d'</b> goes before a vowel. <b>f</b> takes d' and a séimhiú. The fh is silent, so <i>d'fhan</i> sounds like <i>dan</i>."
     },
     {
      "t": "table",
      "head": [
-      "Short form",
+      "Root",
       "Past",
       "Meaning"
      ],
@@ -679,11 +690,11 @@
     },
     {
      "t": "h",
-     "text": "We: an ending"
+     "text": "We"
     },
     {
      "t": "p",
-     "html": "Short verbs add <b>amar</b> (or <b>eamar</b> beside e or i). Longer verbs in <b>aigh</b> or <b>igh</b>, such as <b>ceannaigh</b>, and a few like <b>oscail</b> and <b>labhair</b>, end in <b>íomar</b>. <i>We</i> is inside the ending. <b>Cheannaigh muid</b> is also heard."
+     "html": "Short verbs add <b>-amar</b>, or <b>-eamar</b> after e or i. Verbs in <i>-aigh</i> or <i>-igh</i>, and a few like <i>oscail</i> and <i>labhair</i>, have <b>-íomar</b>. People also say <i>cheannaigh muid</i> (we bought)."
     },
     {
      "t": "ex",
@@ -737,15 +748,15 @@
     },
     {
      "t": "note",
-     "html": "Three traps. The change at the front is the past: <i>Ceannaigh mé</i> is wrong, <b>Cheannaigh mé</b> is right. Keep the apostrophe: <b>d'ól</b>, not <i>dól</i>. And f needs both marks: <b>d'fhan</b>, not <i>fhan</i> or <i>d'fan</i>. Remember too that <b>buail</b> needs <b>le</b>: <b>Bhuail mé le Nóra</b>."
+     "html": "<b>Watch out.</b> <i>Fhan mé</i> and <i>d'fan mé</i> are wrong: f takes both, <i>d'fhan mé</i> (I stayed). To meet is <b>buail le</b>: <i>Bhuail mé le Nóra</i>, I met Nóra."
     }
    ],
    "rules": [
-    "Past = short form + séimhiú: dún, dhún mé.",
-    "l, n, r, sc, sm, sp, st do not change: labhair, scríobh.",
-    "Vowel: d'. F: d' + fh. D'ól, d'fhan.",
-    "we: dhúnamar, chuireamar, cheannaíomar.",
-    "Every other person shares one form."
+    "root + séimhiú: dún, dhún mé = I closed",
+    "l, n, r, sc, sm, sp, st do not change: labhair, scríobh",
+    "vowel: d'ól = drank; f: d'fhan = stayed",
+    "we: dhúnamar, chuireamar, cheannaíomar",
+    "The same form for I, you, he, she, they"
    ],
    "sets": [
     {
@@ -793,7 +804,7 @@
        "why": "Amar is we in the past; dúnaimid is we close."
       },
       {
-       "q": "What does it say?",
+       "q": "What does this mean?",
        "x": "Labhair mé le Nóra.",
        "options": [
         "I speak to Nóra.",
@@ -801,10 +812,10 @@
         "I am speaking to Nóra."
        ],
        "answer": 1,
-       "why": "L never changes, but with mé after it labhair is the past; I speak is labhraím."
+       "why": "With mé, labhair is the past. I speak is labhraím."
       },
       {
-       "q": "What does it say?",
+       "q": "What does this mean?",
        "x": "Shiúil siad abhaile.",
        "options": [
         "They walked home.",
@@ -815,24 +826,24 @@
        "why": "The séimhiú on siúil makes it past."
       },
       {
-       "q": "Which of these looks the same in the past?",
+       "q": "He wrote a card.",
        "options": [
-        "siúil",
-        "tosaigh",
-        "scríobh"
+        "Shcríobh sé cárta.",
+        "D'scríobh sé cárta.",
+        "Scríobh sé cárta."
        ],
        "answer": 2,
-       "why": "Sc never takes a séimhiú; siúil becomes shiúil and tosaigh becomes thosaigh."
+       "why": "Sc does not change."
       },
       {
-       "q": "Which of these takes d' in the past?",
+       "q": "You left the house.",
        "options": [
-        "buail",
-        "léigh",
-        "fág"
+        "Fhág tú an teach.",
+        "D'fhág tú an teach.",
+        "D'fág tú an teach."
        ],
-       "answer": 2,
-       "why": "Verbs in f take d': d'fhág."
+       "answer": 1,
+       "why": "F takes d' and a séimhiú."
       }
      ]
     },
@@ -1011,7 +1022,7 @@
    "id": "a1-10-l3",
    "title": "Did you? I did not",
    "canDo": "ask and answer about the past",
-   "intro": "Now you can ask did you? and say I did not. Both use one short word in front of the verb: níor for not and ar for a question, and each puts a séimhiú on the verb. There is still no word for yes or no, so you repeat the verb. With first, then, at last and ago you can tell a whole story in order.",
+   "intro": "Did not is níor + verb, and did? is ar + verb. Both put a séimhiú on the verb. There are also words for telling a story in order: first, then, at last.",
    "words": [
     {
      "x": "níor",
@@ -1069,11 +1080,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Not: níor. Question: ar"
+     "text": "níor and ar"
     },
     {
      "t": "p",
-     "html": "Put <b>níor</b> or <b>ar</b> in front and a séimhiú on the verb. A vowel stays plain. The <b>d'</b> is only for statements: after <b>níor</b> and <b>ar</b> it goes away, while the <b>fh</b> stays."
+     "html": "<b>níor</b> or <b>ar</b> + verb with séimhiú. A vowel doesn't change. There is no <b>d'</b> after níor and ar, but the <b>fh</b> stays."
     },
     {
      "t": "table",
@@ -1122,7 +1133,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Bhí</b> is the odd one out: it keeps <b>ní</b> and <b>an</b>, because it has its own form, <b>raibh</b>."
+     "html": "<b>Bhí</b> is the exception: <b>ní raibh</b> and <b>an raibh</b>."
     },
     {
      "t": "h",
@@ -1130,7 +1141,7 @@
     },
     {
      "t": "p",
-     "html": "The answer is the same verb, with <b>níor</b> for no. A positive answer takes the <b>d'</b> back."
+     "html": "Answer with the same verb. Yes has the <b>d'</b> again, no has <b>níor</b>."
     },
     {
      "t": "ex",
@@ -1159,7 +1170,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Cad a</b> and <b>cathain a</b> are followed by the ordinary past. Here the <b>d'</b> stays: the little <b>a</b> changes nothing more."
+     "html": "<b>cad a</b> (what) and <b>cathain a</b> (when) + past. The <b>d'</b> stays here."
     },
     {
      "t": "ex",
@@ -1181,10 +1192,6 @@
     {
      "t": "h",
      "text": "Telling a story"
-    },
-    {
-     "t": "p",
-     "html": "Four phrases keep the order clear. Each may open the sentence, with the verb straight after it."
     },
     {
      "t": "table",
@@ -1215,6 +1222,10 @@
      ]
     },
     {
+     "t": "p",
+     "html": "They can start the sentence, with the verb straight after. For a place, <b>ansin</b> means there."
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -1237,15 +1248,15 @@
     },
     {
      "t": "note",
-     "html": "Three traps. Never <i>níor d'ól</i> or <i>ar d'fhan</i>: the d' goes. Answer with the verb of the question: <b>Ar cheannaigh tú?</b> wants <b>Cheannaigh</b>, not <i>Bhí</i>. And <b>ansin</b> has two meanings: <i>then</i> in a story, <i>there</i> for a place."
+     "html": "<b>Watch out.</b> <i>Níor d'ól mé</i> is wrong. Say <i>Níor ól mé</i>, I didn't drink."
     }
    ],
    "rules": [
-    "níor + séimhiú = did not: níor cheannaigh mé.",
-    "ar + séimhiú = did?: ar cheannaigh tú?",
+    "did not: níor + séimhiú, níor cheannaigh mé",
+    "did?: ar + séimhiú, ar cheannaigh tú?",
     "No d' after níor or ar: d'ól, níor ól, ar ól?",
     "d' stays after cad a and cathain a: Cad a d'ól tú?",
-    "Answer with the same verb: Cheannaigh. / Níor cheannaigh."
+    "Yes: Cheannaigh. No: Níor cheannaigh."
    ],
    "sets": [
     {
@@ -1303,7 +1314,7 @@
         "Ar"
        ],
        "answer": 0,
-       "why": "A statement of what did not happen takes níor."
+       "why": "Did not = níor."
       },
       {
        "q": "Which word fits?",
@@ -1335,7 +1346,7 @@
         "that"
        ],
        "answer": 1,
-       "why": "In a story ansin puts events in order."
+       "why": "In a story ansin means then."
       }
      ]
     },
@@ -1461,14 +1472,14 @@
        "prompt": "Write three sentences about yesterday: one thing you did, one thing you did not do, and where you were. Use níor once.",
        "checks": [
         {
-         "label": "Uses níor",
+         "label": "níor",
          "type": "contains",
          "any": [
           "níor"
          ]
         },
         {
-         "label": "Says where you were with bhí or bhíomar",
+         "label": "where you were, with bhí or bhíomar",
          "type": "contains",
          "any": [
           "bhí",
@@ -1476,7 +1487,7 @@
          ]
         },
         {
-         "label": "At least three sentences",
+         "label": "at least three sentences",
          "type": "minSentences",
          "n": 3
         }

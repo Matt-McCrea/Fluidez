@@ -34,8 +34,8 @@
   {
    "id": "a1-07-l1",
    "title": "I have",
-   "canDo": "say what you and other people have; ask someone whether they have something; say that your head hurts",
-   "intro": "Russian has no everyday verb for having a thing. It says у меня́ есть ключ, word for word by me there is a key. The words after у take a new form (меня́, тебя́, него́), and you learn them as one set. By the end you can say what you have, ask what other people have, and tell someone your head hurts.",
+   "canDo": "say what you and other people have, ask someone if they have something, and say you have a headache",
+   "intro": "To say you have something, use у меня́ есть and the thing. Word for word it is by me there is.",
    "words": [
     {
      "x": "у меня́ есть",
@@ -111,11 +111,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "By me there is"
-    },
-    {
-     "t": "p",
-     "html": "Russian does not say I have. It says by me there is, and the thing you have stays in its dictionary form (ключ, биле́т), because it is the thing that exists. Есть means there is here, and it never changes for I, you or they. Only the pronoun after у changes."
+     "text": "Form"
     },
     {
      "t": "table",
@@ -167,7 +163,11 @@
     },
     {
      "t": "p",
-     "html": "Watch the н in у него́, у неё and у них. After a little word like у, the words его́, её and их grow an н at the front. When they mean his, her and their (его́ ключ, his key), they have no н."
+     "html": "<b>Есть</b> (there is) never changes, and the thing stays in its basic form. Only the pronoun changes."
+    },
+    {
+     "t": "p",
+     "html": "After <b>у</b>, his, her and their start with <b>н</b>: <b>у него́</b>, <b>у неё</b>, <b>у них</b>. Before a noun they have no н: <b>его́ ключ</b> (his key)."
     },
     {
      "t": "h",
@@ -175,7 +175,7 @@
     },
     {
      "t": "p",
-     "html": "A question is the same sentence with the voice rising on the thing you ask about. You can answer with the whole sentence or just Да, есть. Saying no comes in the next lesson."
+     "html": "A question has the same words, with the voice up on the thing you ask about. For yes, <b>Да, есть</b> is enough."
     },
     {
      "t": "ex",
@@ -214,18 +214,21 @@
     },
     {
      "t": "h",
-     "text": "When есть drops out"
+     "text": "With and without есть"
     },
     {
      "t": "p",
-     "html": "Есть answers the question is there one at all? If the thing is already known and the news is what kind it is, есть drops out."
+     "html": "Use <b>есть</b> to say that you have something. Leave it out when you say what kind it is."
     },
     {
      "t": "table",
      "head": [
-      "The news is...",
+      "You say",
       "Russian",
       "English"
+     ],
+     "targetCols": [
+      1
      ],
      "rows": [
       [
@@ -248,14 +251,7 @@
        "У тебя́ си́ний ча́йник.",
        "You have a blue teapot."
       ]
-     ],
-     "targetCols": [
-      1
      ]
-    },
-    {
-     "t": "note",
-     "html": "Do not say Я есть for I have, and do not use the verb име́ть for ordinary things. Russians say у меня́."
     },
     {
      "t": "h",
@@ -263,7 +259,7 @@
     },
     {
      "t": "p",
-     "html": "Pain is said as the head hurts by me. Learn it whole for now: голова́ means head, and it is a she word."
+     "html": "<b>У меня́ боли́т голова́</b> (I have a headache) is word for word by me hurts the head."
     },
     {
      "t": "ex",
@@ -279,13 +275,24 @@
        "tr": "U vas balít galavá?"
       }
      ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я есть ключ</b> is wrong for I have a key. Say <b>У меня́ есть ключ</b>.",
+      "The verb <b>име́ть</b> is to have, but people don't use it for everyday things."
+     ]
     }
    ],
    "rules": [
-    "У меня́ есть ключ means I have a key: by me there is a key.",
-    "After у: меня́, тебя́, него́, неё, нас, вас, них.",
-    "There is no word for have: no я есть, no име́ть for things.",
-    "Есть drops out when the news is what kind: У меня́ большо́й чемода́н."
+    "I have a key: У меня́ есть ключ.",
+    "у меня́, у тебя́, у него́, у неё, у нас, у вас, у них",
+    "No есть when you say what kind: У меня́ большо́й чемода́н.",
+    "I have a headache: У меня́ боли́т голова́."
    ],
    "sets": [
     {
@@ -294,7 +301,7 @@
      "help": "Pick the sentence a Russian would say.",
      "items": [
       {
-       "q": "How do you say: She has a ticket?",
+       "q": "\"She has a ticket\": which one?",
        "options": [
         "Она́ есть биле́т.",
         "У неё есть биле́т.",
@@ -302,10 +309,10 @@
         "Есть неё биле́т."
        ],
        "answer": 1,
-       "why": "After у, her becomes неё, with an н."
+       "why": "у неё, with an н."
       },
       {
-       "q": "У ___ есть телефо́н? You are asking a friend.",
+       "q": "You ask a friend: У ___ есть телефо́н?",
        "options": [
         "тебя́",
         "ты",
@@ -313,10 +320,10 @@
         "тут"
        ],
        "answer": 0,
-       "why": "After у a friend is тебя́."
+       "why": "у тебя́ = you have, to a friend."
       },
       {
-       "q": "Which one means: He has an address?",
+       "q": "\"He has an address\": which one?",
        "options": [
         "У его́ есть а́дрес.",
         "Он есть а́дрес.",
@@ -324,7 +331,7 @@
         "У него́ есть а́дрес."
        ],
        "answer": 3,
-       "why": "Он becomes него́ after у, with an н."
+       "why": "у него́, with an н."
       },
       {
        "q": "What does this mean?",
@@ -336,10 +343,10 @@
         "There is time for us."
        ],
        "answer": 2,
-       "why": "У нас есть is we have."
+       "why": "У нас есть = we have."
       },
       {
-       "q": "Which one asks a stranger: Do you have a key?",
+       "q": "\"Do you have a key?\", to a stranger: which one?",
        "options": [
         "Вас есть ключ?",
         "У вас есть ключ?",
@@ -347,7 +354,7 @@
         "Вы есть ключ?"
        ],
        "answer": 1,
-       "why": "Polite you is вы, and after у it becomes вас."
+       "why": "у вас = you have, polite."
       },
       {
        "q": "Who has the teapot?",
@@ -359,7 +366,7 @@
         "He"
        ],
        "answer": 0,
-       "why": "У них is they have."
+       "why": "У них есть = they have."
       }
      ]
     },
@@ -373,56 +380,56 @@
        "x": "меня́",
        "alts": [],
        "en": "I have a key.",
-       "why": "I after у is меня́."
+       "why": "у меня́ = I have."
       },
       {
        "q": "У ___ есть биле́т? (you, friend)",
        "x": "тебя́",
        "alts": [],
        "en": "Do you have a ticket? (to a friend)",
-       "why": "You (friend) after у is тебя́."
+       "why": "у тебя́ = you have, to a friend."
       },
       {
        "q": "У ___ есть телефо́н. (he)",
        "x": "него́",
        "alts": [],
        "en": "He has a phone.",
-       "why": "He after у is него́, with an н."
+       "why": "у него́ = he has."
       },
       {
        "q": "У ___ есть а́дрес. (she)",
        "x": "неё",
        "alts": [],
        "en": "She has an address.",
-       "why": "She after у is неё, with an н."
+       "why": "у неё = she has."
       },
       {
        "q": "У ___ есть вре́мя? (you, polite)",
        "x": "вас",
        "alts": [],
        "en": "Do you have time? (polite)",
-       "why": "Polite you after у is вас."
+       "why": "у вас = you have, polite."
       },
       {
        "q": "У ___ есть ча́йник. (we)",
        "x": "нас",
        "alts": [],
        "en": "We have a teapot.",
-       "why": "We after у is нас."
+       "why": "у нас = we have."
       },
       {
        "q": "У ___ есть си́ний чемода́н. (they)",
        "x": "них",
        "alts": [],
        "en": "They have a blue suitcase.",
-       "why": "They after у is них, with an н."
+       "why": "у них = they have."
       },
       {
        "q": "У меня́ ___ голова́.",
        "x": "боли́т",
        "alts": [],
        "en": "I have a headache.",
-       "why": "Learn У меня́ боли́т голова́ as one phrase."
+       "why": "боли́т = hurts."
       }
      ]
     },
@@ -437,7 +444,7 @@
        "alts": [
         "У меня́ биле́т."
        ],
-       "why": "У меня́ есть: by me there is.",
+       "why": "у меня́ есть = I have.",
        "tr": "U minyá yestʹ bilét."
       },
       {
@@ -446,14 +453,14 @@
        "alts": [
         "У тебя́ телефо́н есть?"
        ],
-       "why": "A friend is тебя́ after у.",
+       "why": "у тебя́ есть = you have, to a friend.",
        "tr": "U tibyá yestʹ tilifón?"
       },
       {
        "en": "She has an address.",
        "x": "У неё есть а́дрес.",
        "alts": [],
-       "why": "She is неё after у.",
+       "why": "у неё есть = she has.",
        "tr": "U niyó yestʹ ádris."
       },
       {
@@ -462,7 +469,7 @@
        "alts": [
         "Вре́мя у нас есть."
        ],
-       "why": "We is нас after у.",
+       "why": "у нас есть = we have.",
        "tr": "U nas yestʹ vrémya."
       },
       {
@@ -471,7 +478,7 @@
        "alts": [
         "У вас ключ есть?"
        ],
-       "why": "Polite you is вас after у.",
+       "why": "у вас есть = you have, polite.",
        "tr": "U vas yestʹ klyuch?"
       },
       {
@@ -480,7 +487,7 @@
        "alts": [
         "У них есть большо́й чемода́н."
        ],
-       "why": "The news is what kind, so есть may drop.",
+       "why": "You say what kind, so there is no есть.",
        "tr": "U nikh balʹshóy chimadán."
       },
       {
@@ -489,7 +496,7 @@
        "alts": [
         "У меня́ голова́ боли́т."
        ],
-       "why": "Learn it as one phrase.",
+       "why": "Word for word: by me hurts the head.",
        "tr": "U minyá balít galavá."
       },
       {
@@ -498,7 +505,7 @@
        "alts": [
         "У него́ есть си́ний ча́йник."
        ],
-       "why": "У него́: the н stays after у.",
+       "why": "у него́ = he has.",
        "tr": "U nivó síniy cháynik."
       }
      ]
@@ -554,8 +561,8 @@
   {
    "id": "a1-07-l2",
    "title": "There is none",
-   "canDo": "say what is not there; say what you do not have; say that someone is not at home",
-   "intro": "To say something is missing, Russian uses нет and puts the missing thing into a new form: нет ключа́, there is no key. This form is called the genitive, and its question is чего́? (of what?). You will use it to say what you do not have (у меня́ нет...) and to say who is not at home (её нет до́ма).",
+   "canDo": "say what is not there, what you don't have, and that someone is not at home",
+   "intro": "To say there isn't something, use нет and the genitive, a new form of the noun. The same form says what you don't have and who isn't at home.",
    "words": [
     {
      "x": "нет",
@@ -631,108 +638,120 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Нет and the new ending"
-    },
-    {
-     "t": "p",
-     "html": "Нет means there is not. The thing that is missing goes into the genitive, which answers чего́? for things and кого́? for people. The ending depends on the word, so the two groups are shown one at a time, with the basic form beside the new form."
+     "text": "The genitive"
     },
     {
      "t": "tabs",
      "tabs": [
       {
-       "label": "He and it words",
+       "label": "Masculine and neuter",
        "blocks": [
         {
          "t": "table",
          "head": [
           "Basic form",
-          "After нет"
+          "After нет",
+          "English"
+         ],
+         "targetCols": [
+          0,
+          1
          ],
          "rows": [
           [
            "ключ",
-           "нет ключа́"
+           "нет ключа́",
+           "there is no key"
           ],
           [
            "а́дрес",
-           "нет а́дреса"
+           "нет а́дреса",
+           "there is no address"
           ],
           [
            "телефо́н",
-           "нет телефо́на"
+           "нет телефо́на",
+           "there is no phone"
           ],
           [
            "окно́",
-           "нет окна́"
+           "нет окна́",
+           "there is no window"
           ],
           [
            "чай",
-           "нет ча́я"
+           "нет ча́я",
+           "there is no tea"
           ]
-         ],
-         "targetCols": [
-          0,
-          1
          ]
         },
         {
          "t": "p",
-         "html": "A hard consonant takes а, a word in й takes я, and окно́ swaps о for а. The stress can move: ключ, but ключа́."
+         "html": "A consonant takes <b>а</b>, <b>й</b> becomes <b>я</b>, and <b>о</b> becomes <b>а</b>. The stress can change: <b>ключ, ключа́</b>."
         }
        ]
       },
       {
-       "label": "She words",
+       "label": "Feminine",
        "blocks": [
         {
          "t": "table",
          "head": [
           "Basic form",
-          "After нет"
-         ],
-         "rows": [
-          [
-           "вода́",
-           "нет воды́"
-          ],
-          [
-           "кни́га",
-           "нет кни́ги"
-          ],
-          [
-           "ку́хня",
-           "нет ку́хни"
-          ],
-          [
-           "дверь",
-           "нет две́ри"
-          ],
-          [
-           "рабо́та",
-           "нет рабо́ты"
-          ]
+          "After нет",
+          "English"
          ],
          "targetCols": [
           0,
           1
+         ],
+         "rows": [
+          [
+           "вода́",
+           "нет воды́",
+           "there is no water"
+          ],
+          [
+           "кни́га",
+           "нет кни́ги",
+           "there is no book"
+          ],
+          [
+           "ку́хня",
+           "нет ку́хни",
+           "there is no kitchen"
+          ],
+          [
+           "дверь",
+           "нет две́ри",
+           "there is no door"
+          ],
+          [
+           "рабо́та",
+           "нет рабо́ты",
+           "there is no work"
+          ]
          ]
         },
         {
          "t": "p",
-         "html": "А becomes ы, and я and ь become и. After г, к, х, ж, ш, щ and ч Russian writes и, never ы: кни́ги, ма́рки."
+         "html": "<b>а</b> becomes <b>ы</b>, or <b>и</b> after г к х ж ш щ ч. <b>я</b> and <b>ь</b> become <b>и</b>."
         }
        ]
       }
      ]
     },
     {
+     "t": "p",
+     "html": "<b>Вре́мя</b> (time) is irregular: <b>нет вре́мени</b>, there is no time."
+    },
+    {
      "t": "h",
-     "text": "I have none"
+     "text": "What you don't have"
     },
     {
      "t": "p",
-     "html": "To say you do not have something, swap есть for нет and put the thing into the new form. Word for word: by me there is no key. Нет does not change for who or what is missing."
+     "html": "<b>у меня́ нет + genitive</b>. <b>Нет</b> replaces <b>есть</b>:"
     },
     {
      "t": "table",
@@ -762,10 +781,6 @@
       0,
       1
      ]
-    },
-    {
-     "t": "p",
-     "html": "Вре́мя is the odd one out: нет вре́мени. Learn it as one word."
     },
     {
      "t": "ex",
@@ -798,7 +813,7 @@
     },
     {
      "t": "p",
-     "html": "To say who is missing, use the pronoun forms you know from у: меня́, тебя́, его́, её, нас, вас, их. With no little word in front there is no н. Names change like other words: Ве́ра becomes Ве́ры."
+     "html": "With people use <b>меня́, тебя́, его́, её, нас, вас, их</b>, with no н in front. Names take the genitive: <b>Ве́ра</b>, <b>Ве́ры</b>."
     },
     {
      "t": "ex",
@@ -826,15 +841,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Не and нет are different. Не goes before the word it denies: Э́то не ключ. Нет says there is none, and also answers no to a question."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>У меня́ не есть ключ</b> is wrong. Say <b>У меня́ нет ключа́</b>, I don't have a key.",
+      "<b>не</b> is not, and <b>нет</b> is there is no: <b>Э́то не ключ</b>, This is not a key. <b>Здесь нет ключа́</b>, There is no key here."
+     ]
     }
    ],
    "rules": [
-    "Нет + new form means there is no: нет ключа́, нет воды́.",
-    "He and it words: а or я. She words: ы or и. After г к х ж ш щ ч write и.",
-    "У меня́ нет ключа́ means I do not have a key. Never у меня́ не есть.",
-    "Нет вре́мени is one word to learn."
+    "there is no: нет + genitive (нет ключа́, нет воды́)",
+    "I don't have a key: У меня́ нет ключа́.",
+    "She is not at home: Её нет до́ма.",
+    "Genitive: а or я (ключа́, ча́я), ы or и (воды́, кни́ги)",
+    "time: вре́мя, нет вре́мени"
    ],
    "sets": [
     {
@@ -851,7 +874,7 @@
         "ключа́"
        ],
        "answer": 3,
-       "why": "He words take а after нет."
+       "why": "Genitive: ключ, ключа́."
       },
       {
        "q": "На откры́тке нет ___.",
@@ -862,7 +885,7 @@
         "а́дресу"
        ],
        "answer": 2,
-       "why": "After нет, а́дрес becomes а́дреса."
+       "why": "Genitive: а́дрес, а́дреса."
       },
       {
        "q": "В кафе́ нет ___.",
@@ -873,7 +896,7 @@
         "воде́"
        ],
        "answer": 1,
-       "why": "She words in а take ы after нет."
+       "why": "а becomes ы."
       },
       {
        "q": "У нас нет ___.",
@@ -895,10 +918,10 @@
         "вре́мени"
        ],
        "answer": 3,
-       "why": "Нет вре́мени is irregular."
+       "why": "вре́мя, вре́мени."
       },
       {
-       "q": "Which one means: She is not at home?",
+       "q": "\"She is not at home\": which one?",
        "options": [
         "Она́ нет до́ма.",
         "Она́ не есть до́ма.",
@@ -906,14 +929,14 @@
         "Её не до́ма."
        ],
        "answer": 2,
-       "why": "Her is её, and нет says she is not there."
+       "why": "Её нет = she isn't there."
       }
      ]
     },
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Put the word in brackets into the form that goes after нет.",
+     "help": "Put the word in brackets into the genitive.",
      "items": [
       {
        "q": "У нас нет ___. (вода́)",
@@ -933,8 +956,8 @@
        "q": "У тебя́ нет ___? (телефо́н)",
        "x": "телефо́на",
        "alts": [],
-       "en": "Don't you have a phone? (friend)",
-       "why": "He words add а."
+       "en": "Don't you have a phone? (to a friend)",
+       "why": "A consonant takes а."
       },
       {
        "q": "У меня́ нет ___. (ключ)",
@@ -948,7 +971,7 @@
        "x": "окна́",
        "alts": [],
        "en": "There is no window here.",
-       "why": "Окно́ swaps о for а."
+       "why": "о becomes а."
       },
       {
        "q": "У вас нет ___? (чай)",
@@ -957,14 +980,14 @@
         "ча́ю"
        ],
        "en": "Don't you have any tea? (polite)",
-       "why": "Words in й take я."
+       "why": "й becomes я."
       },
       {
        "q": "___ нет до́ма. (she)",
        "x": "Её",
        "alts": [],
        "en": "She is not at home.",
-       "why": "She after нет is её."
+       "why": "её нет = she isn't there."
       },
       {
        "q": "У меня́ нет ___. (рабо́та)",
@@ -986,7 +1009,7 @@
        "alts": [
         "Нет ключа́."
        ],
-       "why": "Нет with the new form.",
+       "why": "нет + genitive.",
        "tr": "Klyuchá net."
       },
       {
@@ -996,7 +1019,7 @@
         "У меня́ телефо́на нет.",
         "Телефо́на у меня́ нет."
        ],
-       "why": "У меня́ нет + new form.",
+       "why": "у меня́ нет + genitive.",
        "tr": "U minyá net tilifóna."
       },
       {
@@ -1005,7 +1028,7 @@
        "alts": [
         "У неё а́дреса нет."
        ],
-       "why": "У неё нет + new form.",
+       "why": "у неё нет + genitive.",
        "tr": "U niyó net ádrisa."
       },
       {
@@ -1015,7 +1038,7 @@
         "У нас вре́мени нет.",
         "Вре́мени у нас нет."
        ],
-       "why": "Нет вре́мени is one word.",
+       "why": "вре́мя, вре́мени.",
        "tr": "U nas net vrémini."
       },
       {
@@ -1025,7 +1048,7 @@
         "Он не до́ма.",
         "Его́ до́ма нет."
        ],
-       "why": "Нет after the pronoun form его́.",
+       "why": "его́ нет = he isn't there.",
        "tr": "Yivó net dóma."
       },
       {
@@ -1037,7 +1060,7 @@
         "На ку́хне воды́ нет.",
         "Нет воды́ на ку́хне."
        ],
-       "why": "На ку́хне is the safe choice.",
+       "why": "на ку́хне = in the kitchen.",
        "tr": "Na kúkhni net vadý."
       },
       {
@@ -1048,7 +1071,7 @@
         "Ве́ры до́ма ещё нет.",
         "Ве́ра ещё не до́ма."
        ],
-       "why": "Ве́ра becomes Ве́ры after нет.",
+       "why": "Genitive: Ве́ра, Ве́ры.",
        "tr": "Véry yishchó net dóma."
       }
      ]
@@ -1116,8 +1139,8 @@
   {
    "id": "a1-07-l3",
    "title": "From, of, at someone's",
-   "canDo": "say and ask where someone is from; say who a letter is from or for; link two nouns with of; say what someone has using a name",
-   "intro": "The new form after нет has more jobs. It follows little words like из (from), от (from a person), без (without), для (for) and у (at someone's place), and on its own it means of. So you can say Я из Ду́блина, письмо́ от Ве́ры, чай без са́хара and дом Ве́ры. The pattern is the same everywhere.",
+   "canDo": "say and ask where someone is from, say who a letter is from or for, and say of and Vera's",
+   "intro": "The genitive also goes after prepositions like из (from), без (without) and для (for). On its own it means of: дом Ве́ры is Vera's house.",
    "words": [
     {
      "x": "отку́да",
@@ -1193,11 +1216,14 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Where from"
+     "text": "From"
     },
     {
-     "t": "p",
-     "html": "Из means out of, from a place, and от means from a person. Both take the same genitive ending you used after нет. Place names change like other words: Томск becomes из То́мска."
+     "t": "list",
+     "items": [
+      "<b>из</b>: from a place",
+      "<b>от</b>: from a person"
+     ]
     },
     {
      "t": "table",
@@ -1235,48 +1261,53 @@
     },
     {
      "t": "p",
-     "html": "Words in я take и (из Ирла́ндии, из Росси́и), and Москва́ becomes Москвы́. Кафе́ and метро́ never change: из кафе́."
+     "html": "Place names take the genitive: <b>из Москвы́</b> (from Moscow), <b>из Ирла́ндии</b> (from Ireland), <b>из Росси́и</b> (from Russia). <b>Кафе́</b> and <b>метро́</b> never change: <b>из кафе́</b> (from the cafe)."
     },
     {
      "t": "h",
-     "text": "More little words"
+     "text": "Without, for, as far as, at"
     },
     {
      "t": "table",
      "head": [
-      "Word",
+      "Preposition",
       "Meaning",
-      "Example"
+      "Example",
+      "English"
+     ],
+     "targetCols": [
+      2
      ],
      "rows": [
       [
        "без",
        "without",
-       "чай без са́хара"
+       "чай без са́хара",
+       "tea without sugar"
       ],
       [
        "для",
-       "for a person or a purpose",
-       "письмо́ для Ти́мы"
+       "for",
+       "письмо́ для Ти́мы",
+       "a letter for Tima"
       ],
       [
-       "до",
-       "as far as, until (от... до...: from... to...)",
-       "от до́ма до вокза́ла"
+       "от… до…",
+       "from… to…",
+       "от до́ма до вокза́ла",
+       "from the house to the station"
       ],
       [
        "у",
-       "at someone's place, owned by",
-       "У Ве́ры есть кот."
+       "at someone's place",
+       "у Ве́ры",
+       "at Vera's"
       ]
-     ],
-     "targetCols": [
-      2
      ]
     },
     {
      "t": "p",
-     "html": "У with a name works like у меня́. У Ве́ры есть кот is Vera has a cat. Names and patronymics both change: у Ни́ны Па́вловны, у Анто́на. Лев loses its vowel: у Льва есть кафе́ (Lev has a cafe)."
+     "html": "<b>У</b> with a name also means has: <b>У Ве́ры есть кот</b>, Vera has a cat. All parts of a name change: <b>у Ни́ны Па́вловны</b>. <b>Лев</b> becomes <b>у Льва</b>."
     },
     {
      "t": "ex",
@@ -1309,7 +1340,7 @@
     },
     {
      "t": "p",
-     "html": "The same form also means of. The owner comes second, so there is no 's: дом Ве́ры is the house of Vera, which is Vera's house."
+     "html": "The thing goes first and the owner second, in the genitive:"
     },
     {
      "t": "ex",
@@ -1342,21 +1373,28 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not put the owner first. Ве́ры дом is wrong; the thing comes first and the owner follows: дом Ве́ры."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Ве́ры дом</b> is the wrong order for Vera's house. Say <b>дом Ве́ры</b>."
+     ]
     }
    ],
    "rules": [
-    "из from a place, от from a person: из То́мска, от Ве́ры.",
-    "без without, для for, до as far as, у at someone's place: all take the new form.",
-    "The owner comes second: дом Ве́ры.",
-    "Names change too: Ве́ры, Ти́мы, Анто́на, Ни́ны Па́вловны, Льва."
+    "from: из То́мска (a place), от Ве́ры (a person)",
+    "without: без / for: для / as far as: до / at someone's: у",
+    "Vera has: У Ве́ры есть…",
+    "Vera's house: дом Ве́ры",
+    "All take the genitive: Ти́мы, Анто́на, Льва"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Which little word?",
-     "help": "Choose the form that completes the phrase.",
+     "title": "Which one?",
+     "help": "Choose the right answer.",
      "items": [
       {
        "q": "Отку́да вы? Я ___ Ду́блина.",
@@ -1367,7 +1405,7 @@
         "на"
        ],
        "answer": 1,
-       "why": "Из goes with a place."
+       "why": "из = from a place."
       },
       {
        "q": "Письмо́ ___ Ве́ры.",
@@ -1378,7 +1416,7 @@
         "без"
        ],
        "answer": 0,
-       "why": "От goes with a person."
+       "why": "от = from a person."
       },
       {
        "q": "Чай ___ са́хара, пожа́луйста.",
@@ -1389,10 +1427,10 @@
         "без"
        ],
        "answer": 3,
-       "why": "Без is without."
+       "why": "без = without."
       },
       {
-       "q": "Э́то письмо́ ___ Ти́мы. It is for Tima.",
+       "q": "Э́то письмо́ ___ Ти́мы. (for)",
        "options": [
         "от",
         "без",
@@ -1400,10 +1438,10 @@
         "из"
        ],
        "answer": 2,
-       "why": "Для is for."
+       "why": "для = for."
       },
       {
-       "q": "How do you say: Vera's house?",
+       "q": "\"Vera's house\": which one?",
        "options": [
         "дом Ве́ра",
         "дом Ве́ры",
@@ -1411,10 +1449,10 @@
         "дом Ве́ру"
        ],
        "answer": 1,
-       "why": "The owner comes second, in the new form."
+       "why": "The owner goes second, in the genitive."
       },
       {
-       "q": "How do you say: from Moscow?",
+       "q": "\"from Moscow\": which one?",
        "options": [
         "из Москвы́",
         "из Москва́",
@@ -1422,14 +1460,14 @@
         "из Москве́"
        ],
        "answer": 0,
-       "why": "А becomes ы after из."
+       "why": "Genitive: Москва́, Москвы́."
       }
      ]
     },
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Put the word in brackets into the form that goes after the little word.",
+     "help": "Put the word in brackets into the genitive.",
      "items": [
       {
        "q": "Она́ из ___. (Росси́я)",
@@ -1450,21 +1488,21 @@
        "x": "Анто́на",
        "alts": [],
        "en": "This is Anton's house.",
-       "why": "He words add а."
+       "why": "A consonant takes а."
       },
       {
        "q": "У ___ есть кафе́. (Лев)",
        "x": "Льва",
        "alts": [],
        "en": "Lev has a cafe.",
-       "why": "Лев loses its е."
+       "why": "Лев, Льва."
       },
       {
        "q": "Я из ___. (Омск)",
        "x": "О́мска",
        "alts": [],
        "en": "I am from Omsk.",
-       "why": "Add а."
+       "why": "A consonant takes а."
       },
       {
        "q": "Э́то окно́ ___. (ку́хня)",
@@ -1478,14 +1516,14 @@
        "x": "Ти́мы",
        "alts": [],
        "en": "This is a letter for Tima.",
-       "why": "Ти́ма is a boy, but his name changes like a she word."
+       "why": "а becomes ы, also in a boy's name."
       },
       {
        "q": "Чай без ___. (са́хар)",
        "x": "са́хара",
        "alts": [],
        "en": "Tea without sugar.",
-       "why": "He words add а."
+       "why": "A consonant takes а."
       }
      ]
     },
@@ -1500,7 +1538,7 @@
        "alts": [
         "Вы отку́да?"
        ],
-       "why": "Отку́да asks where from.",
+       "why": "отку́да = where from.",
        "tr": "Atkúda vy?"
       },
       {
@@ -1509,7 +1547,7 @@
        "alts": [
         "Из Ду́блина."
        ],
-       "why": "Из + new form.",
+       "why": "из + genitive.",
        "tr": "Ya iz Dúblina."
       },
       {
@@ -1518,7 +1556,7 @@
        "alts": [
         "Э́то письмо́ от Ве́ры."
        ],
-       "why": "От goes with a person.",
+       "why": "от = from a person.",
        "tr": "Pisʹmó at Véry."
       },
       {
@@ -1527,7 +1565,7 @@
        "alts": [
         "Пожа́луйста, чай без са́хара."
        ],
-       "why": "Без + new form.",
+       "why": "без + genitive.",
        "tr": "Chay bes sákhara, pazhálsta."
       },
       {
@@ -1536,7 +1574,7 @@
        "alts": [
         "У Ве́ры кот."
        ],
-       "why": "У + name works like у меня́.",
+       "why": "У Ве́ры есть = Vera has.",
        "tr": "U Véry yestʹ kot."
       },
       {
@@ -1559,7 +1597,7 @@
        "en": "This is a letter for Tima.",
        "x": "Э́то письмо́ для Ти́мы.",
        "alts": [],
-       "why": "Для + new form.",
+       "why": "для + genitive.",
        "tr": "Éta pisʹmó dlya Tímy."
       }
      ]
@@ -2480,15 +2518,15 @@
    "lesson": "a1-07-l2"
   },
   {
-   "kind": "type",
    "en": "I do not have a phone.",
    "x": "У меня́ нет телефо́на.",
    "alts": [
     "У меня́ телефо́на нет.",
     "Телефо́на у меня́ нет."
    ],
-   "why": "Нет + new form.",
+   "why": "у меня́ нет + genitive.",
    "tr": "U minyá net tilifóna.",
+   "kind": "type",
    "lesson": "a1-07-l2"
   },
   {
@@ -2542,15 +2580,16 @@
    "lesson": "a1-07-l3"
   },
   {
-   "kind": "order",
    "en": "We have no time.",
    "x": "У нас нет вре́мени.",
-   "tr": "U nas net vrémini.",
-   "lesson": "a1-07-l2",
    "alts": [
     "У нас вре́мени нет.",
     "Вре́мени у нас нет."
-   ]
+   ],
+   "why": "вре́мя, вре́мени.",
+   "tr": "U nas net vrémini.",
+   "kind": "order",
+   "lesson": "a1-07-l2"
   }
  ]
 }

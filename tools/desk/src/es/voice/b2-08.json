@@ -1,0 +1,2033 @@
+{
+ "gn-descriptiva-objetos-b2": {
+  "id": "gn-descriptiva-objetos-b2",
+  "title": "Describing objects, everyday to formal",
+  "canDo": "describe an object in an everyday or a formal text",
+  "intro": "To describe an object, say what it is, then what it's made of and what parts it has, then compare it with something or say what it's used for. A formal text can also say where it comes from.",
+  "words": [
+   {
+    "x": "Se trata de…",
+    "en": "It is a…"
+   },
+   {
+    "x": "está fabricado con",
+    "en": "it's made from"
+   },
+   {
+    "x": "sirve para",
+    "en": "it's used for"
+   },
+   {
+    "x": "a diferencia de",
+    "en": "unlike"
+   },
+   {
+    "x": "la característica",
+    "en": "the feature"
+   },
+   {
+    "x": "la pieza",
+    "en": "the item, the piece"
+   },
+   {
+    "x": "el aspecto",
+    "en": "the appearance"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What it is"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es un…, Es una…</i>: It's a…",
+     "<i>Se trata de…</i>: It is a… (formal)",
+     "<i>Es un alimento característico de…</i>: It's a food typical of…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Material, parts and shape"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Está hecho de…, Está fabricado con…</i>: It's made of…",
+     "<i>Está compuesto por…, Está formado por…</i>: It's made up of…",
+     "<i>Puede ser redondo o alargado</i>: It can be round or long",
+     "<i>Tiene forma de…</i>: It's shaped like…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Use and comparison"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sirve para…</i>: It's used for…",
+     "<i>A diferencia de…</i>: Unlike…",
+     "<i>En comparación con…</i>: Compared with…",
+     "<i>Depende de…</i>: It depends on…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Origin (formal texts)"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Su origen está en…</i>: It comes from…",
+     "<i>Su nombre viene del náhuatl «tomatl»</i>: Its name comes from the Nahuatl word tomatl"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Personal texts"
+   },
+   {
+    "t": "p",
+    "html": "You can also start with a situation from your own life and go on to a story: <i>Hay un plato característico del verano: la ensalada</i> (There's one dish that is typical of summer: salad)."
+   },
+   {
+    "t": "model",
+    "title": "El tomate",
+    "html": "El tomate es un alimento característico de las zonas cálidas, muy apreciado por su sabor y su olor, y porque contiene muchas vitaminas y sales minerales. Está compuesto por la piel, la pulpa y las semillas; los tres elementos son comestibles, aunque estas últimas no se utilizan para preparar jugos ni sopas. Se puede encontrar con diversas formas, tamaños y colores: puede ser redondo como una bola un poco aplastada o alargado con forma de pera; puede medir desde el tamaño de una fresa hasta más de diez centímetros de diámetro; y puede ser rojo, amarillo o verde. Cada tipo tiene un uso diferente en la cocina."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El tomate es una planta nativa de los Andes.",
+      "en": "The tomato is a plant native to the Andes."
+     },
+     {
+      "x": "Se puede comer con su suave piel o sin ella.",
+      "en": "It can be eaten with its soft skin or without it."
+     },
+     {
+      "x": "Si tuviera que pintar un tomate, dibujaría un corazón rojo.",
+      "en": "If I had to paint a tomato, I would draw a red heart."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "What it is: es un…, se trata de…",
+   "Material and parts: está hecho de, está compuesto por",
+   "Use: sirve para",
+   "Comparison: a diferencia de, en comparación con",
+   "Origin (formal): su origen está en, su nombre viene de"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this say about the hat?",
+      "options": [
+       "It's a symbol of Colombia",
+       "It's the oldest hat in Colombia",
+       "It's sold only in Colombia"
+      ],
+      "answer": 0,
+      "x": "El sombrero vueltiao es uno de los símbolos culturales de Colombia.",
+      "why": "Uno de los símbolos = one of the symbols."
+     },
+     {
+      "q": "What is the hat made of?",
+      "options": [
+       "Plastic and wire",
+       "A plant fibre",
+       "Leather"
+      ],
+      "answer": 1,
+      "x": "Está hecho de una fibra vegetal, la caña flecha.",
+      "why": "Está hecho de = it's made of. Fibra vegetal = plant fibre."
+     },
+     {
+      "q": "Is an ordinary straw hat flexible?",
+      "options": [
+       "Yes, very",
+       "It doesn't say",
+       "No"
+      ],
+      "answer": 2,
+      "x": "A diferencia del sombrero de paja común, es flexible.",
+      "why": "A diferencia de = unlike."
+     },
+     {
+      "q": "What decides the hat's value?",
+      "options": [
+       "The number of turns",
+       "The colour",
+       "Who wore it first"
+      ],
+      "answer": 0,
+      "x": "Su valor depende del número de vueltas.",
+      "why": "Depende de = it depends on. Vueltas = turns."
+     },
+     {
+      "q": "Where does the hat come from?",
+      "options": [
+       "The mountains around Bogotá",
+       "The Zenú people",
+       "Spain"
+      ],
+      "answer": 1,
+      "x": "Su origen está en el pueblo zenú, en la región del Caribe.",
+      "why": "Su origen está en = it comes from."
+     },
+     {
+      "q": "Which one is heavier?",
+      "options": [
+       "The old model",
+       "The new model",
+       "They weigh the same"
+      ],
+      "answer": 0,
+      "x": "En comparación con el modelo anterior, este pesa menos.",
+      "why": "En comparación con = compared with. Pesa menos = it weighs less."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's made up of three parts.",
+      "x": "Está compuesto por tres partes.",
+      "alts": [
+       "Está formado por tres partes.",
+       "Tiene tres partes."
+      ]
+     },
+     {
+      "en": "It's made of a plant fibre.",
+      "x": "Está hecho de una fibra vegetal.",
+      "alts": [
+       "Es de una fibra vegetal."
+      ]
+     },
+     {
+      "en": "Unlike the old model, this one is flexible.",
+      "x": "A diferencia del modelo anterior, este es flexible.",
+      "alts": [
+       "A diferencia del modelo [anterior|viejo], este es flexible."
+      ]
+     },
+     {
+      "en": "Its name comes from the Nahuatl word tomatl.",
+      "x": "Su nombre viene de la palabra náhuatl tomatl.",
+      "alts": [
+       "Su nombre [viene|proviene] de la palabra náhuatl tomatl."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The tomato is a plant native to the Andes.",
+      "x": "El tomate es una planta nativa de los Andes.",
+      "alts": [
+       "El tomate es una planta [nativa|originaria] de los Andes."
+      ]
+     },
+     {
+      "en": "It can be eaten with its skin or without it.",
+      "x": "Se puede comer con la piel o sin ella.",
+      "alts": [
+       "Se puede comer con cáscara o sin ella.",
+       "Se puede comer con su piel o sin ella."
+      ]
+     },
+     {
+      "en": "Compared with yesterday, today is much colder.",
+      "x": "En comparación con ayer, hoy hace mucho más frío."
+     },
+     {
+      "en": "There are hats with fifteen, nineteen and twenty-one turns.",
+      "x": "Hay sombreros de quince, diecinueve y veintiuna vueltas."
+     },
+     {
+      "en": "The sombrero vueltiao is a symbol of Colombia. It's made of a plant fibre. Unlike other hats, it can be folded without damaging it.",
+      "x": "El sombrero vueltiao es un símbolo de Colombia. Está hecho de una fibra vegetal. A diferencia de otros sombreros, se puede doblar sin dañarlo.",
+      "alts": [
+       "El sombrero vueltiao es un símbolo de Colombia. Está hecho de una fibra vegetal. A diferencia de otros sombreros, se puede doblar sin [dañarlo|que se dañe]."
+      ]
+     },
+     {
+      "en": "If I had to paint a tomato, I would draw a red heart.",
+      "x": "Si tuviera que pintar un tomate, dibujaría un corazón rojo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a typical object from your country or region for someone who has never seen it: what it is, what it's made of and its parts, how it compares, and where it comes from.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(es|son) (un|una|el|la|uno|una de)\\b",
+        "label": "what it is: es una..."
+       },
+       {
+        "type": "regex",
+        "pattern": "(hech|compuest|formad|fabricad)[oa]s? (de|por|con)|es de [a-záéíóúñ]+|tiene (dos|tres|cuatro) partes",
+        "label": "material and parts: está hecho de or está compuesto por"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a diferencia de",
+         "en comparación con",
+         "comparado con",
+         "más que",
+         "menos que"
+        ],
+        "label": "a comparison: a diferencia de or en comparación con"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "origen",
+         "viene de",
+         "proviene de",
+         "procede de",
+         "nació en"
+        ],
+        "label": "where it comes from: su origen está en"
+       }
+      ],
+      "model": "La ruana es una prenda típica de Boyacá. Está hecha de lana de oveja y tiene forma rectangular, con una abertura en el centro para la cabeza. A diferencia de una chaqueta, no tiene mangas. Su origen está en las mantas que usaban los campesinos para protegerse del frío."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Unlike the old model\": which one?",
+      "options": [
+       "Además del modelo anterior",
+       "A diferencia del modelo anterior",
+       "En lugar del modelo anterior"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're writing about coffee and want to say where it comes from. What do you write?",
+      "options": [
+       "Su origen está en Etiopía.",
+       "Está hecho de Etiopía.",
+       "Sirve para ir a Etiopía."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Describir objetos en B2: del tomate al desarrollo formal",
+  "_test": [
+   [
+    "Which step is this?|Saying what it is|Listing every part in detail|A comparison",
+    {
+     "q": "What does this say about the hat?",
+     "options": [
+      "It's a symbol of Colombia",
+      "It's the oldest hat in Colombia",
+      "It's sold only in Colombia"
+     ],
+     "answer": 0,
+     "x": "El sombrero vueltiao es uno de los símbolos culturales de Colombia.",
+     "why": "Uno de los símbolos = one of the symbols."
+    }
+   ],
+   [
+    "What is the hat made of?|Plastic and wire|A plant fibre|Leather",
+    {
+     "q": "What is the hat made of?",
+     "options": [
+      "Plastic and wire",
+      "A plant fibre",
+      "Leather"
+     ],
+     "answer": 1,
+     "x": "Está hecho de una fibra vegetal, la caña flecha.",
+     "why": "Está hecho de = it's made of. Fibra vegetal = plant fibre."
+    }
+   ],
+   [
+    "What does a diferencia de set up?|A list of parts|Its price|A contrast",
+    {
+     "q": "Is an ordinary straw hat flexible?",
+     "options": [
+      "Yes, very",
+      "It doesn't say",
+      "No"
+     ],
+     "answer": 2,
+     "x": "A diferencia del sombrero de paja común, es flexible.",
+     "why": "A diferencia de = unlike."
+    }
+   ],
+   [
+    "What decides the hat's value?|The number of turns|Its colour|Who wore it first, long ago",
+    {
+     "q": "What decides the hat's value?",
+     "options": [
+      "The number of turns",
+      "The colour",
+      "Who wore it first"
+     ],
+     "answer": 0,
+     "x": "Su valor depende del número de vueltas.",
+     "why": "Depende de = it depends on. Vueltas = turns."
+    }
+   ],
+   [
+    "Where would you read su origen está en el pueblo zenú?|A quick text to a friend|A formal description|A list",
+    {
+     "q": "Where does the hat come from?",
+     "options": [
+      "The mountains around Bogotá",
+      "The Zenú people",
+      "Spain"
+     ],
+     "answer": 1,
+     "x": "Su origen está en el pueblo zenú, en la región del Caribe.",
+     "why": "Su origen está en = it comes from."
+    }
+   ],
+   [
+    "What does en comparación con measure?|More or less|Total opposites|Nothing",
+    {
+     "q": "Which one is heavier?",
+     "options": [
+      "The old model",
+      "The new model",
+      "They weigh the same"
+     ],
+     "answer": 0,
+     "x": "En comparación con el modelo anterior, este pesa menos.",
+     "why": "En comparación con = compared with. Pesa menos = it weighs less."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a typical object from your country or region for someone who has never seen it: what it is, what it's made of and its parts, how it compares, and where it comes from.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(es|son) (un|una|el|la|uno|una de)\\b",
+       "label": "what it is: es una..."
+      },
+      {
+       "type": "regex",
+       "pattern": "(hech|compuest|formad|fabricad)[oa]s? (de|por|con)|es de [a-záéíóúñ]+|tiene (dos|tres|cuatro) partes",
+       "label": "material and parts: está hecho de or está compuesto por"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a diferencia de",
+        "en comparación con",
+        "comparado con",
+        "más que",
+        "menos que"
+       ],
+       "label": "a comparison: a diferencia de or en comparación con"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "origen",
+        "viene de",
+        "proviene de",
+        "procede de",
+        "nació en"
+       ],
+       "label": "where it comes from: su origen está en"
+      }
+     ],
+     "model": "La ruana es una prenda típica de Boyacá. Está hecha de lana de oveja y tiene forma rectangular, con una abertura en el centro para la cabeza. A diferencia de una chaqueta, no tiene mangas. Su origen está en las mantas que usaban los campesinos para protegerse del frío."
+    }
+   ],
+   [
+    "\"El tomate es un alimento característico de las zonas cálidas.\" ¿Qué paso del proceso es?|Puesta en relación|Anclaje|Conclusión",
+    {
+     "q": "\"Unlike the old model\": which one?",
+     "options": [
+      "Además del modelo anterior",
+      "A diferencia del modelo anterior",
+      "En lugar del modelo anterior"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuándo se inserta un dato de origen o etimología en la descripción de un objeto?|Siempre, en cualquier registro|Solo en textos formales|Nunca",
+    {
+     "q": "You're writing about coffee and want to say where it comes from. What do you write?",
+     "options": [
+      "Su origen está en Etiopía.",
+      "Está hecho de Etiopía.",
+      "Sirve para ir a Etiopía."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-sabor-olor-b2": {
+  "id": "nt-sabor-olor-b2",
+  "title": "Taste and smell (soso, oler a)",
+  "canDo": "say what something tastes and smells like",
+  "intro": "These words let you say what food tastes and smells like. Use oler a for to smell of and saber a for to taste of.",
+  "words": [
+   {
+    "x": "soso",
+    "en": "bland"
+   },
+   {
+    "x": "salado",
+    "en": "salty"
+   },
+   {
+    "x": "agridulce",
+    "en": "sweet-and-sour"
+   },
+   {
+    "x": "picante",
+    "en": "spicy"
+   },
+   {
+    "x": "oler a",
+    "en": "to smell of"
+   },
+   {
+    "x": "el aroma",
+    "en": "the aroma"
+   },
+   {
+    "x": "el sabor",
+    "en": "the taste"
+   },
+   {
+    "x": "quemado",
+    "en": "burnt"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Taste"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sabroso</i>: tasty",
+     "<i>soso</i>: bland. In Colombia people often say <i>simple</i> or <i>desabrido</i>.",
+     "<i>insípido</i>: bland (formal)",
+     "<i>salado</i>: salty",
+     "<i>dulce</i>: sweet",
+     "<i>amargo</i>: bitter",
+     "<i>agrio</i>: sour",
+     "<i>agridulce</i>: sweet and sour",
+     "<i>picante</i>: spicy",
+     "<i>Sabe a limón</i>: It tastes of lemon",
+     "<i>Le falta sal</i>: It needs salt"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Smell"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Huele a leña</i>: It smells of firewood",
+     "<i>Huele bien, huele mal</i>: It smells good, it smells bad (no <i>a</i>)",
+     "<i>el olor</i>: the smell, good or bad",
+     "<i>el aroma</i>: a nice smell, like coffee or perfume"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Oler</i> (to smell) is irregular: <i>huelo, hueles, huele, olemos, huelen</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Huele quemado</i> is wrong. It needs <i>a</i>: <i>Huele a quemado</i> (It smells burnt)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La sopa está muy sosa, le falta sal.",
+      "en": "The soup is very bland, it needs salt."
+     },
+     {
+      "x": "Esta salsa tiene un toque agridulce.",
+      "en": "This sauce has a sweet-and-sour touch."
+     },
+     {
+      "x": "Huele a quemado, ¿dejaste algo en el fuego?",
+      "en": "It smells burnt, did you leave something on the stove?"
+     },
+     {
+      "x": "El café tiene un aroma buenísimo.",
+      "en": "The coffee has a wonderful aroma."
+     },
+     {
+      "x": "Ese olor tan intenso me da dolor de cabeza.",
+      "en": "That intense smell gives me a headache."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El limón es demasiado agrio para comerlo solo.",
+      "en": "Lemon is too sour to eat on its own."
+     },
+     {
+      "x": "La casa olía a pintura fresca.",
+      "en": "The house smelled of fresh paint."
+     },
+     {
+      "x": "Este plato es sabroso pero un poco picante.",
+      "en": "This dish is tasty but a bit spicy."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "soso, simple, desabrido: bland",
+   "agrio: sour; agridulce: sweet and sour",
+   "oler a, to smell of: Huele a quemado.",
+   "saber a, to taste of: Sabe a limón.",
+   "No a with bien and mal: Huele bien."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did the ajiaco need?",
+      "options": [
+       "Salt and herbs",
+       "Less salt",
+       "A lot more water"
+      ],
+      "answer": 0,
+      "x": "Al caldo le faltaba sal y un poco de guascas.",
+      "why": "Le faltaba sal = it needed salt. Guascas = a herb used in ajiaco."
+     },
+     {
+      "q": "What did the beef taste like?",
+      "options": [
+       "Very bitter",
+       "Sweet and sour",
+       "Very hot and smoky"
+      ],
+      "answer": 1,
+      "x": "La posta negra tenía un toque agridulce delicioso.",
+      "why": "Agridulce = sweet and sour."
+     },
+     {
+      "q": "Why would you add sugar to the juice?",
+      "options": [
+       "It was very bitter",
+       "It was cold",
+       "It was sour"
+      ],
+      "answer": 2,
+      "x": "El jugo de lulo estaba agrio.",
+      "why": "Agrio = sour."
+     },
+     {
+      "q": "What can you smell at the door?",
+      "options": [
+       "Fresh bread",
+       "Firewood",
+       "Fresh paint"
+      ],
+      "answer": 1,
+      "x": "Desde la puerta huele a leña.",
+      "why": "Huele a leña = it smells of firewood."
+     },
+     {
+      "q": "How was the rice?",
+      "options": [
+       "Burnt",
+       "Bland",
+       "Far too salty"
+      ],
+      "answer": 1,
+      "x": "El arroz estaba desabrido.",
+      "why": "Desabrido = bland."
+     },
+     {
+      "q": "What does this say about the coffee?",
+      "options": [
+       "It smells wonderful",
+       "It's very strong and bitter",
+       "It tastes burnt"
+      ],
+      "answer": 0,
+      "x": "El tinto tiene un aroma buenísimo.",
+      "why": "Aroma = a nice smell. Tinto = black coffee in Colombia."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The soup needs salt.",
+      "x": "A la sopa le falta sal.",
+      "alts": [
+       "Le falta sal a la sopa.",
+       "La sopa necesita sal."
+      ]
+     },
+     {
+      "en": "It smells burnt.",
+      "x": "Huele a quemado."
+     },
+     {
+      "en": "This tastes of lemon.",
+      "x": "Esto sabe a limón.",
+      "alts": [
+       "Esto tiene sabor a limón."
+      ]
+     },
+     {
+      "en": "The coffee has a wonderful aroma.",
+      "x": "El café tiene un aroma buenísimo.",
+      "alts": [
+       "El [café|tinto] tiene un aroma [buenísimo|delicioso|riquísimo]."
+      ]
+     },
+     {
+      "en": "The rice is bland.",
+      "x": "El arroz está desabrido.",
+      "alts": [
+       "El arroz está [insípido|simple|soso]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Lemon is too sour to eat on its own.",
+      "x": "El limón es demasiado agrio para comerlo solo."
+     },
+     {
+      "en": "The house smelled of fresh paint.",
+      "x": "La casa olía a pintura fresca."
+     },
+     {
+      "en": "This dish is tasty but a bit spicy.",
+      "x": "Este plato es sabroso, pero un poco picante.",
+      "alts": [
+       "Este plato [es|está] [sabroso|rico], pero un poco picante."
+      ]
+     },
+     {
+      "en": "That strong smell gives me a headache.",
+      "x": "Ese olor tan fuerte me da dolor de cabeza.",
+      "alts": [
+       "Ese olor tan [fuerte|intenso] me da dolor de cabeza."
+      ]
+     },
+     {
+      "en": "The broth was tasty, but it needed salt. The juice was sour. And the whole restaurant smelled of woodsmoke.",
+      "x": "El caldo estaba sabroso, pero le faltaba sal. El jugo estaba agrio. Y todo el restaurante olía a leña."
+     },
+     {
+      "en": "It smells nice in here.",
+      "x": "Aquí huele rico.",
+      "alts": [
+       "Acá huele rico.",
+       "Huele rico aquí."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a meal you ate recently: what it smelled of, how two dishes tasted, and what one of them needed.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(huele|olía|olían|huelen) a ",
+        "label": "a smell: huele a leña"
+       },
+       {
+        "type": "regex",
+        "pattern": "(le|les) falta(ba|ban|n)?",
+        "label": "something missing: le faltaba sal"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "salado",
+         "salada",
+         "picante",
+         "amargo",
+         "amarga",
+         "agrio",
+         "agria",
+         "dulce",
+         "agridulce",
+         "desabrido",
+         "desabrida",
+         "sabroso",
+         "sabrosa",
+         "insípido",
+         "simple"
+        ],
+        "label": "a taste: picante, agrio or desabrido"
+       }
+      ],
+      "model": "El domingo almorzamos en un restaurante en La Candelaria. Desde la entrada olía a pan recién hecho. La sopa estaba sabrosa, pero le faltaba un poco de sal. El jugo de maracuyá estaba muy agrio."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It smells of paint\": Huele ___ pintura.",
+      "options": [
+       "de",
+       "a",
+       "como"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You taste the soup and it needs salt. What do you say?",
+      "options": [
+       "Está muy salada.",
+       "Está muy agria.",
+       "Está muy sosa."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Sabor y olor: soso, agridulce, oler a",
+  "_test": [
+   [
+    "What did the ajiaco need?|More salt and herbs|Less salt in it|Water, more water and more water",
+    {
+     "q": "What did the ajiaco need?",
+     "options": [
+      "Salt and herbs",
+      "Less salt",
+      "A lot more water"
+     ],
+     "answer": 0,
+     "x": "Al caldo le faltaba sal y un poco de guascas.",
+     "why": "Le faltaba sal = it needed salt. Guascas = a herb used in ajiaco."
+    }
+   ],
+   [
+    "What kind of flavour is agridulce?|Only bitter|Sweet and sour|Hot, spicy and smoky",
+    {
+     "q": "What did the beef taste like?",
+     "options": [
+      "Very bitter",
+      "Sweet and sour",
+      "Very hot and smoky"
+     ],
+     "answer": 1,
+     "x": "La posta negra tenía un toque agridulce delicioso.",
+     "why": "Agridulce = sweet and sour."
+    }
+   ],
+   [
+    "Why add sugar to the juice?|It was too sweet|It was cold|It was too sour",
+    {
+     "q": "Why would you add sugar to the juice?",
+     "options": [
+      "It was very bitter",
+      "It was cold",
+      "It was sour"
+     ],
+     "answer": 2,
+     "x": "El jugo de lulo estaba agrio.",
+     "why": "Agrio = sour."
+    }
+   ],
+   [
+    "What is the smell at the door?|Fresh bread|Woodsmoke|Nothing",
+    {
+     "q": "What can you smell at the door?",
+     "options": [
+      "Fresh bread",
+      "Firewood",
+      "Fresh paint"
+     ],
+     "answer": 1,
+     "x": "Desde la puerta huele a leña.",
+     "why": "Huele a leña = it smells of firewood."
+    }
+   ],
+   [
+    "How was the rice?|Burnt|Tasteless|Far too salty to eat",
+    {
+     "q": "How was the rice?",
+     "options": [
+      "Burnt",
+      "Bland",
+      "Far too salty"
+     ],
+     "answer": 1,
+     "x": "El arroz estaba desabrido.",
+     "why": "Desabrido = bland."
+    }
+   ],
+   [
+    "What does aroma suggest that olor doesn't?|It's pleasant|It's very strong and bitter|Bad",
+    {
+     "q": "What does this say about the coffee?",
+     "options": [
+      "It smells wonderful",
+      "It's very strong and bitter",
+      "It tastes burnt"
+     ],
+     "answer": 0,
+     "x": "El tinto tiene un aroma buenísimo.",
+     "why": "Aroma = a nice smell. Tinto = black coffee in Colombia."
+    }
+   ],
+   [
+    "The rice is bland.|El arroz está desabrido.",
+    {
+     "en": "The rice is bland.",
+     "x": "El arroz está desabrido.",
+     "alts": [
+      "El arroz está [insípido|simple|soso]."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a meal you ate recently: what it smelled of, how two dishes tasted, and what one of them needed.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(huele|olía|olían|huelen) a ",
+       "label": "a smell: huele a leña"
+      },
+      {
+       "type": "regex",
+       "pattern": "(le|les) falta(ba|ban|n)?",
+       "label": "something missing: le faltaba sal"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "salado",
+        "salada",
+        "picante",
+        "amargo",
+        "amarga",
+        "agrio",
+        "agria",
+        "dulce",
+        "agridulce",
+        "desabrido",
+        "desabrida",
+        "sabroso",
+        "sabrosa",
+        "insípido",
+        "simple"
+       ],
+       "label": "a taste: picante, agrio or desabrido"
+      }
+     ],
+     "model": "El domingo almorzamos en un restaurante en La Candelaria. Desde la entrada olía a pan recién hecho. La sopa estaba sabrosa, pero le faltaba un poco de sal. El jugo de maracuyá estaba muy agrio."
+    }
+   ],
+   [
+    "¿Qué necesita siempre \"oler\" para especificar a qué huele algo?|de|a|con",
+    {
+     "q": "\"It smells of paint\": Huele ___ pintura.",
+     "options": [
+      "de",
+      "a",
+      "como"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más COTIDIANA para \"sin sabor\"?|insípido|soso|ambas por igual",
+    {
+     "q": "You taste the soup and it needs salt. What do you say?",
+     "options": [
+      "Está muy salada.",
+      "Está muy agria.",
+      "Está muy sosa."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-edad-vejez-b2": {
+  "id": "nt-edad-vejez-b2",
+  "title": "Age, recién and estrenar",
+  "canDo": "talk about age, fresh and rotten food, and things that have just been done",
+  "intro": "Use recién + past participle for something that has just been done, and estrenar for using or wearing something for the first time. There are also words here for people's age and for fresh and rotten food.",
+  "words": [
+   {
+    "x": "envejecer",
+    "en": "to age"
+   },
+   {
+    "x": "de mediana edad",
+    "en": "middle-aged"
+   },
+   {
+    "x": "la vejez",
+    "en": "old age"
+   },
+   {
+    "x": "la infancia",
+    "en": "childhood"
+   },
+   {
+    "x": "la juventud",
+    "en": "youth"
+   },
+   {
+    "x": "cumplir años",
+    "en": "to have a birthday"
+   },
+   {
+    "x": "mayor",
+    "en": "elderly"
+   },
+   {
+    "x": "anciano",
+    "en": "elderly person"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Recién"
+   },
+   {
+    "t": "p",
+    "html": "<b>recién + past participle</b>: just done. The participle agrees with the noun."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>recién nacido</i>: newborn",
+     "<i>recién casados</i>: newlyweds",
+     "<i>recién comprado</i>: just bought",
+     "<i>recién hecho</i>: freshly made",
+     "<i>recién pintado</i>: freshly painted"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Latin America <i>recién</i> also goes with a past verb. This is not used in Spain. <i>Acabo de llegar</i> (I've just arrived) is right everywhere."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Recién llegó</i>: He has just arrived",
+     "<i>Recién me enteré</i>: I've only just found out"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Estrenar"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estrenar un vestido</i>: to wear a dress for the first time",
+     "<i>estrenar carro</i>: to drive a new car for the first time",
+     "<i>estrenarse</i>: to premiere (a film, a play)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Food"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>fresco</i>: fresh",
+     "<i>podrido</i>: rotten"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "People's age"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cumplir cuarenta</i>: to turn forty",
+     "<i>maduro</i>: mature",
+     "<i>la generación de mis padres</i>: my parents' generation",
+     "<i>aparentar menos edad</i>: to look younger"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es un recién nacido, solo tiene dos días.",
+      "en": "He's a newborn, he's only two days old."
+     },
+     {
+      "x": "El pescado tiene que estar fresco.",
+      "en": "The fish has to be fresh."
+     },
+     {
+      "x": "Esa manzana ya está podrida, tírala.",
+      "en": "That apple is already rotten, throw it out."
+     },
+     {
+      "x": "Estrenó el vestido en la boda de su hermana.",
+      "en": "She wore the dress for the first time at her sister's wedding."
+     },
+     {
+      "x": "Es un hombre maduro, de unos cincuenta años.",
+      "en": "He's a mature man, about fifty."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los recién casados se fueron de luna de miel.",
+      "en": "The newlyweds went on their honeymoon."
+     },
+     {
+      "x": "La película se estrena el viernes.",
+      "en": "The film premieres on Friday."
+     },
+     {
+      "x": "Aparenta menos edad de la que tiene.",
+      "en": "She looks younger than she is."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "recién + past participle, just done: recién hecho",
+   "recién + past verb (Latin America): Recién llegó.",
+   "estrenar: to use or wear for the first time",
+   "cumplir + number, to turn: Cumplo cuarenta.",
+   "fresco: fresh; podrido: rotten"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is Juancho celebrating?",
+      "options": [
+       "His birthday",
+       "His wedding",
+       "Forty years at work"
+      ],
+      "answer": 0,
+      "x": "Cumplo cuarenta hoy.",
+      "why": "Cumplo cuarenta = I'm turning forty."
+     },
+     {
+      "q": "What did he do with the car?",
+      "options": [
+       "Sold it",
+       "Drove it for the first time",
+       "Took it to the garage for repairs"
+      ],
+      "answer": 1,
+      "x": "Sí, lo estrené ayer.",
+      "why": "Estrenar = to use for the first time."
+     },
+     {
+      "q": "What do we know about the flat?",
+      "options": [
+       "It needs painting",
+       "It has never been painted",
+       "It's just been painted"
+      ],
+      "answer": 2,
+      "x": "El apartamento está recién pintado.",
+      "why": "Recién pintado = freshly painted."
+     },
+     {
+      "q": "When did she find out?",
+      "options": [
+       "Only just now",
+       "A long time ago",
+       "She never found out"
+      ],
+      "answer": 0,
+      "x": "Recién me enteré.",
+      "why": "Recién me enteré = I've only just found out."
+     },
+     {
+      "q": "Who arrives on Saturday?",
+      "options": [
+       "The newborns",
+       "The newlyweds",
+       "The new tenants"
+      ],
+      "answer": 1,
+      "x": "Los recién casados llegan el sábado.",
+      "why": "Recién casados = newlyweds. Newborns are recién nacidos."
+     },
+     {
+      "q": "Can you eat this apple?",
+      "options": [
+       "Yes, it's very fresh",
+       "No, it's rotten",
+       "Only if you cook it"
+      ],
+      "answer": 1,
+      "x": "Esa manzana ya está podrida, tírala.",
+      "why": "Podrida = rotten."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He's a newborn; he's only two days old.",
+      "x": "Es un recién nacido; solo tiene dos días.",
+      "alts": [
+       "Es un recién nacido[;|,|.] solo tiene dos días."
+      ]
+     },
+     {
+      "en": "I've just arrived.",
+      "x": "Recién llegué.",
+      "alts": [
+       "Acabo de llegar."
+      ]
+     },
+     {
+      "en": "My grandfather turned ninety in March.",
+      "x": "Mi abuelo cumplió noventa años en marzo.",
+      "alts": [
+       "Mi abuelo cumplió noventa en marzo."
+      ]
+     },
+     {
+      "en": "She wore the dress for the first time at her sister's wedding.",
+      "x": "Estrenó el vestido en el matrimonio de su hermana.",
+      "alts": [
+       "Estrenó el vestido en la boda de su hermana."
+      ]
+     },
+     {
+      "en": "The fish has to be fresh.",
+      "x": "El pescado tiene que estar fresco."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The newlyweds went on their honeymoon.",
+      "x": "Los recién casados se fueron de luna de miel."
+     },
+     {
+      "en": "The film premieres on Friday.",
+      "x": "La película se estrena el viernes."
+     },
+     {
+      "en": "She looks younger than she is.",
+      "x": "Aparenta menos edad de la que tiene.",
+      "alts": [
+       "Parece más joven de lo que es."
+      ]
+     },
+     {
+      "en": "How old are you turning? (to a friend)",
+      "x": "¿Cuántos años cumples?",
+      "alts": [
+       "¿Cuántos cumples?"
+      ]
+     },
+     {
+      "en": "The bread has just been made. The walls have just been painted. And today we're wearing new clothes for the first time: it's Christmas.",
+      "x": "El pan está recién hecho. Las paredes están recién pintadas. Y hoy estrenamos ropa: es Navidad.",
+      "alts": [
+       "El pan está recién hecho. Las paredes están recién pintadas. Y hoy estrenamos ropa[:|;|,|.] es Navidad."
+      ]
+     },
+     {
+      "en": "He's a mature man, about fifty.",
+      "x": "Es un hombre maduro, de unos cincuenta años."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about the last birthday or holiday in your family: who turned how old, what someone wore or used for the first time, and something that had just been done.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "cumpl(ió|io|e|o|ieron|í|imos|en) [a-záéíóúñ0-9]+",
+        "label": "how old someone turned: cumplió noventa"
+       },
+       {
+        "type": "regex",
+        "pattern": "estren(ó|o|é|e|amos|aron|ar|ando)",
+        "label": "worn or used for the first time: estrenó"
+       },
+       {
+        "type": "regex",
+        "pattern": "recién [a-záéíóúñ]+",
+        "label": "just done: recién pintado or recién llegué"
+       }
+      ],
+      "model": "En diciembre mi abuela cumplió ochenta y cinco años. Toda la familia fue a su casa, que estaba recién pintada. Mi primo estrenó carro ese día y llevó a la abuela a dar una vuelta. Cuando volvieron, mi tía sacó una torta recién hecha."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The newlyweds\": los recién ___",
+      "options": [
+       "casar",
+       "casados",
+       "casando"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"She wore the dress for the first time\": which one?",
+      "options": [
+       "Estrenó el vestido.",
+       "Cumplió el vestido.",
+       "Aparentó el vestido."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Edad y vejez: recién + participio, fresco/podrido, estrenar",
+  "_test": [
+   [
+    "What is Juancho celebrating?|Turning forty today|He's been forty a while|Forty",
+    {
+     "q": "What is Juancho celebrating?",
+     "options": [
+      "His birthday",
+      "His wedding",
+      "Forty years at work"
+     ],
+     "answer": 0,
+     "x": "Cumplo cuarenta hoy.",
+     "why": "Cumplo cuarenta = I'm turning forty."
+    }
+   ],
+   [
+    "What did he do with the car?|Sold it on|Drove it for the first time|Crashed it into a wall, sadly",
+    {
+     "q": "What did he do with the car?",
+     "options": [
+      "Sold it",
+      "Drove it for the first time",
+      "Took it to the garage for repairs"
+     ],
+     "answer": 1,
+     "x": "Sí, lo estrené ayer.",
+     "why": "Estrenar = to use for the first time."
+    }
+   ],
+   [
+    "How new is the paint?|Years old|Not yet started at all|Painted just now",
+    {
+     "q": "What do we know about the flat?",
+     "options": [
+      "It needs painting",
+      "It has never been painted",
+      "It's just been painted"
+     ],
+     "answer": 2,
+     "x": "El apartamento está recién pintado.",
+     "why": "Recién pintado = freshly painted."
+    }
+   ],
+   [
+    "When did Mom find out?|Only just now|A long time ago|Never",
+    {
+     "q": "When did she find out?",
+     "options": [
+      "Only just now",
+      "A long time ago",
+      "She never found out"
+     ],
+     "answer": 0,
+     "x": "Recién me enteré.",
+     "why": "Recién me enteré = I've only just found out."
+    }
+   ],
+   [
+    "Who arrives on Saturday?|The newborns|The newlyweds|The new tenants",
+    {
+     "q": "Who arrives on Saturday?",
+     "options": [
+      "The newborns",
+      "The newlyweds",
+      "The new tenants"
+     ],
+     "answer": 1,
+     "x": "Los recién casados llegan el sábado.",
+     "why": "Recién casados = newlyweds. Newborns are recién nacidos."
+    }
+   ],
+   [
+    "Can you eat this apple?|Yes, it's very fresh|No, it's rotten|Cooked",
+    {
+     "q": "Can you eat this apple?",
+     "options": [
+      "Yes, it's very fresh",
+      "No, it's rotten",
+      "Only if you cook it"
+     ],
+     "answer": 1,
+     "x": "Esa manzana ya está podrida, tírala.",
+     "why": "Podrida = rotten."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about the last birthday or holiday in your family: who turned how old, what someone wore or used for the first time, and something that had just been done.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "cumpl(ió|io|e|o|ieron|í|imos|en) [a-záéíóúñ0-9]+",
+       "label": "how old someone turned: cumplió noventa"
+      },
+      {
+       "type": "regex",
+       "pattern": "estren(ó|o|é|e|amos|aron|ar|ando)",
+       "label": "worn or used for the first time: estrenó"
+      },
+      {
+       "type": "regex",
+       "pattern": "recién [a-záéíóúñ]+",
+       "label": "just done: recién pintado or recién llegué"
+      }
+     ],
+     "model": "En diciembre mi abuela cumplió ochenta y cinco años. Toda la familia fue a su casa, que estaba recién pintada. Mi primo estrenó carro ese día y llevó a la abuela a dar una vuelta. Cuando volvieron, mi tía sacó una torta recién hecha."
+    }
+   ],
+   [
+    "¿Qué sigue a \"recién\" en \"recién nacido, recién casado\"?|Un infinitivo|Un participio|Un sustantivo",
+    {
+     "q": "\"The newlyweds\": los recién ___",
+     "options": [
+      "casar",
+      "casados",
+      "casando"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué significa \"estrenar un vestido\"?|Comprarlo|Llevarlo por primera vez|Lavarlo",
+    {
+     "q": "\"She wore the dress for the first time\": which one?",
+     "options": [
+      "Estrenó el vestido.",
+      "Cumplió el vestido.",
+      "Aparentó el vestido."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-b2-precision": {
+  "id": "task-b2-precision",
+  "title": "Describe something with technical precision",
+  "canDo": "describe properties, quantities and processes exactly",
+  "intro": "In this task you describe a process you know well, with exact words instead of general ones like bueno (good) or grande (big). Someone should be able to follow it and get the same result.",
+  "words": [
+   {
+    "x": "está fabricado con",
+    "en": "it's made from"
+   },
+   {
+    "x": "tiene forma de",
+    "en": "it's shaped like"
+   },
+   {
+    "x": "huele a",
+    "en": "it smells of"
+   },
+   {
+    "x": "a simple vista",
+    "en": "to the naked eye, at first glance"
+   },
+   {
+    "x": "a diferencia de",
+    "en": "unlike"
+   },
+   {
+    "x": "resistente",
+    "en": "hard-wearing"
+   },
+   {
+    "x": "preciso",
+    "en": "precise"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Describe a process in fifteen to twenty sentences: cooking something, fixing something or doing something at work. Include at least three measurements with units and at least four exact words for texture, temperature, shape or sound."
+   },
+   {
+    "t": "p",
+    "html": "Don't use these words: <i>bueno, malo, bonito, feo, grande, pequeño, mucho, muy</i> (good, bad, pretty, ugly, big, small, a lot, very)."
+   },
+   {
+    "t": "h",
+    "text": "Exact words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>denso</i>: dense",
+     "<i>frágil</i>: fragile",
+     "<i>áspero al tacto</i>: rough to the touch",
+     "<i>suave al tacto</i>: soft to the touch",
+     "<i>pegajoso</i>: sticky",
+     "<i>elástico</i>: elastic",
+     "<i>húmedo</i>: moist",
+     "<i>empapado</i>: soaked",
+     "<i>hueco</i>: hollow",
+     "<i>en torno a, alrededor de</i>: around (an amount or a time)",
+     "<i>doblar su volumen</i>: to double in size"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "How to make a pizza base",
+    "html": "Se empieza con la masa a temperatura ambiente; si está fría no se estira y se rompe. Se amasa unos diez minutos, hasta que deja de estar pegajosa y queda elástica: cuando la estiras entre los dedos debería hacerse casi transparente sin romperse. Se deja reposar en un cuenco tapado, en un sitio templado, en torno a hora y media, hasta que dobla su volumen. Al horno entra a 250 grados, lo más alto que dé. Diez minutos bastan. Se saca cuando el borde está dorado y la base suena hueca al golpearla."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Queda elástica y deja de estar pegajosa.",
+      "en": "It turns elastic and stops being sticky."
+     },
+     {
+      "x": "La base suena hueca al golpearla.",
+      "en": "The base sounds hollow when you tap it."
+     },
+     {
+      "x": "En torno a hora y media, hasta que dobla su volumen.",
+      "en": "Around an hour and a half, until it doubles in size."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Texture: pegajoso, elástico, áspero, suave al tacto",
+   "Measurements with units: 250 grados, sesenta gramos",
+   "en torno a: around; a simple vista: to the naked eye",
+   "Order and time: primero, después, hasta que"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the dough like at the end?",
+      "options": [
+       "Sticky",
+       "Elastic",
+       "Hard and dry"
+      ],
+      "answer": 1,
+      "x": "La masa queda elástica y deja de estar pegajosa.",
+      "why": "Queda elástica = it turns elastic. Deja de estar pegajosa = it stops being sticky."
+     },
+     {
+      "q": "How do you know the bread is ready?",
+      "options": [
+       "It sounds hollow",
+       "It smells sweet",
+       "It turns black on top"
+      ],
+      "answer": 0,
+      "x": "La base suena hueca al golpearla.",
+      "why": "Suena hueca = it sounds hollow."
+     },
+     {
+      "q": "How long does it rest?",
+      "options": [
+       "Exactly one hour",
+       "Overnight in the fridge",
+       "About ninety minutes"
+      ],
+      "answer": 2,
+      "x": "La dejo reposar en torno a hora y media.",
+      "why": "En torno a = around."
+     },
+     {
+      "q": "What should the inside be like?",
+      "options": [
+       "Moist",
+       "Dry and hard",
+       "Soaked"
+      ],
+      "answer": 0,
+      "x": "La miga debe quedar suave al tacto y húmeda, no empapada.",
+      "why": "Húmeda = moist. Empapada = soaked."
+     },
+     {
+      "q": "What happens to the dough?",
+      "options": [
+       "It folds in half",
+       "It gets twice as big",
+       "It gets softer and softer"
+      ],
+      "answer": 1,
+      "x": "Hasta que dobla su volumen.",
+      "why": "Doblar su volumen = to double in size."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I knead until the dough is elastic.",
+      "x": "Amaso hasta que la masa queda elástica.",
+      "alts": [
+       "Amaso hasta que la masa [queda|está|quede|esté] elástica."
+      ]
+     },
+     {
+      "en": "The base sounds hollow when you tap it.",
+      "x": "La base suena hueca al golpearla.",
+      "alts": [
+       "La base suena hueca cuando la golpeas."
+      ]
+     },
+     {
+      "en": "I leave it to rest for around an hour and a half.",
+      "x": "La dejo reposar en torno a hora y media.",
+      "alts": [
+       "La dejo reposar [en torno a|alrededor de] una hora y media.",
+       "La dejo reposar alrededor de hora y media."
+      ]
+     },
+     {
+      "en": "It stops being sticky.",
+      "x": "Deja de estar pegajosa.",
+      "alts": [
+       "Ya no está pegajosa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The crust is golden and crunchy.",
+      "x": "La corteza está dorada y crujiente."
+     },
+     {
+      "en": "It doubles in size.",
+      "x": "Dobla su volumen.",
+      "alts": [
+       "Duplica su volumen."
+      ]
+     },
+     {
+      "en": "The sauce should be thick, not runny.",
+      "x": "La salsa debe quedar espesa, no líquida.",
+      "alts": [
+       "La salsa debe [quedar|estar] espesa, no [líquida|fluida|aguada]."
+      ]
+     },
+     {
+      "en": "It weighs about eight hundred grams.",
+      "x": "Pesa unos ochocientos gramos.",
+      "alts": [
+       "Pesa [alrededor de|como] ochocientos gramos."
+      ]
+     },
+     {
+      "en": "First I mix the flour with warm water. Then I knead until the dough is smooth. Finally, I leave it to rest until it doubles in size.",
+      "x": "Primero mezclo la harina con agua tibia. Después amaso hasta que la masa queda lisa. Por último, la dejo reposar hasta que dobla su volumen.",
+      "alts": [
+       "Primero mezclo la harina con agua tibia. [Después|Luego] amaso hasta que la masa [queda|está|quede] lisa. [Por último|Al final|Finalmente], la dejo reposar hasta que [dobla|doble|duplica|duplique] su volumen."
+      ]
+     },
+     {
+      "en": "It's ready when it smells of toasted bread.",
+      "x": "Está listo cuando huele a pan tostado."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a process you know well (cooking, fixing something, a routine at work) in fifteen sentences or more, without bueno, malo, bonito, feo, grande, pequeño, mucho or muy.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 15,
+        "label": "fifteen sentences or more"
+       },
+       {
+        "type": "avoidsAny",
+        "words": [
+         "bueno",
+         "buena",
+         "malo",
+         "mala",
+         "bonito",
+         "bonita",
+         "feo",
+         "fea",
+         "grande",
+         "pequeño",
+         "pequeña",
+         "mucho",
+         "mucha",
+         "muy"
+        ],
+        "label": "no vague words: no bueno, grande or muy"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al tacto",
+         "pegajos",
+         "elástic",
+         "espes",
+         "húmed",
+         "crujiente",
+         "dorad",
+         "suena",
+         "huele a",
+         "sabe a",
+         "forma de",
+         "pesa"
+        ],
+        "label": "precise words: pegajoso, suena hueco or huele a"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "hasta que",
+         "cuando",
+         "primero",
+         "después",
+         "luego"
+        ],
+        "label": "the steps in order: primero or hasta que"
+       }
+      ],
+      "model": "Así preparo las arepas de queso en mi casa. Primero pongo en un recipiente dos tazas de harina de maíz precocida. Le agrego una cucharadita de sal y cien gramos de queso campesino rallado. Después echo agua tibia poco a poco, mientras mezclo con la mano. Amaso unos cinco minutos, hasta que la masa queda lisa y deja de estar pegajosa. Si se agrieta en los bordes, le falta agua. Si se pega a los dedos, le sobra. Luego divido la masa en ocho bolas de unos sesenta gramos cada una. Aplasto cada bola entre las palmas hasta que tiene forma de disco de un centímetro de grosor. Caliento una sartén de hierro a fuego medio, sin aceite. Pongo las arepas y las dejo unos seis minutos por cada lado. Sé que están listas cuando la superficie está dorada y suena hueca al golpearla. Por dentro, la masa debe quedar húmeda y suave al tacto. Al final, les pongo un poco de mantequilla encima. Huelen a maíz tostado, y el queso se derrite en el centro."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Rough to the touch\": which one?",
+      "options": [
+       "suave al tacto",
+       "pegajoso al tacto",
+       "áspero al tacto"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What does \"a simple vista\" mean?",
+      "options": [
+       "to the naked eye",
+       "on purpose",
+       "in a simple way"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Describe con precisión técnica",
+  "_test": [
+   [
+    "Which is precise rather than vague?|buena|elástica|muy, muy rica",
+    {
+     "q": "What is the dough like at the end?",
+     "options": [
+      "Sticky",
+      "Elastic",
+      "Hard and dry"
+     ],
+     "answer": 1,
+     "x": "La masa queda elástica y deja de estar pegajosa.",
+     "why": "Queda elástica = it turns elastic. Deja de estar pegajosa = it stops being sticky."
+    }
+   ],
+   [
+    "How do you know the bread is ready?|It sounds hollow|It smells|It turns black on top",
+    {
+     "q": "How do you know the bread is ready?",
+     "options": [
+      "It sounds hollow",
+      "It smells sweet",
+      "It turns black on top"
+     ],
+     "answer": 0,
+     "x": "La base suena hueca al golpearla.",
+     "why": "Suena hueca = it sounds hollow."
+    }
+   ],
+   [
+    "How long does it rest?|Exactly an hour|Overnight, about twelve hours|About ninety minutes",
+    {
+     "q": "How long does it rest?",
+     "options": [
+      "Exactly one hour",
+      "Overnight in the fridge",
+      "About ninety minutes"
+     ],
+     "answer": 2,
+     "x": "La dejo reposar en torno a hora y media.",
+     "why": "En torno a = around."
+    }
+   ],
+   [
+    "What should the inside be like?|Moist, not soggy|Dry and very hard|Soaked",
+    {
+     "q": "What should the inside be like?",
+     "options": [
+      "Moist",
+      "Dry and hard",
+      "Soaked"
+     ],
+     "answer": 0,
+     "x": "La miga debe quedar suave al tacto y húmeda, no empapada.",
+     "why": "Húmeda = moist. Empapada = soaked."
+    }
+   ],
+   [
+    "What does dobla su volumen mean?|It folds in half|It gets twice as big|It turns up the sound",
+    {
+     "q": "What happens to the dough?",
+     "options": [
+      "It folds in half",
+      "It gets twice as big",
+      "It gets softer and softer"
+     ],
+     "answer": 1,
+     "x": "Hasta que dobla su volumen.",
+     "why": "Doblar su volumen = to double in size."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a process you know well (cooking, fixing something, a routine at work) in fifteen sentences or more, without bueno, malo, bonito, feo, grande, pequeño, mucho or muy.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 15,
+       "label": "fifteen sentences or more"
+      },
+      {
+       "type": "avoidsAny",
+       "words": [
+        "bueno",
+        "buena",
+        "malo",
+        "mala",
+        "bonito",
+        "bonita",
+        "feo",
+        "fea",
+        "grande",
+        "pequeño",
+        "pequeña",
+        "mucho",
+        "mucha",
+        "muy"
+       ],
+       "label": "no vague words: no bueno, grande or muy"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al tacto",
+        "pegajos",
+        "elástic",
+        "espes",
+        "húmed",
+        "crujiente",
+        "dorad",
+        "suena",
+        "huele a",
+        "sabe a",
+        "forma de",
+        "pesa"
+       ],
+       "label": "precise words: pegajoso, suena hueco or huele a"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "hasta que",
+        "cuando",
+        "primero",
+        "después",
+        "luego"
+       ],
+       "label": "the steps in order: primero or hasta que"
+      }
+     ],
+     "model": "Así preparo las arepas de queso en mi casa. Primero pongo en un recipiente dos tazas de harina de maíz precocida. Le agrego una cucharadita de sal y cien gramos de queso campesino rallado. Después echo agua tibia poco a poco, mientras mezclo con la mano. Amaso unos cinco minutos, hasta que la masa queda lisa y deja de estar pegajosa. Si se agrieta en los bordes, le falta agua. Si se pega a los dedos, le sobra. Luego divido la masa en ocho bolas de unos sesenta gramos cada una. Aplasto cada bola entre las palmas hasta que tiene forma de disco de un centímetro de grosor. Caliento una sartén de hierro a fuego medio, sin aceite. Pongo las arepas y las dejo unos seis minutos por cada lado. Sé que están listas cuando la superficie está dorada y suena hueca al golpearla. Por dentro, la masa debe quedar húmeda y suave al tacto. Al final, les pongo un poco de mantequilla encima. Huelen a maíz tostado, y el queso se derrite en el centro."
+    }
+   ],
+   [
+    "\"A simple vista\" means:|to the naked eye|on purpose|at first",
+    {
+     "q": "What does \"a simple vista\" mean?",
+     "options": [
+      "to the naked eye",
+      "on purpose",
+      "in a simple way"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which is precise rather than vague?|áspero al tacto|muy feo|bastante malo",
+    {
+     "q": "\"Rough to the touch\": which one?",
+     "options": [
+      "suave al tacto",
+      "pegajoso al tacto",
+      "áspero al tacto"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Describing precisely",
+  "goal": "I can describe objects, tastes, smells and age precisely.",
+  "canDo": [
+   "describe an object in everyday and formal Spanish",
+   "describe tastes and smells",
+   "say something has just been done, with recién",
+   "describe what something is made of, its size and how it works"
+  ]
+ }
+}

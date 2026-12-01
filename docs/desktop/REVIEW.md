@@ -50,3 +50,6 @@ Reads `review/<lang>/marks.json` and writes `review/<lang>/report.md`: totals by
 
 ## Rules
 Text Matthew sees: plain, short, no em or en dashes, no time estimates. Vanilla JS, no dependencies. Never edit desk/ or any app file. Laptop has 8 GB: one headless browser at a time, close it.
+
+## Rounds
+`marks.json` carries `round`. `node tools/review/new-round.js <lang>` files the current marks as `round-N.json` and opens an empty round; a browser still holding an older round drops it on load, and the server refuses saves from an older round (503) until the page is reloaded.

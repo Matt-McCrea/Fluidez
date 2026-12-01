@@ -14,8 +14,8 @@
   {
    "id": "a1-02-l1",
    "title": "Letters 2",
-   "canDo": "read fourteen more letters, including the hushing sounds, and say a word that ends in a voiced letter",
-   "intro": "You know twelve letters. Fourteen more give you twenty-six of the thirty-three. Nine of the new ones are new shapes for sounds you already know. The other five are the hushing letters, sh, zh, ch and shch, and the letter for ts. You will also see why a word is not always said as it is written: the last letter can lose its voice, so друг is said druk.",
+   "canDo": "read fourteen more letters and say words that end in б, в, г, д, ж or з",
+   "intro": "Here are fourteen more letters. The first nine in the table have sounds close to English. The last five are zh, ts, ch, sh and shch.",
    "words": [
     {
      "x": "друг",
@@ -92,10 +92,6 @@
     {
      "t": "h",
      "text": "Fourteen more letters"
-    },
-    {
-     "t": "p",
-     "html": "The first nine letters below are new shapes for familiar sounds; the last five are the hushing letters and ts. Small marks matter: <b>Й</b> is <b>И</b> with a hook, <b>Щ</b> is <b>Ш</b> with a tail, and <b>Ц</b> has a tail and square corners."
     },
     {
      "t": "table",
@@ -182,20 +178,49 @@
      ]
     },
     {
-     "t": "h",
-     "text": "The last letter loses its voice"
+     "t": "p",
+     "html": "Some look alike. <b>Й</b> is <b>И</b> with a hook, <b>Щ</b> is <b>Ш</b> with a tail, and <b>Ц</b> has a tail and square corners. Other pairs that are easy to mix up are <b>б</b> and <b>в</b>, and <b>и</b> and <b>н</b>."
     },
     {
      "t": "p",
-     "html": "A voiced consonant at the end of a word is said as its voiceless partner: б as p, в as f, г as k, д as t, ж as sh, з as s. So <b>хлеб</b> is <i>khlep</i>, <b>друг</b> is <i>druk</i> and the name <b>Лев</b> is <i>lef</i>. English does not do this: the g of <i>dog</i> stays a g. Only the sound changes; you still write хлеб with б."
+     "html": "<b>й</b> is never a full ee: <b>мой</b> (my) is one short syllable, like <i>boy</i> with m."
     },
     {
      "t": "h",
-     "text": "Hard letters and a spelling rule"
+     "text": "The last letter of a word"
     },
     {
      "t": "p",
-     "html": "<b>Ж</b>, <b>ш</b> and <b>ц</b> are always hard, so <b>и</b> after them is said further back, like the vowel in <i>bit</i> with the tongue pulled in: <b>маши́на</b> (car) is <i>mashýna</i>. Russian has a separate letter for that sound, ы, which you meet in chapter 3, but after <b>г к х ж ш щ ч</b> it always writes <b>и</b>: <b>кни́ги</b> (books), <b>маши́на</b>. One word to remember: <b>что</b> is written with ч and said <i>shto</i>."
+     "html": "At the end of a word, some consonants change their sound, but not their spelling:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>б</b> is said p: <b>хлеб</b> (bread) is <i>khlep</i>",
+      "<b>г</b> is said k: <b>друг</b> (friend) is <i>druk</i>",
+      "<b>в</b> is said f: the name <b>Лев</b> is <i>lef</i>",
+      "<b>д</b> is said t, <b>ж</b> is said sh, <b>з</b> is said s"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "и after г к х ж ш щ ч"
+    },
+    {
+     "t": "p",
+     "html": "After <b>г к х ж ш щ ч</b>, write <b>и</b>, never the letter <b>ы</b>: <b>кни́ги</b> (books), <b>маши́на</b> (car)."
+    },
+    {
+     "t": "p",
+     "html": "<b>Ж</b>, <b>ш</b> and <b>ц</b> are always hard, so <b>и</b> after them is said further back, like the vowel in <i>bit</i> with the tongue pulled in: <b>маши́на</b> is <i>mashýna</i>."
+    },
+    {
+     "t": "note",
+     "html": "<b>Что</b> (what) is written with ч but said <i>shto</i>."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -231,14 +256,10 @@
        "tr": "Éta úlitsa, a éta tsentr."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "Pairs that are easy to mix: <b>б</b> and <b>в</b>, <b>и</b> and <b>н</b>, <b>ш</b> and <b>щ</b>, <b>ц</b> and <b>щ</b>. And <b>й</b> is never a full ee: <b>мой</b> is one short syllable, like English <i>boy</i> with m."
     }
    ],
    "rules": [
-    "Final б в г д ж з are said as п ф к т ш с: друг is druk.",
+    "At the end of a word: б is p, в is f, г is k, д is t, ж is sh, з is s.",
     "After г к х ж ш щ ч write и, never ы.",
     "ж ш ц are always hard.",
     "что is said shto."
@@ -307,7 +328,7 @@
         "k"
        ],
        "answer": 2,
-       "why": "A final г loses its voice: druk.",
+       "why": "A final г is said k: druk.",
        "x": "друг",
        "tr": "druk"
       },
@@ -319,7 +340,7 @@
         "f"
        ],
        "answer": 0,
-       "why": "A final б loses its voice: khlep.",
+       "why": "A final б is said p: khlep.",
        "x": "хлеб",
        "tr": "khlep"
       },
@@ -331,7 +352,7 @@
         "autumn"
        ],
        "answer": 1,
-       "why": "зима́ is winter.",
+       "why": "зима́ = winter.",
        "x": "зима́",
        "tr": "zimá"
       }
@@ -486,7 +507,7 @@
    "id": "a1-02-l2",
    "title": "He, she, it",
    "canDo": "say who someone is and what they do, and tell whether a thing is он, она́ or оно́",
-   "intro": "Russian has no verb for is in the present, so to say who someone is you put the pronoun and the word together: Она́ врач means she is a doctor. There is no a or an either. Every noun is he, she or it, even a key or a window, and the last letter nearly always tells you which. You will learn the pronouns, some jobs and nationalities, and how to read the last letter.",
+   "intro": "To say who someone is, put the pronoun and the word together, with no word for am, is or are. Every noun is he, she or it, and the last letter nearly always tells you which.",
    "words": [
     {
      "x": "он",
@@ -605,7 +626,7 @@
     },
     {
      "t": "p",
-     "html": "A sentence about who someone is takes two words: <b>Я бота́ник.</b> <b>Она́ врач.</b> <b>Вы студе́нтка?</b> To say that someone is not, put <b>не</b> before the word: <b>Я не врач.</b> Jobs and nationalities start with a small letter, names with a capital."
+     "html": "<b>Pronoun + word</b>: <b>Она́ врач</b>, She is a doctor. For not, put <b>не</b> before the word: <b>Я не врач</b>, I'm not a doctor. Jobs and nationalities start with a small letter."
     },
     {
      "t": "ex",
@@ -644,35 +665,47 @@
     {
      "t": "table",
      "head": [
+      "English",
       "A man",
       "A woman"
      ],
      "targetCols": [
-      0,
-      1
+      1,
+      2
      ],
      "rows": [
       [
+       "student",
        "студе́нт",
        "студе́нтка"
       ],
       [
+       "Russian",
        "ру́сский",
        "ру́сская"
       ],
       [
+       "Irish",
        "ирла́ндец",
        "ирла́ндка"
       ],
       [
+       "English",
+       "англича́нин",
+       "англича́нка"
+      ],
+      [
+       "neighbour",
        "сосе́д",
        "сосе́дка"
       ],
       [
+       "doctor",
        "врач",
        "врач"
       ],
       [
+       "teacher",
        "учи́тель",
        "учи́тель"
       ]
@@ -680,15 +713,15 @@
     },
     {
      "t": "p",
-     "html": "Many words for women end in <b>-ка</b>. Some jobs, like <b>врач</b>, are the same for a man and a woman. <b>Учи́тель</b> can be either too, though a woman teacher is often called <b>учи́тельница</b>. One more pair: <b>англича́нин</b> and <b>англича́нка</b>, Englishman and Englishwoman."
+     "html": "Many words for women end in <b>-ка</b>. Some jobs are the same for a man and a woman, like <b>врач</b> (doctor). A woman teacher can be <b>учи́тель</b>, but is often called <b>учи́тельница</b>."
     },
     {
      "t": "h",
-     "text": "Things are he, she or it"
+     "text": "Gender"
     },
     {
      "t": "p",
-     "html": "Every noun has a gender, and the last letter tells you which. English calls a key it; Russian says he. Point at it with <b>Вот он</b>, <b>Вот она́</b> or <b>Вот оно́</b>. In the table, <b>мо́ре</b> is sea."
+     "html": "Things are he, she or it too, and the last letter tells you which. In the table, <b>ку́хня</b> is kitchen, <b>мо́ре</b> is sea and <b>день</b> is day."
     },
     {
      "t": "table",
@@ -724,15 +757,30 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Use the pronoun with <b>вот</b>: <b>Вот ключ. Вот он.</b> (Here is the key. Here it is.)"
+    },
+    {
      "t": "note",
-     "html": "Words for men and boys are he by sense, even when they end in а or я: <b>па́па</b> and <b>Ти́ма</b> are он. <b>Ко́фе</b> ends in е, but in careful speech it is он. Do not say оно́ for every thing because English says it."
+     "html": "Words for men and boys are <b>он</b> even when they end in а or я: <b>па́па</b> (dad), <b>Ти́ма</b> (a boy's name). <b>Ко́фе</b> (coffee) ends in е, but in careful speech it is он."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Don't say <b>оно́</b> for every thing. A key is <b>он</b> and a room is <b>она́</b>."
+     ]
     }
    ],
    "rules": [
-    "Who someone is: pronoun plus word, no verb: Она́ врач.",
-    "Not is не before the word: Я не врач.",
-    "Gender: consonant or й is он, а or я is она́, о or е is оно́.",
-    "Jobs and nationalities take a small letter, names a capital."
+    "pronoun + word, no verb: Она́ врач.",
+    "not = не before the word: Я не врач.",
+    "он: ends in a consonant or й",
+    "она́: ends in а or я",
+    "оно́: ends in о or е"
    ],
    "sets": [
     {
@@ -811,14 +859,14 @@
        "why": "Дверь is она́: you learn it with the word."
       },
       {
-       "q": "Which sentence says she is a doctor?",
+       "q": "\"She is a doctor\": which one?",
        "options": [
         "Она́ врач.",
         "Она́ есть врач.",
         "Она́ не врач."
        ],
        "answer": 0,
-       "why": "No verb is needed: Она́ врач."
+       "why": "There is no word for is."
       }
      ]
     },
@@ -913,7 +961,7 @@
       {
        "q": "Я ___ врач, я бота́ник. (not)",
        "x": "не",
-       "why": "Не goes before the word it denies.",
+       "why": "не = not.",
        "tr": "ne"
       }
      ]
@@ -971,7 +1019,7 @@
    "id": "a1-02-l3",
    "title": "My and your",
    "canDo": "say whose something is, ask чей э́то ключ? and name your family",
-   "intro": "Russian words for my, your and our change to match the thing, not the owner: мой ключ, моя́ ко́мната, моё окно́. His, her and their never change at all. This lesson gives you чей (whose) as the question, the full set of possessives, and the family words in the singular. Choose the form by the gender you learnt in the last lesson.",
+   "intro": "The words for my, your, our and whose change to match the thing: мой, моя́ or моё. The words for his, her and their never change.",
    "words": [
     {
      "x": "мой, моя́, моё",
@@ -1047,11 +1095,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Whose is it?"
-    },
-    {
-     "t": "p",
-     "html": "The question is <b>Чей э́то ключ?</b>, <i>whose key is this?</i> Like the words for my and your, <b>чей</b> agrees with the thing: <b>чей</b> with он words, <b>чья</b> with она́ words, <b>чьё</b> with оно́ words, <b>чьи</b> with plurals."
+     "text": "My, your, our, whose"
     },
     {
      "t": "table",
@@ -1108,7 +1152,7 @@
     },
     {
      "t": "p",
-     "html": "Look at the thing owned, not at the owner. A man says <b>моя́ ко́мната</b>, because ко́мната is она́, and a woman says <b>мой ключ</b>. The plural column is for several things or people: <b>мои́ роди́тели</b>."
+     "html": "Look at the thing, whoever owns it. A man says <b>моя́ ко́мната</b> (my room), because <b>ко́мната</b> is она́, and a woman says <b>мой ключ</b> (my key). The plural is for several things or people: <b>мои́ роди́тели</b> (my parents)."
     },
     {
      "t": "ex",
@@ -1145,8 +1189,20 @@
      "text": "His, her, their"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>его́</b>: his. It is said <i>yivó</i>, with the г as a v.",
+      "<b>её</b>: her",
+      "<b>их</b>: their"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>Его́</b>, <b>её</b> and <b>их</b> never change, whatever follows: <b>его́ ключ</b>, <b>его́ ко́мната</b>, <b>её ключ</b>, <b>их дом</b>. <b>Его́</b> is said <i>yivó</i>, with the г as a v. The same words give names: <b>Его́ зову́т Лев. Её зову́т Ве́ра.</b>"
+     "html": "They stay the same before any noun: <b>его́ ключ</b> (his key), <b>его́ ко́мната</b> (his room), <b>их дом</b> (their house)."
+    },
+    {
+     "t": "p",
+     "html": "In names they are <b>Его́ зову́т Лев</b> (His name is Lev) and <b>Её зову́т Ве́ра</b> (Her name is Vera)."
     },
     {
      "t": "h",
@@ -1155,46 +1211,59 @@
     {
      "t": "table",
      "head": [
-      "Man",
-      "Woman"
+      "Russian",
+      "English",
+      "Russian",
+      "English"
      ],
      "targetCols": [
       0,
-      1
+      2
      ],
      "rows": [
       [
        "брат",
-       "сестра́"
+       "brother",
+       "сестра́",
+       "sister"
       ],
       [
        "сын",
-       "дочь"
+       "son",
+       "дочь",
+       "daughter"
       ],
       [
        "па́па",
-       "ма́ма"
+       "dad",
+       "ма́ма",
+       "mum"
       ],
       [
        "муж",
-       "жена́"
+       "husband",
+       "жена́",
+       "wife"
       ],
       [
        "де́душка",
-       "ба́бушка"
+       "grandfather",
+       "ба́бушка",
+       "grandmother"
       ]
      ]
     },
     {
      "t": "note",
-     "html": "<b>Дочь</b> and <b>мать</b> (mother, more formal than ма́ма) end in ь, yet they are она́: <b>моя́ дочь</b>. <b>Де́душка</b> (grandfather) ends in а, yet he is он: <b>мой де́душка</b>. <b>Роди́тели</b> is a ready plural: <b>мои́ роди́тели</b>."
+     "html": "<b>Дочь</b> (daughter) and <b>мать</b> (mother, more formal than ма́ма) end in ь and are она́: <b>моя́ дочь</b>. <b>Де́душка</b> ends in а but is он: <b>мой де́душка</b>. <b>Роди́тели</b> (parents) is plural: <b>мои́ роди́тели</b>."
     }
    ],
    "rules": [
-    "чей, чья, чьё agree with the thing owned.",
-    "мой, твой, наш, ваш follow the gender of the thing, not of the owner.",
-    "его́, её, их never change.",
-    "дочь and мать are она́ although they end in ь."
+    "my: мой ключ, моя́ ко́мната, моё окно́, мои́ роди́тели",
+    "your: твой (ты), ваш (вы) / our: наш",
+    "whose: чей, чья, чьё, чьи",
+    "his, her, their: его́, её, их (they never change)",
+    "дочь and мать are она́."
    ],
    "sets": [
     {
@@ -1273,14 +1342,14 @@
        "why": "Сестра́ is она́: чья."
       },
       {
-       "q": "Which phrase means her room?",
+       "q": "\"her room\": which one?",
        "options": [
         "его́ ко́мната",
         "их ко́мната",
         "её ко́мната"
        ],
        "answer": 2,
-       "why": "Её is her, его́ is his and их is their. None of them changes."
+       "why": "Её = her, его́ = his, их = their."
       }
      ]
     },
@@ -1371,7 +1440,7 @@
       {
        "q": "___ зову́т Ве́ра. (Her name is Vera.)",
        "x": "Её",
-       "why": "Её зову́т is her name is.",
+       "why": "Её зову́т = her name is.",
        "tr": "Yiyó"
       },
       {

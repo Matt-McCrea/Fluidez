@@ -15,7 +15,7 @@
    "id": "a1-11-1",
    "title": "I did not go",
    "canDo": "Say what you and other people did not do.",
-   "intro": "To say that something did not happen, Arabic does a surprising thing. It puts لَمْ in front of the present verb and cuts the last vowel off: أَذْهَبُ, I go, becomes لَمْ أَذْهَبْ, I did not go. The word لَمْ carries the past, the verb carries the person. After this lesson you own all four nots of Arabic and know which one goes where.",
+   "intro": "Say what you and other people didn't do. Did not is لَمْ (lam) + the present without its last vowel: أَذْهَبُ (adhhabu), I go; لَمْ أَذْهَبْ (lam adhhab), I didn't go.",
    "words": [
     {
      "x": "لَمْ",
@@ -76,11 +76,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The past no"
+     "text": "Did not: لَمْ"
     },
     {
      "t": "p",
-     "html": "Start from the present. Put لَمْ before it and take off the last <b>u</b>. You (woman), you all and they lose their ن instead, just as after أَنْ and لَنْ."
+     "html": "The present loses its last <b>-u</b>. The forms for you (woman), you (a group) and they lose their ن, as after أَنْ (an) and لَنْ (lan)."
     },
     {
      "t": "table",
@@ -122,7 +122,7 @@
        "lam nadhhab"
       ],
       [
-       "you all",
+       "you (a group)",
        "تَذْهَبُونَ",
        "لَمْ تَذْهَبُوا",
        "lam tadhhabū"
@@ -165,16 +165,24 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Before الْ the bare end takes a helping <b>i</b>: لَمْ أَفْهَمِ السُّؤَالَ. At the end of the sentence, بَعْدُ is yet. أَبَدًا makes the no strong: لَمْ أَذْهَبْ أَبَدًا, I never went."
+     "t": "list",
+     "items": [
+      "Before الْ, add <b>-i</b>: <b>لَمْ أَفْهَمِ السُّؤَالَ</b> (lam afhami s-suʾāl).",
+      "<b>بَعْدُ</b> (baʿdu) at the end is yet.",
+      "<b>أَبَدًا</b> (abadan) is never: <b>لَمْ أَذْهَبْ أَبَدًا</b> (lam adhhab abadan), I never went."
+     ]
     },
     {
      "t": "h",
-     "text": "Was not, and other short verbs"
+     "text": "Was not, and other short forms"
     },
     {
-     "t": "p",
-     "html": "When the last letter is closed, a long vowel just before it becomes short. So أَكُونُ gives لَمْ أَكُنْ, with no و to write. The describing word keeps its ـًا. A long vowel at the very end is cut short too (أَنْسَ), and a doubled letter keeps an <b>a</b> (يَرُدَّ)."
+     "t": "list",
+     "items": [
+      "A long vowel before the last letter becomes short: <b>أَكُونُ</b> (akūnu), <b>لَمْ أَكُنْ</b> (lam akun), I was not. The adjective after it still ends in ـًا (-an).",
+      "A long vowel at the very end becomes short too: <b>لَمْ أَنْسَ</b> (lam ansa), I didn't forget.",
+      "A double letter keeps <b>-a</b>: <b>لَمْ يَرُدَّ</b> (lam yarudda), he didn't answer."
+     ]
     },
     {
      "t": "table",
@@ -237,38 +245,38 @@
     },
     {
      "t": "h",
-     "text": "The four nots"
+     "text": "Four words for not"
     },
     {
      "t": "table",
      "head": [
       "Word",
-      "What it does",
+      "When",
       "Example",
       "English"
      ],
      "rows": [
       [
        "لَيْسَ",
-       "no verb in the sentence",
+       "no verb",
        "لَيْسَ الْبَيْتُ كَبِيرًا",
        "the house is not big"
       ],
       [
        "لَا",
-       "with the present",
+       "present",
        "لَا أَذْهَبُ",
        "I do not go"
       ],
       [
        "لَنْ",
-       "the future",
+       "future",
        "لَنْ أَذْهَبَ",
        "I will not go"
       ],
       [
        "لَمْ",
-       "the past",
+       "past",
        "لَمْ أَذْهَبْ",
        "I did not go"
       ]
@@ -280,11 +288,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> لَمْ already says past, so the verb after it must not: not لَمْ ذَهَبْتُ, not لَا ذَهَبْتُ. And without vowel marks لم أذهب and لن أذهب differ by one letter only, so look at the not first."
+     "html": "<i>لَمْ ذَهَبْتُ</i> and <i>لَا ذَهَبْتُ</i> are wrong. After لَمْ the verb is in the present: <b>لَمْ أَذْهَبْ</b> (lam adhhab).<br>Without marks, لم أذهب (lam adhhab, I didn't go) and لن أذهب (lan adhhaba, I won't go) differ by one letter."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -316,17 +324,17 @@
     }
    ],
    "rules": [
-    "Did not: لَمْ plus the present without its last vowel, لَمْ أَذْهَبْ.",
-    "تَذْهَبِينَ, تَذْهَبُونَ, يَذْهَبُونَ lose their ن after لَمْ.",
-    "Was not: لَمْ أَكُنْ, لَمْ يَكُنْ, with no long vowel.",
-    "لَيْسَ for no verb, لَا now, لَنْ later, لَمْ in the past.",
-    "Before الْ add a helping i: لَمْ أَفْهَمِ السُّؤَالَ."
+    "I didn't go: لَمْ أَذْهَبْ",
+    "you (woman), you (a group), they, without ن: لَمْ تَذْهَبِي, لَمْ تَذْهَبُوا, لَمْ يَذْهَبُوا",
+    "I was not, he was not: لَمْ أَكُنْ, لَمْ يَكُنْ",
+    "not: لَيْسَ (no verb), لَا (present), لَنْ (future), لَمْ (past)",
+    "Before الْ: لَمْ أَفْهَمِ السُّؤَالَ"
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Which not?",
-     "help": "Pick the sentence that says what the English says.",
+     "help": "Pick the sentence that matches the English.",
      "items": [
       {
        "q": "I did not write.",
@@ -337,7 +345,7 @@
         "لَمْ أَكْتُبْ"
        ],
        "answer": 3,
-       "why": "لَمْ goes with the present form, without its last vowel."
+       "why": "لَمْ + the present, without its last vowel."
       },
       {
        "q": "He will not answer.",
@@ -359,7 +367,7 @@
         "لَنْ يَرْجِعُوا"
        ],
        "answer": 0,
-       "why": "After لَمْ the ن of they goes."
+       "why": "After لَمْ, ـُونَ becomes ـُوا."
       },
       {
        "q": "The room is not big.",
@@ -370,7 +378,7 @@
         "لَنْ تَكُونَ الْغُرْفَةُ كَبِيرَةً"
        ],
        "answer": 2,
-       "why": "There is no verb here, so لَيْسَتْ, and غُرْفَة is feminine."
+       "why": "No verb, so لَيْسَتْ. غُرْفَة is feminine."
       },
       {
        "q": "I was not tired. (a man)",
@@ -381,10 +389,10 @@
         "لَنْ أَكُونَ مُتْعَبًا"
        ],
        "answer": 2,
-       "why": "The long vowel goes: أَكُنْ."
+       "why": "I was not = لَمْ أَكُنْ."
       },
       {
-       "q": "What does this say?",
+       "q": "What does this mean?",
        "x": "لَمْ تَصِلِ الْحَافِلَةُ بَعْدُ.",
        "options": [
         "The bus will not come back.",
@@ -393,7 +401,7 @@
         "The bus arrived after that."
        ],
        "answer": 1,
-       "why": "لَمْ ... بَعْدُ is not yet."
+       "why": "لَمْ ... بَعْدُ = not yet."
       }
      ]
     },
@@ -409,7 +417,7 @@
         "adhhab"
        ],
        "en": "I did not go to work.",
-       "why": "I is أَذْهَبْ, without the last u.",
+       "why": "I = أَذْهَبْ, without -u.",
        "tr": "adhhab"
       },
       {
@@ -419,7 +427,7 @@
         "tursilī"
        ],
        "en": "You did not send the letter. (to a woman)",
-       "why": "The ن of تُرْسِلِينَ goes.",
+       "why": "To a woman, no ن after لَمْ.",
        "tr": "tursilī"
       },
       {
@@ -429,7 +437,7 @@
         "nafham"
        ],
        "en": "We did not understand all the words.",
-       "why": "We is نَفْهَمْ.",
+       "why": "We = نَفْهَمْ.",
        "tr": "nafham"
       },
       {
@@ -439,7 +447,7 @@
         "yaʿrifū"
        ],
        "en": "The people did not know his name.",
-       "why": "They is يَعْرِفُوا, with the silent alif and no ن.",
+       "why": "They: ـُونَ becomes ـُوا.",
        "tr": "yaʿrifū"
       },
       {
@@ -449,7 +457,7 @@
         "akun"
        ],
        "en": "I was not at school yesterday.",
-       "why": "The long vowel goes: أَكُنْ.",
+       "why": "I was not = لَمْ أَكُنْ.",
        "tr": "akun"
       },
       {
@@ -459,7 +467,7 @@
         "taqul"
        ],
        "en": "Salma did not say anything.",
-       "why": "She is تَقُلْ, with no و.",
+       "why": "She = تَقُلْ, with no و.",
        "tr": "taqul"
       },
       {
@@ -491,7 +499,7 @@
         "ana lam adhhab ila l-amali",
         "ana lam adhhab ila al-amal"
        ],
-       "why": "لَمْ plus the present.",
+       "why": "لَمْ + the present without -u.",
        "tr": "lam adhhab ilā l-ʿamal."
       },
       {
@@ -506,7 +514,7 @@
         "huwa lam yursili r-risalata",
         "huwa lam yursil ar-risala"
        ],
-       "why": "لَمْ with the he form; before الْ a helping i.",
+       "why": "Before الْ, add -i.",
        "tr": "lam yursili r-risāla."
       },
       {
@@ -517,7 +525,7 @@
         "lam yaktubū",
         "hum lam yaktubu"
        ],
-       "why": "The ن of يَكْتُبُونَ goes and the silent alif comes.",
+       "why": "ـُونَ becomes ـُوا.",
        "tr": "lam yaktubū."
       },
       {
@@ -532,7 +540,7 @@
         "ana lam akun fi l-bayti",
         "ana lam akun fi al-bayt"
        ],
-       "why": "أَكُنْ has no long vowel.",
+       "why": "I was not = لَمْ أَكُنْ.",
        "tr": "lam akun fī l-bayt."
       },
       {
@@ -545,7 +553,7 @@
         "al-hafilatu lam tasil badu",
         "al-hafila lam tasil badu"
        ],
-       "why": "حَافِلَة is feminine, and yet is بَعْدُ.",
+       "why": "Bus is feminine. Yet = بَعْدُ.",
        "tr": "lam taṣili l-ḥāfilatu baʿdu."
       },
       {
@@ -560,7 +568,7 @@
         "nahnu lam najidi l-jawaba",
         "nahnu lam najid al-jawab"
        ],
-       "why": "يَجِدُ gives نَجِدْ, with the helping i before الْ.",
+       "why": "لَمْ نَجِدْ, with -i before الْ.",
        "tr": "lam najidi l-jawāb."
       },
       {
@@ -575,7 +583,7 @@
         "ana lam afhami s-suala",
         "ana lam afham as-sual"
        ],
-       "why": "لَمْ plus the present, with a helping i before الْ.",
+       "why": "لَمْ أَفْهَمْ, with -i before الْ.",
        "tr": "lam afhami s-suʾāl."
       }
      ]
@@ -663,7 +671,7 @@
    "id": "a1-11-2",
    "title": "My hand hurts",
    "canDo": "Say what hurts and what you feel, and what someone must do.",
-   "intro": "In Arabic you do not hurt: a part of you hurts you. So my head hurts is يُؤْلِمُنِي رَأْسِي, my head is hurting me, and the part of the body decides the verb. In this lesson you name the body, say what is wrong, ask for medicine and wish someone better. You also learn يَجِبُ أَنْ, which says that something must be done and never changes.",
+   "intro": "Say what hurts and how you feel, and what someone must do. My head hurts is يُؤْلِمُنِي رَأْسِي (yuʾlimunī raʾsī), word for word my head hurts me. Must is يَجِبُ أَنْ (yajibu an).",
    "words": [
     {
      "x": "رَأْس",
@@ -743,7 +751,7 @@
     },
     {
      "t": "p",
-     "html": "The part of the body is the one that does the hurting. A masculine part takes يُؤْلِمُنِي, a feminine part تُؤْلِمُنِي. Parts that come in pairs are usually feminine, even without ة: hand, leg, eye."
+     "html": "A masculine part takes <b>يُؤْلِمُنِي</b> (yuʾlimunī), a feminine part <b>تُؤْلِمُنِي</b> (tuʾlimunī). Parts that come in pairs are usually feminine, even without ة: hand, leg, eye."
     },
     {
      "t": "table",
@@ -791,7 +799,7 @@
     },
     {
      "t": "p",
-     "html": "The ending on the verb says who feels it: يُؤْلِمُهُ رَأْسُهُ, his head hurts; تُؤْلِمُهَا يَدُهَا, her hand hurts. You may also put the part first: يَدِي تُؤْلِمُنِي."
+     "html": "The ending on the verb is the person: <b>يُؤْلِمُهُ رَأْسُهُ</b> (yuʾlimuhu raʾsuhu), his head hurts; <b>تُؤْلِمُهَا يَدُهَا</b> (tuʾlimuhā yaduhā), her hand hurts. You can also put the part first: <b>يَدِي تُؤْلِمُنِي</b> (yadī tuʾlimunī), my hand hurts."
     },
     {
      "t": "ex",
@@ -828,8 +836,11 @@
      "text": "How you feel"
     },
     {
-     "t": "p",
-     "html": "Ill is an ordinary adjective: أَنَا مَرِيضٌ, أَنَا مَرِيضَةٌ. To say I feel, use أَشْعُرُ بِـ with a noun, literally I feel with: أَشْعُرُ بِأَلَمٍ, I feel pain. The he form is يَشْعُرُ بِـ."
+     "t": "list",
+     "items": [
+      "<b>أَنَا مَرِيضٌ</b> (anā marīḍ), <b>أَنَا مَرِيضَةٌ</b> (anā marīḍa): I am ill (a man, a woman)",
+      "<b>أَشْعُرُ بِـ</b> (ashʿuru bi-) + noun: I feel. <b>أَشْعُرُ بِأَلَمٍ</b> (ashʿuru bi-alam), I feel pain. He feels is <b>يَشْعُرُ بِـ</b> (yashʿuru bi-)."
+     ]
     },
     {
      "t": "h",
@@ -837,7 +848,7 @@
     },
     {
      "t": "p",
-     "html": "يَجِبُ أَنْ means it is necessary that. It stays the same for everyone; the verb after it changes and has the same form as after أُرِيدُ أَنْ."
+     "html": "<b>يَجِبُ أَنْ</b> (yajibu an) is the same for everyone. Only the verb after it changes, with the same form as after أُرِيدُ أَنْ (urīdu an)."
     },
     {
      "t": "table",
@@ -904,11 +915,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> Not أَنَا أُؤْلِمُ: you are not the one hurting. Not يُؤْلِمُنِي يَدِي: hand is feminine. Not أَجِبُ أَنْ or تَجِبُ أَنْ: always يَجِبُ. For have, use عِنْدِي: عِنْدِي صُدَاعٌ."
+     "html": "<i>أَنَا أُؤْلِمُ</i> and <i>يُؤْلِمُنِي يَدِي</i> are wrong for my hand hurts. Hand is feminine: <b>تُؤْلِمُنِي يَدِي</b> (tuʾlimunī yadī).<br><i>أَجِبُ أَنْ</i> and <i>تَجِبُ أَنْ</i> are wrong. It is always <b>يَجِبُ</b> (yajibu)."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -958,11 +969,11 @@
     }
    ],
    "rules": [
-    "The part hurts you: يُؤْلِمُنِي رَأْسِي, تُؤْلِمُنِي يَدِي.",
+    "My head hurts: يُؤْلِمُنِي رَأْسِي. My hand hurts: تُؤْلِمُنِي يَدِي",
     "Hand, leg and eye are feminine.",
-    "I have a headache: عِنْدِي صُدَاعٌ.",
-    "يَجِبُ أَنْ never changes; the verb after it does.",
-    "Get well: سَلَامَتُكَ to a man, سَلَامَتُكِ to a woman."
+    "I have a headache: عِنْدِي صُدَاعٌ",
+    "must: يَجِبُ أَنْ + verb, يَجِبُ أَنْ أَنَامَ",
+    "Get well soon: سَلَامَتُكَ (to a man), سَلَامَتُكِ (to a woman)"
    ],
    "sets": [
     {
@@ -979,7 +990,7 @@
         "عِنْدِي تُؤْلِمُ"
        ],
        "answer": 1,
-       "why": "يَد is feminine, so تُؤْلِمُنِي."
+       "why": "Hand is feminine, so تُؤْلِمُنِي."
       },
       {
        "q": "His head hurts.",
@@ -990,7 +1001,7 @@
         "يُؤْلِمُهُ رَأْسُهُ"
        ],
        "answer": 3,
-       "why": "رَأْس is masculine, and the ending ـهُ says it hurts him."
+       "why": "Head is masculine, and ـهُ = him."
       },
       {
        "q": "She must sleep.",
@@ -1001,7 +1012,7 @@
         "يَجِبُ أَنْ نَامَتْ"
        ],
        "answer": 0,
-       "why": "يَجِبُ أَنْ never changes; only the second verb says she."
+       "why": "يَجِبُ أَنْ never changes."
       },
       {
        "q": "You want a woman to get well. What do you say?",
@@ -1012,10 +1023,10 @@
         "السَّلَامُ عَلَيْكُمْ"
        ],
        "answer": 2,
-       "why": "سَلَامَتُكِ is the wish to a woman."
+       "why": "سَلَامَتُكِ = get well soon, to a woman."
       },
       {
-       "q": "Which part of the body is feminine?",
+       "q": "Which of these words is feminine?",
        "options": [
         "ظَهْر",
         "رِجْل",
@@ -1023,7 +1034,7 @@
         "بَطْن"
        ],
        "answer": 1,
-       "why": "Parts that come in pairs are usually feminine, so رِجْل."
+       "why": "Parts that come in pairs are usually feminine."
       },
       {
        "q": "Nora is ill. What does she say?",
@@ -1034,7 +1045,7 @@
         "أَنَا مَرِيضَةٌ"
        ],
        "answer": 3,
-       "why": "Ill is an adjective, and Nora uses the feminine."
+       "why": "Ill, for a woman = مَرِيضَةٌ."
       }
      ]
     },
@@ -1050,7 +1061,7 @@
         "yuʾlimunī"
        ],
        "en": "My head hurts.",
-       "why": "رَأْس is masculine.",
+       "why": "Head is masculine.",
        "tr": "yuʾlimunī"
       },
       {
@@ -1060,7 +1071,7 @@
         "tuʾlimunī"
        ],
        "en": "My leg hurts.",
-       "why": "رِجْل is feminine.",
+       "why": "Leg is feminine.",
        "tr": "tuʾlimunī"
       },
       {
@@ -1073,7 +1084,7 @@
         "ladayy"
        ],
        "en": "I have a headache.",
-       "why": "To have is عِنْدَ with an ending.",
+       "why": "I have = عِنْدِي.",
        "tr": "ʿindī"
       },
       {
@@ -1083,7 +1094,7 @@
         "tarjiʿī"
        ],
        "en": "You must go back to the house. (to a woman)",
-       "why": "After أَنْ the ن goes.",
+       "why": "To a woman, no ن after أَنْ.",
        "tr": "tarjiʿī"
       },
       {
@@ -1093,7 +1104,7 @@
         "an"
        ],
        "en": "We must go now.",
-       "why": "يَجِبُ needs أَنْ before the verb.",
+       "why": "must = يَجِبُ أَنْ.",
        "tr": "an"
       },
       {
@@ -1103,7 +1114,7 @@
         "yuʾlimuki"
        ],
        "en": "What hurts you, Salma?",
-       "why": "The ending ـكِ says you, to a woman or girl.",
+       "why": "you, to a woman or girl = ـكِ.",
        "tr": "yuʾlimuki"
       },
       {
@@ -1114,7 +1125,7 @@
         "alam"
        ],
        "en": "I want medicine. I have a pain in my belly.",
-       "why": "What you have keeps ـٌ after عِنْدِي, so no alif.",
+       "why": "Pain = أَلَمٌ. After عِنْدِي it ends in ـٌ, so no alif.",
        "tr": "alamun"
       }
      ]
@@ -1135,7 +1146,7 @@
         "indi alamun fi zahri",
         "indi alam fi zahri"
        ],
-       "why": "ظَهْر is masculine.",
+       "why": "Back is masculine.",
        "tr": "yuʾlimunī ẓahrī."
       },
       {
@@ -1149,7 +1160,7 @@
         "indi alamun fi yadi",
         "indi alam fi yadi"
        ],
-       "why": "يَد is feminine.",
+       "why": "Hand is feminine.",
        "tr": "tuʾlimunī yadī."
       },
       {
@@ -1162,7 +1173,7 @@
         "ladayya suda",
         "ladayya sudaun"
        ],
-       "why": "To have is عِنْدِي.",
+       "why": "I have = عِنْدِي.",
        "tr": "ʿindī ṣudāʿ."
       },
       {
@@ -1172,11 +1183,11 @@
         "anā marīḍa",
         "ana maridatun"
        ],
-       "why": "The adjective takes ة.",
+       "why": "A woman says مَرِيضَة.",
        "tr": "anā marīḍa."
       },
       {
-       "en": "I must go to the doctor. (a man doctor)",
+       "en": "I must go to the doctor. (a male doctor)",
        "x": "يَجِبُ أَنْ أَذْهَبَ إِلَى الطَّبِيبِ.",
        "alts": [
         "يَجِبُ عَلَيَّ أَنْ أَذْهَبَ إِلَى الطَّبِيبِ.",
@@ -1194,7 +1205,7 @@
         "alayya an adhhab ila t-tabib",
         "alayya an adhhab ila at-tabib"
        ],
-       "why": "يَجِبُ أَنْ, then the verb for I.",
+       "why": "I must = يَجِبُ أَنْ + أَ.",
        "tr": "yajibu an adhhaba ilā ṭ-ṭabīb."
       },
       {
@@ -1209,7 +1220,7 @@
         "yajib alayki an tanami",
         "alayki an tanami"
        ],
-       "why": "The ن of تَنَامِينَ goes after أَنْ.",
+       "why": "To a woman, no ن after أَنْ.",
        "tr": "yajibu an tanāmī."
       },
       {
@@ -1273,7 +1284,7 @@
    "id": "a1-11-3",
    "title": "To him, from her, I saw him",
    "canDo": "Say to him, from her, about it and I saw him.",
-   "intro": "You can already say my book and he knows me. The same little endings also go on words like to, from, with and about, and on past verbs: إِلَيْهِ, to him; مِنْهَا, from her; رَأَيْتُهُ, I saw him. With them you stop repeating names and your stories start to move. Two things to watch: some of these words change before the ending, and some verbs need their own little word.",
+   "intro": "Say to him, from her, about it, I saw him. The endings for me, you, him and her also go on prepositions and on past verbs: إِلَيْهِ (ilayhi), to him; رَأَيْتُهُ (raʾaytuhu), I saw him.",
    "words": [
     {
      "x": "لِي",
@@ -1339,11 +1350,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Little words with endings"
+     "text": "Prepositions with endings"
     },
     {
-     "t": "p",
-     "html": "لِ turns into لَ before most endings. إِلَى and عَلَى turn their last letter into ay. مِنْ and عَنْ double their ن for me: مِنِّي, عَنِّي."
+     "t": "list",
+     "items": [
+      "<b>لِ</b> (li-) becomes <b>لَ</b> (la-), except in <b>لِي</b> (lī).",
+      "<b>إِلَى</b> (ilā) and <b>عَلَى</b> (ʿalā) become <b>إِلَيْ</b> (ilay-) and <b>عَلَيْ</b> (ʿalay-).",
+      "<b>مِنْ</b> (min) and <b>عَنْ</b> (ʿan) have a double ن with me: <b>مِنِّي</b> (minnī), <b>عَنِّي</b> (ʿannī)."
+     ]
     },
     {
      "t": "table",
@@ -1414,7 +1429,7 @@
     },
     {
      "t": "p",
-     "html": "After an i or an ay sound, ـهُ is said hi, and ـهُمْ is said him: فِيهِ, إِلَيْهِ, إِلَيْهِمْ. After any other sound it stays hu: لَهُ, مِنْهُ, عَنْهُ, مَعَهُ."
+     "html": "After i or ay, <b>ـهُ</b> (-hu) becomes <b>ـهِ</b> (-hi) and <b>ـهُمْ</b> (-hum) becomes <b>ـهِمْ</b> (-him): <b>فِيهِ</b> (fīhi), in it; <b>إِلَيْهِمْ</b> (ilayhim), to them. Otherwise it stays: <b>لَهُ</b> (lahu), <b>عَنْهُ</b> (ʿanhu)."
     },
     {
      "t": "ex",
@@ -1447,7 +1462,7 @@
     },
     {
      "t": "p",
-     "html": "A past verb takes the same endings as the present: first who did it, then to whom. Me is ـنِي, as before."
+     "html": "The endings are the same as on a present verb, and they come after the ending for the person. Me is <b>ـنِي</b> (-nī)."
     },
     {
      "t": "table",
@@ -1500,7 +1515,7 @@
     },
     {
      "t": "h",
-     "text": "Verbs with their own little word"
+     "text": "Verbs with a preposition"
     },
     {
      "t": "table",
@@ -1560,11 +1575,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> Not إِلَى هُوَ but إِلَيْهِ. Not قُلْتُهُ for I told him but قُلْتُ لَهُ. Not عَلَيْهُ but عَلَيْهِ. Learn the little word with the verb, because English at and for will not help you."
+     "html": "<i>إِلَى هُوَ</i> is wrong. To him is <b>إِلَيْهِ</b> (ilayhi).<br><i>قُلْتُهُ</i> is wrong for I told him. Say <b>قُلْتُ لَهُ</b> (qultu lahu).<br>Learn the preposition with the verb, because it's often not the English one."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1596,11 +1611,11 @@
     }
    ],
    "rules": [
-    "لِ becomes لَ: لَهُ, لَهَا, لَكَ; but لِي.",
-    "إِلَى and عَلَى become إِلَيْ and عَلَيْ: إِلَيْهِ, عَلَيْهَا.",
-    "ـهُ becomes ـهِ after i and ay: فِيهِ, عَلَيْهِ.",
-    "قَالَ لَهُ, نَظَرَ إِلَيْهِ, بَحَثَ عَنْهُ, رَدَّ عَلَيْهِ.",
-    "Past verb plus ending: رَأَيْتُهُ, سَأَلْتُهَا, شَكَرَتْنِي."
+    "to me, to him, to her: لِي, لَهُ, لَهَا",
+    "إِلَى, عَلَى + ending: إِلَيْهِ, عَلَيْهَا",
+    "ـهُ becomes ـهِ after i and ay: فِيهِ, عَلَيْهِ",
+    "say to, look at, look for, answer: قَالَ لِ, نَظَرَ إِلَى, بَحَثَ عَنْ, رَدَّ عَلَى",
+    "I saw him, I asked her, she thanked me: رَأَيْتُهُ, سَأَلْتُهَا, شَكَرَتْنِي"
    ],
    "sets": [
     {
@@ -1617,7 +1632,7 @@
         "ذَهَبْنَا عَنْهَا"
        ],
        "answer": 0,
-       "why": "إِلَى becomes إِلَيْ before the ending."
+       "why": "To her = إِلَيْهَا."
       },
       {
        "q": "I said hello to him.",
@@ -1628,7 +1643,7 @@
         "قُلْتُ عَلَيْهِ مَرْحَبًا"
        ],
        "answer": 2,
-       "why": "قَالَ needs لِ for the person."
+       "why": "To say to = قَالَ لِ."
       },
       {
        "q": "He is looking for me.",
@@ -1639,7 +1654,7 @@
         "يَبْحَثُ إِلَيَّ"
        ],
        "answer": 1,
-       "why": "To look for is بَحَثَ عَنْ, and with me it is عَنِّي."
+       "why": "To look for = بَحَثَ عَنْ. For me = عَنِّي."
       },
       {
        "q": "Who saw whom?",
@@ -1651,7 +1666,7 @@
         "she saw me"
        ],
        "answer": 3,
-       "why": "رَأَتْ is she saw, ـنِي is me."
+       "why": "رَأَتْ = she saw, ـنِي = me."
       },
       {
        "q": "You are talking about صُنْدُوق, a box. Which one means: in it?",
@@ -1662,7 +1677,7 @@
         "فِي لَهُ"
        ],
        "answer": 1,
-       "why": "After a long ī the ending is ـهِ."
+       "why": "After ī, ـهِ."
       },
       {
        "q": "Nora thanked the neighbours. Which one means: she thanked them?",
@@ -1673,7 +1688,7 @@
         "شَكَرَهُمْ"
        ],
        "answer": 2,
-       "why": "شَكَرَتْ is she thanked, ـهُمْ is them."
+       "why": "شَكَرَتْ = she thanked, ـهُمْ = them."
       }
      ]
     },
@@ -1691,7 +1706,7 @@
         "ilayhi"
        ],
        "en": "I wrote him a long letter.",
-       "why": "To write to is كَتَبَ لِ: لَهُ.",
+       "why": "To write to = كَتَبَ لِ.",
        "tr": "lahu"
       },
       {
@@ -1711,7 +1726,7 @@
         "ilayya"
        ],
        "en": "Sami looked at me.",
-       "why": "To look at is نَظَرَ إِلَى, and with me إِلَيَّ.",
+       "why": "To look at = نَظَرَ إِلَى. At me = إِلَيَّ.",
        "tr": "ilayya"
       },
       {
@@ -1721,7 +1736,7 @@
         "ʿanhā"
        ],
        "en": "This story is about her.",
-       "why": "About is عَنْ.",
+       "why": "About = عَنْ.",
        "tr": "ʿanhā"
       },
       {
@@ -1741,7 +1756,7 @@
         "raʾaytuhu"
        ],
        "en": "Where is Musa? I saw him in the garden.",
-       "why": "رَأَيْتُ plus ـهُ.",
+       "why": "رَأَيْتُ + ـهُ.",
        "tr": "raʾaytuhu"
       },
       {
@@ -1751,7 +1766,7 @@
         "ʿalayya"
        ],
        "en": "Nobody answered me.",
-       "why": "To answer is رَدَّ عَلَى, and with me عَلَيَّ.",
+       "why": "To answer = رَدَّ عَلَى. Me = عَلَيَّ.",
        "tr": "ʿalayya"
       }
      ]
@@ -1771,7 +1786,7 @@
         "amsi raaytuhu",
         "ana raaytuhu amsi"
        ],
-       "why": "رَأَيْتُ plus ـهُ.",
+       "why": "رَأَيْتُ + ـهُ.",
        "tr": "raʾaytuhu amsi."
       },
       {
@@ -1801,7 +1816,7 @@
        "alts": [
         "qultu lahā shukran"
        ],
-       "why": "قَالَ takes لِ.",
+       "why": "To say to = قَالَ لِ.",
        "tr": "qultu lahā: shukran."
       },
       {
@@ -1826,7 +1841,7 @@
         "bahathna ani l-miftahi lakin lam najidhu",
         "bahathna an al-miftah lakin lam najidhu"
        ],
-       "why": "بَحَثَ عَنْ, then لَمْ نَجِدْ with ـهُ.",
+       "why": "To look for = بَحَثَ عَنْ. It = ـهُ.",
        "tr": "baḥathnā ʿani l-miftāḥi wa lam najidhu."
       },
       {
@@ -1845,7 +1860,7 @@
         "ata l-kitab li",
         "ata al-kitab li"
        ],
-       "why": "أَعْطَى plus ـنِي: the last letter becomes an alif before an ending.",
+       "why": "أَعْطَى + ـنِي = أَعْطَانِي.",
        "tr": "aʿṭānī l-kitāb."
       },
       {
@@ -1856,7 +1871,7 @@
         "shakartuhum",
         "ana shakartuhum"
        ],
-       "why": "شَكَرْتُ plus ـهُمْ. The person is a direct object.",
+       "why": "To thank has no preposition: شَكَرْتُ + ـهُمْ.",
        "tr": "shakartuhum."
       }
      ]

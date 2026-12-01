@@ -1,0 +1,2611 @@
+{
+ "fn-preguntar-estado-animo-a2": {
+  "id": "fn-preguntar-estado-animo-a2",
+  "title": "Asking how someone is feeling",
+  "canDo": "ask how someone is, and say how you feel and what hurts",
+  "intro": "To ask how someone is, use ¿Cómo estás? To say how you feel, use estar (to be), tener + noun (Tengo hambre, I'm hungry) or doler (to hurt).",
+  "words": [
+   {
+    "x": "¿Qué tal estás?",
+    "en": "How are you?"
+   },
+   {
+    "x": "¿Cómo estás?",
+    "en": "How are you?"
+   },
+   {
+    "x": "¿Estás bien?",
+    "en": "Are you OK?"
+   },
+   {
+    "x": "¿Te pasa algo?",
+    "en": "Is something wrong?"
+   },
+   {
+    "x": "bien",
+    "en": "fine"
+   },
+   {
+    "x": "cansado",
+    "en": "tired"
+   },
+   {
+    "x": "pálido",
+    "en": "pale"
+   },
+   {
+    "x": "un poco",
+    "en": "a bit"
+   },
+   {
+    "x": "Tengo hambre.",
+    "en": "I'm hungry."
+   },
+   {
+    "x": "Tengo sed.",
+    "en": "I'm thirsty."
+   },
+   {
+    "x": "Tengo sueño.",
+    "en": "I'm sleepy."
+   },
+   {
+    "x": "Tengo frío / calor.",
+    "en": "I'm cold / hot."
+   },
+   {
+    "x": "Estoy cansado.",
+    "en": "I'm tired."
+   },
+   {
+    "x": "Me duele…",
+    "en": "… hurts (me)"
+   },
+   {
+    "x": "Me duelen…",
+    "en": "… hurt (me)"
+   },
+   {
+    "x": "el dolor de cabeza",
+    "en": "the headache"
+   },
+   {
+    "x": "el estómago",
+    "en": "the stomach"
+   },
+   {
+    "x": "la espalda",
+    "en": "the back"
+   },
+   {
+    "x": "enfermo",
+    "en": "ill, sick"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "How are you?"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cómo estás?</i>, <i>¿Qué tal?</i> or <i>¿Qué tal estás?</i>: How are you?",
+     "<i>¿Estás bien?</i>: Are you OK?",
+     "<i>¿Te pasa algo?</i>: Is something wrong?",
+     "<i>Estoy cansado</i> (a man), <i>Estoy cansada</i> (a woman): I'm tired",
+     "<i>Estoy enfermo</i>, <i>enferma</i>: I'm ill",
+     "<i>Me siento mal</i>: I feel ill"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tener + noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo hambre</i>: I'm hungry",
+     "<i>Tengo sed</i>: I'm thirsty",
+     "<i>Tengo sueño</i>: I'm sleepy",
+     "<i>Tengo frío</i>: I'm cold",
+     "<i>Tengo calor</i>: I'm hot",
+     "<i>Tengo dolor de cabeza</i>: I have a headache"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Very is <i>mucho</i> or <i>mucha</i>: <i>Tengo mucho sueño</i>, I'm very sleepy. <i>Tengo mucha hambre</i>, I'm very hungry."
+   },
+   {
+    "t": "h",
+    "text": "Doler"
+   },
+   {
+    "t": "p",
+    "html": "<b>me, te, le, nos, les + duele or duelen</b>, like <i>gustar</i>. Parts of the body take <i>el, la, los, las</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele el estómago</i>: My stomach hurts",
+     "<i>Me duelen los pies</i>: My feet hurt",
+     "<i>Me duele mucho la cabeza</i>: My head hurts a lot",
+     "<i>Ya no me duele la rodilla</i>: My knee doesn't hurt any more"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Answering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué bien!</i>: That's great!",
+     "<i>¿En serio?</i>: Really?",
+     "<i>¡Qué pena!</i>: What a shame! In Colombia, also I'm so sorry.",
+     "<i>Vaya, lo siento</i>: Oh no, I'm sorry",
+     "<i>Menos mal</i>: Thank goodness",
+     "<i>¡Qué va!</i>: Not at all! (mostly Spain)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy hambre</i> is wrong. It's <i>Tengo hambre.</i>",
+     "<i>Tengo muy frío</i> is wrong. It's <i>Tengo mucho frío.</i>",
+     "<i>Mi cabeza duele</i> is what English says. People say <i>Me duele la cabeza.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Hola, ¿qué tal estás? Bien, ¿y tú?",
+      "en": "Hi, how are you? Good, and you?"
+     },
+     {
+      "x": "¿Cómo estás hoy? Un poco cansado.",
+      "en": "How are you today? A bit tired."
+     },
+     {
+      "x": "Te veo pálido. ¿Estás bien?",
+      "en": "You look pale. Are you OK?"
+     },
+     {
+      "x": "Tengo mucho sueño hoy.",
+      "en": "I'm very sleepy today."
+     },
+     {
+      "x": "Estoy enfermo, no puedo ir a trabajar.",
+      "en": "I'm sick, I can't go to work."
+     },
+     {
+      "x": "¡Ay! Me duele la espalda.",
+      "en": "Ouch! My back hurts."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "How are you?: ¿Cómo estás? ¿Qué tal?",
+   "Are you OK?: ¿Estás bien?",
+   "I'm hungry, thirsty, sleepy, cold, hot: Tengo hambre, sed, sueño, frío, calor.",
+   "My head hurts: Me duele la cabeza.",
+   "My feet hurt: Me duelen los pies."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Diego says this to Ana. What can she answer?",
+      "options": [
+       "Bien, ¿y tú?",
+       "Diego, ¿y tú?",
+       "Tengo hambre."
+      ],
+      "answer": 0,
+      "x": "¡Hola, Ana! ¿Qué tal?",
+      "why": "¿Qué tal? = How are you?"
+     },
+     {
+      "q": "Why is Laura worried?",
+      "options": [
+       "You look pale",
+       "You look sad",
+       "You're late"
+      ],
+      "answer": 0,
+      "x": "Te veo pálido. ¿Estás bien?",
+      "why": "Te veo pálido = you look pale."
+     },
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "Something to eat",
+       "Something to drink",
+       "A place to sleep"
+      ],
+      "answer": 0,
+      "x": "Tengo mucha hambre.",
+      "why": "Tengo hambre = I'm hungry."
+     },
+     {
+      "q": "What hurts?",
+      "options": [
+       "My feet",
+       "My hands",
+       "My legs"
+      ],
+      "answer": 0,
+      "x": "Me duelen los pies.",
+      "why": "Los pies = the feet."
+     },
+     {
+      "q": "How bad is Laura's headache?",
+      "options": [
+       "Not too bad",
+       "Really bad",
+       "It's gone"
+      ],
+      "answer": 0,
+      "x": "Me duele un poco la cabeza.",
+      "why": "Un poco = a little."
+     },
+     {
+      "q": "Does Ana's knee still hurt?",
+      "options": [
+       "No",
+       "Yes, a lot",
+       "Yes, a little"
+      ],
+      "answer": 0,
+      "x": "Ya no me duele la rodilla.",
+      "why": "Ya no = not any more."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Are you OK? (to a friend)",
+      "x": "¿Estás bien?"
+     },
+     {
+      "en": "I feel ill.",
+      "x": "Me siento mal.",
+      "alts": [
+       "Me siento enfermo.",
+       "Me siento enferma."
+      ]
+     },
+     {
+      "en": "My head hurts a lot.",
+      "x": "Me duele mucho la cabeza.",
+      "alts": [
+       "La cabeza me duele mucho."
+      ]
+     },
+     {
+      "en": "I'm cold and sleepy.",
+      "x": "Tengo frío y sueño.",
+      "alts": [
+       "Tengo frío y tengo sueño."
+      ]
+     },
+     {
+      "en": "I've got a stomach ache.",
+      "x": "Tengo dolor de estómago.",
+      "alts": [
+       "Me duele el estómago."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "You look pale. Are you OK? (to a friend)",
+      "x": "Te veo pálido. ¿Estás bien?",
+      "alts": [
+       "Te veo [pálido|pálida]. ¿Estás bien?"
+      ]
+     },
+     {
+      "en": "I'm sleepy and my feet hurt.",
+      "x": "Tengo sueño y me duelen los pies."
+     },
+     {
+      "en": "It doesn't hurt any more.",
+      "x": "Ya no me duele."
+     },
+     {
+      "en": "Oh, poor you! Get well soon! (to a friend)",
+      "x": "¡Qué pesar! ¡Que te mejores!",
+      "alts": [
+       "¡Qué pesar! ¡Que te mejores (pronto)!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "How are you today? Write how you feel, and if you're hungry, cold or sleepy or something hurts.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "me siento",
+         "estoy"
+        ],
+        "label": "how you feel: me siento… or estoy…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme duelen?\\b|\\btengo\\s+(mucha\\s+|mucho\\s+|un poco de\\s+)?(hambre|sed|sue[ñn]o|fr[ií]o|calor|dolor)",
+        "label": "tengo sueño, me duele…"
+       }
+      ],
+      "model": "Hoy estoy un poco cansado. Tengo sueño y me duele la espalda."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend looks ill. What do you say?",
+      "options": [
+       "¿Eres bien?",
+       "¿Tienes bien?",
+       "¿Estás bien?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"I'm very thirsty\": ___ mucha sed.",
+      "options": [
+       "Estoy",
+       "Tengo",
+       "Soy"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My feet hurt\": Me ___ los pies.",
+      "options": [
+       "duele",
+       "duelen",
+       "dueles"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿___ tal estás?",
+      "x": "Qué",
+      "alts": [
+       "qué"
+      ]
+     },
+     {
+      "q": "Me ___ el estómago.",
+      "x": "duele"
+     }
+    ]
+   }
+  ],
+  "te": "Cómo estás: ánimo y sensaciones",
+  "_test": [
+   [
+    "Is Diego asking for news, or saying hello?|Just saying hello|Asking what's wrong|Asking her name",
+    {
+     "q": "Diego says this to Ana. What can she answer?",
+     "options": [
+      "Bien, ¿y tú?",
+      "Diego, ¿y tú?",
+      "Tengo hambre."
+     ],
+     "answer": 0,
+     "x": "¡Hola, Ana! ¿Qué tal?",
+     "why": "¿Qué tal? = How are you?"
+    }
+   ],
+   [
+    "Why does Laura ask this?|He looks unwell|Just to say hi|She wants a favour",
+    {
+     "q": "Why is Laura worried?",
+     "options": [
+      "You look pale",
+      "You look sad",
+      "You're late"
+     ],
+     "answer": 0,
+     "x": "Te veo pálido. ¿Estás bien?",
+     "why": "Te veo pálido = you look pale."
+    }
+   ],
+   [
+    "What does Sam want?|Something to eat|Something to drink|A place to sleep",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "Something to eat",
+      "Something to drink",
+      "A place to sleep"
+     ],
+     "answer": 0,
+     "x": "Tengo mucha hambre.",
+     "why": "Tengo hambre = I'm hungry."
+    }
+   ],
+   [
+    "How many feet hurt?|Both feet|Just one|Neither of them",
+    {
+     "q": "What hurts?",
+     "options": [
+      "My feet",
+      "My hands",
+      "My legs"
+     ],
+     "answer": 0,
+     "x": "Me duelen los pies.",
+     "why": "Los pies = the feet."
+    }
+   ],
+   [
+    "How bad is Laura's headache?|Not too bad|Really bad|It's gone now",
+    {
+     "q": "How bad is Laura's headache?",
+     "options": [
+      "Not too bad",
+      "Really bad",
+      "It's gone"
+     ],
+     "answer": 0,
+     "x": "Me duele un poco la cabeza.",
+     "why": "Un poco = a little."
+    }
+   ],
+   [
+    "Does Ana's knee still hurt?|No, not any more|Yes, a lot|Yes, a little bit",
+    {
+     "q": "Does Ana's knee still hurt?",
+     "options": [
+      "No",
+      "Yes, a lot",
+      "Yes, a little"
+     ],
+     "answer": 0,
+     "x": "Ya no me duele la rodilla.",
+     "why": "Ya no = not any more."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "How are you today? Write how you feel, and if you're hungry, cold or sleepy or something hurts.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "me siento",
+        "estoy"
+       ],
+       "label": "how you feel: me siento… or estoy…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme duelen?\\b|\\btengo\\s+(mucha\\s+|mucho\\s+|un poco de\\s+)?(hambre|sed|sue[ñn]o|fr[ií]o|calor|dolor)",
+       "label": "tengo sueño, me duele…"
+      }
+     ],
+     "model": "Hoy estoy un poco cansado. Tengo sueño y me duele la espalda."
+    }
+   ],
+   [
+    "\"___ mucha sed.\"|Estoy|Tengo|Soy",
+    {
+     "q": "\"I'm very thirsty\": ___ mucha sed.",
+     "options": [
+      "Estoy",
+      "Tengo",
+      "Soy"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Me ___ los pies.\" (varios pies)|duele|duelen|dueles",
+    {
+     "q": "\"My feet hurt\": Me ___ los pies.",
+     "options": [
+      "duele",
+      "duelen",
+      "dueles"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is not just a greeting, but genuinely checks whether something is wrong?|¿Cómo estás?|¿Qué tal estás?|¿Estás bien?",
+    {
+     "q": "Your friend looks ill. What do you say?",
+     "options": [
+      "¿Eres bien?",
+      "¿Tienes bien?",
+      "¿Estás bien?"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "fn-felicitar-a2": {
+  "id": "fn-felicitar-a2",
+  "title": "Congratulating people",
+  "canDo": "congratulate someone and react to good news",
+  "intro": "To congratulate someone in Colombia, say ¡Felicitaciones! For a birthday, say ¡Feliz cumpleaños! or ¡Felicidades! To say what for, add por.",
+  "words": [
+   {
+    "x": "¡Feliz cumpleaños!",
+    "en": "Happy birthday!"
+   },
+   {
+    "x": "¡Felicidades!",
+    "en": "Congratulations! / Happy birthday!"
+   },
+   {
+    "x": "¡Felicitaciones!",
+    "en": "Congratulations!"
+   },
+   {
+    "x": "¡Felices fiestas!",
+    "en": "Happy holidays!"
+   },
+   {
+    "x": "aprobar",
+    "en": "to pass (an exam)"
+   },
+   {
+    "x": "el bebé",
+    "en": "the baby"
+   },
+   {
+    "x": "la boda",
+    "en": "the wedding"
+   },
+   {
+    "x": "¡Qué bien!",
+    "en": "How nice! / Great!"
+   },
+   {
+    "x": "¡Muy bien!",
+    "en": "Great!"
+   },
+   {
+    "x": "¡Genial!",
+    "en": "Brilliant!"
+   },
+   {
+    "x": "Estoy contento / contenta.",
+    "en": "I'm happy."
+   },
+   {
+    "x": "Me alegro.",
+    "en": "I'm glad."
+   },
+   {
+    "x": "las vacaciones",
+    "en": "the holidays"
+   },
+   {
+    "x": "el trabajo",
+    "en": "the job"
+   },
+   {
+    "x": "¡Qué suerte!",
+    "en": "How lucky!"
+   },
+   {
+    "x": "¡Qué chévere!",
+    "en": "How great! (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Congratulations"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Felicitaciones!</i>: Congratulations! (an exam, a job, a baby). In Spain, <i>¡Enhorabuena!</i>",
+     "<i>¡Felicidades!</i>: Congratulations! (above all for a birthday or a holiday)",
+     "<i>¡Feliz cumpleaños!</i>: Happy birthday!",
+     "<i>¡Felices fiestas!</i>: Happy holidays!",
+     "<i>Te felicito</i>: Congratulations (to a friend)",
+     "<i>Lo felicito, la felicito</i>: Congratulations (formal, to a man, to a woman)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What for"
+   },
+   {
+    "t": "p",
+    "html": "<b>por + noun or infinitive</b>: <i>Felicitaciones por el ascenso</i>, Congratulations on the promotion. <i>Felicitaciones por pasar el examen</i>, Congratulations on passing the exam."
+   },
+   {
+    "t": "h",
+    "text": "Good news"
+   },
+   {
+    "t": "p",
+    "html": "<b>qué + noun or adjective</b>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué bien!</i>: How nice!",
+     "<i>¡Qué chévere!</i>: How great! (Colombia)",
+     "<i>¡Qué alegría!</i>: How wonderful!",
+     "<i>¡Qué suerte!</i>: How lucky!",
+     "<i>¡Genial!</i>: Brilliant!",
+     "<i>Me alegro mucho por ti</i>: I'm really happy for you",
+     "<i>Me alegro de que hayas venido</i>: I'm glad you came (<i>de que</i> takes the subjunctive)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I'm happy"
+   },
+   {
+    "t": "p",
+    "html": "<i>Estoy contento</i> (a man) or <i>contenta</i> (a woman). Add <i>con</i> for what makes you happy: <i>Estoy contento con el resultado</i>, I'm happy with the result."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Felicitaciones en tu trabajo nuevo</i> is wrong. Congratulations on is <i>felicitaciones por</i>.",
+     "<i>¡Qué una suerte!</i> is wrong. It has no article: <i>¡Qué suerte!</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Pasé el examen. ¡Felicitaciones!",
+      "en": "I passed the exam. Congratulations!"
+     },
+     {
+      "x": "¡Feliz cumpleaños! Muchas felicidades.",
+      "en": "Happy birthday! Many congratulations."
+     },
+     {
+      "x": "¡Felicitaciones por el bebé!",
+      "en": "Congratulations on the baby!"
+     },
+     {
+      "x": "He aprobado el examen. ¡Qué bien!",
+      "en": "I passed the exam. How nice!"
+     },
+     {
+      "x": "Estoy muy contento con mi nuevo trabajo.",
+      "en": "I'm very happy with my new job."
+     },
+     {
+      "x": "Nos vamos de vacaciones. ¡Muy bien!",
+      "en": "We're going on holiday. Great!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Congratulations!: ¡Felicitaciones!",
+   "Happy birthday!: ¡Feliz cumpleaños! ¡Felicidades!",
+   "Congratulations on…: Felicitaciones por…",
+   "How…!: ¡Qué bien! ¡Qué suerte!",
+   "I'm happy with…: Estoy contento con…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's the good news?",
+      "options": [
+       "A new baby",
+       "A birthday party",
+       "A new job"
+      ],
+      "answer": 0,
+      "x": "¡Qué bien! ¡Felicitaciones por el bebé!",
+      "why": "Por el bebé = on the baby."
+     },
+     {
+      "q": "Is Diego happy about your news?",
+      "options": [
+       "Yes",
+       "No",
+       "He's not sure"
+      ],
+      "answer": 0,
+      "x": "¡Qué chévere! Me alegro mucho.",
+      "why": "Me alegro mucho = I'm really glad."
+     },
+     {
+      "q": "What day is it?",
+      "options": [
+       "Her birthday",
+       "Christmas",
+       "Her wedding day"
+      ],
+      "answer": 0,
+      "x": "¡Feliz cumpleaños!",
+      "why": "Cumpleaños = birthday."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Congratulations, Mrs Pérez",
+       "Thank you, Mrs Pérez",
+       "Goodbye, Mrs Pérez"
+      ],
+      "answer": 0,
+      "x": "Señora Pérez, la felicito.",
+      "why": "La felicito = congratulations, formal, to a woman."
+     },
+     {
+      "q": "What did Sam do?",
+      "options": [
+       "He passed an exam",
+       "He has an exam soon",
+       "He failed it"
+      ],
+      "answer": 0,
+      "x": "¡Felicitaciones por pasar el examen!",
+      "why": "Por pasar el examen = on passing the exam."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Congratulations on the new job!",
+      "x": "¡Felicitaciones por el trabajo nuevo!",
+      "alts": [
+       "¡Felicidades por el trabajo nuevo!",
+       "¡Felicitaciones por el nuevo trabajo!",
+       "¡Felicidades por el nuevo trabajo!"
+      ]
+     },
+     {
+      "en": "That's great! I'm really happy for you. (to a friend)",
+      "x": "¡Qué bien! Me alegro mucho por ti.",
+      "alts": [
+       "¡Qué bueno! Me alegro mucho por ti.",
+       "¡Qué chévere! Me alegro mucho por ti."
+      ]
+     },
+     {
+      "en": "Happy birthday, Laura!",
+      "x": "¡Feliz cumpleaños, Laura!"
+     },
+     {
+      "en": "Congratulations on passing the exam! (to a friend)",
+      "x": "¡Felicitaciones por pasar el examen!",
+      "alts": [
+       "¡Felicidades por pasar el examen!",
+       "Te felicito por pasar el examen."
+      ]
+     },
+     {
+      "en": "How lucky!",
+      "x": "¡Qué suerte!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Congratulations on the baby!",
+      "x": "¡Felicitaciones por el bebé!",
+      "alts": [
+       "¡[Felicitaciones|Felicidades] por el bebé!"
+      ]
+     },
+     {
+      "en": "Merry Christmas and happy New Year!",
+      "x": "¡Feliz Navidad y feliz año!",
+      "alts": [
+       "¡Feliz Navidad y feliz año (nuevo)!"
+      ]
+     },
+     {
+      "en": "Mrs Pérez, congratulations.",
+      "x": "Señora Pérez, la felicito.",
+      "alts": [
+       "Señora Pérez, [felicitaciones|felicidades]."
+      ]
+     },
+     {
+      "en": "I got the job!",
+      "x": "¡Me dieron el trabajo!"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone you know had good news: a job, a baby, a trip, an exam. Write what you would say to them, and congratulate them on it with por.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "qué bien",
+         "qué bueno",
+         "qué chévere",
+         "qué alegría",
+         "qué suerte"
+        ],
+        "label": "¡Qué bien!, ¡Qué chévere!…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(felicitaciones|felicidades|felicito)\\s+(a\\s+\\S+\\s+)?por\\s+\\S+",
+        "label": "felicitaciones por…"
+       }
+      ],
+      "model": "¡Qué chévere, Ana! ¡Felicitaciones por el apartamento nuevo!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend in Bogotá has a new job. What do you say?",
+      "options": [
+       "¡Feliz cumpleaños!",
+       "¡Felicitaciones!",
+       "¡Felices fiestas!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "It's your friend's birthday. What do you say?",
+      "options": [
+       "¡Menos mal!",
+       "¡Felicidades!",
+       "¡Buen provecho!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend gives you good news. What do you say?",
+      "options": [
+       "¡Qué pena!",
+       "¡Qué bien!",
+       "¡Qué una suerte!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm happy with my new job\": Estoy contento ___ mi nuevo trabajo.",
+      "options": [
+       "por que",
+       "con",
+       "a"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¡___ cumpleaños!",
+      "x": "Feliz",
+      "alts": [
+       "feliz"
+      ]
+     },
+     {
+      "q": "He aprobado. ¡Qué ___!",
+      "x": "bien"
+     }
+    ]
+   }
+  ],
+  "te": "Felicitar y alegrarse",
+  "_test": [
+   [
+    "What is Ana reacting to?|A new baby|A birthday party|A new job",
+    {
+     "q": "What's the good news?",
+     "options": [
+      "A new baby",
+      "A birthday party",
+      "A new job"
+     ],
+     "answer": 0,
+     "x": "¡Qué bien! ¡Felicitaciones por el bebé!",
+     "why": "Por el bebé = on the baby."
+    }
+   ],
+   [
+    "Is Diego pleased or sorry?|Pleased|Sorry|Not sure yet",
+    {
+     "q": "Is Diego happy about your news?",
+     "options": [
+      "Yes",
+      "No",
+      "He's not sure"
+     ],
+     "answer": 0,
+     "x": "¡Qué chévere! Me alegro mucho.",
+     "why": "Me alegro mucho = I'm really glad."
+    }
+   ],
+   [
+    "When would you say this?|On a birthday|After a hard exam|When a baby arrives",
+    {
+     "q": "What day is it?",
+     "options": [
+      "Her birthday",
+      "Christmas",
+      "Her wedding day"
+     ],
+     "answer": 0,
+     "x": "¡Feliz cumpleaños!",
+     "why": "Cumpleaños = birthday."
+    }
+   ],
+   [
+    "Who is being congratulated?|Mrs Pérez, politely|A good friend|The speaker",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Congratulations, Mrs Pérez",
+      "Thank you, Mrs Pérez",
+      "Goodbye, Mrs Pérez"
+     ],
+     "answer": 0,
+     "x": "Señora Pérez, la felicito.",
+     "why": "La felicito = congratulations, formal, to a woman."
+    }
+   ],
+   [
+    "What did Sam do?|He passed an exam|He has an exam soon|He failed it",
+    {
+     "q": "What did Sam do?",
+     "options": [
+      "He passed an exam",
+      "He has an exam soon",
+      "He failed it"
+     ],
+     "answer": 0,
+     "x": "¡Felicitaciones por pasar el examen!",
+     "why": "Por pasar el examen = on passing the exam."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone you know had good news: a job, a baby, a trip, an exam. Write what you would say to them, and congratulate them on it with por.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "qué bien",
+        "qué bueno",
+        "qué chévere",
+        "qué alegría",
+        "qué suerte"
+       ],
+       "label": "¡Qué bien!, ¡Qué chévere!…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(felicitaciones|felicidades|felicito)\\s+(a\\s+\\S+\\s+)?por\\s+\\S+",
+       "label": "felicitaciones por…"
+      }
+     ],
+     "model": "¡Qué chévere, Ana! ¡Felicitaciones por el apartamento nuevo!"
+    }
+   ],
+   [
+    "It is your friend's birthday. What do you say?|¡Felicitaciones!|¡Felicidades!|¡Buen provecho!",
+    {
+     "q": "It's your friend's birthday. What do you say?",
+     "options": [
+      "¡Menos mal!",
+      "¡Felicidades!",
+      "¡Buen provecho!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A friend gives you good news. What do you say?|Estoy contento.|¡Qué bien!|Soy feliz.",
+    {
+     "q": "A friend gives you good news. What do you say?",
+     "options": [
+      "¡Qué pena!",
+      "¡Qué bien!",
+      "¡Qué una suerte!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A friend in Spain has been promoted. Which word is kept there for achievements?|¡Felicidades!|¡Felicitaciones!|¡Felices fiestas!",
+    {
+     "q": "A friend in Bogotá has a new job. What do you say?",
+     "options": [
+      "¡Feliz cumpleaños!",
+      "¡Felicitaciones!",
+      "¡Felices fiestas!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Describing how you feel in general, not reacting to news:|¡Muy bien!|Estoy contento.|¡Qué bien!",
+    {
+     "q": "\"I'm happy with my new job\": Estoy contento ___ mi nuevo trabajo.",
+     "options": [
+      "por que",
+      "con",
+      "a"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-formulas-subjuntivo-a2": {
+  "id": "gr-formulas-subjuntivo-a2",
+  "title": "Good wishes (que te mejores, ojalá)",
+  "canDo": "wish people well and tell someone not to worry",
+  "intro": "These set phrases let you wish people well and tell someone not to worry. The verbs are in the subjunctive (the form Spanish uses for wishes), so learn each phrase whole.",
+  "words": [
+   {
+    "x": "¡Que te mejores!",
+    "en": "Get well soon!"
+   },
+   {
+    "x": "¡Que te vaya bien!",
+    "en": "All the best!"
+   },
+   {
+    "x": "¡Que le vaya bien!",
+    "en": "All the best! (usted)"
+   },
+   {
+    "x": "¡Que la pases bien!",
+    "en": "Have a good time!"
+   },
+   {
+    "x": "¡Que descanses!",
+    "en": "Rest well!"
+   },
+   {
+    "x": "¡Que cumplas muchos más!",
+    "en": "Many happy returns!"
+   },
+   {
+    "x": "Ojalá que sí.",
+    "en": "Let's hope so."
+   },
+   {
+    "x": "No te preocupes.",
+    "en": "Don't worry."
+   },
+   {
+    "x": "No se preocupe.",
+    "en": "Don't worry. (usted)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Wishes with que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Que te mejores!</i>: Get well soon!",
+     "<i>¡Que te vaya bien!</i>: All the best! Also a normal goodbye in Colombia.",
+     "<i>¡Que la pases bien!</i>: Have a good time!",
+     "<i>¡Que descanses!</i>: Rest well! People also say it at night, like sleep well.",
+     "<i>¡Que cumplas muchos más!</i>: Many happy returns! For a birthday."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>usted</i>, <i>te</i> changes to <i>le</i> or <i>se</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Que le vaya bien!</i>: All the best!",
+     "<i>¡Que se mejore!</i>: Get well soon!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ojalá"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Ojalá!</i>: I hope so!",
+     "<i>Ojalá que sí</i>: let's hope so",
+     "<i>Ojalá que no</i>: let's hope not",
+     "<i>Ojalá que te mejores pronto</i>: I hope you get better soon"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The stress is on the last <i>a</i>, so it has an accent."
+   },
+   {
+    "t": "h",
+    "text": "Telling someone not to worry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No te preocupes</i>: don't worry (<i>tú</i>)",
+     "<i>No se preocupe</i>: don't worry (<i>usted</i>)",
+     "<i>No pasa nada</i>: it's fine, no harm done",
+     "<i>Tranquilo</i>, <i>tranquila</i>: relax, it's all right (to a man, to a woman). Very common in Colombia."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The endings"
+   },
+   {
+    "t": "p",
+    "html": "In the subjunctive, <i>-ar</i> verbs have <i>e</i> in the ending, and <i>-er</i> and <i>-ir</i> verbs have <i>a</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>descansas</i>, you rest: <i>que descanses</i>",
+     "<i>te mejoras</i>, you get better: <i>que te mejores</i>",
+     "<i>cumples</i>, you turn (an age): <i>que cumplas</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Que te mejoras!</i> is wrong: it uses the present. Say <i>¡Que te mejores!</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me duele mucho la cabeza. Ay, ¡que te mejores! Descansa un poco.",
+      "en": "My head really hurts. Oh, get well soon! Get some rest."
+     },
+     {
+      "x": "Mañana tengo la entrevista. ¡Que te vaya muy bien! No te preocupes.",
+      "en": "I have the interview tomorrow. All the best! Don't worry."
+     },
+     {
+      "x": "¿Crees que va a llover el sábado? Ojalá que no, tenemos un asado.",
+      "en": "Do you think it's going to rain on Saturday? Let's hope not, we're having a barbecue."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Wishes: que + subjunctive, as in ¡Que te mejores!",
+   "With usted: ¡Que le vaya bien! ¡Que se mejore!",
+   "I hope so: ¡Ojalá! Ojalá que sí.",
+   "Don't worry: No te preocupes. (usted: No se preocupe.)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What do we know about don Hernando?",
+      "options": [
+       "He's ill",
+       "He's leaving",
+       "It's his birthday"
+      ],
+      "answer": 0,
+      "x": "¡Que se mejore, don Hernando!",
+      "why": "Que se mejore = get well soon, with usted."
+     },
+     {
+      "q": "When would you say this?",
+      "options": [
+       "A friend is leaving",
+       "Someone is sick in bed",
+       "Before lunch"
+      ],
+      "answer": 0,
+      "x": "¡Que te vaya bien!",
+      "why": "Que te vaya bien = I hope it goes well for you."
+     },
+     {
+      "q": "Does she want it to rain?",
+      "options": [
+       "No",
+       "Yes",
+       "She doesn't mind"
+      ],
+      "answer": 0,
+      "x": "¿Va a llover? Ojalá que no.",
+      "why": "Ojalá que no = let's hope not."
+     },
+     {
+      "q": "What does Diego tell Laura?",
+      "options": [
+       "It's all right",
+       "Hurry up, please",
+       "Nothing is happening"
+      ],
+      "answer": 0,
+      "x": "Tranquila, no pasa nada.",
+      "why": "No pasa nada = it's fine, no harm done."
+     },
+     {
+      "q": "A friend tells you this. What do you say?",
+      "options": [
+       "¡Que te mejores!",
+       "¡Que te vaya bien!",
+       "¡Buen provecho!"
+      ],
+      "answer": 0,
+      "x": "Tengo gripa. Me duele todo.",
+      "why": "Que te mejores = get well soon."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Get well soon! (to a friend)",
+      "x": "¡Que te mejores!",
+      "alts": [
+       "¡Que te mejores!",
+       "¡Que te mejores pronto!",
+       "Ojalá que te mejores pronto."
+      ]
+     },
+     {
+      "en": "Get well soon! (to usted)",
+      "x": "¡Que se mejore!",
+      "alts": [
+       "¡Que se mejore!",
+       "¡Que se mejore pronto!",
+       "Ojalá que se mejore pronto."
+      ]
+     },
+     {
+      "en": "All the best! (to a friend)",
+      "x": "¡Que te vaya bien!",
+      "alts": [
+       "¡Que te vaya (muy) bien!",
+       "¡Que te vaya súper bien!",
+       "Que te vaya bien."
+      ]
+     },
+     {
+      "en": "Don't worry. (to usted)",
+      "x": "No se preocupe.",
+      "alts": [
+       "No se preocupe.",
+       "[Tranquilo|Tranquila], no se preocupe.",
+       "No se preocupe, no pasa nada."
+      ]
+     },
+     {
+      "en": "Let's hope so!",
+      "x": "¡Ojalá que sí!",
+      "alts": [
+       "¡Ojalá que sí!",
+       "¡Ojalá!",
+       "Ojalá que sí."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Oh, get well soon! Get some rest.",
+      "x": "¡Ay, que te mejores! Descansa.",
+      "alts": [
+       "¡Ay, que te mejores! Descansa (un poco).",
+       "¡Que te mejores! Descansa (un poco).",
+       "Ay, que te mejores. Descansa mucho."
+      ]
+     },
+     {
+      "en": "Let's hope not, we're having a barbecue.",
+      "x": "Ojalá que no, tenemos un asado.",
+      "alts": [
+       "Ojalá que no, tenemos un asado.",
+       "Ojalá no, tenemos un asado.",
+       "Ojalá que no, vamos a hacer un asado."
+      ]
+     },
+     {
+      "en": "Don't worry, it's fine. (to a friend)",
+      "x": "Tranquilo, no pasa nada.",
+      "alts": [
+       "[Tranquilo|Tranquila], no pasa nada.",
+       "No te preocupes, no pasa nada.",
+       "No te preocupes, todo bien."
+      ]
+     },
+     {
+      "en": "All the best, sir.",
+      "x": "Que le vaya bien, señor.",
+      "alts": [
+       "Que le vaya (muy) bien, señor.",
+       "Señor, que le vaya (muy) bien.",
+       "Que le vaya bien, caballero."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend writes: Mañana tengo un examen y estoy nerviosa. (I have an exam tomorrow and I'm nervous.) Wish her well and tell her not to worry.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "que te vaya",
+         "ojalá"
+        ],
+        "label": "a wish: que te vaya bien, ojalá…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no te preocupes",
+         "tranquila",
+         "no pasa nada"
+        ],
+        "label": "don't worry: no te preocupes, tranquila…"
+       }
+      ],
+      "model": "¡Que te vaya muy bien! Tranquila, no te preocupes, tú estudiaste mucho."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend is ill in bed. What do you say?",
+      "options": [
+       "¡Buen provecho!",
+       "¡Que te mejores!",
+       "¡Que la pases bien!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your boss says sorry for being late. What do you say?",
+      "options": [
+       "No te preocupes.",
+       "No se preocupe.",
+       "No preocuparse."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Que te mejores, ojalá, no te preocupes",
+  "_test": [
+   [
+    "Who is Laura talking to?|Don Hernando, politely|A friend of his|His whole family",
+    {
+     "q": "What do we know about don Hernando?",
+     "options": [
+      "He's ill",
+      "He's leaving",
+      "It's his birthday"
+     ],
+     "answer": 0,
+     "x": "¡Que se mejore, don Hernando!",
+     "why": "Que se mejore = get well soon, with usted."
+    }
+   ],
+   [
+    "When would you say this?|A friend is leaving|Someone is sick in bed|Before lunch",
+    {
+     "q": "When would you say this?",
+     "options": [
+      "A friend is leaving",
+      "Someone is sick in bed",
+      "Before lunch"
+     ],
+     "answer": 0,
+     "x": "¡Que te vaya bien!",
+     "why": "Que te vaya bien = I hope it goes well for you."
+    }
+   ],
+   [
+    "Does the speaker want rain?|No, not at all|Yes, a lot|She doesn't care",
+    {
+     "q": "Does she want it to rain?",
+     "options": [
+      "No",
+      "Yes",
+      "She doesn't mind"
+     ],
+     "answer": 0,
+     "x": "¿Va a llover? Ojalá que no.",
+     "why": "Ojalá que no = let's hope not."
+    }
+   ],
+   [
+    "What is Diego telling Laura?|It's all right|Hurry up, please|Nothing is happening",
+    {
+     "q": "What does Diego tell Laura?",
+     "options": [
+      "It's all right",
+      "Hurry up, please",
+      "Nothing is happening"
+     ],
+     "answer": 0,
+     "x": "Tranquila, no pasa nada.",
+     "why": "No pasa nada = it's fine, no harm done."
+    }
+   ],
+   [
+    "Which wish fits a friend with the flu?|¡Que te mejores!|¡Que te vaya bien!|¡Buen provecho!",
+    {
+     "q": "A friend tells you this. What do you say?",
+     "options": [
+      "¡Que te mejores!",
+      "¡Que te vaya bien!",
+      "¡Buen provecho!"
+     ],
+     "answer": 0,
+     "x": "Tengo gripa. Me duele todo.",
+     "why": "Que te mejores = get well soon."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend writes: Mañana tengo un examen y estoy nerviosa. (I have an exam tomorrow and I'm nervous.) Wish her well and tell her not to worry.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "que te vaya",
+        "ojalá"
+       ],
+       "label": "a wish: que te vaya bien, ojalá…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no te preocupes",
+        "tranquila",
+        "no pasa nada"
+       ],
+       "label": "don't worry: no te preocupes, tranquila…"
+      }
+     ],
+     "model": "¡Que te vaya muy bien! Tranquila, no te preocupes, tú estudiaste mucho."
+    }
+   ],
+   [
+    "A friend is ill in bed. You say:|¡Buen provecho!|¡Que te mejores!|¡Que la pases bien!",
+    {
+     "q": "A friend is ill in bed. What do you say?",
+     "options": [
+      "¡Buen provecho!",
+      "¡Que te mejores!",
+      "¡Que la pases bien!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Your boss apologises for being late. You reassure her:|No te preocupes.|No se preocupe.|No preocuparse.",
+    {
+     "q": "Your boss says sorry for being late. What do you say?",
+     "options": [
+      "No te preocupes.",
+      "No se preocupe.",
+      "No preocuparse."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-preguntar-deseos-a2": {
+  "id": "fn-preguntar-deseos-a2",
+  "title": "Asking what someone wants and offering",
+  "canDo": "ask what someone wants, offer something and wish people well",
+  "intro": "To ask what someone wants or offer something, use ¿Quieres…? (Do you want…?) or, more politely, ¿Te gustaría…? (Would you like…?). There are also set phrases for a trip, a meal or an exam.",
+  "words": [
+   {
+    "x": "¿Quieres…?",
+    "en": "Do you want…?"
+   },
+   {
+    "x": "¿Te gustaría…?",
+    "en": "Would you like…?"
+   },
+   {
+    "x": "¿Qué quieres hacer?",
+    "en": "What do you want to do?"
+   },
+   {
+    "x": "¿Qué te gustaría…?",
+    "en": "What would you like…?"
+   },
+   {
+    "x": "la fiesta",
+    "en": "the party"
+   },
+   {
+    "x": "el verano",
+    "en": "the summer"
+   },
+   {
+    "x": "más grande",
+    "en": "bigger"
+   },
+   {
+    "x": "¡Mucha suerte!",
+    "en": "Good luck!"
+   },
+   {
+    "x": "¡Que te mejores!",
+    "en": "Get well soon!"
+   },
+   {
+    "x": "¡Que tengas un buen día!",
+    "en": "Have a good day!"
+   },
+   {
+    "x": "¡Buen viaje!",
+    "en": "Have a good trip!"
+   },
+   {
+    "x": "¡Que aproveche!",
+    "en": "Enjoy your meal! (mainly Spain)"
+   },
+   {
+    "x": "¡Que lo pases bien!",
+    "en": "Have a good time!"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Asking and offering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quieres un café?</i>: Do you want a coffee?",
+     "<i>¿Te gustaría un café?</i>: Would you like a coffee?",
+     "<i>¿Les gustaría tener una casa más grande?</i>: Would you (all) like to have a bigger house?",
+     "<i>¿Qué quieres hacer mañana?</i>: What do you want to do tomorrow?",
+     "<i>¿Te provoca un jugo?</i>: Do you feel like a juice? (Colombia; in Spain, <i>¿Te apetece…?</i>)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Gustaría</i> works like <i>gusta</i>: it matches the thing. For a plural, use <i>gustarían</i>: <i>¿Te gustarían unas vacaciones?</i> (Would you like a holiday?) Before a verb it is always <i>gustaría</i>. For <i>usted</i>, <i>te</i> changes to <i>le</i>: <i>¿Le gustaría…?</i>"
+   },
+   {
+    "t": "h",
+    "text": "Answering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sí, me encantaría</i>: Yes, I'd love to",
+     "<i>La verdad es que no tengo muchas ganas</i>: I don't really feel like it",
+     "<i>No me provoca</i>: I don't feel like it (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Good wishes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Mucha suerte!</i>: Good luck! (also <i>¡Éxitos!</i> in Colombia)",
+     "<i>¡Buen viaje!</i>: Have a good trip!",
+     "<i>¡Felices vacaciones!</i>: Enjoy your holiday!",
+     "<i>¡Buen provecho!</i>: Enjoy your meal! People say it to strangers at the next table too. In Spain, <i>¡Que aproveche!</i>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The usual answer is <i>Gracias, igualmente</i> (Thanks, you too)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Quieres un café?",
+      "en": "Do you want a coffee?"
+     },
+     {
+      "x": "¿Te gustaría venir a la fiesta?",
+      "en": "Would you like to come to the party?"
+     },
+     {
+      "x": "¿Qué te gustaría hacer este verano?",
+      "en": "What would you like to do this summer?"
+     },
+     {
+      "x": "Me voy de viaje mañana. ¡Buen viaje!",
+      "en": "I'm going on a trip tomorrow. Have a good trip!"
+     },
+     {
+      "x": "¡Mucha suerte en el examen!",
+      "en": "Good luck in the exam!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Do you want…?: ¿Quieres…?",
+   "Would you like…?: ¿Te gustaría…? (usted: ¿Le gustaría…?)",
+   "Plural thing: ¿Te gustarían unas vacaciones?",
+   "Yes: Sí, me encantaría. No: La verdad es que no tengo muchas ganas.",
+   "Wishes: ¡Mucha suerte! ¡Buen viaje! ¡Buen provecho!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Would you like to come?",
+       "Did you like coming here?",
+       "Do you like it here?"
+      ],
+      "answer": 0,
+      "x": "¿Te gustaría venir?",
+      "why": "¿Te gustaría…? = Would you like…?"
+     },
+     {
+      "q": "When do people say this?",
+      "options": [
+       "When someone eats",
+       "When someone leaves",
+       "When someone wins"
+      ],
+      "answer": 0,
+      "x": "¡Buen provecho!",
+      "why": "Buen provecho = enjoy your meal."
+     },
+     {
+      "q": "What is Ana offering?",
+      "options": [
+       "A drink",
+       "A snack later",
+       "A lift home"
+      ],
+      "answer": 0,
+      "x": "¿Te provoca un jugo?",
+      "why": "¿Te provoca…? = Do you feel like…? Jugo = juice."
+     },
+     {
+      "q": "Is Sam saying yes or no?",
+      "options": [
+       "Yes, gladly",
+       "No, thanks",
+       "Maybe later on"
+      ],
+      "answer": 0,
+      "x": "Sí, me encantaría.",
+      "why": "Me encantaría = I'd love to."
+     },
+     {
+      "q": "Where is Laura going?",
+      "options": [
+       "On a trip",
+       "Out to eat",
+       "To an interview"
+      ],
+      "answer": 0,
+      "x": "¡Buen viaje, Laura!",
+      "why": "Buen viaje = have a good trip."
+     },
+     {
+      "q": "What does the second person answer?",
+      "options": [
+       "Thanks, you too",
+       "Thanks, it's good",
+       "No, thank you"
+      ],
+      "answer": 0,
+      "x": "Buen provecho.\nGracias, igualmente.",
+      "why": "Igualmente = you too."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Would you like to come to the party? (to a friend)",
+      "x": "¿Te gustaría venir a la fiesta?"
+     },
+     {
+      "en": "Yes, I'd love to!",
+      "x": "¡Sí, me encantaría!"
+     },
+     {
+      "en": "Have a good trip!",
+      "x": "¡Buen viaje!"
+     },
+     {
+      "en": "Good luck in the interview!",
+      "x": "¡Mucha suerte en la entrevista!",
+      "alts": [
+       "¡Suerte en la entrevista!"
+      ]
+     },
+     {
+      "en": "What would you like to do on Saturday? (to a friend)",
+      "x": "¿Qué te gustaría hacer el sábado?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Do you feel like something to drink? (to a friend)",
+      "x": "¿Te provoca algo de tomar?",
+      "alts": [
+       "¿Te provoca algo [de|para] tomar?"
+      ]
+     },
+     {
+      "en": "Enjoy your meal. Thanks, you too.",
+      "x": "Buen provecho. Gracias, igualmente."
+     },
+     {
+      "en": "Would you like to come to the farm on Saturday? (polite)",
+      "x": "¿Le gustaría venir a la finca el sábado?"
+     },
+     {
+      "en": "Do you want a black coffee? (to a friend)",
+      "x": "¿Quieres un tinto?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Invite a friend to something this week with ¿Te gustaría…? or ¿Te provoca…?, and wish them well for a trip, an exam or a meal.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "te gustaría",
+         "le gustaría",
+         "te provoca",
+         "le provoca"
+        ],
+        "label": "the invitation: ¿Te gustaría…? or ¿Te provoca…?"
+       },
+       {
+        "type": "question",
+        "label": "as a question, with ¿ and ?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "buen viaje",
+         "buen provecho",
+         "suerte",
+         "éxitos"
+        ],
+        "label": "a wish: ¡Buen viaje!, ¡Mucha suerte!…"
+       }
+      ],
+      "model": "¿Te gustaría ir a cine el viernes? ¡Y mucha suerte en el examen!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Would you like to go to Paris?\": which one?",
+      "options": [
+       "¿Quieres ir a París?",
+       "¿Te gustaría ir a París?",
+       "¿Vas a ir a París?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"What do you want to do tomorrow?\": ¿___ quieres hacer mañana?",
+      "options": [
+       "Cómo",
+       "Qué",
+       "Cuál"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend is setting off on a trip. What do you say?",
+      "options": [
+       "¡Buen provecho!",
+       "¡Buen viaje!",
+       "¡Enhorabuena!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone near you starts eating. What do you say?",
+      "options": [
+       "¡Felices vacaciones!",
+       "¡Buen provecho!",
+       "¡Mucha suerte!"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿Te ___ tener una casa más grande? (gustar)",
+      "x": "gustaría"
+     },
+     {
+      "q": "¡___ viaje!",
+      "x": "Buen",
+      "alts": [
+       "buen"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Deseos: los tuyos y los que se ofrecen",
+  "_test": [
+   [
+    "Which sounds more like an invitation?|The second|The first|They're the same",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Would you like to come?",
+      "Did you like coming here?",
+      "Do you like it here?"
+     ],
+     "answer": 0,
+     "x": "¿Te gustaría venir?",
+     "why": "¿Te gustaría…? = Would you like…?"
+    }
+   ],
+   [
+    "When do people say this?|When someone eats|When someone leaves|When someone wins",
+    {
+     "q": "When do people say this?",
+     "options": [
+      "When someone eats",
+      "When someone leaves",
+      "When someone wins"
+     ],
+     "answer": 0,
+     "x": "¡Buen provecho!",
+     "why": "Buen provecho = enjoy your meal."
+    }
+   ],
+   [
+    "What is Ana offering?|A drink|A snack later|A lift home",
+    {
+     "q": "What is Ana offering?",
+     "options": [
+      "A drink",
+      "A snack later",
+      "A lift home"
+     ],
+     "answer": 0,
+     "x": "¿Te provoca un jugo?",
+     "why": "¿Te provoca…? = Do you feel like…? Jugo = juice."
+    }
+   ],
+   [
+    "Is Sam saying yes or no?|Yes, gladly|No, thanks|Maybe later on",
+    {
+     "q": "Is Sam saying yes or no?",
+     "options": [
+      "Yes, gladly",
+      "No, thanks",
+      "Maybe later on"
+     ],
+     "answer": 0,
+     "x": "Sí, me encantaría.",
+     "why": "Me encantaría = I'd love to."
+    }
+   ],
+   [
+    "Where is Laura going?|On a trip|Out to eat|To an interview",
+    {
+     "q": "Where is Laura going?",
+     "options": [
+      "On a trip",
+      "Out to eat",
+      "To an interview"
+     ],
+     "answer": 0,
+     "x": "¡Buen viaje, Laura!",
+     "why": "Buen viaje = have a good trip."
+    }
+   ],
+   [
+    "How does the man answer the wish?|Thanks, you too|Thanks, it's good|No, thank you",
+    {
+     "q": "What does the second person answer?",
+     "options": [
+      "Thanks, you too",
+      "Thanks, it's good",
+      "No, thank you"
+     ],
+     "answer": 0,
+     "x": "Buen provecho.\nGracias, igualmente.",
+     "why": "Igualmente = you too."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Invite a friend to something this week with ¿Te gustaría…? or ¿Te provoca…?, and wish them well for a trip, an exam or a meal.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "te gustaría",
+        "le gustaría",
+        "te provoca",
+        "le provoca"
+       ],
+       "label": "the invitation: ¿Te gustaría…? or ¿Te provoca…?"
+      },
+      {
+       "type": "question",
+       "label": "as a question, with ¿ and ?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "buen viaje",
+        "buen provecho",
+        "suerte",
+        "éxitos"
+       ],
+       "label": "a wish: ¡Buen viaje!, ¡Mucha suerte!…"
+      }
+     ],
+     "model": "¿Te gustaría ir a cine el viernes? ¡Y mucha suerte en el examen!"
+    }
+   ],
+   [
+    "Which one sounds like an invitation rather than a blunt question?|¿Quieres ir a París?|¿Te gustaría ir a París?|¿Vas a ir a París?",
+    {
+     "q": "\"Would you like to go to Paris?\": which one?",
+     "options": [
+      "¿Quieres ir a París?",
+      "¿Te gustaría ir a París?",
+      "¿Vas a ir a París?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Open, with nothing to choose from: \"¿___ quieres hacer mañana?\"|Cómo|Qué|Cuál",
+    {
+     "q": "\"What do you want to do tomorrow?\": ¿___ quieres hacer mañana?",
+     "options": [
+      "Cómo",
+      "Qué",
+      "Cuál"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Someone near you starts eating. What is normal to say, even to a stranger?|¡Buen viaje!|¡Que aproveche!|¡Mucha suerte!",
+    {
+     "q": "Someone near you starts eating. What do you say?",
+     "options": [
+      "¡Felices vacaciones!",
+      "¡Buen provecho!",
+      "¡Mucha suerte!"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-animo": {
+  "id": "task-a2-animo",
+  "title": "Practice: react to good and bad news",
+  "canDo": "react to good and bad news",
+  "intro": "When someone tells you news, react straight away with two or three words, then ask a question.",
+  "words": [
+   {
+    "x": "¿Qué tal estás?",
+    "en": "How are you?"
+   },
+   {
+    "x": "Estoy…",
+    "en": "I am…"
+   },
+   {
+    "x": "Tengo…",
+    "en": "I have… (hambre, sed, sueño)"
+   },
+   {
+    "x": "Me duele…",
+    "en": "… hurts"
+   },
+   {
+    "x": "¡Que te mejores!",
+    "en": "Get well soon!"
+   },
+   {
+    "x": "¡Enhorabuena!",
+    "en": "Congratulations! (mainly Spain)"
+   },
+   {
+    "x": "¡Qué pena!",
+    "en": "What a shame!"
+   },
+   {
+    "x": "¡Felicitaciones!",
+    "en": "Congratulations!"
+   },
+   {
+    "x": "¡Qué pesar!",
+    "en": "What a shame! How sad! (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write five short exchanges. Somebody tells you something and you react: two pieces of good news, two bad and one mixed."
+   },
+   {
+    "t": "h",
+    "text": "Good news"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡No me digas!</i>: You're kidding! (big news)",
+     "<i>¡No lo puedo creer!</i>: I can't believe it! (big news)",
+     "<i>¡Qué alegría!</i>: How wonderful!",
+     "<i>¡Felicitaciones!</i>: Congratulations! (also <i>¡Felicidades!</i>)",
+     "<i>¡Ah, qué bien!</i>: Oh, how nice! (small news)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¡No me digas!</i> for small news can sound sarcastic."
+   },
+   {
+    "t": "h",
+    "text": "Bad or mixed news"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo siento mucho</i>: I'm so sorry",
+     "<i>Vaya</i>: oh dear",
+     "<i>¡Qué pesar!</i>: How sad! What a shame! (Colombia)",
+     "<i>Tranquilo, no pasa nada</i>: Don't worry, it's fine (to a woman, <i>tranquila</i>)",
+     "<i>Bueno, algo es algo</i>: Well, it's better than nothing"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ask something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuándo empiezas?</i>: When do you start?",
+     "<i>¿Y dónde?</i>: And where?",
+     "<i>¿Está grave?</i>: Is it serious? (an ill person)",
+     "<i>¿Cómo está?</i>: How is he? How is she?"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "five reactions",
+    "html": "Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?<br><br>Mi padre está en el hospital.<br>Vaya, lo siento mucho. ¿Está grave?<br><br>Me caso en junio.<br>¡No me digas! ¡Qué alegría! ¿Y dónde?<br><br>Perdí el examen.<br>Bueno, no pasa nada. Lo repites en septiembre y ya está.<br><br>Me subieron el sueldo, pero también las horas.<br>Bueno, algo es algo. ¿Muchas horas más?"
+   },
+   {
+    "t": "h",
+    "text": "Before you send it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Five exchanges: two good, two bad, one mixed.",
+     "A question or an offer after every reaction.",
+     "Big reactions for big news, small ones for small news.",
+     "At least one <i>¡Qué…!</i>: <i>¡Qué alegría!</i> (How wonderful!)",
+     "At least one <i>vaya</i> (oh dear) or <i>lo siento</i> (I'm sorry)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me dieron el trabajo. ¡Felicitaciones!",
+      "en": "I got the job. Congratulations!"
+     },
+     {
+      "x": "Vaya, lo siento mucho.",
+      "en": "Oh no, I'm so sorry."
+     },
+     {
+      "x": "¡No me digas! ¿Y dónde?",
+      "en": "You're kidding! And where?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Big news: ¡No me digas!",
+   "Small good news: ¡Ah, qué bien!",
+   "Bad news: Vaya, lo siento mucho.",
+   "Then a question: ¡Felicitaciones! ¿Cuándo empiezas?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this mean?",
+      "options": [
+       "No way! How wonderful!",
+       "Don't tell me! It's a surprise!",
+       "Don't say that! How sad!"
+      ],
+      "answer": 0,
+      "x": "¡No me digas! ¡Qué alegría!",
+      "why": "No me digas = you're kidding. Qué alegría = how wonderful."
+     },
+     {
+      "q": "What kind of news did Ana just hear?",
+      "options": [
+       "Bad news",
+       "Good news",
+       "No news at all"
+      ],
+      "answer": 0,
+      "x": "¡Qué pesar! Lo siento mucho.",
+      "why": "Qué pesar = how sad. Lo siento mucho = I'm so sorry."
+     },
+     {
+      "q": "What does Sam want to know?",
+      "options": [
+       "When she starts",
+       "Where she works",
+       "How she got the job"
+      ],
+      "answer": 0,
+      "x": "¡Felicitaciones! ¿Cuándo empiezas?",
+      "why": "¿Cuándo empiezas? = When do you start?"
+     },
+     {
+      "q": "Did Laura pass?",
+      "options": [
+       "No, she failed",
+       "Yes, just",
+       "She lost the paper"
+      ],
+      "answer": 0,
+      "x": "Perdí el examen de inglés.",
+      "why": "In Colombia, perder un examen is to fail an exam."
+     },
+     {
+      "q": "How does Diego feel about the news?",
+      "options": [
+       "Half pleased",
+       "Very happy",
+       "Really upset"
+      ],
+      "answer": 0,
+      "x": "Bueno, algo es algo.",
+      "why": "Algo es algo = it's better than nothing."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "No way! How wonderful!",
+      "x": "¡No me digas! ¡Qué alegría!"
+     },
+     {
+      "en": "I'm so sorry. How is he?",
+      "x": "Lo siento mucho. ¿Cómo está?",
+      "alts": [
+       "Lo siento mucho. ¿Y cómo está?"
+      ]
+     },
+     {
+      "en": "Congratulations! When do you start? (to a friend)",
+      "x": "¡Felicitaciones! ¿Cuándo empiezas?",
+      "alts": [
+       "¡Felicidades! ¿Cuándo empiezas?"
+      ]
+     },
+     {
+      "en": "Don't worry, it's fine. (to a man)",
+      "x": "Tranquilo, no pasa nada."
+     },
+     {
+      "en": "Well, it's better than nothing.",
+      "x": "Bueno, algo es algo."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'm getting married in June!",
+      "x": "¡Me caso en junio!"
+     },
+     {
+      "en": "My dad is in hospital.",
+      "x": "Mi papá está en el hospital.",
+      "alts": [
+       "Mi [papá|padre] está en el hospital."
+      ]
+     },
+     {
+      "en": "I failed the exam.",
+      "x": "Perdí el examen.",
+      "alts": [
+       "[Perdí|Reprobé] el examen."
+      ]
+     },
+     {
+      "en": "They raised my pay, but my hours too.",
+      "x": "Me subieron el sueldo, pero también las horas.",
+      "alts": [
+       "Me subieron el [sueldo|salario], pero también las horas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two of your exchanges: one piece of good news and one bad, each with a reaction and a question.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "qué bien",
+         "qué alegría",
+         "no me digas",
+         "felicitaciones",
+         "felicidades",
+         "qué chévere"
+        ],
+        "label": "a reaction to good news: ¡Qué alegría!…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "qué pesar",
+         "lo siento",
+         "qué lástima",
+         "tranquilo",
+         "tranquila"
+        ],
+        "label": "a reaction to bad news: ¡Qué pesar!, lo siento…"
+       },
+       {
+        "type": "question",
+        "label": "a question after the reaction"
+       }
+      ],
+      "model": "Me caso en junio. ¡Qué alegría! ¿Y dónde? Perdí el celular. ¡Qué pesar! ¿Dónde fue?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone says their father is in hospital. What do you say?",
+      "options": [
+       "Vaya, lo siento mucho.",
+       "¡Qué bien!",
+       "¡No me digas! ¡Qué alegría!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "A friend says: Me dieron el trabajo. (I got the job.) Which question fits?",
+      "options": [
+       "¿Cuándo empiezas?",
+       "¿Está grave?",
+       "¿Y qué te duele?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Reacciona a cinco noticias",
+  "_test": [
+   [
+    "How big is this reaction?|Big and happy|Small and polite|Sad but kind",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "No way! How wonderful!",
+      "Don't tell me! It's a surprise!",
+      "Don't say that! How sad!"
+     ],
+     "answer": 0,
+     "x": "¡No me digas! ¡Qué alegría!",
+     "why": "No me digas = you're kidding. Qué alegría = how wonderful."
+    }
+   ],
+   [
+    "What kind of news did Ana just hear?|Bad news|Good news|No news at all",
+    {
+     "q": "What kind of news did Ana just hear?",
+     "options": [
+      "Bad news",
+      "Good news",
+      "No news at all"
+     ],
+     "answer": 0,
+     "x": "¡Qué pesar! Lo siento mucho.",
+     "why": "Qué pesar = how sad. Lo siento mucho = I'm so sorry."
+    }
+   ],
+   [
+    "Why does Sam add a question?|To keep her talking|To end the chat|To change the topic",
+    {
+     "q": "What does Sam want to know?",
+     "options": [
+      "When she starts",
+      "Where she works",
+      "How she got the job"
+     ],
+     "answer": 0,
+     "x": "¡Felicitaciones! ¿Cuándo empiezas?",
+     "why": "¿Cuándo empiezas? = When do you start?"
+    }
+   ],
+   [
+    "Did Laura pass?|No, she failed|Yes, just|She lost the paper",
+    {
+     "q": "Did Laura pass?",
+     "options": [
+      "No, she failed",
+      "Yes, just",
+      "She lost the paper"
+     ],
+     "answer": 0,
+     "x": "Perdí el examen de inglés.",
+     "why": "In Colombia, perder un examen is to fail an exam."
+    }
+   ],
+   [
+    "How does Diego feel about the news?|Half pleased|Very happy|Really upset",
+    {
+     "q": "How does Diego feel about the news?",
+     "options": [
+      "Half pleased",
+      "Very happy",
+      "Really upset"
+     ],
+     "answer": 0,
+     "x": "Bueno, algo es algo.",
+     "why": "Algo es algo = it's better than nothing."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two of your exchanges: one piece of good news and one bad, each with a reaction and a question.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "qué bien",
+        "qué alegría",
+        "no me digas",
+        "felicitaciones",
+        "felicidades",
+        "qué chévere"
+       ],
+       "label": "a reaction to good news: ¡Qué alegría!…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "qué pesar",
+        "lo siento",
+        "qué lástima",
+        "tranquilo",
+        "tranquila"
+       ],
+       "label": "a reaction to bad news: ¡Qué pesar!, lo siento…"
+      },
+      {
+       "type": "question",
+       "label": "a question after the reaction"
+      }
+     ],
+     "model": "Me caso en junio. ¡Qué alegría! ¿Y dónde? Perdí el celular. ¡Qué pesar! ¿Dónde fue?"
+    }
+   ],
+   [
+    "Someone says their father is in hospital. Which fits?|Vaya, lo siento mucho.|¡Qué bien!|¡No me digas! ¡Qué alegría!",
+    {
+     "q": "Someone says their father is in hospital. What do you say?",
+     "options": [
+      "Vaya, lo siento mucho.",
+      "¡Qué bien!",
+      "¡No me digas! ¡Qué alegría!"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "What should follow a reaction, to keep the conversation open?|a question|a goodbye|nothing",
+    {
+     "q": "A friend says: Me dieron el trabajo. (I got the job.) Which question fits?",
+     "options": [
+      "¿Cuándo empiezas?",
+      "¿Está grave?",
+      "¿Y qué te duele?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "How are you feeling?",
+  "goal": "I can ask how someone is and react to good and bad news.",
+  "canDo": [
+   "ask how someone is feeling",
+   "congratulate someone",
+   "say get well soon, I hope so and don't worry",
+   "ask what someone wants and offer it"
+  ]
+ }
+}

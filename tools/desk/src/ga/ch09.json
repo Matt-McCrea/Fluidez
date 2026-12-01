@@ -15,7 +15,7 @@
    "id": "a1-09-l1",
    "title": "The present: short verbs",
    "canDo": "say what you usually do and do not do with short verbs",
-   "intro": "You will be able to say what you do every day: I drink, I wait, I understand. In Irish the ending of the verb does much of the work. \"Ólaim\" is I drink, all in one word, with no word for I. With you, he, she and they, the ending is \"-ann\" or \"-eann\" and the person follows: \"ólann sé\", he drinks.",
+   "intro": "The present, for what you usually do. I and we are endings on the verb: ólaim, I drink. With you, he, she and they, use -ann or -eann + person: ólann sé, he drinks.",
    "words": [
     {
      "x": "ólaim",
@@ -81,7 +81,7 @@
     },
     {
      "t": "p",
-     "html": "Take the short form of the verb, the one a dictionary gives: <i>ól</i>, drink, <i>cuir</i>, put. If its last vowel is a, o or u, use the broad endings. If it is e or i, use the slender ones. They sound almost the same; the spelling keeps broad with broad and slender with slender."
+     "html": "Add the ending to the root (<i>ól</i>, drink; <i>cuir</i>, put). If its last vowel is a, o or u, use the broad endings. If it's e or i, use the slender ones."
     },
     {
      "t": "table",
@@ -128,24 +128,29 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<i>Fan</i> (wait, stay), <i>glan</i>, <i>dún</i> and <i>féach</i> are like <i>ól</i>. <i>Tuig</i> and <i>éist</i> are like <i>cuir</i>. Two are a little short: <i>siúil</i>, walk, gives <i>siúlaim, siúlann</i>, and <i>léigh</i>, read, gives <i>léim, léann, léimid</i>."
+     "t": "list",
+     "items": [
+      "like <i>ól</i>: <i>fan</i> (wait, stay), <i>glan</i> (clean), <i>dún</i> (close), <i>féach</i> (look)",
+      "like <i>cuir</i>: <i>tuig</i> (understand), <i>éist</i> (listen)",
+      "<i>siúil</i> (walk): <i>siúlaim</i>, <i>siúlann</i>",
+      "<i>léigh</i> (read): <i>léim</i>, <i>léann</i>, <i>léimid</i>"
+     ]
     },
     {
      "t": "h",
-     "text": "No: ní"
+     "text": "Negative"
     },
     {
      "t": "p",
-     "html": "<i>Ní</i> goes in front and brings séimhiú: <i>ní thuigim, ní fhanann sé, ní dhúnaim</i>. The f of fh is silent. A vowel, l, n or r has nothing to show: <i>ní ólaim, ní léann sí</i>."
+     "html": "<b>ní</b> + séimhiú: <i>ní thuigim</i> (I don't understand), <i>ní fhanann sé</i> (he doesn't stay), <i>ní dhúnaim</i> (I don't close). The fh is silent. A vowel, l, n or r doesn't change: <i>ní ólaim</i> (I don't drink)."
     },
     {
      "t": "h",
-     "text": "Questions: an"
+     "text": "Questions"
     },
     {
      "t": "p",
-     "html": "<i>An</i> goes in front and brings urú: <i>an dtuigeann tú? an bhfanann sé? an gcuireann sí?</i> A vowel does not change: <i>an ólann tú?</i> The answer repeats the verb: <i>Ólaim</i> or <i>Ní ólaim</i>."
+     "html": "<b>an</b> + urú: <i>an dtuigeann tú?</i> (do you understand?), <i>an bhfanann sé?</i> (does he stay?). A vowel doesn't change: <i>an ólann tú?</i> (do you drink?) Answer with the verb: <i>Ólaim</i> (yes, I do) or <i>Ní ólaim</i> (no, I don't)."
     },
     {
      "t": "h",
@@ -182,14 +187,14 @@
     },
     {
      "t": "note",
-     "html": "The trap: for a habit use this form, not <i>tá mé ag</i>. <i>Tá mé ag ól tae</i> is only for now. And do not forget the ending: <i>ól mé</i> is not I drink. It is <i>ólaim</i>."
+     "html": "<b>Watch out.</b> <i>Ól mé</i> is wrong for I drink. Say <i>Ólaim</i>. <i>Tá mé ag ól tae</i> is only for now: every morning it's <i>Ólaim tae</i>."
     }
    ],
    "rules": [
-    "Broad: ólaim, ólann, ólaimid. Slender: cuirim, cuireann, cuirimid.",
-    "I and we are inside the verb: ólaim, ólaimid.",
-    "ní + séimhiú: ní thuigim, ní fhanann sé.",
-    "an + urú: an dtuigeann tú? A vowel stays: an ólann tú?",
+    "Broad: ólaim, ólann, ólaimid. Slender: cuirim, cuireann, cuirimid",
+    "I drink: ólaim. We drink: ólaimid.",
+    "ní + séimhiú: ní thuigim = I don't understand",
+    "an + urú: an dtuigeann tú? = do you understand?",
     "Answer with the verb: Tuigim. / Ní thuigim."
    ],
    "sets": [
@@ -224,7 +229,7 @@
         "Ní tuigim.",
         "Ní dtuigim."
        ],
-       "why": "Ní brings séimhiú: t becomes th.",
+       "why": "Ní takes séimhiú: t becomes th.",
        "answer": 0
       },
       {
@@ -234,7 +239,7 @@
         "An dtuigeann tú?",
         "An tuigeann tú?"
        ],
-       "why": "An brings urú: t becomes dt.",
+       "why": "An takes urú: t becomes dt.",
        "answer": 1
       },
       {
@@ -248,14 +253,15 @@
        "answer": 0
       },
       {
-       "q": "An bhfanann tú sa bhaile? You do.",
+       "q": "Someone asks if you stay at home, and you do. What do you answer?",
        "options": [
         "Tá.",
         "Is ea.",
         "Fanaim."
        ],
        "why": "The answer repeats the verb, with the ending for I.",
-       "answer": 2
+       "answer": 2,
+       "x": "An bhfanann tú sa bhaile?"
       },
       {
        "q": "She does not drink milk.",
@@ -282,7 +288,7 @@
     {
      "kind": "gap",
      "title": "Give the right form",
-     "help": "Put the verb in brackets in the form that fits.",
+     "help": "Put the verb in brackets in the right form.",
      "items": [
       {
        "q": "___ le ceol gach lá. (éist)",
@@ -300,13 +306,13 @@
        "q": "Ní ___ sí an doras. (dún)",
        "x": "dhúnann",
        "en": "She does not close the door.",
-       "why": "Ní brings séimhiú: dh."
+       "why": "Ní takes séimhiú: dh."
       },
       {
        "q": "An ___ tú Béarla? (tuig)",
        "x": "dtuigeann",
        "en": "Do you understand English?",
-       "why": "An brings urú: dt."
+       "why": "An takes urú: dt."
       },
       {
        "q": "___ leabhar gach oíche. (léigh, we)",
@@ -321,7 +327,7 @@
        "q": "An ___ sibh anseo? (fan)",
        "x": "bhfanann",
        "en": "Do you all stay here?",
-       "why": "An brings urú: f becomes bhf."
+       "why": "An takes urú: f becomes bhf."
       },
       {
        "q": "Ní ___ caife. (ól, I)",
@@ -357,7 +363,7 @@
       {
        "en": "She does not stay here.",
        "x": "Ní fhanann sí anseo.",
-       "why": "Ní brings séimhiú: fh."
+       "why": "Ní takes séimhiú: fh."
       },
       {
        "en": "Do you listen to music?",
@@ -397,7 +403,7 @@
        "alts": [
         "Ní thuigeann siad é."
        ],
-       "why": "Ní brings séimhiú: th."
+       "why": "Ní takes séimhiú: th."
       }
      ]
     },
@@ -452,7 +458,7 @@
    "id": "a1-09-l2",
    "title": "The present: longer verbs",
    "canDo": "say when you get up, work and finish, and ask others",
-   "intro": "You will be able to talk about your working day and to ask what, when and where. Many everyday verbs have two beats, such as \"tosaigh\", start, and \"oibrigh\", work. They take a long í in the ending: \"tosaím\", I start, \"oibríonn sí\", she works. With question words like \"cad\" and \"cathain\", a small \"a\" comes before the verb.",
+   "intro": "Verbs of two syllables, like oibrigh (work) and ceannaigh (buy), have a long í in their endings. After question words like cad (what) and cathain (when), put a before the verb.",
    "words": [
     {
      "x": "éirím",
@@ -518,7 +524,7 @@
     },
     {
      "t": "p",
-     "html": "Verbs in <i>-aigh</i> and <i>-igh</i> lose that ending and add these."
+     "html": "Verbs in <i>-aigh</i> and <i>-igh</i> lose that ending and add these:"
     },
     {
      "t": "table",
@@ -565,24 +571,28 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<i>Tosaigh</i> and <i>críochnaigh</i> are like <i>ceannaigh</i>; <i>éirigh</i> is like <i>oibrigh</i>. A few verbs have no <i>-igh</i> but belong here and lose a vowel in the middle: <i>oscail, osclaím; codail, codlaím; labhair, labhraím; imir, imrím</i>."
+     "t": "list",
+     "items": [
+      "like <i>ceannaigh</i>: <i>tosaigh</i> (start), <i>críochnaigh</i> (finish)",
+      "like <i>oibrigh</i>: <i>éirigh</i> (get up)",
+      "same endings, but the middle vowel goes: <i>oscail, osclaím</i> (open), <i>codail, codlaím</i> (sleep), <i>labhair, labhraím</i> (speak), <i>imir, imrím</i> (play)"
+     ]
     },
     {
      "t": "h",
-     "text": "No and yes or no questions"
+     "text": "Negative and yes or no questions"
     },
     {
      "t": "p",
-     "html": "These work as before. <i>Ní cheannaím arán. An gceannaíonn tú bainne? Ceannaím.</i> A vowel stays plain: <i>ní oibrím, an oibríonn sé?</i> With <i>ní</i>, the word <i>riamh</i> means never: <i>Ní imrím peil riamh</i>, I never play football."
+     "html": "<b>ní</b> + séimhiú, <b>an</b> + urú: <i>Ní cheannaím arán</i> (I don't buy bread), <i>An gceannaíonn tú bainne?</i> (Do you buy milk?). A vowel doesn't change: <i>ní oibrím</i> (I don't work), <i>an oibríonn sé?</i> (does he work?). <b>Ní</b> with <b>riamh</b> is never: <i>Ní imrím peil riamh</i>, I never play football."
     },
     {
      "t": "h",
-     "text": "What, when, what time: a"
+     "text": "What, when, what time"
     },
     {
      "t": "p",
-     "html": "After <i>cad, cathain</i> and <i>cén t-am</i>, put <i>a</i> and then the verb with séimhiú."
+     "html": "<i>cad</i>, <i>cathain</i>, <i>cén t-am</i> + <b>a</b> + verb with séimhiú."
     },
     {
      "t": "table",
@@ -614,11 +624,11 @@
     },
     {
      "t": "h",
-     "text": "Where: cá"
+     "text": "Where"
     },
     {
      "t": "p",
-     "html": "<i>Cá</i>, where, is different. It has no <i>a</i> and it brings urú, with n- on a vowel: <i>Cá n-oibríonn tú? Cá gcodlaíonn an cat?</i>"
+     "html": "<b>cá</b> + urú, with no <i>a</i>. A vowel gets n-: <i>Cá n-oibríonn tú?</i> (Where do you work?), <i>Cá gcodlaíonn an cat?</i> (Where does the cat sleep?)"
     },
     {
      "t": "ex",
@@ -647,15 +657,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: <i>Cathain éiríonn tú?</i> has lost its <i>a</i>, and <i>Cá oibríonn tú?</i> has lost its n-. Watch the vowel that goes: it is <i>codlaím</i>, not codailím."
+     "html": "<b>Watch out.</b> <i>Cathain éiríonn tú?</i> is wrong. It needs a: <i>Cathain a éiríonn tú?</i>, When do you get up?"
     }
    ],
    "rules": [
-    "-aím, -aíonn, -aímid; slender -ím, -íonn, -ímid.",
-    "oscail, osclaím; codail, codlaím; labhair, labhraím; imir, imrím.",
+    "-aím, -aíonn, -aímid; slender -ím, -íonn, -ímid",
+    "oscail, osclaím; codail, codlaím; labhair, labhraím; imir, imrím",
     "cad a, cathain a, cén t-am a + séimhiú: Cad a cheannaíonn tú?",
-    "cá + urú: Cá n-oibríonn tú?",
-    "ní ... riamh = never."
+    "where: cá + urú, Cá n-oibríonn tú?",
+    "never: ní ... riamh"
    ],
    "sets": [
     {
@@ -709,7 +719,7 @@
         "Tosaimíd ag a naoi.",
         "Tosaíonn ag a naoi."
        ],
-       "why": "We is aímid, with the long sign on the í.",
+       "why": "We is aímid, with the fada on the first í.",
        "answer": 0
       },
       {
@@ -747,7 +757,7 @@
     {
      "kind": "gap",
      "title": "Give the right form",
-     "help": "Put the verb in brackets in the form that fits.",
+     "help": "Put the verb in brackets in the right form.",
      "items": [
       {
        "q": "___ ag a seacht a chlog. (éirigh, I)",
@@ -927,7 +937,7 @@
    "id": "a1-09-l3",
    "title": "Irregular verbs and bíonn",
    "canDo": "talk about habits with go, come, do, eat and be",
-   "intro": "You will be able to say where you go, what you eat and what you do all day. Nine very common verbs change their shape, so their present is learned by heart; the endings are the ones you know. There is also a second present of to be. \"Tá\" is for now, and \"bíonn\" is for what is usually so: \"Bím anseo gach Aoine\", I am here every Friday.",
+   "intro": "Nine common verbs with an irregular present, such as téim (I go) and ithim (I eat). Also the second present of to be: tá is for now, bíonn is for what is usually so.",
    "words": [
     {
      "x": "téim",
@@ -993,7 +1003,7 @@
     },
     {
      "t": "p",
-     "html": "The I form, the he form, then no and the question. The changes after <i>ní</i> and <i>an</i> are the usual ones. <i>Deirim</i> and <i>deir</i> take no séimhiú, and <i>deir sé</i> has no ending."
+     "html": "The endings are the usual ones, except <i>deir sé</i> (he says), which has none. <i>Deirim</i> takes no séimhiú: <i>ní deirim</i> (I don't say)."
     },
     {
      "t": "table",
@@ -1005,55 +1015,55 @@
      ],
      "rows": [
       [
-       "téim",
+       "téim, I go",
        "téann sé",
        "ní théann",
        "an dtéann?"
       ],
       [
-       "tagaim",
+       "tagaim, I come",
        "tagann sé",
        "ní thagann",
        "an dtagann?"
       ],
       [
-       "déanaim",
+       "déanaim, I do, make",
        "déanann sé",
        "ní dhéanann",
        "an ndéanann?"
       ],
       [
-       "ithim",
+       "ithim, I eat",
        "itheann sé",
        "ní itheann",
        "an itheann?"
       ],
       [
-       "feicim",
+       "feicim, I see",
        "feiceann sé",
        "ní fheiceann",
        "an bhfeiceann?"
       ],
       [
-       "faighim",
+       "faighim, I get",
        "faigheann sé",
        "ní fhaigheann",
        "an bhfaigheann?"
       ],
       [
-       "tugaim",
+       "tugaim, I give",
        "tugann sé",
        "ní thugann",
        "an dtugann?"
       ],
       [
-       "deirim",
+       "deirim, I say",
        "deir sé",
        "ní deir",
        "an ndeir?"
       ],
       [
-       "cloisim",
+       "cloisim, I hear",
        "cloiseann sé",
        "ní chloiseann",
        "an gcloiseann?"
@@ -1072,15 +1082,15 @@
     },
     {
      "t": "h",
-     "text": "Going and coming"
+     "text": "Going home"
     },
     {
      "t": "p",
-     "html": "<i>Téim go dtí an siopa</i>, I go to the shop. <i>Abhaile</i> is home when you are moving there; <i>sa bhaile</i> is at home. So <i>Téim abhaile</i>, but <i>Fanaim sa bhaile</i>."
+     "html": "<b>abhaile</b> is home with going and coming: <i>Téim abhaile</i>, I go home. <b>sa bhaile</b> is at home: <i>Fanaim sa bhaile</i>, I stay at home."
     },
     {
      "t": "h",
-     "text": "Bíonn: usually"
+     "text": "tá and bíonn"
     },
     {
      "t": "table",
@@ -1117,7 +1127,15 @@
     },
     {
      "t": "p",
-     "html": "Everything that goes with <i>tá</i> goes with <i>bíonn</i> too: <i>Bíonn ocras orm ar maidin. Bíonn caife agam ag a deich. Bíonn sé ag obair san oíche.</i>"
+     "html": "<b>bíonn</b> also works with <i>orm</i>, <i>agam</i> and <i>ag</i>:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Bíonn ocras orm ar maidin</i>: I'm usually hungry in the morning",
+      "<i>Bíonn caife agam ag a deich</i>: I usually have coffee at ten",
+      "<i>Bíonn sé ag obair san oíche</i>: He usually works at night"
+     ]
     },
     {
      "t": "ex",
@@ -1146,15 +1164,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: for something that happens again and again use <i>bím</i>, not <i>tá mé</i>. And the answer copies the verb of the question: <i>An ndéanann tú cáca? Déanaim</i>, not <i>Tá</i>."
+     "html": "<b>Watch out.</b> <i>Tá mé anseo gach Aoine</i> is wrong for every Friday. Say <i>Bím anseo gach Aoine</i>."
     }
    ],
    "rules": [
-    "téim, tagaim, déanaim, ithim, feicim, faighim, tugaim, deirim, cloisim.",
+    "téim, tagaim, déanaim, ithim, feicim, faighim, tugaim, deirim, cloisim",
     "tá = now, bíonn = usually: Bím anseo gach Aoine.",
     "ní bhíonn, an mbíonn?",
-    "abhaile = going home, sa bhaile = at home.",
-    "deir takes no séimhiú: ní deirim."
+    "going home: abhaile; at home: sa bhaile",
+    "I don't say: ní deirim, with no séimhiú"
    ],
    "sets": [
     {
@@ -1212,14 +1230,15 @@
        "answer": 1
       },
       {
-       "q": "An ndéanann tú cáca? You do.",
+       "q": "Someone asks if you make cakes, and you do. What do you answer?",
        "options": [
         "Déanann.",
         "Tá mé.",
         "Déanaim."
        ],
        "why": "The answer repeats the verb.",
-       "answer": 2
+       "answer": 2,
+       "x": "An ndéanann tú cáca?"
       },
       {
        "q": "Are you here every day?",
@@ -1246,7 +1265,7 @@
     {
      "kind": "gap",
      "title": "Give the right form",
-     "help": "Put the verb in brackets in the form that fits.",
+     "help": "Put the verb in brackets in the right form.",
      "items": [
       {
        "q": "___ bricfeasta ag a hocht. (ith, I)",
@@ -1332,7 +1351,7 @@
         "Bím caife agam ag a deich.",
         "Bíonn caife agam ag a deich."
        ],
-       "why": "Bíonn caife agam is the habit form of tá caife agam.",
+       "why": "I have = tá caife agam; I usually have = bíonn caife agam.",
        "answer": 2
       },
       {
@@ -1434,7 +1453,7 @@
        "why": "We is imid."
       },
       {
-       "en": "Eoin gives the book to Nina (to = do).",
+       "en": "Eoin gives the book to Nina. (to = do)",
        "x": "Tugann Eoin an leabhar do Nina.",
        "why": "Tabhair gives tugann."
       }

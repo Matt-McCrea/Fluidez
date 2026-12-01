@@ -15,7 +15,7 @@
    "id": "a1-09-1",
    "title": "More than one",
    "canDo": "Say more than one of people and things, and describe them.",
-   "intro": "You will talk about more than one thing: books, cards, men, streets. Some plurals are made with an ending. Most common ones change inside instead, as foot becomes feet in English, and you learn them together with the word. There is one rule that surprises every English speaker. Things in the plural count as she, so the books are new is said with the feminine form of new. People keep real plurals.",
+   "intro": "Say more than one: books, cards, men, streets. Some plurals have an ending, but many change inside, as foot becomes feet, and you learn those with the word. Plural things take feminine singular adjectives; plural people take plural ones.",
    "words": [
     {
      "x": "كُتُب",
@@ -94,8 +94,11 @@
      "text": "Plurals with an ending"
     },
     {
-     "t": "p",
-     "html": "Men and mixed groups with a job or role often add <b>ـُونَ</b>, which becomes <b>ـِينَ</b> after a preposition and as an object. Women take <b>ـَات</b> in place of ة, and so do many things."
+     "t": "list",
+     "items": [
+      "<b>ـُونَ</b> (-ūna): men or mixed groups, often for jobs. It becomes <b>ـِينَ</b> (-īna) after a preposition and as an object.",
+      "<b>ـَات</b> (-āt), in place of ة: women, and many things"
+     ]
     },
     {
      "t": "table",
@@ -133,7 +136,7 @@
     },
     {
      "t": "p",
-     "html": "As an object, ـَات ends in -in, not -an, and you never type an alif: <b>أَكْتُبُ بِطَاقَاتٍ</b>."
+     "html": "As an object without الْ, ـَات ends in -in, and there is no alif: <b>أَكْتُبُ بِطَاقَاتٍ</b> (aktubu biṭāqāt), I write cards."
     },
     {
      "t": "h",
@@ -141,12 +144,12 @@
     },
     {
      "t": "p",
-     "html": "The root letters stay, the vowels around them change. A few shapes come back again and again."
+     "html": "The root letters stay and the vowels change. These patterns are common:"
     },
     {
      "t": "table",
      "head": [
-      "Shape",
+      "Pattern",
       "One",
       "More than one"
      ],
@@ -195,15 +198,18 @@
     },
     {
      "t": "p",
-     "html": "The last shape is a rhythm, a then ā then i, whatever the first letter is. It takes no -n: <b>شَوَارِعُ طَوِيلَةٌ</b>. Nor does <b>أَشْيَاء</b>. And <b>وَلَد</b> is a boy."
+     "html": "<b>وَلَد</b> (walad) is a boy. The last pattern has the vowels a, ā, i, with any first letter, and never ends in -n: <b>شَوَارِعُ طَوِيلَةٌ</b> (shawāriʿu ṭawīla), long streets. <b>أَشْيَاء</b> (ashyāʾ), things, has no -n either."
     },
     {
      "t": "h",
-     "text": "Things count as she"
+     "text": "Plural things and plural people"
     },
     {
-     "t": "p",
-     "html": "For several things use <b>هٰذِهِ</b>, <b>تِلْكَ</b>, <b>هِيَ</b> and a feminine adjective. For several people use <b>هُمْ</b> and a plural adjective, such as <b>جُدُد</b> new or <b>كِبَار</b> old, big."
+     "t": "list",
+     "items": [
+      "things: <b>هٰذِهِ</b> (hādhihi), <b>تِلْكَ</b> (tilka), <b>هِيَ</b> (hiya) and a feminine adjective",
+      "people: <b>هُمْ</b> (hum) and a plural adjective, such as <b>جُدُد</b> (judud), new, or <b>كِبَار</b> (kibār), big, old"
+     ]
     },
     {
      "t": "ex",
@@ -237,14 +243,15 @@
     },
     {
      "t": "note",
-     "html": "<b>بَعْض</b> stands before a plural with الْ, as in an of phrase. Do not say <i>هُمْ</i> about books, and do not say <i>كُتُبٌ جُدُدٌ</i>. And do not put ـُونَ on every word: more than one book is only كُتُب."
+     "html": "<b>بَعْض</b> (baʿḍ), some, goes before a plural with الْ.<br><i>كُتُبٌ جُدُدٌ</i> is wrong. Books are things: <b>كُتُبٌ جَدِيدَةٌ</b> (kutubun jadīda), new books."
     }
    ],
    "rules": [
-    "Several things count as she: هٰذِهِ الْكُتُبُ جَدِيدَةٌ.",
-    "Several people are هُمْ and take plural adjectives: طُلَّابٌ جُدُدٌ.",
-    "ـُونَ becomes ـِينَ after a preposition and as an object.",
-    "Most plurals change inside. Learn them with the word: قَلَم, أَقْلَام."
+    "These books are new: هٰذِهِ الْكُتُبُ جَدِيدَةٌ",
+    "new students: طُلَّابٌ جُدُدٌ",
+    "ـُونَ, and ـِينَ after a preposition and as an object",
+    "Learn the plural with the word: قَلَم, أَقْلَام",
+    "some: بَعْض + plural with الْ"
    ],
    "sets": [
     {
@@ -260,7 +267,7 @@
         "الْكُتُبُ الْجَدِيدَةُ."
        ],
        "answer": 1,
-       "why": "Plural things count as she, and a full sentence has no الْ on the adjective."
+       "why": "Plural things take a feminine adjective, with no الْ in a sentence."
       },
       {
        "q": "more than one house",
@@ -271,7 +278,7 @@
         "أَبْيُت"
        ],
        "answer": 2,
-       "why": "House changes inside, in the shape فُعُول."
+       "why": "House changes inside: بُيُوت."
       },
       {
        "q": "with the teachers (men)",
@@ -293,7 +300,7 @@
         "هٰذِهِ الشَّوَارِعُ طَوِيلَةٌ."
        ],
        "answer": 3,
-       "why": "Plural things take هٰذِهِ and a feminine adjective."
+       "why": "Plural things: هٰذِهِ and a feminine adjective."
       },
       {
        "q": "new students",
@@ -304,7 +311,7 @@
         "طُلَّابٌ الْجُدُدُ"
        ],
        "answer": 0,
-       "why": "Students are people, so the adjective is plural, and neither word has الْ."
+       "why": "People take a plural adjective, and neither word has الْ."
       },
       {
        "q": "Which answer is right?",
@@ -315,7 +322,7 @@
         "هِيَ فِي الْحَقِيبَةِ."
        ],
        "answer": 3,
-       "why": "Pens are things, so they are she.",
+       "why": "Plural things are هِيَ.",
        "x": "أَيْنَ الْأَقْلَامُ؟",
        "tr": "ayna l-aqlām?"
       },
@@ -356,7 +363,7 @@
        "q": "فِي الْمَكْتَبَةِ ___ كَثِيرَةٌ.",
        "x": "كُتُبٌ",
        "en": "There are many books in the library.",
-       "why": "The plural of كِتَاب changes inside.",
+       "why": "The plural of كِتَاب is كُتُب.",
        "tr": "fī l-maktabati kutubun kathīra.",
        "alts": [
         "kutub",
@@ -367,7 +374,7 @@
        "q": "هٰذِهِ الْأَقْلَامُ ___.",
        "x": "جَدِيدَةٌ",
        "en": "These pens are new.",
-       "why": "Pens count as she.",
+       "why": "Plural things take a feminine adjective.",
        "tr": "hādhihi l-aqlāmu jadīda.",
        "alts": [
         "jadīda",
@@ -390,7 +397,7 @@
        "q": "هُمْ ___ فِي مَدْرَسَتِي.",
        "x": "مُدَرِّسُونَ",
        "en": "They are teachers at my school. (men)",
-       "why": "A plural of people, what the sentence says about them: ـُونَ.",
+       "why": "Teachers, men = ـُونَ.",
        "tr": "hum mudarrisūna fī madrasatī.",
        "alts": [
         "مُعَلِّمُونَ",
@@ -406,7 +413,7 @@
        "q": "أَتَكَلَّمُ مَعَ ___.",
        "x": "الْمُهَنْدِسِينَ",
        "en": "I am speaking with the engineers. (men)",
-       "why": "After a preposition the ending is ـِينَ.",
+       "why": "After a preposition, ـِينَ.",
        "tr": "atakallamu maʿa l-muhandisīna.",
        "alts": [
         "al-muhandisīna",
@@ -436,7 +443,7 @@
        "q": "عِنْدِي ___ مِنَ الْإِسْكَنْدَرِيَّةِ.",
        "x": "بِطَاقَاتٌ",
        "en": "I have cards from Alexandria.",
-       "why": "The ة goes and ـَات comes.",
+       "why": "ـَات in place of ة.",
        "tr": "ʿindī biṭāqātun mina l-Iskandariyya.",
        "alts": [
         "biṭāqāt",
@@ -448,7 +455,7 @@
        "q": "___ النَّاسِ لَا يَشْرَبُونَ الْقَهْوَةَ.",
        "x": "بَعْضُ",
        "en": "Some people do not drink coffee.",
-       "why": "Some is بَعْض before a plural with الْ.",
+       "why": "Some = بَعْض + plural with الْ.",
        "tr": "baʿḍu n-nāsi lā yashrabūna l-qahwa.",
        "alts": [
         "baʿḍ",
@@ -465,7 +472,7 @@
       {
        "en": "many streets",
        "x": "شَوَارِعُ كَثِيرَةٌ",
-       "why": "Streets are things, so many takes ة.",
+       "why": "Plural things take a feminine adjective.",
        "tr": "shawāriʿu kathīra",
        "alts": [
         "الْكَثِيرُ مِنَ الشَّوَارِعِ",
@@ -487,7 +494,7 @@
       {
        "en": "The pictures are beautiful.",
        "x": "الصُّوَرُ جَمِيلَةٌ.",
-       "why": "Pictures count as she.",
+       "why": "Plural things take a feminine adjective.",
        "tr": "aṣ-ṣuwaru jamīla.",
        "alts": [
         "aṣ-ṣuwaru jamīla",
@@ -499,7 +506,7 @@
       {
        "en": "I have many books.",
        "x": "عِنْدِي كُتُبٌ كَثِيرَةٌ.",
-       "why": "Many follows and takes ة.",
+       "why": "Many comes after the noun, with ة.",
        "tr": "ʿindī kutubun kathīra.",
        "alts": [
         "لِي كُتُبٌ كَثِيرَةٌ",
@@ -574,7 +581,7 @@
       {
        "en": "some of the things",
        "x": "بَعْضُ الْأَشْيَاءِ",
-       "why": "بَعْض and a plural with الْ.",
+       "why": "بَعْض + plural with الْ.",
        "tr": "baʿḍu l-ashyāʾ",
        "alts": [
         "baʿḍu l-ashyāʾ",
@@ -586,7 +593,7 @@
       {
        "en": "The shops are open.",
        "x": "الْمَحَلَّاتُ مَفْتُوحَةٌ.",
-       "why": "Shops count as she.",
+       "why": "Plural things take a feminine adjective.",
        "tr": "al-maḥallātu maftūḥa.",
        "alts": [
         "al-maḥallātu maftūḥa",
@@ -649,7 +656,7 @@
    "id": "a1-09-2",
    "title": "Three books, three cards",
    "canDo": "Count things, ask how many, and ask for amounts.",
-   "intro": "You will count things and ask for amounts in a shop. Arabic has no number word in two books: an ending on the noun says two. From three to ten the number takes the opposite gender to the noun, and the noun is plural. From eleven up the noun goes back to the singular. It sounds strange, but it is three simple steps, and the prices of chapter 6 already followed them.",
+   "intro": "Count things, ask how many, and ask for amounts. Two is an ending on the noun. From three to ten the noun is plural and the number has the opposite gender. From eleven to ninety-nine the noun is singular again.",
    "words": [
     {
      "x": "كِتَابَانِ",
@@ -724,7 +731,7 @@
     },
     {
      "t": "p",
-     "html": "Add <b>ـَانِ</b>, or <b>ـَيْنِ</b> after a preposition and as an object. ة becomes ت first."
+     "html": "Add <b>ـَانِ</b> (-āni), or <b>ـَيْنِ</b> (-ayni) after a preposition and as an object. ة becomes ت first."
     },
     {
      "t": "table",
@@ -766,11 +773,11 @@
     },
     {
      "t": "h",
-     "text": "Three to ten: opposites"
+     "text": "Three to ten"
     },
     {
      "t": "p",
-     "html": "Look at <b>one</b> of the things. If that word is masculine, the number has ة. If it is feminine, the number has none. After the number comes the plural in -in."
+     "html": "If the singular is masculine, the number has ة. If it's feminine, the number has no ة. The noun after it is plural and ends in -in."
     },
     {
      "t": "table",
@@ -853,15 +860,15 @@
     },
     {
      "t": "note",
-     "html": "Not <i>ثَلَاثَةُ بِطَاقَاتٍ</i>. Plurals like دَقَائِق and دَنَانِير never end in -n: خَمْسُ دَقَائِقَ."
+     "html": "<i>ثَلَاثَةُ بِطَاقَاتٍ</i> is wrong. A card is feminine: <b>ثَلَاثُ بِطَاقَاتٍ</b> (thalāthu biṭāqāt), three cards.<br>Plurals like <b>دَقَائِق</b> (daqāʾiq), minutes, and <b>دَنَانِير</b> (danānīr), dinars, never end in -n: <b>خَمْسُ دَقَائِقَ</b> (khamsu daqāʾiq), five minutes."
     },
     {
      "t": "h",
-     "text": "From eleven up: one again"
+     "text": "From eleven up"
     },
     {
      "t": "p",
-     "html": "After the tens the noun is singular and ends in -an: <b>عِشْرُونَ كِتَابًا</b> twenty books, <b>ثَلَاثُونَ دَقِيقَةً</b> thirty minutes. <b>كَمْ</b> how many does the same: <b>كَمْ كِتَابًا عِنْدَكَ؟</b> How many books do you have?"
+     "html": "The noun is singular and ends in -an: <b>عِشْرُونَ كِتَابًا</b> (ʿishrūna kitāban), twenty books; <b>ثَلَاثُونَ دَقِيقَةً</b> (thalāthūna daqīqa), thirty minutes. It's the same after <b>كَمْ</b> (kam), how many: <b>كَمْ كِتَابًا عِنْدَكَ؟</b> (kam kitāban ʿindaka?), How many books do you have?"
     },
     {
      "t": "h",
@@ -869,7 +876,11 @@
     },
     {
      "t": "p",
-     "html": "<b>كِيلُو</b> never changes. The thing follows it like the second half of an of phrase, or after مِنَ: <b>كِيلُو تُفَّاحٍ</b>, <b>كِيلُو مِنَ التُّفَّاحِ</b> a kilo of apples. <b>طَمَاطِم</b> takes -a: <b>نِصْفُ كِيلُو طَمَاطِمَ</b>."
+     "html": "<b>كِيلُو</b> (kīlū) never changes. A kilo of apples is <b>كِيلُو تُفَّاحٍ</b> (kīlū tuffāḥ) or <b>كِيلُو مِنَ التُّفَّاحِ</b> (kīlū mina t-tuffāḥ). <b>طَمَاطِم</b> (ṭamāṭim), tomatoes, ends in -a: <b>نِصْفُ كِيلُو طَمَاطِمَ</b> (niṣfu kīlū ṭamāṭim), half a kilo of tomatoes."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -907,10 +918,10 @@
     }
    ],
    "rules": [
-    "Two is an ending: كِتَابَانِ, or كِتَابَيْنِ as an object or after a preposition.",
-    "3 to 10: the number takes the opposite gender, and the noun is plural.",
-    "20, 30 and so on: the noun is singular in -an.",
-    "كَمْ takes a singular in -an: كَمْ كِتَابًا؟"
+    "two books: كِتَابَانِ (as an object or after a preposition كِتَابَيْنِ)",
+    "three books, three cards: ثَلَاثَةُ كُتُبٍ, ثَلَاثُ بِطَاقَاتٍ",
+    "twenty books: عِشْرُونَ كِتَابًا",
+    "How many books?: كَمْ كِتَابًا؟"
    ],
    "sets": [
     {
@@ -926,7 +937,7 @@
         "أُرِيدُ كُتُبَيْنِ."
        ],
        "answer": 2,
-       "why": "Two is an ending on the singular, and an object has ـَيْنِ."
+       "why": "Two is an ending, and an object has ـَيْنِ."
       },
       {
        "q": "three cards",
@@ -959,7 +970,7 @@
         "عِشْرُونَ كِتَابٍ"
        ],
        "answer": 1,
-       "why": "After a ten the noun is singular in -an."
+       "why": "After twenty the noun is singular in -an."
       },
       {
        "q": "How many houses?",
@@ -997,17 +1008,15 @@
        "why": "A minute is feminine, so the number has no ة."
       },
       {
-       "q": "Why does the number have ة here?",
+       "q": "four days",
        "options": [
-        "Because day is masculine.",
-        "Because four is even.",
-        "Because days is plural.",
-        "Because days is feminine."
+        "أَرْبَعَةُ أَيَّامٍ",
+        "أَرْبَعُ أَيَّامٍ",
+        "أَرْبَعَةُ يَوْمٍ",
+        "أَرْبَعُ يَوْمٍ"
        ],
        "answer": 0,
-       "why": "The number takes the opposite gender to one of the things: يَوْم is masculine.",
-       "x": "أَرْبَعَةُ أَيَّامٍ",
-       "tr": "arbaʿatu ayyām"
+       "why": "A day is masculine, so the number has ة, and the noun is plural."
       }
      ]
     },
@@ -1067,7 +1076,7 @@
        "q": "سَأَكُونُ هُنَا بَعْدَ عِشْرِينَ ___.",
        "x": "دَقِيقَةً",
        "en": "I will be here in twenty minutes.",
-       "why": "After a ten the noun is singular.",
+       "why": "After twenty the noun is singular.",
        "tr": "sa-akūnu hunā baʿda ʿishrīna daqīqa.",
        "alts": [
         "daqīqa",
@@ -1091,7 +1100,7 @@
        "q": "أُرِيدُ ___ تُفَّاحٍ.",
        "x": "كِيلُو",
        "en": "I want a kilo of apples.",
-       "why": "The amount comes first.",
+       "why": "A kilo = كِيلُو.",
        "tr": "urīdu kīlū tuffāḥ.",
        "alts": [
         "كِيلُوغْرَامَ",
@@ -1201,7 +1210,7 @@
       {
        "en": "half a kilo of tomatoes",
        "x": "نِصْفُ كِيلُو طَمَاطِمَ",
-       "why": "Half, kilo, then the thing.",
+       "why": "Half + kilo + noun.",
        "tr": "niṣfu kīlū ṭamāṭim",
        "alts": [
         "نِصْفُ كِيلُو مِنَ الطَّمَاطِمِ",
@@ -1218,7 +1227,7 @@
       {
        "en": "I will visit you in two days. (to a man)",
        "x": "سَأَزُورُكَ بَعْدَ يَوْمَيْنِ.",
-       "why": "In two days is after two days: بَعْدَ and ـَيْنِ.",
+       "why": "In two days = بَعْدَ يَوْمَيْنِ.",
        "tr": "sa-azūruka baʿda yawmayni.",
        "alts": [
         "سَوْفَ أَزُورُكَ بَعْدَ يَوْمَيْنِ",
@@ -1237,7 +1246,7 @@
       {
        "en": "twenty minutes",
        "x": "عِشْرُونَ دَقِيقَةً",
-       "why": "After a ten the noun is singular.",
+       "why": "After twenty the noun is singular.",
        "tr": "ʿishrūna daqīqa",
        "alts": [
         "ʿishrūna daqīqa",
@@ -1302,7 +1311,7 @@
    "id": "a1-09-3",
    "title": "Bigger than, the biggest",
    "canDo": "Compare two things, say which is the biggest, and choose.",
-   "intro": "You will compare things, say which is the best and choose between two. English has big, bigger, biggest. Arabic has one shape for bigger and biggest, and it is the same for masculine and feminine words. Take the three root letters of the adjective and put them into that shape. Then the word min, from, means than. In front of a noun without الْ, the same shape means the biggest.",
+   "intro": "Compare two things, say which is the biggest, and choose. Bigger and biggest are the same word, أَكْبَر (akbar), for masculine and feminine. Than is مِنْ (min).",
    "words": [
     {
      "x": "أَكْبَر",
@@ -1373,11 +1382,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One shape for bigger"
+     "text": "Bigger: أَفْعَل"
     },
     {
      "t": "p",
-     "html": "Put the root letters into <b>أَفْعَل</b>. When the last two letters are the same they join, as in أَقَلّ. When the root ends in a weak letter you see <b>ى</b>, as in أَغْلَى."
+     "html": "Put the three root letters into <b>أَفْعَل</b> (afʿal). If the last two letters are the same, they join: <b>أَقَلّ</b> (aqall), less. If the root ends in و or ي, the word ends in <b>ى</b>: <b>أَغْلَى</b> (aghlā), more expensive."
     },
     {
      "t": "table",
@@ -1439,15 +1448,15 @@
     },
     {
      "t": "p",
-     "html": "<b>أَحْسَن</b> does not come from جَيِّد, any more than better comes from good."
+     "html": "<b>أَحْسَن</b> (aḥsan), better, has a different root from <b>جَيِّد</b> (jayyid), good."
     },
     {
      "t": "h",
-     "text": "Than is مِنْ"
+     "text": "Than: مِنْ"
     },
     {
      "t": "p",
-     "html": "The shape does not change for gender, and it takes -u and -a but never -n. Before الْ remember مِنَ."
+     "html": "The word is the same for both genders and never ends in -n. Before الْ, مِنْ (min) becomes مِنَ (mina)."
     },
     {
      "t": "ex",
@@ -1481,7 +1490,7 @@
     },
     {
      "t": "note",
-     "html": "There is no word for more in front of the adjective. Not <i>أَكْثَرُ كَبِيرًا</i> but <b>أَكْبَرُ</b>. And for <i>than</i> never leave out مِنْ."
+     "html": "<i>أَكْثَرُ كَبِيرًا</i> is wrong. There is no word for more: <b>أَكْبَرُ</b> (akbar), bigger."
     },
     {
      "t": "h",
@@ -1526,11 +1535,27 @@
     },
     {
      "t": "h",
-     "text": "Like, and choosing"
+     "text": "Like"
     },
     {
      "t": "p",
-     "html": "<b>مِثْلَ</b> like stands before a noun in -i: <b>مِثْلَ أُخْتِي</b> like my sister. When it is all you say about someone, it ends in -u: <b>هِيَ مِثْلُ أُخْتِي</b> she is like my sister. To choose, ask <b>أَيُّ قَمِيصٍ أَحْسَنُ؟</b> Which shirt is better? For <i>it is too expensive</i> use the set phrase <b>هٰذَا غَالٍ جِدًّا</b>. The verb to buy is <b>أَشْتَرِي</b> I buy, <b>تَشْتَرِي</b> you buy, <b>يَشْتَرِي</b> he buys."
+     "html": "<b>مِثْلَ</b> (mithla) is like, and the noun after it ends in -i: <b>مِثْلَ أُخْتِي</b> (mithla ukhtī), like my sister. In a sentence such as she is like my sister, it ends in -u: <b>هِيَ مِثْلُ أُخْتِي</b> (hiya mithlu ukhtī)."
+    },
+    {
+     "t": "h",
+     "text": "Choosing and buying"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>أَيُّ قَمِيصٍ أَحْسَنُ؟</b> (ayyu qamīṣin aḥsan?): Which shirt is better?",
+      "<b>هٰذَا غَالٍ جِدًّا</b> (hādhā ghālin jiddan): That's too expensive. Learn it as one phrase.",
+      "<b>أَشْتَرِي</b> (ashtarī), <b>تَشْتَرِي</b> (tashtarī), <b>يَشْتَرِي</b> (yashtarī): I buy, you buy or she buys, he buys"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1574,10 +1599,10 @@
     }
    ],
    "rules": [
-    "Bigger is أَفْعَل, the same for both genders: أَكْبَرُ مِنْ.",
-    "Than is مِنْ, and مِنَ before الْ.",
-    "The biggest house: أَكْبَرُ بَيْتٍ, with a singular noun without الْ.",
-    "Never أَكْثَر in front of an adjective, and never -n at the end."
+    "bigger than: أَكْبَرُ مِنْ (before الْ, مِنَ)",
+    "the biggest house: أَكْبَرُ بَيْتٍ",
+    "a bigger shirt: قَمِيصٌ أَكْبَرُ",
+    "like: مِثْلَ أُخْتِي"
    ],
    "sets": [
     {
@@ -1593,7 +1618,7 @@
         "غُرْفَتِي أَكْبَرُ غُرْفَتِكَ."
        ],
        "answer": 1,
-       "why": "The shape is the same for a feminine word, and than is مِنْ."
+       "why": "أَكْبَر is the same for both genders, and than = مِنْ."
       },
       {
        "q": "the oldest house",
@@ -1604,7 +1629,7 @@
         "أَقْدَمُ بَيْتٍ"
        ],
        "answer": 3,
-       "why": "The shape stands before a singular noun without الْ."
+       "why": "أَقْدَمُ + a singular noun without الْ."
       },
       {
        "q": "Amman is older than my city.",
@@ -1615,7 +1640,7 @@
         "عَمَّانُ قَدِيمَةٌ أَكْثَرُ مِنْ مَدِينَتِي."
        ],
        "answer": 0,
-       "why": "There is one word for older, and than is مِنْ."
+       "why": "Older = أَقْدَم, than = مِنْ."
       },
       {
        "q": "What does this mean?",
@@ -1626,7 +1651,7 @@
         "this pen is cheap"
        ],
        "answer": 2,
-       "why": "The word follows a noun without الْ, so it compares.",
+       "why": "After the noun: cheaper.",
        "x": "قَلَمٌ أَرْخَصُ",
        "tr": "qalamun arkhaṣ"
       },
@@ -1639,7 +1664,7 @@
         "this idea is better"
        ],
        "answer": 1,
-       "why": "The word comes before the noun, so it is the best.",
+       "why": "Before the noun: the best.",
        "x": "أَحْسَنُ فِكْرَةٍ",
        "tr": "aḥsanu fikra"
       },
@@ -1663,7 +1688,7 @@
         "هِيَ عِنْدَ وَالِدَتِهَا."
        ],
        "answer": 0,
-       "why": "Like is مثل. Here it is what the sentence says about her, so it ends in -u."
+       "why": "Like = مثل."
       },
       {
        "q": "I want a smaller box.",
@@ -1674,7 +1699,7 @@
         "أُرِيدُ صُنْدُوقًا الْأَصْغَرَ."
        ],
        "answer": 2,
-       "why": "It follows the noun, has no الْ here and never takes -an."
+       "why": "After the noun, with no الْ and no -an."
       }
      ]
     },
@@ -1703,7 +1728,7 @@
        "q": "الْقَهْوَةُ أَرْخَصُ ___ الْعَصِيرِ.",
        "x": "مِنَ",
        "en": "Coffee is cheaper than juice.",
-       "why": "Than is مِنْ, and مِنَ before الْ.",
+       "why": "Than = مِنْ, and مِنَ before الْ.",
        "tr": "al-qahwatu arkhaṣu mina l-ʿaṣīr.",
        "alts": [
         "min",
@@ -1714,7 +1739,7 @@
        "q": "هٰذَا ___ بَيْتٍ فِي الشَّارِعِ.",
        "x": "أَكْبَرُ",
        "en": "This is the biggest house in the street.",
-       "why": "The biggest: أَكْبَر before a noun without الْ.",
+       "why": "أَكْبَر + a noun without الْ.",
        "tr": "hādhā akbaru baytin fī sh-shāriʿ.",
        "alts": [
         "akbar",
@@ -1725,7 +1750,7 @@
        "q": "سَلْمَى ___ مِنْ نُورَا.",
        "x": "أَصْغَرُ",
        "en": "Salma is younger than Nora.",
-       "why": "For people, younger is the same word as smaller.",
+       "why": "Younger = أَصْغَر.",
        "tr": "Salmā aṣgharu min Nūrā.",
        "alts": [
         "aṣghar",
@@ -1770,7 +1795,7 @@
        "q": "هٰذَا الشَّارِعُ هُوَ ___ شَارِعٍ فِي الْمَدِينَةِ.",
        "x": "أَجْمَلُ",
        "en": "This street is the most beautiful street in the city.",
-       "why": "The comparative of جَمِيل, before the noun.",
+       "why": "أَجْمَل + a noun without الْ.",
        "tr": "hādhā sh-shāriʿu huwa ajmalu shāriʿin fī l-madīna.",
        "alts": [
         "ajmal",
@@ -1786,7 +1811,7 @@
       {
        "en": "My flat is bigger than this room.",
        "x": "شَقَّتِي أَكْبَرُ مِنْ هٰذِهِ الْغُرْفَةِ.",
-       "why": "One shape for both genders, then مِنْ.",
+       "why": "أَكْبَر is the same for both genders, then مِنْ.",
        "tr": "shaqqatī akbaru min hādhihi l-ghurfa.",
        "alts": [
         "shaqqatī akbaru min hādhihi l-ghurfa",
@@ -1799,7 +1824,7 @@
       {
        "en": "the best idea",
        "x": "أَحْسَنُ فِكْرَةٍ",
-       "why": "Before a noun without الْ.",
+       "why": "أَحْسَن + a noun without الْ.",
        "tr": "aḥsanu fikra",
        "alts": [
         "أَفْضَلُ فِكْرَةٍ",
@@ -1816,7 +1841,7 @@
       {
        "en": "Do you have something cheaper? (to a man)",
        "x": "هَلْ عِنْدَكَ شَيْءٌ أَرْخَصُ؟",
-       "why": "The comparative follows the noun.",
+       "why": "Cheaper comes after the noun.",
        "tr": "hal ʿindaka shayʾun arkhaṣ?",
        "alts": [
         "هَلْ عِنْدَكَ أَرْخَصُ",
@@ -1840,9 +1865,9 @@
        ]
       },
       {
-       "en": "That is too expensive. (the set phrase)",
+       "en": "That's too expensive.",
        "x": "هٰذَا غَالٍ جِدًّا.",
-       "why": "Learnt as one phrase.",
+       "why": "Learn it as one phrase.",
        "tr": "hādhā ghālin jiddan.",
        "alts": [
         "hādhā ghālin jiddan",
@@ -1881,7 +1906,7 @@
       {
        "en": "She buys bread every day.",
        "x": "تَشْتَرِي خُبْزًا كُلَّ يَوْمٍ.",
-       "why": "She begins with تَـ; bread is an object with -an.",
+       "why": "She = تَـ. The object has no الْ, so -an.",
        "tr": "tashtarī khubzan kulla yawm.",
        "alts": [
         "هِيَ تَشْتَرِي خُبْزًا كُلَّ يَوْمٍ",
@@ -1924,7 +1949,7 @@
       {
        "en": "the oldest street in the city",
        "x": "أَقْدَمُ شَارِعٍ فِي الْمَدِينَةِ",
-       "why": "The oldest, then a singular noun without الْ.",
+       "why": "أَقْدَم + a noun without الْ.",
        "tr": "aqdamu shāriʿin fī l-madīna",
        "alts": [
         "aqdamu shāriʿin fī l-madīna",

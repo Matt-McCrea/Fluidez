@@ -1,0 +1,107 @@
+{
+"dlg-presentarse": {
+ "intro": "When you start a language, a few set phrases go a long way. These let you say hello, give your name, say where you are from and ask someone the same.",
+ "words": {"remove": ["el azúcar", "¿Tienes…?", "Aquí tienes."], "set": [{"x": "¿Cómo estás?", "en": "How are you?"}, {"x": "muy bien", "en": "very well"}, {"x": "¿Tienes WhatsApp?", "en": "Do you have WhatsApp?"}]},
+ "blocks": [
+  {"keep": 0},
+  {"t": "ex", "items": [
+   {"x": "Sam: Hola, buenos días.", "en": "Sam: Hello, good morning."},
+   {"x": "Laura: Buenos días. ¿Cómo estás?", "en": "Laura: Good morning. How are you?"},
+   {"x": "Sam: Muy bien, gracias. ¿Y tú?", "en": "Sam: Very well, thanks. And you?"},
+   {"x": "Laura: Muy bien. ¿Cómo te llamas?", "en": "Laura: Very well. What's your name?"},
+   {"x": "Sam: Me llamo Sam. ¿Y tú?", "en": "Sam: My name is Sam. And you?"},
+   {"x": "Laura: Me llamo Laura. Mucho gusto.", "en": "Laura: My name is Laura. Nice to meet you."},
+   {"x": "Sam: Mucho gusto. ¿De dónde eres?", "en": "Sam: Nice to meet you. Where are you from?"},
+   {"x": "Laura: Soy de aquí, de Bogotá. ¿Y tú?", "en": "Laura: I'm from here, from Bogotá. And you?"},
+   {"x": "Sam: Soy de Canadá. Quiero aprender español.", "en": "Sam: I'm from Canada. I want to learn Spanish."},
+   {"x": "Laura: ¡Qué bien! ¿Tienes WhatsApp?", "en": "Laura: Great! Do you have WhatsApp?"},
+   {"x": "Sam: Sí, claro.", "en": "Sam: Yes, of course."},
+   {"x": "Laura: Perfecto. Yo quiero practicar inglés.", "en": "Laura: Perfect. I want to practise English."}]},
+  {"t": "h", "text": "Good to know"},
+  {"t": "list", "items": [
+   "<i>Soy Sam</i> (I'm Sam) and <i>Me llamo Sam</i> (My name is Sam) are both normal. <i>Soy</i> means I am.",
+   "<i>Buenos días</i> is for the morning, until about midday. <i>Buenas tardes</i> is good afternoon.",
+   "<i>Mucho gusto</i> is the same for men and women.",
+   "<i>Yo</i> means I. The verb already shows who it is, so people usually leave it out: <i>Quiero un café</i>, I want a coffee."]},
+  {"t": "h", "text": "Formal"},
+  {"t": "p", "html": "With someone older, or a stranger you want to be polite to, use <i>usted</i> instead of <i>tú</i>:"},
+  {"t": "ex", "items": [
+   {"x": "¿Cómo se llama usted?", "en": "What's your name?"},
+   {"x": "¿De dónde es usted?", "en": "Where are you from?"},
+   {"x": "¿Y usted?", "en": "And you?"}]},
+  {"t": "h", "text": "In use"},
+  {"t": "ex", "items": [
+   {"x": "Hola, buenas tardes. Me llamo Diego.", "en": "Hello, good afternoon. My name is Diego."},
+   {"x": "Soy de Lima. ¿Y tú?", "en": "I'm from Lima. And you?"},
+   {"x": "Quiero un café con leche, por favor.", "en": "I want a coffee with milk, please."},
+   {"x": "Mucho gusto, Diego. Soy Ana.", "en": "Nice to meet you, Diego. I'm Ana."}]}],
+ "rules": ["I'm / My name is: Soy… / Me llamo…", "What's your name?: ¿Cómo te llamas?", "Where are you from?: ¿De dónde eres?", "I'm from…: Soy de…", "And you?: ¿Y tú?"],
+ "sets": {
+  "0": {"items": [
+   {"keep": 1, "q": "Where is Sam from?", "options": ["Canada", "Colombia", "We don't know"], "why": "Soy de = I'm from."},
+   {"q": "What's her name?", "options": ["Laura", "Mucho", "Gusto"], "answer": 0, "x": "Me llamo Laura. Mucho gusto.", "why": "Me llamo = my name is. Mucho gusto = nice to meet you."},
+   {"q": "Someone asks you this. Which answer fits?", "options": ["Soy de Canadá.", "Me llamo Sam.", "Muy bien, gracias."], "answer": 0, "x": "¿De dónde eres?", "why": "¿De dónde eres? = Where are you from?"},
+   {"q": "Someone asks you this. Which answer fits?", "options": ["Muy bien, gracias.", "Mucho gusto.", "Soy de aquí."], "answer": 0, "x": "¿Cómo estás?", "why": "¿Cómo estás? = How are you?"},
+   {"q": "What does she want?", "options": ["To practise English", "To learn Spanish", "A coffee"], "answer": 0, "x": "Yo quiero practicar inglés.", "why": "Quiero = I want."}]},
+  "1": {"items": [
+   {"keep": 0, "en": "Hello, I'm Ana."},
+   {"keep": 1, "en": "What's your name? (to a friend)"},
+   {"keep": 2, "en": "I'm from Canada."},
+   {"keep": 3, "en": "And you? (to a friend)"},
+   {"keep": 4, "en": "I want to learn Spanish."}]},
+  "2": {"items": [{"keep": 0, "prompt": "Write your own introduction: your name, where you are from, and ask back with ¿y tú?", "checks": [{"type": "containsAny", "words": ["soy", "me llamo"], "label": "your name, with soy or me llamo"}, {"type": "regex", "pattern": "soy de\\s+\\S+", "label": "where you are from, with soy de"}, {"type": "regex", "pattern": "\\by t[uú](?![a-zñáéíóú])", "label": "ask back with ¿y tú?"}]}]},
+  "3": {"items": [
+   {"q": "You meet someone for the first time and they tell you their name. What do you say?", "options": ["¿Cómo estás?", "Mucho gusto.", "Aquí tienes."], "answer": 1},
+   {"q": "You have said where you are from and want to ask the same. What do you say?", "options": ["¿Y yo?", "¿Y él?", "¿Y tú?"], "answer": 2}]}}
+},
+"gr-ir-a-infinitivo-a1": {
+ "intro": "To say what you are going to do, use ir + a + infinitive. The infinitive is the basic form of a verb: comer (to eat), trabajar (to work).",
+ "blocks": [
+  {"t": "h", "text": "Form"},
+  {"t": "p", "html": "<b>ir + a + infinitive</b>. <i>A</i> means to, so it matches English word for word: <i>voy a comer</i>, I am going to eat. Only <i>ir</i> changes:"},
+  {"keep": 2},
+  {"t": "p", "html": "For no, put <i>no</i> before <i>ir</i>: <i>No voy a trabajar mañana</i>, I'm not going to work tomorrow."},
+  {"t": "p", "html": "<i>Vamos a</i> is also let's: <i>¡Vamos a comer!</i>, Let's eat!"},
+  {"t": "h", "text": "Time words"},
+  {"t": "list", "items": ["<i>mañana</i>: tomorrow", "<i>esta noche</i>: tonight", "<i>más tarde</i>: later", "<i>el fin de semana</i>: at the weekend (no word for at)"]},
+  {"t": "p", "html": "They go at the start or at the end: <i>Esta noche vamos a cocinar en casa. Voy a estudiar más tarde.</i> (Tonight we're going to cook at home. I'm going to study later.)"},
+  {"t": "h", "text": "Asking about plans"},
+  {"t": "list", "items": ["<i>¿Qué vas a hacer?</i>: What are you going to do? (<i>tú</i>)", "<i>¿Qué va a hacer?</i>: the same, to someone you call <i>usted</i>", "<i>¿Qué van a hacer?</i>: the same, to several people"]},
+  {"t": "p", "html": "<i>Hacer</i> means to do. Answer with your own verb: <i>Voy a descansar</i>, I'm going to rest."},
+  {"keep": 12},
+  {"keep": 13}],
+ "rules": ["ir + a + infinitive: voy a comer", "Only ir changes: voy, vas, va, vamos, van", "No goes first: No voy a trabajar mañana.", "Vamos a also means let's: ¡Vamos a comer!"],
+ "sets": {
+  "0": {"items": [
+   {"keep": 0, "q": "Who is going to cook tonight?", "why": "Mis papás van a cocinar = my parents are going to cook."},
+   {"keep": 1, "q": "When is Diego going to call?", "why": "Más tarde = later."},
+   {"keep": 2, "q": "Sam says this. Who is going to watch a film?", "why": "Vamos = we, so Sam too."},
+   {"keep": 3, "why": "Van a viajar = they are going to travel."},
+   {"keep": 4, "q": "Is Ana going to work tomorrow?", "why": "No voy a trabajar = I'm not going to work."},
+   {"keep": 5, "q": "What does this mean?", "options": ["It's going to rain!", "It rained!", "It's raining!"], "why": "Va a llover = it's going to rain."}]},
+  "2": {"items": [{"keep": 0, "prompt": "What are you going to do tonight or this weekend? Write one or two true sentences with voy a or vamos a.", "checks": [{"type": "containsAny", "words": ["voy a", "vamos a"], "label": "voy a or vamos a"}, {"type": "regex", "pattern": "\\b(voy|vamos) a\\s+[a-záéíóúñ]*(ar|er|ir)(me|te|se|nos|lo|la|los|las|le|les)?\\b", "label": "an infinitive after a: voy a descansar"}, {"type": "containsAny", "words": ["mañana", "esta noche", "más tarde", "fin de semana", "hoy"], "label": "when: esta noche, mañana, el fin de semana"}]}]},
+  "3": {"items": [{"keep": 0}, {"q": "A friend asks about your weekend and you want to rest. What do you say?", "options": ["Voy a descansar.", "Vas a descansar.", "Descansé."], "answer": 0}]}}
+},
+"gn-describir-persona-a1": {
+ "intro": "To describe a person, use ser for what someone is, tener for features like eyes and hair, and llevar for what they are wearing.",
+ "blocks": [
+  {"t": "h", "text": "Three verbs"},
+  {"t": "list", "items": ["<b>ser</b>, what someone is like: <i>Es alto</i>, He's tall. <i>Es simpática</i>, She's nice.", "<b>tener</b>, eyes, hair and so on: <i>Tiene los ojos negros</i>, He has dark eyes. <i>Tiene el pelo rizado</i>, She has curly hair.", "<b>llevar</b>, clothes: <i>Lleva una camiseta roja</i>, He's wearing a red T-shirt."]},
+  {"t": "p", "html": "Adjectives go after the noun: <i>una camiseta roja</i>, a red T-shirt. They match it: <i>un chico alto</i>, <i>una chica alta</i>."},
+  {"t": "h", "text": "Writing a description"},
+  {"t": "p", "html": "Start with who the person is, then what they look like, then what they are wearing."},
+  {"keep": 11},
+  {"keep": 14},
+  {"keep": 15}],
+ "rules": ["ser, what someone is like: Es alto.", "tener, features: Tiene los ojos negros.", "llevar, clothes: Lleva una camiseta roja.", "The adjective goes after the noun: una camiseta roja"],
+ "sets": {
+  "0": {"items": [
+   {"keep": 0, "q": "What does this say about her?", "options": ["What she is wearing", "What she likes", "What she is buying"], "why": "Lleva = she is wearing."},
+   {"keep": 1, "why": "Tiene los ojos verdes = he has green eyes."},
+   {"keep": 2, "why": "Buena gente = a good, kind person."},
+   {"keep": 3, "why": "Alto, so a man. A woman is alta."},
+   {"keep": 4, "why": "The colour goes after the noun: camisa blanca, zapatos negros."}]},
+  "2": {"items": [{"keep": 0, "prompt": "Describe someone you know: what they are like, their hair or eyes, and what they usually wear."}]},
+  "3": {"items": [{"q": "\"He has green eyes\": which one?", "options": ["Es los ojos verdes.", "Tiene los ojos verdes.", "Lleva los ojos verdes."], "answer": 1}, {"keep": 1, "q": "\"He's wearing a red T-shirt\": Hoy ___ una camiseta roja."}]}}
+}
+}

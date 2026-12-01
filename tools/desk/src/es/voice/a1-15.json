@@ -1,0 +1,443 @@
+{
+ "gr-atributo-a1": {
+  "id": "gr-atributo-a1",
+  "title": "Ser with nouns and adjectives",
+  "canDo": "",
+  "intro": "After ser, the noun or adjective matches the person or thing it describes: Mario es cocinero (Mario is a cook), Mis compañeras son alemanas (My classmates are German).",
+  "words": [
+   {
+    "x": "ser",
+    "en": "to be"
+   },
+   {
+    "x": "el cocinero",
+    "en": "the cook"
+   },
+   {
+    "x": "el compañero / la compañera",
+    "en": "the colleague, classmate"
+   },
+   {
+    "x": "alemán / alemana",
+    "en": "German"
+   },
+   {
+    "x": "rubio",
+    "en": "blond"
+   },
+   {
+    "x": "aburrido",
+    "en": "boring"
+   },
+   {
+    "x": "simpático",
+    "en": "nice, friendly"
+   },
+   {
+    "x": "los padres",
+    "en": "the parents"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "ser + job or nationality"
+   },
+   {
+    "t": "p",
+    "html": "There is no <i>un</i> or <i>una</i> before a job:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mario es cocinero</i>: Mario is a cook.",
+     "<i>Ana es profesora</i>: Ana is a teacher.",
+     "<i>Mario es un cocinero excelente</i>: Mario is an excellent cook. (With an adjective, use <i>un</i> or <i>una</i>.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "ser + adjective"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El hijo de Marta es rubio</i>: Marta's son is blond. (masculine, like <i>hijo</i>)",
+     "<i>La hija de Marta es rubia</i>: Marta's daughter is blond.",
+     "<i>Mis compañeros son alemanes</i>: My classmates are German.",
+     "<i>Mis compañeras son alemanas</i>: My (female) classmates are German."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Soy un profesor</i> is not how you say your job. Say <i>Soy profesor</i>, I'm a teacher.",
+     "<i>*Son alemán</i> is wrong. The adjective is plural too: <i>Son alemanes</i>, They're German."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Somos profesores de español.",
+      "en": "We are Spanish teachers."
+     },
+     {
+      "x": "Esta película es aburrida.",
+      "en": "This film is boring."
+     },
+     {
+      "x": "Sus padres son muy simpáticos.",
+      "en": "Her parents are very nice."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser + job, no article: Mario es cocinero.",
+   "With an adjective, un or una: Mario es un cocinero excelente.",
+   "The adjective matches: Mis compañeras son alemanas."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My sisters are German\": Mis hermanas son ___.",
+      "options": [
+       "alemán",
+       "alemanas",
+       "alemanes"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Mario is a cook\": which one?",
+      "options": [
+       "Mario está cocinero.",
+       "Mario es cocinero.",
+       "Mario es cocinera."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿Quién hizo este plato?\nEl ___ nuevo.",
+      "x": "cocinero",
+      "en": "Who made this dish?\nThe new cook."
+     },
+     {
+      "q": "___ el pelo largo y rubio.",
+      "x": "Tengo",
+      "en": "I have long blonde hair."
+     },
+     {
+      "q": "Este color queda bien con el ___ rubio.",
+      "x": "pelo",
+      "en": "This colour looks good with blond hair."
+     },
+     {
+      "q": "Mi perro es feo, pero es muy ___.",
+      "x": "simpático",
+      "en": "My dog is ugly, but he's really nice."
+     },
+     {
+      "q": "___ perro es feo, pero muy simpático.",
+      "x": "Nuestro",
+      "en": "Our dog is ugly, but really nice."
+     },
+     {
+      "q": "Simón es ___ y muy simpático.",
+      "x": "travieso",
+      "en": "Simón is naughty and very nice."
+     },
+     {
+      "q": "___ padres de Vale viven en Medellín.",
+      "x": "Los",
+      "en": "Vale's parents live in Medellín."
+     },
+     {
+      "q": "Mi hermana vive cerca de los ___ de Vale.",
+      "x": "padres",
+      "en": "My sister lives near Vale's parents."
+     }
+    ]
+   }
+  ],
+  "te": "El atributo con ser",
+  "_test": [
+   [
+    "\"Mis hermanas son ___.\" (German)|alemán|alemanas|alemanes",
+    {
+     "q": "\"My sisters are German\": Mis hermanas son ___.",
+     "options": [
+      "alemán",
+      "alemanas",
+      "alemanes"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Mario is a cook.\" Naming his job, Spanish drops the article:|Mario es un cocinero.|Mario es cocinero.|Mario es el cocinero.",
+    {
+     "q": "\"Mario is a cook\": which one?",
+     "options": [
+      "Mario está cocinero.",
+      "Mario es cocinero.",
+      "Mario es cocinera."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-nucleo-verbal-a1": {
+  "id": "gr-nucleo-verbal-a1",
+  "title": "Ser and estar: who, what, when and where",
+  "canDo": "",
+  "intro": "Use ser for who or what someone is and for the day, and estar for where someone or something is.",
+  "words": [
+   {
+    "x": "ser",
+    "en": "to be (who or what something is)"
+   },
+   {
+    "x": "estar",
+    "en": "to be (where something is)"
+   },
+   {
+    "x": "Soy yo.",
+    "en": "It's me."
+   },
+   {
+    "x": "Soy español.",
+    "en": "I'm Spanish."
+   },
+   {
+    "x": "Es lunes.",
+    "en": "It's Monday."
+   },
+   {
+    "x": "Está aquí.",
+    "en": "He/She/It is here."
+   },
+   {
+    "x": "Estamos en Madrid.",
+    "en": "We're in Madrid."
+   },
+   {
+    "x": "Me gusta el café.",
+    "en": "I like coffee."
+   },
+   {
+    "x": "la oficina",
+    "en": "the office"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "ser"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Soy yo</i>: It's me.",
+     "<i>Es él</i>: It's him.",
+     "<i>Soy español</i>: I'm Spanish.",
+     "<i>Soy estudiante</i>: I'm a student.",
+     "<i>La mesa es de madera</i>: The table is made of wood.",
+     "<i>Es lunes</i>: It's Monday."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "estar"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Está aquí</i>: He's here, she's here, it's here.",
+     "<i>Estamos en Madrid</i>: We're in Madrid."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "gustar"
+   },
+   {
+    "t": "p",
+    "html": "<i>Gustar</i> works differently: it agrees with what you like, and the person is <i>me, te, le, nos, les</i>."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me gusta el café</i>: I like coffee.",
+     "<i>Me gustan los gatos</i>: I like cats."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Soy en clase</i> is wrong. For where you are, say <i>Estoy en clase</i>, I'm in class.",
+     "<i>*Yo gusto el café</i> is wrong. Say <i>Me gusta el café</i>.",
+     "<i>*Es yo</i> is wrong. For It's me, say <i>Soy yo</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Quién es? Soy yo, Elena.",
+      "en": "Who is it? It's me, Elena."
+     },
+     {
+      "x": "Hoy es lunes y estamos en la oficina.",
+      "en": "Today is Monday and we're at the office."
+     },
+     {
+      "x": "Me gusta mucho esta ciudad.",
+      "en": "I like this city a lot."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser, who or what: Soy yo. Soy estudiante.",
+   "ser, the day: Es lunes.",
+   "estar, where: Estamos en Madrid.",
+   "gustar agrees with what you like: Me gusta el café. Me gustan los gatos."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I'm a student\": which one?",
+      "options": [
+       "Estoy estudiante.",
+       "Soy estudiante.",
+       "Tengo estudiante."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I like coffee\": A mí ___ el café.",
+      "options": [
+       "gusto",
+       "me gusta",
+       "me gusto"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ a estar en el parque.",
+      "x": "Voy",
+      "en": "I'm going to be in the park."
+     },
+     {
+      "q": "Don Hernando ___ a estar contento.",
+      "x": "va",
+      "en": "Don Hernando is going to be happy."
+     },
+     {
+      "q": "¿Tomás Herrera?\n___.",
+      "x": "Sí, soy yo",
+      "en": "Tomás Herrera?\nYes, that's me."
+     },
+     {
+      "q": "¿Quién es Camila?\n___.",
+      "x": "Soy yo",
+      "en": "Who is Camila?\nThat's me."
+     },
+     {
+      "q": "La ___ de Rosa todavía está aquí.",
+      "x": "silla",
+      "en": "Rosa's chair is still here."
+     },
+     {
+      "q": "Se me olvidó ___ se está aquí en invierno.",
+      "x": "lo bien que",
+      "en": "I'd forgotten how nice it is here in winter."
+     },
+     {
+      "q": "Escribimos ___ reporte en la computadora de la oficina.",
+      "x": "el",
+      "en": "We write the report on the office computer."
+     },
+     {
+      "q": "La oficina de Mariana ___ en el centro.",
+      "x": "está",
+      "en": "Mariana's office is downtown."
+     }
+    ]
+   }
+  ],
+  "te": "Ser y estar sin adjetivo: el núcleo del predicado",
+  "_test": [
+   [
+    "Which one uses ser to say what someone IS (a noun, not an adjective)?|Estoy cansado.|Soy estudiante.|Está aquí.",
+    {
+     "q": "\"I'm a student\": which one?",
+     "options": [
+      "Estoy estudiante.",
+      "Soy estudiante.",
+      "Tengo estudiante."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"I like coffee\": \"A mí ___ el café.\"|gusto|me gusta|soy gusta",
+    {
+     "q": "\"I like coffee\": A mí ___ el café.",
+     "options": [
+      "gusto",
+      "me gusta",
+      "me gusto"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Ser and estar: more practice",
+  "goal": "I can choose between ser and estar to say who, what or where something is.",
+  "canDo": [
+   "say who someone is and what they do, with ser",
+   "say what someone or something is like, with ser and an adjective",
+   "say where something is, with estar"
+  ]
+ }
+}

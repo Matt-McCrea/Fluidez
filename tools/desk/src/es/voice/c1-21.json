@@ -1,0 +1,1456 @@
+{
+ "nt-frecuencia-c1": {
+  "id": "nt-frecuencia-c1",
+  "title": "Frequency: seldom to everyday occurrence",
+  "canDo": "say how often something happens: rara vez, a cada rato, el pan de cada día",
+  "intro": "Words and phrases for how often something happens, from never to all the time.",
+  "words": [
+   {
+    "x": "rara vez",
+    "en": "rarely"
+   },
+   {
+    "x": "el pan de cada día",
+    "en": "an everyday occurrence"
+   },
+   {
+    "x": "poco corriente",
+    "en": "uncommon"
+   },
+   {
+    "x": "a menudo",
+    "en": "often"
+   },
+   {
+    "x": "de vez en cuando",
+    "en": "now and then"
+   },
+   {
+    "x": "asiduamente",
+    "en": "regularly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Rarely and sometimes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>jamás</b>: never, ever",
+     "<b>rara vez, raramente</b>: rarely. <i>Este tratamiento raramente produce efectos secundarios.</i> (This treatment rarely causes side effects.)",
+     "<b>alguna vez</b>: now and then, at some time",
+     "<b>de vez en cuando, ocasionalmente</b>: now and then, occasionally",
+     "<b>ocasional</b>: occasional. <i>Una visita ocasional</i> (an occasional visit)",
+     "<b>poco corriente</b>: uncommon. <i>Se trata de un fenómeno poco corriente.</i> (It's an uncommon phenomenon.)",
+     "<b>con escasa frecuencia</b>: infrequently; <b>con elevada frecuencia</b>: very frequently, technical"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Often"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>por lo general</b>: generally. <i>Por lo general me acuesto muy tarde, pasadas las doce.</i> (I generally go to bed very late, after midnight.)",
+     "<b>a menudo</b>: often; <b>asiduamente</b>: regularly, formal",
+     "<b>corriente</b>: common",
+     "<b>frecuentar un local</b>: to go to a place regularly",
+     "<b>a cada rato, a cada instante</b>: all the time. In Latin America also <i>a cada nada</i>.",
+     "<b>ser el pan de cada día</b>: to be an everyday thing, usually something bad"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Every time"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>siempre que, cada vez que, todas las veces que</b>: whenever, every time. For the future, use the subjunctive: <i>siempre que quieras</i> (whenever you like), <i>cada vez que vengas</i> (every time you come)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Fixed periods"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>bimensual</b>: twice a month; <b>bimestral</b>: every two months",
+     "<b>trimestral</b>: every three months; <b>cuatrimestral</b>: every four months; <b>semestral</b>: every six months. <i>Un examen trimestral</i> (an exam every three months)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Las quejas por ese motivo son el pan de cada día.",
+      "en": "Complaints for that reason are an everyday occurrence."
+     },
+     {
+      "x": "Raramente llega tarde a las reuniones.",
+      "en": "He's rarely late to meetings."
+     },
+     {
+      "x": "Por lo general, prefiere trabajar sola.",
+      "en": "Generally, she prefers to work alone."
+     },
+     {
+      "x": "Puedes llamarme siempre que lo necesites.",
+      "en": "You can call me whenever you need to."
+     },
+     {
+      "x": "Publican un informe trimestral sobre la economía.",
+      "en": "They publish a quarterly report on the economy."
+     },
+     {
+      "x": "Frecuenta esa cafetería casi todas las mañanas.",
+      "en": "He frequents that café almost every morning."
+     },
+     {
+      "x": "Jamás había visto algo semejante.",
+      "en": "He had never seen anything like it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "rara vez = rarely; jamás = never",
+   "a cada rato = all the time",
+   "ser el pan de cada día = to be an everyday thing",
+   "por lo general = generally",
+   "trimestral = every three months; semestral = every six"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "How common are complaints about this?",
+      "options": [
+       "They come in every day",
+       "There was one last year",
+       "There are hardly any"
+      ],
+      "answer": 0,
+      "x": "Las quejas por ese motivo son el pan de cada día.",
+      "why": "El pan de cada día = an everyday thing."
+     },
+     {
+      "q": "A report comes out in January, April, July and October. What is it?",
+      "options": [
+       "un informe bimensual",
+       "un informe semestral",
+       "un informe trimestral"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Frecuencia en C1: de \"rara vez\" a \"el pan de cada día\"",
+  "_test": [
+   [
+    "\"Ser el pan de cada día\" describe algo...|Muy raro|Constantemente habitual, con matiz negativo|Que ocurre una sola vez",
+    {
+     "q": "How common are complaints about this?",
+     "options": [
+      "They come in every day",
+      "There was one last year",
+      "There are hardly any"
+     ],
+     "answer": 0,
+     "x": "Las quejas por ese motivo son el pan de cada día.",
+     "why": "El pan de cada día = an everyday thing."
+    }
+   ],
+   [
+    "\"Por lo general\" implica...|Una regla sin excepciones|Una tendencia mayoritaria que admite excepciones|Que nunca ocurre",
+    {
+     "q": "A report comes out in January, April, July and October. What is it?",
+     "options": [
+      "un informe bimensual",
+      "un informe semestral",
+      "un informe trimestral"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-repeticion-c1": {
+  "id": "nt-repeticion-c1",
+  "title": "Repeating, taking turns and persisting",
+  "canDo": "talk about repeating, taking turns and insisting: recurrente, turnarse, una y otra vez",
+  "intro": "Words for doing something again, taking turns, and going on and on about the same thing.",
+  "words": [
+   {
+    "x": "recurrente",
+    "en": "recurring"
+   },
+   {
+    "x": "turnarse",
+    "en": "to take turns"
+   },
+   {
+    "x": "erre que erre",
+    "en": "stubbornly, on and on"
+   },
+   {
+    "x": "una y otra vez",
+    "en": "over and over"
+   },
+   {
+    "x": "reincidir",
+    "en": "to relapse, to do it again"
+   },
+   {
+    "x": "la guardia",
+    "en": "the shift"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Again"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>una y otra vez</b>: over and over",
+     "<b>recurrente</b>: recurring. <i>Un sueño recurrente</i> (a recurring dream)",
+     "<b>redundante</b>: redundant, repeated without need",
+     "<b>reproducir</b>: to reproduce, to repeat (a behaviour, a pattern); <b>la reproducción</b>: the repetition, the reproduction",
+     "<b>la recreación</b>: re-creation",
+     "<b>revivir</b>: to relive. <i>Revivir el pasado</i> (to relive the past)",
+     "<b>recaer en</b>: to fall back into, to relapse. <i>Recaer en un vicio</i> (to fall back into a bad habit)",
+     "<b>reincidir</b>: to reoffend, to do it again"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Taking turns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>turnarse para</b>: to take turns to. <i>Mi compañero y yo nos turnamos para atender al público.</i> (My colleague and I take turns serving customers.)",
+     "<b>la guardia</b>: shift, for doctors or guards",
+     "<b>alternativamente</b>: alternately, by turns"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Insisting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>insistentemente, con insistencia</b>: insistently. <i>Pedir insistentemente</i> (to ask insistently)",
+     "<b>erre que erre</b>: stubbornly, on and on, informal, mostly Spain. In Colombia, <i>dale que dale</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tiene un sueño recurrente desde hace años.",
+      "en": "He's had a recurring dream for years."
+     },
+     {
+      "x": "Nos turnamos para hacer las guardias nocturnas.",
+      "en": "We take turns doing the night shifts."
+     },
+     {
+      "x": "Le pidió disculpas insistentemente hasta que lo perdonó.",
+      "en": "He insistently apologized to him until he forgave him."
+     },
+     {
+      "x": "Sigue erre que erre con la misma idea.",
+      "en": "He keeps stubbornly insisting on the same idea."
+     },
+     {
+      "x": "Recayó en el mismo error de siempre.",
+      "en": "He fell back into the same old mistake."
+     },
+     {
+      "x": "La reproducción de ese patrón de conducta es evidente.",
+      "en": "The reproduction of that behavior pattern is evident."
+     },
+     {
+      "x": "Revivieron viejos recuerdos durante la cena.",
+      "en": "They relived old memories during dinner."
+     },
+     {
+      "x": "Los turnos se alternan cada semana.",
+      "en": "The shifts alternate every week."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "turnarse para = to take turns to",
+   "recurrente = recurring; redundante = repeated without need",
+   "recaer en = to fall back into",
+   "erre que erre, dale que dale = on and on about the same thing"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You keep having the same dream. What do you have?",
+      "options": [
+       "un sueño redundante",
+       "un sueño recurrente",
+       "un sueño alternativo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He's started smoking again\": ___ en el vicio de fumar.",
+      "options": [
+       "Recayó",
+       "Se turnó",
+       "Revivió"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Repetición en C1: recurrente, turnarse y \"erre que erre\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"redundante\" y \"recurrente\"?|Ninguna|Redundante implica que la repetición sobra; recurrente no tiene esa connotación negativa|Recurrente es siempre negativo",
+    {
+     "q": "You keep having the same dream. What do you have?",
+     "options": [
+      "un sueño redundante",
+      "un sueño recurrente",
+      "un sueño alternativo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿A qué se aplica típicamente \"recaer\"?|A cualquier repetición|A volver a caer en algo negativo tras superarlo|A un turno de trabajo",
+    {
+     "q": "\"He's started smoking again\": ___ en el vicio de fumar.",
+     "options": [
+      "Recayó",
+      "Se turnó",
+      "Revivió"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-inicio-c1": {
+  "id": "nt-inicio-c1",
+  "title": "Beginnings: launching and getting started",
+  "canDo": "say how something began and get it going: dar comienzo, poner en marcha, ¡manos a la obra!",
+  "intro": "Verbs and phrases for starting, carrying on and ending, and for how something began.",
+  "words": [
+   {
+    "x": "dar comienzo",
+    "en": "to commence"
+   },
+   {
+    "x": "poner en marcha",
+    "en": "to launch, to set going"
+   },
+   {
+    "x": "¡Manos a la obra!",
+    "en": "Let's get to work!"
+   },
+   {
+    "x": "emprender",
+    "en": "to undertake"
+   },
+   {
+    "x": "arrancar",
+    "en": "to get going"
+   },
+   {
+    "x": "el entusiasmo",
+    "en": "the enthusiasm"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Starting a project"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>poner en marcha</b>: to launch, to get going; <b>ponerse en marcha</b>: to get going, to set off",
+     "<b>emprender</b>: to set out on, to start (something long). <i>Emprender un camino</i> (to set out on a path)",
+     "<b>arrancar</b>: to get going",
+     "<b>ponerse manos a la obra</b>: to get down to work; <i>¡Manos a la obra!</i> (Let's get to work!)",
+     "<b>retomar</b>: to take up again"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Events and beginnings"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>dar comienzo</b>: to begin, formal, for events. <i>Mañana darán comienzo los actos conmemorativos.</i> (The commemorative events will begin tomorrow.)",
+     "<b>la apertura</b>: opening. <i>La apertura de un acto</i> (the opening of an event)",
+     "<b>el debut</b>: debut; <b>debutar</b>: to make your debut",
+     "<b>marcar, señalar el principio / el comienzo / el inicio de</b>: to mark the beginning of. <i>Aquel año marcó el inicio de una nueva etapa.</i> (That year marked the beginning of a new stage.)",
+     "<b>el punto de partida</b>: starting point",
+     "<b>originarse en, surgir en</b>: to start in (a place). <i>La infección se originó en el quirófano.</i> (The infection started in the operating theatre.)",
+     "<b>un principio de</b>: the first signs of (a problem). <i>Un principio de úlcera</i> (the beginnings of an ulcer)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sudden starts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>estallar</b>: to break out. <i>El escándalo estalló con la publicación de documentos confidenciales.</i> (The scandal broke when confidential documents were published.)",
+     "<b>desencadenar</b>: to trigger; <b>desencadenarse</b>: to break out",
+     "<b>echarse a + infinitive</b>: to burst out, to start suddenly. <i>Nos echamos a reír.</i> (We burst out laughing.)",
+     "<b>romper a + infinitive</b>: the same, mostly with <i>llorar</i>. <i>Rompió a llorar.</i> (He burst into tears.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Telling someone to start"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>¡Adelante!</b>: Go ahead! <i>Querías hablar conmigo, ¿no? Pues adelante, te escucho.</i> (You wanted to talk to me, didn't you? Go ahead, I'm listening.)",
+     "<b>¡Dale!</b>: Go on!, Colombia. Spain says <i>¡Anda!</i>",
+     "<b>ir + gerund</b>: to start doing something meanwhile. <i>Vayan caminando, que ya los alcanzo.</i> (Start walking, I'll catch you up.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Carrying on and ending"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>sin cesar</b>: without stopping",
+     "<b>vencer</b>: to expire, to run out, for permits, contracts and deadlines",
+     "<b>acabar por + infinitive</b>: to end up doing"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El festival dará comienzo el próximo viernes.",
+      "en": "The festival will begin next Friday."
+     },
+     {
+      "x": "Pusieron en marcha el proyecto con mucho entusiasmo.",
+      "en": "They launched the project with a lot of enthusiasm."
+     },
+     {
+      "x": "En cuanto llegó, se puso manos a la obra.",
+      "en": "As soon as he arrived, he got down to work."
+     },
+     {
+      "x": "La epidemia se originó en un mercado local.",
+      "en": "The epidemic originated in a local market."
+     },
+     {
+      "x": "Rompió a llorar sin poder contenerse.",
+      "en": "He burst into tears, unable to hold back."
+     },
+     {
+      "x": "Fue el punto de partida de una larga amistad.",
+      "en": "It was the starting point of a long friendship."
+     },
+     {
+      "x": "Emprendió un nuevo negocio tras perder su empleo.",
+      "en": "He started a new business after losing his job."
+     },
+     {
+      "x": "¡Adelante! Puedes contarme lo que quieras.",
+      "en": "Go ahead! You can tell me whatever you want."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "poner en marcha = to get going; ponerse manos a la obra = to get down to work",
+   "dar comienzo = to begin, formal",
+   "echarse a, romper a + infinitive: Nos echamos a reír. Rompió a llorar.",
+   "originarse en = to start in",
+   "un principio de = the first signs of"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did they do with a griddle and a lot of enthusiasm?",
+      "options": [
+       "Start the business",
+       "Sell the business",
+       "Close the business"
+      ],
+      "answer": 0,
+      "x": "Lo pusimos en marcha con una plancha y muchas ganas.",
+      "why": "Poner en marcha = to get going."
+     },
+     {
+      "q": "What happened to the permit?",
+      "options": [
+       "It was renewed early",
+       "It was lost in the post",
+       "It expired"
+      ],
+      "answer": 2,
+      "x": "El permiso venció en marzo.",
+      "why": "Vencer = to expire."
+     },
+     {
+      "q": "What happened to the business?",
+      "options": [
+       "It never opened",
+       "It was sold after two months",
+       "It ended up closed for two months"
+      ],
+      "answer": 2,
+      "x": "Entre trámite y trámite, acabamos por cerrar dos meses.",
+      "why": "Acabar por = to end up."
+     },
+     {
+      "q": "What happened after two months?",
+      "options": [
+       "They took it up again",
+       "They sold it at a loss",
+       "They gave up on it"
+      ],
+      "answer": 0,
+      "x": "Después de dos meses lo retomamos.",
+      "why": "Retomar = to take up again."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Time for a rest",
+       "Let's get to work",
+       "Go and wash your hands"
+      ],
+      "answer": 1,
+      "x": "Bueno, ya está todo listo: ¡manos a la obra!",
+      "why": "¡Manos a la obra! = Let's get to work!"
+     },
+     {
+      "q": "When does she take a break?",
+      "options": [
+       "Every evening",
+       "Never",
+       "On Sundays"
+      ],
+      "answer": 1,
+      "x": "Siguió trabajando sin cesar, incluso los domingos.",
+      "why": "Sin cesar = without stopping."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We got the business going in a month.",
+      "x": "Pusimos en marcha el negocio en un mes.",
+      "alts": [
+       "Pusimos el negocio en marcha en un mes.",
+       "Pusimos en marcha el negocio en un mes."
+      ]
+     },
+     {
+      "en": "The permit expired in March.",
+      "x": "El permiso venció en marzo.",
+      "alts": [
+       "El permiso [venció|se venció] en marzo."
+      ]
+     },
+     {
+      "en": "We ended up closing for two months.",
+      "x": "Acabamos por cerrar dos meses.",
+      "alts": [
+       "[Acabamos|Terminamos] por cerrar (durante) dos meses.",
+       "[Acabamos|Terminamos] cerrando (durante) dos meses."
+      ]
+     },
+     {
+      "en": "We picked it back up in June.",
+      "x": "Lo retomamos en junio."
+     },
+     {
+      "en": "Let's get to work!",
+      "x": "¡Manos a la obra!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We started with a single griddle; a year later we had two trucks and four employees.",
+      "x": "Empezamos con una sola plancha; al año ya teníamos dos camiones y cuatro empleados.",
+      "alts": [
+       "[Empezamos|Arrancamos] con una sola plancha; al año ya teníamos dos camiones y cuatro empleados."
+      ]
+     },
+     {
+      "en": "The health permit expired in March and nobody warned us. We ended up closing for two months.",
+      "x": "El permiso de sanidad se venció en marzo y nadie nos avisó. Acabamos por cerrar dos meses.",
+      "alts": [
+       "El permiso de sanidad [se venció|venció] en marzo y nadie nos avisó. [Acabamos|Terminamos] por cerrar (durante) dos meses."
+      ]
+     },
+     {
+      "en": "When the cheese went out of date, we threw away half the stock and started again from scratch.",
+      "x": "Cuando se venció el queso, botamos la mitad del inventario y empezamos otra vez de cero.",
+      "alts": [
+       "Cuando se venció el queso, botamos la mitad del inventario y [empezamos otra vez|volvimos a empezar] de cero."
+      ]
+     },
+     {
+      "en": "My sister spent all that time saying she was going to quit, but she kept on working.",
+      "x": "Mi hermana se pasó todo ese tiempo diciendo que lo iba a dejar, pero siguió trabajando.",
+      "alts": [
+       "Mi hermana se pasó todo ese tiempo diciendo que [lo iba a dejar|iba a dejarlo], pero siguió trabajando."
+      ]
+     },
+     {
+      "en": "Today we paid the last instalment of the loan. It's the end of a stage, and we celebrated it in style.",
+      "x": "Hoy pagamos la última cuota del crédito. Es el fin de una etapa, y lo celebramos a lo grande.",
+      "alts": [
+       "Hoy pagamos la última cuota del [crédito|préstamo]. Es el fin de una etapa, y lo celebramos [a lo grande|por todo lo alto]."
+      ]
+     },
+     {
+      "en": "The ceremony will begin at ten, and the mayor will close it with a short speech.",
+      "x": "La ceremonia dará comienzo a las diez, y el alcalde le pondrá fin con un breve discurso.",
+      "alts": [
+       "La ceremonia dará comienzo a las diez, y el alcalde le pondrá fin con un [breve discurso|discurso breve]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something you started, stopped and took up again: how you began, what ended or ran out, and how you carried on.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "en marcha",
+         "empec",
+         "empez",
+         "comenc",
+         "comenz",
+         "arranc",
+         "emprend",
+         "dar comienzo"
+        ],
+        "label": "how you began: lo puse en marcha, empecé"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "venc",
+         "caduc",
+         "acab",
+         "termin",
+         "poner fin",
+         "puse fin",
+         "pusimos fin",
+         "dejé",
+         "dejamos"
+        ],
+        "label": "what ended or ran out: se venció, acabé por..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "retom",
+         "segu",
+         "persever",
+         "sin cesar",
+         "volví a",
+         "volvimos a"
+        ],
+        "label": "how you carried on: lo retomé, seguí"
+       }
+      ],
+      "model": "Empecé a estudiar francés en la universidad y lo dejé al segundo semestre. Hace un año lo retomé, y sigo yendo a clase los sábados."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He has the beginnings of an ulcer\": Tiene ___ úlcera.",
+      "options": [
+       "el comienzo de la",
+       "un principio de",
+       "la apertura de una"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"War broke out in 1914\": La guerra ___ en 1914.",
+      "options": [
+       "estalló",
+       "debutó",
+       "arrancó"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Inicio en C1: de \"dar comienzo\" a \"¡manos a la obra!\"",
+  "_test": [
+   [
+    "How did the business start?|They got it going|They sold it off|They shut it down",
+    {
+     "q": "What did they do with a griddle and a lot of enthusiasm?",
+     "options": [
+      "Start the business",
+      "Sell the business",
+      "Close the business"
+     ],
+     "answer": 0,
+     "x": "Lo pusimos en marcha con una plancha y muchas ganas.",
+     "why": "Poner en marcha = to get going."
+    }
+   ],
+   [
+    "What happened to the permit?|It was renewed early|It was lost in the post|Its time ran out",
+    {
+     "q": "What happened to the permit?",
+     "options": [
+      "It was renewed early",
+      "It was lost in the post",
+      "It expired"
+     ],
+     "answer": 2,
+     "x": "El permiso venció en marzo.",
+     "why": "Vencer = to expire."
+    }
+   ],
+   [
+    "Did they want to close?|Yes, it was the plan all along|Yes, they were tired of it|No, circumstances forced them into it",
+    {
+     "q": "What happened to the business?",
+     "options": [
+      "It never opened",
+      "It was sold after two months",
+      "It ended up closed for two months"
+     ],
+     "answer": 2,
+     "x": "Entre trámite y trámite, acabamos por cerrar dos meses.",
+     "why": "Acabar por = to end up."
+    }
+   ],
+   [
+    "What did they do with the truck?|Picked it back up|Sold it at a loss|Painted it again",
+    {
+     "q": "What happened after two months?",
+     "options": [
+      "They took it up again",
+      "They sold it at a loss",
+      "They gave up on it"
+     ],
+     "answer": 0,
+     "x": "Después de dos meses lo retomamos.",
+     "why": "Retomar = to take up again."
+    }
+   ],
+   [
+    "What is she saying to the team?|Time for a rest now|Let's get to work|Go and wash your hands",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Time for a rest",
+      "Let's get to work",
+      "Go and wash your hands"
+     ],
+     "answer": 1,
+     "x": "Bueno, ya está todo listo: ¡manos a la obra!",
+     "why": "¡Manos a la obra! = Let's get to work!"
+    }
+   ],
+   [
+    "How does she keep going?|Every now and then|Without stopping|Only on Sundays",
+    {
+     "q": "When does she take a break?",
+     "options": [
+      "Every evening",
+      "Never",
+      "On Sundays"
+     ],
+     "answer": 1,
+     "x": "Siguió trabajando sin cesar, incluso los domingos.",
+     "why": "Sin cesar = without stopping."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something you started, stopped and took up again: how you began, what ended or ran out, and how you carried on.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "en marcha",
+        "empec",
+        "empez",
+        "comenc",
+        "comenz",
+        "arranc",
+        "emprend",
+        "dar comienzo"
+       ],
+       "label": "how you began: lo puse en marcha, empecé"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "venc",
+        "caduc",
+        "acab",
+        "termin",
+        "poner fin",
+        "puse fin",
+        "pusimos fin",
+        "dejé",
+        "dejamos"
+       ],
+       "label": "what ended or ran out: se venció, acabé por..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "retom",
+        "segu",
+        "persever",
+        "sin cesar",
+        "volví a",
+        "volvimos a"
+       ],
+       "label": "how you carried on: lo retomé, seguí"
+      }
+     ],
+     "model": "Empecé a estudiar francés en la universidad y lo dejé al segundo semestre. Hace un año lo retomé, y sigo yendo a clase los sábados."
+    }
+   ],
+   [
+    "\"Tiene un principio de úlcera.\" ¿Qué describe \"un principio de\"?|Un problema ya grave y desarrollado|Un inicio leve e incipiente|Un problema resuelto",
+    {
+     "q": "\"He has the beginnings of an ulcer\": Tiene ___ úlcera.",
+     "options": [
+      "el comienzo de la",
+      "un principio de",
+      "la apertura de una"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Para qué tipo de inicio se reserva \"estallar/desencadenarse\"?|Inicios tranquilos y planificados|Inicios bruscos y de cierta gravedad|Inicios muy graduales",
+    {
+     "q": "\"War broke out in 1914\": La guerra ___ en 1914.",
+     "options": [
+      "estalló",
+      "debutó",
+      "arrancó"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-finalizacion-c1": {
+  "id": "nt-finalizacion-c1",
+  "title": "Endings: expiring, finishing and culminating",
+  "canDo": "say how something ends or expires: vencer, clausurar, acabar por",
+  "intro": "Words for endings and things that expire, and three verb phrases for how something ended up.",
+  "words": [
+   {
+    "x": "caducar",
+    "en": "to expire (food, documents)"
+   },
+   {
+    "x": "vencer",
+    "en": "to fall due, to expire"
+   },
+   {
+    "x": "acabar por + infinitivo",
+    "en": "to end up -ing"
+   },
+   {
+    "x": "poner fin a",
+    "en": "to put an end to"
+   },
+   {
+    "x": "culminar",
+    "en": "to culminate"
+   },
+   {
+    "x": "el interrogatorio",
+    "en": "the questioning"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Expiring"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>vencer</b>: to expire, to fall due, for deadlines and payments. <i>El préstamo vence dentro de tres meses.</i> (The loan is due in three months.)",
+     "<b>vencerse, estar vencido</b>: to expire, to be out of date, for food and documents in Latin America. <i>Se venció la leche.</i> (The milk has gone off.) <i>El pasaporte está vencido.</i> (The passport has expired.)",
+     "<b>caducar</b>: to expire, for food and documents, especially in Spain. <i>El pasaporte caducó hace unas semanas.</i> (The passport expired a few weeks ago.) <b>Caducado</b>: expired",
+     "<b>cumplirse</b>: to be up, for a deadline. <i>El plazo se cumple el miércoles.</i> (The deadline is Wednesday.)",
+     "<b>la fecha de vencimiento</b>: expiry date (Spain: <i>fecha de caducidad</i>)",
+     "<b>el vencimiento del plazo</b>: the deadline, the end of the term; <b>la liquidación de la deuda</b>: paying off the debt"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ending"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>concluir</b>: to conclude, formal. <i>De este modo concluye una etapa marcada por la inestabilidad.</i> (This ends a period marked by instability.)",
+     "<b>poner fin a</b>: to put an end to. <i>Poner fin a la huelga</i> (to end the strike)",
+     "<b>clausurar</b>: to close officially. <i>La juez ordenó clausurar el establecimiento.</i> (The judge ordered the premises to be closed.)",
+     "<b>extinguirse</b>: to die out. <i>Esta lengua se extinguió a principios del siglo pasado.</i> (This language died out at the beginning of the last century.)",
+     "<b>culminar</b>: to culminate",
+     "<b>la conclusión</b>: conclusion; <b>la finalización de un contrato</b>: the end of a contract; <b>finalizado</b>: finished",
+     "<b>la clausura de un congreso</b>: the closing of a conference; <b>el cierre de una fábrica</b>: the closing of a factory",
+     "<b>el desenlace de un secuestro</b>: how a kidnapping ended",
+     "<b>inagotable</b>: inexhaustible. <i>Una fuente inagotable</i> (an endless source). <b>Inacabable</b>: never-ending"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How it ended up"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>acabar + gerund</b>: to end up doing. <i>Acabó diciendo que había sido ella.</i> (She ended up saying it had been her.)",
+     "<b>acabar por + infinitive</b>: to end up doing, in the end. <i>Acabaré por volverme loco.</i> (I'll end up going mad.)",
+     "<b>llegar a + infinitive</b>: to get to the point of. <i>He llegado a pensar que no querías hablarme.</i> (I've even thought you didn't want to talk to me.)",
+     "<b>al fin, por fin</b>: at last. <i>¡Vaya, por fin apareces!</i> (Well, here you are at last!)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El contrato vence a finales de este mes.",
+      "en": "The contract expires at the end of this month."
+     },
+     {
+      "x": "Acabó por confesarlo todo tras horas de interrogatorio.",
+      "en": "He ended up confessing everything after hours of interrogation."
+     },
+     {
+      "x": "Este yogur ya caducó, no te lo comas.",
+      "en": "This yogurt has already expired, don't eat it."
+     },
+     {
+      "x": "La comisión decidió poner fin a las negociaciones.",
+      "en": "The committee decided to put an end to the negotiations."
+     },
+     {
+      "x": "La clausura del festival reunió a miles de personas.",
+      "en": "The closing ceremony of the festival brought together thousands of people."
+     },
+     {
+      "x": "He llegado a dudar de mi propia memoria.",
+      "en": "I've come to doubt my own memory."
+     },
+     {
+      "x": "El plazo de inscripción se cumple el viernes.",
+      "en": "The registration deadline is Friday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "vencer = to expire, to fall due; Latin America also vencerse for food and documents",
+   "caducar = to expire, for food and documents, especially in Spain",
+   "clausurar = to close officially; poner fin a = to put an end to",
+   "acabar + gerund, acabar por + infinitive = to end up doing",
+   "llegar a + infinitive = to get to the point of"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The milk in the fridge is out of date. What do you say in Bogotá?",
+      "options": [
+       "La leche está vencida.",
+       "La leche está concluida.",
+       "La leche está clausurada."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I'll end up going mad\": ___ volverme loco.",
+      "options": [
+       "Llegaré por",
+       "Concluiré por",
+       "Acabaré por"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Finalización en C1: caducar, vencer y \"acabar por volverme loco\"",
+  "_test": [
+   [
+    "¿A qué se aplica típicamente \"caducar\"?|A plazos financieros|A documentos, productos y medicamentos|A relaciones personales",
+    {
+     "q": "The milk in the fridge is out of date. What do you say in Bogotá?",
+     "options": [
+      "La leche está vencida.",
+      "La leche está concluida.",
+      "La leche está clausurada."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Acabaré por volverme loco.\" ¿Qué implica \"acabar por\"?|Un final inmediato|Un final alcanzado tras cierta resistencia o proceso|Un final feliz",
+    {
+     "q": "\"I'll end up going mad\": ___ volverme loco.",
+     "options": [
+      "Llegaré por",
+      "Concluiré por",
+      "Acabaré por"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-continuacion-c1": {
+  "id": "nt-continuacion-c1",
+  "title": "Continuing, resuming and persevering",
+  "canDo": "talk about carrying on, resuming and not giving up: retomar, perseverar, sin cesar",
+  "intro": "Verbs and phrases for carrying on, staying the same, and taking something up again.",
+  "words": [
+   {
+    "x": "retomar",
+    "en": "to pick back up"
+   },
+   {
+    "x": "perseverar",
+    "en": "to persevere"
+   },
+   {
+    "x": "sin cesar",
+    "en": "ceaselessly"
+   },
+   {
+    "x": "proseguir",
+    "en": "to carry on"
+   },
+   {
+    "x": "mantenerse",
+    "en": "to keep going"
+   },
+   {
+    "x": "el empeño",
+    "en": "the determination"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Staying the same"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>permanecer</b>: to remain. <i>Permanecer callado</i> (to remain silent), <i>en secreto</i> (secret), <i>a la espera</i> (waiting)",
+     "<b>mantenerse</b>: to stay, to keep going. <i>La situación se mantiene sin cambios.</i> (The situation remains unchanged.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Carrying on"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>proseguir</b>: to carry on, formal",
+     "<b>perseverar en</b>: to persevere in; <b>el empeño</b>: determination",
+     "<b>retomar</b>: to take up again, to resume. <i>El paciente podrá retomar su actividad normal a las dos semanas.</i> (The patient will be able to resume normal activity after two weeks.)",
+     "<b>ir + gerund</b>: to do little by little. <i>Voy acostumbrándome a esta forma de trabajar.</i> (I'm gradually getting used to this way of working.)",
+     "<b>pasarse la vida + gerund</b>: to be forever doing. <i>Se pasa la vida quejándose por todo.</i> (He's forever complaining about everything.)",
+     "<b>no cansarse de + infinitive</b>: to never tire of. <i>Mis hijos no se cansan de jugar.</i> (My children never get tired of playing.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>seguido, continuado</b>: continuous; <b>la prolongación</b>: continuation, extension",
+     "<b>sostenido</b>: sustained. <i>Desarrollo sostenido</i> (sustained development)",
+     "<b>persistente</b>: persistent; <b>perseverante</b>: persevering, for people"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Without stopping"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>sin cesar, sin interrupción</b>: without stopping, without a break. <i>Hace días que nieva sin cesar.</i> (It's been snowing for days without stopping.)",
+     "<b>todo seguido</b>: all in one go. <i>Todo</i> agrees: <i>Vimos la película toda seguida, sin anuncios ni interrupciones.</i> (We watched the film in one go, with no adverts or breaks.)",
+     "<b>ininterrumpidamente, continuamente</b>: without interruption, continually",
+     "<b>y así sucesivamente</b>: and so on"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perseveró en su empeño hasta conseguirlo.",
+      "en": "He persevered in his effort until he achieved it."
+     },
+     {
+      "x": "Retomamos la conversación donde la habíamos dejado.",
+      "en": "We picked up the conversation where we had left it."
+     },
+     {
+      "x": "Llueve sin cesar desde hace tres días.",
+      "en": "It's been raining nonstop for three days."
+     },
+     {
+      "x": "Se pasa la vida trabajando, nunca descansa.",
+      "en": "He spends his whole life working, he never rests."
+     },
+     {
+      "x": "Voy entendiendo cada vez mejor el idioma.",
+      "en": "I'm gradually understanding the language better and better."
+     },
+     {
+      "x": "El equipo mantuvo un ritmo sostenido durante todo el partido.",
+      "en": "The team kept up a steady pace throughout the match."
+     },
+     {
+      "x": "No se cansa de repetir la misma historia.",
+      "en": "He doesn't get tired of repeating the same story."
+     },
+     {
+      "x": "Retomó sus estudios después de diez años.",
+      "en": "He resumed his studies after ten years."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "permanecer, mantenerse = to remain, to stay",
+   "retomar = to take up again; perseverar = to persevere",
+   "pasarse la vida + gerund = to be forever doing",
+   "no cansarse de + infinitive = to never tire of",
+   "sin cesar = without stopping"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He went back to his studies after ten years\": ___ sus estudios después de diez años.",
+      "options": [
+       "Permaneció",
+       "Retomó",
+       "Perseveró"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your neighbour complains about everything, all the time. What do you say?",
+      "options": [
+       "Se pasa la vida quejándose.",
+       "Va acostumbrándose a quejarse.",
+       "Se cansa de quejarse."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Continuación en C1: retomar, perseverar y \"sin cesar\"",
+  "_test": [
+   [
+    "¿Qué matiz añade \"perseverar\" que \"continuar\" no tiene necesariamente?|Rapidez|Esfuerzo frente a dificultades|Formalidad",
+    {
+     "q": "\"He went back to his studies after ten years\": ___ sus estudios después de diez años.",
+     "options": [
+      "Permaneció",
+      "Retomó",
+      "Perseveró"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué exige \"retomar\" que \"continuar\" no exige?|Que algo se haya interrumpido antes|Que sea un proceso rápido|Que sea un tema serio",
+    {
+     "q": "Your neighbour complains about everything, all the time. What do you say?",
+     "options": [
+      "Se pasa la vida quejándose.",
+      "Va acostumbrándose a quejarse.",
+      "Se cansa de quejarse."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-permanencia-c1": {
+  "id": "nt-permanencia-c1",
+  "title": "Lasting, unchanging and unforgettable",
+  "canDo": "talk about things that last and stay the same: conservar la calma, imborrable",
+  "intro": "Adjectives for what never changes or disappears, and verbs for keeping something as it is.",
+  "words": [
+   {
+    "x": "imborrable",
+    "en": "indelible"
+   },
+   {
+    "x": "inalterable",
+    "en": "unchanging"
+   },
+   {
+    "x": "conservar la calma",
+    "en": "to keep calm"
+   },
+   {
+    "x": "quedar grabado",
+    "en": "to be etched"
+   },
+   {
+    "x": "permanecer",
+    "en": "to remain"
+   },
+   {
+    "x": "pese a",
+    "en": "despite"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>imborrable</b>: indelible, unforgettable, for memories and impressions. <i>Un recuerdo imborrable</i> (an unforgettable memory)",
+     "<b>indestructible</b>: indestructible. <i>Un material indestructible</i> (an indestructible material)",
+     "<b>invariable, inalterable</b>: unchanging. <i>La esencia de las cosas es inalterable.</i> (The essence of things never changes.)",
+     "<b>invariablemente</b>: invariably, always; <b>inalterablemente</b>: without ever changing, formal"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>conservar</b>: to keep, to preserve. <i>Conservar la calma</i> (to keep calm), <i>conservarse intacto</i> (to remain intact)",
+     "<b>preservar</b>: to preserve. <i>Preservar la tradición</i> (to preserve the tradition)",
+     "<b>mantener(se)</b>: to keep, to stay. <i>Mantenerse joven</i> (to stay young), <i>mantener el recuerdo</i> (to keep the memory alive)",
+     "<b>permanecer</b>: to remain",
+     "<b>estabilizarse</b>: to become stable",
+     "<b>aguantar</b>: to hold out, to put up with. <i>Aguantar el mayor tiempo posible</i> (to hold out for as long as possible)",
+     "<b>quedar grabado</b>: to be etched in your memory"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la permanencia</b>: permanence, staying; <b>la inmortalidad</b>: immortality"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Aquel día quedó grabado como un recuerdo imborrable.",
+      "en": "That day was etched as an indelible memory."
+     },
+     {
+      "x": "Consiguió conservar la calma pese a la presión.",
+      "en": "He managed to stay calm despite the pressure."
+     },
+     {
+      "x": "La situación se estabilizó tras varias semanas de crisis.",
+      "en": "The situation stabilized after several weeks of crisis."
+     },
+     {
+      "x": "Aguantó hasta el final sin quejarse.",
+      "en": "He held out until the end without complaining."
+     },
+     {
+      "x": "Sus principios permanecen invariables desde hace décadas.",
+      "en": "His principles have remained unchanged for decades."
+     },
+     {
+      "x": "El monumento se conserva en perfecto estado.",
+      "en": "The monument is preserved in perfect condition."
+     },
+     {
+      "x": "Aguantaron el temporal sin apenas daños.",
+      "en": "They weathered the storm with barely any damage."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "imborrable = unforgettable, for memories; indestructible, for objects",
+   "inalterable, invariable = unchanging",
+   "conservar la calma = to keep calm",
+   "aguantar = to hold out, to put up with",
+   "mantenerse joven = to stay young"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There's a small earthquake and people are panicking. What do you say?",
+      "options": [
+       "¡Conserven la calma!",
+       "¡Aguanten la calma!",
+       "¡Permanezcan la calma!"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"An unforgettable memory\": which one?",
+      "options": [
+       "un recuerdo indestructible",
+       "un recuerdo invariable",
+       "un recuerdo imborrable"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Permanencia en C1: lo imborrable, lo inalterable y \"conservar la calma\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"conservar/preservar\" y \"aguantar\"?|Ninguna|Conservar/preservar implican acción activa; aguantar es resistencia más pasiva|Aguantar es siempre positivo",
+    {
+     "q": "There's a small earthquake and people are panicking. What do you say?",
+     "options": [
+      "¡Conserven la calma!",
+      "¡Aguanten la calma!",
+      "¡Permanezcan la calma!"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿A qué se aplica típicamente \"imborrable\"?|A materiales y objetos|A recuerdos e impresiones|A edificios",
+    {
+     "q": "\"An unforgettable memory\": which one?",
+     "options": [
+      "un recuerdo indestructible",
+      "un recuerdo invariable",
+      "un recuerdo imborrable"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "How often things happen",
+  "goal": "I can say how often things happen, and how they begin, continue and end.",
+  "canDo": [
+   "say how often something happens",
+   "talk about repeating and insisting",
+   "talk about beginnings and endings",
+   "say something continues or starts again",
+   "say something lasts or never changes"
+  ]
+ }
+}

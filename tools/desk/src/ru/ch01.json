@@ -15,7 +15,7 @@
    "id": "a1-01-l1",
    "title": "Letters 1",
    "canDo": "read twelve Cyrillic letters aloud and find the stressed vowel in a word",
-   "intro": "Russian is written in its own alphabet of 33 letters, and you can learn it in a few days. Twelve letters come first. Six look and sound like English letters. The other six look familiar but sound different, so they are the ones to watch. By the end you will read words like мост and сестра́ aloud, put the stress in the right place, and read your first short sentences.",
+   "intro": "Russian has 33 letters. Here are twelve: the first six in the table sound close to English, and the last six look like English letters but sound different.",
    "words": [
     {
      "x": "ма́ма",
@@ -91,11 +91,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Six letters you already know, six you think you know"
-    },
-    {
-     "t": "p",
-     "html": "The first six letters below sound close to the English letter they look like. The last six are false friends: a familiar shape with another sound. Give those most of your time."
+     "text": "The letters"
     },
     {
      "t": "table",
@@ -173,19 +169,31 @@
     },
     {
      "t": "p",
-     "html": "Each letter has a big and a small form. Here the small form is a smaller copy, except that small <b>а</b> and <b>е</b> look like English a and e. Names and the first word of a sentence start with a big letter: <b>Москва́</b>."
+     "html": "Each letter has a capital and a small form. The small form is usually a smaller copy, but small <b>а</b> and <b>е</b> look like English a and e. Names and the first word of a sentence start with a capital: <b>Москва́</b> (Moscow)."
     },
     {
      "t": "h",
-     "text": "Stress: the one loud vowel"
+     "text": "Stress"
     },
     {
      "t": "p",
-     "html": "A Russian word with two or more vowels has one stressed vowel. It is said louder and longer, and the other vowels become weak and short. Russians do not print the stress, so this course writes a small accent over it: <b>ма́ма</b>, <b>рука́</b>, <b>сестра́</b>. Words with one vowel, like <b>кот</b>, need no mark."
+     "html": "A word with two or more vowels has one stressed vowel. It's louder and longer, and the other vowels are weak and short. Russians don't print the stress, but here it has a small accent: <b>ма́ма</b> (mum). A word with one vowel, like <b>кот</b> (cat), has no mark."
     },
     {
      "t": "p",
-     "html": "Stress matters most for <b>о</b>. Stressed, it is a full o: <b>кот</b>, <b>метро́</b>. Unstressed, it is said like a short <i>a</i>: <b>Москва́</b> is <i>Maskvá</i>, <b>у́тро</b> is <i>útra</i> and <b>окно́</b> (window) is <i>aknó</i>."
+     "html": "The stress can be on any syllable: <b>рука́</b> (hand), <b>сестра́</b> (sister) and <b>метро́</b> (metro) are all stressed on the last."
+    },
+    {
+     "t": "p",
+     "html": "Stressed <b>о</b> is a full o: <b>кот</b>, <b>метро́</b>. Unstressed <b>о</b> is said like a short <i>a</i>:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Москва́</b> (Moscow): <i>Maskvá</i>",
+      "<b>у́тро</b> (morning): <i>útra</i>",
+      "<b>окно́</b> (window): <i>aknó</i>"
+     ]
     },
     {
      "t": "ex",
@@ -219,20 +227,12 @@
     },
     {
      "t": "note",
-     "html": "<b>е</b> softens the consonant before it, so <b>нет</b> sounds almost like <i>nyet</i>; the spelling in English letters keeps to a plain <i>net</i>. Unstressed, <b>е</b> weakens to a short i: <b>метро́</b> is <i>mitró</i> and <b>сестра́</b> is <i>sistrá</i>."
-    },
-    {
-     "t": "h",
-     "text": "Two habits to drop"
-    },
-    {
-     "t": "p",
-     "html": "Read each word aloud first, then check it against the spelling in English letters. The first habit to drop is reading English letters: <b>в</b> is never b, <b>н</b> never h, <b>р</b> never p, <b>с</b> never k, <b>у</b> never y and <b>х</b> never x. The second is stressing the first syllable, as English likes to: <b>рука́</b>, <b>сестра́</b> and <b>метро́</b> are all stressed on the last."
+     "html": "<b>е</b> softens the consonant before it, so <b>нет</b> (no) sounds almost like <i>nyet</i>. Here it is spelt <i>net</i>. Unstressed <b>е</b> is a short i: <b>метро́</b> is <i>mitró</i> and <b>сестра́</b> is <i>sistrá</i>."
     }
    ],
    "rules": [
     "В is v, Н is n, Р is r, С is s, У is oo, Х is kh.",
-    "A word of two or more vowels has one stressed vowel.",
+    "One stressed vowel in each word: ма́ма, рука́",
     "An unstressed о is said a: Москва́ is Maskvá."
    ],
    "sets": [
@@ -309,7 +309,7 @@
         "soup"
        ],
        "answer": 0,
-       "why": "сок is juice. It is said sok, but it is not sock.",
+       "why": "сок = juice.",
        "x": "сок",
        "tr": "sok"
       },
@@ -321,7 +321,7 @@
         "tree"
        ],
        "answer": 1,
-       "why": "рука́ is hand, stress on the last syllable.",
+       "why": "рука́ = hand.",
        "x": "рука́",
        "tr": "ruká"
       }
@@ -476,7 +476,7 @@
    "id": "a1-01-l2",
    "title": "Hello and goodbye",
    "canDo": "greet a friend and a stranger, say your name and ask for theirs, and say how you are",
-   "intro": "Russian has two words for you. Ты is for friends, family and children, and вы is for strangers, older people and anyone you call by two names, like Ни́на Па́вловна. Each has its own hello, goodbye and way to ask a name. In this lesson you learn the greetings as whole phrases, how to say your name, and how to ask how things are.",
+   "intro": "Russian has two words for you, ты and вы. Hello, goodbye and What's your name? change with them.",
    "words": [
     {
      "x": "приве́т",
@@ -552,11 +552,14 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Two ways to say you"
+     "text": "Ты and вы"
     },
     {
-     "t": "p",
-     "html": "<b>Ты</b> is for one person you know well: a friend, family, a child, or someone who has asked you to use it. <b>Вы</b> is for strangers, for people older than you, and for anyone you call by first name and patronymic, the middle name made from the father's name: <b>Ни́на Па́вловна</b>. It is also you for several people. Pick one, and the greeting and the question follow it."
+     "t": "list",
+     "items": [
+      "<b>ты</b>: one person you know well, such as a friend, family or a child",
+      "<b>вы</b>: a stranger, someone older, or several people. Also anyone you call by first name and patronymic (a middle name from the father's name): <b>Ни́на Па́вловна</b>"
+     ]
     },
     {
      "t": "table",
@@ -588,7 +591,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Здра́вствуйте</b> is the polite hello at any hour, and the first в is not said. <b>До́брый день</b> is the polite good afternoon. Приве́т is never used with an older stranger."
+     "html": "<b>Здра́вствуйте</b> is hello at any time of day, and the first в is not said. <b>До́брый день</b> (good afternoon) is polite too. Don't say <b>Приве́т</b> to an older stranger."
     },
     {
      "t": "h",
@@ -596,7 +599,7 @@
     },
     {
      "t": "p",
-     "html": "Russian says <i>me they call Emma</i>: <b>Меня́ зову́т Э́мма.</b> You can also say <b>Я Э́мма</b>, where <b>я</b> is <i>I</i> and nothing stands for <i>am</i>. Do not mix the two: <b>Меня́ Э́мма</b> is not Russian, and neither is a word for word copy of <i>my name is</i>."
+     "html": "<b>Меня́ зову́т Э́мма</b> (My name is Emma) is word for word they call me Emma. You can also say <b>Я Э́мма</b> (I'm Emma). <b>Я</b> is I, and there is no word for am."
     },
     {
      "t": "ex",
@@ -633,8 +636,14 @@
      "text": "How are things?"
     },
     {
-     "t": "p",
-     "html": "<b>Как дела́?</b> means <i>how are things?</i> Answer <b>Хорошо́</b> (good) or <b>Норма́льно</b> (fine), say <b>спаси́бо</b>, and ask back: <b>А у тебя́?</b> to a friend, <b>А у вас?</b> politely. Both mean <i>and you?</i> Learn each one whole; Russian builds it quite differently from English."
+     "t": "list",
+     "items": [
+      "<b>Как дела́?</b>: How are things?",
+      "<b>Хорошо́, спаси́бо.</b>: Good, thanks.",
+      "<b>Норма́льно, спаси́бо.</b>: Fine, thanks.",
+      "<b>А у тебя́?</b>: And you? (to a friend)",
+      "<b>А у вас?</b>: And you? (polite)"
+     ]
     },
     {
      "t": "model",
@@ -643,102 +652,101 @@
     },
     {
      "t": "note",
-     "html": "<b>Пожа́луйста</b> means please, here you are, and you are welcome. It is said <i>pazhálsta</i>: the у and й are swallowed."
+     "html": "<b>Пожа́луйста</b> is please, here you are and you're welcome. It is said <i>pazhálsta</i>, without the у and й."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Меня́ Э́мма</b> is wrong. Say <b>Меня́ зову́т Э́мма</b> or <b>Я Э́мма</b>."
+     ]
     }
    ],
    "rules": [
-    "ты is for friends and children, вы for strangers and older people.",
-    "Здра́вствуйте and До свида́ния go with вы, Приве́т and Пока́ with ты.",
-    "Меня́ зову́т... or Я..., never Меня́ Э́мма.",
-    "А у тебя́? and А у вас? ask the question back."
+    "Hello: Приве́т! (ты) / Здра́вствуйте! (вы)",
+    "Goodbye: Пока́! (ты) / До свида́ния! (вы)",
+    "What's your name?: Как тебя́ зову́т? (ты) / Как вас зову́т? (вы)",
+    "My name is: Меня́ зову́т… / Я…",
+    "And you?: А у тебя́? (ты) / А у вас? (вы)"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Who do you say it to?",
-     "help": "Choose who the phrase suits.",
+     "title": "What do you say?",
+     "help": "Choose the right phrase.",
      "items": [
       {
-       "q": "You say this to...",
+       "q": "You meet a friend. What do you say?",
        "options": [
-        "a stranger",
-        "an older neighbour",
-        "a friend or a child"
+        "Здра́вствуйте!",
+        "До свида́ния!",
+        "Приве́т!"
        ],
        "answer": 2,
-       "why": "Приве́т goes with ты.",
-       "x": "Приве́т!",
-       "tr": "Privét!"
+       "why": "Приве́т! = Hi!, to a friend or a child."
       },
       {
-       "q": "You say this to...",
+       "q": "You meet an older neighbour. What do you say?",
        "options": [
-        "a stranger",
-        "a child",
-        "a close friend"
+        "Здра́вствуйте!",
+        "Приве́т!",
+        "Пока́!"
        ],
        "answer": 0,
-       "why": "Здра́вствуйте goes with вы.",
-       "x": "Здра́вствуйте!",
-       "tr": "Zdrástvuytye!"
+       "why": "Здра́вствуйте! = Hello!, with вы."
       },
       {
-       "q": "You ask this when you meet...",
+       "q": "You want to know a child's name. What do you say?",
        "options": [
-        "a shop assistant",
-        "a child you have just met",
-        "an older neighbour"
+        "Как вас зову́т?",
+        "Как тебя́ зову́т?",
+        "Меня́ зову́т…"
        ],
        "answer": 1,
-       "why": "тебя́ is the ты form.",
-       "x": "Как тебя́ зову́т?",
-       "tr": "Kak tibyá zavút?"
+       "why": "тебя́ goes with ты, вас goes with вы."
       },
       {
-       "q": "You ask this when you meet...",
+       "q": "You want to know the name of a man you have just met at work. What do you say?",
        "options": [
-        "a friend",
-        "your little cousin",
-        "someone you do not know"
+        "Как тебя́ зову́т?",
+        "Как дела́?",
+        "Как вас зову́т?"
        ],
        "answer": 2,
-       "why": "вас is the вы form.",
-       "x": "Как вас зову́т?",
-       "tr": "Kak vas zavút?"
+       "why": "вас goes with вы."
       },
       {
-       "q": "You say this when leaving...",
+       "q": "You are leaving a shop. What do you say?",
        "options": [
-        "a shop, politely",
-        "a friend's flat",
-        "a game with a child"
+        "До свида́ния!",
+        "Пока́!",
+        "Приве́т!"
        ],
        "answer": 0,
-       "why": "До свида́ния is the polite goodbye.",
-       "x": "До свида́ния!",
-       "tr": "Da svidániya!"
+       "why": "До свида́ния! = Goodbye!, with вы."
       },
       {
-       "q": "You say this to...",
+       "q": "You are leaving a friend's flat. What do you say?",
        "options": [
-        "your boss, as you leave",
-        "a friend, as you leave",
-        "a stranger on the tram"
+        "Здра́вствуйте!",
+        "Пока́!",
+        "О́чень прия́тно."
        ],
        "answer": 1,
-       "why": "Пока́ goes with ты.",
-       "x": "Пока́!",
-       "tr": "Paká!"
+       "why": "Пока́! = Bye!, with ты."
       },
       {
-       "q": "A good reply is...",
+       "q": "Someone asks you this. Which answer fits?",
        "options": [
         "Меня́ зову́т Э́мма.",
         "До свида́ния.",
         "Хорошо́, спаси́бо."
        ],
        "answer": 2,
-       "why": "Как дела́? asks how you are.",
+       "why": "Как дела́? = How are things?",
        "x": "Как дела́?",
        "tr": "Kak dilá?"
       }
@@ -891,7 +899,7 @@
    "id": "a1-01-l3",
    "title": "This is",
    "canDo": "say what something is, ask who or what it is, and answer yes, no or not",
-   "intro": "In the present tense Russian has no word for is, am or are, and no word for a or the. So Э́то дом can mean this is a house, this is the house or it is a house. You will ask кто э́то? for people and animals and что э́то? for things, answer with да, нет and не, and make a question with your voice alone.",
+   "intro": "To say what something is, use э́то (this is) and the noun. Russian has no word for is, am or are in the present, and no a or the.",
    "words": [
     {
      "x": "э́то",
@@ -967,11 +975,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "No is, no a, no the"
-    },
-    {
-     "t": "p",
-     "html": "To say what something is, put <b>э́то</b> before it and stop. With no is, no a and no the, one Russian sentence covers several English ones."
+     "text": "This is and here is"
     },
     {
      "t": "table",
@@ -1003,7 +1007,11 @@
     },
     {
      "t": "p",
-     "html": "<b>Вот</b> points at something: <i>here it is</i>. <b>Э́то</b> says what it is. So <b>Вот ча́йник</b> shows you the teapot, and <b>Э́то ча́йник</b> tells you that the thing is a teapot."
+     "html": "<b>Вот</b> (here is) is for showing something. <b>Э́то ча́йник</b> is This is a teapot."
+    },
+    {
+     "t": "p",
+     "html": "<b>И</b> is and: <b>Вот дверь и окно́</b>, Here are the door and the window."
     },
     {
      "t": "h",
@@ -1042,8 +1050,12 @@
      "text": "Yes, no, not"
     },
     {
-     "t": "p",
-     "html": "<b>Да</b> is yes. <b>Нет</b> is no, said alone as an answer. <b>Не</b> is not, and it goes straight before the word it denies. <b>Нет, э́то не дом</b> has both. Before another word не is said <i>ni</i>."
+     "t": "list",
+     "items": [
+      "<b>да</b>: yes",
+      "<b>нет</b>: no, as an answer",
+      "<b>не</b>: not. It goes right before the word: <b>Э́то не дом</b>, This is not a house. It is said <i>ni</i>."
+     ]
     },
     {
      "t": "ex",
@@ -1077,11 +1089,11 @@
     },
     {
      "t": "h",
-     "text": "A question with no question word"
+     "text": "Questions without a question word"
     },
     {
      "t": "p",
-     "html": "<b>Э́то дом?</b> has the same two words as the statement. Only the voice changes. An English question usually rises at the very end. A Russian one jumps up on the word you are asking about, here <b>дом</b>, and then falls."
+     "html": "<b>Э́то дом.</b> (This is a house.) and <b>Э́то дом?</b> (Is this a house?) have the same words. In the question the voice jumps up on the word you are asking about, here <b>дом</b>, and then falls."
     },
     {
      "t": "model",
@@ -1089,15 +1101,22 @@
      "html": "<b>Ти́ма:</b> Что э́то?<br><b>Э́мма:</b> Э́то ча́йник.<br><b>Ти́ма:</b> Э́то чай?<br><b>Э́мма:</b> Нет, э́то не чай. Э́то ча́йник."
     },
     {
-     "t": "p",
-     "html": "<b>И</b> joins two things: <b>Вот дверь и окно́.</b> Beginners often add <b>есть</b> for <i>is</i>. Leave it out: <b>Э́то есть дом</b> is not natural Russian."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Э́то есть дом</b> is wrong. There is no word for is: <b>Э́то дом</b>."
+     ]
     }
    ],
    "rules": [
-    "No verb is and no a or the: Э́то дом.",
-    "Кто э́то? asks about people and animals, Что э́то? about things.",
-    "Нет is the answer no. Не goes before the word it denies.",
-    "A question can be the same words, with the voice jumping up on the key word."
+    "This is / it is: Э́то дом.",
+    "Who is this?: Кто э́то? (people and animals)",
+    "What is this?: Что э́то? (things)",
+    "no: нет / not: не",
+    "Question: the same words, with the voice up on дом: Э́то дом?"
    ],
    "sets": [
     {
@@ -1161,7 +1180,7 @@
         "Не дом, э́то нет."
        ],
        "answer": 1,
-       "why": "Нет stands alone, не goes before the word.",
+       "why": "Нет = no. Не = not, right before the word.",
        "x": "Э́то дом?",
        "tr": "Éta dom?"
       },
@@ -1173,29 +1192,29 @@
         "This is a window."
        ],
        "answer": 2,
-       "why": "Э́то is this is, and вот would be here is.",
+       "why": "Э́то = this is. Here is = вот.",
        "x": "Э́то окно́.",
        "tr": "Éta aknó."
       },
       {
-       "q": "Which sentence says it is not a key?",
+       "q": "\"This is not a key\": which one?",
        "options": [
         "Э́то не ключ.",
         "Э́то нет ключ.",
         "Э́то ключ не."
        ],
        "answer": 0,
-       "why": "Не goes straight before the word it denies."
+       "why": "Не goes right before the word: не ключ."
       },
       {
-       "q": "How do you turn Э́то ключ into a question?",
+       "q": "\"Is this a key?\": which one?",
        "options": [
-        "Add the word есть.",
-        "The voice jumps up on ключ.",
-        "Put что at the end."
+        "Э́то есть ключ?",
+        "Э́то ключ?",
+        "Что ключ?"
        ],
        "answer": 1,
-       "why": "The same words, with the voice up on the key word."
+       "why": "The same words as This is a key, with the voice up on ключ."
       }
      ]
     },
@@ -1264,7 +1283,7 @@
       {
        "q": "Э́то ___ дом, э́то кафе́. (not)",
        "x": "не",
-       "why": "Не goes straight before the word it denies.",
+       "why": "не = not.",
        "tr": "ne"
       },
       {
@@ -1282,19 +1301,19 @@
       {
        "q": "Э́то дом? ___, э́то не дом. (no)",
        "x": "Нет",
-       "why": "Нет is the answer no.",
+       "why": "нет = no.",
        "tr": "Net"
       },
       {
        "q": "Э́то дом? ___, э́то дом. (yes)",
        "x": "Да",
-       "why": "Да is yes.",
+       "why": "да = yes.",
        "tr": "Da"
       },
       {
        "q": "Вот дверь ___ окно́. (and)",
        "x": "и",
-       "why": "И joins the two things.",
+       "why": "и = and.",
        "tr": "i"
       },
       {
@@ -2384,12 +2403,12 @@
    "lesson": "a1-01-l3"
   },
   {
-   "kind": "gap",
    "q": "Э́то ___ дом, э́то кафе́. (not)",
    "x": "не",
-   "why": "Не goes straight before the word it denies.",
-   "lesson": "a1-01-l3",
-   "tr": "ne"
+   "why": "не = not.",
+   "tr": "ne",
+   "kind": "gap",
+   "lesson": "a1-01-l3"
   },
   {
    "kind": "gap",

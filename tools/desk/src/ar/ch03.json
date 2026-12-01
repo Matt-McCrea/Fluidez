@@ -15,7 +15,7 @@
    "id": "a1-03-1",
    "title": "In, on, next to",
    "canDo": "Ask where something is and say where it is.",
-   "intro": "You will ask where a thing or a person is, and answer: in the house, on the table, next to the school. The place words come first, as in English, and the thing follows. There is still no word for is, so where is the door is just where the door. You will also see what happens to the last mark of a word after in, on and from.",
+   "intro": "Ask where something or someone is and say where it is: in the house, on the table, next to the school. The place word comes first and the noun after it, as in English. There is no word for is.",
    "words": [
     {
      "x": "أَيْنَ",
@@ -91,7 +91,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Eight places"
+     "text": "Place words"
     },
     {
      "t": "table",
@@ -148,7 +148,7 @@
     },
     {
      "t": "p",
-     "html": "Between takes <b>وَ</b> wa, <i>and</i>, before the second thing: bayna l-bayti wa l-madrasa."
+     "html": "Between A and B is bayna A <b>وَ</b> wa B: bayna l-bayti wa l-madrasa."
     },
     {
      "t": "h",
@@ -156,7 +156,7 @@
     },
     {
      "t": "p",
-     "html": "<b>أَيْنَ</b> ayna comes first, then the thing. Nothing goes between them."
+     "html": "<b>أَيْنَ</b> ayna (where) + the noun: ayna l-bāb?, where is the door?"
     },
     {
      "t": "ex",
@@ -185,11 +185,11 @@
     },
     {
      "t": "h",
-     "text": "Endings to notice: -i and -in"
+     "text": "The endings -i and -in"
     },
     {
      "t": "p",
-     "html": "After a place word or <b>مِنْ</b> min, from, the last short mark is <b>-i</b> with al- and <b>-in</b> without: fī l-bayti, fī baytin. A describing word copies it. You only need to recognise this; at a pause it drops, so you say <i>fī l-bayt</i>."
+     "html": "After a place word, or after <b>مِنْ</b> min, from, the noun ends in <b>-i</b> with al- and <b>-in</b> without: fī l-bayti (in the house), fī baytin (in a house). An adjective has the same ending. You only need to recognise this. Before a pause it is not said: fī l-bayt."
     },
     {
      "t": "h",
@@ -197,7 +197,7 @@
     },
     {
      "t": "p",
-     "html": "The a of al- disappears after a vowel: <b>فِي الْبَيْتِ</b> is fī l-bayt, never fī al-bayt. Min takes a helping a before al-: <b>مِنَ الْبَيْتِ</b> mina l-bayt, from the house."
+     "html": "The a of al- is not said after a vowel: <b>فِي الْبَيْتِ</b> is fī l-bayt. Before al-, min becomes mina: <b>مِنَ الْبَيْتِ</b> mina l-bayt, from the house."
     },
     {
      "t": "ex",
@@ -221,11 +221,11 @@
     },
     {
      "t": "p",
-     "html": "Many place names without al-, such as ʿAmmān, take <b>-a</b> instead, with no n: fī ʿAmmāna. Names that end in a long ā, such as Birīṭāniyā, do not change. A name with al- takes the normal -i."
+     "html": "Many place names without al-, such as ʿAmmān, take <b>-a</b>: fī ʿAmmāna, in Amman. Names that end in a long ā, such as Birīṭāniyā, don't change. Names with al- take -i."
     },
     {
-     "t": "note",
-     "html": "Do not look for a word for <i>is</i> after ayna, and do not say min al-. The word bayna needs wa, not a second bayna, between two nouns."
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -263,10 +263,11 @@
     }
    ],
    "rules": [
-    "Place word first, then the thing: fī l-bayt, taḥta ṭ-ṭāwila.",
-    "Where is the door? ayna l-bāb? No word for is.",
-    "After a place word or min: -i with al-, -in without. ʿAmmān takes -a.",
-    "Min becomes mina before al-; between A and B: bayna A wa B."
+    "place word + noun: fī l-bayt, taḥta ṭ-ṭāwila",
+    "Where is the door?: ayna l-bāb?",
+    "between A and B: bayna A wa B",
+    "min + al- = mina l-",
+    "After a place word: -i with al-, -in without; ʿAmmān takes -a"
    ],
    "sets": [
     {
@@ -281,7 +282,7 @@
         "أَيْنَ هِيَ مَدْرَسَةٌ؟ ayna hiya madrasa?"
        ],
        "answer": 1,
-       "why": "ayna, then the thing with al-."
+       "why": "ayna + the noun with al-."
       },
       {
        "q": "The card is between the box and the key. Which is right?",
@@ -291,7 +292,7 @@
         "بَيْنَ الصُّنْدُوقِ الْمِفْتَاحِ bayna ṣ-ṣundūqi l-miftāḥ"
        ],
        "answer": 0,
-       "why": "bayna needs wa before the second thing."
+       "why": "bayna A wa B."
       },
       {
        "q": "You say that you come from the city. Which is right?",
@@ -301,7 +302,7 @@
         "أَمَامَ الْمَدِينَةِ amāma l-madīna"
        ],
        "answer": 1,
-       "why": "min is from, and it becomes mina before al-."
+       "why": "min = from, and it becomes mina before al-."
       },
       {
        "q": "The key is underneath the table. Which is right?",
@@ -311,27 +312,27 @@
         "تَحْتَ الطَّاوِلَةِ taḥta ṭ-ṭāwila"
        ],
        "answer": 2,
-       "why": "taḥta is under."
+       "why": "taḥta = under."
       },
       {
-       "q": "The shop is on this side, facing the house. Which is right?",
+       "q": "The shop is at the front of the house. Which is right?",
        "options": [
         "أَمَامَ الْبَيْتِ amāma l-bayt",
         "خَلْفَ الْبَيْتِ khalfa l-bayt",
         "فَوْقَ الْبَيْتِ fawqa l-bayt"
        ],
        "answer": 0,
-       "why": "amāma is in front of."
+       "why": "amāma = in front of."
       },
       {
-       "q": "Sami is out of sight, at the back of the school. Which is right?",
+       "q": "Sami is at the back of the school, outside. Which is right?",
        "options": [
         "فِي الْمَدْرَسَةِ fī l-madrasa",
         "أَمَامَ الْمَدْرَسَةِ amāma l-madrasa",
         "خَلْفَ الْمَدْرَسَةِ khalfa l-madrasa"
        ],
        "answer": 2,
-       "why": "khalfa is behind."
+       "why": "khalfa = behind."
       },
       {
        "q": "The door is beside the stairs. Which is right?",
@@ -341,7 +342,7 @@
         "بَيْنَ السُّلَّمِ bayna s-sullam"
        ],
        "answer": 1,
-       "why": "bi-jānibi is next to."
+       "why": "bi-jānibi = next to."
       }
      ]
     },
@@ -357,7 +358,7 @@
        ],
        "en": "Where is the key? (___ l-miftāḥ?)",
        "tr": "ayna l-miftāḥ?",
-       "why": "ayna asks about a place."
+       "why": "ayna = where."
       },
       {
        "q": "الْبِطَاقَةُ ___ الصُّنْدُوقِ.",
@@ -372,7 +373,7 @@
        ],
        "en": "The card is in the box. (al-biṭāqatu ___ ṣ-ṣundūq.)",
        "tr": "al-biṭāqatu fī ṣ-ṣundūq.",
-       "why": "fī is in."
+       "why": "fī = in."
       },
       {
        "q": "الصُّنْدُوقُ ___ الطَّاوِلَةِ.",
@@ -383,7 +384,7 @@
        ],
        "en": "The box is under the table. (aṣ-ṣundūqu ___ ṭ-ṭāwila.)",
        "tr": "aṣ-ṣundūqu taḥta ṭ-ṭāwila.",
-       "why": "taḥta is under."
+       "why": "taḥta = under."
       },
       {
        "q": "نُورَا ___ عَمَّانَ.",
@@ -394,7 +395,7 @@
        ],
        "en": "Nora is in Amman. (Nūrā ___ ʿAmmān.)",
        "tr": "Nūrā fī ʿAmmān.",
-       "why": "fī is in, for cities too."
+       "why": "fī = in."
       },
       {
        "q": "الْبَيْتُ بَيْنَ الشَّارِعِ ___.",
@@ -405,7 +406,7 @@
        ],
        "en": "The house is between the street and the school. (al-baytu bayna sh-shāriʿi ___.)",
        "tr": "al-baytu bayna sh-shāriʿi wa l-madrasa.",
-       "why": "wa is written onto the second thing."
+       "why": "bayna A wa B. Wa is written onto the next word."
       },
       {
        "q": "الرَّجُلُ ___ الْمَدِينَةِ.",
@@ -431,7 +432,7 @@
        ],
        "en": "Sami is behind the door. (Sāmī ___ l-bāb.)",
        "tr": "Sāmī khalfa l-bāb.",
-       "why": "khalfa is behind."
+       "why": "khalfa = behind."
       },
       {
        "q": "الْمَدْرَسَةُ ___ الْبَيْتِ.",
@@ -449,7 +450,7 @@
        ],
        "en": "The school is next to the house. (al-madrasatu ___ l-bayt.)",
        "tr": "al-madrasatu bi-jānibi l-bayt.",
-       "why": "bi-jānibi is next to."
+       "why": "bi-jānibi = next to."
       }
      ]
     },
@@ -598,7 +599,7 @@
    "id": "a1-03-2",
    "title": "There is, there is not",
    "canDo": "Say what there is and is not, and who is not here.",
-   "intro": "You will say what there is in a place and what there is not, and that someone is not at home. There is uses the same word as there: hunāka. Not, for a place, is laysa when you speak of a man or a masculine thing, and laysat for a woman or a feminine thing. With also and but you can then join your short sentences together.",
+   "intro": "Say what there is and what there is not, and that someone is not here. There is: hunāka + a noun without al-. Is not: laysa for a man or a masculine word, laysat for a woman or a feminine word.",
    "words": [
     {
      "x": "هُنَا",
@@ -673,7 +674,7 @@
     },
     {
      "t": "p",
-     "html": "<b>هُنَا</b> hunā is here, <b>هُنَاكَ</b> hunāka is there. Put a noun <b>without al-</b> after hunāka and it means there is."
+     "html": "<b>هُنَا</b> hunā is here, <b>هُنَاكَ</b> hunāka is there. hunāka + a noun <b>without al-</b> is there is."
     },
     {
      "t": "table",
@@ -710,15 +711,15 @@
     },
     {
      "t": "p",
-     "html": "You can also start with the place: <b>فِي الْغُرْفَةِ سَرِيرٌ</b>, in the room there is a bed."
+     "html": "You can also start with the place and leave out hunāka: <b>فِي الْغُرْفَةِ سَرِيرٌ</b> fī l-ghurfati sarīr, there is a bed in the room."
     },
     {
      "t": "h",
-     "text": "Not here"
+     "text": "Is not"
     },
     {
      "t": "p",
-     "html": "To say that someone or something is not in a place, use <b>لَيْسَ</b> laysa for he, <b>لَيْسَتْ</b> laysat for she. It comes after the name. Before al-, laysat becomes laysati."
+     "html": "For a place, <i>is not</i> is <b>لَيْسَ</b> laysa (he) or <b>لَيْسَتْ</b> laysat (she). It goes after the name or noun. Before al-, laysat becomes laysati."
     },
     {
      "t": "ex",
@@ -751,7 +752,7 @@
     },
     {
      "t": "p",
-     "html": "Put laysa in front of hunāka: <b>لَيْسَ هُنَاكَ</b>. Here laysa may stay as it is even before a feminine word."
+     "html": "<b>لَيْسَ هُنَاكَ</b> laysa hunāka + a noun. Here laysa can stay the same with a feminine word."
     },
     {
      "t": "ex",
@@ -774,7 +775,7 @@
     },
     {
      "t": "p",
-     "html": "<b>أَيْضًا</b> ayḍan, also, usually comes at the end. <b>لٰكِنْ</b> lākin, but, opens the second half."
+     "html": "<b>أَيْضًا</b> ayḍan, also, usually goes at the end. <b>لٰكِنْ</b> lākin is but."
     },
     {
      "t": "ex",
@@ -793,7 +794,11 @@
     },
     {
      "t": "note",
-     "html": "لَا lā is <i>no</i>, not <i>is not</i>: say laysa hunā, never lā hunā. Do not put al- after hunāka when you mean there is. And keep the ā of hunāka long. In this course the words for café and hospital always come with al- in sentences."
+     "html": "<b>لَا</b> lā is no, and it can't mean <i>is not</i>: <i>lā hunā</i> is wrong, say <b>لَيْسَ هُنَا</b> laysa hunā."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -831,10 +836,10 @@
     }
    ],
    "rules": [
-    "There is: hunāka and a noun without al-.",
-    "Is not (in a place): laysa for he, laysat for she.",
-    "There is not: laysa hunāka.",
-    "lā is no; it never means is not."
+    "there is: hunāka + noun without al-",
+    "there is not: laysa hunāka + noun",
+    "is not here: laysa hunā (he), laysat hunā (she)",
+    "also: ayḍan, but: lākin"
    ],
    "sets": [
     {
@@ -849,7 +854,7 @@
         "هُنَا الْمَحَلُّ hunā l-maḥall"
        ],
        "answer": 1,
-       "why": "There is takes a noun without al-."
+       "why": "there is = hunāka + a noun without al-."
       },
       {
        "q": "You say that Dina is not at home. Which is right?",
@@ -859,7 +864,7 @@
         "دِينَا لَا فِي الْبَيْتِ Dīnā lā fī l-bayt"
        ],
        "answer": 0,
-       "why": "She takes laysat."
+       "why": "Dina is a woman, so laysat."
       },
       {
        "q": "You say that Sami is not here. Which is right?",
@@ -869,7 +874,7 @@
         "سَامِي لَيْسَ هُنَا Sāmī laysa hunā"
        ],
        "answer": 2,
-       "why": "He takes laysa."
+       "why": "Sami is a man, so laysa."
       },
       {
        "q": "You ask if there is a garden. Which is right?",
@@ -879,7 +884,7 @@
         "أَيْنَ هُنَاكَ حَدِيقَةٌ؟ ayna hunāka ḥadīqa?"
        ],
        "answer": 0,
-       "why": "hal, then hunāka, then the noun without al-."
+       "why": "hal + hunāka + a noun without al-."
       },
       {
        "q": "You say that there is no chair. Which is right?",
@@ -889,17 +894,17 @@
         "لَيْسَ هُنَاكَ كُرْسِيٌّ laysa hunāka kursī"
        ],
        "answer": 2,
-       "why": "laysa hunāka, then the noun."
+       "why": "laysa hunāka + a noun."
       },
       {
-       "q": "The flat is small but beautiful. Which word joins the halves?",
+       "q": "\"The flat is small ___ beautiful.\" Which word?",
        "options": [
         "أَيْضًا ayḍan",
         "لٰكِنْ lākin",
         "أَوْ aw"
        ],
        "answer": 1,
-       "why": "lākin is but."
+       "why": "lākin = but."
       },
       {
        "q": "The school is not next to the house. Which is right?",
@@ -930,7 +935,7 @@
        ],
        "en": "There is a door on the roof. (___ bābun ʿalā s-saṭḥ.)",
        "tr": "hunāka bābun ʿalā s-saṭḥ.",
-       "why": "There is: hunāka."
+       "why": "hunāka = there is."
       },
       {
        "q": "سَامِي ___ فِي الْمَطْبَخِ.",
@@ -940,7 +945,7 @@
        ],
        "en": "Sami is not in the kitchen. (Sāmī ___ fī l-maṭbakh.)",
        "tr": "Sāmī laysa fī l-maṭbakh.",
-       "why": "He takes laysa."
+       "why": "Sami is a man, so laysa."
       },
       {
        "q": "دِينَا ___ هُنَا.",
@@ -950,7 +955,7 @@
        ],
        "en": "Dina is not here. (Dīnā ___ hunā.)",
        "tr": "Dīnā laysat hunā.",
-       "why": "She takes laysat."
+       "why": "Dina is a woman, so laysat."
       },
       {
        "q": "لَيْسَ ___ سَرِيرٌ فِي الْغُرْفَةِ.",
@@ -961,7 +966,7 @@
        ],
        "en": "There is no bed in the room. (laysa ___ sarīrun fī l-ghurfa.)",
        "tr": "laysa hunāka sarīrun fī l-ghurfa.",
-       "why": "There is not: laysa hunāka."
+       "why": "laysa hunāka = there is not."
       },
       {
        "q": "الْمَقْهَى صَغِيرٌ، ___ هُوَ جَمِيلٌ.",
@@ -972,7 +977,7 @@
        ],
        "en": "The café is small, but it is beautiful. (al-maqhā ṣaghīr, ___ huwa jamīl.)",
        "tr": "al-maqhā ṣaghīr, lākin huwa jamīl.",
-       "why": "lākin is but."
+       "why": "lākin = but."
       },
       {
        "q": "هُنَاكَ مَطْبَخٌ، وَهُنَاكَ حَمَّامٌ ___.",
@@ -983,7 +988,7 @@
        ],
        "en": "There is a kitchen, and there is a bathroom too. (hunāka maṭbakh, wa hunāka ḥammāmun ___.)",
        "tr": "hunāka maṭbakh, wa hunāka ḥammāmun ayḍan.",
-       "why": "ayḍan comes at the end."
+       "why": "ayḍan = also, too."
       },
       {
        "q": "الْحَدِيقَةُ ___ أَمَامَ الْبَيْتِ.",
@@ -1170,7 +1175,7 @@
    "id": "a1-03-3",
    "title": "Letters 3",
    "canDo": "Read any vowelled word slowly and put words in order in Arabic script.",
-   "intro": "You will meet the last six letters, the catch called hamza and the special shapes at the ends of words. After this lesson you know all twenty-eight letters and can sound out any word that carries its marks. You will also learn the order of the alphabet, so that you can use a dictionary. From chapter 4 you answer in Arabic letters only, so use this lesson to practise typing them.",
+   "intro": "Read the last six letters, the hamza and the special letters at the ends of words. That makes all twenty-eight letters. You also learn the order of the alphabet. From chapter 4 you answer in Arabic letters only, so practise typing them here.",
    "words": [
     {
      "x": "قَلَم",
@@ -1305,7 +1310,7 @@
     },
     {
      "t": "p",
-     "html": "ف has one dot and ق has two. ل followed by ا is always written <b>لا</b>, one joined shape: <b>سَلَام</b> salām. The order is still l, then ā."
+     "html": "ف has one dot and ق has two. ل followed by ا is written as one shape, <b>لا</b>: <b>سَلَام</b> salām. You still read l, then ā."
     },
     {
      "t": "h",
@@ -1370,15 +1375,23 @@
     },
     {
      "t": "p",
-     "html": "Say <i>qahwa</i> at a pause, but <i>qahwatun</i> inside a sentence: ة is said t as soon as something follows it."
+     "html": "ة is -a before a pause, <i>qahwa</i>, and -at when something follows: <i>qahwatun</i>."
     },
     {
      "t": "h",
-     "text": "Doubles and -n"
+     "text": "Double letters and -n"
     },
     {
      "t": "p",
-     "html": "Shadda with a vowel: <b>سُلَّم</b> sullam, the a sits on the shadda. The doubled marks say -n: <b>ـٌ</b> -un, <b>ـٍ</b> -in, <b>ـً</b> -an. The last one is often written on an extra ا: <b>شُكْرًا</b> shukran."
+     "html": "Shadda can have a vowel on top: <b>سُلَّم</b> sullam, stairs. The double marks have an n:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ـٌ</b>: -un",
+      "<b>ـٍ</b>: -in",
+      "<b>ـً</b>: -an, often written on an extra ا: <b>شُكْرًا</b> shukran, thank you"
+     ]
     },
     {
      "t": "ex",
@@ -1443,7 +1456,7 @@
     },
     {
      "t": "h",
-     "text": "What you will see in the street"
+     "text": "Marks in real texts"
     },
     {
      "t": "table",
@@ -1471,14 +1484,15 @@
     },
     {
      "t": "note",
-     "html": "ق is not k: say it at the very back, by the throat. ى at the end is ā, not y. ة is never an h. And do not forget to hold the l of sullam."
+     "html": "ق is not an English k: say it further back, by the throat. ى at the end is ā, with no y sound. In sullam, hold the l."
     }
    ],
    "rules": [
-    "ف one dot, ق two; ل and ا join as لا.",
-    "ء أ إ ؤ ئ are one sound, the catch; آ is the catch and ā.",
-    "ة is -a at a pause and -at when something follows; ى is ā.",
-    "ـٌ ـٍ ـً are -un, -in, -an."
+    "ف one dot, ق two; ل + ا = لا",
+    "ء أ إ ؤ ئ are all the same sound, ʾ; آ is ʾā",
+    "ة is -a, or -at when something follows",
+    "ى at the end is ā",
+    "ـٌ ـٍ ـً are -un, -in, -an"
    ],
    "sets": [
     {
@@ -1495,7 +1509,7 @@
        ],
        "answer": 1,
        "tr": "qalam",
-       "why": "Two dots above make q."
+       "why": "ق, with two dots, is q."
       },
       {
        "q": "How do you read this word?",
@@ -1507,7 +1521,7 @@
        ],
        "answer": 0,
        "tr": "suʾāl",
-       "why": "The hamza on و is the catch, and the mark on س is u."
+       "why": "Hamza on و is ʾ. The mark on س is u."
       },
       {
        "q": "How do you read this word?",
@@ -1519,7 +1533,7 @@
        ],
        "answer": 2,
        "tr": "sullam",
-       "why": "Shadda doubles the l, and it carries a."
+       "why": "Shadda doubles the l."
       },
       {
        "q": "How do you read this word?",
@@ -1531,7 +1545,7 @@
        ],
        "answer": 1,
        "tr": "maqhā",
-       "why": "ى at the end is long ā."
+       "why": "ى at the end is ā."
       },
       {
        "q": "How do you read this word?",
@@ -1543,7 +1557,7 @@
        ],
        "answer": 0,
        "tr": "qahwa",
-       "why": "Two dots for q, and ة at a pause is a short -a."
+       "why": "Two dots is q. ة at the end is a short -a."
       },
       {
        "q": "How do you read this word?",
@@ -1555,7 +1569,7 @@
        ],
        "answer": 2,
        "tr": "finjān",
-       "why": "One dot is f, and ا makes ā."
+       "why": "One dot is f. ا makes ā."
       },
       {
        "q": "How do you read this word?",
@@ -1567,7 +1581,7 @@
        ],
        "answer": 0,
        "tr": "mufīd",
-       "why": "ـُ is u, one dot is f, and ي makes ī."
+       "why": "ـُ is u, one dot is f, ي is ī."
       },
       {
        "q": "How do you read this word?",
@@ -1579,7 +1593,7 @@
        ],
        "answer": 1,
        "tr": "hātif",
-       "why": "ه is the ordinary h, and ا makes ā."
+       "why": "ه is an ordinary h. ا makes ā."
       }
      ]
     },
@@ -1605,7 +1619,7 @@
         "مُسْتَشْفَى"
        ],
        "answer": 2,
-       "why": "ى is ā; ة is a short -a."
+       "why": "ى is ā, ة is a short -a."
       },
       {
        "q": "Which word has a doubled letter?",
@@ -1625,10 +1639,10 @@
         "مَيْل"
        ],
        "answer": 1,
-       "why": "ل is the tall letter with no small stroke inside."
+       "why": "ل, then ي, then ل."
       },
       {
-       "q": "Which mark says -in?",
+       "q": "Which mark is -in?",
        "options": [
         "ـٌ",
         "ـً",
@@ -1645,7 +1659,7 @@
         "فِنْجَان"
        ],
        "answer": 0,
-       "why": "ف, then ك, then ل."
+       "why": "The order is ف, ك, ل."
       },
       {
        "q": "In a dictionary, which word comes first?",
@@ -1655,7 +1669,7 @@
         "حَرْف"
        ],
        "answer": 2,
-       "why": "ح is in the second group."
+       "why": "The order is ح, ق, م."
       }
      ]
     },

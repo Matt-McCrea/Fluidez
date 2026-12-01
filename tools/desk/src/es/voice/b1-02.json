@@ -1,0 +1,2523 @@
+{
+ "fn-aprobacion-desaprobacion-b1": {
+  "id": "fn-aprobacion-desaprobacion-b1",
+  "title": "Approving and disapproving (me parece bien que)",
+  "canDo": "approve or disapprove of what someone did",
+  "intro": "To say you think something is good or bad, use me parece bien or me parece mal. With que, the next verb is subjunctive: Me parece mal que no avises.",
+  "words": [
+   {
+    "x": "Me parece bien que…",
+    "en": "I think it's good that… (+ subjunctive)"
+   },
+   {
+    "x": "Me parece mal que…",
+    "en": "I think it's wrong that…"
+   },
+   {
+    "x": "Me parece fatal que…",
+    "en": "I think it's awful that…"
+   },
+   {
+    "x": "Está bien que…",
+    "en": "It's good that…"
+   },
+   {
+    "x": "¡Qué bien que…!",
+    "en": "How good that…!"
+   },
+   {
+    "x": "avisar",
+    "en": "to let someone know, to warn"
+   },
+   {
+    "x": "participar",
+    "en": "to take part"
+   },
+   {
+    "x": "conseguir",
+    "en": "to manage, to achieve"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "I think it's good, I think it's wrong"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>me parece (muy) bien / mal + noun</b>: <i>Me parece muy bien tu decisión</i>, I think your decision is very good.",
+     "<b>me parece bien / mal + infinitive</b>: <i>Me parece mal mentir</i>, I think it's wrong to lie.",
+     "<b>me parece bien / mal que + subjunctive</b>: <i>Me parece mal que no avises</i>, I think it's wrong that you don't let people know."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Me parece fatal que…</i> means I think it's awful that… In Colombia people also say <i>me parece terrible que…</i>"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me parece muy bien que hayas decidido estudiar más.",
+      "en": "I think it's great that you've decided to study more."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "It's good, it's wrong"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>está bien / mal + infinitive</b>: <i>Está muy bien ayudar a los demás</i>, It's very good to help others.",
+     "<b>está bien / mal que + subjunctive</b>: <i>Está mal que mientas</i>, It's wrong that you lie."
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Está mal que no avises cuando llegas tarde.",
+      "en": "It's wrong not to warn people when you're running late."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exclamations"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué bien que…!</i>, <i>¡Qué bueno que…!</i> + subjunctive: <i>¡Qué bien que hayas venido!</i>, I'm so glad you came!",
+     "<i>¡Qué bien!</i>: Great!",
+     "<i>¡Qué mal!</i>: That's bad! <i>¡Qué mal lo hiciste!</i>, You did that so badly!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me parece fatal que hayan cancelado el vuelo sin avisar.",
+      "en": "I think it's awful that they cancelled the flight without warning."
+     },
+     {
+      "x": "Está muy bien que participes en el proyecto.",
+      "en": "It's great that you're taking part in the project."
+     },
+     {
+      "x": "¡Qué bien que por fin lo hayan conseguido!",
+      "en": "It's great that you've finally managed it!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "me parece bien / mal + noun or infinitive",
+   "me parece bien / mal que + subjunctive",
+   "está bien / mal que + subjunctive",
+   "¡Qué bien que + subjunctive!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is coming?",
+      "options": [
+       "I am",
+       "You are",
+       "Some friends are"
+      ],
+      "answer": 1,
+      "x": "Me parece bien que vengas.",
+      "why": "Vengas = you come."
+     },
+     {
+      "q": "Who is wrong to lie?",
+      "options": [
+       "You",
+       "She herself",
+       "Anyone"
+      ],
+      "answer": 2,
+      "x": "Está mal mentir.",
+      "why": "Está mal + infinitive = it's wrong to."
+     },
+     {
+      "q": "Who doesn't like it?",
+      "options": [
+       "My mother",
+       "I don't",
+       "The neighbour"
+      ],
+      "answer": 0,
+      "x": "A mi mamá le parece fatal que fume.",
+      "why": "A mi mamá le parece = my mother thinks."
+     },
+     {
+      "q": "What does he think of it?",
+      "options": [
+       "It's fine",
+       "It's a bit silly",
+       "It's awful"
+      ],
+      "answer": 2,
+      "x": "Me parece fatal que cancelen vuelos sin avisar.",
+      "why": "Me parece fatal = I think it's awful."
+     },
+     {
+      "q": "Does she want you to be free?",
+      "options": [
+       "No",
+       "Yes",
+       "She doesn't care"
+      ],
+      "answer": 1,
+      "x": "¡Qué bueno que tengas tiempo!",
+      "why": "¡Qué bueno que tengas tiempo! = it's so good that you have time."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I think it's wrong that you don't let me know. (to a friend)",
+      "x": "Me parece mal que no me avises.",
+      "alts": [
+       "Me parece (muy) mal que no me avises."
+      ]
+     },
+     {
+      "en": "It's wrong to lie.",
+      "x": "Está mal mentir.",
+      "alts": [
+       "[Está mal|Es malo] mentir."
+      ]
+     },
+     {
+      "en": "I think your decision is good. (to a friend)",
+      "x": "Me parece bien tu decisión.",
+      "alts": [
+       "Me parece (muy) bien tu decisión.",
+       "Tu decisión me parece (muy) bien."
+      ]
+     },
+     {
+      "en": "It's great that you're taking part in the project. (to a friend)",
+      "x": "Está muy bien que participes en el proyecto.",
+      "alts": [
+       "[Está muy bien|Me parece muy bien] que participes en el proyecto."
+      ]
+     },
+     {
+      "en": "It's so good that you're here! (to a friend)",
+      "x": "¡Qué bueno que estés aquí!",
+      "alts": [
+       "¡Qué [bueno|bien] que estés aquí!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I think it's awful that they want to close the park.",
+      "x": "Me parece fatal que quieran cerrar el parque."
+     },
+     {
+      "en": "It's good to help others.",
+      "x": "Está bien ayudar a los demás.",
+      "alts": [
+       "Está (muy) bien ayudar a los demás.",
+       "Es bueno ayudar a los demás."
+      ]
+     },
+     {
+      "en": "My mother thinks it's wrong that I smoke.",
+      "x": "A mi mamá le parece mal que fume.",
+      "alts": [
+       "A mi [mamá|madre] le parece mal que (yo) fume."
+      ]
+     },
+     {
+      "en": "We think it's great that you're studying more. (to a friend)",
+      "x": "Nos parece muy bien que estudies más.",
+      "alts": [
+       "Nos parece [muy bien|genial] que estudies más."
+      ]
+     },
+     {
+      "en": "It's so good that you came!",
+      "x": "¡Qué bueno que viniste!",
+      "alts": [
+       "¡Qué [bueno|bien] que viniste!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of a decision someone close to you made this year. Say who it was and what you think of it.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "parece (muy )?(bien|mal|genial|fatal) que",
+        "label": "me parece bien que or me parece mal que"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "parece",
+        "within": 8,
+        "label": "the subjunctive for what they do"
+       }
+      ],
+      "model": "Me parece muy bien que mi hermana estudie medicina, pero me parece mal que trabaje tanto."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Me parece mal que no ___.\" (avisar)",
+      "options": [
+       "avisas",
+       "avises",
+       "avisarás"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend has come to your party and you're happy. What do you say?",
+      "options": [
+       "¡Qué bien que hayas venido!",
+       "¡Qué mal lo hiciste!",
+       "Me parece mal que vengas."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Expresar aprobación y desaprobación (B1)",
+  "_test": [
+   [
+    "Who is coming?|The speaker is|You are|Some friends are",
+    {
+     "q": "Who is coming?",
+     "options": [
+      "I am",
+      "You are",
+      "Some friends are"
+     ],
+     "answer": 1,
+     "x": "Me parece bien que vengas.",
+     "why": "Vengas = you come."
+    }
+   ],
+   [
+    "Who is she talking about?|You, right now|Herself, last night|People in general",
+    {
+     "q": "Who is wrong to lie?",
+     "options": [
+      "You",
+      "She herself",
+      "Anyone"
+     ],
+     "answer": 2,
+     "x": "Está mal mentir.",
+     "why": "Está mal + infinitive = it's wrong to."
+    }
+   ],
+   [
+    "Who disapproves?|My mother does|I do|The neighbour does",
+    {
+     "q": "Who doesn't like it?",
+     "options": [
+      "My mother",
+      "I don't",
+      "The neighbour"
+     ],
+     "answer": 0,
+     "x": "A mi mamá le parece fatal que fume.",
+     "why": "A mi mamá le parece = my mother thinks."
+    }
+   ],
+   [
+    "How strong is this?|A little against it|Very much in favour|Strongly against it",
+    {
+     "q": "What does he think of it?",
+     "options": [
+      "It's fine",
+      "It's a bit silly",
+      "It's awful"
+     ],
+     "answer": 2,
+     "x": "Me parece fatal que cancelen vuelos sin avisar.",
+     "why": "Me parece fatal = I think it's awful."
+    }
+   ],
+   [
+    "How does the speaker feel?|Sorry you're busy|Glad you have time|Unsure you're free",
+    {
+     "q": "Does she want you to be free?",
+     "options": [
+      "No",
+      "Yes",
+      "She doesn't care"
+     ],
+     "answer": 1,
+     "x": "¡Qué bueno que tengas tiempo!",
+     "why": "¡Qué bueno que tengas tiempo! = it's so good that you have time."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of a decision someone close to you made this year. Say who it was and what you think of it.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "parece (muy )?(bien|mal|genial|fatal) que",
+       "label": "me parece bien que or me parece mal que"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "parece",
+       "within": 8,
+       "label": "the subjunctive for what they do"
+      }
+     ],
+     "model": "Me parece muy bien que mi hermana estudie medicina, pero me parece mal que trabaje tanto."
+    }
+   ],
+   [
+    "¿Cuál es la reacción más emocional?|Me parece bien.|¡Qué bien!|Está bien.",
+    {
+     "q": "A friend has come to your party and you're happy. What do you say?",
+     "options": [
+      "¡Qué bien que hayas venido!",
+      "¡Qué mal lo hiciste!",
+      "Me parece mal que vengas."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-posicionarse-b1": {
+  "id": "fn-posicionarse-b1",
+  "title": "Being for or against something",
+  "canDo": "say you are for or against something",
+  "intro": "For is estar a favor de and against is estar en contra de. With que, both take the subjunctive.",
+  "words": [
+   {
+    "x": "estar a favor de",
+    "en": "to be in favour of"
+   },
+   {
+    "x": "estar en contra de",
+    "en": "to be against"
+   },
+   {
+    "x": "estar de acuerdo con",
+    "en": "to agree with"
+   },
+   {
+    "x": "¡Bien dicho!",
+    "en": "Well said!"
+   },
+   {
+    "x": "¡Bien hecho!",
+    "en": "Well done!"
+   },
+   {
+    "x": "la jornada laboral",
+    "en": "the working day"
+   },
+   {
+    "x": "la sanidad",
+    "en": "healthcare"
+   },
+   {
+    "x": "la decisión",
+    "en": "the decision"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "For and against"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>estar a favor de + noun or infinitive</b>: <i>Estoy a favor de reducir la jornada laboral</i>, I'm in favour of shortening the working day.",
+     "<b>estar en contra de + noun or infinitive</b>: <i>Estoy en contra de la propuesta</i>, I'm against the proposal.",
+     "<b>a favor de que, en contra de que + subjunctive</b>: <i>Estoy en contra de que se privatice la sanidad</i>, I'm against healthcare being privatised."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Healthcare is usually <i>la salud</i> in Colombia and <i>la sanidad</i> in Spain."
+   },
+   {
+    "t": "h",
+    "text": "Agreeing with someone"
+   },
+   {
+    "t": "p",
+    "html": "To agree with a person, a decision or what someone said, use <b>estar de acuerdo con</b>:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Estoy de acuerdo con lo que dijiste.",
+      "en": "I agree with what you said."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Well said, well done"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Bien dicho!</i>: Well said!",
+     "<i>¡Bien hecho!</i>: Well done!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Estás a favor o en contra de la propuesta?",
+      "en": "Are you for or against the proposal?"
+     },
+     {
+      "x": "No estoy de acuerdo con esa decisión.",
+      "en": "I don't agree with that decision."
+     },
+     {
+      "x": "¡Bien hecho, lo conseguiste!",
+      "en": "Well done, you did it!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "For: estar a favor de",
+   "Against: estar en contra de",
+   "en contra de que + subjunctive",
+   "To agree with: estar de acuerdo con",
+   "Well said! Well done!: ¡Bien dicho! ¡Bien hecho!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she want to happen to the park?",
+      "options": [
+       "She wants it closed",
+       "She wants it open",
+       "She doesn't mind"
+      ],
+      "answer": 1,
+      "x": "Estoy en contra de que cierren el parque.",
+      "why": "En contra de que cierren = against them closing it."
+     },
+     {
+      "q": "Your friend says something very true in a meeting. Which fits?",
+      "options": [
+       "¡Bien dicho!",
+       "¡Buen viaje!",
+       "¡Buen provecho!"
+      ],
+      "answer": 0,
+      "why": "Bien dicho = well said."
+     },
+     {
+      "q": "Does she like the idea?",
+      "options": [
+       "No",
+       "Yes",
+       "She doesn't say"
+      ],
+      "answer": 1,
+      "x": "No estoy de acuerdo contigo, pero estoy a favor de la idea.",
+      "why": "A favor de la idea = for the idea. She doesn't agree with you, though."
+     },
+     {
+      "q": "What is the question about?",
+      "options": [
+       "The new boss",
+       "The new timetable",
+       "The new office"
+      ],
+      "answer": 1,
+      "x": "¿Están a favor del nuevo horario?",
+      "why": "¿Están a favor de…? = are you all in favour of…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm in favour of shortening the working day.",
+      "x": "Estoy a favor de reducir la jornada laboral.",
+      "alts": [
+       "Estoy a favor de [reducir|acortar] la jornada (laboral)."
+      ]
+     },
+     {
+      "en": "I'm against them closing the library.",
+      "x": "Estoy en contra de que cierren la biblioteca."
+     },
+     {
+      "en": "Are you for or against the proposal? (to a friend)",
+      "x": "¿Estás a favor o en contra de la propuesta?"
+     },
+     {
+      "en": "Well said!",
+      "x": "¡Bien dicho!"
+     },
+     {
+      "en": "I'm against them privatizing healthcare.",
+      "x": "Estoy en contra de que privaticen la salud.",
+      "alts": [
+       "Estoy en contra de que [privaticen|se privatice] la salud."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Well done, you did it! (to a friend)",
+      "x": "¡Bien hecho, lo lograste!",
+      "alts": [
+       "¡Bien hecho, lo [lograste|conseguiste]!"
+      ]
+     },
+     {
+      "en": "I agree with what you said. (to a friend)",
+      "x": "Estoy de acuerdo con lo que dijiste."
+     },
+     {
+      "en": "We're against selling the building.",
+      "x": "Estamos en contra de vender el edificio."
+     },
+     {
+      "en": "I'm in favour of the new park.",
+      "x": "Estoy a favor del nuevo parque."
+     },
+     {
+      "en": "Most of the neighbours are against it.",
+      "x": "La mayoría de los vecinos está en contra.",
+      "alts": [
+       "La mayoría de los vecinos [está|están] en contra."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Pick a real issue where you live or work. Say what you are in favour of, and one thing you are against with en contra de que.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "a favor de",
+        "label": "what you are in favour of, with a favor de"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "en contra de que",
+        "label": "what you are against: en contra de que and the subjunctive"
+       }
+      ],
+      "model": "Estoy a favor de más ciclovías, pero estoy en contra de que cierren la avenida todos los días."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Are you for or against?\": ¿Estás ___?",
+      "options": [
+       "por o contra",
+       "a favor o en contra",
+       "de favor o de contra"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Estoy en contra de que se ___ la ley.\" (cambiar)",
+      "options": [
+       "cambia",
+       "cambie",
+       "cambiará"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Posicionarse a favor o en contra",
+  "_test": [
+   [
+    "Who would close the park?|I would|You would, my friend|They would",
+    {
+     "q": "What does she want to happen to the park?",
+     "options": [
+      "She wants it closed",
+      "She wants it open",
+      "She doesn't mind"
+     ],
+     "answer": 1,
+     "x": "Estoy en contra de que cierren el parque.",
+     "why": "En contra de que cierren = against them closing it."
+    }
+   ],
+   [
+    "Your friend has just made a sharp point at the meeting. What are you praising?|What she said|What she did|How she looks",
+    {
+     "q": "Your friend says something very true in a meeting. Which fits?",
+     "options": [
+      "¡Bien dicho!",
+      "¡Buen viaje!",
+      "¡Buen provecho!"
+     ],
+     "answer": 0,
+     "why": "Bien dicho = well said."
+    }
+   ],
+   [
+    "What does she think?|She is against the idea and against you|She likes the idea, not your point|She agrees with you on every single point",
+    {
+     "q": "Does she like the idea?",
+     "options": [
+      "No",
+      "Yes",
+      "She doesn't say"
+     ],
+     "answer": 1,
+     "x": "No estoy de acuerdo contigo, pero estoy a favor de la idea.",
+     "why": "A favor de la idea = for the idea. She doesn't agree with you, though."
+    }
+   ],
+   [
+    "What is being asked?|Whether they like the boss|Which side they take|When the hours begin",
+    {
+     "q": "What is the question about?",
+     "options": [
+      "The new boss",
+      "The new timetable",
+      "The new office"
+     ],
+     "answer": 1,
+     "x": "¿Están a favor del nuevo horario?",
+     "why": "¿Están a favor de…? = are you all in favour of…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Pick a real issue where you live or work. Say what you are in favour of, and one thing you are against with en contra de que.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "a favor de",
+       "label": "what you are in favour of, with a favor de"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "en contra de que",
+       "label": "what you are against: en contra de que and the subjunctive"
+      }
+     ],
+     "model": "Estoy a favor de más ciclovías, pero estoy en contra de que cierren la avenida todos los días."
+    }
+   ],
+   [
+    "¿Cuál posiciona sobre un TEMA en general, no sobre una afirmación concreta?|Estoy de acuerdo con eso.|Estoy a favor de esa medida.|Estoy de acuerdo contigo.",
+    {
+     "q": "\"Are you for or against?\": ¿Estás ___?",
+     "options": [
+      "por o contra",
+      "a favor o en contra",
+      "de favor o de contra"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-contraargumento-b1": {
+  "id": "fn-contraargumento-b1",
+  "title": "Putting the other side of the argument",
+  "canDo": "admit a point and then give the other side",
+  "intro": "To disagree politely, admit one point first and then give yours: Tienes razón, pero… (You're right, but…).",
+  "words": [
+   {
+    "x": "Sí, pero…",
+    "en": "Yes, but…"
+   },
+   {
+    "x": "Es cierto que… pero…",
+    "en": "It's true that… but…"
+   },
+   {
+    "x": "Tienes razón, aunque…",
+    "en": "You're right, although…"
+   },
+   {
+    "x": "por otra parte",
+    "en": "on the other hand"
+   },
+   {
+    "x": "hay que tener en cuenta",
+    "en": "you have to bear in mind"
+   },
+   {
+    "x": "el coste",
+    "en": "the cost"
+   },
+   {
+    "x": "la calidad",
+    "en": "the quality"
+   },
+   {
+    "x": "permitirse",
+    "en": "to afford"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "You're right, but…"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sí, pero…</i>: yes, but…",
+     "<i>Tienes razón, pero…</i>: you're right, but…",
+     "<i>Tienes razón en que…, pero…</i>: you're right that…, but…",
+     "<i>Tienes razón, aunque…</i>: you're right, although…"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tienes razón, pero deberían preguntar antes de decidir.",
+      "en": "You're right, but they should ask before deciding."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "It's true, but…"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es cierto que…, pero…</i>: it's true that…, but…",
+     "<i>Sí, es cierto, pero…</i>: yes, that's true, but…",
+     "<i>Sí, es cierto. Sin embargo,…</i>: yes, that's true. However,… (a bit more formal)",
+     "<i>Sí, pero también es cierto que…</i>, <i>… también es verdad que…</i>: yes, but it's also true that…"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sí, es cierto, pero es un problema más político que social.",
+      "en": "Yes, that's true, but it's more a political than a social problem."
+     },
+     {
+      "x": "Sí, pero también es cierto que tú nunca lo has intentado.",
+      "en": "Yes, but it's also true that you've never tried it."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "On the other hand"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Por otra parte,…</i>: on the other hand,…",
+     "<i>Hay que tener en cuenta…</i>: you have to bear in mind…, you have to take into account…"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sí, aunque, por otra parte, hay que tener en cuenta el coste.",
+      "en": "Yes, although, on the other hand, the cost has to be considered."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Latin America cost is usually <i>el costo</i>."
+   },
+   {
+    "t": "p",
+    "html": "With nothing admitted first, you flatly disagree: <i>No, eso no es así</i>, No, that's not how it is."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es cierto que es caro, pero también dura mucho más.",
+      "en": "It's true that it's expensive, but it also lasts much longer."
+     },
+     {
+      "x": "Tienes razón en lo del precio, aunque la calidad lo justifica.",
+      "en": "You're right about the price, although the quality justifies it."
+     },
+     {
+      "x": "Sí, pero por otra parte, no todos pueden permitírselo.",
+      "en": "Yes, but on the other hand, not everyone can afford it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "You're right, but…: Tienes razón, pero…",
+   "It's true that…, but…: Es cierto que…, pero…",
+   "It's also true that…: También es cierto que…",
+   "On the other hand: por otra parte",
+   "You have to bear in mind…: Hay que tener en cuenta…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she think of the price?",
+      "options": [
+       "It's cheap",
+       "It's high",
+       "It's about right"
+      ],
+      "answer": 1,
+      "x": "Tienes razón, pero es muy caro.",
+      "why": "Tienes razón, pero = you're right, but."
+     },
+     {
+      "q": "Does she agree?",
+      "options": [
+       "Yes",
+       "In part",
+       "No"
+      ],
+      "answer": 2,
+      "x": "No, eso no es así.",
+      "why": "Eso no es así = that's not how it is."
+     },
+     {
+      "q": "What is good about it?",
+      "options": [
+       "It's close",
+       "The rent",
+       "It's quiet"
+      ],
+      "answer": 1,
+      "x": "Tienes razón en que es lejos, pero el arriendo es más barato.",
+      "why": "Tienes razón en que es lejos = you're right that it's far."
+     },
+     {
+      "q": "What does she say you have to think about?",
+      "options": [
+       "The place",
+       "The time",
+       "The price"
+      ],
+      "answer": 2,
+      "x": "Sí, aunque por otra parte hay que tener en cuenta el precio.",
+      "why": "Tener en cuenta = to take into account."
+     },
+     {
+      "q": "What do we have to think about?",
+      "options": [
+       "How good it is",
+       "How long it takes",
+       "How much it costs"
+      ],
+      "answer": 2,
+      "x": "Hay que tener en cuenta lo que cuesta.",
+      "why": "Lo que cuesta = what it costs."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You're right, but they have to ask before deciding.",
+      "x": "Tienes razón, pero tienen que preguntar antes de decidir.",
+      "alts": [
+       "Tiene razón, pero tienen que preguntar antes de decidir."
+      ]
+     },
+     {
+      "en": "Yes, that's true, but we don't have time.",
+      "x": "Sí, es cierto, pero no tenemos tiempo.",
+      "alts": [
+       "Sí, es [cierto|verdad], pero no tenemos tiempo."
+      ]
+     },
+     {
+      "en": "You're right that it's far, but the rent is cheaper. (to a friend)",
+      "x": "Tienes razón en que es lejos, pero el arriendo es más barato.",
+      "alts": [
+       "Tienes razón en que [es|queda] lejos, pero el [arriendo|alquiler] es más barato."
+      ]
+     },
+     {
+      "en": "You have to take the price into account.",
+      "x": "Hay que tener en cuenta el precio.",
+      "alts": [
+       "[Hay que|Tienes que] tener en cuenta el precio.",
+       "Hay que tener el precio en cuenta."
+      ]
+     },
+     {
+      "en": "Yes, but it's also true that you never tried it. (to a friend)",
+      "x": "Sí, pero también es cierto que nunca lo intentaste.",
+      "alts": [
+       "Sí, pero también es [cierto|verdad] que [nunca lo intentaste|nunca lo has intentado|no lo has intentado nunca]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Yes, although on the other hand the time has to be taken into account.",
+      "x": "Sí, aunque por otra parte hay que tener en cuenta el tiempo.",
+      "alts": [
+       "Sí, aunque, por otra parte, hay que tener en cuenta el tiempo."
+      ]
+     },
+     {
+      "en": "That's true; however, we don't have the money.",
+      "x": "Es cierto; sin embargo, no tenemos la plata.",
+      "alts": [
+       "Es [cierto|verdad]; sin embargo, no tenemos [la plata|el dinero]."
+      ]
+     },
+     {
+      "en": "Yes, that's true, but it's more a political problem than a social one.",
+      "x": "Sí, es cierto, pero es un problema más político que social."
+     },
+     {
+      "en": "You're right, although I see it differently. (to a friend)",
+      "x": "Tienes razón, aunque yo lo veo distinto.",
+      "alts": [
+       "Tienes razón, aunque yo lo veo [distinto|diferente|de otra manera]."
+      ]
+     },
+     {
+      "en": "We have to take the neighbours into account.",
+      "x": "Tenemos que tener en cuenta a los vecinos."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone tells you: Vivir en el centro es mejor (Living in the centre is better). Admit one point, then give the other side.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(tienes razón|tiene razón|es cierto|es verdad)[^.]*\\b(pero|aunque|sin embargo)\\b",
+        "label": "admit a point, then pero, aunque or sin embargo"
+       },
+       {
+        "type": "minWords",
+        "n": 8,
+        "label": "at least eight words"
+       }
+      ],
+      "model": "Tienes razón, es más cómodo, pero el arriendo en el centro es carísimo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to say a friend is right about something, but you still disagree. What do you say?",
+      "options": [
+       "Tienes razón, aunque es muy lejos.",
+       "No, eso no es así.",
+       "Tienes toda la razón."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"You have to take the price into account\": which one?",
+      "options": [
+       "Hay que tomar la cuenta del precio.",
+       "Hay que tener en cuenta el precio.",
+       "Hay que hacer cuenta al precio."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Presentar un contraargumento",
+  "_test": [
+   [
+    "Does she accept your point?|Yes, and then she objects|No, she rejects it outright|Yes, and she agrees fully",
+    {
+     "q": "What does she think of the price?",
+     "options": [
+      "It's cheap",
+      "It's high",
+      "It's about right"
+     ],
+     "answer": 1,
+     "x": "Tienes razón, pero es muy caro.",
+     "why": "Tienes razón, pero = you're right, but."
+    }
+   ],
+   [
+    "What kind of reply is this?|A point given first|A question back to you|Flat disagreement",
+    {
+     "q": "Does she agree?",
+     "options": [
+      "Yes",
+      "In part",
+      "No"
+     ],
+     "answer": 2,
+     "x": "No, eso no es así.",
+     "why": "Eso no es así = that's not how it is."
+    }
+   ],
+   [
+    "What is he granting?|That it is far away|That rent is cheap|That he was wrong",
+    {
+     "q": "What is good about it?",
+     "options": [
+      "It's close",
+      "The rent",
+      "It's quiet"
+     ],
+     "answer": 1,
+     "x": "Tienes razón en que es lejos, pero el arriendo es más barato.",
+     "why": "Tienes razón en que es lejos = you're right that it's far."
+    }
+   ],
+   [
+    "What does por otra parte bring in?|A much harder attack|Another angle on it|Her full agreement",
+    {
+     "q": "What does she say you have to think about?",
+     "options": [
+      "The place",
+      "The time",
+      "The price"
+     ],
+     "answer": 2,
+     "x": "Sí, aunque por otra parte hay que tener en cuenta el precio.",
+     "why": "Tener en cuenta = to take into account."
+    }
+   ],
+   [
+    "What has nobody mentioned yet?|How good it is|How long it takes|What it costs",
+    {
+     "q": "What do we have to think about?",
+     "options": [
+      "How good it is",
+      "How long it takes",
+      "How much it costs"
+     ],
+     "answer": 2,
+     "x": "Hay que tener en cuenta lo que cuesta.",
+     "why": "Lo que cuesta = what it costs."
+    }
+   ],
+   [
+    "Yes, but it's also true that you've never tried it. (to a friend)|Sí, pero también es cierto que nunca lo intentaste.",
+    {
+     "en": "Yes, but it's also true that you never tried it. (to a friend)",
+     "x": "Sí, pero también es cierto que nunca lo intentaste.",
+     "alts": [
+      "Sí, pero también es [cierto|verdad] que [nunca lo intentaste|nunca lo has intentado|no lo has intentado nunca]."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone tells you: Vivir en el centro es mejor (Living in the centre is better). Admit one point, then give the other side.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(tienes razón|tiene razón|es cierto|es verdad)[^.]*\\b(pero|aunque|sin embargo)\\b",
+       "label": "admit a point, then pero, aunque or sin embargo"
+      },
+      {
+       "type": "minWords",
+       "n": 8,
+       "label": "at least eight words"
+      }
+     ],
+     "model": "Tienes razón, es más cómodo, pero el arriendo en el centro es carísimo."
+    }
+   ],
+   [
+    "¿Qué hace un contraargumento ANTES de introducir pero?|niega el punto contrario|concede el punto contrario|cambia de tema",
+    {
+     "q": "You want to say a friend is right about something, but you still disagree. What do you say?",
+     "options": [
+      "Tienes razón, aunque es muy lejos.",
+      "No, eso no es así.",
+      "Tienes toda la razón."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál es una contradicción directa, SIN concesión?|Tienes razón, pero...|No, eso no es así.|Sí, es cierto, pero...",
+    {
+     "q": "\"You have to take the price into account\": which one?",
+     "options": [
+      "Hay que tomar la cuenta del precio.",
+      "Hay que tener en cuenta el precio.",
+      "Hay que hacer cuenta al precio."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-mostrar-escepticismo-b1": {
+  "id": "fn-mostrar-escepticismo-b1",
+  "title": "Showing you don't quite believe it",
+  "canDo": "show that you don't quite believe something",
+  "intro": "Here are short answers for when you don't quite believe something, and dudo que + subjunctive: Dudo que sea tan fácil (I doubt it's that easy).",
+  "words": [
+   {
+    "x": "No me lo creo.",
+    "en": "I don't believe it."
+   },
+   {
+    "x": "¿Tú crees?",
+    "en": "Do you think so?"
+   },
+   {
+    "x": "Lo dudo.",
+    "en": "I doubt it."
+   },
+   {
+    "x": "Puede ser, pero…",
+    "en": "Maybe, but…"
+   },
+   {
+    "x": "No me convence.",
+    "en": "It doesn't convince me."
+   },
+   {
+    "x": "¡Qué va!",
+    "en": "No way!"
+   },
+   {
+    "x": "Me extraña.",
+    "en": "That surprises me."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Short answers"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Bueno, depende.</i>: Well, it depends.",
+     "<i>Pues… supongo…</i>: Well… I suppose…",
+     "<i>Puede ser, pero…</i>: Maybe, but…",
+     "<i>¿Tú crees?</i>: You think so?",
+     "<i>¿En serio?</i>: Really?",
+     "<i>Lo dudo.</i>: I doubt it.",
+     "<i>No me convence.</i>: It doesn't convince me.",
+     "<i>No me lo creo.</i>: I don't believe it.",
+     "<i>¡Qué va!</i>: No way!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I doubt that…"
+   },
+   {
+    "t": "p",
+    "html": "<b>dudo que + subjunctive</b>"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Dudo que haya una solución tan sencilla.",
+      "en": "I doubt there's such a simple solution."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>No dudo que</i> (I don't doubt that) usually takes the indicative: <i>No dudo que es verdad</i>, I don't doubt it's true."
+   },
+   {
+    "t": "h",
+    "text": "It surprises me that…"
+   },
+   {
+    "t": "p",
+    "html": "<b>me extraña que + subjunctive</b>: <i>Me extraña que no llame</i>, It surprises me that he doesn't call."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Todo va a salir perfecto. Bueno, depende.",
+      "en": "\"Everything is going to go perfectly.\" \"Well, it depends.\""
+     },
+     {
+      "x": "Dudo que llegue a tiempo con este tráfico.",
+      "en": "I doubt he'll arrive on time with this traffic."
+     },
+     {
+      "x": "Nadie se va a dar cuenta. ¿Tú crees?",
+      "en": "\"No one is going to notice.\" \"You think?\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "You think so?: ¿Tú crees?",
+   "I doubt that…: Dudo que + subjunctive",
+   "No dudo que + indicative, usually",
+   "It surprises me that…: Me extraña que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who does she think doesn't know?",
+      "options": [
+       "You",
+       "They",
+       "He"
+      ],
+      "answer": 1,
+      "x": "Dudo que lo sepan.",
+      "why": "Dudo que + subjunctive: sepan, they know."
+     },
+     {
+      "q": "Does he think you're right?",
+      "options": [
+       "No",
+       "Yes",
+       "He's not sure"
+      ],
+      "answer": 1,
+      "x": "No dudo que tienes razón.",
+      "why": "No dudo que = I don't doubt that."
+     },
+     {
+      "q": "Does she like the idea?",
+      "options": [
+       "Not really",
+       "She loves it",
+       "She hates it"
+      ],
+      "answer": 0,
+      "x": "Puede ser, pero no me convence.",
+      "why": "No me convence = it doesn't convince me."
+     },
+     {
+      "q": "What surprises her?",
+      "options": [
+       "He called twice",
+       "He has no phone",
+       "He isn't calling"
+      ],
+      "answer": 2,
+      "x": "Me extraña que no llame.",
+      "why": "Me extraña que + subjunctive: llame."
+     },
+     {
+      "q": "Your friend says nobody will notice. You're not so sure. What do you say?",
+      "options": [
+       "¿Tú crees?",
+       "¡Claro que sí!",
+       "No lo dudo."
+      ],
+      "answer": 0,
+      "why": "¿Tú crees? = you think so?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I doubt there's such a simple solution.",
+      "x": "Dudo que haya una solución tan sencilla.",
+      "alts": [
+       "Dudo que haya una solución tan [sencilla|fácil]."
+      ]
+     },
+     {
+      "en": "You think so? (to a friend)",
+      "x": "¿Tú crees?",
+      "alts": [
+       "¿Crees?",
+       "¿Tú lo crees?"
+      ]
+     },
+     {
+      "en": "I doubt it's that easy.",
+      "x": "Dudo que sea tan fácil."
+     },
+     {
+      "en": "It doesn't convince me.",
+      "x": "No me convence."
+     },
+     {
+      "en": "Maybe, but I doubt they know.",
+      "x": "Puede ser, pero dudo que lo sepan.",
+      "alts": [
+       "Puede ser, pero dudo que (lo) sepan."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I don't believe it.",
+      "x": "No me lo creo.",
+      "alts": [
+       "No (me) lo creo."
+      ]
+     },
+     {
+      "en": "I doubt the boss will give us Friday off.",
+      "x": "Dudo que el jefe nos dé el viernes libre."
+     },
+     {
+      "en": "Well, it depends.",
+      "x": "Bueno, depende.",
+      "alts": [
+       "Pues, depende."
+      ]
+     },
+     {
+      "en": "I find it odd that she doesn't call.",
+      "x": "Me extraña que no llame."
+     },
+     {
+      "en": "No way! That's not true.",
+      "x": "¡Qué va! Eso no es verdad.",
+      "alts": [
+       "¡Qué va! Eso no es [verdad|cierto]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone tells you something hard to believe, like a rumour at work or a friend's big plan. Answer them, and say what you doubt.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "tú crees",
+         "en serio",
+         "no me convence",
+         "puede ser",
+         "depende",
+         "lo dudo"
+        ],
+        "label": "a first reaction: ¿tú crees?, ¿en serio? or puede ser"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "dudo que",
+        "label": "what you doubt: dudo que and the subjunctive"
+       }
+      ],
+      "model": "¿En serio? Dudo que el jefe nos dé el viernes libre."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Dudo que ___ una solución fácil.\" (haber)",
+      "options": [
+       "hay",
+       "haya",
+       "habrá"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone promises something will be easy, and you can't decide. What do you say?",
+      "options": [
+       "Bueno, depende.",
+       "¡Qué va!",
+       "No me lo creo."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Mostrar escepticismo",
+  "_test": [
+   [
+    "She doubts that someone knows. Who?|You do|They do|He does",
+    {
+     "q": "Who does she think doesn't know?",
+     "options": [
+      "You",
+      "They",
+      "He"
+     ],
+     "answer": 1,
+     "x": "Dudo que lo sepan.",
+     "why": "Dudo que + subjunctive: sepan, they know."
+    }
+   ],
+   [
+    "How sure is he that you're right?|He doubts it|He is sure|He hopes so",
+    {
+     "q": "Does he think you're right?",
+     "options": [
+      "No",
+      "Yes",
+      "He's not sure"
+     ],
+     "answer": 1,
+     "x": "No dudo que tienes razón.",
+     "why": "No dudo que = I don't doubt that."
+    }
+   ],
+   [
+    "How does she take the idea?|She isn't persuaded|She loves it|She's angry about it",
+    {
+     "q": "Does she like the idea?",
+     "options": [
+      "Not really",
+      "She loves it",
+      "She hates it"
+     ],
+     "answer": 0,
+     "x": "Puede ser, pero no me convence.",
+     "why": "No me convence = it doesn't convince me."
+    }
+   ],
+   [
+    "What does she find odd?|That he called twice|That she can't call him|That he doesn't call",
+    {
+     "q": "What surprises her?",
+     "options": [
+      "He called twice",
+      "He has no phone",
+      "He isn't calling"
+     ],
+     "answer": 2,
+     "x": "Me extraña que no llame.",
+     "why": "Me extraña que + subjunctive: llame."
+    }
+   ],
+   [
+    "Your friend says nobody will notice. What are you doing?|Doubting it|Asking for facts|Agreeing",
+    {
+     "q": "Your friend says nobody will notice. You're not so sure. What do you say?",
+     "options": [
+      "¿Tú crees?",
+      "¡Claro que sí!",
+      "No lo dudo."
+     ],
+     "answer": 0,
+     "why": "¿Tú crees? = you think so?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone tells you something hard to believe, like a rumour at work or a friend's big plan. Answer them, and say what you doubt.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "tú crees",
+        "en serio",
+        "no me convence",
+        "puede ser",
+        "depende",
+        "lo dudo"
+       ],
+       "label": "a first reaction: ¿tú crees?, ¿en serio? or puede ser"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "dudo que",
+       "label": "what you doubt: dudo que and the subjunctive"
+      }
+     ],
+     "model": "¿En serio? Dudo que el jefe nos dé el viernes libre."
+    }
+   ],
+   [
+    "¿Cuál cuestiona lo que acaba de decir el otro, con pocas palabras?|¿Tú crees?|Bueno, depende.|Dudo que sea así.",
+    {
+     "q": "Someone promises something will be easy, and you can't decide. What do you say?",
+     "options": [
+      "Bueno, depende.",
+      "¡Qué va!",
+      "No me lo creo."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-respuesta-afirmativa-b1": {
+  "id": "fn-respuesta-afirmativa-b1",
+  "title": "Confirming and correcting (no... sino)",
+  "canDo": "confirm something, or correct it with no… sino",
+  "intro": "To confirm, use claro, exacto or eso es. To correct something, use no… sino: No es profesor, sino investigador.",
+  "words": [
+   {
+    "x": "Claro.",
+    "en": "Of course."
+   },
+   {
+    "x": "Claro que sí.",
+    "en": "Of course (yes)."
+   },
+   {
+    "x": "Desde luego.",
+    "en": "Certainly."
+   },
+   {
+    "x": "Efectivamente.",
+    "en": "Indeed."
+   },
+   {
+    "x": "Exacto.",
+    "en": "Exactly."
+   },
+   {
+    "x": "Eso es.",
+    "en": "That's right."
+   },
+   {
+    "x": "Listo.",
+    "en": "OK."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Confirming"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Claro.</i>, <i>Claro que sí.</i>: Of course.",
+     "<i>Exacto.</i>: Exactly.",
+     "<i>Eso es.</i>: That's right.",
+     "<i>Desde luego.</i>: Certainly.",
+     "<i>Efectivamente.</i>: Indeed. (more formal)",
+     "<i>Listo.</i>: OK. (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Correcting with no… sino"
+   },
+   {
+    "t": "p",
+    "html": "<b>no + the wrong thing + sino + the right thing</b>. Here <i>sino</i> means but:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Gijón no está en Cantabria, sino en Asturias.",
+      "en": "Gijón isn't in Cantabria, it's in Asturias."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Before a conjugated verb, use <i>sino que</i>: <i>No salió, sino que se quedó en casa</i>, He didn't go out, he stayed at home."
+   },
+   {
+    "t": "p",
+    "html": "You can also repeat <i>no</i>: <i>No, no, no está en Cantabria</i>, No, no, it isn't in Cantabria."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No es profesor, pero investigador</i> is wrong. When you correct something, but is <i>sino</i>: <i>No es profesor, sino investigador.</i>",
+     "Use <i>pero</i> when both things are true: <i>No es caro, pero queda lejos</i>, It isn't expensive, but it's far.",
+     "<i>sino</i> is but, <i>si no</i> is if not: <i>Si no vienes, te llamo</i>, If you don't come, I'll call you."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No es profesor, sino investigador.",
+      "en": "He isn't a teacher, he's a researcher."
+     },
+     {
+      "x": "No fue ayer, sino anteayer.",
+      "en": "It wasn't yesterday, it was the day before yesterday."
+     },
+     {
+      "x": "No quiero café, sino té.",
+      "en": "I don't want coffee, I want tea."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "no + wrong + sino + right: No es profesor, sino investigador.",
+   "sino que + conjugated verb",
+   "Both true: pero: No es caro, pero queda lejos.",
+   "if not: si no",
+   "Of course. Exactly. That's right.: Claro. Exacto. Eso es."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is it cheap?",
+      "options": [
+       "No",
+       "Yes",
+       "We don't know"
+      ],
+      "answer": 1,
+      "x": "No es caro, sino barato.",
+      "why": "No es caro, sino barato = it's not expensive, it's cheap."
+     },
+     {
+      "q": "Is the place far?",
+      "options": [
+       "Yes",
+       "No",
+       "It doesn't say"
+      ],
+      "answer": 0,
+      "x": "No es caro, pero queda lejos.",
+      "why": "No es caro, pero queda lejos = it isn't expensive, but it's far."
+     },
+     {
+      "q": "Where does he live?",
+      "options": [
+       "In Cali",
+       "In Pereira",
+       "In both cities"
+      ],
+      "answer": 1,
+      "x": "No vivo en Cali, sino en Pereira.",
+      "why": "Sino + the right one: Pereira."
+     },
+     {
+      "q": "When will she call you?",
+      "options": [
+       "Before you come",
+       "If you don't come",
+       "When you arrive"
+      ],
+      "answer": 1,
+      "x": "Si no vienes, te llamo.",
+      "why": "Si no = if not."
+     },
+     {
+      "q": "Is it in Cartagena?",
+      "options": [
+       "No",
+       "Yes",
+       "Maybe"
+      ],
+      "answer": 0,
+      "x": "No, no, no está en Cartagena.",
+      "why": "No, no, no está = no, no, it isn't."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He isn't a teacher, he's a researcher.",
+      "x": "No es profesor, sino investigador."
+     },
+     {
+      "en": "It wasn't yesterday, it was the day before yesterday.",
+      "x": "No fue ayer, sino anteayer.",
+      "alts": [
+       "No fue ayer, sino [anteayer|antier|antes de ayer]."
+      ]
+     },
+     {
+      "en": "I don't want coffee, I want water.",
+      "x": "No quiero café, sino agua."
+     },
+     {
+      "en": "It isn't expensive, but it's far.",
+      "x": "No es caro, pero queda lejos.",
+      "alts": [
+       "No es caro, pero [queda|es|está] lejos."
+      ]
+     },
+     {
+      "en": "If you don't come, I'll call you. (to a friend)",
+      "x": "Si no vienes, te llamo.",
+      "alts": [
+       "Si no vienes, te [llamo|voy a llamar]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Cali isn't in Antioquia, it's in the Valle del Cauca.",
+      "x": "Cali no está en Antioquia, sino en el Valle del Cauca.",
+      "alts": [
+       "Cali no está en Antioquia, sino en el Valle (del Cauca)."
+      ]
+     },
+     {
+      "en": "No, no, it isn't in Cartagena.",
+      "x": "No, no, no está en Cartagena."
+     },
+     {
+      "en": "She isn't a doctor, she's a nurse.",
+      "x": "No es médica, sino enfermera.",
+      "alts": [
+       "No es [médica|doctora], sino enfermera."
+      ]
+     },
+     {
+      "en": "I'm not from Bogotá, I'm from Toronto.",
+      "x": "No soy de Bogotá, sino de Toronto."
+     },
+     {
+      "en": "It wasn't on Tuesday, it was on Wednesday.",
+      "x": "No fue el martes, sino el miércoles."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Correct something people often get wrong about you: where you're from, where you live or what you do. Use no and then sino.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bno\\b[^.]*\\bsino\\b",
+        "label": "no, then sino and the right thing"
+       },
+       {
+        "type": "minWords",
+        "n": 6,
+        "label": "at least six words"
+       }
+      ],
+      "model": "No soy de Estados Unidos, sino de Canadá, y no vivo en Toronto, sino en Montreal."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Gijón no está en Cantabria, ___ en Asturias.\"",
+      "options": [
+       "si no",
+       "sino",
+       "pero"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone gets your job right: ¿Eres investigador? What do you say?",
+      "options": [
+       "Exacto.",
+       "No, no, no.",
+       "Sino."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Corregir con no... sino",
+  "_test": [
+   [
+    "What is it?|Not cheap, but good|Expensive but worth it|Cheap, not expensive",
+    {
+     "q": "Is it cheap?",
+     "options": [
+      "No",
+      "Yes",
+      "We don't know"
+     ],
+     "answer": 1,
+     "x": "No es caro, sino barato.",
+     "why": "No es caro, sino barato = it's not expensive, it's cheap."
+    }
+   ],
+   [
+    "Is the place far?|Yes, though it's cheap|No, it's close and cheap|No, it's cheap instead",
+    {
+     "q": "Is the place far?",
+     "options": [
+      "Yes",
+      "No",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "x": "No es caro, pero queda lejos.",
+     "why": "No es caro, pero queda lejos = it isn't expensive, but it's far."
+    }
+   ],
+   [
+    "Where does he live?|In Cali|In Pereira|In both cities",
+    {
+     "q": "Where does he live?",
+     "options": [
+      "In Cali",
+      "In Pereira",
+      "In both cities"
+     ],
+     "answer": 1,
+     "x": "No vivo en Cali, sino en Pereira.",
+     "why": "Sino + the right one: Pereira."
+    }
+   ],
+   [
+    "When will she call?|Instead of coming|If you don't come|Once you arrive",
+    {
+     "q": "When will she call you?",
+     "options": [
+      "Before you come",
+      "If you don't come",
+      "When you arrive"
+     ],
+     "answer": 1,
+     "x": "Si no vienes, te llamo.",
+     "why": "Si no = if not."
+    }
+   ],
+   [
+    "What does the doubled no do?|Makes the no firmer|Asks a real question|Turns it into a yes",
+    {
+     "q": "Is it in Cartagena?",
+     "options": [
+      "No",
+      "Yes",
+      "Maybe"
+     ],
+     "answer": 0,
+     "x": "No, no, no está en Cartagena.",
+     "why": "No, no, no está = no, no, it isn't."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Correct something people often get wrong about you: where you're from, where you live or what you do. Use no and then sino.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bno\\b[^.]*\\bsino\\b",
+       "label": "no, then sino and the right thing"
+      },
+      {
+       "type": "minWords",
+       "n": 6,
+       "label": "at least six words"
+      }
+     ],
+     "model": "No soy de Estados Unidos, sino de Canadá, y no vivo en Toronto, sino en Montreal."
+    }
+   ],
+   [
+    "¿Qué intensifica una negación por repetición?|No, no, no está en Cantabria.|Puede que no esté en Cantabria.|No está en Cantabria, creo.",
+    {
+     "q": "Someone gets your job right: ¿Eres investigador? What do you say?",
+     "options": [
+      "Exacto.",
+      "No, no, no.",
+      "Sino."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-b1-debate": {
+  "id": "task-b1-debate",
+  "title": "Practice: hold a friendly disagreement",
+  "canDo": "disagree with someone in a friendly way",
+  "intro": "Write a conversation where two people disagree and stay friendly. Each person admits a point before answering back.",
+  "words": [
+   {
+    "x": "estar a favor / en contra",
+    "en": "to be for / against"
+   },
+   {
+    "x": "Sí, pero…",
+    "en": "Yes, but…"
+   },
+   {
+    "x": "por un lado / por otro",
+    "en": "on the one hand / on the other"
+   },
+   {
+    "x": "además",
+    "en": "besides"
+   },
+   {
+    "x": "sin embargo",
+    "en": "however"
+   },
+   {
+    "x": "en mi opinión",
+    "en": "in my opinion"
+   },
+   {
+    "x": "para terminar",
+    "en": "to finish"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write a conversation between two people who disagree, with twelve turns or more."
+   },
+   {
+    "t": "list",
+    "items": [
+     "Both people admit a point at least once.",
+     "At least one reply with <i>pero</i> (but) or <i>sin embargo</i> (however).",
+     "Nobody says the same thing twice."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy de acuerdo en parte.</i>: I partly agree.",
+     "<i>Tienes razón en que…, pero…</i>: you're right that…, but…",
+     "<i>Tienes razón en lo de…, pero…</i>: you're right about…, but…",
+     "<i>No lo discuto.</i>: I'm not arguing with that.",
+     "<i>Eso sí es verdad.</i>: That is true.",
+     "<i>En eso sí te doy la razón.</i>: I'll give you that.",
+     "<i>En eso no estoy de acuerdo.</i>: I don't agree with that.",
+     "<i>Yo lo que digo es que…</i>: what I'm saying is that…"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Sí</i> in the middle of a sentence is like do, or a stressed is, in English: <i>Eso sí es verdad</i>, That <b>is</b> true."
+   },
+   {
+    "t": "h",
+    "text": "Example"
+   },
+   {
+    "t": "model",
+    "title": "Cars in the centre",
+    "html": "Yo creo que deberían prohibir los carros en el centro.<br>Pues en eso no estoy de acuerdo.<br>¿Por qué no? Hay muchísima contaminación.<br>Tienes razón en lo de la contaminación, no lo discuto. Pero mucha gente mayor no puede ir caminando.<br>Pues sí, pero para eso está el transporte público.<br>¿Qué transporte? Si el bus pasa cada media hora.<br>Bueno, eso sí es verdad.<br>Yo lo que digo es que primero hay que arreglar el transporte y después prohibir los carros.<br>En eso sí te doy la razón."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "En eso no estoy de acuerdo.",
+      "en": "I don't agree with that."
+     },
+     {
+      "x": "Tienes razón en lo de la contaminación, pero…",
+      "en": "You're right about the pollution, but…"
+     },
+     {
+      "x": "En eso sí te doy la razón.",
+      "en": "On that I'll grant you you're right."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I partly agree: Estoy de acuerdo en parte.",
+   "You're right about…, but…: Tienes razón en lo de…, pero…",
+   "I don't agree with that: En eso no estoy de acuerdo.",
+   "I'll give you that: En eso sí te doy la razón."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How should people get around, according to him?",
+      "options": [
+       "On foot",
+       "By car",
+       "By public transport"
+      ],
+      "answer": 2,
+      "x": "Pues sí, pero para eso está el transporte público.",
+      "why": "Para eso está = that's what it's there for."
+     },
+     {
+      "q": "Does she agree?",
+      "options": [
+       "Yes",
+       "No",
+       "She's not sure"
+      ],
+      "answer": 0,
+      "x": "Bueno, eso sí es verdad.",
+      "why": "Eso sí es verdad = that is true."
+     },
+     {
+      "q": "How much does he agree?",
+      "options": [
+       "Fully",
+       "In part",
+       "Not at all"
+      ],
+      "answer": 1,
+      "x": "Estoy de acuerdo en parte.",
+      "why": "En parte = partly."
+     },
+     {
+      "q": "What are you right about?",
+      "options": [
+       "The traffic",
+       "Everything",
+       "The pollution"
+      ],
+      "answer": 2,
+      "x": "Tienes razón en lo de la contaminación.",
+      "why": "En lo de = about."
+     },
+     {
+      "q": "Does she think you're right about this?",
+      "options": [
+       "No",
+       "Yes",
+       "Only in part"
+      ],
+      "answer": 1,
+      "x": "En eso sí te doy la razón.",
+      "why": "Dar la razón a alguien = to say someone is right."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I don't agree with that.",
+      "x": "En eso no estoy de acuerdo.",
+      "alts": [
+       "No estoy de acuerdo [en eso|con eso]."
+      ]
+     },
+     {
+      "en": "You're right about the pollution, but the bus comes every half hour. (to a friend)",
+      "x": "Tienes razón en lo de la contaminación, pero el bus pasa cada media hora.",
+      "alts": [
+       "Tienes razón en lo de la contaminación, pero el [bus|autobús] pasa cada media hora."
+      ]
+     },
+     {
+      "en": "I partly agree.",
+      "x": "Estoy de acuerdo en parte.",
+      "alts": [
+       "En parte estoy de acuerdo."
+      ]
+     },
+     {
+      "en": "I'll give you that: you're right there. (to a friend, with en eso sí)",
+      "x": "En eso sí te doy la razón."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "First you have to fix the transport, and then ban the cars.",
+      "x": "Primero hay que arreglar el transporte y después prohibir los carros.",
+      "alts": [
+       "Primero hay que arreglar el transporte y [después|luego] prohibir los [carros|coches]."
+      ]
+     },
+     {
+      "en": "Why not? There's a huge amount of pollution.",
+      "x": "¿Por qué no? Hay muchísima contaminación."
+     },
+     {
+      "en": "I think cars have to be banned in the centre.",
+      "x": "Creo que hay que prohibir los carros en el centro.",
+      "alts": [
+       "Creo que hay que prohibir los [carros|coches] en el centro."
+      ]
+     },
+     {
+      "en": "However, a lot of older people can't go on foot.",
+      "x": "Sin embargo, mucha gente mayor no puede ir caminando.",
+      "alts": [
+       "Sin embargo, mucha gente mayor no puede ir [caminando|a pie]."
+      ]
+     },
+     {
+      "en": "Well, that much is true.",
+      "x": "Bueno, eso sí es verdad.",
+      "alts": [
+       "Bueno, eso sí es [verdad|cierto]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the first four lines of a disagreement about something real, like a rule at work or a family plan. One person admits a point.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four lines or more"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "tienes razón",
+         "es cierto",
+         "es verdad",
+         "en parte",
+         "te doy la razón",
+         "no lo discuto"
+        ],
+        "label": "someone admits a point: tienes razón, es verdad"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "pero",
+         "sin embargo"
+        ],
+        "label": "an answer with pero or sin embargo"
+       }
+      ],
+      "model": "Creo que hay que trabajar los sábados. Pues, en eso no estoy de acuerdo. ¿Por qué no? Hay mucho trabajo. Tienes razón en lo del trabajo, pero la gente está cansada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend is right about one thing, but not about the rest. What do you say?",
+      "options": [
+       "Estoy de acuerdo en parte.",
+       "Estoy totalmente de acuerdo.",
+       "No estoy de acuerdo en nada."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"You're right about the pollution\": Tienes razón ___ la contaminación.",
+      "options": [
+       "en lo de",
+       "a lo de",
+       "por lo de"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Discute con alguien que no está de acuerdo",
+  "_test": [
+   [
+    "What is he doing?|Agreeing with every point|Changing the subject now|Pushing back with a reason",
+    {
+     "q": "How should people get around, according to him?",
+     "options": [
+      "On foot",
+      "By car",
+      "By public transport"
+     ],
+     "answer": 2,
+     "x": "Pues sí, pero para eso está el transporte público.",
+     "why": "Para eso está = that's what it's there for."
+    }
+   ],
+   [
+    "What does she do here?|Grants one point|Rejects his point|Asks a question",
+    {
+     "q": "Does she agree?",
+     "options": [
+      "Yes",
+      "No",
+      "She's not sure"
+     ],
+     "answer": 0,
+     "x": "Bueno, eso sí es verdad.",
+     "why": "Eso sí es verdad = that is true."
+    }
+   ],
+   [
+    "How much does he agree?|Fully|In part|Not at all",
+    {
+     "q": "How much does he agree?",
+     "options": [
+      "Fully",
+      "In part",
+      "Not at all"
+     ],
+     "answer": 1,
+     "x": "Estoy de acuerdo en parte.",
+     "why": "En parte = partly."
+    }
+   ],
+   [
+    "What is she granting?|Every single argument|Nothing at all so far|The pollution point",
+    {
+     "q": "What are you right about?",
+     "options": [
+      "The traffic",
+      "Everything",
+      "The pollution"
+     ],
+     "answer": 2,
+     "x": "Tienes razón en lo de la contaminación.",
+     "why": "En lo de = about."
+    }
+   ],
+   [
+    "What does sí add here?|It underlines that one point|It turns it into a question|It makes it negative",
+    {
+     "q": "Does she think you're right about this?",
+     "options": [
+      "No",
+      "Yes",
+      "Only in part"
+     ],
+     "answer": 1,
+     "x": "En eso sí te doy la razón.",
+     "why": "Dar la razón a alguien = to say someone is right."
+    }
+   ],
+   [
+    "On that, I'll grant you're right. (to a friend)|En eso sí te doy la razón.",
+    {
+     "en": "I'll give you that: you're right there. (to a friend, with en eso sí)",
+     "x": "En eso sí te doy la razón."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the first four lines of a disagreement about something real, like a rule at work or a family plan. One person admits a point.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four lines or more"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "tienes razón",
+        "es cierto",
+        "es verdad",
+        "en parte",
+        "te doy la razón",
+        "no lo discuto"
+       ],
+       "label": "someone admits a point: tienes razón, es verdad"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "pero",
+        "sin embargo"
+       ],
+       "label": "an answer with pero or sin embargo"
+      }
+     ],
+     "model": "Creo que hay que trabajar los sábados. Pues, en eso no estoy de acuerdo. ¿Por qué no? Hay mucho trabajo. Tienes razón en lo del trabajo, pero la gente está cansada."
+    }
+   ],
+   [
+    "Which concedes before pushing back?|Tienes razón, pero…|No, qué va.|Eso no es así.",
+    {
+     "q": "A friend is right about one thing, but not about the rest. What do you say?",
+     "options": [
+      "Estoy de acuerdo en parte.",
+      "Estoy totalmente de acuerdo.",
+      "No estoy de acuerdo en nada."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which is PARTIAL agreement?|Estoy de acuerdo en parte.|Estoy totalmente de acuerdo.|No estoy de acuerdo.",
+    {
+     "q": "\"You're right about the pollution\": Tienes razón ___ la contaminación.",
+     "options": [
+      "en lo de",
+      "a lo de",
+      "por lo de"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Agreeing and arguing",
+  "goal": "I can say I am for or against something and disagree politely.",
+  "canDo": [
+   "approve and disapprove of what someone does",
+   "say you are for or against something",
+   "give the arguments on the other side",
+   "show that you don't quite believe something",
+   "correct someone, with no and sino"
+  ]
+ }
+}

@@ -15,7 +15,7 @@
    "id": "a1-11-l1",
    "title": "I went, I saw: irregular past",
    "canDo": "say where you went and what you saw",
-   "intro": "The verbs you need most, such as go, see, do, say and get, make their past with forms of their own. Five of them use ní and an instead of níor and ar, and three of those change to another form there, the way bhí becomes raibh. Four others have an unexpected past but ask and deny like regular verbs. Learn each one as a set of three: I did, I did not, did you?",
+   "intro": "Nine common verbs have an irregular past. Learn each one as a set of three: I did, I didn't, did you? Five of them use ní and an, four use níor and ar.",
    "words": [
     {
      "x": "chuaigh mé",
@@ -77,7 +77,7 @@
     },
     {
      "t": "p",
-     "html": "These five keep <b>ní</b> and <b>an</b>, as <b>bhí</b> does. Three of them have a second form there, quite unlike the first. <b>Ní</b> puts a séimhiú on it and <b>an</b> an urú."
+     "html": "<b>ní</b> + séimhiú, <b>an</b> + urú. The first three have another form after ní and an."
     },
     {
      "t": "table",
@@ -127,7 +127,7 @@
     },
     {
      "t": "p",
-     "html": "Two small surprises: <b>dúirt</b> never takes a séimhiú, and <b>fuair</b> takes an urú even after <b>ní</b>. <b>Cá</b> takes the urú too: <b>Cá ndeachaigh tú?</b>"
+     "html": "<b>dúirt</b> never takes a séimhiú, and <b>fuair</b> takes an urú even after ní. <b>Cá</b> (where) takes an urú too: <i>Cá ndeachaigh tú?</i>, Where did you go?"
     },
     {
      "t": "h",
@@ -175,15 +175,29 @@
     },
     {
      "t": "p",
-     "html": "The person you give to comes after <b>do</b>, which puts a séimhiú on a name: <b>Thug mé an cárta do Mháire</b> (I gave the card to Máire)."
+     "html": "To give to someone is <b>do</b> + séimhiú: <i>Thug mé an cárta do Mháire</i>, I gave the card to Máire."
     },
     {
      "t": "h",
      "text": "We"
     },
     {
+     "t": "list",
+     "items": [
+      "<i>chuamar</i>: we went",
+      "<i>chonaiceamar</i>: we saw",
+      "<i>rinneamar</i>: we did, we made",
+      "<i>dúramar</i>: we said",
+      "<i>fuaireamar</i>: we got",
+      "<i>thángamar</i>: we came",
+      "<i>thugamar</i>: we gave",
+      "<i>chualamar</i>: we heard",
+      "<i>d'itheamar</i>: we ate"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<i>We</i> is an ending, as before: <b>chuamar, chonaiceamar, rinneamar, dúramar, fuaireamar, thángamar, thugamar, chualamar, d'itheamar</b>. <b>Chuaigh muid</b> and the like are heard too."
+     "html": "People also say <i>chuaigh muid</i> (we went), <i>chonaic muid</i> (we saw) and so on."
     },
     {
      "t": "h",
@@ -191,7 +205,7 @@
     },
     {
      "t": "p",
-     "html": "The answer uses the statement form for yes and the <b>ní</b> or <b>níor</b> form for no."
+     "html": "For yes use the I did form, for no the <b>ní</b> or <b>níor</b> form."
     },
     {
      "t": "ex",
@@ -220,14 +234,14 @@
     },
     {
      "t": "note",
-     "html": "The trap is mixing the two groups. <i>Níor chonaic, níor chuaigh</i> and <i>níor rinne</i> are wrong: say <b>ní fhaca, ní dheachaigh, ní dhearna</b>. Watch the first letters as well: <b>ní bhfuair</b>, not <i>ní fhuair</i>, and <b>an ndeachaigh</b>, not <i>an dheachaigh</i>."
+     "html": "<b>Watch out.</b> <i>Níor chonaic, níor chuaigh, níor rinne</i> are wrong. Say <i>ní fhaca</i> (didn't see), <i>ní dheachaigh</i> (didn't go), <i>ní dhearna</i> (didn't do). And it's <i>ní bhfuair</i> (didn't get), with bhf."
     }
    ],
    "rules": [
-    "ní and an: dheachaigh, fhaca, dhearna, dúirt, bhfuair.",
-    "After an and cá: ndeachaigh, bhfaca, ndearna, ndúirt, bhfuair.",
-    "níor and ar: tháinig, thug, chuala, ith.",
-    "Yes is the statement form: An bhfaca tú? Chonaic."
+    "ní: dheachaigh, fhaca, dhearna, dúirt, bhfuair",
+    "an and cá: ndeachaigh, bhfaca, ndearna, ndúirt, bhfuair",
+    "níor and ar: tháinig, thug, chuala, ith",
+    "Did you see? Yes.: An bhfaca tú? Chonaic."
    ],
    "sets": [
     {
@@ -283,7 +297,7 @@
         "Bhfaca."
        ],
        "answer": 1,
-       "why": "Yes is the statement form of see."
+       "why": "Chonaic = I saw."
       },
       {
        "q": "Which answer means no?",
@@ -304,10 +318,10 @@
         "An tagann an bus?"
        ],
        "answer": 1,
-       "why": "Tháinig belongs to the ar group; an tagann is does it come."
+       "why": "Tháinig takes ar; an dtagann is does it come."
       },
       {
-       "q": "What does it ask?",
+       "q": "What does this mean?",
        "x": "Cá ndeachaigh sibh?",
        "options": [
         "Where were you?",
@@ -430,7 +444,7 @@
        "alts": [
         "Chuaigh muid abhaile."
        ],
-       "why": "Chuamar has we inside it."
+       "why": "Chuamar = we went."
       },
       {
        "en": "She did not make soup.",
@@ -448,7 +462,7 @@
       {
        "en": "Did you see Nóra yesterday? (one person)",
        "x": "An bhfaca tú Nóra inné?",
-       "why": "An bhfaca asks did you see."
+       "why": "Did you see = an bhfaca tú."
       },
       {
        "en": "He got a letter on Monday.",
@@ -456,7 +470,7 @@
        "alts": [
         "Dé Luain fuair sé litir."
        ],
-       "why": "Fuair opens the sentence."
+       "why": "The past of get is fuair."
       },
       {
        "en": "They came at six o'clock.",
@@ -480,9 +494,9 @@
   },
   {
    "id": "a1-11-l2",
-   "title": "Do it, do not do it, directions",
+   "title": "Commands and directions",
    "canDo": "tell people to do or not to do something, and give directions",
-   "intro": "Now you can tell people what to do, and show a stranger the way. To one person you say the short form of the verb alone: fan, wait. To several people you add an ending: fanaigí. For do not, put ná in front. With left, right, straight ahead and down the street, that is enough for directions. You also get the full set of to me, to you, to him.",
+   "intro": "To tell one person to do something, use the root of the verb: fan, wait. For several people add an ending: fanaigí. Don't is ná.",
    "words": [
     {
      "x": "tar",
@@ -548,7 +562,7 @@
     },
     {
      "t": "p",
-     "html": "For one person use the short form, with no word for <i>you</i>. For several add <b>aigí</b> or <b>igí</b>, and <b>aígí</b> or <b>ígí</b> on longer verbs. Learn the last four one by one."
+     "html": "One person: the root, with no word for you. Several: add <b>-aigí</b> or <b>-igí</b>, or <b>-aígí</b> or <b>-ígí</b> on longer verbs. The last four in the table are irregular."
     },
     {
      "t": "table",
@@ -616,11 +630,11 @@
     },
     {
      "t": "h",
-     "text": "Do not: ná"
+     "text": "Don't: ná"
     },
     {
      "t": "p",
-     "html": "<b>Ná</b> changes no consonant. Before a vowel it puts an <b>h</b>, with no hyphen."
+     "html": "A consonant doesn't change after <b>ná</b>. A vowel gets <b>h</b>, with no hyphen."
     },
     {
      "t": "ex",
@@ -648,8 +662,12 @@
      "text": "Directions"
     },
     {
-     "t": "p",
-     "html": "<b>Síos</b> is down and <b>suas</b> is up, away from you. Both go straight before the street: <b>síos an tsráid, suas an bóthar</b> (up the road). <b>Thar an droichead</b> is over the bridge."
+     "t": "list",
+     "items": [
+      "<i>síos an tsráid</i>: down the street",
+      "<i>suas an bóthar</i>: up the road",
+      "<i>thar an droichead</i>: over the bridge"
+     ]
     },
     {
      "t": "ex",
@@ -678,7 +696,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Do</b> (to, for) joins with the person, like <b>agam</b> and <b>orm</b>. After <b>tabhair</b> the person usually comes before the thing: <b>Tabhair dom an leabhar</b>, give me the book."
+     "html": "<b>Do</b> is to or for. After <i>tabhair</i> (give) the person usually comes before the thing: <i>Tabhair dom an leabhar</i>, Give me the book."
     },
     {
      "t": "table",
@@ -721,15 +739,15 @@
     },
     {
      "t": "note",
-     "html": "Three traps. Do not is <b>ná</b>, never <i>ní</i>, when you tell somebody. Put the h on a vowel: <b>ná hoscail</b>, not <i>ná oscail</i>. And go home is <b>téigh abhaile</b>: <b>téim</b> and <b>téann</b> do not give commands."
+     "html": "<b>Watch out.</b> <i>Ní fan anseo</i> is wrong for Don't wait here. Say <i>Ná fan anseo</i>."
     }
    ],
    "rules": [
-    "One person: the short form. Fan, tar, téigh.",
-    "Several: aigí, igí. Fanaigí, tagaigí, téigí.",
-    "Do not: ná; h before a vowel. Ná fan, ná hoscail.",
-    "cas ar chlé, cas ar dheis, díreach ar aghaidh.",
-    "dom, duit, dó, di, dúinn, daoibh, dóibh; do + séimhiú on a name."
+    "One person, the root: fan, tar, téigh",
+    "Several: fanaigí, tagaigí, téigí",
+    "don't: ná, h before a vowel. Ná fan, ná hoscail",
+    "turn left, turn right, straight ahead: cas ar chlé, cas ar dheis, díreach ar aghaidh",
+    "dom, duit, dó, di, dúinn, daoibh, dóibh; do + séimhiú on a name"
    ],
    "sets": [
     {
@@ -764,7 +782,7 @@
         "Tháinig anseo!"
        ],
        "answer": 0,
-       "why": "The command to one is tar."
+       "why": "Come, to one person, is tar."
       },
       {
        "q": "Turn left.",
@@ -777,7 +795,7 @@
        "why": "Ar chlé is left; a command has no séimhiú."
       },
       {
-       "q": "What does it mean?",
+       "q": "What does this mean?",
        "x": "Téigh díreach ar aghaidh.",
        "options": [
         "Go back home.",
@@ -811,9 +829,9 @@
        "q": "Who gets the card?",
        "x": "Tabhair an cárta dóibh.",
        "options": [
-        "she does",
-        "we do",
-        "they do"
+        "She does",
+        "We do",
+        "They do"
        ],
        "answer": 2,
        "why": "Dóibh is to them."
@@ -862,13 +880,13 @@
        "q": "___ síos, a Nina, le do thoil.",
        "x": "Suigh",
        "en": "Sit down, Nina, please.",
-       "why": "One person gets the short form."
+       "why": "One person: the root, suigh."
       },
       {
        "q": "___ síos, a Róisín agus a Eoin.",
        "x": "Suígí",
        "en": "Sit down, Róisín and Eoin.",
-       "why": "Two people are several: suígí."
+       "why": "Two people, so suígí."
       },
       {
        "q": "Ná ___ é sin, a Eoin.",
@@ -918,7 +936,7 @@
        "alts": [
         "Le do thoil, tar anseo."
        ],
-       "why": "The command to one is tar."
+       "why": "Come, to one person, is tar."
       },
       {
        "en": "Turn left at the bank. (to one)",
@@ -975,7 +993,7 @@
    "id": "a1-11-l3",
    "title": "I can, I would like to, I must",
    "canDo": "say what you can, must and would like to do",
-   "intro": "You know ag snámh, swimming, and ag léamh, reading. Take away ag and you have to swim and to read, ready to follow I can, I would like and I must. One thing works the other way round from English: when there is a thing as well, it goes first, then a, then the action. To read the book is an leabhar a léamh, as if you said the book to read.",
+   "intro": "After I can, I would like and I must, use the verbal noun without ag: snámh, to swim. With an object the order is object + a + verbal noun: an leabhar a léamh, to read the book.",
    "words": [
     {
      "x": "Is féidir liom",
@@ -1033,11 +1051,22 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The action on its own"
+     "text": "Without an object"
     },
     {
      "t": "p",
-     "html": "After <b>is féidir liom</b> (I can), <b>ba mhaith liom</b> (I would like), <b>is maith liom</b> and <b>caithfidh mé</b> (I must), put the action word without <b>ag</b>: <b>dul, teacht, fanacht, snámh, siúl, tosú</b>."
+     "html": "<b>is féidir liom</b> (I can), <b>ba mhaith liom</b> (I would like), <b>is maith liom</b> (I like) or <b>caithfidh mé</b> (I must) + verbal noun:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>dul</i>: to go",
+      "<i>teacht</i>: to come (<i>teacht ar ais</i>: to come back)",
+      "<i>fanacht</i>: to wait, to stay",
+      "<i>snámh</i>: to swim",
+      "<i>siúl</i>: to walk",
+      "<i>tosú</i>: to start"
+     ]
     },
     {
      "t": "ex",
@@ -1062,11 +1091,11 @@
     },
     {
      "t": "h",
-     "text": "With a thing: the thing goes first"
+     "text": "With an object"
     },
     {
      "t": "p",
-     "html": "Say the thing, then <b>a</b>, then the action. This <b>a</b> puts a séimhiú on the action. Vowels, l, n, r and sc stay as they are."
+     "html": "Object + <b>a</b> + verbal noun with séimhiú. Vowels, l, n, r and sc don't change."
     },
     {
      "t": "table",
@@ -1114,7 +1143,7 @@
     },
     {
      "t": "p",
-     "html": "A verb that has its own small word keeps it and needs no <b>a</b>: <b>cabhrú le Nóra</b> (to help Nóra), <b>labhairt léi</b> (to talk to her), <b>féachaint air</b> (to look at it)."
+     "html": "With a preposition there is no a: <i>cabhrú le Nóra</i> (to help Nóra), <i>labhairt léi</i> (to talk to her), <i>féachaint air</i> (to look at it)."
     },
     {
      "t": "ex",
@@ -1135,7 +1164,7 @@
     },
     {
      "t": "p",
-     "html": "Irish says <i>it is possible with me</i>, so the person is <b>liom, leat, leis, léi, linn, libh, leo</b>, and a name follows <b>le</b>."
+     "html": "Literally: it is possible with me. Use <i>liom, leat, leis, léi, linn, libh, leo</i>, or <i>le</i> + name."
     },
     {
      "t": "table",
@@ -1181,18 +1210,18 @@
     },
     {
      "t": "p",
-     "html": "<b>Caithfidh</b> comes first and the person after it: <b>caithfidh tú, caithfidh sí, caithfidh Seán</b>. We must is <b>caithfimid</b>. Come back is <b>teacht ar ais</b>."
+     "html": "<b>caithfidh</b> + person: <i>caithfidh tú</i> (you must), <i>caithfidh sí</i> (she must), <i>caithfidh Seán</i> (Seán must). We must is <b>caithfimid</b>."
     },
     {
      "t": "note",
-     "html": "Three traps. No <b>ag</b> here: <i>Is féidir liom ag snámh</i> is wrong. Do not forget <b>a</b> after a thing: <b>cáca a dhéanamh</b>, not <i>cáca dhéanamh</i>. And it is <b>liom</b>, not <i>mé</i>: <b>Is féidir liom</b>."
+     "html": "<b>Watch out.</b> <i>Is féidir liom ag snámh</i> is wrong. There is no ag: <i>Is féidir liom snámh</i>, I can swim."
     }
    ],
    "rules": [
-    "Can, must, would like + action without ag: Is féidir liom snámh.",
-    "Thing + a + séimhiú + action: cáca a dhéanamh.",
-    "I can = is féidir liom. Answer: Is féidir. / Ní féidir.",
-    "I must = caithfidh mé; we must = caithfimid."
+    "can, must, would like + verbal noun without ag: Is féidir liom snámh.",
+    "object + a + séimhiú: cáca a dhéanamh = to make a cake",
+    "I can: is féidir liom. Yes and no: Is féidir. / Ní féidir.",
+    "I must: caithfidh mé; we must: caithfimid"
    ],
    "sets": [
     {
@@ -1217,7 +1246,7 @@
         "Ba mhaith liom an leabhar léamh."
        ],
        "answer": 0,
-       "why": "The thing first, then a, then the action."
+       "why": "The object first, then a, then the verbal noun."
       },
       {
        "q": "Which answer means no?",
@@ -1231,7 +1260,7 @@
        "why": "Repeat féidir from the question."
       },
       {
-       "q": "What does it ask?",
+       "q": "What does this mean?",
        "x": "An féidir leat cabhrú liom?",
        "options": [
         "Can I help you?",
@@ -1239,10 +1268,7 @@
         "Can you help me?"
        ],
        "answer": 2,
-       "why": "Leat is you, and liom after cabhrú is me.",
-       "alts": [
-        "An bhfuil tú in ann cabhrú liom?"
-       ]
+       "why": "leat = you, liom = me."
       },
       {
        "q": "to make a cake",
@@ -1262,7 +1288,7 @@
         "Caithfidh sí dul abhaile."
        ],
        "answer": 2,
-       "why": "After caithfidh comes the action word without ag."
+       "why": "After caithfidh there is no ag."
       },
       {
        "q": "He can come.",
@@ -1302,13 +1328,13 @@
        "q": "Ba mhaith liom litir ___ scríobh.",
        "x": "a",
        "en": "I would like to write a letter.",
-       "why": "A stands between the thing and the action."
+       "why": "a goes between the object and the verbal noun."
       },
       {
        "q": "Caithfidh mé an carr a ___.",
        "x": "ghlanadh",
        "en": "I must clean the car. (glanadh)",
-       "why": "A puts a séimhiú on the action."
+       "why": "A puts a séimhiú on glanadh."
       },
       {
        "q": "An féidir leat ___ liom?",
@@ -1402,7 +1428,7 @@
         "Tá mé in ann snámh.",
         "Táim in ann snámh."
        ],
-       "why": "I can is is féidir liom."
+       "why": "I can = is féidir liom."
       },
       {
        "en": "Can you help me? (one person)",
@@ -1416,7 +1442,7 @@
       {
        "en": "I would like to go home.",
        "x": "Ba mhaith liom dul abhaile.",
-       "why": "No thing, so dul alone."
+       "why": "To go = dul."
       },
       {
        "en": "She must read the book.",
@@ -1434,7 +1460,7 @@
         "Níl mé in ann teacht.",
         "Nílim in ann teacht."
        ],
-       "why": "I cannot is ní féidir liom."
+       "why": "I cannot = ní féidir liom."
       },
       {
        "en": "We would like to see it.",
@@ -1442,12 +1468,12 @@
        "alts": [
         "Ba mhaith linn í a fheiceáil."
        ],
-       "why": "It goes first, then a fheiceáil."
+       "why": "é first, then a fheiceáil."
       },
       {
        "en": "Would you like to come with me? (one person)",
        "x": "Ar mhaith leat teacht liom?",
-       "why": "Ar mhaith leat asks would you like."
+       "why": "Would you like = ar mhaith leat."
       },
       {
        "en": "He would like to make a cake.",

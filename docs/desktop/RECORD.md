@@ -37,3 +37,11 @@ Builds added: `tools/desk/build-grammar.js <lang>`, `tools/desk/build-search.js 
 - "Send to Juegos" for saved words works only as a list to copy until sync exists.
 - The published site is large (about 845 MB; Pages allows 1 GB). More voices should go in their own repo.
 - A2 and above for the five other languages.
+
+## The voice pass (1 Dec 2026)
+Matthew highlighted five pages in the review copy (tools/review, docs/desktop/REVIEW.md; 28 marks, filed as review/es/round-1.json). The rules drawn from them are docs/desktop/VOICE-GUIDE.md. All 599 Spanish lessons and the 180 lessons of the other five desks were rewritten to it (writers' brief: VOICE-PASS.md, three model lessons: tools/desk/voice-gold.json), and the 97 Spanish unit titles, goals and can-do lists.
+- Spanish: `tools/desk/src/es/voice/<unit>.json` holds whole lessons and wins over everything build-es.js makes from the old sources; `_unit` is the unit's title, goal and canDo; `_test` carries changed questions into the unit test. To change a Spanish lesson now, edit that file and run build-es.js, build-grammar.js es, build-search.js es, build-packs.js es.
+- Others: edited in `tools/desk/src/<lang>/chNN.json`.
+- Again for a next round: `node tools/desk/voice.js export <lang> <dir>`, write patches, `check`, `apply`; `node tools/review/new-round.js es` files the marks and opens the next round.
+- New sentences only: `build-audio.py <lang> --add` puts them in a small extra bundle.
+- Not rewritten: grammar pages (already plain), stories, texts, writing prompts, conversations, the phone apps' own text. No second reader went over the rewrites; samples were read in the main session.

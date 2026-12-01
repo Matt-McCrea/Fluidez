@@ -1,0 +1,2356 @@
+{
+ "gn-conversacion-transaccional-a1": {
+  "id": "gn-conversacion-transaccional-a1",
+  "title": "Buying something in a shop",
+  "canDo": "buy something and pay for it",
+  "intro": "These are the phrases for buying something: greeting, asking for what you want, choosing, paying and saying goodbye. In a shop people normally use usted.",
+  "words": [
+   {
+    "x": "¿Le puedo ayudar?",
+    "en": "Can I help you?"
+   },
+   {
+    "x": "Quería…",
+    "en": "I'd like…"
+   },
+   {
+    "x": "¿Cuánto es?",
+    "en": "How much is it?"
+   },
+   {
+    "x": "Aquí tiene.",
+    "en": "Here you are."
+   },
+   {
+    "x": "el cambio",
+    "en": "the change"
+   },
+   {
+    "x": "el recibo",
+    "en": "the receipt"
+   },
+   {
+    "x": "pagar",
+    "en": "to pay"
+   },
+   {
+    "x": "Gracias.",
+    "en": "Thank you."
+   },
+   {
+    "x": "Prefiero…",
+    "en": "I prefer…"
+   },
+   {
+    "x": "¿Me regala…?",
+    "en": "Can I have…? (Colombia)"
+   },
+   {
+    "x": "el tiquete",
+    "en": "the ticket"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The assistant says"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Le puedo ayudar?</i>: Can I help you?",
+     "<i>¿En qué le puedo servir?</i>: How can I help you?",
+     "<i>¿Cuál prefiere, la azul o la roja?</i>: Which do you prefer, the blue one or the red one?",
+     "<i>¿Cuántos quiere?</i>: How many do you want?",
+     "<i>Aquí tiene su cambio</i>: Here's your change.",
+     "<i>A usted</i>: Thank <u>you</u>. (the answer to <i>Gracias</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking for something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quería un tiquete de ida y vuelta</i>: I'd like a return ticket.",
+     "<i>¿Me regala dos libras de tomate?</i>: Can I have two pounds of tomatoes? (Colombia. <i>Regalar</i> is to give as a present, but you pay.)",
+     "<i>¿Tiene camisetas?</i>: Do you have T-shirts?",
+     "<i>¿Cuál me recomienda?</i>: Which one do you recommend?",
+     "<i>Prefiero el más pequeño</i>: I prefer the smaller one.",
+     "<i>La azul, por favor</i>: The blue one, please."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Price and paying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto es?</i>: How much is it?",
+     "<i>¿A cómo está el aguacate?</i>: How much is avocado today? (at a market)",
+     "<i>Está a tres mil la libra</i>: It's three thousand a pound.",
+     "<i>Aquí tiene</i>: Here you are."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Goodbye"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Gracias, muy amable</i>: Thank you, that's very kind.",
+     "<i>Que esté bien</i>: Take care.",
+     "<i>Adiós, que tenga un buen día</i>: Goodbye, have a nice day."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Comprando un recuerdo",
+    "html": "Hola, buenos días.<br>Buenos días. ¿Le puedo ayudar?<br>Sí, busco un recuerdo para mi hermana.<br>Tenemos estos imanes y estas tazas. ¿Qué prefiere?<br>Prefiero los imanes, son más pequeños para el viaje.<br>Muy bien. ¿Cuántos quiere?<br>Tres, por favor. ¿Cuánto es?<br>Son nueve euros.<br>Aquí tiene.<br>Gracias. Aquí tiene su cambio y el recibo.<br>Muchas gracias. Adiós.<br>Adiós, que tenga un buen día."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Le puedo ayudar?",
+      "en": "Can I help you?"
+     },
+     {
+      "x": "Prefiero el más pequeño.",
+      "en": "I prefer the smaller one."
+     },
+     {
+      "x": "Aquí tiene su cambio y el recibo.",
+      "en": "Here is your change and the receipt."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I'd like…: Quería… Can I have…?: ¿Me regala…?",
+   "Which do you prefer?: ¿Cuál prefiere? I prefer…: Prefiero…",
+   "How much is it?: ¿Cuánto es?",
+   "Here you are: Aquí tiene.",
+   "Take care: Que esté bien."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "The man at the counter says this. What does it mean?",
+      "options": [
+       "How can I help you?",
+       "What's your name?",
+       "Can you wait a moment?"
+      ],
+      "answer": 0,
+      "x": "¿En qué le puedo servir?",
+      "why": "¿En qué le puedo servir? = How can I help you?"
+     },
+     {
+      "q": "What kind of ticket does Laura want?",
+      "options": [
+       "There and back",
+       "Just one way",
+       "Two one-way tickets"
+      ],
+      "answer": 0,
+      "x": "Un tiquete de ida y vuelta, por favor.",
+      "why": "De ida y vuelta = return, there and back."
+     },
+     {
+      "q": "What does the customer want?",
+      "options": [
+       "To buy tomatoes",
+       "To get tomatoes free",
+       "To give someone tomatoes"
+      ],
+      "answer": 0,
+      "x": "¿Me regala dos libras de tomate?",
+      "why": "In Colombia ¿Me regala…? = Can I have…?"
+     },
+     {
+      "q": "How much is the avocado?",
+      "options": [
+       "3,000 a pound",
+       "13,000 a pound",
+       "3,000 for three pounds"
+      ],
+      "answer": 0,
+      "x": "El aguacate está a tres mil la libra.",
+      "why": "Está a tres mil = it's three thousand."
+     },
+     {
+      "q": "Diego pays and says this. What does it mean?",
+      "options": [
+       "Here you are",
+       "Keep the change",
+       "Is that right?"
+      ],
+      "answer": 0,
+      "x": "Aquí tiene.",
+      "why": "Aquí tiene = here you are (usted)."
+     },
+     {
+      "q": "The customer says this. What does it mean?",
+      "options": [
+       "Thanks, take care.",
+       "Thanks, how are you?",
+       "Thanks, that's enough."
+      ],
+      "answer": 0,
+      "x": "Muchas gracias. Que esté bien.",
+      "why": "Que esté bien = take care."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'd like a return ticket to Cali, please.",
+      "x": "Quería un tiquete de ida y vuelta para Cali, por favor.",
+      "alts": [
+       "[Quería|Quisiera] un [tiquete|pasaje] de ida y vuelta [para|a] Cali(, por favor)."
+      ]
+     },
+     {
+      "en": "How much is it?",
+      "x": "¿Cuánto es?"
+     },
+     {
+      "en": "Here you are. (polite)",
+      "x": "Aquí tiene."
+     },
+     {
+      "en": "Thank you, that's very kind.",
+      "x": "Gracias, muy amable.",
+      "alts": [
+       "Muchas gracias, muy amable."
+      ]
+     },
+     {
+      "en": "How much is avocado today? (at a market)",
+      "x": "¿A cómo está el aguacate hoy?",
+      "alts": [
+       "¿A cómo está hoy el aguacate?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something you're going to buy this week. Write what you say: ask for it, and ask the price.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "quería",
+         "quiero",
+         "me regala",
+         "me da"
+        ],
+        "label": "what you want: quería or ¿me regala…?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "cuánto",
+         "a cómo"
+        ],
+        "label": "the price: ¿cuánto es? or ¿a cómo está?"
+       },
+       {
+        "type": "containsWord",
+        "word": "por favor",
+        "label": "por favor"
+       }
+      ],
+      "model": "Buenos días. Quería dos libras de café, por favor. ¿Cuánto es?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You've paid and you're leaving. What do you say?",
+      "options": [
+       "¿Le puedo ayudar?",
+       "¿A cómo está?",
+       "Muchas gracias. Adiós."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "The assistant shows you two shirts. You want the blue one. What do you say?",
+      "options": [
+       "Prefiero la azul.",
+       "¿Cuánto es la azul?",
+       "Aquí tiene la azul."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "La conversación transaccional: comprar algo",
+  "_test": [
+   [
+    "The man at the counter says this. What is he doing?|Offering to help|Asking your name|Telling you to wait",
+    {
+     "q": "The man at the counter says this. What does it mean?",
+     "options": [
+      "How can I help you?",
+      "What's your name?",
+      "Can you wait a moment?"
+     ],
+     "answer": 0,
+     "x": "¿En qué le puedo servir?",
+     "why": "¿En qué le puedo servir? = How can I help you?"
+    }
+   ],
+   [
+    "What kind of ticket does Laura want?|There and back|Just one way|Two one-way tickets",
+    {
+     "q": "What kind of ticket does Laura want?",
+     "options": [
+      "There and back",
+      "Just one way",
+      "Two one-way tickets"
+     ],
+     "answer": 0,
+     "x": "Un tiquete de ida y vuelta, por favor.",
+     "why": "De ida y vuelta = return, there and back."
+    }
+   ],
+   [
+    "Does the customer want the tomatoes for free?|No, she wants to buy them|Yes, as a present|No, she is selling them",
+    {
+     "q": "What does the customer want?",
+     "options": [
+      "To buy tomatoes",
+      "To get tomatoes free",
+      "To give someone tomatoes"
+     ],
+     "answer": 0,
+     "x": "¿Me regala dos libras de tomate?",
+     "why": "In Colombia ¿Me regala…? = Can I have…?"
+    }
+   ],
+   [
+    "What does the seller tell you?|Today's price for a pound|It weighs three pounds|Three for a thousand",
+    {
+     "q": "How much is the avocado?",
+     "options": [
+      "3,000 a pound",
+      "13,000 a pound",
+      "3,000 for three pounds"
+     ],
+     "answer": 0,
+     "x": "El aguacate está a tres mil la libra.",
+     "why": "Está a tres mil = it's three thousand."
+    }
+   ],
+   [
+    "Diego hands over the money and says this. What does it mean?|Here you are|Keep the change|Is that right?",
+    {
+     "q": "Diego pays and says this. What does it mean?",
+     "options": [
+      "Here you are",
+      "Keep the change",
+      "Is that right?"
+     ],
+     "answer": 0,
+     "x": "Aquí tiene.",
+     "why": "Aquí tiene = here you are (usted)."
+    }
+   ],
+   [
+    "Is the conversation over?|Yes, that's goodbye|No, he still has to pay|No, she wants more",
+    {
+     "q": "The customer says this. What does it mean?",
+     "options": [
+      "Thanks, take care.",
+      "Thanks, how are you?",
+      "Thanks, that's enough."
+     ],
+     "answer": 0,
+     "x": "Muchas gracias. Que esté bien.",
+     "why": "Que esté bien = take care."
+    }
+   ],
+   [
+    "What's avocado going for today?|¿A cómo está el aguacate hoy?",
+    {
+     "en": "How much is avocado today? (at a market)",
+     "x": "¿A cómo está el aguacate hoy?",
+     "alts": [
+      "¿A cómo está hoy el aguacate?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something you're going to buy this week. Write what you say: ask for it, and ask the price.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "quería",
+        "quiero",
+        "me regala",
+        "me da"
+       ],
+       "label": "what you want: quería or ¿me regala…?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "cuánto",
+        "a cómo"
+       ],
+       "label": "the price: ¿cuánto es? or ¿a cómo está?"
+      },
+      {
+       "type": "containsWord",
+       "word": "por favor",
+       "label": "por favor"
+      }
+     ],
+     "model": "Buenos días. Quería dos libras de café, por favor. ¿Cuánto es?"
+    }
+   ],
+   [
+    "What normally comes AFTER paying?|Greeting the assistant|Asking the price|Thanking them and saying goodbye",
+    {
+     "q": "You've paid and you're leaving. What do you say?",
+     "options": [
+      "¿Le puedo ayudar?",
+      "¿A cómo está?",
+      "Muchas gracias. Adiós."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "The assistant offers you two shirts. How do you choose one?|Prefiero la azul.|¿Cuánto es?|Adiós.",
+    {
+     "q": "The assistant shows you two shirts. You want the blue one. What do you say?",
+     "options": [
+      "Prefiero la azul.",
+      "¿Cuánto es la azul?",
+      "Aquí tiene la azul."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-valor-precio-a1": {
+  "id": "nt-valor-precio-a1",
+  "title": "Prices and sizes",
+  "canDo": "ask what something costs, say if it's cheap or expensive, and say how big it is",
+  "intro": "Use costar or valer for the price, pagar for paying, and medir for height and length.",
+  "words": [
+   {
+    "x": "¿Cuánto cuesta?",
+    "en": "How much does it cost?"
+   },
+   {
+    "x": "¿Cuánto es?",
+    "en": "How much is it?"
+   },
+   {
+    "x": "costar",
+    "en": "to cost"
+   },
+   {
+    "x": "pagar",
+    "en": "to pay"
+   },
+   {
+    "x": "caro",
+    "en": "expensive"
+   },
+   {
+    "x": "barato",
+    "en": "cheap"
+   },
+   {
+    "x": "el precio",
+    "en": "the price"
+   },
+   {
+    "x": "el euro",
+    "en": "the euro"
+   },
+   {
+    "x": "la entrada",
+    "en": "the ticket"
+   },
+   {
+    "x": "grande",
+    "en": "big"
+   },
+   {
+    "x": "pequeño",
+    "en": "small"
+   },
+   {
+    "x": "largo",
+    "en": "long"
+   },
+   {
+    "x": "corto",
+    "en": "short (in length)"
+   },
+   {
+    "x": "alto",
+    "en": "tall, high"
+   },
+   {
+    "x": "bajo",
+    "en": "short (in height), low"
+   },
+   {
+    "x": "rápido",
+    "en": "fast"
+   },
+   {
+    "x": "lento",
+    "en": "slow"
+   },
+   {
+    "x": "delgado",
+    "en": "thin"
+   },
+   {
+    "x": "gordo",
+    "en": "fat"
+   },
+   {
+    "x": "medir",
+    "en": "to measure, to be … tall"
+   },
+   {
+    "x": "el metro",
+    "en": "the metre"
+   },
+   {
+    "x": "¿Cuánto vale?",
+    "en": "How much is it?"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Prices"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto cuesta?</i>: How much does it cost?",
+     "<i>¿Cuánto vale?</i>: the same, very common in Colombia",
+     "<i>Este libro cuesta quince euros</i>: This book costs fifteen euros.",
+     "<i>Estos libros cuestan quince euros</i>: These books cost fifteen euros.",
+     "<i>¿Cuánto es?</i>: How much is it all?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cheap and expensive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es muy caro para lo que es</i>: It's very expensive for what it is.",
+     "<i>En este mercado todo es barato</i>: Everything is cheap at this market.",
+     "<i>Las fresas están baratas hoy</i>: Strawberries are cheap today. (<i>estar</i> for today's price)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Paying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Pago con tarjeta</i>: I'm paying by card.",
+     "<i>Pagué treinta euros por la entrada</i>: I paid thirty euros for the ticket."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Size"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>grande, pequeño</i>: big, small",
+     "<i>largo, corto</i>: long, short",
+     "<i>alto, bajo</i>: tall or high, short or low",
+     "<i>delgado, gordo</i>: thin, fat",
+     "<i>rápido, lento</i>: fast, slow"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Mi hermano es muy alto</i>, My brother is very tall. <i>El estante está muy alto</i>, The shelf is very high up."
+   },
+   {
+    "t": "h",
+    "text": "Measurements"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto mide tu hermano?</i>: How tall is your brother?",
+     "<i>Mide casi dos metros</i>: He's nearly two metres tall.",
+     "<i>La mesa mide dos metros</i>: The table is two metres long."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto cuesta los zapatos?</i> is wrong. Plural: <i>¿Cuánto cuestan los zapatos?</i>",
+     "<i>Pago para el café</i> is wrong. No word for for: <i>Pago el café</i> (I'm paying for the coffee).",
+     "<i>Mi hermano es dos metros</i> is wrong: <i>Mi hermano mide dos metros</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Cuánto cuestan estos zapatos? Cuestan cuarenta euros.",
+      "en": "How much are these shoes? They cost forty euros."
+     },
+     {
+      "x": "En este barrio todo es más caro.",
+      "en": "Everything is more expensive in this neighbourhood."
+     },
+     {
+      "x": "Al final pagué menos de lo que pensaba.",
+      "en": "In the end I paid less than I expected."
+     },
+     {
+      "x": "La mesa es demasiado larga para esta habitación.",
+      "en": "The table is too long for this room."
+     },
+     {
+      "x": "Prefiero un carro pequeño y rápido.",
+      "en": "I prefer a small, fast car."
+     },
+     {
+      "x": "¿Cuánto mide tu hermano? Mide 1,90.",
+      "en": "How tall is your brother? He's 1.90m."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "How much is it?: ¿Cuánto cuesta? ¿Cuánto vale?",
+   "How much are they?: ¿Cuánto cuestan?",
+   "expensive, cheap: caro, barato",
+   "I'm paying by card: Pago con tarjeta.",
+   "two metres tall, long: mide dos metros"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which of these is Laura asking about?",
+      "options": [
+       "The mangoes",
+       "The table",
+       "The shirt"
+      ],
+      "answer": 0,
+      "x": "¿Cuánto cuestan?",
+      "why": "Cuestan is plural, so los mangos."
+     },
+     {
+      "q": "How is she paying?",
+      "options": [
+       "By card",
+       "In cash",
+       "By phone"
+      ],
+      "answer": 0,
+      "x": "Pago con tarjeta.",
+      "why": "Pago con tarjeta = I'm paying by card."
+     },
+     {
+      "q": "What does the seller say about the strawberries?",
+      "options": [
+       "They're cheap today",
+       "They're expensive today",
+       "They're fresh today"
+      ],
+      "answer": 0,
+      "x": "Las fresas están baratas hoy.",
+      "why": "Baratas = cheap."
+     },
+     {
+      "q": "How tall is Ana's brother?",
+      "options": [
+       "1.60 m",
+       "1.70 m",
+       "1.06 m"
+      ],
+      "answer": 0,
+      "x": "Mi hermano mide un metro sesenta.",
+      "why": "Mide = he is … tall. Sesenta = sixty."
+     },
+     {
+      "q": "What's the problem with the shelf?",
+      "options": [
+       "It's too high",
+       "It's too expensive",
+       "It's too big"
+      ],
+      "answer": 0,
+      "x": "El estante está muy alto.",
+      "why": "Está muy alto = it's very high up."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "How much does it cost?",
+      "x": "¿Cuánto cuesta?",
+      "alts": [
+       "¿Cuánto vale?"
+      ]
+     },
+     {
+      "en": "How much are the mangoes?",
+      "x": "¿Cuánto cuestan los mangos?",
+      "alts": [
+       "¿Cuánto valen los mangos?"
+      ]
+     },
+     {
+      "en": "The mangoes are cheap today.",
+      "x": "Los mangos están baratos hoy.",
+      "alts": [
+       "Hoy los mangos están baratos."
+      ]
+     },
+     {
+      "en": "I'm paying by card.",
+      "x": "Pago con tarjeta."
+     },
+     {
+      "en": "The table is two metres long.",
+      "x": "La mesa mide dos metros."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something you bought this week. Write what it costs, and if it's cheap or expensive.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "cuesta",
+         "cuestan",
+         "vale",
+         "valen"
+        ],
+        "label": "the price: cuesta or cuestan"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "caro",
+         "cara",
+         "barato",
+         "barata"
+        ],
+        "label": "caro or barato"
+       }
+      ],
+      "model": "Un tinto cuesta dos mil pesos. Es barato."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to know the price of something. What do you say?",
+      "options": [
+       "¿Cuánto pagas?",
+       "¿Cuánto cuesta?",
+       "¿Cuánto es caro?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"This book costs fifteen euros\": Este libro ___ quince euros.",
+      "options": [
+       "paga",
+       "cuesta",
+       "compra"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The shelf is very high up\": El estante está muy ___.",
+      "options": [
+       "grande",
+       "alto",
+       "largo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "The opposite of rápido (fast): which one?",
+      "options": [
+       "bajo",
+       "lento",
+       "corto"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Es muy ___ para lo que es. (expensive)",
+      "x": "caro"
+     },
+     {
+      "q": "Mi hermano ___ casi dos metros. (measures)",
+      "x": "mide"
+     }
+    ]
+   }
+  ],
+  "te": "Precio y tamaño",
+  "_test": [
+   [
+    "How many things is Laura asking about?|More than one|Just one|None, it's free",
+    {
+     "q": "Which of these is Laura asking about?",
+     "options": [
+      "The mangoes",
+      "The table",
+      "The shirt"
+     ],
+     "answer": 0,
+     "x": "¿Cuánto cuestan?",
+     "why": "Cuestan is plural, so los mangos."
+    }
+   ],
+   [
+    "What does the speaker tell the cashier?|How she will pay|What it costs|That it's cheap",
+    {
+     "q": "How is she paying?",
+     "options": [
+      "By card",
+      "In cash",
+      "By phone"
+     ],
+     "answer": 0,
+     "x": "Pago con tarjeta.",
+     "why": "Pago con tarjeta = I'm paying by card."
+    }
+   ],
+   [
+    "What does the seller say about the strawberries?|They're cheap today|They're dear today|They're fresh today",
+    {
+     "q": "What does the seller say about the strawberries?",
+     "options": [
+      "They're cheap today",
+      "They're expensive today",
+      "They're fresh today"
+     ],
+     "answer": 0,
+     "x": "Las fresas están baratas hoy.",
+     "why": "Baratas = cheap."
+    }
+   ],
+   [
+    "What does Ana tell you about her brother?|How tall he is|How much he weighs|How old he is",
+    {
+     "q": "How tall is Ana's brother?",
+     "options": [
+      "1.60 m",
+      "1.70 m",
+      "1.06 m"
+     ],
+     "answer": 0,
+     "x": "Mi hermano mide un metro sesenta.",
+     "why": "Mide = he is … tall. Sesenta = sixty."
+    }
+   ],
+   [
+    "What's the problem with the shelf?|It's too high to reach|It's very expensive|It's far too big",
+    {
+     "q": "What's the problem with the shelf?",
+     "options": [
+      "It's too high",
+      "It's too expensive",
+      "It's too big"
+     ],
+     "answer": 0,
+     "x": "El estante está muy alto.",
+     "why": "Está muy alto = it's very high up."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something you bought this week. Write what it costs, and if it's cheap or expensive.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "cuesta",
+        "cuestan",
+        "vale",
+        "valen"
+       ],
+       "label": "the price: cuesta or cuestan"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "caro",
+        "cara",
+        "barato",
+        "barata"
+       ],
+       "label": "caro or barato"
+      }
+     ],
+     "model": "Un tinto cuesta dos mil pesos. Es barato."
+    }
+   ],
+   [
+    "How do you ask what something costs?|¿Cuánto pagas?|¿Cuánto cuesta?|¿Cuánto es caro?",
+    {
+     "q": "You want to know the price of something. What do you say?",
+     "options": [
+      "¿Cuánto pagas?",
+      "¿Cuánto cuesta?",
+      "¿Cuánto es caro?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Este libro ___ quince euros.\" (costar: the book does the costing)|paga|cuesta|compra",
+    {
+     "q": "\"This book costs fifteen euros\": Este libro ___ quince euros.",
+     "options": [
+      "paga",
+      "cuesta",
+      "compra"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which word describes BOTH how tall a person is AND how high up a shelf is?|grande|alto|largo",
+    {
+     "q": "\"The shelf is very high up\": El estante está muy ___.",
+     "options": [
+      "grande",
+      "alto",
+      "largo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "The opposite of \"rápido\" is:|bajo|lento|corto",
+    {
+     "q": "The opposite of rápido (fast): which one?",
+     "options": [
+      "bajo",
+      "lento",
+      "corto"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-pronombres-atonos-a2": {
+  "id": "gr-pronombres-atonos-a2",
+  "title": "Direct and indirect object pronouns (lo, le)",
+  "canDo": "say it, him, her, them, and to him, to her, also together: se lo doy, te la presto",
+  "intro": "Use lo, la, los and las for it, him, her and them. Use le and les for to him, to her and to them. Before lo or la, le becomes se.",
+  "words": [
+   {
+    "x": "lo / la",
+    "en": "it, him / it, her (the thing or person acted on)"
+   },
+   {
+    "x": "los / las",
+    "en": "them"
+   },
+   {
+    "x": "le / les",
+    "en": "to him, to her / to them"
+   },
+   {
+    "x": "se",
+    "en": "replaces le/les before lo/la"
+   },
+   {
+    "x": "Se lo doy.",
+    "en": "I give it to him/her."
+   },
+   {
+    "x": "prestar",
+    "en": "to lend"
+   },
+   {
+    "x": "explicar",
+    "en": "to explain"
+   },
+   {
+    "x": "el carro",
+    "en": "the car"
+   },
+   {
+    "x": "el carro",
+    "en": "the car"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "it, him, her, them",
+     "to or for someone"
+    ],
+    "rows": [
+     [
+      "me",
+      "me",
+      "me"
+     ],
+     [
+      "you (tú)",
+      "te",
+      "te"
+     ],
+     [
+      "he, she, usted, it",
+      "lo, la",
+      "le"
+     ],
+     [
+      "us",
+      "nos",
+      "nos"
+     ],
+     [
+      "they, ustedes",
+      "los, las",
+      "les"
+     ]
+    ],
+    "targetCols": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Spain, <i>os</i> goes with <i>vosotros</i>."
+   },
+   {
+    "t": "h",
+    "text": "Lo, la, los, las"
+   },
+   {
+    "t": "p",
+    "html": "They match the person or thing:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo vi en la esquina</i>: I saw him on the corner.",
+     "<i>La vi ayer</i>: I saw her yesterday.",
+     "<i>¿Las llaves? No las tengo</i>: The keys? I don't have them."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Le, les"
+   },
+   {
+    "t": "p",
+    "html": "With verbs like give, say, lend and write. The same for men and women:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Le doy el libro</i>: I give him or her the book.",
+     "<i>Le dije la verdad</i>: I told him or her the truth.",
+     "<i>Les escribo mañana</i>: I'll write to them tomorrow."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Two together"
+   },
+   {
+    "t": "p",
+    "html": "Order: <b>person + thing + verb</b>. <i>Le</i> and <i>les</i> become <i>se</i> before <i>lo, la, los, las</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te lo presto</i>: I'll lend it to you.",
+     "<i>Te las dejo aquí</i>: I'll leave them here for you.",
+     "<i>Se lo doy</i>: I give it to him, to her, to them.",
+     "<i>Se lo di a Diego</i>: I gave it to Diego. (<i>a Diego</i> says who <i>se</i> is)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The person first"
+   },
+   {
+    "t": "p",
+    "html": "If the person seen, called or helped comes first, use <i>a</i> and repeat with <i>lo</i> or <i>la</i>: <i>A Diego lo vio Laura</i>, Laura saw Diego."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Le lo doy</i> is wrong: <i>Se lo doy</i> (I give it to him).",
+     "<i>Veo lo</i> is wrong. Before the verb: <i>Lo veo</i> (I see him).",
+     "<i>Lo dije la verdad</i> is wrong. To him is <i>le</i>: <i>Le dije la verdad</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Me prestas el carro? Sí, te lo presto.",
+      "en": "Will you lend me the car? Yes, I'll lend it to you."
+     },
+     {
+      "x": "No los he visto desde ayer.",
+      "en": "I haven't seen them since yesterday."
+     },
+     {
+      "x": "Se lo expliqué dos veces.",
+      "en": "I explained it to them/him/her twice."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "it, him, her, them: lo, la, los, las",
+   "to him, her, them: le, les",
+   "Two together: person + thing + verb. Te lo presto.",
+   "le, les + lo, la = se lo, se la: Se lo doy."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is Laura lending?",
+      "options": [
+       "The car",
+       "The keys",
+       "The house"
+      ],
+      "answer": 0,
+      "x": "¿El carro? Sí, te lo presto.",
+      "why": "Lo = it, el carro."
+     },
+     {
+      "q": "Who got the book?",
+      "options": [
+       "Diego",
+       "I did",
+       "Laura"
+      ],
+      "answer": 0,
+      "x": "Se lo di a Diego.",
+      "why": "Se lo di = I gave it to him. A Diego = to Diego."
+     },
+     {
+      "q": "What did she give your mum?",
+      "options": [
+       "The key",
+       "The door",
+       "The book"
+      ],
+      "answer": 0,
+      "x": "¿La llave? Ya se la di a tu mamá.",
+      "why": "La = it, la llave."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I saw him on the corner.",
+       "He saw me on the corner.",
+       "I saw her on the corner."
+      ],
+      "answer": 0,
+      "x": "Lo vi en la esquina.",
+      "why": "Lo = him. Vi = I saw."
+     },
+     {
+      "q": "What is she leaving here for you?",
+      "options": [
+       "The keys",
+       "The key",
+       "The books"
+      ],
+      "answer": 0,
+      "x": "¿Las llaves? Te las dejo aquí.",
+      "why": "Las = them, las llaves."
+     },
+     {
+      "q": "Who saw whom?",
+      "options": [
+       "Laura saw Diego",
+       "Diego saw Laura",
+       "They saw each other"
+      ],
+      "answer": 0,
+      "x": "A Diego lo vio Laura.",
+      "why": "A Diego lo vio = Diego is the one she saw."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Yes, I'll lend it to you. (the car)",
+      "x": "Sí, te lo presto."
+     },
+     {
+      "en": "I gave it to Diego. (the book)",
+      "x": "Se lo di a Diego."
+     },
+     {
+      "en": "I saw her yesterday. (Laura)",
+      "x": "La vi ayer.",
+      "alts": [
+       "Ayer la vi."
+      ]
+     },
+     {
+      "en": "I'll leave them for you on the table. (the keys)",
+      "x": "Te las dejo en la mesa."
+     },
+     {
+      "en": "I told him the truth.",
+      "x": "Le dije la verdad."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The key? I already gave it to your mom.",
+      "x": "¿La llave? Ya se la di a tu mamá.",
+      "alts": [
+       "¿La llave? Ya se la di a tu [mamá|madre]."
+      ]
+     },
+     {
+      "en": "I saw him on the corner and told him the truth.",
+      "x": "Lo vi en la esquina y le dije la verdad."
+     },
+     {
+      "en": "I explained it to him twice.",
+      "x": "Se lo expliqué dos veces."
+     },
+     {
+      "en": "The photos? She sent them to me yesterday.",
+      "x": "¿Las fotos? Me las mandó ayer.",
+      "alts": [
+       "¿Las fotos? Me las [mandó|envió] ayer."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something you lent or gave someone. Write it twice: first with the thing (Le di…), then with Se lo di or Se la di.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(le|les)\\s+\\S+",
+        "label": "with the thing: Le di…"
+       },
+       {
+        "type": "cliticCluster",
+        "label": "two together: se lo, se la"
+       }
+      ],
+      "model": "Le presté mi bicicleta a Diego. Se la presté el sábado."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I give it to him\" (the book): which one?",
+      "options": [
+       "Le lo doy.",
+       "Se lo doy.",
+       "Lo le doy."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone asks \"¿Conoces a María?\" You do. Sí, ___ conozco.",
+      "options": [
+       "lo",
+       "la",
+       "le"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Pronombres átonos: OD y OI",
+  "_test": [
+   [
+    "What is Laura lending?|The car|Keys|Some money",
+    {
+     "q": "What is Laura lending?",
+     "options": [
+      "The car",
+      "The keys",
+      "The house"
+     ],
+     "answer": 0,
+     "x": "¿El carro? Sí, te lo presto.",
+     "why": "Lo = it, el carro."
+    }
+   ],
+   [
+    "Who is getting the book?|Diego|The speaker|Ana",
+    {
+     "q": "Who got the book?",
+     "options": [
+      "Diego",
+      "I did",
+      "Laura"
+     ],
+     "answer": 0,
+     "x": "Se lo di a Diego.",
+     "why": "Se lo di = I gave it to him. A Diego = to Diego."
+    }
+   ],
+   [
+    "What does la stand for here?|The key|Mom|The front door",
+    {
+     "q": "What did she give your mum?",
+     "options": [
+      "The key",
+      "The door",
+      "The book"
+     ],
+     "answer": 0,
+     "x": "¿La llave? Ya se la di a tu mamá.",
+     "why": "La = it, la llave."
+    }
+   ],
+   [
+    "Did the speaker see the man, or give him something?|Saw him there|Paid him|Gave him something",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I saw him on the corner.",
+      "He saw me on the corner.",
+      "I saw her on the corner."
+     ],
+     "answer": 0,
+     "x": "Lo vi en la esquina.",
+     "why": "Lo = him. Vi = I saw."
+    }
+   ],
+   [
+    "How many keys are there?|More than one|Just one|None at all",
+    {
+     "q": "What is she leaving here for you?",
+     "options": [
+      "The keys",
+      "The key",
+      "The books"
+     ],
+     "answer": 0,
+     "x": "¿Las llaves? Te las dejo aquí.",
+     "why": "Las = them, las llaves."
+    }
+   ],
+   [
+    "Who saw whom?|Laura saw Diego|Diego saw Laura|They saw each other",
+    {
+     "q": "Who saw whom?",
+     "options": [
+      "Laura saw Diego",
+      "Diego saw Laura",
+      "They saw each other"
+     ],
+     "answer": 0,
+     "x": "A Diego lo vio Laura.",
+     "why": "A Diego lo vio = Diego is the one she saw."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something you lent or gave someone. Write it twice: first with the thing (Le di…), then with Se lo di or Se la di.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(le|les)\\s+\\S+",
+       "label": "with the thing: Le di…"
+      },
+      {
+       "type": "cliticCluster",
+       "label": "two together: se lo, se la"
+      }
+     ],
+     "model": "Le presté mi bicicleta a Diego. Se la presté el sábado."
+    }
+   ],
+   [
+    "\"Le doy el libro\" with the book replaced by \"lo\":|Le lo doy.|Se lo doy.|Lo le doy.",
+    {
+     "q": "\"I give it to him\" (the book): which one?",
+     "options": [
+      "Le lo doy.",
+      "Se lo doy.",
+      "Lo le doy."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "María is the object here: \"¿Conoces a María?\" \"Sí, ___ conozco.\"|lo|la|le",
+    {
+     "q": "Someone asks \"¿Conoces a María?\" You do. Sí, ___ conozco.",
+     "options": [
+      "lo",
+      "la",
+      "le"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-cuantificadores-no-universales-a1": {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "title": "Much, many, little, very (mucho, poco, muy)",
+  "canDo": "say how much: a lot, a little, not much, enough, too much, very",
+  "intro": "Mucho (a lot) and poco (not much) match a noun: muchos amigos (a lot of friends). With a verb they don't change. Very is muy.",
+  "words": [
+   {
+    "x": "mucho / mucha",
+    "en": "a lot of, much"
+   },
+   {
+    "x": "muchos / muchas",
+    "en": "many"
+   },
+   {
+    "x": "poco / poca",
+    "en": "little, not much"
+   },
+   {
+    "x": "pocos / pocas",
+    "en": "few"
+   },
+   {
+    "x": "muy",
+    "en": "very (before an adjective)"
+   },
+   {
+    "x": "mucho",
+    "en": "a lot (after a verb)"
+   },
+   {
+    "x": "el tiempo",
+    "en": "the time"
+   },
+   {
+    "x": "las ganas",
+    "en": "the enthusiasm, the will"
+   },
+   {
+    "x": "la suerte",
+    "en": "the luck"
+   },
+   {
+    "x": "cansado",
+    "en": "tired"
+   },
+   {
+    "x": "un poco de",
+    "en": "a little"
+   },
+   {
+    "x": "bastante",
+    "en": "quite, quite a lot"
+   },
+   {
+    "x": "demasiado",
+    "en": "too, too much"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Before a noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mucha suerte</i>: a lot of luck",
+     "<i>muchos amigos</i>: a lot of friends",
+     "<i>poco tiempo</i>: not much time",
+     "<i>pocas ganas</i>: not much enthusiasm",
+     "<i>demasiada gente</i>: too many people",
+     "<i>bastante trabajo, bastantes amigos</i>: quite a lot of work, quite a lot of friends",
+     "<i>un poco de español</i>: a little Spanish (never changes)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "After a verb"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Trabaja mucho</i>: He works a lot.",
+     "<i>Duermo poco</i>: I don't sleep much.",
+     "<i>Sam trabaja muchísimo</i>: Sam works a huge amount."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Before an adjective"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>muy cansado</i>: very tired",
+     "<i>un poco cansado</i>: a little tired",
+     "<i>bastante caro</i>: quite expensive",
+     "<i>demasiado caro</i>: too expensive",
+     "<i>mucho mejor, mucho más</i>: much better, much more"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mucho cansado</i> is wrong: <i>muy cansado</i> (very tired).",
+     "<i>Muy hambre</i> is wrong. <i>Hambre</i> is a noun: <i>Tengo mucha hambre</i> (I'm very hungry).",
+     "<i>Hay mucho gente</i> is wrong: <i>Hay mucha gente</i> (there are a lot of people)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Hace mucho calor y tengo mucha sed.",
+      "en": "It's very hot and I'm very thirsty."
+     },
+     {
+      "x": "Tiene poco tiempo pero muchas ganas de aprender.",
+      "en": "He has little time but a lot of enthusiasm to learn."
+     },
+     {
+      "x": "Habla muy despacio pero entiende mucho.",
+      "en": "She speaks very slowly but understands a lot."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Before a noun: mucho, mucha, muchos, muchas; poco, poca, pocos, pocas",
+   "After a verb: Trabaja mucho.",
+   "very + adjective: muy cansado",
+   "too, quite, a little: demasiado, bastante, un poco"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does Laura have a lot of friends here?",
+      "options": [
+       "No, not many",
+       "Yes, a lot",
+       "Yes, too many"
+      ],
+      "answer": 0,
+      "x": "Tengo pocos amigos aquí.",
+      "why": "Pocos amigos = not many friends."
+     },
+     {
+      "q": "How much Spanish does Diego speak?",
+      "options": [
+       "A little",
+       "A lot",
+       "None"
+      ],
+      "answer": 0,
+      "x": "Hablo un poco de español.",
+      "why": "Un poco de = a little."
+     },
+     {
+      "q": "What does Ana say?",
+      "options": [
+       "There are too many people.",
+       "There aren't enough people.",
+       "There are quite a lot of people."
+      ],
+      "answer": 0,
+      "x": "Hay demasiada gente.",
+      "why": "Demasiada = too much, too many."
+     },
+     {
+      "q": "How expensive is the room?",
+      "options": [
+       "Quite expensive",
+       "Too expensive",
+       "Not expensive"
+      ],
+      "answer": 0,
+      "x": "El cuarto es bastante caro.",
+      "why": "Bastante = quite."
+     },
+     {
+      "q": "How much does Sam work?",
+      "options": [
+       "A huge amount",
+       "Not very much",
+       "Too much"
+      ],
+      "answer": 0,
+      "x": "Sam trabaja muchísimo.",
+      "why": "Muchísimo = a huge amount."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I speak a little Spanish.",
+      "x": "Hablo un poco de español.",
+      "alts": [
+       "Yo hablo un poco de español."
+      ]
+     },
+     {
+      "en": "There are a lot of people.",
+      "x": "Hay mucha gente."
+     },
+     {
+      "en": "I don't have much time.",
+      "x": "Tengo poco tiempo.",
+      "alts": [
+       "No tengo mucho tiempo."
+      ]
+     },
+     {
+      "en": "I'm a little tired.",
+      "x": "Estoy un poco cansado.",
+      "alts": [
+       "Estoy un poco cansada."
+      ]
+     },
+     {
+      "en": "The rent is too expensive.",
+      "x": "El arriendo es demasiado caro."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe your home in two or three sentences: something there's a lot of, something there's not much of, and something that's too big, too small, too noisy…",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bmuch[oa]s?\\s+[a-záéíóúñ]+|\\bbastantes?\\s+[a-záéíóúñ]+",
+        "label": "a lot of something: mucho, mucha, bastante"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpoc[oa]s?\\s+[a-záéíóúñ]+",
+        "label": "not much of something: poco, poca"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bdemasiad[oa]s?\\b",
+        "label": "too: demasiado"
+       }
+      ],
+      "model": "Mi apartamento tiene mucha luz, pero hay poco espacio. La cocina es demasiado pequeña."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I'm very hungry\": Tengo ___ hambre.",
+      "options": [
+       "mucho",
+       "mucha",
+       "muy"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He's very tired\": Está ___ cansado.",
+      "options": [
+       "mucho",
+       "muy",
+       "mucha"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Poco y mucho",
+  "_test": [
+   [
+    "Does Laura have a lot of friends here?|No, not many|Yes, quite a lot|Yes, too many",
+    {
+     "q": "Does Laura have a lot of friends here?",
+     "options": [
+      "No, not many",
+      "Yes, a lot",
+      "Yes, too many"
+     ],
+     "answer": 0,
+     "x": "Tengo pocos amigos aquí.",
+     "why": "Pocos amigos = not many friends."
+    }
+   ],
+   [
+    "How does Diego feel about his Spanish?|He gets by|He's fluent|He speaks none",
+    {
+     "q": "How much Spanish does Diego speak?",
+     "options": [
+      "A little",
+      "A lot",
+      "None"
+     ],
+     "answer": 0,
+     "x": "Hablo un poco de español.",
+     "why": "Un poco de = a little."
+    }
+   ],
+   [
+    "Is Ana happy with the crowd?|No, it's too much|Yes, it's lively|There's nobody",
+    {
+     "q": "What does Ana say?",
+     "options": [
+      "There are too many people.",
+      "There aren't enough people.",
+      "There are quite a lot of people."
+     ],
+     "answer": 0,
+     "x": "Hay demasiada gente.",
+     "why": "Demasiada = too much, too many."
+    }
+   ],
+   [
+    "How expensive is the room?|Quite expensive|Far too expensive|Not expensive",
+    {
+     "q": "How expensive is the room?",
+     "options": [
+      "Quite expensive",
+      "Too expensive",
+      "Not expensive"
+     ],
+     "answer": 0,
+     "x": "El cuarto es bastante caro.",
+     "why": "Bastante = quite."
+    }
+   ],
+   [
+    "How much does Sam work?|A huge amount|Hardly at all|A little",
+    {
+     "q": "How much does Sam work?",
+     "options": [
+      "A huge amount",
+      "Not very much",
+      "Too much"
+     ],
+     "answer": 0,
+     "x": "Sam trabaja muchísimo.",
+     "why": "Muchísimo = a huge amount."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe your home in two or three sentences: something there's a lot of, something there's not much of, and something that's too big, too small, too noisy…",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bmuch[oa]s?\\s+[a-záéíóúñ]+|\\bbastantes?\\s+[a-záéíóúñ]+",
+       "label": "a lot of something: mucho, mucha, bastante"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpoc[oa]s?\\s+[a-záéíóúñ]+",
+       "label": "not much of something: poco, poca"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bdemasiad[oa]s?\\b",
+       "label": "too: demasiado"
+      }
+     ],
+     "model": "Mi apartamento tiene mucha luz, pero hay poco espacio. La cocina es demasiado pequeña."
+    }
+   ],
+   [
+    "\"Tengo ___ hambre.\" (a lot, hambre is feminine)|mucho|mucha|muy",
+    {
+     "q": "\"I'm very hungry\": Tengo ___ hambre.",
+     "options": [
+      "mucho",
+      "mucha",
+      "muy"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Está ___ cansado.\"|mucho|muy|muya",
+    {
+     "q": "\"He's very tired\": Está ___ cansado.",
+     "options": [
+      "mucho",
+      "muy",
+      "mucha"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-cafe": {
+  "id": "task-cafe",
+  "title": "Practice: ordering in a café",
+  "canDo": "order food and drink, ask the price and pay",
+  "intro": "Write what you say in a café: say hello, order, ask for something extra, and pay.",
+  "words": [
+   {
+    "x": "un café con leche",
+    "en": "a white coffee"
+   },
+   {
+    "x": "un tinto",
+    "en": "a black coffee"
+   },
+   {
+    "x": "una cerveza",
+    "en": "a beer"
+   },
+   {
+    "x": "el agua",
+    "en": "the water"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "¿Algo más?",
+    "en": "Anything else?"
+   },
+   {
+    "x": "Nada más, gracias.",
+    "en": "That's all, thanks."
+   },
+   {
+    "x": "¿Cuánto es?",
+    "en": "How much is it?"
+   },
+   {
+    "x": "la cuenta",
+    "en": "the bill"
+   },
+   {
+    "x": "el jugo",
+    "en": "the juice"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Ordering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Me regala un tinto?</i>: Can I have a black coffee? (Colombia)",
+     "<i>¿Me da un café?</i>: Can I have a coffee?",
+     "<i>Quería un café con leche</i>: I'd like a coffee with milk.",
+     "<i>Quiero un café</i>: I want a coffee. It can sound rude.",
+     "<i>Para mí, un jugo de mora</i>: For me, a blackberry juice.",
+     "<i>un jugo en leche, un jugo en agua</i>: a juice made with milk, with water (Colombia)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Spain people say <i>¿Me pone un café?</i> There, <i>un tinto</i> is a red wine."
+   },
+   {
+    "t": "h",
+    "text": "Something else"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué desea?</i>: What would you like?",
+     "<i>¿Algo más?</i>: Anything else?",
+     "<i>Sí, una empanada</i>: Yes, an empanada.",
+     "<i>No, nada más, gracias</i>: No, that's all, thanks."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Paying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La cuenta, por favor</i>: The bill, please.",
+     "<i>¿Cuánto es?</i>: How much is it?",
+     "<i>¿Cuánto le debo?</i>: How much do I owe you?",
+     "<i>Aquí tiene</i>: Here you are."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "Hola, buenos días.<br>Buenos días. ¿Qué desea?<br>Un café con leche, por favor.<br>¿Algo más?<br>Sí, una empanada.<br>Muy bien.<br>Perdone, ¿cuánto es?<br>Nueve mil quinientos.<br>Aquí tiene.<br>Gracias. Hasta luego.<br>Hasta luego."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Un café con leche, por favor.",
+      "en": "A white coffee, please."
+     },
+     {
+      "x": "¿Algo más? No, nada más, gracias.",
+      "en": "Anything else? No, that's all, thanks."
+     },
+     {
+      "x": "¿Cuánto es?",
+      "en": "How much is it?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Can I have…?: ¿Me regala…? ¿Me da…?",
+   "Anything else?: ¿Algo más? That's all: Nada más, gracias.",
+   "The bill, please: La cuenta, por favor.",
+   "How much do I owe you?: ¿Cuánto le debo?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "The waiter says this. What does it mean?",
+      "options": [
+       "Anything else?",
+       "A bigger one?",
+       "Is that all?"
+      ],
+      "answer": 0,
+      "x": "¿Algo más?",
+      "why": "Algo = something, anything. Más = more."
+     },
+     {
+      "q": "Who is Ana ordering for?",
+      "options": [
+       "Herself",
+       "Her friend",
+       "The whole table"
+      ],
+      "answer": 0,
+      "x": "Para mí, un jugo de mora.",
+      "why": "Para mí = for me."
+     },
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "To pay",
+       "To order food",
+       "To leave a tip"
+      ],
+      "answer": 0,
+      "x": "¿Cuánto le debo?",
+      "why": "¿Cuánto le debo? = How much do I owe you?"
+     },
+     {
+      "q": "Diego is in Bogotá. What will he get?",
+      "options": [
+       "A black coffee",
+       "A glass of red wine",
+       "A coffee with milk"
+      ],
+      "answer": 0,
+      "x": "Un tinto, por favor.",
+      "why": "In Colombia un tinto is a black coffee."
+     },
+     {
+      "q": "How does Laura want her juice?",
+      "options": [
+       "With milk",
+       "With water",
+       "With ice"
+      ],
+      "answer": 0,
+      "x": "Un jugo de mango en leche.",
+      "why": "En leche = made with milk."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "A coffee with milk, please.",
+      "x": "Un café con leche, por favor."
+     },
+     {
+      "en": "Can I have a black coffee, please? (in Colombia)",
+      "x": "¿Me regala un tinto, por favor?",
+      "alts": [
+       "¿Me da un tinto, por favor?"
+      ]
+     },
+     {
+      "en": "No, that's all, thanks.",
+      "x": "No, nada más, gracias."
+     },
+     {
+      "en": "The bill, please.",
+      "x": "La cuenta, por favor."
+     },
+     {
+      "en": "How much do I owe you? (polite)",
+      "x": "¿Cuánto le debo?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're in your favourite café. Write what you say to order, and to ask for the bill.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(un|una)\\s",
+        "label": "what you want, with un or una"
+       },
+       {
+        "type": "containsWord",
+        "word": "por favor",
+        "label": "por favor"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "la cuenta",
+         "cuánto le debo",
+         "cuánto es"
+        ],
+        "label": "the bill: la cuenta or ¿cuánto le debo?"
+       }
+      ],
+      "model": "Un café con leche y una empanada, por favor. ¿Cuánto le debo?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want a coffee in a café in Bogotá. What do you say?",
+      "options": [
+       "¿Me regala un café?",
+       "¿Le regalo un café?",
+       "¿Le doy un café?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The waiter asks \"¿Algo más?\" You don't want anything else. What do you say?",
+      "options": [
+       "No, nada más, gracias.",
+       "Sí, algo más, gracias.",
+       "No, la cuenta no, gracias."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Pide en un café",
+  "_test": [
+   [
+    "What is the waiter asking?|If you want anything else|If you want a bigger one|If you have paid",
+    {
+     "q": "The waiter says this. What does it mean?",
+     "options": [
+      "Anything else?",
+      "A bigger one?",
+      "Is that all?"
+     ],
+     "answer": 0,
+     "x": "¿Algo más?",
+     "why": "Algo = something, anything. Más = more."
+    }
+   ],
+   [
+    "Who is Ana ordering for?|Herself|Her friend|The whole table",
+    {
+     "q": "Who is Ana ordering for?",
+     "options": [
+      "Herself",
+      "Her friend",
+      "The whole table"
+     ],
+     "answer": 0,
+     "x": "Para mí, un jugo de mora.",
+     "why": "Para mí = for me."
+    }
+   ],
+   [
+    "What does Sam want to do?|Pay|Order more food|Leave a tip",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "To pay",
+      "To order food",
+      "To leave a tip"
+     ],
+     "answer": 0,
+     "x": "¿Cuánto le debo?",
+     "why": "¿Cuánto le debo? = How much do I owe you?"
+    }
+   ],
+   [
+    "What will Diego get?|A small black coffee|A glass of red wine|A coffee with milk",
+    {
+     "q": "Diego is in Bogotá. What will he get?",
+     "options": [
+      "A black coffee",
+      "A glass of red wine",
+      "A coffee with milk"
+     ],
+     "answer": 0,
+     "x": "Un tinto, por favor.",
+     "why": "In Colombia un tinto is a black coffee."
+    }
+   ],
+   [
+    "How does Laura want her juice?|Made with milk|With milk on the side|Without milk",
+    {
+     "q": "How does Laura want her juice?",
+     "options": [
+      "With milk",
+      "With water",
+      "With ice"
+     ],
+     "answer": 0,
+     "x": "Un jugo de mango en leche.",
+     "why": "En leche = made with milk."
+    }
+   ],
+   [
+    "Can I have a tinto, please?|¿Me regala un tinto, por favor?",
+    {
+     "en": "Can I have a black coffee, please? (in Colombia)",
+     "x": "¿Me regala un tinto, por favor?",
+     "alts": [
+      "¿Me da un tinto, por favor?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're in your favourite café. Write what you say to order, and to ask for the bill.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(un|una)\\s",
+       "label": "what you want, with un or una"
+      },
+      {
+       "type": "containsWord",
+       "word": "por favor",
+       "label": "por favor"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "la cuenta",
+        "cuánto le debo",
+        "cuánto es"
+       ],
+       "label": "the bill: la cuenta or ¿cuánto le debo?"
+      }
+     ],
+     "model": "Un café con leche y una empanada, por favor. ¿Cuánto le debo?"
+    }
+   ],
+   [
+    "Which is the most natural way to order in a Colombian café?|¿Me regala un café, por favor?|Yo tomo un café ahora.|Doy un café.",
+    {
+     "q": "You want a coffee in a café in Bogotá. What do you say?",
+     "options": [
+      "¿Me regala un café?",
+      "¿Le regalo un café?",
+      "¿Le doy un café?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "The waiter asks \"¿Algo más?\". What are they asking?|Whether you want anything else|How much you want to pay|Whether you are ready to leave",
+    {
+     "q": "The waiter asks \"¿Algo más?\" You don't want anything else. What do you say?",
+     "options": [
+      "No, nada más, gracias.",
+      "Sí, algo más, gracias.",
+      "No, la cuenta no, gracias."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Order and buy",
+  "goal": "I can order food and drink, buy something, ask what it costs and pay.",
+  "canDo": [
+   "order in a café and pay",
+   "buy something in a shop",
+   "ask the price and say if it is cheap or expensive",
+   "say a lot, a little, enough and very",
+   "say it, them, him and her, with lo, la and le"
+  ]
+ }
+}

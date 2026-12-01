@@ -15,7 +15,7 @@
    "id": "a1-02-1",
    "title": "This is a house",
    "canDo": "Ask what something is and who someone is, and answer.",
-   "intro": "You will point at things and people and say what or who they are. Arabic has two words for this, one for masculine words and one for feminine words, because every noun is one or the other. Luckily the spelling nearly always tells you which. There is still no word for is and no word for a, so this is a house is only two words: this, house.",
+   "intro": "Say what something is or who someone is. Every noun is masculine or feminine, and this is hādhā with a masculine word and hādhihi with a feminine one. This is a house is two words: this, house.",
    "words": [
     {
      "x": "هٰذَا",
@@ -132,7 +132,7 @@
     },
     {
      "t": "p",
-     "html": "For people you follow the person: hādhā for a man, hādhihi for a woman."
+     "html": "With people: hādhā for a man, hādhihi for a woman."
     },
     {
      "t": "ex",
@@ -161,11 +161,11 @@
     },
     {
      "t": "h",
-     "text": "Where is the word for a?"
+     "text": "No word for a"
     },
     {
      "t": "p",
-     "html": "There is none. The small mark <b>ـٌ</b> at the end, in full -un, does the job: <b>بَابٌ</b> is <i>a door</i>. At a pause you do not hear it, so you say <i>hādhā bāb</i>. Never put <b>وَاحِد</b> there for <i>a</i>; that says <i>one</i>."
+     "html": "The small mark <b>ـٌ</b> at the end, in full -un, means <i>a</i>: <b>بَابٌ</b> bāb is <i>a door</i>. You don't hear it before a pause: hādhā bāb. <b>وَاحِد</b> wāḥid means <i>one</i>, so don't use it for <i>a</i>."
     },
     {
      "t": "h",
@@ -173,7 +173,7 @@
     },
     {
      "t": "p",
-     "html": "<b>مَا</b> mā asks about a thing, <b>مَنْ</b> man about a person. If you do not know what the thing is, start with hādhā. When you see that it is a woman, ask with hādhihi."
+     "html": "<b>مَا</b> mā is what, for things. <b>مَنْ</b> man is who, for people. If you don't know what the thing is, ask with hādhā. If you can see it's a woman, ask with hādhihi."
     },
     {
      "t": "ex",
@@ -201,7 +201,7 @@
     },
     {
      "t": "p",
-     "html": "Use hal for a yes or no question. To correct someone, say lā and then the right thing. For a choice, put <b>أَوْ</b> aw between the two."
+     "html": "Use hal for a yes or no question. To correct someone, say <b>لَا</b> lā and then the right thing. <b>أَوْ</b> aw is <i>or</i>."
     },
     {
      "t": "ex",
@@ -220,7 +220,11 @@
     },
     {
      "t": "note",
-     "html": "The sound gh in ghurfa is not an English g. It is like a soft gargle, the sound of a French r. And mā is never for a person: mā hādhā about your neighbour is rude."
+     "html": "The gh in ghurfa is not an English g. It's close to a French r. And don't use mā for a person: <b>مَا هٰذَا؟</b> mā hādhā? about your neighbour is rude."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -252,10 +256,11 @@
     }
    ],
    "rules": [
-    "Hādhā with masculine words, hādhihi with feminine words; ة means feminine.",
-    "No word for is and none for a: hādhā bāb, this is a door.",
-    "Mā asks about things, man about people.",
-    "To correct: say lā, then hādhā or hādhihi and the right word."
+    "This is (masculine): hādhā bayt",
+    "This is (feminine, ة): hādhihi ghurfa",
+    "What is this?: mā hādhā?",
+    "Who is this?: man hādhā? (a man), man hādhihi? (a woman)",
+    "or: aw"
    ],
    "sets": [
     {
@@ -280,10 +285,10 @@
         "هِيَ مِفْتَاحٌ hiya miftāḥ"
        ],
        "answer": 0,
-       "why": "miftāḥ has no ة, so it is masculine."
+       "why": "miftāḥ has no ة, so it's masculine."
       },
       {
-       "q": "You do not know the thing in the box. What do you ask?",
+       "q": "You see something in a box and don't know what it is. What do you ask?",
        "options": [
         "مَنْ هٰذَا؟ man hādhā?",
         "هَلْ هٰذَا؟ hal hādhā?",
@@ -293,7 +298,7 @@
        "why": "mā is for things."
       },
       {
-       "q": "You do not know the man on the stairs. What do you ask Huda?",
+       "q": "You don't know the man on the stairs. What do you ask Huda?",
        "options": [
         "مَا هٰذَا؟ mā hādhā?",
         "مَنْ هٰذَا؟ man hādhā?",
@@ -310,10 +315,10 @@
         "نَعَمْ، هٰذِهِ بِطَاقَةٌ naʿam, hādhihi biṭāqa"
        ],
        "answer": 0,
-       "why": "You correct with lā, and biṭāqa is feminine."
+       "why": "lā = no, and biṭāqa is feminine."
       },
       {
-       "q": "You do not know the woman in the photo. What do you ask?",
+       "q": "You don't know the woman in the photo. What do you ask?",
        "options": [
         "مَا هٰذِهِ؟ mā hādhihi?",
         "مَنْ هٰذَا؟ man hādhā?",
@@ -323,14 +328,14 @@
        "why": "man for a person, hādhihi for a woman."
       },
       {
-       "q": "You offer a choice: a card or a picture?",
+       "q": "\"A card or a picture?\" Which is right?",
        "options": [
         "بِطَاقَةٌ وَصُورَةٌ؟ biṭāqatun wa ṣūra?",
         "بِطَاقَةٌ أَوْ صُورَةٌ؟ biṭāqatun aw ṣūra?",
         "هَلْ بِطَاقَةٌ وَصُورَةٌ؟ hal biṭāqatun wa ṣūra?"
        ],
        "answer": 1,
-       "why": "aw is or; wa is and."
+       "why": "aw = or, wa = and."
       }
      ]
     },
@@ -368,7 +373,7 @@
        ],
        "en": "Who is this? This is Dina. (___ hādhihi? hādhihi Dīnā.)",
        "tr": "man hādhihi? hādhihi Dīnā.",
-       "why": "The answer is a person."
+       "why": "Dina is a person, so man."
       },
       {
        "q": "___ هٰذَا؟ هٰذَا مِفْتَاحٌ.",
@@ -379,7 +384,7 @@
        ],
        "en": "What is this? This is a key. (___ hādhā? hādhā miftāḥ.)",
        "tr": "mā hādhā? hādhā miftāḥ.",
-       "why": "The answer is a thing."
+       "why": "A key is a thing, so mā."
       },
       {
        "q": "هَلْ هٰذَا بَابٌ ___ صُنْدُوقٌ؟",
@@ -391,7 +396,7 @@
        ],
        "en": "Is this a door or a box? (hal hādhā bābun ___ ṣundūq?)",
        "tr": "hal hādhā bābun aw ṣundūq?",
-       "why": "aw offers a choice."
+       "why": "aw = or."
       },
       {
        "q": "لَا، ___ صُورَةٌ.",
@@ -424,7 +429,7 @@
        ],
        "en": "This is a lady. (___ sayyida.)",
        "tr": "hādhihi sayyida.",
-       "why": "sayyida is a woman and ends in ة."
+       "why": "sayyida is feminine."
       }
      ]
     },
@@ -531,7 +536,7 @@
    "id": "a1-02-2",
    "title": "The house is big",
    "canDo": "Say the, and say that something is big, small, old, new, near or far.",
-   "intro": "You will say the, describe things, and tell three look-alike phrases apart: the house is big, a big house, the big house. The is not a separate word in Arabic. It is written onto the front of its word, as al-. Describing words come after the thing they describe, and they copy it: if the thing is feminine, they add ة, and if it has the, so do they.",
+   "intro": "Say the, and say that something is big, old or far. The is al-, written onto the front of the word. Adjectives come after the noun and match it: ة if it's feminine, al- if it has al-.",
    "words": [
     {
      "x": "كَبِير",
@@ -602,11 +607,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The is written on the word"
+     "text": "The: al-"
     },
     {
      "t": "p",
-     "html": "Put <b>الْ</b> al- on the front: <b>بَيْت</b> bayt, a house; <b>الْبَيْت</b> al-bayt, the house. Before fourteen letters the l is written but not said, and the next letter is doubled instead. They are called sun letters, after <b>الشَّمْس</b> ash-shams. The rest are moon letters."
+     "html": "Put <b>الْ</b> al- on the front: <b>بَيْت</b> bayt, a house; <b>الْبَيْت</b> al-bayt, the house. Before fourteen letters the l is written but not said, and the next letter is doubled: <b>الشَّمْس</b> ash-shams, the sun. These are called sun letters. The others are moon letters."
     },
     {
      "t": "table",
@@ -649,11 +654,11 @@
     },
     {
      "t": "p",
-     "html": "The sun letters are ت ث د ذ ر ز س ش ص ض ط ظ ل ن, all made with the front of the tongue, near where l is made. Before a word with al-, هَلْ becomes هَلِ: hali l-baytu."
+     "html": "The sun letters are ت ث د ذ ر ز س ش ص ض ط ظ ل ن. They are all said with the front of the tongue, like l. Before al-, <b>هَلْ</b> hal becomes <b>هَلِ</b> hali: hali l-baytu."
     },
     {
      "t": "h",
-     "text": "Three patterns"
+     "text": "The house is big, a big house, the big house"
     },
     {
      "t": "table",
@@ -699,8 +704,14 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Only one al-: a whole sentence, <i>the house is big</i>. Two or none: just a name for the thing. The same goes for <i>this</i>: <b>هٰذَا بَيْتٌ</b> is <i>this is a house</i>, but <b>هٰذَا الْبَيْتُ</b> is <i>this house</i>."
+     "t": "list",
+     "items": [
+      "one al-, on the noun: a sentence, <i>The house is big.</i>",
+      "two al-: <i>the big house</i>",
+      "no al-: <i>a big house</i>",
+      "<b>هٰذَا بَيْتٌ</b> hādhā bayt: This is a house.",
+      "<b>هٰذَا الْبَيْتُ</b> hādhā l-bayt: this house"
+     ]
     },
     {
      "t": "ex",
@@ -729,11 +740,11 @@
     },
     {
      "t": "h",
-     "text": "Endings to notice: -u and -un"
+     "text": "The endings -u and -un"
     },
     {
      "t": "p",
-     "html": "What the sentence is about usually ends in <b>-u</b> when it has al- and in <b>-un</b> when it has not: al-baytu, baytun. Never both on one word. You only need to recognise this, and the word before a pause drops it."
+     "html": "The subject of the sentence usually ends in <b>-u</b> with al- and <b>-un</b> without: al-baytu, baytun. Never both. You only need to recognise this. Before a pause the ending is not said."
     },
     {
      "t": "h",
@@ -741,11 +752,15 @@
     },
     {
      "t": "p",
-     "html": "<b>جِدًّا</b> jiddan, very, comes after the describing word: kabīr jiddan. The sun counts as feminine although it has no ة: <b>الشَّمْسُ جَمِيلَةٌ</b>."
+     "html": "<b>جِدًّا</b> jiddan, very, comes after the adjective: kabīr jiddan, very big. The sun is feminine although it has no ة: <b>الشَّمْسُ جَمِيلَةٌ</b> ash-shamsu jamīla, the sun is beautiful."
     },
     {
      "t": "note",
-     "html": "Do not say al-shams, and do not put the describing word first. al-baytu l-kabīr is not a sentence; it means the big house."
+     "html": "<i>Al-shams</i> is wrong: say ash-shams. The adjective never goes before the noun."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -777,10 +792,11 @@
     }
    ],
    "rules": [
-    "The is al-, written onto the word; before sun letters the l is silent: ash-shams.",
-    "One al-: a sentence. Two al-: the big house. None: a big house.",
-    "Describing words follow the thing and add ة with a feminine word.",
-    "Hādhā bayt: this is a house. Hādhā l-bayt: this house."
+    "the: al-, written onto the word; before a sun letter ash-shams",
+    "The house is big: al-baytu kabīr",
+    "the big house: al-baytu l-kabīr",
+    "a big house: baytun kabīr",
+    "This is a house: hādhā bayt. This house: hādhā l-bayt"
    ],
    "sets": [
     {
@@ -797,7 +813,7 @@
        ],
        "answer": 1,
        "tr": "al-baytu kabīr",
-       "why": "Only the first word has al-, so it is a sentence."
+       "why": "Only the first word has al-, so it's a sentence."
       },
       {
        "q": "al-ghurfatu ṣ-ṣaghīra. What does it mean?",
@@ -833,7 +849,7 @@
        ],
        "answer": 1,
        "tr": "hādhā sh-shāriʿ",
-       "why": "hādhā with al- means this street."
+       "why": "hādhā + al- = this street."
       },
       {
        "q": "hādhihi madīna. What does it mean?",
@@ -845,7 +861,7 @@
        ],
        "answer": 0,
        "tr": "hādhihi madīna",
-       "why": "No al-, so it is a sentence."
+       "why": "No al-, so it's a sentence."
       },
       {
        "q": "al-baḥru qarīb. What does it mean?",
@@ -857,7 +873,7 @@
        ],
        "answer": 2,
        "tr": "al-baḥru qarīb",
-       "why": "One al- on the first word only."
+       "why": "Only the first word has al-, so it's a sentence."
       },
       {
        "q": "ar-rajulu l-jadīd. What does it mean?",
@@ -885,7 +901,7 @@
         "a-shams"
        ],
        "answer": 1,
-       "why": "sh is a sun letter: the l becomes sh."
+       "why": "sh is a sun letter, so the l becomes sh."
       },
       {
        "q": "How do you say the sea?",
@@ -895,7 +911,7 @@
         "a-baḥr"
        ],
        "answer": 0,
-       "why": "b is a moon letter, so the l is heard."
+       "why": "b is a moon letter, so you say the l."
       },
       {
        "q": "How do you say the man?",
@@ -953,7 +969,7 @@
        ],
        "en": "The house is big. (al-baytu ___.)",
        "tr": "al-baytu kabīr.",
-       "why": "One al- makes a sentence, so no al- here."
+       "why": "A sentence, so no al- on the adjective."
       },
       {
        "q": "الشَّقَّةُ ___ جِدًّا.",
@@ -992,7 +1008,7 @@
        ],
        "en": "The city is very big. (al-madīnatu kabīratun ___.)",
        "tr": "al-madīnatu kabīratun jiddan.",
-       "why": "jiddan comes last."
+       "why": "jiddan comes after the adjective."
       },
       {
        "q": "هٰذَا ___ بَعِيدٌ.",
@@ -1008,7 +1024,7 @@
        ],
        "en": "This sea is far. (hādhā ___ baʿīd.)",
        "tr": "hādhā l-baḥru baʿīd.",
-       "why": "This sea takes al-."
+       "why": "this + noun needs al-."
       },
       {
        "q": "___ الْغُرْفَةُ صَغِيرَةٌ.",
@@ -1035,7 +1051,7 @@
        ],
        "en": "This is a new picture. (hādhihi ṣūratun ___.)",
        "tr": "hādhihi ṣūratun jadīda.",
-       "why": "No al- on either word, and ة to match."
+       "why": "a new picture: no al-, and ṣūra is feminine."
       }
      ]
     },
@@ -1154,7 +1170,7 @@
    "id": "a1-02-3",
    "title": "Letters 2 and numbers to ten",
    "canDo": "Read eight more letters, count to ten and read Arabic digits.",
-   "intro": "You will read eight more letters, among them the heavy sounds that English does not have, and count from zero to ten. You will also read the digits used on doors, cards and price tags in most of the Arab east. Numbers are the one thing in Arabic that runs from left to right. The number words contain letters you meet in the next chapter, so read those from their Latin spelling.",
+   "intro": "Read eight more letters, some with sounds English doesn't have, count from zero to ten, and read the digits used in Egypt, Jordan, Syria and the Gulf. Numbers run from left to right. Some number words have letters from the next chapter, so read those in Latin letters.",
    "words": [
     {
      "x": "صِفْر",
@@ -1307,20 +1323,29 @@
      ]
     },
     {
-     "t": "p",
-     "html": "س and ش have three small teeth. ص and ض have a loop and one tooth. ط and ظ have a loop and a tall stroke. ع and غ are open at the start, a small closed loop in the middle, and open again at the end. All eight join on both sides."
+     "t": "list",
+     "items": [
+      "س and ش: three small teeth",
+      "ص and ض: a loop and one tooth",
+      "ط and ظ: a loop and a tall stroke",
+      "ع and غ: open at the start and at the end, a small closed loop in the middle"
+     ]
     },
     {
      "t": "p",
-     "html": "The heavy four, ṣ ḍ ṭ ẓ, are said with the tongue low and the back of it pulled in. The vowel beside them sounds darker: the a of <b>طَبِيب</b> ṭabīb is closer to the a in father."
+     "html": "All eight join on both sides."
+    },
+    {
+     "t": "p",
+     "html": "The heavy four, ṣ ḍ ṭ ẓ, are said with the back of the tongue pulled in. The vowel next to them sounds darker: the a of <b>طَبِيب</b> ṭabīb, doctor, is close to the a in father."
     },
     {
      "t": "h",
-     "text": "Shadda: a doubled letter"
+     "text": "Shadda: a double letter"
     },
     {
      "t": "p",
-     "html": "The mark <b>ـّ</b> doubles its letter: <b>جَدّ</b> jadd, grandfather. Hold the d. You need it for sitta, six, below, and you have said it in shaqqa and ash-shams."
+     "html": "The mark <b>ـّ</b> doubles its letter, so you hold it: <b>جَدّ</b> jadd, grandfather; <b>سِتَّة</b> sitta, six."
     },
     {
      "t": "table",
@@ -1456,7 +1481,7 @@
     },
     {
      "t": "p",
-     "html": "A number is read left to right, inside text that runs right to left: <b>٤٧</b> is forty-seven, as in English. For a flat, a door or a box, say the thing, then <b>رَقْمُ</b> raqmu and the number. Learn it as one piece."
+     "html": "You read <b>٤٧</b> from left to right: 47. For a flat, a door or a box, say the thing + <b>رَقْمُ</b> raqmu (number) + the number."
     },
     {
      "t": "ex",
@@ -1485,14 +1510,15 @@
     },
     {
      "t": "note",
-     "html": "٢ and ٣: two has one wave, three has two. ٧ is open at the top, ٨ at the bottom. ٥ is a ring, ٠ only a dot. And do not drop ʿ from arbaʿa, sabʿa, tisʿa."
+     "html": "٢ is two, with one wave; ٣ is three, with two waves. ٧ (seven) is open at the top, ٨ (eight) at the bottom. ٥ is five, a ring; ٠ is zero, a dot. Don't leave out ʿ in arbaʿa, sabʿa and tisʿa."
     }
    ],
    "rules": [
-    "ص ض ط ظ are the heavy partners of س د ت ذ.",
-    "ع is a squeeze in the throat, غ the same shape with a dot, a soft gargle.",
-    "Digits run left to right: ٤٧ is 47, forty-seven.",
-    "Flat number four: shaqqatun raqmu arbaʿa."
+    "ص ض ط ظ are the heavy s, d, t and dh.",
+    "ع is ʿ, غ with a dot is gh.",
+    "ـّ doubles the letter: sitta",
+    "٤٧ is 47, left to right",
+    "flat number four: shaqqatun raqmu arbaʿa"
    ],
    "sets": [
     {
@@ -1509,7 +1535,7 @@
        ],
        "answer": 1,
        "tr": "shāriʿ",
-       "why": "Three dots make sh; ع has no dot."
+       "why": "Three dots is sh. ع has no dot."
       },
       {
        "q": "How do you read this word?",
@@ -1521,7 +1547,7 @@
        ],
        "answer": 0,
        "tr": "ṭabīb",
-       "why": "Loop, tall stroke, no dot: ṭ."
+       "why": "A loop, a tall stroke and no dot: ṭ."
       },
       {
        "q": "How do you read this word?",
@@ -1533,7 +1559,7 @@
        ],
        "answer": 1,
        "tr": "bayḍ",
-       "why": "The loop with a tooth and a dot is ḍ."
+       "why": "A loop, a tooth and a dot: ḍ."
       },
       {
        "q": "How do you read this word?",
@@ -1545,7 +1571,7 @@
        ],
        "answer": 2,
        "tr": "gharīb",
-       "why": "The dot makes gh, and ي makes ī."
+       "why": "غ, with a dot, is gh. ي is ī."
       },
       {
        "q": "How do you read this word?",
@@ -1557,7 +1583,7 @@
        ],
        "answer": 2,
        "tr": "ṣubḥ",
-       "why": "Loop and tooth, no dot: the heavy s."
+       "why": "A loop, a tooth and no dot: ṣ."
       },
       {
        "q": "How do you read this word?",
@@ -1569,7 +1595,7 @@
        ],
        "answer": 0,
        "tr": "ʿayn",
-       "why": "No dot, so ʿ; a with ي gives ay."
+       "why": "ع, with no dot, is ʿ. a + ي = ay."
       },
       {
        "q": "How do you read this word?",

@@ -1,0 +1,3092 @@
+{
+ "gr-indefinidos-negativos-b1": {
+  "id": "gr-indefinidos-negativos-b1",
+  "title": "Something, nothing, someone, nobody (algo, nadie)",
+  "canDo": "",
+  "intro": "Use algo and nada for things, alguien and nadie for people, and alguno and ninguno for one or none of a group.",
+  "words": [
+   {
+    "x": "No he visto a nadie en todo el día.",
+    "en": "I haven't seen anyone all day."
+   },
+   {
+    "x": "¿Tienes algún libro sobre este tema?",
+    "en": "Do you have any book on this topic?"
+   },
+   {
+    "x": "Cada estudiante recibió su propio horario.",
+    "en": "Each student received their own schedule."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Things: algo, nada"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quieres algo?</i>: Do you want anything?",
+     "<i>No quiero nada</i>: I don't want anything."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "People: alguien, nadie"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Hay alguien ahí?</i>: Is anyone there?",
+     "<i>No hay nadie</i>: There's nobody."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "One of a group: alguno, ninguno"
+   },
+   {
+    "t": "p",
+    "html": "They agree with the noun: <i>alguno, alguna, algunos, algunas</i>; <i>ninguno, ninguna</i> (almost always singular). Before a masculine singular noun they become <i>algún</i> and <i>ningún</i>."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Tienes novelas de García Márquez? Sí, tengo alguna</i>: Do you have any novels by García Márquez? Yes, I have one or two.",
+     "<i>algún día</i>: some day",
+     "<i>ningún problema</i>: no problem"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Each: cada"
+   },
+   {
+    "t": "p",
+    "html": "<i>Cada</i> never changes: <i>Reparte una hoja a cada alumno</i>, Give each student a sheet."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "After the verb, <i>nada, nadie</i> and <i>ninguno</i> need <i>no</i>: <i>No compré nada</i>, I didn't buy anything. <i>*Compré nada</i> is wrong. Before the verb there is no <i>no</i>: <i>Nadie sabe</i>, Nobody knows.",
+     "When <i>alguien</i> or <i>nadie</i> is the object, add <i>a</i>: <i>No he visto a nadie</i>, I haven't seen anyone."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No he visto a nadie en todo el día.",
+      "en": "I haven't seen anyone all day."
+     },
+     {
+      "x": "¿Tienes algún libro sobre este tema?",
+      "en": "Do you have any book on this topic?"
+     },
+     {
+      "x": "Cada estudiante recibió su propio horario.",
+      "en": "Each student received their own schedule."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Things: algo, nada. ¿Quieres algo?",
+   "People: alguien, nadie. ¿Hay alguien ahí?",
+   "One or none of a group: alguno, ninguno; algún, ningún before a masculine noun",
+   "no + verb + nada, nadie: No hay nadie.",
+   "cada never changes: cada alumno"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is anyone at the office?",
+      "options": [
+       "No, nobody",
+       "Yes, one person",
+       "Yes, everyone"
+      ],
+      "answer": 0,
+      "x": "No hay nadie en la oficina.",
+      "why": "No hay nadie = there's nobody."
+     },
+     {
+      "q": "What did Diego buy?",
+      "options": [
+       "Nothing",
+       "Not much",
+       "Something small"
+      ],
+      "answer": 0,
+      "x": "No compré nada.",
+      "why": "No compré nada = I didn't buy anything."
+     },
+     {
+      "q": "The cashier asks this. What does she want to know?",
+      "options": [
+       "If you want anything else",
+       "If you're paying by card",
+       "If you want a smaller one"
+      ],
+      "answer": 0,
+      "x": "¿Algo más?",
+      "why": "¿Algo más? = Anything else?"
+     },
+     {
+      "q": "Who called?",
+      "options": [
+       "Someone who left no name",
+       "Nobody",
+       "Your boss"
+      ],
+      "answer": 0,
+      "x": "Alguien te llamó, pero no dijo el nombre.",
+      "why": "Alguien = someone. No dijo el nombre = they didn't give their name."
+     },
+     {
+      "q": "Does Ana have a problem?",
+      "options": [
+       "No",
+       "Yes, a big one",
+       "Yes, several"
+      ],
+      "answer": 0,
+      "x": "No, no tengo ningún problema.",
+      "why": "Ningún problema = no problem at all."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "There's nobody at home.",
+      "x": "No hay nadie en la casa.",
+      "alts": [
+       "No hay nadie en [la casa|casa|mi casa].",
+       "En [la casa|casa] no hay nadie.",
+       "En mi casa no hay nadie."
+      ]
+     },
+     {
+      "en": "I don't want anything, thanks.",
+      "x": "No quiero nada, gracias.",
+      "alts": [
+       "(Yo) no quiero nada(, gracias).",
+       "No, gracias, no quiero nada.",
+       "Nada, gracias."
+      ]
+     },
+     {
+      "en": "Someone called you. (to a friend)",
+      "x": "Alguien te llamó.",
+      "alts": [
+       "Te llamó alguien.",
+       "Alguien te llamó (hace un rato).",
+       "Te llamaron."
+      ]
+     },
+     {
+      "en": "Do you have any questions? (to a friend)",
+      "x": "¿Tienes alguna pregunta?",
+      "alts": [
+       "¿(Tú) tienes alguna pregunta?",
+       "¿[Tiene|Tienen] alguna pregunta?",
+       "¿Hay alguna pregunta?"
+      ]
+     },
+     {
+      "en": "Nobody knows.",
+      "x": "Nadie sabe.",
+      "alts": [
+       "Nadie (lo) sabe.",
+       "No (lo) sabe nadie.",
+       "Nadie sabe eso."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one true sentence about last weekend with nada or nadie: something you didn't do, or somewhere with nobody there.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(nada|nadie|ningún|ningun|ninguna|ninguno)\\b",
+        "label": "nada, nadie or ningún"
+       },
+       {
+        "type": "minWords",
+        "n": 4,
+        "label": "at least four words"
+       }
+      ],
+      "model": "El domingo no hice nada: me quedé en la casa todo el día."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Nobody called\": which one?",
+      "options": [
+       "Alguien llamó.",
+       "Ninguno llamó a nadie.",
+       "Nadie llamó."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Do you have any book on this?\": ¿Tienes ___ libro sobre esto?",
+      "options": [
+       "alguno",
+       "algún",
+       "alguna"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Algo, alguien, alguno / nada, nadie, ninguno",
+  "_test": [
+   [
+    "Is anyone at the office?|No one, it's empty|Someone, but not Ana|Everyone from work",
+    {
+     "q": "Is anyone at the office?",
+     "options": [
+      "No, nobody",
+      "Yes, one person",
+      "Yes, everyone"
+     ],
+     "answer": 0,
+     "x": "No hay nadie en la oficina.",
+     "why": "No hay nadie = there's nobody."
+    }
+   ],
+   [
+    "What did Diego buy?|Nothing at all|Just a little|Something small",
+    {
+     "q": "What did Diego buy?",
+     "options": [
+      "Nothing",
+      "Not much",
+      "Something small"
+     ],
+     "answer": 0,
+     "x": "No compré nada.",
+     "why": "No compré nada = I didn't buy anything."
+    }
+   ],
+   [
+    "What is the cashier asking?|If you want more|If it costs a lot|If you need help",
+    {
+     "q": "The cashier asks this. What does she want to know?",
+     "options": [
+      "If you want anything else",
+      "If you're paying by card",
+      "If you want a smaller one"
+     ],
+     "answer": 0,
+     "x": "¿Algo más?",
+     "why": "¿Algo más? = Anything else?"
+    }
+   ],
+   [
+    "Who called?|Someone, no name|Nobody called|Your boss, by name",
+    {
+     "q": "Who called?",
+     "options": [
+      "Someone who left no name",
+      "Nobody",
+      "Your boss"
+     ],
+     "answer": 0,
+     "x": "Alguien te llamó, pero no dijo el nombre.",
+     "why": "Alguien = someone. No dijo el nombre = they didn't give their name."
+    }
+   ],
+   [
+    "Does Ana have a problem?|No, she's fine|Yes, a big one|Yes, several",
+    {
+     "q": "Does Ana have a problem?",
+     "options": [
+      "No",
+      "Yes, a big one",
+      "Yes, several"
+     ],
+     "answer": 0,
+     "x": "No, no tengo ningún problema.",
+     "why": "Ningún problema = no problem at all."
+    }
+   ],
+   [
+    "Do you have any questions?|¿Tienes alguna pregunta?",
+    {
+     "en": "Do you have any questions? (to a friend)",
+     "x": "¿Tienes alguna pregunta?",
+     "alts": [
+      "¿(Tú) tienes alguna pregunta?",
+      "¿[Tiene|Tienen] alguna pregunta?",
+      "¿Hay alguna pregunta?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one true sentence about last weekend with nada or nadie: something you didn't do, or somewhere with nobody there.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(nada|nadie|ningún|ningun|ninguna|ninguno)\\b",
+       "label": "nada, nadie or ningún"
+      },
+      {
+       "type": "minWords",
+       "n": 4,
+       "label": "at least four words"
+      }
+     ],
+     "model": "El domingo no hice nada: me quedé en la casa todo el día."
+    }
+   ],
+   [
+    "\"¿Tienes ___ libro sobre esto?\" (algún, apocopado)|alguno|algún|alguna",
+    {
+     "q": "\"Do you have any book on this?\": ¿Tienes ___ libro sobre esto?",
+     "options": [
+      "alguno",
+      "algún",
+      "alguna"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál NUNCA cambia de forma?|alguno|ninguno|nadie",
+    {
+     "q": "\"Nobody called\": which one?",
+     "options": [
+      "Alguien llamó.",
+      "Ninguno llamó a nadie.",
+      "Nadie llamó."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-localizacion-a1": {
+  "id": "nt-localizacion-a1",
+  "title": "Saying where things are",
+  "canDo": "say where something is",
+  "intro": "To say where a place or a thing is, use estar. Phrases like cerca de (near) and al lado de (next to) always have de before the noun.",
+  "words": [
+   {
+    "x": "estar",
+    "en": "to be (in a place)"
+   },
+   {
+    "x": "¿Dónde está…?",
+    "en": "Where is…?"
+   },
+   {
+    "x": "aquí",
+    "en": "here"
+   },
+   {
+    "x": "ahí",
+    "en": "there (near you)"
+   },
+   {
+    "x": "allí",
+    "en": "over there"
+   },
+   {
+    "x": "cerca de",
+    "en": "near, close to"
+   },
+   {
+    "x": "lejos de",
+    "en": "far from"
+   },
+   {
+    "x": "al lado de",
+    "en": "next to"
+   },
+   {
+    "x": "en",
+    "en": "in, on, at"
+   },
+   {
+    "x": "la biblioteca",
+    "en": "the library"
+   },
+   {
+    "x": "la estación",
+    "en": "the station"
+   },
+   {
+    "x": "delante de",
+    "en": "in front of"
+   },
+   {
+    "x": "detrás de",
+    "en": "behind"
+   },
+   {
+    "x": "encima de",
+    "en": "on top of, above"
+   },
+   {
+    "x": "debajo de",
+    "en": "underneath"
+   },
+   {
+    "x": "entre",
+    "en": "between"
+   },
+   {
+    "x": "enfrente de",
+    "en": "opposite"
+   },
+   {
+    "x": "dentro de",
+    "en": "inside"
+   },
+   {
+    "x": "fuera de",
+    "en": "outside"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "estar for where things are"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Dónde está la estación?</i>: Where is the station?",
+     "<i>Tikal está en Guatemala</i>: Tikal is in Guatemala.",
+     "<i>Las llaves están en la cartera</i>: The keys are in the bag."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "People also use <i>quedar</i> for places: <i>¿Dónde queda la estación?</i>, Where is the station? For events, use <i>ser</i>: <i>La clase es en el segundo piso</i>, The class is on the second floor."
+   },
+   {
+    "t": "h",
+    "text": "Here and there"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aquí, acá</i>: here",
+     "<i>ahí</i>: there, near you",
+     "<i>allí, allá</i>: over there"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Acá</i> and <i>allá</i> are very common in Latin America: <i>Acá todo es más tranquilo</i>, Everything's calmer here."
+   },
+   {
+    "t": "h",
+    "text": "Phrases with de"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cerca de la estación</i>: near the station",
+     "<i>lejos de la estación</i>: far from the station",
+     "<i>al lado de la estación</i>: next to the station",
+     "<i>enfrente de la estación</i>: opposite the station",
+     "<i>delante de la estación</i>: in front of the station",
+     "<i>detrás de la estación</i>: behind the station",
+     "<i>encima de la mesa</i>: on top of the table",
+     "<i>debajo de la mesa</i>: under the table",
+     "<i>dentro de la casa</i>: inside the house",
+     "<i>fuera de la casa</i>: outside the house",
+     "<i>al final de la calle</i>: at the end of the street",
+     "<i>en el centro de la ciudad</i>: in the centre of the city",
+     "<i>al norte, sur, este, oeste de España</i>: north, south, east, west of Spain"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>De + el</i> becomes <i>del</i>: <i>al lado del hotel</i>, next to the hotel. With no noun after it, leave out <i>de</i>: <i>El museo está muy lejos</i>, The museum is very far."
+   },
+   {
+    "t": "h",
+    "text": "en and entre"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en</i>: in, on, at",
+     "<i>entre el supermercado y la cafetería</i>: between the supermarket and the café"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Tikal es en Guatemala</i> is wrong. For where a place is, use <i>está</i>.",
+     "<i>*cerca la estación</i> is wrong. Say <i>cerca de la estación</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Dónde está la biblioteca? Está allí, al lado del banco.",
+      "en": "Where is the library? It's over there, next to the bank."
+     },
+     {
+      "x": "Mi casa está muy cerca de la estación.",
+      "en": "My house is very close to the station."
+     },
+     {
+      "x": "El aeropuerto está lejos del centro.",
+      "en": "The airport is far from the centre."
+     },
+     {
+      "x": "El parque está al final de esta calle.",
+      "en": "The park is at the end of this street."
+     },
+     {
+      "x": "Vivimos en el centro de la ciudad.",
+      "en": "We live in the city centre."
+     },
+     {
+      "x": "Sevilla está al sur de Madrid.",
+      "en": "Seville is south of Madrid."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Where a place or thing is: estar. Tikal está en Guatemala.",
+   "here, there, over there: aquí, ahí, allí",
+   "Phrase + de + noun: cerca de la estación",
+   "de + el = del: al lado del hotel",
+   "between: entre el banco y el parque"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is the bank?",
+      "options": [
+       "Behind the church",
+       "In front of the church",
+       "Next to the church"
+      ],
+      "answer": 0,
+      "x": "El banco está detrás de la iglesia.",
+      "why": "Detrás de = behind."
+     },
+     {
+      "q": "Is it far?",
+      "options": [
+       "No, it's very near",
+       "Yes, quite far",
+       "No, just two blocks"
+      ],
+      "answer": 0,
+      "x": "Queda cerquita.",
+      "why": "Cerquita = very near. Queda = it is."
+     },
+     {
+      "q": "Where are the keys?",
+      "options": [
+       "Under the bed",
+       "On the bed",
+       "Beside the bed"
+      ],
+      "answer": 0,
+      "x": "Las llaves están debajo de la cama.",
+      "why": "Debajo de = under."
+     },
+     {
+      "q": "Where is the café?",
+      "options": [
+       "Between the bank and the chemist",
+       "Next to the bank, on a corner",
+       "Opposite the bank"
+      ],
+      "answer": 0,
+      "x": "El café está entre el banco y la droguería.",
+      "why": "Entre… y… = between… and…"
+     },
+     {
+      "q": "Where does Laura live?",
+      "options": [
+       "Far from the centre",
+       "In the centre",
+       "Near the centre"
+      ],
+      "answer": 0,
+      "x": "Vivo lejos del centro.",
+      "why": "Lejos de = far from. De + el = del."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Where's the station?",
+      "x": "¿Dónde está la estación?",
+      "alts": [
+       "¿Dónde queda la estación?"
+      ]
+     },
+     {
+      "en": "The bank is next to the park.",
+      "x": "El banco está al lado del parque.",
+      "alts": [
+       "El banco queda al lado del parque."
+      ]
+     },
+     {
+      "en": "My house is near the station.",
+      "x": "Mi casa está cerca de la estación.",
+      "alts": [
+       "Mi casa queda cerca de la estación."
+      ]
+     },
+     {
+      "en": "The keys are on the table.",
+      "x": "Las llaves están encima de la mesa.",
+      "alts": [
+       "Las llaves están en la mesa.",
+       "Las llaves están sobre la mesa."
+      ]
+     },
+     {
+      "en": "The café is between the bank and the church.",
+      "x": "El café está entre el banco y la iglesia.",
+      "alts": [
+       "El café queda entre el banco y la iglesia."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Where is your home, or your favourite café? Use está or queda, and say what it is near.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\best[aá](?![a-záéíóúñ])|\\bqueda\\b",
+        "label": "está or queda"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(cerca|cerquita|lejos|al lado|enfrente|delante|detr[aá]s|encima|debajo|al final) del?\\b|\\bentre\\b",
+        "label": "what it is near: cerca de, al lado de…"
+       }
+      ],
+      "model": "Mi café favorito queda cerquita de mi casa, al lado del parque."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Tikal is in Guatemala\": Tikal ___ en Guatemala.",
+      "options": [
+       "es",
+       "está",
+       "hay"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to say \"Come here\". Ven ___.",
+      "options": [
+       "allí",
+       "aquí",
+       "ahí"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Near the station\": which one?",
+      "options": [
+       "cerca la estación",
+       "cerca de la estación",
+       "cerca en la estación"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There's a chemist between the bank and the bookshop\": Hay una farmacia ___ el banco ___ la librería.",
+      "options": [
+       "entre / con",
+       "entre / y",
+       "cerca / y"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El museo ___ muy lejos.",
+      "x": "está"
+     },
+     {
+      "q": "El banco está al lado ___ hotel. (de + el, contracted)",
+      "x": "del"
+     }
+    ]
+   }
+  ],
+  "te": "Dónde están las cosas",
+  "_test": [
+   [
+    "Where is the bank?|Behind the church|In front of the church|Next to the church",
+    {
+     "q": "Where is the bank?",
+     "options": [
+      "Behind the church",
+      "In front of the church",
+      "Next to the church"
+     ],
+     "answer": 0,
+     "x": "El banco está detrás de la iglesia.",
+     "why": "Detrás de = behind."
+    }
+   ],
+   [
+    "How far is it?|Very close|Quite far|Two blocks left",
+    {
+     "q": "Is it far?",
+     "options": [
+      "No, it's very near",
+      "Yes, quite far",
+      "No, just two blocks"
+     ],
+     "answer": 0,
+     "x": "Queda cerquita.",
+     "why": "Cerquita = very near. Queda = it is."
+    }
+   ],
+   [
+    "Where are the keys?|Under the bed|On the bed|Beside the bed",
+    {
+     "q": "Where are the keys?",
+     "options": [
+      "Under the bed",
+      "On the bed",
+      "Beside the bed"
+     ],
+     "answer": 0,
+     "x": "Las llaves están debajo de la cama.",
+     "why": "Debajo de = under."
+    }
+   ],
+   [
+    "Where is the café?|Between the two|Next to the bank only|Opposite the bank",
+    {
+     "q": "Where is the café?",
+     "options": [
+      "Between the bank and the chemist",
+      "Next to the bank, on a corner",
+      "Opposite the bank"
+     ],
+     "answer": 0,
+     "x": "El café está entre el banco y la droguería.",
+     "why": "Entre… y… = between… and…"
+    }
+   ],
+   [
+    "Where does Laura live?|Far from downtown|Downtown|Near downtown",
+    {
+     "q": "Where does Laura live?",
+     "options": [
+      "Far from the centre",
+      "In the centre",
+      "Near the centre"
+     ],
+     "answer": 0,
+     "x": "Vivo lejos del centro.",
+     "why": "Lejos de = far from. De + el = del."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Where is your home, or your favourite café? Use está or queda, and say what it is near.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\best[aá](?![a-záéíóúñ])|\\bqueda\\b",
+       "label": "está or queda"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(cerca|cerquita|lejos|al lado|enfrente|delante|detr[aá]s|encima|debajo|al final) del?\\b|\\bentre\\b",
+       "label": "what it is near: cerca de, al lado de…"
+      }
+     ],
+     "model": "Mi café favorito queda cerquita de mi casa, al lado del parque."
+    }
+   ],
+   [
+    "\"Tikal ___ en Guatemala.\"|es|está|hay",
+    {
+     "q": "\"Tikal is in Guatemala\": Tikal ___ en Guatemala.",
+     "options": [
+      "es",
+      "está",
+      "hay"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"near the station\": which one?|cerca la estación|cerca de la estación|cerca en la estación",
+    {
+     "q": "\"Near the station\": which one?",
+     "options": [
+      "cerca la estación",
+      "cerca de la estación",
+      "cerca en la estación"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Between two landmarks: \"Hay una farmacia ___ el banco ___ la librería.\"|entre / con|entre / y|cerca / y",
+    {
+     "q": "\"There's a chemist between the bank and the bookshop\": Hay una farmacia ___ el banco ___ la librería.",
+     "options": [
+      "entre / con",
+      "entre / y",
+      "cerca / y"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Aquí\" means:|a fixed place on the map|near whoever is speaking|always far away",
+    {
+     "q": "You want to say \"Come here\". Ven ___.",
+     "options": [
+      "allí",
+      "aquí",
+      "ahí"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-movimiento-estabilidad-a1": {
+  "id": "nt-movimiento-estabilidad-a1",
+  "title": "Coming, going and giving directions",
+  "canDo": "say where you are going and give simple directions",
+  "intro": "Use ir to go somewhere else and venir to come to where you are. For directions you need derecho (straight on), a la derecha (right) and a la izquierda (left).",
+  "words": [
+   {
+    "x": "ir",
+    "en": "to go"
+   },
+   {
+    "x": "venir",
+    "en": "to come"
+   },
+   {
+    "x": "viajar",
+    "en": "to travel"
+   },
+   {
+    "x": "salir",
+    "en": "to leave, to go out"
+   },
+   {
+    "x": "llegar",
+    "en": "to arrive"
+   },
+   {
+    "x": "entrar",
+    "en": "to go in"
+   },
+   {
+    "x": "a pie",
+    "en": "on foot"
+   },
+   {
+    "x": "en carro / en tren / en metro",
+    "en": "by car / by train / by underground"
+   },
+   {
+    "x": "la fiesta",
+    "en": "the party"
+   },
+   {
+    "x": "esta noche",
+    "en": "tonight"
+   },
+   {
+    "x": "todo recto",
+    "en": "straight ahead"
+   },
+   {
+    "x": "a la derecha",
+    "en": "on the right"
+   },
+   {
+    "x": "a la izquierda",
+    "en": "on the left"
+   },
+   {
+    "x": "girar",
+    "en": "to turn"
+   },
+   {
+    "x": "seguir",
+    "en": "to carry on, to keep going"
+   },
+   {
+    "x": "hasta",
+    "en": "as far as, until"
+   },
+   {
+    "x": "el semáforo",
+    "en": "the traffic light"
+   },
+   {
+    "x": "la calle",
+    "en": "the street"
+   },
+   {
+    "x": "la esquina",
+    "en": "the corner"
+   },
+   {
+    "x": "después de",
+    "en": "after"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "ir and venir"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Voy a tu casa</i>: I'm going to your house, I'm coming to your house",
+     "<i>Ven a mi casa</i>: Come to my house (you are at home)",
+     "<i>Ve a mi casa</i>: Go to my house (you are somewhere else)",
+     "<i>¿Vienes a la fiesta esta noche?</i>: Are you coming to the party tonight?",
+     "<i>¡Ya voy!</i>: I'm coming!",
+     "<i>Ya vengo</i>: I'll be right back"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How you travel"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a pie</i>: on foot",
+     "<i>en carro</i>: by car",
+     "<i>en metro</i>: by underground",
+     "<i>en tren</i>: by train",
+     "<i>en avión</i>: by plane"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Leaving and arriving"
+   },
+   {
+    "t": "p",
+    "html": "<i>Salimos de casa a las ocho y llegamos a las nueve</i>: We leave home at eight and arrive at nine. <i>Salir</i> takes <i>de</i> for the place you leave."
+   },
+   {
+    "t": "h",
+    "text": "Directions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Dónde está la calle Velázquez?</i>: Where is Velázquez street?",
+     "<i>derecho</i> or <i>todo derecho</i>: straight on (Latin America)",
+     "<i>todo recto</i>: straight on (Spain)",
+     "<i>a la derecha</i>: to the right, on the right",
+     "<i>a la izquierda</i>: to the left, on the left",
+     "<i>Gira a la izquierda en el semáforo</i>: Turn left at the traffic light. (<i>Voltea</i> is common in Colombia.)",
+     "<i>la segunda calle a la derecha</i>: the second street on the right",
+     "<i>dos cuadras</i>: two blocks"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "\"I'm coming to your house\" is <i>Voy a tu casa</i>. <i>*Vengo a tu casa</i> is wrong unless you are already there.",
+     "<i>Derecho</i> is straight on and <i>a la derecha</i> is to the right."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Vienes conmigo al cine? Sí, ahora voy.",
+      "en": "Are you coming with me to the cinema? Yes, I'm coming now."
+     },
+     {
+      "x": "Mis padres vienen a visitarme el sábado.",
+      "en": "My parents are coming to visit me on Saturday."
+     },
+     {
+      "x": "Salgo de casa temprano y entro a trabajar a las nueve.",
+      "en": "I leave home early and start work at nine."
+     },
+     {
+      "x": "¿Dónde está el banco? Todo recto, y está a la izquierda.",
+      "en": "Where is the bank? Straight ahead, and it's on the left."
+     },
+     {
+      "x": "Es la tercera calle a la derecha, justo después de la plaza.",
+      "en": "It's the third street on the right, just after the square."
+     },
+     {
+      "x": "Sigue todo recto hasta el semáforo.",
+      "en": "Keep going straight until the traffic light."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ir, to somewhere else: Voy a tu casa.",
+   "venir, to where you are: Ven a mi casa.",
+   "a pie, but en carro, en metro, en tren, en avión",
+   "straight on, right, left: derecho, a la derecha, a la izquierda",
+   "la segunda calle a la derecha: the second street on the right"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which way do you go?",
+      "options": [
+       "Straight on",
+       "To the right",
+       "Back"
+      ],
+      "answer": 0,
+      "x": "Sigues todo derecho.",
+      "why": "Derecho = straight on. Right is a la derecha."
+     },
+     {
+      "q": "Laura calls from the kitchen. Diego answers this. What does he mean?",
+      "options": [
+       "I'm coming",
+       "I'll be right back",
+       "I'm going out"
+      ],
+      "answer": 0,
+      "x": "¡Ya voy!",
+      "why": "Ya voy = I'm coming. Ya vengo = I'll be right back."
+     },
+     {
+      "q": "How does Ana get to work?",
+      "options": [
+       "On foot",
+       "By bus",
+       "By car"
+      ],
+      "answer": 0,
+      "x": "Voy al trabajo a pie.",
+      "why": "A pie = on foot."
+     },
+     {
+      "q": "Laura asks you this. Whose party is it?",
+      "options": [
+       "Laura's",
+       "Yours",
+       "A friend's"
+      ],
+      "answer": 0,
+      "x": "¿Vienes a mi fiesta el sábado?",
+      "why": "Mi fiesta = my party."
+     },
+     {
+      "q": "Which street is it?",
+      "options": [
+       "The third on the left",
+       "The third on the right",
+       "Three streets ahead"
+      ],
+      "answer": 0,
+      "x": "Es la tercera calle a la izquierda.",
+      "why": "Tercera = third. A la izquierda = on the left."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Are you coming to my party? (to a friend)",
+      "x": "¿Vienes a mi fiesta?"
+     },
+     {
+      "en": "I'm coming! (someone calls you)",
+      "x": "¡Ya voy!"
+     },
+     {
+      "en": "I go to work on foot.",
+      "x": "Voy al trabajo a pie.",
+      "alts": [
+       "Voy a pie al trabajo."
+      ]
+     },
+     {
+      "en": "You go straight on for two blocks. (to a friend)",
+      "x": "Sigues derecho dos cuadras.",
+      "alts": [
+       "Sigues todo [derecho|recto] dos cuadras.",
+       "Sigue derecho dos cuadras."
+      ]
+     },
+     {
+      "en": "It's the second street on the right.",
+      "x": "Es la segunda calle a la derecha."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend how to get from your door to the nearest shop or café, in two or three steps.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "derecho",
+         "recto"
+        ],
+        "label": "straight on: derecho"
+       },
+       {
+        "type": "regex",
+        "pattern": "a la (derecha|izquierda)",
+        "label": "a turn: a la derecha or a la izquierda"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "cuadra",
+         "calle",
+         "esquina"
+        ],
+        "label": "a block, a street or a corner"
+       }
+      ],
+      "model": "Sales de mi casa, sigues derecho una cuadra y volteas a la izquierda. La panadería está en la esquina."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're at home, inviting a friend: ___ a mi casa esta tarde.",
+      "options": [
+       "Ve",
+       "Ven",
+       "Vas"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I walk to work\": Voy al trabajo ___ pie.",
+      "options": [
+       "en",
+       "a",
+       "con"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Straight on\": which one?",
+      "options": [
+       "a la derecha",
+       "todo derecho",
+       "al final"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The second street on the right\": which one?",
+      "options": [
+       "la segunda calle a la derecha",
+       "la dos calle a la derecha",
+       "la segunda calle al derecho"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿___ conmigo al cine? (are you coming)",
+      "x": "vienes",
+      "alts": [
+       "Vienes"
+      ]
+     },
+     {
+      "q": "Gira a la ___ en el semáforo. (left)",
+      "x": "izquierda"
+     }
+    ]
+   }
+  ],
+  "te": "Ir, venir y dar direcciones",
+  "_test": [
+   [
+    "Which way does the woman send you?|Straight on|To the right|Back the way you came",
+    {
+     "q": "Which way do you go?",
+     "options": [
+      "Straight on",
+      "To the right",
+      "Back"
+     ],
+     "answer": 0,
+     "x": "Sigues todo derecho.",
+     "why": "Derecho = straight on. Right is a la derecha."
+    }
+   ],
+   [
+    "Laura calls from the kitchen. Diego answers this. What does he mean?|I'm coming|I'll be right back|I'm going out",
+    {
+     "q": "Laura calls from the kitchen. Diego answers this. What does he mean?",
+     "options": [
+      "I'm coming",
+      "I'll be right back",
+      "I'm going out"
+     ],
+     "answer": 0,
+     "x": "¡Ya voy!",
+     "why": "Ya voy = I'm coming. Ya vengo = I'll be right back."
+    }
+   ],
+   [
+    "How does Ana get to work?|On foot|By bus|By car",
+    {
+     "q": "How does Ana get to work?",
+     "options": [
+      "On foot",
+      "By bus",
+      "By car"
+     ],
+     "answer": 0,
+     "x": "Voy al trabajo a pie.",
+     "why": "A pie = on foot."
+    }
+   ],
+   [
+    "Where is the party?|At the speaker's|At the listener's|At a friend's place",
+    {
+     "q": "Laura asks you this. Whose party is it?",
+     "options": [
+      "Laura's",
+      "Yours",
+      "A friend's"
+     ],
+     "answer": 0,
+     "x": "¿Vienes a mi fiesta el sábado?",
+     "why": "Mi fiesta = my party."
+    }
+   ],
+   [
+    "Which street is it?|The third on the left|The third on the right|Three streets ahead",
+    {
+     "q": "Which street is it?",
+     "options": [
+      "The third on the left",
+      "The third on the right",
+      "Three streets ahead"
+     ],
+     "answer": 0,
+     "x": "Es la tercera calle a la izquierda.",
+     "why": "Tercera = third. A la izquierda = on the left."
+    }
+   ],
+   [
+    "Someone calls you. Say: I'm coming!|¡Ya voy!",
+    {
+     "en": "I'm coming! (someone calls you)",
+     "x": "¡Ya voy!"
+    }
+   ],
+   [
+    "You go straight on two blocks. (to a friend)|Sigues derecho dos cuadras.",
+    {
+     "en": "You go straight on for two blocks. (to a friend)",
+     "x": "Sigues derecho dos cuadras.",
+     "alts": [
+      "Sigues todo [derecho|recto] dos cuadras.",
+      "Sigue derecho dos cuadras."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend how to get from your door to the nearest shop or café, in two or three steps.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "derecho",
+        "recto"
+       ],
+       "label": "straight on: derecho"
+      },
+      {
+       "type": "regex",
+       "pattern": "a la (derecha|izquierda)",
+       "label": "a turn: a la derecha or a la izquierda"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "cuadra",
+        "calle",
+        "esquina"
+       ],
+       "label": "a block, a street or a corner"
+      }
+     ],
+     "model": "Sales de mi casa, sigues derecho una cuadra y volteas a la izquierda. La panadería está en la esquina."
+    }
+   ],
+   [
+    "You are at home, inviting a friend over: \"___ a mi casa esta tarde.\"|Ve|Ven|Vas",
+    {
+     "q": "You're at home, inviting a friend: ___ a mi casa esta tarde.",
+     "options": [
+      "Ve",
+      "Ven",
+      "Vas"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Voy al trabajo ___ pie.\"|en|a|con",
+    {
+     "q": "\"I walk to work\": Voy al trabajo ___ pie.",
+     "options": [
+      "en",
+      "a",
+      "con"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Straight ahead\" in Spanish is:|a la derecha|todo recto|al final",
+    {
+     "q": "\"Straight on\": which one?",
+     "options": [
+      "a la derecha",
+      "todo derecho",
+      "al final"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"The second street on the right\":|la segunda calle a la derecha|la dos calle a la derecha|la calle segunda derecha",
+    {
+     "q": "\"The second street on the right\": which one?",
+     "options": [
+      "la segunda calle a la derecha",
+      "la dos calle a la derecha",
+      "la segunda calle al derecho"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-imperativo-forma-a2": {
+  "id": "gr-imperativo-forma-a2",
+  "title": "The imperative: giving commands (habla, hable)",
+  "canDo": "tell someone to do something",
+  "intro": "The imperative tells someone what to do. For tú it is the he/she form of the present: habla, come. For usted, -ar verbs end in -e and -er and -ir verbs in -a: hable, coma.",
+  "words": [
+   {
+    "x": "habla (tú) / hable (usted)",
+    "en": "speak"
+   },
+   {
+    "x": "come / coma",
+    "en": "eat"
+   },
+   {
+    "x": "abre / abra",
+    "en": "open"
+   },
+   {
+    "x": "Pase.",
+    "en": "Come in."
+   },
+   {
+    "x": "Dime.",
+    "en": "Tell me."
+   },
+   {
+    "x": "despacio",
+    "en": "slowly"
+   },
+   {
+    "x": "la ventana",
+    "en": "the window"
+   },
+   {
+    "x": "la verdad",
+    "en": "the truth"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "habla / hable",
+    "en": "speak (tú / usted)"
+   },
+   {
+    "x": "di",
+    "en": "say, tell"
+   },
+   {
+    "x": "haz",
+    "en": "do, make"
+   },
+   {
+    "x": "ven",
+    "en": "come"
+   },
+   {
+    "x": "pon",
+    "en": "put"
+   },
+   {
+    "x": "sal",
+    "en": "go out, leave"
+   },
+   {
+    "x": "ten",
+    "en": "have, hold"
+   },
+   {
+    "x": "ve",
+    "en": "go"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Regular verbs"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "hablar",
+     "comer",
+     "vivir"
+    ],
+    "rows": [
+     [
+      "tú",
+      "habla",
+      "come",
+      "vive"
+     ],
+     [
+      "usted",
+      "hable",
+      "coma",
+      "viva"
+     ],
+     [
+      "nosotros",
+      "hablemos",
+      "comamos",
+      "vivamos"
+     ],
+     [
+      "vosotros (Spain)",
+      "hablad",
+      "comed",
+      "vivid"
+     ],
+     [
+      "ustedes",
+      "hablen",
+      "coman",
+      "vivan"
+     ]
+    ],
+    "targetCols": [
+     0
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Nosotros</i> means let's: <i>Hablemos</i>, Let's talk. Use <i>ustedes</i> for a group."
+   },
+   {
+    "t": "h",
+    "text": "Irregular tú forms"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>decir</i>: <i>di</i>, say, tell",
+     "<i>hacer</i>: <i>haz</i>, do, make",
+     "<i>ir</i>: <i>ve</i>, go",
+     "<i>poner</i>: <i>pon</i>, put",
+     "<i>salir</i>: <i>sal</i>, go out, leave",
+     "<i>ser</i>: <i>sé</i>, be",
+     "<i>tener</i>: <i>ten</i>, have, hold",
+     "<i>venir</i>: <i>ven</i>, come"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Usted and ustedes"
+   },
+   {
+    "t": "p",
+    "html": "Take the <i>yo</i> form of the present, drop the <i>-o</i> and add <i>-e</i> (-ar verbs) or <i>-a</i> (-er and -ir verbs). Add <i>-n</i> for <i>ustedes</i>."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>hablo</i>: <i>hable, hablen</i>, speak",
+     "<i>como</i>: <i>coma, coman</i>, eat",
+     "<i>digo</i>: <i>diga, digan</i>, say",
+     "<i>hago</i>: <i>haga, hagan</i>, do, make"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Negative"
+   },
+   {
+    "t": "p",
+    "html": "A negative command uses the present subjunctive. For <i>tú</i>: <i>No hables</i>, Don't speak. <i>No comas</i>, Don't eat. For <i>usted</i> the form is the same as the positive one: <i>No hable</i>."
+   },
+   {
+    "t": "h",
+    "text": "Pronouns"
+   },
+   {
+    "t": "p",
+    "html": "Pronouns go on the end of a positive command. Longer words then need an accent:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cómpralo</i>: Buy it",
+     "<i>Dale el libro</i>: Give him the book",
+     "<i>Levántate</i>: Get up"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Hablar más despacio</i> is wrong for telling someone to speak more slowly. Use the command: <i>Habla más despacio</i>.",
+     "<i>*Lo compra</i> is he buys it. For Buy it, the pronoun goes on the end: <i>Cómpralo</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Abre la ventana, por favor.",
+      "en": "Open the window, please."
+     },
+     {
+      "x": "Pase usted, por favor.",
+      "en": "Please come in."
+     },
+     {
+      "x": "Dime la verdad.",
+      "en": "Tell me the truth."
+     },
+     {
+      "x": "¡Ven aquí!",
+      "en": "Come here!"
+     },
+     {
+      "x": "No te preocupes.",
+      "en": "Don't worry."
+     },
+     {
+      "x": "Hagan la tarea, por favor.",
+      "en": "Do the homework, please."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Irregular verbs in this tense"
+   },
+   {
+    "t": "tabs",
+    "tabs": [
+     {
+      "label": "ser",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "ser"
+        ],
+        "rows": [
+         [
+          "tú",
+          "sé"
+         ],
+         [
+          "usted",
+          "sea"
+         ],
+         [
+          "nosotros",
+          "seamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "sed"
+         ],
+         [
+          "ustedes",
+          "sean"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "estar",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "estar"
+        ],
+        "rows": [
+         [
+          "tú",
+          "está"
+         ],
+         [
+          "usted",
+          "esté"
+         ],
+         [
+          "nosotros",
+          "estemos"
+         ],
+         [
+          "vosotros (Spain)",
+          "estad"
+         ],
+         [
+          "ustedes",
+          "estén"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "ir",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "ir"
+        ],
+        "rows": [
+         [
+          "tú",
+          "ve"
+         ],
+         [
+          "usted",
+          "vaya"
+         ],
+         [
+          "nosotros",
+          "vayamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "id"
+         ],
+         [
+          "ustedes",
+          "vayan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "haber",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "haber"
+        ],
+        "rows": [
+         [
+          "tú",
+          "ha"
+         ],
+         [
+          "usted",
+          "haya"
+         ],
+         [
+          "nosotros",
+          "hayamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "habed"
+         ],
+         [
+          "ustedes",
+          "hayan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "tener",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "tener"
+        ],
+        "rows": [
+         [
+          "tú",
+          "ten"
+         ],
+         [
+          "usted",
+          "tenga"
+         ],
+         [
+          "nosotros",
+          "tengamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "tened"
+         ],
+         [
+          "ustedes",
+          "tengan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "hacer",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "hacer"
+        ],
+        "rows": [
+         [
+          "tú",
+          "haz"
+         ],
+         [
+          "usted",
+          "haga"
+         ],
+         [
+          "nosotros",
+          "hagamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "haced"
+         ],
+         [
+          "ustedes",
+          "hagan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "poder",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "poder"
+        ],
+        "rows": [
+         [
+          "tú",
+          "puede"
+         ],
+         [
+          "usted",
+          "pueda"
+         ],
+         [
+          "nosotros",
+          "podamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "poded"
+         ],
+         [
+          "ustedes",
+          "puedan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "querer",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "querer"
+        ],
+        "rows": [
+         [
+          "tú",
+          "quiere"
+         ],
+         [
+          "usted",
+          "quiera"
+         ],
+         [
+          "nosotros",
+          "queramos"
+         ],
+         [
+          "vosotros (Spain)",
+          "quered"
+         ],
+         [
+          "ustedes",
+          "quieran"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tú = he/she present: habla, come, escribe",
+   "usted: -ar to -e, -er and -ir to -a: hable, coma, escriba",
+   "ustedes = usted + n: hablen, coman",
+   "Irregular tú: di, haz, pon, sal, ve, ven, sé, ten",
+   "Pronouns on the end: Cómpralo. Levántate."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You want a customer to wait here (usted). What do you say?",
+      "options": [
+       "Espere aquí, por favor.",
+       "Espera aquí, por favor.",
+       "Esperen aquí, por favor."
+      ],
+      "answer": 0,
+      "why": "Esperar, usted: espere."
+     },
+     {
+      "q": "You want a friend to come tomorrow (tú). What do you say?",
+      "options": [
+       "Ven mañana a las ocho.",
+       "Ve mañana a las ocho.",
+       "Venir mañana a las ocho."
+      ],
+      "answer": 0,
+      "why": "Venir, tú: ven. Ve = go."
+     },
+     {
+      "q": "Is she talking to one person or several?",
+      "options": [
+       "Several",
+       "One",
+       "You can't tell"
+      ],
+      "answer": 0,
+      "x": "Vengan temprano, por favor.",
+      "why": "Vengan = come, to ustedes."
+     },
+     {
+      "q": "Diego says this. What should Laura do?",
+      "options": [
+       "Take the bus",
+       "Wait for the bus",
+       "Get off the bus"
+      ],
+      "answer": 0,
+      "x": "Laura, toma el bus.",
+      "why": "Toma el bus = take the bus."
+     },
+     {
+      "q": "The waiter says this. What does he mean?",
+      "options": [
+       "Take your time with the menu",
+       "I'll bring you the menu right away",
+       "Are you ready to order?"
+      ],
+      "answer": 0,
+      "x": "¿La carta? Mírela con calma.",
+      "why": "Mírela = look at it. Con calma = take your time."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Speak more slowly, please. (to a friend)",
+      "x": "Habla más despacio, por favor."
+     },
+     {
+      "en": "Speak more slowly, please. (formal)",
+      "x": "Hable más despacio, por favor."
+     },
+     {
+      "en": "Come here! (to a friend)",
+      "x": "¡Ven aquí!",
+      "alts": [
+       "¡Ven acá!"
+      ]
+     },
+     {
+      "en": "Tell me the truth. (to a friend)",
+      "x": "Dime la verdad."
+     },
+     {
+      "en": "Come in and sit down, madam.",
+      "x": "Pase y siéntese, señora.",
+      "alts": [
+       "Siga y siéntese, señora."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Leave early and catch the bus at the corner. (to a friend)",
+      "x": "Sal temprano y toma el bus en la esquina."
+     },
+     {
+      "en": "Wait here, please. (polite)",
+      "x": "Espere aquí, por favor.",
+      "alts": [
+       "Espere [aquí|acá], por favor."
+      ]
+     },
+     {
+      "en": "Come early, please. (to a group)",
+      "x": "Vengan temprano, por favor."
+     },
+     {
+      "en": "Go on two blocks and catch the bus at the corner. (polite)",
+      "x": "Siga dos cuadras y tome el bus en la esquina."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend how to get from your door to the nearest café or bus stop. Use two commands, like sal, camina or cruza.",
+      "checks": [
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperativo",
+        "label": "commands for tú: sal, camina, cruza…"
+       },
+       {
+        "type": "minWords",
+        "n": 6,
+        "label": "at least six words"
+       }
+      ],
+      "model": "Sal de la casa, camina dos cuadras y cruza la calle."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Speak more slowly\" (tú): which one?",
+      "options": [
+       "Hable más despacio.",
+       "Habla más despacio.",
+       "Hablas más despacio."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Eat the fruit\" (usted): which one?",
+      "options": [
+       "Come la fruta.",
+       "Coma la fruta.",
+       "Comes la fruta."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El imperativo afirmativo: forma y uso",
+  "_test": [
+   [
+    "How many people are being told?|More than one|Just one|Nobody yet",
+    {
+     "q": "Is she talking to one person or several?",
+     "options": [
+      "Several",
+      "One",
+      "You can't tell"
+     ],
+     "answer": 0,
+     "x": "Vengan temprano, por favor.",
+     "why": "Vengan = come, to ustedes."
+    }
+   ],
+   [
+    "Is this an instruction, or a fact?|An instruction to Laura|A fact about Laura|A question for Laura",
+    {
+     "q": "Diego says this. What should Laura do?",
+     "options": [
+      "Take the bus",
+      "Wait for the bus",
+      "Get off the bus"
+     ],
+     "answer": 0,
+     "x": "Laura, toma el bus.",
+     "why": "Toma el bus = take the bus."
+    }
+   ],
+   [
+    "What does the waiter want you to do with the menu?|Take your time over it|Give it back now|Order straight away",
+    {
+     "q": "The waiter says this. What does he mean?",
+     "options": [
+      "Take your time with the menu",
+      "I'll bring you the menu right away",
+      "Are you ready to order?"
+     ],
+     "answer": 0,
+     "x": "¿La carta? Mírela con calma.",
+     "why": "Mírela = look at it. Con calma = take your time."
+    }
+   ],
+   [
+    "Who is being told?|Someone called usted|A close friend|A group of friends",
+    {
+     "q": "You want a customer to wait here (usted). What do you say?",
+     "options": [
+      "Espere aquí, por favor.",
+      "Espera aquí, por favor.",
+      "Esperen aquí, por favor."
+     ],
+     "answer": 0,
+     "why": "Esperar, usted: espere."
+    }
+   ],
+   [
+    "Who is being told?|A friend|A stranger|A whole group",
+    {
+     "q": "You want a friend to come tomorrow (tú). What do you say?",
+     "options": [
+      "Ven mañana a las ocho.",
+      "Ve mañana a las ocho.",
+      "Venir mañana a las ocho."
+     ],
+     "answer": 0,
+     "why": "Venir, tú: ven. Ve = go."
+    }
+   ],
+   [
+    "Speak more slowly, please. (polite)|Hable más despacio, por favor.",
+    {
+     "en": "Speak more slowly, please. (formal)",
+     "x": "Hable más despacio, por favor."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend how to get from your door to the nearest café or bus stop. Use two commands, like sal, camina or cruza.",
+     "checks": [
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperativo",
+       "label": "commands for tú: sal, camina, cruza…"
+      },
+      {
+       "type": "minWords",
+       "n": 6,
+       "label": "at least six words"
+      }
+     ],
+     "model": "Sal de la casa, camina dos cuadras y cruza la calle."
+    }
+   ],
+   [
+    "\"Speak more slowly\" (tú):|Hable más despacio.|Habla más despacio.|Hablas más despacio.",
+    {
+     "q": "\"Speak more slowly\" (tú): which one?",
+     "options": [
+      "Hable más despacio.",
+      "Habla más despacio.",
+      "Hablas más despacio."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Eat the fruit\" (usted):|Come la fruta.|Coma la fruta.|Comes la fruta.",
+    {
+     "q": "\"Eat the fruit\" (usted): which one?",
+     "options": [
+      "Come la fruta.",
+      "Coma la fruta.",
+      "Comes la fruta."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-describir-lugar-a1": {
+  "id": "gn-describir-lugar-a1",
+  "title": "Describing a place: what there is",
+  "canDo": "describe a place and what there is in it",
+  "intro": "To describe a place, use ser for what it is like, hay for what there is, and estar for where things are.",
+  "words": [
+   {
+    "x": "hay",
+    "en": "there is, there are"
+   },
+   {
+    "x": "ser",
+    "en": "to be (what a place is like)"
+   },
+   {
+    "x": "estar",
+    "en": "to be (where it is)"
+   },
+   {
+    "x": "tranquilo",
+    "en": "quiet, peaceful"
+   },
+   {
+    "x": "el parque",
+    "en": "the park"
+   },
+   {
+    "x": "el árbol",
+    "en": "the tree"
+   },
+   {
+    "x": "la cocina",
+    "en": "the kitchen"
+   },
+   {
+    "x": "la ventana",
+    "en": "the window"
+   },
+   {
+    "x": "la nevera",
+    "en": "the fridge"
+   },
+   {
+    "x": "grande / pequeño",
+    "en": "big / small"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "ser, hay, estar"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser</b>: <i>La casa de Andrea es grande</i>, Andrea's house is big.",
+     "<b>hay</b>: <i>Hay un baño y una cocina</i>, There is a bathroom and a kitchen.",
+     "<b>estar</b>: <i>La cocina está al lado de la sala</i>, The kitchen is next to the living room."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hay</i> is both there is and there are: <i>Hay muchos árboles</i>, There are lots of trees."
+   },
+   {
+    "t": "h",
+    "text": "Writing a description"
+   },
+   {
+    "t": "p",
+    "html": "Start with what the place is like. Then say what there is in it, and add a detail or two."
+   },
+   {
+    "t": "model",
+    "title": "La casa de Andrea",
+    "html": "La casa de Andrea es grande. Hay un baño, una cocina, una sala, un comedor y una habitación. La habitación es un poco pequeña, pero hay una cama, una mesa, una silla y un armario. El armario es blanco y muy grande."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Hay el baño</i> is wrong. After <i>hay</i> use <i>un, una</i>, a number or no article: <i>Hay un baño</i>. For the bathroom, use <i>está</i>: <i>El baño está aquí</i>, The bathroom is here."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El parque es tranquilo. Hay muchos árboles y un lago pequeño.",
+      "en": "The park is peaceful. There are lots of trees and a small lake."
+     },
+     {
+      "x": "Mi oficina es pequeña, pero hay una ventana grande.",
+      "en": "My office is small, but there is a big window."
+     },
+     {
+      "x": "En la cocina hay una nevera, un horno y una mesa.",
+      "en": "In the kitchen there is a fridge, an oven and a table."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser, what it is like: La casa es grande.",
+   "hay, there is or there are: Hay un baño. Hay muchos árboles.",
+   "estar, where it is: La cocina está al lado de la sala."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You need a bathroom but don't know if there is one. What do you say?",
+      "options": [
+       "¿Hay un baño por aquí?",
+       "¿Está un baño por aquí?",
+       "¿Es un baño por aquí?"
+      ],
+      "answer": 0,
+      "why": "¿Hay…? = Is there…?"
+     },
+     {
+      "q": "You're at a friend's house and need the bathroom. What do you say?",
+      "options": [
+       "¿Dónde está el baño?",
+       "¿Dónde hay el baño?",
+       "¿Cómo está el baño?"
+      ],
+      "answer": 0,
+      "why": "El baño = the bathroom, so está."
+     },
+     {
+      "q": "What is the neighbourhood like?",
+      "options": [
+       "Quiet, with little to do",
+       "Noisy, with lots to do",
+       "Quiet, with lots of shops"
+      ],
+      "answer": 0,
+      "x": "Mi barrio es tranquilo, pero no hay mucho que hacer.",
+      "why": "Tranquilo = quiet. No hay mucho que hacer = there isn't much to do."
+     },
+     {
+      "q": "Where is the kitchen?",
+      "options": [
+       "Next to the living room",
+       "Opposite the living room",
+       "Behind the living room"
+      ],
+      "answer": 0,
+      "x": "La cocina está al lado de la sala.",
+      "why": "Al lado de = next to."
+     },
+     {
+      "q": "Is there a lift in Laura's building?",
+      "options": [
+       "No",
+       "Yes, a small one",
+       "Yes, but it's broken"
+      ],
+      "answer": 0,
+      "x": "En mi edificio no hay ascensor.",
+      "why": "No hay ascensor = there's no lift."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My neighbourhood is very quiet.",
+      "x": "Mi barrio es muy tranquilo."
+     },
+     {
+      "en": "There are two bedrooms and a bathroom.",
+      "x": "Hay dos cuartos y un baño.",
+      "alts": [
+       "Hay dos habitaciones y un baño."
+      ]
+     },
+     {
+      "en": "Where's the bathroom?",
+      "x": "¿Dónde está el baño?"
+     },
+     {
+      "en": "Is there a park around here?",
+      "x": "¿Hay un parque por aquí?",
+      "alts": [
+       "¿Hay un parque por acá?"
+      ]
+     },
+     {
+      "en": "The park is next to my house.",
+      "x": "El parque está al lado de mi casa.",
+      "alts": [
+       "El parque queda al lado de mi casa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe your home or your street in three sentences: what it is like, what there is, and where one thing is.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bes\\b",
+        "label": "what it is like, with es"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bhay\\b",
+        "label": "what there is, with hay"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\best[aá]n?(?![a-záéíóúñ])",
+        "label": "where one thing is, with está"
+       }
+      ],
+      "model": "Mi calle es tranquila. Hay una panadería y un parque pequeño. El parque está enfrente de mi casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"In the kitchen there's a fridge\": En la cocina ___ una nevera.",
+      "options": [
+       "es",
+       "hay",
+       "está"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The park is big\": El parque ___ grande.",
+      "options": [
+       "hay",
+       "es",
+       "tiene"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describir un lugar",
+  "_test": [
+   [
+    "What is the neighbourhood like?|Quiet, not much to do|Noisy, lots to do|Quiet, full of shops",
+    {
+     "q": "What is the neighbourhood like?",
+     "options": [
+      "Quiet, with little to do",
+      "Noisy, with lots to do",
+      "Quiet, with lots of shops"
+     ],
+     "answer": 0,
+     "x": "Mi barrio es tranquilo, pero no hay mucho que hacer.",
+     "why": "Tranquilo = quiet. No hay mucho que hacer = there isn't much to do."
+    }
+   ],
+   [
+    "Where is the kitchen?|Next to the living room|In the living room|Across from the living room",
+    {
+     "q": "Where is the kitchen?",
+     "options": [
+      "Next to the living room",
+      "Opposite the living room",
+      "Behind the living room"
+     ],
+     "answer": 0,
+     "x": "La cocina está al lado de la sala.",
+     "why": "Al lado de = next to."
+    }
+   ],
+   [
+    "Is there a lift in Laura's building?|No, there isn't|Yes, a small one|It's out of order",
+    {
+     "q": "Is there a lift in Laura's building?",
+     "options": [
+      "No",
+      "Yes, a small one",
+      "Yes, but it's broken"
+     ],
+     "answer": 0,
+     "x": "En mi edificio no hay ascensor.",
+     "why": "No hay ascensor = there's no lift."
+    }
+   ],
+   [
+    "Does Diego know there is a bathroom?|No, he's asking|Yes, he knows|He's looking for a kitchen",
+    {
+     "q": "You need a bathroom but don't know if there is one. What do you say?",
+     "options": [
+      "¿Hay un baño por aquí?",
+      "¿Está un baño por aquí?",
+      "¿Es un baño por aquí?"
+     ],
+     "answer": 0,
+     "why": "¿Hay…? = Is there…?"
+    }
+   ],
+   [
+    "Does Ana know there is a bathroom?|Yes, she asks where|No, she asks if|She's in it now",
+    {
+     "q": "You're at a friend's house and need the bathroom. What do you say?",
+     "options": [
+      "¿Dónde está el baño?",
+      "¿Dónde hay el baño?",
+      "¿Cómo está el baño?"
+     ],
+     "answer": 0,
+     "why": "El baño = the bathroom, so está."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe your home or your street in three sentences: what it is like, what there is, and where one thing is.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bes\\b",
+       "label": "what it is like, with es"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bhay\\b",
+       "label": "what there is, with hay"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\best[aá]n?(?![a-záéíóúñ])",
+       "label": "where one thing is, with está"
+      }
+     ],
+     "model": "Mi calle es tranquila. Hay una panadería y un parque pequeño. El parque está enfrente de mi casa."
+    }
+   ],
+   [
+    "Which word do you use to list what a place contains?|Es|Hay|Está",
+    {
+     "q": "\"In the kitchen there's a fridge\": En la cocina ___ una nevera.",
+     "options": [
+      "es",
+      "hay",
+      "está"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "What comes first when you describe a place?|The list of what is in it|The place itself, and its main quality|The price",
+    {
+     "q": "\"The park is big\": El parque ___ grande.",
+     "options": [
+      "hay",
+      "es",
+      "tiene"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-direcciones": {
+  "id": "task-direcciones",
+  "title": "Practice: give directions to a place",
+  "canDo": "give and follow directions to a real place",
+  "intro": "Write directions to a place near you. Use ¿Hay…? to ask if there is one, and ¿Dónde está…? to ask where it is.",
+  "words": [
+   {
+    "x": "¿Hay… por aquí?",
+    "en": "Is there a… near here?"
+   },
+   {
+    "x": "¿Dónde está…?",
+    "en": "Where is…?"
+   },
+   {
+    "x": "todo recto",
+    "en": "straight on (in Colombia: derecho)"
+   },
+   {
+    "x": "a la derecha / a la izquierda",
+    "en": "on the right / on the left"
+   },
+   {
+    "x": "hasta",
+    "en": "as far as"
+   },
+   {
+    "x": "enfrente de",
+    "en": "opposite"
+   },
+   {
+    "x": "al lado de",
+    "en": "next to"
+   },
+   {
+    "x": "el semáforo",
+    "en": "the traffic lights"
+   },
+   {
+    "x": "la farmacia",
+    "en": "the chemist"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "hay or está"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Hay un banco por aquí?</i>: Is there a bank around here? (You don't know if there is one.)",
+     "<i>¿Dónde está el banco?</i>: Where is the bank? (You know there is one.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write directions from where you are to somewhere nearby, in five or six steps. Then write the conversation with someone who asks you the way."
+   },
+   {
+    "t": "model",
+    "title": "An example",
+    "html": "Perdone, ¿hay una farmacia por aquí?<br>Sí, hay una muy cerca. Mire: siga derecho hasta el semáforo.<br>Bueno.<br>En el semáforo, a la derecha. Es la segunda calle.<br>¿A la derecha en el semáforo?<br>Eso es. Está al lado del banco, enfrente del parque.<br>Muchas gracias.<br>De nada."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Perdone</i>: Excuse me (formal)",
+     "<i>Mire</i>: Look (formal)",
+     "<i>Eso es</i>: That's right",
+     "<i>De nada</i>: You're welcome"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hay</i> for there is and <i>está</i> for where it is.",
+     "At least three direction words: <i>derecho</i> (straight on), <i>derecha</i> (right), <i>izquierda</i> (left), <i>cerca</i> (near), <i>enfrente</i> (opposite).",
+     "The person asking repeats one step to check it.",
+     "A thank you and an answer at the end."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Hay una farmacia por aquí?",
+      "en": "Is there a chemist near here?"
+     },
+     {
+      "x": "Siga derecho hasta el semáforo.",
+      "en": "Go straight on as far as the traffic lights."
+     },
+     {
+      "x": "Está enfrente del parque.",
+      "en": "It's opposite the park."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Is there a…?: ¿Hay un banco por aquí?",
+   "Where is the…?: ¿Dónde está el banco?",
+   "Go straight on as far as…: Siga derecho hasta…",
+   "right, left: a la derecha, a la izquierda"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You need a cash machine but don't know if there is one. What do you say?",
+      "options": [
+       "¿Hay un cajero por aquí?",
+       "¿Dónde está un cajero por aquí?",
+       "¿Es un cajero por aquí?"
+      ],
+      "answer": 0,
+      "why": "¿Hay…? = Is there…?"
+     },
+     {
+      "q": "What should you do at the lights?",
+      "options": [
+       "Turn left",
+       "Turn right",
+       "Keep straight on"
+      ],
+      "answer": 0,
+      "x": "En el semáforo volteas a la izquierda.",
+      "why": "Volteas a la izquierda = you turn left."
+     },
+     {
+      "q": "How far do you go?",
+      "options": [
+       "As far as the church",
+       "Past the church",
+       "Two blocks from the church"
+      ],
+      "answer": 0,
+      "x": "Sigues derecho hasta la iglesia.",
+      "why": "Hasta = as far as."
+     },
+     {
+      "q": "Where is the pharmacy?",
+      "options": [
+       "Opposite the park",
+       "In the park",
+       "Behind the park"
+      ],
+      "answer": 0,
+      "x": "Está enfrente del parque.",
+      "why": "Enfrente de = opposite."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Excuse me, is there a cash machine around here?",
+      "x": "Perdón, ¿hay un cajero por aquí?",
+      "alts": [
+       "[Perdón|Disculpe], ¿hay un cajero (automático) por [aquí|acá]?"
+      ]
+     },
+     {
+      "en": "You go straight on as far as the lights.",
+      "x": "Sigues derecho hasta el semáforo.",
+      "alts": [
+       "Sigues todo [derecho|recto] hasta el semáforo.",
+       "Sigue derecho hasta el semáforo."
+      ]
+     },
+     {
+      "en": "Then you turn left.",
+      "x": "Después volteas a la izquierda.",
+      "alts": [
+       "[Después|Luego] [volteas|giras|doblas] a la izquierda."
+      ]
+     },
+     {
+      "en": "It's opposite the park.",
+      "x": "Está enfrente del parque.",
+      "alts": [
+       "Queda enfrente del parque."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a visitor how to get from where you are to somewhere nearby, in three or four steps.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "derecho",
+         "recto"
+        ],
+        "label": "straight on: derecho"
+       },
+       {
+        "type": "regex",
+        "pattern": "a la (derecha|izquierda)",
+        "label": "a turn: a la derecha or a la izquierda"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\best[aá](?![a-záéíóúñ])|\\bqueda\\b",
+        "label": "where it is at the end: está or queda"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(y|despu[eé]s|luego)\\b",
+        "label": "the steps joined with y or después"
+       }
+      ],
+      "model": "Sales de mi edificio y volteas a la derecha. Después sigues derecho dos cuadras. El café está en la esquina, enfrente de la iglesia."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to know if there is a chemist nearby. What do you say?",
+      "options": [
+       "¿Hay una farmacia por aquí?",
+       "¿Dónde está la farmacia?",
+       "¿Cómo es la farmacia?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Opposite\": which one?",
+      "options": [
+       "enfrente de",
+       "al lado de",
+       "detrás de"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Lleva a alguien hasta allí",
+  "_test": [
+   [
+    "What should you do at the lights?|Turn left|Turn right|Keep straight on",
+    {
+     "q": "What should you do at the lights?",
+     "options": [
+      "Turn left",
+      "Turn right",
+      "Keep straight on"
+     ],
+     "answer": 0,
+     "x": "En el semáforo volteas a la izquierda.",
+     "why": "Volteas a la izquierda = you turn left."
+    }
+   ],
+   [
+    "How far do you go?|Up to the church|Past the church|Away from the church",
+    {
+     "q": "How far do you go?",
+     "options": [
+      "As far as the church",
+      "Past the church",
+      "Two blocks from the church"
+     ],
+     "answer": 0,
+     "x": "Sigues derecho hasta la iglesia.",
+     "why": "Hasta = as far as."
+    }
+   ],
+   [
+    "Where is the pharmacy?|Across from the park|Inside the park|Behind the park",
+    {
+     "q": "Where is the pharmacy?",
+     "options": [
+      "Opposite the park",
+      "In the park",
+      "Behind the park"
+     ],
+     "answer": 0,
+     "x": "Está enfrente del parque.",
+     "why": "Enfrente de = opposite."
+    }
+   ],
+   [
+    "Does the tourist know there is a cash machine?|No, he isn't sure|Yes, he knows where|Yes, it's his bank",
+    {
+     "q": "You need a cash machine but don't know if there is one. What do you say?",
+     "options": [
+      "¿Hay un cajero por aquí?",
+      "¿Dónde está un cajero por aquí?",
+      "¿Es un cajero por aquí?"
+     ],
+     "answer": 0,
+     "why": "¿Hay…? = Is there…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a visitor how to get from where you are to somewhere nearby, in three or four steps.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "derecho",
+        "recto"
+       ],
+       "label": "straight on: derecho"
+      },
+      {
+       "type": "regex",
+       "pattern": "a la (derecha|izquierda)",
+       "label": "a turn: a la derecha or a la izquierda"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\best[aá](?![a-záéíóúñ])|\\bqueda\\b",
+       "label": "where it is at the end: está or queda"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(y|despu[eé]s|luego)\\b",
+       "label": "the steps joined with y or después"
+      }
+     ],
+     "model": "Sales de mi edificio y volteas a la derecha. Después sigues derecho dos cuadras. El café está en la esquina, enfrente de la iglesia."
+    }
+   ],
+   [
+    "You do not know whether a chemist exists nearby. What do you ask?|¿Hay una farmacia por aquí?|¿Dónde está la farmacia?|¿Cómo es la farmacia?",
+    {
+     "q": "You want to know if there is a chemist nearby. What do you say?",
+     "options": [
+      "¿Hay una farmacia por aquí?",
+      "¿Dónde está la farmacia?",
+      "¿Cómo es la farmacia?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which means \"opposite\"?|enfrente de|al lado de|detrás de",
+    {
+     "q": "\"Opposite\": which one?",
+     "options": [
+      "enfrente de",
+      "al lado de",
+      "detrás de"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Where things are",
+  "goal": "I can say where things are, and give and follow directions.",
+  "canDo": [
+   "say where something is",
+   "describe a place and say what there is in it",
+   "tell someone to do something, with the imperative",
+   "give directions to a place",
+   "say something, nothing, someone and nobody"
+  ]
+ }
+}

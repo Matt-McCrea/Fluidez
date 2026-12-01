@@ -1,0 +1,964 @@
+{
+ "gr-articulo-definido-valores-a2": {
+  "id": "gr-articulo-definido-valores-a2",
+  "title": "The definite article in general statements",
+  "canDo": "",
+  "intro": "Spanish uses el, la, los, las where English often has no article or uses my: for things in general, for body parts, and with days and times.",
+  "words": [
+   {
+    "x": "el / la / los / las",
+    "en": "the"
+   },
+   {
+    "x": "el lunes",
+    "en": "on Monday"
+   },
+   {
+    "x": "Son las tres.",
+    "en": "It's three o'clock."
+   },
+   {
+    "x": "Me gusta el café.",
+    "en": "I like coffee. (things in general)"
+   },
+   {
+    "x": "el señor García",
+    "en": "Mr García (talking about him)"
+   },
+   {
+    "x": "la cabeza",
+    "en": "the head"
+   },
+   {
+    "x": "lavarse las manos",
+    "en": "to wash your hands"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Things in general"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Los perros son leales</i>: Dogs are loyal.",
+     "<i>Me gusta el café</i>: I like coffee."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Body parts"
+   },
+   {
+    "t": "p",
+    "html": "Where English says my, your or his, Spanish uses the article. A pronoun (<i>me</i>, <i>te</i>, <i>se</i>) shows whose it is:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele la cabeza</i>: My head hurts.",
+     "<i>Me lavo las manos</i>: I wash my hands."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Days, times and titles"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el lunes</i>: on Monday",
+     "<i>Son las tres</i>: It's three o'clock.",
+     "<i>El señor García vive aquí</i>: Mr García lives here. Speaking to him, there is no article: <i>Buenos días, señor García</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Like the in English"
+   },
+   {
+    "t": "p",
+    "html": "When it's clear which one you mean: <i>¿Puedes cerrar la puerta?</i> (Can you close the door?)"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele mi cabeza</i> and <i>me lavo mis manos</i> are wrong: <i>Me duele la cabeza</i>, <i>me lavo las manos</i>.",
+     "<i>Perros son leales</i> is wrong: <i>Los perros son leales</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se rompió la pierna esquiando.",
+      "en": "He broke his leg skiing."
+     },
+     {
+      "x": "El chocolate engorda.",
+      "en": "Chocolate is fattening."
+     },
+     {
+      "x": "¿Me pasas la sal?",
+      "en": "Can you pass me the salt?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Things in general: Los perros son leales.",
+   "Body parts: Me duele la cabeza.",
+   "Days and times: el lunes, las tres",
+   "Talking about someone: el señor García"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My head hurts\": which one?",
+      "options": [
+       "Me duele mi cabeza.",
+       "Me duele la cabeza.",
+       "Me duele una cabeza."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"El chocolate engorda\": what does it mean?",
+      "options": [
+       "This chocolate is fattening.",
+       "Chocolate is fattening.",
+       "I'm getting fat on chocolate."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El lunes es ___ el viernes.",
+      "x": "más largo que",
+      "en": "Monday is longer than Friday."
+     },
+     {
+      "q": "___ devuelvo el lunes.",
+      "x": "Te los",
+      "en": "I'll give them back to you on Monday."
+     },
+     {
+      "q": "___ el domingo, descansas el lunes.",
+      "x": "Si trabajas",
+      "en": "If you work on Sunday, you rest on Monday. (to a friend)"
+     },
+     {
+      "q": "Tomás tiene la ___ en otro lado.",
+      "x": "cabeza",
+      "en": "Tomás has his head somewhere else."
+     },
+     {
+      "q": "Le ___ la cabeza a Vale.",
+      "x": "duele",
+      "en": "Vale has a headache."
+     },
+     {
+      "q": "No me ___ la cabeza hoy.",
+      "x": "duele",
+      "en": "My head doesn't hurt today."
+     },
+     {
+      "q": "En la cocina no ___ sin lavarse las manos.",
+      "x": "se entra",
+      "en": "You don't go into the kitchen without washing your hands."
+     },
+     {
+      "q": "Hay que ___ las manos antes de servir el pan.",
+      "x": "lavarse",
+      "en": "You have to wash your hands before serving the bread."
+     }
+    ]
+   }
+  ],
+  "te": "El artículo definido: más usos",
+  "_test": [
+   [
+    "Body parts take the article, not a possessive. Which one is right?|Me duele mi cabeza.|Me duele la cabeza.|Me duele una cabeza.",
+    {
+     "q": "\"My head hurts\": which one?",
+     "options": [
+      "Me duele mi cabeza.",
+      "Me duele la cabeza.",
+      "Me duele una cabeza."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"El chocolate engorda\" is talking about:|one particular chocolate|chocolate in general|no chocolate at all",
+    {
+     "q": "\"El chocolate engorda\": what does it mean?",
+     "options": [
+      "This chocolate is fattening.",
+      "Chocolate is fattening.",
+      "I'm getting fat on chocolate."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-articulo-indefinido-valores-a2": {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "title": "The indefinite article: a, some, roughly (unos)",
+  "canDo": "",
+  "intro": "Unos and unas before a number mean about: unas veinte personas, about twenty people. Un and una are a or one, and there are a few places where Spanish leaves them out.",
+  "words": [
+   {
+    "x": "un / una",
+    "en": "a, an"
+   },
+   {
+    "x": "unos / unas",
+    "en": "some, a few, about"
+   },
+   {
+    "x": "Es profesor.",
+    "en": "He's a teacher. (no article with jobs)"
+   },
+   {
+    "x": "Es un profesor excelente.",
+    "en": "He's an excellent teacher."
+   },
+   {
+    "x": "unas diez personas",
+    "en": "about ten people"
+   },
+   {
+    "x": "¿Tienes carro?",
+    "en": "Have you got a car?"
+   },
+   {
+    "x": "el trabajo",
+    "en": "the job"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "About, with numbers"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>unas veinte personas</i>: about twenty people",
+     "<i>unos treinta mil pesos</i>: about thirty thousand pesos"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Without a number, <i>unos</i> and <i>unas</i> are some or a few: <i>unas fotos</i> (some photos)."
+   },
+   {
+    "t": "h",
+    "text": "One of my…"
+   },
+   {
+    "t": "p",
+    "html": "<i>Me duele un dedo</i>: One of my fingers hurts."
+   },
+   {
+    "t": "h",
+    "text": "One, without the noun"
+   },
+   {
+    "t": "p",
+    "html": "<i>Uno</i> or <i>una</i>, matching the noun: <i>Hay dos ventanas; una está rota</i> (There are two windows; one is broken)."
+   },
+   {
+    "t": "h",
+    "text": "No article"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Jobs: <i>Es profesor</i>, He's a teacher. With an adjective, the article is back: <i>Es un profesor excelente</i>, He's an excellent teacher.",
+     "Having something people usually have one of: <i>¿Tienes carro?</i>, Have you got a car?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Cuesta unos treinta mil pesos.",
+      "en": "It costs around thirty thousand pesos."
+     },
+     {
+      "x": "Se me hizo una mancha en la camisa.",
+      "en": "I've got a stain on my shirt."
+     },
+     {
+      "x": "Compré tres libros; uno era en español.",
+      "en": "I bought three books; one was in Spanish."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "about, with a number: unas veinte personas",
+   "one of my…: Me duele un dedo.",
+   "one, without the noun: uno, una",
+   "No article with jobs: Es profesor."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Había unas veinte personas\": how many people were there?",
+      "options": [
+       "Exactly twenty",
+       "About twenty",
+       "Fewer than twenty"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"One of my fingers hurts\": which one?",
+      "options": [
+       "Me duele mi dedo.",
+       "Me duele un dedo.",
+       "Me duele el mi dedo."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___, el trabajo es difícil.",
+      "x": "Sin él",
+      "en": "Without him, the work is hard."
+     },
+     {
+      "q": "Mariana ___ el trabajo de un periodista.",
+      "x": "les va a mostrar",
+      "en": "Mariana is going to show you a journalist's work."
+     },
+     {
+      "q": "El trabajo es ___, pero el sueldo lo decide Tomás.",
+      "x": "tuyo",
+      "en": "The job is yours, but Tomás decides the salary. (to a friend)"
+     },
+     {
+      "q": "¡___ por el trabajo nuevo!",
+      "x": "Felicitaciones",
+      "en": "Congratulations on the new job!"
+     },
+     {
+      "q": "¡___ el trabajo que hicieron!",
+      "x": "Felicidades por",
+      "en": "Congratulations on the work you did! (you all)"
+     }
+    ]
+   }
+  ],
+  "te": "El artículo indefinido: valor aproximativo",
+  "_test": [
+   [
+    "\"Había unas veinte personas\" means:|exactly twenty|about twenty|fewer than twenty",
+    {
+     "q": "\"Había unas veinte personas\": how many people were there?",
+     "options": [
+      "Exactly twenty",
+      "About twenty",
+      "Fewer than twenty"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "One finger hurts and it does not matter which. Which one is right?|Me duele mi dedo.|Me duele un dedo.|Me duele el mi dedo.",
+    {
+     "q": "\"One of my fingers hurts\": which one?",
+     "options": [
+      "Me duele mi dedo.",
+      "Me duele un dedo.",
+      "Me duele el mi dedo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-nombres-escuetos-a2": {
+  "id": "gr-nombres-escuetos-a2",
+  "title": "Nouns with no article (bebe agua)",
+  "canDo": "",
+  "intro": "For an unspecified amount, Spanish uses a noun with no article, as English does: Bebe agua, She drinks water. Before the verb, though, the subject normally needs an article.",
+  "words": [
+   {
+    "x": "Bebe agua.",
+    "en": "She drinks water. (any water)"
+   },
+   {
+    "x": "Bebe el agua.",
+    "en": "She drinks the water. (that particular water)"
+   },
+   {
+    "x": "No tengo dinero.",
+    "en": "I don't have money."
+   },
+   {
+    "x": "Compramos fruta.",
+    "en": "We buy fruit."
+   },
+   {
+    "x": "Hay estudiantes.",
+    "en": "There are students."
+   },
+   {
+    "x": "el mercado",
+    "en": "the market"
+   },
+   {
+    "x": "el pasillo",
+    "en": "the corridor"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "No article"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Bebe agua</i>: She drinks water.",
+     "<i>Escribe cartas</i>: She writes letters.",
+     "<i>No tengo dinero</i>: I don't have any money."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "There's no word for any here. With an article it's a particular one: <i>Bebe el agua</i>, She drinks the water."
+   },
+   {
+    "t": "h",
+    "text": "As the subject"
+   },
+   {
+    "t": "p",
+    "html": "A subject with no article goes after the verb: <i>Llegó gente tarde</i>, People arrived late."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Gente llegó tarde</i> is wrong: <i>Llegó gente tarde</i>.",
+     "<i>No tengo algún dinero</i> is wrong for I don't have any money: <i>No tengo dinero</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No tengo dinero esta semana.",
+      "en": "I don't have money this week."
+     },
+     {
+      "x": "Compramos fruta en el mercado.",
+      "en": "We buy fruit at the market."
+     },
+     {
+      "x": "Hay estudiantes en el pasillo.",
+      "en": "There are students in the corridor."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Any amount, no article: Bebe agua. Escribe cartas.",
+   "A particular one: Bebe el agua.",
+   "Subject with no article, after the verb: Llegó gente."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"She drinks water\": which one?",
+      "options": [
+       "Bebe el agua.",
+       "Bebe agua.",
+       "Bebe una agua."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"People arrived late\": which one?",
+      "options": [
+       "Gente llegó tarde.",
+       "Llegó gente tarde.",
+       "Tarde gente llegó."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ Vale está en el mercado.",
+      "x": "Hace rato",
+      "en": "Vale has been at the market for a while."
+     },
+     {
+      "q": "El mercado ___ de martes a domingo.",
+      "x": "abre",
+      "en": "The market is open Tuesday to Sunday."
+     },
+     {
+      "q": "A mí ___ el mercado los sábados.",
+      "x": "me encanta",
+      "en": "I love the market on Saturdays."
+     },
+     {
+      "q": "___ me gusta comprar la fruta en el mercado.",
+      "x": "A mí",
+      "en": "I like buying fruit at the market."
+     },
+     {
+      "q": "Voy a ___ en el mercado.",
+      "x": "comprarla",
+      "en": "I'm going to buy it at the market."
+     },
+     {
+      "q": "La niña ___ en el pasillo.",
+      "x": "lloraba",
+      "en": "The girl was crying in the hallway."
+     },
+     {
+      "q": "Un niño ___ en el pasillo del hotel.",
+      "x": "gritaba",
+      "en": "A boy was screaming in the hotel hallway."
+     },
+     {
+      "q": "Para llegar a urgencias, ___ por el pasillo.",
+      "x": "siga",
+      "en": "To get to the emergency room, keep going along the corridor."
+     }
+    ]
+   }
+  ],
+  "te": "Nombres escuetos: sin artículo ni cuantificador",
+  "_test": [
+   [
+    "\"She drinks water\" (unspecified amount):|Bebe el agua.|Bebe agua.|Bebe una agua.",
+    {
+     "q": "\"She drinks water\": which one?",
+     "options": [
+      "Bebe el agua.",
+      "Bebe agua.",
+      "Bebe una agua."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Spanish does not normally put a bare subject in front of the verb. Where does \"gente\" go?|before it: Gente llegó tarde.|after it: Llegó gente tarde.|either way works",
+    {
+     "q": "\"People arrived late\": which one?",
+     "options": [
+      "Gente llegó tarde.",
+      "Llegó gente tarde.",
+      "Tarde gente llegó."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-restrictivos-nominales-a2": {
+  "id": "gr-restrictivos-nominales-a2",
+  "title": "Adjectives and names after nouns (mi hermano Juan)",
+  "canDo": "",
+  "intro": "After a noun, my is mío or mía: la casa mía. Names go straight after the noun, as in English: mi hermano Juan, my brother Juan.",
+  "words": [
+   {
+    "x": "la casa mía",
+    "en": "my house (emphatic)"
+   },
+   {
+    "x": "mi hermano Juan",
+    "en": "my brother Juan"
+   },
+   {
+    "x": "la calle Goya",
+    "en": "Goya Street"
+   },
+   {
+    "x": "conmovedor",
+    "en": "moving"
+   },
+   {
+    "x": "apasionante",
+    "en": "gripping"
+   },
+   {
+    "x": "el museo",
+    "en": "the museum"
+   },
+   {
+    "x": "azul",
+    "en": "blue"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "My, after the noun"
+   },
+   {
+    "t": "p",
+    "html": "<i>Mi casa</i> is my house. For emphasis you can say <i>la casa mía</i>. <i>Mío</i>, <i>tuyo</i> (your) and <i>suyo</i> (his, her, their, your) match the noun."
+   },
+   {
+    "t": "h",
+    "text": "Adjectives made from verbs"
+   },
+   {
+    "t": "p",
+    "html": "They go after the noun and match it:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una película apasionante</i>, <i>unas películas apasionantes</i>: a gripping film, gripping films",
+     "<i>un actor conocido</i>, <i>una actriz conocida</i>: a well-known actor, a well-known actress",
+     "<i>una historia conmovedora</i>: a moving story"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Names"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mi hermano Juan</i>: my brother Juan",
+     "<i>la calle Alcalá</i>: Alcalá Street (also <i>la calle de Alcalá</i>)",
+     "<i>el teatro Albéniz</i>: the Albéniz Theatre",
+     "<i>la ciudad de Cali</i>: the city of Cali (with <i>de</i>, like of in English)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La casa de mí</i> is wrong: <i>mi casa</i> or <i>la casa mía</i>.",
+     "<i>La Goya calle</i> is wrong. <i>Calle</i> comes first: <i>la calle Goya</i>, Goya Street."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ese carro no es mío; el carro mío es el azul.",
+      "en": "That's not my car; my car is the blue one."
+     },
+     {
+      "x": "Es una historia realmente conmovedora.",
+      "en": "It's a truly moving story."
+     },
+     {
+      "x": "Vive en la calle Goya, cerca del museo.",
+      "en": "She lives on Goya Street, near the museum."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "my house: mi casa, la casa mía",
+   "Adjectives from verbs match: unas películas apasionantes",
+   "noun + name: mi hermano Juan, la calle Alcalá",
+   "city of: la ciudad de Cali"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My house\": which one?",
+      "options": [
+       "la casa de mí",
+       "la casa mía",
+       "la casa de yo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My brother Juan\": which one?",
+      "options": [
+       "mi hermano de Juan",
+       "mi hermano Juan",
+       "mi Juan hermano"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Es una historia ___, no podía dejar de leer.",
+      "x": "apasionante",
+      "en": "It's a thrilling story, I couldn't stop reading."
+     },
+     {
+      "q": "___, ¿sabes dónde queda el museo?\nSí, sigue derecho.",
+      "x": "Oye",
+      "en": "Hey, do you know where the museum is?\\nYes, keep going straight."
+     },
+     {
+      "q": "El museo ___ por reformas.",
+      "x": "está cerrado",
+      "en": "The museum is closed for renovations."
+     },
+     {
+      "q": "Rosa ___ bajo una lámpara azul.",
+      "x": "leía",
+      "en": "Rosa used to read under a blue lamp."
+     },
+     {
+      "q": "Mi mochila era azul oscuro, pero ahora tiene otro ___.",
+      "x": "color",
+      "en": "My backpack was dark blue, but now it's a different colour."
+     },
+     {
+      "q": "Cambié la falda ___ por una verde.",
+      "x": "azul",
+      "en": "I exchanged the blue skirt for a green one."
+     },
+     {
+      "q": "La roja es más cara que la ___.",
+      "x": "azul",
+      "en": "The red one is more expensive than the blue one."
+     },
+     {
+      "q": "___ maleta azul es para ti.",
+      "x": "La",
+      "en": "The blue suitcase is for you. (to a friend)"
+     }
+    ]
+   }
+  ],
+  "te": "La casa mía, una película apasionante, calle Alcalá",
+  "_test": [
+   [
+    "\"my house\", with the possessive after the noun:|la casa de mí|la casa mía|la casa de yo",
+    {
+     "q": "\"My house\": which one?",
+     "options": [
+      "la casa de mí",
+      "la casa mía",
+      "la casa de yo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"my brother Juan\": the name sits straight after the noun:|mi hermano de Juan|mi hermano Juan|mi hermano el Juan",
+    {
+     "q": "\"My brother Juan\": which one?",
+     "options": [
+      "mi hermano de Juan",
+      "mi hermano Juan",
+      "mi Juan hermano"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-articulo-anaforico-escuetos-b1": {
+  "id": "gr-articulo-anaforico-escuetos-b1",
+  "title": "Choosing between un and el",
+  "canDo": "",
+  "intro": "Use el, la, los, las for something new when it's clear from what you just said, as English does with the. A noun with no article goes after its verb when it's the subject.",
+  "words": [
+   {
+    "x": "Compramos una casa; el jardín es enorme.",
+    "en": "We bought a house; the garden is huge."
+   },
+   {
+    "x": "Fuimos a un restaurante muy caro. El mesero fue encantador.",
+    "en": "We went to a very expensive restaurant. The waiter was lovely."
+   },
+   {
+    "x": "En la reunión surgieron problemas inesperados.",
+    "en": "Unexpected problems came up at the meeting."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The, for something just implied"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Part of it: <i>Tomó un libro y miró el índice</i>, He picked up a book and looked at the index.",
+     "From the verb: <i>Viajaremos a Marruecos. El viaje será en barco</i>, We'll travel to Morocco. The journey will be by boat."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Subjects with no article"
+   },
+   {
+    "t": "p",
+    "html": "They go after the verb: <i>En el patio juegan niños</i> (Children are playing in the yard), <i>Llegó gente</i> (People arrived)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Niños juegan en el patio</i> is wrong. Say <i>En el patio juegan niños</i> or, for particular children, <i>Los niños juegan en el patio</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Compramos una casa; el jardín es enorme.",
+      "en": "We bought a house; the garden is huge."
+     },
+     {
+      "x": "Fuimos a un restaurante muy caro. El mesero fue encantador.",
+      "en": "We went to a very expensive restaurant. The waiter was lovely."
+     },
+     {
+      "x": "En la reunión surgieron problemas inesperados.",
+      "en": "Unexpected problems came up at the meeting."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the, for something implied: una casa; el jardín",
+   "From the verb: Viajaremos… El viaje…",
+   "Subject with no article, after the verb: Llegó gente."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We'll travel to Morocco. The journey will be by boat\": Viajaremos a Marruecos. ___ será en barco.",
+      "options": [
+       "Viaje",
+       "El viaje",
+       "Un viaje"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Children are playing in the yard\": which one?",
+      "options": [
+       "Niños juegan en el patio.",
+       "En el patio juegan niños.",
+       "Niños en el patio juegan."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El artículo anafórico y los nombres escuetos",
+  "_test": [
+   [
+    "Más natural:|Niños juegan en el patio.|En el patio juegan niños.|Los niños juegan niños.",
+    {
+     "q": "\"Children are playing in the yard\": which one?",
+     "options": [
+      "Niños juegan en el patio.",
+      "En el patio juegan niños.",
+      "Niños en el patio juegan."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Viajaremos a Marruecos. ___ viaje será en barco.\": ¿por qué \"el\"?|segunda mención literal|asociado a \"viajaremos\", aunque no se nombró antes|es genérico",
+    {
+     "q": "\"We'll travel to Morocco. The journey will be by boat\": Viajaremos a Marruecos. ___ será en barco.",
+     "options": [
+      "Viaje",
+      "El viaje",
+      "Un viaje"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "With or without the article",
+  "goal": "I can decide when a noun needs el, la or un, and when it needs no article.",
+  "canDo": [
+   "use el and la when you talk about things in general",
+   "use un, una and unos",
+   "leave out the article, as in bebe agua",
+   "choose between a and the when you mention something again"
+  ]
+ }
+}

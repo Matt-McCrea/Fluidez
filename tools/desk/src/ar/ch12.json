@@ -16,7 +16,7 @@
    "id": "a1-12-1",
    "title": "Come in, sit down",
    "canDo": "Ask someone to do something, or not to do it.",
-   "intro": "To ask someone to do a thing, Arabic uses a short form made from the present. Take you sit, تَجْلِسُ, cut off the front and the end, and what is left is the order: اِجْلِسْ. It changes for a man, a woman and a group. With مِنْ فَضْلِكَ it is perfectly polite. For do not, you already have everything: لَا and the form you learnt after لَمْ.",
+   "intro": "Ask someone to do something, or not to do it. The imperative (sit, open, write) is the you form of the present without تَـ and without the last vowel. Don't is لَا (lā) + the form after لَمْ (lam).",
    "words": [
     {
      "x": "اِجْلِسْ / اِجْلِسِي",
@@ -87,11 +87,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Making an order"
+     "text": "The imperative"
     },
     {
      "t": "p",
-     "html": "Start from the you form of the present. Drop the تَ in front and the vowel at the end. If what is left starts with two consonants, put a helping vowel before it: <b>u</b> when the middle vowel of the verb is u, otherwise <b>i</b>."
+     "html": "Take off تَـ and the last vowel. If the rest starts with two consonants, add a vowel in front: <b>u</b> if the vowel in the middle of the verb is u, otherwise <b>i</b>."
     },
     {
      "t": "table",
@@ -148,7 +148,7 @@
     },
     {
      "t": "p",
-     "html": "In the last row a vowel already follows the prefix, so nothing is added: تَكَلَّمْ, speak, and in the same way سَافِرْ, travel. After another word the helping vowel is not said: وَاجْلِسْ is wa jlis."
+     "html": "<b>تَكَلَّمْ</b> (takallam), speak, and <b>سَافِرْ</b> (sāfir), travel, need no extra vowel. After another word the extra vowel isn't said: <b>وَاجْلِسْ</b> is wa jlis, and sit. With <b>مِنْ فَضْلِكَ</b> (min faḍlika), please, an imperative is polite."
     },
     {
      "t": "ex",
@@ -177,7 +177,7 @@
     },
     {
      "t": "h",
-     "text": "Short ones to learn whole"
+     "text": "Irregular imperatives"
     },
     {
      "t": "table",
@@ -235,11 +235,11 @@
     },
     {
      "t": "h",
-     "text": "Do not"
+     "text": "Don't"
     },
     {
      "t": "p",
-     "html": "Do not is لَا with the form after لَمْ: the last vowel goes, and the ن of a woman and of a group goes."
+     "html": "<b>لَا</b> (lā) + the form after لَمْ (lam): no last vowel, and no ن for a woman or a group."
     },
     {
      "t": "ex",
@@ -268,11 +268,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> No أَنْتَ before an order. لَا تَذْهَبُ is you do not go; the order لَا تَذْهَبْ looks the same without marks, but to a woman you can see it: لَا تَذْهَبِي, with no ن."
+     "html": "Don't put أَنْتَ (anta) before an imperative.<br><b>لَا تَذْهَبُ</b> (lā tadhhabu) is you don't go; <b>لَا تَذْهَبْ</b> (lā tadhhab) is don't go."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -322,16 +322,16 @@
     }
    ],
    "rules": [
-    "An order is the you form without its front and its end: تَجْلِسُ, اِجْلِسْ.",
-    "Man اِجْلِسْ, woman اِجْلِسِي, group اِجْلِسُوا.",
-    "u first when the middle vowel is u: اُكْتُبْ.",
-    "Do not: لَا تَجْلِسْ, لَا تَجْلِسِي, لَا تَجْلِسُوا."
+    "Sit down: اِجْلِسْ (man), اِجْلِسِي (woman), اِجْلِسُوا (group)",
+    "u in the middle, u in front: اُكْتُبْ",
+    "take, eat, say, come: خُذْ, كُلْ, قُلْ, تَعَالَ",
+    "Don't sit: لَا تَجْلِسْ, لَا تَجْلِسِي, لَا تَجْلِسُوا"
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "To whom?",
-     "help": "Pick the right order.",
+     "help": "Pick the right one.",
      "items": [
       {
        "q": "You ask a woman to sit down.",
@@ -342,7 +342,7 @@
         "اِجْلِسِي"
        ],
        "answer": 3,
-       "why": "To a woman an order ends in ـِي, and no pronoun stands before it."
+       "why": "To a woman, ـِي, and no pronoun."
       },
       {
        "q": "You ask a man to write.",
@@ -353,7 +353,7 @@
         "كَتَبَ"
        ],
        "answer": 1,
-       "why": "The middle vowel is u, so the helping vowel is u too."
+       "why": "u in the middle, so u in front."
       },
       {
        "q": "You tell a woman not to go.",
@@ -364,7 +364,7 @@
         "لَمْ تَذْهَبِي"
        ],
        "answer": 0,
-       "why": "لَا with the form after لَمْ: no ن."
+       "why": "لَا + the form after لَمْ, with no ن."
       },
       {
        "q": "You ask a group to wait.",
@@ -375,7 +375,7 @@
         "اِنْتَظِرِي"
        ],
        "answer": 2,
-       "why": "To a group an order ends in ـُوا."
+       "why": "To a group, ـُوا."
       },
       {
        "q": "You ask a man to come.",
@@ -386,7 +386,7 @@
         "يَأْتِي"
        ],
        "answer": 2,
-       "why": "Come is learnt whole: تَعَالَ to a man."
+       "why": "Come, to a man = تَعَالَ."
       },
       {
        "q": "What does this mean?",
@@ -398,14 +398,14 @@
         "I will not forget the key."
        ],
        "answer": 1,
-       "why": "لَا with the short form تَنْسَ is an order."
+       "why": "لَا تَنْسَ = don't forget."
       }
      ]
     },
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Write the order. The you form is in brackets.",
+     "help": "Write the imperative. The you form is in brackets.",
      "items": [
       {
        "q": "___ الْبَابَ يَا سَامِي. (تَفْتَحُ)",
@@ -415,7 +415,7 @@
         "iftah"
        ],
        "en": "Open the door, Sami.",
-       "why": "The order is اِفْتَحْ; before الْ it takes a helping i.",
+       "why": "اِفْتَحْ, with -i before الْ.",
        "tr": "iftaḥi"
       },
       {
@@ -425,7 +425,7 @@
         "ijlisī"
        ],
        "en": "Sit here, Nora, please.",
-       "why": "To a woman: ـِي, and the ن goes.",
+       "why": "To a woman, ـِي without ن.",
        "tr": "ijlisī"
       },
       {
@@ -435,7 +435,7 @@
         "unẓur"
        ],
        "en": "Look at the picture, Hani.",
-       "why": "The middle vowel is u, so it starts with u.",
+       "why": "u in the middle, so u in front.",
        "tr": "unẓur"
       },
       {
@@ -445,7 +445,7 @@
         "taqlaqī"
        ],
        "en": "Do not worry, Dina, everything is fine.",
-       "why": "After لَا of orders the ن goes.",
+       "why": "Don't, to a woman: no ن.",
        "tr": "taqlaqī"
       },
       {
@@ -455,7 +455,7 @@
         "ijlisū"
        ],
        "en": "My friends, sit with us!",
-       "why": "To a group: ـُوا with the silent alif.",
+       "why": "To a group, ـُوا with the silent alif.",
        "tr": "ijlisū"
       },
       {
@@ -465,7 +465,7 @@
         "qul"
        ],
        "en": "Tell me: where is the guest?",
-       "why": "Say is learnt whole: قُلْ.",
+       "why": "Say, to a man = قُلْ.",
        "tr": "qul"
       },
       {
@@ -475,7 +475,7 @@
         "khudhī"
        ],
        "en": "Salma, take these sweets.",
-       "why": "Take to a woman or girl is خُذِي.",
+       "why": "Take, to a woman or girl = خُذِي.",
        "tr": "khudhī"
       }
      ]
@@ -483,7 +483,7 @@
     {
      "kind": "type",
      "title": "Say it in Arabic",
-     "help": "Type the order. Watch who is spoken to.",
+     "help": "Type the sentence. Check who you are talking to.",
      "items": [
       {
        "en": "Sit down, please. (to a man)",
@@ -498,7 +498,7 @@
         "tafaddal bi-l-julus",
         "tafaddal bi-l-julusi"
        ],
-       "why": "Present تَجْلِسُ, order اِجْلِسْ.",
+       "why": "تَجْلِسُ, اِجْلِسْ.",
        "tr": "ijlis, min faḍlika."
       },
       {
@@ -507,7 +507,7 @@
        "alts": [
         "intaẓirī hunā"
        ],
-       "why": "To a woman: ـِي.",
+       "why": "To a woman, ـِي.",
        "tr": "intaẓirī hunā."
       },
       {
@@ -516,7 +516,7 @@
        "alts": [
         "lā taqlaq"
        ],
-       "why": "لَا with the short form.",
+       "why": "لَا + the form after لَمْ.",
        "tr": "lā taqlaq."
       },
       {
@@ -527,7 +527,7 @@
         "la taftahi l-baba",
         "la taftahi al-bab"
        ],
-       "why": "The ن of تَفْتَحِينَ goes.",
+       "why": "Don't, to a woman: no ن.",
        "tr": "lā taftaḥī l-bāb."
       },
       {
@@ -536,7 +536,7 @@
        "alts": [
         "taʿālay maʿī"
        ],
-       "why": "Come to a woman is تَعَالَيْ.",
+       "why": "Come, to a woman = تَعَالَيْ.",
        "tr": "taʿālay maʿī."
       },
       {
@@ -546,7 +546,7 @@
         "uktubi smaka",
         "uktub ismaka"
        ],
-       "why": "Order اُكْتُبْ, with a helping i before the joining alif.",
+       "why": "اُكْتُبْ, with -i before اسْمَكَ.",
        "tr": "uktubi smaka."
       },
       {
@@ -557,7 +557,7 @@
         "khudhi l-miftaha",
         "khudh al-miftah"
        ],
-       "why": "Take is خُذْ, with a helping i before الْ.",
+       "why": "خُذْ, with -i before الْ.",
        "tr": "khudhi l-miftāḥ."
       }
      ]
@@ -649,7 +649,7 @@
    "id": "a1-12-2",
    "title": "Turn right, you are invited",
    "canDo": "Give and follow directions, invite, accept and refuse.",
-   "intro": "This lesson brings people to your door. You learn to ask how to get somewhere, and to say go straight on, turn right, take the second street. Then you learn to invite someone, to say yes with pleasure, and to say no without hurting anyone. Everything is built from the orders of the last lesson and from أَنْ with a verb, which you know.",
+   "intro": "Ask for and give directions, invite someone, and say yes or no. How do I get to is كَيْفَ أَصِلُ إِلَى (kayfa aṣilu ilā).",
    "words": [
     {
      "x": "يَمِين",
@@ -725,11 +725,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Finding the way"
+     "text": "Directions"
     },
     {
      "t": "p",
-     "html": "Ask with كَيْفَ أَصِلُ إِلَى, how do I arrive at. The answer is a chain of orders. Turn right needs no word for to: اِنْعَطِفْ يَمِينًا. On the right is عَلَى الْيَمِينِ, with عَلَى."
+     "html": "Right and left as a direction have no word for to: <b>اِنْعَطِفْ يَمِينًا</b> (inʿaṭif yamīnan), turn right. On the right is <b>عَلَى الْيَمِينِ</b> (ʿalā l-yamīn)."
     },
     {
      "t": "table",
@@ -767,7 +767,7 @@
     },
     {
      "t": "p",
-     "html": "Which street? First to fourth are adjectives: they come after the noun and agree with it."
+     "html": "First, second, third and fourth come after the noun and match it:"
     },
     {
      "t": "table",
@@ -830,7 +830,7 @@
     },
     {
      "t": "p",
-     "html": "By bus, by plane, by taxi: put بِ before the word, بِالْحَافِلَةِ, بِالطَّائِرَةِ."
+     "html": "By is <b>بِ</b> (bi-), joined to the word: <b>بِالْحَافِلَةِ</b> (bi-l-ḥāfila), by bus; <b>بِالطَّائِرَةِ</b> (bi-ṭ-ṭāʾira), by plane."
     },
     {
      "t": "h",
@@ -838,7 +838,7 @@
     },
     {
      "t": "p",
-     "html": "يَأْتِي is he comes. After أَنْ it is said with a final <b>a</b>: أَنْ يَأْتِيَ, أَنْ تَأْتِيَ. To a woman the ن goes: أَنْ تَأْتِي."
+     "html": "He comes is <b>يَأْتِي</b> (yaʾtī). After أَنْ (an) it ends in <b>-a</b>: <b>أَنْ تَأْتِيَ</b> (an taʾtiya), to a man. To a woman it loses its ن: <b>أَنْ تَأْتِي</b> (an taʾtī)."
     },
     {
      "t": "ex",
@@ -867,11 +867,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps.</b> Not فِي الْيَمِينِ for on the right, but عَلَى الْيَمِينِ. Not الثَّانِي الشَّارِعُ: the number comes second. Going to a place needs إِلَى: سِرْ إِلَى الْمَحَطَّةِ."
+     "html": "<i>فِي الْيَمِينِ</i> is wrong. On the right is <b>عَلَى الْيَمِينِ</b> (ʿalā l-yamīn).<br><i>الثَّانِي الشَّارِعُ</i> is wrong. The second street is <b>الشَّارِعُ الثَّانِي</b> (ash-shāriʿu th-thānī)."
     },
     {
      "t": "h",
-     "text": "In three voices"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -933,11 +933,11 @@
     }
    ],
    "rules": [
-    "كَيْفَ أَصِلُ إِلَى ...؟ How do I get to ...?",
-    "Turn right اِنْعَطِفْ يَمِينًا; on the right عَلَى الْيَمِينِ.",
-    "The second street: الشَّارِعُ الثَّانِي, number after the noun.",
-    "By bus: بِالْحَافِلَةِ.",
-    "Do you want to come? هَلْ تُرِيدُ أَنْ تَأْتِيَ؟"
+    "How do I get to ...?: كَيْفَ أَصِلُ إِلَى ...؟",
+    "Turn right: اِنْعَطِفْ يَمِينًا. On the right: عَلَى الْيَمِينِ",
+    "the second street: الشَّارِعُ الثَّانِي",
+    "by bus: بِالْحَافِلَةِ",
+    "Do you want to come?: هَلْ تُرِيدُ أَنْ تَأْتِيَ؟"
    ],
    "sets": [
     {
@@ -946,7 +946,7 @@
      "help": "Pick the right sentence.",
      "items": [
       {
-       "q": "You send a man to the second street.",
+       "q": "Take the second street. (to a man)",
        "options": [
         "خُذِ الثَّانِيَ شَارِعًا",
         "خُذِ الشَّارِعَ الثَّانِيَ",
@@ -954,7 +954,7 @@
         "خُذْ شَارِعَيْنِ"
        ],
        "answer": 1,
-       "why": "The number comes after the noun, and خُذْ is for a man."
+       "why": "Second comes after the noun, and خُذْ is to a man."
       },
       {
        "q": "The shop is on the left.",
@@ -965,7 +965,7 @@
         "الْمَحَلُّ عَلَى الْيَسَارِ"
        ],
        "answer": 3,
-       "why": "On the left is عَلَى الْيَسَارِ."
+       "why": "On the left = عَلَى الْيَسَارِ."
       },
       {
        "q": "I came by plane.",
@@ -976,10 +976,10 @@
         "جِئْتُ الطَّائِرَةَ"
        ],
        "answer": 0,
-       "why": "By is بِ."
+       "why": "By = بِ."
       },
       {
-       "q": "You invite a woman.",
+       "q": "You invite a woman. What do you say?",
        "options": [
         "هَلْ تُرِيدُ أَنْ تَأْتِيَ؟",
         "هَلْ تُرِيدِينَ أَنْ تَأْتِينَ؟",
@@ -987,10 +987,10 @@
         "هَلْ تُرِيدِينَ تَأْتِي؟"
        ],
        "answer": 2,
-       "why": "Both verbs are for a woman, and the second loses its ن after أَنْ."
+       "why": "To a woman, no ن after أَنْ."
       },
       {
-       "q": "You would like to accept. What do you say?",
+       "q": "Someone invites you and you want to go. What do you say?",
        "options": [
         "عُذْرًا، لَا أَسْتَطِيعُ",
         "بِكُلِّ سُرُورٍ",
@@ -998,10 +998,10 @@
         "لَا تَقْلَقْ"
        ],
        "answer": 1,
-       "why": "بِكُلِّ سُرُورٍ is with pleasure."
+       "why": "بِكُلِّ سُرُورٍ = with pleasure."
       },
       {
-       "q": "You tell a woman to turn right.",
+       "q": "Turn right. (to a woman)",
        "options": [
         "اِنْعَطِفِي يَمِينًا",
         "اِنْعَطِفْ يَمِينًا",
@@ -1009,7 +1009,7 @@
         "سِيرِي إِلَى الْأَمَامِ"
        ],
        "answer": 0,
-       "why": "To a woman ـِي, and right is يَمِينًا."
+       "why": "To a woman, ـِي. Right = يَمِينًا."
       }
      ]
     },
@@ -1026,7 +1026,7 @@
         "asil"
        ],
        "en": "How do I get to the station?",
-       "why": "How do I arrive at: أَصِلُ.",
+       "why": "How do I get to = كَيْفَ أَصِلُ إِلَى.",
        "tr": "aṣilu"
       },
       {
@@ -1040,7 +1040,7 @@
         "ila al-yasar"
        ],
        "en": "Turn left, then go straight on. (to a man)",
-       "why": "Left as a direction is يَسَارًا, with its alif.",
+       "why": "Left, as a direction = يَسَارًا.",
        "tr": "yasāran"
       },
       {
@@ -1064,7 +1064,7 @@
         "bi-t-taira"
        ],
        "en": "We travelled to Egypt by plane.",
-       "why": "By is بِ, joined to the word.",
+       "why": "By = بِ.",
        "tr": "bi-ṭ-ṭāʾirati"
       },
       {
@@ -1078,7 +1078,7 @@
         "taji"
        ],
        "en": "Do you want to come with us?",
-       "why": "After أَنْ: تَأْتِيَ.",
+       "why": "After أَنْ, تَأْتِيَ.",
        "tr": "taʾtiya"
       },
       {
@@ -1102,7 +1102,7 @@
         "bāridan"
        ],
        "en": "The weather will be cold in the evening.",
-       "why": "After سَيَكُونُ the word takes ـًا.",
+       "why": "After سَيَكُونُ the adjective ends in ـًا.",
        "tr": "bāridan"
       }
      ]
@@ -1121,7 +1121,7 @@
         "kayfa asil ila l-matar",
         "kayfa asil ila al-matar"
        ],
-       "why": "كَيْفَ أَصِلُ إِلَى.",
+       "why": "How do I get to = كَيْفَ أَصِلُ إِلَى.",
        "tr": "kayfa aṣilu ilā l-maṭār?"
       },
       {
@@ -1134,7 +1134,7 @@
         "inatif ila l-yamini",
         "inatif ila al-yamin"
        ],
-       "why": "The order, then يَمِينًا.",
+       "why": "Right, as a direction = يَمِينًا.",
        "tr": "inʿaṭif yamīnan."
       },
       {
@@ -1145,7 +1145,7 @@
         "siri ila l-amami",
         "siri ila al-amam"
        ],
-       "why": "To a woman the order is سِيرِي.",
+       "why": "Go, to a woman = سِيرِي.",
        "tr": "sīrī ilā l-amām."
       },
       {
@@ -1156,7 +1156,7 @@
         "khudhi sh-sharia th-thaniya",
         "khudh ash-shari ath-thani"
        ],
-       "why": "The number comes after the noun.",
+       "why": "Second comes after the noun.",
        "tr": "khudhi sh-shāriʿa th-thānī."
       },
       {
@@ -1173,7 +1173,7 @@
         "nahnu dhahabna bi-l-hafila",
         "nahnu dhahabna bi-l-hafilati"
        ],
-       "why": "By is بِ.",
+       "why": "By = بِ.",
        "tr": "dhahabnā bi-l-ḥāfila."
       },
       {
@@ -1189,7 +1189,7 @@
         "hal tuhibbu an tatiya maana",
         "hal tuhibb an tati maana"
        ],
-       "why": "After أَنْ: تَأْتِيَ.",
+       "why": "After أَنْ, تَأْتِيَ.",
        "tr": "hal turīdu an taʾtiya maʿanā?"
       },
       {
@@ -1220,7 +1220,7 @@
         "asifatun la astatiu l-yawma",
         "asifa la astati al-yawm"
        ],
-       "why": "Sorry is عُذْرًا.",
+       "why": "Sorry = عُذْرًا.",
        "tr": "ʿudhran, lā astaṭīʿu l-yawm."
       }
      ]
@@ -1273,7 +1273,7 @@
    "id": "a1-12-3",
    "title": "Reading without vowels",
    "canDo": "Read a short known text without its vowel marks, and write a short letter.",
-   "intro": "Newspapers, signs and messages leave the vowel marks out. That is not a second Arabic: it is the same words with the easy part removed, as if English wrote th ct st on th mt and trusted you. You have met the marks for twelve chapters, so now you can start without them. You read by shape and by sense, not letter by letter. You also learn to open and close a letter.",
+   "intro": "Read a short text without its vowel marks, as in newspapers, signs and messages, and write a short letter. The letters are the same; only the small marks are missing.",
    "words": [
     {
      "x": "عَزِيزِي / عَزِيزَتِي",
@@ -1344,11 +1344,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "What stays and what goes"
+     "text": "With and without marks"
     },
     {
      "t": "p",
-     "html": "The long vowels ا و ي stay, because they are letters. So do hamza and ة. The short vowels go, and so does the doubled mark, though careful writers keep it where it helps. Here are lines you know from chapter 10, three ways."
+     "html": "The long vowels ا و ي stay, because they are letters. So do hamza and ة. The short vowels go, and usually the double mark (shadda) too."
     },
     {
      "t": "tabs",
@@ -1436,20 +1436,20 @@
     },
     {
      "t": "h",
-     "text": "Four steps"
+     "text": "How to read it"
     },
     {
      "t": "list",
      "items": [
-      "<b>Find the root.</b> In مكتبة the letters ك ت ب tell you it is about writing.",
-      "<b>Take off the little words.</b> A و, ف, ب, ل or س at the front may be and, so, with, to or will: وبيته is و with بيته.",
-      "<b>Use the pattern.</b> مفتوح has the shape of مَكْتُوب, so it is something done: open.",
-      "<b>Use the sentence.</b> Before a place, من is from; in a question with no place it is usually who."
+      "<b>Find the root.</b> مكتبة (maktaba) has ك ت ب, so it's about writing.",
+      "<b>Take off the short words.</b> و, ف, ب, ل or س at the front can be and, so, with, to or will: وبيته (wa baytuhu) is و + بيته, and his house.",
+      "<b>Use the pattern.</b> مفتوح (maftūḥ) has the same pattern as <b>مَكْتُوب</b> (maktūb), written, so it means done: open.",
+      "<b>Use the sentence.</b> Before a place, من is min, from. At the start of a question it is usually man, who."
      ]
     },
     {
      "t": "h",
-     "text": "Look-alikes"
+     "text": "Words that look the same"
     },
     {
      "t": "table",
@@ -1492,15 +1492,19 @@
     },
     {
      "t": "p",
-     "html": "A final ه without dots is usually his or him (بيته, his house), though not in هذه or وجه. With two dots, ة, it is the feminine ending (مدينة)."
+     "html": "A final ه without dots is usually his or him: بيته (baytuhu), his house; but not in هذه (hādhihi) or وجه (wajh). With two dots, ة, it is the feminine ending: مدينة (madīna), city."
     },
     {
      "t": "h",
      "text": "A letter"
     },
     {
-     "t": "p",
-     "html": "Open with عَزِيزِي to a man, عَزِيزَتِي to a woman. Close with مَعَ أَطْيَبِ التَّحِيَّاتِ and your name."
+     "t": "list",
+     "items": [
+      "<b>عَزِيزِي</b> (ʿazīzī): dear (to a man)",
+      "<b>عَزِيزَتِي</b> (ʿazīzatī): dear (to a woman)",
+      "<b>مَعَ أَطْيَبِ التَّحِيَّاتِ</b> (maʿa aṭyabi t-taḥiyyāt): with best wishes, then your name"
+     ]
     },
     {
      "t": "ex",
@@ -1523,32 +1527,25 @@
      ]
     },
     {
-     "t": "h",
-     "text": "Looking back"
-    },
-    {
-     "t": "p",
-     "html": "You can greet, describe, count, buy, plan, tell what happened and what did not, give a reason, ask and invite. That is a whole letter, and you can write it now."
-    },
-    {
      "t": "note",
-     "html": "<b>Traps.</b> Do not fix one reading too soon: read to the end of the sentence, then decide. Do not miss a letter joined at the front: وقالت is و with قالت."
+     "html": "Read to the end of the sentence before you decide. And look for a letter joined at the front: وقالت (wa qālat) is و + قالت, and she said."
     }
    ],
    "rules": [
     "Long vowels, hamza and ة stay; short vowels go.",
-    "Look for the root, then take off و, ف, ب, ل, س and ال at the front.",
-    "Final ه is usually his or him; ة is the feminine ending.",
-    "Letters: عَزِيزِي, عَزِيزَتِي; مَعَ أَطْيَبِ التَّحِيَّاتِ."
+    "At the front: و and, ف so, ب with, ل to, س will, ال the",
+    "Final ه: his or him. ة: feminine ending",
+    "dear: عَزِيزِي (to a man), عَزِيزَتِي (to a woman)",
+    "with best wishes: مَعَ أَطْيَبِ التَّحِيَّاتِ"
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Read it bare",
-     "help": "No vowel marks here. Let the sentence decide.",
+     "help": "There are no vowel marks here. Use the sentence.",
      "items": [
       {
-       "q": "What is كتب in this sentence?",
+       "q": "What does كتب mean here?",
        "x": "في غرفته كتب كثيرة.",
        "options": [
         "he wrote",
@@ -1557,10 +1554,10 @@
         "they wrote"
        ],
        "answer": 1,
-       "why": "It stands with كثيرة, many, and there is no one who writes, so it is books."
+       "why": "كتب كثيرة = many books."
       },
       {
-       "q": "What is كتب in this sentence?",
+       "q": "What does كتب mean here?",
        "x": "كتب سامي اسمه على الباب.",
        "options": [
         "books",
@@ -1569,10 +1566,10 @@
         "he reads"
        ],
        "answer": 2,
-       "why": "Sami comes next and then what he wrote, so it is a verb."
+       "why": "Sami wrote his name on the door."
       },
       {
-       "q": "What is من in this sentence?",
+       "q": "What does من mean here?",
        "x": "رجعت من العمل في المساء.",
        "options": [
         "from",
@@ -1581,7 +1578,7 @@
         "to"
        ],
        "answer": 0,
-       "why": "After came back, and before a place, it is from."
+       "why": "I came back from work in the evening."
       },
       {
        "q": "Who went?",
@@ -1593,10 +1590,10 @@
         "you went"
        ],
        "answer": 3,
-       "why": "Nora is being spoken to, so it is you."
+       "why": "Nora, where did you go yesterday?"
       },
       {
-       "q": "What does the last letter of بيته say?",
+       "q": "What does بيته mean here?",
        "x": "هذا موسى، وهذا بيته.",
        "options": [
         "the house",
@@ -1605,19 +1602,19 @@
         "a house"
        ],
        "answer": 2,
-       "why": "A final ه without dots on a noun like this is his."
+       "why": "A final ه without dots = his."
       },
       {
-       "q": "What is the first letter of ووجدناه?",
+       "q": "What does ووجدناه mean here?",
        "x": "بحثنا عن المفتاح ووجدناه.",
        "options": [
-        "part of found",
-        "the word and",
-        "the word or",
-        "the word so"
+        "we found it",
+        "and we found it",
+        "or we found it",
+        "we did not find it"
        ],
        "answer": 1,
-       "why": "There are two و: the first is and, the second belongs to وجد."
+       "why": "The first و is and. The second is part of وجد, to find."
       }
      ]
     },
@@ -1633,7 +1630,7 @@
         "ʿazīzatī"
        ],
        "en": "Dear Nora, how are you?",
-       "why": "To a woman, dear is عَزِيزَتِي.",
+       "why": "Dear, to a woman = عَزِيزَتِي.",
        "tr": "ʿazīzatī"
       },
       {
@@ -1643,7 +1640,7 @@
         "ʿazīzī"
        ],
        "en": "Dear Musa, get well soon!",
-       "why": "To a man, dear is عَزِيزِي.",
+       "why": "Dear, to a man = عَزِيزِي.",
        "tr": "ʿazīzī"
       },
       {
@@ -1658,7 +1655,7 @@
         "tahiyyati"
        ],
        "en": "With best wishes, Sami",
-       "why": "The whole phrase is مَعَ أَطْيَبِ التَّحِيَّاتِ.",
+       "why": "With best wishes = مَعَ أَطْيَبِ التَّحِيَّاتِ.",
        "tr": "at-taḥiyyāt"
       },
       {
@@ -1721,7 +1718,7 @@
        "alts": [
         "ʿazīzī Sāmī ayna anta"
        ],
-       "why": "Dear to a man is عَزِيزِي.",
+       "why": "Dear, to a man = عَزِيزِي.",
        "tr": "ʿazīzī Sāmī, ayna anta?"
       },
       {
@@ -1736,7 +1733,7 @@
         "madha tani hadhihi l-jumlatu",
         "madha tani hadhihi al-jumla"
        ],
-       "why": "An of phrase: meaning, then this sentence.",
+       "why": "Meaning = مَعْنَى, without الْ.",
        "tr": "mā maʿnā hādhihi l-jumla?"
       },
       {
@@ -1771,7 +1768,7 @@
         "aqrau sahifatan kulla yawmin",
         "aqra sahifa kull yawm"
        ],
-       "why": "ة takes no alif.",
+       "why": "No alif after ة.",
        "tr": "aqraʾu jarīdatan kulla yawm."
       },
       {
@@ -1793,7 +1790,7 @@
         "shukran laki ala d-dawati",
         "shukran laki ala ad-dawa"
        ],
-       "why": "Thank you for is شُكْرًا عَلَى.",
+       "why": "Thank you for = شُكْرًا عَلَى.",
        "tr": "shukran ʿalā d-daʿwa."
       },
       {
@@ -1808,7 +1805,7 @@
         "man kataba hadha l-khitaba",
         "man kataba hadha al-khitab"
        ],
-       "why": "Who is مَنْ, he wrote is كَتَبَ.",
+       "why": "Who = مَنْ, he wrote = كَتَبَ.",
        "tr": "man kataba hādhihi r-risāla?"
       },
       {
@@ -1822,7 +1819,7 @@
         "maa atyabi tahiyyati nura",
         "maa atyab tahiyyati nura"
        ],
-       "why": "The closing of a letter.",
+       "why": "With best wishes = مَعَ أَطْيَبِ التَّحِيَّاتِ.",
        "tr": "maʿa aṭyabi t-taḥiyyāt, Nūrā"
       }
      ]

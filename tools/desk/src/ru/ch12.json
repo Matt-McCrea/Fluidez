@@ -14,8 +14,8 @@
   {
    "id": "a1-12-l1",
    "title": "What will you do?",
-   "canDo": "talk about the future in two ways",
-   "intro": "Russian has two ways to say what you will do. One is for doing: a form of will be plus the ordinary infinitive, as in Я бу́ду рабо́тать. The other is for getting something done: the finished verb from chapter 9 with the present endings, which now points to tomorrow, as in Я позвоню́. You will plan your week and make promises with both.",
+   "canDo": "say what you will be doing and what you will do",
+   "intro": "Russian has two futures. For something going on, use бу́ду + imperfective infinitive. For something you will finish, use the perfective with present endings.",
    "words": [
     {
      "x": "быть, бу́ду, бу́дешь, бу́дут",
@@ -81,11 +81,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The will that lasts: бу́ду and an infinitive"
+     "text": "бу́ду + infinitive"
     },
     {
      "t": "p",
-     "html": "<b>бу́ду</b> is the future of быть. With an infinitive it says you will be doing something over a stretch of time. Alone it means will be."
+     "html": "<b>Бу́ду</b> is will be, the future of <b>быть</b> (to be). With an infinitive it is I will work, I will be working:"
     },
     {
      "t": "table",
@@ -169,40 +169,11 @@
     },
     {
      "t": "h",
-     "text": "The will that finishes: the finished verb"
+     "text": "The perfective future"
     },
     {
      "t": "p",
-     "html": "The finished verbs from chapter 9 have no present tense of their own. Their endings are the present endings, but they mean will: <b>Я напишу́</b> is I will write it, and it will be done. Compare the two futures."
-    },
-    {
-     "t": "table",
-     "head": [
-      "Lasting",
-      "Finished",
-      "Means"
-     ],
-     "rows": [
-      [
-       "Я бу́ду писа́ть.",
-       "Я напишу́.",
-       "I will be writing / I will write it."
-      ],
-      [
-       "Я бу́ду звони́ть Ве́ре.",
-       "Я позвоню́ Ве́ре.",
-       "I will be ringing / I will ring."
-      ],
-      [
-       "Я бу́ду де́лать э́то.",
-       "Я сде́лаю э́то.",
-       "I will be doing / I will do it."
-      ]
-     ],
-     "targetCols": [
-      0,
-      1
-     ]
+     "html": "A perfective verb has no present. With present endings it means will:"
     },
     {
      "t": "table",
@@ -258,6 +229,39 @@
      ]
     },
     {
+     "t": "table",
+     "head": [
+      "Going on",
+      "English",
+      "Finished",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      2
+     ],
+     "rows": [
+      [
+       "Я бу́ду писа́ть.",
+       "I will be writing.",
+       "Я напишу́.",
+       "I will write it."
+      ],
+      [
+       "Я бу́ду звони́ть Ве́ре.",
+       "I will be ringing Vera.",
+       "Я позвоню́ Ве́ре.",
+       "I will ring Vera."
+      ],
+      [
+       "Я бу́ду де́лать э́то.",
+       "I will be doing this.",
+       "Я сде́лаю э́то.",
+       "I will do this."
+      ]
+     ]
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -288,15 +292,30 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Never put бу́ду in front of a finished verb: бу́ду сказа́ть is wrong, say <b>скажу́</b>. Never read куплю́ as a present: it is always later. After <b>когда́</b> (when) and <b>е́сли</b> (if) Russian uses the future for a future event, where English uses a present: <b>Когда́ я позвоню́, я скажу́</b>. <b>Обяза́тельно</b> and <b>че́рез неде́лю</b> go well with the finished verb."
+     "t": "h",
+     "text": "After when and if"
+    },
+    {
+     "t": "p",
+     "html": "After <b>когда́</b> (when) and <b>е́сли</b> (if), use the future where English uses the present: <b>Когда́ я позвоню́, я скажу́</b>, When I ring, I'll tell you."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я бу́ду сказа́ть</b> is wrong. Never use бу́ду with a perfective: <b>Я скажу́</b>, I'll say.",
+      "<b>Я куплю́</b> is I will buy. I'm buying is <b>Я покупа́ю</b>."
+     ]
     }
    ],
    "rules": [
-    "Will, lasting: бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут + infinitive.",
-    "Will, finished: the finished verb with present endings: напишу́, сде́лаю, позвоню́.",
-    "Never бу́ду + a finished verb.",
-    "After когда́ and е́сли Russian keeps the future."
+    "Going on: бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут + imperfective infinitive",
+    "Finished: perfective with present endings (напишу́, сде́лаю, позвоню́)",
+    "It will be cold: Бу́дет хо́лодно.",
+    "After когда́ and е́сли: the future"
    ],
    "sets": [
     {
@@ -313,7 +332,7 @@
         "бу́ду"
        ],
        "answer": 2,
-       "why": "Doing over a stretch of time: бу́ду and an infinitive."
+       "why": "All day, so бу́ду + infinitive."
       },
       {
        "q": "За́втра я ___ письмо́ Ли́де.",
@@ -324,7 +343,7 @@
         "бу́ду писа́ть"
        ],
        "answer": 1,
-       "why": "Getting it written and done: напишу́."
+       "why": "Finished: напишу́."
       },
       {
        "q": "Ве́чером они́ ___ до́ма.",
@@ -335,18 +354,18 @@
         "бу́дешь"
        ],
        "answer": 1,
-       "why": "They takes бу́дут."
+       "why": "они́ бу́дут."
       },
       {
        "q": "Ты ___ э́то за́втра?",
-       "en": "Will you get it done tomorrow? (friend)",
+       "en": "Will you do it tomorrow? (to a friend)",
        "options": [
         "сде́лает",
         "сде́лаю",
         "сде́лаешь"
        ],
        "answer": 2,
-       "why": "Ты takes -ешь: сде́лаешь."
+       "why": "ты сде́лаешь."
       },
       {
        "q": "За́втра ___ хо́лодно.",
@@ -357,7 +376,7 @@
         "бу́дет"
        ],
        "answer": 2,
-       "why": "It takes бу́дет."
+       "why": "бу́дет = it will be."
       },
       {
        "q": "Что ты ___ за́втра ве́чером?",
@@ -368,7 +387,7 @@
         "бу́дешь сде́лать"
        ],
        "answer": 0,
-       "why": "What will you be doing: бу́ду and an infinitive."
+       "why": "Going on, so бу́ду + imperfective."
       },
       {
        "q": "Ве́чером я вам ___.",
@@ -379,7 +398,7 @@
         "помогла́"
        ],
        "answer": 0,
-       "why": "Will help and be done: помогу́."
+       "why": "Perfective, with no бу́ду: помогу́."
       }
      ]
     },
@@ -400,35 +419,35 @@
        "x": "позвоню́",
        "alts": [],
        "en": "I will definitely ring Vera.",
-       "why": "Finished verb, я: позвоню́."
+       "why": "Perfective: я позвоню́."
       },
       {
        "q": "Ты ___ письмо́? (написа́ть)",
        "x": "напи́шешь",
        "alts": [],
-       "en": "Will you write the letter? (friend)",
-       "why": "Finished verb, ты: напи́шешь."
+       "en": "Will you write the letter? (to a friend)",
+       "why": "Perfective: ты напи́шешь."
       },
       {
        "q": "Они́ ___ биле́ты. (купи́ть)",
        "x": "ку́пят",
        "alts": [],
        "en": "They will buy the tickets.",
-       "why": "Finished verb, они́: ку́пят."
+       "why": "Perfective: они́ ку́пят."
       },
       {
        "q": "Анто́н ___ Ве́ре. (помо́чь)",
        "x": "помо́жет",
        "alts": [],
        "en": "Anton will help Vera.",
-       "why": "Same pattern as помо́жешь: помо́жет."
+       "why": "он помо́жет, like ты помо́жешь."
       },
       {
        "q": "Когда́ я ___ письмо́, я позвоню́. (написа́ть)",
        "x": "напишу́",
        "alts": [],
        "en": "When I have written the letter, I will ring.",
-       "why": "After когда́ Russian keeps the future."
+       "why": "After когда́: the future."
       },
       {
        "q": "Послеза́втра они́ ___ в О́мске. (быть)",
@@ -452,7 +471,7 @@
         "За́втра бу́ду рабо́тать.",
         "Я за́втра бу́ду рабо́тать."
        ],
-       "why": "Бу́ду and an infinitive.",
+       "why": "бу́ду + infinitive.",
        "tr": "Záftra ya búdu rabótatʹ."
       },
       {
@@ -465,7 +484,7 @@
         "За́втра я вам позвоню́.",
         "Позвоню́ вам за́втра."
        ],
-       "why": "Finished verb: позвоню́.",
+       "why": "Perfective: позвоню́.",
        "tr": "Ya pazvanyú vam záftra."
       },
       {
@@ -477,16 +496,16 @@
         "Обяза́тельно сде́лаем э́то.",
         "Мы сде́лаем э́то обяза́тельно."
        ],
-       "why": "Finished verb: сде́лаем.",
+       "why": "Perfective: сде́лаем.",
        "tr": "My abizátilʹna zdélayim éta."
       },
       {
-       "en": "Will you buy a ticket? (friend)",
+       "en": "Will you buy a ticket? (to a friend)",
        "x": "Ты ку́пишь биле́т?",
        "alts": [
         "Ку́пишь биле́т?"
        ],
-       "why": "Finished verb, ты: ку́пишь.",
+       "why": "Perfective: ку́пишь.",
        "tr": "Ty kúpishʹ bilét?"
       },
       {
@@ -497,14 +516,14 @@
         "Я помогу́, е́сли Ве́ра позвони́т.",
         "Е́сли Ве́ра позвони́т, то я помогу́."
        ],
-       "why": "After е́сли Russian keeps the future.",
+       "why": "After е́сли: the future.",
        "tr": "Yésli Véra pazvanít, ya pamagú."
       },
       {
        "en": "The day after tomorrow it will be warm.",
        "x": "Послеза́втра бу́дет тепло́.",
        "alts": [],
-       "why": "It takes бу́дет.",
+       "why": "бу́дет = it will be.",
        "tr": "Paslizáftra búdit tipló."
       }
      ]
@@ -550,9 +569,9 @@
   },
   {
    "id": "a1-12-l2",
-   "title": "With whom?",
-   "canDo": "say with whom you do things",
-   "intro": "The last case of this course answers one question: с кем? with whom? You will say who you do things with, and what goes with what, as in tea with milk. It is the case of company. The endings are easy to hear: -ом, -ем, -ой, -ей. The pronouns are a small set that you learn whole.",
+   "title": "Who with?",
+   "canDo": "say who you do things with",
+   "intro": "To say who you do something with, use с (with) and the instrumental. The question is с кем? (who with?).",
    "words": [
     {
      "x": "с кем",
@@ -623,18 +642,26 @@
    "blocks": [
     {
      "t": "h",
-     "text": "С кем? With whom?"
+     "text": "The instrumental"
     },
     {
-     "t": "p",
-     "html": "Put <b>с</b> before the word and change its ending. The case is called the instrumental, but you need only one job from it: together with."
+     "t": "list",
+     "items": [
+      "masculine and neuter: <b>-ом</b>, or <b>-ем</b> after ь, й and, unstressed, after ж ш щ ч ц",
+      "feminine: <b>-ой</b>, or <b>-ей</b> for words in я and, unstressed, after ж ш щ ч ц",
+      "Men's names in а take <b>-ой</b> too: <b>с Ти́мой</b>"
+     ]
     },
     {
      "t": "table",
      "head": [
-      "Who",
+      "English",
       "Basic form",
-      "С кем?"
+      "With"
+     ],
+     "targetCols": [
+      1,
+      2
      ],
      "rows": [
       [
@@ -682,15 +709,7 @@
        "Ни́на Па́вловна",
        "с Ни́ной Па́вловной"
       ]
-     ],
-     "targetCols": [
-      1,
-      2
      ]
-    },
-    {
-     "t": "p",
-     "html": "He and it words take <b>-ом</b>, or <b>-ем</b> after ь, й and the hushing letters when the ending is not stressed. She words (and Ти́ма) take <b>-ой</b>, or <b>-ей</b> if they end in -я or come after the same letters."
     },
     {
      "t": "ex",
@@ -729,47 +748,66 @@
     {
      "t": "table",
      "head": [
-      "Who",
-      "С кем?"
-     ],
-     "rows": [
-      [
-       "я",
-       "со мной"
-      ],
-      [
-       "ты",
-       "с тобо́й"
-      ],
-      [
-       "он, оно́",
-       "с ним"
-      ],
-      [
-       "она́",
-       "с ней"
-      ],
-      [
-       "мы",
-       "с на́ми"
-      ],
-      [
-       "вы",
-       "с ва́ми"
-      ],
-      [
-       "они́",
-       "с ни́ми"
-      ]
+      "Basic form",
+      "With",
+      "English"
      ],
      "targetCols": [
       0,
       1
+     ],
+     "rows": [
+      [
+       "я",
+       "со мной",
+       "with me"
+      ],
+      [
+       "ты",
+       "с тобо́й",
+       "with you (friend)"
+      ],
+      [
+       "он, оно́",
+       "с ним",
+       "with him, with it"
+      ],
+      [
+       "она́",
+       "с ней",
+       "with her"
+      ],
+      [
+       "мы",
+       "с на́ми",
+       "with us"
+      ],
+      [
+       "вы",
+       "с ва́ми",
+       "with you (polite, or several)"
+      ],
+      [
+       "они́",
+       "с ни́ми",
+       "with them"
+      ]
      ]
     },
     {
      "t": "p",
-     "html": "Say <b>со</b> before мной, because с and мн are hard to join. Он, она́ and они́ take н after a preposition, as in у него́ from chapter 7: с ним, с ней, с ни́ми."
+     "html": "Before <b>мной</b>, <b>с</b> is <b>со</b>."
+    },
+    {
+     "t": "h",
+     "text": "Vera and I, and jobs"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Vera and I is <b>мы с Ве́рой</b>.",
+      "To work as something takes the instrumental with no с: <b>рабо́тать врачо́м</b> (to work as a doctor)."
+     ]
     },
     {
      "t": "ex",
@@ -797,15 +835,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Russians say <b>мы с Ве́рой</b> for Vera and I. Do not leave the noun in its basic form after с: с Ве́ра is wrong. Do not use с for by: it is на авто́бусе, never с авто́бусом. After ж, ш, щ, ч, ц the unstressed ending is -ем: с му́жем."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>с Ве́ра</b> is wrong. The word changes after с: <b>с Ве́рой</b>."
+     ]
     }
    ],
    "rules": [
-    "с кем? с + instrumental: with whom.",
-    "He and it words: -ом, -ем. She words: -ой, -ей.",
-    "со мной, с тобо́й, с ним, с ней, с на́ми, с ва́ми, с ни́ми.",
-    "Мы с Ве́рой is Vera and I. Not for by: на авто́бусе."
+    "with: с + instrumental",
+    "-ом, -ем (с Анто́ном, с му́жем) / -ой, -ей (с Ве́рой)",
+    "со мной, с тобо́й, с ним, с ней, с на́ми, с ва́ми, с ни́ми",
+    "Vera and I: мы с Ве́рой",
+    "to work as a doctor: рабо́тать врачо́м"
    ],
    "sets": [
     {
@@ -822,7 +867,7 @@
         "Ве́ре"
        ],
        "answer": 1,
-       "why": "She words take -ой after с."
+       "why": "а becomes ой."
       },
       {
        "q": "Анто́н пьёт чай с ___.",
@@ -833,7 +878,7 @@
         "молоко́м"
        ],
        "answer": 2,
-       "why": "It words take -ом after с."
+       "why": "о becomes ом."
       },
       {
        "q": "Ти́ма гуля́ет с ___.",
@@ -844,18 +889,18 @@
         "ма́му"
        ],
        "answer": 0,
-       "why": "She words take -ой after с."
+       "why": "а becomes ой."
       },
       {
        "q": "Ты идёшь в кафе́ ___?",
-       "en": "Are you coming to the cafe with me? (friend)",
+       "en": "Are you coming to the cafe with me? (to a friend)",
        "options": [
         "с мной",
         "со мной",
         "с меня́"
        ],
        "answer": 1,
-       "why": "С becomes со before мной."
+       "why": "со мной = with me."
       },
       {
        "q": "Мы идём в теа́тр ___.",
@@ -866,7 +911,7 @@
         "с ним"
        ],
        "answer": 2,
-       "why": "After a preposition he is ним."
+       "why": "с ним = with him."
       },
       {
        "q": "Ты идёшь с ___?",
@@ -877,7 +922,7 @@
         "мы"
        ],
        "answer": 1,
-       "why": "With us is с на́ми."
+       "why": "с на́ми = with us."
       },
       {
        "q": "Мы ___ идём в кафе́.",
@@ -888,7 +933,7 @@
         "и Ве́ра"
        ],
        "answer": 1,
-       "why": "Мы с Ве́рой is Vera and I."
+       "why": "мы с Ве́рой = Vera and I."
       }
      ]
     },
@@ -902,21 +947,21 @@
        "x": "молоко́м",
        "alts": [],
        "en": "I drink coffee with milk.",
-       "why": "It words take -ом."
+       "why": "о becomes ом."
       },
       {
        "q": "Лев говори́т с ___. (Анто́н)",
        "x": "Анто́ном",
        "alts": [],
        "en": "Lev is talking with Anton.",
-       "why": "He words take -ом."
+       "why": "Анто́н, с Анто́ном."
       },
       {
        "q": "Э́мма гуля́ет с ___. (Ти́ма)",
        "x": "Ти́мой",
        "alts": [],
        "en": "Emma walks with Tima.",
-       "why": "Words in -а take -ой."
+       "why": "а becomes ой."
       },
       {
        "q": "Мы идём в кафе́ с ___. (Ни́на Па́вловна)",
@@ -930,27 +975,27 @@
        "x": "врачо́м",
        "alts": [],
        "en": "Vera works as a doctor.",
-       "why": "Врач takes -ом, stressed."
+       "why": "as a doctor = врачо́м."
       },
       {
        "q": "Мы идём в кафе́ с ___. (она́)",
        "x": "ней",
        "alts": [],
        "en": "We are going to the cafe with her.",
-       "why": "After a preposition she is ней."
+       "why": "с ней = with her."
       },
       {
        "q": "Я иду́ в сад ___. (с + вы)",
        "x": "с ва́ми",
        "alts": [],
        "en": "I am going to the garden with you. (polite)",
-       "why": "With you is с ва́ми."
+       "why": "с ва́ми = with you."
       }
      ]
     },
     {
      "kind": "type",
-     "title": "With whom?",
+     "title": "Say it in Russian",
      "help": "Type the Russian.",
      "items": [
       {
@@ -961,7 +1006,7 @@
         "Да́йте, пожа́луйста, чай с молоко́м.",
         "Пожа́луйста, чай с молоко́м."
        ],
-       "why": "It words take -ом.",
+       "why": "о becomes ом.",
        "tr": "Chay s malakóm, pazhálsta."
       },
       {
@@ -971,38 +1016,37 @@
         "Иду́ с Ве́рой.",
         "Я е́ду с Ве́рой."
        ],
-       "why": "She words take -ой.",
+       "why": "а becomes ой.",
        "tr": "Ya idú s Véray."
       },
       {
        "en": "Vera and I go to the pool.",
        "x": "Мы с Ве́рой хо́дим в бассе́йн.",
        "alts": [],
-       "why": "Мы с Ве́рой is Vera and I.",
+       "why": "мы с Ве́рой = Vera and I.",
        "tr": "My s Véray khódim v basséyn."
       },
       {
-       "en": "Are you coming with us? (friend)",
+       "en": "Are you coming with us? (to a friend)",
        "x": "Ты идёшь с на́ми?",
        "alts": [
         "Ты с на́ми идёшь?",
         "Идёшь с на́ми?"
        ],
-       "why": "With us is с на́ми.",
+       "why": "с на́ми = with us.",
        "tr": "Ty idyóshʹ s námi?"
       },
       {
        "en": "Emma works as a botanist.",
        "x": "Э́мма рабо́тает бота́ником.",
        "alts": [],
-       "why": "Бота́ник takes -ом.",
+       "why": "as a botanist = бота́ником.",
        "tr": "Émma rabótayit batánikam."
       },
       {
        "en": "With pleasure!",
        "x": "С удово́льствием!",
        "alts": [],
-       "why": "A phrase to learn whole.",
        "tr": "S udavólʹstviyim!"
       }
      ]
@@ -1050,7 +1094,7 @@
    "id": "a1-12-l3",
    "title": "Coming and leaving",
    "canDo": "say who is arriving and leaving, and invite someone",
-   "intro": "Two small prefixes turn go into arrive and leave. При- means arrive, у- means leave. They work on the verbs you know, идти́ and е́хать, so you get four new verbs: arrive on foot, arrive by transport, leave on foot, leave by transport. You will say who is coming, when and from where, and invite people to your home.",
+   "intro": "Add при- to a verb for go and it means arrive. Add у- and it means leave. You also learn to invite people.",
    "words": [
     {
      "x": "прийти́, приду́, придёшь, приду́т",
@@ -1149,7 +1193,7 @@
     },
     {
      "t": "p",
-     "html": "These are finished verbs: one arrival, one departure. So the present endings point to later: <b>Ли́дия прие́дет в суббо́ту</b>. A timetable uses the present of the partner verb, приходи́ть: <b>По́езд прихо́дит в семь часо́в</b>. The train itself takes the foot verb, its passengers take прие́хать."
+     "html": "These are perfective verbs, so the forms with я, ты and они́ are the future: <b>Ли́дия прие́дет в суббо́ту</b>, Lidiya will arrive on Saturday. The past is:"
     },
     {
      "t": "table",
@@ -1218,55 +1262,70 @@
      ]
     },
     {
+     "t": "p",
+     "html": "For a timetable, use the present of <b>приходи́ть</b>, the imperfective: <b>По́езд прихо́дит в семь часо́в</b>, The train arrives at seven. A train or bus takes прийти́ and приходи́ть, but its passengers take <b>прие́хать</b>."
+    },
+    {
      "t": "h",
-     "text": "Where from, where to"
+     "text": "Where from and where to"
     },
     {
      "t": "p",
-     "html": "в goes with из, на goes with с, and people take у, от and к."
+     "html": "From is <b>из</b> with places that take в, <b>с</b> with places that take на, and <b>от</b> with people."
     },
     {
      "t": "table",
      "head": [
       "Where?",
       "Where from?",
-      "Where to?"
-     ],
-     "rows": [
-      [
-       "на вокза́ле",
-       "с вокза́ла",
-       "на вокза́л"
-      ],
-      [
-       "на рабо́те",
-       "с рабо́ты",
-       "на рабо́ту"
-      ],
-      [
-       "в О́мске",
-       "из О́мска",
-       "в Омск"
-      ],
-      [
-       "у Ве́ры",
-       "от Ве́ры",
-       "к Ве́ре"
-      ]
+      "Where to?",
+      "English"
      ],
      "targetCols": [
       0,
       1,
       2
+     ],
+     "rows": [
+      [
+       "на вокза́ле",
+       "с вокза́ла",
+       "на вокза́л",
+       "at, from, to the station"
+      ],
+      [
+       "на рабо́те",
+       "с рабо́ты",
+       "на рабо́ту",
+       "at, from, to work"
+      ],
+      [
+       "в О́мске",
+       "из О́мска",
+       "в Омск",
+       "in, from, to Omsk"
+      ],
+      [
+       "у Ве́ры",
+       "от Ве́ры",
+       "к Ве́ре",
+       "at, from, to Vera's"
+      ]
      ]
     },
     {
      "t": "h",
-     "text": "Come! Let us go!"
+     "text": "Inviting people"
     },
     {
-     "t": "p",
-     "html": "Invite with the command forms from chapter 10: <b>Приходи́те в го́сти! Приезжа́йте!</b> For a friend drop те. To say let us go, use <b>пойдём</b> on foot, or <b>пое́дем</b> by transport. <b>Дава́йте пойдём</b> is the version for вы."
+     "t": "list",
+     "items": [
+      "<b>Приходи́те в го́сти!</b>: Come and visit us! (to a friend: <b>Приходи́ в го́сти!</b>)",
+      "<b>Приезжа́йте!</b>: Come! (from far away)",
+      "<b>Пойдём!</b>: Let's go! (on foot)",
+      "<b>Пое́дем!</b>: Let's go! (by transport)",
+      "<b>Дава́йте пойдём!</b>: Let's go! (with вы)"
+     ]
     },
     {
      "t": "ex",
@@ -1299,15 +1358,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Prefixed verbs: take к and от for people, never в Ве́ру or из Ве́ры. Say с рабо́ты, not из рабо́ты. Mind the spelling: прийти́ has a й, but приду́ has none, so never прийду́."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>из рабо́ты</b> is wrong for from work. Say <b>с рабо́ты</b>.",
+      "<b>прийти́</b> has a й, but <b>приду́</b> doesn't."
+     ]
     }
    ],
    "rules": [
-    "при- arrive, у- leave: прийти́ and прие́хать, уйти́ and уе́хать (finished verbs).",
-    "Past: пришёл, пришла́, пришли́; ушёл, ушла́; прие́хал; уе́хал. Future: приду́, прие́ду, уе́ду.",
-    "в goes with из, на with с, people with у, от, к.",
-    "Приходи́те! Приезжа́йте! Пойдём! Дава́йте пойдём."
+    "arrive: прийти́ (on foot), прие́хать (by transport)",
+    "leave: уйти́ (on foot), уе́хать (by transport)",
+    "Future: приду́, прие́ду, уйду́, уе́ду / past: пришёл, прие́хал, ушёл, уе́хал",
+    "from: из О́мска, с рабо́ты, от Ве́ры",
+    "Come and visit us!: Приходи́те в го́сти! / Let's go!: Пойдём!"
    ],
    "sets": [
     {
@@ -1324,7 +1391,7 @@
         "уе́дет"
        ],
        "answer": 1,
-       "why": "She comes by train: прие́дет."
+       "why": "By train, so прие́дет."
       },
       {
        "q": "Вчера́ Ве́ра ___ на рабо́ту.",
@@ -1335,7 +1402,7 @@
         "пошёл"
        ],
        "answer": 0,
-       "why": "Left on foot, she: ушла́."
+       "why": "уйти́ = to leave on foot."
       },
       {
        "q": "Они́ ___ из О́мска на по́езде.",
@@ -1346,7 +1413,7 @@
         "прие́хали"
        ],
        "answer": 2,
-       "why": "Arrived by train: прие́хали."
+       "why": "By train, so прие́хали."
       },
       {
        "q": "Я иду́ ___ вокза́ла.",
@@ -1357,7 +1424,7 @@
         "от"
        ],
        "answer": 1,
-       "why": "Вокза́л takes на, so from it is с."
+       "why": "на вокза́ле, so с вокза́ла."
       },
       {
        "q": "Письмо́ ___ Ли́дии.",
@@ -1368,7 +1435,7 @@
         "от"
        ],
        "answer": 2,
-       "why": "From a person is от."
+       "why": "от = from a person."
       },
       {
        "q": "Приходи́те ___ го́сти!",
@@ -1379,7 +1446,7 @@
         "на"
        ],
        "answer": 1,
-       "why": "The phrase is в го́сти."
+       "why": "Приходи́те в го́сти! = Come and visit us!"
       },
       {
        "q": "___ в сад!",
@@ -1390,7 +1457,7 @@
         "Пойдём"
        ],
        "answer": 2,
-       "why": "On foot: пойдём."
+       "why": "Пойдём! = Let's go!, on foot."
       }
      ]
     },
@@ -1404,49 +1471,49 @@
        "x": "придём",
        "alts": [],
        "en": "We will arrive at seven.",
-       "why": "Finished verb, мы: придём."
+       "why": "мы придём."
       },
       {
        "q": "Ли́дия ___ в воскресе́нье. (уе́хать)",
        "x": "уе́дет",
        "alts": [],
        "en": "Lidiya will leave on Sunday.",
-       "why": "Finished verb, она́: уе́дет."
+       "why": "она́ уе́дет."
       },
       {
        "q": "Анто́н ___ вчера́. (прие́хать)",
        "x": "прие́хал",
        "alts": [],
        "en": "Anton arrived yesterday.",
-       "why": "Past, he: прие́хал."
+       "why": "он прие́хал."
       },
       {
        "q": "Она́ ушла́ ___ рабо́ты.",
        "x": "с",
        "alts": [],
        "en": "She left work.",
-       "why": "На рабо́те goes with с."
+       "why": "на рабо́те, so с рабо́ты."
       },
       {
        "q": "По́езд ___ в семь часо́в. (приходи́ть)",
        "x": "прихо́дит",
        "alts": [],
        "en": "The train arrives at seven.",
-       "why": "A timetable uses the present."
+       "why": "The present, for a timetable."
       },
       {
        "q": "Мы е́дем ___ Ве́ре.",
        "x": "к",
        "alts": [],
        "en": "We are going to Vera's.",
-       "why": "A person takes к."
+       "why": "к = to a person."
       },
       {
        "q": "Э́то письмо́ ___ Ве́ры.",
        "x": "от",
        "alts": [],
        "en": "This letter is from Vera.",
-       "why": "From a person is от."
+       "why": "от = from a person."
       }
      ]
     },
@@ -1462,7 +1529,7 @@
         "В суббо́ту Ли́дия прие́дет.",
         "Ли́дия в суббо́ту прие́дет."
        ],
-       "why": "Прие́хать is a finished verb: прие́дет.",
+       "why": "Future, by train: прие́дет.",
        "tr": "Lídiya priyédit f subbótu."
       },
       {
@@ -1473,14 +1540,14 @@
         "Приходи́те к нам в го́сти!",
         "Приезжа́йте к нам в го́сти!"
        ],
-       "why": "Вы command: add те.",
+       "why": "-те for вы.",
        "tr": "Prikhadíti v gósti!"
       },
       {
        "en": "Vera left for work. (on foot)",
        "x": "Ве́ра ушла́ на рабо́ту.",
        "alts": [],
-       "why": "Ушла́: left on foot, she.",
+       "why": "уйти́ = to leave on foot.",
        "tr": "Véra ushlá na rabótu."
       },
       {
@@ -1492,11 +1559,11 @@
         "В семь часо́в прихо́дит по́езд из О́мска.",
         "По́езд из О́мска прихо́дит в семь."
        ],
-       "why": "A timetable uses the present.",
+       "why": "The present, for a timetable.",
        "tr": "Póyist iz Ómska prikhódit f semʹ chisóf."
       },
       {
-       "en": "Let us go! (on foot)",
+       "en": "Let's go! (on foot)",
        "x": "Пойдём!",
        "alts": [
         "Дава́йте пойдём!",
@@ -1504,14 +1571,12 @@
         "Дава́й пойдём!",
         "Идём!"
        ],
-       "why": "Пойти́ on foot, мы: пойдём.",
        "tr": "Paydyóm!"
       },
       {
        "en": "See you!",
        "x": "До встре́чи!",
        "alts": [],
-       "why": "A phrase to learn whole.",
        "tr": "Da fstréchi!"
       }
      ]
@@ -2467,13 +2532,13 @@
    "why": "It words take -ом."
   },
   {
-   "kind": "gap",
-   "lesson": "a1-12-l3",
    "q": "Она́ ушла́ ___ рабо́ты.",
    "x": "с",
    "alts": [],
    "en": "She left work.",
-   "why": "На рабо́те goes with с."
+   "why": "на рабо́те, so с рабо́ты.",
+   "kind": "gap",
+   "lesson": "a1-12-l3"
   },
   {
    "kind": "type",

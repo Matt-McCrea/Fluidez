@@ -15,7 +15,7 @@
    "id": "a1-10-l1",
    "title": "On my way",
    "canDo": "say where you are going, on foot or by transport",
-   "intro": "Russian has two questions about place. Где? asks where something is. Куда́? asks where it is going, and some nouns change their ending after it. In this lesson you will say where you are going, what you travel in, and whether you walk or ride. Russians use two different verbs for going: one for feet, one for wheels and rails.",
+   "intro": "Где? is where something is, and Куда́? is where it is going. Russian also has two verbs for go: идти́ on foot and е́хать by transport.",
    "words": [
     {
      "x": "куда́",
@@ -91,56 +91,72 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Where, and where to"
+     "text": "Where and where to"
     },
     {
      "t": "p",
-     "html": "Russian asks two questions about place. <b>Где?</b> asks where something is. <b>Куда́?</b> asks where it is going. The little words в (in, into) and на (on, at, onto) are the same for both. What changes is the end of the noun. After куда́, only words in -а or -я differ from the basic form."
+     "html": "After <b>в</b> and <b>на</b>, use the prepositional for where something is, and the accusative for where it is going:"
     },
     {
      "t": "table",
      "head": [
-      "Where is it? (Где?)",
-      "Where to? (Куда́?)"
+      "Где?",
+      "English",
+      "Куда́?",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      2
      ],
      "rows": [
       [
        "в саду́",
-       "в сад"
+       "in the garden",
+       "в сад",
+       "to the garden"
       ],
       [
        "в до́ме",
-       "в дом"
+       "in the house",
+       "в дом",
+       "into the house"
       ],
       [
        "на вокза́ле",
-       "на вокза́л"
+       "at the station",
+       "на вокза́л",
+       "to the station"
       ],
       [
        "на рабо́те",
-       "на рабо́ту"
+       "at work",
+       "на рабо́ту",
+       "to work"
       ],
       [
        "в шко́ле",
-       "в шко́лу"
+       "at school",
+       "в шко́лу",
+       "to school"
       ],
       [
        "в Москве́",
-       "в Москву́"
+       "in Moscow",
+       "в Москву́",
+       "to Moscow"
       ],
       [
        "в ко́мнате",
-       "в ко́мнату"
+       "in the room",
+       "в ко́мнату",
+       "into the room"
       ]
-     ],
-     "targetCols": [
-      0,
-      1
      ]
     },
     {
      "t": "p",
-     "html": "It is the accusative from chapter 5: а becomes у, я becomes ю, and every other word stays as it is. So <b>в сад</b> looks like the basic form, and only the question tells you it is a movement."
+     "html": "After <b>куда́</b>, а becomes у, я becomes ю, and other words for places stay in the basic form."
     },
     {
      "t": "ex",
@@ -174,11 +190,7 @@
     },
     {
      "t": "h",
-     "text": "On foot or by transport"
-    },
-    {
-     "t": "p",
-     "html": "English has one verb, <i>go</i>. For one trip Russian has two. <b>идти́</b> is for feet. <b>е́хать</b> is for anything with wheels or rails. You must choose, even when you do not say how you travel."
+     "text": "Going on foot and by transport"
     },
     {
      "t": "table",
@@ -227,7 +239,17 @@
     },
     {
      "t": "p",
-     "html": "To say what you travel in, use на and the where-ending: <b>на авто́бусе, на трамва́е, на по́езде, на маши́не</b>. On foot is one word, <b>пешко́м</b>."
+     "html": "Both are for one trip. You have to choose one, even when you don't say how you travel."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>на авто́бусе</b>: by bus",
+      "<b>на трамва́е</b>: by tram",
+      "<b>на по́езде</b>: by train",
+      "<b>на маши́не</b>: by car",
+      "<b>пешко́м</b>: on foot"
+     ]
     },
     {
      "t": "ex",
@@ -264,45 +286,56 @@
      "text": "Home, here, there"
     },
     {
-     "t": "p",
-     "html": "Three place words have a partner for movement. You do not change an ending: you learn a second word."
-    },
-    {
      "t": "table",
      "head": [
-      "Where is it? (Где?)",
-      "Where to? (Куда́?)"
+      "Где?",
+      "English",
+      "Куда́?",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      2
      ],
      "rows": [
       [
        "здесь",
-       "сюда́"
+       "here",
+       "сюда́",
+       "here (going)"
       ],
       [
        "там",
-       "туда́"
+       "there",
+       "туда́",
+       "there (going)"
       ],
       [
        "до́ма",
-       "домо́й"
+       "at home",
+       "домо́й",
+       "home (going)"
       ]
-     ],
-     "targetCols": [
-      0,
-      1
      ]
     },
     {
-     "t": "note",
-     "html": "Do not say <b>Где ты идёшь?</b> To ask where to, always use Куда́. And keep до́ма (I am at home) apart from домо́й (I am going home). Listen for the stress: е́ду (I am going) is not еда́ (food)."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Где ты идёшь?</b> is wrong. Ask <b>Куда́ ты идёшь?</b>, Where are you going?",
+      "<b>Я иду́ до́ма</b> is wrong. Say <b>Я иду́ домо́й</b>, I'm going home."
+     ]
     }
    ],
    "rules": [
-    "Где? is where it is. Куда́? is where it is going.",
-    "After в and на with going: -а becomes -у, -я becomes -ю, every other word stays.",
-    "идти́ is on foot, е́хать is by transport: one trip, one direction.",
-    "на авто́бусе, на по́езде: by bus, by train. пешко́м: on foot.",
-    "до́ма is at home, домо́й is going home."
+    "где? = where / куда́? = where to",
+    "куда́: в, на + accusative (в шко́лу, на вокза́л)",
+    "go on foot: идти́ / go by transport: е́хать",
+    "by bus: на авто́бусе / on foot: пешко́м",
+    "at home: до́ма / home (going): домо́й"
    ],
    "sets": [
     {
@@ -319,7 +352,7 @@
         "Отку́да"
        ],
        "answer": 1,
-       "why": "Going somewhere asks where to: куда́."
+       "why": "куда́ = where to."
       },
       {
        "q": "___ вы живёте?",
@@ -330,7 +363,7 @@
         "Отку́да"
        ],
        "answer": 0,
-       "why": "Living is a place, not a movement: где."
+       "why": "где = where."
       },
       {
        "q": "Я иду́ ___.",
@@ -341,7 +374,7 @@
         "на шко́лу"
        ],
        "answer": 1,
-       "why": "Going to a place: -а becomes -у, and school takes в."
+       "why": "Going to: а becomes у."
       },
       {
        "q": "Мы е́дем ___.",
@@ -352,7 +385,7 @@
         "на вокза́л"
        ],
        "answer": 2,
-       "why": "The station takes на, and a he-word stays the same."
+       "why": "Going to the station is на вокза́л."
       },
       {
        "q": "Он ___ на авто́бусе.",
@@ -363,7 +396,7 @@
         "е́дут"
        ],
        "answer": 0,
-       "why": "By bus is transport: е́хать."
+       "why": "By bus, so е́хать."
       },
       {
        "q": "Я ___ пешко́м.",
@@ -374,7 +407,7 @@
         "иду́"
        ],
        "answer": 2,
-       "why": "Пешко́м is on foot, so идти́, and я goes with иду́."
+       "why": "On foot, so идти́: я иду́."
       },
       {
        "q": "Ты идёшь ___?",
@@ -385,7 +418,7 @@
         "туда́"
        ],
        "answer": 0,
-       "why": "Going home is домо́й."
+       "why": "домо́й = home, when you go there."
       }
      ]
     },
@@ -399,49 +432,49 @@
        "x": "шко́лу",
        "alts": [],
        "en": "I am going to school.",
-       "why": "Ending а becomes у."
+       "why": "а becomes у."
       },
       {
        "q": "Мы идём на ___. (вокза́л)",
        "x": "вокза́л",
        "alts": [],
        "en": "We are going to the station.",
-       "why": "A he-word stays the same."
+       "why": "Вокза́л stays the same."
       },
       {
        "q": "Ве́ра идёт на ___. (рабо́та)",
        "x": "рабо́ту",
        "alts": [],
        "en": "Vera is going to work.",
-       "why": "Ending а becomes у."
+       "why": "а becomes у."
       },
       {
        "q": "Ты е́дешь в ___? (Москва́)",
        "x": "Москву́",
        "alts": [],
-       "en": "Are you going to Moscow? (friend)",
-       "why": "Ending а becomes у."
+       "en": "Are you going to Moscow? (to a friend)",
+       "why": "а becomes у."
       },
       {
        "q": "Они́ иду́т в ___. (ко́мната)",
        "x": "ко́мнату",
        "alts": [],
        "en": "They are going into the room.",
-       "why": "Ending а becomes у."
+       "why": "а becomes у."
       },
       {
        "q": "Мы е́дем на ___. (авто́бус)",
        "x": "авто́бусе",
        "alts": [],
        "en": "We are going by bus.",
-       "why": "By bus is на and the where-ending: на авто́бусе."
+       "why": "by bus = на авто́бусе."
       },
       {
        "q": "Ты идёшь ___?",
        "x": "домо́й",
        "alts": [],
        "en": "Are you going home?",
-       "why": "Going home is домо́й."
+       "why": "домо́й = home, when you go there."
       }
      ]
     },
@@ -451,12 +484,12 @@
      "help": "Type the Russian. A friend is ты, a stranger is вы.",
      "items": [
       {
-       "en": "Where are you going? (friend, on foot)",
+       "en": "Where are you going? (to a friend, on foot)",
        "x": "Куда́ ты идёшь?",
        "alts": [
         "Куда́ идёшь?"
        ],
-       "why": "Куда́ for going, идёшь for a friend on foot.",
+       "why": "куда́ = where to.",
        "tr": "Kudá ty idyóshʹ?"
       },
       {
@@ -465,7 +498,7 @@
        "alts": [
         "Иду́ домо́й."
        ],
-       "why": "Домо́й is going home.",
+       "why": "домо́й = home, when you go there.",
        "tr": "Ya idú damóy."
       },
       {
@@ -478,7 +511,7 @@
         "Е́дем на вокза́л на трамва́е.",
         "Е́дем на трамва́е на вокза́л."
        ],
-       "why": "Transport, so е́хать; на and the where-ending for by tram.",
+       "why": "By tram, so е́хать.",
        "tr": "My yédim na vagzál na tramváye."
       },
       {
@@ -488,7 +521,7 @@
         "Анто́н е́дет на маши́не в сад.",
         "На маши́не Анто́н е́дет в сад."
        ],
-       "why": "Е́хать for the car, на маши́не for by car.",
+       "why": "By car, so е́хать.",
        "tr": "Antón yédit f sat na mashýni."
       },
       {
@@ -498,7 +531,7 @@
         "Вы идёте на рабо́ту пешко́м?",
         "Идёте на рабо́ту?"
        ],
-       "why": "Вы takes идёте; going to work is на рабо́ту.",
+       "why": "to work = на рабо́ту.",
        "tr": "Vy idyóti na rabótu?"
       },
       {
@@ -509,7 +542,7 @@
         "Ти́ма туда́ идёт.",
         "Ти́ма идёт пешко́м туда́."
        ],
-       "why": "Туда́ is there (going); on foot is идти́.",
+       "why": "туда́ = there, when you go there.",
        "tr": "Tíma idyót tudá."
       }
      ]
@@ -557,7 +590,7 @@
    "id": "a1-10-l2",
    "title": "Back and forth",
    "canDo": "say where you go regularly and where you went",
-   "intro": "This lesson adds the second half of going. Идти́ and е́хать are for one trip in one direction. Ходи́ть and е́здить are for habit, for going about, and for trips there and back. You will say where you go every week, where you went yesterday, and what was happening while you were on your way.",
+   "intro": "Each verb for go has a partner. Идти́ and е́хать are for one trip, and ходи́ть and е́здить are for trips you make often, or there and back.",
    "words": [
     {
      "x": "ходи́ть, хожу́, хо́дишь, хо́дят",
@@ -633,18 +666,18 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One trip, or the habit"
-    },
-    {
-     "t": "p",
-     "html": "Each Russian verb of going comes as a pair. One describes a single trip in one direction, now or arranged. The other describes habit, going about, and trips there and back."
+     "text": "One trip or often"
     },
     {
      "t": "table",
      "head": [
       "",
       "One trip",
-      "Habit, there and back"
+      "Often, or there and back"
+     ],
+     "targetCols": [
+      1,
+      2
      ],
      "rows": [
       [
@@ -657,10 +690,6 @@
        "е́хать",
        "е́здить"
       ]
-     ],
-     "targetCols": [
-      1,
-      2
      ]
     },
     {
@@ -740,11 +769,14 @@
     },
     {
      "t": "h",
-     "text": "Went and came back"
+     "text": "The past"
     },
     {
-     "t": "p",
-     "html": "In the past, <b>ходи́л</b> and <b>е́здил</b> mean you went and you are back again, like <i>have been</i>. <b>Вчера́ я ходи́л в теа́тр</b> says the same as <b>Вчера́ я был в теа́тре</b>. The one-trip verbs in the past mean <i>was on the way</i>."
+     "t": "list",
+     "items": [
+      "<b>ходи́л</b> and <b>е́здил</b>: went and came back. <b>Вчера́ я ходи́л в теа́тр</b>, Yesterday I went to the theatre.",
+      "<b>шёл</b> and <b>е́хал</b>: was on the way"
+     ]
     },
     {
      "t": "table",
@@ -808,15 +840,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not use иду́ for a habit: say хожу́. And watch two verbs a letter apart: <b>хожу́</b> is I go, <b>хочу́</b> is I want."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я иду́ туда́ ка́ждый день</b> is wrong. For every day say <b>Я хожу́ туда́ ка́ждый день</b>.",
+      "<b>хожу́</b> is I go, and <b>хочу́</b> is I want."
+     ]
     }
    ],
    "rules": [
-    "One trip in one direction: идти́, е́хать. Habit and there and back: ходи́ть, е́здить.",
-    "ходи́л, е́здил: went and came back, like был.",
-    "шёл, шла, шли and е́хал, е́хала: was on the way.",
-    "хожу́ is I go, хочу́ is I want."
+    "One trip: идти́ (on foot), е́хать (by transport)",
+    "Often, or there and back: ходи́ть, е́здить",
+    "went and came back: ходи́л, е́здил",
+    "was on the way: шёл, шла, шли / е́хал, е́хала, е́хали"
    ],
    "sets": [
     {
@@ -833,7 +872,7 @@
         "хочу́"
        ],
        "answer": 1,
-       "why": "Every day is a habit: хожу́."
+       "why": "Every day, so хожу́."
       },
       {
        "q": "Сего́дня мы ___ в музе́й.",
@@ -844,7 +883,7 @@
         "хо́дим"
        ],
        "answer": 0,
-       "why": "Today is one trip on foot: идём."
+       "why": "One trip today, on foot: идём."
       },
       {
        "q": "Вчера́ она́ ___ в теа́тр.",
@@ -866,7 +905,7 @@
         "хо́дишь"
        ],
        "answer": 1,
-       "why": "Often, by train: е́здить."
+       "why": "Often and by train, so е́здить."
       },
       {
        "q": "Ско́ро она́ ___ в Москву́ на по́езде.",
@@ -877,7 +916,7 @@
         "идёт"
        ],
        "answer": 0,
-       "why": "One arranged trip by transport: е́дет."
+       "why": "One trip by train: е́дет."
       },
       {
        "q": "Я ___ в библиоте́ку раз в неде́лю.",
@@ -888,7 +927,7 @@
         "хожу́"
        ],
        "answer": 2,
-       "why": "Once a week is a habit: хожу́."
+       "why": "Once a week, so хожу́."
       },
       {
        "q": "Иногда́ они́ ___ в бассе́йн.",
@@ -899,7 +938,7 @@
         "хотя́т"
        ],
        "answer": 0,
-       "why": "Sometimes is a habit: хо́дят."
+       "why": "Sometimes, so хо́дят."
       }
      ]
     },
@@ -913,35 +952,35 @@
        "x": "хо́дим",
        "alts": [],
        "en": "Every day we go to school.",
-       "why": "A habit, on foot."
+       "why": "мы хо́дим."
       },
       {
        "q": "Неда́вно Ве́ра ___ в Омск. (е́здить)",
        "x": "е́здила",
        "alts": [],
        "en": "Recently Vera went to Omsk (and came back).",
-       "why": "Went and came back, by transport, she."
+       "why": "She went and came back: е́здила."
       },
       {
        "q": "Вот Ти́ма. Он ___ в шко́лу. (идти́)",
        "x": "идёт",
        "alts": [],
        "en": "Here is Tima. He is going to school.",
-       "why": "One trip on foot, he."
+       "why": "он идёт."
       },
       {
        "q": "Ты ча́сто ___ в Москву́? (е́здить)",
        "x": "е́здишь",
        "alts": [],
-       "en": "Do you often go to Moscow? (friend)",
-       "why": "Often, by transport, ты."
+       "en": "Do you often go to Moscow? (to a friend)",
+       "why": "ты е́здишь."
       },
       {
        "q": "Я ___ в музе́й раз в неде́лю. (ходи́ть)",
        "x": "хожу́",
        "alts": [],
        "en": "I go to the museum once a week.",
-       "why": "A habit, on foot."
+       "why": "я хожу́."
       },
       {
        "q": "Вчера́ мы ___ в теа́тр и ви́дели Анто́на. (идти́)",
@@ -955,7 +994,7 @@
        "x": "е́здят",
        "alts": [],
        "en": "Sometimes they travel by train.",
-       "why": "A habit, by transport, they."
+       "why": "они́ е́здят."
       }
      ]
     },
@@ -972,7 +1011,7 @@
         "Я ка́ждый день хожу́ в библиоте́ку.",
         "Хожу́ в библиоте́ку ка́ждый день."
        ],
-       "why": "A habit: хожу́.",
+       "why": "Every day, so хожу́.",
        "tr": "Ya khazhú v bibliatéku kázhdyy denʹ."
       },
       {
@@ -987,13 +1026,13 @@
        "tr": "Fchirá my khadíli v muzéy."
       },
       {
-       "en": "Where do you often go? (friend, on foot)",
+       "en": "Where do you often go? (to a friend, on foot)",
        "x": "Куда́ ты ча́сто хо́дишь?",
        "alts": [
         "Куда́ ты хо́дишь ча́сто?",
         "Куда́ ча́сто хо́дишь?"
        ],
-       "why": "A habit on foot: хо́дишь.",
+       "why": "Often, on foot: хо́дишь.",
        "tr": "Kudá ty chásta khódishʹ?"
       },
       {
@@ -1003,7 +1042,7 @@
         "Она́ е́здила на по́езде в Омск.",
         "На по́езде она́ е́здила в Омск."
        ],
-       "why": "Е́здила: by transport and back.",
+       "why": "By train and back: е́здила.",
        "tr": "Aná yézdila v Omsk na póyizdi."
       },
       {
@@ -1012,7 +1051,7 @@
        "alts": [
         "Ве́ра шла на рабо́ту пешко́м."
        ],
-       "why": "Was on the way on foot: шла.",
+       "why": "She was on the way: шла.",
        "tr": "Véra shla na rabótu."
       },
       {
@@ -1023,7 +1062,7 @@
         "Я хожу́ в бассе́йн иногда́.",
         "Иногда́ хожу́ в бассе́йн."
        ],
-       "why": "A habit: хожу́.",
+       "why": "Sometimes, so хожу́.",
        "tr": "Inagdá ya khazhú v basséyn."
       }
      ]
@@ -1071,7 +1110,7 @@
    "id": "a1-10-l3",
    "title": "Excuse me, how do I get there?",
    "canDo": "ask for directions and follow them",
-   "intro": "Asking the way is the first real test of a language. You will ask how to get somewhere on foot or by transport, understand the answer (straight on, to the right, to the left, near, far) and give directions yourself. Russian commands are simple: take the form for a friend and add -те to be polite. You will also learn which words belong to place and which to direction.",
+   "intro": "These phrases are for asking the way and understanding the answer. You also learn the imperative (go, look, tell me).",
    "words": [
     {
      "x": "скажи́те, пожа́луйста",
@@ -1147,22 +1186,25 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Ask the way politely"
+     "text": "Asking the way"
     },
     {
      "t": "p",
-     "html": "To a stranger, start with <b>Извини́те</b> or <b>Скажи́те, пожа́луйста</b>, and use вы. Then ask in one of three ways."
+     "html": "Start with <b>Извини́те</b> (excuse me) or <b>Скажи́те, пожа́луйста</b> (tell me, please)."
     },
     {
      "t": "table",
      "head": [
-      "You want to say",
+      "English",
       "Russian"
+     ],
+     "targetCols": [
+      1
      ],
      "rows": [
       [
        "Where is the stop?",
-       "Скажи́те, пожа́луйста, где остано́вка?"
+       "Где остано́вка?"
       ],
       [
        "How do I get to the station on foot?",
@@ -1172,55 +1214,58 @@
        "How do I get to the station by transport?",
        "Как дое́хать до вокза́ла?"
       ]
-     ],
-     "targetCols": [
-      1
      ]
     },
     {
      "t": "p",
-     "html": "After <b>до</b> (as far as) and <b>о́коло</b> (near) the noun takes the ending you know from нет in chapter 7."
+     "html": "<b>до</b> (to, as far as) and <b>о́коло</b> (near) + genitive:"
     },
     {
      "t": "table",
      "head": [
       "Basic form",
-      "After до or о́коло"
-     ],
-     "rows": [
-      [
-       "вокза́л",
-       "до вокза́ла"
-      ],
-      [
-       "остано́вка",
-       "до остано́вки"
-      ],
-      [
-       "музе́й",
-       "до музе́я"
-      ],
-      [
-       "пло́щадь",
-       "о́коло пло́щади"
-      ],
-      [
-       "река́",
-       "о́коло реки́"
-      ]
+      "Genitive",
+      "English"
      ],
      "targetCols": [
       0,
       1
+     ],
+     "rows": [
+      [
+       "вокза́л",
+       "до вокза́ла",
+       "to the station"
+      ],
+      [
+       "остано́вка",
+       "до остано́вки",
+       "to the stop"
+      ],
+      [
+       "музе́й",
+       "до музе́я",
+       "to the museum"
+      ],
+      [
+       "пло́щадь",
+       "о́коло пло́щади",
+       "near the square"
+      ],
+      [
+       "река́",
+       "о́коло реки́",
+       "near the river"
+      ]
      ]
     },
     {
      "t": "h",
-     "text": "Follow the answer"
+     "text": "The imperative"
     },
     {
      "t": "p",
-     "html": "The answer is a command. For a friend (ты) use the short form. For a stranger or several people (вы) add <b>-те</b>. The short form ends in -й after a vowel (чита́й), usually in -и after a consonant (иди́)."
+     "html": "For вы, add <b>-те</b> to the form for ты. The form for ты ends in <b>-й</b> after a vowel (<b>чита́й</b>) and usually in <b>-и</b> after a consonant (<b>иди́</b>)."
     },
     {
      "t": "table",
@@ -1262,8 +1307,20 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Directions have their own words, like сюда́ and туда́. <b>пря́мо</b> is straight on. <b>напра́во</b> and <b>нале́во</b> say which way to turn. To say where something is, use <b>спра́ва</b> (on the right) and <b>сле́ва</b> (on the left)."
+     "t": "h",
+     "text": "Directions"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>пря́мо</b>: straight on",
+      "<b>напра́во</b>: right (go right)",
+      "<b>нале́во</b>: left (go left)",
+      "<b>спра́ва</b>: on the right",
+      "<b>сле́ва</b>: on the left",
+      "<b>далеко́</b>: far",
+      "<b>бли́зко</b>: near, close"
+     ]
     },
     {
      "t": "ex",
@@ -1301,15 +1358,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Напра́во</b> (turn right) is not <b>спра́ва</b> (on the right). With a stranger use the вы forms, and add пожа́луйста when you ask for something. Keep directions short: пря́мо, пото́м нале́во."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Иди́те спра́ва</b> is wrong for Go right. Say <b>Иди́те напра́во</b>."
+     ]
     }
    ],
    "rules": [
-    "Как дойти́ до...? is on foot. Как дое́хать до...? is by transport. Then the genitive.",
-    "Command for вы: иди́те, скажи́те, посмотри́те. For a friend drop те.",
-    "напра́во, нале́во: turn right, turn left. спра́ва, сле́ва: on the right, on the left.",
-    "To a stranger: Извини́те, вы and пожа́луйста."
+    "How do I get to…?: Как дойти́ до…? (on foot) / Как дое́хать до…? (by transport)",
+    "до, о́коло + genitive",
+    "Imperative: иди́ (ты), иди́те (вы)",
+    "go right, go left: напра́во, нале́во",
+    "on the right, on the left: спра́ва, сле́ва"
    ],
    "sets": [
     {
@@ -1326,7 +1390,7 @@
         "идти́"
        ],
        "answer": 0,
-       "why": "Дойти́ is on foot, and the English says on foot."
+       "why": "дойти́ = get there on foot."
       },
       {
        "q": "Как ___ до музе́я на трамва́е?",
@@ -1337,7 +1401,7 @@
         "идти́"
        ],
        "answer": 1,
-       "why": "By tram is transport: дое́хать."
+       "why": "By tram, so дое́хать."
       },
       {
        "q": "Иди́те ___, пото́м нале́во.",
@@ -1348,7 +1412,7 @@
         "пря́мо"
        ],
        "answer": 2,
-       "why": "Straight on is пря́мо."
+       "why": "пря́мо = straight on."
       },
       {
        "q": "Остано́вка ___, о́коло реки́.",
@@ -1359,7 +1423,7 @@
         "напра́во"
        ],
        "answer": 1,
-       "why": "For where it is, use сле́ва."
+       "why": "сле́ва = on the left."
       },
       {
        "q": "Ти́ма, ___!",
@@ -1370,7 +1434,7 @@
         "посмотре́ть"
        ],
        "answer": 1,
-       "why": "Tima is a child and a friend: ты form, no те."
+       "why": "Tima is ты, so no -те."
       },
       {
        "q": "Ни́на Па́вловна, ___, пожа́луйста, где остано́вка?",
@@ -1381,7 +1445,7 @@
         "сказа́ть"
        ],
        "answer": 0,
-       "why": "Nina Pavlovna is always вы: add те."
+       "why": "Nina Pavlovna is вы, so -те."
       },
       {
        "q": "Э́то не далеко́, э́то ___.",
@@ -1392,7 +1456,7 @@
         "бли́зко"
        ],
        "answer": 2,
-       "why": "Not far means close: бли́зко."
+       "why": "бли́зко = close."
       }
      ]
     },
@@ -1406,49 +1470,49 @@
        "x": "вокза́ла",
        "alts": [],
        "en": "How do I get to the station on foot?",
-       "why": "After до the he-word takes а."
+       "why": "до + genitive."
       },
       {
        "q": "Как дое́хать до ___? (остано́вка)",
        "x": "остано́вки",
        "alts": [],
        "en": "How do I get to the stop by transport?",
-       "why": "After до, the she-word takes и after к."
+       "why": "до + genitive."
       },
       {
        "q": "Музе́й о́коло ___. (река́)",
        "x": "реки́",
        "alts": [],
        "en": "The museum is near the river.",
-       "why": "Ending а becomes ы, written и after к."
+       "why": "о́коло + genitive."
       },
       {
        "q": "Иди́те пря́мо, пото́м ___.",
        "x": "напра́во",
        "alts": [],
        "en": "Go straight on, then to the right.",
-       "why": "To turn right: напра́во."
+       "why": "напра́во = to the right."
       },
       {
        "q": "Библиоте́ка ___, о́коло пло́щади.",
        "x": "сле́ва",
        "alts": [],
        "en": "The library is on the left, near the square.",
-       "why": "Where it is: сле́ва."
+       "why": "сле́ва = on the left."
       },
       {
        "q": "Ти́ма, ___ сюда́!",
        "x": "иди́",
        "alts": [],
        "en": "Tima, come here!",
-       "why": "Ты form of идти́: иди́."
+       "why": "Tima is ты: иди́."
       },
       {
        "q": "Ни́на Па́вловна, ___, пожа́луйста. (посмотре́ть)",
        "x": "посмотри́те",
        "alts": [],
        "en": "Nina Pavlovna, please look.",
-       "why": "Nina Pavlovna is вы: add те."
+       "why": "Nina Pavlovna is вы, so -те."
       }
      ]
     },
@@ -1464,7 +1528,7 @@
         "Извини́те, а где остано́вка?",
         "Скажи́те, пожа́луйста, где остано́вка?"
        ],
-       "why": "Извини́те starts a polite question.",
+       "why": "Извини́те = excuse me.",
        "tr": "Izviníti, gde astanófka?"
       },
       {
@@ -1476,7 +1540,7 @@
         "Как пешко́м дойти́ до библиоте́ки?",
         "Как дойти́ до библиоте́ки пешко́м?"
        ],
-       "why": "Дойти́ for on foot, до and the genitive.",
+       "why": "до + genitive.",
        "tr": "Kak daytí da bibliatéki?"
       },
       {
@@ -1486,7 +1550,7 @@
         "Иди́те пря́мо, а пото́м нале́во.",
         "Пря́мо, пото́м нале́во."
        ],
-       "why": "Вы command: иди́те.",
+       "why": "нале́во = to the left.",
        "tr": "Idíti pryáma, patóm naléva."
       },
       {
@@ -1497,7 +1561,7 @@
         "Вокза́л недалеко́, он бли́зко.",
         "Вокза́л недалеко́, бли́зко."
        ],
-       "why": "Far is далеко́, close is бли́зко.",
+       "why": "далеко́ = far, бли́зко = close.",
        "tr": "Vagzál ni dalikó, a blíska."
       },
       {
@@ -1507,16 +1571,16 @@
         "Музе́й спра́ва о́коло пло́щади.",
         "О́коло пло́щади спра́ва музе́й."
        ],
-       "why": "Where it is: спра́ва; near takes the genitive.",
+       "why": "спра́ва = on the right. о́коло + genitive.",
        "tr": "Muzéy správa, ókala plóshchidi."
       },
       {
-       "en": "Look, Tima! (friend)",
+       "en": "Look, Tima! (to a friend)",
        "x": "Посмотри́, Ти́ма!",
        "alts": [
         "Ти́ма, посмотри́!"
        ],
-       "why": "Ты form: no те.",
+       "why": "Tima is ты, so no -те.",
        "tr": "Pasmatrí, Tíma!"
       }
      ]
@@ -2398,8 +2462,6 @@
    "why": "By train is transport: е́хать."
   },
   {
-   "kind": "choose",
-   "lesson": "a1-10-l1",
    "q": "Я иду́ ___.",
    "en": "I am going to school.",
    "options": [
@@ -2408,7 +2470,9 @@
     "на шко́лу"
    ],
    "answer": 1,
-   "why": "Going to a place: -а becomes -у."
+   "why": "Going to: а becomes у.",
+   "kind": "choose",
+   "lesson": "a1-10-l1"
   },
   {
    "kind": "choose",
@@ -2499,11 +2563,16 @@
    "tr": "Kak dayékhatʹ da muzéya?"
   },
   {
-   "kind": "order",
-   "lesson": "a1-10-l3",
    "en": "Go straight on, then to the left. (polite)",
    "x": "Иди́те пря́мо, пото́м нале́во.",
-   "tr": "Idíti pryáma, patóm naléva."
+   "alts": [
+    "Иди́те пря́мо, а пото́м нале́во.",
+    "Пря́мо, пото́м нале́во."
+   ],
+   "why": "нале́во = to the left.",
+   "tr": "Idíti pryáma, patóm naléva.",
+   "kind": "order",
+   "lesson": "a1-10-l3"
   },
   {
    "kind": "order",

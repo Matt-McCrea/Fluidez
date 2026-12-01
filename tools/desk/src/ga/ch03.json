@@ -15,7 +15,7 @@
    "id": "a1-03-l1",
    "title": "What you are: Is múinteoir mé",
    "canDo": "say what work you do and ask others about theirs",
-   "intro": "After this lesson you can say what work you do, ask other people, and answer. Irish has two verbs where English has one. You know tá, for how and where someone is. The second one is is, and it says what someone is: a teacher, a cook, a doctor. The order is new. Is comes first, then the job, then the person. There is no word for a.",
+   "intro": "To say what your job is, use is + job + person. This is a second verb for to be: tá is for how and where, is for what someone is. There is no word for a.",
    "words": [
     {
      "x": "is",
@@ -69,11 +69,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Is, job, person"
+     "text": "is + job + person"
     },
     {
      "t": "p",
-     "html": "English says I am a teacher. Irish says <b>Is múinteoir mé</b>, is teacher I. The person comes last, and he, she and they are <b>é, í, iad</b>, as they were in <i>Is as Corcaigh é</i>. You, for one person, is <b>thú</b>."
+     "html": "<i>Is múinteoir mé</i>, word for word: is teacher I. The person is <b>mé</b> (I), <b>thú</b> (you), <b>é</b> (he) or <b>í</b> (she)."
     },
     {
      "t": "table",
@@ -112,7 +112,7 @@
     },
     {
      "t": "p",
-     "html": "To say no, put <b>ní</b> in place of is. To ask, put <b>an</b> in its place. Neither one changes the job word. The job words are the same for a man and a woman."
+     "html": "Not: <b>ní</b> instead of is. Question: <b>an</b> instead of is. The job word stays the same, and it's the same for a man and a woman."
     },
     {
      "t": "ex",
@@ -141,15 +141,15 @@
     },
     {
      "t": "p",
-     "html": "With a name, keep é or í and put the name after it. <i>Is leabharlannaí Máire</i> is right too."
+     "html": "With a name, put é or í before it: <i>Is leabharlannaí í Máire</i>. <i>Is leabharlannaí Máire</i> is right too."
     },
     {
      "t": "h",
-     "text": "Yes and no again"
+     "text": "Yes and no"
     },
     {
      "t": "p",
-     "html": "There is still no single yes. A question with <b>an</b> and a job is answered with <b>Is ea</b>, said shah, or <b>Ní hea</b>, said nee hah. You will also see <i>Sea</i> for Is ea."
+     "html": "Answer a question with <b>an</b> + job like this: yes is <b>Is ea</b> (said shah, also written <i>Sea</i>), no is <b>Ní hea</b> (nee hah)."
     },
     {
      "t": "ex",
@@ -170,7 +170,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Cén obair a dhéanann tú?</b> is what work do you do? Learn it whole; say it kayn UB-ir a YAY-nan too. Answer with is and the job."
+     "html": "<b>Cén obair a dhéanann tú?</b> (kayn UB-ir a YAY-nan too) is What work do you do?"
     },
     {
      "t": "ex",
@@ -182,15 +182,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Watch out.</b> Not <i>Tá mé múinteoir</i>: a job needs is. Not <i>Is mé múinteoir</i>: the job comes before the person. Not <i>Is múinteoir sí</i>: after is, she is <b>í</b>. And do not answer <i>An múinteoir thú?</i> with <i>Tá</i>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá mé múinteoir</i> and <i>Is mé múinteoir</i> are wrong. Say <i>Is múinteoir mé</i>.",
+      "<i>Is múinteoir sí</i> is wrong. After is, she is <b>í</b>: <i>Is múinteoir í</i>.",
+      "Don't answer <i>An múinteoir thú?</i> (Are you a teacher?) with <i>Tá</i>. Say <i>Is ea</i>."
+     ]
     }
    ],
    "rules": [
-    "What someone is: Is + job + person. Is múinteoir mé.",
+    "is + job + person: Is múinteoir mé. = I am a teacher.",
     "Not: Ní múinteoir mé. Question: An múinteoir thú?",
-    "After is: mé, thú, é, í, iad.",
-    "Answer An múinteoir thú? with Is ea or Ní hea."
+    "After is: mé, thú, é, í, iad",
+    "Yes: Is ea. No: Ní hea."
    ],
    "sets": [
     {
@@ -225,7 +233,7 @@
         "Is mac léinn thú?"
        ],
        "answer": 0,
-       "why": "For what someone is, an takes the place of is."
+       "why": "an + job + person."
       },
       {
        "q": "She is a doctor. What do you answer?",
@@ -236,7 +244,7 @@
         "Ní hea."
        ],
        "answer": 2,
-       "why": "A question with an and a job is answered with Is ea or Ní hea."
+       "why": "Ní hea = no, after an + job."
       },
       {
        "q": "He is not a cook.",
@@ -257,10 +265,10 @@
         "Ní hea."
        ],
        "answer": 1,
-       "why": "Is ea is yes to a question with an and a job."
+       "why": "Is ea = yes, after an + job."
       },
       {
-       "q": "They want to know your job. Which question do they ask?",
+       "q": "You want to know someone's job. What do you ask?",
        "options": [
         "Cén obair a dhéanann tú?",
         "Cá bhfuil tú i do chónaí?",
@@ -428,7 +436,7 @@
         "Cén post atá agat?",
         "Cad é an obair a dhéanann tú?"
        ],
-       "why": "Learn the question whole."
+       "why": "obair = work."
       },
       {
        "en": "Eoin is a bus driver.",
@@ -455,7 +463,7 @@
    "id": "a1-03-l2",
    "title": "This and that",
    "canDo": "ask what something is and who someone is, and introduce people",
-   "intro": "After this lesson you can point at things and people, ask what or who they are, and introduce someone. Seo is this, near you, and sin is that, further off. With them you need no is: seo and sin start the sentence themselves. For a thing you say é, unless it is a woman or a girl you are talking about, who is í. More than one is iad.",
+   "intro": "Seo is this (near you) and sin is that (further away). Use them to introduce people and to ask what something is. You don't need is with them.",
    "words": [
     {
      "x": "seo",
@@ -509,11 +517,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Here is Seán"
+     "text": "This is, that is"
     },
     {
      "t": "p",
-     "html": "Say <b>seo</b> or <b>sin</b>, then <b>é</b>, <b>í</b> or <b>iad</b>, then the name. That is how you introduce people."
+     "html": "<b>seo</b> or <b>sin</b> + <b>é</b>, <b>í</b> or <b>iad</b> + name. <i>Seo</i> sounds like shuh and <i>sin</i> like shin."
     },
     {
      "t": "table",
@@ -542,7 +550,7 @@
     },
     {
      "t": "p",
-     "html": "A friend is <b>cara</b>, and my friend is <b>mo chara</b>. <i>seo</i> sounds like shuh and <i>sin</i> like shin."
+     "html": "<b>Cara</b> is friend, <b>mo chara</b> is my friend."
     },
     {
      "t": "ex",
@@ -567,7 +575,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Cé</b> is who. Before é, í and iad it adds an h, because two vowels would meet."
+     "html": "<b>Cé</b> is who. After it é, í and iad become <b>hé</b>, <b>hí</b> and <b>hiad</b>."
     },
     {
      "t": "table",
@@ -612,7 +620,7 @@
     },
     {
      "t": "p",
-     "html": "For a thing ask <b>Cad é seo?</b> or <b>Cad é sin?</b> Answer with is, the thing, and <b>é</b>. To guess, start with <b>an</b>, as with jobs; the answer is again <b>Is ea</b> or <b>Ní hea</b>."
+     "html": "<b>Cad é seo?</b> is What is this? Answer with is + thing + <b>é</b>. <i>Is it a box?</i> starts with <b>an</b>, as with jobs, and yes and no are <b>Is ea</b> and <b>Ní hea</b>."
     },
     {
      "t": "ex",
@@ -632,15 +640,19 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<i>This is a book</i> takes is: <i>Is leabhar é seo</i>. <i>Seo é</i> is for a name or someone in particular: <i>Seo é Seán</i>, This is Seán."
+    },
+    {
      "t": "note",
-     "html": "<b>Watch out.</b> Not <i>Seo sé</i> and not <i>Cé sé</i>: with these words he is <b>é</b>. Not <i>Cad tá seo?</i>: ask <b>Cad é seo?</b> And <i>This is a book</i>, with a, is <b>Is leabhar é seo</b>, while <i>Seo é Seán</i> is for someone named."
+     "html": "<b>Watch out.</b> <i>Seo sé</i> and <i>Cé sé</i> are wrong. Say <i>Seo é</i> (this is) and <i>Cé hé</i> (who is)."
     }
    ],
    "rules": [
-    "Introduce: Seo é Seán, Seo í Nóra, Seo iad Nóra agus Eoin.",
-    "Who? Cé hé sin? Cé hí sin? Cé hiad sin?",
-    "What? Cad é seo? Is leabhar é.",
-    "A thing is é; a woman or girl is í."
+    "This is: Seo é Seán, Seo í Nóra, Seo iad Nóra agus Eoin.",
+    "Who is that?: Cé hé sin? Cé hí sin? Who are they?: Cé hiad sin?",
+    "What is this?: Cad é seo? It's a book: Is leabhar é.",
+    "A thing is é. A woman or girl is í."
    ],
    "sets": [
     {
@@ -658,7 +670,7 @@
        "why": "A woman is í after seo."
       },
       {
-       "q": "You ask about a man by the door.",
+       "q": "You see a man by the door. How do you ask who he is?",
        "options": [
         "Cé hí sin?",
         "Cé hé sin?",
@@ -668,7 +680,7 @@
        "why": "hé is for a man."
       },
       {
-       "q": "You ask about two people by the door.",
+       "q": "You see two people by the door. How do you ask who they are?",
        "options": [
         "Cé hé sin?",
         "Cé hí sin?",
@@ -678,14 +690,14 @@
        "why": "hiad is for several."
       },
       {
-       "q": "You hold up a thing you do not know.",
+       "q": "You pick something up and don't know what it is. What do you ask?",
        "options": [
         "Cad é seo?",
         "Cé hé seo?",
         "Cad tá seo?"
        ],
        "answer": 0,
-       "why": "Cad é is what is it; Cé is who."
+       "why": "Cad é = what is; Cé = who."
       },
       {
        "q": "It is a box.",
@@ -706,7 +718,7 @@
         "Níl."
        ],
        "answer": 0,
-       "why": "A question with an and a thing is answered with Is ea or Ní hea."
+       "why": "Ní hea = no, after an + thing."
       },
       {
        "q": "That is my friend, Eoin.",
@@ -726,7 +738,7 @@
         "Seo iad Seán agus Áine."
        ],
        "answer": 0,
-       "why": "Those is sin, and several is iad."
+       "why": "Those is sin, and more than one is iad."
       }
      ]
     },
@@ -894,9 +906,9 @@
   },
   {
    "id": "a1-03-l3",
-   "title": "Is against tá",
-   "canDo": "choose between is and tá for yourself",
-   "intro": "After this lesson you can choose between the two verbs for to be without guessing. The question to ask yourself is simple. Are you saying what or who someone is, with a noun or a name? Use is. Are you saying how they are, where they are, or what they are doing? Use tá. One person can need both verbs, one after the other, in the same breath.",
+   "title": "Is or tá",
+   "canDo": "choose between is and tá",
+   "intro": "Use is to say what or who someone is, with a noun or a name. Use tá to say how they are, where they are or what they are doing.",
    "words": [
     {
      "x": "sean",
@@ -950,7 +962,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Two questions, two verbs"
+     "text": "Which verb?"
     },
     {
      "t": "table",
@@ -997,7 +1009,7 @@
     },
     {
      "t": "p",
-     "html": "So look at the word that follows. A noun such as <b>dochtúir</b> calls for is. A describing word such as <b>óg</b>, or a place, calls for tá. English says is for both, so English cannot help you here."
+     "html": "Look at the word that follows. A noun like <i>dochtúir</i> (doctor) takes is. An adjective like <i>óg</i> (young) or a place takes tá."
     },
     {
      "t": "ex",
@@ -1018,11 +1030,7 @@
     },
     {
      "t": "h",
-     "text": "Not and is it"
-    },
-    {
-     "t": "p",
-     "html": "Each verb keeps its own family. Do not mix them, and answer with the family of the question."
+     "text": "Not, question, yes and no"
     },
     {
      "t": "table",
@@ -1060,7 +1068,7 @@
     },
     {
      "t": "p",
-     "html": "Notice the pronouns: <b>é, í, iad</b> with is, but <b>sé, sí, siad</b> with tá. Of the describing words here, none takes go: <b>Tá sé beag, tá sí deas, tá siad ciúin</b>."
+     "html": "The pronouns are <b>é, í, iad</b> with is and <b>sé, sí, siad</b> with tá. These adjectives don't take go: <i>Tá sé beag</i> (it's small), <i>tá sí deas</i> (she's nice), <i>tá siad ciúin</i> (they're quiet)."
     },
     {
      "t": "ex",
@@ -1077,11 +1085,15 @@
     },
     {
      "t": "h",
-     "text": "When you are not sure"
+     "text": "I think so, maybe"
     },
     {
-     "t": "p",
-     "html": "<b>Is dóigh liom</b> is I think so, and <b>B'fhéidir</b>, said BAY-jir, is maybe. Use them alone, as an answer. <b>Is cuma liom</b> means I do not mind."
+     "t": "list",
+     "items": [
+      "<i>Is dóigh liom</i>: I think so",
+      "<i>B'fhéidir</i>: maybe (said BAY-jir)",
+      "<i>Is cuma liom</i>: I don't mind"
+     ]
     },
     {
      "t": "ex",
@@ -1098,14 +1110,14 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> Not <i>Tá mé múinteoir</i>, not <i>Is mé tuirseach</i>, not <i>Is í go maith</i>. Noun: is. Describing word or place: tá."
+     "html": "<b>Watch out.</b> <i>Is mé tuirseach</i> is wrong. Tired is an adjective: <i>Tá mé tuirseach</i>."
     }
    ],
    "rules": [
-    "What or who (a noun, a name): is.",
-    "How, where, doing: tá.",
-    "is: ní, an, Is ea, Ní hea. tá: níl, an bhfuil, Tá, Níl.",
-    "é, í, iad with is; sé, sí, siad with tá."
+    "is + noun or name: what or who",
+    "tá: how, where, doing",
+    "is: ní, an, Is ea, Ní hea. tá: níl, an bhfuil, Tá, Níl",
+    "é, í, iad with is; sé, sí, siad with tá"
    ],
    "sets": [
     {
@@ -1140,7 +1152,7 @@
         "Is sa bhaile sé."
        ],
        "answer": 1,
-       "why": "A place calls for tá."
+       "why": "A place takes tá."
       },
       {
        "q": "He is not a student.",
@@ -1182,7 +1194,7 @@
         "Is leabhar sé agus tá é nua."
        ],
        "answer": 0,
-       "why": "Noun with is and é; describing word with tá and sé."
+       "why": "Noun with is and é; adjective with tá and sé."
       },
       {
        "q": "Is she young?",
@@ -1192,10 +1204,10 @@
         "An bhfuil í óg?"
        ],
        "answer": 1,
-       "why": "A describing word calls for tá, and the pronoun is sí."
+       "why": "An adjective takes tá, and the pronoun is sí."
       },
       {
-       "q": "You are not certain whether Seán is there. What do you answer?",
+       "q": "Seán may be there, but you don't know. What do you answer?",
        "x": "An bhfuil Seán ansin?",
        "options": [
         "B'fhéidir.",
@@ -1215,13 +1227,13 @@
        "q": "___ múinteoir í Caitríona.",
        "x": "Is",
        "en": "Caitríona is a teacher.",
-       "why": "A noun calls for is."
+       "why": "A noun takes is."
       },
       {
        "q": "___ Caitríona ciúin.",
        "x": "Tá",
        "en": "Caitríona is quiet.",
-       "why": "A describing word calls for tá."
+       "why": "An adjective takes tá."
       },
       {
        "q": "___ dochtúir mé.",
@@ -1277,7 +1289,7 @@
        "alts": [
         "Tá Nóra ag baile."
        ],
-       "why": "A place calls for tá."
+       "why": "A place takes tá."
       },
       {
        "en": "He is a cook.",
@@ -1285,12 +1297,12 @@
        "alts": [
         "Cócaire is ea é."
        ],
-       "why": "A noun calls for is."
+       "why": "A noun takes is."
       },
       {
        "en": "He is young.",
        "x": "Tá sé óg.",
-       "why": "A describing word calls for tá."
+       "why": "An adjective takes tá."
       },
       {
        "en": "It is a picture. It is old.",
@@ -1298,7 +1310,7 @@
        "alts": [
         "Pictiúr is ea é. Tá sé sean."
        ],
-       "why": "Noun with is and é; describing word with tá and sé."
+       "why": "Noun with is and é; adjective with tá and sé."
       },
       {
        "en": "She is not sick.",
@@ -1316,12 +1328,12 @@
       {
        "en": "Is it big?",
        "x": "An bhfuil sé mór?",
-       "why": "A describing word calls for an bhfuil."
+       "why": "An adjective takes an bhfuil in a question."
       },
       {
        "en": "They are there.",
        "x": "Tá siad ansin.",
-       "why": "A place calls for tá."
+       "why": "A place takes tá."
       }
      ]
     },
@@ -1330,7 +1342,7 @@
      "title": "About one person",
      "items": [
       {
-       "prompt": "Write 4 sentences about one person you know. Use is twice, for who or what the person is, and tá twice, for how and where.",
+       "prompt": "Write 4 sentences about someone you know. Use is twice (who they are, their job) and tá twice (how they are, where they are).",
        "checks": [
         {
          "label": "At least 4 sentences",
@@ -2300,15 +2312,15 @@
    "why": "an, job, person."
   },
   {
-   "kind": "type",
-   "lesson": "a1-03-l1",
    "en": "What work do you do?",
    "x": "Cén obair a dhéanann tú?",
    "alts": [
     "Cén post atá agat?",
     "Cad é an obair a dhéanann tú?"
    ],
-   "why": "Learn the question whole."
+   "why": "obair = work.",
+   "kind": "type",
+   "lesson": "a1-03-l1"
   },
   {
    "kind": "type",

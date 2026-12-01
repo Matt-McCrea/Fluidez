@@ -1,0 +1,3270 @@
+{
+ "gr-pronombres-posicion-a2": {
+  "id": "gr-pronombres-posicion-a2",
+  "title": "Where pronouns go: dámelo, voy a verlo",
+  "canDo": "put lo, la, me and te in the right place with an infinitive, a gerund and a command",
+  "intro": "Pronouns like lo, la and me go before the verb: Lo veo (I see him). With an infinitive or -ando and -iendo they can also go on the end, and with a command they always do.",
+  "words": [
+   {
+    "x": "Voy a comprarlo.",
+    "en": "I'm going to buy it."
+   },
+   {
+    "x": "Lo voy a comprar.",
+    "en": "I'm going to buy it."
+   },
+   {
+    "x": "Estoy leyéndolo.",
+    "en": "I'm reading it."
+   },
+   {
+    "x": "Tengo que hacerlo.",
+    "en": "I have to do it."
+   },
+   {
+    "x": "Llámame.",
+    "en": "Call me."
+   },
+   {
+    "x": "Dámelo.",
+    "en": "Give it to me."
+   },
+   {
+    "x": "¿Puedes ayudarme?",
+    "en": "Can you help me?"
+   },
+   {
+    "x": "Hay que hacerlo.",
+    "en": "It has to be done."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Before the verb"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo veo todos los días.</i> I see him every day.",
+     "<i>Me llamó anoche.</i> She called me last night.",
+     "<i>La compré ayer.</i> I bought it yesterday."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Infinitive, -ando and -iendo: before or on the end"
+   },
+   {
+    "t": "p",
+    "html": "After <i>ir a, tener que, poder, querer</i> or <i>estar</i>, the pronoun goes before the first verb or on the end of the second. Both mean the same."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo voy a ver</i> or <i>Voy a verlo</i>: I'm going to see him",
+     "<i>Te quiero invitar</i> or <i>Quiero invitarte</i>: I want to invite you",
+     "<i>La tengo que llamar</i> or <i>Tengo que llamarla</i>: I have to call her",
+     "<i>Lo estoy leyendo</i> or <i>Estoy leyéndolo</i>: I'm reading it"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>hay que</i> it only goes on the end: <i>Hay que hacerlo</i>, It has to be done."
+   },
+   {
+    "t": "h",
+    "text": "Commands: on the end"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Llámame</i>: Call me",
+     "<i>Ayúdanos, por favor</i>: Help us, please",
+     "<i>Cómpralo</i>: Buy it",
+     "<i>Dámelo</i>: Give it to me (the person first, then the thing)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Write it as one word. The stress stays where it was, so you often need an accent: <i>compra, cómpralo</i>; <i>leyendo, leyéndolo</i>."
+   },
+   {
+    "t": "h",
+    "text": "Commands with no: before the verb"
+   },
+   {
+    "t": "p",
+    "html": "<i>No te preocupes</i>, Don't worry. <i>No me llames</i>, Don't call me."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Voy lo a ver</i> is wrong. Say <i>Lo voy a ver</i> or <i>Voy a verlo.</i>",
+     "<i>Ayuda me</i> is wrong. It's one word: <i>Ayúdame.</i>",
+     "<i>Lo hay que hacer</i> is wrong. Say <i>Hay que hacerlo.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tengo que llamar a mi mamá. La voy a llamar esta noche.",
+      "en": "I have to call my mother. I'm going to call her tonight."
+     },
+     {
+      "x": "¿Dónde está el libro? No sé, estoy buscándolo.",
+      "en": "Where's the book? I don't know, I'm looking for it."
+     },
+     {
+      "x": "Si necesitas algo, llámame.",
+      "en": "If you need anything, call me."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Before the verb: Lo veo.",
+   "Infinitive, either: Lo voy a ver, or Voy a verlo.",
+   "-ando, -iendo, either: Lo estoy leyendo, or Estoy leyéndolo.",
+   "Command, on the end: Llámame.",
+   "Command with no, before: No me llames."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who am I going to call?",
+      "options": [
+       "A man",
+       "A woman",
+       "You"
+      ],
+      "answer": 0,
+      "x": "Voy a llamarlo.",
+      "why": "Llamarlo = call him."
+     },
+     {
+      "q": "Do these two mean the same?",
+      "options": [
+       "Yes, they do",
+       "No, they don't",
+       "Only in writing"
+      ],
+      "answer": 0,
+      "x": "Te quiero invitar.\nQuiero invitarte.",
+      "why": "Both mean I want to invite you."
+     },
+     {
+      "q": "Who wants the salt?",
+      "options": [
+       "Laura",
+       "Sam",
+       "Nobody"
+      ],
+      "answer": 0,
+      "x": "Laura: Pásame la sal, por favor.",
+      "why": "Pásame = pass me."
+     },
+     {
+      "q": "What is Laura doing with the book?",
+      "options": [
+       "She's reading it",
+       "She's buying it",
+       "She's lending it"
+      ],
+      "answer": 0,
+      "x": "Estoy leyéndolo.",
+      "why": "Estoy leyéndolo = I'm reading it."
+     },
+     {
+      "q": "When does it have to be done?",
+      "options": [
+       "Today",
+       "Tomorrow",
+       "It's already done"
+      ],
+      "answer": 0,
+      "x": "Hay que hacerlo hoy.",
+      "why": "Hay que hacerlo = it has to be done."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm going to call her tonight.",
+      "x": "La voy a llamar esta noche.",
+      "alts": [
+       "(Yo) la voy a llamar esta noche.",
+       "(Yo) voy a llamarla esta noche.",
+       "Esta noche (yo) la voy a llamar.",
+       "Esta noche (yo) voy a llamarla."
+      ]
+     },
+     {
+      "en": "I'm looking for it.",
+      "x": "Estoy buscándolo.",
+      "alts": [
+       "(Yo) estoy [buscándolo|buscándola].",
+       "(Yo) lo estoy buscando.",
+       "(Yo) la estoy buscando."
+      ]
+     },
+     {
+      "en": "Call me tomorrow. (to a friend)",
+      "x": "Llámame mañana.",
+      "alts": [
+       "Llámame mañana.",
+       "Mañana llámame.",
+       "Llámame mañana, por favor."
+      ]
+     },
+     {
+      "en": "Give it to me, please. (the book, to a friend)",
+      "x": "Dámelo, por favor.",
+      "alts": [
+       "Dámelo, por favor.",
+       "Por favor, dámelo.",
+       "Pásamelo, por favor."
+      ]
+     },
+     {
+      "en": "It has to be done today. (hay que)",
+      "x": "Hay que hacerlo hoy.",
+      "alts": [
+       "Hay que hacerlo hoy.",
+       "Hoy hay que hacerlo.",
+       "Hay que hacerlo hoy mismo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I have to call my mom. I'm going to call her tonight.",
+      "x": "Tengo que llamar a mi mamá. La voy a llamar esta noche.",
+      "alts": [
+       "(Yo) tengo que llamar a mi [mamá|madre]. [La voy a llamar|Voy a llamarla] esta noche.",
+       "Tengo que llamar a mi mamá. Esta noche [la voy a llamar|voy a llamarla].",
+       "Tengo que llamar a mi mamá. Voy a llamarla hoy en la noche."
+      ]
+     },
+     {
+      "en": "If you need anything, call me.",
+      "x": "Si necesitas algo, llámame.",
+      "alts": [
+       "Si (tú) necesitas algo, llámame.",
+       "Llámame si necesitas algo.",
+       "Si necesitas cualquier cosa, llámame."
+      ]
+     },
+     {
+      "en": "Can you help me? (to a friend)",
+      "x": "¿Me puedes ayudar?",
+      "alts": [
+       "¿(Tú) me puedes ayudar?",
+       "¿Puedes ayudarme?",
+       "¿Me ayudas?"
+      ]
+     },
+     {
+      "en": "Do you want to try them on? (the shoes, to a friend)",
+      "x": "¿Te los quieres medir?",
+      "alts": [
+       "¿Te los quieres [medir|probar]?",
+       "¿Quieres [medírtelos|probártelos]?",
+       "¿(Tú) te los quieres medir?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write something you have to do soon, with a pronoun, and ask a friend for something, with a pronoun on the end.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(voy a|vas a|tengo que|quiero|puedo|hay que)\\s+\\S+(lo|la|los|las|me|te|le|les|nos)\\b|\\b(lo|la|los|las|me|te|le|les|nos)\\s+(voy a|tengo que|quiero|puedo)\\b",
+        "label": "two verbs and a pronoun: la voy a llamar, tengo que hacerlo…"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperativo",
+        "label": "a command with a pronoun: llámame, ayúdame…"
+       }
+      ],
+      "model": "Tengo que llamar a mi jefe. Lo voy a llamar mañana. Diego, ayúdame con la maleta, por favor."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I'm going to see him\": which one is wrong?",
+      "options": [
+       "Lo voy a ver.",
+       "Voy a verlo.",
+       "Voy lo a ver."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Help me, please\" (to a friend): which one?",
+      "options": [
+       "Me ayuda, por favor.",
+       "Ayúdame, por favor.",
+       "Ayuda me, por favor."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Dónde va el pronombre: dámelo, voy a verlo",
+  "_test": [
+   [
+    "Do these two mean the same?|Yes, they do|No, they don't|Only in writing",
+    {
+     "q": "Do these two mean the same?",
+     "options": [
+      "Yes, they do",
+      "No, they don't",
+      "Only in writing"
+     ],
+     "answer": 0,
+     "x": "Te quiero invitar.\nQuiero invitarte.",
+     "why": "Both mean I want to invite you."
+    }
+   ],
+   [
+    "Who gets the salt?|Laura|Sam|Nobody yet",
+    {
+     "q": "Who wants the salt?",
+     "options": [
+      "Laura",
+      "Sam",
+      "Nobody"
+     ],
+     "answer": 0,
+     "x": "Laura: Pásame la sal, por favor.",
+     "why": "Pásame = pass me."
+    }
+   ],
+   [
+    "What is Laura doing with the book?|Reading it now|Buying it|Lending it to Sam",
+    {
+     "q": "What is Laura doing with the book?",
+     "options": [
+      "She's reading it",
+      "She's buying it",
+      "She's lending it"
+     ],
+     "answer": 0,
+     "x": "Estoy leyéndolo.",
+     "why": "Estoy leyéndolo = I'm reading it."
+    }
+   ],
+   [
+    "Which line has the little word in the wrong place?|The last one|The first|The middle",
+    {
+     "q": "Who am I going to call?",
+     "options": [
+      "A man",
+      "A woman",
+      "You"
+     ],
+     "answer": 0,
+     "x": "Voy a llamarlo.",
+     "why": "Llamarlo = call him."
+    }
+   ],
+   [
+    "Is this right?|No: hay que hacerlo|Yes, it's fine|No: hay lo que hacer",
+    {
+     "q": "When does it have to be done?",
+     "options": [
+      "Today",
+      "Tomorrow",
+      "It's already done"
+     ],
+     "answer": 0,
+     "x": "Hay que hacerlo hoy.",
+     "why": "Hay que hacerlo = it has to be done."
+    }
+   ],
+   [
+    "You have to do it today. (nobody named)|Hay que hacerlo hoy.",
+    {
+     "en": "It has to be done today. (hay que)",
+     "x": "Hay que hacerlo hoy.",
+     "alts": [
+      "Hay que hacerlo hoy.",
+      "Hoy hay que hacerlo.",
+      "Hay que hacerlo hoy mismo."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write something you have to do soon, with a pronoun, and ask a friend for something, with a pronoun on the end.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(voy a|vas a|tengo que|quiero|puedo|hay que)\\s+\\S+(lo|la|los|las|me|te|le|les|nos)\\b|\\b(lo|la|los|las|me|te|le|les|nos)\\s+(voy a|tengo que|quiero|puedo)\\b",
+       "label": "two verbs and a pronoun: la voy a llamar, tengo que hacerlo…"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperativo",
+       "label": "a command with a pronoun: llámame, ayúdame…"
+      }
+     ],
+     "model": "Tengo que llamar a mi jefe. Lo voy a llamar mañana. Diego, ayúdame con la maleta, por favor."
+    }
+   ],
+   [
+    "Which one is NOT correct?|Lo voy a ver.|Voy a verlo.|Voy lo a ver.",
+    {
+     "q": "\"I'm going to see him\": which one is wrong?",
+     "options": [
+      "Lo voy a ver.",
+      "Voy a verlo.",
+      "Voy lo a ver."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Help me, please.\" (tú)|Me ayuda, por favor.|Ayúdame, por favor.|Ayuda me, por favor.",
+    {
+     "q": "\"Help me, please\" (to a friend): which one?",
+     "options": [
+      "Me ayuda, por favor.",
+      "Ayúdame, por favor.",
+      "Ayuda me, por favor."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-atenuar-orden-a2": {
+  "id": "fn-atenuar-orden-a2",
+  "title": "Making polite requests",
+  "canDo": "ask for something and ask people to do things politely",
+  "intro": "To ask politely, use a question: ¿Puedes…? (Can you…?), ¿Podría…? (Could you…?) or ¿Me trae…? (Could you bring me…?).",
+  "words": [
+   {
+    "x": "¿Puedes…?",
+    "en": "Can you…? (tú)"
+   },
+   {
+    "x": "¿Puede…?",
+    "en": "Can you…? (usted)"
+   },
+   {
+    "x": "¿Podría…?",
+    "en": "Could you…? (softer still)"
+   },
+   {
+    "x": "Hay que…",
+    "en": "It needs to be… / We need to…"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "un momento",
+    "en": "a moment"
+   },
+   {
+    "x": "bajar el volumen",
+    "en": "to turn the volume down"
+   },
+   {
+    "x": "cerrar",
+    "en": "to close"
+   },
+   {
+    "x": "¿Me das…?",
+    "en": "Can you give me…?"
+   },
+   {
+    "x": "¿Me trae…?",
+    "en": "Could you bring me…? (usted)"
+   },
+   {
+    "x": "¿Puedes darme…?",
+    "en": "Can you give me…?"
+   },
+   {
+    "x": "otro / otra",
+    "en": "another"
+   },
+   {
+    "x": "la servilleta",
+    "en": "the napkin"
+   },
+   {
+    "x": "la cuenta",
+    "en": "the bill"
+   },
+   {
+    "x": "la carta",
+    "en": "the menu"
+   },
+   {
+    "x": "el vaso de agua",
+    "en": "the glass of water"
+   },
+   {
+    "x": "el cambio",
+    "en": "the change"
+   },
+   {
+    "x": "¿Me regala…?",
+    "en": "Can I have…? (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Asking someone to do something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Puedes venir un momento?</i>: Can you come here a moment? (<i>tú</i>)",
+     "<i>¿Puede venir un momento?</i>: Can you come here a moment? (<i>usted</i>)",
+     "<i>¿Podría venir un momento?</i>: Could you come here a moment? (<i>usted</i>, more polite)",
+     "<i>¿Me hace el favor de esperar?</i>: Would you mind waiting? (<i>usted</i>)",
+     "<i>Cierra la ventana, por favor</i>: Close the window, please (<i>tú</i>, still a command)",
+     "<i>Hay que comprar carne</i>: We need to buy meat (it doesn't say who)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Puedes…?</i>, <i>¿Puede…?</i>, <i>¿Podría…?</i> and <i>Hay que…</i> take an infinitive. To a friend, could you is <i>¿Podrías…?</i>"
+   },
+   {
+    "t": "h",
+    "text": "Asking for something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Me das un vaso de agua?</i>: Can you give me a glass of water?",
+     "<i>¿Puedes darme otra servilleta?</i>: Can you give me another napkin?",
+     "<i>¿Me pasas la sal?</i>: Can you pass me the salt?",
+     "<i>¿Me trae otra cerveza, por favor?</i>: Could you bring me another beer, please? (<i>usted</i>)",
+     "<i>¿Nos trae la cuenta?</i>: Could you bring us the bill?",
+     "<i>¿Me regala un tinto?</i>: Can I have a black coffee? In Colombia people order with <i>regalar</i> (to give as a present). You still pay."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can also just say what you need: <i>No tengo lapicero</i>, I don't have a pen."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Can I have… is <i>¿Me da…?</i> or <i>¿Me regala…?</i> <i>¿Puedo tener un café?</i> sounds foreign."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Puedes cerrar la ventana, por favor?",
+      "en": "Can you close the window, please?"
+     },
+     {
+      "x": "Hay que terminar esto antes de las cinco.",
+      "en": "This needs to be finished before five."
+     },
+     {
+      "x": "¿Podría bajar un poco el volumen?",
+      "en": "Could you turn the volume down a little?"
+     },
+     {
+      "x": "¿Puedes darme el celular un momento? Claro, toma.",
+      "en": "Can you give me the phone for a second? Sure, here."
+     },
+     {
+      "x": "¿Me trae la carta, por favor?",
+      "en": "Could you bring me the menu, please?"
+     },
+     {
+      "x": "No tengo cambio...",
+      "en": "I don't have any change..."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Can you…?: ¿Puedes…? (tú), ¿Puede…? (usted)",
+   "Could you…?: ¿Podría…? (usted)",
+   "Can you give me…?: ¿Me das…?",
+   "Could you bring me…?: ¿Me trae…?",
+   "Can I have…? (Colombia): ¿Me regala…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is she asking?",
+      "options": [
+       "A friend",
+       "A waiter",
+       "Two friends"
+      ],
+      "answer": 0,
+      "x": "¿Me traes un vaso de agua?",
+      "why": "Traes = tú. To a waiter it's ¿me trae…?"
+     },
+     {
+      "q": "Does she pay for the coffee?",
+      "options": [
+       "Yes",
+       "No, it's a present",
+       "No, a friend pays"
+      ],
+      "answer": 0,
+      "x": "¿Me regala un tinto, por favor?",
+      "why": "In Colombia ¿me regala…? = can I have…?"
+     },
+     {
+      "q": "What does she want you to close?",
+      "options": [
+       "The window",
+       "The door",
+       "The shop"
+      ],
+      "answer": 0,
+      "x": "¿Me hace el favor de cerrar la ventana?",
+      "why": "La ventana = the window."
+     },
+     {
+      "q": "What does he need?",
+      "options": [
+       "A pen",
+       "Paper",
+       "A phone"
+      ],
+      "answer": 0,
+      "x": "Uy, no tengo lapicero.",
+      "why": "Lapicero = pen."
+     },
+     {
+      "q": "Who is the bill for?",
+      "options": [
+       "All of us",
+       "Only me",
+       "Only you"
+      ],
+      "answer": 0,
+      "x": "¿Nos trae la cuenta, por favor?",
+      "why": "Nos = us."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Could you bring me the bill, please? (to a waiter)",
+      "x": "¿Me trae la cuenta, por favor?",
+      "alts": [
+       "¿Nos trae la cuenta, por favor?"
+      ]
+     },
+     {
+      "en": "Can you pass me the salt? (to a friend)",
+      "x": "¿Me pasas la sal?",
+      "alts": [
+       "¿Me pasas la sal, por favor?"
+      ]
+     },
+     {
+      "en": "Can you close the window, please? (polite)",
+      "x": "¿Puede cerrar la ventana, por favor?",
+      "alts": [
+       "¿Me puede cerrar la ventana, por favor?"
+      ]
+     },
+     {
+      "en": "Can I have a black coffee, please? (with regalar)",
+      "x": "¿Me regala un tinto, por favor?",
+      "alts": [
+       "¿Me regala un tinto?"
+      ]
+     },
+     {
+      "en": "Would you mind waiting a moment? (polite)",
+      "x": "¿Me hace el favor de esperar un momento?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Can you bring me a glass of water? (to a friend)",
+      "x": "¿Me traes un vaso de agua?"
+     },
+     {
+      "en": "You have to pay at the till. (nobody named)",
+      "x": "Hay que pagar en la caja."
+     },
+     {
+      "en": "Could you turn the volume down a little? (polite)",
+      "x": "¿Podría bajar un poco el volumen?",
+      "alts": [
+       "¿Podría bajar el volumen un poco?",
+       "¿Me podría bajar un poco el volumen?"
+      ]
+     },
+     {
+      "en": "Oh, I haven't got a pen.",
+      "x": "Uy, no tengo lapicero.",
+      "alts": [
+       "Uy, no tengo [lapicero|esfero]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're in your favourite café. Ask the waiter for what you always have.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "a question, with ¿ and ?"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(me|nos)\\s+(trae|regala|da|pasa|puede|hace)\\b",
+        "label": "¿me trae…?, ¿me regala…? or ¿me puede…?"
+       }
+      ],
+      "model": "¿Me regala un tinto y un pandebono, por favor?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're in a café and want a black coffee. What do you say?",
+      "options": [
+       "¿Me regala un tinto, por favor?",
+       "¿Puedo tener un tinto, por favor?",
+       "Regalo un tinto, por favor."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You need your boss for a moment. What do you say?",
+      "options": [
+       "Ven un momento.",
+       "¿Podría venir un momento?",
+       "Hay que venir un momento."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want the salt. What do you say to a friend?",
+      "options": [
+       "Te doy la sal.",
+       "¿Me das la sal?",
+       "¿Le doy la sal?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You and your friends want to pay. What do you say to the waiter?",
+      "options": [
+       "¿Nos trae la carta?",
+       "¿Nos trae la cuenta?",
+       "¿Nos trae el cuento?"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ que comprar fruta. (no se nombra a nadie)",
+      "x": "Hay",
+      "alts": [
+       "hay"
+      ]
+     },
+     {
+      "q": "¿Nos ___ la cuenta?",
+      "x": "trae"
+     }
+    ]
+   }
+  ],
+  "te": "Pedir algo con cortesía",
+  "_test": [
+   [
+    "Who is the speaker asking?|A good friend|A waiter|The whole table",
+    {
+     "q": "Who is she asking?",
+     "options": [
+      "A friend",
+      "A waiter",
+      "Two friends"
+     ],
+     "answer": 0,
+     "x": "¿Me traes un vaso de agua?",
+     "why": "Traes = tú. To a waiter it's ¿me trae…?"
+    }
+   ],
+   [
+    "Will the speaker pay for the coffee?|Yes, as usual|No, it's a gift|Only if it's good",
+    {
+     "q": "Does she pay for the coffee?",
+     "options": [
+      "Yes",
+      "No, it's a present",
+      "No, a friend pays"
+     ],
+     "answer": 0,
+     "x": "¿Me regala un tinto, por favor?",
+     "why": "In Colombia ¿me regala…? = can I have…?"
+    }
+   ],
+   [
+    "What does the speaker really want?|To borrow a pen|To sell you a pen|To give you a pen",
+    {
+     "q": "What does he need?",
+     "options": [
+      "A pen",
+      "Paper",
+      "A phone"
+     ],
+     "answer": 0,
+     "x": "Uy, no tengo lapicero.",
+     "why": "Lapicero = pen."
+    }
+   ],
+   [
+    "Who is the bill for?|The whole table|Just the speaker|The waiter",
+    {
+     "q": "Who is the bill for?",
+     "options": [
+      "All of us",
+      "Only me",
+      "Only you"
+     ],
+     "answer": 0,
+     "x": "¿Nos trae la cuenta, por favor?",
+     "why": "Nos = us."
+    }
+   ],
+   [
+    "Which line leaves the most room to say no?|The last one|The middle one|The first",
+    {
+     "q": "What does she want you to close?",
+     "options": [
+      "The window",
+      "The door",
+      "The shop"
+     ],
+     "answer": 0,
+     "x": "¿Me hace el favor de cerrar la ventana?",
+     "why": "La ventana = the window."
+    }
+   ],
+   [
+    "Order a black coffee the Colombian way.|¿Me regala un tinto, por favor?",
+    {
+     "en": "Can I have a black coffee, please? (with regalar)",
+     "x": "¿Me regala un tinto, por favor?",
+     "alts": [
+      "¿Me regala un tinto?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're in your favourite café. Ask the waiter for what you always have.",
+     "checks": [
+      {
+       "type": "question",
+       "label": "a question, with ¿ and ?"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(me|nos)\\s+(trae|regala|da|pasa|puede|hace)\\b",
+       "label": "¿me trae…?, ¿me regala…? or ¿me puede…?"
+      }
+     ],
+     "model": "¿Me regala un tinto y un pandebono, por favor?"
+    }
+   ],
+   [
+    "Asking your boss, very politely:|¿Puedes venir un momento?|¿Podría venir un momento?|Ven un momento.",
+    {
+     "q": "You need your boss for a moment. What do you say?",
+     "options": [
+      "Ven un momento.",
+      "¿Podría venir un momento?",
+      "Hay que venir un momento."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which is the usual way to ask for something, rather than a bare order?|Dame la sal.|¿Me das la sal?|Sal.",
+    {
+     "q": "You want the salt. What do you say to a friend?",
+     "options": [
+      "Te doy la sal.",
+      "¿Me das la sal?",
+      "¿Le doy la sal?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is still a straight command, just politer?|¿Puedes venir?|Ven, por favor.|Hay que venir.",
+    {
+     "q": "You're in a café and want a black coffee. What do you say?",
+     "options": [
+      "¿Me regala un tinto, por favor?",
+      "¿Puedo tener un tinto, por favor?",
+      "Regalo un tinto, por favor."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "You want a pen but would rather not ask outright. What do you say?|¿Me das un bolígrafo?|No tengo bolígrafo.|Dame un bolígrafo.",
+    {
+     "q": "You and your friends want to pay. What do you say to the waiter?",
+     "options": [
+      "¿Nos trae la carta?",
+      "¿Nos trae la cuenta?",
+      "¿Nos trae el cuento?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-acceder-peticion-a2": {
+  "id": "fn-acceder-peticion-a2",
+  "title": "Saying yes or no to requests",
+  "canDo": "say yes to a request, or say no and give a reason",
+  "intro": "Someone asks you for something. These phrases say yes, maybe and no. To say no politely, add sorry and a reason: Lo siento, pero no puedo. Tengo que trabajar.",
+  "words": [
+   {
+    "x": "Sí, claro.",
+    "en": "Yes, of course."
+   },
+   {
+    "x": "Está bien.",
+    "en": "OK."
+   },
+   {
+    "x": "Bueno, está bien.",
+    "en": "Fine, OK."
+   },
+   {
+    "x": "Sin problema.",
+    "en": "No problem."
+   },
+   {
+    "x": "Bueno, no sé…",
+    "en": "Well, I don't know…"
+   },
+   {
+    "x": "el favor",
+    "en": "the favour"
+   },
+   {
+    "x": "ayudar",
+    "en": "to help"
+   },
+   {
+    "x": "la maleta",
+    "en": "the suitcase"
+   },
+   {
+    "x": "Lo siento, pero no puedo.",
+    "en": "I'm sorry, but I can't."
+   },
+   {
+    "x": "No quiero.",
+    "en": "I don't want to."
+   },
+   {
+    "x": "Tengo que…",
+    "en": "I have to…"
+   },
+   {
+    "x": "No tengo tiempo.",
+    "en": "I don't have time."
+   },
+   {
+    "x": "la cita",
+    "en": "the appointment"
+   },
+   {
+    "x": "quedarse",
+    "en": "to stay"
+   },
+   {
+    "x": "prestar",
+    "en": "to lend"
+   },
+   {
+    "x": "necesitar",
+    "en": "to need"
+   },
+   {
+    "x": "Qué pena, pero no puedo.",
+    "en": "I'm sorry, but I can't. (Colombia)"
+   },
+   {
+    "x": "Es que…",
+    "en": "The thing is…"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Yes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sí, claro</i>: Yes, of course",
+     "<i>Con mucho gusto</i>: With pleasure",
+     "<i>Sin problema</i>: No problem",
+     "<i>Está bien</i>: OK",
+     "<i>Listo</i> or <i>Dale</i>: OK (Colombia). In Spain, <i>vale</i>.",
+     "<i>Bueno, está bien</i>: Oh, all right (you don't really want to)",
+     "<i>Ya voy</i>: I'm coming"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Maybe"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Bueno, no sé…</i>: Well, I don't know…",
+     "<i>Tengo que pensarlo</i>: I have to think about it"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo siento, pero no puedo</i>: I'm sorry, but I can't",
+     "<i>Qué pena, pero no puedo</i>: the same, in Colombia",
+     "<i>Es que tengo que trabajar</i>: The thing is, I have to work",
+     "<i>No tengo tiempo</i>: I don't have time",
+     "<i>No quiero</i>: I don't want to (rude on its own)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Favours"
+   },
+   {
+    "t": "p",
+    "html": "To ask: <i>¿Puedo pedirte un favor?</i>, Can I ask you a favour?"
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Puedes ayudarme con las maletas? Sí, claro, sin problema.",
+      "en": "Can you help me with the suitcases? Yes, of course, no problem."
+     },
+     {
+      "x": "¿Vienes a la reunión? Bueno, está bien, pero llegaré tarde.",
+      "en": "Are you coming to the meeting? Fine, OK, but I'll be late."
+     },
+     {
+      "x": "¿Me prestas dinero? Bueno, no sé, tengo que pensarlo.",
+      "en": "Will you lend me money? Well, I don't know, I have to think about it."
+     },
+     {
+      "x": "¿Puedes quedarte hasta tarde? Lo siento, pero tengo una cita.",
+      "en": "Can you stay late? I'm sorry, but I have an appointment."
+     },
+     {
+      "x": "Cómetelo todo. No quiero.",
+      "en": "Eat it all up. I don't want to."
+     },
+     {
+      "x": "¿Me prestas el carro? No puedo, lo necesito yo.",
+      "en": "Will you lend me the car? I can't, I need it myself."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Yes, of course: Sí, claro.",
+   "OK: Está bien. Listo.",
+   "Well, I don't know: Bueno, no sé…",
+   "I'm sorry, but I can't: Lo siento, pero no puedo.",
+   "The thing is…: Es que…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You ask Diego to help. What does he say?",
+      "options": [
+       "Yes",
+       "No",
+       "Maybe"
+      ],
+      "answer": 0,
+      "x": "Claro, con mucho gusto.",
+      "why": "Con mucho gusto = with pleasure."
+     },
+     {
+      "q": "Is Ana coming?",
+      "options": [
+       "Yes, but late",
+       "No",
+       "She doesn't know yet"
+      ],
+      "answer": 0,
+      "x": "Bueno, está bien, pero llego tarde.",
+      "why": "Está bien = OK. Llego tarde = I'll be late."
+     },
+     {
+      "q": "You ask Laura for a favour. What does she say?",
+      "options": [
+       "Maybe",
+       "Yes",
+       "No"
+      ],
+      "answer": 0,
+      "x": "Bueno, no sé. Tengo que pensarlo.",
+      "why": "Bueno, no sé = well, I don't know."
+     },
+     {
+      "q": "Why can't Sam help?",
+      "options": [
+       "He has an appointment",
+       "He doesn't want to",
+       "He has to work"
+      ],
+      "answer": 0,
+      "x": "Qué pena, pero no puedo. Es que tengo una cita.",
+      "why": "Es que tengo una cita = the thing is, I have an appointment."
+     },
+     {
+      "q": "You ask Sam to come. Why isn't he coming?",
+      "options": [
+       "He doesn't want to",
+       "He can't",
+       "He's working"
+      ],
+      "answer": 0,
+      "x": "No quiero.",
+      "why": "No quiero = I don't want to."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Of course, with pleasure.",
+      "x": "Claro, con mucho gusto.",
+      "alts": [
+       "Sí, claro, con mucho gusto.",
+       "Claro que sí, con mucho gusto."
+      ]
+     },
+     {
+      "en": "I'm sorry, but I can't. (the Colombian way)",
+      "x": "Qué pena, pero no puedo."
+     },
+     {
+      "en": "I'm sorry, but I can't. The thing is, I have to work.",
+      "x": "Lo siento, pero no puedo. Es que tengo que trabajar.",
+      "alts": [
+       "Qué pena, pero no puedo. Es que tengo que trabajar."
+      ]
+     },
+     {
+      "en": "Well, I don't know. I have to think about it.",
+      "x": "Bueno, no sé. Tengo que pensarlo.",
+      "alts": [
+       "Bueno, no sé. Lo tengo que pensar."
+      ]
+     },
+     {
+      "en": "OK, I'm coming. (to a friend)",
+      "x": "Listo, ya voy.",
+      "alts": [
+       "Dale, ya voy."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Fine, all right, but I'll be late.",
+      "x": "Bueno, está bien, pero llego tarde.",
+      "alts": [
+       "Bueno, está bien, pero voy a llegar tarde."
+      ]
+     },
+     {
+      "en": "I'm so sorry, but I can't. The thing is, I have an appointment.",
+      "x": "Qué pena, pero no puedo. Es que tengo una cita.",
+      "alts": [
+       "[Qué pena|Lo siento], pero no puedo. Es que tengo una cita."
+      ]
+     },
+     {
+      "en": "Will you help me with the suitcases? (to a friend)",
+      "x": "¿Me ayudas con las maletas?"
+     },
+     {
+      "en": "Yes, of course, no problem.",
+      "x": "Sí, claro, sin problema.",
+      "alts": [
+       "Sí, claro, no hay problema."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend asks you a favour for this weekend and you can't. Say sorry, say no and give a real reason with es que.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "lo siento",
+         "qué pena",
+         "que pena"
+        ],
+        "label": "sorry: lo siento or qué pena"
+       },
+       {
+        "type": "negation",
+        "label": "no: no puedo…"
+       },
+       {
+        "type": "containsWord",
+        "word": "es que",
+        "label": "a reason with es que"
+       }
+      ],
+      "model": "Qué pena, pero no puedo. Es que el sábado voy a la casa de mis papás."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend asks you to help with the suitcases and you're happy to. What do you say?",
+      "options": [
+       "Bueno, no sé...",
+       "Sí, claro.",
+       "Es que no puedo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend wants to borrow money and you're not sure. What do you say?",
+      "options": [
+       "Claro, sin problema.",
+       "Bueno, no sé...",
+       "No quiero."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your boss asks you to stay late and you can't. What do you say?",
+      "options": [
+       "No quiero.",
+       "Lo siento, pero tengo una cita.",
+       "Listo, sin problema."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The thing is, I have to work\": ___ tengo que trabajar.",
+      "options": [
+       "Porque es",
+       "Es que",
+       "Que es"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Tienes que limpiar la cocina. ___, está bien.",
+      "x": "Bueno",
+      "alts": [
+       "bueno"
+      ]
+     },
+     {
+      "q": "Lo siento, ___ no puedo.",
+      "x": "pero"
+     }
+    ]
+   }
+  ],
+  "te": "Decir que sí y decir que no",
+  "_test": [
+   [
+    "Is Diego happy to help?|Yes, gladly|Not really|He can't",
+    {
+     "q": "You ask Diego to help. What does he say?",
+     "options": [
+      "Yes",
+      "No",
+      "Maybe"
+     ],
+     "answer": 0,
+     "x": "Claro, con mucho gusto.",
+     "why": "Con mucho gusto = with pleasure."
+    }
+   ],
+   [
+    "Is Ana coming?|Yes, without joy|No, she can't|She doesn't know yet",
+    {
+     "q": "Is Ana coming?",
+     "options": [
+      "Yes, but late",
+      "No",
+      "She doesn't know yet"
+     ],
+     "answer": 0,
+     "x": "Bueno, está bien, pero llego tarde.",
+     "why": "Está bien = OK. Llego tarde = I'll be late."
+    }
+   ],
+   [
+    "What is Laura's answer?|A polite maybe|Yes|A clear no, sorry",
+    {
+     "q": "You ask Laura for a favour. What does she say?",
+     "options": [
+      "Maybe",
+      "Yes",
+      "No"
+     ],
+     "answer": 0,
+     "x": "Bueno, no sé. Tengo que pensarlo.",
+     "why": "Bueno, no sé = well, I don't know."
+    }
+   ],
+   [
+    "Why can't Sam help?|He has an appointment|He doesn't want to|He feels ashamed",
+    {
+     "q": "Why can't Sam help?",
+     "options": [
+      "He has an appointment",
+      "He doesn't want to",
+      "He has to work"
+     ],
+     "answer": 0,
+     "x": "Qué pena, pero no puedo. Es que tengo una cita.",
+     "why": "Es que tengo una cita = the thing is, I have an appointment."
+    }
+   ],
+   [
+    "How does this refusal sound?|Blunt|Kind|Unsure",
+    {
+     "q": "You ask Sam to come. Why isn't he coming?",
+     "options": [
+      "He doesn't want to",
+      "He can't",
+      "He's working"
+     ],
+     "answer": 0,
+     "x": "No quiero.",
+     "why": "No quiero = I don't want to."
+    }
+   ],
+   [
+    "Sure, happy to.|Claro, con mucho gusto.",
+    {
+     "en": "Of course, with pleasure.",
+     "x": "Claro, con mucho gusto.",
+     "alts": [
+      "Sí, claro, con mucho gusto.",
+      "Claro que sí, con mucho gusto."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend asks you a favour for this weekend and you can't. Say sorry, say no and give a real reason with es que.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "lo siento",
+        "qué pena",
+        "que pena"
+       ],
+       "label": "sorry: lo siento or qué pena"
+      },
+      {
+       "type": "negation",
+       "label": "no: no puedo…"
+      },
+      {
+       "type": "containsWord",
+       "word": "es que",
+       "label": "a reason with es que"
+      }
+     ],
+     "model": "Qué pena, pero no puedo. Es que el sábado voy a la casa de mis papás."
+    }
+   ],
+   [
+    "Which one agrees with no reservation at all?|Bueno, está bien.|Sí, sí, claro.|Bueno, no sé...",
+    {
+     "q": "A friend asks you to help with the suitcases and you're happy to. What do you say?",
+     "options": [
+      "Bueno, no sé...",
+      "Sí, claro.",
+      "Es que no puedo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is neither a yes nor a no?|Está bien.|Bueno, no sé...|Sí, claro.",
+    {
+     "q": "A friend wants to borrow money and you're not sure. What do you say?",
+     "options": [
+      "Claro, sin problema.",
+      "Bueno, no sé...",
+      "No quiero."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which is the polite way to say no?|No quiero.|Lo siento, pero no puedo.|No.",
+    {
+     "q": "Your boss asks you to stay late and you can't. What do you say?",
+     "options": [
+      "No quiero.",
+      "Lo siento, pero tengo una cita.",
+      "Listo, sin problema."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is blunt, with no apology at all?|Lo siento, no puedo.|No quiero.|Lo siento, pero...",
+    {
+     "q": "\"The thing is, I have to work\": ___ tengo que trabajar.",
+     "options": [
+      "Porque es",
+      "Es que",
+      "Que es"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-ofrecer-invitar-b1": {
+  "id": "fn-ofrecer-invitar-b1",
+  "title": "Offering things and inviting people",
+  "canDo": "offer someone something, welcome a guest and invite people",
+  "intro": "To offer or invite, ask ¿Quieres…? (Do you want…?), ¿Te provoca…? (Do you feel like…?) or ¿Le gustaría…? (Would you like…?, formal), or use a command.",
+  "words": [
+   {
+    "x": "Te invito.",
+    "en": "It's on me."
+   },
+   {
+    "x": "¿Quieres…?",
+    "en": "Would you like…?"
+   },
+   {
+    "x": "¿Te provoca…?",
+    "en": "Do you feel like…? (Colombia)"
+   },
+   {
+    "x": "Estás invitado.",
+    "en": "You're invited."
+   },
+   {
+    "x": "Si quieres, …",
+    "en": "If you like, …"
+   },
+   {
+    "x": "No, gracias.",
+    "en": "No, thank you."
+   },
+   {
+    "x": "la invitación",
+    "en": "the invitation"
+   },
+   {
+    "x": "hay de sobra",
+    "en": "there's plenty"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Questions"
+   },
+   {
+    "t": "p",
+    "html": "These take a noun or an infinitive:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quieres un café?</i>: Do you want a coffee?",
+     "<i>¿Te provoca tomar algo?</i>: Do you feel like having a drink? (Colombia)",
+     "<i>¿Te apetece un café?</i>: Do you feel like a coffee? (Spain)",
+     "<i>¿Le gustaría acompañarnos a cenar?</i>: Would you like to join us for dinner? (<i>usted</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Commands"
+   },
+   {
+    "t": "p",
+    "html": "In Spanish a command is a friendly way to offer something, and people often say it twice:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ven con nosotros, vamos al cine</i>: Come with us, we're going to the cinema",
+     "<i>Pruébalo, está buenísimo</i>: Try it, it's really good",
+     "<i>Sírvete más, hay de sobra</i>: Have some more, there's plenty",
+     "<i>Pasa, pasa</i>: Come in, come in. With <i>usted</i>, <i>Siga, siga</i> (Colombia).",
+     "<i>Siéntate, siéntate, estás en tu casa</i>: Sit down, sit down, make yourself at home"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Paying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te invito</i> or <i>Invito yo</i>: It's on me"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Les provoca salir esta noche?",
+      "en": "Do you all feel like going out tonight?"
+     },
+     {
+      "x": "Toma lo que quieras, hay de sobra.",
+      "en": "Take whatever you like, there's plenty."
+     },
+     {
+      "x": "Pasa, pasa, no te quedes en la puerta.",
+      "en": "Come in, come in, don't stand at the door."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Do you want…?: ¿Quieres…?",
+   "Do you feel like…?: ¿Te provoca…? (Spain: ¿Te apetece…?)",
+   "Would you like to…? (formal): ¿Le gustaría…?",
+   "Come in: Pasa. Siga. (usted)",
+   "It's on me: Te invito. Invito yo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is she offering?",
+      "options": [
+       "Red wine",
+       "Black coffee",
+       "Tea"
+      ],
+      "answer": 1,
+      "x": "¿Te provoca un tinto?",
+      "why": "Tinto = black coffee, in Colombia."
+     },
+     {
+      "q": "What does he say about the food?",
+      "options": [
+       "It's really good",
+       "It's a bit salty",
+       "It's very hot"
+      ],
+      "answer": 0,
+      "x": "Prueba esto, está buenísimo.",
+      "why": "Prueba esto = try this. Buenísimo = really good."
+     },
+     {
+      "q": "There is plenty of what?",
+      "options": [
+       "Time",
+       "Room",
+       "Food"
+      ],
+      "answer": 2,
+      "x": "Sírvete más arroz, hay de sobra.",
+      "why": "Hay de sobra = there's plenty. Arroz = rice."
+     },
+     {
+      "q": "Who is paying?",
+      "options": [
+       "You are",
+       "He is",
+       "Each person pays"
+      ],
+      "answer": 1,
+      "x": "Tranquilo, hoy invito yo.",
+      "why": "Invito yo = it's on me."
+     },
+     {
+      "q": "You're at someone's door and hear this. What can you do?",
+      "options": [
+       "Wait outside",
+       "Come in",
+       "Come back later"
+      ],
+      "answer": 1,
+      "x": "Siga, siga, por favor.",
+      "why": "Siga = come in, with usted, in Colombia."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you feel like a coffee? (to a friend)",
+      "x": "¿Te provoca un tinto?",
+      "alts": [
+       "¿Te provoca un [tinto|café]?",
+       "¿Quieres un [tinto|café]?"
+      ]
+     },
+     {
+      "en": "Come in, come in. (to a friend)",
+      "x": "Pasa, pasa.",
+      "alts": [
+       "¡Pasa, pasa!",
+       "Sigue, sigue."
+      ]
+     },
+     {
+      "en": "Today it's on me.",
+      "x": "Hoy invito yo.",
+      "alts": [
+       "Hoy [invito yo|yo invito|te invito]."
+      ]
+     },
+     {
+      "en": "Have some more, there's plenty. (to a friend)",
+      "x": "Sírvete más, hay de sobra.",
+      "alts": [
+       "Sírvete más, hay [de sobra|bastante]."
+      ]
+     },
+     {
+      "en": "Would you like to join us for dinner? (polite)",
+      "x": "¿Le gustaría acompañarnos a comer?",
+      "alts": [
+       "¿Le [gustaría|provoca] acompañarnos a [comer|cenar]?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Sit down, sit down, make yourself at home. (to a friend)",
+      "x": "Siéntate, siéntate, estás en tu casa.",
+      "alts": [
+       "Siéntate, siéntate, [estás en tu casa|como en tu casa]."
+      ]
+     },
+     {
+      "en": "Do you all feel like going out tonight?",
+      "x": "¿Les provoca salir esta noche?",
+      "alts": [
+       "¿Les provoca salir [esta noche|hoy en la noche]?",
+       "¿Quieren salir esta noche?"
+      ]
+     },
+     {
+      "en": "Come with us, we're going for a walk. (to a friend)",
+      "x": "Ven con nosotros, vamos a dar una vuelta.",
+      "alts": [
+       "[Ven|Vente] con nosotros, vamos a dar una vuelta."
+      ]
+     },
+     {
+      "en": "No, thank you, that's very kind.",
+      "x": "No, gracias, muy amable.",
+      "alts": [
+       "No, muchas gracias, muy amable."
+      ]
+     },
+     {
+      "en": "Try the arepas, they're delicious. (to a friend)",
+      "x": "Prueba las arepas, están deliciosas.",
+      "alts": [
+       "Prueba las arepas, están [deliciosas|buenísimas|riquísimas]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone is visiting you today. Welcome them with a word said twice, then offer two things.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "([a-záéíóúñ]+), \\1(?![a-záéíóúñ])",
+        "label": "a word said twice: pasa, pasa"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "te provoca",
+         "le provoca",
+         "quieres",
+         "le gustaría",
+         "prueba",
+         "sírvete"
+        ],
+        "label": "an offer: ¿Te provoca...?, prueba…"
+       }
+      ],
+      "model": "Pasa, pasa, estás en tu casa. ¿Te provoca un tinto? Prueba estas galletas, están buenísimas."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You made a cake and want your friend to have some. What do you say?",
+      "options": [
+       "Pruébame, estoy buenísimo.",
+       "Pruébalo, está buenísimo.",
+       "Lo pruebo, está buenísimo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend arrives at your door. What do you say?",
+      "options": [
+       "Salga, salga.",
+       "Pasa, pasa.",
+       "Otra vez será."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Ofrecer e invitar",
+  "_test": [
+   [
+    "What is she offering?|A glass of red wine|A small black coffee|A cup of hot tea",
+    {
+     "q": "What is she offering?",
+     "options": [
+      "Red wine",
+      "Black coffee",
+      "Tea"
+     ],
+     "answer": 1,
+     "x": "¿Te provoca un tinto?",
+     "why": "Tinto = black coffee, in Colombia."
+    }
+   ],
+   [
+    "Is this an order?|No, it's an offer|Yes, he's strict|No, it's a question",
+    {
+     "q": "What does he say about the food?",
+     "options": [
+      "It's really good",
+      "It's a bit salty",
+      "It's very hot"
+     ],
+     "answer": 0,
+     "x": "Prueba esto, está buenísimo.",
+     "why": "Prueba esto = try this. Buenísimo = really good."
+    }
+   ],
+   [
+    "Who is paying?|You are|The speaker is|Each of you",
+    {
+     "q": "Who is paying?",
+     "options": [
+      "You are",
+      "He is",
+      "Each person pays"
+     ],
+     "answer": 1,
+     "x": "Tranquilo, hoy invito yo.",
+     "why": "Invito yo = it's on me."
+    }
+   ],
+   [
+    "Who is being waved in?|A friend she calls tú|Someone she calls usted|A whole group",
+    {
+     "q": "You're at someone's door and hear this. What can you do?",
+     "options": [
+      "Wait outside",
+      "Come in",
+      "Come back later"
+     ],
+     "answer": 1,
+     "x": "Siga, siga, por favor.",
+     "why": "Siga = come in, with usted, in Colombia."
+    }
+   ],
+   [
+    "Why does he say it twice?|He's in a hurry|He's annoyed|He's being warm",
+    {
+     "q": "There is plenty of what?",
+     "options": [
+      "Time",
+      "Room",
+      "Food"
+     ],
+     "answer": 2,
+     "x": "Sírvete más arroz, hay de sobra.",
+     "why": "Hay de sobra = there's plenty. Arroz = rice."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone is visiting you today. Welcome them with a word said twice, then offer two things.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "([a-záéíóúñ]+), \\1(?![a-záéíóúñ])",
+       "label": "a word said twice: pasa, pasa"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "te provoca",
+        "le provoca",
+        "quieres",
+        "le gustaría",
+        "prueba",
+        "sírvete"
+       ],
+       "label": "an offer: ¿Te provoca...?, prueba…"
+      }
+     ],
+     "model": "Pasa, pasa, estás en tu casa. ¿Te provoca un tinto? Prueba estas galletas, están buenísimas."
+    }
+   ],
+   [
+    "\"Pruébalo, está buenísimo\" es:|una orden|una invitación|una pregunta",
+    {
+     "q": "You made a cake and want your friend to have some. What do you say?",
+     "options": [
+      "Pruébame, estoy buenísimo.",
+      "Pruébalo, está buenísimo.",
+      "Lo pruebo, está buenísimo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué transmite \"siéntate, siéntate\" en este contexto?|urgencia|calidez/insistencia amable|enojo",
+    {
+     "q": "A friend arrives at your door. What do you say?",
+     "options": [
+      "Salga, salga.",
+      "Pasa, pasa.",
+      "Otra vez será."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-rechazar-b1": {
+  "id": "fn-rechazar-b1",
+  "title": "Turning down offers and invitations",
+  "canDo": "turn down an offer or an invitation politely",
+  "intro": "To say no politely, say thank you or sorry and give a reason with es que (the thing is): Es que ya tengo planes.",
+  "words": [
+   {
+    "x": "Lo siento, pero no puedo.",
+    "en": "I'm sorry, but I can't."
+   },
+   {
+    "x": "Me gustaría, pero…",
+    "en": "I'd like to, but…"
+   },
+   {
+    "x": "Es que…",
+    "en": "The thing is…"
+   },
+   {
+    "x": "Ni hablar.",
+    "en": "No way."
+   },
+   {
+    "x": "Prefiero no…",
+    "en": "I'd rather not…"
+   },
+   {
+    "x": "Otra vez será.",
+    "en": "Another time."
+   },
+   {
+    "x": "No, gracias.",
+    "en": "No, thank you."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Thank you or sorry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No, muchas gracias, pero no puedo</i>: No, thank you very much, but I can't",
+     "<i>Lo siento de verdad</i>: I'm really sorry",
+     "<i>¡Qué pena!</i>: I'm so sorry! (Colombia); elsewhere, What a shame!",
+     "<i>Me encantaría, pero…</i>: I'd love to, but…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The reason"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es que tengo mucho trabajo esta semana</i>: The thing is, I have a lot of work this week",
+     "<i>Ya tengo planes</i>: I already have plans",
+     "<i>Prefiero quedarme en la casa</i>: I'd rather stay home",
+     "<i>Prefiero no beber</i>: I'd rather not drink"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "People expect a reason. <i>Pues no</i> (Well, no) on its own is rude."
+   },
+   {
+    "t": "h",
+    "text": "Another time"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Otra vez será</i>: Another time",
+     "<i>La próxima, sin falta</i>: Next time, for sure"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Formal and informal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Formal, in a letter or an email: <i>Lamento no poder aceptar la invitación en esta ocasión</i>, I regret that I am unable to accept the invitation on this occasion.",
+     "Informal, with friends only: <i>¡Ni hablar!</i>, No way!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No, gracias, prefiero no beber esta noche.",
+      "en": "No thanks, I'd rather not drink tonight."
+     },
+     {
+      "x": "Es que ya tengo otro compromiso a esa hora.",
+      "en": "It's just that I already have another commitment at that time."
+     },
+     {
+      "x": "No puedo ir, lo siento mucho.",
+      "en": "I can't go, I'm very sorry."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "No, muchas gracias, pero no puedo.",
+   "The thing is…: Es que…",
+   "I'd rather…: Prefiero + infinitive",
+   "Another time: Otra vez será.",
+   "Formal: Lamento no poder aceptar la invitación."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why can't she come?",
+      "options": [
+       "She has other plans",
+       "She's ill",
+       "She's working"
+      ],
+      "answer": 0,
+      "x": "No puedo, es que ya tengo planes.",
+      "why": "Ya tengo planes = I already have plans."
+     },
+     {
+      "q": "You can't go to lunch with him and he says this. What does it mean?",
+      "options": [
+       "Never again",
+       "Another time",
+       "Right now"
+      ],
+      "answer": 1,
+      "x": "Bueno, otra vez será.",
+      "why": "Otra vez será = another time."
+     },
+     {
+      "q": "You ask a friend for money and he says this. Will he lend it?",
+      "options": [
+       "Maybe",
+       "Yes",
+       "No"
+      ],
+      "answer": 2,
+      "x": "¡Ni hablar!",
+      "why": "¡Ni hablar! = No way!"
+     },
+     {
+      "q": "What is she going to do?",
+      "options": [
+       "Stay at home",
+       "Come later",
+       "Go out alone"
+      ],
+      "answer": 0,
+      "x": "Gracias, pero prefiero quedarme en la casa.",
+      "why": "Prefiero quedarme = I'd rather stay."
+     },
+     {
+      "q": "You invited someone and got this email. Are they coming?",
+      "options": [
+       "Yes",
+       "No",
+       "They don't know yet"
+      ],
+      "answer": 1,
+      "x": "Lamento no poder aceptar la invitación.",
+      "why": "Lamento no poder = I regret that I can't."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "No, thanks a lot, but I can't.",
+      "x": "No, muchas gracias, pero no puedo.",
+      "alts": [
+       "No, [muchas|mil] gracias, pero no puedo."
+      ]
+     },
+     {
+      "en": "It's just that I already have plans.",
+      "x": "Es que ya tengo planes.",
+      "alts": [
+       "Es que ya tengo [planes|otro plan|un compromiso]."
+      ]
+     },
+     {
+      "en": "I'd rather stay home today, thanks.",
+      "x": "Prefiero quedarme en la casa hoy, gracias.",
+      "alts": [
+       "Prefiero quedarme en (la) casa hoy, gracias.",
+       "Hoy prefiero quedarme en (la) casa, gracias."
+      ]
+     },
+     {
+      "en": "Oh well, another time.",
+      "x": "Bueno, otra vez será."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "What a shame! I'd love to, but I can't.",
+      "x": "¡Qué pena! Me encantaría, pero no puedo.",
+      "alts": [
+       "¡Qué [pena|lástima]! Me encantaría, pero no puedo."
+      ]
+     },
+     {
+      "en": "I regret that I'm unable to accept the invitation.",
+      "x": "Lamento no poder aceptar la invitación."
+     },
+     {
+      "en": "No thanks, I'd rather not drink tonight.",
+      "x": "No, gracias, prefiero no tomar esta noche.",
+      "alts": [
+       "No, gracias, prefiero no [tomar|beber] esta noche."
+      ]
+     },
+     {
+      "en": "I can't go, I'm really sorry.",
+      "x": "No puedo ir, lo siento mucho.",
+      "alts": [
+       "No puedo ir, lo siento [mucho|muchísimo]."
+      ]
+     },
+     {
+      "en": "Next time, for sure.",
+      "x": "La próxima, sin falta.",
+      "alts": [
+       "La próxima vez, sin falta.",
+       "La próxima, seguro."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend invites you to something you can't go to. Say thank you or sorry, give a reason with es que, and say another time.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "qué pena",
+         "lo siento",
+         "me encantaría",
+         "gracias"
+        ],
+        "label": "thank you or sorry"
+       },
+       {
+        "type": "containsWord",
+        "word": "es que",
+        "label": "a reason with es que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "otra vez será",
+         "la próxima",
+         "otro día"
+        ],
+        "label": "another time: otra vez será or la próxima"
+       }
+      ],
+      "model": "¡Qué pena! Me encantaría ir, pero no puedo. Es que el viernes viaja mi hermano. La próxima, sin falta."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend invites you to dinner and you have other plans. What do you say?",
+      "options": [
+       "Pues no, no quiero ir a tu cena.",
+       "Qué pena, es que ya tengo planes.",
+       "Listo, ya tengo planes."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'd rather stay home\": which one?",
+      "options": [
+       "Prefiero quedarme en la casa.",
+       "Prefiero me quedo en la casa.",
+       "Prefiero a quedar en la casa."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Rechazar una propuesta, ofrecimiento o invitación",
+  "_test": [
+   [
+    "Why add es que?|So the no isn't personal|To change the subject fast|To say yes after all",
+    {
+     "q": "Why can't she come?",
+     "options": [
+      "She has other plans",
+      "She's ill",
+      "She's working"
+     ],
+     "answer": 0,
+     "x": "No puedo, es que ya tengo planes.",
+     "why": "Ya tengo planes = I already have plans."
+    }
+   ],
+   [
+    "Is he leaving the door open?|No, never again|Yes, another time|He wants to go right now",
+    {
+     "q": "You can't go to lunch with him and he says this. What does it mean?",
+     "options": [
+      "Never again",
+      "Another time",
+      "Right now"
+     ],
+     "answer": 1,
+     "x": "Bueno, otra vez será.",
+     "why": "Otra vez será = another time."
+    }
+   ],
+   [
+    "How does this sound?|A polite maybe|A warm yes|A firm no way",
+    {
+     "q": "You ask a friend for money and he says this. Will he lend it?",
+     "options": [
+      "Maybe",
+      "Yes",
+      "No"
+     ],
+     "answer": 2,
+     "x": "¡Ni hablar!",
+     "why": "¡Ni hablar! = No way!"
+    }
+   ],
+   [
+    "What does she say instead of a plain no?|She'd rather stay home|She's coming a bit later|She's already at home",
+    {
+     "q": "What is she going to do?",
+     "options": [
+      "Stay at home",
+      "Come later",
+      "Go out alone"
+     ],
+     "answer": 0,
+     "x": "Gracias, pero prefiero quedarme en la casa.",
+     "why": "Prefiero quedarme = I'd rather stay."
+    }
+   ],
+   [
+    "Where would you read this?|A text to a close friend|A formal written reply|A shout across the street",
+    {
+     "q": "You invited someone and got this email. Are they coming?",
+     "options": [
+      "Yes",
+      "No",
+      "They don't know yet"
+     ],
+     "answer": 1,
+     "x": "Lamento no poder aceptar la invitación.",
+     "why": "Lamento no poder = I regret that I can't."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend invites you to something you can't go to. Say thank you or sorry, give a reason with es que, and say another time.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "qué pena",
+        "lo siento",
+        "me encantaría",
+        "gracias"
+       ],
+       "label": "thank you or sorry"
+      },
+      {
+       "type": "containsWord",
+       "word": "es que",
+       "label": "a reason with es que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "otra vez será",
+        "la próxima",
+        "otro día"
+       ],
+       "label": "another time: otra vez será or la próxima"
+      }
+     ],
+     "model": "¡Qué pena! Me encantaría ir, pero no puedo. Es que el viernes viaja mi hermano. La próxima, sin falta."
+    }
+   ],
+   [
+    "¿Qué hace \"es que...\" en un rechazo cortés?|nada, es relleno|evita que suene como un no personal|lo hace más brusco",
+    {
+     "q": "A friend invites you to dinner and you have other plans. What do you say?",
+     "options": [
+      "Pues no, no quiero ir a tu cena.",
+      "Qué pena, es que ya tengo planes.",
+      "Listo, ya tengo planes."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál suena más BRUSCO, sin excusa?|Pues no.|Pues es que tengo trabajo.|Lo siento, no puedo, es que...",
+    {
+     "q": "\"I'd rather stay home\": which one?",
+     "options": [
+      "Prefiero quedarme en la casa.",
+      "Prefiero me quedo en la casa.",
+      "Prefiero a quedar en la casa."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gn-instrucciones-a2": {
+  "id": "gn-instrucciones-a2",
+  "title": "Giving step by step instructions",
+  "canDo": "give instructions step by step",
+  "intro": "To give instructions, say what they are for (Para hacer un café…, To make a coffee…) and then the steps, with commands and words like primero (first).",
+  "words": [
+   {
+    "x": "primero",
+    "en": "first"
+   },
+   {
+    "x": "luego",
+    "en": "then"
+   },
+   {
+    "x": "después",
+    "en": "after that"
+   },
+   {
+    "x": "por último",
+    "en": "finally"
+   },
+   {
+    "x": "añadir",
+    "en": "to add"
+   },
+   {
+    "x": "cortar",
+    "en": "to cut"
+   },
+   {
+    "x": "llenar",
+    "en": "to fill"
+   },
+   {
+    "x": "el depósito",
+    "en": "the tank"
+   },
+   {
+    "x": "el paso",
+    "en": "the step"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Order"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>primero</i>: first",
+     "<i>luego</i>: then",
+     "<i>después</i>: after that",
+     "<i>por último</i>: finally"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The steps"
+   },
+   {
+    "t": "p",
+    "html": "Use commands, all with <i>tú</i> or all with <i>usted</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>abre, abra</i>: open",
+     "<i>aprieta, apriete</i>: press",
+     "<i>pon, ponga</i>: put",
+     "<i>llena, llene</i>: fill",
+     "<i>corta, corte</i>: cut",
+     "<i>añade, añada</i>: add",
+     "<i>saca, saque</i>: take out"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Written instructions often use the infinitive: <i>Añadir sal</i>, Add salt."
+   },
+   {
+    "t": "h",
+    "text": "Warnings"
+   },
+   {
+    "t": "p",
+    "html": "<i>¡Ojo!</i> means careful or watch out: <i>¡Ojo! El agua está muy caliente</i>, Careful! The water is very hot."
+   },
+   {
+    "t": "model",
+    "title": "Cómo usar la cafetera",
+    "html": "Para hacer un café, sigue estos pasos. Primero, llena el depósito de agua. Luego, pon el café molido en el filtro. Después, coloca la jarra en su sitio y enciende la máquina. Por último, espera dos minutos y ya puedes servir el café."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You say what the instructions are for.",
+     "The steps are in order, with <i>primero, luego, después, por último</i>.",
+     "The commands are all with <i>tú</i> or all with <i>usted</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Primero, abre la aplicación.",
+      "en": "First, open the app."
+     },
+     {
+      "x": "Aprieta el botón rojo durante tres segundos.",
+      "en": "Press the red button for three seconds."
+     },
+     {
+      "x": "Por último, guarda los cambios.",
+      "en": "Finally, save the changes."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "To…: Para + infinitive",
+   "first, then, after that, finally: primero, luego, después, por último",
+   "Commands, tú: abre, pon, aprieta",
+   "Commands, usted: abra, ponga, apriete",
+   "Careful!: ¡Ojo!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is there another step after this?",
+      "options": [
+       "No",
+       "Yes, one",
+       "Yes, several"
+      ],
+      "answer": 0,
+      "x": "Por último, guarda los cambios.",
+      "why": "Por último = finally."
+     },
+     {
+      "q": "What do you have to write?",
+      "options": [
+       "Your number",
+       "Your name",
+       "Your address"
+      ],
+      "answer": 0,
+      "x": "Abra la aplicación y escriba su número.",
+      "why": "Su número = your number, with usted."
+     },
+     {
+      "q": "What do you have to be careful with?",
+      "options": [
+       "The water",
+       "The eyes",
+       "The glass"
+      ],
+      "answer": 0,
+      "x": "¡Ojo! El agua está muy caliente.",
+      "why": "¡Ojo! = Careful!"
+     },
+     {
+      "q": "What do you do after opening the box?",
+      "options": [
+       "Take out the filter",
+       "Put in the filter",
+       "Close the box"
+      ],
+      "answer": 0,
+      "x": "Primero, abra la caja. Luego, saque el filtro.",
+      "why": "Saque = take out."
+     },
+     {
+      "q": "How long do you press the button?",
+      "options": [
+       "Three seconds",
+       "Thirteen seconds",
+       "Thirty seconds"
+      ],
+      "answer": 0,
+      "x": "Aprieta el botón durante tres segundos.",
+      "why": "Durante tres segundos = for three seconds."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "First, open the app. (to a friend)",
+      "x": "Primero, abre la aplicación."
+     },
+     {
+      "en": "Then put the coffee in the filter. (to a friend)",
+      "x": "Luego, pon el café en el filtro.",
+      "alts": [
+       "Después, pon el café en el filtro."
+      ]
+     },
+     {
+      "en": "Finally, press the red button. (polite)",
+      "x": "Por último, apriete el botón rojo."
+     },
+     {
+      "en": "Careful! The water is very hot.",
+      "x": "¡Ojo! El agua está muy caliente."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "First, fill the tank with water. (to a friend)",
+      "x": "Primero, llena el tanque de agua."
+     },
+     {
+      "en": "Then type your number and wait for the message. (polite)",
+      "x": "Después, escriba su número y espere el mensaje.",
+      "alts": [
+       "[Después|Luego], escriba su número y espere el mensaje."
+      ]
+     },
+     {
+      "en": "Press the button for three seconds. (to a friend)",
+      "x": "Aprieta el botón durante tres segundos.",
+      "alts": [
+       "Aprieta el botón (durante) tres segundos."
+      ]
+     },
+     {
+      "en": "Finally, save the changes. (to a friend)",
+      "x": "Por último, guarda los cambios."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three steps for something you know how to make or do, for a friend: primero…, luego…, por último…",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "primero",
+        "label": "primero"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "luego",
+         "después"
+        ],
+        "label": "luego or después"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperativo",
+        "label": "commands: pon, abre, corta…"
+       }
+      ],
+      "model": "Primero, calienta el agua. Luego, pon dos cucharadas de café en el filtro. Por último, sirve el tinto."
+     }
+    ]
+   }
+  ],
+  "te": "Dar instrucciones breves",
+  "_test": [
+   [
+    "Which step is this?|The final step|Step one|A step in the middle",
+    {
+     "q": "Is there another step after this?",
+     "options": [
+      "No",
+      "Yes, one",
+      "Yes, several"
+     ],
+     "answer": 0,
+     "x": "Por último, guarda los cambios.",
+     "why": "Por último = finally."
+    }
+   ],
+   [
+    "Who are these instructions for?|Someone called usted|A close friend|A group of people",
+    {
+     "q": "What do you have to write?",
+     "options": [
+      "Your number",
+      "Your name",
+      "Your address"
+     ],
+     "answer": 0,
+     "x": "Abra la aplicación y escriba su número.",
+     "why": "Su número = your number, with usted."
+    }
+   ],
+   [
+    "What does ojo do here?|Warns you|Asks you to look|Names the water",
+    {
+     "q": "What do you have to be careful with?",
+     "options": [
+      "The water",
+      "The eyes",
+      "The glass"
+     ],
+     "answer": 0,
+     "x": "¡Ojo! El agua está muy caliente.",
+     "why": "¡Ojo! = Careful!"
+    }
+   ],
+   [
+    "How long do you press the button?|Three seconds|Three times|For three days",
+    {
+     "q": "How long do you press the button?",
+     "options": [
+      "Three seconds",
+      "Thirteen seconds",
+      "Thirty seconds"
+     ],
+     "answer": 0,
+     "x": "Aprieta el botón durante tres segundos.",
+     "why": "Durante tres segundos = for three seconds."
+    }
+   ],
+   [
+    "What is wrong with these two steps?|They mix tú and usted|Nothing at all|The order is backwards",
+    {
+     "q": "What do you do after opening the box?",
+     "options": [
+      "Take out the filter",
+      "Put in the filter",
+      "Close the box"
+     ],
+     "answer": 0,
+     "x": "Primero, abra la caja. Luego, saque el filtro.",
+     "why": "Saque = take out."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three steps for something you know how to make or do, for a friend: primero…, luego…, por último…",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "primero",
+       "label": "primero"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "luego",
+        "después"
+       ],
+       "label": "luego or después"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperativo",
+       "label": "commands: pon, abre, corta…"
+      }
+     ],
+     "model": "Primero, calienta el agua. Luego, pon dos cucharadas de café en el filtro. Por último, sirve el tinto."
+    }
+   ]
+  ]
+ },
+ "task-a2-pedir": {
+  "id": "task-a2-pedir",
+  "title": "Practice: ask politely",
+  "canDo": "ask for the same thing in an informal and a formal way, and say no politely",
+  "intro": "Write one request for different people, from your brother to a stranger. Then say no to one of them politely.",
+  "words": [
+   {
+    "x": "¿Puedes…?",
+    "en": "Can you…?"
+   },
+   {
+    "x": "¿Podría…?",
+    "en": "Could you…?"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "Claro.",
+    "en": "Of course."
+   },
+   {
+    "x": "Lo siento, no puedo.",
+    "en": "Sorry, I can't."
+   },
+   {
+    "x": "Es que…",
+    "en": "The thing is…"
+   },
+   {
+    "x": "Gracias.",
+    "en": "Thank you."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Take one request (open a window, explain a form, a day off). Write it five ways, starting with the least polite, and say who each one is for."
+   },
+   {
+    "t": "h",
+    "text": "Asking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Abre la ventana</i>: Open the window",
+     "<i>¿Abres la ventana?</i>: Will you open the window?",
+     "<i>¿Puedes abrir…?</i>: Can you open…? With <i>usted</i>, <i>¿Puede…?</i>",
+     "<i>¿Podrías abrir…?</i>: Could you open…? With <i>usted</i>, <i>¿Podría…?</i>",
+     "<i>¿Me hace el favor de abrir…?</i>: Would you mind opening…? (<i>usted</i>)",
+     "<i>¿Será que me puede abrir…?</i>: Could you possibly open…? (<i>usted</i>, Colombia)",
+     "<i>¿Sería posible abrir…?</i> or <i>¿Se podría abrir…?</i>: Would it be possible to open…? (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying no"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es que…</i>: The thing is…",
+     "<i>Lo siento, pero…</i>: I'm sorry, but…",
+     "<i>Me temo que no va a poder ser</i>: I'm afraid it won't be possible (formal)"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "One request, five ways",
+    "html": "<b>1.</b> Abre la ventana. (to a brother)<br><b>2.</b> ¿Abres la ventana? (to a friend)<br><b>3.</b> ¿Puedes abrir la ventana, por favor? (to a colleague)<br><b>4.</b> ¿Podría abrir la ventana? (to someone older, or a stranger)<br><b>5.</b> Perdone, ¿sería posible abrir un poco la ventana? (in a formal meeting)<br><br>Lo siento, es que hace mucho ruido fuera.<br>Ah, no pasa nada."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The same request, five times.",
+     "You say who each one is for.",
+     "At least one has <i>podría</i> or <i>sería</i>.",
+     "One answer says no, with <i>es que</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Puedes abrir la ventana, por favor?",
+      "en": "Can you open the window, please?"
+     },
+     {
+      "x": "¿Podría abrir la ventana?",
+      "en": "Could you open the window?"
+     },
+     {
+      "x": "Lo siento, es que hace mucho ruido fuera.",
+      "en": "Sorry, it's just that it's very noisy outside."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Can you…?: ¿Puedes…? (tú), ¿Puede…? (usted)",
+   "Could you…?: ¿Podrías…? (tú), ¿Podría…? (usted)",
+   "Would you mind…?: ¿Me hace el favor de…?",
+   "Would it be possible to…?: ¿Sería posible…?",
+   "The thing is…: Es que…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she need help with?",
+      "options": [
+       "A form",
+       "A suitcase",
+       "A phone call"
+      ],
+      "answer": 0,
+      "x": "¿Será que me puede ayudar con este formulario?",
+      "why": "Formulario = form. ¿Será que me puede…? = Could you possibly…?"
+     },
+     {
+      "q": "What does he want?",
+      "options": [
+       "The salt",
+       "The soup",
+       "The bill"
+      ],
+      "answer": 0,
+      "x": "Pásame la sal.",
+      "why": "Pásame la sal = pass me the salt."
+     },
+     {
+      "q": "What does she want you to open?",
+      "options": [
+       "The window",
+       "The door",
+       "The shop"
+      ],
+      "answer": 0,
+      "x": "¿Me hace el favor de abrir la ventana?",
+      "why": "¿Me hace el favor de…? = Would you mind…?"
+     },
+     {
+      "q": "You ask someone to open the window and they say this. Why won't they?",
+      "options": [
+       "It's noisy outside",
+       "It's cold outside",
+       "It's raining"
+      ],
+      "answer": 0,
+      "x": "Lo siento, es que hace mucho ruido afuera.",
+      "why": "Hace mucho ruido = it's very noisy."
+     },
+     {
+      "q": "Who can you say this to?",
+      "options": [
+       "A friend",
+       "A waiter",
+       "Two friends"
+      ],
+      "answer": 0,
+      "x": "¿Podrías ayudarme un momento?",
+      "why": "Podrías = tú. With usted it's ¿podría…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Open the window, please. (to your brother)",
+      "x": "Abre la ventana, por favor."
+     },
+     {
+      "en": "Can you open the window? (to a friend)",
+      "x": "¿Puedes abrir la ventana?"
+     },
+     {
+      "en": "Would you mind opening the window? (polite)",
+      "x": "¿Me hace el favor de abrir la ventana?"
+     },
+     {
+      "en": "Could you possibly open the window? (with será)",
+      "x": "¿Será que me puede abrir la ventana?",
+      "alts": [
+       "¿Será que puede abrir la ventana?"
+      ]
+     },
+     {
+      "en": "Sorry, it's just that it's very noisy outside.",
+      "x": "Lo siento, es que hace mucho ruido afuera.",
+      "alts": [
+       "Lo siento, es que hay mucho ruido afuera.",
+       "Lo siento, es que hace mucho ruido fuera."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Could you help me for a moment? (polite)",
+      "x": "¿Podría ayudarme un momento?",
+      "alts": [
+       "¿Me podría ayudar un momento?"
+      ]
+     },
+     {
+      "en": "Could you possibly explain this form to me? (the Colombian top step)",
+      "x": "¿Será que me puede explicar este formulario?"
+     },
+     {
+      "en": "Pass me the salt. (to your brother)",
+      "x": "Pásame la sal."
+     },
+     {
+      "en": "Will you lend me your car on Saturday? (to a friend)",
+      "x": "¿Me prestas tu carro el sábado?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something you need to ask for this week. Write it for a friend, and then for a stranger or your boss.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(puedes|podr[ií]as|me haces|me pasas|me prestas|me ayudas|me das)\\b",
+        "label": "for a friend, with tú: ¿puedes…?, ¿me prestas…?"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(puede|podr[ií]a|me hace|ser[aá] que|me presta|me ayuda|me da)\\b",
+        "label": "with usted: ¿puede…?, ¿será que…?"
+       },
+       {
+        "type": "question",
+        "label": "questions, with ¿ and ?"
+       }
+      ],
+      "model": "¿Me prestas tu carro el sábado? ¿Será que me puede dar el viernes libre?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're in a formal meeting and it's hot. What do you say?",
+      "options": [
+       "¿Sería posible abrir la ventana?",
+       "¿Abres la ventana, por favor?",
+       "Abre la ventana ya."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Sorry, it's just that it's very noisy\": Lo siento, ___ hace mucho ruido.",
+      "options": [
+       "es que",
+       "claro que",
+       "por eso"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Pide lo mismo de cinco maneras",
+  "_test": [
+   [
+    "Who would you say this to?|A stranger at a desk|Your little brother|Your best friend",
+    {
+     "q": "What does she need help with?",
+     "options": [
+      "A form",
+      "A suitcase",
+      "A phone call"
+     ],
+     "answer": 0,
+     "x": "¿Será que me puede ayudar con este formulario?",
+     "why": "Formulario = form. ¿Será que me puede…? = Could you possibly…?"
+    }
+   ],
+   [
+    "Who would you say this to?|Family at dinner|A waiter you don't know|Your boss",
+    {
+     "q": "What does he want?",
+     "options": [
+      "The salt",
+      "The soup",
+      "The bill"
+     ],
+     "answer": 0,
+     "x": "Pásame la sal.",
+     "why": "Pásame la sal = pass me the salt."
+    }
+   ],
+   [
+    "Is the speaker saying yes or no?|No, with a reason|Yes, gladly|Yes, but later on",
+    {
+     "q": "You ask someone to open the window and they say this. Why won't they?",
+     "options": [
+      "It's noisy outside",
+      "It's cold outside",
+      "It's raining"
+     ],
+     "answer": 0,
+     "x": "Lo siento, es que hace mucho ruido afuera.",
+     "why": "Hace mucho ruido = it's very noisy."
+    }
+   ],
+   [
+    "Is this to a friend or to someone called usted?|A friend|Usted|A group",
+    {
+     "q": "Who can you say this to?",
+     "options": [
+      "A friend",
+      "A waiter",
+      "Two friends"
+     ],
+     "answer": 0,
+     "x": "¿Podrías ayudarme un momento?",
+     "why": "Podrías = tú. With usted it's ¿podría…?"
+    }
+   ],
+   [
+    "Which is the more careful of the two?|The second|The first|They're the same",
+    {
+     "q": "What does she want you to open?",
+     "options": [
+      "The window",
+      "The door",
+      "The shop"
+     ],
+     "answer": 0,
+     "x": "¿Me hace el favor de abrir la ventana?",
+     "why": "¿Me hace el favor de…? = Would you mind…?"
+    }
+   ],
+   [
+    "Could you possibly open the window? (the Colombian top step)|¿Será que me puede abrir la ventana?",
+    {
+     "en": "Could you possibly open the window? (with será)",
+     "x": "¿Será que me puede abrir la ventana?",
+     "alts": [
+      "¿Será que puede abrir la ventana?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something you need to ask for this week. Write it for a friend, and then for a stranger or your boss.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(puedes|podr[ií]as|me haces|me pasas|me prestas|me ayudas|me das)\\b",
+       "label": "for a friend, with tú: ¿puedes…?, ¿me prestas…?"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(puede|podr[ií]a|me hace|ser[aá] que|me presta|me ayuda|me da)\\b",
+       "label": "with usted: ¿puede…?, ¿será que…?"
+      },
+      {
+       "type": "question",
+       "label": "questions, with ¿ and ?"
+      }
+     ],
+     "model": "¿Me prestas tu carro el sábado? ¿Será que me puede dar el viernes libre?"
+    }
+   ],
+   [
+    "Which is the most careful?|¿Sería posible abrir la ventana?|¿Puedes abrir la ventana?|Abre la ventana.",
+    {
+     "q": "You're in a formal meeting and it's hot. What do you say?",
+     "options": [
+      "¿Sería posible abrir la ventana?",
+      "¿Abres la ventana, por favor?",
+      "Abre la ventana ya."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which two words soften a refusal by giving a reason?|es que|claro que|por eso",
+    {
+     "q": "\"Sorry, it's just that it's very noisy\": Lo siento, ___ hace mucho ruido.",
+     "options": [
+      "es que",
+      "claro que",
+      "por eso"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Asking politely",
+  "goal": "I can ask for something politely, and say yes or no to a request or an invitation.",
+  "canDo": [
+   "make a polite request",
+   "say yes to a request, or say no with a reason",
+   "offer something and invite someone",
+   "turn down an offer or an invitation",
+   "give step by step instructions"
+  ]
+ }
+}

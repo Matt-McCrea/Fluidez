@@ -1,0 +1,3186 @@
+{
+ "nt-atractivo-calidad-c1": {
+  "id": "nt-atractivo-calidad-c1",
+  "title": "Attractiveness and quality",
+  "canDo": "describe how attractive or well made something is: distinguido, de calidad dudosa",
+  "intro": "Words for describing people's looks and style, and for saying how good a product, a place or a show is.",
+  "words": [
+   {
+    "x": "apuesto",
+    "en": "handsome (formal, dated-elegant)"
+   },
+   {
+    "x": "distinguido",
+    "en": "distinguished"
+   },
+   {
+    "x": "vulgar",
+    "en": "in poor taste, common"
+   },
+   {
+    "x": "deficiente",
+    "en": "substandard"
+   },
+   {
+    "x": "de calidad dudosa",
+    "en": "of questionable quality"
+   },
+   {
+    "x": "superior",
+    "en": "superior"
+   },
+   {
+    "x": "garantizar",
+    "en": "to guarantee"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Looks and style"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>apuesto</i>: handsome (formal, a little old-fashioned, mostly for men)",
+     "<i>distinguido</i>: distinguished",
+     "<i>exquisito</i>: exquisite, refined",
+     "<i>vulgar</i>: common, in poor taste. <i>El chiste le pareció de un gusto vulgar</i>, He found the joke to be in poor taste.",
+     "<i>basto</i>: coarse, rough",
+     "<i>antiestético</i>: ugly, unsightly",
+     "<i>ridículo</i>: ridiculous"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Quality"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>de calidad superior</i>: of superior quality",
+     "<i>de alta calidad</i>, <i>de buena calidad</i>: high quality, good quality",
+     "<i>de calidad media</i>: of average quality",
+     "<i>de calidad dudosa</i>: of questionable quality. <i>El material es de calidad dudosa</i>, The material is of questionable quality.",
+     "<i>de calidad deficiente</i>: of poor quality",
+     "<i>satisfactorio</i>: satisfactory",
+     "<i>pasable</i>: passable, barely acceptable"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Reviews"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un/una fuera de serie</i>: an exceptional person, in a league of their own",
+     "<i>fuera de lo común</i>: out of the ordinary",
+     "<i>del montón</i>: run of the mill, nothing special",
+     "<i>ameno</i>: engaging, easy to enjoy (a talk, a book, a class)",
+     "<i>no se ajusta a lo que anuncian</i>: it doesn't match what they advertise"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In business"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>garantizar la calidad</i>, <i>asegurar la calidad</i>: to guarantee quality, to ensure quality",
+     "<i>mejorar la calidad</i>, <i>aumentar la calidad</i>: to improve quality, to raise quality"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La empresa garantiza la calidad de todos sus productos.",
+      "en": "The company guarantees the quality of all its products."
+     },
+     {
+      "x": "Su forma de vestir es siempre muy distinguida.",
+      "en": "His way of dressing is always very distinguished."
+     },
+     {
+      "x": "El hotel ofrece un servicio de calidad superior.",
+      "en": "The hotel offers a superior-quality service."
+     },
+     {
+      "x": "La decoración le pareció bastante antiestética.",
+      "en": "He found the decoration rather ugly."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "handsome, distinguished: apuesto, distinguido",
+   "common, in poor taste: vulgar",
+   "of superior / questionable / poor quality: de calidad superior / dudosa / deficiente",
+   "exceptional / run of the mill: fuera de serie / del montón"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How was the breakfast?",
+      "options": [
+       "Really very good",
+       "Barely acceptable",
+       "The best part of the stay"
+      ],
+      "answer": 1,
+      "x": "El desayuno fue pasable.",
+      "why": "Pasable = passable, barely acceptable."
+     },
+     {
+      "q": "What is the guide like?",
+      "options": [
+       "Exceptional",
+       "A bit strange",
+       "Not very good"
+      ],
+      "answer": 0,
+      "x": "El guía es un fuera de serie.",
+      "why": "Un fuera de serie = someone in a league of their own."
+     },
+     {
+      "q": "What is wrong with the room?",
+      "options": [
+       "It's too small for two people",
+       "It's too expensive",
+       "It's not as advertised"
+      ],
+      "answer": 2,
+      "x": "El cuarto no se ajusta a lo que anuncian en la página.",
+      "why": "No se ajusta a = it doesn't match."
+     },
+     {
+      "q": "How was the talk?",
+      "options": [
+       "Easy to enjoy",
+       "Hard to follow",
+       "Far too long"
+      ],
+      "answer": 0,
+      "x": "La charla fue amenísima.",
+      "why": "Ameno = engaging. Amenísima = very engaging."
+     },
+     {
+      "q": "What is the hotel like?",
+      "options": [
+       "One of the best",
+       "Almost empty",
+       "Nothing special"
+      ],
+      "answer": 2,
+      "x": "Es un hotel del montón.",
+      "why": "Del montón = run of the mill."
+     },
+     {
+      "q": "Is the furniture good?",
+      "options": [
+       "Yes, it's excellent",
+       "Probably not",
+       "It's average"
+      ],
+      "answer": 1,
+      "x": "Los muebles son de calidad dudosa.",
+      "why": "De calidad dudosa = of questionable quality."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The materials are of questionable quality.",
+      "x": "Los materiales son de calidad dudosa."
+     },
+     {
+      "en": "She's a singer in a league of her own.",
+      "x": "Es una cantante fuera de serie."
+     },
+     {
+      "en": "The talk was very engaging.",
+      "x": "La charla fue muy amena.",
+      "alts": [
+       "La charla fue [muy amena|amenísima]."
+      ]
+     },
+     {
+      "en": "The room doesn't match what they advertise.",
+      "x": "El cuarto no se ajusta a lo que anuncian.",
+      "alts": [
+       "[El cuarto|La habitación] no se ajusta a lo que anuncian."
+      ]
+     },
+     {
+      "en": "It's a run-of-the-mill restaurant, nothing out of the ordinary.",
+      "x": "Es un restaurante del montón, nada fuera de lo común."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The hotel has an outstanding beach, but the rooms don't match what was advertised.",
+      "x": "El hotel tiene una playa fuera de serie, pero los cuartos no se ajustan a lo anunciado.",
+      "alts": [
+       "El hotel tiene una playa fuera de serie, pero [los cuartos|las habitaciones] no se ajustan a [lo anunciado|lo que anuncian]."
+      ]
+     },
+     {
+      "en": "The welcome talk was so tedious that half the guests left before the end.",
+      "x": "La charla de bienvenida fue tan pesada que la mitad de los huéspedes se fue antes del final.",
+      "alts": [
+       "La charla de bienvenida fue tan pesada que la mitad de los huéspedes se [fue|fueron] antes del final."
+      ]
+     },
+     {
+      "en": "It isn't a bad place, but it's run of the mill. For that price I expected something out of the ordinary.",
+      "x": "No es un mal sitio, pero es del montón. Por ese precio esperaba algo fuera de lo común.",
+      "alts": [
+       "No es un mal [sitio|lugar], pero es del montón. Por ese precio esperaba algo fuera de lo común."
+      ]
+     },
+     {
+      "en": "The play started off tedious, but the second act was gripping from start to finish.",
+      "x": "La obra de teatro empezó pesada, pero el segundo acto fue apasionante de principio a fin.",
+      "alts": [
+       "La obra (de teatro) [empezó|arrancó] pesada, pero el segundo acto fue apasionante de principio a fin."
+      ]
+     },
+     {
+      "en": "My piano teacher was one of a kind, and her classes were never tedious.",
+      "x": "Mi profesora de piano era una fuera de serie y sus clases nunca eran pesadas.",
+      "alts": [
+       "Mi profesora de piano era una fuera de serie y sus clases nunca [eran|fueron] pesadas."
+      ]
+     },
+     {
+      "en": "The company guarantees the quality of its products, but the chair I received fell apart in a week.",
+      "x": "La empresa garantiza la calidad de sus productos, pero la silla que recibí se desarmó en una semana.",
+      "alts": [
+       "La empresa garantiza la calidad de sus productos, pero la silla que recibí se [desarmó|dañó|rompió] en una semana."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short review of a place, a show or a course you know: its quality, whether it is special or ordinary, and whether you enjoyed it.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "calidad",
+         "pasable"
+        ],
+        "label": "quality: de calidad dudosa, de buena calidad, pasable"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "fuera de serie",
+         "fuera de lo común",
+         "del montón"
+        ],
+        "label": "special or ordinary: fuera de serie, del montón"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "ameno",
+         "amena",
+         "pesado",
+         "pesada",
+         "apasionante",
+         "amenísim",
+         "pesadísim"
+        ],
+        "label": "how it felt: ameno, pesado, apasionante"
+       }
+      ],
+      "model": "El curso de cocina es de muy buena calidad. La profesora es una fuera de serie. Las clases son amenísimas, aunque la parte de teoría es un poco pesada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The joke was in poor taste\": which one?",
+      "options": [
+       "El chiste fue apuesto.",
+       "El chiste fue vulgar.",
+       "El chiste fue pasable."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "The food was barely acceptable. What do you say?",
+      "options": [
+       "La comida estaba exquisita.",
+       "La comida es de calidad superior.",
+       "La comida estaba pasable."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Atractivo y calidad en C1: de \"apuesto\" a \"vulgar\", de \"deficiente\" a \"superior\"",
+  "_test": [
+   [
+    "Is pasable praise?|Yes, it was very good|No, barely acceptable|Yes, the best part",
+    {
+     "q": "How was the breakfast?",
+     "options": [
+      "Really very good",
+      "Barely acceptable",
+      "The best part of the stay"
+     ],
+     "answer": 1,
+     "x": "El desayuno fue pasable.",
+     "why": "Pasable = passable, barely acceptable."
+    }
+   ],
+   [
+    "How good is the guide?|Outstanding|Out of order|Off duty",
+    {
+     "q": "What is the guide like?",
+     "options": [
+      "Exceptional",
+      "A bit strange",
+      "Not very good"
+     ],
+     "answer": 0,
+     "x": "El guía es un fuera de serie.",
+     "why": "Un fuera de serie = someone in a league of their own."
+    }
+   ],
+   [
+    "What is wrong with the room?|It's much too small for two people|It's too far away|It's not as advertised",
+    {
+     "q": "What is wrong with the room?",
+     "options": [
+      "It's too small for two people",
+      "It's too expensive",
+      "It's not as advertised"
+     ],
+     "answer": 2,
+     "x": "El cuarto no se ajusta a lo que anuncian en la página.",
+     "why": "No se ajusta a = it doesn't match."
+    }
+   ],
+   [
+    "How was the talk?|Easy to enjoy|Hard to follow|Far too long",
+    {
+     "q": "How was the talk?",
+     "options": [
+      "Easy to enjoy",
+      "Hard to follow",
+      "Far too long"
+     ],
+     "answer": 0,
+     "x": "La charla fue amenísima.",
+     "why": "Ameno = engaging. Amenísima = very engaging."
+    }
+   ],
+   [
+    "How special is the hotel?|One of the best|Almost empty|Nothing special",
+    {
+     "q": "What is the hotel like?",
+     "options": [
+      "One of the best",
+      "Almost empty",
+      "Nothing special"
+     ],
+     "answer": 2,
+     "x": "Es un hotel del montón.",
+     "why": "Del montón = run of the mill."
+    }
+   ],
+   [
+    "What does the reviewer think of the furniture?|Clearly excellent|Probably poor|Brand new",
+    {
+     "q": "Is the furniture good?",
+     "options": [
+      "Yes, it's excellent",
+      "Probably not",
+      "It's average"
+     ],
+     "answer": 1,
+     "x": "Los muebles son de calidad dudosa.",
+     "why": "De calidad dudosa = of questionable quality."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short review of a place, a show or a course you know: its quality, whether it is special or ordinary, and whether you enjoyed it.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "calidad",
+        "pasable"
+       ],
+       "label": "quality: de calidad dudosa, de buena calidad, pasable"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "fuera de serie",
+        "fuera de lo común",
+        "del montón"
+       ],
+       "label": "special or ordinary: fuera de serie, del montón"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "ameno",
+        "amena",
+        "pesado",
+        "pesada",
+        "apasionante",
+        "amenísim",
+        "pesadísim"
+       ],
+       "label": "how it felt: ameno, pesado, apasionante"
+      }
+     ],
+     "model": "El curso de cocina es de muy buena calidad. La profesora es una fuera de serie. Las clases son amenísimas, aunque la parte de teoría es un poco pesada."
+    }
+   ],
+   [
+    "¿Qué describe \"vulgar\" en español?|Siempre algo ofensivo|Falta de refinamiento o elegancia|Un color específico",
+    {
+     "q": "\"The joke was in poor taste\": which one?",
+     "options": [
+      "El chiste fue apuesto.",
+      "El chiste fue vulgar.",
+      "El chiste fue pasable."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Calidad pasable\" es...|Un elogio|Apenas aceptable, no realmente buena|La calidad más alta",
+    {
+     "q": "The food was barely acceptable. What do you say?",
+     "options": [
+      "La comida estaba exquisita.",
+      "La comida es de calidad superior.",
+      "La comida estaba pasable."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-normalidad-c1": {
+  "id": "nt-normalidad-c1",
+  "title": "Conventional, unusual and outstanding",
+  "canDo": "say that something is normal, unusual or outstanding: convencional, un fuera de serie",
+  "intro": "Words for what is usual, what is unexpected and what is outstanding, and verbs for following a rule or a standard.",
+  "words": [
+   {
+    "x": "convencional",
+    "en": "conventional"
+   },
+   {
+    "x": "un fuera de serie",
+    "en": "one of a kind"
+   },
+   {
+    "x": "ajustarse a",
+    "en": "to conform to"
+   },
+   {
+    "x": "estándar",
+    "en": "standard"
+   },
+   {
+    "x": "naturalmente",
+    "en": "naturally"
+   },
+   {
+    "x": "inesperado",
+    "en": "unexpected"
+   },
+   {
+    "x": "lo habitual",
+    "en": "the usual thing"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Usual"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>usual, corriente</i>: usual, ordinary",
+     "<i>lo habitual</i>: the usual thing",
+     "<i>convencional</i>: conventional",
+     "<i>estándar</i>: standard (no plural ending needed: <i>modelos estándar</i>)",
+     "<i>uniforme</i>: uniform, even",
+     "<i>establecido</i>: established",
+     "<i>conocido, sabido</i>: well known, known",
+     "<i>comprensible, creíble</i>: understandable, believable",
+     "<i>sensato, moderado</i>: sensible, moderate",
+     "<i>vulgar</i>: common, undistinguished. It's often negative."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Unusual and outstanding"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>inesperado</i>: unexpected. <i>Su reacción fue del todo inesperada</i>, His reaction was completely unexpected.",
+     "<i>inusual</i>: unusual",
+     "<i>excepcional, extraordinario</i>: exceptional, extraordinary",
+     "<i>sensacional, asombroso</i>: sensational, amazing",
+     "<i>admirable</i>: admirable",
+     "<i>fuera de lo común</i>: out of the ordinary",
+     "<i>un/una fuera de serie</i>: an exceptional person, always as praise. <i>Es un fuera de serie en su profesión</i>, He's one of a kind in his profession.",
+     "<i>la anormalidad</i>: abnormality"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Rules and standards"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>normalizar</i>: to normalise, to make something usual",
+     "<i>regular</i>: to regulate. <i>El gobierno reguló la actividad del sector</i>, The government regulated the sector's activity.",
+     "<i>ajustarse a</i>: to conform to. <i>El procedimiento se ajusta al modelo estándar de la industria</i>, The procedure conforms to the industry's standard model.",
+     "<i>atenerse a la norma</i>: to keep to the rule",
+     "<i>el canon</i>: the canon, the accepted standard"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adverbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>naturalmente</i>: naturally, of course. <i>Naturalmente, todos esperaban ese resultado</i>, Naturally, everyone expected that result.",
+     "<i>usualmente</i>: usually",
+     "<i>raramente</i>: rarely",
+     "<i>excepcionalmente</i>: as an exception, or exceptionally",
+     "<i>inesperadamente</i>: unexpectedly"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Su talento resultó verdaderamente sensacional.",
+      "en": "His talent turned out to be truly sensational."
+     },
+     {
+      "x": "El resultado fue moderado, ni bueno ni malo.",
+      "en": "The result was moderate, neither good nor bad."
+     },
+     {
+      "x": "Excepcionalmente, la reunión se celebró un domingo.",
+      "en": "As an exception, the meeting was held on a Sunday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "conventional, standard: convencional, estándar",
+   "unexpected, unusual: inesperado, inusual",
+   "an exceptional person: un fuera de serie",
+   "to conform to: ajustarse a",
+   "to normalise / to regulate: normalizar / regular"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend is an exceptional surgeon. What do you say?",
+      "options": [
+       "Es un cirujano vulgar.",
+       "Es un cirujano corriente.",
+       "Es un fuera de serie."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"The government has to regulate the sector\": El gobierno tiene que ___ el sector.",
+      "options": [
+       "regular",
+       "atenerse",
+       "ajustarse"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Normalidad en C1: de lo \"convencional\" a \"un fuera de serie\"",
+  "_test": [
+   [
+    "\"Es un fuera de serie\" es...|Una crítica|Un elogio hacia alguien excepcional|Una descripción neutra",
+    {
+     "q": "Your friend is an exceptional surgeon. What do you say?",
+     "options": [
+      "Es un cirujano vulgar.",
+      "Es un cirujano corriente.",
+      "Es un fuera de serie."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"normalizar\" y \"regular\"?|Ninguna|Normalizar es convertir en norma habitual; regular es establecer reglas formales|Regular es más coloquial",
+    {
+     "q": "\"The government has to regulate the sector\": El gobierno tiene que ___ el sector.",
+     "options": [
+      "regular",
+      "atenerse",
+      "ajustarse"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-interes-c1": {
+  "id": "nt-interes-c1",
+  "title": "Fascinating or deadly boring",
+  "canDo": "say how interesting or boring something is: apasionante, morirse de aburrimiento",
+  "intro": "Words for saying that something is fascinating, entertaining, dull or unbearable.",
+  "words": [
+   {
+    "x": "apasionante",
+    "en": "gripping"
+   },
+   {
+    "x": "ameno",
+    "en": "engaging, entertaining"
+   },
+   {
+    "x": "morirse de aburrimiento",
+    "en": "to be bored to death"
+   },
+   {
+    "x": "monótono",
+    "en": "monotonous"
+   },
+   {
+    "x": "fuera de lo común",
+    "en": "out of the ordinary"
+   },
+   {
+    "x": "No te lo pierdas.",
+    "en": "Don't miss it."
+   },
+   {
+    "x": "el discurso",
+    "en": "the talk, the speech"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Interesting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>apasionante</i>: gripping, fascinating",
+     "<i>ameno</i>: engaging, pleasant to follow (a talk, a book). <i>Su discurso resultó ameno pese a lo técnico del tema</i>, His speech turned out to be engaging despite the technical subject.",
+     "<i>asombroso</i>: amazing",
+     "<i>seductor, atrayente</i>: seductive, appealing",
+     "<i>excepcional</i>: exceptional",
+     "<i>fuera de lo común</i>, <i>poco común</i>: out of the ordinary, unusual. <i>Es un espectáculo fuera de lo común, no te lo pierdas</i>, It's an unusual show, don't miss it."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Dull"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>monótono</i>: monotonous. <i>El trabajo se volvió monótono con el tiempo</i>, The job became monotonous over time.",
+     "<i>pesado</i>: tedious, heavy going",
+     "<i>molesto</i>: annoying",
+     "<i>insoportable</i>: unbearable",
+     "<i>vulgar</i>: common, undistinguished",
+     "<i>normal y corriente</i>: perfectly ordinary",
+     "<i>morirse de aburrimiento</i>: to be bored to death (informal). <i>La charla fue tan larga que me moría de aburrimiento</i>, The talk was so long that I was dying of boredom."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>despertar interés</i>: to arouse interest",
+     "<i>carecer de interés</i>: to lack interest",
+     "<i>interesarse por</i>: to take an interest in",
+     "<i>sentirse atraído por</i>: to feel drawn to",
+     "<i>atraer, fascinar</i>: to attract, to fascinate",
+     "<i>motivar, motivarse</i>: to motivate, to get motivated",
+     "<i>rechazar</i>: to reject"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la atracción</i>: attraction. <i>carecer de atracción</i>, to lack appeal",
+     "<i>la fascinación</i>: fascination. <i>mostrar fascinación ante algo</i>, to show fascination with something",
+     "<i>la indiferencia</i>: indifference. <i>tratar a alguien con indiferencia</i>, to treat someone with indifference",
+     "<i>el fastidio</i>: annoyance",
+     "<i>la pesadez</i>: tediousness. <i>¡Qué pesadez!</i>, What a bore!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La novela resultó apasionante de principio a fin.",
+      "en": "The novel turned out to be gripping from start to finish."
+     },
+     {
+      "x": "Su actitud indiferente ante el problema sorprendió a todos.",
+      "en": "His indifferent attitude toward the problem surprised everyone."
+     },
+     {
+      "x": "El ruido constante del tráfico resulta insoportable.",
+      "en": "The constant traffic noise is unbearable."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "gripping: apasionante",
+   "engaging, pleasant to follow: ameno",
+   "monotonous / tedious / unbearable: monótono / pesado / insoportable",
+   "to be bored to death: morirse de aburrimiento",
+   "to arouse interest / to lack interest: despertar interés / carecer de interés"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The film was gripping. What do you say?",
+      "options": [
+       "La película fue pesada.",
+       "La película fue apasionante.",
+       "La película fue monótona."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The speech was engaging and easy to follow\": El discurso fue ___ y fácil de seguir.",
+      "options": [
+       "ameno",
+       "molesto",
+       "insoportable"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Interés en C1: de \"apasionante\" a \"morirse de aburrimiento\"",
+  "_test": [
+   [
+    "¿Qué diferencia hay entre \"ameno\" y \"apasionante\"?|Ninguna|Ameno es agradable de seguir; apasionante implica mayor intensidad|Apasionante es más aburrido",
+    {
+     "q": "The film was gripping. What do you say?",
+     "options": [
+      "La película fue pesada.",
+      "La película fue apasionante.",
+      "La película fue monótona."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué implica \"motivarse\" que no implica simplemente \"interesarse\"?|Nada, son iguales|Un impulso hacia la acción, no solo curiosidad pasiva|Aburrimiento",
+    {
+     "q": "\"The speech was engaging and easy to follow\": El discurso fue ___ y fácil de seguir.",
+     "options": [
+      "ameno",
+      "molesto",
+      "insoportable"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-importancia-c1": {
+  "id": "nt-importancia-c1",
+  "title": "Importance and not caring",
+  "canDo": "say that something matters a lot, or not at all: de suma importancia, importarle un comino",
+  "intro": "Words for how important or serious something is, for playing it down and for not caring at all.",
+  "words": [
+   {
+    "x": "la trascendencia",
+    "en": "the significance"
+   },
+   {
+    "x": "importarle un pimiento a alguien",
+    "en": "not to give a damn (Spain; un comino in Latin America)"
+   },
+   {
+    "x": "restar importancia a",
+    "en": "to play down"
+   },
+   {
+    "x": "de suma importancia",
+    "en": "of the utmost importance"
+   },
+   {
+    "x": "ser clave",
+    "en": "to be key"
+   },
+   {
+    "x": "pasar por alto",
+    "en": "to overlook"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la relevancia, la trascendencia</i>: relevance, significance",
+     "<i>el alcance</i>: scope, reach, how far something goes. <i>El alcance del problema fue mayor de lo esperado</i>, The scope of the problem was greater than expected.",
+     "<i>la repercusión</i>: impact, consequences. <i>La decisión tuvo una gran repercusión en la opinión pública</i>, The decision had a major impact on public opinion.",
+     "<i>la gravedad</i>: seriousness (only of bad things)",
+     "<i>la fuerza, la intensidad</i>: strength, intensity"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Very important"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>crucial, vital</i>: crucial, vital. <i>Es un tema de vital importancia para el futuro de la empresa</i>, It's a matter of vital importance for the company's future.",
+     "<i>primario, primordial</i>: primary, essential",
+     "<i>de suma importancia</i>: of the utmost importance",
+     "<i>ser clave</i>: to be key. <i>Es clave que</i> + subjunctive: <i>Es clave que vengan hoy</i>, It's key that they come today.",
+     "<i>lo grave no es… sino…</i>: what's serious isn't… but…",
+     "<i>afectar a</i>: to affect. <i>La crisis afecta a todos los sectores por igual</i>, The crisis affects all sectors equally."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not important"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>restar importancia a</i>, <i>restarle importancia</i>: to play down",
+     "<i>darle importancia a algo</i>: to make something important. <i>No hay que darle tanta importancia</i>, There's no need to make so much of it.",
+     "<i>pasar por alto</i>: to overlook",
+     "<i>importarle un comino</i>, <i>importarle un pepino</i>: not to care at all (informal). <i>Me importa un comino</i>, I couldn't care less.",
+     "<i>importarle un pimiento</i>: the same, mainly in Spain. <i>Le importa un pimiento lo que piensen los demás</i>, He couldn't care less what others think.",
+     "<i>resultarle indiferente</i>: the same idea in formal Spanish. <i>Me resulta indiferente</i>, I'm indifferent to it."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Afectar</i> takes <i>a</i> before its object: <i>Esto nos afecta <b>a</b> todos</i>, This affects us all."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Nadie calculó bien la gravedad del problema.",
+      "en": "No one properly gauged the seriousness of the problem."
+     },
+     {
+      "x": "Su decisión tuvo un alcance mucho mayor del previsto.",
+      "en": "His decision had a much greater scope than anticipated."
+     },
+     {
+      "x": "Este dato es primordial para entender el resto del informe.",
+      "en": "This piece of data is essential to understanding the rest of the report."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "scope / impact: el alcance / la repercusión",
+   "seriousness (of something bad): la gravedad",
+   "to play down: restarle importancia a",
+   "to overlook: pasar por alto",
+   "I couldn't care less: Me importa un comino."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does the manager think it's serious?",
+      "options": [
+       "No, it's a small thing",
+       "Yes, very serious",
+       "He isn't sure yet"
+      ],
+      "answer": 0,
+      "x": "Es un incidente menor; no hay que darle tanta importancia.",
+      "why": "No hay que darle tanta importancia = there's no need to make so much of it."
+     },
+     {
+      "q": "What don't people know yet?",
+      "options": [
+       "Who caused the leak",
+       "How far the leak goes",
+       "When the leak began"
+      ],
+      "answer": 1,
+      "x": "Nadie sabe todavía el alcance real de la filtración.",
+      "why": "El alcance = the scope, how far something goes."
+     },
+     {
+      "q": "Does he care what the press says?",
+      "options": [
+       "Yes, it worries him a lot",
+       "Yes, a little",
+       "No, not at all"
+      ],
+      "answer": 2,
+      "x": "A mí me importa un comino lo que diga la prensa.",
+      "why": "Me importa un comino = I couldn't care less."
+     },
+     {
+      "q": "What is she worried about?",
+      "options": [
+       "The price of the computer",
+       "The data on the computer",
+       "The person who took it"
+      ],
+      "answer": 1,
+      "x": "Lo grave no es el computador, sino los datos que tenía.",
+      "why": "Lo grave no es… sino… = what's serious isn't… but…"
+     },
+     {
+      "q": "What happened with the warning email?",
+      "options": [
+       "They overlooked it",
+       "They replied at once",
+       "They sent it to everyone"
+      ],
+      "answer": 0,
+      "x": "Pasaron por alto el correo de sistemas que advertía del riesgo.",
+      "why": "Pasar por alto = to overlook."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We can't play it down.",
+      "x": "No podemos restarle importancia.",
+      "alts": [
+       "No podemos [restarle|quitarle] importancia."
+      ]
+     },
+     {
+      "en": "What's serious isn't the computer, but the data.",
+      "x": "Lo grave no es el computador, sino los datos.",
+      "alts": [
+       "Lo grave no es el [computador|portátil], sino los datos."
+      ]
+     },
+     {
+      "en": "Nobody knows the real scope of the leak yet.",
+      "x": "Nadie sabe todavía el alcance real de la filtración.",
+      "alts": [
+       "[Nadie sabe todavía|Todavía nadie sabe|Nadie sabe aún] el alcance real de la filtración."
+      ]
+     },
+     {
+      "en": "It's key that we call the patients today.",
+      "x": "Es clave que llamemos a los pacientes hoy.",
+      "alts": [
+       "Es clave que llamemos a los pacientes hoy (mismo).",
+       "Es clave que hoy llamemos a los pacientes."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Nobody gauged how serious the problem was until patients started calling.",
+      "x": "Nadie midió la gravedad del problema hasta que los pacientes empezaron a llamar.",
+      "alts": [
+       "Nadie [midió|calculó] (bien) la gravedad del problema hasta que los pacientes empezaron a llamar.",
+       "Nadie [midió|calculó] (bien) la gravedad del problema hasta que empezaron a llamar los pacientes."
+      ]
+     },
+     {
+      "en": "The theft had a far wider reach than expected. It affected three thousand patients, many of them children.",
+      "x": "El robo tuvo un alcance mucho mayor del previsto. Afectó a tres mil pacientes, muchos de ellos niños.",
+      "alts": [
+       "El robo tuvo un alcance mucho mayor [del previsto|de lo previsto|de lo que se esperaba]. Afectó a tres mil pacientes, muchos de ellos niños."
+      ]
+     },
+     {
+      "en": "If we overlook this warning, the next leak could cost the clinic its licence.",
+      "x": "Si pasamos por alto esta advertencia, la próxima filtración le podría costar la licencia a la clínica.",
+      "alts": [
+       "Si pasamos por alto esta advertencia, la próxima filtración [le podría costar|podría costarle] la licencia a la clínica."
+      ]
+     },
+     {
+      "en": "With all due respect, we cannot play down something that affects the privacy of three thousand people.",
+      "x": "Con todo respeto, no podemos restarle importancia a algo que afecta la privacidad de tres mil personas.",
+      "alts": [
+       "Con todo respeto, no podemos [restarle|quitarle] importancia a algo que afecta (a) la privacidad de tres mil personas."
+      ]
+     },
+     {
+      "en": "What is serious is not the computer. It is that the records were not encrypted, and nobody had checked.",
+      "x": "Lo grave no es el computador. Es que los datos no estaban cifrados, y nadie lo había revisado.",
+      "alts": [
+       "Lo grave no es el computador. Es que los datos no estaban [cifrados|encriptados], y nadie lo había revisado."
+      ]
+     },
+     {
+      "en": "It is of the utmost importance that every patient hears it from us before reading it in the paper.",
+      "x": "Es de suma importancia que cada paciente se entere por nosotros antes de leerlo en el periódico.",
+      "alts": [
+       "Es de suma importancia que cada paciente se entere por nosotros antes de leerlo en [el periódico|la prensa]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two or three sentences about a problem at work or in your city that people are playing down. Say why it matters and what the serious part is.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "gravedad",
+         "alcance",
+         "repercusión",
+         "trascendencia",
+         "consecuencias"
+        ],
+        "label": "la gravedad, el alcance or la repercusión"
+       },
+       {
+        "type": "regex",
+        "pattern": "lo (grave|importante|preocupante|serio) no es",
+        "label": "lo grave no es… sino…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "restar importancia",
+         "restarle importancia",
+         "restando importancia",
+         "pasar por alto",
+         "pasó por alto",
+         "pasaron por alto",
+         "es clave",
+         "de suma importancia"
+        ],
+        "label": "restarle importancia, pasar por alto or es clave"
+       }
+      ],
+      "model": "En mi edificio, la administración le está restando importancia a la grieta del parqueadero. Lo grave no es la grieta, sino que nadie sabe su alcance real. Es clave que venga un ingeniero esta semana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I couldn't care less\" (to a friend): which one?",
+      "options": [
+       "Es de suma importancia.",
+       "Me importa un comino.",
+       "No lo pasé por alto."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Nobody understood how serious the accident was\": Nadie entendió la ___ del accidente.",
+      "options": [
+       "gravedad",
+       "relevancia",
+       "fuerza"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Importancia en C1: de \"trascendencia\" a \"importarle un pimiento\"",
+  "_test": [
+   [
+    "What is the manager doing?|Playing the problem down|Taking it very seriously|Blaming the employee",
+    {
+     "q": "Does the manager think it's serious?",
+     "options": [
+      "No, it's a small thing",
+      "Yes, very serious",
+      "He isn't sure yet"
+     ],
+     "answer": 0,
+     "x": "Es un incidente menor; no hay que darle tanta importancia.",
+     "why": "No hay que darle tanta importancia = there's no need to make so much of it."
+    }
+   ],
+   [
+    "What does el alcance measure?|How far it spreads|How guilty the thief really is|How quickly it all happened",
+    {
+     "q": "What don't people know yet?",
+     "options": [
+      "Who caused the leak",
+      "How far the leak goes",
+      "When the leak began"
+     ],
+     "answer": 1,
+     "x": "Nadie sabe todavía el alcance real de la filtración.",
+     "why": "El alcance = the scope, how far something goes."
+    }
+   ],
+   [
+    "How much does he care?|He's very worried|He couldn't care less|He's mildly bothered by it",
+    {
+     "q": "Does he care what the press says?",
+     "options": [
+      "Yes, it worries him a lot",
+      "Yes, a little",
+      "No, not at all"
+     ],
+     "answer": 2,
+     "x": "A mí me importa un comino lo que diga la prensa.",
+     "why": "Me importa un comino = I couldn't care less."
+    }
+   ],
+   [
+    "Where does she put the weight?|On the price of the computer|On the records inside it|On the thief's identity",
+    {
+     "q": "What is she worried about?",
+     "options": [
+      "The price of the computer",
+      "The data on the computer",
+      "The person who took it"
+     ],
+     "answer": 1,
+     "x": "Lo grave no es el computador, sino los datos que tenía.",
+     "why": "Lo grave no es… sino… = what's serious isn't… but…"
+    }
+   ],
+   [
+    "What did they do with the warning?|Paid no attention to it at all|Replied to it at once|Sent it to the whole team",
+    {
+     "q": "What happened with the warning email?",
+     "options": [
+      "They overlooked it",
+      "They replied at once",
+      "They sent it to everyone"
+     ],
+     "answer": 0,
+     "x": "Pasaron por alto el correo de sistemas que advertía del riesgo.",
+     "why": "Pasar por alto = to overlook."
+    }
+   ],
+   [
+    "Nobody knows the real reach of the leak yet.|Nadie sabe todavía el alcance real de la filtración.",
+    {
+     "en": "Nobody knows the real scope of the leak yet.",
+     "x": "Nadie sabe todavía el alcance real de la filtración.",
+     "alts": [
+      "[Nadie sabe todavía|Todavía nadie sabe|Nadie sabe aún] el alcance real de la filtración."
+     ]
+    }
+   ],
+   [
+    "It is key that we call the patients today.|Es clave que llamemos a los pacientes hoy.",
+    {
+     "en": "It's key that we call the patients today.",
+     "x": "Es clave que llamemos a los pacientes hoy.",
+     "alts": [
+      "Es clave que llamemos a los pacientes hoy (mismo).",
+      "Es clave que hoy llamemos a los pacientes."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two or three sentences about a problem at work or in your city that people are playing down. Say why it matters and what the serious part is.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "gravedad",
+        "alcance",
+        "repercusión",
+        "trascendencia",
+        "consecuencias"
+       ],
+       "label": "la gravedad, el alcance or la repercusión"
+      },
+      {
+       "type": "regex",
+       "pattern": "lo (grave|importante|preocupante|serio) no es",
+       "label": "lo grave no es… sino…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "restar importancia",
+        "restarle importancia",
+        "restando importancia",
+        "pasar por alto",
+        "pasó por alto",
+        "pasaron por alto",
+        "es clave",
+        "de suma importancia"
+       ],
+       "label": "restarle importancia, pasar por alto or es clave"
+      }
+     ],
+     "model": "En mi edificio, la administración le está restando importancia a la grieta del parqueadero. Lo grave no es la grieta, sino que nadie sabe su alcance real. Es clave que venga un ingeniero esta semana."
+    }
+   ],
+   [
+    "\"Le importa un pimiento.\" ¿Qué registro es?|Formal|Coloquial|Técnico",
+    {
+     "q": "\"I couldn't care less\" (to a friend): which one?",
+     "options": [
+      "Es de suma importancia.",
+      "Me importa un comino.",
+      "No lo pasé por alto."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Para qué tipo de situaciones se reserva \"gravedad\"?|Situaciones positivas|Situaciones negativas o problemáticas|Cualquier situación",
+    {
+     "q": "\"Nobody understood how serious the accident was\": Nadie entendió la ___ del accidente.",
+     "options": [
+      "gravedad",
+      "relevancia",
+      "fuerza"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-adecuacion-c1": {
+  "id": "nt-adecuacion-c1",
+  "title": "Appropriate, harmful or out of place",
+  "canDo": "say that something is appropriate, harmful or out of place",
+  "intro": "Words for what fits a situation and what doesn't, and phrases for staying polite, protesting or putting up with something.",
+  "words": [
+   {
+    "x": "guardar las formas",
+    "en": "to stay polite, to keep up appearances"
+   },
+   {
+    "x": "estar contraindicado para",
+    "en": "to be contraindicated for"
+   },
+   {
+    "x": "improcedente",
+    "en": "inappropriate, out of order"
+   },
+   {
+    "x": "fuera de lugar",
+    "en": "out of place"
+   },
+   {
+    "x": "ajustarse a",
+    "en": "to conform to"
+   },
+   {
+    "x": "lo apropiado",
+    "en": "the appropriate thing"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Appropriate"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>adecuado, oportuno</i>: suitable, well timed",
+     "<i>lo apropiado</i>: the appropriate thing",
+     "<i>indicado para</i>: right for, recommended for. <i>La persona indicada para el puesto</i>, the right person for the job.",
+     "<i>compatible con</i>: compatible with",
+     "<i>actuar con tacto</i>: to act tactfully",
+     "<i>comportarse con cordura</i>: to behave sensibly",
+     "<i>la moderación</i>: moderation",
+     "<i>guardar las formas</i>, <i>guardar la compostura</i>: to stay polite, to keep your composure. <i>Supo guardar las formas pese a estar muy enojado</i>, He managed to stay polite despite being very angry.",
+     "<i>me parece razonable que</i> + subjunctive: it seems reasonable to me that"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not appropriate"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>inapropiado, inadecuado</i>: inappropriate, unsuitable",
+     "<i>inoportuno</i>: badly timed",
+     "<i>fuera de lugar</i>: out of place",
+     "<i>improcedente</i>: improper, out of order (formal)",
+     "<i>desproporcionado</i>: disproportionate. <i>Su reacción fue completamente desproporcionada</i>, His reaction was completely disproportionate.",
+     "<i>una barbaridad</i>: an outrage",
+     "<i>un disparate</i>: nonsense",
+     "<i>incompatible con, contrario a</i>: incompatible with, contrary to",
+     "<i>contraindicado para</i>: contraindicated for (medical). <i>Este medicamento está contraindicado para personas con hipertensión</i>, This medication is contraindicated for people with high blood pressure."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Good and bad effects"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>perjudicial</i>: harmful",
+     "<i>beneficioso, provechoso</i>: beneficial, useful. <i>La medida resultó muy beneficiosa para la economía local</i>, The measure proved very beneficial for the local economy.",
+     "<i>ventajoso</i>: advantageous",
+     "<i>propicio</i>: favourable (a moment, conditions)",
+     "<i>fructífero</i>: fruitful (work, a meeting that gave results)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adapting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ajustarse a, adecuarse a</i>: to conform to, to adapt to",
+     "<i>hacer un ajuste, realizar un ajuste</i>: to make an adjustment",
+     "<i>hacer una adaptación</i>: to make an adaptation",
+     "<i>acondicionar</i>: to fit out. <i>La empresa tuvo que acondicionar el local antes de abrir</i>, The company had to fit out the premises before opening."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Protesting and putting up with it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Eso sí que no!</i>: That I won't have!",
+     "<i>por ahí no paso</i>: I won't accept that (informal, mainly Spain)",
+     "<i>hacer la vista gorda</i>, <i>hacerse el de la vista gorda</i>: to turn a blind eye",
+     "<i>conformarse con</i>: to settle for",
+     "<i>no queda más remedio que</i> + infinitive: there's no choice but to",
+     "<i>Ni modo.</i>: Oh well, nothing to be done. (informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Intentó adecuarse a las nuevas normas de la empresa.",
+      "en": "He tried to adapt to the company's new rules."
+     },
+     {
+      "x": "Su comportamiento fue contrario a lo acordado.",
+      "en": "His behavior was contrary to what had been agreed."
+     },
+     {
+      "x": "Realizaron varios ajustes antes de firmar el contrato.",
+      "en": "They made several adjustments before signing the contract."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "out of place / out of order: fuera de lugar / improcedente",
+   "to stay polite: guardar las formas",
+   "harmful / beneficial: perjudicial / beneficioso",
+   "it seems reasonable that: me parece razonable que + subjunctive",
+   "there's no choice but to: no queda más remedio que + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does he think of the parties?",
+      "options": [
+       "They're fun",
+       "They're fairly normal",
+       "They're an outrage"
+      ],
+      "answer": 2,
+      "x": "Lo de las fiestas hasta las cinco es una barbaridad.",
+      "why": "Una barbaridad = an outrage."
+     },
+     {
+      "q": "What did the administrator do about it?",
+      "options": [
+       "Nothing, on purpose",
+       "He called the police",
+       "He warned the owner"
+      ],
+      "answer": 0,
+      "x": "El administrador se hizo el de la vista gorda durante meses.",
+      "why": "Hacerse el de la vista gorda = to turn a blind eye."
+     },
+     {
+      "q": "How did the neighbours behave?",
+      "options": [
+       "They shouted at the owner",
+       "They stayed polite",
+       "They left the meeting"
+      ],
+      "answer": 1,
+      "x": "Aunque estaban furiosos, los vecinos supieron guardar las formas.",
+      "why": "Guardar las formas = to stay polite."
+     },
+     {
+      "q": "Is she happy with the outcome?",
+      "options": [
+       "Yes, it's what she wanted",
+       "No, but she has to accept it",
+       "No, and she's going to appeal"
+      ],
+      "answer": 1,
+      "x": "No es lo que queríamos, pero no queda más remedio que aceptarlo.",
+      "why": "No queda más remedio que = there's no choice but to."
+     },
+     {
+      "q": "What does the letter say about the fine?",
+      "options": [
+       "It's too high",
+       "It must be paid today",
+       "It's out of order"
+      ],
+      "answer": 2,
+      "x": "Cobrar una multa sin aviso previo es improcedente.",
+      "why": "Improcedente = out of order (formal)."
+     },
+     {
+      "q": "They have closed the pool, and you can't do anything about it. What do you say?",
+      "options": [
+       "¡Eso sí que no!",
+       "Ni modo.",
+       "Qué oportuno."
+      ],
+      "answer": 1,
+      "why": "Ni modo = oh well, nothing to be done."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "That comment was out of place.",
+      "x": "Ese comentario estuvo fuera de lugar.",
+      "alts": [
+       "[Ese|El] comentario [estuvo|fue] fuera de lugar."
+      ]
+     },
+     {
+      "en": "Parties until five? That I won't have!",
+      "x": "¿Fiestas hasta las cinco? ¡Eso sí que no!",
+      "alts": [
+       "¿Fiestas hasta las cinco? ¡Eso sí que no!",
+       "¿Fiestas hasta las cinco? Eso sí que no."
+      ]
+     },
+     {
+      "en": "There's no choice but to go to the mayor's office.",
+      "x": "No queda más remedio que ir a la alcaldía.",
+      "alts": [
+       "No [queda|hay] más remedio que ir a la alcaldía.",
+       "No queda otra que ir a la alcaldía."
+      ]
+     },
+     {
+      "en": "The administrator turned a blind eye.",
+      "x": "El administrador se hizo el de la vista gorda.",
+      "alts": [
+       "El administrador [se hizo el de la vista gorda|hizo la vista gorda]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I think it's reasonable for him to rent out his apartment, but not for it to become a nightclub.",
+      "x": "Me parece razonable que alquile su apartamento, pero no que se convierta en una discoteca.",
+      "alts": [
+       "Me parece razonable que [alquile|arriende] su apartamento, pero no que se convierta en una discoteca."
+      ]
+     },
+     {
+      "en": "The owner's reply was out of place. Even so, the neighbours kept their manners and let him finish.",
+      "x": "La respuesta del dueño estuvo fuera de lugar. Aun así, los vecinos guardaron las formas y lo dejaron terminar.",
+      "alts": [
+       "La respuesta del dueño [estuvo|fue] fuera de lugar. Aun así, los vecinos guardaron las formas y lo dejaron terminar."
+      ]
+     },
+     {
+      "en": "Charging every owner for the damage that just one of them caused would be nonsense.",
+      "x": "Cobrarles a todos los propietarios por los daños que causó uno solo sería un disparate.",
+      "alts": [
+       "[Cobrarles|Cobrar] a todos los propietarios por los daños que causó uno solo sería un disparate."
+      ]
+     },
+     {
+      "en": "He turned a blind eye for months, and now he has no choice but to act.",
+      "x": "Se hizo el de la vista gorda durante meses, y ahora no le queda más remedio que actuar.",
+      "alts": [
+       "Se hizo el de la vista gorda durante meses, y ahora no le queda [más remedio|otra] que actuar.",
+       "Hizo la vista gorda durante meses, y ahora no le queda [más remedio|otra] que actuar."
+      ]
+     },
+     {
+      "en": "We wanted a ban and we got a fine. We'll have to settle for that.",
+      "x": "Queríamos una prohibición y conseguimos una multa. Nos tocará conformarnos con eso.",
+      "alts": [
+       "Queríamos una prohibición y conseguimos una multa. Nos [tocará|va a tocar] conformarnos con eso.",
+       "Queríamos una prohibición y conseguimos una multa. [Tendremos que|Habrá que] conformarnos con eso."
+      ]
+     },
+     {
+      "en": "The pool is closed again this weekend. Oh well, there's nothing to be done.",
+      "x": "La piscina está cerrada otra vez este fin de semana. Ni modo, no hay nada que hacer.",
+      "alts": [
+       "La piscina está cerrada [otra vez|de nuevo] este fin de semana. Ni modo, no hay nada que hacer."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three sentences about something in your building, street or office that goes too far: what is reasonable, what isn't, and what you have to put up with.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "razonable que",
+        "label": "what is reasonable: me parece razonable que + subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "fuera de lugar",
+         "improcedente",
+         "un disparate",
+         "una barbaridad",
+         "eso sí que no",
+         "por ahí no paso",
+         "desproporcionado",
+         "desproporcionada"
+        ],
+        "label": "what isn't: fuera de lugar, una barbaridad"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no queda más remedio",
+         "no nos queda más remedio",
+         "no me queda más remedio",
+         "conformarnos con",
+         "conformarme con",
+         "ni modo",
+         "no queda otra",
+         "vista gorda"
+        ],
+        "label": "what you put up with: no queda más remedio que"
+       }
+      ],
+      "model": "Me parece razonable que el vecino de arriba haga reuniones los sábados. Lo que es una barbaridad es que pongan música a todo volumen hasta las cuatro. Si la administración no hace nada, no nos queda más remedio que llamar a la policía."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"This medication is contraindicated for children\": which one?",
+      "options": [
+       "Este medicamento está indicado para niños.",
+       "Este medicamento está contraindicado para niños.",
+       "Este medicamento está fuera de lugar para niños."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He was furious, but he stayed polite\": Estaba furioso, pero ___.",
+      "options": [
+       "hizo la vista gorda",
+       "hizo un ajuste",
+       "guardó las formas"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Adecuación en C1: \"guardar las formas\" y \"estar contraindicado para\"",
+  "_test": [
+   [
+    "What does the speaker think of the parties?|They're a bit much|They're quite normal|They're an outrage",
+    {
+     "q": "What does he think of the parties?",
+     "options": [
+      "They're fun",
+      "They're fairly normal",
+      "They're an outrage"
+     ],
+     "answer": 2,
+     "x": "Lo de las fiestas hasta las cinco es una barbaridad.",
+     "why": "Una barbaridad = an outrage."
+    }
+   ],
+   [
+    "What did the administrator do?|Looked away on purpose, every time|Couldn't hear it from his office|Warned the owner",
+    {
+     "q": "What did the administrator do about it?",
+     "options": [
+      "Nothing, on purpose",
+      "He called the police",
+      "He warned the owner"
+     ],
+     "answer": 0,
+     "x": "El administrador se hizo el de la vista gorda durante meses.",
+     "why": "Hacerse el de la vista gorda = to turn a blind eye."
+    }
+   ],
+   [
+    "How did the neighbours behave?|They shouted at the owner|They kept their manners|They left the meeting",
+    {
+     "q": "How did the neighbours behave?",
+     "options": [
+      "They shouted at the owner",
+      "They stayed polite",
+      "They left the meeting"
+     ],
+     "answer": 1,
+     "x": "Aunque estaban furiosos, los vecinos supieron guardar las formas.",
+     "why": "Guardar las formas = to stay polite."
+    }
+   ],
+   [
+    "Is she happy with the outcome?|Yes, it's exactly what she wanted|No, but there is no way out|No, and she plans to appeal",
+    {
+     "q": "Is she happy with the outcome?",
+     "options": [
+      "Yes, it's what she wanted",
+      "No, but she has to accept it",
+      "No, and she's going to appeal"
+     ],
+     "answer": 1,
+     "x": "No es lo que queríamos, pero no queda más remedio que aceptarlo.",
+     "why": "No queda más remedio que = there's no choice but to."
+    }
+   ],
+   [
+    "What is improcedente saying?|It's illegal, full stop|It's too expensive|It's not the proper way",
+    {
+     "q": "What does the letter say about the fine?",
+     "options": [
+      "It's too high",
+      "It must be paid today",
+      "It's out of order"
+     ],
+     "answer": 2,
+     "x": "Cobrar una multa sin aviso previo es improcedente.",
+     "why": "Improcedente = out of order (formal)."
+    }
+   ],
+   [
+    "What does ni modo show?|Real anger|A shrug of resignation|Pleasant surprise",
+    {
+     "q": "They have closed the pool, and you can't do anything about it. What do you say?",
+     "options": [
+      "¡Eso sí que no!",
+      "Ni modo.",
+      "Qué oportuno."
+     ],
+     "answer": 1,
+     "why": "Ni modo = oh well, nothing to be done."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three sentences about something in your building, street or office that goes too far: what is reasonable, what isn't, and what you have to put up with.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "razonable que",
+       "label": "what is reasonable: me parece razonable que + subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "fuera de lugar",
+        "improcedente",
+        "un disparate",
+        "una barbaridad",
+        "eso sí que no",
+        "por ahí no paso",
+        "desproporcionado",
+        "desproporcionada"
+       ],
+       "label": "what isn't: fuera de lugar, una barbaridad"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no queda más remedio",
+        "no nos queda más remedio",
+        "no me queda más remedio",
+        "conformarnos con",
+        "conformarme con",
+        "ni modo",
+        "no queda otra",
+        "vista gorda"
+       ],
+       "label": "what you put up with: no queda más remedio que"
+      }
+     ],
+     "model": "Me parece razonable que el vecino de arriba haga reuniones los sábados. Lo que es una barbaridad es que pongan música a todo volumen hasta las cuatro. Si la administración no hace nada, no nos queda más remedio que llamar a la policía."
+    }
+   ],
+   [
+    "¿En qué contexto es más habitual \"contraindicado para\"?|Gustos personales|Contexto médico/técnico|Conversación informal",
+    {
+     "q": "\"This medication is contraindicated for children\": which one?",
+     "options": [
+      "Este medicamento está indicado para niños.",
+      "Este medicamento está contraindicado para niños.",
+      "Este medicamento está fuera de lugar para niños."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Guardó las formas\" significa que...|Estuvo de acuerdo con todo|Mantuvo la compostura social, independientemente de lo que sintiera|Se enojó abiertamente",
+    {
+     "q": "\"He was furious, but he stayed polite\": Estaba furioso, pero ___.",
+     "options": [
+      "hizo la vista gorda",
+      "hizo un ajuste",
+      "guardó las formas"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-aceptabilidad-c1": {
+  "id": "nt-aceptabilidad-c1",
+  "title": "Acceptable, outrageous or intolerable",
+  "canDo": "say that something is reasonable, absurd or unacceptable",
+  "intro": "Words for what you find reasonable or absurd, and verbs for accepting, allowing and opposing things.",
+  "words": [
+   {
+    "x": "razonable",
+    "en": "reasonable"
+   },
+   {
+    "x": "el disparate",
+    "en": "the absurdity"
+   },
+   {
+    "x": "una auténtica barbaridad",
+    "en": "an absolute outrage"
+   },
+   {
+    "x": "No paso por eso.",
+    "en": "I won't stand for that."
+   },
+   {
+    "x": "difícilmente aceptable",
+    "en": "hardly acceptable"
+   },
+   {
+    "x": "reconocer un error",
+    "en": "to acknowledge a mistake"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Acceptable or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>razonable</i>: reasonable",
+     "<i>admisible, inadmisible</i>: admissible, unacceptable. <i>Resulta inadmisible</i>, It is unacceptable. (formal)",
+     "<i>coherente, incoherente</i>: consistent, inconsistent",
+     "<i>ilógico</i>: illogical",
+     "<i>difícilmente aceptable</i>: hardly acceptable. <i>Su propuesta resulta difícilmente aceptable</i>, His proposal is hardly acceptable.",
+     "<i>éticamente aceptable</i>: ethically acceptable",
+     "<i>tener sentido</i>: to make sense. <i>El plan no tiene ningún sentido</i>, The plan makes no sense at all.",
+     "<i>comportarse como es debido</i>, <i>como debe ser</i>: to behave properly"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la tolerancia, la aceptación</i>: tolerance, acceptance",
+     "<i>un acierto, un desacierto</i>: a good decision, a mistake",
+     "<i>una incoherencia</i>: an inconsistency",
+     "<i>un disparate</i>: an absurdity, nonsense",
+     "<i>una barbaridad</i>: an outrage. <i>Lo que hizo fue una auténtica barbaridad</i>, What he did was an absolute outrage."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Una barbaridad</i> can also just mean a huge amount: <i>Cuesta una barbaridad</i>, It costs a fortune."
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>reconocer</i>: to acknowledge, to admit. <i>La empresa reconoció públicamente su error</i>, The company publicly acknowledged its mistake. It's also to recognise: <i>No la reconocí</i>, I didn't recognise her.",
+     "<i>reconocer los méritos de alguien</i>: to recognise someone's merits",
+     "<i>admitir, disculpar</i>: to admit, to excuse",
+     "<i>permitir</i>: to allow",
+     "<i>impedir</i>: to prevent, to block. <i>impedir el paso</i>, to block the way",
+     "<i>oponerse a</i>: to oppose. <i>oponerse a una idea</i>, to oppose an idea",
+     "<i>pasar por algo</i>: to put up with something (informal). <i>No paso por eso</i>, I won't stand for that. <i>No pienso pasar por esa falta de respeto</i>, I'm not going to put up with that lack of respect."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In formal Spanish, use <i>No puedo aceptarlo</i> (I can't accept it) instead of <i>No paso por eso</i>."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Reconoció sus errores delante de todos.",
+      "en": "He admitted his mistakes in front of everyone."
+     },
+     {
+      "x": "Su actitud fue del todo incoherente con lo que había dicho antes.",
+      "en": "His attitude was completely inconsistent with what he had said before."
+     },
+     {
+      "x": "Se opuso firmemente a la propuesta.",
+      "en": "He firmly opposed the proposal."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "reasonable / unacceptable: razonable / inadmisible",
+   "an absurdity / an outrage: un disparate / una barbaridad",
+   "I won't stand for that: No paso por eso.",
+   "to oppose: oponerse a",
+   "to make sense: tener sentido"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It makes no sense\": which one?",
+      "options": [
+       "No es como debe ser.",
+       "No paso por eso.",
+       "No tiene sentido."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"They opposed the plan\": Se ___ al plan.",
+      "options": [
+       "opusieron",
+       "impidieron",
+       "permitieron"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Aceptabilidad en C1: de \"razonable\" a \"disparate\", y \"no paso por eso\"",
+  "_test": [
+   [
+    "\"Fue una barbaridad.\" ¿Qué tipo de juicio expresa?|Aprobación neutra|Indignación fuerte ante algo excesivo o injusto|Indiferencia",
+    {
+     "q": "\"It makes no sense\": which one?",
+     "options": [
+      "No es como debe ser.",
+      "No paso por eso.",
+      "No tiene sentido."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"No paso por eso.\" ¿Qué registro es?|Formal|Coloquial|Técnico",
+    {
+     "q": "\"They opposed the plan\": Se ___ al plan.",
+     "options": [
+      "opusieron",
+      "impidieron",
+      "permitieron"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-conformidad-c1": {
+  "id": "nt-conformidad-c1",
+  "title": "Going along, reluctantly or willingly",
+  "canDo": "say that you agree, settle for something or have no choice: conformarse con, no quedar más remedio",
+  "intro": "Words for agreeing, for accepting something you aren't happy with and for ignoring something on purpose.",
+  "words": [
+   {
+    "x": "hacer la vista gorda",
+    "en": "to turn a blind eye"
+   },
+   {
+    "x": "no quedar más remedio",
+    "en": "to have no choice"
+   },
+   {
+    "x": "conformarse con",
+    "en": "to settle for"
+   },
+   {
+    "x": "por consenso",
+    "en": "by consensus"
+   },
+   {
+    "x": "estar conforme",
+    "en": "to be in agreement"
+   },
+   {
+    "x": "ceder",
+    "en": "to give way"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Agreeing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la aprobación</i>: approval. <i>Cuentan con mi aprobación</i>, They have my approval.",
+     "<i>el consentimiento</i>: consent. <i>Finalmente nos dio su consentimiento</i>, In the end she gave us her consent.",
+     "<i>por consenso</i>: by consensus. <i>La decisión se tomó por consenso entre todos los socios</i>, The decision was made by consensus among all the partners.",
+     "<i>dar el visto bueno</i>: to give the go ahead",
+     "<i>estar conforme</i>: to be in agreement"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "El sí and el no"
+   },
+   {
+    "t": "p",
+    "html": "With an article or another determiner, <i>sí</i> and <i>no</i> are nouns: <i>un no rotundo</i>, a flat no."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No dudamos en darles el sí</i>: We didn't hesitate to say yes to them.",
+     "<i>Inténtalo, total, el no ya lo tienes</i>: Try it, the worst they can say is no."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Accepting without being happy"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>conformarse con</i>: to settle for, to make do with. <i>Se conformó con una disculpa, aunque esperaba más</i>, He settled for an apology, although he expected more.",
+     "<i>ceder</i>: to give way",
+     "<i>con resignación</i>: with resignation. <i>Reaccionó con resignación ante la mala noticia</i>, He reacted with resignation to the bad news.",
+     "<i>con paciencia, con tolerancia</i>: patiently, tolerantly",
+     "<i>hacer la vista gorda</i>: to turn a blind eye. <i>El jefe hizo la vista gorda ante el retraso</i>, The boss turned a blind eye to the delay."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No choice"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>no quedar más remedio que</i>, <i>no haber más remedio que</i>: to have no choice but to. <i>No quedó más remedio que aceptar las condiciones</i>, There was no choice but to accept the conditions.",
+     "<i>no quedar otro remedio</i>, <i>no haber otro remedio</i>: the same",
+     "<i>no haber otra salida que</i>: to be no other way out but to"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El profesor hizo la vista gorda con el celular en clase.",
+      "en": "The teacher turned a blind eye to the phone in class."
+     },
+     {
+      "x": "Se conformaron con lo que había, sin protestar.",
+      "en": "They made do with what there was, without complaining."
+     },
+     {
+      "x": "No había otra salida que renegociar el contrato.",
+      "en": "There was no other way out but to renegotiate the contract."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "by consensus: por consenso",
+   "to settle for: conformarse con",
+   "to turn a blind eye: hacer la vista gorda",
+   "there's no choice but to: no queda más remedio que + infinitive",
+   "a flat no: un no rotundo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The teacher turned a blind eye\": which one?",
+      "options": [
+       "El profesor dio el visto bueno.",
+       "El profesor hizo la vista gorda.",
+       "El profesor se conformó."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"She settled for an apology\": Se conformó ___ una disculpa.",
+      "options": [
+       "con",
+       "de",
+       "por"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Conformidad en C1: \"hacer la vista gorda\" y \"no quedar más remedio\"",
+  "_test": [
+   [
+    "\"Hizo la vista gorda\" significa que...|Aprobó activamente algo|Vio algo irregular y decidió no intervenir|No vio nada",
+    {
+     "q": "\"The teacher turned a blind eye\": which one?",
+     "options": [
+      "El profesor dio el visto bueno.",
+      "El profesor hizo la vista gorda.",
+      "El profesor se conformó."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Se conformó con una disculpa.\" ¿Qué matiz suele tener?|Plena satisfacción|Cierta insatisfacción de fondo|Indiferencia total",
+    {
+     "q": "\"She settled for an apology\": Se conformó ___ una disculpa.",
+     "options": [
+      "con",
+      "de",
+      "por"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-correccion-c1": {
+  "id": "nt-correccion-c1",
+  "title": "Getting things right and fixing errors",
+  "canDo": "talk about good decisions, mistakes and fixing them: un acierto, rectificar",
+  "intro": "Words for getting something right, for different kinds of mistakes and for putting them right.",
+  "words": [
+   {
+    "x": "un acierto",
+    "en": "a good call"
+   },
+   {
+    "x": "a la perfección",
+    "en": "to perfection"
+   },
+   {
+    "x": "subsanar",
+    "en": "to rectify"
+   },
+   {
+    "x": "el fallo",
+    "en": "the flaw, the error"
+   },
+   {
+    "x": "corregir",
+    "en": "to correct"
+   },
+   {
+    "x": "dar en el clavo",
+    "en": "to hit the nail on the head"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Getting it right"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un acierto</i>: a good decision. <i>Las medidas adoptadas fueron un acierto para la empresa</i>, The measures taken were a good decision for the company.",
+     "<i>dar en el clavo</i>: to hit the nail on the head",
+     "<i>a la perfección</i>: perfectly. <i>Interpretó la pieza a la perfección</i>, He performed the piece to perfection.",
+     "<i>la exactitud, la precisión</i>: accuracy, precision",
+     "<i>oportuno</i>: well timed, right for the moment",
+     "<i>ajustarse a un modelo, a un ideal, a un canon</i>: to conform to a model, an ideal, a canon"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Mistakes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un descuido, un despiste</i>: a slip, a careless mistake",
+     "<i>un fallo</i>: a flaw, an error",
+     "<i>un defecto</i>: a defect. <i>un objeto defectuoso</i>, a faulty object",
+     "<i>cometer una equivocación, un disparate, una irregularidad</i>: to make a mistake, to do something absurd, to commit an irregularity",
+     "<i>un error insignificante</i>: a trivial mistake",
+     "<i>un error imperdonable</i>: an unforgivable mistake. <i>Fue un error imperdonable en un profesional de su nivel</i>, It was an unforgivable mistake for a professional of his level.",
+     "<i>meter la pata</i>: to put your foot in it (informal)",
+     "<i>a la topa tolondra</i>: in a slapdash way (informal, Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "People"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>minucioso, detallista</i>: meticulous, attentive to detail",
+     "<i>descuidado</i>: careless",
+     "<i>torpe</i>: clumsy",
+     "<i>desastroso</i>: disastrous, hopeless"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Admitting and fixing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>reconocer un error, confesar un error</i>: to admit a mistake, to confess to a mistake. <i>Reconoció el error apenas se dio cuenta</i>, He admitted the mistake as soon as he noticed it.",
+     "<i>provocar un error</i>: to cause a mistake",
+     "<i>corregir, subsanar</i>: to correct, to put right (<i>subsanar</i> is formal)",
+     "<i>rectificar</i>: to correct (a decision, something you said). <i>Tuvo que rectificar su decisión ante la presión pública</i>, He had to reverse his decision under public pressure.",
+     "<i>la rectificación</i>: correction",
+     "<i>reparar</i>: to repair (an object, a defect, damage). <i>Tuvieron que reparar el defecto antes de entregar el producto</i>, They had to fix the flaw before delivering the product.",
+     "<i>pulir</i>: to polish. <i>pulir una imperfección</i>, to smooth out a flaw"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El revisor, muy detallista, no dejó pasar ni un solo fallo.",
+      "en": "The meticulous reviewer let not a single mistake slip through."
+     },
+     {
+      "x": "Cometió una irregularidad grave en la contabilidad.",
+      "en": "He committed a serious irregularity in the accounting."
+     },
+     {
+      "x": "El diseño se ajusta perfectamente al canon clásico.",
+      "en": "The design perfectly conforms to the classical canon."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a good decision: un acierto",
+   "perfectly: a la perfección",
+   "to correct a decision or something you said: rectificar",
+   "to repair an object or damage: reparar",
+   "careless / clumsy / meticulous: descuidado / torpe / minucioso"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Was hiring the band a good idea?",
+      "options": [
+       "No, it cost too much",
+       "Yes, a very good one",
+       "They don't know yet"
+      ],
+      "answer": 1,
+      "x": "Contratar a esa banda fue todo un acierto.",
+      "why": "Un acierto = a good decision."
+     },
+     {
+      "q": "How were the invitations done?",
+      "options": [
+       "Carefully, by hand",
+       "By a design studio",
+       "Carelessly, in a rush"
+      ],
+      "answer": 2,
+      "x": "Las invitaciones se hicieron a la topa tolondra.",
+      "why": "A la topa tolondra = in a slapdash way."
+     },
+     {
+      "q": "What was in the second email?",
+      "options": [
+       "The right date",
+       "An invitation",
+       "A photo of the venue"
+      ],
+      "answer": 0,
+      "x": "Hubo que rectificar la fecha en el correo siguiente.",
+      "why": "Rectificar = to correct."
+     },
+     {
+      "q": "What is Juliana like?",
+      "options": [
+       "Careless",
+       "Meticulous",
+       "Relaxed"
+      ],
+      "answer": 1,
+      "x": "Juliana es muy detallista: no se le escapa ni una coma.",
+      "why": "Detallista = attentive to detail."
+     },
+     {
+      "q": "How was the sound?",
+      "options": [
+       "It failed a few times",
+       "Only good for an hour",
+       "Perfect all night"
+      ],
+      "answer": 2,
+      "x": "El sonido funcionó a la perfección durante toda la noche.",
+      "why": "A la perfección = perfectly."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Hiring the band was a great decision.",
+      "x": "Contratar a la banda fue todo un acierto.",
+      "alts": [
+       "Contratar a la banda fue (todo) un acierto."
+      ]
+     },
+     {
+      "en": "The invitations were done in a slapdash way.",
+      "x": "Las invitaciones se hicieron a la topa tolondra."
+     },
+     {
+      "en": "The date had to be corrected.",
+      "x": "Hubo que rectificar la fecha.",
+      "alts": [
+       "[Hubo que|Tocó] [rectificar|corregir] la fecha."
+      ]
+     },
+     {
+      "en": "You hit the nail on the head.",
+      "x": "Diste en el clavo.",
+      "alts": [
+       "[Diste|Usted dio|Dio] en el clavo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Putting the stage at the back of the hall was a good call: everyone could see the band.",
+      "x": "Poner la tarima al fondo del salón fue un acierto: todo el mundo podía ver a la banda.",
+      "alts": [
+       "Poner la tarima al fondo del salón fue un acierto: [todo el mundo podía|todos podían] ver a la banda."
+      ]
+     },
+     {
+      "en": "It was an unforgivable oversight. Even so, we put it right the same day with an email to every guest.",
+      "x": "Fue un descuido imperdonable. Aun así, lo subsanamos el mismo día con un correo a cada invitado.",
+      "alts": [
+       "Fue un descuido imperdonable. Aun así, lo [subsanamos|corregimos|solucionamos] el mismo día con un correo a cada invitado."
+      ]
+     },
+     {
+      "en": "Whoever designed the invitations did them any old how and didn't even read them.",
+      "x": "Quien diseñó las invitaciones las hizo a la topa tolondra y ni siquiera las leyó.",
+      "alts": [
+       "[Quien|El que|La persona que] diseñó las invitaciones las hizo a la topa tolondra y ni siquiera las leyó."
+      ]
+     },
+     {
+      "en": "The new coordinator is so meticulous that she checked the guest list name by name.",
+      "x": "La nueva coordinadora es tan minuciosa que revisó la lista de invitados nombre por nombre.",
+      "alts": [
+       "La nueva coordinadora es tan [minuciosa|detallista] que revisó la lista de invitados nombre por nombre."
+      ]
+     },
+     {
+      "en": "At first, the manager said the printers were to blame. Then he corrected himself and admitted the mistake.",
+      "x": "Al principio, el gerente dijo que la culpa era de la imprenta. Después rectificó y reconoció el error.",
+      "alts": [
+       "Al principio, el gerente dijo que la culpa era de la imprenta. [Después|Luego] [rectificó|se corrigió] y reconoció el error."
+      ]
+     },
+     {
+      "en": "You hit the nail on the head with the music, and the food came out perfectly too.",
+      "x": "Diste en el clavo con la música, y la comida también salió a la perfección.",
+      "alts": [
+       "Diste en el clavo con la música, y la comida también salió a la perfección.",
+       "Diste en el clavo con la música, y la comida salió a la perfección también."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three or four lines about something you organised or did recently: one good decision, one mistake, and how it was fixed.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "acierto",
+         "en el clavo",
+         "a la perfección"
+        ],
+        "label": "what went well: un acierto, a la perfección"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "despiste",
+         "descuido",
+         "a la topa tolondra",
+         "error",
+         "metí la pata"
+        ],
+        "label": "the mistake: un despiste, a la topa tolondra"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "rectific",
+         "subsan",
+         "repar",
+         "arregl",
+         "correg",
+         "corrig",
+         "pulir",
+         "pulimos"
+        ],
+        "label": "how it was fixed: rectificar, subsanar, reparar"
+       }
+      ],
+      "model": "Organizar el paseo en una finca con piscina fue todo un acierto. El único descuido fue que nadie llevó la ubicación, y llegamos a la finca equivocada. Lo subsanamos con una llamada al dueño y una hora más de carretera."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They repaired the faulty printer\": ___ la impresora defectuosa.",
+      "options": [
+       "Rectificaron",
+       "Repararon",
+       "Cometieron"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone has said exactly the right thing. What do you say?",
+      "options": [
+       "Metiste la pata.",
+       "Fue un descuido.",
+       "Diste en el clavo."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Corrección en C1: de \"un acierto\" a \"a la perfección\"",
+  "_test": [
+   [
+    "What was the band?|A gamble|A really good decision|A costly mistake that hurt",
+    {
+     "q": "Was hiring the band a good idea?",
+     "options": [
+      "No, it cost too much",
+      "Yes, a very good one",
+      "They don't know yet"
+     ],
+     "answer": 1,
+     "x": "Contratar a esa banda fue todo un acierto.",
+     "why": "Un acierto = a good decision."
+    }
+   ],
+   [
+    "How were the invitations done?|With great care and patience|By a design studio|Carelessly, in a rush",
+    {
+     "q": "How were the invitations done?",
+     "options": [
+      "Carefully, by hand",
+      "By a design studio",
+      "Carelessly, in a rush"
+     ],
+     "answer": 2,
+     "x": "Las invitaciones se hicieron a la topa tolondra.",
+     "why": "A la topa tolondra = in a slapdash way."
+    }
+   ],
+   [
+    "What did they fix?|A broken printer|A wrong statement|A finished design",
+    {
+     "q": "What was in the second email?",
+     "options": [
+      "The right date",
+      "An invitation",
+      "A photo of the venue"
+     ],
+     "answer": 0,
+     "x": "Hubo que rectificar la fecha en el correo siguiente.",
+     "why": "Rectificar = to correct."
+    }
+   ],
+   [
+    "What kind of person is Juliana?|Careless with details|Meticulous|Easy-going",
+    {
+     "q": "What is Juliana like?",
+     "options": [
+      "Careless",
+      "Meticulous",
+      "Relaxed"
+     ],
+     "answer": 1,
+     "x": "Juliana es muy detallista: no se le escapa ni una coma.",
+     "why": "Detallista = attentive to detail."
+    }
+   ],
+   [
+    "How did the sound work?|With a few small hitches|Only for the first hour|Without a single fault, all night",
+    {
+     "q": "How was the sound?",
+     "options": [
+      "It failed a few times",
+      "Only good for an hour",
+      "Perfect all night"
+     ],
+     "answer": 2,
+     "x": "El sonido funcionó a la perfección durante toda la noche.",
+     "why": "A la perfección = perfectly."
+    }
+   ],
+   [
+    "Hiring the band was a great call.|Contratar a la banda fue todo un acierto.",
+    {
+     "en": "Hiring the band was a great decision.",
+     "x": "Contratar a la banda fue todo un acierto.",
+     "alts": [
+      "Contratar a la banda fue (todo) un acierto."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three or four lines about something you organised or did recently: one good decision, one mistake, and how it was fixed.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "acierto",
+        "en el clavo",
+        "a la perfección"
+       ],
+       "label": "what went well: un acierto, a la perfección"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "despiste",
+        "descuido",
+        "a la topa tolondra",
+        "error",
+        "metí la pata"
+       ],
+       "label": "the mistake: un despiste, a la topa tolondra"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "rectific",
+        "subsan",
+        "repar",
+        "arregl",
+        "correg",
+        "corrig",
+        "pulir",
+        "pulimos"
+       ],
+       "label": "how it was fixed: rectificar, subsanar, reparar"
+      }
+     ],
+     "model": "Organizar el paseo en una finca con piscina fue todo un acierto. El único descuido fue que nadie llevó la ubicación, y llegamos a la finca equivocada. Lo subsanamos con una llamada al dueño y una hora más de carretera."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"rectificar\" y \"reparar\"?|Ninguna|Rectificar corrige decisiones/afirmaciones; reparar arregla defectos físicos|Reparar es más formal",
+    {
+     "q": "\"They repaired the faulty printer\": ___ la impresora defectuosa.",
+     "options": [
+      "Rectificaron",
+      "Repararon",
+      "Cometieron"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"descuidado\" y \"torpe\"?|Ninguna|Descuidado es por falta de atención; torpe es por falta de habilidad|Torpe es siempre peor",
+    {
+     "q": "Someone has said exactly the right thing. What do you say?",
+     "options": [
+      "Metiste la pata.",
+      "Fue un descuido.",
+      "Diste en el clavo."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-generalidad-especificidad-c1": {
+  "id": "nt-generalidad-especificidad-c1",
+  "title": "Broadly speaking or focusing on specifics",
+  "canDo": "talk in general terms and focus on one case: por lo general, centrarse en",
+  "intro": "Phrases for talking in general terms, for allowing exceptions and for going into one case in detail.",
+  "words": [
+   {
+    "x": "por lo general",
+    "en": "generally speaking"
+   },
+   {
+    "x": "centrarse en",
+    "en": "to focus on"
+   },
+   {
+    "x": "a grandes rasgos",
+    "en": "broadly speaking"
+   },
+   {
+    "x": "en concreto",
+    "en": "specifically"
+   },
+   {
+    "x": "salvo excepciones",
+    "en": "with some exceptions"
+   },
+   {
+    "x": "particular",
+    "en": "particular"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "In general"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>por lo general, por regla general</i>: generally, as a rule. <i>Por lo general, los resultados son positivos</i>, Generally speaking, the results are positive.",
+     "<i>a grandes rasgos, en líneas generales</i>: broadly speaking",
+     "<i>salvo excepciones</i>: with some exceptions",
+     "<i>en su totalidad</i>: in full, in its entirety. <i>Dicha información puede ser utilizada en su totalidad</i>, This information may be used in full.",
+     "<i>el conjunto de</i>: the whole of. <i>La medida beneficia al conjunto de la población</i>, The measure benefits the population as a whole.",
+     "<i>una creencia generalizada</i>: a widespread belief",
+     "<i>un rumor extendido</i>: a widespread rumour"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Specific"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en concreto, concretamente, específicamente</i>: specifically",
+     "<i>en particular, en especial</i>: in particular",
+     "<i>centrarse en</i>: to focus on. <i>El estudio se centra especialmente en los adolescentes</i>, The study focuses especially on teenagers.",
+     "<i>especificar</i>: to specify. <i>Es recomendable especificar el motivo de la solicitud</i>, It's advisable to specify the reason for the request.",
+     "<i>personalizar, individualizar</i>: to personalise, to adapt to each case. <i>individualizar el tratamiento</i>, to adapt the treatment to each patient"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Typical or distinctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un rasgo, una particularidad</i>: a feature, a special feature",
+     "<i>propio de</i>: typical of. <i>No es propio de ella</i>, It isn't like her.",
+     "<i>específico de, representativo de</i>: specific to, representative of",
+     "<i>inconfundible</i>: unmistakable. <i>Ese acento es totalmente inconfundible</i>, That accent is completely unmistakable.",
+     "<i>peculiar</i>: distinctive, unusual. It isn't always negative, as peculiar often is in English."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What it is made of, what it really is"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>constar de</i>: to consist of. <i>La escuela consta de dos salones</i>, The school consists of two classrooms.",
+     "<i>en apariencia</i>: on the surface",
+     "<i>en esencia</i>: in essence"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Por regla general, prefiere trabajar por la mañana.",
+      "en": "As a rule, he prefers to work in the morning."
+     },
+     {
+      "x": "El informe se centra en tres regiones concretas.",
+      "en": "The report focuses on three specific regions."
+     },
+     {
+      "x": "Tiene un estilo inconfundible.",
+      "en": "He has an unmistakable style."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "generally: por lo general",
+   "broadly speaking: a grandes rasgos",
+   "specifically: en concreto",
+   "to focus on: centrarse en",
+   "it isn't like her: no es propio de ella"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many rural schools have fewer than thirty pupils?",
+      "options": [
+       "All of them",
+       "Most of them",
+       "None of them"
+      ],
+      "answer": 1,
+      "x": "Por lo general, las escuelas rurales tienen menos de treinta alumnos.",
+      "why": "Por lo general = generally."
+     },
+     {
+      "q": "Which schools is the report about?",
+      "options": [
+       "All the schools in Boyacá",
+       "Those in three rural areas",
+       "The schools in the city"
+      ],
+      "answer": 1,
+      "x": "El informe se centra en tres veredas del norte de Boyacá.",
+      "why": "Centrarse en = to focus on."
+     },
+     {
+      "q": "What is the real problem?",
+      "options": [
+       "Money",
+       "Money and transport",
+       "Transport"
+      ],
+      "answer": 2,
+      "x": "En apariencia es un problema de dinero; en esencia, es de transporte.",
+      "why": "En apariencia = on the surface. En esencia = in essence."
+     },
+     {
+      "q": "Is Ms Gómez usually late?",
+      "options": [
+       "No, she isn't",
+       "Yes, often",
+       "Yes, every day"
+      ],
+      "answer": 0,
+      "x": "Llegar tarde no es propio de la profesora Gómez.",
+      "why": "No es propio de = it isn't like her."
+     },
+     {
+      "q": "Is there a speaking part in the exam?",
+      "options": [
+       "No, only a written part",
+       "Yes, that's all there is",
+       "Yes, and a written part too"
+      ],
+      "answer": 2,
+      "x": "La prueba consta de dos partes: una escrita y una oral.",
+      "why": "Constar de = to consist of."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Broadly speaking, the schools work well.",
+      "x": "A grandes rasgos, las escuelas funcionan bien.",
+      "alts": [
+       "[A grandes rasgos|En líneas generales], las escuelas funcionan bien."
+      ]
+     },
+     {
+      "en": "Specifically, three of them have no internet.",
+      "x": "En concreto, tres de ellas no tienen internet.",
+      "alts": [
+       "[En concreto|Concretamente|Específicamente], tres de ellas [no tienen|carecen de] internet."
+      ]
+     },
+     {
+      "en": "The school consists of two classrooms.",
+      "x": "La escuela consta de dos salones.",
+      "alts": [
+       "La escuela consta de dos [salones|aulas]."
+      ]
+     },
+     {
+      "en": "That reaction isn't like her.",
+      "x": "Esa reacción no es propia de ella."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "With a few exceptions, the schools we visited have drinking water, but none has a library.",
+      "x": "Salvo excepciones, las escuelas que visitamos tienen agua potable, pero ninguna tiene biblioteca.",
+      "alts": [
+       "Salvo (algunas) excepciones, las escuelas que visitamos tienen agua potable, pero ninguna tiene biblioteca."
+      ]
+     },
+     {
+      "en": "Broadly speaking, the results are good. Specifically, reading has improved in every district but one.",
+      "x": "A grandes rasgos, los resultados son buenos. En concreto, la lectura ha mejorado en todas las veredas menos una.",
+      "alts": [
+       "[A grandes rasgos|En líneas generales], los resultados son buenos. [En concreto|Concretamente], la lectura [ha mejorado|mejoró] en todas las veredas [menos|salvo|excepto] una."
+      ]
+     },
+     {
+      "en": "On the surface, it is a problem of money. In essence, it is that the children walk two hours to get there.",
+      "x": "En apariencia, es un problema de dinero. En esencia, es que los niños caminan dos horas para llegar.",
+      "alts": [
+       "En apariencia, es un problema de [dinero|plata]. En esencia, es que los niños caminan dos horas para llegar."
+      ]
+     },
+     {
+      "en": "The study focuses on the north of the department and does not claim to represent it as a whole.",
+      "x": "El estudio se centra en el norte del departamento y no pretende representarlo en su totalidad."
+     },
+     {
+      "en": "Teaching three grades at once is typical of the rural school, not a sign of failure.",
+      "x": "Enseñar tres grados a la vez es propio de la escuela rural, no señal de un fracaso.",
+      "alts": [
+       "Enseñar tres grados a la vez es propio de la escuela rural, no (una) señal de (un) fracaso."
+      ]
+     },
+     {
+      "en": "The kit each child receives consists of four notebooks, a dictionary and a pair of boots for the rain.",
+      "x": "El kit que recibe cada niño consta de cuatro cuadernos, un diccionario y unas botas para la lluvia.",
+      "alts": [
+       "El kit que recibe cada niño [consta de|se compone de|incluye] cuatro cuadernos, un diccionario y unas botas para la lluvia."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three sentences about a place or a group you know well: what it is like in general, one specific example, and what it is really like.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "por lo general",
+         "por regla general",
+         "a grandes rasgos",
+         "en líneas generales",
+         "salvo excepciones",
+         "en general"
+        ],
+        "label": "the general picture: por lo general, a grandes rasgos"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en concreto",
+         "en particular",
+         "concretamente",
+         "específicamente",
+         "se centra en"
+        ],
+        "label": "one case: en concreto..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en esencia",
+         "en apariencia",
+         "propio de",
+         "propia de",
+         "consta de"
+        ],
+        "label": "what it really is: en esencia, propio de"
+       }
+      ],
+      "model": "Por lo general, la gente de mi barrio se conoce y se saluda. En concreto, la señora de la tienda sabe el nombre de todos los perros de la cuadra. En apariencia es un barrio tranquilo; en esencia, es un pueblo dentro de la ciudad."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The report focuses on the rural schools\": El informe se centra ___ las escuelas rurales.",
+      "options": [
+       "a",
+       "en",
+       "de"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Broadly speaking, I agree\": ___, estoy de acuerdo.",
+      "options": [
+       "A grandes rasgos",
+       "En su totalidad",
+       "En concreto"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Generalidad y especificidad en C1: de \"por lo general\" a \"centrarse en\"",
+  "_test": [
+   [
+    "Does this apply to every school?|Yes, without exception|To most, not all|To none of them",
+    {
+     "q": "How many rural schools have fewer than thirty pupils?",
+     "options": [
+      "All of them",
+      "Most of them",
+      "None of them"
+     ],
+     "answer": 1,
+     "x": "Por lo general, las escuelas rurales tienen menos de treinta alumnos.",
+     "why": "Por lo general = generally."
+    }
+   ],
+   [
+    "What does the report look at?|Every school in the department|Three districts, closely|Only city schools",
+    {
+     "q": "Which schools is the report about?",
+     "options": [
+      "All the schools in Boyacá",
+      "Those in three rural areas",
+      "The schools in the city"
+     ],
+     "answer": 1,
+     "x": "El informe se centra en tres veredas del norte de Boyacá.",
+     "why": "Centrarse en = to focus on."
+    }
+   ],
+   [
+    "What is the real problem?|Money, just as it seems|Both, in equal measure|Transport, underneath",
+    {
+     "q": "What is the real problem?",
+     "options": [
+      "Money",
+      "Money and transport",
+      "Transport"
+     ],
+     "answer": 2,
+     "x": "En apariencia es un problema de dinero; en esencia, es de transporte.",
+     "why": "En apariencia = on the surface. En esencia = in essence."
+    }
+   ],
+   [
+    "What does she mean?|It's not like her|She owns no watch|It's her right",
+    {
+     "q": "Is Ms Gómez usually late?",
+     "options": [
+      "No, she isn't",
+      "Yes, often",
+      "Yes, every day"
+     ],
+     "answer": 0,
+     "x": "Llegar tarde no es propio de la profesora Gómez.",
+     "why": "No es propio de = it isn't like her."
+    }
+   ],
+   [
+    "What is consta de telling you?|What the test is made of|How difficult the test is overall|How long the test lasts",
+    {
+     "q": "Is there a speaking part in the exam?",
+     "options": [
+      "No, only a written part",
+      "Yes, that's all there is",
+      "Yes, and a written part too"
+     ],
+     "answer": 2,
+     "x": "La prueba consta de dos partes: una escrita y una oral.",
+     "why": "Constar de = to consist of."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three sentences about a place or a group you know well: what it is like in general, one specific example, and what it is really like.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "por lo general",
+        "por regla general",
+        "a grandes rasgos",
+        "en líneas generales",
+        "salvo excepciones",
+        "en general"
+       ],
+       "label": "the general picture: por lo general, a grandes rasgos"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en concreto",
+        "en particular",
+        "concretamente",
+        "específicamente",
+        "se centra en"
+       ],
+       "label": "one case: en concreto..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en esencia",
+        "en apariencia",
+        "propio de",
+        "propia de",
+        "consta de"
+       ],
+       "label": "what it really is: en esencia, propio de"
+      }
+     ],
+     "model": "Por lo general, la gente de mi barrio se conoce y se saluda. En concreto, la señora de la tienda sabe el nombre de todos los perros de la cuadra. En apariencia es un barrio tranquilo; en esencia, es un pueblo dentro de la ciudad."
+    }
+   ],
+   [
+    "\"Por lo general\" ¿admite excepciones?|Sí|No, es absoluto|Solo en textos formales",
+    {
+     "q": "\"The report focuses on the rural schools\": El informe se centra ___ las escuelas rurales.",
+     "options": [
+      "a",
+      "en",
+      "de"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué implica \"individualizar el tratamiento\"?|Aplicar el mismo tratamiento a todos|Adaptar el tratamiento general a cada caso concreto|Eliminar el tratamiento",
+    {
+     "q": "\"Broadly speaking, I agree\": ___, estoy de acuerdo.",
+     "options": [
+      "A grandes rasgos",
+      "En su totalidad",
+      "En concreto"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Judging with precise words, part 1",
+  "goal": "I can judge quality, interest, importance and correctness with precise words.",
+  "canDo": [
+   "describe quality and attractiveness",
+   "say something is ordinary, unusual or outstanding",
+   "say something is fascinating or boring",
+   "say something is important, appropriate or unacceptable",
+   "talk about getting things right and correcting mistakes"
+  ]
+ }
+}

@@ -1,0 +1,2677 @@
+{
+ "gr-oraciones-finales-a1": {
+  "id": "gr-oraciones-finales-a1",
+  "title": "What something is for (para + infinitive)",
+  "canDo": "say what something is for and why you do something",
+  "intro": "Use para + infinitive (trabajar, leer) for what something is for, and for why you do something: to, in order to.",
+  "words": [
+   {
+    "x": "para",
+    "en": "(in order) to, for"
+   },
+   {
+    "x": "para trabajar",
+    "en": "in order to work"
+   },
+   {
+    "x": "para leer",
+    "en": "for reading"
+   },
+   {
+    "x": "ganar",
+    "en": "to earn"
+   },
+   {
+    "x": "el dinero",
+    "en": "the money"
+   },
+   {
+    "x": "las gafas",
+    "en": "the glasses"
+   },
+   {
+    "x": "el bolígrafo",
+    "en": "the pen"
+   },
+   {
+    "x": "escribir",
+    "en": "to write"
+   },
+   {
+    "x": "aprender",
+    "en": "to learn"
+   },
+   {
+    "x": "¿Para qué?",
+    "en": "What for?"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What something is for"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El bolígrafo es para escribir</i>: The pen is for writing.",
+     "<i>Sirve para abrir botellas</i>: It's for opening bottles.",
+     "<i>Este café es para Laura</i>: This coffee is for Laura."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Why you do something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estudio español para trabajar en México</i>: I'm studying Spanish to work in Mexico.",
+     "<i>Ahorro para comprar un carro</i>: I'm saving to buy a car."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Para qué ahorras?</i>: What are you saving for?",
+     "<i>¿Para qué necesitas la computadora?</i>: What do you need the computer for?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Salir a, ir a, venir a"
+   },
+   {
+    "t": "p",
+    "html": "After verbs of going and coming, <i>a</i> + infinitive is usual: <i>Salgo a comprar pan</i>, I'm going out to buy bread."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estudio español a viajar</i> is wrong. For in order to, use <i>para</i>: <i>Estudio español para viajar</i>.",
+     "<i>Es para escribiendo</i> is wrong. Use the infinitive: <i>Es para escribir</i> (it's for writing)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Trabajo los fines de semana para ganar dinero extra.",
+      "en": "I work weekends to earn extra money."
+     },
+     {
+      "x": "Necesito gafas para leer.",
+      "en": "I need glasses to read."
+     },
+     {
+      "x": "Vengo a España para aprender español.",
+      "en": "I'm coming to Spain to learn Spanish."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "for, in order to: para + infinitive",
+   "It's for…: Es para… Sirve para…",
+   "What for?: ¿Para qué?",
+   "go out to…: salir a + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why is Ana saving money?",
+      "options": [
+       "To travel to Mexico",
+       "To buy a house in Mexico",
+       "To help a friend in Mexico"
+      ],
+      "answer": 0,
+      "x": "Ahorro para viajar a México.",
+      "why": "Para viajar = to travel."
+     },
+     {
+      "q": "Who is the coffee for?",
+      "options": [
+       "Don Jorge",
+       "Me",
+       "Everyone"
+      ],
+      "answer": 0,
+      "x": "Este tinto es para usted, don Jorge.",
+      "why": "Para usted = for you."
+     },
+     {
+      "q": "What is this thing for?",
+      "options": [
+       "Opening bottles",
+       "Closing bottles",
+       "Washing bottles"
+      ],
+      "answer": 0,
+      "x": "Sirve para abrir botellas.",
+      "why": "Sirve para = it's for. Abrir = to open."
+     },
+     {
+      "q": "Why is Diego going out?",
+      "options": [
+       "To buy bread",
+       "To make bread",
+       "To eat bread"
+      ],
+      "answer": 0,
+      "x": "Salgo a comprar pan.",
+      "why": "Salgo a comprar = I'm going out to buy."
+     },
+     {
+      "q": "What does Laura want to know?",
+      "options": [
+       "What you need it for",
+       "When you need it",
+       "If you need it"
+      ],
+      "answer": 0,
+      "x": "¿Para qué necesitas la computadora?",
+      "why": "¿Para qué? = What for?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm studying Spanish to travel.",
+      "x": "Estudio español para viajar.",
+      "alts": [
+       "Estoy estudiando español para viajar."
+      ]
+     },
+     {
+      "en": "What are you saving for? (to a friend)",
+      "x": "¿Para qué ahorras?",
+      "alts": [
+       "¿Para qué estás ahorrando?"
+      ]
+     },
+     {
+      "en": "To buy a car. (the answer to ¿Para qué ahorras?)",
+      "x": "Para comprar un carro."
+     },
+     {
+      "en": "This coffee is for Laura.",
+      "x": "Este café es para Laura.",
+      "alts": [
+       "Este tinto es para Laura."
+      ]
+     },
+     {
+      "en": "I work weekends to earn extra money.",
+      "x": "Trabajo los fines de semana para ganar plata extra.",
+      "alts": [
+       "Trabajo los fines de semana para ganar dinero extra."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Why are you learning Spanish? Write one or two real reasons with para.",
+      "checks": [
+       {
+        "type": "person",
+        "person": "yo",
+        "label": "what you do: estudio, aprendo"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpara\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+        "label": "para + infinitive"
+       }
+      ],
+      "model": "Estudio español para viajar por Colombia y para hablar con mis vecinos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I study to work in Mexico\": which one?",
+      "options": [
+       "Estudio para que trabajo en México.",
+       "Estudio para trabajar en México.",
+       "Estudio para trabaja en México."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The pen is for writing\": which one?",
+      "options": [
+       "El bolígrafo es para escribe.",
+       "El bolígrafo es para escribir.",
+       "El bolígrafo es para escribiendo."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Oraciones finales: para + infinitivo",
+  "_test": [
+   [
+    "Why does Ana save money?|To travel to Mexico|Because she's Mexican|For a friend there",
+    {
+     "q": "Why is Ana saving money?",
+     "options": [
+      "To travel to Mexico",
+      "To buy a house in Mexico",
+      "To help a friend in Mexico"
+     ],
+     "answer": 0,
+     "x": "Ahorro para viajar a México.",
+     "why": "Para viajar = to travel."
+    }
+   ],
+   [
+    "Who is the coffee for?|Don Jorge|The speaker|Everyone",
+    {
+     "q": "Who is the coffee for?",
+     "options": [
+      "Don Jorge",
+      "Me",
+      "Everyone"
+     ],
+     "answer": 0,
+     "x": "Este tinto es para usted, don Jorge.",
+     "why": "Para usted = for you."
+    }
+   ],
+   [
+    "What is this thing for?|Opening bottles|Closing bottles|Washing bottles",
+    {
+     "q": "What is this thing for?",
+     "options": [
+      "Opening bottles",
+      "Closing bottles",
+      "Washing bottles"
+     ],
+     "answer": 0,
+     "x": "Sirve para abrir botellas.",
+     "why": "Sirve para = it's for. Abrir = to open."
+    }
+   ],
+   [
+    "What is Diego going out to do?|Buy bread|Bake some bread|Eat bread out",
+    {
+     "q": "Why is Diego going out?",
+     "options": [
+      "To buy bread",
+      "To make bread",
+      "To eat bread"
+     ],
+     "answer": 0,
+     "x": "Salgo a comprar pan.",
+     "why": "Salgo a comprar = I'm going out to buy."
+    }
+   ],
+   [
+    "What does Laura want to know?|What you need it for|When you need it|If you need it",
+    {
+     "q": "What does Laura want to know?",
+     "options": [
+      "What you need it for",
+      "When you need it",
+      "If you need it"
+     ],
+     "answer": 0,
+     "x": "¿Para qué necesitas la computadora?",
+     "why": "¿Para qué? = What for?"
+    }
+   ],
+   [
+    "Answer it: To buy a car.|Para comprar un carro.",
+    {
+     "en": "To buy a car. (the answer to ¿Para qué ahorras?)",
+     "x": "Para comprar un carro."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Why are you learning Spanish? Write one or two real reasons with para.",
+     "checks": [
+      {
+       "type": "person",
+       "person": "yo",
+       "label": "what you do: estudio, aprendo"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpara\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+       "label": "para + infinitive"
+      }
+     ],
+     "model": "Estudio español para viajar por Colombia y para hablar con mis vecinos."
+    }
+   ],
+   [
+    "\"I study to work in Mexico.\" Same person doing both:|Estudio para que trabajo en México.|Estudio para trabajar en México.|Estudio para trabaja en México.",
+    {
+     "q": "\"I study to work in Mexico\": which one?",
+     "options": [
+      "Estudio para que trabajo en México.",
+      "Estudio para trabajar en México.",
+      "Estudio para trabaja en México."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"The pen is for writing\":|El bolígrafo es para escribe.|El bolígrafo es para escribir.|El bolígrafo es para escribiendo.",
+    {
+     "q": "\"The pen is for writing\": which one?",
+     "options": [
+      "El bolígrafo es para escribe.",
+      "El bolígrafo es para escribir.",
+      "El bolígrafo es para escribiendo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-preguntar-deseos-b1": {
+  "id": "fn-preguntar-deseos-b1",
+  "title": "Asking what someone feels like doing",
+  "canDo": "ask what someone feels like doing",
+  "intro": "To ask what someone feels like, use ¿Tienes ganas de…?, ¿Te provoca…? (Colombia) or ¿Te apetece…? (mostly Spain). To ask if they want someone else to do something, use que + subjunctive.",
+  "words": [
+   {
+    "x": "¿Qué quieres que…?",
+    "en": "What do you want … to…?"
+   },
+   {
+    "x": "¿Te gustaría…?",
+    "en": "Would you like…?"
+   },
+   {
+    "x": "¿Qué te gustaría hacer?",
+    "en": "What would you like to do?"
+   },
+   {
+    "x": "¿Qué deseas?",
+    "en": "What would you like?"
+   },
+   {
+    "x": "¿Prefieres que…?",
+    "en": "Would you rather…?"
+   },
+   {
+    "x": "el plan",
+    "en": "the plan"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Do you feel like…?"
+   },
+   {
+    "t": "p",
+    "html": "All three take a noun or an infinitive:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Tienes ganas de ver a tus padres?</i>: Do you feel like seeing your parents? (everywhere)",
+     "<i>¿Te provoca un café?</i>: Do you feel like a coffee? (Colombia)",
+     "<i>¿Te apetece ver a tus padres?</i>: Do you feel like seeing your parents? (mostly Spain)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Apetecer</i> and <i>provocar</i> work like <i>gustar</i>: <i>Me apetece un café</i>, I feel like a coffee. <i>Me provocan unas empanadas</i>, I feel like some empanadas."
+   },
+   {
+    "t": "h",
+    "text": "Would you like…?"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Te gustaría…?</i>: Would you like…?",
+     "<i>¿Qué deseas?</i>: What would you like? (in shops, or formal with <i>¿Qué desea?</i>)",
+     "<i>¿Qué famoso les gustaría ser?</i>: Which famous person would you like to be? (to several people)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When someone else does it"
+   },
+   {
+    "t": "p",
+    "html": "Use <b>que + subjunctive</b>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quieres que te presente a mis amigos?</i>: Do you want me to introduce you to my friends?",
+     "<i>¿Tienes ganas de que vuelva Roberto?</i>: Are you looking forward to Roberto coming back?",
+     "<i>¿Prefieres que vaya yo?</i>: Would you rather I went?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Question words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué te apetece hacer mañana?</i>: What do you feel like doing tomorrow?",
+     "<i>¿Cuál tienes ganas de leer?</i>: Which one do you feel like reading?",
+     "<i>¿Cuál es tu sueño?</i>: What is your dream?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Te apetece un café?",
+      "en": "Do you feel like a coffee?"
+     },
+     {
+      "x": "¿Dónde te gustaría estudiar español?",
+      "en": "Where would you like to study Spanish?"
+     },
+     {
+      "x": "¿Qué película tienes ganas de ver?",
+      "en": "What film do you feel like watching?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tener ganas de + noun or infinitive: ¿Tienes ganas de salir?",
+   "provocar and apetecer work like gustar: ¿Te provoca un café?",
+   "gustaría + infinitive: ¿Qué te gustaría hacer?",
+   "querer que + subjunctive, for someone else: ¿Quieres que te presente a mis amigos?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Laura asks you this. Who would order the pizza?",
+      "options": [
+       "Laura",
+       "You",
+       "The two of you"
+      ],
+      "answer": 0,
+      "x": "¿Quieres que pida una pizza?",
+      "why": "Quieres que pida = do you want me to order."
+     },
+     {
+      "q": "What is being offered?",
+      "options": [
+       "Something to eat",
+       "A ride home",
+       "Something to drink"
+      ],
+      "answer": 2,
+      "x": "¿Te provoca algo de tomar?",
+      "why": "Algo de tomar = something to drink."
+     },
+     {
+      "q": "Who might come back?",
+      "options": [
+       "You are",
+       "Andrés is",
+       "We both are"
+      ],
+      "answer": 1,
+      "x": "¿Tienes ganas de que vuelva Andrés?",
+      "why": "Que vuelva Andrés = for Andrés to come back."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "What you'd like to do",
+       "What you did last weekend",
+       "If you work at weekends"
+      ],
+      "answer": 0,
+      "x": "¿Qué te gustaría hacer el fin de semana?",
+      "why": "¿Qué te gustaría hacer? = What would you like to do?"
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "What you dreamt last night",
+       "What you most want in life",
+       "What time you go to sleep"
+      ],
+      "answer": 1,
+      "x": "¿Cuál es tu sueño?",
+      "why": "Tu sueño = your dream."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you feel like going out tonight? (to a friend)",
+      "x": "¿Tienes ganas de salir esta noche?",
+      "alts": [
+       "¿[Tienes ganas de|Te provoca] salir esta noche?"
+      ]
+     },
+     {
+      "en": "Do you want me to help you? (to a friend)",
+      "x": "¿Quieres que te ayude?"
+     },
+     {
+      "en": "What would you like to do on Sunday? (to a friend)",
+      "x": "¿Qué te gustaría hacer el domingo?"
+     },
+     {
+      "en": "Do you feel like a coffee? (to a friend)",
+      "x": "¿Te provoca un tinto?",
+      "alts": [
+       "¿Te provoca un [tinto|café]?",
+       "¿Tienes ganas de un [tinto|café]?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Would you like a coffee? (polite)",
+      "x": "¿Le provoca un tinto?",
+      "alts": [
+       "¿Le provoca un [tinto|café]?"
+      ]
+     },
+     {
+      "en": "Do you want me to introduce you to my friends? (to a friend)",
+      "x": "¿Quieres que te presente a mis amigos?"
+     },
+     {
+      "en": "Are you looking forward to your sister coming? (to a friend)",
+      "x": "¿Tienes ganas de que venga tu hermana?"
+     },
+     {
+      "en": "What's your dream? (to a friend)",
+      "x": "¿Cuál es tu sueño?"
+     },
+     {
+      "en": "Which movie do you feel like watching? (to a friend)",
+      "x": "¿Qué película tienes ganas de ver?",
+      "alts": [
+       "¿Qué película te provoca ver?"
+      ]
+     },
+     {
+      "en": "Where would you like to study Spanish? (to a friend)",
+      "x": "¿Dónde te gustaría estudiar español?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two questions to a friend about this weekend: what they feel like doing, and whether they want you to do something for them.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "questions, with ¿...?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "tienes ganas de",
+         "te provoca",
+         "te gustaría"
+        ],
+        "label": "what they feel like: ¿tienes ganas de...? or ¿te provoca...?"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "quieres que",
+        "label": "¿quieres que...? and the subjunctive"
+       }
+      ],
+      "model": "¿Tienes ganas de ir a cine el sábado? ¿Quieres que compre las boletas?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Do you want me to introduce you to my friends?\": ¿Quieres que te ___ a mis amigos?",
+      "options": [
+       "presento",
+       "presente",
+       "presentaré"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I feel like a coffee\": which one?",
+      "options": [
+       "Yo apetezco un café.",
+       "Me apetece un café.",
+       "Me apetezco un café."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Preguntar por deseos: te apetece, tienes ganas de",
+  "_test": [
+   [
+    "Who would do the ordering?|The speaker would|You would|The pizza place",
+    {
+     "q": "Laura asks you this. Who would order the pizza?",
+     "options": [
+      "Laura",
+      "You",
+      "The two of you"
+     ],
+     "answer": 0,
+     "x": "¿Quieres que pida una pizza?",
+     "why": "Quieres que pida = do you want me to order."
+    }
+   ],
+   [
+    "What is being offered?|Something to eat|A ride home later on|Something to drink",
+    {
+     "q": "What is being offered?",
+     "options": [
+      "Something to eat",
+      "A ride home",
+      "Something to drink"
+     ],
+     "answer": 2,
+     "x": "¿Te provoca algo de tomar?",
+     "why": "Algo de tomar = something to drink."
+    }
+   ],
+   [
+    "Who is coming back?|You are|Andrés is|We both are",
+    {
+     "q": "Who might come back?",
+     "options": [
+      "You are",
+      "Andrés is",
+      "We both are"
+     ],
+     "answer": 1,
+     "x": "¿Tienes ganas de que vuelva Andrés?",
+     "why": "Que vuelva Andrés = for Andrés to come back."
+    }
+   ],
+   [
+    "How open is this question?|Very open: anything goes|Closed: yes or no|Rude: far too direct",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "What you'd like to do",
+      "What you did last weekend",
+      "If you work at weekends"
+     ],
+     "answer": 0,
+     "x": "¿Qué te gustaría hacer el fin de semana?",
+     "why": "¿Qué te gustaría hacer? = What would you like to do?"
+    }
+   ],
+   [
+    "What does she want to know?|What you dreamt last night|What you most want in life|When you usually go to sleep",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "What you dreamt last night",
+      "What you most want in life",
+      "What time you go to sleep"
+     ],
+     "answer": 1,
+     "x": "¿Cuál es tu sueño?",
+     "why": "Tu sueño = your dream."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two questions to a friend about this weekend: what they feel like doing, and whether they want you to do something for them.",
+     "checks": [
+      {
+       "type": "question",
+       "label": "questions, with ¿...?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "tienes ganas de",
+        "te provoca",
+        "te gustaría"
+       ],
+       "label": "what they feel like: ¿tienes ganas de...? or ¿te provoca...?"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "quieres que",
+       "label": "¿quieres que...? and the subjunctive"
+      }
+     ],
+     "model": "¿Tienes ganas de ir a cine el sábado? ¿Quieres que compre las boletas?"
+    }
+   ],
+   [
+    "\"¿Quieres que te ___ (presentar) a mis amigos?\"|presento|presente|presentaré",
+    {
+     "q": "\"Do you want me to introduce you to my friends?\": ¿Quieres que te ___ a mis amigos?",
+     "options": [
+      "presento",
+      "presente",
+      "presentaré"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es correcta?|Yo apetezco un café.|Me apetece un café.|Me apetezco un café.",
+    {
+     "q": "\"I feel like a coffee\": which one?",
+     "options": [
+      "Yo apetezco un café.",
+      "Me apetece un café.",
+      "Me apetezco un café."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-sensaciones-fisicas-b1": {
+  "id": "fn-sensaciones-fisicas-b1",
+  "title": "Saying you're hungry, cold, tired, in pain",
+  "canDo": "say you are hot, cold, hungry, tired or in pain",
+  "intro": "Use tener + noun for hunger, thirst, cold, heat and sleepiness, estar + adjective for tired, doler for pain, and sentirse for how you feel in general.",
+  "words": [
+   {
+    "x": "Tengo frío / calor.",
+    "en": "I'm cold / hot."
+   },
+   {
+    "x": "Tengo hambre / sed.",
+    "en": "I'm hungry / thirsty."
+   },
+   {
+    "x": "Estoy cansado.",
+    "en": "I'm tired."
+   },
+   {
+    "x": "Me duele…",
+    "en": "… hurts"
+   },
+   {
+    "x": "Me siento mal.",
+    "en": "I feel ill."
+   },
+   {
+    "x": "Me encuentro fatal.",
+    "en": "I feel awful."
+   },
+   {
+    "x": "sentirse",
+    "en": "to feel"
+   },
+   {
+    "x": "encontrarse",
+    "en": "to feel, to be doing"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "tener + noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo hambre</i>: I'm hungry",
+     "<i>Tengo sed</i>: I'm thirsty",
+     "<i>Tengo frío</i>: I'm cold",
+     "<i>Tengo calor</i>: I'm hot",
+     "<i>Tengo sueño</i>: I'm sleepy"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For how much, use <i>mucho, mucha</i> or <i>un poco de</i>: <i>Tengo muchísima hambre</i>, I'm starving. <i>Teníamos un poco de frío</i>, We were a bit cold."
+   },
+   {
+    "t": "h",
+    "text": "estar cansado"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Últimamente estoy bastante cansado</i>: I've been quite tired lately.",
+     "<i>Estamos cansados de andar</i>: We're tired of walking.",
+     "<i>No me canso nada</i>: I don't get tired at all (from <i>cansarse</i>, to get tired)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "doler"
+   },
+   {
+    "t": "p",
+    "html": "<i>Doler</i> works like <i>gustar</i>, and agrees with what hurts:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele la cabeza</i>: My head hurts.",
+     "<i>Me duelen muchísimo los oídos</i>: My ears hurt a lot."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "sentirse, encontrarse"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me siento bastante mal</i>: I feel pretty bad.",
+     "<i>Me encuentro fatal</i>: I feel awful. (more common in Spain)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Soy cansado</i> is wrong for tired. Say <i>Estoy cansado</i>.",
+     "<i>*Muy hambre</i> is wrong. <i>Hambre</i> is a noun, so use <i>mucha</i>: <i>Tengo mucha hambre</i>, I'm very hungry.",
+     "<i>*Mis pies duelen</i> sounds English. Say <i>Me duelen los pies</i>, My feet hurt."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Teníamos mucha sed después de la caminata.",
+      "en": "We were very thirsty after the hike."
+     },
+     {
+      "x": "Les duele un poco la garganta.",
+      "en": "Their throats hurt a bit."
+     },
+     {
+      "x": "No estoy muy bien, la verdad.",
+      "en": "I'm not doing very well, to be honest."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tener + noun: Tengo hambre, Tengo frío",
+   "With tener, mucho or mucha: Tengo mucha hambre",
+   "estar + adjective: Estoy cansado",
+   "doler agrees with what hurts: Me duele la cabeza, Me duelen los oídos",
+   "sentirse, in general: Me siento mal"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What hurts?",
+      "options": [
+       "Her hands",
+       "Her feet",
+       "Her ears"
+      ],
+      "answer": 1,
+      "x": "Me duelen mucho los pies.",
+      "why": "Los pies = feet. More than one, so duelen."
+     },
+     {
+      "q": "What does she need?",
+      "options": [
+       "A drink",
+       "A sweater",
+       "A nap"
+      ],
+      "answer": 0,
+      "x": "Tengo mucha sed.",
+      "why": "Sed = thirst."
+     },
+     {
+      "q": "How is he feeling now?",
+      "options": [
+       "Worse",
+       "Better",
+       "The same"
+      ],
+      "answer": 1,
+      "x": "Ya me siento mucho mejor, gracias.",
+      "why": "Mucho mejor = much better."
+     },
+     {
+      "q": "Which one fits?",
+      "options": [
+       "mucho",
+       "muy",
+       "mucha"
+      ],
+      "answer": 0,
+      "x": "Tengo ___ frío.",
+      "why": "Frío is a masculine noun here: mucho frío."
+     },
+     {
+      "q": "Who is tired?",
+      "options": [
+       "We are",
+       "They are",
+       "You are"
+      ],
+      "answer": 0,
+      "x": "Estamos cansados de caminar.",
+      "why": "Estamos = we are."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm really hungry.",
+      "x": "Tengo mucha hambre.",
+      "alts": [
+       "Tengo muchísima hambre."
+      ]
+     },
+     {
+      "en": "My ears hurt a lot.",
+      "x": "Me duelen mucho los oídos.",
+      "alts": [
+       "Me duelen muchísimo los oídos.",
+       "Los oídos me duelen mucho."
+      ]
+     },
+     {
+      "en": "I'm very tired.",
+      "x": "Estoy muy cansado.",
+      "alts": [
+       "Estoy muy cansada."
+      ]
+     },
+     {
+      "en": "I don't feel well.",
+      "x": "No me siento bien.",
+      "alts": [
+       "No me siento muy bien."
+      ]
+     },
+     {
+      "en": "We were very thirsty after the walk.",
+      "x": "Teníamos mucha sed después de la caminata."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Their throats hurt a bit.",
+      "x": "Les duele un poco la garganta.",
+      "alts": [
+       "Les duele la garganta un poco."
+      ]
+     },
+     {
+      "en": "I'm cold and I'm sleepy.",
+      "x": "Tengo frío y tengo sueño.",
+      "alts": [
+       "Tengo frío y sueño."
+      ]
+     },
+     {
+      "en": "I've felt really bad since yesterday.",
+      "x": "Me siento muy mal desde ayer."
+     },
+     {
+      "en": "When I climb stairs, I don't get tired at all.",
+      "x": "Cuando subo escaleras, no me canso nada.",
+      "alts": [
+       "Cuando subo (las) escaleras, no me canso para nada."
+      ]
+     },
+     {
+      "en": "I'm hot, can you open the window? (to a friend)",
+      "x": "Tengo calor, ¿puedes abrir la ventana?",
+      "alts": [
+       "Tengo calor, ¿me abres la ventana?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "How do you feel after a long walk in the heat? Write three sentences: hunger, thirst or heat, something that hurts, and how you feel in general.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "tengo hambre",
+         "tengo sed",
+         "tengo calor",
+         "tengo frío",
+         "tengo sueño",
+         "tengo mucha",
+         "tengo mucho",
+         "tengo muchísima",
+         "tengo muchísimo"
+        ],
+        "label": "tener: tengo sed or tengo calor"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me duele",
+         "me duelen"
+        ],
+        "label": "something that hurts: me duele or me duelen"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me siento",
+         "estoy cansad",
+         "estoy maluc"
+        ],
+        "label": "in general: me siento or estoy cansado"
+       }
+      ],
+      "model": "Tengo muchísima sed y mucho calor. Me duelen los pies. Me siento cansada, pero contenta."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My ears hurt\": Me ___ los oídos.",
+      "options": [
+       "duele",
+       "duelen",
+       "duelo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm tired\": which one?",
+      "options": [
+       "Soy cansado.",
+       "Estoy cansado.",
+       "Tengo cansado."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Expresar sensaciones físicas: tener, sentir, estar, doler",
+  "_test": [
+   [
+    "Why duelen and not duele?|Several people are in pain|The feet are plural|It's in the past",
+    {
+     "q": "What hurts?",
+     "options": [
+      "Her hands",
+      "Her feet",
+      "Her ears"
+     ],
+     "answer": 1,
+     "x": "Me duelen mucho los pies.",
+     "why": "Los pies = feet. More than one, so duelen."
+    }
+   ],
+   [
+    "What does she need?|A drink|A sweater|A nap",
+    {
+     "q": "What does she need?",
+     "options": [
+      "A drink",
+      "A sweater",
+      "A nap"
+     ],
+     "answer": 0,
+     "x": "Tengo mucha sed.",
+     "why": "Sed = thirst."
+    }
+   ],
+   [
+    "How is he doing overall?|Worse than before|Better than before|Exactly the same as last week",
+    {
+     "q": "How is he feeling now?",
+     "options": [
+      "Worse",
+      "Better",
+      "The same"
+     ],
+     "answer": 1,
+     "x": "Ya me siento mucho mejor, gracias.",
+     "why": "Mucho mejor = much better."
+    }
+   ],
+   [
+    "Why mucho and not muy?|Cold is a thing here|It sounds more polite to say|It's very cold outside",
+    {
+     "q": "Which one fits?",
+     "options": [
+      "mucho",
+      "muy",
+      "mucha"
+     ],
+     "answer": 0,
+     "x": "Tengo ___ frío.",
+     "why": "Frío is a masculine noun here: mucho frío."
+    }
+   ],
+   [
+    "Who is tired?|We are|They are|You are",
+    {
+     "q": "Who is tired?",
+     "options": [
+      "We are",
+      "They are",
+      "You are"
+     ],
+     "answer": 0,
+     "x": "Estamos cansados de caminar.",
+     "why": "Estamos = we are."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "How do you feel after a long walk in the heat? Write three sentences: hunger, thirst or heat, something that hurts, and how you feel in general.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "tengo hambre",
+        "tengo sed",
+        "tengo calor",
+        "tengo frío",
+        "tengo sueño",
+        "tengo mucha",
+        "tengo mucho",
+        "tengo muchísima",
+        "tengo muchísimo"
+       ],
+       "label": "tener: tengo sed or tengo calor"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me duele",
+        "me duelen"
+       ],
+       "label": "something that hurts: me duele or me duelen"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me siento",
+        "estoy cansad",
+        "estoy maluc"
+       ],
+       "label": "in general: me siento or estoy cansado"
+      }
+     ],
+     "model": "Tengo muchísima sed y mucho calor. Me duelen los pies. Me siento cansada, pero contenta."
+    }
+   ],
+   [
+    "\"Me ___ los oídos.\" (doler, concuerda con \"los oídos\")|duele|duelen|duelo",
+    {
+     "q": "\"My ears hurt\": Me ___ los oídos.",
+     "options": [
+      "duele",
+      "duelen",
+      "duelo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es correcta para el cansancio?|Soy cansado.|Estoy cansado.|Tengo cansado.",
+    {
+     "q": "\"I'm tired\": which one?",
+     "options": [
+      "Soy cansado.",
+      "Estoy cansado.",
+      "Tengo cansado."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-quedar": {
+  "id": "task-quedar",
+  "title": "Practice: make plans with someone",
+  "canDo": "agree a time and a place to meet, in writing",
+  "intro": "Write messages to arrange to meet a friend, using days, times and places.",
+  "words": [
+   {
+    "x": "verse",
+    "en": "to meet up"
+   },
+   {
+    "x": "¿Nos vemos?",
+    "en": "Shall we meet up?"
+   },
+   {
+    "x": "¿A qué hora?",
+    "en": "At what time?"
+   },
+   {
+    "x": "¿Dónde?",
+    "en": "Where?"
+   },
+   {
+    "x": "a las siete",
+    "en": "at seven o'clock"
+   },
+   {
+    "x": "mañana",
+    "en": "tomorrow"
+   },
+   {
+    "x": "el viernes",
+    "en": "on Friday"
+   },
+   {
+    "x": "Listo.",
+    "en": "OK."
+   },
+   {
+    "x": "De acuerdo.",
+    "en": "Agreed."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write six to ten messages between you and a friend. Agree a day, a time and a place. The first day or time doesn't suit your friend, so they suggest another."
+   },
+   {
+    "t": "model",
+    "title": "An example",
+    "html": "¿Nos vemos el jueves?<br>El jueves no puedo, trabajo hasta tarde.<br>¿Y el viernes?<br>El viernes sí. ¿A qué hora?<br>¿A las siete y media?<br>Listo. ¿Dónde?<br>En la plaza, delante del cine.<br>Perfecto. Hasta el viernes."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>trabajo hasta tarde</i>: I'm working late",
+     "<i>¿Y el viernes?</i>: What about Friday?",
+     "<i>El viernes sí</i>: Friday's fine",
+     "<i>delante del cine</i>: in front of the cinema"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You agree a day, a time and a place.",
+     "The time is in words: <i>las siete y media</i> (half past seven).",
+     "The first suggestion is refused and another one is offered.",
+     "Someone says goodbye at the end."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿A qué hora? A las siete y media.",
+      "en": "What time? At half past seven."
+     },
+     {
+      "x": "El jueves no puedo.",
+      "en": "I can't on Thursday."
+     },
+     {
+      "x": "Hasta el viernes.",
+      "en": "See you Friday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Shall we meet on…?: ¿Nos vemos el viernes?",
+   "I can't on Thursday: El jueves no puedo.",
+   "What time? At…: ¿A qué hora? A las siete y media.",
+   "See you Friday: Hasta el viernes."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Sam writes this. Can he meet on Thursday?",
+      "options": [
+       "No, but maybe Friday",
+       "Yes, and Friday too",
+       "Yes, but not Friday"
+      ],
+      "answer": 0,
+      "x": "El jueves no puedo. ¿El viernes?",
+      "why": "No puedo = I can't."
+     },
+     {
+      "q": "What does Laura still need to know?",
+      "options": [
+       "The time",
+       "The day",
+       "The place"
+      ],
+      "answer": 0,
+      "x": "Listo, el viernes. ¿A qué hora?",
+      "why": "¿A qué hora? = At what time?"
+     },
+     {
+      "q": "What has been agreed?",
+      "options": [
+       "The day, time and place",
+       "Only the day",
+       "Only the day and time"
+      ],
+      "answer": 0,
+      "x": "Dale. Nos vemos el viernes a las siete en el café.",
+      "why": "Friday, at seven, at the café. Dale = OK."
+     },
+     {
+      "q": "When does Diego want to meet?",
+      "options": [
+       "Saturday at one",
+       "Every Saturday at one",
+       "Saturday at noon"
+      ],
+      "answer": 0,
+      "x": "¿Te parece el sábado a la una?",
+      "why": "A la una = at one. ¿Te parece…? = How about…?"
+     },
+     {
+      "q": "What does Ana want to know?",
+      "options": [
+       "Where to meet",
+       "When to meet",
+       "Who is coming"
+      ],
+      "answer": 0,
+      "x": "¿Dónde nos vemos?",
+      "why": "¿Dónde nos vemos? = Where shall we meet?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Shall we meet on Friday?",
+      "x": "¿Nos vemos el viernes?",
+      "alts": [
+       "¿Quedamos el viernes?"
+      ]
+     },
+     {
+      "en": "I can't on Thursday.",
+      "x": "El jueves no puedo.",
+      "alts": [
+       "No puedo el jueves."
+      ]
+     },
+     {
+      "en": "What time?",
+      "x": "¿A qué hora?"
+     },
+     {
+      "en": "See you on Friday at seven.",
+      "x": "Nos vemos el viernes a las siete."
+     },
+     {
+      "en": "At half past seven.",
+      "x": "A las siete y media."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a message to a friend you'd like to meet this week: the day, the time and the place.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bel (lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\\b",
+        "label": "the day, with el: el viernes"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\ba (la una|las)\\b",
+        "label": "the time, with a las"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\ben (el|la|mi|tu|casa)\\b",
+        "label": "the place, with en"
+       }
+      ],
+      "model": "¿Nos vemos el sábado a las once en el parque?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"At half past seven\": which one?",
+      "options": [
+       "A las siete y media",
+       "A las siete y cuarto",
+       "A las seis y media"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "A friend suggests Thursday, but you can't. What do you say?",
+      "options": [
+       "El jueves no puedo.",
+       "El jueves no puedes.",
+       "El jueves no poder."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Haz planes con alguien",
+  "_test": [
+   [
+    "Can Sam meet on Thursday?|No, so he offers Friday|Yes, and on Friday too|Only on Thursday",
+    {
+     "q": "Sam writes this. Can he meet on Thursday?",
+     "options": [
+      "No, but maybe Friday",
+      "Yes, and Friday too",
+      "Yes, but not Friday"
+     ],
+     "answer": 0,
+     "x": "El jueves no puedo. ¿El viernes?",
+     "why": "No puedo = I can't."
+    }
+   ],
+   [
+    "What does Laura still need to know?|The time|The day|The place",
+    {
+     "q": "What does Laura still need to know?",
+     "options": [
+      "The time",
+      "The day",
+      "The place"
+     ],
+     "answer": 0,
+     "x": "Listo, el viernes. ¿A qué hora?",
+     "why": "¿A qué hora? = At what time?"
+    }
+   ],
+   [
+    "Is the plan settled now?|Yes, all of it|Only the day|Not yet",
+    {
+     "q": "What has been agreed?",
+     "options": [
+      "The day, time and place",
+      "Only the day",
+      "Only the day and time"
+     ],
+     "answer": 0,
+     "x": "Dale. Nos vemos el viernes a las siete en el café.",
+     "why": "Friday, at seven, at the café. Dale = OK."
+    }
+   ],
+   [
+    "When does Diego suggest?|Saturday at one|Every Saturday|Saturday at noon",
+    {
+     "q": "When does Diego want to meet?",
+     "options": [
+      "Saturday at one",
+      "Every Saturday at one",
+      "Saturday at noon"
+     ],
+     "answer": 0,
+     "x": "¿Te parece el sábado a la una?",
+     "why": "A la una = at one. ¿Te parece…? = How about…?"
+    }
+   ],
+   [
+    "What does Ana want to know?|Where to meet|When to meet|Who is coming",
+    {
+     "q": "What does Ana want to know?",
+     "options": [
+      "Where to meet",
+      "When to meet",
+      "Who is coming"
+     ],
+     "answer": 0,
+     "x": "¿Dónde nos vemos?",
+     "why": "¿Dónde nos vemos? = Where shall we meet?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a message to a friend you'd like to meet this week: the day, the time and the place.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bel (lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\\b",
+       "label": "the day, with el: el viernes"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\ba (la una|las)\\b",
+       "label": "the time, with a las"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\ben (el|la|mi|tu|casa)\\b",
+       "label": "the place, with en"
+      }
+     ],
+     "model": "¿Nos vemos el sábado a las once en el parque?"
+    }
+   ],
+   [
+    "Which one means \"at half past seven\"?|A las siete y media|A las siete y cuarto|A las seis y media",
+    {
+     "q": "\"At half past seven\": which one?",
+     "options": [
+      "A las siete y media",
+      "A las siete y cuarto",
+      "A las seis y media"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which is the right way to say you cannot make Thursday?|El jueves no puedo.|El jueves no puedes.|El jueves no poder.",
+    {
+     "q": "A friend suggests Thursday, but you can't. What do you say?",
+     "options": [
+      "El jueves no puedo.",
+      "El jueves no puedes.",
+      "El jueves no poder."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-corregir-informacion-a1": {
+  "id": "fn-corregir-informacion-a1",
+  "title": "Correcting someone and saying you don't know",
+  "canDo": "correct someone politely, and say when you do not know",
+  "intro": "To correct someone, say No or Sí and then the right fact. To say you don't know, use saber for facts and skills, and conocer for people and places.",
+  "words": [
+   {
+    "x": "No, no es…",
+    "en": "No, it isn't…"
+   },
+   {
+    "x": "Sí, sí…",
+    "en": "Yes, it is / yes, I do"
+   },
+   {
+    "x": "alemán / alemana",
+    "en": "German"
+   },
+   {
+    "x": "austriaco / austriaca",
+    "en": "Austrian"
+   },
+   {
+    "x": "¿verdad?",
+    "en": "isn't it? right?"
+   },
+   {
+    "x": "el museo",
+    "en": "the museum"
+   },
+   {
+    "x": "el examen",
+    "en": "the exam"
+   },
+   {
+    "x": "cerrar",
+    "en": "to close"
+   },
+   {
+    "x": "saber",
+    "en": "to know (facts, how to do something)"
+   },
+   {
+    "x": "conocer",
+    "en": "to know (people, places)"
+   },
+   {
+    "x": "No sé.",
+    "en": "I don't know."
+   },
+   {
+    "x": "No sé cocinar.",
+    "en": "I don't know how to cook."
+   },
+   {
+    "x": "No conozco a…",
+    "en": "I don't know (a person)"
+   },
+   {
+    "x": "No lo conozco.",
+    "en": "I don't know him."
+   },
+   {
+    "x": "pronunciar",
+    "en": "to pronounce"
+   },
+   {
+    "x": "la estación",
+    "en": "the station"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Correcting a wrong statement"
+   },
+   {
+    "t": "p",
+    "html": "Use <b>No, no…</b> and then the right fact:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Katrin es alemana. No, no es alemana, es austriaca.",
+      "en": "Katrin is German. No, she isn't German, she's Austrian."
+     },
+     {
+      "x": "El museo cierra a las seis. No, cierra a las ocho.",
+      "en": "The museum closes at six. No, it closes at eight."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Correcting a wrong no"
+   },
+   {
+    "t": "p",
+    "html": "Use <b>Sí, sí…</b>:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Katrin no es austriaca. Sí, sí es austriaca.",
+      "en": "Katrin isn't Austrian. Yes, she is."
+     },
+     {
+      "x": "¿No hablas inglés? Sí, sí hablo.",
+      "en": "You don't speak English? Yes, I do."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "saber: facts and skills"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No sé</i>: I don't know",
+     "<i>No sé los verbos irregulares</i>: I don't know the irregular verbs",
+     "<i>No sé pronunciar «perro»</i>: I don't know how to pronounce \"perro\" (<i>saber</i> + infinitive is to know how to)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "conocer: people and places"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No conozco Granada</i>: I don't know Granada (I haven't been there)",
+     "<i>No conozco a Sonia</i>: I don't know Sonia (a person takes <i>a</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*No sé a Sonia</i> is wrong. For people use <i>conocer</i>: <i>No conozco a Sonia</i>.",
+     "<i>*No sé cómo nadar</i> is not the usual way. For a skill, leave out <i>cómo</i>: <i>No sé nadar</i>, I don't know how to swim."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vives en Madrid, ¿no? No, vivo en Barcelona.",
+      "en": "You live in Madrid, right? No, I live in Barcelona."
+     },
+     {
+      "x": "¿No tienes hermanos? Sí, tengo una hermana.",
+      "en": "You don't have siblings? Yes, I have a sister."
+     },
+     {
+      "x": "El examen es el lunes. No, es el martes.",
+      "en": "The exam is on Monday. No, it's on Tuesday."
+     },
+     {
+      "x": "¿Sabes dónde está la estación? No, no sé.",
+      "en": "Do you know where the station is? No, I don't."
+     },
+     {
+      "x": "¿Conoces a mi hermano? No, no lo conozco.",
+      "en": "Do you know my brother? No, I don't."
+     },
+     {
+      "x": "No sé cocinar muy bien.",
+      "en": "I don't know how to cook very well."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Wrong statement: No, no es alemana, es austriaca.",
+   "Wrong no: Sí, sí es austriaca.",
+   "saber, facts and skills: No sé nadar.",
+   "conocer, places and people: No conozco Granada. No conozco a Sonia."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is Katrin German?",
+      "options": [
+       "No, she's Austrian",
+       "Yes, from Berlin",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "No, no es alemana, es austriaca.",
+      "why": "Es austriaca = she's Austrian."
+     },
+     {
+      "q": "Does Diego have brothers or sisters?",
+      "options": [
+       "Yes, two",
+       "No, none at all",
+       "Just one"
+      ],
+      "answer": 0,
+      "x": "¿No tienes hermanos?\nSí, sí tengo. Tengo dos.",
+      "why": "Sí, sí tengo = yes, I do."
+     },
+     {
+      "q": "What can't Ana do?",
+      "options": [
+       "Swim",
+       "Dance",
+       "Cook"
+      ],
+      "answer": 0,
+      "x": "No sé nadar.",
+      "why": "No sé nadar = I can't swim, I don't know how to."
+     },
+     {
+      "q": "Sam says this. What does he mean?",
+      "options": [
+       "He's never been there",
+       "He can't find it",
+       "He doesn't like it"
+      ],
+      "answer": 0,
+      "x": "No conozco Cartagena.",
+      "why": "No conozco + a place = I haven't been there."
+     },
+     {
+      "q": "What does Laura want to know?",
+      "options": [
+       "If you know him",
+       "Where he is",
+       "If he's at home"
+      ],
+      "answer": 0,
+      "x": "¿Conoces a mi hermano?",
+      "why": "¿Conoces a…? = Do you know (a person)?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "No, he's not from Cali, he's from Medellín.",
+      "x": "No, no es de Cali, es de Medellín.",
+      "alts": [
+       "No, es de Medellín."
+      ]
+     },
+     {
+      "en": "Yes, I do. I have a sister. (answer to ¿No tienes hermanos?)",
+      "x": "Sí, sí tengo. Tengo una hermana.",
+      "alts": [
+       "Sí, tengo una hermana.",
+       "Sí, sí tengo una hermana."
+      ]
+     },
+     {
+      "en": "I don't know where the station is.",
+      "x": "No sé dónde está la estación.",
+      "alts": [
+       "No sé dónde queda la estación."
+      ]
+     },
+     {
+      "en": "I don't know how to swim.",
+      "x": "No sé nadar."
+     },
+     {
+      "en": "I don't know your brother. (to a friend)",
+      "x": "No conozco a tu hermano."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Correct something wrong that people say about you, with No, no… or Sí, sí… Then say one thing, person or place you don't know.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bno,\\s*no\\b|\\bs[ií],\\s*s[ií](?![a-záéíóúñ])",
+        "label": "No, no… or Sí, sí…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no sé",
+         "no conozco"
+        ],
+        "label": "something you don't know: no sé or no conozco"
+       }
+      ],
+      "model": "No, no soy de Toronto, soy de Halifax. No conozco Cartagena, pero quiero ir."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone says \"Vives en Madrid\", but you live in Sevilla. What do you say?",
+      "options": [
+       "Sí, vivo en Madrid.",
+       "No, vivo en Sevilla.",
+       "Sí, sí vivo en Madrid."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone asks \"¿No tienes carro?\", but you do have one. What do you say?",
+      "options": [
+       "No, no tengo.",
+       "Sí, tengo.",
+       "No sé."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I don't know your brother\": No ___ a tu hermano.",
+      "options": [
+       "sé",
+       "conozco",
+       "conoce"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I can't speak Japanese\": No ___ hablar japonés.",
+      "options": [
+       "conozco",
+       "sé",
+       "sabo"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Katrin no es austriaca. ___, sí es austriaca.",
+      "x": "Sí",
+      "alts": [
+       "sí"
+      ]
+     },
+     {
+      "q": "No conozco ___ Sonia.",
+      "x": "a"
+     }
+    ]
+   }
+  ],
+  "te": "Corregir y decir que no sabes",
+  "_test": [
+   [
+    "Is Katrin German?|No, she's Austrian|Yes, from Berlin|We don't know",
+    {
+     "q": "Is Katrin German?",
+     "options": [
+      "No, she's Austrian",
+      "Yes, from Berlin",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "No, no es alemana, es austriaca.",
+     "why": "Es austriaca = she's Austrian."
+    }
+   ],
+   [
+    "Does Diego have brothers or sisters?|Yes, two|No, none at all|Just one",
+    {
+     "q": "Does Diego have brothers or sisters?",
+     "options": [
+      "Yes, two",
+      "No, none at all",
+      "Just one"
+     ],
+     "answer": 0,
+     "x": "¿No tienes hermanos?\nSí, sí tengo. Tengo dos.",
+     "why": "Sí, sí tengo = yes, I do."
+    }
+   ],
+   [
+    "What can't Ana do?|Swim|Dance|Cook",
+    {
+     "q": "What can't Ana do?",
+     "options": [
+      "Swim",
+      "Dance",
+      "Cook"
+     ],
+     "answer": 0,
+     "x": "No sé nadar.",
+     "why": "No sé nadar = I can't swim, I don't know how to."
+    }
+   ],
+   [
+    "What does Sam mean?|He's never been there|He can't find it|He doesn't like it",
+    {
+     "q": "Sam says this. What does he mean?",
+     "options": [
+      "He's never been there",
+      "He can't find it",
+      "He doesn't like it"
+     ],
+     "answer": 0,
+     "x": "No conozco Cartagena.",
+     "why": "No conozco + a place = I haven't been there."
+    }
+   ],
+   [
+    "What does Laura want to know?|If you've met him|Where he is now|If he's at home right now",
+    {
+     "q": "What does Laura want to know?",
+     "options": [
+      "If you know him",
+      "Where he is",
+      "If he's at home"
+     ],
+     "answer": 0,
+     "x": "¿Conoces a mi hermano?",
+     "why": "¿Conoces a…? = Do you know (a person)?"
+    }
+   ],
+   [
+    "Correct them: No, he's not from Cali, he's from Medellín.|No, no es de Cali, es de Medellín.",
+    {
+     "en": "No, he's not from Cali, he's from Medellín.",
+     "x": "No, no es de Cali, es de Medellín.",
+     "alts": [
+      "No, es de Medellín."
+     ]
+    }
+   ],
+   [
+    "Someone says you don't have siblings. You do: Yes, I do. I have a sister.|Sí, sí tengo. Tengo una hermana.",
+    {
+     "en": "Yes, I do. I have a sister. (answer to ¿No tienes hermanos?)",
+     "x": "Sí, sí tengo. Tengo una hermana.",
+     "alts": [
+      "Sí, tengo una hermana.",
+      "Sí, sí tengo una hermana."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Correct something wrong that people say about you, with No, no… or Sí, sí… Then say one thing, person or place you don't know.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bno,\\s*no\\b|\\bs[ií],\\s*s[ií](?![a-záéíóúñ])",
+       "label": "No, no… or Sí, sí…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no sé",
+        "no conozco"
+       ],
+       "label": "something you don't know: no sé or no conozco"
+      }
+     ],
+     "model": "No, no soy de Toronto, soy de Halifax. No conozco Cartagena, pero quiero ir."
+    }
+   ],
+   [
+    "Someone says \"Vives en Madrid.\" You actually live in Sevilla. How do you correct them?|Sí, vivo en Madrid.|No, vivo en Sevilla.|No.",
+    {
+     "q": "Someone says \"Vives en Madrid\", but you live in Sevilla. What do you say?",
+     "options": [
+      "Sí, vivo en Madrid.",
+      "No, vivo en Sevilla.",
+      "Sí, sí vivo en Madrid."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Someone asks \"¿No tienes carro?\", but you do have one. How do you correct them?|No, no tengo.|Sí, tengo.|No sé.",
+    {
+     "q": "Someone asks \"¿No tienes carro?\", but you do have one. What do you say?",
+     "options": [
+      "No, no tengo.",
+      "Sí, tengo.",
+      "No sé."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You have never met him: \"No ___ a tu hermano.\"|sé|conozco|conoce",
+    {
+     "q": "\"I don't know your brother\": No ___ a tu hermano.",
+     "options": [
+      "sé",
+      "conozco",
+      "conoce"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A skill you do not have: \"No ___ hablar japonés.\"|conozco|sé|sabo",
+    {
+     "q": "\"I can't speak Japanese\": No ___ hablar japonés.",
+     "options": [
+      "conozco",
+      "sé",
+      "sabo"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-pedir": {
+  "id": "task-pedir",
+  "title": "Practice: ask three favours",
+  "canDo": "say what you want, what you need and what you have to do, and ask for help",
+  "intro": "To ask for what you want and need, use a verb + infinitive: quiero (I want), necesito (I need), tengo que (I have to), ¿puedes…? (can you…?).",
+  "words": [
+   {
+    "x": "¿Puedes…?",
+    "en": "Can you…?"
+   },
+   {
+    "x": "¿Puede…?",
+    "en": "Can you…? (usted)"
+   },
+   {
+    "x": "Necesito…",
+    "en": "I need…"
+   },
+   {
+    "x": "Tengo que…",
+    "en": "I have to…"
+   },
+   {
+    "x": "ayudar",
+    "en": "to help"
+   },
+   {
+    "x": "un momento",
+    "en": "a moment"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "Claro.",
+    "en": "Of course."
+   },
+   {
+    "x": "Lo siento.",
+    "en": "I'm sorry."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Four verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quiero</i>: I want. A bit blunt with a stranger, so there use <i>necesito</i>.",
+     "<i>Necesito</i>: I need",
+     "<i>Tengo que</i>: I have to",
+     "<i>¿Puedes…?</i>: Can you…? (<i>¿Puede…?</i> is formal.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write three short conversations where you ask for something, one with <i>quiero</i>, one with <i>necesito</i> and one with <i>¿puedes…?</i>"
+   },
+   {
+    "t": "model",
+    "title": "An example",
+    "html": "Necesito hablar con la doctora. ¿Es posible hoy?<br>Hoy no, lo siento. ¿Mañana a las diez?<br>Bueno, gracias.<br><br>¿Puedes ayudarme un momento?<br>Claro, dime.<br>No entiendo este papel.<br><br>Quiero cambiar esta camisa. Es muy pequeña.<br>¿Tiene el recibo?<br>Sí, aquí está."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Es posible hoy?</i>: Is today possible?",
+     "<i>dime</i>: tell me, go ahead",
+     "<i>No entiendo este papel</i>: I don't understand this paper",
+     "<i>¿Tiene el recibo?</i>: Do you have the receipt?",
+     "<i>aquí está</i>: here it is"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "One conversation with <i>quiero</i>, one with <i>necesito</i>, one with <i>¿puedes…?</i>",
+     "An infinitive after each of them.",
+     "At least one answer is no.",
+     "At least one <i>por favor</i> (please) or <i>gracias</i> (thank you)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Necesito hablar con la doctora.",
+      "en": "I need to speak to the doctor."
+     },
+     {
+      "x": "¿Puedes ayudarme un momento?",
+      "en": "Can you help me for a moment?"
+     },
+     {
+      "x": "Tengo que trabajar mañana.",
+      "en": "I have to work tomorrow."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I want to: quiero + infinitive",
+   "I need to: necesito + infinitive",
+   "I have to: tengo que + infinitive",
+   "Can you…?: ¿puedes…? or ¿puede…? (formal) + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does Laura need?",
+      "options": [
+       "To speak to the manager",
+       "To call the manager",
+       "To be the manager"
+      ],
+      "answer": 0,
+      "x": "Necesito hablar con el gerente.",
+      "why": "Necesito hablar = I need to speak."
+     },
+     {
+      "q": "You need help in a shop. What do you say?",
+      "options": [
+       "¿Me puede ayudar, por favor?",
+       "¿Lo puedo ayudar en algo?",
+       "¿Puedo ayudar, por favor?"
+      ],
+      "answer": 0,
+      "why": "¿Me puede ayudar? = Can you help me? (formal)"
+     },
+     {
+      "q": "Ana says this. What is she doing on Sunday?",
+      "options": [
+       "Working",
+       "Resting",
+       "Travelling"
+      ],
+      "answer": 0,
+      "x": "Tengo que trabajar el domingo.",
+      "why": "Tengo que trabajar = I have to work."
+     },
+     {
+      "q": "Can the doctor see Sam today?",
+      "options": [
+       "No, but tomorrow at ten",
+       "Yes, at ten today",
+       "No, not this week"
+      ],
+      "answer": 0,
+      "x": "Hoy no puede, lo siento. ¿Mañana a las diez?",
+      "why": "Hoy no puede = she can't today."
+     },
+     {
+      "q": "What is the man looking for?",
+      "options": [
+       "The bathroom",
+       "The telephone",
+       "The exit"
+      ],
+      "answer": 0,
+      "x": "¿Me puede decir dónde queda el baño?",
+      "why": "¿Dónde queda el baño? = Where is the bathroom?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I need to speak to the doctor. (the doctor is a woman)",
+      "x": "Necesito hablar con la doctora."
+     },
+     {
+      "en": "Can you help me, please? (formal)",
+      "x": "¿Me puede ayudar, por favor?",
+      "alts": [
+       "¿Puede ayudarme, por favor?",
+       "¿Usted me puede ayudar, por favor?"
+      ]
+     },
+     {
+      "en": "Can you help me for a moment? (to a friend)",
+      "x": "¿Me puedes ayudar un momento?",
+      "alts": [
+       "¿Puedes ayudarme un momento?"
+      ]
+     },
+     {
+      "en": "I have to work on Sunday.",
+      "x": "Tengo que trabajar el domingo.",
+      "alts": [
+       "El domingo tengo que trabajar."
+      ]
+     },
+     {
+      "en": "I want to exchange this shirt.",
+      "x": "Quiero cambiar esta camisa.",
+      "alts": [
+       "[Quería|Quisiera] cambiar esta camisa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three things you really need to ask for this week: one with quiero, one with necesito, one with ¿me puede…? or ¿me puedes…? Add por favor or gracias.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "quiero",
+        "label": "one with quiero"
+       },
+       {
+        "type": "containsWord",
+        "word": "necesito",
+        "label": "one with necesito"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme\\s+pued(e|es)\\b",
+        "label": "one with ¿me puede…? or ¿me puedes…?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "por favor",
+         "gracias"
+        ],
+        "label": "por favor or gracias"
+       }
+      ],
+      "model": "Quiero cambiar mi cita. Necesito hablar con la doctora. ¿Me puede llamar mañana, por favor?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I want to exchange this shirt\": which one?",
+      "options": [
+       "Quiero cambiar esta camisa.",
+       "Quiero cambio esta camisa.",
+       "Quiero cambiando esta camisa."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I have to work\": which one?",
+      "options": [
+       "Tengo que trabajar.",
+       "Quiero trabajar.",
+       "Puedo trabajar."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Pide tres favores",
+  "_test": [
+   [
+    "What does Laura need?|To speak to the manager|To call the manager|To be the manager",
+    {
+     "q": "What does Laura need?",
+     "options": [
+      "To speak to the manager",
+      "To call the manager",
+      "To be the manager"
+     ],
+     "answer": 0,
+     "x": "Necesito hablar con el gerente.",
+     "why": "Necesito hablar = I need to speak."
+    }
+   ],
+   [
+    "Does Ana have a choice?|No, she has to|Yes, she wants to|Yes, if she can",
+    {
+     "q": "Ana says this. What is she doing on Sunday?",
+     "options": [
+      "Working",
+      "Resting",
+      "Travelling"
+     ],
+     "answer": 0,
+     "x": "Tengo que trabajar el domingo.",
+     "why": "Tengo que trabajar = I have to work."
+    }
+   ],
+   [
+    "Can the doctor see Sam today?|No, but tomorrow at ten|Yes, at ten today|No, not this week",
+    {
+     "q": "Can the doctor see Sam today?",
+     "options": [
+      "No, but tomorrow at ten",
+      "Yes, at ten today",
+      "No, not this week"
+     ],
+     "answer": 0,
+     "x": "Hoy no puede, lo siento. ¿Mañana a las diez?",
+     "why": "Hoy no puede = she can't today."
+    }
+   ],
+   [
+    "What is the man asking for?|Where the bathroom is|To use the phone|The time",
+    {
+     "q": "What is the man looking for?",
+     "options": [
+      "The bathroom",
+      "The telephone",
+      "The exit"
+     ],
+     "answer": 0,
+     "x": "¿Me puede decir dónde queda el baño?",
+     "why": "¿Dónde queda el baño? = Where is the bathroom?"
+    }
+   ],
+   [
+    "Who is Diego asking for help?|Someone he calls usted|A close friend|His little brother",
+    {
+     "q": "You need help in a shop. What do you say?",
+     "options": [
+      "¿Me puede ayudar, por favor?",
+      "¿Lo puedo ayudar en algo?",
+      "¿Puedo ayudar, por favor?"
+     ],
+     "answer": 0,
+     "why": "¿Me puede ayudar? = Can you help me? (formal)"
+    }
+   ],
+   [
+    "I need to speak to the doctor. (a woman)|Necesito hablar con la doctora.",
+    {
+     "en": "I need to speak to the doctor. (the doctor is a woman)",
+     "x": "Necesito hablar con la doctora."
+    }
+   ],
+   [
+    "Can you help me, please? (polite)|¿Me puede ayudar, por favor?",
+    {
+     "en": "Can you help me, please? (formal)",
+     "x": "¿Me puede ayudar, por favor?",
+     "alts": [
+      "¿Puede ayudarme, por favor?",
+      "¿Usted me puede ayudar, por favor?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three things you really need to ask for this week: one with quiero, one with necesito, one with ¿me puede…? or ¿me puedes…? Add por favor or gracias.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "quiero",
+       "label": "one with quiero"
+      },
+      {
+       "type": "containsWord",
+       "word": "necesito",
+       "label": "one with necesito"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme\\s+pued(e|es)\\b",
+       "label": "one with ¿me puede…? or ¿me puedes…?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "por favor",
+        "gracias"
+       ],
+       "label": "por favor or gracias"
+      }
+     ],
+     "model": "Quiero cambiar mi cita. Necesito hablar con la doctora. ¿Me puede llamar mañana, por favor?"
+    }
+   ],
+   [
+    "Which follows \"quiero\" correctly?|Quiero cambiar esta camisa.|Quiero cambio esta camisa.|Quiero cambiando esta camisa.",
+    {
+     "q": "\"I want to exchange this shirt\": which one?",
+     "options": [
+      "Quiero cambiar esta camisa.",
+      "Quiero cambio esta camisa.",
+      "Quiero cambiando esta camisa."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which one means you have no choice?|Tengo que trabajar.|Quiero trabajar.|Puedo trabajar.",
+    {
+     "q": "\"I have to work\": which one?",
+     "options": [
+      "Tengo que trabajar.",
+      "Quiero trabajar.",
+      "Puedo trabajar."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Plans, needs and favours",
+  "goal": "I can make plans to meet, say what I need and ask for a favour.",
+  "canDo": [
+   "agree a time and a place to meet",
+   "ask what someone feels like doing",
+   "say you are hungry, cold, tired or in pain",
+   "ask for help",
+   "correct someone politely and say you don't know"
+  ]
+ }
+}

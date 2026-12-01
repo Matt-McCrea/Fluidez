@@ -1,0 +1,2812 @@
+{
+ "nt-adecuacion-b2": {
+  "id": "nt-adecuacion-b2",
+  "title": "Suitable or not, and getting used to things",
+  "canDo": "say whether something is suitable and talk about getting used to things",
+  "intro": "Apropiado and adecuado mean appropriate or suitable. Adaptarse a is to adapt to, and acostumbrarse a is to get used to.",
+  "words": [
+   {
+    "x": "adecuado",
+    "en": "appropriate, suitable"
+   },
+   {
+    "x": "apropiado",
+    "en": "appropriate"
+   },
+   {
+    "x": "adaptarse a",
+    "en": "to adapt to"
+   },
+   {
+    "x": "encajar",
+    "en": "to fit in"
+   },
+   {
+    "x": "conveniente",
+    "en": "advisable"
+   },
+   {
+    "x": "fuera de lugar",
+    "en": "out of place"
+   },
+   {
+    "x": "el contexto",
+    "en": "the context"
+   },
+   {
+    "x": "según el caso",
+    "en": "depending on the case"
+   },
+   {
+    "x": "acostumbrarse a",
+    "en": "to get used to"
+   },
+   {
+    "x": "un periodo de adaptación",
+    "en": "an adjustment period"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Suitable or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>apropiado para</i>, <i>adecuado para</i>: appropriate for, suitable for",
+     "<i>inapropiado</i>: inappropriate",
+     "<i>conveniente</i>: advisable. <i>No es conveniente firmar sin leer.</i> It's not a good idea to sign without reading.",
+     "<i>fuera de lugar</i>: out of place. <i>Ese comentario estuvo fuera de lugar.</i> That comment was out of place.",
+     "<i>encajar en</i>: to fit in. <i>No encajo en ese grupo.</i> I don't fit in that group.",
+     "<i>según el caso</i>: depending on the case"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adapting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>adaptarse a</i>: to adapt to. <i>adaptarse al clima</i>: to adapt to the climate",
+     "<i>acostumbrarse a</i>: to get used to. <i>Ya me acostumbré a la comida.</i> I've got used to the food.",
+     "<i>un periodo de adaptación</i>: an adjustment period",
+     "<i>Me costó adaptarme.</i>: I found it hard to adapt."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es conveniente</i> for something handy is wrong. Say <i>práctico</i> or <i>cómodo</i>: <i>Es muy práctico vivir aquí.</i> (It's very convenient living here.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No llevaba ropa apropiada para la entrevista.",
+      "en": "He wasn't wearing appropriate clothes for the interview."
+     },
+     {
+      "x": "Le costó adaptarse al nuevo horario de trabajo.",
+      "en": "He found it hard to adapt to the new work schedule."
+     },
+     {
+      "x": "Es importante elegir el tono apropiado según la ocasión.",
+      "en": "It's important to choose the right tone for the occasion."
+     },
+     {
+      "x": "Los animales se adaptan a su entorno con el tiempo.",
+      "en": "Animals adapt to their environment over time."
+     },
+     {
+      "x": "Tras un breve periodo de adaptación, empezó a sentirse cómoda.",
+      "en": "After a short adjustment period, she began to feel comfortable."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "suitable for: apropiado para, adecuado para",
+   "adapt to, get used to: adaptarse a, acostumbrarse a",
+   "fit in: encajar en",
+   "advisable: conveniente",
+   "out of place: fuera de lugar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's wrong with the T-shirt?",
+      "options": [
+       "It's old and torn",
+       "It's wrong for an interview",
+       "It doesn't go with the trousers"
+      ],
+      "answer": 1,
+      "x": "Una camiseta no es apropiada para la entrevista.",
+      "why": "Apropiada para = appropriate for."
+     },
+     {
+      "q": "What is she still not used to?",
+      "options": [
+       "The cold",
+       "The traffic",
+       "The food"
+      ],
+      "answer": 0,
+      "x": "Todavía no me acostumbro al frío de Bogotá.",
+      "why": "Acostumbrarse a = to get used to. A + el = al."
+     },
+     {
+      "q": "What happens in the first month?",
+      "options": [
+       "You get fired",
+       "You settle in",
+       "You go on holiday"
+      ],
+      "answer": 1,
+      "x": "El primer mes es un periodo de adaptación.",
+      "why": "Un periodo de adaptación = an adjustment period."
+     },
+     {
+      "q": "What does conveniente mean here?",
+      "options": [
+       "Comfortable",
+       "Cheap",
+       "Advisable"
+      ],
+      "answer": 2,
+      "x": "No es conveniente firmar sin leer el contrato.",
+      "why": "Conveniente = advisable."
+     },
+     {
+      "q": "What did they think of the comment?",
+      "options": [
+       "It was inappropriate",
+       "It was really funny",
+       "It came far too late"
+      ],
+      "answer": 0,
+      "x": "Ese comentario estuvo fuera de lugar.",
+      "why": "Fuera de lugar = out of place."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I got used to the food.",
+      "x": "Me acostumbré a la comida.",
+      "alts": [
+       "Ya me acostumbré a la comida.",
+       "Me adapté a la comida."
+      ]
+     },
+     {
+      "en": "A T-shirt isn't appropriate for the interview.",
+      "x": "Una camiseta no es apropiada para la entrevista.",
+      "alts": [
+       "Una camiseta no es [apropiada|adecuada] para la entrevista."
+      ]
+     },
+     {
+      "en": "This place isn't suitable for children.",
+      "x": "Este lugar no es adecuado para niños.",
+      "alts": [
+       "Este lugar no es [adecuado|apropiado] para (los) niños."
+      ]
+     },
+     {
+      "en": "That comment was out of place.",
+      "x": "Ese comentario estuvo fuera de lugar."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "She adapted quickly to life in the city.",
+      "x": "Se adaptó rápido a la vida en la ciudad.",
+      "alts": [
+       "Se [adaptó|acostumbró] [rápido|rápidamente] a la vida en la ciudad."
+      ]
+     },
+     {
+      "en": "I still haven't got used to the noise in the street.",
+      "x": "Todavía no me acostumbro al ruido de la calle.",
+      "alts": [
+       "Todavía no me [acostumbro|he acostumbrado] al ruido de la calle."
+      ]
+     },
+     {
+      "en": "That tone isn't appropriate for a formal letter.",
+      "x": "Ese tono no es apropiado para una carta formal.",
+      "alts": [
+       "Ese tono no es [apropiado|adecuado] para una carta formal."
+      ]
+     },
+     {
+      "en": "It isn't advisable to sign without reading the contract.",
+      "x": "No es conveniente firmar sin leer el contrato."
+     },
+     {
+      "en": "After a short adjustment period, she began to feel comfortable. Now she wouldn't change jobs.",
+      "x": "Después de un breve periodo de adaptación, empezó a sentirse cómoda. Ahora no cambiaría de trabajo.",
+      "alts": [
+       "[Después de|Tras] un [breve periodo|periodo corto|breve período|período corto] de adaptación, empezó a sentirse cómoda. Ahora no cambiaría de trabajo."
+      ]
+     },
+     {
+      "en": "Calling at eleven at night isn't appropriate.",
+      "x": "Llamar a las once de la noche no es apropiado.",
+      "alts": [
+       "Llamar a las once de la noche no es [apropiado|adecuado]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of a place you moved to, a new job or a new routine. Write one thing you got used to, or haven't yet, and one thing that isn't appropriate there.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(acostumbr|adapt)[a-záéíóú]* a",
+        "label": "getting used to it: me acostumbré a or me adapté a"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "apropiad",
+         "adecuad",
+         "fuera de lugar",
+         "inapropiad"
+        ],
+        "label": "what fits or doesn't: apropiado, adecuado or fuera de lugar"
+       }
+      ],
+      "model": "Ya me acostumbré al calor de Barranquilla, pero el saco y la corbata no son apropiados para el clima de allá."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"To adapt to a new environment\": adaptarse ___ nuevo entorno.",
+      "options": [
+       "a un",
+       "de un",
+       "en un"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"It's not suitable for children\": which one?",
+      "options": [
+       "No encaja en niños.",
+       "No es adecuado para niños.",
+       "No es según el caso de los niños."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Adecuación: adaptarse, apropiado",
+  "_test": [
+   [
+    "Is anything wrong with the T-shirt itself?|Yes, it is old and torn|No, just the wrong occasion for it|Yes, it is the wrong size",
+    {
+     "q": "What's wrong with the T-shirt?",
+     "options": [
+      "It's old and torn",
+      "It's wrong for an interview",
+      "It doesn't go with the trousers"
+     ],
+     "answer": 1,
+     "x": "Una camiseta no es apropiada para la entrevista.",
+     "why": "Apropiada para = appropriate for."
+    }
+   ],
+   [
+    "What is she still not used to?|The cold|The traffic|The food",
+    {
+     "q": "What is she still not used to?",
+     "options": [
+      "The cold",
+      "The traffic",
+      "The food"
+     ],
+     "answer": 0,
+     "x": "Todavía no me acostumbro al frío de Bogotá.",
+     "why": "Acostumbrarse a = to get used to. A + el = al."
+    }
+   ],
+   [
+    "What happens in the first month?|You get fired|You settle in|You go on holiday",
+    {
+     "q": "What happens in the first month?",
+     "options": [
+      "You get fired",
+      "You settle in",
+      "You go on holiday"
+     ],
+     "answer": 1,
+     "x": "El primer mes es un periodo de adaptación.",
+     "why": "Un periodo de adaptación = an adjustment period."
+    }
+   ],
+   [
+    "What does conveniente mean here?|Comfortable|Cheap|Advisable",
+    {
+     "q": "What does conveniente mean here?",
+     "options": [
+      "Comfortable",
+      "Cheap",
+      "Advisable"
+     ],
+     "answer": 2,
+     "x": "No es conveniente firmar sin leer el contrato.",
+     "why": "Conveniente = advisable."
+    }
+   ],
+   [
+    "How did the comment go down?|It crossed a line there|It was really funny|It came far too late",
+    {
+     "q": "What did they think of the comment?",
+     "options": [
+      "It was inappropriate",
+      "It was really funny",
+      "It came far too late"
+     ],
+     "answer": 0,
+     "x": "Ese comentario estuvo fuera de lugar.",
+     "why": "Fuera de lugar = out of place."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of a place you moved to, a new job or a new routine. Write one thing you got used to, or haven't yet, and one thing that isn't appropriate there.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(acostumbr|adapt)[a-záéíóú]* a",
+       "label": "getting used to it: me acostumbré a or me adapté a"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "apropiad",
+        "adecuad",
+        "fuera de lugar",
+        "inapropiad"
+       ],
+       "label": "what fits or doesn't: apropiado, adecuado or fuera de lugar"
+      }
+     ],
+     "model": "Ya me acostumbré al calor de Barranquilla, pero el saco y la corbata no son apropiados para el clima de allá."
+    }
+   ],
+   [
+    "\"Adaptarse ___ nuevo entorno.\"|al|del|en el",
+    {
+     "q": "\"To adapt to a new environment\": adaptarse ___ nuevo entorno.",
+     "options": [
+      "a un",
+      "de un",
+      "en un"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Apropiado\" evalúa...|la calidad general de algo|si algo encaja con un contexto específico|la cantidad de algo",
+    {
+     "q": "\"It's not suitable for children\": which one?",
+     "options": [
+      "No encaja en niños.",
+      "No es adecuado para niños.",
+      "No es según el caso de los niños."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-correccion-precision-b2": {
+  "id": "nt-correccion-precision-b2",
+  "title": "Mistakes and accuracy",
+  "canDo": "talk about mistakes, give exact figures and say you are sure",
+  "intro": "Words for mistakes, for exact and approximate figures, and for being completely sure about something.",
+  "words": [
+   {
+    "x": "exacto",
+    "en": "exact"
+   },
+   {
+    "x": "preciso",
+    "en": "precise"
+   },
+   {
+    "x": "el fallo",
+    "en": "the fault, the flaw (Spain)"
+   },
+   {
+    "x": "equivocarse",
+    "en": "to be wrong"
+   },
+   {
+    "x": "corregir",
+    "en": "to correct"
+   },
+   {
+    "x": "verlo claro",
+    "en": "to be convinced about it"
+   },
+   {
+    "x": "en concreto",
+    "en": "specifically"
+   },
+   {
+    "x": "aproximado",
+    "en": "approximate"
+   },
+   {
+    "x": "la falla",
+    "en": "the fault, the flaw"
+   },
+   {
+    "x": "tenerlo claro",
+    "en": "to be sure about it"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Mistakes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el error</i>, <i>la equivocación</i>: the mistake",
+     "<i>la falta</i>: the mistake in writing. <i>una falta de ortografía</i>: a spelling mistake",
+     "<i>la falla</i>: the fault in a machine or system. In Spain, <i>el fallo</i>",
+     "<i>equivocarse</i>: to be wrong, to make a mistake",
+     "<i>equivocarse de</i>: to get the wrong one. <i>Me equivoqué de dirección.</i> I went to the wrong address.",
+     "<i>corregir</i>: to correct",
+     "<i>equivocado</i>: wrong. <i>imperfecto</i>: imperfect"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exact or approximate"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>exacto</i>: exact",
+     "<i>preciso</i>: precise",
+     "<i>correcto</i>: correct",
+     "<i>aproximado</i>: approximate",
+     "<i>en concreto</i>: specifically"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sure or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo tengo claro.</i>: I'm sure about it. Stronger: <i>muy claro</i>, <i>clarísimo</i>",
+     "<i>No lo veo claro.</i>: I'm not convinced.",
+     "<i>Es dudoso que</i> + subjunctive: It's doubtful that. <i>Es dudoso que llegue a tiempo.</i> It's doubtful he'll arrive on time."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Encontraron una falla en el sistema.",
+      "en": "They found a fault in the system."
+     },
+     {
+      "x": "Es un plan imperfecto pero funcional.",
+      "en": "It's an imperfect but workable plan."
+     },
+     {
+      "x": "Necesito una cifra exacta, no aproximada.",
+      "en": "I need an exact figure, not an approximate one."
+     },
+     {
+      "x": "Lo tengo muy claro, no voy a cambiar de opinión.",
+      "en": "I'm very clear about it, I'm not going to change my mind."
+     },
+     {
+      "x": "Se equivocó de dirección y llegó tarde.",
+      "en": "He got the address wrong and arrived late."
+     },
+     {
+      "x": "Es un perfeccionista, nunca está satisfecho.",
+      "en": "He's a perfectionist, he's never satisfied."
+     },
+     {
+      "x": "El informe da todos los detalles necesarios.",
+      "en": "The report gives all the necessary details."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a mistake: un error, una equivocación",
+   "a fault in a system: una falla",
+   "get the wrong one: equivocarse de",
+   "exact, approximate: exacto, aproximado",
+   "I'm sure about it: Lo tengo claro."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What caused the problem?",
+      "options": [
+       "An employee",
+       "The customer",
+       "The system"
+      ],
+      "answer": 2,
+      "x": "Hubo una falla en el sistema.",
+      "why": "Una falla en el sistema = a fault in the system."
+     },
+     {
+      "q": "What does the customer want?",
+      "options": [
+       "A rough estimate",
+       "The exact figure",
+       "A discount"
+      ],
+      "answer": 1,
+      "x": "Necesito la cifra exacta, no aproximada.",
+      "why": "La cifra exacta = the exact figure. Aproximada = approximate."
+     },
+     {
+      "q": "What do they think of the plan?",
+      "options": [
+       "It works, but it could be better",
+       "It's wrong and should be dropped",
+       "Nobody knows whether it works"
+      ],
+      "answer": 0,
+      "x": "Es un plan imperfecto, pero funciona.",
+      "why": "Imperfecto = imperfect. Funciona = it works."
+     },
+     {
+      "q": "What did he get wrong?",
+      "options": [
+       "The address",
+       "The spelling",
+       "The phone number"
+      ],
+      "answer": 0,
+      "x": "Me equivoqué de dirección.",
+      "why": "Equivocarse de dirección = to get the address wrong."
+     },
+     {
+      "q": "Is she going to pay?",
+      "options": [
+       "She's still deciding",
+       "Definitely not",
+       "Yes, but later"
+      ],
+      "answer": 1,
+      "x": "Lo tengo clarísimo: no voy a pagar.",
+      "why": "Lo tengo clarísimo = I'm completely sure."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "They found a fault in the system.",
+      "x": "Encontraron una falla en el sistema.",
+      "alts": [
+       "Encontraron [una falla|un error|un fallo] en el sistema."
+      ]
+     },
+     {
+      "en": "I need an exact figure, not an approximate one.",
+      "x": "Necesito una cifra exacta, no aproximada.",
+      "alts": [
+       "Necesito una cifra exacta, no (una) aproximada."
+      ]
+     },
+     {
+      "en": "I got the address wrong.",
+      "x": "Me equivoqué de dirección."
+     },
+     {
+      "en": "I'm very clear about it, I'm not going to change my mind.",
+      "x": "Lo tengo muy claro, no voy a cambiar de opinión.",
+      "alts": [
+       "Lo tengo [muy claro|clarísimo], no voy a cambiar de opinión."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "His answer was correct, but not exact.",
+      "x": "Su respuesta fue correcta, pero no exacta."
+     },
+     {
+      "en": "It's an imperfect but workable plan.",
+      "x": "Es un plan imperfecto pero funcional.",
+      "alts": [
+       "Es un plan imperfecto, pero funcional."
+      ]
+     },
+     {
+      "en": "I made a mistake in the bill; I'm sorry.",
+      "x": "Me equivoqué en la cuenta; lo siento.",
+      "alts": [
+       "Me equivoqué en la cuenta, lo siento."
+      ]
+     },
+     {
+      "en": "You have to check the report before correcting it.",
+      "x": "Hay que revisar el informe antes de corregirlo.",
+      "alts": [
+       "[Hay que|Tienes que] revisar el informe antes de corregirlo."
+      ]
+     },
+     {
+      "en": "Good morning. The October bill has an error: the amount isn't correct. I'd be grateful if you sent me the exact figure.",
+      "x": "Buenos días. La factura de octubre tiene un error: el valor no es correcto. Le agradecería que me enviara la cifra exacta.",
+      "alts": [
+       "Buenos días. La factura de octubre tiene un error: el [valor|monto] no es correcto. Le agradecería que me [enviara|mandara] la cifra exacta."
+      ]
+     },
+     {
+      "en": "We took the wrong road and arrived an hour late.",
+      "x": "Nos equivocamos de carretera y llegamos una hora tarde.",
+      "alts": [
+       "Nos equivocamos de [carretera|camino|vía] y llegamos una hora tarde."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two lines to a company or a colleague about a real mistake: say exactly what the mistake was, and what you are completely sure about.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "error",
+         "falla",
+         "equivoc",
+         "fallo"
+        ],
+        "label": "the error named: un error, una falla or me equivoqué"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "exact",
+         "precis",
+         "lo tengo claro",
+         "lo tengo clarísimo",
+         "lo tengo muy claro"
+        ],
+        "label": "exacto, preciso or lo tengo clarísimo"
+       }
+      ],
+      "model": "Hubo un error en mi pedido: me mandaron dos camisas en vez de una. Lo tengo clarísimo, no voy a pagar la segunda."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The exact figure\": which one?",
+      "options": [
+       "la cifra aproximada",
+       "la cifra exacta",
+       "la cifra equivocada"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're completely sure and won't change your mind. What do you say?",
+      "options": [
+       "No lo veo claro.",
+       "Lo tengo muy claro.",
+       "Es dudoso."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Corrección y precisión: fallo, exacto, verlo claro",
+  "_test": [
+   [
+    "Who or what made the mistake?|A clerk|The customer|The system",
+    {
+     "q": "What caused the problem?",
+     "options": [
+      "An employee",
+      "The customer",
+      "The system"
+     ],
+     "answer": 2,
+     "x": "Hubo una falla en el sistema.",
+     "why": "Una falla en el sistema = a fault in the system."
+    }
+   ],
+   [
+    "What does the customer want?|A rough estimate|The precise figure|A quick discount now",
+    {
+     "q": "What does the customer want?",
+     "options": [
+      "A rough estimate",
+      "The exact figure",
+      "A discount"
+     ],
+     "answer": 1,
+     "x": "Necesito la cifra exacta, no aproximada.",
+     "why": "La cifra exacta = the exact figure. Aproximada = approximate."
+    }
+   ],
+   [
+    "Is the plan wrong?|No, but it could be better|Yes, it is completely wrong|Nobody has tested it yet",
+    {
+     "q": "What do they think of the plan?",
+     "options": [
+      "It works, but it could be better",
+      "It's wrong and should be dropped",
+      "Nobody knows whether it works"
+     ],
+     "answer": 0,
+     "x": "Es un plan imperfecto, pero funciona.",
+     "why": "Imperfecto = imperfect. Funciona = it works."
+    }
+   ],
+   [
+    "What did he get wrong?|The address he went to|The spelling of a street|His own phone number",
+    {
+     "q": "What did he get wrong?",
+     "options": [
+      "The address",
+      "The spelling",
+      "The phone number"
+     ],
+     "answer": 0,
+     "x": "Me equivoqué de dirección.",
+     "why": "Equivocarse de dirección = to get the address wrong."
+    }
+   ],
+   [
+    "How sure is she?|Not sure at all|Completely sure|A little unsure",
+    {
+     "q": "Is she going to pay?",
+     "options": [
+      "She's still deciding",
+      "Definitely not",
+      "Yes, but later"
+     ],
+     "answer": 1,
+     "x": "Lo tengo clarísimo: no voy a pagar.",
+     "why": "Lo tengo clarísimo = I'm completely sure."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two lines to a company or a colleague about a real mistake: say exactly what the mistake was, and what you are completely sure about.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "error",
+        "falla",
+        "equivoc",
+        "fallo"
+       ],
+       "label": "the error named: un error, una falla or me equivoqué"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "exact",
+        "precis",
+        "lo tengo claro",
+        "lo tengo clarísimo",
+        "lo tengo muy claro"
+       ],
+       "label": "exacto, preciso or lo tengo clarísimo"
+      }
+     ],
+     "model": "Hubo un error en mi pedido: me mandaron dos camisas en vez de una. Lo tengo clarísimo, no voy a pagar la segunda."
+    }
+   ],
+   [
+    "¿Cuál reclama CERO margen de error?|correcto|exacto|aceptable",
+    {
+     "q": "\"The exact figure\": which one?",
+     "options": [
+      "la cifra aproximada",
+      "la cifra exacta",
+      "la cifra equivocada"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué significa \"lo tengo muy claro\"?|Lo veo con buena luz|Estoy convencido/seguro|No lo entiendo",
+    {
+     "q": "You're completely sure and won't change your mind. What do you say?",
+     "options": [
+      "No lo veo claro.",
+      "Lo tengo muy claro.",
+      "Es dudoso."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-importancia-normalidad-b2": {
+  "id": "nt-importancia-normalidad-b2",
+  "title": "What matters and what's normal",
+  "canDo": "say what matters to you, what doesn't, and what usually happens",
+  "intro": "Phrases for what matters, what you don't mind, and what usually happens.",
+  "words": [
+   {
+    "x": "Me da lo mismo.",
+    "en": "It's all the same to me."
+   },
+   {
+    "x": "por norma",
+    "en": "as a rule"
+   },
+   {
+    "x": "con normalidad",
+    "en": "normally, as usual"
+   },
+   {
+    "x": "fundamental",
+    "en": "essential"
+   },
+   {
+    "x": "secundario",
+    "en": "secondary"
+   },
+   {
+    "x": "dar importancia a",
+    "en": "to attach importance to"
+   },
+   {
+    "x": "el dato",
+    "en": "the piece of information"
+   },
+   {
+    "x": "la reacción",
+    "en": "the reaction"
+   },
+   {
+    "x": "Me da igual.",
+    "en": "I don't mind. It's all the same to me."
+   },
+   {
+    "x": "Me parece bien.",
+    "en": "That's fine by me."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Important or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>fundamental</i>: essential",
+     "<i>básico</i>: basic, essential",
+     "<i>secundario</i>: secondary, less important",
+     "<i>dar importancia a</i>: to attach importance to",
+     "<i>No le des importancia.</i>: Don't make a big deal of it. (<i>tú</i>)",
+     "<i>Eso no tiene importancia.</i>: That doesn't matter."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying you don't mind"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me da igual.</i>, <i>Me da lo mismo.</i>: I don't mind. It's all the same to me.",
+     "<i>Me da lo mismo lo que decidas.</i>: I don't mind what you decide. After <i>lo que</i>, the subjunctive.",
+     "<i>Me parece bien.</i>: That's fine by me."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To agree to a plan, say <i>Me parece bien</i>. <i>Me da igual</i> can sound as if you don't care."
+   },
+   {
+    "t": "h",
+    "text": "Normally"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>por norma</i>: as a rule",
+     "<i>por lo general</i>: usually, in general",
+     "<i>con normalidad</i>: normally, without problems. <i>La reunión se desarrolló con normalidad.</i> The meeting went ahead normally."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Por norma, los informes llegan a tiempo.",
+      "en": "As a rule, the reports arrive on time."
+     },
+     {
+      "x": "Es un dato secundario, no fundamental.",
+      "en": "It's a secondary detail, not an essential one."
+     },
+     {
+      "x": "Nos sorprendió mucho su reacción.",
+      "en": "His reaction surprised us a lot."
+     },
+     {
+      "x": "La seguridad es fundamental en este trabajo.",
+      "en": "Safety is essential in this job."
+     },
+     {
+      "x": "Por norma, no respondo correos los domingos.",
+      "en": "As a rule, I don't reply to emails on Sundays."
+     },
+     {
+      "x": "Todo transcurrió con total normalidad.",
+      "en": "Everything went completely smoothly."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "essential, secondary: fundamental, secundario",
+   "I don't mind: Me da igual. Me da lo mismo.",
+   "That's fine by me: Me parece bien.",
+   "as a rule: por norma. Usually: por lo general",
+   "normally, without problems: con normalidad"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A friend suggests Saturday. What does Luisa think?",
+      "options": [
+       "It's fine",
+       "She doesn't care",
+       "She can't go"
+      ],
+      "answer": 0,
+      "x": "Me parece bien el sábado.",
+      "why": "Me parece bien = that's fine by me."
+     },
+     {
+      "q": "What matters to Andrés?",
+      "options": [
+       "The day",
+       "The place",
+       "Both"
+      ],
+      "answer": 1,
+      "x": "A mí me da igual el día, pero el lugar sí me importa.",
+      "why": "Me da igual el día = I don't mind about the day."
+     },
+     {
+      "q": "What should Carolina do?",
+      "options": [
+       "Phone Daniel",
+       "Say sorry",
+       "Forget about it"
+      ],
+      "answer": 2,
+      "x": "No le des importancia, fue un malentendido.",
+      "why": "No le des importancia = don't make a big deal of it. Un malentendido = a misunderstanding."
+     },
+     {
+      "q": "How often does Luisa leave work late on Fridays?",
+      "options": [
+       "Never",
+       "Usually",
+       "Only once"
+      ],
+      "answer": 1,
+      "x": "Por lo general, los viernes salgo tarde.",
+      "why": "Por lo general = usually."
+     },
+     {
+      "q": "How did the meeting go?",
+      "options": [
+       "Without problems",
+       "Badly",
+       "It was cancelled"
+      ],
+      "answer": 0,
+      "x": "La reunión se desarrolló con normalidad.",
+      "why": "Con normalidad = normally, without problems."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I don't mind the time.",
+      "x": "Me da igual la hora.",
+      "alts": [
+       "Me da lo mismo la hora."
+      ]
+     },
+     {
+      "en": "Saturday is fine by me.",
+      "x": "Me parece bien el sábado.",
+      "alts": [
+       "El sábado me parece bien."
+      ]
+     },
+     {
+      "en": "Don't make a big deal of it, it was a misunderstanding. (to a friend)",
+      "x": "No le des importancia, fue un malentendido."
+     },
+     {
+      "en": "That doesn't matter.",
+      "x": "Eso no tiene importancia.",
+      "alts": [
+       "Eso no importa."
+      ]
+     },
+     {
+      "en": "Safety is essential in this job.",
+      "x": "La seguridad es fundamental en este trabajo.",
+      "alts": [
+       "La seguridad es [fundamental|básica|esencial] en este trabajo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The price doesn't matter to my dad.",
+      "x": "A mi papá le da igual el precio.",
+      "alts": [
+       "A mi papá le da [igual|lo mismo] el precio."
+      ]
+     },
+     {
+      "en": "You attach too much importance to what people say. (to a friend)",
+      "x": "Le das demasiada importancia a lo que dice la gente."
+     },
+     {
+      "en": "As a rule, I don't answer emails on Sundays.",
+      "x": "Por lo general, no respondo correos los domingos.",
+      "alts": [
+       "[Por lo general|Por norma|Normalmente], no [respondo|contesto] correos los domingos."
+      ]
+     },
+     {
+      "en": "Everything went completely smoothly.",
+      "x": "Todo transcurrió con total normalidad.",
+      "alts": [
+       "Todo [transcurrió|se desarrolló] con total normalidad."
+      ]
+     },
+     {
+      "en": "Is it all the same to you if we close early? It's a secondary detail, but the boss asked about it. (to a friend)",
+      "x": "¿Te da igual si cerramos temprano? Es un detalle secundario, pero el jefe preguntó por eso.",
+      "alts": [
+       "¿Te da [igual|lo mismo] si cerramos temprano? Es un detalle secundario, pero el jefe preguntó por eso."
+      ]
+     },
+     {
+      "en": "It matters a lot to me that you tell me the truth. (to a friend)",
+      "x": "Para mí tiene mucha importancia que me digas la verdad.",
+      "alts": [
+       "Para mí es muy importante que me digas la verdad.",
+       "Me importa mucho que me digas la verdad."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone has suggested a plan for this weekend. Say which part is fine by you, what you don't mind about, and tell them not to worry about something small.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "me parece bien",
+        "label": "what is fine by you: me parece bien"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me da igual",
+         "me da lo mismo"
+        ],
+        "label": "what you don't mind: me da igual"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no le des importancia",
+         "no tiene importancia",
+         "no le dé importancia"
+        ],
+        "label": "don't worry about it: no le des importancia or no tiene importancia"
+       }
+      ],
+      "model": "Me parece bien ir al cine el domingo. Me da igual la película. Y lo de la reserva no tiene importancia."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You don't mind what film you see. What do you say?",
+      "options": [
+       "No le des importancia.",
+       "Me da lo mismo.",
+       "No me parece bien."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"As a rule, I don't work on Saturdays\": ___, no trabajo los sábados.",
+      "options": [
+       "Con normalidad",
+       "Por norma",
+       "Me da igual"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Importancia y normalidad: dar lo mismo, por norma",
+  "_test": [
+   [
+    "A friend proposes Saturday. What does Luisa's reply tell her?|She approves|She doesn't care|She can't go",
+    {
+     "q": "A friend suggests Saturday. What does Luisa think?",
+     "options": [
+      "It's fine",
+      "She doesn't care",
+      "She can't go"
+     ],
+     "answer": 0,
+     "x": "Me parece bien el sábado.",
+     "why": "Me parece bien = that's fine by me."
+    }
+   ],
+   [
+    "Does Andrés care about the place?|Not at all|Yes, he does|Only the day",
+    {
+     "q": "What matters to Andrés?",
+     "options": [
+      "The day",
+      "The place",
+      "Both"
+     ],
+     "answer": 1,
+     "x": "A mí me da igual el día, pero el lugar sí me importa.",
+     "why": "Me da igual el día = I don't mind about the day."
+    }
+   ],
+   [
+    "What is Andrés telling Carolina?|To phone Daniel now|To say sorry to him|To let it go, it was nothing",
+    {
+     "q": "What should Carolina do?",
+     "options": [
+      "Phone Daniel",
+      "Say sorry",
+      "Forget about it"
+     ],
+     "answer": 2,
+     "x": "No le des importancia, fue un malentendido.",
+     "why": "No le des importancia = don't make a big deal of it. Un malentendido = a misunderstanding."
+    }
+   ],
+   [
+    "How often does Luisa leave work late on Fridays?|Never|Usually|Only once",
+    {
+     "q": "How often does Luisa leave work late on Fridays?",
+     "options": [
+      "Never",
+      "Usually",
+      "Only once"
+     ],
+     "answer": 1,
+     "x": "Por lo general, los viernes salgo tarde.",
+     "why": "Por lo general = usually."
+    }
+   ],
+   [
+    "What went smoothly?|The meeting|Every meeting|The journey",
+    {
+     "q": "How did the meeting go?",
+     "options": [
+      "Without problems",
+      "Badly",
+      "It was cancelled"
+     ],
+     "answer": 0,
+     "x": "La reunión se desarrolló con normalidad.",
+     "why": "Con normalidad = normally, without problems."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone has suggested a plan for this weekend. Say which part is fine by you, what you don't mind about, and tell them not to worry about something small.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "me parece bien",
+       "label": "what is fine by you: me parece bien"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me da igual",
+        "me da lo mismo"
+       ],
+       "label": "what you don't mind: me da igual"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no le des importancia",
+        "no tiene importancia",
+        "no le dé importancia"
+       ],
+       "label": "don't worry about it: no le des importancia or no tiene importancia"
+      }
+     ],
+     "model": "Me parece bien ir al cine el domingo. Me da igual la película. Y lo de la reserva no tiene importancia."
+    }
+   ],
+   [
+    "\"Me da lo mismo\" significa...|Estoy de acuerdo|No me importa el resultado|Me alegra mucho",
+    {
+     "q": "You don't mind what film you see. What do you say?",
+     "options": [
+      "No le des importancia.",
+      "Me da lo mismo.",
+      "No me parece bien."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál admite excepciones?|con normalidad|por norma|ninguna",
+    {
+     "q": "\"As a rule, I don't work on Saturdays\": ___, no trabajo los sábados.",
+     "options": [
+      "Con normalidad",
+      "Por norma",
+      "Me da igual"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-generalidad-especificidad-b2": {
+  "id": "nt-generalidad-especificidad-b2",
+  "title": "In general and in particular",
+  "canDo": "talk in general, give details and ask for something more specific",
+  "intro": "Words for talking in general, giving specifics, and asking someone to be more specific.",
+  "words": [
+   {
+    "x": "en general",
+    "en": "in general"
+   },
+   {
+    "x": "en concreto",
+    "en": "specifically"
+   },
+   {
+    "x": "concretar",
+    "en": "to settle the details, to be specific"
+   },
+   {
+    "x": "particular",
+    "en": "particular, individual"
+   },
+   {
+    "x": "por lo general",
+    "en": "generally"
+   },
+   {
+    "x": "en términos generales",
+    "en": "broadly speaking"
+   },
+   {
+    "x": "el caso concreto",
+    "en": "the specific case"
+   },
+   {
+    "x": "generalizar",
+    "en": "to generalise"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "In general"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en general</i>: in general",
+     "<i>por lo general</i>, <i>generalmente</i>: generally",
+     "<i>en términos generales</i>: broadly speaking",
+     "<i>general, universal, total</i>: general, universal, total",
+     "<i>generalizar</i>: to generalise"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Specifically"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en concreto</i>, <i>concretamente</i>: specifically",
+     "<i>especialmente</i>: especially",
+     "<i>particularmente</i>: particularly. Also personally: <i>Particularmente, prefiero el segundo modelo.</i> Personally, I prefer the second model.",
+     "<i>concreto, determinado</i>: specific. <i>el caso concreto</i>: the specific case",
+     "<i>particular</i>: particular, individual. With classes, private: <i>clases particulares</i>",
+     "<i>individual, personal</i>: individual, personal"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Concretar</i> is to settle the details or to be specific: <i>Necesito que concretemos la fecha</i> (I need us to settle the date), <i>¿Puedes concretar un poco más?</i> (Can you be a bit more specific?)."
+   },
+   {
+    "t": "p",
+    "html": "In Colombia people ask <i>¿Cómo así?</i> (What do you mean?) when something isn't clear."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Particular</i> never means fussy. A fussy person is <i>exigente</i> (demanding) or <i>quisquilloso</i> (fussy)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Necesito que concretes la fecha exacta.",
+      "en": "I need you to settle the exact date."
+     },
+     {
+      "x": "No generalices, no todos piensan igual.",
+      "en": "Don't generalise, not everyone thinks the same."
+     },
+     {
+      "x": "El amor es un sentimiento universal.",
+      "en": "Love is a universal feeling."
+     },
+     {
+      "x": "Fíjate en los detalles antes de firmar.",
+      "en": "Pay attention to the details before signing."
+     },
+     {
+      "x": "Cada caso es particular y merece su propio análisis.",
+      "en": "Each case is individual and deserves its own analysis."
+     },
+     {
+      "x": "Definir la esencia de algo tan complejo no es fácil.",
+      "en": "Defining the essence of something so complex isn't easy."
+     },
+     {
+      "x": "Especialmente en invierno, el consumo de energía sube.",
+      "en": "Energy consumption rises, especially in winter."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "in general: en general, por lo general",
+   "specifically: en concreto, concretamente",
+   "settle the details: concretar",
+   "generalise: generalizar",
+   "private lessons: clases particulares"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does the writer want from the supplier?",
+      "options": [
+       "More general ideas",
+       "The details of some points",
+       "A new offer letter"
+      ],
+      "answer": 1,
+      "x": "Necesito que concretemos algunos puntos.",
+      "why": "Concretar algunos puntos = to settle the details of some points."
+     },
+     {
+      "q": "What classes does he take?",
+      "options": [
+       "Private lessons",
+       "Strange lessons",
+       "Fussy lessons"
+      ],
+      "answer": 0,
+      "x": "Toma clases particulares de inglés.",
+      "why": "Clases particulares = private lessons."
+     },
+     {
+      "q": "What should the other person not do?",
+      "options": [
+       "Say everyone is the same",
+       "Change their mind so often",
+       "Think too much"
+      ],
+      "answer": 2,
+      "x": "No generalices, no todos piensan igual.",
+      "why": "No generalices = don't generalise."
+     },
+     {
+      "q": "How has the weather been this month?",
+      "options": [
+       "Dry as usual",
+       "Very wet",
+       "It doesn't say"
+      ],
+      "answer": 1,
+      "x": "En general llueve poco, pero en concreto este mes ha llovido muchísimo.",
+      "why": "En concreto este mes = this month specifically."
+     },
+     {
+      "q": "What is she asking for?",
+      "options": [
+       "More detail",
+       "Less detail",
+       "A short break"
+      ],
+      "answer": 0,
+      "x": "¿Cómo así? ¿Puedes concretar un poco más?",
+      "why": "Concretar = to be specific. ¿Cómo así? = What do you mean?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I need us to pin down the date.",
+      "x": "Necesito que concretemos la fecha."
+     },
+     {
+      "en": "Can you be a bit more specific? (to a friend)",
+      "x": "¿Puedes concretar un poco más?",
+      "alts": [
+       "¿Puedes ser un poco más [concreto|concreta|específico|específica]?"
+      ]
+     },
+     {
+      "en": "Don't generalize, not everyone thinks the same. (to a friend)",
+      "x": "No generalices, no todos piensan igual.",
+      "alts": [
+       "No generalices, no todos piensan [igual|lo mismo]."
+      ]
+     },
+     {
+      "en": "Specifically, what do you propose? (polite)",
+      "x": "En concreto, ¿qué propone usted?",
+      "alts": [
+       "[En concreto|Concretamente], ¿qué propone (usted)?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Each case is particular and deserves its own analysis.",
+      "x": "Cada caso es particular y merece su propio análisis."
+     },
+     {
+      "en": "They talked about money, but nobody pinned down the amount.",
+      "x": "Hablaron de plata, pero nadie concretó la cantidad.",
+      "alts": [
+       "Hablaron de [plata|dinero], pero nadie concretó la [cantidad|cifra]."
+      ]
+     },
+     {
+      "en": "My daughter takes private English lessons.",
+      "x": "Mi hija toma clases particulares de inglés."
+     },
+     {
+      "en": "Generally, the weather here is mild.",
+      "x": "Por lo general, el clima aquí es templado.",
+      "alts": [
+       "[Por lo general|En general|Generalmente], el clima aquí es templado.",
+       "[Por lo general|En general|Generalmente], aquí el clima es templado."
+      ]
+     },
+     {
+      "en": "In general we're interested, but we need to pin down a few things. Specifically, how many units can you deliver? (polite)",
+      "x": "En general nos interesa, pero necesitamos concretar algunas cosas. En concreto, ¿cuántas unidades puede entregar?",
+      "alts": [
+       "En general nos interesa, pero necesitamos concretar algunas cosas. [En concreto|Concretamente], ¿cuántas unidades puede (usted) entregar?"
+      ]
+     },
+     {
+      "en": "Especially in the afternoon, the traffic gets worse.",
+      "x": "Especialmente por la tarde, el tráfico empeora.",
+      "alts": [
+       "[Especialmente|Sobre todo] por la tarde, el [tráfico|trancón] empeora."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of a plan that is still vague, at work or with friends. Write one line asking someone to settle it, and one line asking about a specific detail.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "concretar",
+         "concretemos",
+         "concretes",
+         "concretó",
+         "concrete "
+        ],
+        "label": "concretar: necesito que concretemos..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en concreto",
+         "concretamente"
+        ],
+        "label": "a specific question: en concreto or concretamente"
+       }
+      ],
+      "model": "Mariana, necesito que concretemos la fecha del viaje. En concreto, ¿salimos el viernes o el sábado?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Fussy\": which one?",
+      "options": [
+       "particular",
+       "concreto",
+       "quisquilloso"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"We need to settle the date\": Tenemos que ___ la fecha.",
+      "options": [
+       "generalizar",
+       "concretar",
+       "clasificar"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Generalidad y especificidad: concretar, particular, en general",
+  "_test": [
+   [
+    "What does the writer want from the supplier?|More general ideas|Specifics on a few points|A new offer letter",
+    {
+     "q": "What does the writer want from the supplier?",
+     "options": [
+      "More general ideas",
+      "The details of some points",
+      "A new offer letter"
+     ],
+     "answer": 1,
+     "x": "Necesito que concretemos algunos puntos.",
+     "why": "Concretar algunos puntos = to settle the details of some points."
+    }
+   ],
+   [
+    "What kind of classes does he take?|Private lessons|Strange lessons|Fussy lessons",
+    {
+     "q": "What classes does he take?",
+     "options": [
+      "Private lessons",
+      "Strange lessons",
+      "Fussy lessons"
+     ],
+     "answer": 0,
+     "x": "Toma clases particulares de inglés.",
+     "why": "Clases particulares = private lessons."
+    }
+   ],
+   [
+    "How does no generalices sound?|Like warm praise|Like a real question|Like a criticism",
+    {
+     "q": "What should the other person not do?",
+     "options": [
+      "Say everyone is the same",
+      "Change their mind so often",
+      "Think too much"
+     ],
+     "answer": 2,
+     "x": "No generalices, no todos piensan igual.",
+     "why": "No generalices = don't generalise."
+    }
+   ],
+   [
+    "What does en concreto do here?|Widens the claim|Narrows it down|Contradicts it",
+    {
+     "q": "How has the weather been this month?",
+     "options": [
+      "Dry as usual",
+      "Very wet",
+      "It doesn't say"
+     ],
+     "answer": 1,
+     "x": "En general llueve poco, pero en concreto este mes ha llovido muchísimo.",
+     "why": "En concreto este mes = this month specifically."
+    }
+   ],
+   [
+    "What is she asking for?|More detail|Less detail|A short break",
+    {
+     "q": "What is she asking for?",
+     "options": [
+      "More detail",
+      "Less detail",
+      "A short break"
+     ],
+     "answer": 0,
+     "x": "¿Cómo así? ¿Puedes concretar un poco más?",
+     "why": "Concretar = to be specific. ¿Cómo así? = What do you mean?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of a plan that is still vague, at work or with friends. Write one line asking someone to settle it, and one line asking about a specific detail.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "concretar",
+        "concretemos",
+        "concretes",
+        "concretó",
+        "concrete "
+       ],
+       "label": "concretar: necesito que concretemos..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en concreto",
+        "concretamente"
+       ],
+       "label": "a specific question: en concreto or concretamente"
+      }
+     ],
+     "model": "Mariana, necesito que concretemos la fecha del viaje. En concreto, ¿salimos el viernes o el sábado?"
+    }
+   ],
+   [
+    "\"Particular\" en español (caso particular) significa...|Exigente, quisquilloso|Específico, individual|Extraño",
+    {
+     "q": "\"Fussy\": which one?",
+     "options": [
+      "particular",
+      "concreto",
+      "quisquilloso"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué verbo significa \"pasar de lo general a lo específico\"?|generalizar|concretar|clasificar",
+    {
+     "q": "\"We need to settle the date\": Tenemos que ___ la fecha.",
+     "options": [
+      "generalizar",
+      "concretar",
+      "clasificar"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-cualidad-general-b2": {
+  "id": "nt-cualidad-general-b2",
+  "title": "Features, categories and parts",
+  "canDo": "say what something is like, what it is made up of and what it belongs to",
+  "intro": "Phrases for saying what something is like, what its parts are, and what group it belongs to.",
+  "words": [
+   {
+    "x": "la propiedad",
+    "en": "the property"
+   },
+   {
+    "x": "la categoría",
+    "en": "the category"
+   },
+   {
+    "x": "la composición",
+    "en": "the composition"
+   },
+   {
+    "x": "estar compuesto de",
+    "en": "to be made up of"
+   },
+   {
+    "x": "pertenecer a",
+    "en": "to belong to"
+   },
+   {
+    "x": "la característica",
+    "en": "the characteristic"
+   },
+   {
+    "x": "clasificar",
+    "en": "to classify"
+   },
+   {
+    "x": "componerse de",
+    "en": "to be made up of"
+   },
+   {
+    "x": "consistir en",
+    "en": "to consist of, to involve"
+   },
+   {
+    "x": "caracterizarse por",
+    "en": "to be known for, to be characterised by"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Categories and features"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la categoría</i>: category",
+     "<i>la especie</i>: species",
+     "<i>clasificar</i>: to classify",
+     "<i>la propiedad</i>: property",
+     "<i>la característica</i>: characteristic, feature",
+     "<i>caracterizarse por</i>: to be known for, to be characterised by"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Belonging"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pertenecer a</i>: to belong to",
+     "<i>formar parte de</i>: to be part of. In Colombia also <i>hacer parte de</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Parts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>componerse de</i>, <i>estar compuesto de</i> or <i>por</i>: to be made up of",
+     "<i>consistir en</i>: to consist of, to involve. <i>La entrega consiste en llevarlo hasta su casa.</i> Delivery means taking it to your home.",
+     "<i>la composición</i>: composition"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For the material, use <i>estar hecho de</i>: <i>Está hecho de madera</i> (It's made of wood)."
+   },
+   {
+    "t": "h",
+    "text": "Colour, shape, size, material"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es de color azul.</i>: It's blue.",
+     "<i>Es de forma ovalada.</i>: It's oval.",
+     "<i>Es de tamaño mediano.</i>: It's medium-sized.",
+     "<i>Es de material ligero.</i>: It's made of a light material."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Colours of two words don't change: <i>dos cojines azul marino</i> (two navy blue cushions), <i>unas sillas azul claro</i> (some light blue chairs)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Consiste de tres fases</i> is wrong. Consist of is <i>consistir en</i>: <i>Consiste en tres fases.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Las propiedades de este material son muy interesantes.",
+      "en": "The properties of this material are very interesting."
+     },
+     {
+      "x": "El proyecto consiste en tres fases.",
+      "en": "The project consists of three phases."
+     },
+     {
+      "x": "El curso se compone de seis módulos.",
+      "en": "The course is made up of six modules."
+     },
+     {
+      "x": "Se caracteriza por su honestidad.",
+      "en": "He's known for his honesty."
+     },
+     {
+      "x": "Pertenece a una familia de aristócratas.",
+      "en": "He belongs to a family of aristocrats."
+     },
+     {
+      "x": "Esta especie se caracteriza por su tamaño reducido.",
+      "en": "This species is characterised by its small size."
+     },
+     {
+      "x": "Básicamente, el informe es una crítica al plan.",
+      "en": "Basically, the report is a criticism of the plan."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "be made up of: componerse de, estar compuesto de",
+   "consist of, involve: consistir en",
+   "be known for: caracterizarse por",
+   "be part of, belong to: formar parte de, pertenecer a",
+   "ser de + color, forma, tamaño: Es de forma ovalada."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the set made up of?",
+      "options": [
+       "One sofa bed",
+       "A sofa and two cushions",
+       "Two sofas and a table"
+      ],
+      "answer": 1,
+      "x": "El juego se compone de un sofá y dos cojines.",
+      "why": "Se compone de = it's made up of."
+     },
+     {
+      "q": "What colour are the cushions?",
+      "options": [
+       "Navy blue",
+       "Light blue",
+       "Blue and brown"
+      ],
+      "answer": 0,
+      "x": "Tengo dos cojines azul marino.",
+      "why": "Azul marino = navy blue. It doesn't change in the plural."
+     },
+     {
+      "q": "What's included in the delivery?",
+      "options": [
+       "Putting it together for you",
+       "Only bringing it to the shop",
+       "Bringing it to your home"
+      ],
+      "answer": 2,
+      "x": "La entrega consiste en llevarlo hasta su casa.",
+      "why": "Consiste en = it involves. Hasta su casa = to your home."
+     },
+     {
+      "q": "What is the building known for?",
+      "options": [
+       "Its age",
+       "Its brick front",
+       "Its price"
+      ],
+      "answer": 1,
+      "x": "El edificio se caracteriza por su fachada de ladrillo.",
+      "why": "Se caracteriza por = it's known for. La fachada = the front."
+     },
+     {
+      "q": "What do we know about her?",
+      "options": [
+       "She's in a reading group",
+       "She runs a reading group",
+       "She has left the reading group"
+      ],
+      "answer": 0,
+      "x": "Hace parte del grupo de lectura del barrio.",
+      "why": "Hacer parte de = to be part of, in Colombia."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The building is characterised by its brick façade.",
+      "x": "El edificio se caracteriza por su fachada de ladrillo."
+     },
+     {
+      "en": "The committee is made up of five members.",
+      "x": "El comité se compone de cinco miembros.",
+      "alts": [
+       "El comité está compuesto [por|de] cinco miembros."
+      ]
+     },
+     {
+      "en": "I want some light blue chairs.",
+      "x": "Quiero unas sillas azul claro."
+     },
+     {
+      "en": "I'm part of the sales team.",
+      "x": "Formo parte del equipo de ventas.",
+      "alts": [
+       "[Formo|Hago] parte del equipo de ventas.",
+       "Pertenezco al equipo de ventas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The project consists of restoring the façade.",
+      "x": "El proyecto consiste en restaurar la fachada."
+     },
+     {
+      "en": "It's orange in colour and large in size.",
+      "x": "Es de color naranja y de tamaño grande.",
+      "alts": [
+       "Es de color naranja, de tamaño grande."
+      ]
+     },
+     {
+      "en": "My car is dark grey.",
+      "x": "Mi carro es gris oscuro.",
+      "alts": [
+       "Mi carro es (de color) gris oscuro."
+      ]
+     },
+     {
+      "en": "They aren't part of the family.",
+      "x": "Ellos no forman parte de la familia.",
+      "alts": [
+       "(Ellos) no [forman|hacen] parte de la familia."
+      ]
+     },
+     {
+      "en": "I'm selling a dark grey sofa bed. It's made up of a sofa and two navy blue cushions, and delivery is free.",
+      "x": "Vendo un sofá cama gris oscuro. Se compone de un sofá y dos cojines azul marino, y la entrega es gratis.",
+      "alts": [
+       "Vendo un sofá cama (de color) gris oscuro. [Se compone de|Está compuesto por] un sofá y dos cojines azul marino, y la entrega es [gratis|gratuita|sin costo]."
+      ]
+     },
+     {
+      "en": "This species is characterised by its small size.",
+      "x": "Esta especie se caracteriza por su tamaño reducido.",
+      "alts": [
+       "Esta especie se caracteriza por su tamaño [reducido|pequeño]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something you own or a place you know, for an advert or a guide: what it's known for, its parts or what it involves, and its colour.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "se caracteriza por",
+         "se caracterizan por"
+        ],
+        "label": "what it's known for: se caracteriza por"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se compone de",
+         "se componen de",
+         "está compuesto",
+         "consiste en",
+         "forma parte de",
+         "hace parte de"
+        ],
+        "label": "its parts or what it involves: se compone de or consiste en"
+       },
+       {
+        "type": "regex",
+        "pattern": "(claro|oscuro|marino|de color)",
+        "label": "a colour: azul oscuro, or de color..."
+       }
+      ],
+      "model": "Mi bicicleta se caracteriza por su peso: es muy liviana. Se compone de un marco de aluminio y dos llantas negras, y es azul oscuro."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The course is made up of six modules\": El curso ___ seis módulos.",
+      "options": [
+       "pertenece a",
+       "se compone de",
+       "se caracteriza por"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He's part of the team\": which one?",
+      "options": [
+       "Consiste en el equipo.",
+       "Forma parte del equipo.",
+       "Es de forma del equipo."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Cualidad general: propiedades, categorías, composición",
+  "_test": [
+   [
+    "What is the set made up of?|Just one sofa bed|Sofa plus two cushions|Two sofas and a big table",
+    {
+     "q": "What is the set made up of?",
+     "options": [
+      "One sofa bed",
+      "A sofa and two cushions",
+      "Two sofas and a table"
+     ],
+     "answer": 1,
+     "x": "El juego se compone de un sofá y dos cojines.",
+     "why": "Se compone de = it's made up of."
+    }
+   ],
+   [
+    "Why doesn't azul marino change to azules marinos?|Two-word shades stay fixed|Cushion is a singular word|It is simply a typo",
+    {
+     "q": "What colour are the cushions?",
+     "options": [
+      "Navy blue",
+      "Light blue",
+      "Blue and brown"
+     ],
+     "answer": 0,
+     "x": "Tengo dos cojines azul marino.",
+     "why": "Azul marino = navy blue. It doesn't change in the plural."
+    }
+   ],
+   [
+    "What does consiste en tell you?|What it's made of|What it will cost you|What it involves in practice",
+    {
+     "q": "What's included in the delivery?",
+     "options": [
+      "Putting it together for you",
+      "Only bringing it to the shop",
+      "Bringing it to your home"
+     ],
+     "answer": 2,
+     "x": "La entrega consiste en llevarlo hasta su casa.",
+     "why": "Consiste en = it involves. Hasta su casa = to your home."
+    }
+   ],
+   [
+    "What stands out about the building?|Its great age|Its brick front|Its very low price",
+    {
+     "q": "What is the building known for?",
+     "options": [
+      "Its age",
+      "Its brick front",
+      "Its price"
+     ],
+     "answer": 1,
+     "x": "El edificio se caracteriza por su fachada de ladrillo.",
+     "why": "Se caracteriza por = it's known for. La fachada = the front."
+    }
+   ],
+   [
+    "Where does she belong?|She's a member of it|She runs it alone|She left it last year",
+    {
+     "q": "What do we know about her?",
+     "options": [
+      "She's in a reading group",
+      "She runs a reading group",
+      "She has left the reading group"
+     ],
+     "answer": 0,
+     "x": "Hace parte del grupo de lectura del barrio.",
+     "why": "Hacer parte de = to be part of, in Colombia."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe something you own or a place you know, for an advert or a guide: what it's known for, its parts or what it involves, and its colour.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "se caracteriza por",
+        "se caracterizan por"
+       ],
+       "label": "what it's known for: se caracteriza por"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se compone de",
+        "se componen de",
+        "está compuesto",
+        "consiste en",
+        "forma parte de",
+        "hace parte de"
+       ],
+       "label": "its parts or what it involves: se compone de or consiste en"
+      },
+      {
+       "type": "regex",
+       "pattern": "(claro|oscuro|marino|de color)",
+       "label": "a colour: azul oscuro, or de color..."
+      }
+     ],
+     "model": "Mi bicicleta se caracteriza por su peso: es muy liviana. Se compone de un marco de aluminio y dos llantas negras, y es azul oscuro."
+    }
+   ],
+   [
+    "\"El plan consiste en tres fases\": ¿qué describe \"consistir en\"?|El material físico|El contenido/las partes del plan|El color",
+    {
+     "q": "\"The course is made up of six modules\": El curso ___ seis módulos.",
+     "options": [
+      "pertenece a",
+      "se compone de",
+      "se caracteriza por"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué tipo de rasgo nombra \"caracterizarse por\"?|Cualquier rasgo trivial|Un rasgo definitorio|Solo defectos",
+    {
+     "q": "\"He's part of the team\": which one?",
+     "options": [
+      "Consiste en el equipo.",
+      "Forma parte del equipo.",
+      "Es de forma del equipo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-interes-b2": {
+  "id": "nt-interes-b2",
+  "title": "Interest, motivation and boredom",
+  "canDo": "say what interests, motivates or bores you",
+  "intro": "Interesar, motivar and aburrir can work like gustar: Me aburre esa película, That film bores me. Use me, te, le, nos, les, and the verb agrees with the thing.",
+  "words": [
+   {
+    "x": "la motivación",
+    "en": "the motivation"
+   },
+   {
+    "x": "motivar",
+    "en": "to motivate"
+   },
+   {
+    "x": "aburrir",
+    "en": "to bore"
+   },
+   {
+    "x": "el centro de interés",
+    "en": "the focus of interest"
+   },
+   {
+    "x": "interesarse por",
+    "en": "to take an interest in"
+   },
+   {
+    "x": "despertar interés",
+    "en": "to arouse interest"
+   },
+   {
+    "x": "indiferente",
+    "en": "indifferent"
+   },
+   {
+    "x": "llamar la atención",
+    "en": "to strike, to catch someone's attention"
+   },
+   {
+    "x": "el aburrimiento",
+    "en": "boredom"
+   },
+   {
+    "x": "aburrido",
+    "en": "bored (estar), boring (ser)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Interest"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me interesa la historia.</i>: I'm interested in history.",
+     "<i>interesarse por</i>: to take an interest in",
+     "<i>Me llamó la atención.</i>: It caught my attention. It struck me. <i>Me llamó la atención que nadie dijera nada.</i> It struck me that nobody said anything.",
+     "<i>despertar interés</i>: to arouse interest",
+     "<i>la falta de interés</i>: lack of interest",
+     "<i>el centro de interés</i>: the main topic, the focus of interest",
+     "<i>indiferente</i>: indifferent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Motivation"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la motivación</i>: motivation",
+     "<i>motivar a</i> + infinitive: to motivate to. <i>Nos motiva a probar cosas nuevas.</i> She motivates us to try new things.",
+     "<i>estar motivado con</i>: to be motivated by"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Boring or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me aburren las reuniones.</i>: Meetings bore me.",
+     "<i>el aburrimiento</i>: boredom",
+     "<i>¡Qué aburrimiento!</i>: How boring! In Colombia also <i>¡Qué aburrición!</i>",
+     "<i>entretenido</i>: entertaining",
+     "<i>sorprendente</i>: surprising"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>estar</i>, <i>aburrido</i> means bored. With <i>ser</i> it means boring: <i>Mi hija está aburrida, pero no es aburrida</i> (My daughter is bored, but she isn't boring)."
+   },
+   {
+    "t": "p",
+    "html": "You can also say <i>lo aburre</i> or <i>la aburre</i> instead of <i>le aburre</i>, and <i>la motiva</i> instead of <i>le motiva</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy interesado en</i> is fine, but <i>Soy interesado</i> is wrong: it means I'm out for my own gain.",
+     "<i>Yo aburro</i> means I bore people. For I'm bored, say <i>Estoy aburrido</i> or <i>Estoy aburrida</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Necesita más motivación para terminar el proyecto.",
+      "en": "He needs more motivation to finish the project."
+     },
+     {
+      "x": "Fue un giro de la trama muy sorprendente.",
+      "en": "It was a very surprising plot twist."
+     },
+     {
+      "x": "Me aburre oír siempre lo mismo.",
+      "en": "It bores me to always hear the same thing."
+     },
+     {
+      "x": "Está muy motivado con el nuevo proyecto.",
+      "en": "He's very motivated by the new project."
+     },
+     {
+      "x": "El centro de interés de la unidad es el medio ambiente.",
+      "en": "The main topic of the unit is the environment."
+     },
+     {
+      "x": "Le aburren las películas demasiado largas.",
+      "en": "Films that are too long bore him."
+     },
+     {
+      "x": "Su falta de interés en el proyecto era evidente.",
+      "en": "Her lack of interest in the project was obvious."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It bores me: Me aburre. They bore me: Me aburren.",
+   "bored: estar aburrido. Boring: ser aburrido",
+   "motivate to: motivar a + infinitive",
+   "It struck me: Me llamó la atención.",
+   "lack of interest: la falta de interés"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did the student enjoy the theory classes?",
+      "options": [
+       "Not much",
+       "Yes, always",
+       "Only the first one"
+      ],
+      "answer": 0,
+      "x": "Las clases teóricas me aburrían un poco.",
+      "why": "Me aburrían un poco = they bored me a bit."
+     },
+     {
+      "q": "What is the daughter like?",
+      "options": [
+       "She's boring",
+       "Just bored now",
+       "She's never bored"
+      ],
+      "answer": 1,
+      "x": "Mi hija está aburrida, pero no es aburrida.",
+      "why": "Está aburrida = she's bored. No es aburrida = she isn't boring."
+     },
+     {
+      "q": "What struck the student about making bread?",
+      "options": [
+       "It's hard",
+       "It's cheap",
+       "It's easy"
+      ],
+      "answer": 2,
+      "x": "Me llamó la atención lo fácil que es hacer pan.",
+      "why": "Lo fácil que es = how easy it is."
+     },
+     {
+      "q": "What is the group like with this teacher?",
+      "options": [
+       "Keen to try new things",
+       "Too tired to try anything",
+       "Keen to change class"
+      ],
+      "answer": 0,
+      "x": "Nos motiva a probar cosas nuevas.",
+      "why": "Nos motiva a = she motivates us to."
+     },
+     {
+      "q": "What was the group like?",
+      "options": [
+       "Tired out",
+       "Very keen",
+       "Not very interested"
+      ],
+      "answer": 2,
+      "x": "Noté cierta falta de interés en el grupo.",
+      "why": "Cierta falta de interés = a certain lack of interest."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Meetings bore me.",
+      "x": "Me aburren las reuniones.",
+      "alts": [
+       "Las reuniones me aburren."
+      ]
+     },
+     {
+      "en": "I'm bored. (a woman speaking)",
+      "x": "Estoy aburrida."
+     },
+     {
+      "en": "It struck me that nobody said anything.",
+      "x": "Me llamó la atención que nadie dijera nada.",
+      "alts": [
+       "Me llamó la atención que nadie [dijera|hubiera dicho|haya dicho] nada."
+      ]
+     },
+     {
+      "en": "The project motivates her a lot.",
+      "x": "Le motiva mucho el proyecto.",
+      "alts": [
+       "El proyecto la motiva mucho.",
+       "El proyecto le motiva mucho.",
+       "La motiva mucho el proyecto."
+      ]
+     },
+     {
+      "en": "I'm very interested in Colombian history.",
+      "x": "Me interesa mucho la historia de Colombia.",
+      "alts": [
+       "Me interesa mucho la historia colombiana."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Overly long films bore him.",
+      "x": "Le aburren las películas demasiado largas.",
+      "alts": [
+       "Las películas demasiado largas lo aburren.",
+       "Las películas demasiado largas le aburren.",
+       "Lo aburren las películas demasiado largas."
+      ]
+     },
+     {
+      "en": "Her lack of interest in the project was obvious.",
+      "x": "Su falta de interés en el proyecto era evidente.",
+      "alts": [
+       "Su falta de interés [en|por] el proyecto era [evidente|obvia]."
+      ]
+     },
+     {
+      "en": "This novel is very entertaining.",
+      "x": "Esta novela es muy entretenida."
+     },
+     {
+      "en": "He's not boring, he's just tired.",
+      "x": "No es aburrido, solo está cansado.",
+      "alts": [
+       "No es aburrido, [solo|simplemente] está cansado.",
+       "No es aburrido, está cansado."
+      ]
+     },
+     {
+      "en": "Driving at night tires me. But the trip interests me a lot, so I'm going to go by bus. It's slower, but more relaxing.",
+      "x": "Me cansa manejar de noche. Pero el viaje me interesa mucho, así que voy a ir en bus. Es más lento, pero más tranquilo.",
+      "alts": [
+       "Me cansa manejar de noche. Pero el viaje me interesa mucho, así que [voy a ir|iré] en bus. Es más lento, pero más [tranquilo|relajante]."
+      ]
+     },
+     {
+      "en": "The talk aroused a lot of interest.",
+      "x": "La charla despertó mucho interés.",
+      "alts": [
+       "La charla [despertó|generó] mucho interés."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write an evaluation of something you've studied: a class, an app, a workshop. Say what interested you, what bored you, and what kept you motivated.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "me (interes[oóa]|interesaron|interesaba|llam[oóa] la atenci[oó]n)",
+        "label": "interest: me interesó or me llamó la atención"
+       },
+       {
+        "type": "regex",
+        "pattern": "me aburr(e|en|ía|ían|ió|ieron)|estaba aburrid[oa]|qu[eé] aburrici[oó]n",
+        "label": "boredom: me aburría or me aburrieron"
+       },
+       {
+        "type": "regex",
+        "pattern": "motiv",
+        "label": "motivation: me motivaba or estaba motivado"
+       }
+      ],
+      "model": "Me interesó mucho la parte de gramática. Me aburrían un poco los videos largos. Me motivaba ver que cada semana entendía más."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Long meetings bore me\": ___ las reuniones largas.",
+      "options": [
+       "Aburro",
+       "Me aburren",
+       "Me aburro"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm bored\" (a woman speaking): which one?",
+      "options": [
+       "Soy aburrida.",
+       "Estoy aburrida.",
+       "Me aburren."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Interés: motivación, aburrir, centro de interés",
+  "_test": [
+   [
+    "Did the theory classes bore the student?|Yes, a bit|No, never|Only the very first",
+    {
+     "q": "Did the student enjoy the theory classes?",
+     "options": [
+      "Not much",
+      "Yes, always",
+      "Only the first one"
+     ],
+     "answer": 0,
+     "x": "Las clases teóricas me aburrían un poco.",
+     "why": "Me aburrían un poco = they bored me a bit."
+    }
+   ],
+   [
+    "Who is boring here?|The daughter, all the time|No one; she's just bored right now|The long school holidays",
+    {
+     "q": "What is the daughter like?",
+     "options": [
+      "She's boring",
+      "Just bored now",
+      "She's never bored"
+     ],
+     "answer": 1,
+     "x": "Mi hija está aburrida, pero no es aburrida.",
+     "why": "Está aburrida = she's bored. No es aburrida = she isn't boring."
+    }
+   ],
+   [
+    "What caught this student's attention?|How hard bread is|How cheap bread is|How easy bread is",
+    {
+     "q": "What struck the student about making bread?",
+     "options": [
+      "It's hard",
+      "It's cheap",
+      "It's easy"
+     ],
+     "answer": 2,
+     "x": "Me llamó la atención lo fácil que es hacer pan.",
+     "why": "Lo fácil que es = how easy it is."
+    }
+   ],
+   [
+    "What does the teacher do for the group?|She drives them on|She bores them stiff|She tires them out",
+    {
+     "q": "What is the group like with this teacher?",
+     "options": [
+      "Keen to try new things",
+      "Too tired to try anything",
+      "Keen to change class"
+     ],
+     "answer": 0,
+     "x": "Nos motiva a probar cosas nuevas.",
+     "why": "Nos motiva a = she motivates us to."
+    }
+   ],
+   [
+    "How strong is the lack of interest?|Total|Huge interest|Quite mild",
+    {
+     "q": "What was the group like?",
+     "options": [
+      "Tired out",
+      "Very keen",
+      "Not very interested"
+     ],
+     "answer": 2,
+     "x": "Noté cierta falta de interés en el grupo.",
+     "why": "Cierta falta de interés = a certain lack of interest."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write an evaluation of something you've studied: a class, an app, a workshop. Say what interested you, what bored you, and what kept you motivated.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "me (interes[oóa]|interesaron|interesaba|llam[oóa] la atenci[oó]n)",
+       "label": "interest: me interesó or me llamó la atención"
+      },
+      {
+       "type": "regex",
+       "pattern": "me aburr(e|en|ía|ían|ió|ieron)|estaba aburrid[oa]|qu[eé] aburrici[oó]n",
+       "label": "boredom: me aburría or me aburrieron"
+      },
+      {
+       "type": "regex",
+       "pattern": "motiv",
+       "label": "motivation: me motivaba or estaba motivado"
+      }
+     ],
+     "model": "Me interesó mucho la parte de gramática. Me aburrían un poco los videos largos. Me motivaba ver que cada semana entendía más."
+    }
+   ],
+   [
+    "\"___ (a mí) las reuniones largas.\"|Aburro|Me aburren|Aburren",
+    {
+     "q": "\"Long meetings bore me\": ___ las reuniones largas.",
+     "options": [
+      "Aburro",
+      "Me aburren",
+      "Me aburro"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más fuerte?|falta de interés|aburrimiento total|son iguales",
+    {
+     "q": "\"I'm bored\" (a woman speaking): which one?",
+     "options": [
+      "Soy aburrida.",
+      "Estoy aburrida.",
+      "Me aburren."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Judging and commenting, part 1",
+  "goal": "I can say whether something is suitable, correct, important or interesting.",
+  "canDo": [
+   "say something is suitable or out of place",
+   "talk about mistakes and accuracy",
+   "say what matters and what is normal",
+   "talk about things in general and in particular",
+   "say what interests, motivates or bores you"
+  ]
+ }
+}

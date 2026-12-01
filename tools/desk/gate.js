@@ -156,9 +156,9 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       s.items.forEach((it, ii) => item(s.kind, it, sw + ' item ' + ii));
     });
     if (AUTHORED) {
-      const iw = wc(l.intro); minmax(iw, 40, 90, w + ' intro words', true);
+      const iw = wc(l.intro); minmax(iw, 6, 60, w + ' intro words', true);
       minmax(l.words.length, 8, 14, w + ' words', true);
-      const bw = (l.blocks || []).reduce((n, b) => n + blockWords(b), 0); minmax(bw, 250, 450, w + ' block words', true);
+      const bw = (l.blocks || []).reduce((n, b) => n + blockWords(b), 0); minmax(bw, 90, 480, w + ' block words', true);
       if (!hasBlock(l.blocks, 'table')) E(w + ': needs a table'); if (!hasBlock(l.blocks, 'ex')) E(w + ': needs an ex block');
       minmax(l.sets.length, 3, 4, w + ' sets', true);
       l.sets.forEach((s, si) => { if (s.kind !== 'match' && s.kind !== 'personal') minmax(s.items.length, 6, 10, w + ' set ' + si + ' items', true); });

@@ -1,0 +1,4229 @@
+{
+ "fn-afecto-sensaciones-c1": {
+  "id": "fn-afecto-sensaciones-c1",
+  "title": "Affection, tiredness and physical feelings",
+  "canDo": "say you are fond of someone, and that you are hungry, tired or in pain",
+  "intro": "Phrases for affection, hunger, thirst, sleep, cold and heat, tiredness and pain.",
+  "words": [
+   {
+    "x": "tenerle cariño a alguien",
+    "en": "to be fond of someone"
+   },
+   {
+    "x": "estar hecho polvo",
+    "en": "to be wiped out (informal)"
+   },
+   {
+    "x": "no poder con mi alma",
+    "en": "to be completely done in"
+   },
+   {
+    "x": "tener un agujero en el estómago",
+    "en": "to be starving"
+   },
+   {
+    "x": "Se me cierran los ojos.",
+    "en": "I can't keep my eyes open."
+   },
+   {
+    "x": "estar molido",
+    "en": "to be shattered"
+   },
+   {
+    "x": "la mudanza",
+    "en": "the house move"
+   },
+   {
+    "x": "estar rendido",
+    "en": "to be exhausted"
+   },
+   {
+    "x": "el trasteo",
+    "en": "the house move (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Affection"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Le tengo mucho cariño.</i>: I'm very fond of him, of her. Also <i>tener simpatía</i> (liking), <i>tener afecto</i> (affection).",
+     "<i>Siento cariño por mis abuelos.</i>: I feel affection for my grandparents. Also with <i>hacia</i>: <i>hacia mis abuelos</i>.",
+     "<i>Te amo.</i>: I love you. For a partner, and in Colombia and most of Latin America also for close family."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Hunger, thirst, sleep, cold and heat"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>me da</i> + noun, I get…: <i>me da sed</i>, <i>hambre</i>, <i>frío</i>, <i>calor</i>, <i>sueño</i> (thirsty, hungry, cold, hot, sleepy). <i>La pastilla me dio un sueño tremendo</i>, The pill made me terribly sleepy.",
+     "<i>Me muero de hambre</i>, <i>de sueño</i>, <i>de frío…</i>: I'm starving, dying to sleep, freezing…",
+     "<i>¡Qué frío pasé!</i>: I was so cold! (also <i>sed</i>, <i>hambre</i>, <i>calor</i>, <i>sueño</i>)",
+     "<i>Tengo un agujero en el estómago.</i>: I'm starving. (a hole in the stomach)",
+     "<i>Tengo la garganta seca</i>, <i>Estoy sediento</i>: My throat is dry, I'm thirsty",
+     "<i>Estoy congelado</i>, <i>Estoy tiritando de frío</i>: I'm frozen, I'm shivering with cold",
+     "<i>Se me cierran los ojos</i>, <i>Me caigo de sueño</i>: I can't keep my eyes open, I'm falling asleep on my feet"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tiredness"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy agotado</i>, <i>Me siento fatigado</i>: I'm exhausted, I feel tired (also fine in formal Spanish)",
+     "<i>Estoy rendido</i>, <i>molido</i>, <i>muerto</i>: I'm worn out, shattered, dead",
+     "<i>Estoy hecho polvo.</i>: I'm wiped out. (informal) In Colombia also <i>vuelto nada</i>.",
+     "<i>No puedo más</i>, <i>No puedo con mi alma</i>: I can't go on, I'm completely done in",
+     "<i>Mi madre se fatiga mucho al caminar.</i>: My mother gets very tired when she walks."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Pain"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Siento malestar.</i>: I feel unwell.",
+     "<i>Siento molestias en la espalda.</i>: I have some discomfort in my back.",
+     "<i>De repente me dio un dolor</i>, <i>un pinchazo en la espalda.</i>: I suddenly got a pain, a stabbing pain in my back."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sentía un profundo cariño por sus abuelos.",
+      "en": "He felt deep affection for his grandparents."
+     },
+     {
+      "x": "Me muero de calor con este verano.",
+      "en": "I'm dying of heat this summer."
+     },
+     {
+      "x": "No puedo con mi alma después de la carrera.",
+      "en": "I'm completely done in after the race."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tenerle cariño a alguien = to be fond of someone",
+   "me da sed, hambre, sueño = I get thirsty, hungry, sleepy",
+   "me muero de… = I'm dying of…",
+   "me dio un dolor = I suddenly got a pain"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How does she feel?",
+      "options": [
+       "Faint and dizzy",
+       "Very sleepy",
+       "Seriously ill"
+      ],
+      "answer": 1,
+      "x": "Me muero de sueño.",
+      "why": "Me muero de sueño = I'm dying to sleep."
+     },
+     {
+      "q": "What does this person need?",
+      "options": [
+       "To sleep",
+       "To see an eye doctor",
+       "To eat"
+      ],
+      "answer": 0,
+      "x": "Se me cierran los ojos.",
+      "why": "Se me cierran los ojos = I can't keep my eyes open."
+     },
+     {
+      "q": "What was he doing when his back hurt?",
+      "options": [
+       "Cleaning out the fridge",
+       "Sleeping",
+       "Lifting the fridge"
+      ],
+      "answer": 2,
+      "x": "Levantando la nevera me dio un dolor en la espalda.",
+      "why": "Levantando la nevera = lifting the fridge."
+     },
+     {
+      "q": "How is she?",
+      "options": [
+       "A little sleepy",
+       "Worn out but happy",
+       "Sad and tired"
+      ],
+      "answer": 1,
+      "x": "Estoy rendida, pero contenta.",
+      "why": "Rendida = worn out. Contenta = happy."
+     },
+     {
+      "q": "How does she feel about her old teacher?",
+      "options": [
+       "She's fond of him",
+       "She's in love with him",
+       "She's afraid of him"
+      ],
+      "answer": 0,
+      "x": "Le tengo mucho cariño a mi antiguo profesor.",
+      "why": "Tenerle cariño a alguien = to be fond of someone."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm starving, I haven't eaten anything all day.",
+      "x": "Me muero de hambre, no he comido nada en todo el día.",
+      "alts": [
+       "Me [muero|estoy muriendo] de hambre, no [he comido|comí] nada (en todo el día)."
+      ]
+     },
+     {
+      "en": "My eyes are closing, I'm going to bed.",
+      "x": "Se me cierran los ojos, me voy a acostar.",
+      "alts": [
+       "Se me [cierran|están cerrando] los ojos, [me voy a acostar|me voy a dormir|me voy a la cama|voy a acostarme]."
+      ]
+     },
+     {
+      "en": "Carrying the boxes, I got a horrible pain in my back.",
+      "x": "Cargando las cajas me dio un dolor horrible en la espalda.",
+      "alts": [
+       "[Cargando|Mientras cargaba|Al cargar] las cajas me dio un dolor [horrible|terrible] en la espalda."
+      ]
+     },
+     {
+      "en": "I'm really fond of my grandmother.",
+      "x": "Le tengo mucho cariño a mi abuela.",
+      "alts": [
+       "(Yo) le tengo mucho cariño a mi abuela.",
+       "A mi abuela le tengo mucho cariño."
+      ]
+     },
+     {
+      "en": "After the move I'm dead, everything hurts. (a man speaking)",
+      "x": "Después del trasteo estoy muerto, me duele todo.",
+      "alts": [
+       "Después [del trasteo|de la mudanza] estoy [muerto|molido|rendido], me duele todo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I've been on my feet since six in the morning and I can't take any more.",
+      "x": "Llevo de pie desde las seis de la mañana y ya no puedo más.",
+      "alts": [
+       "[Llevo|Estoy] [de pie|parado|parada] desde las seis de la mañana y (ya) no puedo más."
+      ]
+     },
+     {
+      "en": "In the middle of the meeting I got so sleepy that my eyes kept closing.",
+      "x": "En plena reunión me dio tanto sueño que se me cerraban los ojos.",
+      "alts": [
+       "[En plena reunión|En la mitad de la reunión|En medio de la reunión|A mitad de la reunión] me dio tanto sueño que se me cerraban los ojos."
+      ]
+     },
+     {
+      "en": "We carried the sofa up the stairs to the fourth floor, and now my arms are shaking.",
+      "x": "Subimos el sofá por las escaleras hasta el cuarto piso y ahora me tiemblan los brazos.",
+      "alts": [
+       "Subimos el [sofá|sillón] por las escaleras hasta el cuarto piso y ahora me tiemblan los brazos.",
+       "Subimos el [sofá|sillón] hasta el cuarto piso por las escaleras y ahora me tiemblan los brazos."
+      ]
+     },
+     {
+      "en": "My mum gets tired very quickly when she walks, so we go everywhere by taxi.",
+      "x": "Mi mamá se cansa muy rápido cuando camina, así que vamos a todas partes en taxi.",
+      "alts": [
+       "Mi [mamá|madre] se [cansa|fatiga] muy rápido [cuando camina|al caminar], así que vamos a todas partes en taxi.",
+       "Mi [mamá|madre] se [cansa|fatiga] muy rápido [cuando camina|al caminar], así que vamos en taxi a todas partes."
+      ]
+     },
+     {
+      "en": "Suddenly I got a really bad pain in my neck and I couldn't turn my head.",
+      "x": "De repente me dio un dolor muy fuerte en el cuello y no podía voltear la cabeza.",
+      "alts": [
+       "[De repente|De pronto] me dio un dolor muy fuerte en el cuello y no podía [voltear|girar|mover] la cabeza."
+      ]
+     },
+     {
+      "en": "I'm very fond of my neighbours. They looked after my dog for a whole month when I was ill. (a man speaking)",
+      "x": "Les tengo mucho cariño a mis vecinos. Me cuidaron el perro un mes entero cuando estuve enfermo.",
+      "alts": [
+       "[Les|Le] tengo mucho cariño a mis vecinos. Me cuidaron el perro (durante) un mes entero cuando estuve enfermo.",
+       "A mis vecinos les tengo mucho cariño. Me cuidaron el perro (durante) un mes entero cuando estuve enfermo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two lines about the last day that left you really tired: how you felt that evening, and something you suddenly felt.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "me muero de",
+         "me moría de",
+         "nos moríamos de",
+         "se me"
+        ],
+        "label": "how you felt: me moría de…, se me cerraban los ojos"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme (dio|dieron|daba)\\b",
+        "label": "something you suddenly felt: me dio…"
+       }
+      ],
+      "model": "El sábado, después del trasteo, me moría de hambre y se me cerraban los ojos. Además, cargando una caja me dio un dolor horrible en la espalda."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You haven't eaten all day. What do you say?",
+      "options": [
+       "Se me cierran los ojos.",
+       "Le tengo mucho cariño.",
+       "Tengo un agujero en el estómago."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "La pastilla me ___ un sueño tremendo.",
+      "options": [
+       "dio",
+       "tuvo",
+       "fue"
+      ],
+      "answer": 0,
+      "why": "me da sueño = I get sleepy"
+     }
+    ]
+   }
+  ],
+  "te": "Afecto y sensaciones físicas en C1: \"estoy hecho polvo\" y \"no puedo con mi alma\"",
+  "_test": [
+   [
+    "Is anyone in danger?|Yes, she feels faint and dizzy|No, she's just very sleepy|Yes, she can't wake up",
+    {
+     "q": "How does she feel?",
+     "options": [
+      "Faint and dizzy",
+      "Very sleepy",
+      "Seriously ill"
+     ],
+     "answer": 1,
+     "x": "Me muero de sueño.",
+     "why": "Me muero de sueño = I'm dying to sleep."
+    }
+   ],
+   [
+    "Who is closing her eyes?|Nobody, it just happens|She is, on purpose|Her friend is, gently",
+    {
+     "q": "What does this person need?",
+     "options": [
+      "To sleep",
+      "To see an eye doctor",
+      "To eat"
+     ],
+     "answer": 0,
+     "x": "Se me cierran los ojos.",
+     "why": "Se me cierran los ojos = I can't keep my eyes open."
+    }
+   ],
+   [
+    "What happened to his back?|It has hurt him for years now|He hurt it on purpose|A pain came on suddenly",
+    {
+     "q": "What was he doing when his back hurt?",
+     "options": [
+      "Cleaning out the fridge",
+      "Sleeping",
+      "Lifting the fridge"
+     ],
+     "answer": 2,
+     "x": "Levantando la nevera me dio un dolor en la espalda.",
+     "why": "Levantando la nevera = lifting the fridge."
+    }
+   ],
+   [
+    "How tired is she?|A little sleepy|Worn out but happy|Not tired at all",
+    {
+     "q": "How is she?",
+     "options": [
+      "A little sleepy",
+      "Worn out but happy",
+      "Sad and tired"
+     ],
+     "answer": 1,
+     "x": "Estoy rendida, pero contenta.",
+     "why": "Rendida = worn out. Contenta = happy."
+    }
+   ],
+   [
+    "What does he feel for his old teacher?|Warm fondness|Romantic love|Some fear",
+    {
+     "q": "How does she feel about her old teacher?",
+     "options": [
+      "She's fond of him",
+      "She's in love with him",
+      "She's afraid of him"
+     ],
+     "answer": 0,
+     "x": "Le tengo mucho cariño a mi antiguo profesor.",
+     "why": "Tenerle cariño a alguien = to be fond of someone."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two lines about the last day that left you really tired: how you felt that evening, and something you suddenly felt.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "me muero de",
+        "me moría de",
+        "nos moríamos de",
+        "se me"
+       ],
+       "label": "how you felt: me moría de…, se me cerraban los ojos"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme (dio|dieron|daba)\\b",
+       "label": "something you suddenly felt: me dio…"
+      }
+     ],
+     "model": "El sábado, después del trasteo, me moría de hambre y se me cerraban los ojos. Además, cargando una caja me dio un dolor horrible en la espalda."
+    }
+   ],
+   [
+    "\"Tengo un agujero en el estómago\" describe...|Un problema médico real|Hambre intensa|Sueño",
+    {
+     "q": "You haven't eaten all day. What do you say?",
+     "options": [
+      "Se me cierran los ojos.",
+      "Le tengo mucho cariño.",
+      "Tengo un agujero en el estómago."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué tipo de afecto expresa \"te amo\" en Colombia?|Cualquier tipo de cariño|Un amor muy intenso, de pareja o de familia|La amistad",
+    {
+     "q": "La pastilla me ___ un sueño tremendo.",
+     "options": [
+      "dio",
+      "tuvo",
+      "fue"
+     ],
+     "answer": 0,
+     "why": "me da sueño = I get sleepy"
+    }
+   ]
+  ]
+ },
+ "fn-hartazgo-enfado-c1": {
+  "id": "fn-hartazgo-enfado-c1",
+  "title": "Being fed up and angry",
+  "canDo": "say you are fed up or angry",
+  "intro": "Phrases to say you've had enough, that something annoys you, or that you're in a bad mood.",
+  "words": [
+   {
+    "x": "estar hasta la coronilla de",
+    "en": "to be fed up to the back teeth with"
+   },
+   {
+    "x": "Hasta aquí hemos llegado.",
+    "en": "That's it, I've had enough."
+   },
+   {
+    "x": "estar de un humor de perros",
+    "en": "to be in a foul mood"
+   },
+   {
+    "x": "indignante",
+    "en": "outrageous"
+   },
+   {
+    "x": "no pienso aguantar más",
+    "en": "I'm not putting up with any more"
+   },
+   {
+    "x": "sacar de quicio",
+    "en": "to drive someone up the wall"
+   },
+   {
+    "x": "la excusa",
+    "en": "the excuse"
+   },
+   {
+    "x": "sacar la piedra",
+    "en": "to make someone really angry (Colombia)"
+   },
+   {
+    "x": "ponerse bravo",
+    "en": "to get angry (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Fed up"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy harto de esperar.</i>: I'm fed up with waiting. (a woman, <i>harta</i>)",
+     "<i>Estoy hasta la coronilla de sus excusas</i>, <i>hasta aquí de sus excusas.</i>: I'm fed up to the back teeth with his excuses. (informal; in Spain also <i>hasta las narices</i>)",
+     "<i>Hasta aquí llegué</i>, <i>Hasta aquí hemos llegado</i>: That's it, I've had enough",
+     "<i>No pienso aguantar más.</i>: I'm not putting up with any more.",
+     "<i>Por ahí no paso.</i>: I won't stand for that."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Annoyed and angry"
+   },
+   {
+    "t": "p",
+    "html": "With <i>que</i>, these take the subjunctive:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me irrita que hablen así.</i>: It irritates me that they talk like that.",
+     "<i>Me da rabia que no avise.</i>: It makes me angry that he doesn't let us know.",
+     "<i>Me saca de quicio que nunca conteste.</i>: It drives me up the wall that he never answers. In Colombia also <i>me saca la piedra</i> (informal).",
+     "<i>Es indignante que…</i>: It's outrageous that…"
+    ]
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Siento rabia</i>, <i>indignación</i>: I feel anger, indignation",
+     "<i>Me llena de rabia</i>, <i>de indignación</i>: It fills me with anger, with indignation",
+     "<i>Sentimos impotencia al ver que delitos gravísimos quedan impunes.</i>: We feel helpless when we see very serious crimes go unpunished."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Bad mood"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Está de mal genio.</i>: He's in a bad mood. (Colombia; <i>de mal humor</i> everywhere)",
+     "<i>Está de un humor de perros.</i>: He's in a foul mood. (informal)",
+     "<i>Se puso bravo</i>, <i>Se enojó</i>: He got angry (<i>bravo</i> in Colombia)",
+     "<i>Me puso de un humor de perros que quisieran cobrarme.</i>: It put me in a foul mood that they wanted to charge me.",
+     "<i>Me pone enfermo.</i>: It makes me sick.",
+     "<i>¡Maldita sea!</i>: Damn it!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Por ahí no paso, eso es una falta de respeto total.",
+      "en": "I won't stand for that, that's a total lack of respect."
+     },
+     {
+      "x": "Me irrita profundamente su falta de puntualidad.",
+      "en": "His lack of punctuality deeply irritates me."
+     },
+     {
+      "x": "¡Maldita sea! Se me ha vuelto a olvidar la contraseña.",
+      "en": "Damn it! I've forgotten the password again."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "estar hasta la coronilla de = to be fed up with",
+   "me da rabia que, me saca de quicio que + subjunctive",
+   "Hasta aquí llegué = I've had enough",
+   "ponerse bravo = to get angry (Colombia)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How does she feel about his excuses?",
+      "options": [
+       "She finds them funny",
+       "She has had enough",
+       "She believes them"
+      ],
+      "answer": 1,
+      "x": "Estoy hasta la coronilla de sus excusas.",
+      "why": "Estar hasta la coronilla de = to be fed up with."
+     },
+     {
+      "q": "Does he let her know?",
+      "options": [
+       "No",
+       "Yes, always",
+       "Yes, but too late"
+      ],
+      "answer": 0,
+      "x": "Me da rabia que no avise.",
+      "why": "Avisar = to let someone know."
+     },
+     {
+      "q": "What has he decided?",
+      "options": [
+       "To wait a little longer",
+       "To try again",
+       "To put up with no more"
+      ],
+      "answer": 2,
+      "x": "Hasta aquí llegué, no pienso aguantar más.",
+      "why": "No pienso aguantar más = I'm not putting up with any more."
+     },
+     {
+      "q": "How is the boss today?",
+      "options": [
+       "Happy, for once",
+       "In a bad mood",
+       "Very busy"
+      ],
+      "answer": 1,
+      "x": "El jefe está de mal genio desde la mañana.",
+      "why": "De mal genio = in a bad mood. (Colombia)"
+     },
+     {
+      "q": "What did the company do about the complaints?",
+      "options": [
+       "Nothing",
+       "It answered them all",
+       "It paid the money back"
+      ],
+      "answer": 0,
+      "x": "Es indignante que la empresa no haya respondido a nuestras quejas.",
+      "why": "No haya respondido = hasn't answered."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm fed up with waiting.",
+      "x": "Estoy harto de esperar.",
+      "alts": [
+       "Estoy [harto|harta|hasta la coronilla] de esperar."
+      ]
+     },
+     {
+      "en": "It drives me up the wall that he never answers.",
+      "x": "Me saca de quicio que nunca conteste.",
+      "alts": [
+       "Me saca de quicio que (él) nunca [conteste|responda].",
+       "Me saca la piedra que (él) nunca [conteste|responda]."
+      ]
+     },
+     {
+      "en": "That's it, I'm not putting up with any more.",
+      "x": "Hasta aquí llegué, no pienso aguantar más.",
+      "alts": [
+       "Hasta aquí [llegué|hemos llegado], no [pienso|voy a] aguantar más."
+      ]
+     },
+     {
+      "en": "My dad got angry because we arrived late. (Colombia)",
+      "x": "Mi papá se puso bravo porque llegamos tarde.",
+      "alts": [
+       "Mi [papá|padre] se [puso bravo|enojó|molestó] porque llegamos tarde."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'm fed up to the back teeth with your excuses. This week you promised me three times to wash the dishes.",
+      "x": "Estoy hasta la coronilla de tus excusas. Esta semana me prometiste tres veces lavar los platos.",
+      "alts": [
+       "Estoy hasta la coronilla de tus excusas. Esta semana me [prometiste|has prometido] tres veces lavar los platos.",
+       "Estoy hasta la coronilla de tus excusas. Esta semana me [prometiste|has prometido] lavar los platos tres veces."
+      ]
+     },
+     {
+      "en": "It makes me really angry that you never let me know when you're going to be late for dinner. (to a friend)",
+      "x": "Me da mucha rabia que nunca avises cuando vas a llegar tarde a la comida.",
+      "alts": [
+       "Me da (mucha) rabia que nunca avises cuando vas a llegar tarde a [la comida|comer]."
+      ]
+     },
+     {
+      "en": "I've been waiting in this queue for an hour and I've had it up to here.",
+      "x": "Llevo una hora esperando en esta fila y ya estoy hasta la coronilla.",
+      "alts": [
+       "Llevo una hora esperando en esta fila y ya estoy [hasta la coronilla|harto|harta]."
+      ]
+     },
+     {
+      "en": "We feel enormous helplessness at seeing very serious crimes go unpunished year after year.",
+      "x": "Sentimos una enorme impotencia al ver que delitos gravísimos quedan impunes año tras año.",
+      "alts": [
+       "Sentimos una [enorme|gran] impotencia al ver que [delitos gravísimos|delitos muy graves] quedan impunes año tras año."
+      ]
+     },
+     {
+      "en": "I won't stand for that: shouting at an employee in front of the customers is a total lack of respect.",
+      "x": "Por ahí no paso: gritarle a una empleada delante de los clientes es una falta de respeto total.",
+      "alts": [
+       "Por ahí no paso: gritarle a [una empleada|un empleado] delante de los clientes es una [falta de respeto total|total falta de respeto]."
+      ]
+     },
+     {
+      "en": "It is outrageous that, after three letters, the company still hasn't answered our complaints. (formal)",
+      "x": "Es indignante que, después de tres cartas, la empresa todavía no haya respondido a nuestras quejas.",
+      "alts": [
+       "Es indignante que, [después de|tras] tres cartas, la empresa [todavía|aún] no haya respondido a nuestras quejas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two or three lines to someone with a habit you can't stand: what they do, and that you've had enough.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(saca de quicio|da rabia|irrita|molesta|saca la piedra) que\\b",
+        "label": "what they do: me saca de quicio que…, me da rabia que…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "hasta aquí",
+         "por ahí no paso",
+         "no pienso aguantar",
+         "no voy a aguantar",
+         "ya no aguanto"
+        ],
+        "label": "you've had enough: hasta aquí llegué, por ahí no paso"
+       }
+      ],
+      "model": "Me saca de quicio que dejes la ropa tirada en el baño. Hasta aquí llegué: o la recoges o la boto."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You can't take any more excuses. What do you say?",
+      "options": [
+       "Estoy de un humor de excusas.",
+       "Estoy hasta la coronilla.",
+       "Estoy en la coronilla de todo esto."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Me saca de quicio que nunca ___.",
+      "options": [
+       "contesta",
+       "conteste",
+       "contestó"
+      ],
+      "answer": 1,
+      "why": "me saca de quicio que + subjunctive"
+     }
+    ]
+   }
+  ],
+  "te": "Hartazgo y enojo en C1: \"hasta la coronilla\" y \"de un humor de perros\"",
+  "_test": [
+   [
+    "How does she feel about his excuses?|She finds them funny|She has had enough|She believes them",
+    {
+     "q": "How does she feel about his excuses?",
+     "options": [
+      "She finds them funny",
+      "She has had enough",
+      "She believes them"
+     ],
+     "answer": 1,
+     "x": "Estoy hasta la coronilla de sus excusas.",
+     "why": "Estar hasta la coronilla de = to be fed up with."
+    }
+   ],
+   [
+    "Why is it avise and not avisa?|She is reacting to it|She doubts it happens|It is about later",
+    {
+     "q": "Does he let her know?",
+     "options": [
+      "No",
+      "Yes, always",
+      "Yes, but too late"
+     ],
+     "answer": 0,
+     "x": "Me da rabia que no avise.",
+     "why": "Avisar = to let someone know."
+    }
+   ],
+   [
+    "What is he doing with this line?|Giving directions|Asking for patience|Drawing a final line",
+    {
+     "q": "What has he decided?",
+     "options": [
+      "To wait a little longer",
+      "To try again",
+      "To put up with no more"
+     ],
+     "answer": 2,
+     "x": "Hasta aquí llegué, no pienso aguantar más.",
+     "why": "No pienso aguantar más = I'm not putting up with any more."
+    }
+   ],
+   [
+    "What kind of day is the boss having?|A good one, oddly|A foul-tempered one|A very busy one",
+    {
+     "q": "How is the boss today?",
+     "options": [
+      "Happy, for once",
+      "In a bad mood",
+      "Very busy"
+     ],
+     "answer": 1,
+     "x": "El jefe está de mal genio desde la mañana.",
+     "why": "De mal genio = in a bad mood. (Colombia)"
+    }
+   ],
+   [
+    "Where would this sentence fit best?|A formal complaint|A shout in the kitchen|A joke with friends",
+    {
+     "q": "What did the company do about the complaints?",
+     "options": [
+      "Nothing",
+      "It answered them all",
+      "It paid the money back"
+     ],
+     "answer": 0,
+     "x": "Es indignante que la empresa no haya respondido a nuestras quejas.",
+     "why": "No haya respondido = hasn't answered."
+    }
+   ],
+   [
+    "My dad got angry because we arrived late.|Mi papá se puso bravo porque llegamos tarde.",
+    {
+     "en": "My dad got angry because we arrived late. (Colombia)",
+     "x": "Mi papá se puso bravo porque llegamos tarde.",
+     "alts": [
+      "Mi [papá|padre] se [puso bravo|enojó|molestó] porque llegamos tarde."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two or three lines to someone with a habit you can't stand: what they do, and that you've had enough.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(saca de quicio|da rabia|irrita|molesta|saca la piedra) que\\b",
+       "label": "what they do: me saca de quicio que…, me da rabia que…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "hasta aquí",
+        "por ahí no paso",
+        "no pienso aguantar",
+        "no voy a aguantar",
+        "ya no aguanto"
+       ],
+       "label": "you've had enough: hasta aquí llegué, por ahí no paso"
+      }
+     ],
+     "model": "Me saca de quicio que dejes la ropa tirada en el baño. Hasta aquí llegué: o la recoges o la boto."
+    }
+   ],
+   [
+    "\"Estoy hasta la coronilla\" expresa...|Alegría|Hartazgo extremo|Indiferencia",
+    {
+     "q": "You can't take any more excuses. What do you say?",
+     "options": [
+      "Estoy de un humor de excusas.",
+      "Estoy hasta la coronilla.",
+      "Estoy en la coronilla de todo esto."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué matiz añade \"impotencia\" al enojo?|Incapacidad física|Frustración por no poder cambiar la situación|Alegría contenida",
+    {
+     "q": "Me saca de quicio que nunca ___.",
+     "options": [
+      "contesta",
+      "conteste",
+      "contestó"
+     ],
+     "answer": 1,
+     "why": "me saca de quicio que + subjunctive"
+    }
+   ]
+  ]
+ },
+ "fn-arrepentimiento-verguenza-c1": {
+  "id": "fn-arrepentimiento-verguenza-c1",
+  "title": "Regret and embarrassment",
+  "canDo": "say you regret something or feel embarrassed",
+  "intro": "Phrases to say you regret something, to imagine a second chance, and to talk about embarrassment.",
+  "words": [
+   {
+    "x": "Si volviera a nacer…",
+    "en": "If I had my time again…"
+   },
+   {
+    "x": "arrepentirse de",
+    "en": "to regret"
+   },
+   {
+    "x": "No debería haber…",
+    "en": "I shouldn't have…"
+   },
+   {
+    "x": "la vergüenza ajena",
+    "en": "second-hand embarrassment (Colombia also: pena ajena)"
+   },
+   {
+    "x": "morirse de vergüenza",
+    "en": "to die of embarrassment"
+   },
+   {
+    "x": "dar vergüenza",
+    "en": "to be embarrassing"
+   },
+   {
+    "x": "el remordimiento",
+    "en": "the remorse"
+   },
+   {
+    "x": "Me dio mucha pena.",
+    "en": "I was very embarrassed. (Colombia)"
+   },
+   {
+    "x": "¡Qué oso!",
+    "en": "How embarrassing! (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Regret"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>arrepentirse de</i>: to regret. <i>Me arrepiento de no haber escrito el discurso</i>, I regret not writing the speech.",
+     "<i>No debí</i> + infinitive: <i>No debí tomarme ese trago</i>, I shouldn't have had that drink.",
+     "<i>No debería haber</i>, <i>No debía haber</i> + past participle: <i>No debería haber ido</i>, I shouldn't have gone.",
+     "<i>Tenía que haber</i>, <i>Tendría que haber</i> + past participle: <i>Tenía que haberme quedado</i>, I should have stayed.",
+     "<i>el remordimiento</i>: remorse"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A second chance"
+   },
+   {
+    "t": "p",
+    "html": "<i>Si</i> + imperfect subjunctive, then the conditional:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Si tuviera una segunda oportunidad…</i>: If I had a second chance…",
+     "<i>Si pudiera devolver el tiempo, lo haría distinto.</i>: If I could turn back time, I'd do it differently. (Colombia)",
+     "<i>Si pudiera dar marcha atrás…</i>: If I could go back…",
+     "<i>Si volviera a nacer, estudiaría música.</i>: If I had my time again, I'd study music."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Embarrassment"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me da vergüenza</i>, <i>Siento vergüenza</i>: I'm embarrassed, I feel ashamed",
+     "<i>Me dio mucha pena</i>, <i>¡Qué pena!</i>: I was so embarrassed, How embarrassing! (Colombia)",
+     "<i>¡Qué oso!</i>: How embarrassing! (Colombia, informal)",
+     "<i>Casi me muero de vergüenza.</i>: I nearly died of embarrassment.",
+     "<i>¡Qué vergüenza pasé!</i>: I was so embarrassed!",
+     "<i>Sentí vergüenza ajena</i>, <i>pena ajena</i>: I felt embarrassed for him, for her (<i>pena ajena</i> in Colombia)",
+     "<i>Me puse colorado</i>, <i>Me puse rojo</i>: I went red",
+     "<i>Me ruborizo</i>, <i>Me sonrojo</i>: I blush. <i>Me ruboriza</i>, <i>Me sonroja</i>: It makes me blush."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me dio pena</i> in Colombia is usually I was embarrassed. In Spain it is I felt sorry. In Colombia, I felt sorry is <i>me dio pesar</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No debimos confiar tan rápido en esa empresa.",
+      "en": "We shouldn't have trusted that company so quickly."
+     },
+     {
+      "x": "Tenía que haberle avisado antes, ahora me arrepiento.",
+      "en": "I should have warned him earlier, now I regret it."
+     },
+     {
+      "x": "¡Qué vergüenza pasé cuando me equivoqué de nombre!",
+      "en": "How embarrassed I was when I got the name wrong!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "arrepentirse de + infinitive: Me arrepiento de haber ido.",
+   "No debí ir, No debería haber ido = I shouldn't have gone",
+   "Si pudiera devolver el tiempo… = If I could turn back time…",
+   "vergüenza ajena, pena ajena = embarrassment for someone else"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A Colombian friend says this about a wedding. How did she feel?",
+      "options": [
+       "Sad for the couple",
+       "Embarrassed",
+       "Happy for the couple"
+      ],
+      "answer": 1,
+      "x": "Me dio una pena horrible con los novios.",
+      "why": "Me dio pena = I was embarrassed. (Colombia)"
+     },
+     {
+      "q": "Did he write the speech?",
+      "options": [
+       "Yes, all of it",
+       "Yes, but only half",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Me arrepiento de no haber escrito el discurso.",
+      "why": "De no haber escrito = not writing."
+     },
+     {
+      "q": "Who made the mistake with the name?",
+      "options": [
+       "She did",
+       "Someone else",
+       "Carolina"
+      ],
+      "answer": 1,
+      "x": "Sentí pena ajena cuando la llamó Carolina.",
+      "why": "Pena ajena = embarrassment for someone else."
+     },
+     {
+      "q": "Did she study music?",
+      "options": [
+       "Yes, she still does",
+       "Yes, when she was young",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Si volviera a nacer, estudiaría música.",
+      "why": "Estudiaría = she would study."
+     },
+     {
+      "q": "Did she have the third aguardiente?",
+      "options": [
+       "Yes, and she regrets it",
+       "No, and she's glad about it",
+       "No, but she wanted to"
+      ],
+      "answer": 0,
+      "x": "No debí tomarme ese tercer aguardiente.",
+      "why": "No debí = I shouldn't have."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I shouldn't have had that third drink.",
+      "x": "No debí tomarme ese tercer trago.",
+      "alts": [
+       "No debí tomarme ese tercer trago.",
+       "No [debí|debería] haberme tomado ese tercer trago."
+      ]
+     },
+     {
+      "en": "I regret not writing the speech.",
+      "x": "Me arrepiento de no haber escrito el discurso."
+     },
+     {
+      "en": "I was so embarrassed! (Colombia)",
+      "x": "¡Me dio mucha pena!",
+      "alts": [
+       "¡Me dio [mucha|tanta|muchísima] pena!"
+      ]
+     },
+     {
+      "en": "If I could turn back time, I'd do it differently.",
+      "x": "Si pudiera devolver el tiempo, lo haría distinto.",
+      "alts": [
+       "Si pudiera devolver el tiempo, lo haría [distinto|diferente|de otra manera]."
+      ]
+     },
+     {
+      "en": "I felt embarrassed for him.",
+      "x": "Sentí pena ajena.",
+      "alts": [
+       "[Sentí|Me dio] [pena|vergüenza] ajena."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I regret having told her the truth like that, in front of her whole family.",
+      "x": "Me arrepiento de haberle dicho la verdad así, delante de toda su familia.",
+      "alts": [
+       "Me arrepiento de haberle dicho la verdad así, [delante de|enfrente de|frente a] toda su familia."
+      ]
+     },
+     {
+      "en": "I should have called my grandfather more often while he was still alive.",
+      "x": "Debí haber llamado a mi abuelo más seguido cuando todavía estaba vivo.",
+      "alts": [
+       "[Debí haber llamado|Debí llamar|Tenía que haber llamado|Debería haber llamado] a mi abuelo más [seguido|a menudo] [cuando|mientras] todavía estaba vivo."
+      ]
+     },
+     {
+      "en": "How embarrassing! I sent the message to the family group instead of to my sister. (Colombia, to a friend)",
+      "x": "¡Qué oso! Le mandé el mensaje al grupo de la familia en vez de a mi hermana.",
+      "alts": [
+       "¡Qué [oso|pena]! (Le) mandé el mensaje al grupo de la familia en vez de a mi hermana."
+      ]
+     },
+     {
+      "en": "When the teacher read my essay aloud, I went as red as a tomato. (a man speaking)",
+      "x": "Cuando la profesora leyó mi ensayo en voz alta, me puse rojo como un tomate.",
+      "alts": [
+       "Cuando la profesora leyó mi ensayo en voz alta, me puse [rojo|colorado] como un tomate."
+      ]
+     },
+     {
+      "en": "If I were born again, I would study music instead of law and live near the sea.",
+      "x": "Si volviera a nacer, estudiaría música en vez de derecho y viviría cerca del mar.",
+      "alts": [
+       "Si volviera a nacer, estudiaría música en [vez|lugar] de derecho y viviría cerca del mar."
+      ]
+     },
+     {
+      "en": "I'm not ashamed of having failed; I'm ashamed of not having tried.",
+      "x": "No me da vergüenza haber fracasado; me da vergüenza no haberlo intentado.",
+      "alts": [
+       "No me da [vergüenza|pena] haber fracasado; me da [vergüenza|pena] no haberlo intentado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three lines to a friend about something embarrassing that happened to you: how you felt, what you shouldn't have done, and what you'd do with a second chance.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "me dio pena",
+         "me dio mucha pena",
+         "qué oso",
+         "qué pena",
+         "vergüenza",
+         "me puse rojo",
+         "me puse roja",
+         "tragara la tierra"
+        ],
+        "label": "how you felt: me dio pena, ¡qué oso!"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(debí|debería|tenía que)\\s+(haber|[a-z]+r)|arrepiento de",
+        "label": "what you regret: no debí…, me arrepiento de…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bsi (pudiera|volviera|tuviera)\\s",
+        "label": "a second chance: si pudiera devolver el tiempo…"
+       }
+      ],
+      "model": "¡Qué oso! En la entrevista llamé a la gerente por el nombre de la competencia. No debí ir sin preparar nada. Si pudiera devolver el tiempo, habría leído sobre la empresa la noche antes."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend sings very badly on stage and you want to hide. What do you feel?",
+      "options": [
+       "remordimiento",
+       "vergüenza ajena",
+       "arrepentimiento"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I shouldn't have gone\": which one?",
+      "options": [
+       "No debería haber ido.",
+       "No debería ir.",
+       "No debo haber ido."
+      ],
+      "answer": 0,
+      "why": "no debería haber + past participle"
+     }
+    ]
+   }
+  ],
+  "te": "Arrepentimiento y vergüenza en C1: \"si volviera a nacer...\" y \"vergüenza ajena\"",
+  "_test": [
+   [
+    "How did she feel?|Sad for the happy couple|Mortified in front of them|Sorry about bad news",
+    {
+     "q": "A Colombian friend says this about a wedding. How did she feel?",
+     "options": [
+      "Sad for the couple",
+      "Embarrassed",
+      "Happy for the couple"
+     ],
+     "answer": 1,
+     "x": "Me dio una pena horrible con los novios.",
+     "why": "Me dio pena = I was embarrassed. (Colombia)"
+    }
+   ],
+   [
+    "What does he regret?|Writing the whole speech out|Giving a speech at all|Not having written it down",
+    {
+     "q": "Did he write the speech?",
+     "options": [
+      "Yes, all of it",
+      "Yes, but only half",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Me arrepiento de no haber escrito el discurso.",
+     "why": "De no haber escrito = not writing."
+    }
+   ],
+   [
+    "Whose blunder made the sister cringe?|Her own, at the wedding|Her brother's, not hers|Nobody's, it was a joke",
+    {
+     "q": "Who made the mistake with the name?",
+     "options": [
+      "She did",
+      "Someone else",
+      "Carolina"
+     ],
+     "answer": 1,
+     "x": "Sentí pena ajena cuando la llamó Carolina.",
+     "why": "Pena ajena = embarrassment for someone else."
+    }
+   ],
+   [
+    "How much does she want to change?|One evening|Next week's plans|Her whole life",
+    {
+     "q": "Did she study music?",
+     "options": [
+      "Yes, she still does",
+      "Yes, when she was young",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Si volviera a nacer, estudiaría música.",
+     "why": "Estudiaría = she would study."
+    }
+   ],
+   [
+    "Is this a good thing to have done?|No, she regrets it|Yes, it was fun|She doesn't remember",
+    {
+     "q": "Did she have the third aguardiente?",
+     "options": [
+      "Yes, and she regrets it",
+      "No, and she's glad about it",
+      "No, but she wanted to"
+     ],
+     "answer": 0,
+     "x": "No debí tomarme ese tercer aguardiente.",
+     "why": "No debí = I shouldn't have."
+    }
+   ],
+   [
+    "I felt embarrassed on his behalf.|Sentí pena ajena.",
+    {
+     "en": "I felt embarrassed for him.",
+     "x": "Sentí pena ajena.",
+     "alts": [
+      "[Sentí|Me dio] [pena|vergüenza] ajena."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three lines to a friend about something embarrassing that happened to you: how you felt, what you shouldn't have done, and what you'd do with a second chance.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "me dio pena",
+        "me dio mucha pena",
+        "qué oso",
+        "qué pena",
+        "vergüenza",
+        "me puse rojo",
+        "me puse roja",
+        "tragara la tierra"
+       ],
+       "label": "how you felt: me dio pena, ¡qué oso!"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(debí|debería|tenía que)\\s+(haber|[a-z]+r)|arrepiento de",
+       "label": "what you regret: no debí…, me arrepiento de…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bsi (pudiera|volviera|tuviera)\\s",
+       "label": "a second chance: si pudiera devolver el tiempo…"
+      }
+     ],
+     "model": "¡Qué oso! En la entrevista llamé a la gerente por el nombre de la competencia. No debí ir sin preparar nada. Si pudiera devolver el tiempo, habría leído sobre la empresa la noche antes."
+    }
+   ],
+   [
+    "¿Qué describe \"vergüenza ajena\"?|Vergüenza muy intensa en general|Vergüenza por el comportamiento de otra persona|Vergüenza fingida",
+    {
+     "q": "Your friend sings very badly on stage and you want to hide. What do you feel?",
+     "options": [
+      "remordimiento",
+      "vergüenza ajena",
+      "arrepentimiento"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"me ruborizo\" y \"me ruboriza\"?|Ninguna|El sujeto del cambio: yo mismo frente a algo externo|Uno es más formal",
+    {
+     "q": "\"I shouldn't have gone\": which one?",
+     "options": [
+      "No debería haber ido.",
+      "No debería ir.",
+      "No debo haber ido."
+     ],
+     "answer": 0,
+     "why": "no debería haber + past participle"
+    }
+   ]
+  ]
+ },
+ "fn-tristeza-placer-c1": {
+  "id": "fn-tristeza-placer-c1",
+  "title": "Sadness, heartbreak, joy and laughter",
+  "canDo": "say you are heartbroken, or that you had a great time",
+  "intro": "Phrases for sadness and sympathy, and for having a great time and laughing a lot.",
+  "words": [
+   {
+    "x": "Se me rompe el corazón.",
+    "en": "It breaks my heart."
+   },
+   {
+    "x": "estar destrozado",
+    "en": "to be devastated"
+   },
+   {
+    "x": "partirse de risa",
+    "en": "to crack up laughing (mostly Spain)"
+   },
+   {
+    "x": "dar pena",
+    "en": "to be saddening"
+   },
+   {
+    "x": "hundirse",
+    "en": "to fall apart"
+   },
+   {
+    "x": "marcharse",
+    "en": "to leave"
+   },
+   {
+    "x": "pasarla delicioso",
+    "en": "to have a wonderful time (Colombia)"
+   },
+   {
+    "x": "¡Qué pesar!",
+    "en": "How sad! I'm so sorry! (Colombia)"
+   },
+   {
+    "x": "Se me arrugó el corazón.",
+    "en": "My heart sank. (Colombia)"
+   },
+   {
+    "x": "pasarla de maravilla",
+    "en": "to have a wonderful time"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Sadness"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sufrir</i>: to suffer. <i>Hemos sufrido mucho con lo de su hermano</i>, We've suffered a lot over what happened to his brother.",
+     "<i>Me afectó mucho que no me lo dijera.</i>: It really upset me that he didn't tell me. (<i>me afecta que</i> + subjunctive)",
+     "<i>Me entristece que…</i>: It saddens me that… (+ subjunctive; formal)",
+     "<i>Me entristezco.</i>: I get sad.",
+     "<i>Siento una pena inmensa</i>, <i>un pesar enorme por él.</i>: I feel immense sorrow for him.",
+     "<i>Me llena de tristeza.</i>: It fills me with sadness.",
+     "<i>Estoy destrozado</i>, <i>deshecho</i>: I'm devastated (a woman, <i>destrozada</i>, <i>deshecha</i>)",
+     "<i>hundirse</i>: to fall apart",
+     "<i>Lo veo todo negro.</i>: Everything looks bleak to me.",
+     "<i>La cosa está color de hormiga.</i>: Things look grim. (informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With el corazón"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se me rompe</i>, <i>se me parte el corazón al verlo tan solo.</i>: It breaks my heart to see him so alone.",
+     "<i>Se me encoge el corazón.</i>: My heart sinks. In Colombia also <i>se me arruga el corazón</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sympathy"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué pesar con ella!</i>: I feel so sorry for her! (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Fun and laughter"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La pasamos de maravilla.</i>: We had a wonderful time. In Colombia also <i>La pasamos delicioso</i>. In Spain, <i>Lo pasamos de maravilla</i>.",
+     "<i>Nos morimos de la risa.</i>: We died laughing.",
+     "<i>Me parto de risa.</i>: It cracks me up. (informal, mostly Spain)",
+     "<i>¡Cómo me reí!</i>, <i>¡Cuánto me reí!</i>: I laughed so much!",
+     "<i>Me hizo mucha gracia.</i>: I found it very funny."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sufrió mucho durante aquellos años difíciles.",
+      "en": "He suffered a great deal during those difficult years."
+     },
+     {
+      "x": "Se me encoge el corazón cada vez que lo pienso.",
+      "en": "My heart sinks every time I think about it."
+     },
+     {
+      "x": "¡Cómo me reí con esa película!",
+      "en": "I laughed so much at that movie!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "se me rompe, se me parte el corazón = it breaks my heart",
+   "me entristece que + subjunctive = it saddens me that",
+   "La pasamos de maravilla = We had a wonderful time",
+   "morirse de la risa = to die laughing"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How was the party?",
+      "options": [
+       "The food was excellent",
+       "It ended early",
+       "They had a great time"
+      ],
+      "answer": 2,
+      "x": "La pasamos delicioso hasta las tres.",
+      "why": "La pasamos delicioso = we had a wonderful time. (Colombia)"
+     },
+     {
+      "q": "How did she feel when the taxi left?",
+      "options": [
+       "Frightened",
+       "Angry",
+       "Sad"
+      ],
+      "answer": 2,
+      "x": "Cuando se subió al taxi, se me arrugó el corazón.",
+      "why": "Se me arrugó el corazón = my heart sank. (Colombia)"
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "Her dog got lost",
+       "She dropped something heavy",
+       "Her dog died"
+      ],
+      "answer": 2,
+      "x": "Se le murió el perro. ¡Qué pesar con ella!",
+      "why": "¡Qué pesar con ella! = I feel so sorry for her! (Colombia)"
+     },
+     {
+      "q": "How do things look?",
+      "options": [
+       "Much better",
+       "Grim",
+       "Neither good nor bad"
+      ],
+      "answer": 1,
+      "x": "Con el cierre de la fábrica, la cosa está color de hormiga.",
+      "why": "Color de hormiga = looking grim."
+     },
+     {
+      "q": "What is happening to the Cali office?",
+      "options": [
+       "It's getting bigger",
+       "It's closing",
+       "It's moving to Bogotá"
+      ],
+      "answer": 1,
+      "x": "Nos entristece profundamente que la sede de Cali cierre.",
+      "why": "Que la sede cierre = that the office is closing."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My heart sank. (Colombia)",
+      "x": "Se me arrugó el corazón."
+     },
+     {
+      "en": "We had a wonderful time. (Colombia)",
+      "x": "La pasamos delicioso.",
+      "alts": [
+       "La pasamos [delicioso|de maravilla|muy bueno|súper bien]."
+      ]
+     },
+     {
+      "en": "We died laughing.",
+      "x": "Nos morimos de la risa.",
+      "alts": [
+       "Nos morimos de (la) risa."
+      ]
+     },
+     {
+      "en": "I feel so sorry for her! (Colombia)",
+      "x": "¡Qué pesar con ella!",
+      "alts": [
+       "¡Qué pesar con ella!",
+       "¡Me da mucho pesar por ella!"
+      ]
+     },
+     {
+      "en": "I'm devastated. (a woman speaking)",
+      "x": "Estoy destrozada.",
+      "alts": [
+       "Estoy [destrozada|deshecha]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It breaks my heart to see my grandfather so alone since my grandmother died.",
+      "x": "Se me rompe el corazón ver a mi abuelo tan solo desde que murió mi abuela.",
+      "alts": [
+       "Se me [rompe|parte|arruga] el corazón ver a mi abuelo tan solo desde que [murió mi abuela|mi abuela murió|se murió mi abuela]."
+      ]
+     },
+     {
+      "en": "How we laughed at your uncle's stories! I hadn't laughed like that in years.",
+      "x": "¡Cómo nos reímos con las historias de tu tío! Hacía años que no me reía así.",
+      "alts": [
+       "¡Cómo nos reímos con las [historias|anécdotas] de tu tío! Hacía años que no me reía así."
+      ]
+     },
+     {
+      "en": "It saddens us deeply that the theatre is closing its doors after fifty years. (formal)",
+      "x": "Nos entristece profundamente que el teatro cierre sus puertas después de cincuenta años.",
+      "alts": [
+       "Nos entristece profundamente que el teatro cierre sus puertas [después de|tras] cincuenta años."
+      ]
+     },
+     {
+      "en": "We had a wonderful time at the farm. The bad part was the goodbye: my heart sank when I saw my mother cry.",
+      "x": "La pasamos delicioso en la finca. Lo malo fue la despedida: se me arrugó el corazón al ver llorar a mi mamá.",
+      "alts": [
+       "La pasamos [delicioso|de maravilla] en la finca. Lo malo fue la despedida: se me arrugó el corazón [al ver|cuando vi] llorar a mi mamá."
+      ]
+     },
+     {
+      "en": "Since the factory closed, things in town have looked grim. (Colombia)",
+      "x": "Desde que cerró la fábrica, la cosa en el pueblo está color de hormiga.",
+      "alts": [
+       "Desde que cerró la fábrica, [la cosa en el pueblo|en el pueblo la cosa] está color de hormiga."
+      ]
+     },
+     {
+      "en": "I've been devastated since she left, and I can't even listen to our song. (a man speaking)",
+      "x": "Estoy destrozado desde que se fue, y ni siquiera puedo oír nuestra canción.",
+      "alts": [
+       "Estoy [destrozado|deshecho] desde que se fue, y ni siquiera puedo [oír|escuchar] nuestra canción."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a day or a night that was both happy and sad: a line about the fun, and a line about the sad moment.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "la pasamos",
+         "morimos de la risa",
+         "morí de la risa",
+         "nos reímos",
+         "de maravilla",
+         "delicioso"
+        ],
+        "label": "the fun: la pasamos delicioso, nos morimos de la risa"
+       },
+       {
+        "type": "regex",
+        "pattern": "se me (arrugó|partió|rompió|arruga|parte|rompe|encogió)\\s|pesar|destrozad|deshech",
+        "label": "the sad moment: se me arrugó el corazón, qué pesar"
+       }
+      ],
+      "model": "En el grado de mi hermano la pasamos delicioso: nos morimos de la risa con el discurso de mi papá. Pero cuando vi la silla vacía de mi abuela, se me arrugó el corazón."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It breaks my heart to see him\": which one?",
+      "options": [
+       "Me entristezco el corazón al verlo.",
+       "Se me parte el corazón al verlo.",
+       "Me parto de risa al verlo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Nos entristece que la sede ___.",
+      "options": [
+       "cierra",
+       "cerrará",
+       "cierre"
+      ],
+      "answer": 2,
+      "why": "me entristece que + subjunctive"
+     }
+    ]
+   }
+  ],
+  "te": "Tristeza y placer en C1: \"se me rompe el corazón\" y \"me parto de risa\"",
+  "_test": [
+   [
+    "How did the evening go?|The food was excellent|They ate until three|They had a great time",
+    {
+     "q": "How was the party?",
+     "options": [
+      "The food was excellent",
+      "It ended early",
+      "They had a great time"
+     ],
+     "answer": 2,
+     "x": "La pasamos delicioso hasta las tres.",
+     "why": "La pasamos delicioso = we had a wonderful time. (Colombia)"
+    }
+   ],
+   [
+    "What happened to her heart?|It raced with fright|It burned with anger|It sank with sadness",
+    {
+     "q": "How did she feel when the taxi left?",
+     "options": [
+      "Frightened",
+      "Angry",
+      "Sad"
+     ],
+     "answer": 2,
+     "x": "Cuando se subió al taxi, se me arrugó el corazón.",
+     "why": "Se me arrugó el corazón = my heart sank. (Colombia)"
+    }
+   ],
+   [
+    "What does ¡qué pesar! mean here?|How heavy it must have been|That was her fault|She has my deep sympathy",
+    {
+     "q": "What happened?",
+     "options": [
+      "Her dog got lost",
+      "She dropped something heavy",
+      "Her dog died"
+     ],
+     "answer": 2,
+     "x": "Se le murió el perro. ¡Qué pesar con ella!",
+     "why": "¡Qué pesar con ella! = I feel so sorry for her! (Colombia)"
+    }
+   ],
+   [
+    "How do things look?|Bright and full of hope|Grim and rather bleak|Neither good nor bad, just so-so",
+    {
+     "q": "How do things look?",
+     "options": [
+      "Much better",
+      "Grim",
+      "Neither good nor bad"
+     ],
+     "answer": 1,
+     "x": "Con el cierre de la fábrica, la cosa está color de hormiga.",
+     "why": "Color de hormiga = looking grim."
+    }
+   ],
+   [
+    "How formal is this?|Casual, between friends|Formal, like a statement|Street slang, from Medellín",
+    {
+     "q": "What is happening to the Cali office?",
+     "options": [
+      "It's getting bigger",
+      "It's closing",
+      "It's moving to Bogotá"
+     ],
+     "answer": 1,
+     "x": "Nos entristece profundamente que la sede de Cali cierre.",
+     "why": "Que la sede cierre = that the office is closing."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a day or a night that was both happy and sad: a line about the fun, and a line about the sad moment.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "la pasamos",
+        "morimos de la risa",
+        "morí de la risa",
+        "nos reímos",
+        "de maravilla",
+        "delicioso"
+       ],
+       "label": "the fun: la pasamos delicioso, nos morimos de la risa"
+      },
+      {
+       "type": "regex",
+       "pattern": "se me (arrugó|partió|rompió|arruga|parte|rompe|encogió)\\s|pesar|destrozad|deshech",
+       "label": "the sad moment: se me arrugó el corazón, qué pesar"
+      }
+     ],
+     "model": "En el grado de mi hermano la pasamos delicioso: nos morimos de la risa con el discurso de mi papá. Pero cuando vi la silla vacía de mi abuela, se me arrugó el corazón."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"me entristece\" y \"me entristezco\"?|Ninguna|El primero describe algo externo que causa tristeza; el segundo, el propio proceso de ponerse triste|Son intercambiables siempre",
+    {
+     "q": "\"It breaks my heart to see him\": which one?",
+     "options": [
+      "Me entristezco el corazón al verlo.",
+      "Se me parte el corazón al verlo.",
+      "Me parto de risa al verlo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Lo veo todo negro\" describe...|Un problema de vista|Una visión pesimista generalizada|Un momento de tristeza puntual sin más",
+    {
+     "q": "Nos entristece que la sede ___.",
+     "options": [
+      "cierra",
+      "cerrará",
+      "cierre"
+     ],
+     "answer": 2,
+     "why": "me entristece que + subjunctive"
+    }
+   ]
+  ]
+ },
+ "fn-miedo-nerviosismo-c1": {
+  "id": "fn-miedo-nerviosismo-c1",
+  "title": "Fear and nerves",
+  "canDo": "talk about fear and nerves",
+  "intro": "Expressions for being afraid or nervous. Most take an infinitive, or que + subjunctive when it's about what someone else does.",
+  "words": [
+   {
+    "x": "tener el corazón en un puño",
+    "en": "to have your heart in your mouth"
+   },
+   {
+    "x": "estar como un flan",
+    "en": "to be a bundle of nerves"
+   },
+   {
+    "x": "ponérsele a uno los pelos de punta",
+    "en": "to get goosebumps"
+   },
+   {
+    "x": "sacar de quicio",
+    "en": "to drive someone up the wall"
+   },
+   {
+    "x": "dar pánico",
+    "en": "to terrify"
+   },
+   {
+    "x": "los nervios",
+    "en": "the nerves"
+   },
+   {
+    "x": "la entrevista",
+    "en": "the interview"
+   },
+   {
+    "x": "la carne de gallina",
+    "en": "goose pimples (in Latin America usually la piel de gallina)"
+   },
+   {
+    "x": "pegarse un susto",
+    "en": "to get a fright"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Fear"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Temo equivocarme.</i>: I'm afraid of making a mistake. (formal or written)",
+     "<i>Me da miedo que se enoje.</i>: I'm afraid he'll get angry.",
+     "<i>Me da un miedo horroroso que nos podamos equivocar.</i>: I'm terrified we might be wrong.",
+     "<i>Me da pánico hablar en público.</i>: Speaking in public terrifies me. <i>Me aterra</i> means the same.",
+     "<i>Me horroriza pensar que están muriendo tantas personas inocentes.</i>: It horrifies me to think so many innocent people are dying.",
+     "<i>Me inquieta tu silencio.</i>: Your silence worries me.",
+     "<i>Me agobia que no me dejes en paz ni un minuto.</i>: It gets too much for me when you don't leave me alone for a minute. (pressure more than fear)",
+     "<i>Estoy aterrorizado.</i>: I'm terrified.",
+     "<i>¡Casi me muero de miedo!</i>: I nearly died of fright!",
+     "<i>¡Qué susto!</i>: What a fright!",
+     "<i>Me pegué un susto tenaz.</i>: I got a terrible fright. (Colombia; elsewhere <i>un susto tremendo</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Fear in the body"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo el corazón en un puño desde que se fue de viaje.</i>: I've had my heart in my mouth since he left on the trip. Also <i>el corazón en la boca</i>.",
+     "<i>Cuando oí aquel grito se me pusieron los pelos de punta.</i>: When I heard that scream my hair stood on end.",
+     "<i>Se me puso la piel de gallina.</i>: I got goose pimples. (in Spain <i>la carne de gallina</i>)",
+     "<i>Me sudaban las manos.</i>: My hands were sweating."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "People also say <i>los pelos de punta</i> and <i>la piel de gallina</i> about a song or a film they love."
+   },
+   {
+    "t": "h",
+    "text": "Nerves"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me pone los nervios de punta que me griten.</i>: It sets my nerves on edge when people shout at me. In Spain, <i>me pone de los nervios</i>.",
+     "<i>Tengo los nervios de punta.</i>: My nerves are on edge.",
+     "<i>Me saca de quicio que llegue tarde siempre.</i>: It drives me up the wall that he's always late.",
+     "<i>Sentía mucho haber perdido los nervios.</i>: I was very sorry I had lost my temper.",
+     "<i>Pensamos que nos iba a dar un ataque.</i>: We thought we were going to have a fit. (informal) Also <i>me va a dar algo</i>.",
+     "<i>Estoy al borde de un ataque de nervios con tanto trabajo.</i>: I'm on the verge of a breakdown with so much work.",
+     "<i>Estoy como un flan.</i>: I'm a bundle of nerves. (Spain, informal) In Latin America, <i>estoy hecho un manojo de nervios</i>.",
+     "<i>Tengo unos nervios que ni te imaginas.</i>: You can't imagine how nervous I am."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In a formal text write <i>estoy muy nervioso</i> (I'm very nervous) or <i>siento mucha ansiedad</i> (I feel very anxious)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Temían que el vuelo se retrasara más de la cuenta.",
+      "en": "They feared the flight would be delayed more than expected."
+     },
+     {
+      "x": "Perdió los nervios y les gritó a todos.",
+      "en": "He lost his temper and yelled at everyone."
+     },
+     {
+      "x": "Me agobia un poco tener tantas cosas pendientes.",
+      "en": "Having so many pending things stresses me out a bit."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I'm afraid that: me da miedo que + subjunctive",
+   "It worries me / it gets too much for me / it horrifies me: me inquieta / me agobia / me horroriza",
+   "My hair stood on end: se me pusieron los pelos de punta",
+   "My nerves are on edge: tengo los nervios de punta",
+   "It drives me up the wall that: me saca de quicio que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How does she feel?",
+      "options": [
+       "A little worried",
+       "Completely terrified",
+       "Not worried at all"
+      ],
+      "answer": 0,
+      "x": "Me inquieta un poco que el piloto no diga nada.",
+      "why": "Me inquieta un poco = it worries me a little."
+     },
+     {
+      "q": "What happened to her?",
+      "options": [
+       "She cut her hair short",
+       "She lost her temper badly",
+       "Her hair stood on end"
+      ],
+      "answer": 2,
+      "x": "Se me pusieron los pelos de punta.",
+      "why": "Los pelos de punta = hair standing on end."
+     },
+     {
+      "q": "What happened to him?",
+      "options": [
+       "He got a small scare",
+       "He got a terrible fright",
+       "He was scared for days on end"
+      ],
+      "answer": 1,
+      "x": "Me pegué un susto tenaz.",
+      "why": "Un susto tenaz = a terrible fright (Colombia)."
+     },
+     {
+      "q": "When were her nerves on edge?",
+      "options": [
+       "Before she boarded",
+       "Once they had landed",
+       "During the storm"
+      ],
+      "answer": 0,
+      "x": "Antes de subir tenía los nervios de punta.",
+      "why": "Antes de subir = before boarding."
+     },
+     {
+      "q": "What is she afraid of?",
+      "options": [
+       "Small planes",
+       "The pilot turning up late",
+       "The flight being cancelled"
+      ],
+      "answer": 2,
+      "x": "Me da miedo que el vuelo se cancele otra vez.",
+      "why": "Me da miedo que se cancele = I'm afraid it will be cancelled."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My hair stood on end.",
+      "x": "Se me pusieron los pelos de punta."
+     },
+     {
+      "en": "I got a terrible fright! (Colombia)",
+      "x": "¡Me pegué un susto tenaz!",
+      "alts": [
+       "¡Me pegué [un susto tenaz|tremendo susto|un susto horrible]!"
+      ]
+     },
+     {
+      "en": "My nerves are on edge.",
+      "x": "Tengo los nervios de punta.",
+      "alts": [
+       "[Tengo|Estoy con] los nervios de punta."
+      ]
+     },
+     {
+      "en": "I'm afraid the flight will be cancelled.",
+      "x": "Me da miedo que se cancele el vuelo.",
+      "alts": [
+       "Me da miedo que [se cancele el vuelo|el vuelo se cancele|cancelen el vuelo]."
+      ]
+     },
+     {
+      "en": "My heart was in my mouth.",
+      "x": "Tenía el corazón en la boca."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Speaking in public terrifies me: my legs shake and I get a lump in my throat.",
+      "x": "Me aterra hablar en público: me tiemblan las piernas y se me hace un nudo en la garganta.",
+      "alts": [
+       "[Me aterra|Me da pánico] hablar en público: me tiemblan las piernas y se me hace un nudo en la garganta."
+      ]
+     },
+     {
+      "en": "What a fright you gave me! I thought there was nobody in the house.",
+      "x": "¡Qué susto me diste! Pensé que no había nadie en la casa.",
+      "alts": [
+       "¡Qué susto me diste! [Pensé|Creí|Pensaba] que no había nadie en la casa."
+      ]
+     },
+     {
+      "en": "I'm afraid my son will get lost in the city, because he doesn't know Bogotá.",
+      "x": "Me da miedo que mi hijo se pierda en la ciudad, porque no conoce Bogotá.",
+      "alts": [
+       "[Me da miedo|Me preocupa] que mi hijo se pierda en la ciudad, porque no conoce Bogotá."
+      ]
+     },
+     {
+      "en": "The day before the interview I was a bundle of nerves. My hands were sweating and I couldn't sleep. (a woman speaking)",
+      "x": "El día antes de la entrevista estaba muerta de los nervios. Me sudaban las manos y no podía dormir.",
+      "alts": [
+       "[El día antes de|La víspera de] la entrevista estaba muerta de (los) nervios. Me sudaban las manos y no podía dormir."
+      ]
+     },
+     {
+      "en": "When I heard footsteps in the empty house, I got goosebumps.",
+      "x": "Cuando oí pasos en la casa vacía, se me puso la piel de gallina.",
+      "alts": [
+       "Cuando [oí|escuché] pasos en la casa vacía, se me puso la piel de gallina."
+      ]
+     },
+     {
+      "en": "With so much work and the move on top of it, I feel like I'm going to have a fit.",
+      "x": "Con tanto trabajo y el trasteo encima, siento que me va a dar algo.",
+      "alts": [
+       "Con tanto trabajo y (con) el trasteo encima, (siento que) me va a dar algo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something that frightened you or made you nervous: how your body reacted, and the moment of the fright.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "se me (puso|pusieron|hizo|pone|ponen|hace)\\s|me (sudaban|temblaban|sudan|tiemblan)\\s|nervios de punta|corazón en la boca",
+        "label": "your body: me sudaban las manos, se me pusieron los pelos de punta"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "susto",
+         "me da miedo",
+         "me dio miedo",
+         "me aterra",
+         "me aterró",
+         "pánico"
+        ],
+        "label": "the fright: ¡qué susto!, me aterra"
+       }
+      ],
+      "model": "Antes del examen de manejo me sudaban las manos y me temblaban las piernas. Cuando un perro se atravesó en la calle, me pegué un susto tenaz."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You have far too much to do and can't cope. What do you say?",
+      "options": [
+       "Me agobia tener tanto trabajo.",
+       "Me horroriza el trabajo de oficina todos los días.",
+       "Me muero de miedo con el trabajo."
+      ],
+      "answer": 0,
+      "why": "Me agobia = it gets too much for me."
+     },
+     {
+      "q": "Your neighbour's noise drives you up the wall. What do you say?",
+      "options": [
+       "El ruido me da un susto.",
+       "El ruido me saca de quicio.",
+       "El ruido me pone la piel de gallina."
+      ],
+      "answer": 1,
+      "why": "Sacar de quicio = to drive someone up the wall."
+     }
+    ]
+   }
+  ],
+  "te": "Miedo y nerviosismo en C1: \"el corazón en un puño\" y \"los pelos de punta\"",
+  "_test": [
+   [
+    "How scared is she?|Uneasy, but only slightly|Utterly and totally terrified|Not worried in the very least",
+    {
+     "q": "How does she feel?",
+     "options": [
+      "A little worried",
+      "Completely terrified",
+      "Not worried at all"
+     ],
+     "answer": 0,
+     "x": "Me inquieta un poco que el piloto no diga nada.",
+     "why": "Me inquieta un poco = it worries me a little."
+    }
+   ],
+   [
+    "Did she decide to react this way?|Yes, on purpose|Yes, to scare her brother|No, her body just did it",
+    {
+     "q": "What happened to her?",
+     "options": [
+      "She cut her hair short",
+      "She lost her temper badly",
+      "Her hair stood on end"
+     ],
+     "answer": 2,
+     "x": "Se me pusieron los pelos de punta.",
+     "why": "Los pelos de punta = hair standing on end."
+    }
+   ],
+   [
+    "What does tenaz add here?|That it was only a tiny scare|That it was a huge one|That it lasted for days on end",
+    {
+     "q": "What happened to him?",
+     "options": [
+      "He got a small scare",
+      "He got a terrible fright",
+      "He was scared for days on end"
+     ],
+     "answer": 1,
+     "x": "Me pegué un susto tenaz.",
+     "why": "Un susto tenaz = a terrible fright (Colombia)."
+    }
+   ],
+   [
+    "When were her nerves on edge?|Before she boarded|Once they had landed|During the storm",
+    {
+     "q": "When were her nerves on edge?",
+     "options": [
+      "Before she boarded",
+      "Once they had landed",
+      "During the storm"
+     ],
+     "answer": 0,
+     "x": "Antes de subir tenía los nervios de punta.",
+     "why": "Antes de subir = before boarding."
+    }
+   ],
+   [
+    "What is she afraid of?|Small planes|The pilot turning up late|The flight being cancelled",
+    {
+     "q": "What is she afraid of?",
+     "options": [
+      "Small planes",
+      "The pilot turning up late",
+      "The flight being cancelled"
+     ],
+     "answer": 2,
+     "x": "Me da miedo que el vuelo se cancele otra vez.",
+     "why": "Me da miedo que se cancele = I'm afraid it will be cancelled."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something that frightened you or made you nervous: how your body reacted, and the moment of the fright.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "se me (puso|pusieron|hizo|pone|ponen|hace)\\s|me (sudaban|temblaban|sudan|tiemblan)\\s|nervios de punta|corazón en la boca",
+       "label": "your body: me sudaban las manos, se me pusieron los pelos de punta"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "susto",
+        "me da miedo",
+        "me dio miedo",
+        "me aterra",
+        "me aterró",
+        "pánico"
+       ],
+       "label": "the fright: ¡qué susto!, me aterra"
+      }
+     ],
+     "model": "Antes del examen de manejo me sudaban las manos y me temblaban las piernas. Cuando un perro se atravesó en la calle, me pegué un susto tenaz."
+    }
+   ],
+   [
+    "¿Qué matiz añade \"me agobia\" frente a \"me da miedo\"?|Ninguno|Sentirse abrumado por la cantidad o presión, no solo asustado|Alegría",
+    {
+     "q": "You have far too much to do and can't cope. What do you say?",
+     "options": [
+      "Me agobia tener tanto trabajo.",
+      "Me horroriza el trabajo de oficina todos los días.",
+      "Me muero de miedo con el trabajo."
+     ],
+     "answer": 0,
+     "why": "Me agobia = it gets too much for me."
+    }
+   ],
+   [
+    "\"Se me pusieron los pelos de punta\" describe...|Una decisión consciente|Una reacción corporal involuntaria|Un peinado nuevo",
+    {
+     "q": "Your neighbour's noise drives you up the wall. What do you say?",
+     "options": [
+      "El ruido me da un susto.",
+      "El ruido me saca de quicio.",
+      "El ruido me pone la piel de gallina."
+     ],
+     "answer": 1,
+     "why": "Sacar de quicio = to drive someone up the wall."
+    }
+   ]
+  ]
+ },
+ "fn-deseos-planes-c1": {
+  "id": "fn-deseos-planes-c1",
+  "title": "Wishes and plans",
+  "canDo": "talk about wishes and plans, including ones that didn't happen",
+  "intro": "Expressions for what you want, what you wish were true and what you plan. Ganas de and lo ideal sería take an infinitive for yourself and que + subjunctive for someone else.",
+  "words": [
+   {
+    "x": "morirse de ganas de",
+    "en": "to be dying to"
+   },
+   {
+    "x": "¡Quién tuviera…!",
+    "en": "If only I had…!"
+   },
+   {
+    "x": "tener en proyecto",
+    "en": "to be planning"
+   },
+   {
+    "x": "hacerse el firme propósito de",
+    "en": "to make a firm resolution to"
+   },
+   {
+    "x": "estar por + infinitivo",
+    "en": "to be inclined to"
+   },
+   {
+    "x": "Ojalá + subjuntivo",
+    "en": "I wish, if only"
+   },
+   {
+    "x": "el negocio",
+    "en": "the business"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Really wanting something"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me muero de ganas de jugar en este equipo.</i>: I'm dying to play in this team.",
+     "<i>Me muero de ganas de que llegue el verano.</i>: I can't wait for summer to come.",
+     "<i>¡Qué ganas tengo de verte!</i>: I really want to see you!",
+     "<i>¡Qué ganas de que lleguen!</i>: I can't wait for them to get here!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ideals and dreams"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo ideal sería que me animaran a hacerlo y no que me obligaran.</i>: Ideally they would encourage me to do it, and not force me.",
+     "<i>Mi sueño sería vivir cerca del mar.</i>: My dream would be to live near the sea."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Unlikely or impossible wishes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>¡Si + imperfect subjunctive!</b> <i>¡Si pudiera tenerte aquí!</i>: If only I could have you here!",
+     "<b>¡Quién + imperfect subjunctive!</b> <i>¡Quién tuviera tiempo para viajar tanto como tú!</i>: If only I had as much time to travel as you do!"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Quién</i> here means I, but the verb is third person: <i>¡Quién fuera rico!</i>, If only I were rich!"
+   },
+   {
+    "t": "h",
+    "text": "Ojalá and que"
+   },
+   {
+    "t": "p",
+    "html": "Both take the subjunctive."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ojalá me den el ascenso.</i>: I hope they give me the promotion.",
+     "<i>Que no llueva mañana, por favor.</i>: Please don't let it rain tomorrow.",
+     "<i>¡Que haya llegado ya el paquete!</i>: I hope the parcel has arrived!",
+     "<i>Que te vaya muy bien.</i>: I hope it all goes well for you."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Plans"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo en proyecto abrir mi propio negocio el año que viene.</i>: I'm planning to open my own business next year.",
+     "<i>La idea es viajar en junio.</i>: The plan is to travel in June. (everyday)",
+     "<i>Tengo pensado cambiar de carro.</i>: I'm planning to change my car.",
+     "<i>Me propuse leer más.</i>: I set myself the goal of reading more.",
+     "<i>Me he hecho el firme propósito de aprender otro idioma.</i>: I've made a firm resolution to learn another language.",
+     "<i>Estoy por dejarlo todo y empezar de cero.</i>: I'm about ready to drop everything and start from scratch. (not decided yet)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In much of Latin America <i>estoy por salir</i> is also simply I'm about to go out."
+   },
+   {
+    "t": "h",
+    "text": "Plans that didn't happen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tenía en proyecto cambiar de residencia, pero no conseguí los papeles.</i>: I was planning to move, but I didn't get the papers.",
+     "<i>Tenía pensado llamarte, pero se me hizo tarde.</i>: I was planning to call you, but it got late.",
+     "<i>Pese a haberme propuesto publicar algo todos los años, este año no he escrito nada.</i>: Despite having set out to publish something every year, I've written nothing this year."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lo ideal habría sido resolverlo antes de que se complicara todo.",
+      "en": "It would have been ideal to solve it before everything got complicated."
+     },
+     {
+      "x": "Que tengas mucha suerte en la entrevista.",
+      "en": "I hope you have a lot of luck in the interview."
+     },
+     {
+      "x": "Pese a tener el firme propósito de ahorrar, este mes no lo conseguí.",
+      "en": "Despite my firm resolve to save, I didn't manage it this month."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I'm dying to: me muero de ganas de + infinitive, de que + subjunctive",
+   "If only: ¡Si pudiera…! / ¡Quién tuviera…!",
+   "I hope: que / ojalá + subjunctive",
+   "I'm planning to: tengo en proyecto / tengo pensado + infinitive",
+   "I'm about ready to: estoy por + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is she going to live on the beach?",
+      "options": [
+       "Yes, it's all planned",
+       "No, she only dreams of it",
+       "Yes, from next week on"
+      ],
+      "answer": 1,
+      "x": "¡Si pudiera dejarlo todo y vivir en la playa!",
+      "why": "¡Si pudiera! = if only I could."
+     },
+     {
+      "q": "Has she quit her job?",
+      "options": [
+       "Yes, last week",
+       "No, and she never would",
+       "No, but she's close to it"
+      ],
+      "answer": 2,
+      "x": "Estoy por renunciar al trabajo.",
+      "why": "Estoy por + infinitive = I'm about ready to."
+     },
+     {
+      "q": "Did she learn salsa?",
+      "options": [
+       "Yes, she took some classes",
+       "No, she didn't sign up",
+       "Yes, a little"
+      ],
+      "answer": 1,
+      "x": "Tenía pensado aprender salsa, pero no me inscribí.",
+      "why": "Tenía pensado..., pero... = I was planning to, but..."
+     },
+     {
+      "q": "What's the plan for March?",
+      "options": [
+       "To leave",
+       "To come back",
+       "To meet up and talk about it"
+      ],
+      "answer": 0,
+      "x": "La idea es irnos en marzo.",
+      "why": "La idea es = the plan is. Irnos = to leave."
+     },
+     {
+      "q": "How does she feel about the trip?",
+      "options": [
+       "She's a bit nervous",
+       "She'd rather not go",
+       "She can't wait"
+      ],
+      "answer": 2,
+      "x": "¡Qué ganas tengo de que llegue el viaje!",
+      "why": "Qué ganas tengo de que + subjunctive = I can't wait for."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I hope they give me the promotion this year.",
+      "x": "Ojalá este año me den el ascenso.",
+      "alts": [
+       "Ojalá (que) este año me den el ascenso.",
+       "Ojalá (que) me den el ascenso este año."
+      ]
+     },
+     {
+      "en": "I can't wait for the trip!",
+      "x": "¡Qué ganas tengo de que llegue el viaje!",
+      "alts": [
+       "¡Qué ganas (tengo) de que llegue el viaje!",
+       "¡Me muero de ganas de que llegue el viaje!"
+      ]
+     },
+     {
+      "en": "The plan is to leave in March.",
+      "x": "La idea es irnos en marzo.",
+      "alts": [
+       "La idea es [irnos|salir|viajar] en marzo."
+      ]
+     },
+     {
+      "en": "I'm about ready to quit my job.",
+      "x": "Estoy por renunciar.",
+      "alts": [
+       "Estoy [por|a punto de] renunciar."
+      ]
+     },
+     {
+      "en": "I hope everything goes really well for you. (to a friend)",
+      "x": "Que te vaya muy bien.",
+      "alts": [
+       "[Que|Ojalá] te vaya muy bien."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Ideally, they would let us work from home on Fridays.",
+      "x": "Lo ideal sería que nos dejaran trabajar desde la casa los viernes.",
+      "alts": [
+       "Lo ideal sería que nos dejaran trabajar desde (la) casa los viernes."
+      ]
+     },
+     {
+      "en": "If only I could take a whole month off to travel round the Amazon!",
+      "x": "¡Si pudiera tomarme un mes entero de vacaciones para recorrer el Amazonas!",
+      "alts": [
+       "¡[Si|Ojalá] pudiera tomarme un mes entero de vacaciones para recorrer el Amazonas!"
+      ]
+     },
+     {
+      "en": "This year I've resolved to read more. The plan is one book a month, starting in January.",
+      "x": "Este año me propuse leer más. La idea es un libro al mes, empezando en enero.",
+      "alts": [
+       "Este año me [propuse|he propuesto] leer más. La idea es (leer) un libro al mes, empezando en enero.",
+       "Este año me hice el propósito de leer más. La idea es (leer) un libro al mes, empezando en enero."
+      ]
+     },
+     {
+      "en": "I was planning to change jobs, but with the baby on the way I'd rather wait.",
+      "x": "Tenía pensado cambiar de trabajo, pero con el bebé en camino prefiero esperar.",
+      "alts": [
+       "Tenía [pensado|planeado] cambiar de trabajo, pero con el bebé en camino prefiero esperar."
+      ]
+     },
+     {
+      "en": "I'm dying to see my nephews; I haven't seen them since they moved to Pereira.",
+      "x": "Me muero de ganas de ver a mis sobrinos; no los veo desde que se mudaron a Pereira.",
+      "alts": [
+       "Me muero de ganas de ver a mis sobrinos; no los veo desde que se [mudaron|fueron] a Pereira."
+      ]
+     },
+     {
+      "en": "Despite having promised myself I'd go to the gym, I haven't been once this month.",
+      "x": "Pese a haberme propuesto ir al gimnasio, este mes no he ido ni una vez.",
+      "alts": [
+       "[Pese a|A pesar de] haberme propuesto ir al gimnasio, este mes no he ido ni una (sola) vez."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "It's New Year's Eve. Write a wish for yourself, a wish for someone else, a plan for this year, and a plan from last year that never happened.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "ojalá",
+        "label": "a wish: ojalá + subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me propuse",
+         "me he propuesto",
+         "la idea es",
+         "tengo pensado",
+         "me hice el propósito"
+        ],
+        "label": "a plan: me propuse, la idea es"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btenía (pensado|planeado)[^.]*, pero",
+        "label": "a plan that failed: tenía pensado..., pero"
+       }
+      ],
+      "model": "Ojalá este año consiga un trabajo cerca de la casa. Que a mi mamá le vaya muy bien con la operación. Me propuse aprender a nadar; el año pasado tenía pensado hacerlo, pero nunca encontré tiempo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend is off to Italy and you have no money to travel. What do you say?",
+      "options": [
+       "¡Que pudiera viajar como tú!",
+       "¡Quién pudiera viajar como tú!",
+       "¡Quién puede viajar como tú!"
+      ],
+      "answer": 1,
+      "why": "Quién + imperfect subjunctive = if only I..."
+     },
+     {
+      "q": "You've almost decided to sell your car, but not quite. What do you say?",
+      "options": [
+       "Estoy por vender el carro.",
+       "Me propuse vender el carro.",
+       "Acabo de vender el carro."
+      ],
+      "answer": 0,
+      "why": "Estoy por + infinitive = I'm about ready to."
+     }
+    ]
+   }
+  ],
+  "te": "Deseos y planes en C1: \"¡quién tuviera...!\" y \"estoy por...\"",
+  "_test": [
+   [
+    "How likely does she think this is?|Very likely, it's planned|Unlikely: a daydream|Certain, next week",
+    {
+     "q": "Is she going to live on the beach?",
+     "options": [
+      "Yes, it's all planned",
+      "No, she only dreams of it",
+      "Yes, from next week on"
+     ],
+     "answer": 1,
+     "x": "¡Si pudiera dejarlo todo y vivir en la playa!",
+     "why": "¡Si pudiera! = if only I could."
+    }
+   ],
+   [
+    "How firm is this plan?|Done: she has resigned|Not even an idea yet|Very nearly decided",
+    {
+     "q": "Has she quit her job?",
+     "options": [
+      "Yes, last week",
+      "No, and she never would",
+      "No, but she's close to it"
+     ],
+     "answer": 2,
+     "x": "Estoy por renunciar al trabajo.",
+     "why": "Estoy por + infinitive = I'm about ready to."
+    }
+   ],
+   [
+    "Did she learn salsa?|Yes, she took some classes|No, it stayed a plan|Yes, a little",
+    {
+     "q": "Did she learn salsa?",
+     "options": [
+      "Yes, she took some classes",
+      "No, she didn't sign up",
+      "Yes, a little"
+     ],
+     "answer": 1,
+     "x": "Tenía pensado aprender salsa, pero no me inscribí.",
+     "why": "Tenía pensado..., pero... = I was planning to, but..."
+    }
+   ],
+   [
+    "What does la idea es introduce?|The actual plan|A daydream|An opinion about March",
+    {
+     "q": "What's the plan for March?",
+     "options": [
+      "To leave",
+      "To come back",
+      "To meet up and talk about it"
+     ],
+     "answer": 0,
+     "x": "La idea es irnos en marzo.",
+     "why": "La idea es = the plan is. Irnos = to leave."
+    }
+   ],
+   [
+    "Why llegue and not llega?|It was last year|It's the polite form|It is still to come",
+    {
+     "q": "How does she feel about the trip?",
+     "options": [
+      "She's a bit nervous",
+      "She'd rather not go",
+      "She can't wait"
+     ],
+     "answer": 2,
+     "x": "¡Qué ganas tengo de que llegue el viaje!",
+     "why": "Qué ganas tengo de que + subjunctive = I can't wait for."
+    }
+   ],
+   [
+    "I'm on the point of quitting. (about your job)|Estoy por renunciar.",
+    {
+     "en": "I'm about ready to quit my job.",
+     "x": "Estoy por renunciar.",
+     "alts": [
+      "Estoy [por|a punto de] renunciar."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "It's New Year's Eve. Write a wish for yourself, a wish for someone else, a plan for this year, and a plan from last year that never happened.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "ojalá",
+       "label": "a wish: ojalá + subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me propuse",
+        "me he propuesto",
+        "la idea es",
+        "tengo pensado",
+        "me hice el propósito"
+       ],
+       "label": "a plan: me propuse, la idea es"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btenía (pensado|planeado)[^.]*, pero",
+       "label": "a plan that failed: tenía pensado..., pero"
+      }
+     ],
+     "model": "Ojalá este año consiga un trabajo cerca de la casa. Que a mi mamá le vaya muy bien con la operación. Me propuse aprender a nadar; el año pasado tenía pensado hacerlo, pero nunca encontré tiempo."
+    }
+   ],
+   [
+    "\"¡Si pudiera tenerte aquí...!\" ¿Por qué se deja sin terminar?|Es un error de la frase|Dejarla suspendida es el propio recurso que expresa el deseo|Falta el verbo principal",
+    {
+     "q": "Your friend is off to Italy and you have no money to travel. What do you say?",
+     "options": [
+      "¡Que pudiera viajar como tú!",
+      "¡Quién pudiera viajar como tú!",
+      "¡Quién puede viajar como tú!"
+     ],
+     "answer": 1,
+     "why": "Quién + imperfect subjunctive = if only I..."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"estoy por\" y \"tengo en proyecto\"?|Ninguna|\"Estoy por\" es una intención apenas formada; \"tengo en proyecto\" es un plan firme|\"Tengo en proyecto\" es menos firme",
+    {
+     "q": "You've almost decided to sell your car, but not quite. What do you say?",
+     "options": [
+      "Estoy por vender el carro.",
+      "Me propuse vender el carro.",
+      "Acabo de vender el carro."
+     ],
+     "answer": 0,
+     "why": "Estoy por + infinitive = I'm about ready to."
+    }
+   ]
+  ]
+ },
+ "fn-recordar-olvidar-c1": {
+  "id": "fn-recordar-olvidar-c1",
+  "title": "Remembering and forgetting",
+  "canDo": "say how well you remember something, or that your mind has gone blank",
+  "intro": "Expressions for remembering, half remembering and forgetting. The preposition changes with the verb: recordar takes none, acordarse takes de.",
+  "words": [
+   {
+    "x": "tenerlo en la punta de la lengua",
+    "en": "to have it on the tip of your tongue"
+   },
+   {
+    "x": "Que yo recuerde…",
+    "en": "As far as I remember…"
+   },
+   {
+    "x": "No me dice nada.",
+    "en": "It rings no bell."
+   },
+   {
+    "x": "quedarse en blanco",
+    "en": "to go blank"
+   },
+   {
+    "x": "Me suena.",
+    "en": "It rings a bell."
+   },
+   {
+    "x": "Se me fue el santo al cielo.",
+    "en": "I completely lost my thread."
+   },
+   {
+    "x": "traer recuerdos de",
+    "en": "to bring back memories of"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Asking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Recuerdas haber cerrado la puerta?</i>: Do you remember closing the door?",
+     "<i>¿Te acuerdas de haber guardado los palos de esquí en algún sitio?</i>: Do you remember putting the ski poles away somewhere?",
+     "<i>Ese hombre, ¿no te recuerda mucho a tu tío Carlos?</i>: Doesn't that man remind you a lot of your uncle Carlos?",
+     "<i>¿Te trae recuerdos de tu infancia?</i>: Does it bring back memories of your childhood?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Remembering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Que yo recuerde, la reunión era a las cinco.</i>: As far as I remember, the meeting was at five. Also <i>que yo me acuerde</i>; both are subjunctive.",
+     "<i>Si mal no recuerdo, era en mayo.</i>: If I remember rightly, it was in May.",
+     "<i>Casi se me olvida comentarte que cambiamos la hora.</i>: I almost forgot to mention that we changed the time. Also <i>por poco se me olvida</i>; both are present tense for something past.",
+     "<i>Me suena.</i>: It rings a bell.",
+     "<i>Me recuerda a mi abuela.</i>: It reminds me of my grandmother.",
+     "<i>Esa canción me trae recuerdos de la universidad.</i>: That song brings back memories of university.",
+     "<i>No consigo olvidar aquellas tierras.</i>: I can't forget those lands."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Not remembering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se me olvidó.</i>: I forgot.",
+     "<i>Por más que lo intento, no consigo recordar de qué conozco a esa chica.</i>: However hard I try, I can't remember how I know that girl.",
+     "<i>Ese nombre no me dice nada.</i>: That name means nothing to me. Also <i>no me suena</i>, it doesn't ring a bell.",
+     "<i>Lo tengo en la punta de la lengua, dame un segundo.</i>: It's on the tip of my tongue, give me a second.",
+     "<i>Me quedé en blanco a mitad del examen.</i>: My mind went blank halfway through the exam.",
+     "<i>Se me fue lo que estaba diciendo.</i>: I lost track of what I was saying.",
+     "<i>Se me fue el santo al cielo.</i>: I completely lost my thread. (mostly Spain)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me recuerda de mi abuela</i> is wrong. To remind someone of is <i>recordar a</i>: <i>Me recuerda a mi abuela.</i>",
+     "<i>Está en la punta de mi lengua</i> is wrong. Use <i>tener</i> and <i>la</i>: <i>Lo tengo en la punta de la lengua.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Por poco se me olvida el cumpleaños de mi hermana.",
+      "en": "I almost forgot my sister's birthday."
+     },
+     {
+      "x": "No consigo recordar dónde dejé las llaves.",
+      "en": "I can't remember where I left the keys."
+     },
+     {
+      "x": "Se me fue completamente lo que estaba diciendo.",
+      "en": "I completely lost track of what I was saying."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "As far as I remember: que yo recuerde / que yo me acuerde",
+   "It rings a bell / it means nothing to me: me suena / no me dice nada",
+   "It's on the tip of my tongue: lo tengo en la punta de la lengua",
+   "My mind went blank: me quedé en blanco",
+   "I nearly forgot: por poco se me olvida"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does he know the name?",
+      "options": [
+       "No, he never did",
+       "Yes, but it won't come",
+       "No, he's forgotten it for good"
+      ],
+      "answer": 1,
+      "x": "Lo tengo en la punta de la lengua.",
+      "why": "En la punta de la lengua = on the tip of my tongue."
+     },
+     {
+      "q": "Does she know who that is?",
+      "options": [
+       "Yes, she knows him well",
+       "Only vaguely",
+       "No, not in the slightest"
+      ],
+      "answer": 2,
+      "x": "Ese nombre no me suena para nada.",
+      "why": "No me suena para nada = it doesn't ring a bell at all."
+     },
+     {
+      "q": "Is he sure about the year?",
+      "options": [
+       "He thinks so",
+       "He's absolutely certain",
+       "He has no idea at all"
+      ],
+      "answer": 0,
+      "x": "Que yo me acuerde, la excursión fue en once.",
+      "why": "Que yo me acuerde = as far as I remember."
+     },
+     {
+      "q": "What does she say about the song?",
+      "options": [
+       "It makes her remember a trip",
+       "It's the one they sang on the bus",
+       "She can't remember the title"
+      ],
+      "answer": 0,
+      "x": "Esta canción me trae recuerdos de la excursión.",
+      "why": "Me trae recuerdos de = it brings back memories of."
+     },
+     {
+      "q": "Did she forget the birthday?",
+      "options": [
+       "Yes, completely",
+       "Nearly",
+       "She never knew the date"
+      ],
+      "answer": 1,
+      "x": "Por poco se me olvida el cumpleaños de Andrea.",
+      "why": "Por poco se me olvida = I nearly forgot."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's on the tip of my tongue.",
+      "x": "Lo tengo en la punta de la lengua."
+     },
+     {
+      "en": "That name doesn't ring a bell at all.",
+      "x": "Ese nombre no me suena para nada.",
+      "alts": [
+       "Ese nombre no me suena para nada.",
+       "Ese nombre no me dice nada."
+      ]
+     },
+     {
+      "en": "As far as I remember, it was in March.",
+      "x": "Que yo me acuerde, fue en marzo.",
+      "alts": [
+       "Que yo [me acuerde|recuerde], fue en marzo.",
+       "Si mal no recuerdo, fue en marzo."
+      ]
+     },
+     {
+      "en": "I nearly forgot!",
+      "x": "¡Por poco se me olvida!",
+      "alts": [
+       "¡[Por poco|Casi] se me olvida!"
+      ]
+     },
+     {
+      "en": "This song brings back memories of school.",
+      "x": "Esta canción me trae recuerdos del colegio."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In the middle of the presentation my mind went blank and I didn't know how to go on.",
+      "x": "En plena presentación me quedé en blanco y no supe cómo seguir.",
+      "alts": [
+       "En [plena presentación|medio de la presentación|la mitad de la presentación] me quedé en blanco y no supe cómo seguir."
+      ]
+     },
+     {
+      "en": "What was I telling you all? I've completely lost my train of thought with all this noise.",
+      "x": "¿Qué les estaba diciendo? Se me fue la idea por completo con tanto ruido.",
+      "alts": [
+       "¿Qué les estaba diciendo? Se me fue la idea [por completo|completamente] con tanto ruido."
+      ]
+     },
+     {
+      "en": "That smell of coffee brings back memories of my grandmother's kitchen in Manizales.",
+      "x": "Ese olor a café me trae recuerdos de la cocina de mi abuela en Manizales.",
+      "alts": [
+       "Ese olor a [café|tinto] me trae recuerdos de la cocina de mi abuela en Manizales."
+      ]
+     },
+     {
+      "en": "Do you remember Camilo, the one who sat at the back? No, that name doesn't ring a bell.",
+      "x": "¿Te acuerdas de Camilo, el que se sentaba atrás? No, ese nombre no me suena.",
+      "alts": [
+       "¿Te acuerdas de Camilo, el que se sentaba [atrás|al fondo]? No, ese nombre no me [suena|dice nada]."
+      ]
+     },
+     {
+      "en": "Suddenly her face came back to me: we had danced at the graduation party.",
+      "x": "De repente me vino a la memoria su cara: habíamos bailado en la fiesta de grado.",
+      "alts": [
+       "De [repente|pronto] me vino a la memoria su cara: habíamos bailado en la fiesta de grado.",
+       "De [repente|pronto] me acordé de su cara: habíamos bailado en la fiesta de grado."
+      ]
+     },
+     {
+      "en": "Think hard: where did you last see the car keys before going out?",
+      "x": "Haz memoria: ¿dónde viste las llaves del carro por última vez antes de salir?",
+      "alts": [
+       "Haz memoria: ¿dónde viste [las llaves del carro por última vez|por última vez las llaves del carro] antes de salir?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a reunion, a trip back home or an old photo: something you think you remember, something you can't remember, and something that brings back memories.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "que yo me acuerde",
+         "que yo recuerde",
+         "si mal no recuerdo"
+        ],
+        "label": "something you think you remember: que yo me acuerde"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "punta de la lengua",
+         "en blanco",
+         "no me suena",
+         "no me dice nada",
+         "se me fue",
+         "se me olvidó"
+        ],
+        "label": "something you can't remember: lo tengo en la punta de la lengua"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme (trae|traen|trajo|trajeron) recuerdos|me vino a la memoria|me viene a la memoria",
+        "label": "what brings it back: me trae recuerdos de"
+       }
+      ],
+      "model": "Que yo me acuerde, esa foto es de la finca de mi tío en Fusa. El nombre del perro lo tengo en la punta de la lengua. El olor a guayaba me trae recuerdos de esas vacaciones."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You know the actor's name but can't quite say it. What do you say?",
+      "options": [
+       "No me dice nada ese nombre.",
+       "Lo tengo en la punta de la lengua.",
+       "Me trae muchos recuerdos de ese actor."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone mentions a name you have never heard. What do you say?",
+      "options": [
+       "No me suena.",
+       "Se me olvidó.",
+       "Me quedé en blanco."
+      ],
+      "answer": 0,
+      "why": "Se me olvidó means you used to know it."
+     }
+    ]
+   }
+  ],
+  "te": "Recordar y olvidar en C1: \"lo tengo en la punta de la lengua\"",
+  "_test": [
+   [
+    "Has he forgotten the name for good?|Yes, it's completely gone|No, it just won't come|He never knew it at all",
+    {
+     "q": "Does he know the name?",
+     "options": [
+      "No, he never did",
+      "Yes, but it won't come",
+      "No, he's forgotten it for good"
+     ],
+     "answer": 1,
+     "x": "Lo tengo en la punta de la lengua.",
+     "why": "En la punta de la lengua = on the tip of my tongue."
+    }
+   ],
+   [
+    "Does she know who that is?|Yes, she knows him well|Only vaguely|No, not in the slightest",
+    {
+     "q": "Does she know who that is?",
+     "options": [
+      "Yes, she knows him well",
+      "Only vaguely",
+      "No, not in the slightest"
+     ],
+     "answer": 2,
+     "x": "Ese nombre no me suena para nada.",
+     "why": "No me suena para nada = it doesn't ring a bell at all."
+    }
+   ],
+   [
+    "How sure is he about the year?|Fairly sure, not certain|Certain beyond all doubt|He has no idea at all",
+    {
+     "q": "Is he sure about the year?",
+     "options": [
+      "He thinks so",
+      "He's absolutely certain",
+      "He has no idea at all"
+     ],
+     "answer": 0,
+     "x": "Que yo me acuerde, la excursión fue en once.",
+     "why": "Que yo me acuerde = as far as I remember."
+    }
+   ],
+   [
+    "What does the song do?|It takes her right back|It bores her a little|It makes her sing along",
+    {
+     "q": "What does she say about the song?",
+     "options": [
+      "It makes her remember a trip",
+      "It's the one they sang on the bus",
+      "She can't remember the title"
+     ],
+     "answer": 0,
+     "x": "Esta canción me trae recuerdos de la excursión.",
+     "why": "Me trae recuerdos de = it brings back memories of."
+    }
+   ],
+   [
+    "Did she forget the birthday?|Yes, completely|Almost, but not quite|She never knew the date",
+    {
+     "q": "Did she forget the birthday?",
+     "options": [
+      "Yes, completely",
+      "Nearly",
+      "She never knew the date"
+     ],
+     "answer": 1,
+     "x": "Por poco se me olvida el cumpleaños de Andrea.",
+     "why": "Por poco se me olvida = I nearly forgot."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a reunion, a trip back home or an old photo: something you think you remember, something you can't remember, and something that brings back memories.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "que yo me acuerde",
+        "que yo recuerde",
+        "si mal no recuerdo"
+       ],
+       "label": "something you think you remember: que yo me acuerde"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "punta de la lengua",
+        "en blanco",
+        "no me suena",
+        "no me dice nada",
+        "se me fue",
+        "se me olvidó"
+       ],
+       "label": "something you can't remember: lo tengo en la punta de la lengua"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme (trae|traen|trajo|trajeron) recuerdos|me vino a la memoria|me viene a la memoria",
+       "label": "what brings it back: me trae recuerdos de"
+      }
+     ],
+     "model": "Que yo me acuerde, esa foto es de la finca de mi tío en Fusa. El nombre del perro lo tengo en la punta de la lengua. El olor a guayaba me trae recuerdos de esas vacaciones."
+    }
+   ],
+   [
+    "\"Lo tengo en la punta de la lengua\" significa que...|Lo he olvidado completamente|Lo sé pero no puedo recuperarlo en este momento|Nunca lo supe",
+    {
+     "q": "You know the actor's name but can't quite say it. What do you say?",
+     "options": [
+      "No me dice nada ese nombre.",
+      "Lo tengo en la punta de la lengua.",
+      "Me trae muchos recuerdos de ese actor."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Ese nombre no me dice nada\" implica que...|Antes lo sabía y ahora lo olvidé|No evoca ningún recuerdo en absoluto|Es un nombre falso",
+    {
+     "q": "Someone mentions a name you have never heard. What do you say?",
+     "options": [
+      "No me suena.",
+      "Se me olvidó.",
+      "Me quedé en blanco."
+     ],
+     "answer": 0,
+     "why": "Se me olvidó means you used to know it."
+    }
+   ]
+  ]
+ },
+ "fn-reprochar-ofrecerse-c1": {
+  "id": "fn-reprochar-ofrecerse-c1",
+  "title": "Reproaching people and offering help",
+  "canDo": "reproach someone and offer help, formally and informally",
+  "intro": "Phrases for telling someone off about what they did, and for offering help to a friend, a customer or a client.",
+  "words": [
+   {
+    "x": "¿No te da vergüenza?",
+    "en": "Aren't you ashamed?"
+   },
+   {
+    "x": "Si me hubieras avisado…",
+    "en": "If you had told me…"
+   },
+   {
+    "x": "Podrías haberlo dicho.",
+    "en": "You could have said so."
+   },
+   {
+    "x": "Cuenta conmigo.",
+    "en": "Count on me."
+   },
+   {
+    "x": "Estoy a su disposición.",
+    "en": "I am at your disposal. (formal)"
+   },
+   {
+    "x": "¿Te echo una mano?",
+    "en": "Shall I give you a hand?"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Reproaching"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Son vergonzosos los espectáculos que das cada vez que salimos.</i>: The scenes you make every time we go out are shameful.",
+     "<i>Me parece lamentable que no hayas llamado.</i>: I think it's disgraceful that you didn't call. (<i>que</i> + subjunctive)",
+     "<i>¿Se puede saber por qué gritas?</i>: Would you mind telling me why you're shouting? (annoyed)",
+     "<i>¿Qué haces que todavía no estás listo?</i>: How come you're still not ready?",
+     "<i>¿No te da vergüenza haberle hablado así a tu madre?</i>: Aren't you ashamed of talking to your mother like that? In Colombia also <i>¿no te da pena?</i>",
+     "<i>No tienes vergüenza.</i>: You have no shame.",
+     "<i>La culpa es tuya por no haber avisado a tiempo.</i>: It's your fault for not warning us in time. Also <i>tú tienes la culpa de todo</i>, it's all your fault."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "If you had..., I would have..."
+   },
+   {
+    "t": "p",
+    "html": "<b>si + hubieras + participle, habría + participle</b>. <i>Podrías haber</i> + participle is you could have."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Si no hubieras cerrado la puerta, habríamos oído los gritos.</i>: If you hadn't closed the door, we would have heard the screams.",
+     "<i>Si me hubieras avisado antes, habría podido ayudarte.</i>: If you had warned me earlier, I could have helped you.",
+     "<i>Podrías haberlo dicho.</i>: You could have said so."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Offering help to a friend"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué puedo hacer por ti?</i>: What can I do for you?",
+     "<i>¿Te echo una mano?</i>: Shall I give you a hand?",
+     "<i>¿En qué te puedo colaborar?</i>: How can I help you? (Colombia; <i>colaborar</i> is an everyday word for help, with a friend or a customer)",
+     "<i>Cuenta conmigo para lo que necesites.</i>: Count on me for whatever you need.",
+     "<i>Ya sabes que puedes contar conmigo.</i>: You know you can count on me.",
+     "<i>Si necesitas ayuda, no tienes más que llamarme.</i>: If you need help, you only have to call me.",
+     "<i>Ya sabes dónde encontrarme si necesitas hablar.</i>: You know where to find me if you need to talk."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Formal offers"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Puedo servirle de ayuda en algo más?</i>: May I be of any further assistance?",
+     "<i>Estoy a su disposición para cualquier consulta.</i>: I am at your disposal for any inquiry. To close an email, <i>Quedo a su disposición</i>.",
+     "<i>Me ofrezco para acompañarlos.</i>: I offer to go with you.",
+     "<i>Les ofrecemos nuestros servicios de forma completamente gratuita.</i>: We offer you our services completely free of charge. (from a company)",
+     "<i>No dude en llamarnos si necesita algo más.</i>: Don't hesitate to call us if you need anything else. (<i>dudar en</i> + infinitive)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Se puede saber por qué no dijiste nada?",
+      "en": "Would you mind telling me why you didn't say anything?"
+     },
+     {
+      "x": "Podrías haberme avisado.",
+      "en": "You could have let me know."
+     },
+     {
+      "x": "No dude en contactarnos si surge cualquier problema.",
+      "en": "Don't hesitate to contact us if any problem arises."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "If you had..., I would have...: si hubieras..., habría...",
+   "Aren't you ashamed?: ¿No te da vergüenza?",
+   "It's your fault for: la culpa es tuya por + infinitive",
+   "Count on me: cuenta conmigo (informal)",
+   "I am at your disposal: estoy a su disposición (formal)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did she help him?",
+      "options": [
+       "Yes, as soon as she heard",
+       "No, she didn't know",
+       "No, she was too busy"
+      ],
+      "answer": 1,
+      "x": "Si me hubieras contado, te habría ayudado.",
+      "why": "Si me hubieras contado = if you had told me. He didn't."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "When he told them everything",
+       "Who he told first",
+       "Why he kept quiet"
+      ],
+      "answer": 2,
+      "x": "¿Se puede saber por qué no dijiste nada?",
+      "why": "No dijiste nada = you didn't say anything."
+     },
+     {
+      "q": "What is she offering?",
+      "options": [
+       "Help",
+       "A job at her own company",
+       "Money to pay the rent"
+      ],
+      "answer": 0,
+      "x": "¿En qué te puedo colaborar?",
+      "why": "Colaborar = to help, in Colombia."
+     },
+     {
+      "q": "Where would you read this?",
+      "options": [
+       "At the end of a formal email",
+       "In a quick text to her brother",
+       "On a birthday card from a friend"
+      ],
+      "answer": 0,
+      "x": "Quedo a su disposición para cualquier consulta.",
+      "why": "Quedo a su disposición = I remain at your disposal (formal)."
+     },
+     {
+      "q": "Whose fault is it, according to her?",
+      "options": [
+       "Nobody's",
+       "His, because he gave no warning",
+       "The fault of the company that fired him"
+      ],
+      "answer": 1,
+      "x": "La culpa es tuya por no haber avisado.",
+      "why": "La culpa es tuya = it's your fault."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "If you had told me, I'd have helped you.",
+      "x": "Si me hubieras contado, te habría ayudado.",
+      "alts": [
+       "Si me hubieras [contado|dicho], te [habría|hubiera] ayudado."
+      ]
+     },
+     {
+      "en": "You could have told me. (to a friend)",
+      "x": "Podrías haberme dicho.",
+      "alts": [
+       "Podrías haberme [dicho|contado].",
+       "Me podrías haber [dicho|contado]."
+      ]
+     },
+     {
+      "en": "Count on me for whatever you need.",
+      "x": "Cuenta conmigo para lo que necesites."
+     },
+     {
+      "en": "How can I help you? (Colombia, to a friend)",
+      "x": "¿En qué te puedo colaborar?",
+      "alts": [
+       "¿En qué te puedo [colaborar|ayudar]?"
+      ]
+     },
+     {
+      "en": "Aren't you ashamed?",
+      "x": "¿No te da vergüenza?",
+      "alts": [
+       "¿No te da [vergüenza|pena]?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If you had left on time, we wouldn't have missed the start of the film.",
+      "x": "Si hubieras salido a tiempo, no nos habríamos perdido el comienzo de la película.",
+      "alts": [
+       "Si hubieras salido a tiempo, no nos [habríamos|hubiéramos] perdido el [comienzo|principio] de la película."
+      ]
+     },
+     {
+      "en": "What are you up to that you're still not ready? The taxi has been waiting ten minutes. (to a man)",
+      "x": "¿Qué haces que todavía no estás listo? El taxi lleva diez minutos esperando.",
+      "alts": [
+       "¿Qué haces que [todavía|aún] no estás listo? El taxi lleva diez minutos esperando.",
+       "¿Qué haces que [todavía|aún] no estás listo? El taxi está esperando hace diez minutos."
+      ]
+     },
+     {
+      "en": "Aren't you ashamed of speaking to your grandmother like that in front of everyone?",
+      "x": "¿No te da vergüenza haberle hablado así a tu abuela delante de todos?",
+      "alts": [
+       "¿No te da [vergüenza|pena] haberle hablado así a tu abuela [delante de|enfrente de|frente a] todos?"
+      ]
+     },
+     {
+      "en": "You know where I am. If you need anything, all you have to do is call me.",
+      "x": "Ya sabes dónde estoy. Si necesitas algo, no tienes más que llamarme.",
+      "alts": [
+       "Ya sabes dónde estoy. Si necesitas algo, [no tienes más que|solo tienes que] llamarme."
+      ]
+     },
+     {
+      "en": "Thank you for your purchase. Do not hesitate to contact us if any problem arises. (formal)",
+      "x": "Gracias por su compra. No dude en contactarnos si se presenta cualquier inconveniente.",
+      "alts": [
+       "Gracias por su compra. No dude en [contactarnos|comunicarse con nosotros] si se presenta cualquier [inconveniente|problema]."
+      ]
+     },
+     {
+      "en": "It's your fault for not checking the address before leaving.",
+      "x": "La culpa es tuya por no revisar la dirección antes de salir.",
+      "alts": [
+       "La culpa es tuya por no [revisar|haber revisado|mirar] la dirección antes de salir."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone close to you hid a problem from you. Write what you say: if they had told you..., a question, and an offer of help.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bsi [a-záéíóúñ ]*hubi(eras|era|eran|éramos)\\s",
+        "label": "if you had...: si me hubieras contado..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se puede saber",
+         "por qué no me",
+         "qué haces que",
+         "no te da vergüenza",
+         "la culpa es tuya"
+        ],
+        "label": "a question or the blame: ¿se puede saber por qué...?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "cuenta conmigo",
+         "ya sabes dónde estoy",
+         "en qué te puedo",
+         "a la orden",
+         "puedes contar conmigo"
+        ],
+        "label": "an offer: cuenta conmigo"
+       }
+      ],
+      "model": "Si me hubieras dicho que estabas enferma, habría ido a cuidarte. ¿Se puede saber por qué no me llamaste? Cuenta conmigo para lo que necesites."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend is moving house and you want to help. What do you say?",
+      "options": [
+       "Quedo a su disposición.",
+       "Cuenta conmigo.",
+       "Les ofrecemos nuestros servicios."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"If you had called, I would have come\": Si ___, habría venido.",
+      "options": [
+       "hubieras llamado",
+       "habrías llamado",
+       "has llamado"
+      ],
+      "answer": 0,
+      "why": "si + hubieras + participle"
+     }
+    ]
+   }
+  ],
+  "te": "Reprochar y ofrecerse en C1: \"¿no te da vergüenza?\" y \"cuenta conmigo\"",
+  "_test": [
+   [
+    "What is the sentence really doing?|Making plans|Reproaching him for the past|Asking him for a hand",
+    {
+     "q": "Did she help him?",
+     "options": [
+      "Yes, as soon as she heard",
+      "No, she didn't know",
+      "No, she was too busy"
+     ],
+     "answer": 1,
+     "x": "Si me hubieras contado, te habría ayudado.",
+     "why": "Si me hubieras contado = if you had told me. He didn't."
+    }
+   ],
+   [
+    "Is this a neutral question?|Yes, she is merely curious|Yes, she is being formal|No, it carries a reproach",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "When he told them everything",
+      "Who he told first",
+      "Why he kept quiet"
+     ],
+     "answer": 2,
+     "x": "¿Se puede saber por qué no dijiste nada?",
+     "why": "No dijiste nada = you didn't say anything."
+    }
+   ],
+   [
+    "What is being offered?|Help with anything he needs|A job at her own firm, at once|Money to pay the rent, in cash",
+    {
+     "q": "What is she offering?",
+     "options": [
+      "Help",
+      "A job at her own company",
+      "Money to pay the rent"
+     ],
+     "answer": 0,
+     "x": "¿En qué te puedo colaborar?",
+     "why": "Colaborar = to help, in Colombia."
+    }
+   ],
+   [
+    "Where would you read this?|Closing a formal email|In a quick text to her brother|On a birthday card",
+    {
+     "q": "Where would you read this?",
+     "options": [
+      "At the end of a formal email",
+      "In a quick text to her brother",
+      "On a birthday card from a friend"
+     ],
+     "answer": 0,
+     "x": "Quedo a su disposición para cualquier consulta.",
+     "why": "Quedo a su disposición = I remain at your disposal (formal)."
+    }
+   ],
+   [
+    "Who is to blame, according to her?|Nobody in particular|He is, for not warning|The company that fired him",
+    {
+     "q": "Whose fault is it, according to her?",
+     "options": [
+      "Nobody's",
+      "His, because he gave no warning",
+      "The fault of the company that fired him"
+     ],
+     "answer": 1,
+     "x": "La culpa es tuya por no haber avisado.",
+     "why": "La culpa es tuya = it's your fault."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone close to you hid a problem from you. Write what you say: if they had told you..., a question, and an offer of help.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bsi [a-záéíóúñ ]*hubi(eras|era|eran|éramos)\\s",
+       "label": "if you had...: si me hubieras contado..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se puede saber",
+        "por qué no me",
+        "qué haces que",
+        "no te da vergüenza",
+        "la culpa es tuya"
+       ],
+       "label": "a question or the blame: ¿se puede saber por qué...?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "cuenta conmigo",
+        "ya sabes dónde estoy",
+        "en qué te puedo",
+        "a la orden",
+        "puedes contar conmigo"
+       ],
+       "label": "an offer: cuenta conmigo"
+      }
+     ],
+     "model": "Si me hubieras dicho que estabas enferma, habría ido a cuidarte. ¿Se puede saber por qué no me llamaste? Cuenta conmigo para lo que necesites."
+    }
+   ],
+   [
+    "\"Si no hubieras cerrado la puerta, habríamos oído los gritos.\" ¿Qué función tiene, además de condicional?|Ninguna adicional|Un reproche por lo que ya ocurrió|Una amenaza",
+    {
+     "q": "Your friend is moving house and you want to help. What do you say?",
+     "options": [
+      "Quedo a su disposición.",
+      "Cuenta conmigo.",
+      "Les ofrecemos nuestros servicios."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué registro tiene \"cuenta conmigo\" frente a \"estoy a su disposición\"?|El mismo registro exacto|Más cercano y coloquial|Más formal",
+    {
+     "q": "\"If you had called, I would have come\": Si ___, habría venido.",
+     "options": [
+      "hubieras llamado",
+      "habrías llamado",
+      "has llamado"
+     ],
+     "answer": 0,
+     "why": "si + hubieras + participle"
+    }
+   ]
+  ]
+ },
+ "task-c1-emocion": {
+  "id": "task-c1-emocion",
+  "title": "Express a complicated emotion",
+  "canDo": "write about a feeling that is hard to name",
+  "intro": "Write about a relationship or a decision that gave you mixed feelings, without using one emotion word that sums it up.",
+  "words": [
+   {
+    "x": "Se me rompe el corazón.",
+    "en": "It breaks my heart."
+   },
+   {
+    "x": "estar como un flan",
+    "en": "to be a bundle of nerves"
+   },
+   {
+    "x": "morirse de ganas de",
+    "en": "to be dying to"
+   },
+   {
+    "x": "No te lo tomes a pecho.",
+    "en": "Don't take it to heart."
+   },
+   {
+    "x": "vergüenza ajena",
+    "en": "second-hand embarrassment"
+   },
+   {
+    "x": "a pecho",
+    "en": "to heart"
+   },
+   {
+    "x": "Se me encogió el estómago.",
+    "en": "My stomach turned over."
+   },
+   {
+    "x": "Me arrepiento de no haber…",
+    "en": "I regret not having…"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Twenty sentences or more.",
+     "At least one understatement.",
+     "At least one reaction of the body.",
+     "At least one expression of regret.",
+     "No word like <i>triste</i> (sad) or <i>feliz</i> (happy) that sums it all up."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No me entusiasmó demasiado.</i>: I wasn't exactly thrilled.",
+     "<i>No me hizo especial ilusión.</i>: I wasn't especially excited about it. (mostly Spain; in Colombia <i>No me emocionó mucho que digamos</i>)",
+     "<i>No es que la extrañara.</i>: It's not that I missed it. (<i>no es que</i> + subjunctive)",
+     "<i>Se me encogió el estómago.</i>: My stomach turned over.",
+     "<i>Se me arrugó el corazón.</i>: My heart sank. (Colombia)",
+     "<i>Se me rompe el corazón.</i>: It breaks my heart.",
+     "<i>Me arrepiento de no haberle tomado una foto.</i>: I regret not taking a photo of it.",
+     "<i>Si volviera a nacer, lo haría igual.</i>: If I had my time again, I'd do the same."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Example"
+   },
+   {
+    "t": "model",
+    "title": "something mixed",
+    "html": "Cuando por fin vendimos la casa, no sentí lo que esperaba sentir. Durante meses había dicho que me quitaría un peso de encima, y en parte fue así: el día que firmamos dormí de un tirón por primera vez en un año. Pero al salir de la notaría se me encogió el estómago de una forma que no supe explicar entonces y que ahora entiendo perfectamente. No es que la extrañara: nunca fue una casa especialmente cómoda ni especialmente nuestra. Es que era el último sitio donde mi padre había estado bien. Me arrepiento de no haberle sacado una foto al jardín antes de vaciarlo. Es una tontería, ya lo sé. Pero si volviera a nacer, esa foto la sacaba."
+   }
+  ],
+  "rules": [
+   "I wasn't exactly thrilled: no me entusiasmó demasiado",
+   "It's not that...: no es que + subjunctive",
+   "My stomach turned over: se me encogió el estómago",
+   "I regret not having...: me arrepiento de no haber + participle"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Was he excited?",
+      "options": [
+       "Yes, very",
+       "Yes, at first",
+       "Not really"
+      ],
+      "answer": 2,
+      "x": "No me emocionó mucho que digamos.",
+      "why": "No... mucho que digamos = not exactly."
+     },
+     {
+      "q": "Why does the house matter to her?",
+      "options": [
+       "It was big and comfortable",
+       "Her father was well there",
+       "She was born there"
+      ],
+      "answer": 1,
+      "x": "No es que la extrañara: era el último lugar donde mi papá estuvo bien.",
+      "why": "No es que la extrañara = it's not that she missed it."
+     },
+     {
+      "q": "How did he feel as he left?",
+      "options": [
+       "His stomach turned over",
+       "He was very hungry by then",
+       "He felt relieved"
+      ],
+      "answer": 0,
+      "x": "Al salir de la notaría se me encogió el estómago.",
+      "why": "Se me encogió el estómago = my stomach turned over."
+     },
+     {
+      "q": "When did her heart sink?",
+      "options": [
+       "As she closed the door",
+       "When she opened the letter",
+       "Before she got to the house"
+      ],
+      "answer": 0,
+      "x": "Se me arrugó el corazón al cerrar la puerta.",
+      "why": "Al cerrar la puerta = as I closed the door."
+     },
+     {
+      "q": "What does she regret?",
+      "options": [
+       "Taking too many photos",
+       "Not taking one photo",
+       "Selling the garden"
+      ],
+      "answer": 1,
+      "x": "Me arrepiento de no haberle tomado una foto al jardín.",
+      "why": "Me arrepiento de no haber + participle = I regret not having..."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It didn't exactly thrill me.",
+      "x": "No me emocionó mucho que digamos."
+     },
+     {
+      "en": "My stomach turned over.",
+      "x": "Se me encogió el estómago."
+     },
+     {
+      "en": "It's not that I missed it. (it = la casa)",
+      "x": "No es que la extrañara."
+     },
+     {
+      "en": "I regret not taking a photo.",
+      "x": "Me arrepiento de no haber tomado una foto.",
+      "alts": [
+       "Me arrepiento de no haber [tomado|sacado] una foto."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "When we finally sold the house, I didn't feel what I expected to feel.",
+      "x": "Cuando por fin vendimos la casa, no sentí lo que esperaba sentir.",
+      "alts": [
+       "Cuando por fin vendimos la casa, no sentí lo que [esperaba|creía que iba a] sentir."
+      ]
+     },
+     {
+      "en": "The day we signed I slept eight hours straight, for the first time in a year.",
+      "x": "El día que firmamos dormí ocho horas seguidas, por primera vez en un año.",
+      "alts": [
+       "El día (en) que firmamos dormí ocho horas seguidas, por primera vez en un año."
+      ]
+     },
+     {
+      "en": "It's a silly thing, I know. But if I could turn back time, I'd take that photo.",
+      "x": "Es una bobada, ya lo sé. Pero si pudiera devolver el tiempo, tomaría esa foto.",
+      "alts": [
+       "Es una [bobada|tontería], ya lo sé. Pero si pudiera devolver el tiempo, [tomaría|sacaría] esa foto."
+      ]
+     },
+     {
+      "en": "The new owners were very kind, and somehow that made it harder.",
+      "x": "Los nuevos dueños fueron muy amables, y de alguna manera eso lo hizo más difícil.",
+      "alts": [
+       "Los nuevos dueños fueron muy amables, y de alguna [manera|forma] eso lo hizo más difícil."
+      ]
+     },
+     {
+      "en": "It's not that I was sad: it was that, without the house, the family had no excuse to meet.",
+      "x": "No es que estuviera triste: es que, sin la casa, la familia ya no tenía excusa para reunirse.",
+      "alts": [
+       "No es que estuviera triste: es que, sin la casa, la familia ya no tenía [excusa|pretexto] para reunirse.",
+       "No es que estuviera triste, sino que, sin la casa, la familia ya no tenía [excusa|pretexto] para reunirse."
+      ]
+     },
+     {
+      "en": "My brother laughed at everything, but on the way home he didn't say a word.",
+      "x": "Mi hermano se reía de todo, pero en el camino de vuelta no dijo ni una palabra.",
+      "alts": [
+       "Mi hermano se [reía|rió] de todo, pero en el camino de [vuelta|regreso] no dijo ni una palabra."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the first four or five sentences of your text: a moment when you had mixed feelings, what your body did, what it was not, and something you regret.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "se me (encogió|arrugó|hizo|partió|puso|pusieron)\\s",
+        "label": "your body: se me encogió el estómago"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "no es que",
+        "label": "what it was not: no es que + subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me arrepiento de",
+         "si pudiera devolver",
+         "si volviera a nacer",
+         "debí haber",
+         "no debí"
+        ],
+        "label": "a regret: me arrepiento de no haber..."
+       },
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four sentences or more"
+       }
+      ],
+      "model": "Cuando mi hermana se fue a vivir a Madrid, la llevé al aeropuerto sin decir casi nada. En la puerta de embarque se me encogió el estómago. No es que no me alegrara por ella: es que la casa iba a quedar en silencio. Me arrepiento de no haberle dicho cuánto la iba a extrañar."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I wasn't exactly thrilled\": which one?",
+      "options": [
+       "No me entusiasmó demasiado.",
+       "Me entusiasmó demasiado.",
+       "No sabes cómo me entusiasmó."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You wish you had said yes. What do you say?",
+      "options": [
+       "Me arrepiento de haber dicho que sí.",
+       "Me arrepiento de no haber dicho que sí.",
+       "No me arrepiento de haber dicho que sí."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Expresa una emoción complicada",
+  "_test": [
+   [
+    "How excited was he?|Very, he was thrilled|A little, at first|Not at all, really",
+    {
+     "q": "Was he excited?",
+     "options": [
+      "Yes, very",
+      "Yes, at first",
+      "Not really"
+     ],
+     "answer": 2,
+     "x": "No me emocionó mucho que digamos.",
+     "why": "No... mucho que digamos = not exactly."
+    }
+   ],
+   [
+    "Does she miss the house?|Yes, very much indeed|Not the house itself|She never lived there",
+    {
+     "q": "Why does the house matter to her?",
+     "options": [
+      "It was big and comfortable",
+      "Her father was well there",
+      "She was born there"
+     ],
+     "answer": 1,
+     "x": "No es que la extrañara: era el último lugar donde mi papá estuvo bien.",
+     "why": "No es que la extrañara = it's not that she missed it."
+    }
+   ],
+   [
+    "What happened in her body?|She felt a sudden pang|She was very hungry|She felt sick from lunch",
+    {
+     "q": "How did he feel as he left?",
+     "options": [
+      "His stomach turned over",
+      "He was very hungry by then",
+      "He felt relieved"
+     ],
+     "answer": 0,
+     "x": "Al salir de la notaría se me encogió el estómago.",
+     "why": "Se me encogió el estómago = my stomach turned over."
+    }
+   ],
+   [
+    "Why not just write estaba triste?|Showing is more exact|It's grammatically wrong|It sounds too formal",
+    {
+     "q": "When did her heart sink?",
+     "options": [
+      "As she closed the door",
+      "When she opened the letter",
+      "Before she got to the house"
+     ],
+     "answer": 0,
+     "x": "Se me arrugó el corazón al cerrar la puerta.",
+     "why": "Al cerrar la puerta = as I closed the door."
+    }
+   ],
+   [
+    "What does she regret?|Taking too many photos|Not taking one photo|Selling the garden",
+    {
+     "q": "What does she regret?",
+     "options": [
+      "Taking too many photos",
+      "Not taking one photo",
+      "Selling the garden"
+     ],
+     "answer": 1,
+     "x": "Me arrepiento de no haberle tomado una foto al jardín.",
+     "why": "Me arrepiento de no haber + participle = I regret not having..."
+    }
+   ],
+   [
+    "It's not that I missed it. (the house)|No es que la extrañara.",
+    {
+     "en": "It's not that I missed it. (it = la casa)",
+     "x": "No es que la extrañara."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the first four or five sentences of your text: a moment when you had mixed feelings, what your body did, what it was not, and something you regret.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "se me (encogió|arrugó|hizo|partió|puso|pusieron)\\s",
+       "label": "your body: se me encogió el estómago"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "no es que",
+       "label": "what it was not: no es que + subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me arrepiento de",
+        "si pudiera devolver",
+        "si volviera a nacer",
+        "debí haber",
+        "no debí"
+       ],
+       "label": "a regret: me arrepiento de no haber..."
+      },
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four sentences or more"
+      }
+     ],
+     "model": "Cuando mi hermana se fue a vivir a Madrid, la llevé al aeropuerto sin decir casi nada. En la puerta de embarque se me encogió el estómago. No es que no me alegrara por ella: es que la casa iba a quedar en silencio. Me arrepiento de no haberle dicho cuánto la iba a extrañar."
+    }
+   ],
+   [
+    "\"No me entusiasmó demasiado\" is:|understatement: it was a disappointment|enthusiasm|indifference",
+    {
+     "q": "\"I wasn't exactly thrilled\": which one?",
+     "options": [
+      "No me entusiasmó demasiado.",
+      "Me entusiasmó demasiado.",
+      "No sabes cómo me entusiasmó."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which expresses regret about something not done?|Me arrepiento de no haberlo hecho.|Me arrepiento de haberlo hecho.|No me arrepiento.",
+    {
+     "q": "You wish you had said yes. What do you say?",
+     "options": [
+      "Me arrepiento de haber dicho que sí.",
+      "Me arrepiento de no haber dicho que sí.",
+      "No me arrepiento de haber dicho que sí."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Emotions and idioms",
+  "goal": "I can talk about feelings with the idioms Spanish speakers use.",
+  "canDo": [
+   "talk about affection, tiredness and how your body feels",
+   "say you are fed up, angry or embarrassed",
+   "talk about sadness, joy, fear and nerves",
+   "talk about wishes and what you plan to do",
+   "say you remember, have forgotten or gone blank"
+  ]
+ }
+}

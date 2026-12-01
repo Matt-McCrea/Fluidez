@@ -1,0 +1,2611 @@
+{
+ "fn-expresar-gustos-b1": {
+  "id": "fn-expresar-gustos-b1",
+  "title": "Liking what others do (me gusta que)",
+  "canDo": "say you like what other people do, with me gusta que + subjunctive",
+  "intro": "To say you like what someone else does, use me gusta que + subjunctive.",
+  "words": [
+   {
+    "x": "Me gusta el silencio.",
+    "en": "I like silence."
+   },
+   {
+    "x": "Me gusta que haya silencio.",
+    "en": "I like it when there is silence."
+   },
+   {
+    "x": "Me encanta que…",
+    "en": "I love it when…"
+   },
+   {
+    "x": "No me gusta que…",
+    "en": "I don't like it when…"
+   },
+   {
+    "x": "Me interesa que…",
+    "en": "I'm interested in … -ing"
+   },
+   {
+    "x": "No me importa…",
+    "en": "I don't mind…"
+   },
+   {
+    "x": "llamar",
+    "en": "to call"
+   },
+   {
+    "x": "el viaje",
+    "en": "the trip"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What someone else does: que + subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me encanta que me llames</i>: I love it when you call me",
+     "<i>No les gusta que lleguemos tarde a cenar</i>: they don't like us arriving late for dinner",
+     "<i>Me interesa que nos sigas contando cosas de tus viajes</i>: I'd like you to keep telling us about your trips",
+     "<i>Me molesta que la gente no salude</i>: it bothers me when people don't say hello",
+     "<i>Me gusta que haya silencio</i>: I like it when there is silence"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A thing, or something you do"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>noun</b>: <i>A mí nunca me ha importado la política.</i> I've never cared about politics. <i>No me importa el precio.</i> I don't mind about the price.",
+     "<b>infinitive</b>: <i>Me encanta cocinar.</i> I love cooking. <i>No me importa esperar.</i> I don't mind waiting."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me gusta cuando me llamas</i> is fine, but after <i>que</i> it has to be subjunctive: <i>Me gusta que me llames.</i>",
+     "I like you to visit me: <i>Me gusta tú visitarme</i> is wrong. Say <i>Me gusta que me visites.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me encanta que vengas a visitarme.",
+      "en": "I love that you come to visit me."
+     },
+     {
+      "x": "No me importa esperar un poco.",
+      "en": "I don't mind waiting a bit."
+     },
+     {
+      "x": "Le interesa mucho que le cuentes cómo fue el viaje.",
+      "en": "He's very interested in you telling him how the trip was."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "What someone else does: Me gusta que + subjunctive",
+   "What you do: Me gusta + infinitive",
+   "A thing: Me gusta + noun",
+   "I don't mind…: No me importa…",
+   "It bothers me when…: Me molesta que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Your aunt says this. Who calls on Sundays?",
+      "options": [
+       "She does",
+       "You do",
+       "Nobody does"
+      ],
+      "answer": 1,
+      "x": "Me encanta que me llames los domingos.",
+      "why": "Que me llames = that you call me."
+     },
+     {
+      "q": "What doesn't she mind?",
+      "options": [
+       "How good it is",
+       "How much it costs",
+       "How long it will last"
+      ],
+      "answer": 1,
+      "x": "No me importa el precio, me importa la calidad.",
+      "why": "No me importa el precio = I don't mind about the price."
+     },
+     {
+      "q": "I like having flowers on the table: \"Me gusta que ___ flores en la mesa.\"",
+      "options": [
+       "hay",
+       "haya",
+       "había"
+      ],
+      "answer": 1,
+      "why": "Me gusta que + subjunctive: haya."
+     },
+     {
+      "q": "Who gets home late?",
+      "options": [
+       "My mum does",
+       "They do",
+       "We do"
+      ],
+      "answer": 2,
+      "x": "A mi mamá no le gusta que lleguemos tarde.",
+      "why": "Lleguemos = (that) we arrive."
+     },
+     {
+      "q": "A friend says this. Who wants to learn?",
+      "options": [
+       "His sister",
+       "His teacher",
+       "Your friend"
+      ],
+      "answer": 2,
+      "x": "Me interesa mucho aprender a bailar salsa.",
+      "why": "Me interesa + infinitive = I'm interested in doing something."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I love it when you call me. (to a friend)",
+      "x": "Me encanta que me llames.",
+      "alts": [
+       "Me gusta mucho que me llames."
+      ]
+     },
+     {
+      "en": "I like it when it's quiet.",
+      "x": "Me gusta que haya silencio."
+     },
+     {
+      "en": "My parents don't like us arriving late for dinner.",
+      "x": "A mis papás no les gusta que lleguemos tarde a cenar.",
+      "alts": [
+       "A mis [papás|padres] no les gusta que lleguemos tarde a [cenar|la cena|comer]."
+      ]
+     },
+     {
+      "en": "I love cooking.",
+      "x": "Me encanta cocinar."
+     },
+     {
+      "en": "It bothers me when people don't say hello.",
+      "x": "Me molesta que la gente no salude.",
+      "alts": [
+       "Me molesta que la gente no [salude|diga hola]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I like silence.",
+      "x": "Me gusta el silencio."
+     },
+     {
+      "en": "I love it when you come and visit me. (to a friend)",
+      "x": "Me encanta que vengas a visitarme.",
+      "alts": [
+       "Me encanta que me vengas a visitar."
+      ]
+     },
+     {
+      "en": "I don't mind waiting a bit.",
+      "x": "No me importa esperar un poco."
+     },
+     {
+      "en": "We love it when the neighbours invite us over.",
+      "x": "Nos encanta que los vecinos nos inviten.",
+      "alts": [
+       "Nos encanta que los vecinos nos inviten a su casa."
+      ]
+     },
+     {
+      "en": "I don't like people watching me while I cook.",
+      "x": "No me gusta que me miren mientras cocino."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of the people you live or work with. Write two things you like them to do and one thing that bothers you.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "me gusta que",
+        "label": "me gusta que + subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me molesta que",
+         "no me gusta que",
+         "me choca que"
+        ],
+        "label": "something that bothers you: me molesta que"
+       }
+      ],
+      "model": "Me gusta que mis compañeros me saluden por la mañana. Me encanta que alguien traiga tinto para todos. Pero me molesta que hablen por celular en las reuniones."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "I love it when you call me: \"Me encanta que me ___.\"",
+      "options": [
+       "llamas",
+       "llames",
+       "llamarás"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I don't mind about the price\": which one?",
+      "options": [
+       "No me importo el precio.",
+       "No me importa el precio.",
+       "No me importa que el precio."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Expresar gustos e intereses sobre acciones ajenas",
+  "_test": [
+   [
+    "Who does the calling?|I call you|You call me|We call each other",
+    {
+     "q": "Your aunt says this. Who calls on Sundays?",
+     "options": [
+      "She does",
+      "You do",
+      "Nobody does"
+     ],
+     "answer": 1,
+     "x": "Me encanta que me llames los domingos.",
+     "why": "Que me llames = that you call me."
+    }
+   ],
+   [
+    "What doesn't she mind?|How good it is|How much it costs|How long it will last",
+    {
+     "q": "What doesn't she mind?",
+     "options": [
+      "How good it is",
+      "How much it costs",
+      "How long it will last"
+     ],
+     "answer": 1,
+     "x": "No me importa el precio, me importa la calidad.",
+     "why": "No me importa el precio = I don't mind about the price."
+    }
+   ],
+   [
+    "Who gets home late?|My mom does|They do|We do",
+    {
+     "q": "Who gets home late?",
+     "options": [
+      "My mum does",
+      "They do",
+      "We do"
+     ],
+     "answer": 2,
+     "x": "A mi mamá no le gusta que lleguemos tarde.",
+     "why": "Lleguemos = (that) we arrive."
+    }
+   ],
+   [
+    "Who is going to learn?|Someone else|His teacher|He is",
+    {
+     "q": "A friend says this. Who wants to learn?",
+     "options": [
+      "His sister",
+      "His teacher",
+      "Your friend"
+     ],
+     "answer": 2,
+     "x": "Me interesa mucho aprender a bailar salsa.",
+     "why": "Me interesa + infinitive = I'm interested in doing something."
+    }
+   ],
+   [
+    "Why haya and not hay?|Because it happened last week|It's how she feels about it|Because there are many flowers",
+    {
+     "q": "I like having flowers on the table: \"Me gusta que ___ flores en la mesa.\"",
+     "options": [
+      "hay",
+      "haya",
+      "había"
+     ],
+     "answer": 1,
+     "why": "Me gusta que + subjunctive: haya."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of the people you live or work with. Write two things you like them to do and one thing that bothers you.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "me gusta que",
+       "label": "me gusta que + subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me molesta que",
+        "no me gusta que",
+        "me choca que"
+       ],
+       "label": "something that bothers you: me molesta que"
+      }
+     ],
+     "model": "Me gusta que mis compañeros me saluden por la mañana. Me encanta que alguien traiga tinto para todos. Pero me molesta que hablen por celular en las reuniones."
+    }
+   ],
+   [
+    "\"Me encanta que me ___ (llamar).\"|llamas|llames|llamarás",
+    {
+     "q": "I love it when you call me: \"Me encanta que me ___.\"",
+     "options": [
+      "llamas",
+      "llames",
+      "llamarás"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál NO lleva subjuntivo (evalúa una cosa, no una acción)?|Me gusta que vengas.|No me importa el precio.|Me interesa que sigas contando.",
+    {
+     "q": "\"I don't mind about the price\": which one?",
+     "options": [
+      "No me importo el precio.",
+      "No me importa el precio.",
+      "No me importa que el precio."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-preferencia-b1": {
+  "id": "fn-preferencia-b1",
+  "title": "Saying which you prefer and why",
+  "canDo": "say which you prefer and why",
+  "intro": "I prefer X to Y is prefiero X a Y. To say what you'd rather someone else did, use prefiero que + subjunctive.",
+  "words": [
+   {
+    "x": "preferir A a B",
+    "en": "to prefer A to B"
+   },
+   {
+    "x": "Prefiero que…",
+    "en": "I'd rather … (+ subjunctive)"
+   },
+   {
+    "x": "Lo que más me gusta es…",
+    "en": "What I like most is…"
+   },
+   {
+    "x": "Lo que menos me gusta es…",
+    "en": "What I like least is…"
+   },
+   {
+    "x": "Me interesa más que…",
+    "en": "I'm more interested in … -ing"
+   },
+   {
+    "x": "el horario",
+    "en": "the schedule, the hours"
+   },
+   {
+    "x": "entregar",
+    "en": "to hand in"
+   },
+   {
+    "x": "el informe",
+    "en": "the report"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Prefiero"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>prefiero + noun + a + noun</b>: <i>Prefiero el pescado a la carne.</i> I prefer fish to meat. With <i>el</i>, <i>a</i> becomes <i>al</i>: <i>Prefiero el cine al teatro</i>, I prefer the cinema to the theatre.",
+     "<b>prefiero + infinitive + a + infinitive</b>: <i>Prefiero caminar a esperar el bus.</i> I'd rather walk than wait for the bus. People also say <i>que</i> here.",
+     "<b>prefiero que + subjunctive</b>, someone else: <i>Prefiero que decidas tú.</i> I'd rather you decided.",
+     "<b>preferiría</b>, I would prefer (more polite): <i>Preferiría quedarme en casa.</i> I'd prefer to stay at home."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "More and most"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>me gusta más que + subjunctive</b>: <i>Les gusta más que vayas tú.</i> They'd rather you went.",
+     "<b>me interesa más que + subjunctive</b>: <i>Me interesa más que participes tú.</i> I'm more interested in you taking part.",
+     "<b>lo que más me gusta</b>, what I like most: <i>Lo que más me gusta es el pescado.</i> What I like most is fish.",
+     "<b>lo que menos me gusta</b>, what I like least: <i>Lo que menos me gusta son las reuniones.</i> What I like least is the meetings. With a plural, use <i>son</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Prefiero el té que el café</i> is wrong. Between two nouns it's <i>a</i>: <i>Prefiero el té al café</i> (I prefer tea to coffee)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Prefiero quedarme en casa a salir con este tiempo.",
+      "en": "I'd rather stay home than go out in this weather."
+     },
+     {
+      "x": "Me interesa más que participes tú en el proyecto.",
+      "en": "I'm more interested in you taking part in the project."
+     },
+     {
+      "x": "Lo que menos me gusta son las mañanas de lunes.",
+      "en": "What I like least is Monday mornings."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I prefer X to Y: Prefiero X a Y",
+   "I'd rather you…: Prefiero que + subjunctive",
+   "What I like most is…: Lo que más me gusta es…",
+   "What I like least is…: Lo que menos me gusta es…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she like better?",
+      "options": [
+       "The mountains",
+       "Both the same",
+       "The sea"
+      ],
+      "answer": 2,
+      "x": "Prefiero el mar a la montaña.",
+      "why": "Prefiero el mar a la montaña = I prefer the sea to the mountains."
+     },
+     {
+      "q": "A friend says this. Who is going to decide?",
+      "options": [
+       "You are",
+       "Your friend is",
+       "Both of you"
+      ],
+      "answer": 0,
+      "x": "Prefiero que decidas tú.",
+      "why": "Que decidas tú = that you decide."
+     },
+     {
+      "q": "What does he like least?",
+      "options": [
+       "His boss",
+       "The meetings",
+       "The long commute"
+      ],
+      "answer": 1,
+      "x": "Lo que menos me gusta de mi trabajo son las reuniones.",
+      "why": "Lo que menos me gusta = what I like least."
+     },
+     {
+      "q": "Where would she like to be tonight?",
+      "options": [
+       "At home",
+       "At work",
+       "At a restaurant"
+      ],
+      "answer": 0,
+      "x": "Preferiría quedarme en casa esta noche.",
+      "why": "Preferiría quedarme = I'd prefer to stay."
+     },
+     {
+      "q": "How does he prefer to get there?",
+      "options": [
+       "By bus",
+       "By taxi",
+       "On foot"
+      ],
+      "answer": 0,
+      "x": "Prefiero ir en bus a pagar un taxi.",
+      "why": "Prefiero ir en bus a pagar un taxi = I'd rather take the bus than pay for a taxi."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I prefer fish to meat.",
+      "x": "Prefiero el pescado a la carne."
+     },
+     {
+      "en": "I'd rather you decided. (to a friend)",
+      "x": "Prefiero que decidas tú.",
+      "alts": [
+       "Prefiero que tú decidas."
+      ]
+     },
+     {
+      "en": "What I like most about Bogotá is the Sunday ciclovía.",
+      "x": "Lo que más me gusta de Bogotá es la ciclovía de los domingos.",
+      "alts": [
+       "Lo que más me gusta de Bogotá son los domingos de ciclovía."
+      ]
+     },
+     {
+      "en": "I'd rather walk than wait for the bus.",
+      "x": "Prefiero caminar a esperar el bus."
+     },
+     {
+      "en": "What I like least is Monday mornings.",
+      "x": "Lo que menos me gusta son los lunes por la mañana.",
+      "alts": [
+       "Lo que menos me gusta son las mañanas de los lunes."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'd rather stay home than go out in this weather.",
+      "x": "Prefiero quedarme en casa a salir con este clima.",
+      "alts": [
+       "Prefiero quedarme en (la) casa a salir con este [clima|tiempo]."
+      ]
+     },
+     {
+      "en": "I like it better if you come. (to a friend)",
+      "x": "Me gusta más que vengas tú.",
+      "alts": [
+       "Me gusta más que tú vengas."
+      ]
+     },
+     {
+      "en": "The manager prefers reports to be handed in before Friday.",
+      "x": "El gerente prefiere que los informes se entreguen antes del viernes.",
+      "alts": [
+       "El gerente prefiere que entreguen los informes antes del viernes."
+      ]
+     },
+     {
+      "en": "We prefer a quiet neighbourhood to a noisy one.",
+      "x": "Preferimos un barrio tranquilo a uno ruidoso."
+     },
+     {
+      "en": "I'd rather not go out tonight.",
+      "x": "Preferiría no salir esta noche.",
+      "alts": [
+       "Prefiero no salir esta noche."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think about where you live. Write something you prefer, with prefiero... a..., and what you like most and least about the place.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "prefier\\w* .+ (a|al) ",
+        "label": "what you prefer: prefiero... a..."
+       },
+       {
+        "type": "containsWord",
+        "word": "lo que más",
+        "label": "what you like most: lo que más me gusta"
+       },
+       {
+        "type": "containsWord",
+        "word": "lo que menos",
+        "label": "what you like least: lo que menos me gusta"
+       }
+      ],
+      "model": "Prefiero caminar a tomar el bus. Lo que más me gusta de mi barrio son los parques. Lo que menos me gusta es el ruido de los sábados."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "I prefer the cinema to the theatre: \"Prefiero el cine ___ teatro.\"",
+      "options": [
+       "que el",
+       "al",
+       "que al"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "I'd rather you decided: \"Prefiero que tú ___.\"",
+      "options": [
+       "decides",
+       "decidas",
+       "decidirás"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Expresar preferencia",
+  "_test": [
+   [
+    "What does she like better?|The mountains|Both the same|The sea",
+    {
+     "q": "What does she like better?",
+     "options": [
+      "The mountains",
+      "Both the same",
+      "The sea"
+     ],
+     "answer": 2,
+     "x": "Prefiero el mar a la montaña.",
+     "why": "Prefiero el mar a la montaña = I prefer the sea to the mountains."
+    }
+   ],
+   [
+    "Who is going to decide?|You are|I am|We both are",
+    {
+     "q": "A friend says this. Who is going to decide?",
+     "options": [
+      "You are",
+      "Your friend is",
+      "Both of you"
+     ],
+     "answer": 0,
+     "x": "Prefiero que decidas tú.",
+     "why": "Que decidas tú = that you decide."
+    }
+   ],
+   [
+    "What does he like least?|His boss|The meetings|The long commute",
+    {
+     "q": "What does he like least?",
+     "options": [
+      "His boss",
+      "The meetings",
+      "The long commute"
+     ],
+     "answer": 1,
+     "x": "Lo que menos me gusta de mi trabajo son las reuniones.",
+     "why": "Lo que menos me gusta = what I like least."
+    }
+   ],
+   [
+    "How is she putting it?|Gently|As a flat no|As a house rule",
+    {
+     "q": "Where would she like to be tonight?",
+     "options": [
+      "At home",
+      "At work",
+      "At a restaurant"
+     ],
+     "answer": 0,
+     "x": "Preferiría quedarme en casa esta noche.",
+     "why": "Preferiría quedarme = I'd prefer to stay."
+    }
+   ],
+   [
+    "Which choice is he making?|Taking the bus|Paying for a taxi|Walking there",
+    {
+     "q": "How does he prefer to get there?",
+     "options": [
+      "By bus",
+      "By taxi",
+      "On foot"
+     ],
+     "answer": 0,
+     "x": "Prefiero ir en bus a pagar un taxi.",
+     "why": "Prefiero ir en bus a pagar un taxi = I'd rather take the bus than pay for a taxi."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think about where you live. Write something you prefer, with prefiero... a..., and what you like most and least about the place.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "prefier\\w* .+ (a|al) ",
+       "label": "what you prefer: prefiero... a..."
+      },
+      {
+       "type": "containsWord",
+       "word": "lo que más",
+       "label": "what you like most: lo que más me gusta"
+      },
+      {
+       "type": "containsWord",
+       "word": "lo que menos",
+       "label": "what you like least: lo que menos me gusta"
+      }
+     ],
+     "model": "Prefiero caminar a tomar el bus. Lo que más me gusta de mi barrio son los parques. Lo que menos me gusta es el ruido de los sábados."
+    }
+   ],
+   [
+    "\"Prefiero el cine ___ teatro.\"|que el|al|que al",
+    {
+     "q": "I prefer the cinema to the theatre: \"Prefiero el cine ___ teatro.\"",
+     "options": [
+      "que el",
+      "al",
+      "que al"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Prefiero que tú ___.\" (decidir)|decides|decidas|decidirás",
+    {
+     "q": "I'd rather you decided: \"Prefiero que tú ___.\"",
+     "options": [
+      "decides",
+      "decidas",
+      "decidirás"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-evaluacion-valor-b1": {
+  "id": "nt-evaluacion-valor-b1",
+  "title": "Saying what you think of something, and prices",
+  "canDo": "say what you think of something and ask how much things cost today",
+  "intro": "Me parece + adjective means I think it's... It works like me gusta. To ask a price that changes often, like fruit, use ¿A cuánto está?",
+  "words": [
+   {
+    "x": "un desastre",
+    "en": "a disaster"
+   },
+   {
+    "x": "una maravilla",
+    "en": "a marvel, wonderful"
+   },
+   {
+    "x": "buenísimo",
+    "en": "really good"
+   },
+   {
+    "x": "malísimo",
+    "en": "really bad"
+   },
+   {
+    "x": "fatal",
+    "en": "awful"
+   },
+   {
+    "x": "fenomenal",
+    "en": "fantastic"
+   },
+   {
+    "x": "valorar",
+    "en": "to value, to rate"
+   },
+   {
+    "x": "merecer la pena",
+    "en": "to be worth it (Spain)"
+   },
+   {
+    "x": "valer la pena",
+    "en": "to be worth it"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Opinions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>me parece + adjective</b>: <i>Me parece muy interesante ese museo.</i> I think that museum is very interesting.",
+     "With a plural, <b>me parecen</b>: <i>Me parecen carísimos estos zapatos.</i> I think these shoes are really expensive.",
+     "<b>me pareció</b>, in the past: <i>Me pareció muy divertido.</i> I thought it was great fun.",
+     "<b>lo / la encuentro + adjective</b>, I find it: <i>Lo encuentro un poco caro.</i> I find it a bit expensive. <i>Lo veo</i> means the same.",
+     "<i>¿Qué te parece?</i>: what do you think?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Very good and very bad"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es una maravilla</i>: it's wonderful",
+     "<i>Es un desastre</i>: it's a disaster",
+     "<i>buenísimo</i>, <i>malísimo</i>: really good, really bad",
+     "<i>fenomenal</i>, <i>fatal</i>: fantastic, awful",
+     "<i>Vale la pena</i>: it's worth it"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Prices"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿A cuánto están las manzanas?</i>: how much are the apples today? In Colombia also <i>¿A cómo están?</i> For fruit, currency and other prices that change.",
+     "<i>¿Cuánto cuesta?</i>: how much is it? For any price.",
+     "<i>está en oferta</i>, <i>en promoción</i>: it's on offer (in Spain also <i>de rebajas</i>)",
+     "<i>está rebajado</i>, <i>rebajada</i>: it's reduced"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Parezco que es caro</i> is wrong for I think it's expensive. The thing is the subject: <i>Me parece caro.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué te parece la propuesta?",
+      "en": "What do you think of the proposal?"
+     },
+     {
+      "x": "Estas zapatillas están de oferta esta semana.",
+      "en": "These trainers are on sale this week."
+     },
+     {
+      "x": "Nos parece perfecto el plan.",
+      "en": "The plan seems perfect to us."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I think it's…: Me parece + adjective",
+   "What do you think?: ¿Qué te parece?",
+   "I find it expensive: Lo encuentro caro",
+   "How much are the apples today?: ¿A cuánto están las manzanas hoy?",
+   "It's worth it: Vale la pena"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she think of the shoes?",
+      "options": [
+       "They're really pretty",
+       "They're really expensive",
+       "They're really ugly"
+      ],
+      "answer": 1,
+      "x": "Me parecen carísimos estos zapatos.",
+      "why": "Carísimos = really expensive."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Are the tomatoes good today?",
+       "How many tomatoes do you want?",
+       "How much are the tomatoes today?"
+      ],
+      "answer": 2,
+      "x": "¿A cuánto están los tomates hoy?",
+      "why": "¿A cuánto están? = How much are they?"
+     },
+     {
+      "q": "Is it worth buying?",
+      "options": [
+       "Yes, it is",
+       "No, it's far too expensive",
+       "Only when it's on sale"
+      ],
+      "answer": 0,
+      "x": "Es caro, pero vale la pena.",
+      "why": "Vale la pena = it's worth it."
+     },
+     {
+      "q": "What do they think of the plan?",
+      "options": [
+       "They like it",
+       "They have doubts",
+       "They haven't seen it"
+      ],
+      "answer": 0,
+      "x": "Nos parece perfecto el plan.",
+      "why": "Nos parece perfecto = we think it's perfect."
+     },
+     {
+      "q": "Is the shirt cheaper than before?",
+      "options": [
+       "No, it's gone up",
+       "Yes, it's reduced",
+       "No, it's the same"
+      ],
+      "answer": 1,
+      "x": "La camisa está rebajada.",
+      "why": "Rebajada = reduced."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It seems very expensive to me.",
+      "x": "Me parece muy caro.",
+      "alts": [
+       "Me parece carísimo.",
+       "Lo encuentro muy caro."
+      ]
+     },
+     {
+      "en": "What are the tomatoes going for today?",
+      "x": "¿A cuánto están los tomates hoy?",
+      "alts": [
+       "¿A cuánto están hoy los tomates?"
+      ]
+     },
+     {
+      "en": "What do you think of the proposal? (to a friend)",
+      "x": "¿Qué te parece la propuesta?"
+     },
+     {
+      "en": "The juice is on sale.",
+      "x": "El jugo está en oferta.",
+      "alts": [
+       "El jugo está en promoción."
+      ]
+     },
+     {
+      "en": "It's expensive, but it's worth it.",
+      "x": "Es caro, pero vale la pena."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I find it a bit expensive for what it is.",
+      "x": "Lo encuentro un poco caro para lo que es.",
+      "alts": [
+       "Me parece un poco caro para lo que es."
+      ]
+     },
+     {
+      "en": "The plan seems perfect to us.",
+      "x": "Nos parece perfecto el plan.",
+      "alts": [
+       "El plan nos parece perfecto."
+      ]
+     },
+     {
+      "en": "Avocados are five thousand a kilo.",
+      "x": "El aguacate está a cinco mil el kilo.",
+      "alts": [
+       "Los aguacates están a cinco mil el kilo."
+      ]
+     },
+     {
+      "en": "This jacket is twenty per cent off.",
+      "x": "Esta chaqueta tiene un veinte por ciento de descuento.",
+      "alts": [
+       "Esta chaqueta tiene veinte por ciento de descuento."
+      ]
+     },
+     {
+      "en": "The concert was a disaster.",
+      "x": "El concierto fue un desastre."
+     },
+     {
+      "en": "Those shoes look really good on you. (to a friend)",
+      "x": "Esos zapatos te quedan muy bien."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something you bought or saw recently. Say what you thought of it and whether it was worth it.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "me parece",
+         "me parecen",
+         "me pareció",
+         "me parecieron",
+         "lo encuentro",
+         "la encuentro"
+        ],
+        "label": "your opinion: me parece or me pareció"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "vale la pena",
+         "valió la pena"
+        ],
+        "label": "vale la pena or no vale la pena"
+       }
+      ],
+      "model": "Me pareció carísimo el celular nuevo, pero la cámara es una maravilla. Creo que valió la pena."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I think it's very expensive\": which one?",
+      "options": [
+       "Yo parezco muy caro.",
+       "Me parece muy caro.",
+       "Parezco que es caro."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're at the market and want to know the price of tomatoes today. What do you say?",
+      "options": [
+       "¿Cuánto están los tomates?",
+       "¿A cuánto están los tomates?",
+       "¿A cuánto está los tomates?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Evaluación y precio: parecerle, estar a, rebajas",
+  "_test": [
+   [
+    "Why parecen?|She is talking to a group|The shoes are plural|It was yesterday",
+    {
+     "q": "What does she think of the shoes?",
+     "options": [
+      "They're really pretty",
+      "They're really expensive",
+      "They're really ugly"
+     ],
+     "answer": 1,
+     "x": "Me parecen carísimos estos zapatos.",
+     "why": "Carísimos = really expensive."
+    }
+   ],
+   [
+    "What kind of price is this?|A price fixed by the shop|A discount|One that changes daily",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Are the tomatoes good today?",
+      "How many tomatoes do you want?",
+      "How much are the tomatoes today?"
+     ],
+     "answer": 2,
+     "x": "¿A cuánto están los tomates hoy?",
+     "why": "¿A cuánto están? = How much are they?"
+    }
+   ],
+   [
+    "Is it worth buying?|Yes, despite the price|No, it's far too expensive|Only when it's on sale",
+    {
+     "q": "Is it worth buying?",
+     "options": [
+      "Yes, it is",
+      "No, it's far too expensive",
+      "Only when it's on sale"
+     ],
+     "answer": 0,
+     "x": "Es caro, pero vale la pena.",
+     "why": "Vale la pena = it's worth it."
+    }
+   ],
+   [
+    "What do they think of the plan?|They love it|They have doubts|They haven't seen it",
+    {
+     "q": "What do they think of the plan?",
+     "options": [
+      "They like it",
+      "They have doubts",
+      "They haven't seen it"
+     ],
+     "answer": 0,
+     "x": "Nos parece perfecto el plan.",
+     "why": "Nos parece perfecto = we think it's perfect."
+    }
+   ],
+   [
+    "What happened to the price?|It went up|It was cut|It's the usual",
+    {
+     "q": "Is the shirt cheaper than before?",
+     "options": [
+      "No, it's gone up",
+      "Yes, it's reduced",
+      "No, it's the same"
+     ],
+     "answer": 1,
+     "x": "La camisa está rebajada.",
+     "why": "Rebajada = reduced."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something you bought or saw recently. Say what you thought of it and whether it was worth it.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "me parece",
+        "me parecen",
+        "me pareció",
+        "me parecieron",
+        "lo encuentro",
+        "la encuentro"
+       ],
+       "label": "your opinion: me parece or me pareció"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "vale la pena",
+        "valió la pena"
+       ],
+       "label": "vale la pena or no vale la pena"
+      }
+     ],
+     "model": "Me pareció carísimo el celular nuevo, pero la cámara es una maravilla. Creo que valió la pena."
+    }
+   ],
+   [
+    "\"It seems very expensive to me\":|Yo parezco muy caro.|Me parece muy caro.|Parezco que es caro.",
+    {
+     "q": "\"I think it's very expensive\": which one?",
+     "options": [
+      "Yo parezco muy caro.",
+      "Me parece muy caro.",
+      "Parezco que es caro."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuándo se usa \"estar a\" para el precio?|precio fijo|precio que fluctúa (fruta, moneda)|nunca con precios",
+    {
+     "q": "You're at the market and want to know the price of tomatoes today. What do you say?",
+     "options": [
+      "¿Cuánto están los tomates?",
+      "¿A cuánto están los tomates?",
+      "¿A cuánto está los tomates?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-por-para-b1": {
+  "id": "gr-por-para-b1",
+  "title": "Por and para, part 2",
+  "canDo": "use por for exchange, means and rate, and para for opinion, deadlines and comparison",
+  "intro": "More uses of por (exchange, by phone, per) and para (opinion, deadline, for a Monday).",
+  "words": [
+   {
+    "x": "por teléfono",
+    "en": "by phone, on the phone"
+   },
+   {
+    "x": "dos veces por semana",
+    "en": "twice a week"
+   },
+   {
+    "x": "cambiar por",
+    "en": "to exchange for"
+   },
+   {
+    "x": "gracias por",
+    "en": "thanks for"
+   },
+   {
+    "x": "estar por",
+    "en": "to be about to (Latin America)"
+   },
+   {
+    "x": "por si acaso",
+    "en": "just in case"
+   },
+   {
+    "x": "para mí",
+    "en": "in my opinion"
+   },
+   {
+    "x": "para el lunes",
+    "en": "by Monday"
+   },
+   {
+    "x": "para ser",
+    "en": "for, considering it is"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Por"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>Exchange</b>: <i>Lo cambié por otro.</i> I exchanged it for another one. <i>Pagué cincuenta mil pesos por los zapatos.</i> I paid fifty thousand pesos for the shoes.",
+     "<b>Thanks for</b>: <i>Gracias por todo.</i> Thanks for everything. <i>Gracias por venir.</i> Thanks for coming.",
+     "<b>By phone, by email</b>: <i>Hablamos por teléfono.</i> We talked on the phone. <i>Te lo mando por correo.</i> I'll send it to you by email.",
+     "<b>Per</b>: <i>tres veces por semana</i> (three times a week), <i>cien kilómetros por hora</i> (a hundred kilometres an hour), <i>dos pastillas por día</i> (two pills a day).",
+     "<b>Parts of the day</b>: <i>por la mañana</i> (in the morning), <i>por la tarde</i> (in the afternoon), <i>por la noche</i> (at night).",
+     "<b>How long</b>, often left out: <i>Estuve (por) dos semanas en Lima.</i> I was in Lima for two weeks.",
+     "<b>estar por + infinitive</b>, to be about to (Latin America): <i>El bus está por salir.</i> The bus is about to leave."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Para"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>Opinion</b>: <i>Para mí, es la mejor película del año.</i> In my opinion, it's the best film of the year.",
+     "<b>Deadline</b>, by: <i>Necesito el informe para el lunes.</i> I need the report by Monday. <i>¿Para cuándo lo necesitas?</i> When do you need it by?",
+     "<b>Considering</b>, for: <i>Para ser lunes, hay mucha gente.</i> For a Monday, there are a lot of people. <i>Habla muy bien español para llevar solo un año aquí.</i> She speaks very good Spanish for someone who has only been here a year."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Por or para"
+   },
+   {
+    "t": "p",
+    "html": "<i>Por</i> is the reason. <i>Para</i> is the goal, the person who gets something, or the date."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo hice por ti</i>: I did it because of you, for your sake",
+     "<i>Lo hice para ti</i>: I made it for you, to give you",
+     "<i>Trabajo por mi familia</i>: I work for my family's sake",
+     "<i>Trabajo para una empresa grande</i>: I work for a big company",
+     "<i>Para mí</i>: in my opinion",
+     "<i>Por mí, no hay problema</i>: as far as I'm concerned, there's no problem"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Gracias para venir</i> is wrong. Thanks for is always <i>gracias por</i>.",
+     "<i>Lo necesito por el lunes</i> is wrong for by Monday: <i>Lo necesito para el lunes.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Voy al gimnasio tres veces por semana, siempre por la mañana.",
+      "en": "I go to the gym three times a week, always in the morning."
+     },
+     {
+      "x": "Para ser domingo, hay mucho tráfico.",
+      "en": "For a Sunday, there is a lot of traffic."
+     },
+     {
+      "x": "Necesito el informe para el lunes. ¿Me lo puedes mandar por correo?",
+      "en": "I need the report by Monday. Can you send it to me by email?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "exchange, price: Pagué diez mil pesos por el libro",
+   "by phone, per week: por teléfono, dos veces por semana",
+   "in my opinion: para mí",
+   "by Monday: para el lunes",
+   "for your sake, for you to have: por ti, para ti"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why did he do it?",
+      "options": [
+       "To give you a present",
+       "For your sake",
+       "To save time"
+      ],
+      "answer": 1,
+      "x": "Lo hice por ti.",
+      "why": "Por ti = because of you, for your sake."
+     },
+     {
+      "q": "When does she need the report?",
+      "options": [
+       "Every Monday",
+       "By Monday",
+       "After Monday"
+      ],
+      "answer": 1,
+      "x": "Necesito el informe para el lunes.",
+      "why": "Para el lunes = by Monday."
+     },
+     {
+      "q": "What does para ser domingo mean?",
+      "options": [
+       "Because it's Sunday",
+       "So that it's Sunday",
+       "For a Sunday"
+      ],
+      "answer": 2,
+      "x": "Para ser domingo, hay mucha gente.",
+      "why": "It's busier than a normal Sunday."
+     },
+     {
+      "q": "Has the bus left?",
+      "options": [
+       "Yes, a while ago",
+       "No, but it's about to",
+       "No, it's been cancelled"
+      ],
+      "answer": 1,
+      "x": "Apúrate, que el bus está por salir.",
+      "why": "Estar por + infinitive = to be about to."
+     },
+     {
+      "q": "How did they talk?",
+      "options": [
+       "In a café",
+       "On the phone",
+       "By email"
+      ],
+      "answer": 1,
+      "x": "Hablamos por teléfono más de una hora.",
+      "why": "Por teléfono = on the phone."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Thanks for everything.",
+      "x": "Gracias por todo.",
+      "alts": [
+       "(Muchas) gracias por todo.",
+       "Mil gracias por todo.",
+       "Gracias por todo, de verdad."
+      ]
+     },
+     {
+      "en": "I need it by Friday.",
+      "x": "Lo necesito para el viernes.",
+      "alts": [
+       "[Lo|La] necesito para el viernes.",
+       "[Lo|La] necesito a más tardar el viernes.",
+       "[Lo|La] necesito máximo para el viernes."
+      ]
+     },
+     {
+      "en": "I exchanged it for a bigger one.",
+      "x": "Lo cambié por uno más grande.",
+      "alts": [
+       "Lo cambié por [uno|otro] más grande.",
+       "La cambié por [una|otra] más grande.",
+       "Lo cambié por una talla más grande."
+      ]
+     },
+     {
+      "en": "In my opinion, it's the best film of the year.",
+      "x": "Para mí, es la mejor película del año.",
+      "alts": [
+       "Para mí(,) es la mejor película del año.",
+       "En mi opinión, es la mejor película del año.",
+       "Para mí, es la mejor película de este año."
+      ]
+     },
+     {
+      "en": "We talk on the phone twice a week.",
+      "x": "Hablamos por teléfono dos veces por semana.",
+      "alts": [
+       "(Nos) hablamos por teléfono dos veces [por|a la] semana.",
+       "Dos veces [por|a la] semana hablamos por teléfono.",
+       "Hablamos por celular dos veces [por|a la] semana."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "For a Monday, there's a lot of traffic.",
+      "x": "Para ser lunes, hay mucho tráfico.",
+      "alts": [
+       "Para ser lunes(,) hay mucho [tráfico|trancón].",
+       "Para ser un lunes, hay mucho [tráfico|trancón].",
+       "Para ser lunes, hay demasiado [tráfico|trancón]."
+      ]
+     },
+     {
+      "en": "The bus is about to leave.",
+      "x": "El bus está por salir.",
+      "alts": [
+       "El bus está por salir.",
+       "El bus está a punto de salir.",
+       "El bus ya va a salir."
+      ]
+     },
+     {
+      "en": "We walked through the park for two hours.",
+      "x": "Caminamos por el parque dos horas.",
+      "alts": [
+       "Caminamos por el parque (durante) dos horas.",
+       "Caminamos dos horas por el parque.",
+       "Caminamos por el parque por dos horas."
+      ]
+     },
+     {
+      "en": "This gift is for my grandmother.",
+      "x": "Este regalo es para mi abuela.",
+      "alts": [
+       "[Este|El] regalo es para mi abuela.",
+       "Este detalle es para mi abuela.",
+       "Este regalo es para mi abuelita."
+      ]
+     },
+     {
+      "en": "As far as I'm concerned, there's no problem.",
+      "x": "Por mí, no hay problema.",
+      "alts": [
+       "Por mí(,) no hay problema.",
+       "Por mí, no hay ningún problema.",
+       "Por mí, no hay lío."
+      ]
+     },
+     {
+      "en": "I'm not in the mood for jokes. I paid two hundred thousand pesos for these shoes and they fell apart in a week. I'm going to exchange them for others.",
+      "x": "No estoy para chistes. Pagué doscientos mil pesos por estos zapatos y se dañaron en una semana. Los voy a cambiar por otros.",
+      "alts": [
+       "No estoy para [chistes|bromas]. Pagué doscientos mil (pesos) por estos zapatos y se [dañaron|rompieron] en una semana. Los voy a cambiar por otros.",
+       "No estoy para [chistes|bromas]. Pagué doscientos mil (pesos) por estos zapatos y se [dañaron|rompieron] en una semana. Voy a cambiarlos por otros.",
+       "No estoy para [chistes|bromas]. Pagué doscientos mil (pesos) por estos zapatos y se [dañaron|rompieron] en una semana. Los voy a cambiar por unos nuevos."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something you bought or would like to buy: who it's for, what you paid or would pay for it, and when you need it by.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "pagu[ée] .* por |pagar[ií]a .* por |por (él|ella|ellos|ellas|eso|esto|este|esta|estos|estas)\\b",
+        "label": "the price: pagué... por"
+       },
+       {
+        "type": "regex",
+        "pattern": "para (el|la) (lunes|martes|miércoles|jueves|viernes|sábado|domingo|fin|próxim|semana|mes)|para (mi|mí|ti|tu|su|mis|sus) ",
+        "label": "who it's for or by when: para mi papá, para el viernes"
+       }
+      ],
+      "model": "Compré unos audífonos para mi hermano. Pagué ochenta mil pesos por ellos y los necesito para el sábado, que es su cumpleaños."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I need it by Friday\": which one?",
+      "options": [
+       "Lo necesito para el viernes.",
+       "Lo necesito por el viernes.",
+       "Lo necesito hasta el viernes."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Thanks for coming\": which one?",
+      "options": [
+       "Gracias para venir.",
+       "Gracias por venir.",
+       "Gracias de venir."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Por y para, segunda vuelta",
+  "_test": [
+   [
+    "Why did he do it?|As a gift you can keep|For your sake|Before you arrived",
+    {
+     "q": "Why did he do it?",
+     "options": [
+      "To give you a present",
+      "For your sake",
+      "To save time"
+     ],
+     "answer": 1,
+     "x": "Lo hice por ti.",
+     "why": "Por ti = because of you, for your sake."
+    }
+   ],
+   [
+    "When does she need the report?|Every single Monday|By Monday at the latest|Because it's Monday",
+    {
+     "q": "When does she need the report?",
+     "options": [
+      "Every Monday",
+      "By Monday",
+      "After Monday"
+     ],
+     "answer": 1,
+     "x": "Necesito el informe para el lunes.",
+     "why": "Para el lunes = by Monday."
+    }
+   ],
+   [
+    "What does para ser domingo mean here?|Because it's Sunday, as always|So that it's Sunday|For a Sunday",
+    {
+     "q": "What does para ser domingo mean?",
+     "options": [
+      "Because it's Sunday",
+      "So that it's Sunday",
+      "For a Sunday"
+     ],
+     "answer": 2,
+     "x": "Para ser domingo, hay mucha gente.",
+     "why": "It's busier than a normal Sunday."
+    }
+   ],
+   [
+    "What is about to happen?|The bus is about to leave|The bus left a while ago|He's going there by bus",
+    {
+     "q": "Has the bus left?",
+     "options": [
+      "Yes, a while ago",
+      "No, but it's about to",
+      "No, it's been cancelled"
+     ],
+     "answer": 1,
+     "x": "Apúrate, que el bus está por salir.",
+     "why": "Estar por + infinitive = to be about to."
+    }
+   ],
+   [
+    "How did they talk?|In person, at a café|On the phone|About the phone she bought",
+    {
+     "q": "How did they talk?",
+     "options": [
+      "In a café",
+      "On the phone",
+      "By email"
+     ],
+     "answer": 1,
+     "x": "Hablamos por teléfono más de una hora.",
+     "why": "Por teléfono = on the phone."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something you bought or would like to buy: who it's for, what you paid or would pay for it, and when you need it by.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "pagu[ée] .* por |pagar[ií]a .* por |por (él|ella|ellos|ellas|eso|esto|este|esta|estos|estas)\\b",
+       "label": "the price: pagué... por"
+      },
+      {
+       "type": "regex",
+       "pattern": "para (el|la) (lunes|martes|miércoles|jueves|viernes|sábado|domingo|fin|próxim|semana|mes)|para (mi|mí|ti|tu|su|mis|sus) ",
+       "label": "who it's for or by when: para mi papá, para el viernes"
+      }
+     ],
+     "model": "Compré unos audífonos para mi hermano. Pagué ochenta mil pesos por ellos y los necesito para el sábado, que es su cumpleaños."
+    }
+   ],
+   [
+    "\"I need it by Friday.\" Which one?|Lo necesito para el viernes.|Lo necesito por el viernes.|Lo necesito hasta el viernes.",
+    {
+     "q": "\"I need it by Friday\": which one?",
+     "options": [
+      "Lo necesito para el viernes.",
+      "Lo necesito por el viernes.",
+      "Lo necesito hasta el viernes."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Para ser lunes, hay mucha gente.\" What does \"para ser lunes\" mean?|Because it is Monday|For a Monday|By Monday",
+    {
+     "q": "\"Thanks for coming\": which one?",
+     "options": [
+      "Gracias para venir.",
+      "Gracias por venir.",
+      "Gracias de venir."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-exito-utilidad-importancia-b1": {
+  "id": "nt-exito-utilidad-importancia-b1",
+  "title": "Success, usefulness and what matters",
+  "canDo": "say what something is for and what a person is good at",
+  "intro": "Servir para says what a thing is for. Ser bueno en or para says what a person is good at.",
+  "words": [
+   {
+    "x": "el éxito",
+    "en": "the success"
+   },
+   {
+    "x": "tener éxito",
+    "en": "to be successful"
+   },
+   {
+    "x": "el fracaso",
+    "en": "the failure"
+   },
+   {
+    "x": "útil / inútil",
+    "en": "useful / useless"
+   },
+   {
+    "x": "servir para",
+    "en": "to be used for"
+   },
+   {
+    "x": "importante",
+    "en": "important"
+   },
+   {
+    "x": "dar importancia a",
+    "en": "to attach importance to"
+   },
+   {
+    "x": "funcionar",
+    "en": "to work, to function"
+   },
+   {
+    "x": "lograr, conseguir",
+    "en": "to manage, to achieve"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What it's for, and does it work"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Para qué sirve este botón?</i>: what's this button for?",
+     "<i>Sirve para abrir la puerta</i>: it's for opening the door",
+     "<i>Esta aplicación no funciona bien</i>: this app doesn't work well",
+     "<i>Este cargador ya no sirve</i>: this charger doesn't work any more"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What people are good at"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser bueno en</b>, school subjects: <i>Es muy buena en matemáticas.</i> She's very good at maths.",
+     "<b>ser bueno para</b>: <i>Es muy buena para cocinar.</i> She's very good at cooking. <i>Es un genio para los idiomas.</i> He's a genius at languages.",
+     "<b>ser bueno con</b>: <i>Es bueno con los niños.</i> He's good with children.",
+     "<i>No sirvo para esto</i>: I'm no good at this"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Success and failure"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>ganar</i>, <i>perder</i>: to win, to lose",
+     "<i>intentar</i>: to try",
+     "<i>conseguir</i>, <i>lograr</i>: to manage. <i>No lo lograron.</i> They didn't manage it.",
+     "<i>tener éxito</i>: to be successful"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Important, normal, strange"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me da igual</i>: I don't mind. It works like <i>me gusta</i>: <i>te da igual</i>, <i>le da igual</i>.",
+     "<i>No le des importancia</i>: don't make a big deal of it",
+     "<b>es normal / raro / extraño que + subjunctive</b>: <i>Es raro que llegue tarde.</i> It's unusual for him to be late."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es buena a matemáticas</i> is wrong. Good at is <i>bueno en</i> or <i>bueno para</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Intentaron ganar el concurso pero no lo consiguieron.",
+      "en": "They tried to win the contest but didn't manage it."
+     },
+     {
+      "x": "Esta aplicación no funciona bien en mi teléfono.",
+      "en": "This app doesn't work well on my phone."
+     },
+     {
+      "x": "No me importa mucho el resultado.",
+      "en": "The result doesn't matter much to me."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "What's this for?: ¿Para qué sirve esto?",
+   "It doesn't work: No funciona / no sirve",
+   "She's good at maths: Es buena en matemáticas",
+   "They didn't manage it: No lo lograron",
+   "I don't mind: Me da igual"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's wrong with the charger?",
+      "options": [
+       "It's the wrong colour",
+       "It's too slow",
+       "It doesn't work"
+      ],
+      "answer": 2,
+      "x": "Este cargador ya no sirve.",
+      "why": "Ya no sirve = it doesn't work any more."
+     },
+     {
+      "q": "What is she good at?",
+      "options": [
+       "Eating out",
+       "Cooking",
+       "Shopping"
+      ],
+      "answer": 1,
+      "x": "Mi hermana es muy buena para cocinar.",
+      "why": "Buena para cocinar = good at cooking."
+     },
+     {
+      "q": "Did they win?",
+      "options": [
+       "Yes, easily",
+       "No, but they tried",
+       "No, and they didn't try"
+      ],
+      "answer": 1,
+      "x": "Intentaron ganar el partido, pero no lo lograron.",
+      "why": "No lo lograron = they didn't manage it."
+     },
+     {
+      "q": "What does he say about the joke?",
+      "options": [
+       "It isn't important",
+       "It wasn't funny",
+       "It's an old one"
+      ],
+      "answer": 0,
+      "x": "No le des importancia, fue un chiste.",
+      "why": "No le des importancia = don't make a big deal of it."
+     },
+     {
+      "q": "Is Andrés usually late?",
+      "options": [
+       "No",
+       "Yes",
+       "Only at weekends"
+      ],
+      "answer": 0,
+      "x": "Es raro que Andrés llegue tarde, siempre es puntual.",
+      "why": "Es raro que llegue tarde = it's unusual for him to be late."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "What's this button for?",
+      "x": "¿Para qué sirve este botón?",
+      "alts": [
+       "¿Este botón para qué sirve?"
+      ]
+     },
+     {
+      "en": "She's very good at maths.",
+      "x": "Es muy buena en matemáticas.",
+      "alts": [
+       "Es muy buena para las matemáticas."
+      ]
+     },
+     {
+      "en": "This app doesn't work well on my phone.",
+      "x": "Esta aplicación no funciona bien en mi celular.",
+      "alts": [
+       "Esta app no funciona bien en mi celular."
+      ]
+     },
+     {
+      "en": "They tried to win the contest but didn't manage it.",
+      "x": "Intentaron ganar el concurso, pero no lo lograron.",
+      "alts": [
+       "Intentaron ganar el concurso, pero no lo consiguieron."
+      ]
+     },
+     {
+      "en": "Don't make a big deal of it. (to a friend)",
+      "x": "No le des importancia."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's for opening bottles.",
+      "x": "Sirve para abrir botellas."
+     },
+     {
+      "en": "It's quite unusual for him to be late, he's usually punctual.",
+      "x": "Es bastante raro que llegue tarde, normalmente es puntual."
+     },
+     {
+      "en": "That doesn't matter.",
+      "x": "Eso no tiene importancia."
+     },
+     {
+      "en": "I don't mind whether we go to the cinema or stay home.",
+      "x": "Me da igual ir al cine o quedarnos en la casa.",
+      "alts": [
+       "Me da igual ir al cine o quedarnos en casa.",
+       "Me da igual si vamos al cine o nos quedamos en (la) casa."
+      ]
+     },
+     {
+      "en": "He's a genius with languages.",
+      "x": "Es un genio para los idiomas."
+     },
+     {
+      "en": "This old phone still works.",
+      "x": "Este celular viejo todavía sirve.",
+      "alts": [
+       "Este celular viejo todavía funciona."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about an object you use every day and a person you know: what the object is for, and what the person is good at.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "sirve para",
+         "sirven para"
+        ],
+        "label": "what it's for: sirve para"
+       },
+       {
+        "type": "regex",
+        "pattern": "buen[oa]s? (para|en) ",
+        "label": "what they're good at: es bueno para or en"
+       }
+      ],
+      "model": "Mi bicicleta vieja sirve para ir al trabajo sin trancón. Mi hermano es muy bueno para arreglarla."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"What is this for?\": which one?",
+      "options": [
+       "¿Por qué sirve esto?",
+       "¿Qué sirve para esto?",
+       "¿Para qué sirve esto?"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"She's good at maths\": which one?",
+      "options": [
+       "Es buena en matemáticas.",
+       "Es buena de matemáticas.",
+       "Es buena por matemáticas."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Éxito, utilidad e importancia: servir para, dar igual",
+  "_test": [
+   [
+    "What's wrong with the charger?|It's the wrong colour for the phone|It's too slow|It doesn't work any more",
+    {
+     "q": "What's wrong with the charger?",
+     "options": [
+      "It's the wrong colour",
+      "It's too slow",
+      "It doesn't work"
+     ],
+     "answer": 2,
+     "x": "Este cargador ya no sirve.",
+     "why": "Ya no sirve = it doesn't work any more."
+    }
+   ],
+   [
+    "What is she good at?|Eating out|Cooking|Shopping",
+    {
+     "q": "What is she good at?",
+     "options": [
+      "Eating out",
+      "Cooking",
+      "Shopping"
+     ],
+     "answer": 1,
+     "x": "Mi hermana es muy buena para cocinar.",
+     "why": "Buena para cocinar = good at cooking."
+    }
+   ],
+   [
+    "Did they win?|Yes, easily|They tried and lost|They didn't even try to win",
+    {
+     "q": "Did they win?",
+     "options": [
+      "Yes, easily",
+      "No, but they tried",
+      "No, and they didn't try"
+     ],
+     "answer": 1,
+     "x": "Intentaron ganar el partido, pero no lo lograron.",
+     "why": "No lo lograron = they didn't manage it."
+    }
+   ],
+   [
+    "What is he telling her?|Not to worry about it|To laugh more often|To tell the joke again",
+    {
+     "q": "What does he say about the joke?",
+     "options": [
+      "It isn't important",
+      "It wasn't funny",
+      "It's an old one"
+     ],
+     "answer": 0,
+     "x": "No le des importancia, fue un chiste.",
+     "why": "No le des importancia = don't make a big deal of it."
+    }
+   ],
+   [
+    "Why llegue?|She's judging it|He comes tomorrow|She's sure he's late",
+    {
+     "q": "Is Andrés usually late?",
+     "options": [
+      "No",
+      "Yes",
+      "Only at weekends"
+     ],
+     "answer": 0,
+     "x": "Es raro que Andrés llegue tarde, siempre es puntual.",
+     "why": "Es raro que llegue tarde = it's unusual for him to be late."
+    }
+   ],
+   [
+    "\"She's good at maths\":|Es buena en matemáticas.|Es buena de matemáticas.|Es buena por matemáticas.",
+    {
+     "q": "\"She's good at maths\": which one?",
+     "options": [
+      "Es buena en matemáticas.",
+      "Es buena de matemáticas.",
+      "Es buena por matemáticas."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"What is this for?\":|¿Para qué es esto?|¿Para qué sirve esto?|ambas son correctas",
+    {
+     "q": "\"What is this for?\": which one?",
+     "options": [
+      "¿Por qué sirve esto?",
+      "¿Qué sirve para esto?",
+      "¿Para qué sirve esto?"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "task-b1-gustos": {
+  "id": "task-b1-gustos",
+  "title": "Practice: your likes and other people's",
+  "canDo": "talk about likes and preferences in some depth, including other people's",
+  "intro": "Write about what you like, what you don't, and what you like other people to do. For other people, use me gusta que + subjunctive.",
+  "words": [
+   {
+    "x": "Me gusta que…",
+    "en": "I like it when… (+ subjunctive)"
+   },
+   {
+    "x": "Lo que más me gusta es…",
+    "en": "What I like most is…"
+   },
+   {
+    "x": "Prefiero… a…",
+    "en": "I prefer… to…"
+   },
+   {
+    "x": "No soporto que…",
+    "en": "I can't stand it when…"
+   },
+   {
+    "x": "Me da igual.",
+    "en": "I don't mind."
+   },
+   {
+    "x": "en cambio",
+    "en": "on the other hand"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Choose something you care about, like food, music or your home. Write ten sentences or more, with at least three things you like or dislike other people doing."
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me gusta que me llamen antes de venir</i>: I like people to call me before they come",
+     "<i>Me encanta que</i>, <i>me molesta que</i>, <i>no soporto que</i> + subjunctive: I love it when, it annoys me when, I can't stand it when",
+     "<i>Prefiero cocinar el domingo a cocinar cada noche</i>: I'd rather cook on Sunday than cook every night",
+     "<i>Lo que más me gusta es</i>, <i>lo que menos me gusta es</i>: what I like most is, what I like least is",
+     "<i>Me da igual</i>: I don't mind",
+     "<i>en cambio</i>: on the other hand"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "tastes, in some depth",
+    "html": "Me gusta cocinar, pero solo cuando tengo tiempo. Lo que no soporto es cocinar con prisa. Prefiero pasarme dos horas un domingo a hacer algo rápido cada noche. Me gusta que la gente venga a casa a comer, aunque me pone un poco nervioso que lleguen antes de que esté todo listo. Me da igual lo que traigan; lo que me molesta es que traigan postre sin avisar, porque yo ya he hecho uno. De todo lo que hago, lo que más me gusta es el arroz. Mi padre lo hacía mejor, pero eso no se lo digo a nadie."
+   },
+   {
+    "t": "h",
+    "text": "Check your text"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Ten sentences or more.",
+     "At least three with <i>me gusta que</i>, <i>me molesta que</i> or <i>me encanta que</i> + subjunctive.",
+     "A comparison with <i>prefiero… a…</i>",
+     "One thing you don't like.",
+     "One sentence with <i>lo que más me gusta</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me gusta que la gente venga a casa.",
+      "en": "I like people coming over."
+     },
+     {
+      "x": "Me molesta que lleguen tarde.",
+      "en": "It annoys me when they arrive late."
+     },
+     {
+      "x": "Lo que más me gusta es el arroz.",
+      "en": "What I like most is the rice."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I like it when people…: Me gusta que + subjunctive",
+   "It annoys me when…: Me molesta que + subjunctive",
+   "What I like most is…: Lo que más me gusta es…",
+   "I prefer X to Y: Prefiero X a Y"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What bothers him?",
+      "options": [
+       "Having to make dessert himself",
+       "People bringing dessert without telling him",
+       "People arriving after dessert"
+      ],
+      "answer": 1,
+      "x": "Me molesta que traigan postre sin avisar.",
+      "why": "Sin avisar = without saying so first."
+     },
+     {
+      "q": "Which does he prefer?",
+      "options": [
+       "A quick meal every night",
+       "Eating out on weekdays",
+       "Cooking on Sunday"
+      ],
+      "answer": 2,
+      "x": "Prefiero cocinar el domingo a hacer algo rápido cada noche.",
+      "why": "Prefiero X a Y = I prefer X to Y."
+     },
+     {
+      "q": "What makes him nervous?",
+      "options": [
+       "Guests arriving too early",
+       "Guests arriving very late",
+       "Cooking for a lot of guests"
+      ],
+      "answer": 0,
+      "x": "Me pone nervioso que lleguen antes de que todo esté listo.",
+      "why": "Antes de que todo esté listo = before everything is ready."
+     },
+     {
+      "q": "What doesn't matter to him?",
+      "options": [
+       "What they bring to drink",
+       "What time they come over",
+       "Who comes along with them"
+      ],
+      "answer": 0,
+      "x": "Me da igual si traen vino o jugo.",
+      "why": "Me da igual = I don't mind."
+     },
+     {
+      "q": "What does she like best?",
+      "options": [
+       "The rice",
+       "The desserts",
+       "The soups"
+      ],
+      "answer": 0,
+      "x": "De todo lo que cocino, lo que más me gusta es el arroz.",
+      "why": "Lo que más me gusta = what I like most."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I like it when people come over.",
+      "x": "Me gusta que la gente venga a la casa.",
+      "alts": [
+       "Me gusta que la gente venga a casa.",
+       "Me gusta que venga gente a la casa."
+      ]
+     },
+     {
+      "en": "It annoys me when they arrive late.",
+      "x": "Me molesta que lleguen tarde."
+     },
+     {
+      "en": "What I like most is the rice.",
+      "x": "Lo que más me gusta es el arroz."
+     },
+     {
+      "en": "I don't mind if they bring wine or juice.",
+      "x": "Me da igual si traen vino o jugo."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "What I can't stand is cooking in a hurry.",
+      "x": "Lo que no soporto es cocinar con afán.",
+      "alts": [
+       "Lo que no soporto es cocinar [con prisa|de afán]."
+      ]
+     },
+     {
+      "en": "I'd rather cook for two hours on a Sunday than make something quick every night.",
+      "x": "Prefiero cocinar dos horas un domingo a hacer algo rápido cada noche."
+     },
+     {
+      "en": "It makes me nervous when they arrive before everything is ready.",
+      "x": "Me pone nervioso que lleguen antes de que todo esté listo.",
+      "alts": [
+       "Me pone [nervioso|nerviosa] que lleguen antes de que esté todo listo.",
+       "Me pone nerviosa que lleguen antes de que todo esté listo."
+      ]
+     },
+     {
+      "en": "My father made it better, but I don't tell anyone that.",
+      "x": "Mi papá lo hacía mejor, pero eso no se lo digo a nadie.",
+      "alts": [
+       "Mi padre lo hacía mejor, pero eso no se lo digo a nadie."
+      ]
+     },
+     {
+      "en": "I love it when my friends stay until late.",
+      "x": "Me encanta que mis amigos se queden hasta tarde."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about what you like in something you care about, such as food, music or your home. Write ten sentences or more, with at least three things you like or dislike other people doing.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 10,
+        "label": "ten sentences or more"
+       },
+       {
+        "type": "regex",
+        "pattern": "(gusta|encanta|molesta|choca|soporto|importa) que",
+        "label": "me gusta que or me molesta que"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "presubj",
+        "label": "the subjunctive after it"
+       },
+       {
+        "type": "regex",
+        "pattern": "prefier\\w* .+ (a|al) ",
+        "label": "what you prefer: prefiero... a..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "lo que más",
+         "lo que menos",
+         "lo que no soporto"
+        ],
+        "label": "what you like most or least: lo que más me gusta"
+       }
+      ],
+      "model": "Me encanta cocinar, pero solo cuando tengo tiempo. Lo que no soporto es cocinar con afán. Prefiero pasar dos horas en la cocina un domingo a hacer algo rápido cada noche. Me gusta que la gente venga a la casa a almorzar. Eso sí, me pone nervioso que lleguen antes de que todo esté listo. Me da igual si traen vino o jugo. Lo que me molesta es que traigan postre sin avisar, porque yo ya hice uno. Me encanta que se queden hasta tarde hablando. De todo lo que cocino, lo que más me gusta es el arroz con coco. Mi papá lo hacía mejor, pero eso no se lo digo a nadie."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I like them to come\": which one?",
+      "options": [
+       "Me gusta que vengan.",
+       "Me gusta que vienen.",
+       "Me gusta que venir."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "It annoys me when they arrive late: \"Me molesta que ___ tarde.\"",
+      "options": [
+       "llegan",
+       "lleguen",
+       "llegar"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Habla de lo que te gusta hacer",
+  "_test": [
+   [
+    "What bothers him?|Having to make the dessert himself|Dessert turning up unannounced|People arriving late",
+    {
+     "q": "What bothers him?",
+     "options": [
+      "Having to make dessert himself",
+      "People bringing dessert without telling him",
+      "People arriving after dessert"
+     ],
+     "answer": 1,
+     "x": "Me molesta que traigan postre sin avisar.",
+     "why": "Sin avisar = without saying so first."
+    }
+   ],
+   [
+    "Which does he prefer?|A quick dish every night|Eating out on weekdays|One long Sunday session",
+    {
+     "q": "Which does he prefer?",
+     "options": [
+      "A quick meal every night",
+      "Eating out on weekdays",
+      "Cooking on Sunday"
+     ],
+     "answer": 2,
+     "x": "Prefiero cocinar el domingo a hacer algo rápido cada noche.",
+     "why": "Prefiero X a Y = I prefer X to Y."
+    }
+   ],
+   [
+    "Why does esté change?|Nothing is ready yet then|It all happened many years ago|He's a nervous person",
+    {
+     "q": "What makes him nervous?",
+     "options": [
+      "Guests arriving too early",
+      "Guests arriving very late",
+      "Cooking for a lot of guests"
+     ],
+     "answer": 0,
+     "x": "Me pone nervioso que lleguen antes de que todo esté listo.",
+     "why": "Antes de que todo esté listo = before everything is ready."
+    }
+   ],
+   [
+    "What doesn't matter to him?|What drink they bring|What time they come over|Who comes along with them",
+    {
+     "q": "What doesn't matter to him?",
+     "options": [
+      "What they bring to drink",
+      "What time they come over",
+      "Who comes along with them"
+     ],
+     "answer": 0,
+     "x": "Me da igual si traen vino o jugo.",
+     "why": "Me da igual = I don't mind."
+    }
+   ],
+   [
+    "What does she like best?|The rice|The desserts|The soups",
+    {
+     "q": "What does she like best?",
+     "options": [
+      "The rice",
+      "The desserts",
+      "The soups"
+     ],
+     "answer": 0,
+     "x": "De todo lo que cocino, lo que más me gusta es el arroz.",
+     "why": "Lo que más me gusta = what I like most."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about what you like in something you care about, such as food, music or your home. Write ten sentences or more, with at least three things you like or dislike other people doing.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 10,
+       "label": "ten sentences or more"
+      },
+      {
+       "type": "regex",
+       "pattern": "(gusta|encanta|molesta|choca|soporto|importa) que",
+       "label": "me gusta que or me molesta que"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "presubj",
+       "label": "the subjunctive after it"
+      },
+      {
+       "type": "regex",
+       "pattern": "prefier\\w* .+ (a|al) ",
+       "label": "what you prefer: prefiero... a..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "lo que más",
+        "lo que menos",
+        "lo que no soporto"
+       ],
+       "label": "what you like most or least: lo que más me gusta"
+      }
+     ],
+     "model": "Me encanta cocinar, pero solo cuando tengo tiempo. Lo que no soporto es cocinar con afán. Prefiero pasar dos horas en la cocina un domingo a hacer algo rápido cada noche. Me gusta que la gente venga a la casa a almorzar. Eso sí, me pone nervioso que lleguen antes de que todo esté listo. Me da igual si traen vino o jugo. Lo que me molesta es que traigan postre sin avisar, porque yo ya hice uno. Me encanta que se queden hasta tarde hablando. De todo lo que cocino, lo que más me gusta es el arroz con coco. Mi papá lo hacía mejor, pero eso no se lo digo a nadie."
+    }
+   ],
+   [
+    "Which is correct?|Me gusta que vengan.|Me gusta que vienen.|Me gusta que venir.",
+    {
+     "q": "\"I like them to come\": which one?",
+     "options": [
+      "Me gusta que vengan.",
+      "Me gusta que vienen.",
+      "Me gusta que venir."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Why is the subjunctive needed in \"me gusta que vengan\"?|the liked action is someone else's|it is in the past|it is a question",
+    {
+     "q": "It annoys me when they arrive late: \"Me molesta que ___ tarde.\"",
+     "options": [
+      "llegan",
+      "lleguen",
+      "llegar"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Likes, preferences and value",
+  "goal": "I can say what I like other people to do, what I prefer and what something is worth.",
+  "canDo": [
+   "say what you like other people to do, with me gusta que",
+   "say which one you prefer and why",
+   "say that something is great or awful",
+   "use por and para in more ways",
+   "say what something is useful for and what matters to you"
+  ]
+ }
+}

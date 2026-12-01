@@ -15,7 +15,7 @@
    "id": "a1-06-1",
    "title": "I want, I like",
    "canDo": "Order food and drink, and say what you want and like.",
-   "intro": "You will order in a café and say what you want and what you like. The two verbs are أُرِيدُ (urīdu), I want, and أُحِبُّ (uḥibbu), I like or I love. They work like the verbs of chapter 5, with one difference: the prefix has u, not a. What you want is the object, so it ends in -an, with its alif: أُرِيدُ شَايًا. Then add please.",
+   "intro": "Order food and drink, and say what you want and like. I want is أُرِيدُ (urīdu), I like or I love is أُحِبُّ (uḥibbu). In these two verbs the prefix has u: أُ, تُ, يُ.",
    "words": [
     {
      "x": "أَرَادَ، يُرِيدُ",
@@ -146,7 +146,7 @@
     },
     {
      "t": "p",
-     "html": "What you want to have now is usually without الْ: a coffee, some juice. What you like in general takes <b>الْ</b>, where English has no the: <b>أُحِبُّ الشَّايَ</b>, I like tea."
+     "html": "What you want is the object. It usually has no الْ and ends in -an: <b>أُرِيدُ شَايًا</b> (urīdu shāyan), I want tea. What you like in general has <b>الْ</b>: <b>أُحِبُّ الشَّايَ</b> (uḥibbu sh-shāy), I like tea."
     },
     {
      "t": "ex",
@@ -178,16 +178,23 @@
      "text": "With and without"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>بِ</b> (bi-), joined to the next word, is with in food and drink: <b>شَايٌ بِالْحَلِيبِ</b> (shāyun bi-l-ḥalīb), tea with milk",
+      "<b>بِدُونِ</b> (bidūni) is without, and its noun has no الْ: <b>بِدُونِ سُكَّرٍ</b> (bidūni sukkar), without sugar"
+     ]
+    },
+    {
      "t": "p",
-     "html": "In food, with is <b>بِ</b>, joined to the next word: <b>شَايٌ بِالْحَلِيبِ</b> (shāyun bi-l-ḥalīb), tea with milk. Without is <b>بِدُونِ</b>, a separate word, and its noun has no الْ. Both are prepositions, so the noun ends in -i or -in: <b>بِدُونِ سُكَّرٍ</b> (bidūni sukkar)."
+     "html": "The noun after them ends in -i or -in."
     },
     {
      "t": "h",
-     "text": "Polite words for ordering"
+     "text": "Ordering"
     },
     {
      "t": "p",
-     "html": "You can leave out I want and only name the thing, with please after it. Please and here you are change with the person."
+     "html": "You can leave out I want and only say the thing and please."
     },
     {
      "t": "table",
@@ -240,11 +247,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> do not forget the alif: <b>أُرِيدُ شَايًا</b>. No أَنَا in front each time. After بِدُونِ the noun never has the alif of -an: <b>بِدُونِ سُكَّرٍ</b>. The u of أُحِبُّ is short and the b is held."
+     "html": "Write the alif: <b>أُرِيدُ شَايًا</b> (urīdu shāyan). After بِدُونِ (bidūni) there is no alif: <b>بِدُونِ سُكَّرٍ</b> (bidūni sukkar).<br>In أُحِبُّ (uḥibbu) the u is short and the b is double."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -300,11 +307,10 @@
     }
    ],
    "rules": [
-    "أُرِيدُ and أُحِبُّ: the prefix has u",
-    "You want a thing without الْ: أُرِيدُ شَايًا",
-    "You like things in general with الْ: أُحِبُّ الشَّايَ",
-    "with is بِ, without is بِدُونِ, and the noun ends in -i",
-    "تَفَضَّلْ to a man, تَفَضَّلِي to a woman"
+    "I want tea: أُرِيدُ شَايًا (no الْ)",
+    "I like tea: أُحِبُّ الشَّايَ (with الْ)",
+    "with: بِالْحَلِيبِ, without: بِدُونِ سُكَّرٍ",
+    "here you are: تَفَضَّلْ (to a man), تَفَضَّلِي (to a woman)"
    ],
    "sets": [
     {
@@ -319,7 +325,7 @@
         "تُرِيدُ شَايًا"
        ],
        "answer": 1,
-       "why": "I is the prefix أُ."
+       "why": "I = أُ."
       },
       {
        "q": "What do you want? (to a woman)",
@@ -339,7 +345,7 @@
         "شَايٌ بِدُونِ سُكَّرٍ"
        ],
        "answer": 2,
-       "why": "Without is بِدُونِ."
+       "why": "Without = بِدُونِ."
       },
       {
        "q": "She likes juice.",
@@ -349,7 +355,7 @@
         "تُحِبُّ الْعَصِيرَ"
        ],
        "answer": 2,
-       "why": "She is تُ, with no ـِينَ."
+       "why": "She = تُ, without ـِينَ."
       },
       {
        "q": "Here you are. (to a man)",
@@ -359,7 +365,7 @@
         "مِنْ فَضْلِكَ"
        ],
        "answer": 1,
-       "why": "تَفَضَّلْ is for a man, and مِنْ فَضْلِكَ is please."
+       "why": "تَفَضَّلْ is for a man. مِنْ فَضْلِكَ is please."
       },
       {
        "q": "I want a juice. Which spelling is right?",
@@ -369,7 +375,7 @@
         "أُرِيدُ الْعَصِيرًا"
        ],
        "answer": 0,
-       "why": "The object without الْ is -an, on an alif."
+       "why": "No الْ, so -an with an alif."
       },
       {
        "q": "The bill, please. (to a woman)",
@@ -379,7 +385,7 @@
         "الْقَائِمَةُ، مِنْ فَضْلِكِ"
        ],
        "answer": 0,
-       "why": "حِسَاب is the bill, and to a woman the ending is -ki."
+       "why": "حِسَاب is the bill. To a woman, -ki."
       },
       {
        "q": "Do you want anything else? (to a man)",
@@ -389,7 +395,7 @@
         "هَلْ تُرِيدُ شَيْئًا آخَرَ؟"
        ],
        "answer": 2,
-       "why": "Want is تُرِيدُ, and to a man there is no ـِينَ."
+       "why": "You want, to a man = تُرِيدُ."
       }
      ]
     },
@@ -401,7 +407,7 @@
        "q": "___ شَايًا، مِنْ فَضْلِكَ.",
        "x": "أُرِيدُ",
        "en": "I want tea, please.",
-       "why": "I is the prefix أُ.",
+       "why": "I = أُ.",
        "tr": "urīdu",
        "alts": [
         "urīd",
@@ -412,7 +418,7 @@
        "q": "أُرِيدُ ___ بَارِدًا.",
        "x": "عَصِيرًا",
        "en": "I want a cold juice.",
-       "why": "The object without الْ is -an, on an alif.",
+       "why": "No الْ, so -an with an alif.",
        "tr": "ʿaṣīran",
        "alts": [
         "ʿaṣīran"
@@ -422,7 +428,7 @@
        "q": "قَهْوَةٌ ___ سُكَّرٍ.",
        "x": "بِدُونِ",
        "en": "a coffee without sugar",
-       "why": "Without is بِدُونِ.",
+       "why": "Without = بِدُونِ.",
        "tr": "bidūni",
        "alts": [
         "دُونَ",
@@ -438,7 +444,7 @@
        "q": "سَلْمَى ___ الْجُبْنَ.",
        "x": "تُحِبُّ",
        "en": "Salma likes cheese.",
-       "why": "She is تُ.",
+       "why": "She = تُ.",
        "tr": "tuḥibbu",
        "alts": [
         "tuḥibbu"
@@ -470,7 +476,7 @@
        "q": "___، هٰذِهِ الْقَائِمَةُ.",
        "x": "تَفَضَّلِي",
        "en": "Here you are, this is the menu. (to a woman)",
-       "why": "To a woman: تَفَضَّلِي.",
+       "why": "تَفَضَّلِي to a woman.",
        "tr": "tafaḍḍalī",
        "alts": [
         "tafaḍḍalī"
@@ -480,7 +486,7 @@
        "q": "سَامِي لَا ___ الْحَلِيبَ.",
        "x": "يُحِبُّ",
        "en": "Sami does not like milk.",
-       "why": "He is يُ.",
+       "why": "He = يُ.",
        "tr": "yuḥibbu",
        "alts": [
         "yuḥibbu"
@@ -530,7 +536,7 @@
         "mādhā turīdu anta",
         "madha turid anta"
        ],
-       "why": "You, to a man, is تُ."
+       "why": "You, to a man = تُ."
       },
       {
        "en": "She likes cheese.",
@@ -580,7 +586,7 @@
         "ana la uhibbu l-haliba",
         "ana la uhibbu al-halib"
        ],
-       "why": "Not with a verb is لَا, and milk in general takes الْ."
+       "why": "لَا before the verb. Milk in general has الْ."
       },
       {
        "en": "The food is delicious.",
@@ -623,7 +629,7 @@
         "yuridu shayan bi-halibin",
         "yurid shayan bi-halib"
        ],
-       "why": "In food, with is بِ joined to the noun."
+       "why": "With, in food = بِ, joined to the noun."
       },
       {
        "en": "Do you like juice? (to a woman)",
@@ -638,7 +644,7 @@
         "tuhibbina l-asira",
         "tuhibbin al-asir"
        ],
-       "why": "To a woman: تُ and ـِينَ. Juice in general takes الْ."
+       "why": "To a woman: تُ and ـِينَ. Juice in general has الْ."
       }
      ]
     },
@@ -684,7 +690,7 @@
    "id": "a1-06-2",
    "title": "I want to drink",
    "canDo": "Say what you want to do and can do, and ask politely for help.",
-   "intro": "You will say what you want to do, what you can do, and ask for something politely. English puts to before the second verb. Arabic puts أَنْ (an) there, and the second verb keeps its own prefix: أُرِيدُ أَنْ أَشْرَبَ is word for word I want that I drink. After أَنْ the verb ends in -a, and the form you use to a woman loses its final ن.",
+   "intro": "Say what you want to do and can do, and ask for help. Want to is أُرِيدُ + أَنْ + verb: أُرِيدُ أَنْ أَشْرَبَ (urīdu an ashrab), word for word I want that I drink. Both verbs have the prefix.",
    "words": [
     {
      "x": "أَنْ",
@@ -760,7 +766,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "أَنْ and then a whole verb"
+     "text": "I want to"
     },
     {
      "t": "table",
@@ -802,7 +808,11 @@
     },
     {
      "t": "p",
-     "html": "Both verbs say who. To a woman the first verb keeps its ن and the second drops it: <b>تُرِيدِينَ أَنْ تَجْلِسِي</b>. You must type this change. The -a itself is only a mark: write it or leave it out. <b>هَلْ تُحِبُّ أَنْ</b> asks what someone likes to do, and it also makes an offer: would you like to?"
+     "html": "After <b>أَنْ</b> (an) the verb ends in -a; you can leave that mark out. The form to a woman loses its ن, and you have to write that: <b>تُرِيدِينَ أَنْ تَجْلِسِي</b> (turīdīna an tajlisī), you want to sit."
+    },
+    {
+     "t": "p",
+     "html": "<b>هَلْ تُحِبُّ أَنْ</b> (hal tuḥibbu an) is do you like to, and also would you like to."
     },
     {
      "t": "ex",
@@ -829,8 +839,17 @@
      "text": "I can, can you"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>أَسْتَطِيعُ أَنْ</b> (astaṭīʿu an): I can, I am able to",
+      "<b>يُمْكِنُنِي أَنْ</b> (yumkinunī an): I can, may I. Word for word, it is possible for me. More polite.",
+      "<b>يُمْكِنُكَ أَنْ</b> (yumkinuka an): you can (to a man)",
+      "<b>يُمْكِنُكِ أَنْ</b> (yumkinuki an): you can (to a woman)"
+     ]
+    },
+    {
      "t": "p",
-     "html": "<b>أَسْتَطِيعُ أَنْ</b> is I am able to. In polite requests use <b>يُمْكِنُ</b> (it is possible) with the endings of chapter 5: <b>يُمْكِنُنِي</b>, it is possible for me, and <b>يُمْكِنُكَ</b>, for you. Help takes its person as an ending: <b>تُسَاعِدَنِي</b>, help me."
+     "html": "Me, you and so on are endings on <i>help</i>: <b>تُسَاعِدَنِي</b> (tusāʿidanī), you help me."
     },
     {
      "t": "table",
@@ -870,7 +889,7 @@
     },
     {
      "t": "p",
-     "html": "Colours have a special feminine and never take -n. The square is masculine, the board is feminine. To look at is <b>نَظَرَ إِلَى</b>."
+     "html": "Black and white have a special feminine and never take -n. A square, مُرَبَّع (murabbaʿ), is masculine; a board, رُقْعَة (ruqʿa), is feminine. To look at is <b>نَظَرَ إِلَى</b> (naẓara ilā)."
     },
     {
      "t": "ex",
@@ -894,11 +913,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> never put the second verb straight after أُرِيدُ: <b>أُرِيدُ أَنْ أَشْرَبَ</b>. Do not keep the ن of تَشْرَبِينَ after أَنْ. Not goes before the first verb: <b>لَا أُرِيدُ أَنْ</b>."
+     "html": "<i>أُرِيدُ أَشْرَبُ</i> is wrong. You need أَنْ: <b>أُرِيدُ أَنْ أَشْرَبَ</b> (urīdu an ashrab).<br>Not goes before the first verb: <b>لَا أُرِيدُ أَنْ</b> (lā urīdu an), I don't want to."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -942,10 +961,11 @@
     }
    ],
    "rules": [
-    "Want to do: أُرِيدُ أَنْ أَشْرَبَ, with a whole verb after أَنْ",
-    "To a woman the verb after أَنْ drops ن: أَنْ تَشْرَبِي",
-    "I can: أَسْتَطِيعُ أَنْ; polite: يُمْكِنُنِي أَنْ, هَلْ يُمْكِنُكَ أَنْ",
-    "Not comes first: لَا أُرِيدُ أَنْ"
+    "I want to drink: أُرِيدُ أَنْ أَشْرَبَ",
+    "To a woman, no ن after أَنْ: أَنْ تَشْرَبِي",
+    "I can: أَسْتَطِيعُ أَنْ",
+    "May I: هَلْ يُمْكِنُنِي أَنْ, can you: هَلْ يُمْكِنُكَ أَنْ",
+    "I don't want to: لَا أُرِيدُ أَنْ"
    ],
    "sets": [
     {
@@ -960,7 +980,7 @@
         "أُرِيدُ أَنْ يَشْرَبَ"
        ],
        "answer": 1,
-       "why": "أَنْ stands between the verbs, and both say I."
+       "why": "أَنْ between the verbs, and أ for I on both."
       },
       {
        "q": "What do you want to eat? (to a woman)",
@@ -970,7 +990,7 @@
         "مَاذَا تُرِيدُ أَنْ تَأْكُلَ؟"
        ],
        "answer": 1,
-       "why": "To a woman the verb after أَنْ drops its ن."
+       "why": "To a woman, no ن after أَنْ."
       },
       {
        "q": "Can you help me? (to a man)",
@@ -980,7 +1000,7 @@
         "هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟"
        ],
        "answer": 2,
-       "why": "You can is يُمْكِنُكَ, and help me is تُسَاعِدَنِي."
+       "why": "You can = يُمْكِنُكَ, you help me = تُسَاعِدَنِي."
       },
       {
        "q": "I cannot go.",
@@ -990,7 +1010,7 @@
         "لَا أَسْتَطِيعُ أَنْ تَذْهَبَ"
        ],
        "answer": 0,
-       "why": "لَا before the first verb, and both verbs say I."
+       "why": "لَا before the first verb, and I in both."
       },
       {
        "q": "He does not want to play.",
@@ -1000,7 +1020,7 @@
         "لَا يُرِيدُ أَنْ يَلْعَبَ"
        ],
        "answer": 2,
-       "why": "Both verbs say he."
+       "why": "He in both verbs: يُ, يَ."
       },
       {
        "q": "a white square",
@@ -1010,7 +1030,7 @@
         "أَبْيَضُ مُرَبَّعٌ"
        ],
        "answer": 0,
-       "why": "The colour comes second and is masculine, like مُرَبَّع."
+       "why": "مُرَبَّع is masculine, so أَبْيَضُ, after the noun."
       },
       {
        "q": "I am looking at the board.",
@@ -1020,7 +1040,7 @@
         "أَنْظُرُ تَحْتَ الرُّقْعَةِ"
        ],
        "answer": 1,
-       "why": "To look at is نَظَرَ with إِلَى."
+       "why": "To look at = نَظَرَ إِلَى."
       },
       {
        "q": "Do you like to read? (to a man)",
@@ -1030,7 +1050,7 @@
         "هَلْ يُحِبُّ أَنْ يَقْرَأَ؟"
        ],
        "answer": 0,
-       "why": "You, to a man, is تُ and تَ, with no ـِي."
+       "why": "To a man: تُ and تَ, with no ending."
       }
      ]
     },
@@ -1042,7 +1062,7 @@
        "q": "أُرِيدُ ___ أَجْلِسَ هُنَا.",
        "x": "أَنْ",
        "en": "I want to sit here.",
-       "why": "To between two verbs is أَنْ.",
+       "why": "want to = أُرِيدُ أَنْ.",
        "tr": "an",
        "alts": [
         "an"
@@ -1052,7 +1072,7 @@
        "q": "يُرِيدُ سَامِي أَنْ ___ الشِّطْرَنْجَ.",
        "x": "يَلْعَبَ",
        "en": "Sami wants to play chess.",
-       "why": "The second verb says he too.",
+       "why": "He in both verbs, so يَ.",
        "tr": "yalʿaba",
        "alts": [
         "yalʿab",
@@ -1063,7 +1083,7 @@
        "q": "هَلْ تُرِيدِينَ أَنْ ___؟",
        "x": "تَجْلِسِي",
        "en": "Do you want to sit? (to a woman)",
-       "why": "After أَنْ the form to a woman drops its ن.",
+       "why": "To a woman, no ن after أَنْ.",
        "tr": "tajlisī",
        "alts": [
         "tajlisī"
@@ -1073,7 +1093,7 @@
        "q": "هَلْ ___ أَنْ أَسْأَلَ سُؤَالًا؟",
        "x": "يُمْكِنُنِي",
        "en": "May I ask a question?",
-       "why": "Polite may I is يُمْكِنُنِي أَنْ.",
+       "why": "May I = يُمْكِنُنِي أَنْ.",
        "tr": "yumkinunī",
        "alts": [
         "أَسْتَطِيعُ",
@@ -1089,7 +1109,7 @@
        "q": "لَا ___ أَنْ أَنَامَ.",
        "x": "أَسْتَطِيعُ",
        "en": "I cannot sleep.",
-       "why": "I can is أَسْتَطِيعُ.",
+       "why": "I can = أَسْتَطِيعُ.",
        "tr": "astaṭīʿu",
        "alts": [
         "يُمْكِنُنِي",
@@ -1102,7 +1122,7 @@
        "q": "تَنْظُرُ سَلْمَى ___ الرُّقْعَةِ.",
        "x": "إِلَى",
        "en": "Salma is looking at the board.",
-       "why": "To look at takes إِلَى.",
+       "why": "To look at = نَظَرَ إِلَى.",
        "tr": "ilā",
        "alts": [
         "ilā"
@@ -1112,7 +1132,7 @@
        "q": "هَلْ يُمْكِنُكَ أَنْ ___؟",
        "x": "تُسَاعِدَنِي",
        "en": "Can you help me? (to a man)",
-       "why": "Help me is one word: تُسَاعِدَ and ـنِي.",
+       "why": "you help = تُسَاعِدَ, me = ـنِي.",
        "tr": "tusāʿidanī",
        "alts": [
         "tusāʿidanī"
@@ -1182,7 +1202,7 @@
         "urīdu l-julūsa hunā",
         "urid al-julus huna"
        ],
-       "why": "أَنْ, then a verb that says I."
+       "why": "أَنْ, then the verb with أَ for I."
       },
       {
        "en": "He wants to drink juice.",
@@ -1199,7 +1219,7 @@
         "yuridu an yashraba l-asira",
         "yurid an yashrab al-asir"
        ],
-       "why": "Both verbs say he, and عَصِيرًا has its alif."
+       "why": "He in both verbs, and عَصِيرًا has its alif."
       },
       {
        "en": "I do not want to go.",
@@ -1235,7 +1255,7 @@
         "hal yumkinu an tusāʿidanī",
         "hal yumkin an tusaidani"
        ],
-       "why": "You can is يُمْكِنُكَ, then أَنْ and help me."
+       "why": "You can = يُمْكِنُكَ, then أَنْ."
       },
       {
        "en": "Do you want to play chess? (to a woman)",
@@ -1259,7 +1279,7 @@
         "hal turidina laiba sh-shitranji",
         "hal turidin laib ash-shitranj"
        ],
-       "why": "After أَنْ the form to a woman drops its ن."
+       "why": "To a woman, no ن after أَنْ."
       },
       {
        "en": "I can read this word.",
@@ -1286,7 +1306,7 @@
         "astati qiraat hadhihi l-kalima",
         "astati qiraat hadhihi al-kalima"
        ],
-       "why": "I can is أَسْتَطِيعُ أَنْ."
+       "why": "I can = أَسْتَطِيعُ أَنْ."
       },
       {
        "en": "The square is white.",
@@ -1316,7 +1336,7 @@
         "yumkinunī an asʾala suʾālan",
         "yumkinuni an asal sualan"
        ],
-       "why": "Polite may I is هَلْ يُمْكِنُنِي أَنْ."
+       "why": "May I = هَلْ يُمْكِنُنِي أَنْ."
       }
      ]
     }
@@ -1326,7 +1346,7 @@
    "id": "a1-06-3",
    "title": "Numbers to 100 and prices",
    "canDo": "Ask and understand a price up to 100, and say how old you are.",
-   "intro": "You will count to a hundred, ask what something costs and say how old you are. From 11 to 19 each number is a fixed pair of words that never changes its vowels, apart from twelve. From 21 to 99 Arabic says the small number first: five and twenty. The word dinar changes after the number, and the pattern of that change is the main thing to learn here.",
+   "intro": "Count to a hundred, ask what something costs and say how old you are. From 21 to 99 the unit comes first: five and twenty. After a number, the word dinar or year can be plural or singular.",
    "words": [
     {
      "x": "بِكَمْ",
@@ -1495,7 +1515,7 @@
     },
     {
      "t": "p",
-     "html": "Between the tens, say the unit first and join with وَ: <b>خَمْسَةٌ وَعِشْرُونَ</b> (khamsatun wa ʿishrūna), 25. Never in the English order. The numbers on this page are for masculine words such as <b>دِينَار</b> and <b>عَام</b> (year)."
+     "html": "From 11 to 19 the two words never change, except 12. From 21 to 99 say unit + وَ + ten: <b>خَمْسَةٌ وَعِشْرُونَ</b> (khamsatun wa ʿishrūna), 25. These numbers are for masculine words such as <b>دِينَار</b> (dīnār) and <b>عَام</b> (ʿām), year."
     },
     {
      "t": "h",
@@ -1541,7 +1561,7 @@
     },
     {
      "t": "p",
-     "html": "To ask a price say <b>بِكَمْ</b>. To give one, use <b>بِ</b> (for) or only the number. After بِ the tens end in <b>ـِينَ</b> and two dinars is <b>دِينَارَيْنِ</b>. <b>نِصْف</b> is half."
+     "html": "How much is <b>بِكَمْ</b> (bi-kam). To give a price, use <b>بِ</b> (bi-), for, or only the number. After بِ the tens end in <b>ـِينَ</b> (-īna) and two dinars is <b>دِينَارَيْنِ</b> (dīnārayni). <b>نِصْف</b> (niṣf) is half."
     },
     {
      "t": "ex",
@@ -1574,7 +1594,7 @@
     },
     {
      "t": "p",
-     "html": "Arabic says my age is, and year follows the same pattern as dinar: <b>عَشَرَةُ أَعْوَامٍ</b>, but <b>ثَلَاثُونَ عَامًا</b>. To ask, put <b>كَمْ</b> (how many) before your age."
+     "html": "Use <b>عُمْر</b> (ʿumr), age, with an ending: <b>عُمْرِي</b> (ʿumrī), my age. Year changes like dinar: <b>عَشَرَةُ أَعْوَامٍ</b> (ʿasharatu aʿwām), ten years, but <b>ثَلَاثُونَ عَامًا</b> (thalāthūna ʿāman), thirty years. <b>كَمْ</b> (kam) is how many."
     },
     {
      "t": "ex",
@@ -1598,11 +1618,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> from 11 to 99 the thing is singular: <b>عِشْرُونَ دِينَارًا</b>, not دَنَانِير. Say <b>بِعِشْرِينَ</b> after بِ. Do not say I am thirty with أَنَا."
+     "html": "From 11 to 99 the noun is singular: <b>عِشْرُونَ دِينَارًا</b> (ʿishrūna dīnāran), twenty dinars, not دَنَانِير (danānīr).<br><i>أَنَا ثَلَاثُونَ</i> is wrong for I am thirty. Say <b>عُمْرِي ثَلَاثُونَ عَامًا</b> (ʿumrī thalāthūna ʿāman)."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1646,11 +1666,11 @@
     }
    ],
    "rules": [
-    "Units before tens: خَمْسَةٌ وَعِشْرُونَ",
-    "Two dinars is one word: دِينَارَانِ",
-    "3 to 10: دَنَانِير; 11 to 99: دِينَارًا",
-    "After بِ: بِعِشْرِينَ, بِدِينَارَيْنِ",
-    "Age: عُمْرِي ثَلَاثُونَ عَامًا"
+    "25: خَمْسَةٌ وَعِشْرُونَ, unit first",
+    "2 dinars: دِينَارَانِ",
+    "3 to 10: plural دَنَانِيرَ. 11 to 99: singular دِينَارًا",
+    "for twenty, for two dinars: بِعِشْرِينَ, بِدِينَارَيْنِ",
+    "I am thirty: عُمْرِي ثَلَاثُونَ عَامًا"
    ],
    "sets": [
     {
@@ -1665,7 +1685,7 @@
         "خَمْسَةٌ وَعِشْرُونَ دَنَانِيرَ"
        ],
        "answer": 1,
-       "why": "The unit comes first, and from 11 to 99 the dinar is singular."
+       "why": "The unit first, and from 11 to 99 the dinar is singular."
       },
       {
        "q": "5 dinars",
@@ -1688,14 +1708,14 @@
        "why": "Two dinars is one word, with no number."
       },
       {
-       "q": "You want to know the price.",
+       "q": "How much is this?",
        "options": [
         "بِكَمْ هٰذَا؟",
         "مَا هٰذَا؟",
         "لِمَنْ هٰذَا؟"
        ],
        "answer": 0,
-       "why": "How much, for a price, is بِكَمْ."
+       "why": "How much = بِكَمْ."
       },
       {
        "q": "for twenty dinars",
@@ -1715,7 +1735,7 @@
         "عُمْرِي ثَلَاثُونَ عَامًا"
        ],
        "answer": 2,
-       "why": "Arabic says my age is thirty years."
+       "why": "Word for word, my age is thirty years."
       },
       {
        "q": "How old is she?",
@@ -1725,7 +1745,7 @@
         "بِكَمْ عُمْرُهَا؟"
        ],
        "answer": 1,
-       "why": "Her age is عُمْرُهَا, and بِكَمْ is only for prices."
+       "why": "Her age = عُمْرُهَا. بِكَمْ is for prices."
       },
       {
        "q": "Which number is خَمْسَةَ عَشَرَ?",
@@ -1747,7 +1767,7 @@
        "q": "___ هٰذَا الْكِتَابُ؟",
        "x": "بِكَمْ",
        "en": "How much is this book?",
-       "why": "How much, for a price, is بِكَمْ.",
+       "why": "How much = بِكَمْ.",
        "tr": "bi-kam",
        "alts": [
         "bi-kam"
@@ -1778,7 +1798,7 @@
        "q": "الْحِسَابُ خَمْسَةٌ ___ دِينَارًا.",
        "x": "وَعِشْرُونَ",
        "en": "The bill is twenty five dinars.",
-       "why": "The unit first, then وَ and the ten.",
+       "why": "The unit first, then وَ + the ten.",
        "tr": "wa ʿishrūna",
        "alts": [
         "wa ʿishrūna",
@@ -1789,7 +1809,7 @@
        "q": "___ ثَلَاثُونَ عَامًا.",
        "x": "عُمْرِي",
        "en": "I am thirty.",
-       "why": "Arabic says my age is.",
+       "why": "Word for word, my age is thirty years.",
        "tr": "ʿumrī",
        "alts": [
         "ʿumrī"
@@ -1809,7 +1829,7 @@
        "q": "الْقَهْوَةُ بِدِينَارٍ ___.",
        "x": "وَنِصْفٍ",
        "en": "The coffee is one and a half dinars.",
-       "why": "And a half is وَ with نِصْف.",
+       "why": "And a half = وَنِصْفٍ.",
        "tr": "wa niṣf",
        "alts": [
         "wa niṣf",
@@ -1854,7 +1874,7 @@
         "kam sir hadha l-kitab",
         "kam sir hadha al-kitab"
        ],
-       "why": "How much, for a price, is بِكَمْ."
+       "why": "How much = بِكَمْ."
       },
       {
        "en": "The juice is two dinars.",
@@ -1927,7 +1947,7 @@
         "anā ʿumrī ʿishrūna ʿāman",
         "ana umri ishrun aman"
        ],
-       "why": "My age is twenty years."
+       "why": "Word for word, my age is twenty years."
       },
       {
        "en": "How old are you? (to a woman)",

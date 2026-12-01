@@ -1,0 +1,1118 @@
+{
+ "gr-que-explicativo-b2": {
+  "id": "gr-que-explicativo-b2",
+  "title": "Relative clauses: que after a comma",
+  "canDo": "",
+  "intro": "Que with commas adds a detail about someone you've already named. Que without commas says which one. It's the same as in English: my brother, who...; the brother who...",
+  "words": [
+   {
+    "x": "la chica que vive al lado",
+    "en": "the girl who lives next door (which girl)"
+   },
+   {
+    "x": "Esa chica, que es mi vecina",
+    "en": "That girl, who is my neighbour, (extra information)"
+   },
+   {
+    "x": "la coma",
+    "en": "the comma"
+   },
+   {
+    "x": "el vecino / la vecina",
+    "en": "the neighbour"
+   },
+   {
+    "x": "simpático",
+    "en": "nice"
+   },
+   {
+    "x": "especificativo",
+    "en": "defining"
+   },
+   {
+    "x": "explicativo",
+    "en": "non defining"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Without commas and with commas"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>los amigos que vinieron</i>: the friends who came (only those)",
+     "<i>mis amigos, que vinieron todos,…</i>: my friends, who all came,…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "After a pronoun"
+   },
+   {
+    "t": "p",
+    "html": "With commas, <i>que</i> can follow <i>yo, tú, nosotros</i> and so on. The verb matches the pronoun: <i>Yo, que soy su mejor amigo, lo sé</i>, I, who am his best friend, know it."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Yo, que es su amigo</i> is wrong: <i>Yo, que soy su amigo.</i>",
+     "<i>Que</i> needs a noun or pronoun before it. For whoever, use <i>quien</i> or <i>el que</i>: <i>El que quiera puede venir</i>, Whoever wants to can come."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mi hermano, que vive en Bogotá, viene a visitarnos en verano.",
+      "en": "My brother, who lives in Bogotá, is coming to visit us in summer."
+     },
+     {
+      "x": "El informe, que ya has leído, no menciona esos datos.",
+      "en": "The report, which you have already read, does not mention that data."
+     },
+     {
+      "x": "Tú, que sabes de esto, deberías opinar.",
+      "en": "You, who know about this, should give your opinion."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the friends who came: los amigos que vinieron",
+   "my friends, who all came: mis amigos, que vinieron todos",
+   "I, who am his friend: yo, que soy su amigo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You have three brothers. \"The brother who lives in Bogotá is coming\": which one?",
+      "options": [
+       "Mi hermano, que vive en Bogotá, viene.",
+       "El hermano que vive en Bogotá viene.",
+       "El hermano, vive en Bogotá, viene."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"You, who know about this\": Tú, que ___ de esto.",
+      "options": [
+       "sabe",
+       "sabes",
+       "saber"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "\"Que\" explicativo: la coma que añade, no que elige",
+  "_test": [
+   [
+    "¿Cuál distingue ENTRE varios hermanos posibles?|Mi hermano, que vive en Bogotá, viene a visitarnos.|El hermano que vive en Bogotá viene a visitarnos.|Ambas por igual",
+    {
+     "q": "You have three brothers. \"The brother who lives in Bogotá is coming\": which one?",
+     "options": [
+      "Mi hermano, que vive en Bogotá, viene.",
+      "El hermano que vive en Bogotá viene.",
+      "El hermano, vive en Bogotá, viene."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué antecedente admite el \"que\" explicativo pero no el especificativo?|un sustantivo común|un pronombre tónico (yo, tú)|un sustantivo plural",
+    {
+     "q": "\"You, who know about this\": Tú, que ___ de esto.",
+     "options": [
+      "sabe",
+      "sabes",
+      "saber"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-subordinadas-relativas-tipos-b2": {
+  "id": "gr-subordinadas-relativas-tipos-b2",
+  "title": "Relative clauses: defining and non defining",
+  "canDo": "",
+  "intro": "A relative clause without commas says which one. Between commas it adds information and takes the indicative. After someone or something that may not exist, use the subjunctive.",
+  "words": [
+   {
+    "x": "de la que",
+    "en": "about which, of which"
+   },
+   {
+    "x": "con las que",
+    "en": "with which"
+   },
+   {
+    "x": "Tú, que…",
+    "en": "You, who…"
+   },
+   {
+    "x": "especificativa",
+    "en": "defining (no commas)"
+   },
+   {
+    "x": "explicativa",
+    "en": "non defining (commas)"
+   },
+   {
+    "x": "estar de acuerdo con",
+    "en": "to agree with"
+   },
+   {
+    "x": "la próxima semana",
+    "en": "next week"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Without commas and with commas"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Which one: <i>La chica de la que te hablé vendrá</i>, The girl I told you about will come.",
+     "Extra information: <i>La profesora, que es argentina, es muy buena</i>, The teacher, who is Argentinian, is very good."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Mood"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Between commas, indicative: <i>Mis amigos, que no quieren venir, están enojados</i>, My friends, who don't want to come, are angry.",
+     "After <i>nadie</i>, <i>nada</i> or someone not known, subjunctive: <i>No conozco a nadie que hable así</i>, I don't know anyone who talks like that."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With an infinitive"
+   },
+   {
+    "t": "p",
+    "html": "After someone or something not known you can use preposition + <i>quien</i> or <i>el que</i> + infinitive: <i>Busco a alguien con quien hablar</i>, I'm looking for someone to talk to."
+   },
+   {
+    "t": "h",
+    "text": "After haber, ver and oír"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hay decisiones con las que no estoy de acuerdo</i>: There are decisions I don't agree with.",
+     "<i>La oí que venía por el pasillo</i>: I heard her coming down the corridor."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "After a pronoun"
+   },
+   {
+    "t": "p",
+    "html": "The verb matches the pronoun: <i>Tú, que te crees tan listo…</i>, You, who think you're so clever…"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No conozco a nadie que habla así</i> is wrong: <i>que hable así.</i>",
+     "<i>Las decisiones que no estoy de acuerdo con</i> is wrong. The preposition goes before: <i>con las que no estoy de acuerdo.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El chico de quien te hablé llega mañana.",
+      "en": "The guy I told you about arrives tomorrow."
+     },
+     {
+      "x": "Esa persona, de la que no me fío nada, lo dijo.",
+      "en": "That person, whom I don't trust at all, said it."
+     },
+     {
+      "x": "Yo, que no sé nada de esto, prefiero no opinar.",
+      "en": "I, who know nothing about this, prefer not to give an opinion."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Which one, no commas: La chica de la que te hablé vendrá.",
+   "Extra information, commas + indicative: La profesora, que es argentina,…",
+   "nadie que + subjunctive: No conozco a nadie que hable así.",
+   "someone to talk to: alguien con quien hablar",
+   "Tú, que + tú form: Tú, que te crees tan listo…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My brother, who lives in Chile, is coming\" (you have one brother): which one?",
+      "options": [
+       "Mi hermano que vive en Chile, viene.",
+       "Mi hermano, que vive en Chile, viene.",
+       "Mi hermano, vive en Chile, viene."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I don't know anyone who talks like that\": which one?",
+      "options": [
+       "No conozco a nadie que habla así.",
+       "No conozco a nadie que hable así.",
+       "No conozco a nadie que hablará así."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿___?\nQue no sabía nada.",
+      "x": "Qué dijiste tú",
+      "en": "What did you say?\nThat I didn't know anything."
+     },
+     {
+      "q": "___ tú, que lo sabes todo, deberías explicarlo.",
+      "x": "Precisamente",
+      "en": "You of all people, who know everything, should explain it."
+     },
+     {
+      "q": "Mejor la escribes tú, que yo ___ me acuerdo.",
+      "x": "ya no",
+      "en": "Better you write it, since I no longer remember. (to a friend)"
+     },
+     {
+      "q": "___ letrero nuevo queda para la próxima semana.",
+      "x": "Lo del",
+      "en": "The new sign business is left for next week."
+     },
+     {
+      "q": "___ saber si habrá huelga la próxima semana.",
+      "x": "Quisiéramos",
+      "en": "We'd like to know if there will be a strike next week."
+     }
+    ]
+   }
+  ],
+  "te": "Relativas: especificativas, explicativas y sus restricciones",
+  "_test": [
+   [
+    "¿Cuál es correcta?|No conozco a nadie que habla así.|No conozco a nadie que hable así.|No conozco a nadie que hablará así.",
+    {
+     "q": "\"I don't know anyone who talks like that\": which one?",
+     "options": [
+      "No conozco a nadie que habla así.",
+      "No conozco a nadie que hable así.",
+      "No conozco a nadie que hablará así."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es explicativa (información añadida, no restrictiva)?|El libro que compré ayer es bueno.|Mi hermano, que vive en Chile, viene en verano.|La chica con la que hablé se llama Ana.",
+    {
+     "q": "\"My brother, who lives in Chile, is coming\" (you have one brother): which one?",
+     "options": [
+      "Mi hermano que vive en Chile, viene.",
+      "Mi hermano, que vive en Chile, viene.",
+      "Mi hermano, vive en Chile, viene."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-quien-quienes-b2": {
+  "id": "gr-quien-quienes-b2",
+  "title": "Relative pronouns: quien and quienes",
+  "canDo": "",
+  "intro": "Quien (plural quienes) is who, whom or whoever, only for people. Use it after a preposition or with no noun before it. Right after a noun, who is que.",
+  "words": [
+   {
+    "x": "quien",
+    "en": "the one who (people only)"
+   },
+   {
+    "x": "quienes",
+    "en": "those who"
+   },
+   {
+    "x": "a quien",
+    "en": "whom, to whom"
+   },
+   {
+    "x": "Quien tiene razón es él.",
+    "en": "The one who is right is him."
+   },
+   {
+    "x": "Quienes lleguen tarde…",
+    "en": "Whoever arrives late… (+ subjunctive)"
+   },
+   {
+    "x": "dirigirse a",
+    "en": "to approach, to address"
+   },
+   {
+    "x": "tener razón",
+    "en": "to be right"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Forms"
+   },
+   {
+    "t": "p",
+    "html": "<i>Quien</i> is the same for men and women: <i>el amigo de quien te hablé, la amiga de quien te hablé</i> (the friend I told you about). Plural: <i>los amigos de quienes te hablé</i>."
+   },
+   {
+    "t": "h",
+    "text": "After a preposition"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La persona a quien me dirigí no supo responderme</i>: The person I asked couldn't answer me.",
+     "<i>Ese profesor, de quien me hablaste, es horrible</i>: That teacher, the one you told me about, is horrible."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With no noun before it"
+   },
+   {
+    "t": "p",
+    "html": "It means the one who, or whoever:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quien tiene razón es él</i>: The one who is right is him.",
+     "<i>He dejado mi dirección para quien la necesite</i>: I've left my address for whoever needs it. (subjunctive, you don't know who)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El chico quien vino</i> is wrong: <i>el chico que vino</i> (the boy who came).",
+     "Not for things. <i>El carro de quien te hablé</i> is wrong: <i>el carro del que te hablé.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Quienes hayan terminado pueden salir.",
+      "en": "Those who have finished may leave."
+     },
+     {
+      "x": "Ese es el compañero de quien te hablé la semana pasada.",
+      "en": "That's the colleague I told you about last week."
+     },
+     {
+      "x": "Para quien quiera aprender, aquí tiene toda la información.",
+      "en": "For whoever wants to learn, here is all the information."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "who, right after a noun: la persona que vino",
+   "preposition + quien: la persona a quien me dirigí",
+   "whoever: quien, quienes",
+   "People only: el carro del que te hablé"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"the car I told you about\": which one?",
+      "options": [
+       "El carro a quien te hablé.",
+       "El carro del que te hablé.",
+       "El carro de quien te hablé."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"the boy who came\": which one?",
+      "options": [
+       "el chico quien vino",
+       "el chico que vino",
+       "el chico a quien vino"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Siempre ___ a quien se va de este café.",
+      "x": "le deseo lo mejor",
+      "en": "I always wish the best to whoever leaves this café."
+     },
+     {
+      "q": "Mariana no ___ fuera Altamira quien pagó.",
+      "x": "afirmó que",
+      "en": "Mariana didn't claim that it was Altamira who paid."
+     },
+     {
+      "q": "___ tenga una queja, que la diga ahora.",
+      "x": "Quien",
+      "en": "Whoever has a complaint should say it now."
+     },
+     {
+      "q": "___ hayan firmado deben quedarse un momento.",
+      "x": "Quienes",
+      "en": "Those who have signed must stay a moment."
+     },
+     {
+      "q": "Quienes ___ en la zona recibirán un aviso.",
+      "x": "vivieren",
+      "en": "Those who live in the area will receive a notice."
+     },
+     {
+      "q": "Cuéntale a ___ quieras, ya no me importa.",
+      "x": "quien",
+      "en": "Tell whoever you want, I don't care any more. (to a friend)"
+     },
+     {
+      "q": "Cuéntale a ___ necesite oírlo lo que pasó aquí.",
+      "x": "quien",
+      "en": "Tell whoever needs to hear it what happened here. (to a friend)"
+     },
+     {
+      "q": "Dile a quien llame que ___.\nDe acuerdo, Tomás.",
+      "x": "no estoy para nadie",
+      "en": "Tell whoever calls that I'm not available to anyone.\nAll right, Tomás."
+     }
+    ]
+   }
+  ],
+  "te": "Quien / quienes: solo para personas",
+  "_test": [
+   [
+    "¿Cuál es incorrecta?|El coche del que te hablé.|El coche de quien te hablé.|El coche que compré ayer.",
+    {
+     "q": "\"the car I told you about\": which one?",
+     "options": [
+      "El carro a quien te hablé.",
+      "El carro del que te hablé.",
+      "El carro de quien te hablé."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál necesita preposición delante?|Quien tiene razón es él.|La persona a quien me dirigí.|Ninguna de las dos",
+    {
+     "q": "\"the boy who came\": which one?",
+     "options": [
+      "el chico quien vino",
+      "el chico que vino",
+      "el chico a quien vino"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-relativo-donde-b2": {
+  "id": "gr-relativo-donde-b2",
+  "title": "Relative clauses with donde",
+  "canDo": "",
+  "intro": "Donde means where. It can replace en el que or en la que after a place, and it can also stand with no noun before it.",
+  "words": [
+   {
+    "x": "donde",
+    "en": "where"
+   },
+   {
+    "x": "el lugar donde",
+    "en": "the place where"
+   },
+   {
+    "x": "donde la última vez",
+    "en": "where we did last time"
+   },
+   {
+    "x": "en el que",
+    "en": "in which"
+   },
+   {
+    "x": "conocerse",
+    "en": "to meet each other"
+   },
+   {
+    "x": "celebrar",
+    "en": "to celebrate"
+   },
+   {
+    "x": "nacer",
+    "en": "to be born"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "After a place"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Este es el lugar donde nos conocimos</i>: This is the place where we met. (the same as <i>en el que nos conocimos</i>)",
+     "With commas, extra information: <i>Estudié en Salamanca, donde nació mi abuela</i>, I studied in Salamanca, where my grandmother was born."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With no noun before it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quedamos donde la última vez</i>: Let's meet where we did last time.",
+     "<i>Nos vemos donde siempre</i>: See you at the usual place."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Donde</i> is not used for time. The day when we met: <i>el día en que nos conocimos</i>.",
+     "It has no accent unless it's a question: <i>¿Dónde vives?</i> (Where do you live?), <i>la casa donde vivo</i> (the house where I live)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ese es el restaurante donde celebramos tu cumpleaños.",
+      "en": "That's the restaurant where we celebrated your birthday."
+     },
+     {
+      "x": "Volví al pueblo donde pasé mi infancia.",
+      "en": "I went back to the village where I spent my childhood."
+     },
+     {
+      "x": "Nos vemos donde siempre.",
+      "en": "See you at the usual place."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the place where: el lugar donde (or en el que)",
+   "with no noun: Quedamos donde la última vez.",
+   "Questions have an accent: ¿Dónde…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"the place where we met\": which one is also right?",
+      "options": [
+       "el lugar en el que nos vimos",
+       "el lugar que nos vimos",
+       "el lugar cual nos vimos"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"See you at the usual place\": Nos vemos ___ siempre.",
+      "options": [
+       "que",
+       "donde",
+       "el que"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ ir sola donde el juez.",
+      "x": "No tienes por qué",
+      "en": "You have no reason to go to the judge on your own. (to a woman)"
+     },
+     {
+      "q": "El lugar ___ se queda en el corazón.",
+      "x": "donde uno nace",
+      "en": "The place where you're born stays in your heart."
+     },
+     {
+      "q": "Precisamente allí fue donde Rosa guardaba las ___.",
+      "x": "joyas",
+      "en": "That's precisely where Rosa kept the jewels."
+     },
+     {
+      "q": "Se le llama ___ al mueble donde trabajo.",
+      "x": "escritorio",
+      "en": "The piece of furniture where I work is called a desk."
+     },
+     {
+      "q": "Al lugar de la ciudad donde vivimos ___ barrio.",
+      "x": "se le llama",
+      "en": "The part of the city where we live is called a neighbourhood."
+     },
+     {
+      "q": "Le ___ firme aquí.\n¿Aquí, donde dice testigo?",
+      "x": "ruego que",
+      "en": "I ask you to sign here.\nHere, where it says witness? (formal)"
+     },
+     {
+      "q": "Me da igual ___ nos sentemos.",
+      "x": "donde",
+      "en": "I don't mind where we sit."
+     },
+     {
+      "q": "¿Dónde nos sentamos?\n___ quieras, me da igual.",
+      "x": "Donde",
+      "en": "Where shall we sit?\nWherever you like, I don't mind."
+     }
+    ]
+   }
+  ],
+  "te": "Donde como relativo: lugares sin repetir \"en el que\"",
+  "_test": [
+   [
+    "\"El lugar donde nos vimos\" equivale a...|el lugar en el que nos vimos|el lugar que nos vimos|el lugar cual nos vimos",
+    {
+     "q": "\"the place where we met\": which one is also right?",
+     "options": [
+      "el lugar en el que nos vimos",
+      "el lugar que nos vimos",
+      "el lugar cual nos vimos"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál indica LUGAR sin antecedente expreso?|que|donde|el que",
+    {
+     "q": "\"See you at the usual place\": Nos vemos ___ siempre.",
+     "options": [
+      "que",
+      "donde",
+      "el que"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-subordinadas-lugar-b2": {
+  "id": "gr-subordinadas-lugar-b2",
+  "title": "Place clauses: donde with indicative or subjunctive",
+  "canDo": "",
+  "intro": "After donde, use the indicative for a place you know and the subjunctive for wherever, a place not decided or not known yet.",
+  "words": [
+   {
+    "x": "donde + indicativo",
+    "en": "where (a known place)"
+   },
+   {
+    "x": "donde + subjuntivo",
+    "en": "wherever (not yet settled)"
+   },
+   {
+    "x": "Voy donde tú dices.",
+    "en": "I'm going where you say."
+   },
+   {
+    "x": "Voy donde tú digas.",
+    "en": "I'll go wherever you say."
+   },
+   {
+    "x": "desde donde",
+    "en": "from where"
+   },
+   {
+    "x": "hacia donde",
+    "en": "towards where"
+   },
+   {
+    "x": "el mar",
+    "en": "the sea"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Indicative or subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Known: <i>Sigue hasta donde hay una torre alta</i>, Go on to where there's a tall tower.",
+     "Not known: <i>Sigue hasta donde veas una torre alta</i>, Go on until you see a tall tower, wherever it is.",
+     "Known: <i>Voy donde tú dices</i>, I'm going where you say.",
+     "Not known: <i>Voy donde tú digas</i>, I'll go wherever you say."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With prepositions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>de donde, desde donde</i>: from where",
+     "<i>adonde, a donde</i>: to where. <i>Iremos adonde nos digan</i>, We'll go wherever they tell us.",
+     "<i>hacia donde</i>: towards where. <i>Gira hacia donde te indique la señal</i>, Turn whichever way the sign tells you.",
+     "<i>por donde</i>: the way, through where. <i>Pasa por donde están ellos</i>, Go past where they are."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "General statements"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Always true, indicative: <i>Donde hay bondad no hay injusticias</i>, Where there is kindness there is no injustice.",
+     "Any future case, subjunctive: <i>Donde haya bondad habrá justicia</i>, Wherever there is kindness there will be justice."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Estaciona donde puedas.",
+      "en": "Park wherever you can."
+     },
+     {
+      "x": "Volvimos por donde habíamos venido.",
+      "en": "We went back the way we had come."
+     },
+     {
+      "x": "Iremos adonde nos digan.",
+      "en": "We'll go wherever they tell us."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Known place, indicative: donde hay una torre",
+   "Wherever, subjunctive: donde veas una torre",
+   "from, to, towards, through: de donde, adonde, hacia donde, por donde"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He lives where his grandmother was born\": Vive donde ___ su abuela.",
+      "options": [
+       "nació",
+       "naciera",
+       "nazca"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"We'll go wherever you decide\": Iremos donde tú ___.",
+      "options": [
+       "decides",
+       "decidas",
+       "decidiste"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Oraciones subordinadas de lugar: donde con indicativo o subjuntivo",
+  "_test": [
+   [
+    "\"Vive donde ___ (nacer) su abuela.\" Un lugar conocido y específico|nació|naciera|nazca",
+    {
+     "q": "\"He lives where his grandmother was born\": Vive donde ___ su abuela.",
+     "options": [
+      "nació",
+      "naciera",
+      "nazca"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Iremos donde tú ___ (decidir).\" Todavía no se sabe cuál|decides|decidas|decidiste",
+    {
+     "q": "\"We'll go wherever you decide\": Iremos donde tú ___.",
+     "options": [
+      "decides",
+      "decidas",
+      "decidiste"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-subordinadas-modo-b2": {
+  "id": "gr-subordinadas-modo-b2",
+  "title": "Manner clauses with como and según",
+  "canDo": "",
+  "intro": "Como and según mean the way or as. Use the indicative for a way you know and the subjunctive for however, a way not decided yet.",
+  "words": [
+   {
+    "x": "como + indicativo",
+    "en": "the way (that is known)"
+   },
+   {
+    "x": "como + subjuntivo",
+    "en": "however (not yet settled)"
+   },
+   {
+    "x": "Hazlo como quieras.",
+    "en": "Do it however you like."
+   },
+   {
+    "x": "Lo hice como dijiste.",
+    "en": "I did it the way you said."
+   },
+   {
+    "x": "según",
+    "en": "according to, as"
+   },
+   {
+    "x": "tal y como",
+    "en": "just as"
+   },
+   {
+    "x": "de modo que",
+    "en": "so that"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Indicative or subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Known: <i>Lo hice como dijiste</i>, I did it the way you said.",
+     "Open: <i>Hazlo como quieras</i>, Do it however you like.",
+     "Known: <i>Lo haré según dices</i>, I'll do it the way you say.",
+     "Open: <i>Lo haré según digas</i>, I'll do it however you tell me to."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Como, según, tal y como"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>como</i>: the way, however",
+     "<i>según</i>: as, according to. A little more formal, often for instructions or a source.",
+     "<i>tal y como</i>: just as",
+     "<i>según</i> + noun: depending on. <i>según el día</i>, depending on the day"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Cocínalo como te guste.",
+      "en": "Cook it however you like."
+     },
+     {
+      "x": "Actuó según le habían indicado.",
+      "en": "He acted as he had been instructed."
+     },
+     {
+      "x": "Hazlo como mejor te parezca.",
+      "en": "Do it however seems best to you."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the way you said, indicative: como dijiste",
+   "however you like, subjunctive: como quieras",
+   "according to, as: según",
+   "depending on the day: según el día"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I do it the way you say\" (you've told me how): Lo hago como tú ___.",
+      "options": [
+       "dices",
+       "digas",
+       "dirías"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Do it however you like\": Hazlo como ___.",
+      "options": [
+       "quieres",
+       "quieras",
+       "quisiste"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Cerrarán el café, según el vecino.\n___ que es mentira.",
+      "x": "Estoy convencido de",
+      "en": "They'll close the café, according to the neighbour.\nI'm convinced it's a lie. (a man speaking)"
+     },
+     {
+      "q": "Según Altamira, el edificio no vale nada.\n___.",
+      "x": "Eso no es cierto",
+      "en": "According to Altamira, the building is worth nothing.\nThat's not true."
+     },
+     {
+      "q": "Habría más de cien afectados, ___.",
+      "x": "según el periódico",
+      "en": "There are reportedly more than a hundred people affected, according to the newspaper."
+     },
+     {
+      "q": "Habría ___ personas en la protesta, según la policía.",
+      "x": "unas doscientas",
+      "en": "There were reportedly some two hundred people at the protest, according to the police."
+     },
+     {
+      "q": "Según fuentes de la policía, ___ de madrugada.",
+      "x": "el accidente ocurrió",
+      "en": "According to police sources, the accident happened in the early hours."
+     },
+     {
+      "q": "___, habría más de mil firmas.",
+      "x": "Según el programa",
+      "en": "According to the programme, there are reportedly more than a thousand signatures."
+     },
+     {
+      "q": "No puedo el sábado, ___ no cuentes conmigo.",
+      "x": "de modo que",
+      "en": "I can't on Saturday, so don't count on me. (to a friend)"
+     },
+     {
+      "q": "Mi hermano habla muy bajo, ___ le pido que repita.",
+      "x": "de modo que",
+      "en": "My brother talks very quietly, so I ask him to repeat."
+     }
+    ]
+   }
+  ],
+  "te": "Oraciones subordinadas de modo: como y según",
+  "_test": [
+   [
+    "\"Lo hago como tú ___ (decir).\" Ya me lo dijiste|dices|digas|dirías",
+    {
+     "q": "\"I do it the way you say\" (you've told me how): Lo hago como tú ___.",
+     "options": [
+      "dices",
+      "digas",
+      "dirías"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Hazlo como ___ (querer).\" Lo que sea que quieras, aún no lo sé|quieres|quieras|quisiste",
+    {
+     "q": "\"Do it however you like\": Hazlo como ___.",
+     "options": [
+      "quieres",
+      "quieras",
+      "quisiste"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Relative clauses",
+  "goal": "I can join sentences with que, quien, donde and como.",
+  "canDo": [
+   "use que with and without a comma",
+   "use quien and quienes",
+   "use donde with the indicative or the subjunctive",
+   "say how something is done, with como and según"
+  ]
+ }
+}

@@ -15,7 +15,7 @@
    "id": "a1-02-l1",
    "title": "A, the and there is",
    "canDo": "say a, some and the with the right gender; ask what something is and answer; say what there is in a place",
-   "intro": "Every French noun is masculine or feminine, and every small word in front of it follows. That is why you learn a noun together with its a or the. This lesson gives you those little words, then the phrases you need to name things and say what a place contains: what is it, it is a door, there is a key. French uses il y a for both there is and there are, so one phrase does the job.",
+   "intro": "Every French noun is masculine or feminine, so learn it with its article (un, une, le or la). This lesson also has c'est (it is) and il y a (there is, there are).",
    "words": [
     {
      "x": "une maison",
@@ -80,8 +80,13 @@
      "text": "A, some, the"
     },
     {
-     "t": "p",
-     "html": "The word for <b>a</b> is <b>un</b> for a masculine noun and <b>une</b> for a feminine one. The plural of both is <b>des</b> ('some'). The word for <b>the</b> is <b>le</b> or <b>la</b>, and <b>les</b> for the plural. Before a vowel or a silent h, <b>le</b> and <b>la</b> both become <b>l'</b>, so you no longer see the gender: you must learn it with the noun."
+     "t": "list",
+     "items": [
+      "<b>a</b>: <i>un</i> before a masculine noun, <i>une</i> before a feminine noun",
+      "<b>some</b>, or no word in English: <i>des</i>, the plural of both",
+      "<b>the</b>: <i>le</i> (masculine), <i>la</i> (feminine), <i>les</i> (plural)",
+      "<b>the</b> before a vowel or a silent h: <i>l'</i>, for both genders"
+     ]
     },
     {
      "t": "table",
@@ -119,15 +124,23 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> the plural -s is silent, so the little word is what you hear. <i>la clé</i> and <i>les clés</i> sound different only by <i>la</i> against <i>les</i>. Listen for the article."
+     "html": "The plural -s is silent, so the article is what you hear: <i>la clé</i> (the key), <i>les clés</i> (the keys)."
     },
     {
      "t": "h",
      "text": "What is it? It is. There is"
     },
     {
-     "t": "p",
-     "html": "Ask <b>Qu'est-ce que c'est ?</b> and answer <b>C'est un magasin</b> or <b>C'est une porte</b>. For several things, write <b>Ce sont des clés</b>. To say what a place holds, use <b>il y a</b>. It never changes: <i>il y a une clé</i> and <i>il y a des clés</i>. Put the place after <b>dans</b>. Join things with <b>et</b> ('and') and <b>mais</b> ('but')."
+     "t": "list",
+     "items": [
+      "<i>Qu'est-ce que c'est ?</i>: What is it?",
+      "<i>c'est</i>: it is",
+      "<i>ce sont</i>: they are. In speech people also say <i>c'est des clés</i> (they're keys); in writing use <i>ce sont</i>.",
+      "<i>il y a</i>: there is, there are. It never changes: <i>il y a une clé</i> (there is a key), <i>il y a des clés</i> (there are keys).",
+      "<i>dans</i>: in",
+      "<i>et</i>: and",
+      "<i>mais</i>: but"
+     ]
     },
     {
      "t": "ex",
@@ -151,16 +164,12 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> in speech you will hear <i>c'est des clés</i>. In writing, use <i>ce sont des clés</i>. And do not change <i>il y a</i> for plural."
-    },
-    {
      "t": "h",
-     "text": "Is it masculine or feminine?"
+     "text": "Masculine or feminine"
     },
     {
      "t": "p",
-     "html": "There is no way to guess from the English idea of the thing: a table is feminine, a desk is masculine. Some endings help, but only as a guide."
+     "html": "The meaning doesn't tell you the gender: <i>une table</i> (a table) is feminine, <i>un bureau</i> (a desk) is masculine. Some endings help:"
     },
     {
      "t": "table",
@@ -178,12 +187,12 @@
       [
        "-age, -eau",
        "masculine",
-       "un étage, un bureau"
+       "un étage (a floor), un bureau (a desk)"
       ],
       [
        "-e",
-       "feminine, but not always",
-       "une porte, un immeuble (a block of flats)"
+       "feminine, but often not",
+       "une porte (a door), but un immeuble (a block of flats)"
       ]
      ],
      "targetCols": [
@@ -192,20 +201,20 @@
     },
     {
      "t": "note",
-     "html": "<b>Warning:</b> there are exceptions. <i>Une image</i> and <i>une page</i> end in -age and are feminine. So always learn <i>un</i> or <i>une</i> with the noun."
+     "html": "Exceptions: <i>une image</i> (a picture) and <i>une page</i> (a page) end in -age and are feminine."
     }
    ],
    "rules": [
-    "un / une (a), des (some); le / la (the), l' before a vowel, les",
-    "the plural -s is silent: listen to the article",
-    "Qu'est-ce que c'est ? C'est un / une. Ce sont des.",
-    "il y a never changes; dans + place",
-    "learn the gender with every noun"
+    "a: un, une. some: des",
+    "the: le, la, l' before a vowel, les",
+    "Qu'est-ce que c'est ?: What is it?",
+    "c'est: it is. ce sont: they are",
+    "il y a: there is, there are"
    ],
    "sets": [
     {
      "kind": "gap",
-     "title": "Choose the little word",
+     "title": "Choose the article",
      "items": [
       {
        "q": "___ maison est ici. (the)",
@@ -232,7 +241,7 @@
        "q": "Ce sont ___ clés. (some)",
        "x": "des",
        "en": "They are keys.",
-       "why": "Plural of un and une is des."
+       "why": "The plural of un and une is des."
       },
       {
        "q": "___ horloge est dans la chambre. (the)",
@@ -247,7 +256,7 @@
        "q": "Il y a ___ fenêtres dans la chambre. (some)",
        "x": "des",
        "en": "There are windows in the bedroom.",
-       "why": "Plural: des."
+       "why": "Fenêtres is plural, so des."
       },
       {
        "q": "___ clés sont ici. (the)",
@@ -269,7 +278,7 @@
     },
     {
      "kind": "choose",
-     "title": "Right noun, right little word",
+     "title": "Pick the right form",
      "items": [
       {
        "q": "a window",
@@ -282,7 +291,7 @@
        "why": "Fenêtre is feminine, so une."
       },
       {
-       "q": "the staircase (before a vowel)",
+       "q": "the staircase",
        "options": [
         "la escalier",
         "l'escalier",
@@ -299,7 +308,7 @@
         "Ce sont des clés."
        ],
        "answer": 2,
-       "why": "Write ce sont before a plural."
+       "why": "They are, before a noun = ce sont."
       },
       {
        "q": "a shop",
@@ -339,7 +348,7 @@
         "Quelle est la cour ?"
        ],
        "answer": 0,
-       "why": "Qu'est-ce que c'est ? is the set question."
+       "why": "Qu'est-ce que c'est ? = What is it?"
       },
       {
        "q": "the floors",
@@ -349,7 +358,7 @@
         "la étages"
        ],
        "answer": 1,
-       "why": "A plural gets les."
+       "why": "Plural the = les."
       }
      ],
      "help": "Pick the correct form."
@@ -432,9 +441,9 @@
   },
   {
    "id": "a1-02-l2",
-   "title": "Through the nose, and joined up",
-   "canDo": "say and spot the nasal vowels; spell the eau, au and oi sounds; link words with liaison after les, des, vous and un",
-   "intro": "This is a sound lesson. French has vowels said partly through the nose, and the n or m that follows them is not pronounced. You will learn the four nasal sounds, the spellings that share one sound, and liaison: a hidden consonant that jumps from one word to the next. With these three things you can read a sentence aloud and spell what you hear.",
+   "title": "Nasal vowels and liaison",
+   "canDo": "say the nasal vowels; spell the eau, au and oi sounds; link words after les, des, vous and un",
+   "intro": "This lesson is about sounds: nasal vowels (said partly through the nose), spellings that share a sound, and liaison, when a silent final consonant is said before a vowel.",
    "words": [
     {
      "x": "un ami / une amie",
@@ -488,11 +497,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The nasal vowels"
+     "text": "Nasal vowels"
     },
     {
      "t": "p",
-     "html": "When a vowel is followed by <b>n</b> or <b>m</b> and then a consonant (or the end of the word), the letter is not said. Instead the vowel is said through the nose, a little as in English 'song'. There are four of them to know."
+     "html": "When a vowel comes before <b>n</b> or <b>m</b> and then a consonant, or the end of the word, the n or m isn't said. The vowel goes through the nose, a little as in song."
     },
     {
      "t": "table",
@@ -505,22 +514,22 @@
       [
        "an, en",
        "ah through the nose",
-       "dans, chambre, enfant"
+       "dans (in), chambre (bedroom), enfant (child)"
       ],
       [
        "on",
        "oh through the nose",
-       "maison, bonjour, nombre"
+       "maison (house), bonjour (hello), nombre (number)"
       ],
       [
        "in, ain, ein",
        "a as in cat, through the nose",
-       "cinq (five), voisin, demain (tomorrow)"
+       "cinq (five), voisin (neighbour), demain (tomorrow)"
       ],
       [
        "un",
-       "close to in: many speakers say them alike",
-       "un, un ami"
+       "close to in; many people say them alike",
+       "un ami (a friend)"
       ]
      ],
      "targetCols": [
@@ -529,19 +538,18 @@
     },
     {
      "t": "p",
-     "html": "The nasal vowel disappears when the n is doubled or followed by a vowel: then n is heard and the vowel is an ordinary one. Compare <b>bon / bonne</b>, <b>voisin / voisine</b>, <b>un / une</b>."
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap:</b> do not say the n in <i>bon</i> or <i>chambre</i>. And watch <i>grande</i>: the d is heard, but the vowel stays nasal, because the n is followed by a d, not by a vowel."
+     "html": "When the n is doubled or comes before a vowel, you hear the n and the vowel isn't nasal: <b>bon / bonne</b> (good), <b>voisin / voisine</b> (neighbour), <b>un / une</b> (a). In <i>grande</i> (big) the n comes before d, so the vowel is still nasal."
     },
     {
      "t": "h",
-     "text": "One sound, several spellings"
+     "text": "Same sound, different spellings"
     },
     {
-     "t": "p",
-     "html": "<b>eau</b>, <b>au</b> and often <b>o</b> are the same sound, a clean <i>oh</i>: <i>bureau</i>, <i>oiseau</i>, <i>au revoir</i>, <i>mot</i>. The spelling <b>oi</b> is said <i>wa</i>, as in <i>trois</i> and <i>voisin</i>."
+     "t": "list",
+     "items": [
+      "<b>eau</b>, <b>au</b> and often <b>o</b>: <i>oh</i>. <i>bureau</i> (desk), <i>au revoir</i> (goodbye), <i>mot</i> (word)",
+      "<b>oi</b>: <i>wa</i>. <i>trois</i> (three), <i>voisin</i> (neighbour), <i>oiseau</i> (bird)"
+     ]
     },
     {
      "t": "ex",
@@ -562,37 +570,43 @@
     },
     {
      "t": "h",
-     "text": "Liaison: the hidden consonant"
+     "text": "Liaison"
     },
     {
      "t": "p",
-     "html": "A final consonant is usually silent. But after small words that lead into the next one, such as <b>les, des, un, vous, nous, on</b>, it is said when the next word begins with a vowel. <b>s</b> is said like z; <b>n</b> stays n. Do not link after <b>et</b>."
+     "html": "After short words like <b>les, des, un, vous, nous, on</b>, the final consonant is said when the next word begins with a vowel or a silent h. <b>s</b> sounds like z and <b>n</b> like n. There is no liaison after <b>et</b> (and)."
     },
     {
      "t": "table",
      "head": [
       "Written",
+      "Means",
       "Said as"
      ],
      "rows": [
       [
        "les étages",
+       "the floors",
        "lay-zay-tazh"
       ],
       [
        "des amis",
+       "friends",
        "day-za-mee"
       ],
       [
        "un ami",
+       "a friend",
        "un-na-mee"
       ],
       [
        "vous êtes",
+       "you are",
        "voo-zet"
       ],
       [
        "un ami et un oiseau",
+       "a friend and a bird",
        "no link after et"
       ]
      ],
@@ -602,7 +616,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>ami</i> and <i>amie</i> sound exactly the same. What you hear is the article: <i>un</i> through the nose, then an n, or <i>une</i> with the sound of <i>tu</i>. In writing the final -e shows it too."
+     "html": "<i>Ami</i> (a man) and <i>amie</i> (a woman) sound the same. You hear the difference in the article: <i>un ami</i>, <i>une amie</i>."
     },
     {
      "t": "ex",
@@ -620,14 +634,14 @@
    ],
    "rules": [
     "an, en, on, in, ain, un: nasal vowel, no n sound",
-    "bon / bonne: n heard when doubled or followed by a vowel",
-    "eau, au and often o: one sound. oi says wa",
+    "n doubled or before a vowel: you hear it, bonne, voisine",
+    "eau, au, often o: oh. oi: wa",
     "liaison after les, des, un, vous, nous, on; not after et"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Which has the same nasal sound?",
+     "title": "Same nasal vowel",
      "items": [
       {
        "q": "Same nasal sound as « dans » (an, en):",
@@ -680,24 +694,24 @@
        "why": "Chambre and grand share the an sound."
       },
       {
-       "q": "Which word has the n heard?",
+       "q": "In which word do you hear the n?",
        "options": [
         "bon",
         "bonne",
         "maison"
        ],
        "answer": 1,
-       "why": "Bonne has a doubled n, which is heard."
+       "why": "The n is doubled in bonne, so you hear it."
       },
       {
-       "q": "Which word keeps a nasal vowel even with an e on the end?",
+       "q": "Which word has a nasal vowel?",
        "options": [
         "bonne",
         "voisine",
         "grande"
        ],
        "answer": 2,
-       "why": "In grande the n is followed by d, so the vowel stays nasal."
+       "why": "In grande the n comes before d, so the vowel is nasal."
       }
      ],
      "help": "Pick the word with the same nasal vowel as the first word."
@@ -713,16 +727,16 @@
         "yes, link them"
        ],
        "answer": 1,
-       "why": "Les is followed by a vowel: liaison."
+       "why": "Étages begins with a vowel: liaison."
       },
       {
-       "q": "et un ami",
+       "q": "et un ami (between et and un)",
        "options": [
         "no link",
         "yes, link them"
        ],
        "answer": 0,
-       "why": "Never link after et."
+       "why": "No liaison after et."
       },
       {
        "q": "vous êtes",
@@ -731,7 +745,7 @@
         "yes, link them"
        ],
        "answer": 1,
-       "why": "Vous is followed by a vowel: liaison."
+       "why": "Êtes begins with a vowel: liaison."
       },
       {
        "q": "des amis",
@@ -740,7 +754,7 @@
         "no link"
        ],
        "answer": 0,
-       "why": "Des is followed by a vowel."
+       "why": "Amis begins with a vowel: liaison."
       },
       {
        "q": "les portes",
@@ -749,7 +763,7 @@
         "no link"
        ],
        "answer": 1,
-       "why": "Portes begins with a consonant, so there is no link."
+       "why": "Portes begins with a consonant: no liaison."
       },
       {
        "q": "un ami",
@@ -758,7 +772,7 @@
         "no link"
        ],
        "answer": 0,
-       "why": "Un is followed by a vowel."
+       "why": "Ami begins with a vowel: liaison."
       },
       {
        "q": "un bureau",
@@ -767,7 +781,7 @@
         "no link"
        ],
        "answer": 1,
-       "why": "Bureau begins with a consonant."
+       "why": "Bureau begins with a consonant: no liaison."
       }
      ],
      "help": "Choose yes if the last letter of the first word is said in this phrase."
@@ -779,7 +793,7 @@
       {
        "q": "Un ois___ (a bird)",
        "x": "eau",
-       "why": "The oh sound at the end of oiseau is written eau."
+       "why": "The oh sound here is written eau."
       },
       {
        "q": "Un bur___ (a desk)",
@@ -789,12 +803,12 @@
       {
        "q": "Un voisin, une ___ (neighbour)",
        "x": "voisine",
-       "why": "The feminine ends in -e, and the n is heard."
+       "why": "Feminine: voisine, and you hear the n."
       },
       {
        "q": "Un ami, une ___ (friend)",
        "x": "amie",
-       "why": "The feminine adds -e."
+       "why": "Feminine: amie."
       },
       {
        "q": "Un ___ voisin (good)",
@@ -806,7 +820,7 @@
        "q": "Une ___ voisine (good)",
        "x": "bonne",
        "en": "a good neighbour",
-       "why": "Feminine: bonne, with a doubled n."
+       "why": "Feminine: bonne, with two ns."
       },
       {
        "q": "L'escalier est ___. (big)",
@@ -879,9 +893,9 @@
   },
   {
    "id": "a1-02-l3",
-   "title": "To have, to be, to count",
+   "title": "To have, to be and numbers",
    "canDo": "use avoir and the whole of être; count to thirty; give your age and say you are hungry or cold",
-   "intro": "Two verbs carry most of French: être, to be, which you already know, and avoir, to have. You will finish être and learn avoir, then count to thirty. Counting leads straight to age, and here French differs from English: you do not say you are twenty-five, you say you have twenty-five years. The same trick works for hunger and cold.",
+   "intro": "Être is to be and avoir is to have. French uses avoir, not être, for age, hunger, thirst and cold.",
    "words": [
     {
      "x": "j'ai",
@@ -943,7 +957,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Avoir, to have, and the rest of être"
+     "text": "Avoir and être"
     },
     {
      "t": "table",
@@ -990,8 +1004,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Use <b>ils</b> for a group of men, or a mixed group, even if only one is a man. Use <b>elles</b> only when everyone is female. <b>On</b> is the everyday way to say we and takes the <i>il</i> form: <i>on est ici</i>."
+     "t": "list",
+     "items": [
+      "<i>ils</i>: they, for men or a mixed group",
+      "<i>elles</i>: they, for women only",
+      "<i>on</i>: we in everyday speech, with the <i>il</i> form: <i>on est ici</i>, we're here"
+     ]
     },
     {
      "t": "ex",
@@ -1016,11 +1034,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>ils ont</i> has a z sound (<i>il-zon</i>), and <i>ils sont</i> has an s (<i>il-son</i>). Only that sound tells the verbs apart."
+     "html": "<i>Ils ont</i> (they have) is said <i>il-zon</i>, with a z. <i>Ils sont</i> (they are) is said <i>il-son</i>, with an s."
     },
     {
      "t": "h",
-     "text": "Numbers, zero to thirty"
+     "text": "Numbers from 0 to 30"
     },
     {
      "t": "table",
@@ -1044,7 +1062,7 @@
     },
     {
      "t": "p",
-     "html": "Say <b>vingt et un</b> for 21, with <b>et</b> only there. For 22 to 29 write the hyphen: <b>vingt-deux</b>. Newer spelling puts hyphens everywhere (<i>vingt-et-un</i>), and both are accepted."
+     "html": "21 is <i>vingt et un</i>. From 22 to 29 there is a hyphen: <i>vingt-deux</i>. The newer spelling <i>vingt-et-un</i> is correct too."
     },
     {
      "t": "h",
@@ -1052,7 +1070,16 @@
     },
     {
      "t": "p",
-     "html": "French says you <i>have</i> your age: <b>J'ai vingt-cinq ans</b>, and always with <b>ans</b>. Ask a friend <b>Tu as quel âge ?</b>. The same pattern works for feelings of the body: <b>avoir faim</b> (hungry), <b>avoir soif</b> (thirsty), <b>avoir froid</b> (cold), <b>avoir chaud</b> (warm)."
+     "html": "Age: <b>avoir + number + ans</b> (years). <i>J'ai vingt-cinq ans</i> is word for word I have twenty-five years. The same verb is used in:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>avoir faim</i>: to be hungry",
+      "<i>avoir soif</i>: to be thirsty",
+      "<i>avoir froid</i>: to be cold",
+      "<i>avoir chaud</i>: to be hot"
+     ]
     },
     {
      "t": "ex",
@@ -1077,15 +1104,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>je suis vingt-cinq ans</i> and <i>je suis faim</i> are English habits in French clothes. With age, hunger, thirst and cold, always avoir."
+     "html": "<b>Watch out:</b> <i>Je suis vingt-cinq ans</i> and <i>Je suis faim</i> are wrong. Use <i>avoir</i>: <i>J'ai vingt-cinq ans. J'ai faim.</i>"
     }
    ],
    "rules": [
     "avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont",
-    "être: nous sommes, ils sont",
-    "age with avoir and ans: j'ai vingt ans",
-    "ils for mixed groups, elles for women only",
-    "avoir faim, soif, froid, chaud"
+    "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont",
+    "I am twenty: j'ai vingt ans",
+    "they: ils (men or mixed), elles (women only)",
+    "hungry, thirsty, cold, hot: avoir faim, soif, froid, chaud"
    ],
    "sets": [
     {
@@ -1147,54 +1174,54 @@
      "title": "Age, feelings and groups",
      "items": [
       {
-       "q": "You say you are twenty-five.",
+       "q": "You're twenty-five. What do you say?",
        "options": [
         "Je suis vingt-cinq ans.",
         "J'ai vingt-cinq ans.",
         "J'ai vingt-cinq."
        ],
        "answer": 1,
-       "why": "Age takes avoir, with ans."
+       "why": "Age = avoir + number + ans."
       },
       {
-       "q": "You say you are hungry.",
+       "q": "You're hungry. What do you say?",
        "options": [
         "Je suis faim.",
         "Je faim.",
         "J'ai faim."
        ],
        "answer": 2,
-       "why": "Hungry is avoir faim."
+       "why": "Avoir faim = to be hungry."
       },
       {
-       "q": "Samia and Lucien are talking. How do you say they are here?",
+       "q": "Samia and Lucien: \"They are here.\"",
        "options": [
         "Ils sont ici.",
         "Elles sont ici.",
         "Ils ont ici."
        ],
        "answer": 0,
-       "why": "A mixed group is ils, and the verb is sont."
+       "why": "A mixed group is ils, and they are = ils sont."
       },
       {
-       "q": "Samia and Claire are talking. How do you say they are here?",
+       "q": "Samia and Claire: \"They are here.\"",
        "options": [
         "Ils sont ici.",
         "Elles sont ici.",
         "Elles ont ici."
        ],
        "answer": 1,
-       "why": "A group of women is elles, and the verb is sont."
+       "why": "Women only is elles, and they are = elles sont."
       },
       {
-       "q": "You ask a friend how old he is.",
+       "q": "You ask a friend how old he is. What do you say?",
        "options": [
         "Tu es quel âge ?",
         "Quel âge êtes ?",
         "Tu as quel âge ?"
        ],
        "answer": 2,
-       "why": "Age takes avoir."
+       "why": "Age = avoir."
       },
       {
        "q": "We have two brothers (use on).",
@@ -1217,14 +1244,14 @@
        "why": "Twenty-one is vingt et un."
       },
       {
-       "q": "You say she is cold.",
+       "q": "\"She is cold\": which one?",
        "options": [
         "Elle est froid.",
         "Elle est froide.",
         "Elle a froid."
        ],
        "answer": 2,
-       "why": "Cold with a person takes avoir."
+       "why": "A person who is cold: avoir froid."
       }
      ]
     },
@@ -1233,7 +1260,7 @@
      "title": "Say it in French",
      "items": [
       {
-       "en": "I am twenty. (use avoir)",
+       "en": "I am twenty.",
        "x": "J'ai vingt ans.",
        "alts": [
         "J'ai 20 ans."

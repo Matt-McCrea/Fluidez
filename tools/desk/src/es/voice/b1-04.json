@@ -1,0 +1,4488 @@
+{
+ "gr-condicionales-b1": {
+  "id": "gr-condicionales-b1",
+  "title": "Real conditions: si + present, future or command",
+  "canDo": "use if sentences about the future",
+  "intro": "For if sentences about the future, use si + present, as in English: Si llueve, no iré (If it rains, I won't go).",
+  "words": [
+   {
+    "x": "si + presente",
+    "en": "if + present"
+   },
+   {
+    "x": "Si tengo tiempo, iré.",
+    "en": "If I have time, I'll go."
+   },
+   {
+    "x": "Si puedes, ayúdame.",
+    "en": "If you can, help me."
+   },
+   {
+    "x": "cancelar",
+    "en": "to cancel"
+   },
+   {
+    "x": "la excursión",
+    "en": "the trip"
+   },
+   {
+    "x": "aprobar",
+    "en": "to pass"
+   },
+   {
+    "x": "celebrar",
+    "en": "to celebrate"
+   },
+   {
+    "x": "preguntar",
+    "en": "to ask"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>si + present, future</b>: <i>Si tengo tiempo, iré</i>, If I have time, I'll go.",
+     "<b>si + present, command</b>: <i>Si puedes, ayúdame</i>, If you can, help me.",
+     "<b>si + present, present</b>: <i>Si llueve, nos quedamos en la casa</i>, If it rains, we stay (or we'll stay) at home."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The <i>si</i> part can come second: <i>Te llamo si encuentro las llaves</i>, I'll call you if I find the keys."
+   },
+   {
+    "t": "h",
+    "text": "Whether"
+   },
+   {
+    "t": "p",
+    "html": "<i>Si</i> can also mean whether. Then the future is fine: <i>No sé si vendrá</i>, I don't know whether she'll come."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Si llueva mañana</i> is wrong. After <i>si</i>, don't use the present subjunctive: <i>Si llueve mañana</i>.",
+     "<i>si</i> is if, <i>sí</i> is yes: <i>Sí, si salgo temprano</i>, Yes, if I get off early."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Si llueve mañana, cancelaremos la excursión.",
+      "en": "If it rains tomorrow, we'll cancel the trip."
+     },
+     {
+      "x": "Si no entiendes algo, pregúntame sin problema.",
+      "en": "If you don't understand something, just ask me."
+     },
+     {
+      "x": "Si apruebo el examen, celebraré con mis amigos.",
+      "en": "If I pass the exam, I'll celebrate with my friends."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "si + present, future: Si tengo tiempo, iré.",
+   "si + present, command: Si puedes, ayúdame.",
+   "si + present, present: Si llueve, nos quedamos.",
+   "whether: si: No sé si vendrá."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is she coming tomorrow?",
+      "options": [
+       "Yes",
+       "No",
+       "He doesn't know"
+      ],
+      "answer": 2,
+      "x": "No sé si vendrá mañana.",
+      "why": "No sé si = I don't know whether."
+     },
+     {
+      "q": "When will she call?",
+      "options": [
+       "Every morning",
+       "If she finds the keys",
+       "If she loses the keys"
+      ],
+      "answer": 1,
+      "x": "Te llamo si encuentro las llaves.",
+      "why": "Si encuentro = if I find."
+     },
+     {
+      "q": "When will she stay at home?",
+      "options": [
+       "If it rains",
+       "If it's sunny",
+       "Whatever the weather"
+      ],
+      "answer": 0,
+      "x": "Si llueve, no iré.",
+      "why": "Si + present: llueve."
+     },
+     {
+      "q": "You're hungry. What should you do?",
+      "options": [
+       "Cook for her",
+       "Eat something",
+       "Wait until dinner"
+      ],
+      "answer": 1,
+      "x": "Si tienes hambre, come algo.",
+      "why": "Come algo = eat something."
+     },
+     {
+      "q": "Is he coming?",
+      "options": [
+       "Yes, if he gets off early",
+       "Yes, if you go too",
+       "No, he's working"
+      ],
+      "answer": 0,
+      "x": "¿Vas a venir?\nSí, si salgo temprano.",
+      "why": "Sí = yes, si = if."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "If it rains, we'll stay home.",
+      "x": "Si llueve, nos quedamos en la casa.",
+      "alts": [
+       "Si llueve, nos [quedamos|vamos a quedar|quedaremos] en (la) casa."
+      ]
+     },
+     {
+      "en": "If you have time, come over for lunch. (to a friend)",
+      "x": "Si tienes tiempo, ven a almorzar.",
+      "alts": [
+       "Si tienes tiempo, [ven|vente] a almorzar."
+      ]
+     },
+     {
+      "en": "I'll call you if I find the keys. (to a friend)",
+      "x": "Te llamaré si encuentro las llaves.",
+      "alts": [
+       "Te [llamaré|llamo|voy a llamar] si encuentro las llaves."
+      ]
+     },
+     {
+      "en": "If it's sunny, we'll go to the finca.",
+      "x": "Si hace sol, iremos a la finca.",
+      "alts": [
+       "Si hace sol, [iremos|vamos a ir|vamos] a la finca."
+      ]
+     },
+     {
+      "en": "I don't know if she'll come.",
+      "x": "No sé si vendrá.",
+      "alts": [
+       "No sé si [vendrá|va a venir|viene]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If you don't understand something, ask me. (to a friend)",
+      "x": "Si no entiendes algo, pregúntame."
+     },
+     {
+      "en": "If I pass the exam, I'll celebrate with my friends.",
+      "x": "Si paso el examen, celebraré con mis amigos.",
+      "alts": [
+       "Si [paso|apruebo] el examen, [celebraré|voy a celebrar|celebro] con mis amigos."
+      ]
+     },
+     {
+      "en": "Will you come if I invite you? (to a friend)",
+      "x": "¿Vendrás si te invito?",
+      "alts": [
+       "¿[Vendrás|Vienes|Vas a venir] si te invito?"
+      ]
+     },
+     {
+      "en": "If she comes, we'll make arepas.",
+      "x": "Si ella viene, haremos arepas.",
+      "alts": [
+       "Si (ella) viene, [haremos|vamos a hacer|hacemos] arepas."
+      ]
+     },
+     {
+      "en": "If you can, help me tomorrow. (to a friend)",
+      "x": "Si puedes, ayúdame mañana."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write your plans for next weekend: one line with si hace sol (if it's sunny) and one with si llueve (if it rains).",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bsi hace (sol|buen tiempo)",
+        "label": "si hace sol and what you'll do"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bsi llueve",
+        "label": "si llueve and what you'll do"
+       }
+      ],
+      "model": "Si hace sol, iré a montar en bicicleta por la ciclovía. Si llueve, me quedaré en la casa viendo una película."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"If Carlota comes, we'll go\": which one?",
+      "options": [
+       "Si vendrá Carlota, iremos.",
+       "Si viene Carlota, iremos.",
+       "Si venga Carlota, iremos."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"If you can, help me\": Si puedes, ___.",
+      "options": [
+       "me ayudarás",
+       "ayúdame",
+       "ayudarme"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Condicionales reales: si + futuro, si + imperativo",
+  "_test": [
+   [
+    "What does si mean here?|If, as a condition|Yes, of course|Whether",
+    {
+     "q": "Is she coming tomorrow?",
+     "options": [
+      "Yes",
+      "No",
+      "He doesn't know"
+     ],
+     "answer": 2,
+     "x": "No sé si vendrá mañana.",
+     "why": "No sé si = I don't know whether."
+    }
+   ],
+   [
+    "When will she call?|Every morning|Only if she finds them|As soon as she loses them",
+    {
+     "q": "When will she call?",
+     "options": [
+      "Every morning",
+      "If she finds the keys",
+      "If she loses the keys"
+     ],
+     "answer": 1,
+     "x": "Te llamo si encuentro las llaves.",
+     "why": "Si encuentro = if I find."
+    }
+   ],
+   [
+    "Why llueve and not lloverá?|The si half keeps the present|It's raining right now|It rains every day",
+    {
+     "q": "When will she stay at home?",
+     "options": [
+      "If it rains",
+      "If it's sunny",
+      "Whatever the weather"
+     ],
+     "answer": 0,
+     "x": "Si llueve, no iré.",
+     "why": "Si + present: llueve."
+    }
+   ],
+   [
+    "What is she telling you to do?|Cook something for her|Eat something|Wait until dinner",
+    {
+     "q": "You're hungry. What should you do?",
+     "options": [
+      "Cook for her",
+      "Eat something",
+      "Wait until dinner"
+     ],
+     "answer": 1,
+     "x": "Si tienes hambre, come algo.",
+     "why": "Come algo = eat something."
+    }
+   ],
+   [
+    "What is she answering?|Yes, if she leaves early|Only if you come too|No, she's leaving early",
+    {
+     "q": "Is he coming?",
+     "options": [
+      "Yes, if he gets off early",
+      "Yes, if you go too",
+      "No, he's working"
+     ],
+     "answer": 0,
+     "x": "¿Vas a venir?\nSí, si salgo temprano.",
+     "why": "Sí = yes, si = if."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write your plans for next weekend: one line with si hace sol (if it's sunny) and one with si llueve (if it rains).",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bsi hace (sol|buen tiempo)",
+       "label": "si hace sol and what you'll do"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bsi llueve",
+       "label": "si llueve and what you'll do"
+      }
+     ],
+     "model": "Si hace sol, iré a montar en bicicleta por la ciclovía. Si llueve, me quedaré en la casa viendo una película."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|Si vendrá Carlota, iremos.|Si viene Carlota, iremos.|Si venga Carlota, iremos.",
+    {
+     "q": "\"If Carlota comes, we'll go\": which one?",
+     "options": [
+      "Si vendrá Carlota, iremos.",
+      "Si viene Carlota, iremos.",
+      "Si venga Carlota, iremos."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Si tengo tiempo, ___.\" (I'll go: future)|voy|iré|iba",
+    {
+     "q": "\"If you can, help me\": Si puedes, ___.",
+     "options": [
+      "me ayudarás",
+      "ayúdame",
+      "ayudarme"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-aconsejar-b1": {
+  "id": "fn-aconsejar-b1",
+  "title": "Giving advice (deberías, yo que tú)",
+  "canDo": "give advice",
+  "intro": "To give advice, use podrías (you could), deberías (you should) or tendrías que (you'd have to) + infinitive. After yo que tú (if I were you), use the conditional.",
+  "words": [
+   {
+    "x": "Deberías…",
+    "en": "You should…"
+   },
+   {
+    "x": "Podrías…",
+    "en": "You could…"
+   },
+   {
+    "x": "Yo que tú…",
+    "en": "If I were you…"
+   },
+   {
+    "x": "Tendrías que…",
+    "en": "You'd have to…"
+   },
+   {
+    "x": "Te aconsejo…",
+    "en": "I advise you…"
+   },
+   {
+    "x": "Es importante que…",
+    "en": "It's important that… (+ subjunctive)"
+   },
+   {
+    "x": "el especialista",
+    "en": "the specialist"
+   },
+   {
+    "x": "el jefe",
+    "en": "the boss"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "You could, you should"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>podrías + infinitive</b>: you could",
+     "<b>deberías + infinitive</b>: you should",
+     "<b>tendrías que + infinitive</b>: you should, you'd have to"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Podrías trabajar un poco menos.",
+      "en": "You could work a bit less."
+     },
+     {
+      "x": "Deberías dormir un poco más.",
+      "en": "You should sleep a bit more."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>usted</i>: <i>podría, debería, tendría que</i>."
+   },
+   {
+    "t": "h",
+    "text": "If I were you"
+   },
+   {
+    "t": "p",
+    "html": "<b>yo que tú, yo en tu lugar + conditional</b>"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Yo que tú, consultaría con un especialista.",
+      "en": "If I were you, I would see a specialist."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I advise you, I recommend"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>te aconsejo, te recomiendo + infinitive</b>: <i>Te aconsejo ir a la policía</i>, I advise you to go to the police.",
+     "<b>te aconsejo que, te recomiendo que + subjunctive</b>: <i>Te recomiendo que vayas</i>, I recommend that you go."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "More ways"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo mejor es…</i>, <i>Lo mejor sería…</i> + infinitive: the best thing is to…, would be to…",
+     "<i>¿Y si…?</i>: what if…?",
+     "<i>Intenta</i> + infinitive: try to…",
+     "<i>Es importante que…</i>, <i>Es necesario que…</i>, <i>Es conveniente que…</i> + subjunctive: it's important, necessary, a good idea that… (formal)"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es importante que bebas mucha agua todos los días.",
+      "en": "It's important that you drink a lot of water every day."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Yo que tú, voy al médico</i> is wrong. Use the conditional: <i>Yo que tú, iría al médico</i>, If I were you, I'd go to the doctor.",
+     "<i>Te aconsejo que ir</i> is wrong. Say <i>Te aconsejo ir</i> or <i>Te aconsejo que vayas.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tendrías que hablar con tu jefe sobre esto.",
+      "en": "You should talk to your boss about this."
+     },
+     {
+      "x": "¿Y si le cuentas todo lo que ha pasado?",
+      "en": "What if you told him everything that happened?"
+     },
+     {
+      "x": "Intenta hacer un poco de deporte cada semana.",
+      "en": "Try to do a bit of exercise every week."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "you could / should: podrías / deberías + infinitive",
+   "you'd have to: tendrías que + infinitive",
+   "if I were you: yo que tú + conditional",
+   "te recomiendo + infinitive, te recomiendo que + subjunctive",
+   "es importante que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who could you talk to?",
+      "options": [
+       "Your doctor",
+       "Your boss",
+       "Your friend"
+      ],
+      "answer": 1,
+      "x": "Podrías hablar con tu jefe.",
+      "why": "Podrías = you could."
+     },
+     {
+      "q": "Should you sign, in her view?",
+      "options": [
+       "Yes",
+       "Only part of it",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Yo que tú, no firmaría nada.",
+      "why": "Yo que tú, no firmaría = if I were you, I wouldn't sign."
+     },
+     {
+      "q": "When should you go to the doctor?",
+      "options": [
+       "Today",
+       "Tomorrow",
+       "Some time this week"
+      ],
+      "answer": 0,
+      "x": "Tendrías que ir al médico hoy mismo.",
+      "why": "Hoy mismo = today, this very day."
+     },
+     {
+      "q": "Who should read the contract?",
+      "options": [
+       "She should",
+       "You should",
+       "The landlord should"
+      ],
+      "answer": 1,
+      "x": "Te recomiendo que leas bien el contrato.",
+      "why": "Que leas = that you read."
+     },
+     {
+      "q": "What does she think is best?",
+      "options": [
+       "Going now",
+       "Forgetting it",
+       "Waiting a week"
+      ],
+      "answer": 2,
+      "x": "Lo mejor sería esperar una semana.",
+      "why": "Lo mejor sería = the best thing would be."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "If I were you, I'd talk to him.",
+      "x": "Yo que tú, hablaría con él.",
+      "alts": [
+       "[Yo que tú|Yo en tu lugar], hablaría con él."
+      ]
+     },
+     {
+      "en": "You should read the contract carefully. (to a friend)",
+      "x": "Deberías leer bien el contrato.",
+      "alts": [
+       "Deberías leer el contrato con cuidado."
+      ]
+     },
+     {
+      "en": "You could look for another apartment. (to a friend)",
+      "x": "Podrías buscar otro apartamento."
+     },
+     {
+      "en": "You'd have to go to the doctor. (to a friend)",
+      "x": "Tendrías que ir al médico."
+     },
+     {
+      "en": "The best thing would be to wait.",
+      "x": "Lo mejor sería esperar."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "If I were you, I wouldn't sign anything.",
+      "x": "Yo que tú, no firmaría nada.",
+      "alts": [
+       "[Yo que tú|Yo en tu lugar], no firmaría nada."
+      ]
+     },
+     {
+      "en": "I recommend that you read the contract carefully. (to a friend)",
+      "x": "Te recomiendo que leas bien el contrato.",
+      "alts": [
+       "Te recomiendo [que leas|leer] bien el contrato.",
+       "Te recomiendo que leas el contrato con cuidado."
+      ]
+     },
+     {
+      "en": "You should sleep a bit more. (to a friend)",
+      "x": "Deberías dormir un poco más."
+     },
+     {
+      "en": "What if you tell him everything that happened? (to a friend)",
+      "x": "¿Y si le cuentas todo lo que pasó?",
+      "alts": [
+       "¿[Y si|Qué tal si] le cuentas todo lo que pasó?"
+      ]
+     },
+     {
+      "en": "It's important that you drink a lot of water. (to a friend)",
+      "x": "Es importante que tomes mucha agua.",
+      "alts": [
+       "Es importante que [tomes|bebas] mucha agua."
+      ]
+     },
+     {
+      "en": "In your place, I'd ask first.",
+      "x": "Yo en tu lugar, preguntaría primero.",
+      "alts": [
+       "[Yo en tu lugar|Yo que tú], preguntaría primero."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend has a problem with money, work or a flatmate. Give two pieces of advice, one of them with yo que tú.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "yo que tú",
+         "yo en tu lugar"
+        ],
+        "label": "yo que tú or yo en tu lugar"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "condicional",
+        "label": "a verb in the conditional: hablaría"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "podrías",
+         "deberías",
+         "tendrías que",
+         "lo mejor"
+        ],
+        "label": "a second piece of advice: podrías, deberías or tendrías que"
+       }
+      ],
+      "model": "Yo que tú, hablaría con el dueño del apartamento. También podrías buscar algo más barato cerca del trabajo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Yo que tú, ___ al médico.\" (ir)",
+      "options": [
+       "voy",
+       "iría",
+       "vaya"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Es importante que ___.\" (descansar, tú)",
+      "options": [
+       "descansas",
+       "descanses",
+       "descansar"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Aconsejar: del condicional a \"yo que tú\"",
+  "_test": [
+   [
+    "How strong is this advice?|Firm: no choice|Gentle: an option|Not advice at all",
+    {
+     "q": "Who could you talk to?",
+     "options": [
+      "Your doctor",
+      "Your boss",
+      "Your friend"
+     ],
+     "answer": 1,
+     "x": "Podrías hablar con tu jefe.",
+     "why": "Podrías = you could."
+    }
+   ],
+   [
+    "What is she saying?|She signed nothing herself|She won't let you sign|In your place, she wouldn't sign",
+    {
+     "q": "Should you sign, in her view?",
+     "options": [
+      "Yes",
+      "Only part of it",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Yo que tú, no firmaría nada.",
+     "why": "Yo que tú, no firmaría = if I were you, I wouldn't sign."
+    }
+   ],
+   [
+    "How firm is this?|Almost no choice|A gentle hint|A mild option",
+    {
+     "q": "When should you go to the doctor?",
+     "options": [
+      "Today",
+      "Tomorrow",
+      "Some time this week"
+     ],
+     "answer": 0,
+     "x": "Tendrías que ir al médico hoy mismo.",
+     "why": "Hoy mismo = today, this very day."
+    }
+   ],
+   [
+    "Who should read the contract?|The speaker should|You should|The landlord should",
+    {
+     "q": "Who should read the contract?",
+     "options": [
+      "She should",
+      "You should",
+      "The landlord should"
+     ],
+     "answer": 1,
+     "x": "Te recomiendo que leas bien el contrato.",
+     "why": "Que leas = that you read."
+    }
+   ],
+   [
+    "What kind of advice is this?|An order to wait|A memory of waiting|General, not personal",
+    {
+     "q": "What does she think is best?",
+     "options": [
+      "Going now",
+      "Forgetting it",
+      "Waiting a week"
+     ],
+     "answer": 2,
+     "x": "Lo mejor sería esperar una semana.",
+     "why": "Lo mejor sería = the best thing would be."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend has a problem with money, work or a flatmate. Give two pieces of advice, one of them with yo que tú.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "yo que tú",
+        "yo en tu lugar"
+       ],
+       "label": "yo que tú or yo en tu lugar"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "condicional",
+       "label": "a verb in the conditional: hablaría"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "podrías",
+        "deberías",
+        "tendrías que",
+        "lo mejor"
+       ],
+       "label": "a second piece of advice: podrías, deberías or tendrías que"
+      }
+     ],
+     "model": "Yo que tú, hablaría con el dueño del apartamento. También podrías buscar algo más barato cerca del trabajo."
+    }
+   ],
+   [
+    "\"Yo que tú, ___ (ir) al médico.\" (condicional)|voy|iría|vaya",
+    {
+     "q": "\"Yo que tú, ___ al médico.\" (ir)",
+     "options": [
+      "voy",
+      "iría",
+      "vaya"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Registro más formal/impersonal:|Podrías descansar más.|Es importante que descanses.|Deberías descansar.",
+    {
+     "q": "\"Es importante que ___.\" (descansar, tú)",
+     "options": [
+      "descansas",
+      "descanses",
+      "descansar"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-temporales-b1": {
+  "id": "gr-temporales-b1",
+  "title": "When + subjunctive: future moments (cuando llegue)",
+  "canDo": "use cuando + subjunctive for a moment that has not come yet",
+  "intro": "For something that hasn't happened yet, use cuando + subjunctive: Te llamaré cuando llegue (I'll call you when I arrive). For the past and for habits, use the indicative.",
+  "words": [
+   {
+    "x": "cuando + subjuntivo",
+    "en": "when (something that hasn't happened yet)"
+   },
+   {
+    "x": "cuando + indicativo",
+    "en": "when (something habitual or past)"
+   },
+   {
+    "x": "Te llamaré cuando llegue.",
+    "en": "I'll call you when I arrive."
+   },
+   {
+    "x": "en cuanto",
+    "en": "as soon as"
+   },
+   {
+    "x": "hasta que",
+    "en": "until"
+   },
+   {
+    "x": "antes de que",
+    "en": "before"
+   },
+   {
+    "x": "después de que",
+    "en": "after"
+   },
+   {
+    "x": "avisar",
+    "en": "to let someone know"
+   },
+   {
+    "x": "las noticias",
+    "en": "the news"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Not yet: subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te llamaré cuando llegue</i>: I'll call you when I arrive.",
+     "<i>Cuando llegues, llámame</i>: When you get here, call me."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Past and habits: indicative"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cuando llegué, lo vi</i>: When I arrived, I saw him.",
+     "<i>Cuando llego a la casa, me quito los zapatos</i>: When I get home, I take my shoes off."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Other time words"
+   },
+   {
+    "t": "p",
+    "html": "These follow the same rule:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en cuanto, tan pronto como</i>: as soon as (in Colombia also <i>apenas</i>)",
+     "<i>hasta que</i>: until",
+     "<i>mientras</i>: while, as long as",
+     "<i>después de que</i>: after"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Antes de que</i> (before) always takes the subjunctive."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te llamaré cuando llegaré</i> and <i>Te llamaré cuando llego</i> are wrong. It's <i>Te llamaré cuando llegue.</i>",
+     "In questions use the future: <i>¿Cuándo vas a llegar?</i> or <i>¿Cuándo llegarás?</i>, When will you arrive?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Avísame en cuanto tengas noticias.",
+      "en": "Let me know as soon as you have news."
+     },
+     {
+      "x": "Esperaré aquí hasta que vuelvas.",
+      "en": "I'll wait here until you come back."
+     },
+     {
+      "x": "Cuando era niño, vivía en Bogotá.",
+      "en": "When I was a child, I lived in Bogotá."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "not yet: cuando + subjunctive: Cuando llegue, te llamo.",
+   "past or habit: cuando + indicative: Cuando llegué, lo vi.",
+   "as soon as, until: en cuanto, hasta que, same rule",
+   "before: antes de que + subjunctive, always"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "When does she go through the park?",
+      "options": [
+       "Once, tomorrow after work",
+       "Whenever she leaves work",
+       "Last week, after work"
+      ],
+      "answer": 1,
+      "x": "Cuando salgo del trabajo, paso por el parque.",
+      "why": "Cuando + indicative: salgo, a habit."
+     },
+     {
+      "q": "When will she call?",
+      "options": [
+       "Right now",
+       "Every day",
+       "As soon as she knows"
+      ],
+      "answer": 2,
+      "x": "Te llamo en cuanto sepa algo.",
+      "why": "She doesn't know yet, so subjunctive: sepa."
+     },
+     {
+      "q": "Has he arrived?",
+      "options": [
+       "Yes",
+       "Not yet",
+       "He isn't coming"
+      ],
+      "answer": 0,
+      "x": "Cuando llegó, ya estábamos comiendo.",
+      "why": "Llegó = he arrived."
+     },
+     {
+      "q": "Until when should you wait?",
+      "options": [
+       "Until five o'clock",
+       "Until you want to leave",
+       "Until she comes back"
+      ],
+      "answer": 2,
+      "x": "Espera aquí hasta que vuelva.",
+      "why": "Hasta que + subjunctive: vuelva."
+     },
+     {
+      "q": "Has this person finished their degree?",
+      "options": [
+       "Yes",
+       "Not yet",
+       "It doesn't say"
+      ],
+      "answer": 1,
+      "x": "¿Qué vas a hacer cuando termines la carrera?",
+      "why": "It hasn't happened yet, so subjunctive: termines."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "When you get here, call me. (to a friend)",
+      "x": "Cuando llegues, llámame.",
+      "alts": [
+       "Llámame cuando llegues."
+      ]
+     },
+     {
+      "en": "As soon as I know anything, I'll let you know. (to a friend)",
+      "x": "En cuanto sepa algo, te aviso.",
+      "alts": [
+       "[En cuanto|Apenas|Tan pronto como] sepa algo, te [aviso|voy a avisar|avisaré].",
+       "Te aviso [en cuanto|apenas|tan pronto como] sepa algo."
+      ]
+     },
+     {
+      "en": "Wait until your mom gets here. (to a friend)",
+      "x": "Espera hasta que llegue tu mamá.",
+      "alts": [
+       "Espera hasta que [llegue tu mamá|tu mamá llegue]."
+      ]
+     },
+     {
+      "en": "When I get home, I take my shoes off.",
+      "x": "Cuando llego a la casa, me quito los zapatos.",
+      "alts": [
+       "Cuando llego a (la) casa, me quito los zapatos."
+      ]
+     },
+     {
+      "en": "When I finished, I called my sister.",
+      "x": "Cuando terminé, llamé a mi hermana."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "What are you going to do when you finish your degree? (to a friend)",
+      "x": "¿Qué vas a hacer cuando termines la carrera?",
+      "alts": [
+       "¿Qué vas a hacer cuando termines [la|tu] carrera?"
+      ]
+     },
+     {
+      "en": "When we have the money, we'll buy a car.",
+      "x": "Cuando tengamos la plata, vamos a comprar un carro.",
+      "alts": [
+       "Cuando tengamos [(la) plata|(el) dinero], [vamos a comprar|compraremos|compramos] un carro."
+      ]
+     },
+     {
+      "en": "As soon as I get out of work, I'll come and get you. (to a friend)",
+      "x": "Apenas salga del trabajo, voy por ti.",
+      "alts": [
+       "[Apenas|En cuanto] salga del trabajo, [voy por ti|paso por ti|te recojo]."
+      ]
+     },
+     {
+      "en": "When I was a kid, I lived in Cali.",
+      "x": "Cuando era niño, vivía en Cali.",
+      "alts": [
+       "Cuando era [niño|niña], vivía en Cali.",
+       "De [niño|niña] vivía en Cali."
+      ]
+     },
+     {
+      "en": "I'll wait for you here until you come back. (to a friend)",
+      "x": "Te espero aquí hasta que vuelvas.",
+      "alts": [
+       "[Te espero|Te voy a esperar|Te esperaré] aquí hasta que [vuelvas|regreses]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about your week: one thing you'll do when something happens, with cuando, and one thing you always do.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "cuando",
+        "label": "something that hasn't happened yet: cuando and the subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "siempre",
+         "todos los días",
+         "cada vez que",
+         "todas las mañanas",
+         "todas las noches"
+        ],
+        "label": "a habit, with siempre or todos los días"
+       }
+      ],
+      "model": "Cuando termine este curso, voy a viajar a Cartagena. Siempre que llego a la casa, llamo a mi mamá."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Te llamaré cuando ___ a casa.\" (llegar, yo)",
+      "options": [
+       "llego",
+       "llegaré",
+       "llegue"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Cuando ___ ayer, lo vi.\" (llegar, yo)",
+      "options": [
+       "llegué",
+       "llegue",
+       "llegaré"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Temporales: cuando + subjuntivo para el futuro",
+  "_test": [
+   [
+    "Is this a habit or one time to come?|One time, still to come|A habit|One time, last week",
+    {
+     "q": "When does she go through the park?",
+     "options": [
+      "Once, tomorrow after work",
+      "Whenever she leaves work",
+      "Last week, after work"
+     ],
+     "answer": 1,
+     "x": "Cuando salgo del trabajo, paso por el parque.",
+     "why": "Cuando + indicative: salgo, a habit."
+    }
+   ],
+   [
+    "When will she call?|Now, she already knows|Every time she hears|As soon as she knows",
+    {
+     "q": "When will she call?",
+     "options": [
+      "Right now",
+      "Every day",
+      "As soon as she knows"
+     ],
+     "answer": 2,
+     "x": "Te llamo en cuanto sepa algo.",
+     "why": "She doesn't know yet, so subjunctive: sepa."
+    }
+   ],
+   [
+    "Has he arrived?|Yes, we were eating|Not yet, he's coming|He comes every day",
+    {
+     "q": "Has he arrived?",
+     "options": [
+      "Yes",
+      "Not yet",
+      "He isn't coming"
+     ],
+     "answer": 0,
+     "x": "Cuando llegó, ya estábamos comiendo.",
+     "why": "Llegó = he arrived."
+    }
+   ],
+   [
+    "How long will you wait?|Five minutes at most|Ever since I left|Until I get back",
+    {
+     "q": "Until when should you wait?",
+     "options": [
+      "Until five o'clock",
+      "Until you want to leave",
+      "Until she comes back"
+     ],
+     "answer": 2,
+     "x": "Espera aquí hasta que vuelva.",
+     "why": "Hasta que + subjunctive: vuelva."
+    }
+   ],
+   [
+    "Why termines and not terminas?|It's a habit|It's still to come|It already happened",
+    {
+     "q": "Has this person finished their degree?",
+     "options": [
+      "Yes",
+      "Not yet",
+      "It doesn't say"
+     ],
+     "answer": 1,
+     "x": "¿Qué vas a hacer cuando termines la carrera?",
+     "why": "It hasn't happened yet, so subjunctive: termines."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about your week: one thing you'll do when something happens, with cuando, and one thing you always do.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "cuando",
+       "label": "something that hasn't happened yet: cuando and the subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "siempre",
+        "todos los días",
+        "cada vez que",
+        "todas las mañanas",
+        "todas las noches"
+       ],
+       "label": "a habit, with siempre or todos los días"
+      }
+     ],
+     "model": "Cuando termine este curso, voy a viajar a Cartagena. Siempre que llego a la casa, llamo a mi mamá."
+    }
+   ],
+   [
+    "\"Te llamaré cuando ___ a casa.\" (llegar, evento futuro)|llego|llegaré|llegue",
+    {
+     "q": "\"Te llamaré cuando ___ a casa.\" (llegar, yo)",
+     "options": [
+      "llego",
+      "llegaré",
+      "llegue"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Cuando ___ (llegar) ayer, lo vi.\" (hecho pasado)|llegué|llegue|llegaré",
+    {
+     "q": "\"Cuando ___ ayer, lo vi.\" (llegar, yo)",
+     "options": [
+      "llegué",
+      "llegue",
+      "llegaré"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-para-que-sin-que-b1": {
+  "id": "gr-para-que-sin-que-b1",
+  "title": "So that, without, before (para que)",
+  "canDo": "say so that, without and before: para que, sin que, antes de que",
+  "intro": "With the same person, use para, sin or antes de + infinitive. When another person does the second action, use para que, sin que or antes de que + subjunctive.",
+  "words": [
+   {
+    "x": "para + verbo",
+    "en": "in order to (the same person)"
+   },
+   {
+    "x": "para que",
+    "en": "so that (someone else)"
+   },
+   {
+    "x": "sin + verbo",
+    "en": "without doing"
+   },
+   {
+    "x": "sin que",
+    "en": "without someone doing"
+   },
+   {
+    "x": "antes de + verbo",
+    "en": "before doing"
+   },
+   {
+    "x": "antes de que",
+    "en": "before someone does"
+   },
+   {
+    "x": "Te lo explico para que lo entiendas.",
+    "en": "I'll explain it to you so that you understand."
+   },
+   {
+    "x": "Llámame antes de salir.",
+    "en": "Call me before you leave."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Same person: infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>para</b>, to, in order to: <i>Estudio para aprender</i>, I study to learn.",
+     "<b>sin</b>, without: <i>Salió sin desayunar</i>, He left without having breakfast.",
+     "<b>antes de</b>, before: <i>Llámame antes de salir</i>, Call me before you leave."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Another person: que + subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>para que</b>, so that: <i>Te lo explico para que lo entiendas</i>, I'll explain it to you so that you understand.",
+     "<b>sin que</b>, without: <i>Siempre sale sin que nadie lo note</i>, He always leaves without anyone noticing.",
+     "<b>antes de que</b>, before: <i>Te llamo antes de que salgas</i>, I'll call you before you leave."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "These three always take the subjunctive. <i>Después de que</i> (after) is like <i>cuando</i>: subjunctive for the future, <i>después de que comamos</i> (after we eat), and for the past people often use the indicative, <i>después de que comimos</i> (after we ate)."
+   },
+   {
+    "t": "h",
+    "text": "In the past"
+   },
+   {
+    "t": "p",
+    "html": "Use the past subjunctive, the form in <i>-ra</i>: <i>Salió sin que nadie lo viera</i>, He left without anyone seeing him. <i>Te lo dije para que lo supieras</i>, I told you so that you'd know."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Antes de que sales</i> is wrong. Use the subjunctive: <i>antes de que salgas</i>.",
+     "<i>Estudio para que aprenda</i> means so that someone else learns. For yourself: <i>Estudio para aprender.</i>",
+     "<i>¿Para qué?</i>, with an accent, is what for?: <i>¿Para qué es esto?</i>, What's this for?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Te dejo las llaves para que entres cuando quieras.",
+      "en": "I'm leaving you the keys so that you can come in whenever you want."
+     },
+     {
+      "x": "Habla bajito para que no se despierte el bebé.",
+      "en": "Speak quietly so the baby doesn't wake up."
+     },
+     {
+      "x": "Tenemos que salir antes de que empiece a llover.",
+      "en": "We have to leave before it starts to rain."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "same person: para, sin, antes de + infinitive",
+   "another person: para que, sin que, antes de que + subjunctive",
+   "in the past: para que + past subjunctive",
+   "what for?: ¿para qué?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who needs to understand?",
+      "options": [
+       "She does",
+       "You do",
+       "Her students do"
+      ],
+      "answer": 1,
+      "x": "Te lo explico para que lo entiendas.",
+      "why": "Entiendas = you understand."
+     },
+     {
+      "q": "Who is going to travel?",
+      "options": [
+       "She is",
+       "Her children",
+       "Her parents"
+      ],
+      "answer": 0,
+      "x": "Ahorro para viajar.",
+      "why": "Para + infinitive: the same person."
+     },
+     {
+      "q": "When should you call?",
+      "options": [
+       "When you're on the bus",
+       "After the bus leaves",
+       "Before the bus leaves"
+      ],
+      "answer": 2,
+      "x": "Llámame antes de que salga el bus.",
+      "why": "Antes de que + subjunctive: salga."
+     },
+     {
+      "q": "Who sees him go?",
+      "options": [
+       "Everybody",
+       "Nobody",
+       "His mum"
+      ],
+      "answer": 1,
+      "x": "Siempre se va sin que nadie lo note.",
+      "why": "Sin que nadie lo note = without anyone noticing."
+     },
+     {
+      "q": "Is the baby awake?",
+      "options": [
+       "Yes",
+       "No",
+       "It doesn't say"
+      ],
+      "answer": 1,
+      "x": "Habla pasito para que no se despierte el bebé.",
+      "why": "Para que no se despierte = so that the baby doesn't wake up."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm leaving you the keys so that you can come in. (to a friend)",
+      "x": "Te dejo las llaves para que entres.",
+      "alts": [
+       "Te dejo las llaves para que (tú) [entres|puedas entrar].",
+       "Te voy a dejar las llaves para que [entres|puedas entrar].",
+       "Te dejo las llaves pa que [entres|puedas entrar]."
+      ]
+     },
+     {
+      "en": "Call me before you leave. (to a friend)",
+      "x": "Llámame antes de que salgas.",
+      "alts": [
+       "Llámame antes de [salir|irte].",
+       "Llámame antes de que (tú) [salgas|te vayas].",
+       "Me llamas antes de que [salgas|te vayas]."
+      ]
+     },
+     {
+      "en": "He left without saying goodbye.",
+      "x": "Se fue sin despedirse.",
+      "alts": [
+       "(Él) se fue sin [despedirse|decir adiós|decir chao].",
+       "Salió sin [despedirse|decir adiós|decir chao].",
+       "Se fue sin despedirse de nadie."
+      ]
+     },
+     {
+      "en": "I'm saving so that my kids can study.",
+      "x": "Ahorro para que mis hijos estudien.",
+      "alts": [
+       "Ahorro para que mis hijos [estudien|puedan estudiar].",
+       "Estoy ahorrando para que mis hijos [estudien|puedan estudiar].",
+       "Ahorro plata para que mis hijos [estudien|puedan estudiar]."
+      ]
+     },
+     {
+      "en": "Water the plants before they dry out. (to a friend)",
+      "x": "Riega las matas antes de que se sequen.",
+      "alts": [
+       "Riega las [matas|plantas] antes de que se sequen.",
+       "Riégame las [matas|plantas] antes de que se sequen.",
+       "Échales agua a las [matas|plantas] antes de que se sequen."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Speak quietly so the baby doesn't wake up. (to a friend)",
+      "x": "Habla pasito para que no se despierte el bebé.",
+      "alts": [
+       "Habla [pasito|bajito|bajo] para que no se despierte el bebé.",
+       "Habla [pasito|bajito|bajo] para que el bebé no se despierte.",
+       "Habla en voz baja para que [no se despierte el bebé|el bebé no se despierte]."
+      ]
+     },
+     {
+      "en": "We have to leave before it starts raining.",
+      "x": "Tenemos que salir antes de que empiece a llover.",
+      "alts": [
+       "Tenemos que [salir|irnos] antes de que empiece a llover.",
+       "Hay que [salir|irse] antes de que empiece a llover.",
+       "Tenemos que [salir|irnos] antes de que llueva."
+      ]
+     },
+     {
+      "en": "I'm going to send you the address so you don't get lost. (to a friend)",
+      "x": "Te voy a mandar la dirección para que no te pierdas.",
+      "alts": [
+       "Te voy a [mandar|enviar] la dirección para que no te pierdas.",
+       "Te [mando|envío] la dirección para que no te pierdas.",
+       "Te [mando|envío] la ubicación para que no te pierdas."
+      ]
+     },
+     {
+      "en": "He always takes my car without me knowing.",
+      "x": "Siempre se lleva mi carro sin que yo sepa.",
+      "alts": [
+       "Siempre se lleva mi carro sin que yo (lo) sepa.",
+       "Siempre me coge el carro sin que yo (lo) sepa.",
+       "Siempre se lleva el carro sin que yo (lo) sepa."
+      ]
+     },
+     {
+      "en": "Before you decide, read the contract. (to someone you call usted)",
+      "x": "Antes de decidir, lea el contrato.",
+      "alts": [
+       "Antes de [decidir|decidirse], lea el contrato.",
+       "Lea el contrato antes de [decidir|decidirse].",
+       "Antes de que decida, lea el contrato."
+      ]
+     },
+     {
+      "en": "I'm sending you this so that you have the plan. We're leaving on Friday before the traffic starts. (to a friend)",
+      "x": "Te mando esto para que tengas el plan. Salimos el viernes antes de que empiece el trancón.",
+      "alts": [
+       "Te [mando|envío] esto para que tengas el plan. [Salimos|Nos vamos] el viernes antes de que empiece el [trancón|tráfico].",
+       "Te [mando|envío] esto para que sepas el plan. [Salimos|Nos vamos] el viernes antes de que empiece el [trancón|tráfico].",
+       "Te [mando|envío] esto para que tengas el plan. El viernes [salimos|nos vamos] antes de que empiece el [trancón|tráfico]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Leave a note for someone looking after your home or your pet: two things to do, one with para que and one with antes de que.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "para que",
+        "label": "para que and the subjunctive"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "antes de que",
+        "label": "antes de que and the subjunctive"
+       }
+      ],
+      "model": "Te dejo plata en la mesa para que compres comida para el perro. Sácalo a caminar antes de que se haga de noche."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I'm saving money to travel\": which one?",
+      "options": [
+       "Ahorro para viajar.",
+       "Ahorro para que viajo.",
+       "Ahorro para viajo."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"He always leaves without anyone noticing\": which one?",
+      "options": [
+       "Siempre sale sin que nadie lo nota.",
+       "Siempre sale sin que nadie lo note.",
+       "Siempre sale sin nadie lo note."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Te llamo antes de que ___. (salir, tú)",
+      "x": "salgas"
+     },
+     {
+      "q": "Te lo explico para que lo ___. (entender, tú)",
+      "x": "entiendas"
+     }
+    ]
+   }
+  ],
+  "te": "Para que, sin que, antes de que",
+  "_test": [
+   [
+    "Who is going to understand?|The one speaking|The person listening|Both of them, together",
+    {
+     "q": "Who needs to understand?",
+     "options": [
+      "She does",
+      "You do",
+      "Her students do"
+     ],
+     "answer": 1,
+     "x": "Te lo explico para que lo entiendas.",
+     "why": "Entiendas = you understand."
+    }
+   ],
+   [
+    "Who is going to travel?|The one saving|Her two kids|Someone she works with",
+    {
+     "q": "Who is going to travel?",
+     "options": [
+      "She is",
+      "Her children",
+      "Her parents"
+     ],
+     "answer": 0,
+     "x": "Ahorro para viajar.",
+     "why": "Para + infinitive: the same person."
+    }
+   ],
+   [
+    "When should he call?|Once the bus has gone|While he's on the bus|Before the bus leaves",
+    {
+     "q": "When should you call?",
+     "options": [
+      "When you're on the bus",
+      "After the bus leaves",
+      "Before the bus leaves"
+     ],
+     "answer": 2,
+     "x": "Llámame antes de que salga el bus.",
+     "why": "Antes de que + subjunctive: salga."
+    }
+   ],
+   [
+    "Does anyone notice him go?|Yes, everybody at the party does|No, nobody does|Only his mom does",
+    {
+     "q": "Who sees him go?",
+     "options": [
+      "Everybody",
+      "Nobody",
+      "His mum"
+     ],
+     "answer": 1,
+     "x": "Siempre se va sin que nadie lo note.",
+     "why": "Sin que nadie lo note = without anyone noticing."
+    }
+   ],
+   [
+    "Why se despierte and not se despierta?|The baby is already awake|It comes after para que|It's something that happens a lot",
+    {
+     "q": "Is the baby awake?",
+     "options": [
+      "Yes",
+      "No",
+      "It doesn't say"
+     ],
+     "answer": 1,
+     "x": "Habla pasito para que no se despierte el bebé.",
+     "why": "Para que no se despierte = so that the baby doesn't wake up."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Leave a note for someone looking after your home or your pet: two things to do, one with para que and one with antes de que.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "para que",
+       "label": "para que and the subjunctive"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "antes de que",
+       "label": "antes de que and the subjunctive"
+      }
+     ],
+     "model": "Te dejo plata en la mesa para que compres comida para el perro. Sácalo a caminar antes de que se haga de noche."
+    }
+   ],
+   [
+    "\"I am saving money to travel.\" (you are the one travelling)|Ahorro para viajar.|Ahorro para que viajo.|Ahorro para viajo.",
+    {
+     "q": "\"I'm saving money to travel\": which one?",
+     "options": [
+      "Ahorro para viajar.",
+      "Ahorro para que viajo.",
+      "Ahorro para viajo."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which one is correct?|Siempre sale sin que nadie lo nota.|Siempre sale sin que nadie lo note.|Siempre sale sin nadie lo note.",
+    {
+     "q": "\"He always leaves without anyone noticing\": which one?",
+     "options": [
+      "Siempre sale sin que nadie lo nota.",
+      "Siempre sale sin que nadie lo note.",
+      "Siempre sale sin nadie lo note."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-atenuacion-b1": {
+  "id": "dc-atenuacion-b1",
+  "title": "Polite requests and opinions (quería, podría)",
+  "canDo": "ask for things, give an opinion and say no politely",
+  "intro": "To be polite, use the imperfect (quería) or the conditional (podría) instead of the present. The meaning is still now.",
+  "words": [
+   {
+    "x": "¿Qué deseaba?",
+    "en": "What can I do for you? (softened)"
+   },
+   {
+    "x": "Venía por…",
+    "en": "I've come about…"
+   },
+   {
+    "x": "Yo diría que…",
+    "en": "I would say that…"
+   },
+   {
+    "x": "¿Podrías…?",
+    "en": "Could you…?"
+   },
+   {
+    "x": "¿Te importaría…?",
+    "en": "Would you mind…?"
+   },
+   {
+    "x": "Me parece que…",
+    "en": "I think that… (softer than creo)"
+   },
+   {
+    "x": "el anuncio",
+    "en": "the advert"
+   },
+   {
+    "x": "los dulces",
+    "en": "the sweets"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Polite imperfect"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quería preguntar por el precio.</i>: I wanted to ask about the price.",
+     "<i>¿Qué deseaba?</i>, <i>¿Qué necesitaba?</i>: What can I do for you? (in a shop or an office)",
+     "<i>Venía por lo del anuncio.</i>: I've come about the advert.",
+     "<i>¿Cómo te llamabas?</i>: What was your name again?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Polite conditional"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Podrías…?</i> (to <i>tú</i>), <i>¿Podría…?</i> (to <i>usted</i>): could you…?",
+     "<i>¿Te importaría…?</i> (to <i>tú</i>), <i>¿Le importaría…?</i> (to <i>usted</i>): would you mind…?",
+     "<i>Yo diría que…</i>: I'd say that…"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Podrías abrir la ventana?",
+      "en": "Could you open the window?"
+     },
+     {
+      "x": "Yo diría que eso no es así.",
+      "en": "I would say that isn't so."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Opinions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Creo que…</i>, <i>Me parece que…</i>: I think that…"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Creo que debes estudiar más.",
+      "en": "I think you should study more."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying no politely"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me temo que…</i>: I'm afraid that…",
+     "<i>Va a ser difícil.</i>: It's going to be difficult.",
+     "<i>Pues va a ser imposible.</i>: Well, it's going to be impossible.",
+     "<i>No va a poder ser.</i>: It won't be possible."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Cómo te llamabas, perdona?",
+      "en": "Sorry, what was your name again?"
+     },
+     {
+      "x": "¿Te importaría cerrar la puerta?",
+      "en": "Would you mind closing the door?"
+     },
+     {
+      "x": "Me parece que no es buena idea comer tantos dulces.",
+      "en": "I don't think it's a good idea to eat so many sweets."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I wanted to…: Quería + infinitive",
+   "Could you…?: ¿Podrías…? / ¿Podría…?",
+   "Would you mind…?: ¿Te importaría…?",
+   "I'd say that…: Yo diría que…",
+   "I'm afraid that…: Me temo que…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does he want to know?",
+      "options": [
+       "The opening hours",
+       "The price",
+       "The address"
+      ],
+      "answer": 1,
+      "x": "Quería preguntar por el precio.",
+      "why": "Quería preguntar = I wanted to ask, a polite way of saying I want to ask."
+     },
+     {
+      "q": "A customer has just come in. What do you say?",
+      "options": [
+       "¿Qué pasaba?",
+       "¿Cómo estaba?",
+       "¿Qué necesitaba?"
+      ],
+      "answer": 2,
+      "why": "¿Qué necesitaba? = What can I do for you?"
+     },
+     {
+      "q": "Can they give you a table?",
+      "options": [
+       "No",
+       "Yes",
+       "Only later"
+      ],
+      "answer": 0,
+      "x": "Me temo que no tenemos mesa.",
+      "why": "Me temo que = I'm afraid that."
+     },
+     {
+      "q": "You asked if it's possible. What is the answer?",
+      "options": [
+       "Yes, of course",
+       "Yes, but not today",
+       "Probably not"
+      ],
+      "answer": 2,
+      "x": "Va a ser difícil, la verdad.",
+      "why": "Va a ser difícil = it's going to be difficult."
+     },
+     {
+      "q": "Does she like the idea?",
+      "options": [
+       "Yes",
+       "No",
+       "She hasn't decided"
+      ],
+      "answer": 1,
+      "x": "Yo diría que no es buena idea.",
+      "why": "Yo diría que = I'd say that."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I wanted to ask you a favour. (to someone you call usted)",
+      "x": "Quería pedirle un favor.",
+      "alts": [
+       "Le quería pedir un favor."
+      ]
+     },
+     {
+      "en": "I've come about the ad.",
+      "x": "Venía por lo del anuncio.",
+      "alts": [
+       "Venía por lo del [anuncio|aviso]."
+      ]
+     },
+     {
+      "en": "I'm afraid we don't have a table.",
+      "x": "Me temo que no tenemos mesa."
+     },
+     {
+      "en": "I'm afraid it won't be possible this week.",
+      "x": "Me temo que no va a poder ser esta semana.",
+      "alts": [
+       "Me temo que no va a [poder ser|ser posible] esta semana."
+      ]
+     },
+     {
+      "en": "I'd say it's better to wait.",
+      "x": "Yo diría que es mejor esperar.",
+      "alts": [
+       "Diría que es mejor esperar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We wanted to book a table for four.",
+      "x": "Queríamos reservar una mesa para cuatro."
+     },
+     {
+      "en": "Could you help me, please? (polite)",
+      "x": "¿Podría ayudarme, por favor?",
+      "alts": [
+       "¿Me podría ayudar, por favor?"
+      ]
+     },
+     {
+      "en": "I'm afraid the doctor has already left.",
+      "x": "Me temo que la doctora ya salió.",
+      "alts": [
+       "Me temo que [la doctora|el doctor] ya [salió|se fue]."
+      ]
+     },
+     {
+      "en": "I think it's going to be difficult.",
+      "x": "Creo que va a ser difícil.",
+      "alts": [
+       "[Creo|Me parece] que va a ser difícil."
+      ]
+     },
+     {
+      "en": "Sorry, what was your name again? (to a friend)",
+      "x": "Perdón, ¿cómo te llamabas?",
+      "alts": [
+       "[Perdón|Disculpa], ¿cómo te llamabas?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Ask a neighbour or a colleague for a favour politely, then give them some bad news with me temo que.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "quería",
+         "queríamos",
+         "venía",
+         "podría",
+         "me gustaría"
+        ],
+        "label": "a polite request: quería, venía or ¿podría...?"
+       },
+       {
+        "type": "containsWord",
+        "word": "me temo que",
+        "label": "bad news with me temo que"
+       }
+      ],
+      "model": "Quería pedirle un favor: ¿podría recibir un paquete mañana? Me temo que no voy a estar en la casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You've forgotten someone's name. What do you say?",
+      "options": [
+       "¿Cómo te llamabas, perdona?",
+       "¿Te importaría llamarme?",
+       "¿Qué deseaba?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Would you mind waiting?\": which one?",
+      "options": [
+       "¿Podrías ayudarme?",
+       "¿Te importaría esperar?",
+       "Yo diría que esperes."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Atenuación: desplazar el tiempo verbal para suavizar",
+  "_test": [
+   [
+    "When does he want to ask?|Yesterday, but he forgot|Right now|Every week",
+    {
+     "q": "What does he want to know?",
+     "options": [
+      "The opening hours",
+      "The price",
+      "The address"
+     ],
+     "answer": 1,
+     "x": "Quería preguntar por el precio.",
+     "why": "Quería preguntar = I wanted to ask, a polite way of saying I want to ask."
+    }
+   ],
+   [
+    "Is she frightened?|No, she's sorry to say it|Yes, very|No, she's annoyed",
+    {
+     "q": "Can they give you a table?",
+     "options": [
+      "No",
+      "Yes",
+      "Only later"
+     ],
+     "answer": 0,
+     "x": "Me temo que no tenemos mesa.",
+     "why": "Me temo que = I'm afraid that."
+    }
+   ],
+   [
+    "How does this answer land?|Like a flat no|Like a firm yes|Like a soft no",
+    {
+     "q": "You asked if it's possible. What is the answer?",
+     "options": [
+      "Yes, of course",
+      "Yes, but not today",
+      "Probably not"
+     ],
+     "answer": 2,
+     "x": "Va a ser difícil, la verdad.",
+     "why": "Va a ser difícil = it's going to be difficult."
+    }
+   ],
+   [
+    "Why diría and not digo?|To talk about later|To sound less blunt|To talk about yesterday",
+    {
+     "q": "Does she like the idea?",
+     "options": [
+      "Yes",
+      "No",
+      "She hasn't decided"
+     ],
+     "answer": 1,
+     "x": "Yo diría que no es buena idea.",
+     "why": "Yo diría que = I'd say that."
+    }
+   ],
+   [
+    "What is the clerk asking?|What you needed last week|Why you came so late|What she can do for you now",
+    {
+     "q": "A customer has just come in. What do you say?",
+     "options": [
+      "¿Qué pasaba?",
+      "¿Cómo estaba?",
+      "¿Qué necesitaba?"
+     ],
+     "answer": 2,
+     "why": "¿Qué necesitaba? = What can I do for you?"
+    }
+   ],
+   [
+    "I wanted to ask you a favour. (polite)|Quería pedirle un favor.",
+    {
+     "en": "I wanted to ask you a favour. (to someone you call usted)",
+     "x": "Quería pedirle un favor.",
+     "alts": [
+      "Le quería pedir un favor."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Ask a neighbour or a colleague for a favour politely, then give them some bad news with me temo que.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "quería",
+        "queríamos",
+        "venía",
+        "podría",
+        "me gustaría"
+       ],
+       "label": "a polite request: quería, venía or ¿podría...?"
+      },
+      {
+       "type": "containsWord",
+       "word": "me temo que",
+       "label": "bad news with me temo que"
+      }
+     ],
+     "model": "Quería pedirle un favor: ¿podría recibir un paquete mañana? Me temo que no voy a estar en la casa."
+    }
+   ],
+   [
+    "\"¿Qué deseaba?\" dicho a un cliente que acaba de llegar: ¿a qué tiempo se refiere realmente?|Al pasado|Al presente, suavizado|Al futuro",
+    {
+     "q": "You've forgotten someone's name. What do you say?",
+     "options": [
+      "¿Cómo te llamabas, perdona?",
+      "¿Te importaría llamarme?",
+      "¿Qué deseaba?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál usa el condicional de MODESTIA (una opinión que puede chocar)?|¿Podrías ayudarme?|Yo diría que no es así.|¿Te importaría esperar?",
+    {
+     "q": "\"Would you mind waiting?\": which one?",
+     "options": [
+      "¿Podrías ayudarme?",
+      "¿Te importaría esperar?",
+      "Yo diría que esperes."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-valorar-b1": {
+  "id": "fn-valorar-b1",
+  "title": "Judging things: it's great that...",
+  "canDo": "say what you think of something, or of what someone does",
+  "intro": "To say what you think of a thing, use ser, estar or me parece. To say what you think of someone's action, use que + subjunctive: Me parece perfecto que te quedes.",
+  "words": [
+   {
+    "x": "Me parece + adjective",
+    "en": "I think it's…"
+   },
+   {
+    "x": "Me parece bien que…",
+    "en": "I think it's good that… (+ subjunctive)"
+   },
+   {
+    "x": "Es una buena idea que…",
+    "en": "It's a good idea that…"
+   },
+   {
+    "x": "estupendo",
+    "en": "great"
+   },
+   {
+    "x": "no está nada mal",
+    "en": "it's not bad at all"
+   },
+   {
+    "x": "¡Qué mal que…!",
+    "en": "It's a shame that…!"
+   },
+   {
+    "x": "el informe",
+    "en": "the report"
+   },
+   {
+    "x": "el descanso",
+    "en": "the break"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "A thing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser</b>: <i>La experiencia ha sido estupenda</i>, The experience was great.",
+     "<b>estar</b>, how something turned out: <i>La fiesta estuvo buenísima</i>, The party was really good.",
+     "<b>me parece, me pareció</b>: <i>La película me pareció aburrida</i>, I found the film boring.",
+     "<b>lo veo, la veo</b>: <i>No me gusta mucho el apartamento, lo veo muy pequeño</i>, I don't like the flat much, I find it very small."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>No está nada mal</i> means it's not bad at all, it's good: <i>El informe que han presentado no está nada mal</i>, The report they submitted isn't bad at all."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estupendo</i>: great",
+     "<i>espectacular</i>: amazing",
+     "<i>aburridísimo</i>: really boring",
+     "<i>pésimo</i>: terrible"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "An action"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>infinitive</b>, with no person named: <i>Cancelar el viaje fue un error</i>, Cancelling the trip was a mistake.",
+     "<b>que + subjunctive</b>, someone's action: <i>Me parece perfecto que te quedes</i>, I think it's great that you're staying. <i>Es una buena idea que te tomes un descanso</i>, It's a good idea for you to take a break."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exclamations"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>qué + adjective + noun</b>: <i>¡Qué interesante este artículo!</i>, What an interesting article!",
+     "<b>qué bien, qué mal, qué bueno que + subjunctive</b>: <i>¡Qué mal que no me ayudes!</i>, It's a shame you're not helping me!"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia people also say <i>¡Qué chévere que…!</i> (How great that…!)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La película fue aburridísima.",
+      "en": "The film was a bore."
+     },
+     {
+      "x": "Me parece una pena que te enojes por esto.",
+      "en": "I think it's a shame you're getting upset about this."
+     },
+     {
+      "x": "¡Qué divertido que estén todos juntos!",
+      "en": "How fun that they're all together!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a thing: ser, estar, me parece + adjective",
+   "how it turned out: estar: La fiesta estuvo buenísima.",
+   "someone's action: me parece bien que + subjunctive",
+   "¡Qué bien que + subjunctive!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How was the party?",
+      "options": [
+       "Not great",
+       "Really good",
+       "Too long"
+      ],
+      "answer": 1,
+      "x": "La fiesta estuvo buenísima.",
+      "why": "Buenísima = really good."
+     },
+     {
+      "q": "What does she think of the restaurant?",
+      "options": [
+       "It's good",
+       "It's terrible",
+       "It's too expensive"
+      ],
+      "answer": 0,
+      "x": "No está nada mal.",
+      "why": "No está nada mal = it's not bad at all."
+     },
+     {
+      "q": "Who is cancelling?",
+      "options": [
+       "She is",
+       "The airline is",
+       "You are"
+      ],
+      "answer": 2,
+      "x": "Me parece un error que canceles el viaje.",
+      "why": "Me parece un error que + subjunctive: canceles, you."
+     },
+     {
+      "q": "How was the service?",
+      "options": [
+       "Excellent",
+       "Terrible",
+       "All right"
+      ],
+      "answer": 1,
+      "x": "El servicio fue pésimo.",
+      "why": "Pésimo = terrible."
+     },
+     {
+      "q": "Did she like the film?",
+      "options": [
+       "No",
+       "Yes",
+       "She hasn't seen it"
+      ],
+      "answer": 0,
+      "x": "La película me pareció aburrida.",
+      "why": "Me pareció = I found it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The party was really good.",
+      "x": "La fiesta estuvo buenísima.",
+      "alts": [
+       "La fiesta estuvo [buenísima|muy buena]."
+      ]
+     },
+     {
+      "en": "I found the movie really boring.",
+      "x": "La película me pareció muy aburrida.",
+      "alts": [
+       "La película me pareció [muy aburrida|aburridísima]."
+      ]
+     },
+     {
+      "en": "The restaurant isn't bad at all.",
+      "x": "El restaurante no está nada mal."
+     },
+     {
+      "en": "Cancelling the trip was a mistake.",
+      "x": "Cancelar el viaje fue un error."
+     },
+     {
+      "en": "It's great that you're coming! (to a friend)",
+      "x": "¡Qué bien que vengas!",
+      "alts": [
+       "¡Qué [bien|bueno|chévere] que vengas!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The service was terrible.",
+      "x": "El servicio fue pésimo.",
+      "alts": [
+       "El servicio [fue|estuvo] pésimo."
+      ]
+     },
+     {
+      "en": "It's a mistake for you to cancel the trip. (to a friend)",
+      "x": "Es un error que canceles el viaje."
+     },
+     {
+      "en": "The experience was excellent.",
+      "x": "La experiencia fue excelente.",
+      "alts": [
+       "La experiencia [fue|estuvo] excelente."
+      ]
+     },
+     {
+      "en": "It would be a mistake to sell the house now.",
+      "x": "Sería un error vender la casa ahora."
+     },
+     {
+      "en": "It's a good idea for you to rest a bit. (to a friend)",
+      "x": "Es buena idea que descanses un poco.",
+      "alts": [
+       "Es (una) buena idea que descanses un poco."
+      ]
+     },
+     {
+      "en": "The concert was amazing!",
+      "x": "¡El concierto estuvo espectacular!",
+      "alts": [
+       "¡El concierto [estuvo|fue] espectacular!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Say what you thought of something you did recently, like a trip, a meal or a film. Then say something nice about what someone is doing, with ¡Qué bien que...!",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "estuvo",
+         "me pareció",
+         "fue"
+        ],
+        "label": "what you thought of it: estuvo, fue or me pareció"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "bien que",
+        "label": "what someone is doing: qué bien que and the subjunctive"
+       }
+      ],
+      "model": "El viaje a Salento estuvo espectacular. ¡Qué bien que mi hermana venga en diciembre!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Me parece perfecto que ___.\" (quedarse, tú)",
+      "options": [
+       "te quedas",
+       "te quedes",
+       "te quedarás"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend tells you she's coming to visit and you're happy. What do you say?",
+      "options": [
+       "¡Qué bien que vengas!",
+       "¡Qué mal que no vengas!",
+       "Me parece un error que vengas."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Valorar: nombre o infinitivo, o que + subjuntivo",
+  "_test": [
+   [
+    "How was the party?|Not great|Really good|Still going on",
+    {
+     "q": "How was the party?",
+     "options": [
+      "Not great",
+      "Really good",
+      "Too long"
+     ],
+     "answer": 1,
+     "x": "La fiesta estuvo buenísima.",
+     "why": "Buenísima = really good."
+    }
+   ],
+   [
+    "What does she think of the restaurant?|It's pretty good|It's terrible|It's closed today",
+    {
+     "q": "What does she think of the restaurant?",
+     "options": [
+      "It's good",
+      "It's terrible",
+      "It's too expensive"
+     ],
+     "answer": 0,
+     "x": "No está nada mal.",
+     "why": "No está nada mal = it's not bad at all."
+    }
+   ],
+   [
+    "Who is cancelling?|The speaker is|The airline is|You are",
+    {
+     "q": "Who is cancelling?",
+     "options": [
+      "She is",
+      "The airline is",
+      "You are"
+     ],
+     "answer": 2,
+     "x": "Me parece un error que canceles el viaje.",
+     "why": "Me parece un error que + subjunctive: canceles, you."
+    }
+   ],
+   [
+    "Where on the scale is this?|The very top|The very bottom|The middle",
+    {
+     "q": "How was the service?",
+     "options": [
+      "Excellent",
+      "Terrible",
+      "All right"
+     ],
+     "answer": 1,
+     "x": "El servicio fue pésimo.",
+     "why": "Pésimo = terrible."
+    }
+   ],
+   [
+    "When is she judging the movie?|After seeing it|Before seeing it|While buying tickets",
+    {
+     "q": "Did she like the film?",
+     "options": [
+      "No",
+      "Yes",
+      "She hasn't seen it"
+     ],
+     "answer": 0,
+     "x": "La película me pareció aburrida.",
+     "why": "Me pareció = I found it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Say what you thought of something you did recently, like a trip, a meal or a film. Then say something nice about what someone is doing, with ¡Qué bien que...!",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "estuvo",
+        "me pareció",
+        "fue"
+       ],
+       "label": "what you thought of it: estuvo, fue or me pareció"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "bien que",
+       "label": "what someone is doing: qué bien que and the subjunctive"
+      }
+     ],
+     "model": "El viaje a Salento estuvo espectacular. ¡Qué bien que mi hermana venga en diciembre!"
+    }
+   ],
+   [
+    "\"Me parece perfecto que ___ (quedarte).\"|te quedas|te quedes|te quedarás",
+    {
+     "q": "\"Me parece perfecto que ___.\" (quedarse, tú)",
+     "options": [
+      "te quedas",
+      "te quedes",
+      "te quedarás"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál NO necesita subjuntivo?|Es una buena idea que descanses.|Cancelar el viaje fue un error.|¡Qué bien que vengas!",
+    {
+     "q": "A friend tells you she's coming to visit and you're happy. What do you say?",
+     "options": [
+      "¡Qué bien que vengas!",
+      "¡Qué mal que no vengas!",
+      "Me parece un error que vengas."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-proponer-sugerir-b1": {
+  "id": "fn-proponer-sugerir-b1",
+  "title": "Making suggestions (¿y si...?, podríamos)",
+  "canDo": "suggest a plan",
+  "intro": "To suggest something, use ¿qué tal si? or ¿y si? + present (how about, what if), or podríamos + infinitive (we could).",
+  "words": [
+   {
+    "x": "¿Y si…?",
+    "en": "What if…? / How about…?"
+   },
+   {
+    "x": "¿Qué tal si…?",
+    "en": "How about…?"
+   },
+   {
+    "x": "¿Te provoca…?",
+    "en": "Do you fancy…?"
+   },
+   {
+    "x": "Podríamos…",
+    "en": "We could…"
+   },
+   {
+    "x": "¿Por qué no…?",
+    "en": "Why don't we…?"
+   },
+   {
+    "x": "Te propongo…",
+    "en": "I suggest…"
+   },
+   {
+    "x": "encontrarse",
+    "en": "to meet up"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Asking what they'd like"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quieres que vayamos a tomar algo?</i>: Do you want us to go for a drink? (<i>que</i> + subjunctive)",
+     "<i>¿Te provoca…?</i> + infinitive or noun: do you feel like…? (Colombia; in Spain <i>¿Te apetece…?</i>)",
+     "<i>¿Qué te parece si…?</i>: what do you think about…? <i>¿Qué te parece si vamos a ver la exposición de Picasso?</i>, What do you think about going to see the Picasso exhibition?",
+     "<i>¿Qué les parece</i> + infinitive<i>?</i>: the same, to several people"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What if, we could"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Y si…?</i>, <i>¿Qué tal si…?</i> + present: what if…?, how about…? <i>¿Y si vamos este año a la playa?</i>, What if we go to the beach this year?",
+     "<i>¿Por qué no…?</i>: why don't we…?",
+     "<i>Podríamos…</i> + infinitive: we could… <i>Podríamos ir a la montaña este fin de semana</i>, We could go to the mountains this weekend.",
+     "<i>Te propongo que…</i> + subjunctive: I suggest that…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "We should, we have to, let's"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Deberíamos…</i> + infinitive: we should… <i>Deberíamos volver a hablar con él</i>, We should talk to him again.",
+     "<i>Tenemos que…</i> + infinitive: we have to…",
+     "<i>¡Vamos a…!</i>: let's go to…!, let's…! <i>¡Vamos a la piscina!</i>, Let's go to the pool!",
+     "a command, with people you know well: <i>Prueba esto</i>, Try this."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Y si vayamos a la playa?</i> is wrong. After <i>¿y si?</i>, use the present indicative: <i>¿Y si vamos a la playa?</i> You can also use the past subjunctive: <i>¿Y si fuéramos a la playa?</i>, What if we went to the beach?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué les parece venir el viernes a casa a cenar?",
+      "en": "What do you think about coming to my place for dinner on Friday?"
+     },
+     {
+      "x": "Podrías pensarlo un poco más. Es una decisión difícil.",
+      "en": "You could think about it a bit more. It's a difficult decision."
+     },
+     {
+      "x": "Prueba esto, seguro que te gusta.",
+      "en": "Try this, I'm sure you'll like it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "what if / how about: ¿Y si…? ¿Qué tal si…? + present",
+   "we could / we should: podríamos / deberíamos + infinitive",
+   "do you want us to…?: ¿Quieres que…? + subjunctive",
+   "do you feel like…?: ¿Te provoca…? (Colombia)",
+   "let's: ¡Vamos a…!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where does she suggest going?",
+      "options": [
+       "To the beach",
+       "To the mountains",
+       "To the park"
+      ],
+      "answer": 1,
+      "x": "Podríamos ir a la montaña este fin de semana.",
+      "why": "Podríamos = we could."
+     },
+     {
+      "q": "When do they have to leave?",
+      "options": [
+       "Now",
+       "Later today",
+       "Tomorrow"
+      ],
+      "answer": 0,
+      "x": "Tenemos que salir ya.",
+      "why": "Ya = now."
+     },
+     {
+      "q": "Who could call the aunt?",
+      "options": [
+       "She could",
+       "Her sister could",
+       "You could"
+      ],
+      "answer": 2,
+      "x": "¿Qué tal si llamas a tu tía?",
+      "why": "¿Qué tal si llamas? = how about you call?"
+     },
+     {
+      "q": "What does he suggest?",
+      "options": [
+       "Opening early",
+       "Closing early",
+       "Staying open late"
+      ],
+      "answer": 1,
+      "x": "¿Y si cerramos temprano hoy?",
+      "why": "¿Y si…? = what if…?"
+     },
+     {
+      "q": "Who should they talk to?",
+      "options": [
+       "Her",
+       "Him",
+       "Nobody yet"
+      ],
+      "answer": 0,
+      "x": "Deberíamos hablar con ella antes.",
+      "why": "Deberíamos = we should."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "How about we go to the movies on Saturday?",
+      "x": "¿Qué tal si vamos a cine el sábado?",
+      "alts": [
+       "¿[Qué tal si|Y si] vamos [a cine|al cine] el sábado?"
+      ]
+     },
+     {
+      "en": "We could go to the mountains.",
+      "x": "Podríamos ir a la montaña."
+     },
+     {
+      "en": "We should talk to him.",
+      "x": "Deberíamos hablar con él."
+     },
+     {
+      "en": "What if we order a pizza?",
+      "x": "¿Y si pedimos una pizza?",
+      "alts": [
+       "¿[Y si|Qué tal si] pedimos (una) pizza?"
+      ]
+     },
+     {
+      "en": "We have to leave now.",
+      "x": "Tenemos que salir ya.",
+      "alts": [
+       "Tenemos que [salir|irnos] [ya|ahora]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We shouldn't sign today.",
+      "x": "No deberíamos firmar hoy.",
+      "alts": [
+       "Hoy no deberíamos firmar."
+      ]
+     },
+     {
+      "en": "How about you invite your cousin? (to a friend)",
+      "x": "¿Qué tal si invitas a tu primo?",
+      "alts": [
+       "¿[Qué tal si|Y si] invitas a tu [primo|prima]?"
+      ]
+     },
+     {
+      "en": "Why don't we go by bus?",
+      "x": "¿Por qué no vamos en bus?"
+     },
+     {
+      "en": "What could we do this weekend?",
+      "x": "¿Qué podríamos hacer este fin de semana?"
+     },
+     {
+      "en": "Try this, it's delicious. (to a friend)",
+      "x": "Prueba esto, está delicioso.",
+      "alts": [
+       "Prueba esto, está [delicioso|buenísimo|riquísimo]."
+      ]
+     },
+     {
+      "en": "Let's go to the movies!",
+      "x": "¡Vamos a cine!",
+      "alts": [
+       "¡Vamos [a cine|al cine]!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Suggest a plan for this weekend to some friends: one idea with ¿qué tal si...? or ¿y si...?, and one with podríamos.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(qu[eé] tal|\\by) si ",
+        "label": "¿qué tal si...? or ¿y si...?"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpodr[ií]amos [a-záéíóúñ]+(ar|er|ir)\\b",
+        "label": "podríamos and an infinitive"
+       }
+      ],
+      "model": "¿Qué tal si vamos a la ciclovía el domingo? Después podríamos almorzar en la casa de Juli."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Do you want us to go to the cinema?\": which one?",
+      "options": [
+       "¿Quieres que vamos al cine?",
+       "¿Quieres que vayamos al cine?",
+       "¿Quieres nosotros ir al cine?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"¿Y si ___ a la playa?\" (ir)",
+      "options": [
+       "vamos",
+       "vayamos",
+       "iremos"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Proponer y sugerir: seis formas, una escala de fuerza",
+  "_test": [
+   [
+    "How hard is she pushing?|Hard: it's an order|Not much: it's an option|Not at all: she refuses",
+    {
+     "q": "Where does she suggest going?",
+     "options": [
+      "To the beach",
+      "To the mountains",
+      "To the park"
+     ],
+     "answer": 1,
+     "x": "Podríamos ir a la montaña este fin de semana.",
+     "why": "Podríamos = we could."
+    }
+   ],
+   [
+    "How does this land?|Close to an order|As a gentle option|As friendly advice",
+    {
+     "q": "When do they have to leave?",
+     "options": [
+      "Now",
+      "Later today",
+      "Tomorrow"
+     ],
+     "answer": 0,
+     "x": "Tenemos que salir ya.",
+     "why": "Ya = now."
+    }
+   ],
+   [
+    "Who would make the call?|The speaker would|Both of them would|You would",
+    {
+     "q": "Who could call the aunt?",
+     "options": [
+      "She could",
+      "Her sister could",
+      "You could"
+     ],
+     "answer": 2,
+     "x": "¿Qué tal si llamas a tu tía?",
+     "why": "¿Qué tal si llamas? = how about you call?"
+    }
+   ],
+   [
+    "What does ¿Y si...? do here?|Gives an order|Floats an idea|Asks for a fact",
+    {
+     "q": "What does he suggest?",
+     "options": [
+      "Opening early",
+      "Closing early",
+      "Staying open late"
+     ],
+     "answer": 1,
+     "x": "¿Y si cerramos temprano hoy?",
+     "why": "¿Y si…? = what if…?"
+    }
+   ],
+   [
+    "What is he doing?|Nudging: we should|Reporting a fact|Giving an order",
+    {
+     "q": "Who should they talk to?",
+     "options": [
+      "Her",
+      "Him",
+      "Nobody yet"
+     ],
+     "answer": 0,
+     "x": "Deberíamos hablar con ella antes.",
+     "why": "Deberíamos = we should."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Suggest a plan for this weekend to some friends: one idea with ¿qué tal si...? or ¿y si...?, and one with podríamos.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(qu[eé] tal|\\by) si ",
+       "label": "¿qué tal si...? or ¿y si...?"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpodr[ií]amos [a-záéíóúñ]+(ar|er|ir)\\b",
+       "label": "podríamos and an infinitive"
+      }
+     ],
+     "model": "¿Qué tal si vamos a la ciclovía el domingo? Después podríamos almorzar en la casa de Juli."
+    }
+   ],
+   [
+    "\"¿Y si ___ (ir) a la playa?\"|vamos|vayamos|iremos",
+    {
+     "q": "\"¿Y si ___ a la playa?\" (ir)",
+     "options": [
+      "vamos",
+      "vayamos",
+      "iremos"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál es la propuesta MÁS fuerte, casi una instrucción?|Podríamos ir al cine.|Tienes que venir a la fiesta.|¿Quieres que vayamos al cine?",
+    {
+     "q": "\"Do you want us to go to the cinema?\": which one?",
+     "options": [
+      "¿Quieres que vamos al cine?",
+      "¿Quieres que vayamos al cine?",
+      "¿Quieres nosotros ir al cine?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-acontecimiento-b1": {
+  "id": "nt-acontecimiento-b1",
+  "title": "Events taking place (tener lugar, celebrarse)",
+  "canDo": "say that something happens, takes place, is held or is cancelled",
+  "intro": "To say when or where an event is, use ser, or tener lugar (to take place) in formal Spanish. To happen is pasar.",
+  "words": [
+   {
+    "x": "tener lugar",
+    "en": "to take place"
+   },
+   {
+    "x": "celebrarse",
+    "en": "to be held"
+   },
+   {
+    "x": "pasar",
+    "en": "to happen"
+   },
+   {
+    "x": "ocurrir",
+    "en": "to occur"
+   },
+   {
+    "x": "suceder",
+    "en": "to happen"
+   },
+   {
+    "x": "el acontecimiento",
+    "en": "the event"
+   },
+   {
+    "x": "la reunión",
+    "en": "the meeting"
+   },
+   {
+    "x": "el jardín",
+    "en": "the garden"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "To be, to take place, to be held"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser</b>: <i>La reunión es el lunes</i>, The meeting is on Monday. <i>Los primeros Juegos Olímpicos fueron en Atenas</i>, The first Olympic Games were in Athens.",
+     "<b>tener lugar</b>, to take place (formal): <i>La reunión tuvo lugar el día 15</i>, The meeting took place on the 15th.",
+     "<b>celebrarse, realizarse</b>, to be held (planned events): <i>La boda se celebró en el jardín</i>, The wedding was held in the garden.",
+     "<b>cancelarse</b>, to be cancelled: <i>El concierto se canceló</i>, The concert was cancelled."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "To happen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>pasar</b>: <i>¿Qué pasó aquí?</i>, What happened here?",
+     "<b>ocurrir, suceder</b>: to happen, to occur (a bit more formal)",
+     "<b>producirse</b>: to happen, to occur (in the news): <i>Se produjo un incendio</i>, There was a fire."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "There is, there was"
+   },
+   {
+    "t": "p",
+    "html": "Use <i>hay, hubo</i> for something new: <i>Hay una reunión el lunes</i>, There's a meeting on Monday. <i>Hubo un incendio</i>, There was a fire."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hay la reunión el lunes</i> is wrong. With <i>el</i> or <i>la</i>, use <i>ser</i>: <i>La reunión es el lunes.</i>",
+     "<i>La fiesta está en mi casa</i> is wrong. For events, use <i>ser</i>: <i>La fiesta es en mi casa</i>, The party is at my house."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El festival se celebra todos los años en julio.",
+      "en": "The festival is held every year in July."
+     },
+     {
+      "x": "La ceremonia tendrá lugar en el auditorio principal.",
+      "en": "The ceremony will take place in the main auditorium."
+     },
+     {
+      "x": "Nunca pasa nada interesante en este pueblo.",
+      "en": "Nothing interesting ever happens in this town."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "where or when an event is: ser: La reunión es el lunes.",
+   "to take place (formal): tener lugar",
+   "to be held: celebrarse",
+   "to happen: pasar, ocurrir, suceder",
+   "there is: hay + una reunión"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What happened in the warehouse?",
+      "options": [
+       "A robbery",
+       "A fire",
+       "A party"
+      ],
+      "answer": 1,
+      "x": "Se produjo un incendio en una bodega del centro.",
+      "why": "Se produjo un incendio = there was a fire."
+     },
+     {
+      "q": "What happened to the concert?",
+      "options": [
+       "It was moved indoors",
+       "It started late",
+       "It was cancelled"
+      ],
+      "answer": 2,
+      "x": "Se canceló el concierto por la lluvia.",
+      "why": "Se canceló = it was cancelled."
+     },
+     {
+      "q": "Where was the wedding?",
+      "options": [
+       "At a finca",
+       "In a church",
+       "In a hotel"
+      ],
+      "answer": 0,
+      "x": "La boda se celebró el sábado en una finca.",
+      "why": "Se celebró = it was held."
+     },
+     {
+      "q": "Where were the protests?",
+      "options": [
+       "In one city",
+       "In the capital",
+       "In several cities"
+      ],
+      "answer": 2,
+      "x": "Las protestas tuvieron lugar en varias ciudades.",
+      "why": "Tuvieron lugar = they took place."
+     },
+     {
+      "q": "When is the meeting?",
+      "options": [
+       "Tomorrow at nine",
+       "Today at nine",
+       "Every day at nine"
+      ],
+      "answer": 0,
+      "x": "Mañana hay reunión a las nueve.",
+      "why": "Hay reunión = there's a meeting."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "What happened last night?",
+      "x": "¿Qué pasó anoche?",
+      "alts": [
+       "¿Qué [pasó|ocurrió|sucedió] anoche?"
+      ]
+     },
+     {
+      "en": "The meeting took place on Tuesday.",
+      "x": "La reunión tuvo lugar el martes.",
+      "alts": [
+       "La reunión [tuvo lugar|se realizó|se celebró|fue] el martes."
+      ]
+     },
+     {
+      "en": "The accident happened in the early hours.",
+      "x": "El accidente ocurrió de madrugada.",
+      "alts": [
+       "El accidente [ocurrió|sucedió|pasó|se produjo] [de madrugada|en la madrugada]."
+      ]
+     },
+     {
+      "en": "The concert was cancelled.",
+      "x": "Se canceló el concierto.",
+      "alts": [
+       "El concierto se canceló.",
+       "Cancelaron el concierto."
+      ]
+     },
+     {
+      "en": "The protests took place in several cities.",
+      "x": "Las protestas tuvieron lugar en varias ciudades.",
+      "alts": [
+       "Las protestas [tuvieron lugar|se realizaron] en varias ciudades."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The Flower Fair is held every year in August.",
+      "x": "La Feria de las Flores se celebra todos los años en agosto.",
+      "alts": [
+       "La Feria de las Flores se [celebra|realiza] [todos los años|cada año] en agosto."
+      ]
+     },
+     {
+      "en": "When will the ceremony take place?",
+      "x": "¿Cuándo tendrá lugar la ceremonia?",
+      "alts": [
+       "¿Cuándo [tendrá lugar|va a tener lugar|será] la ceremonia?"
+      ]
+     },
+     {
+      "en": "There's a meeting tomorrow at nine.",
+      "x": "Mañana hay reunión a las nueve.",
+      "alts": [
+       "Mañana hay (una) reunión a las nueve.",
+       "Hay (una) reunión mañana a las nueve."
+      ]
+     },
+     {
+      "en": "Nothing interesting ever happens in this town.",
+      "x": "Nunca pasa nada interesante en este pueblo.",
+      "alts": [
+       "En este pueblo nunca pasa nada interesante."
+      ]
+     },
+     {
+      "en": "Nobody knows how it happened.",
+      "x": "Nadie sabe cómo pasó.",
+      "alts": [
+       "Nadie sabe cómo [pasó|ocurrió|sucedió]."
+      ]
+     },
+     {
+      "en": "A fire broke out in a warehouse.",
+      "x": "Se produjo un incendio en una bodega."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a real event from this month, like a meeting, a match or a party: when and where it was, and one thing that happened there.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "tuvo lugar",
+         "tuvieron lugar",
+         "se celebró",
+         "se celebraron",
+         "se realizó"
+        ],
+        "label": "when and where: tuvo lugar, se celebró or se realizó"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "pasó",
+         "ocurrió",
+         "sucedió",
+         "hubo",
+         "se produjo"
+        ],
+        "label": "what happened: pasó, ocurrió or hubo"
+       }
+      ],
+      "model": "La fiesta de mi prima se celebró el sábado en una finca. A medianoche pasó algo chistoso: se fue la luz y bailamos a oscuras."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The meeting was on the 15th\": which one?",
+      "options": [
+       "Hubo la reunión el día 15.",
+       "La reunión fue el día 15.",
+       "La reunión estuvo el día 15."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You come home and the kitchen is a mess. What do you ask?",
+      "options": [
+       "¿Qué tuvo?",
+       "¿Qué pasó?",
+       "¿Qué se celebró?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Acontecimiento: tener lugar, celebrarse",
+  "_test": [
+   [
+    "Where would you read this?|In a text to a friend|In a news report|On a birthday card",
+    {
+     "q": "What happened in the warehouse?",
+     "options": [
+      "A robbery",
+      "A fire",
+      "A party"
+     ],
+     "answer": 1,
+     "x": "Se produjo un incendio en una bodega del centro.",
+     "why": "Se produjo un incendio = there was a fire."
+    }
+   ],
+   [
+    "What happened to the concert?|It went indoors|It started late|It was called off",
+    {
+     "q": "What happened to the concert?",
+     "options": [
+      "It was moved indoors",
+      "It started late",
+      "It was cancelled"
+     ],
+     "answer": 2,
+     "x": "Se canceló el concierto por la lluvia.",
+     "why": "Se canceló = it was cancelled."
+    }
+   ],
+   [
+    "When was the wedding?|On Saturday|Next Saturday|Every Saturday",
+    {
+     "q": "Where was the wedding?",
+     "options": [
+      "At a finca",
+      "In a church",
+      "In a hotel"
+     ],
+     "answer": 0,
+     "x": "La boda se celebró el sábado en una finca.",
+     "why": "Se celebró = it was held."
+    }
+   ],
+   [
+    "How many protests were there?|Just one|None so far|Several",
+    {
+     "q": "Where were the protests?",
+     "options": [
+      "In one city",
+      "In the capital",
+      "In several cities"
+     ],
+     "answer": 2,
+     "x": "Las protestas tuvieron lugar en varias ciudades.",
+     "why": "Tuvieron lugar = they took place."
+    }
+   ],
+   [
+    "What is she announcing?|A meeting tomorrow|A meeting that ended|A meeting every day",
+    {
+     "q": "When is the meeting?",
+     "options": [
+      "Tomorrow at nine",
+      "Today at nine",
+      "Every day at nine"
+     ],
+     "answer": 0,
+     "x": "Mañana hay reunión a las nueve.",
+     "why": "Hay reunión = there's a meeting."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a real event from this month, like a meeting, a match or a party: when and where it was, and one thing that happened there.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "tuvo lugar",
+        "tuvieron lugar",
+        "se celebró",
+        "se celebraron",
+        "se realizó"
+       ],
+       "label": "when and where: tuvo lugar, se celebró or se realizó"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "pasó",
+        "ocurrió",
+        "sucedió",
+        "hubo",
+        "se produjo"
+       ],
+       "label": "what happened: pasó, ocurrió or hubo"
+      }
+     ],
+     "model": "La fiesta de mi prima se celebró el sábado en una finca. A medianoche pasó algo chistoso: se fue la luz y bailamos a oscuras."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|Hay la reunión el día 15.|La reunión tuvo lugar el día 15.|La reunión hay el día 15.",
+    {
+     "q": "\"The meeting was on the 15th\": which one?",
+     "options": [
+      "Hubo la reunión el día 15.",
+      "La reunión fue el día 15.",
+      "La reunión estuvo el día 15."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Más informal/hablado para \"to happen\":|tener lugar|pasar|celebrarse",
+    {
+     "q": "You come home and the kitchen is a mess. What do you ask?",
+     "options": [
+      "¿Qué tuvo?",
+      "¿Qué pasó?",
+      "¿Qué se celebró?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-puntualidad-retraso-b1": {
+  "id": "nt-puntualidad-retraso-b1",
+  "title": "On time, late or in a hurry",
+  "canDo": "say that something is late, how long it takes, and that you're in a hurry",
+  "intro": "Con retraso is late, for a train or a plane. Tardar or demorarse is to take time. Tener prisa is to be in a hurry.",
+  "words": [
+   {
+    "x": "a tiempo",
+    "en": "on time"
+   },
+   {
+    "x": "puntual",
+    "en": "punctual"
+   },
+   {
+    "x": "con retraso",
+    "en": "late, delayed"
+   },
+   {
+    "x": "llegar tarde",
+    "en": "to arrive late"
+   },
+   {
+    "x": "adelantarse",
+    "en": "to be early"
+   },
+   {
+    "x": "tardar en",
+    "en": "to take (time) to"
+   },
+   {
+    "x": "el retraso",
+    "en": "the delay"
+   },
+   {
+    "x": "de repente",
+    "en": "suddenly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "On time, early, late"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a tiempo</i>: on time, in time",
+     "<i>puntual</i>: on time, punctual",
+     "<i>temprano</i>: early",
+     "<i>adelantarse</i>: to be early, to come early",
+     "<i>llegar tarde</i>: to arrive late",
+     "<i>con retraso</i>: late, delayed (trains, planes, buses)",
+     "<i>Se me hizo tarde.</i>: I'm running late, it got late."
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El tren llegó puntual, ni un minuto tarde.",
+      "en": "The train arrived punctually, not a minute late."
+     },
+     {
+      "x": "El avión salió con retraso por la niebla.",
+      "en": "The plane left late because of the fog."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia, <i>Qué pena</i> also means sorry: <i>Qué pena, se me hizo tarde</i>, Sorry, I'm late."
+   },
+   {
+    "t": "h",
+    "text": "How long it takes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>tardar (en + infinitive)</b>: to take time: <i>Has tardado mucho en contestar</i>, You took a long time to reply.",
+     "<b>demorarse</b>: the same, more common in Colombia: <i>Te demoraste mucho</i>, You took a long time.",
+     "<i>¿Cuánto se demora el bus?</i>: How long does the bus take?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In a hurry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener prisa</i>, in Colombia <i>tener afán</i>: to be in a hurry",
+     "<i>No hay afán.</i>: There's no rush. (Colombia)",
+     "<i>Date prisa.</i>, <i>Apúrate.</i>: Hurry up."
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Date prisa, que llegamos tarde.",
+      "en": "Hurry up, we're going to be late."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estoy tarde</i> is wrong. Say <i>Llego tarde</i> or <i>Voy tarde</i>, I'm late.",
+     "<i>Estoy en prisa</i> is wrong. It's <i>Tengo prisa</i> or <i>Tengo afán</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Lamentamos el retraso de este vuelo.",
+      "en": "We apologize for the delay of this flight."
+     },
+     {
+      "x": "¿Cuánto se tarda en llegar al centro?",
+      "en": "How long does it take to get downtown?"
+     },
+     {
+      "x": "No tengas prisa, todavía hay tiempo.",
+      "en": "Don't rush, there's still time."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "on time: a tiempo, puntual",
+   "late (trains, planes): con retraso",
+   "to take time: tardar en, demorarse",
+   "to be in a hurry: tener prisa, tener afán (Colombia)",
+   "I'm running late: Se me hizo tarde."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Was the train on time?",
+      "options": [
+       "Yes",
+       "No",
+       "It was early"
+      ],
+      "answer": 1,
+      "x": "El tren llegó con retraso.",
+      "why": "Con retraso = late."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "Why you're late",
+       "When you left",
+       "How long you'll take"
+      ],
+      "answer": 2,
+      "x": "¿Cuánto te demoras en llegar?",
+      "why": "Demorarse = to take time."
+     },
+     {
+      "q": "What should you do, according to him?",
+      "options": [
+       "Hurry up",
+       "Calm down",
+       "Wait for him"
+      ],
+      "answer": 0,
+      "x": "Apúrate, que vamos a llegar tarde.",
+      "why": "Apúrate = hurry up."
+     },
+     {
+      "q": "Is she on time?",
+      "options": [
+       "Yes",
+       "She's early",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Qué pena, se me hizo tarde.",
+      "why": "Se me hizo tarde = I'm running late. Qué pena = sorry."
+     },
+     {
+      "q": "Who got there first?",
+      "options": [
+       "She did",
+       "The others did",
+       "They all arrived together"
+      ],
+      "answer": 0,
+      "x": "Llegué temprano, antes que todos.",
+      "why": "Antes que todos = before everyone."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Sorry, I'm running late.",
+      "x": "Perdón, se me hizo tarde.",
+      "alts": [
+       "[Perdón|Disculpa|Disculpe|Qué pena], se me hizo tarde."
+      ]
+     },
+     {
+      "en": "Hurry up, we're going to be late. (to a friend)",
+      "x": "Apúrate, que vamos a llegar tarde.",
+      "alts": [
+       "Apúrate, (que) [vamos a llegar|llegamos] tarde."
+      ]
+     },
+     {
+      "en": "The flight left late because of the rain.",
+      "x": "El vuelo salió con retraso por la lluvia.",
+      "alts": [
+       "El vuelo salió [con retraso|tarde|retrasado] por la lluvia."
+      ]
+     },
+     {
+      "en": "How long does the bus take?",
+      "x": "¿Cuánto se demora el bus?",
+      "alts": [
+       "¿Cuánto [se demora|tarda|demora] el bus?"
+      ]
+     },
+     {
+      "en": "Relax, there's no rush. (to a friend)",
+      "x": "Tranquilo, no hay afán.",
+      "alts": [
+       "[Tranquilo|Tranquila], no hay [afán|prisa]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'll be there in ten minutes.",
+      "x": "Llego en diez minutos.",
+      "alts": [
+       "[Llego|Voy a llegar|Llegaré] en diez minutos."
+      ]
+     },
+     {
+      "en": "The train arrived on time, not a minute late.",
+      "x": "El tren llegó a tiempo, ni un minuto tarde.",
+      "alts": [
+       "El tren llegó [a tiempo|puntual], ni un minuto tarde."
+      ]
+     },
+     {
+      "en": "You took a long time to answer. (to a friend)",
+      "x": "Te demoraste mucho en contestar.",
+      "alts": [
+       "[Te demoraste|Tardaste] mucho en [contestar|responder]."
+      ]
+     },
+     {
+      "en": "We're sorry about the delay.",
+      "x": "Lamentamos el retraso."
+     },
+     {
+      "en": "Hurry up, the bus is leaving. (polite)",
+      "x": "Apúrese, que el bus ya se va.",
+      "alts": [
+       "Apúrese, (que) el bus [ya se va|se va|ya sale]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone is waiting for you. Text them: say you're late, why, and how long you'll be.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "se me hizo tarde",
+         "voy tarde",
+         "llego tarde",
+         "llegar tarde",
+         "retraso"
+        ],
+        "label": "you're late: se me hizo tarde"
+       },
+       {
+        "type": "containsWord",
+        "word": "minutos",
+        "label": "how long, in minutos"
+       }
+      ],
+      "model": "Qué pena, se me hizo tarde y el metro va lleno. Llego en quince minutos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The plane left late\":",
+      "options": [
+       "El avión salió con prisa.",
+       "El avión salió con retraso.",
+       "El avión salió puntual."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend is rushing, but you have plenty of time. What do you say?",
+      "options": [
+       "Apúrate.",
+       "No hay afán.",
+       "Se me hizo tarde."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Puntualidad y retraso: llegar a tiempo, con retraso",
+  "_test": [
+   [
+    "What is late?|The speaker|The train|The driver",
+    {
+     "q": "Was the train on time?",
+     "options": [
+      "Yes",
+      "No",
+      "It was early"
+     ],
+     "answer": 1,
+     "x": "El tren llegó con retraso.",
+     "why": "Con retraso = late."
+    }
+   ],
+   [
+    "What is she asking?|Why you're so late|When you left home|How long you'll take",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "Why you're late",
+      "When you left",
+      "How long you'll take"
+     ],
+     "answer": 2,
+     "x": "¿Cuánto te demoras en llegar?",
+     "why": "Demorarse = to take time."
+    }
+   ],
+   [
+    "What does he want?|You to hurry|You to calm down|You to wait",
+    {
+     "q": "What should you do, according to him?",
+     "options": [
+      "Hurry up",
+      "Calm down",
+      "Wait for him"
+     ],
+     "answer": 0,
+     "x": "Apúrate, que vamos a llegar tarde.",
+     "why": "Apúrate = hurry up."
+    }
+   ],
+   [
+    "Who is she blaming?|The traffic on the way|Her boss at the office|Nobody: it got late",
+    {
+     "q": "Is she on time?",
+     "options": [
+      "Yes",
+      "She's early",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Qué pena, se me hizo tarde.",
+     "why": "Se me hizo tarde = I'm running late. Qué pena = sorry."
+    }
+   ],
+   [
+    "When did she arrive?|Early|Late|Right on the dot",
+    {
+     "q": "Who got there first?",
+     "options": [
+      "She did",
+      "The others did",
+      "They all arrived together"
+     ],
+     "answer": 0,
+     "x": "Llegué temprano, antes que todos.",
+     "why": "Antes que todos = before everyone."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone is waiting for you. Text them: say you're late, why, and how long you'll be.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "se me hizo tarde",
+        "voy tarde",
+        "llego tarde",
+        "llegar tarde",
+        "retraso"
+       ],
+       "label": "you're late: se me hizo tarde"
+      },
+      {
+       "type": "containsWord",
+       "word": "minutos",
+       "label": "how long, in minutos"
+      }
+     ],
+     "model": "Qué pena, se me hizo tarde y el metro va lleno. Llego en quince minutos."
+    }
+   ],
+   [
+    "\"Retraso\" y \"tener prisa\": ¿son lo mismo?|sí, sinónimos exactos|no, describen cosas distintas|solo en el pasado",
+    {
+     "q": "Your friend is rushing, but you have plenty of time. What do you say?",
+     "options": [
+      "Apúrate.",
+      "No hay afán.",
+      "Se me hizo tarde."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-b1-consejo": {
+  "id": "task-b1-consejo",
+  "title": "Practice: give a friend advice",
+  "canDo": "answer a friend who asks for advice",
+  "intro": "A friend has a problem. Write back with three pieces of advice, using podrías, yo que tú, lo mejor sería or deberías.",
+  "words": [
+   {
+    "x": "Deberías…",
+    "en": "You should…"
+   },
+   {
+    "x": "Yo que tú…",
+    "en": "If I were you…"
+   },
+   {
+    "x": "Podrías…",
+    "en": "You could…"
+   },
+   {
+    "x": "Lo mejor es…",
+    "en": "The best thing is…"
+   },
+   {
+    "x": "Te aconsejo que…",
+    "en": "I advise you to… (+ subjunctive)"
+   },
+   {
+    "x": "No te preocupes.",
+    "en": "Don't worry."
+   },
+   {
+    "x": "el problema",
+    "en": "the problem"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write a message from a friend with a problem, then your answer. Include:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "three pieces of advice",
+     "at least two verbs in the conditional",
+     "<i>yo que tú</i> (if I were you) or <i>lo mejor sería</i> (the best thing would be)",
+     "something kind at the end"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te entiendo.</i>: I understand.",
+     "<i>Podrías…</i> + infinitive: you could…",
+     "<i>Deberías…</i> + infinitive: you should… (it can sound like telling someone off)",
+     "<i>Yo que tú,…</i>, <i>Yo en tu lugar,…</i> + conditional: if I were you,…",
+     "<i>Lo mejor sería…</i> + infinitive: the best thing would be to…",
+     "<i>Te aconsejo que…</i> + subjunctive: I advise you to…",
+     "<i>No te preocupes.</i>: Don't worry.",
+     "<i>Tranquila, Tranquilo.</i>: Relax, don't worry. (to a woman, to a man)",
+     "<i>Todo va a salir bien.</i>: It'll all turn out fine."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Example"
+   },
+   {
+    "t": "model",
+    "title": "a problem and a reply",
+    "html": "<b>Ella:</b> No sé qué hacer. Me han ofrecido un puesto mejor pagado pero en otra ciudad, y aquí tengo a toda mi familia.<br><br><b>Tú:</b> Uf, vaya dilema. Yo que tú, primero preguntaría si hay opción de teletrabajar algunos días: mucha gente lo hace ahora y nadie te lo va a ofrecer si no lo pides. Podrías también pedir unos meses de prueba antes de mudarte del todo. Lo mejor sería hablarlo con ellos con calma, sin decidir nada esta semana. Si al final no sale, tampoco pasa nada: con esa oferta encima de la mesa, aquí ya sabes lo que vales."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Yo que tú, preguntaría primero.",
+      "en": "If I were you, I'd ask first."
+     },
+     {
+      "x": "Podrías pedir unos meses de prueba.",
+      "en": "You could ask for a few months' trial."
+     },
+     {
+      "x": "Lo mejor sería hablarlo con calma.",
+      "en": "The best thing would be to talk it over calmly."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "you could: Podrías + infinitive",
+   "if I were you: Yo que tú + conditional",
+   "the best thing would be to: Lo mejor sería + infinitive",
+   "you should: Deberías + infinitive",
+   "Don't worry: No te preocupes."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What could you ask for?",
+      "options": [
+       "More money",
+       "A few months' trial",
+       "A holiday"
+      ],
+      "answer": 1,
+      "x": "Podrías pedir unos meses de prueba.",
+      "why": "Podrías pedir = you could ask for."
+     },
+     {
+      "q": "Does she think it's an easy decision?",
+      "options": [
+       "Yes",
+       "She doesn't say",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Te entiendo, es una decisión difícil.",
+      "why": "Es una decisión difícil = it's a difficult decision."
+     },
+     {
+      "q": "Does he think it will go well?",
+      "options": [
+       "Yes",
+       "No",
+       "He's not sure"
+      ],
+      "answer": 0,
+      "x": "Tranquila, todo va a salir bien.",
+      "why": "Todo va a salir bien = it'll all turn out fine."
+     },
+     {
+      "q": "Should you move now, in his view?",
+      "options": [
+       "Yes",
+       "No",
+       "Yes, but somewhere else"
+      ],
+      "answer": 1,
+      "x": "Yo en tu lugar, no me mudaría todavía.",
+      "why": "Todavía no = not yet. Mudarse = to move house."
+     },
+     {
+      "q": "What does she think is best?",
+      "options": [
+       "Deciding today",
+       "Saying no",
+       "Waiting a few days"
+      ],
+      "answer": 2,
+      "x": "Lo mejor sería esperar unos días.",
+      "why": "Lo mejor sería = the best thing would be."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You could ask for a few months' trial. (to a friend)",
+      "x": "Podrías pedir unos meses de prueba."
+     },
+     {
+      "en": "If I were you, I'd ask first.",
+      "x": "Yo que tú, preguntaría primero.",
+      "alts": [
+       "[Yo que tú|Yo en tu lugar], preguntaría primero."
+      ]
+     },
+     {
+      "en": "The best thing would be to talk it over calmly.",
+      "x": "Lo mejor sería hablarlo con calma.",
+      "alts": [
+       "Lo mejor sería hablarlo [con calma|tranquilamente]."
+      ]
+     },
+     {
+      "en": "Relax, everything is going to turn out fine. (to a friend)",
+      "x": "Tranquila, todo va a salir bien.",
+      "alts": [
+       "[Tranquila|Tranquilo], todo [va a salir|saldrá] bien."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I don't know what to do. They offered me a job that pays better, but in another city.",
+      "x": "No sé qué hacer. Me ofrecieron un trabajo que paga mejor, pero en otra ciudad.",
+      "alts": [
+       "No sé qué hacer. Me ofrecieron un [trabajo|puesto] que paga mejor, pero en otra ciudad."
+      ]
+     },
+     {
+      "en": "If I were you, I wouldn't move yet.",
+      "x": "Yo que tú, no me mudaría todavía.",
+      "alts": [
+       "[Yo que tú|Yo en tu lugar], [no me mudaría todavía|todavía no me mudaría]."
+      ]
+     },
+     {
+      "en": "I understand you, it's a hard decision. (to a friend)",
+      "x": "Te entiendo, es una decisión difícil."
+     },
+     {
+      "en": "You should ask if you can work from home some days. (to a friend)",
+      "x": "Deberías preguntar si puedes trabajar desde la casa algunos días.",
+      "alts": [
+       "Deberías preguntar si puedes trabajar desde (la) casa algunos días."
+      ]
+     },
+     {
+      "en": "And if it doesn't work out, it's no big deal.",
+      "x": "Y si no sale, no pasa nada.",
+      "alts": [
+       "Y si no [sale|funciona], no pasa nada."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend has been offered a better job in another city, but her family lives here. Write her an answer with three pieces of advice and something kind at the end.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "podrías",
+         "yo que tú",
+         "yo en tu lugar",
+         "lo mejor sería",
+         "deberías",
+         "tendrías que"
+        ],
+        "label": "advice with podrías, yo que tú or lo mejor sería"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "condicional",
+        "label": "a verb in the conditional"
+       },
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four sentences or more"
+       }
+      ],
+      "model": "Te entiendo, es una decisión difícil. Podrías pedir unos meses de prueba. Yo que tú, preguntaría si puedes trabajar desde la casa algunos días. Tranquila, todo va a salir bien."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"You could ask\": which one?",
+      "options": [
+       "Podrías preguntar.",
+       "Deberías preguntar.",
+       "Tendrías que preguntar."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Yo que tú, ___ primero.\" (preguntar)",
+      "options": [
+       "preguntaría",
+       "pregunto",
+       "pregunté"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Aconseja a alguien que te lo pide",
+  "_test": [
+   [
+    "How hard is this pushing?|Firmly: almost an order|Softly: an option|Not at all: a question",
+    {
+     "q": "What could you ask for?",
+     "options": [
+      "More money",
+      "A few months' trial",
+      "A holiday"
+     ],
+     "answer": 1,
+     "x": "Podrías pedir unos meses de prueba.",
+     "why": "Podrías pedir = you could ask for."
+    }
+   ],
+   [
+    "What is she doing?|Giving an order|Changing the subject|Showing she heard",
+    {
+     "q": "Does she think it's an easy decision?",
+     "options": [
+      "Yes",
+      "She doesn't say",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Te entiendo, es una decisión difícil.",
+     "why": "Es una decisión difícil = it's a difficult decision."
+    }
+   ],
+   [
+    "What does the reply end with?|Reassurance|Another instruction|A question",
+    {
+     "q": "Does he think it will go well?",
+     "options": [
+      "Yes",
+      "No",
+      "He's not sure"
+     ],
+     "answer": 0,
+     "x": "Tranquila, todo va a salir bien.",
+     "why": "Todo va a salir bien = it'll all turn out fine."
+    }
+   ],
+   [
+    "What is he imagining?|Your old job|Being in your place|Moving next week",
+    {
+     "q": "Should you move now, in his view?",
+     "options": [
+      "Yes",
+      "No",
+      "Yes, but somewhere else"
+     ],
+     "answer": 1,
+     "x": "Yo en tu lugar, no me mudaría todavía.",
+     "why": "Todavía no = not yet. Mudarse = to move house."
+    }
+   ],
+   [
+    "Why does sería soften this?|It sounds like a past event|It turns it into a question|It says would, not is",
+    {
+     "q": "What does she think is best?",
+     "options": [
+      "Deciding today",
+      "Saying no",
+      "Waiting a few days"
+     ],
+     "answer": 2,
+     "x": "Lo mejor sería esperar unos días.",
+     "why": "Lo mejor sería = the best thing would be."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend has been offered a better job in another city, but her family lives here. Write her an answer with three pieces of advice and something kind at the end.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "podrías",
+        "yo que tú",
+        "yo en tu lugar",
+        "lo mejor sería",
+        "deberías",
+        "tendrías que"
+       ],
+       "label": "advice with podrías, yo que tú or lo mejor sería"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "condicional",
+       "label": "a verb in the conditional"
+      },
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four sentences or more"
+      }
+     ],
+     "model": "Te entiendo, es una decisión difícil. Podrías pedir unos meses de prueba. Yo que tú, preguntaría si puedes trabajar desde la casa algunos días. Tranquila, todo va a salir bien."
+    }
+   ],
+   [
+    "Which is the softest?|Podrías preguntar.|Deberías preguntar.|Pregunta.",
+    {
+     "q": "\"You could ask\": which one?",
+     "options": [
+      "Podrías preguntar.",
+      "Deberías preguntar.",
+      "Tendrías que preguntar."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Yo que tú\" is followed by which tense?|the conditional|the present|the preterite",
+    {
+     "q": "\"Yo que tú, ___ primero.\" (preguntar)",
+     "options": [
+      "preguntaría",
+      "pregunto",
+      "pregunté"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Advice, plans and conditions",
+  "goal": "I can give advice, make plans and use if sentences about the future.",
+  "canDo": [
+   "use if sentences about things that may really happen",
+   "give advice, with deberías and yo que tú",
+   "say when, so that, without and before, with the subjunctive",
+   "make polite requests and suggestions",
+   "say you are on time, late or in a hurry"
+  ]
+ }
+}

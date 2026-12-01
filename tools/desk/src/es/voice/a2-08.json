@@ -1,0 +1,2450 @@
+{
+ "gn-conversacion-transaccional-a2": {
+  "id": "gn-conversacion-transaccional-a2",
+  "title": "Shopping for clothes",
+  "canDo": "buy clothes, try them on and say how they fit",
+  "intro": "To buy clothes, say what you want with quería or quisiera (I'd like), ask to try it on, and say how it fits with quedar (to fit): Me queda grande.",
+  "words": [
+   {
+    "x": "¿En qué puedo ayudarle?",
+    "en": "How can I help you?"
+   },
+   {
+    "x": "Quisiera…",
+    "en": "I'd like…"
+   },
+   {
+    "x": "¿Cuánto es?",
+    "en": "How much is it?"
+   },
+   {
+    "x": "¿Puedo pagar con tarjeta?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "x": "en efectivo",
+    "en": "in cash"
+   },
+   {
+    "x": "el recibo",
+    "en": "the receipt"
+   },
+   {
+    "x": "devolver",
+    "en": "to return (an item)"
+   },
+   {
+    "x": "la talla",
+    "en": "the size"
+   },
+   {
+    "x": "medirse",
+    "en": "to try on (Colombia)"
+   },
+   {
+    "x": "la cuota",
+    "en": "the instalment"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What the assistant says"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿En qué le puedo servir?</i> or <i>¿Qué desea?</i>: How can I help you?",
+     "<i>¿Cómo lo quiere?</i>: What kind would you like?",
+     "<i>¿Qué talla tiene?</i>: What size are you?",
+     "<i>Tenemos estos modelos. ¿Le gustan?</i>: We have these. Do you like them?",
+     "<i>¿Cómo le quedan?</i>: How do they fit?",
+     "<i>El probador está ahí enfrente</i>: The fitting room is over there",
+     "<i>¿Se lleva este?</i>: Are you taking this one?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What you say"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quería un suéter de lana</i> or <i>Busco un suéter de lana</i>: I'd like a wool sweater, I'm looking for a wool sweater",
+     "<i>¿Cuál me recomienda?</i>: Which one do you recommend?",
+     "<i>¿Me lo puedo medir?</i> (Colombia) or <i>¿Puedo probármelo?</i>: Can I try it on?",
+     "<i>Me queda bien</i>: It fits",
+     "<i>Me queda un poco grande</i>: It's a bit big on me",
+     "<i>Me queda pequeña</i>: It's too small on me",
+     "<i>Prefiero este</i>: I prefer this one",
+     "<i>Me llevo este</i>: I'll take this one"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Paying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto cuesta?</i> or <i>¿Cuánto es?</i>: How much is it?",
+     "<i>¿Puedo pagar con tarjeta?</i>: Can I pay by card?",
+     "<i>en efectivo</i>: in cash",
+     "<i>¿A cuántas cuotas?</i>: In how many instalments? In Colombia they ask this when you pay with a credit card. For just one, say <i>A una cuota, por favor</i>.",
+     "<i>el recibo</i>: the receipt"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Small talk"
+   },
+   {
+    "t": "p",
+    "html": "People often say something about the weather before they go: <i>A ver si se pasa este frío</i>, Let's hope this cold passes. <i>¡Que tenga un buen día!</i>, Have a good day!"
+   },
+   {
+    "t": "model",
+    "title": "Comprando un suéter",
+    "html": "Buenos días.<br>Buenos días, ¿qué desea?<br>Busco un suéter.<br>¿Y cómo lo quiere?<br>Pues..., blanco y de lana.<br>¿Qué talla tiene?<br>La 40.<br>Tenemos estos modelos. ¿Le gustan?<br>Pues, me gustan estos dos. ¿Cuál me recomienda?<br>Los dos son bonitos.<br>¿Puedo probármelos?<br>Sí, por supuesto. El probador está ahí enfrente.<br>Prefiero el más moderno.<br>Entonces, ¿se lleva usted este?<br>Sí, me llevo este. ¿Cuánto cuesta?<br>90.000 pesos. Acompáñeme a la caja, por favor.<br>Muy bien. Aquí tiene, 90.000 pesos.<br>Aquí tiene su suéter y el recibo.<br>Muchas gracias. A ver si se pasa este frío.<br>Sí, porque ¡vaya invierno! ¡Que tenga un buen día!<br>Hasta luego."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tenemos estos modelos. ¿Le gustan? Me gustan estos dos. ¿Cuál me recomienda?",
+      "en": "We have these models. Do you like them? I like these two. Which do you recommend?"
+     },
+     {
+      "x": "¿Puedo probármelos?",
+      "en": "Can I try them on?"
+     },
+     {
+      "x": "A ver si se pasa este frío. Sí, porque ¡vaya invierno!",
+      "en": "Hopefully this cold spell passes. Yes, what a winter!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I'd like: Quería… Quisiera…",
+   "Can I try it on?: ¿Me lo puedo medir? ¿Puedo probármelo?",
+   "It's big on me: Me queda grande.",
+   "I'll take this one: Me llevo este.",
+   "How much is it?: ¿Cuánto cuesta?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does the assistant want to know?",
+      "options": [
+       "What you need",
+       "Your size",
+       "How you'll pay"
+      ],
+      "answer": 0,
+      "x": "¿En qué le puedo servir?",
+      "why": "¿En qué le puedo servir? = How can I help you?"
+     },
+     {
+      "q": "Does the shirt fit Sam?",
+      "options": [
+       "No, it's too small",
+       "Yes, it fits well",
+       "No, it's too big"
+      ],
+      "answer": 0,
+      "x": "Me queda pequeña.",
+      "why": "Me queda pequeña = it's too small on me."
+     },
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "To try it on",
+       "To pay",
+       "A bigger one"
+      ],
+      "answer": 0,
+      "x": "¿Me lo puedo medir?",
+      "why": "Medirse = to try on, in Colombia."
+     },
+     {
+      "q": "How are you paying?",
+      "options": [
+       "By card",
+       "In cash",
+       "You've paid already"
+      ],
+      "answer": 0,
+      "x": "¿A cuántas cuotas?",
+      "why": "Cuotas = instalments, when you pay with a credit card."
+     },
+     {
+      "q": "What would he like?",
+      "options": [
+       "A wool sweater",
+       "A wool scarf",
+       "A cotton sweater"
+      ],
+      "answer": 0,
+      "x": "Quería un suéter de lana.",
+      "why": "Quería = I'd like."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'd like a wool sweater. (in a shop)",
+      "x": "Quería un suéter de lana."
+     },
+     {
+      "en": "Can I try it on? (the sweater)",
+      "x": "¿Me lo puedo medir?",
+      "alts": [
+       "¿Puedo medírmelo?",
+       "¿Me lo puedo probar?",
+       "¿Puedo probármelo?"
+      ]
+     },
+     {
+      "en": "It's a bit big on me.",
+      "x": "Me queda un poco grande."
+     },
+     {
+      "en": "Just one instalment, please.",
+      "x": "A una cuota, por favor.",
+      "alts": [
+       "A una, por favor."
+      ]
+     },
+     {
+      "en": "How can I help you? (to a customer, formal)",
+      "x": "¿En qué le puedo servir?",
+      "alts": [
+       "¿En qué puedo servirle?",
+       "¿En qué le puedo ayudar?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We have these two. Would you like to try them on? (to a customer)",
+      "x": "Tenemos estos dos. ¿Se los quiere medir?",
+      "alts": [
+       "Tenemos estos dos. ¿Se los quiere [medir|probar]?",
+       "Tenemos estos dos. ¿Quiere [medírselos|probárselos]?"
+      ]
+     },
+     {
+      "en": "Where's the fitting room?",
+      "x": "¿Dónde está el probador?"
+     },
+     {
+      "en": "It's too small for me. (the jacket)",
+      "x": "Me queda pequeña."
+     },
+     {
+      "en": "This one is nicer, but the other one is wool.",
+      "x": "Este es más bonito, pero el otro es de lana."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're in a clothes shop in Bogotá. Ask for something with quería, ask to try it on, and say how it fits.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "quería",
+        "label": "ask with quería"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "medir",
+         "probar"
+        ],
+        "label": "ask to try it on: ¿Me lo puedo medir?"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bme\\s+queda(n)?\\b",
+        "label": "how it fits: me queda…"
+       }
+      ],
+      "model": "Quería una chaqueta negra, talla L. ¿Me la puedo medir? Me queda un poco grande. ¿La tiene en M?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You try on a jacket and it's too big. What do you say?",
+      "options": [
+       "Me llevo grande.",
+       "Me queda grande.",
+       "Me gusta grande."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to try on some shoes. What do you say?",
+      "options": [
+       "¿Puedo pagármelos?",
+       "¿Puedo probármelos?",
+       "¿Puedo recomendárselos?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "La conversación transaccional en la tienda de ropa",
+  "_test": [
+   [
+    "What is the assistant asking?|How she can help|What size you wear|How you'll pay",
+    {
+     "q": "What does the assistant want to know?",
+     "options": [
+      "What you need",
+      "Your size",
+      "How you'll pay"
+     ],
+     "answer": 0,
+     "x": "¿En qué le puedo servir?",
+     "why": "¿En qué le puedo servir? = How can I help you?"
+    }
+   ],
+   [
+    "Does the shirt fit Sam?|No, it's too small|Yes, it fits well|He hasn't tried it",
+    {
+     "q": "Does the shirt fit Sam?",
+     "options": [
+      "No, it's too small",
+      "Yes, it fits well",
+      "No, it's too big"
+     ],
+     "answer": 0,
+     "x": "Me queda pequeña.",
+     "why": "Me queda pequeña = it's too small on me."
+    }
+   ],
+   [
+    "What does Sam want to do?|Try it on|Measure the room|Pay for it now",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "To try it on",
+      "To pay",
+      "A bigger one"
+     ],
+     "answer": 0,
+     "x": "¿Me lo puedo medir?",
+     "why": "Medirse = to try on, in Colombia."
+    }
+   ],
+   [
+    "Why does the cashier ask this?|You're paying by card|You're paying cash|You want a discount",
+    {
+     "q": "How are you paying?",
+     "options": [
+      "By card",
+      "In cash",
+      "You've paid already"
+     ],
+     "answer": 0,
+     "x": "¿A cuántas cuotas?",
+     "why": "Cuotas = instalments, when you pay with a credit card."
+    }
+   ],
+   [
+    "Is quería about the past here?|No, it's a polite ask|Yes, he wanted one once|No, it's a complaint",
+    {
+     "q": "What would he like?",
+     "options": [
+      "A wool sweater",
+      "A wool scarf",
+      "A cotton sweater"
+     ],
+     "answer": 0,
+     "x": "Quería un suéter de lana.",
+     "why": "Quería = I'd like."
+    }
+   ],
+   [
+    "How can I help you? (to a customer)|¿En qué le puedo servir?",
+    {
+     "en": "How can I help you? (to a customer, formal)",
+     "x": "¿En qué le puedo servir?",
+     "alts": [
+      "¿En qué puedo servirle?",
+      "¿En qué le puedo ayudar?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're in a clothes shop in Bogotá. Ask for something with quería, ask to try it on, and say how it fits.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "quería",
+       "label": "ask with quería"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "medir",
+        "probar"
+       ],
+       "label": "ask to try it on: ¿Me lo puedo medir?"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bme\\s+queda(n)?\\b",
+       "label": "how it fits: me queda…"
+      }
+     ],
+     "model": "Quería una chaqueta negra, talla L. ¿Me la puedo medir? Me queda un poco grande. ¿La tiene en M?"
+    }
+   ],
+   [
+    "How do you ask permission to try something on?|Quiero probármelo ya.|¿Puedo probármelos?|Pruébeme esto.",
+    {
+     "q": "You want to try on some shoes. What do you say?",
+     "options": [
+      "¿Puedo pagármelos?",
+      "¿Puedo probármelos?",
+      "¿Puedo recomendárselos?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "The assistant shows you two jackets. What are you expected to do?|take the first one|compare them and say which you prefer|ask the price and leave",
+    {
+     "q": "You try on a jacket and it's too big. What do you say?",
+     "options": [
+      "Me llevo grande.",
+      "Me queda grande.",
+      "Me gusta grande."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-responder-telefono-a2": {
+  "id": "fn-responder-telefono-a2",
+  "title": "Answering the phone and hearing news",
+  "canDo": "answer the phone, take a message and react to news",
+  "intro": "These phrases let you answer the phone in Colombia, ask who is calling, take a message, and react when someone tells you something.",
+  "words": [
+   {
+    "x": "¿Aló?",
+    "en": "Hello? (answering the phone)"
+   },
+   {
+    "x": "¿Está…?",
+    "en": "Is … there?"
+   },
+   {
+    "x": "Soy yo.",
+    "en": "Speaking."
+   },
+   {
+    "x": "De parte de…",
+    "en": "It's … calling / on behalf of…"
+   },
+   {
+    "x": "Un momento, por favor.",
+    "en": "One moment, please."
+   },
+   {
+    "x": "Se equivocó.",
+    "en": "You've got the wrong number."
+   },
+   {
+    "x": "llamar",
+    "en": "to call"
+   },
+   {
+    "x": "¿Ah, sí?",
+    "en": "Really?"
+   },
+   {
+    "x": "¿De verdad?",
+    "en": "Really? / Seriously?"
+   },
+   {
+    "x": "¡No me digas!",
+    "en": "You don't say!"
+   },
+   {
+    "x": "¡Qué bien!",
+    "en": "How nice!"
+   },
+   {
+    "x": "¡Qué pena!",
+    "en": "What a shame!"
+   },
+   {
+    "x": "¿Y qué pasó?",
+    "en": "And what happened?"
+   },
+   {
+    "x": "Claro.",
+    "en": "Of course, right."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Answering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Aló?</i>: Hello? (Colombia). In Mexico <i>¿Bueno?</i>, in Spain <i>¿Dígame?</i>",
+     "<i>¿Está Laura?</i>: Is Laura there?",
+     "<i>Sí, con ella</i> or <i>Sí, con él</i>: Speaking (Colombia)",
+     "<i>Sí, soy yo</i>: Yes, it's me",
+     "<i>¿De parte de quién?</i>: Who's calling, please?",
+     "<i>De parte de Sam</i>: It's Sam calling"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When the call is for someone else"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Un momento, por favor</i>: One moment, please",
+     "<i>Ya se la paso</i> or <i>Ya se lo paso</i>: I'll put her on, I'll put him on",
+     "<i>No está</i>: She isn't in",
+     "<i>Ahora no puede pasar al teléfono</i>: She can't come to the phone right now",
+     "<i>¿Quiere dejarle un mensaje?</i>: Would you like to leave her a message? (<i>usted</i>)",
+     "<i>Se equivocó</i> or <i>Se equivoca</i>: You've got the wrong number"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Hearing news"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Te cuento algo?</i> or <i>¿Te cuento una cosa?</i>: Can I tell you something?",
+     "<i>Sí, claro, cuéntame</i>: Sure, tell me",
+     "<i>¿Ah, sí?</i> or <i>¿De verdad?</i>: Really?",
+     "<i>¡No me digas!</i>: You don't say!",
+     "<i>¿Y qué pasó?</i>: And what happened?",
+     "<i>¡Qué bien!</i>: How nice!",
+     "<i>¡Qué pena!</i>: What a shame! In Colombia, also I'm so sorry.",
+     "<i>Lo siento, es que tengo prisa. Luego hablamos</i>: Sorry, I'm in a hurry. We'll talk later."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quién eres?</i> is rude on the phone. Say <i>¿De parte de quién?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Puedo hablar con la señora Martínez, por favor? Un momento, por favor.",
+      "en": "Could I speak with Mrs Martínez, please? One moment, please."
+     },
+     {
+      "x": "¿Está Rodrigo? Ahora no puede pasar al teléfono, ¿quiere dejar un mensaje?",
+      "en": "Is Rodrigo there? He can't come to the phone right now, would you like to leave a message?"
+     },
+     {
+      "x": "Lo siento, no, no es aquí.",
+      "en": "Sorry, no, this isn't the right number."
+     },
+     {
+      "x": "¿Sabes qué pasó? ¿Sí? Cuéntame.",
+      "en": "Do you know what happened? Really? Tell me."
+     },
+     {
+      "x": "Oye, ¿te cuento una cosa? Sí, claro, dime.",
+      "en": "Hey, can I tell you something? Yes, of course, go ahead."
+     },
+     {
+      "x": "Lo siento, es que ahora no puedo, luego te escucho.",
+      "en": "Sorry, I can't right now, I'll listen later."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Hello?: ¿Aló?",
+   "Speaking: Sí, con ella. Sí, con él.",
+   "Who's calling?: ¿De parte de quién?",
+   "Would you like to leave a message?: ¿Quiere dejar un mensaje?",
+   "Sure, tell me: Sí, claro, cuéntame."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who has answered the phone?",
+      "options": [
+       "Laura",
+       "Laura's mother",
+       "A friend of Laura's"
+      ],
+      "answer": 0,
+      "x": "¿Está Laura?\nSí, con ella.",
+      "why": "Con ella = speaking, in Colombia."
+     },
+     {
+      "q": "What do they want to know?",
+      "options": [
+       "Who you are",
+       "Where you are",
+       "What you want"
+      ],
+      "answer": 0,
+      "x": "¿De parte de quién?",
+      "why": "¿De parte de quién? = Who's calling?"
+     },
+     {
+      "q": "Is Diego there?",
+      "options": [
+       "No, he's out",
+       "Yes, he's coming",
+       "Yes, but he's busy"
+      ],
+      "answer": 0,
+      "x": "No está. ¿Quiere dejarle un mensaje?",
+      "why": "No está = he isn't in."
+     },
+     {
+      "q": "What does Ana want?",
+      "options": [
+       "To tell you something",
+       "To ask you a favour",
+       "To hang up"
+      ],
+      "answer": 0,
+      "x": "Oye, ¿te cuento algo?",
+      "why": "¿Te cuento algo? = Can I tell you something?"
+     },
+     {
+      "q": "Why can't Sam talk?",
+      "options": [
+       "He's at work",
+       "He's driving",
+       "He's asleep"
+      ],
+      "answer": 0,
+      "x": "Qué pena, es que estoy en el trabajo. Luego hablamos.",
+      "why": "Estoy en el trabajo = I'm at work."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Hello? (answering the phone)",
+      "x": "¿Aló?"
+     },
+     {
+      "en": "Yes, speaking. (a woman answering)",
+      "x": "Sí, con ella."
+     },
+     {
+      "en": "Who's calling, please?",
+      "x": "¿De parte de quién?"
+     },
+     {
+      "en": "One moment, I'll put her on.",
+      "x": "Un momento, ya se la paso.",
+      "alts": [
+       "Un momento, se la paso."
+      ]
+     },
+     {
+      "en": "Sure, tell me. (to a friend)",
+      "x": "Sí, claro, cuéntame.",
+      "alts": [
+       "Claro, cuéntame."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Hi, is that Laura?",
+      "x": "Buenas, ¿hablo con Laura?",
+      "alts": [
+       "[Buenas|Hola], ¿hablo con Laura?"
+      ]
+     },
+     {
+      "en": "She's not in. Would you like to leave her a message? (polite)",
+      "x": "No está. ¿Quiere dejarle un mensaje?",
+      "alts": [
+       "No está. ¿Le quiere dejar un mensaje?"
+      ]
+     },
+     {
+      "en": "Is Mrs Gómez there?",
+      "x": "¿Está la señora Gómez?"
+     },
+     {
+      "en": "Who am I speaking to?",
+      "x": "¿Con quién hablo?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone calls for your housemate, who is out. Answer the phone, ask who is calling, and offer to take a message.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "aló",
+        "label": "answer: ¿Aló?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "de parte de quién",
+         "con quién hablo"
+        ],
+        "label": "ask who it is"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "mensaje",
+         "razón"
+        ],
+        "label": "offer a message: ¿Quiere dejarle un mensaje?"
+       }
+      ],
+      "model": "¿Aló? No, Diego no está. ¿De parte de quién? ¿Quiere dejarle un mensaje?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone asks ¿Está Antonio? You are Antonio. What do you say?",
+      "options": [
+       "Sí, estoy yo.",
+       "Sí, soy yo.",
+       "Sí, es yo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You don't know who is calling. What do you say?",
+      "options": [
+       "¿Quién soy?",
+       "¿De parte de quién?",
+       "¿Para quién?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend asks ¿Te cuento una cosa? You want to hear it. What do you say?",
+      "options": [
+       "Sí, claro.",
+       "Se equivocó.",
+       "Luego hablamos."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "A friend tells you they got a new job. What do you say?",
+      "options": [
+       "¡Qué bien!",
+       "¡Qué pena!",
+       "¿Aló?"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Ahora no puede ___ al teléfono.",
+      "x": "pasar"
+     },
+     {
+      "q": "Lo siento mucho, ___ que tengo prisa.",
+      "x": "es"
+     }
+    ]
+   }
+  ],
+  "te": "Al teléfono y escuchando un relato",
+  "_test": [
+   [
+    "Who is speaking?|Laura herself|Laura's mother|A friend of hers",
+    {
+     "q": "Who has answered the phone?",
+     "options": [
+      "Laura",
+      "Laura's mother",
+      "A friend of Laura's"
+     ],
+     "answer": 0,
+     "x": "¿Está Laura?\nSí, con ella.",
+     "why": "Con ella = speaking, in Colombia."
+    }
+   ],
+   [
+    "What is the person who answered asking?|Who's calling|Where you are|What you want",
+    {
+     "q": "What do they want to know?",
+     "options": [
+      "Who you are",
+      "Where you are",
+      "What you want"
+     ],
+     "answer": 0,
+     "x": "¿De parte de quién?",
+     "why": "¿De parte de quién? = Who's calling?"
+    }
+   ],
+   [
+    "Is Diego there?|No, he's out|Yes|Yes, but he's busy",
+    {
+     "q": "Is Diego there?",
+     "options": [
+      "No, he's out",
+      "Yes, he's coming",
+      "Yes, but he's busy"
+     ],
+     "answer": 0,
+     "x": "No está. ¿Quiere dejarle un mensaje?",
+     "why": "No está = he isn't in."
+    }
+   ],
+   [
+    "What does Ana want to do?|Tell you some news|Ask you a favour|Hang up",
+    {
+     "q": "What does Ana want?",
+     "options": [
+      "To tell you something",
+      "To ask you a favour",
+      "To hang up"
+     ],
+     "answer": 0,
+     "x": "Oye, ¿te cuento algo?",
+     "why": "¿Te cuento algo? = Can I tell you something?"
+    }
+   ],
+   [
+    "Will Sam listen now?|No, later|Yes, right away|No, not ever",
+    {
+     "q": "Why can't Sam talk?",
+     "options": [
+      "He's at work",
+      "He's driving",
+      "He's asleep"
+     ],
+     "answer": 0,
+     "x": "Qué pena, es que estoy en el trabajo. Luego hablamos.",
+     "why": "Estoy en el trabajo = I'm at work."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone calls for your housemate, who is out. Answer the phone, ask who is calling, and offer to take a message.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "aló",
+       "label": "answer: ¿Aló?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "de parte de quién",
+        "con quién hablo"
+       ],
+       "label": "ask who it is"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "mensaje",
+        "razón"
+       ],
+       "label": "offer a message: ¿Quiere dejarle un mensaje?"
+      }
+     ],
+     "model": "¿Aló? No, Diego no está. ¿De parte de quién? ¿Quiere dejarle un mensaje?"
+    }
+   ],
+   [
+    "On the phone: ¿Está Antonio? How do you confirm it is you?|Sí, yo.|Sí, soy yo.|Es él.",
+    {
+     "q": "Someone asks ¿Está Antonio? You are Antonio. What do you say?",
+     "options": [
+      "Sí, estoy yo.",
+      "Sí, soy yo.",
+      "Sí, es yo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You do not recognise the caller's voice. How do you politely ask who it is?|¿Quién eres?|¿De parte de quién?|¿Qué quieres?",
+    {
+     "q": "You don't know who is calling. What do you say?",
+     "options": [
+      "¿Quién soy?",
+      "¿De parte de quién?",
+      "¿Para quién?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Te cuento una cosa? How do you tell them to go ahead?|Sí, claro.|No sé.|¿De verdad?",
+    {
+     "q": "A friend asks ¿Te cuento una cosa? You want to hear it. What do you say?",
+     "options": [
+      "Sí, claro.",
+      "Se equivocó.",
+      "Luego hablamos."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "They are mid-story and you want them to keep going, adding nothing yourself:|¿Sí?|Vale.|Ya está.",
+    {
+     "q": "A friend tells you they got a new job. What do you say?",
+     "options": [
+      "¡Qué bien!",
+      "¡Qué pena!",
+      "¿Aló?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-se-multiuso-b1": {
+  "id": "gr-se-multiuso-b1",
+  "title": "Each other, people in general, and the weather",
+  "canDo": "say each other, talk about what people do in general, and talk about the weather",
+  "intro": "Se can mean each other: Se quieren (They love each other). It's also used for what people do in general: Se habla inglés (English is spoken).",
+  "words": [
+   {
+    "x": "Se escriben todas las semanas.",
+    "en": "They write to each other every week."
+   },
+   {
+    "x": "Aquí se habla español e inglés.",
+    "en": "Spanish and English are spoken here."
+   },
+   {
+    "x": "Está nevando desde esta mañana.",
+    "en": "It's been snowing since this morning."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Each other"
+   },
+   {
+    "t": "p",
+    "html": "<b>nos or se + verb</b>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se quieren mucho</i>: They love each other very much",
+     "<i>Nos escribimos todas las semanas</i>: We write to each other every week",
+     "<i>Se conocieron en la universidad</i>: They met at university",
+     "<i>Nos vemos el lunes</i>: See you on Monday"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To make it clearer, add <i>el uno al otro</i>: <i>Se ayudan el uno al otro</i>, They help each other."
+   },
+   {
+    "t": "h",
+    "text": "People in general"
+   },
+   {
+    "t": "p",
+    "html": "<b>se + verb</b>. The verb is plural when the thing after it is plural:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En este restaurante se come muy bien</i>: The food is very good in this restaurant",
+     "<i>¿Se puede pagar con tarjeta?</i>: Can you pay by card?",
+     "<i>Se vende una casa</i>: House for sale",
+     "<i>Se venden apartamentos</i>: Flats for sale"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The weather"
+   },
+   {
+    "t": "p",
+    "html": "It's just the verb, with no word for it and no <i>se</i>: <i>Llueve</i> or <i>Está lloviendo</i>, It's raining. <i>Nieva</i> or <i>Está nevando</i>, It's snowing."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se vende apartamentos</i> is wrong. It's plural: <i>Se venden apartamentos.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se escriben todas las semanas.",
+      "en": "They write to each other every week."
+     },
+     {
+      "x": "Aquí se habla español e inglés.",
+      "en": "Spanish and English are spoken here."
+     },
+     {
+      "x": "Está nevando desde esta mañana.",
+      "en": "It's been snowing since this morning."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "each other: nos, se, Nos escribimos. Se quieren.",
+   "people in general: se + verb, Se habla inglés.",
+   "The verb matches the thing: Se vende una casa. Se venden casas.",
+   "Weather, no subject: Llueve. Nieva."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You see this sign in a shop. What does it say?",
+      "options": [
+       "They speak English here",
+       "They teach English here",
+       "Don't speak English here"
+      ],
+      "answer": 0,
+      "x": "Se habla inglés.",
+      "why": "Se habla inglés = English is spoken."
+     },
+     {
+      "q": "What did Laura and Diego do at university?",
+      "options": [
+       "They met",
+       "They taught",
+       "They got married"
+      ],
+      "answer": 0,
+      "x": "Se conocieron en la universidad.",
+      "why": "Se conocieron = they met."
+     },
+     {
+      "q": "What is for sale?",
+      "options": [
+       "Two cars",
+       "Two flats",
+       "One car"
+      ],
+      "answer": 0,
+      "x": "Se venden dos carros.",
+      "why": "Se venden = for sale, plural."
+     },
+     {
+      "q": "What does Laura say?",
+      "options": [
+       "See you on Monday",
+       "We met on Monday",
+       "Come on Monday"
+      ],
+      "answer": 0,
+      "x": "Nos vemos el lunes.",
+      "why": "Nos vemos = see you."
+     },
+     {
+      "q": "What's the weather like?",
+      "options": [
+       "It's raining",
+       "It's cloudy",
+       "It's hot"
+      ],
+      "answer": 0,
+      "x": "Está lloviendo mucho.",
+      "why": "Está lloviendo = it's raining."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "English is spoken here.",
+      "x": "Aquí se habla inglés.",
+      "alts": [
+       "[Aquí|Acá] se habla inglés.",
+       "Se habla inglés [aquí|acá].",
+       "Se habla inglés."
+      ]
+     },
+     {
+      "en": "Can you pay by card here? (people in general)",
+      "x": "¿Se puede pagar con tarjeta?",
+      "alts": [
+       "¿[Aquí|Acá] se puede pagar con tarjeta?",
+       "¿Se puede pagar con tarjeta [aquí|acá]?",
+       "¿Puedo pagar con tarjeta?"
+      ]
+     },
+     {
+      "en": "Laura and Diego met at university.",
+      "x": "Laura y Diego se conocieron en la universidad.",
+      "alts": [
+       "Laura y Diego se conocieron en la [universidad|U].",
+       "Diego y Laura se conocieron en la [universidad|U].",
+       "Laura y Diego se conocieron en la universidad."
+      ]
+     },
+     {
+      "en": "We write to each other every week.",
+      "x": "Nos escribimos todas las semanas.",
+      "alts": [
+       "(Nosotros) nos escribimos todas las semanas.",
+       "Nos escribimos cada semana.",
+       "(Nosotras) nos escribimos todas las semanas."
+      ]
+     },
+     {
+      "en": "See you on Friday.",
+      "x": "Nos vemos el viernes.",
+      "alts": [
+       "Nos vemos el viernes.",
+       "Nos vemos el viernes, entonces.",
+       "Entonces nos vemos el viernes."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "You eat really well in this restaurant.",
+      "x": "En este restaurante se come muy bien.",
+      "alts": [
+       "En este restaurante se come (muy) [bien|rico|delicioso].",
+       "Se come muy bien en este restaurante.",
+       "Se come (muy) [bien|rico] en este restaurante."
+      ]
+     },
+     {
+      "en": "Apartment for rent.",
+      "x": "Se arrienda apartamento.",
+      "alts": [
+       "Se arrienda (un) apartamento.",
+       "Apartamento en arriendo.",
+       "Se arrienda apartamento."
+      ]
+     },
+     {
+      "en": "They love each other a lot.",
+      "x": "Se quieren mucho.",
+      "alts": [
+       "Se quieren mucho.",
+       "(Ellos) se quieren mucho.",
+       "Se aman mucho."
+      ]
+     },
+     {
+      "en": "It rained all night.",
+      "x": "Llovió toda la noche.",
+      "alts": [
+       "Llovió toda la noche.",
+       "Estuvo lloviendo toda la noche.",
+       "Toda la noche llovió."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write something that is sold or done where you live, and where two people you know (or you and a friend) first met.",
+      "checks": [
+       {
+        "type": "sePassive",
+        "label": "people in general: se habla, se venden…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(nos|se)\\s+conoc\\w+",
+        "label": "meeting: nos conocimos, se conocieron"
+       },
+       {
+        "type": "minWords",
+        "n": 10,
+        "label": "at least ten words"
+       }
+      ],
+      "model": "En mi barrio se venden empanadas muy buenas. Mi esposa y yo nos conocimos en un bus en Toronto."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Flats for sale\": which one?",
+      "options": [
+       "Venden se apartamentos",
+       "Se venden apartamentos",
+       "Se vende apartamentos"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We write to each other every week\": ___ todas las semanas.",
+      "options": [
+       "Escribimos",
+       "Nos escribimos",
+       "Se escribimos"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Se recíproco e impersonal; verbos meteorológicos",
+  "_test": [
+   [
+    "What does the sign tell you?|English works here|English classes|Don't speak English",
+    {
+     "q": "You see this sign in a shop. What does it say?",
+     "options": [
+      "They speak English here",
+      "They teach English here",
+      "Don't speak English here"
+     ],
+     "answer": 0,
+     "x": "Se habla inglés.",
+     "why": "Se habla inglés = English is spoken."
+    }
+   ],
+   [
+    "What happened between Laura and Diego?|They met at university|They taught there|They both studied there",
+    {
+     "q": "What did Laura and Diego do at university?",
+     "options": [
+      "They met",
+      "They taught",
+      "They got married"
+     ],
+     "answer": 0,
+     "x": "Se conocieron en la universidad.",
+     "why": "Se conocieron = they met."
+    }
+   ],
+   [
+    "Why venden and not vende?|It matches the cars|There are two sellers|It's more polite",
+    {
+     "q": "What is for sale?",
+     "options": [
+      "Two cars",
+      "Two flats",
+      "One car"
+     ],
+     "answer": 0,
+     "x": "Se venden dos carros.",
+     "why": "Se venden = for sale, plural."
+    }
+   ],
+   [
+    "What does Laura mean?|See you on Monday|We saw it on Monday|Look at Monday",
+    {
+     "q": "What does Laura say?",
+     "options": [
+      "See you on Monday",
+      "We met on Monday",
+      "Come on Monday"
+     ],
+     "answer": 0,
+     "x": "Nos vemos el lunes.",
+     "why": "Nos vemos = see you."
+    }
+   ],
+   [
+    "What's the weather doing?|Raining a lot|Cloudy, no rain|Sunny and hot",
+    {
+     "q": "What's the weather like?",
+     "options": [
+      "It's raining",
+      "It's cloudy",
+      "It's hot"
+     ],
+     "answer": 0,
+     "x": "Está lloviendo mucho.",
+     "why": "Está lloviendo = it's raining."
+    }
+   ],
+   [
+    "Can you pay by card here? (anyone)|¿Se puede pagar con tarjeta?",
+    {
+     "en": "Can you pay by card here? (people in general)",
+     "x": "¿Se puede pagar con tarjeta?",
+     "alts": [
+      "¿[Aquí|Acá] se puede pagar con tarjeta?",
+      "¿Se puede pagar con tarjeta [aquí|acá]?",
+      "¿Puedo pagar con tarjeta?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write something that is sold or done where you live, and where two people you know (or you and a friend) first met.",
+     "checks": [
+      {
+       "type": "sePassive",
+       "label": "people in general: se habla, se venden…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(nos|se)\\s+conoc\\w+",
+       "label": "meeting: nos conocimos, se conocieron"
+      },
+      {
+       "type": "minWords",
+       "n": 10,
+       "label": "at least ten words"
+      }
+     ],
+     "model": "En mi barrio se venden empanadas muy buenas. Mi esposa y yo nos conocimos en un bus en Toronto."
+    }
+   ],
+   [
+    "\"Se quieren mucho\": ¿qué tipo de \"se\" es?|impersonal|recíproco|reflexivo",
+    {
+     "q": "\"Flats for sale\": which one?",
+     "options": [
+      "Venden se apartamentos",
+      "Se venden apartamentos",
+      "Se vende apartamentos"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"En este restaurante se come bien\": ¿quién come?|el restaurante|nadie en concreto|el mesero",
+    {
+     "q": "\"We write to each other every week\": ___ todas las semanas.",
+     "options": [
+      "Escribimos",
+      "Nos escribimos",
+      "Se escribimos"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-preguntar-conocimiento-a2": {
+  "id": "fn-preguntar-conocimiento-a2",
+  "title": "To know: saber and conocer",
+  "canDo": "say what and who you know, and that you're not sure",
+  "intro": "To know is saber for facts and skills, and conocer for people and places.",
+  "words": [
+   {
+    "x": "saber",
+    "en": "to know (facts, how to do something)"
+   },
+   {
+    "x": "conocer",
+    "en": "to know (people, places)"
+   },
+   {
+    "x": "¿Sabes…?",
+    "en": "Do you know…?"
+   },
+   {
+    "x": "¿Conoces…?",
+    "en": "Do you know / have you been to…?"
+   },
+   {
+    "x": "¿Has estudiado…?",
+    "en": "Have you studied…?"
+   },
+   {
+    "x": "No tengo ni idea.",
+    "en": "I have no idea."
+   },
+   {
+    "x": "un poco",
+    "en": "a little"
+   },
+   {
+    "x": "Sé…",
+    "en": "I know…"
+   },
+   {
+    "x": "Conozco…",
+    "en": "I know (a person or place)…"
+   },
+   {
+    "x": "un poco de",
+    "en": "a bit of"
+   },
+   {
+    "x": "bastante",
+    "en": "quite a lot"
+   },
+   {
+    "x": "muy bien",
+    "en": "very well"
+   },
+   {
+    "x": "aprender",
+    "en": "to learn"
+   },
+   {
+    "x": "el vocabulario",
+    "en": "the vocabulary"
+   },
+   {
+    "x": "No sé nada de…",
+    "en": "I don't know anything about…"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Saber"
+   },
+   {
+    "t": "list",
+    "items": [
+     "a fact: <i>Saben que es inglesa</i>, They know she's English. <i>¿Sabe a qué hora pasa el bus?</i>, Do you know what time the bus comes?",
+     "<b>saber + infinitive</b>, can, know how to: <i>Sé nadar</i>, I can swim. <i>¿Sabes cocinar paella?</i>, Do you know how to cook paella?",
+     "<b>saber de</b>, to know about: <i>Sabe bastante de vinos</i>, She knows quite a lot about wine. <i>No sé nada de vinos</i>, I know nothing about wine."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Conocer"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>conocer a + person</b>: <i>No conozco a tu hermano</i>, I don't know your brother.",
+     "a place, also to have been there: <i>¿Conoces Cartagena?</i>, Do you know Cartagena? Have you been to Cartagena?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How much"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un poco</i>: a little. <i>Hablo un poco de francés</i>, I speak a little French.",
+     "<i>bastante</i>: quite a lot",
+     "<i>bastante bien</i>: quite well. <i>Conozco bastante bien Medellín</i>, I know Medellín quite well.",
+     "<i>muy bien</i>: very well. <i>Conocemos muy bien a Álvaro</i>, We know Álvaro very well."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Studying"
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Has estudiado latín?</i>, Have you studied Latin? <i>He aprendido la historia del país</i>, I've learned the country's history."
+   },
+   {
+    "t": "h",
+    "text": "Not sure"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No estoy seguro</i> (a man), <i>No estoy segura</i> (a woman): I'm not sure",
+     "<i>Supongo que sí</i>: I suppose so",
+     "<i>Creo que no</i>: I don't think so",
+     "<i>Puede ser</i>: Could be",
+     "<i>A lo mejor viene mañana</i>: Maybe he'll come tomorrow",
+     "<i>Ni idea</i> or <i>No tengo ni idea</i>: No idea"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sé Cartagena</i> and <i>Sé a tu hermano</i> are wrong. For places and people use <i>conocer</i>: <i>Conozco Cartagena.</i>",
+     "I can swim is <i>Sé nadar</i>. <i>Puedo nadar</i> means nothing stops me."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Sabes cocinar paella?",
+      "en": "Do you know how to cook paella?"
+     },
+     {
+      "x": "¿Conoces un poco el juego?",
+      "en": "Do you know the game a bit?"
+     },
+     {
+      "x": "¿Has aprendido mucho este año?",
+      "en": "Have you learned a lot this year?"
+     },
+     {
+      "x": "Sabe bastante de vinos.",
+      "en": "She knows quite a lot about wine."
+     },
+     {
+      "x": "No conozco muy bien esta ciudad.",
+      "en": "I don't know this city very well."
+     },
+     {
+      "x": "Han aprendido mucho vocabulario este curso.",
+      "en": "They've learned a lot of vocabulary this course."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "facts: saber, ¿Sabes qué hora es?",
+   "can, know how to: saber + infinitive, Sé nadar.",
+   "people: conocer a, No conozco a tu hermano.",
+   "places: conocer, ¿Conoces Cartagena?",
+   "No idea: Ni idea."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "When the bus comes",
+       "Where the bus stops",
+       "If the bus is full"
+      ],
+      "answer": 0,
+      "x": "¿Sabe a qué hora pasa el bus?",
+      "why": "A qué hora = what time."
+     },
+     {
+      "q": "Has Ana been to Cartagena?",
+      "options": [
+       "No",
+       "Yes",
+       "She lives there"
+      ],
+      "answer": 0,
+      "x": "No, no conozco Cartagena.",
+      "why": "No conozco Cartagena = I haven't been to Cartagena."
+     },
+     {
+      "q": "Can Diego dance salsa?",
+      "options": [
+       "No",
+       "Yes, a bit",
+       "Yes, very well"
+      ],
+      "answer": 0,
+      "x": "Diego no sabe bailar salsa.",
+      "why": "No sabe bailar = he can't dance."
+     },
+     {
+      "q": "How well does Laura know Medellín?",
+      "options": [
+       "Quite well",
+       "Very little",
+       "Not at all"
+      ],
+      "answer": 0,
+      "x": "Conozco bastante bien Medellín.",
+      "why": "Bastante bien = quite well."
+     },
+     {
+      "q": "You ask Sam what time it is. Does he know?",
+      "options": [
+       "No",
+       "Yes",
+       "He thinks so"
+      ],
+      "answer": 0,
+      "x": "Ni idea.",
+      "why": "Ni idea = no idea."
+     },
+     {
+      "q": "Has Sam met Laura's brother?",
+      "options": [
+       "No",
+       "Yes",
+       "Only on the phone"
+      ],
+      "answer": 0,
+      "x": "No conozco a tu hermano.",
+      "why": "No conozco a tu hermano = I don't know your brother."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I can swim.",
+      "x": "Sé nadar.",
+      "alts": [
+       "Yo sé nadar."
+      ]
+     },
+     {
+      "en": "Have you been to Cartagena? (to a friend)",
+      "x": "¿Conoces Cartagena?"
+     },
+     {
+      "en": "I don't know your brother. (to a friend)",
+      "x": "No conozco a tu hermano."
+     },
+     {
+      "en": "I speak a little French.",
+      "x": "Hablo un poco de francés."
+     },
+     {
+      "en": "Do you know what time the bus comes? (polite)",
+      "x": "¿Sabe a qué hora pasa el bus?",
+      "alts": [
+       "¿Sabe a qué hora viene el bus?",
+       "¿Usted sabe a qué hora pasa el bus?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I can swim, but I can't dance salsa.",
+      "x": "Sé nadar, pero no sé bailar salsa."
+     },
+     {
+      "en": "I know nothing about football.",
+      "x": "No sé nada de fútbol."
+     },
+     {
+      "en": "I know Medellín quite well.",
+      "x": "Conozco bastante bien Medellín.",
+      "alts": [
+       "Conozco Medellín bastante bien."
+      ]
+     },
+     {
+      "en": "Do you know where it is? (to a friend)",
+      "x": "¿Sabes dónde queda?",
+      "alts": [
+       "¿Sabes dónde [queda|está]?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one thing you can or can't do with sé or no sé, and a place or person you know with conozco and un poco, bastante or muy bien.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bs[eé]\\s+\\S+(ar|er|ir)\\b",
+        "label": "sé or no sé + infinitive"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bconozco\\b",
+        "label": "a place or a person: conozco…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "un poco",
+         "bastante",
+         "muy bien",
+         "nada"
+        ],
+        "label": "how much: un poco, bastante bien…"
+       }
+      ],
+      "model": "Sé cocinar, pero no sé bailar. Conozco un poco Bogotá."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Do you know Marcos well?\": ¿___ bien a Marcos?",
+      "options": [
+       "Sabes",
+       "Conoces",
+       "Puedes"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Do you know how to cook paella?\": ¿___ cocinar paella?",
+      "options": [
+       "Sabes",
+       "Conoces",
+       "Tienes"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I know a bit about history\": which one?",
+      "options": [
+       "Conozco poco la historia.",
+       "Sé un poco de historia.",
+       "Sé un poco a historia."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We know Álvaro very well\": ___ muy bien a Álvaro.",
+      "options": [
+       "Sabemos",
+       "Conocemos",
+       "Podemos"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿No ___ estudiado latín? (haber, tú)",
+      "x": "has"
+     },
+     {
+      "q": "Sé un poco ___ Historia Medieval.",
+      "x": "de"
+     }
+    ]
+   }
+  ],
+  "te": "Saber y no saber",
+  "_test": [
+   [
+    "What is the woman asking?|When the bus comes|Where it stops|If it's full",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "When the bus comes",
+      "Where the bus stops",
+      "If the bus is full"
+     ],
+     "answer": 0,
+     "x": "¿Sabe a qué hora pasa el bus?",
+     "why": "A qué hora = what time."
+    }
+   ],
+   [
+    "Has Ana been to Cartagena?|No, never|Yes|She lives there",
+    {
+     "q": "Has Ana been to Cartagena?",
+     "options": [
+      "No",
+      "Yes",
+      "She lives there"
+     ],
+     "answer": 0,
+     "x": "No, no conozco Cartagena.",
+     "why": "No conozco Cartagena = I haven't been to Cartagena."
+    }
+   ],
+   [
+    "Can Diego dance salsa?|No, he can't|Yes, a bit|He won't dance",
+    {
+     "q": "Can Diego dance salsa?",
+     "options": [
+      "No",
+      "Yes, a bit",
+      "Yes, very well"
+     ],
+     "answer": 0,
+     "x": "Diego no sabe bailar salsa.",
+     "why": "No sabe bailar = he can't dance."
+    }
+   ],
+   [
+    "How well does Laura know Medellín?|Quite well|Not at all|Only a tiny bit",
+    {
+     "q": "How well does Laura know Medellín?",
+     "options": [
+      "Quite well",
+      "Very little",
+      "Not at all"
+     ],
+     "answer": 0,
+     "x": "Conozco bastante bien Medellín.",
+     "why": "Bastante bien = quite well."
+    }
+   ],
+   [
+    "How sure is Sam?|Not at all|Fairly sure|Totally sure",
+    {
+     "q": "You ask Sam what time it is. Does he know?",
+     "options": [
+      "No",
+      "Yes",
+      "He thinks so"
+     ],
+     "answer": 0,
+     "x": "Ni idea.",
+     "why": "Ni idea = no idea."
+    }
+   ],
+   [
+    "Has Sam met Laura's brother?|No, never|Yes, they've met|Only on the phone",
+    {
+     "q": "Has Sam met Laura's brother?",
+     "options": [
+      "No",
+      "Yes",
+      "Only on the phone"
+     ],
+     "answer": 0,
+     "x": "No conozco a tu hermano.",
+     "why": "No conozco a tu hermano = I don't know your brother."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one thing you can or can't do with sé or no sé, and a place or person you know with conozco and un poco, bastante or muy bien.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bs[eé]\\s+\\S+(ar|er|ir)\\b",
+       "label": "sé or no sé + infinitive"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bconozco\\b",
+       "label": "a place or a person: conozco…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "un poco",
+        "bastante",
+        "muy bien",
+        "nada"
+       ],
+       "label": "how much: un poco, bastante bien…"
+      }
+     ],
+     "model": "Sé cocinar, pero no sé bailar. Conozco un poco Bogotá."
+    }
+   ],
+   [
+    "Knowing a PERSON: \"¿___ bien a Marcos?\"|Sabes|Conoces|Has estudiado",
+    {
+     "q": "\"Do you know Marcos well?\": ¿___ bien a Marcos?",
+     "options": [
+      "Sabes",
+      "Conoces",
+      "Puedes"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Knowing HOW to do something: \"¿___ cocinar paella?\"|Sabes|Conoces|Tienes",
+    {
+     "q": "\"Do you know how to cook paella?\": ¿___ cocinar paella?",
+     "options": [
+      "Sabes",
+      "Conoces",
+      "Tienes"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Saying you know a bit about history, which sounds natural?|Sé Historia.|Sé un poco de Historia.|Historia sé.",
+    {
+     "q": "\"I know a bit about history\": which one?",
+     "options": [
+      "Conozco poco la historia.",
+      "Sé un poco de historia.",
+      "Sé un poco a historia."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Knowing a PERSON well: \"___ muy bien a Álvaro.\"|Sabemos|Conocemos|Aprendemos",
+    {
+     "q": "\"We know Álvaro very well\": ___ muy bien a Álvaro.",
+     "options": [
+      "Sabemos",
+      "Conocemos",
+      "Podemos"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-gestion": {
+  "id": "task-a2-gestion",
+  "title": "Practice: phone, shop and office errands",
+  "canDo": "make a phone call, exchange something in a shop and ask for information",
+  "intro": "Write three short conversations: a phone call, a shop and asking for information. Use quería (I'd like) and es que (the thing is).",
+  "words": [
+   {
+    "x": "Quería…",
+    "en": "I'd like…"
+   },
+   {
+    "x": "¿Podría…?",
+    "en": "Could you…?"
+   },
+   {
+    "x": "¿Cuánto es?",
+    "en": "How much is it?"
+   },
+   {
+    "x": "el horario",
+    "en": "the opening hours"
+   },
+   {
+    "x": "la cita",
+    "en": "the appointment"
+   },
+   {
+    "x": "llenar",
+    "en": "to fill in"
+   },
+   {
+    "x": "el formulario",
+    "en": "the form"
+   },
+   {
+    "x": "Gracias por todo.",
+    "en": "Thanks for everything."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write one phone call, one conversation in a shop where something you bought is wrong, and one where you ask for information."
+   },
+   {
+    "t": "h",
+    "text": "On the phone"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Aló?</i>: Hello? (in Spain, <i>¿Dígame?</i>)",
+     "<i>Buenos días, habla Sam</i>: Good morning, this is Sam",
+     "<i>Llamo por el apartamento</i>: I'm calling about the apartment",
+     "<i>¿Le sirve el jueves a las seis?</i>: Does Thursday at six work for you?",
+     "<i>Sí, perfecto</i>: Yes, perfect"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In the shop"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quería cambiar esta camisa</i>: I'd like to exchange this shirt",
+     "<i>Es que me queda pequeña</i>: The thing is, it's too small for me",
+     "<i>¿Tiene la factura?</i>: Do you have the receipt?",
+     "<i>¿Le devuelvo el dinero?</i>: Shall I give you your money back?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking for information"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Disculpe, ¿sabe si hay un bus al aeropuerto?</i>: Excuse me, do you know if there's a bus to the airport?",
+     "<i>¿Cada cuánto pasa?</i>: How often does it come?",
+     "<i>Muchas gracias, muy amable</i>: Thank you very much, that's very kind"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Three conversations",
+    "html": "<b>On the phone</b><br>¿Aló?<br>Hola, buenos días. Llamo por el anuncio del apartamento. ¿Sigue disponible?<br>Sí, sigue.<br>¿Podría verlo esta semana?<br>¿Le sirve el jueves a las seis?<br>Perfecto. Muchas gracias.<br><br><b>In the shop</b><br>Hola, quería cambiar esta camisa. Es que me queda pequeña.<br>¿Tiene la factura?<br>Sí, aquí está.<br>¿La quiere en otra talla o le devuelvo el dinero?<br>En la talla grande, si tiene.<br>Claro, aquí tiene.<br>Muchas gracias, muy amable.<br><br><b>Asking for information</b><br>Disculpe, ¿sabe si hay algún bus al aeropuerto?<br>Sí, el 200, desde la plaza.<br>¿Cada cuánto pasa?<br>Cada veinte minutos más o menos.<br>Muchas gracias."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Three conversations.",
+     "The phone call starts with <i>¿Aló?</i> and says who is calling and why.",
+     "One has <i>es que</i> and a problem.",
+     "One asks for information.",
+     "All three end with thanks or goodbye."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Llamo por el anuncio del apartamento.",
+      "en": "I'm calling about the ad for the flat."
+     },
+     {
+      "x": "Quería cambiar esto, es que me queda pequeño.",
+      "en": "I'd like to exchange this: it's too small for me."
+     },
+     {
+      "x": "¿Sabe si hay algún autobús al aeropuerto?",
+      "en": "Do you know if there's a bus to the airport?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "This is Sam: Habla Sam.",
+   "I'm calling about…: Llamo por…",
+   "I'd like to exchange…: Quería cambiar…",
+   "The thing is…: Es que…",
+   "Do you know if…?: ¿Sabe si…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why is Sam calling?",
+      "options": [
+       "About the apartment",
+       "About a job",
+       "To talk to Sam"
+      ],
+      "answer": 0,
+      "x": "Buenos días, habla Sam. Llamo por el apartamento.",
+      "why": "Llamo por = I'm calling about."
+     },
+     {
+      "q": "What's wrong with the shoes?",
+      "options": [
+       "They're too big",
+       "They're too small",
+       "They're broken"
+      ],
+      "answer": 0,
+      "x": "Quería cambiar estos zapatos. Es que me quedan grandes.",
+      "why": "Me quedan grandes = they're too big for me."
+     },
+     {
+      "q": "When are they meeting?",
+      "options": [
+       "Thursday at six",
+       "Thursday at seven",
+       "Tuesday at six"
+      ],
+      "answer": 0,
+      "x": "¿Le sirve el jueves a las seis?\nSí, perfecto.",
+      "why": "¿Le sirve el jueves? = Does Thursday work for you?"
+     },
+     {
+      "q": "What does the assistant want to see?",
+      "options": [
+       "The receipt",
+       "Your card",
+       "The shirt"
+      ],
+      "answer": 0,
+      "x": "¿Tiene la factura?",
+      "why": "Factura = receipt."
+     },
+     {
+      "q": "Where does Sam want to go?",
+      "options": [
+       "To the airport",
+       "To the bus station",
+       "To the centre"
+      ],
+      "answer": 0,
+      "x": "¿Sabe si hay un bus al aeropuerto?",
+      "why": "Al aeropuerto = to the airport."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Good morning, this is Sam. I'm calling about the apartment.",
+      "x": "Buenos días, habla Sam. Llamo por el apartamento.",
+      "alts": [
+       "Buenos días, soy Sam. Llamo por el apartamento."
+      ]
+     },
+     {
+      "en": "I'd like to exchange this shirt. The thing is, it's too small.",
+      "x": "Quería cambiar esta camisa. Es que me queda pequeña."
+     },
+     {
+      "en": "Excuse me, do you know if there's a bus to the airport?",
+      "x": "Disculpe, ¿sabe si hay un bus al aeropuerto?",
+      "alts": [
+       "Perdone, ¿sabe si hay un bus al aeropuerto?"
+      ]
+     },
+     {
+      "en": "Thank you very much, that's very kind.",
+      "x": "Muchas gracias, muy amable."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Can I see it this week? (the apartment)",
+      "x": "¿Lo puedo ver esta semana?",
+      "alts": [
+       "¿Puedo verlo esta semana?"
+      ]
+     },
+     {
+      "en": "Does Thursday at six work for you? (polite)",
+      "x": "¿Le sirve el jueves a las seis?"
+     },
+     {
+      "en": "Do you have the receipt? Yes, here it is. (polite)",
+      "x": "¿Tiene la factura? Sí, aquí está.",
+      "alts": [
+       "¿Tiene la factura? Sí, [aquí|acá] está."
+      ]
+     },
+     {
+      "en": "I'd like to exchange these shoes. The thing is, they're too big.",
+      "x": "Quería cambiar estos zapatos. Es que me quedan grandes."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the conversation in the shop: you want to exchange something, you say what's wrong with it, the assistant answers, and you say thank you.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "quería",
+        "label": "what you want, with quería"
+       },
+       {
+        "type": "containsWord",
+        "word": "es que",
+        "label": "the problem, with es que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "gracias",
+         "muy amable"
+        ],
+        "label": "thank you"
+       }
+      ],
+      "model": "Quería cambiar este suéter. Es que me queda grande. Claro, ¿tiene la factura? Sí, aquí está. Muchas gracias, muy amable."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're in Bogotá and the phone rings. What do you say?",
+      "options": [
+       "¿Aló?",
+       "¿Qué quieres?",
+       "Hasta luego."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "The shirt you bought is too small. What do you say in the shop?",
+      "options": [
+       "Quería cambiar esta camisa.",
+       "Quería lavar esta camisa.",
+       "Quería vender esta camisa."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Resuelve tres gestiones",
+  "_test": [
+   [
+    "Why is Sam calling?|About the apartment|To ask for Sam|To pay the rent",
+    {
+     "q": "Why is Sam calling?",
+     "options": [
+      "About the apartment",
+      "About a job",
+      "To talk to Sam"
+     ],
+     "answer": 0,
+     "x": "Buenos días, habla Sam. Llamo por el apartamento.",
+     "why": "Llamo por = I'm calling about."
+    }
+   ],
+   [
+    "What does es que do here?|Gives the reason|Makes it a question|Asks for money back",
+    {
+     "q": "What's wrong with the shoes?",
+     "options": [
+      "They're too big",
+      "They're too small",
+      "They're broken"
+     ],
+     "answer": 0,
+     "x": "Quería cambiar estos zapatos. Es que me quedan grandes.",
+     "why": "Me quedan grandes = they're too big for me."
+    }
+   ],
+   [
+    "Does Thursday work?|Yes, it does|No|Maybe Friday instead",
+    {
+     "q": "When are they meeting?",
+     "options": [
+      "Thursday at six",
+      "Thursday at seven",
+      "Tuesday at six"
+     ],
+     "answer": 0,
+     "x": "¿Le sirve el jueves a las seis?\nSí, perfecto.",
+     "why": "¿Le sirve el jueves? = Does Thursday work for you?"
+    }
+   ],
+   [
+    "What does the assistant ask for?|The receipt|Your size|Your card",
+    {
+     "q": "What does the assistant want to see?",
+     "options": [
+      "The receipt",
+      "Your card",
+      "The shirt"
+     ],
+     "answer": 0,
+     "x": "¿Tiene la factura?",
+     "why": "Factura = receipt."
+    }
+   ],
+   [
+    "Is Sam asking for a fact, or a favour?|A fact|A favour|A price",
+    {
+     "q": "Where does Sam want to go?",
+     "options": [
+      "To the airport",
+      "To the bus station",
+      "To the centre"
+     ],
+     "answer": 0,
+     "x": "¿Sabe si hay un bus al aeropuerto?",
+     "why": "Al aeropuerto = to the airport."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the conversation in the shop: you want to exchange something, you say what's wrong with it, the assistant answers, and you say thank you.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "quería",
+       "label": "what you want, with quería"
+      },
+      {
+       "type": "containsWord",
+       "word": "es que",
+       "label": "the problem, with es que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "gracias",
+        "muy amable"
+       ],
+       "label": "thank you"
+      }
+     ],
+     "model": "Quería cambiar este suéter. Es que me queda grande. Claro, ¿tiene la factura? Sí, aquí está. Muchas gracias, muy amable."
+    }
+   ],
+   [
+    "Which opens a phone call in Spain?|¿Dígame?|¿Quién es?|¿Qué quieres?",
+    {
+     "q": "You're in Bogotá and the phone rings. What do you say?",
+     "options": [
+      "¿Aló?",
+      "¿Qué quieres?",
+      "Hasta luego."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "What does \"es que\" do at the start of a sentence?|frames what follows as an explanation|asks a question|makes a command polite",
+    {
+     "q": "The shirt you bought is too small. What do you say in the shop?",
+     "options": [
+      "Quería cambiar esta camisa.",
+      "Quería lavar esta camisa.",
+      "Quería vender esta camisa."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Clothes, phone calls and errands",
+  "goal": "I can shop for clothes, make a phone call and get things done in an office.",
+  "canDo": [
+   "shop for clothes and say if something fits",
+   "answer the phone and take a call",
+   "say what you know and don't know, with saber and conocer",
+   "say each other, and talk about the weather"
+  ]
+ }
+}

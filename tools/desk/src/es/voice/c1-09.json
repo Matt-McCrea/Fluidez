@@ -1,0 +1,2018 @@
+{
+ "nt-precision-claridad-c1": {
+  "id": "nt-precision-claridad-c1",
+  "title": "Clear and confusing",
+  "canDo": "talk about how clear, exact or confusing something is",
+  "intro": "Words for saying something is clear, exact, confusing, ambiguous or contradictory, and for asking people to explain.",
+  "words": [
+   {
+    "x": "matemático",
+    "en": "exact, to the letter"
+   },
+   {
+    "x": "un lío",
+    "en": "a muddle"
+   },
+   {
+    "x": "enredarse",
+    "en": "to get muddled (in Spain liarse)"
+   },
+   {
+    "x": "de una claridad absoluta",
+    "en": "perfectly clear"
+   },
+   {
+    "x": "con pelos y señales",
+    "en": "in minute detail"
+   },
+   {
+    "x": "confuso",
+    "en": "confusing"
+   },
+   {
+    "x": "precisar",
+    "en": "to specify"
+   },
+   {
+    "x": "la cláusula",
+    "en": "the clause"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Clear and exact"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la claridad, la sencillez, la transparencia</i>: clarity, simplicity, transparency",
+     "<i>la exactitud, la precisión</i>: exactness, precision",
+     "<i>comprensible, obvio</i>: understandable, obvious",
+     "<i>innegable, indudable, probado</i>: undeniable, beyond doubt, proven",
+     "<i>nítido, preciso</i>: sharp, precise",
+     "<i>matemático</i>: as exact as can be",
+     "<i>clasificado</i>: sorted, classified",
+     "<i>Su explicación fue de una claridad absoluta.</i>: His explanation was perfectly clear."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Confusing and messy"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la confusión, la ambigüedad</i>: confusion, ambiguity",
+     "<i>un lío</i>: a muddle (informal)",
+     "<i>un despelote</i>: a complete mess (Colombia, informal)",
+     "<i>enredado, revuelto, caótico</i>: tangled, untidy, chaotic",
+     "<i>confuso, incomprensible</i>: confusing, impossible to understand",
+     "<i>incierto, indeterminado</i>: uncertain, not specified",
+     "<i>ambiguo</i>: ambiguous, with more than one meaning. <i>El contrato tiene una cláusula ambigua</i>, The contract has an ambiguous clause.",
+     "<i>contradictorio</i>: contradictory. <i>Sus declaraciones resultaron completamente contradictorias</i>, His statements turned out to be completely contradictory."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs and phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aclarar</i>: to clear up, to clarify",
+     "<i>precisar</i>: to specify",
+     "<i>contar algo con pelos y señales</i>: to tell something in minute detail",
+     "<i>enredar algo</i>: to complicate something",
+     "<i>enredarse</i>: to get muddled. <i>Me enredé con tantas fechas</i>, I got muddled with so many dates. In Spain, <i>me lie</i>.",
+     "<i>complicarse</i>: to get complicated",
+     "<i>tener doble sentido</i>: to have a double meaning. <i>Esa frase tiene doble sentido, y no es casualidad</i>, That sentence has a double meaning, and it's no accident."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La habitación estaba completamente revuelta tras la mudanza.",
+      "en": "The room was completely upside down after the move."
+     },
+     {
+      "x": "El profesor aclaró la duda con un ejemplo sencillo.",
+      "en": "The teacher cleared up the doubt with a simple example."
+     },
+     {
+      "x": "El caso se complicó más de lo previsto.",
+      "en": "The case became more complicated than expected."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Two meanings: ambiguo. Hard to follow: confuso. One part against another: contradictorio.",
+   "to clarify / to specify: aclarar / precisar",
+   "to get muddled: enredarse (in Spain liarse)",
+   "in minute detail: con pelos y señales",
+   "a muddle: un lío (informal)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's the problem with the clause?",
+      "options": [
+       "It's far too short",
+       "It has two meanings",
+       "It's missing a page"
+      ],
+      "answer": 1,
+      "x": "La cláusula es ambigua: se puede leer de dos maneras.",
+      "why": "Ambigua = it can be read in two ways."
+     },
+     {
+      "q": "What is wrong with the contract?",
+      "options": [
+       "It's badly written throughout",
+       "It contradicts itself",
+       "It doesn't mention money"
+      ],
+      "answer": 1,
+      "x": "En la página dos dice una cosa y en la cinco, la contraria.",
+      "why": "La contraria = the opposite."
+     },
+     {
+      "q": "What does he want to hear?",
+      "options": [
+       "Just the main points",
+       "Only who was there that night",
+       "Every detail"
+      ],
+      "answer": 2,
+      "x": "Cuéntamelo con pelos y señales.",
+      "why": "Con pelos y señales = in minute detail."
+     },
+     {
+      "q": "What happened when he explained?",
+      "options": [
+       "He got muddled",
+       "He explained it perfectly",
+       "He refused to say anything else"
+      ],
+      "answer": 0,
+      "x": "Me enredé tanto explicándolo que al final nadie entendió nada.",
+      "why": "Enredarse = to get muddled."
+     },
+     {
+      "q": "What does she want?",
+      "options": [
+       "The exact delivery date",
+       "A delivery a week later",
+       "To cancel the delivery"
+      ],
+      "answer": 0,
+      "x": "¿Me podría precisar la fecha exacta de entrega?",
+      "why": "Precisar = to specify."
+     },
+     {
+      "q": "What's the office like after the move?",
+      "options": [
+       "Spotless, with every box unpacked",
+       "Empty and quiet",
+       "A complete mess"
+      ],
+      "answer": 2,
+      "x": "La oficina quedó hecha un despelote después del trasteo.",
+      "why": "Un despelote = a mess, in Colombia. Trasteo = house or office move."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This clause has a double meaning.",
+      "x": "Esta cláusula tiene doble sentido."
+     },
+     {
+      "en": "Could you clarify it for me? (it = la cláusula, usted)",
+      "x": "¿Me la podría aclarar?",
+      "alts": [
+       "¿Me la podría aclarar?",
+       "¿Podría aclarármela?"
+      ]
+     },
+     {
+      "en": "Tell me it in minute detail.",
+      "x": "Cuéntamelo con pelos y señales.",
+      "alts": [
+       "[Cuéntamelo|Explícamelo] con pelos y señales."
+      ]
+     },
+     {
+      "en": "I got muddled explaining it.",
+      "x": "Me enredé explicándolo.",
+      "alts": [
+       "Me enredé [explicándolo|al explicarlo]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The contract doesn't specify who pays for repairs, and that is exactly what worries me.",
+      "x": "El contrato no precisa quién paga los arreglos, y eso es justo lo que me preocupa.",
+      "alts": [
+       "El contrato no [precisa|especifica|aclara] quién paga los arreglos, y eso es [justo|precisamente|justamente] lo que me preocupa."
+      ]
+     },
+     {
+      "en": "Page two says one thing and page five the opposite. Either it is contradictory, or I don't understand anything.",
+      "x": "En la página dos dice una cosa y en la cinco, la contraria. O es contradictorio, o yo no entiendo nada.",
+      "alts": [
+       "En la página dos dice una cosa y en la cinco la contraria. O es contradictorio, o yo no entiendo nada."
+      ]
+     },
+     {
+      "en": "I asked him to explain it to me in full detail, and he sent me a three-line message.",
+      "x": "Le pedí que me lo explicara con pelos y señales, y me mandó un mensaje de tres líneas.",
+      "alts": [
+       "Le pedí que me lo explicara con pelos y señales, y me [mandó|envió] un mensaje de tres líneas."
+      ]
+     },
+     {
+      "en": "I got so tangled up explaining what had happened that the lawyer ended up more confused than me.",
+      "x": "Me enredé tanto explicando lo que había pasado que el abogado terminó más confundido que yo.",
+      "alts": [
+       "Me enredé tanto explicando lo que había pasado que el abogado [terminó|acabó] más confundido que yo."
+      ]
+     },
+     {
+      "en": "The case got more complicated than expected when the owner sold the building.",
+      "x": "El caso se complicó más de lo previsto cuando el dueño vendió el edificio.",
+      "alts": [
+       "El caso se complicó más de lo [previsto|que esperábamos] cuando el dueño vendió el edificio."
+      ]
+     },
+     {
+      "en": "After the visit, the apartment was a total mess. Nobody had made it clear who was going to clean up.",
+      "x": "Después de la visita, el apartamento quedó hecho un despelote. Nadie había aclarado quién iba a limpiar.",
+      "alts": [
+       "Después de la visita, el apartamento quedó hecho un [despelote|desorden|caos]. Nadie había aclarado quién iba a limpiar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a bill, a contract or some instructions that weren't clear. Say what was wrong and ask for what you need.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "ambigu",
+         "confus",
+         "contradictori",
+         "imprecis",
+         "doble sentido"
+        ],
+        "label": "what was wrong: ambiguo, contradictorio, confuso"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "aclar",
+         "precis",
+         "con pelos y señales",
+         "explic"
+        ],
+        "label": "what you need: aclarar, precisar, con pelos y señales"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two sentences or more"
+       }
+      ],
+      "model": "La factura del gas es confusa: aparecen dos cobros con la misma fecha. ¿Me podrían aclarar cuál de los dos tengo que pagar?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The report says sales went up on page 1 and down on page 4. Which word?",
+      "options": [
+       "contradictorio",
+       "ambiguo",
+       "nítido"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Could you specify the date?\": ¿Podría ___ la fecha?",
+      "options": [
+       "enredar",
+       "precisar",
+       "complicar"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Precisión y claridad en C1: de \"matemático\" a \"un lío\"",
+  "_test": [
+   [
+    "What is the problem with the term?|It is far too short to mean anything|It allows two readings|It is missing a page",
+    {
+     "q": "What's the problem with the clause?",
+     "options": [
+      "It's far too short",
+      "It has two meanings",
+      "It's missing a page"
+     ],
+     "answer": 1,
+     "x": "La cláusula es ambigua: se puede leer de dos maneras.",
+     "why": "Ambigua = it can be read in two ways."
+    }
+   ],
+   [
+    "What is wrong with the contract?|It is ambiguous throughout|It contradicts itself|It is vague about money",
+    {
+     "q": "What is wrong with the contract?",
+     "options": [
+      "It's badly written throughout",
+      "It contradicts itself",
+      "It doesn't mention money"
+     ],
+     "answer": 1,
+     "x": "En la página dos dice una cosa y en la cinco, la contraria.",
+     "why": "La contraria = the opposite."
+    }
+   ],
+   [
+    "How much detail does he want?|Just the main points|Only who was there|Every last detail",
+    {
+     "q": "What does he want to hear?",
+     "options": [
+      "Just the main points",
+      "Only who was there that night",
+      "Every detail"
+     ],
+     "answer": 2,
+     "x": "Cuéntamelo con pelos y señales.",
+     "why": "Con pelos y señales = in minute detail."
+    }
+   ],
+   [
+    "What happened when he explained?|He got tangled up in his story|He explained it perfectly|He refused to explain",
+    {
+     "q": "What happened when he explained?",
+     "options": [
+      "He got muddled",
+      "He explained it perfectly",
+      "He refused to say anything else"
+     ],
+     "answer": 0,
+     "x": "Me enredé tanto explicándolo que al final nadie entendió nada.",
+     "why": "Enredarse = to get muddled."
+    }
+   ],
+   [
+    "What does she ask him to do?|Pin the date down exactly|Forget about the date|Move the date back a week",
+    {
+     "q": "What does she want?",
+     "options": [
+      "The exact delivery date",
+      "A delivery a week later",
+      "To cancel the delivery"
+     ],
+     "answer": 0,
+     "x": "¿Me podría precisar la fecha exacta de entrega?",
+     "why": "Precisar = to specify."
+    }
+   ],
+   [
+    "What state is the office in after the move?|Spotless, with every box unpacked|Empty and quiet|A complete mess",
+    {
+     "q": "What's the office like after the move?",
+     "options": [
+      "Spotless, with every box unpacked",
+      "Empty and quiet",
+      "A complete mess"
+     ],
+     "answer": 2,
+     "x": "La oficina quedó hecha un despelote después del trasteo.",
+     "why": "Un despelote = a mess, in Colombia. Trasteo = house or office move."
+    }
+   ],
+   [
+    "This term has a double meaning.|Esta cláusula tiene doble sentido.",
+    {
+     "en": "This clause has a double meaning.",
+     "x": "Esta cláusula tiene doble sentido."
+    }
+   ],
+   [
+    "Could you clarify it for me? (to the landlord, usted)|¿Me la podría aclarar?",
+    {
+     "en": "Could you clarify it for me? (it = la cláusula, usted)",
+     "x": "¿Me la podría aclarar?",
+     "alts": [
+      "¿Me la podría aclarar?",
+      "¿Podría aclarármela?"
+     ]
+    }
+   ],
+   [
+    "Explain it to me in full detail.|Explícamelo con pelos y señales.",
+    {
+     "en": "Tell me it in minute detail.",
+     "x": "Cuéntamelo con pelos y señales.",
+     "alts": [
+      "[Cuéntamelo|Explícamelo] con pelos y señales."
+     ]
+    }
+   ],
+   [
+    "I got tangled up explaining it.|Me enredé explicándolo.",
+    {
+     "en": "I got muddled explaining it.",
+     "x": "Me enredé explicándolo.",
+     "alts": [
+      "Me enredé [explicándolo|al explicarlo]."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a bill, a contract or some instructions that weren't clear. Say what was wrong and ask for what you need.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "ambigu",
+        "confus",
+        "contradictori",
+        "imprecis",
+        "doble sentido"
+       ],
+       "label": "what was wrong: ambiguo, contradictorio, confuso"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "aclar",
+        "precis",
+        "con pelos y señales",
+        "explic"
+       ],
+       "label": "what you need: aclarar, precisar, con pelos y señales"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two sentences or more"
+      }
+     ],
+     "model": "La factura del gas es confusa: aparecen dos cobros con la misma fecha. ¿Me podrían aclarar cuál de los dos tengo que pagar?"
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"ambiguo\" y \"contradictorio\"?|Ninguna|Ambiguo admite varias interpretaciones; contradictorio se opone a otra afirmación|Contradictorio es más claro",
+    {
+     "q": "The report says sales went up on page 1 and down on page 4. Which word?",
+     "options": [
+      "contradictorio",
+      "ambiguo",
+      "nítido"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿\"Tener doble sentido\" es siempre un defecto?|Sí, siempre|No, a menudo es un recurso deliberado (humor, ironía)|Solo en textos legales",
+    {
+     "q": "\"Could you specify the date?\": ¿Podría ___ la fecha?",
+     "options": [
+      "enredar",
+      "precisar",
+      "complicar"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-localizacion-presente-c1": {
+  "id": "nt-localizacion-presente-c1",
+  "title": "Present, past and future",
+  "canDo": "say when something happens, happened or will happen",
+  "intro": "Time phrases and nouns for the present, the past and the future.",
+  "words": [
+   {
+    "x": "hasta la fecha",
+    "en": "to date"
+   },
+   {
+    "x": "en la actualidad",
+    "en": "at present"
+   },
+   {
+    "x": "estar al día de",
+    "en": "to be up to date on"
+   },
+   {
+    "x": "la tendencia",
+    "en": "the trend"
+   },
+   {
+    "x": "hoy por hoy",
+    "en": "as things stand today"
+   },
+   {
+    "x": "definitivo",
+    "en": "definitive"
+   },
+   {
+    "x": "en tiempos de",
+    "en": "back in the days of"
+   },
+   {
+    "x": "de origen remoto",
+    "en": "of distant origin"
+   },
+   {
+    "x": "datar",
+    "en": "to date (something)"
+   },
+   {
+    "x": "la herencia",
+    "en": "the legacy"
+   },
+   {
+    "x": "la era",
+    "en": "the era"
+   },
+   {
+    "x": "antaño",
+    "en": "in days gone by"
+   },
+   {
+    "x": "el siglo",
+    "en": "the century"
+   },
+   {
+    "x": "de un momento a otro",
+    "en": "any minute now"
+   },
+   {
+    "x": "a la larga",
+    "en": "in the long run"
+   },
+   {
+    "x": "a corto plazo",
+    "en": "in the short term"
+   },
+   {
+    "x": "tarde o temprano",
+    "en": "sooner or later"
+   },
+   {
+    "x": "en breve",
+    "en": "shortly"
+   },
+   {
+    "x": "salir caro",
+    "en": "to prove costly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The present"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>en la actualidad</i>: at present",
+     "<i>la actualidad informativa</i>: current affairs, what's in the news",
+     "<i>en el momento presente</i>: at the present moment (formal)",
+     "<i>hoy por hoy</i>: as things stand today",
+     "<i>la modernidad</i>: modernity, being modern",
+     "<i>¿Hay alguna novedad?</i>: Is there any news?",
+     "<i>la tendencia actual</i>: the current trend. <i>La tendencia actual apunta hacia el trabajo remoto</i>, The current trend points toward remote work.",
+     "<i>la situación presente del sistema educativo</i>: the present situation of the education system",
+     "<i>uno de los males de nuestros días</i>: one of the ills of our time",
+     "<i>en esta era de globalización</i>: in this age of globalisation"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Up to date"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>actualizar los datos</i>: to update the data. The noun is <i>la actualización</i>.",
+     "<i>estar al día de</i>: to be up to date on. <i>Está muy al día de las noticias tecnológicas</i>, He's very up to date on tech news.",
+     "<i>ponerse al día</i>: to catch up",
+     "<i>estar de actualidad</i>: to be a current topic. <i>Ese tema sigue de actualidad después de tantos años</i>, That topic is still current after so many years."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Until now"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>De momento, seguimos con el mismo plan.</i>: For now, we're sticking with the same plan.",
+     "<i>Hasta el momento no hay nada confirmado.</i>: So far nothing is confirmed.",
+     "<i>Hasta la fecha, no se ha encontrado una solución definitiva.</i>: To date, no definitive solution has been found."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The past"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la antigüedad</i>: antiquity; how old something is",
+     "<i>la herencia cultural</i>: cultural heritage",
+     "<i>Tiempo atrás, esto habría sido impensable.</i>: Some time ago, this would have been unthinkable. Also <i>años atrás</i>, years ago.",
+     "<i>antaño</i>: in days gone by (literary)",
+     "<i>En otros tiempos no se hablaba de estos temas.</i>: In other times people didn't talk about these things.",
+     "<i>En tiempos de mis bisabuelos, la vida era muy distinta.</i>: In my great-grandparents' time, life was very different. (always with a person or group after <i>de</i>)",
+     "<i>en la época de la posguerra</i>: in the postwar period",
+     "<i>de origen remoto</i>: of distant origin. <i>Esa costumbre es de origen remoto, casi imposible de datar</i>, That custom has remote origins, almost impossible to date.",
+     "<i>arcaico</i>: archaic, very old",
+     "<i>anticuado</i>: old-fashioned, outdated",
+     "<i>Aquel olor le trajo recuerdos de la infancia.</i>: That smell brought back memories of his childhood.",
+     "<i>Decidió romper con la tradición familiar.</i>: He decided to break with family tradition."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Biographies and history books often use the present tense for the past: <i>Picasso nace en 1881 y muere en 1973</i>, Picasso was born in 1881 and died in 1973. <i>Cervantes escribe el Quijote a principios del siglo XVII</i>, Cervantes wrote Don Quixote in the early 17th century."
+   },
+   {
+    "t": "h",
+    "text": "The future: when"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Llamará de un momento a otro, no te vayas.</i>: He'll call any minute now, don't leave.",
+     "<i>en breve</i>: shortly (formal)",
+     "<i>a corto plazo, a largo plazo</i>: in the short term, in the long term",
+     "<i>A la larga, esta decisión saldrá cara.</i>: In the long run, this decision will prove costly.",
+     "<i>tarde o temprano</i>: sooner or later",
+     "<i>a partir de este momento</i>: from this moment on",
+     "<i>De ahora en adelante, revisaremos los informes cada semana.</i>: From now on, we'll review the reports every week. Also <i>de hoy en adelante</i>.",
+     "<i>de aquí al año que viene</i>: between now and next year"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The future: what is to come"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el porvenir</i>: the future (formal or literary)",
+     "<i>la visión de futuro</i>: foresight",
+     "<i>un futuro incierto, prometedor, inmediato</i>: an uncertain, promising, immediate future",
+     "<i>mirar hacia el futuro</i>: to look to the future",
+     "<i>Tiene toda la vida por delante para decidir qué hacer.</i>: He has his whole life ahead of him to decide what to do. Also <i>tener el futuro por delante</i>.",
+     "<i>El proyecto sigue pendiente de aprobación.</i>: The project is still pending approval.",
+     "<i>Estamos a la espera de una respuesta.</i>: We are waiting for an answer. (formal)",
+     "<i>Hay un montón de trabajo por hacer.</i>: There's loads of work still to do.",
+     "<i>Lo mejor está por llegar.</i>: The best is yet to come."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Actualmente</i> is at present. Actually is <i>en realidad</i> or <i>de hecho</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La empresa actualizó su plataforma la semana pasada.",
+      "en": "The company updated its platform last week."
+     },
+     {
+      "x": "Hasta la fecha, nadie ha reclamado el premio.",
+      "en": "To date, no one has claimed the prize."
+     },
+     {
+      "x": "Le costaba ponerse al día después de las vacaciones.",
+      "en": "He struggled to catch up after the holidays."
+     },
+     {
+      "x": "La herencia romana está presente en toda la región.",
+      "en": "Roman heritage is present throughout the region."
+     },
+     {
+      "x": "En la época de la dictadura, la censura era constante.",
+      "en": "During the dictatorship, censorship was constant."
+     },
+     {
+      "x": "Aquel método ya resulta anticuado frente a las nuevas técnicas.",
+      "en": "That method already seems outdated compared to the new techniques."
+     },
+     {
+      "x": "Su porvenir profesional parece prometedor.",
+      "en": "His professional future looks promising."
+     },
+     {
+      "x": "A partir de este momento, nada volverá a ser igual.",
+      "en": "From this moment on, nothing will be the same again."
+     },
+     {
+      "x": "De aquí al año que viene, esperamos duplicar las ventas.",
+      "en": "By next year, we expect to double sales."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to date / so far / for now: hasta la fecha / hasta el momento / de momento",
+   "up to date on / a current topic: estar al día de / estar de actualidad",
+   "in the time of: en tiempos de + person, en la época de + period",
+   "any minute now / in the long run: de un momento a otro / a la larga",
+   "still to do: por + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're sticking with the plan, but it may change next week. What do you say?",
+      "options": [
+       "A la larga, seguimos con el plan.",
+       "De momento, seguimos con el plan.",
+       "Tarde o temprano, seguimos con el plan."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Everyone is talking about the topic again. What do you say?",
+      "options": [
+       "Otra vez está de actualidad.",
+       "Otra vez está al día de los temas.",
+       "Otra vez está anticuado."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Your phone is five years old and out of date. Which word?",
+      "options": [
+       "remoto",
+       "arcaico",
+       "anticuado"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Picasso ___ en 1881\" in a biography written in the present: which one?",
+      "options": [
+       "ha nacido",
+       "nace",
+       "nacerá"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "The bus will be here in two minutes. What do you say?",
+      "options": [
+       "Llega a la larga.",
+       "Llega de aquí al año que viene.",
+       "Llega de un momento a otro."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "The best is over",
+       "The best is yet to come",
+       "The best never comes to anyone"
+      ],
+      "answer": 1,
+      "x": "Lo mejor está por llegar."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Le costó ponerse al ___ después de tantas semanas fuera. (tener la información más reciente, tres letras)",
+      "x": "día"
+     },
+     {
+      "q": "Esa canción le ___ recuerdos de su adolescencia. (evocar el pasado emocionalmente)",
+      "x": "trajo",
+      "alts": [
+       "trae"
+      ]
+     },
+     {
+      "q": "El informe sigue ___ de revisión final. (a la espera de algo futuro)",
+      "x": "pendiente"
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ la Violencia, muchas familias dejaron el campo.",
+      "x": "En tiempos de",
+      "en": "In the time of La Violencia, many families left the countryside."
+     },
+     {
+      "q": "___ la crisis, Hernando guardaba gasolina en el patio.",
+      "x": "En la época de",
+      "en": "In the time of the crisis, Hernando kept gasoline in the yard."
+     },
+     {
+      "q": "___ esto era un teatro.",
+      "x": "En otros tiempos",
+      "en": "In the old days this was a theatre."
+     },
+     {
+      "q": "___ tranvía, nadie llegaba tarde porque todos se esperaban.",
+      "x": "En la época del",
+      "en": "In the days of the tram, nobody was late because everyone waited for each other."
+     },
+     {
+      "q": "Esa canción le ___ de un viaje a Barranquilla.",
+      "x": "trae recuerdos",
+      "en": "That song brings back memories of a trip to Barranquilla for him."
+     },
+     {
+      "q": "Tu risa me ___ de otra época.",
+      "x": "trae recuerdos",
+      "en": "Your laugh brings back memories of another time. (to a friend)"
+     },
+     {
+      "q": "De repente me ___ el nombre del primer cliente.",
+      "x": "vino a la memoria",
+      "en": "Suddenly the name of the first customer came to mind."
+     },
+     {
+      "q": "Me ___ tan fuertes ese lugar que tuve que sentarme.",
+      "x": "traía recuerdos",
+      "en": "That place brought back such strong memories that I had to sit down."
+     }
+    ]
+   }
+  ],
+  "te": "Localizar en el tiempo en C1: presente, pasado y futuro",
+  "_test": [
+   [
+    "\"Hasta la fecha, no hay confirmación.\" ¿Qué implica esta locución?|Una afirmación definitiva e inamovible|Algo válido solo hasta ahora, que podría cambiar|Que nunca habrá confirmación",
+    {
+     "q": "You're sticking with the plan, but it may change next week. What do you say?",
+     "options": [
+      "A la larga, seguimos con el plan.",
+      "De momento, seguimos con el plan.",
+      "Tarde o temprano, seguimos con el plan."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"actualidad\" y \"modernidad\"?|Ninguna|Actualidad es lo que ocurre ahora; modernidad es estar acorde con los tiempos actuales|Modernidad es más antigua",
+    {
+     "q": "Everyone is talking about the topic again. What do you say?",
+     "options": [
+      "Otra vez está de actualidad.",
+      "Otra vez está al día de los temas.",
+      "Otra vez está anticuado."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"arcaico\" y \"anticuado\"?|Ninguna|Arcaico es extremadamente antiguo; anticuado es solo pasado de moda|Anticuado es más antiguo",
+    {
+     "q": "Your phone is five years old and out of date. Which word?",
+     "options": [
+      "remoto",
+      "arcaico",
+      "anticuado"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Picasso nace en 1881.\" ¿Qué tiempo real tiene el suceso?|Presente, ocurre ahora|Pasado, narrado en presente para dar inmediatez|Futuro",
+    {
+     "q": "\"Picasso ___ en 1881\" in a biography written in the present: which one?",
+     "options": [
+      "ha nacido",
+      "nace",
+      "nacerá"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál indica un plazo más corto?|A la larga|De un momento a otro|Con el tiempo",
+    {
+     "q": "The bus will be here in two minutes. What do you say?",
+     "options": [
+      "Llega a la larga.",
+      "Llega de aquí al año que viene.",
+      "Llega de un momento a otro."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Lo mejor está por llegar.\" ¿Qué significa?|Lo mejor ya pasó|Lo mejor todavía no ha ocurrido|Lo mejor nunca llegará",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "The best is over",
+      "The best is yet to come",
+      "The best never comes to anyone"
+     ],
+     "answer": 1,
+     "x": "Lo mejor está por llegar."
+    }
+   ]
+  ]
+ },
+ "nt-cambio-c1": {
+  "id": "nt-cambio-c1",
+  "title": "Change",
+  "canDo": "talk about what changed, how much and how fast",
+  "intro": "Nouns, adjectives and verbs for change, and for things that stay the same. Many verbs are built from an adjective: caro (expensive), encarecer (to make more expensive).",
+  "words": [
+   {
+    "x": "la transición",
+    "en": "the transition"
+   },
+   {
+    "x": "transformarse en",
+    "en": "to turn into"
+   },
+   {
+    "x": "encarecer",
+    "en": "to make more expensive"
+   },
+   {
+    "x": "dar un giro de 180 grados",
+    "en": "to do a complete U-turn"
+   },
+   {
+    "x": "empeorar / mejorar",
+    "en": "to worsen / to improve"
+   },
+   {
+    "x": "el combustible",
+    "en": "the fuel"
+   },
+   {
+    "x": "de la noche a la mañana",
+    "en": "overnight"
+   },
+   {
+    "x": "seguir intacto",
+    "en": "to be just as it was"
+   },
+   {
+    "x": "conservar la calma",
+    "en": "to keep calm"
+   },
+   {
+    "x": "quedársele grabado a uno",
+    "en": "to be etched in your memory"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un cambio radical, repentino, decisivo</i>: a radical, sudden, decisive change",
+     "<i>un cambio para mejor, para peor</i>: a change for the better, for the worse",
+     "<i>un avance, un retroceso</i>: an advance, a step backwards",
+     "<i>una variación, una alteración</i>: a variation, an alteration (small or partial)",
+     "<i>una innovación tecnológica</i>: a technological innovation",
+     "<i>una reforma educativa</i>: an education reform",
+     "<i>una reconversión industrial</i>: an industrial restructuring",
+     "<i>una transición política</i>: a political transition"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>innovador, transformador</i>: innovative, transforming",
+     "<i>cambiante</i>: changing, changeable",
+     "<i>alterable</i>: that can be altered",
+     "<i>transformable, convertible</i>: that can be turned into something else"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>variar</i>: to vary. <i>El significado puede variar según el contexto</i>, The meaning can vary with the context.",
+     "<i>alterar</i>: to upset, to disturb. <i>La noticia alteró por completo sus planes</i>, The news completely upset their plans.",
+     "<i>progresar</i>: to progress, to get better",
+     "<i>evolucionar</i>: to evolve (for better or worse)",
+     "<i>reformar, innovar</i>: to reform, to innovate",
+     "<i>mejorar, empeorar</i>: to get better, to get worse",
+     "<i>transformarse en</i>: to turn into. <i>El barrio se transformó de la noche a la mañana</i>, The neighbourhood was transformed overnight."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs from adjectives"
+   },
+   {
+    "t": "p",
+    "html": "They mean to make something cheaper, softer and so on. With <i>se</i>, it happens to the thing itself: <i>Todo se encareció</i>, Everything got more expensive."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a + adjective + ar</b>: <i>abaratar</i> (to make cheaper), <i>ablandar</i> (to soften), <i>aflojar</i> (to loosen)",
+     "<b>en + adjective + ecer</b>: <i>encarecer</i> (to make more expensive), <i>enfurecer</i> (to make furious), <i>endurecer</i> (to harden)",
+     "<b>adjective + ecer</b>: <i>oscurecer</i> (to darken), <i>humedecer</i> (to dampen), <i>fortalecer</i> (to strengthen)",
+     "<b>en + adjective + ar</b>: <i>ensuciar</i> (to make dirty), <i>engordar</i> (to put on weight)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can't predict which pattern an adjective takes, so learn each verb."
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>de golpe</i>: suddenly",
+     "<i>de la noche a la mañana</i>: overnight",
+     "<i>dar un giro de 180 grados</i>: to do a complete U-turn. <i>El nuevo gobierno dio un giro de 180 grados a la política exterior</i>, The new government did a complete U-turn on foreign policy.",
+     "<i>para variar</i>: for a change. <i>Podríamos probar otro restaurante, para variar</i>, We could try another restaurant, for a change. It can also be ironic, as usual: <i>Llegó tarde, para variar</i>, He was late, for a change."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Staying the same"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Todo sigue igual.</i>: Everything is still the same.",
+     "<i>La iglesia sigue intacta.</i>: The church is just as it was. Also <i>permanece intacta</i>.",
+     "<i>conservar la calma</i>: to keep calm",
+     "<i>Se me quedó grabado.</i>: It's etched in my memory."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El frío intenso endureció el terreno.",
+      "en": "The intense cold hardened the ground."
+     },
+     {
+      "x": "La empresa vivió una profunda reconversión tras la crisis.",
+      "en": "The company underwent a deep restructuring after the crisis."
+     },
+     {
+      "x": "Su actitud cambió de golpe al enterarse de la noticia.",
+      "en": "His attitude changed suddenly upon hearing the news."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to vary / to upset / to turn into: variar / alterar / transformarse en",
+   "cheaper / more expensive / darker: abaratar / encarecer / oscurecer",
+   "overnight / suddenly: de la noche a la mañana / de golpe",
+   "to be just the same: seguir igual"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did the town change?",
+      "options": [
+       "Hardly at all, people say",
+       "Only on the main street",
+       "Yes, completely"
+      ],
+      "answer": 2,
+      "x": "El pueblo dio un giro de ciento ochenta grados.",
+      "why": "Un giro de 180 grados = a complete U-turn."
+     },
+     {
+      "q": "What happened to prices?",
+      "options": [
+       "They went down",
+       "They stayed the same",
+       "They went up"
+      ],
+      "answer": 2,
+      "x": "Con el turismo, todo se encareció.",
+      "why": "Encarecerse = to get more expensive."
+     },
+     {
+      "q": "Is the bus usually on time?",
+      "options": [
+       "Yes, nearly always",
+       "No, it's usually late",
+       "She doesn't say"
+      ],
+      "answer": 1,
+      "x": "Y el bus, para variar, llegó tarde.",
+      "why": "Para variar is ironic here: late as usual."
+     },
+     {
+      "q": "What is the square like now?",
+      "options": [
+       "Just as it was",
+       "Rebuilt last year",
+       "Torn down for hotels"
+      ],
+      "answer": 0,
+      "x": "La plaza sigue intacta, como hace quince años.",
+      "why": "Sigue intacta = it's just as it was."
+     },
+     {
+      "q": "What did he do when they shouted at him?",
+      "options": [
+       "He kept calm",
+       "He shouted back at them",
+       "He burst into tears"
+      ],
+      "answer": 0,
+      "x": "Por mucho que le gritaron, conservó la calma.",
+      "why": "Conservar la calma = to keep calm."
+     },
+     {
+      "q": "Did it take long for the neighbourhood to fill up with hostels?",
+      "options": [
+       "Yes, many years",
+       "No, it was very quick",
+       "Yes, about a year"
+      ],
+      "answer": 1,
+      "x": "De la noche a la mañana, el barrio se llenó de hostales.",
+      "why": "De la noche a la mañana = overnight."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Overnight, it filled up with hostels.",
+      "x": "De la noche a la mañana, se llenó de hostales."
+     },
+     {
+      "en": "Everything got more expensive.",
+      "x": "Todo se encareció.",
+      "alts": [
+       "Todo se [encareció|puso más caro]."
+      ]
+     },
+     {
+      "en": "The courtyard is exactly the same.",
+      "x": "El patio sigue exactamente igual.",
+      "alts": [
+       "El patio sigue [exactamente igual|igualito]."
+      ]
+     },
+     {
+      "en": "That day is etched in my memory.",
+      "x": "Ese día se me quedó grabado.",
+      "alts": [
+       "Ese día [se me quedó grabado|me quedó grabado]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In five years the riverbank filled up with bars, and nobody fishes there any more.",
+      "x": "En cinco años la orilla del río se llenó de bares, y ya nadie pesca ahí.",
+      "alts": [
+       "En cinco años la orilla del río se llenó de bares, y ya nadie pesca [ahí|allí|allá]."
+      ]
+     },
+     {
+      "en": "The town did a complete about-turn. What used to be a quiet place is now full of tourists in helmets.",
+      "x": "El pueblo dio un giro de ciento ochenta grados. Lo que antes era un lugar tranquilo ahora está lleno de turistas con casco.",
+      "alts": [
+       "El pueblo dio un giro de [ciento ochenta|180] grados. Lo que antes era un lugar tranquilo ahora está lleno de turistas con casco."
+      ]
+     },
+     {
+      "en": "My grandmother's house became a hostel, but the courtyard and the orange tree are just the same.",
+      "x": "La casa de mi abuela se convirtió en un hostal, pero el patio y el naranjo siguen igual.",
+      "alts": [
+       "La casa de mi abuela se convirtió en un hostal, pero el patio y el naranjo siguen igual.",
+       "La casa de mi abuela se volvió un hostal, pero el patio y el naranjo siguen igual."
+      ]
+     },
+     {
+      "en": "And the bus to Bucaramanga, for a change, left an hour late and broke down on the way.",
+      "x": "Y el bus a Bucaramanga, para variar, salió una hora tarde y se varó en el camino.",
+      "alts": [
+       "Y el bus a Bucaramanga, para variar, salió una hora tarde y se [varó|dañó] en el camino."
+      ]
+     },
+     {
+      "en": "The day I left, my dad didn't say a word. That silence is etched in my memory.",
+      "x": "El día que me fui, mi papá no dijo ni una palabra. Ese silencio se me quedó grabado.",
+      "alts": [
+       "El día (en) que me fui, mi papá no dijo ni una palabra. Ese silencio se me quedó grabado."
+      ]
+     },
+     {
+      "en": "However much the town changes, the smell of the bakery on the square stays the same.",
+      "x": "Por mucho que cambie el pueblo, el olor de la panadería de la plaza permanece igual.",
+      "alts": [
+       "Por mucho que cambie el pueblo, el olor de la panadería de la plaza [permanece|sigue] igual."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three sentences about a place you knew well years ago: what changed, what is still the same, and something you will never forget.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "se transform",
+         "se convirtió",
+         "se convirtieron",
+         "dio un giro",
+         "de la noche a la mañana",
+         "se encareci",
+         "cambió",
+         "cambiaron",
+         "empeor",
+         "mejor"
+        ],
+        "label": "what changed: se convirtió en, de la noche a la mañana"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "sigue igual",
+         "siguen igual",
+         "permanece",
+         "intact",
+         "inalterable",
+         "se conserva",
+         "sigue exactamente"
+        ],
+        "label": "what is the same: sigue igual, permanece"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "quedó grabado",
+         "quedó grabada",
+         "imborrable",
+         "nunca olvid"
+        ],
+        "label": "a memory: se me quedó grabado"
+       }
+      ],
+      "model": "Mi barrio en Cali se transformó de la noche a la mañana: ahora hay edificios donde había casas. La tienda de la esquina sigue igual, con el mismo señor. Se me quedó grabado el día que me regaló un helado porque había perdido un partido."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Petrol went up, so bus tickets cost more. Which verb? La gasolina ___ el transporte.",
+      "options": [
+       "encareció",
+       "abarató",
+       "fortaleció"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You always eat at the same place and want to try another. What do you say?",
+      "options": [
+       "Vamos a otro lugar, de golpe.",
+       "Vamos a otro lugar, para variar.",
+       "Vamos a otro lugar, de la noche a la mañana."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Cambio en C1: transiciones, transformaciones y verbos derivados de adjetivo",
+  "_test": [
+   [
+    "How much did the town change?|Hardly at all|Only on the main street|It became another place",
+    {
+     "q": "Did the town change?",
+     "options": [
+      "Hardly at all, people say",
+      "Only on the main street",
+      "Yes, completely"
+     ],
+     "answer": 2,
+     "x": "El pueblo dio un giro de ciento ochenta grados.",
+     "why": "Un giro de 180 grados = a complete U-turn."
+    }
+   ],
+   [
+    "What happened to prices?|They went down|They stayed the same|They went up a lot",
+    {
+     "q": "What happened to prices?",
+     "options": [
+      "They went down",
+      "They stayed the same",
+      "They went up"
+     ],
+     "answer": 2,
+     "x": "Con el turismo, todo se encareció.",
+     "why": "Encarecerse = to get more expensive."
+    }
+   ],
+   [
+    "Is she pleased the bus is late?|Yes, it makes a nice change|No, it's late as usual|She doesn't mind either way",
+    {
+     "q": "Is the bus usually on time?",
+     "options": [
+      "Yes, nearly always",
+      "No, it's usually late",
+      "She doesn't say"
+     ],
+     "answer": 1,
+     "x": "Y el bus, para variar, llegó tarde.",
+     "why": "Para variar is ironic here: late as usual."
+    }
+   ],
+   [
+    "What is the square like now?|Just as it was|Rebuilt last year|Torn down for hotels",
+    {
+     "q": "What is the square like now?",
+     "options": [
+      "Just as it was",
+      "Rebuilt last year",
+      "Torn down for hotels"
+     ],
+     "answer": 0,
+     "x": "La plaza sigue intacta, como hace quince años.",
+     "why": "Sigue intacta = it's just as it was."
+    }
+   ],
+   [
+    "How did she stay during the argument?|Calm, on purpose|She shouted back|She burst into tears",
+    {
+     "q": "What did he do when they shouted at him?",
+     "options": [
+      "He kept calm",
+      "He shouted back at them",
+      "He burst into tears"
+     ],
+     "answer": 0,
+     "x": "Por mucho que le gritaron, conservó la calma.",
+     "why": "Conservar la calma = to keep calm."
+    }
+   ],
+   [
+    "How did the change happen?|Slowly, over many decades|All of a sudden|Every night, for a year",
+    {
+     "q": "Did it take long for the neighbourhood to fill up with hostels?",
+     "options": [
+      "Yes, many years",
+      "No, it was very quick",
+      "Yes, about a year"
+     ],
+     "answer": 1,
+     "x": "De la noche a la mañana, el barrio se llenó de hostales.",
+     "why": "De la noche a la mañana = overnight."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three sentences about a place you knew well years ago: what changed, what is still the same, and something you will never forget.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "se transform",
+        "se convirtió",
+        "se convirtieron",
+        "dio un giro",
+        "de la noche a la mañana",
+        "se encareci",
+        "cambió",
+        "cambiaron",
+        "empeor",
+        "mejor"
+       ],
+       "label": "what changed: se convirtió en, de la noche a la mañana"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "sigue igual",
+        "siguen igual",
+        "permanece",
+        "intact",
+        "inalterable",
+        "se conserva",
+        "sigue exactamente"
+       ],
+       "label": "what is the same: sigue igual, permanece"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "quedó grabado",
+        "quedó grabada",
+        "imborrable",
+        "nunca olvid"
+       ],
+       "label": "a memory: se me quedó grabado"
+      }
+     ],
+     "model": "Mi barrio en Cali se transformó de la noche a la mañana: ahora hay edificios donde había casas. La tienda de la esquina sigue igual, con el mismo señor. Se me quedó grabado el día que me regaló un helado porque había perdido un partido."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"variar\" y \"transformarse\"?|Ninguna|Variar es un cambio menor; transformarse es un cambio total|Transformarse es siempre negativo",
+    {
+     "q": "Petrol went up, so bus tickets cost more. Which verb? La gasolina ___ el transporte.",
+     "options": [
+      "encareció",
+      "abarató",
+      "fortaleció"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué significa \"encarecer\"?|Hacer más barato|Hacer más caro|Hacer más fuerte",
+    {
+     "q": "You always eat at the same place and want to try another. What do you say?",
+     "options": [
+      "Vamos a otro lugar, de golpe.",
+      "Vamos a otro lugar, para variar.",
+      "Vamos a otro lugar, de la noche a la mañana."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-c1-precision": {
+  "id": "task-c1-precision",
+  "title": "Describe a place at one moment",
+  "canDo": "describe a place with all the senses and the set phrases people use",
+  "intro": "Write about a place at one moment of the day, such as a market at closing time or a bus station at dawn, using set phrases and more than what you can see.",
+  "words": [
+   {
+    "x": "a ojo",
+    "en": "roughly, by eye"
+   },
+   {
+    "x": "por los pelos",
+    "en": "by the skin of your teeth"
+   },
+   {
+    "x": "caer en picado",
+    "en": "to plummet"
+   },
+   {
+    "x": "de antemano",
+    "en": "in advance"
+   },
+   {
+    "x": "a la larga",
+    "en": "in the long run"
+   },
+   {
+    "x": "con pelos y señales",
+    "en": "in minute detail"
+   },
+   {
+    "x": "a simple vista",
+    "en": "at first sight; with the naked eye"
+   },
+   {
+    "x": "cuatro gatos",
+    "en": "hardly anybody"
+   },
+   {
+    "x": "para chuparse los dedos",
+    "en": "finger-licking good"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Twenty-five sentences or more about one place at one moment.",
+     "At least three of hearing, smell, taste and touch.",
+     "At least six set phrases.",
+     "At least two rough quantities, with <i>a ojo</i> (by eye) or <i>un par de</i> (a couple of)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a simple vista</i>: at first sight",
+     "<i>al tacto</i>: to the touch",
+     "<i>huele a, sabe a, se oye</i>: it smells of, it tastes of, you can hear",
+     "<i>a ojo</i>: by eye, without measuring",
+     "<i>de norte a sur, de punta a punta</i>: from one end to the other",
+     "<i>cuatro gatos</i>: hardly anybody",
+     "<i>ni un alma</i>: not a soul",
+     "<i>a reventar, hasta el tope</i>: packed, full to the top",
+     "<i>al rojo vivo</i>: red hot",
+     "<i>un frío que pela</i>: bitter cold",
+     "<i>para chuparse los dedos</i>: finger-licking good"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Example"
+   },
+   {
+    "t": "model",
+    "title": "a place at a moment",
+    "html": "A las tres y media el mercado está en las últimas. Quedan cuatro gatos y dos puestos abiertos, el del pescado ya baldeado y oliendo a cloro, y el de la fruta, donde la dueña lo está rebajando todo a ojo. El suelo está encharcado de norte a sur. Huele a una mezcla difícil de describir: fruta pasada, cartón mojado y, de fondo, el café del bar de la esquina, que a esta hora ya está recalentado. Un mozo arrastra cajas vacías haciendo un ruido que se oye desde la calle. En el puesto de embutidos queda medio jamón, reseco por el borde, del que la chica corta una tajada y me la da a probar: está para chuparse los dedos, y me lo dice con la cara de quien sabe que lo está."
+   }
+  ],
+  "rules": [
+   "hardly anybody / packed: cuatro gatos / a reventar",
+   "by eye / to the touch / at first sight: a ojo / al tacto / a simple vista",
+   "it smells of / you can hear: huele a / se oye",
+   "finger-licking good: para chuparse los dedos"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is the market busy?",
+      "options": [
+       "Yes, it's packed with shoppers",
+       "No, it's closed for the day",
+       "No, there's hardly anybody"
+      ],
+      "answer": 2,
+      "x": "A las tres quedan cuatro gatos.",
+      "why": "Cuatro gatos = hardly anybody."
+     },
+     {
+      "q": "How does she decide the new price?",
+      "options": [
+       "She weighs each piece",
+       "Roughly, by eye",
+       "She checks a printed list"
+      ],
+      "answer": 1,
+      "x": "La señora lo rebaja todo a ojo.",
+      "why": "A ojo = by eye."
+     },
+     {
+      "q": "How do you know the mangoes are soft?",
+      "options": [
+       "From the colour",
+       "By touching them",
+       "From the smell they give off"
+      ],
+      "answer": 1,
+      "x": "Al tacto, los mangos están blandos.",
+      "why": "Al tacto = to the touch."
+     },
+     {
+      "q": "What's the empanada like?",
+      "options": [
+       "Too greasy",
+       "Cold by now",
+       "Delicious"
+      ],
+      "answer": 2,
+      "x": "Está para chuparse los dedos.",
+      "why": "Para chuparse los dedos = finger-licking good."
+     },
+     {
+      "q": "How many stalls are still open?",
+      "options": [
+       "Two",
+       "None",
+       "All but two"
+      ],
+      "answer": 0,
+      "x": "Todavía quedan dos puestos; ya cerraron los demás.",
+      "why": "Todavía quedan dos = there are still two left."
+     },
+     {
+      "q": "What can you hear?",
+      "options": [
+       "The butcher singing",
+       "The butcher's customers",
+       "The butcher's radio"
+      ],
+      "answer": 2,
+      "x": "Al fondo se oye el radio del carnicero.",
+      "why": "Se oye = you can hear."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "At first sight, the market looks empty.",
+      "x": "A simple vista, el mercado parece vacío."
+     },
+     {
+      "en": "To the touch, the mangoes are soft.",
+      "x": "Al tacto, los mangos están blandos."
+     },
+     {
+      "en": "The floor is wet from end to end.",
+      "x": "El piso está encharcado de punta a punta.",
+      "alts": [
+       "El piso está [encharcado|mojado] de punta a punta."
+      ]
+     },
+     {
+      "en": "It's finger-licking good.",
+      "x": "Está para chuparse los dedos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "At three, in Paloquemao, there's hardly anyone left. Only two stalls are still open, the fish one and the fruit one.",
+      "x": "A las tres, en Paloquemao, quedan cuatro gatos. Solo siguen abiertos dos puestos, el del pescado y el de la fruta.",
+      "alts": [
+       "A las tres, en Paloquemao, quedan cuatro gatos. Solo [siguen|quedan] abiertos dos puestos, el del pescado y el de la fruta."
+      ]
+     },
+     {
+      "en": "It smells of overripe fruit, wet cardboard and, in the background, reheated coffee.",
+      "x": "Huele a fruta pasada, a cartón mojado y, de fondo, a café recalentado.",
+      "alts": [
+       "Huele a fruta pasada, a cartón mojado y, de fondo, a café recalentado.",
+       "Huele a fruta pasada, cartón mojado y, de fondo, café recalentado."
+      ]
+     },
+     {
+      "en": "A boy drags empty boxes across the floor, with a noise you can hear from the street.",
+      "x": "Un muchacho arrastra cajas vacías por el piso, con un ruido que se oye desde la calle.",
+      "alts": [
+       "Un [muchacho|pelado] arrastra cajas vacías por el piso, con un ruido que se oye desde la calle."
+      ]
+     },
+     {
+      "en": "The fruit lady is marking everything down by eye. The mangoes that are left are soft to the touch.",
+      "x": "La señora de la fruta lo está rebajando todo a ojo. Los mangos que quedan están blandos al tacto.",
+      "alts": [
+       "La señora de la fruta [lo está rebajando todo|está rebajando todo] a ojo. Los mangos que quedan están blandos al tacto."
+      ]
+     },
+     {
+      "en": "The empanada she gives me to try is finger-licking good, and she tells me so very seriously.",
+      "x": "La empanada que me da a probar está para chuparse los dedos, y me lo dice muy seria."
+     },
+     {
+      "en": "By half past three the others have already closed, and only the butcher's radio is still playing.",
+      "x": "A las tres y media ya cerraron los demás, y solo sigue sonando el radio del carnicero.",
+      "alts": [
+       "A las tres y media [ya cerraron los demás|los demás ya cerraron], y solo sigue sonando el radio del carnicero."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the first four or five sentences of your description: one place, one moment, two things you hear, smell, taste or touch, and some set phrases.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "huele a",
+         "olía a",
+         "sabe a",
+         "sabía a",
+         "se oye",
+         "se oía",
+         "al tacto",
+         "se siente"
+        ],
+        "label": "a smell, taste, sound or touch: huele a, se oye, al tacto"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a simple vista",
+         "a ojo",
+         "de punta a punta",
+         "cuatro gatos",
+         "a reventar",
+         "para chuparse los dedos",
+         "ni un alma",
+         "hasta el tope"
+        ],
+        "label": "a set phrase: a simple vista, cuatro gatos"
+       },
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four sentences or more"
+       }
+      ],
+      "model": "A las seis de la mañana, la terminal de buses de Medellín está a reventar. Huele a café, a arepa y a gasolina. Por los parlantes se oye una voz que nadie entiende. A simple vista todo es caos, pero cada uno sabe para dónde va."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Only five people came to the concert. What do you say?",
+      "options": [
+       "Éramos cuatro gatos.",
+       "Estaba a reventar.",
+       "Estaba hasta el tope."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You add salt without measuring it. What do you say?",
+      "options": [
+       "La sal la pongo al tacto.",
+       "La sal la pongo a ojo.",
+       "La sal la pongo a simple vista, sin más."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describe algo con precisión nativa",
+  "_test": [
+   [
+    "How busy is the market?|Packed with shoppers|Closed for the day|Almost empty now",
+    {
+     "q": "Is the market busy?",
+     "options": [
+      "Yes, it's packed with shoppers",
+      "No, it's closed for the day",
+      "No, there's hardly anybody"
+     ],
+     "answer": 2,
+     "x": "A las tres quedan cuatro gatos.",
+     "why": "Cuatro gatos = hardly anybody."
+    }
+   ],
+   [
+    "How does she price the fruit?|By weighing each piece|By eye, without weighing a thing|From a printed price list",
+    {
+     "q": "How does she decide the new price?",
+     "options": [
+      "She weighs each piece",
+      "Roughly, by eye",
+      "She checks a printed list"
+     ],
+     "answer": 1,
+     "x": "La señora lo rebaja todo a ojo.",
+     "why": "A ojo = by eye."
+    }
+   ],
+   [
+    "Which sense is this?|Sight|Touch|Smell",
+    {
+     "q": "How do you know the mangoes are soft?",
+     "options": [
+      "From the colour",
+      "By touching them",
+      "From the smell they give off"
+     ],
+     "answer": 1,
+     "x": "Al tacto, los mangos están blandos.",
+     "why": "Al tacto = to the touch."
+    }
+   ],
+   [
+    "How good is the empanada?|Too greasy|Gone cold|Mouth-watering",
+    {
+     "q": "What's the empanada like?",
+     "options": [
+      "Too greasy",
+      "Cold by now",
+      "Delicious"
+     ],
+     "answer": 2,
+     "x": "Está para chuparse los dedos.",
+     "why": "Para chuparse los dedos = finger-licking good."
+    }
+   ],
+   [
+    "Why is ya cerraron los demás useful here?|It shows time passing|It names a new place in the market|It adds a smell",
+    {
+     "q": "How many stalls are still open?",
+     "options": [
+      "Two",
+      "None",
+      "All but two"
+     ],
+     "answer": 0,
+     "x": "Todavía quedan dos puestos; ya cerraron los demás.",
+     "why": "Todavía quedan dos = there are still two left."
+    }
+   ],
+   [
+    "Which detail is better?|Hay mucho ruido en el mercado|Se oyen cosas|El radio del carnicero",
+    {
+     "q": "What can you hear?",
+     "options": [
+      "The butcher singing",
+      "The butcher's customers",
+      "The butcher's radio"
+     ],
+     "answer": 2,
+     "x": "Al fondo se oye el radio del carnicero.",
+     "why": "Se oye = you can hear."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the first four or five sentences of your description: one place, one moment, two things you hear, smell, taste or touch, and some set phrases.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "huele a",
+        "olía a",
+        "sabe a",
+        "sabía a",
+        "se oye",
+        "se oía",
+        "al tacto",
+        "se siente"
+       ],
+       "label": "a smell, taste, sound or touch: huele a, se oye, al tacto"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a simple vista",
+        "a ojo",
+        "de punta a punta",
+        "cuatro gatos",
+        "a reventar",
+        "para chuparse los dedos",
+        "ni un alma",
+        "hasta el tope"
+       ],
+       "label": "a set phrase: a simple vista, cuatro gatos"
+      },
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four sentences or more"
+      }
+     ],
+     "model": "A las seis de la mañana, la terminal de buses de Medellín está a reventar. Huele a café, a arepa y a gasolina. Por los parlantes se oye una voz que nadie entiende. A simple vista todo es caos, pero cada uno sabe para dónde va."
+    }
+   ],
+   [
+    "\"Cuatro gatos\" means:|hardly anybody|four cats|a large crowd",
+    {
+     "q": "Only five people came to the concert. What do you say?",
+     "options": [
+      "Éramos cuatro gatos.",
+      "Estaba a reventar.",
+      "Estaba hasta el tope."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"A ojo\" means measuring:|by eye, approximately|precisely|with a scale",
+    {
+     "q": "You add salt without measuring it. What do you say?",
+     "options": [
+      "La sal la pongo al tacto.",
+      "La sal la pongo a ojo.",
+      "La sal la pongo a simple vista, sin más."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Clarity, time and change",
+  "goal": "I can say how clear something is, talk about past and present times, and describe change.",
+  "canDo": [
+   "say something is clear, confusing or exact",
+   "talk about the present day and past eras",
+   "describe change, with the exact verb",
+   "describe something in detail"
+  ]
+ }
+}

@@ -15,7 +15,7 @@
    "id": "a1-04-l1",
    "title": "My sister, her brother",
    "canDo": "Say whose something is and how people are related to you.",
-   "intro": "You will be able to say how people are related and whose things are. Dutch has one word for each owner: mijn for my, je for your, zijn for his, haar for her and so on. They do not change with the thing owned, except ons and onze for our. To say that something is Joost's, put van in front of the name: de zus van Joost.",
+   "intro": "My, your, his, her and so on, the words for family, and van for whose something is.",
    "words": [
     {
      "x": "de moeder",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One word for each owner"
-    },
-    {
-     "t": "p",
-     "html": "Learn these eight words and put them in front of any noun. They never change with the noun, with one exception: <b>ons</b> and <b>onze</b>."
+     "text": "My, your, his, her"
     },
     {
      "t": "table",
@@ -139,15 +135,15 @@
     },
     {
      "t": "p",
-     "html": "<b>Je</b> is the everyday word for your, when you say jij to the person. Say <b>jouw</b> when you stress it: <em>Dit is mijn boek, niet jouw boek.</em> With a stranger or an older person use <b>uw</b>, as with u."
+     "html": "<b>Je</b> is your to someone you call <i>jij</i>. Use <b>jouw</b> to stress it: <em>Dit is mijn boek, niet jouw boek.</em> (This is my book, not your book.) With <i>u</i> it's <b>uw</b>."
     },
     {
      "t": "h",
-     "text": "Ons or onze"
+     "text": "Our: ons or onze"
     },
     {
      "t": "p",
-     "html": "With wij you must choose. Use <b>ons</b> in front of a het word in the singular and <b>onze</b> in front of everything else, every plural included."
+     "html": "<b>Ons</b> goes with a singular het-word, <b>onze</b> with everything else, so with every plural too. The other words never change."
     },
     {
      "t": "table",
@@ -188,8 +184,14 @@
      "text": "Whose is it?"
     },
     {
-     "t": "p",
-     "html": "Put <b>van</b> between the thing and its owner: <em>de zus van Joost</em>, Joost's sister. The short way is to add s to the name: <em>Joosts zus</em>, <em>Samirs broer</em>. There is no apostrophe, except after a name that ends in a, i, o, u or y: <em>Fenna's kat</em>, <em>Anna's zus</em>. Ask whose something is with <b>Van wie is ...?</b> and for yourself say <b>van mij</b>."
+     "t": "list",
+     "items": [
+      "<b>thing + van + owner</b>: <em>de zus van Joost</em>, Joost's sister",
+      "<b>name + s</b>: <em>Joosts zus</em>, Joost's sister. <em>Samirs broer</em>, Samir's brother. No apostrophe.",
+      "<b>name + 's</b> when the name ends in a, i, o, u or y: <em>Fenna's kat</em>, Fenna's cat",
+      "<b>Van wie is ...?</b>: Whose is ...?",
+      "<b>van mij</b>: mine"
+     ]
     },
     {
      "t": "ex",
@@ -225,22 +227,28 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Zijn</b> is two words: his, and to be. <em>Zijn zus woont in Zwolle</em> is his sister lives in Zwolle, but <em>Ze zijn in Zwolle</em> is they are in Zwolle. <b>Gezin</b> is the people who live in one house, <b>familie</b> is all your relatives: <em>mijn gezin woont in Deventer, mijn familie woont in Ierland</em>. And it is <em>onze ouders</em> and <em>ons huis</em>, never <em>onze huis</em>."
+     "t": "h",
+     "text": "Good to know"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Zijn</b> is his and also to be: <em>Zijn zus woont in Zwolle</em>, His sister lives in Zwolle. <em>Ze zijn in Zwolle</em>, They are in Zwolle.",
+      "<b>Gezin</b> is the family you live with. <b>Familie</b> is all your relatives."
+     ]
     }
    ],
    "rules": [
-    "Mijn, je, uw, zijn, haar, jullie and hun never change.",
-    "Wij: ons before a het word, onze before everything else.",
-    "Je is normal, jouw is stressed, uw goes with u.",
-    "Owner with van: de zus van Joost. Short: Joosts zus, Fenna's kat.",
-    "Van wie is het boek? Het is van mij."
+    "mijn, je, uw, zijn, haar, jullie, hun: my, your, your (polite), his, her, your (plural), their",
+    "our: ons before a singular het-word, onze before the rest",
+    "Joost's sister: de zus van Joost, Joosts zus",
+    "Whose book is it? It's mine.: Van wie is het boek? Het is van mij."
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Which word?",
-     "help": "Pick the word that fits who owns it.",
+     "help": "Pick the word for his, her, our and so on.",
      "items": [
       {
        "q": "Joost heeft een dochter. ___ dochter heet Fenna.",
@@ -250,7 +258,7 @@
         "Hun"
        ],
        "answer": 0,
-       "why": "Joost is a man, so zijn. Haar is for a woman."
+       "why": "Joost is a man: zijn = his."
       },
       {
        "q": "Clare komt uit Ierland. ___ moeder woont in Cork.",
@@ -260,7 +268,7 @@
         "Hun"
        ],
        "answer": 1,
-       "why": "Clare is a woman, so haar."
+       "why": "Clare is a woman: haar = her."
       },
       {
        "q": "Fenna en Joost hebben een kat. ___ kat zit op de stoel.",
@@ -270,7 +278,7 @@
         "Hun"
        ],
        "answer": 2,
-       "why": "Two owners, so hun."
+       "why": "Fenna and Joost, so hun = their."
       },
       {
        "q": "Wij hebben een kind. ___ kind heet Noor.",
@@ -280,7 +288,7 @@
         "Hun"
        ],
        "answer": 1,
-       "why": "Kind is a het word, so ons."
+       "why": "Het kind, so ons."
       },
       {
        "q": "Wij hebben een kamer. ___ kamer is open.",
@@ -290,7 +298,7 @@
         "Onze"
        ],
        "answer": 2,
-       "why": "Kamer is a de word, so onze."
+       "why": "De kamer, so onze."
       },
       {
        "q": "Mevrouw Bos, is dit ___ sleutel?",
@@ -310,24 +318,24 @@
         "haar"
        ],
        "answer": 1,
-       "why": "Samir is a friend, you say jij, so je."
+       "why": "Samir is a friend, so je."
       }
      ]
     },
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Write the owner word.",
+     "help": "Write the word for my, your, his and so on.",
      "items": [
       {
        "q": "Clare heeft een zus en ___ zus heet Maeve.",
        "x": "haar",
-       "why": "Clare is a woman, so haar."
+       "why": "Clare is a woman: haar = her."
       },
       {
        "q": "Ik heb een dochter en ___ dochter heet Anna.",
        "x": "mijn",
-       "why": "Ik goes with mijn."
+       "why": "Mijn = my."
       },
       {
        "q": "Jij hebt een broer. Hoe heet ___ broer?",
@@ -335,7 +343,7 @@
        "alts": [
         "jouw"
        ],
-       "why": "Jij goes with je, or jouw when stressed."
+       "why": "Je = your. Jouw is the stressed form."
       },
       {
        "q": "Mevrouw Bos, hoe heet ___ zoon?",
@@ -345,12 +353,12 @@
       {
        "q": "Wij zijn getrouwd en ___ gezin woont in Zwolle.",
        "x": "ons",
-       "why": "Gezin is a het word, so ons."
+       "why": "Het gezin, so ons."
       },
       {
        "q": "Wij wonen in Deventer en ___ ouders wonen in Zwolle.",
        "x": "onze",
-       "why": "Ouders is a plural, so onze."
+       "why": "A plural, so onze."
       },
       {
        "q": "Anna en Tom zijn broer en zus. ___ moeder woont in Zwolle.",
@@ -358,12 +366,12 @@
        "alts": [
         "hun"
        ],
-       "why": "Two owners, so hun."
+       "why": "Anna and Tom, so hun = their."
       },
       {
        "q": "Jullie hebben een kat. Hoe heet ___ kat?",
        "x": "jullie",
-       "why": "Jullie does not change."
+       "why": "Jullie = your, to several people."
       }
      ]
     },
@@ -384,7 +392,7 @@
       {
        "en": "Our parents live in Ireland.",
        "x": "Onze ouders wonen in Ierland.",
-       "why": "Ouders is a plural, so onze."
+       "why": "A plural, so onze."
       },
       {
        "en": "Whose book is it?",
@@ -398,7 +406,7 @@
        "x": "Het boek is van Joost."
       },
       {
-       "en": "Fenna's aunt is called Anne.",
+       "en": "Fenna's aunt's name is Anne.",
        "x": "Fenna's tante heet Anne.",
        "alts": [
         "De tante van Fenna heet Anne."
@@ -410,10 +418,10 @@
        "alts": [
         "Is jouw zus getrouwd?"
        ],
-       "why": "Je or jouw, both are right."
+       "why": "Je = your."
       },
       {
-       "en": "My grandmother does not live in Deventer.",
+       "en": "My grandmother doesn't live in Deventer.",
        "x": "Mijn oma woont niet in Deventer."
       }
      ]
@@ -454,7 +462,7 @@
    "id": "a1-04-l2",
    "title": "A big house, the big house",
    "canDo": "Describe people, rooms and things with the right ending.",
-   "intro": "You will be able to describe people and things, and name colours. Dutch adjectives follow one simple rule. After zijn they keep their plain form: het huis is groot. In front of a noun they usually get an e: het grote huis. The one exception is a single het word with een, geen or no article, which stays plain: een groot huis.",
+   "intro": "Words like big, old and blue. After zijn (to be) they have no ending, and before a noun they usually get an e.",
    "words": [
     {
      "x": "groot",
@@ -520,15 +528,15 @@
     },
     {
      "t": "p",
-     "html": "When the adjective, the word that describes, comes after <b>zijn</b>, it keeps the form in the word list. Singular or plural, de word or het word, nothing changes: <em>De kamer is groot. De kamers zijn groot.</em>"
+     "html": "<em>De kamer is groot.</em> (The room is big.) <em>De kamers zijn groot.</em> (The rooms are big.)"
     },
     {
      "t": "h",
-     "text": "In front of the noun: add e"
+     "text": "Before a noun: add e"
     },
     {
      "t": "p",
-     "html": "In front of the noun the adjective usually takes <b>e</b>: <em>de grote kamer</em>, <em>het grote huis</em>, <em>grote kamers</em>. The one gap in the rule is a het word in the singular after <b>een</b> or <b>geen</b>, or with no article at all: that gets no e."
+     "html": "<em>de grote kamer</em> (the big room), <em>grote kamers</em> (big rooms). There's one exception: no e before a <b>singular het-word with een, geen or no article</b>: <em>een groot huis</em> (a big house), <em>geen nieuw bed</em> (no new bed)."
     },
     {
      "t": "table",
@@ -579,30 +587,26 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Check the noun first. Is it a het word, in the singular, with een or geen in front? Then no e: <em>een groot huis</em>, <em>geen nieuw bed</em>. Anything else gets the e."
-    },
-    {
      "t": "h",
-     "text": "Spelling when you add e"
+     "text": "Spelling with e"
     },
     {
      "t": "table",
      "head": [
       "Word",
       "With e",
-      "What happens"
+      "Change"
      ],
      "rows": [
       [
        "groot",
        "grote",
-       "one o is enough once the syllable is open (gro-te)"
+       "oo becomes o"
       ],
       [
        "rood",
        "rode",
-       "same: oo becomes o"
+       "oo becomes o"
       ],
       [
        "lief",
@@ -612,17 +616,17 @@
       [
        "wit (white)",
        "witte",
-       "the t is written twice to keep the vowel short"
+       "t is doubled"
       ],
       [
        "donker",
        "donkere",
-       "nothing changes, just add e"
+       "just e"
       ],
       [
        "oud",
        "oude",
-       "nothing changes, just add e"
+       "just e"
       ]
      ],
      "targetCols": [
@@ -631,8 +635,15 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Put <b>heel</b> or <b>erg</b> (both mean very) in front of an adjective: <em>een heel mooi huis</em>. Say that something is not so with <b>niet</b> or <b>niet zo</b> in front: <em>Het huis is niet zo groot.</em>"
+     "t": "h",
+     "text": "Very, not so"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>heel</b>, <b>erg</b>: very. <em>een heel mooi huis</em>, a very beautiful house",
+      "<b>niet</b>: not; <b>niet zo</b>: not so. <em>Het huis is niet zo groot</em>, The house isn't so big."
+     ]
     },
     {
      "t": "ex",
@@ -668,16 +679,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not write <em>een grote huis</em>: huis is a het word, so <em>een groot huis</em>. Do not write <em>groote</em> either: the spelling rule turns oo into o. And after zijn leave the e off: <em>de kamers zijn groot</em>, not <em>grote</em>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Een grote huis</em> is wrong. Huis is a het-word: <em>een groot huis</em>.",
+      "<em>De kamers zijn grote</em> is wrong. After zijn there's no e: <em>De kamers zijn groot</em>."
+     ]
     }
    ],
    "rules": [
-    "After zijn: plain form. Het huis is groot.",
-    "In front of the noun: add e. De grote kamer, grote kamers.",
-    "Het word + singular + een, geen or no article: no e. Een groot huis.",
-    "Spelling: groot, grote. Rood, rode. Lief, lieve. Wit, witte.",
-    "Heel and erg mean very. Niet zo means not so."
+    "After zijn, no ending: Het huis is groot.",
+    "Before a noun, add e: de grote kamer, grote kamers",
+    "een or geen + singular het-word, no e: een groot huis",
+    "Spelling: groot, grote; lief, lieve; wit, witte",
+    "very: heel, erg; not so: niet zo"
    ],
    "sets": [
     {
@@ -688,42 +706,42 @@
       {
        "q": "De kamer is ___ (groot).",
        "x": "groot",
-       "why": "After zijn nothing is added."
+       "why": "After zijn: no ending."
       },
       {
        "q": "Ik heb een ___ (groot) kamer.",
        "x": "grote",
-       "why": "Kamer is a de word, so grote."
+       "why": "De kamer, so e."
       },
       {
        "q": "Ik heb een ___ (groot) huis.",
        "x": "groot",
-       "why": "Huis is a het word with een, so no e."
+       "why": "Het huis, with een: no e."
       },
       {
        "q": "Het ___ (blauw) kastje staat naast het bed.",
        "x": "blauwe",
-       "why": "After het the e is added."
+       "why": "After het: e."
       },
       {
        "q": "Mevrouw Bos heeft ___ (oud) foto's.",
        "x": "oude",
-       "why": "A plural gets the e."
+       "why": "A plural, so e."
       },
       {
        "q": "Joost heeft een ___ (nieuw) bed.",
        "x": "nieuw",
-       "why": "Bed is a het word with een, so no e."
+       "why": "Het bed, with een: no e."
       },
       {
        "q": "De ramen zijn ___ (klein).",
        "x": "klein",
-       "why": "After zijn nothing is added."
+       "why": "After zijn: no ending."
       },
       {
        "q": "Op de tafel staat een ___ (rood) lamp.",
        "x": "rode",
-       "why": "Lamp is a de word, and oo becomes o."
+       "why": "De lamp, so e, and oo becomes o."
       }
      ]
     },
@@ -738,7 +756,7 @@
         "kleine"
        ],
        "answer": 0,
-       "why": "After zijn the plain form."
+       "why": "After zijn: no ending."
       },
       {
        "q": "Het is een ___ huis.",
@@ -747,7 +765,7 @@
         "nieuwe"
        ],
        "answer": 0,
-       "why": "Huis is a het word, so een nieuw huis."
+       "why": "Het huis, with een: no e."
       },
       {
        "q": "Het is een ___ kamer.",
@@ -756,7 +774,7 @@
         "mooie"
        ],
        "answer": 1,
-       "why": "Kamer is a de word, so e."
+       "why": "De kamer, so e."
       },
       {
        "q": "Waar is de ___ sleutel?",
@@ -765,7 +783,7 @@
         "kleine"
        ],
        "answer": 1,
-       "why": "After de the e is added."
+       "why": "After de: e."
       },
       {
        "q": "Ik heb ___ boeken.",
@@ -774,7 +792,7 @@
         "oude"
        ],
        "answer": 1,
-       "why": "A plural without article takes e."
+       "why": "A plural, so e."
       },
       {
        "q": "Het ___ huis staat in de Appelstraat.",
@@ -784,7 +802,7 @@
         "oude"
        ],
        "answer": 2,
-       "why": "After het the e is added."
+       "why": "After het: e."
       },
       {
        "q": "Mijn zus is ___.",
@@ -793,7 +811,7 @@
         "blonde"
        ],
        "answer": 0,
-       "why": "After zijn the plain form."
+       "why": "After zijn: no ending."
       },
       {
        "q": "Het ___ boek ligt op de tafel.",
@@ -803,7 +821,7 @@
         "roode"
        ],
        "answer": 0,
-       "why": "After het add e, and oo becomes o."
+       "why": "After het: e, and oo becomes o."
       }
      ]
     },
@@ -887,7 +905,7 @@
    "id": "a1-04-l3",
    "title": "This one, that one",
    "canDo": "Point things and people out, and say what they are not.",
-   "intro": "You will be able to point at things and people, ask which one, and say what someone is not. Dutch has two words for this and two for that. You choose by the noun: deze and die go with de words and plurals, dit and dat go with het words. Dit is and dat is work with any noun.",
+   "intro": "This, that and which. Deze and die go with de-words and plurals, dit and dat with het-words.",
    "words": [
     {
      "x": "deze",
@@ -949,11 +967,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Near and far"
+     "text": "This and that"
     },
     {
      "t": "p",
-     "html": "Use <b>deze</b> and <b>die</b> with de words and with every plural. Use <b>dit</b> and <b>dat</b> with het words. <b>Deze</b> and <b>dit</b> point at something near you. <b>Die</b> and <b>dat</b> point at something further away, or something you both know."
+     "html": "<b>Deze</b> and <b>dit</b> are for things near you, <b>die</b> and <b>dat</b> for things further away."
     },
     {
      "t": "table",
@@ -985,23 +1003,32 @@
     },
     {
      "t": "p",
-     "html": "When you introduce someone or something, use <b>dit is</b> and <b>dat is</b> with any noun: <em>Dit is mijn zus. Dat is mijn kamer.</em> For several, the verb is <b>zijn</b> and the first word stays <b>dit</b> or <b>dat</b>: <em>Dit zijn mijn ouders. Dat zijn mijn broers.</em>"
+     "html": "<b>Dit is</b> (this is) and <b>dat is</b> (that is) go with any noun: <em>Dit is mijn zus</em>, This is my sister. The plural is <b>dit zijn</b> and <b>dat zijn</b>: <em>Dit zijn mijn ouders</em>, These are my parents."
     },
     {
      "t": "h",
      "text": "Which one?"
     },
     {
-     "t": "p",
-     "html": "<b>Van jou</b> means yours. Ask which with <b>welke</b> in front of a de word or a plural and <b>welk</b> in front of a het word: <em>Welke kamer is van jou? Welk bed is van jou?</em> Ask who with <b>wie</b>: <em>Wie is dat meisje?</em>"
+     "t": "list",
+     "items": [
+      "<b>welke</b> + de-word or plural: <em>Welke kamer is van jou?</em>, Which room is yours?",
+      "<b>welk</b> + het-word: <em>Welk bed is van jou?</em>, Which bed is yours?",
+      "<b>wie</b>: who. <em>Wie is dat meisje?</em>, Who is that girl?"
+     ]
     },
     {
      "t": "h",
      "text": "Not, and but"
     },
     {
-     "t": "p",
-     "html": "Put <b>niet</b> in front of the adjective: <em>Hij is niet oud.</em> Join two statements with <b>maar</b>, with a comma in front: <em>Ze is niet jong, maar ze is heel vriendelijk.</em> <b>Niemand</b> means nobody, and <b>misschien</b> means perhaps. A short answer is enough: <em>Wie is dat? Niemand.</em>"
+     "t": "list",
+     "items": [
+      "<b>niet</b> goes before the adjective: <em>Hij is niet oud</em>, He isn't old.",
+      "<b>maar</b>: but, with a comma before it. <em>Ze is niet jong, maar ze is heel vriendelijk</em>, She isn't young, but she's very friendly.",
+      "<b>niemand</b>: nobody",
+      "<b>misschien</b>: perhaps"
+     ]
     },
     {
      "t": "ex",
@@ -1037,16 +1064,24 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Haar</b> means her and hair: <em>haar haar</em> is her hair. The position tells you which is which. <em>Mijn vriend</em> usually means my boyfriend and <em>mijn vriendin</em> my girlfriend. For just a friend, say <em>een vriend van mij</em> or <em>een vriendin van mij</em>. And not <em>dit kamer</em> but <em>deze kamer</em>: kamer is a de word."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Haar</b> is her and also hair: <em>haar haar</em>, her hair.",
+      "<em>Mijn vriend</em> usually means my boyfriend and <em>mijn vriendin</em> my girlfriend. A friend of mine is <em>een vriend van mij</em> or <em>een vriendin van mij</em>.",
+      "<em>Dit kamer</em> is wrong. Kamer is a de-word: <em>deze kamer</em>."
+     ]
     }
    ],
    "rules": [
-    "Deze, die: de words and plurals. Dit, dat: het words.",
-    "Dit is, dat is: any noun. Dit zijn, dat zijn: several.",
-    "Welke with de words and plurals, welk with het words.",
-    "Niet in front of the adjective: hij is niet oud.",
-    "Maar joins two statements, with a comma."
+    "this: deze kamer, dit huis",
+    "that: die kamer, dat huis",
+    "This is, these are: dit is, dit zijn",
+    "which: welke kamer, welk huis",
+    "not, but: Hij is niet oud, maar ..."
    ],
    "sets": [
     {
@@ -1054,84 +1089,84 @@
      "title": "This, that, which",
      "items": [
       {
-       "q": "This house is big: ___ huis is groot.",
+       "q": "\"This house is big\": ___ huis is groot.",
        "options": [
         "Dit",
         "Deze",
         "Die"
        ],
        "answer": 0,
-       "why": "Huis is a het word, near: dit."
+       "why": "Het huis, so dit."
       },
       {
-       "q": "That woman is my aunt: ___ vrouw is mijn tante.",
+       "q": "\"That woman is my aunt\": ___ vrouw is mijn tante.",
        "options": [
         "Dat",
         "Die",
         "Deze"
        ],
        "answer": 1,
-       "why": "Vrouw is a de word, far: die."
+       "why": "De vrouw, so die."
       },
       {
-       "q": "These are my parents: ___ zijn mijn ouders.",
+       "q": "\"These are my parents\": ___ zijn mijn ouders.",
        "options": [
         "Deze",
         "Die",
         "Dit"
        ],
        "answer": 2,
-       "why": "With dit zijn the first word stays dit."
+       "why": "Dit zijn = these are."
       },
       {
-       "q": "That is my friend Anna: ___ is mijn vriendin Anna.",
+       "q": "\"That is my friend Anna\": ___ is mijn vriendin Anna.",
        "options": [
         "Die",
         "Dat",
         "Deze"
        ],
        "answer": 1,
-       "why": "Dat is works with any noun."
+       "why": "Dat is = that is."
       },
       {
-       "q": "That girl is sweet: ___ meisje is lief.",
+       "q": "\"That girl is sweet\": ___ meisje is lief.",
        "options": [
         "Die",
         "Deze",
         "Dat"
        ],
        "answer": 2,
-       "why": "Meisje is a het word, far: dat."
+       "why": "Het meisje, so dat."
       },
       {
-       "q": "This book is mine: ___ boek is van mij.",
+       "q": "\"This book is mine\": ___ boek is van mij.",
        "options": [
         "Dit",
         "Deze",
         "Dat"
        ],
        "answer": 0,
-       "why": "Boek is a het word, near: dit."
+       "why": "Het boek, so dit. Dat = that."
       },
       {
-       "q": "Which book is yours? ___ boek is van jou?",
+       "q": "\"Which book is yours?\": ___ boek is van jou?",
        "options": [
         "Welke",
         "Welk",
         "Deze"
        ],
        "answer": 1,
-       "why": "Boek is a het word: welk."
+       "why": "Het boek, so welk."
       },
       {
-       "q": "Which room is yours? ___ kamer is van jou?",
+       "q": "\"Which room is yours?\": ___ kamer is van jou?",
        "options": [
         "Welk",
         "Dit",
         "Welke"
        ],
        "answer": 2,
-       "why": "Kamer is a de word: welke."
+       "why": "De kamer, so welke."
       }
      ]
     },
@@ -1146,29 +1181,29 @@
         "Dat"
        ],
        "en": "What is that girl called?",
-       "why": "Meisje is a het word, so dat."
+       "why": "Het meisje, so dat."
       },
       {
        "q": "Nee, ___ jongen is niet mijn broer.",
        "x": "deze",
        "en": "No, this boy is not my brother.",
-       "why": "Jongen is a de word, near: deze."
+       "why": "De jongen, so deze."
       },
       {
        "q": "Dit ___ mijn ouders.",
        "x": "zijn",
-       "why": "Several people: zijn.",
+       "why": "Dit zijn = these are.",
        "en": "These are my parents."
       },
       {
        "q": "Hij is niet ___ (oud).",
        "x": "oud",
-       "why": "After zijn the plain form."
+       "why": "After zijn: no ending."
       },
       {
        "q": "Ze heeft donker haar, ___ haar broer is blond.",
        "x": "maar",
-       "why": "Maar joins the two statements.",
+       "why": "Maar = but.",
        "en": "She has dark hair, but her brother is blond."
       },
       {
@@ -1178,13 +1213,13 @@
         "welk"
        ],
        "en": "Which girl is Fenna?",
-       "why": "Meisje is a het word: welk."
+       "why": "Het meisje, so welk."
       },
       {
        "q": "Wie is ___ vrouw?",
        "x": "die",
        "en": "Who is that woman?",
-       "why": "Vrouw is a de word, far: die."
+       "why": "De vrouw, so die."
       },
       {
        "q": "Wie is dat meisje? ___ weet het.",
@@ -1192,7 +1227,7 @@
        "alts": [
         "niemand"
        ],
-       "why": "Niemand means nobody.",
+       "why": "Niemand = nobody.",
        "en": "Who is that girl? Nobody knows."
       }
      ]
@@ -2110,12 +2145,12 @@
    "lesson": "a1-04-l3"
   },
   {
-   "kind": "gap",
    "q": "Dit ___ mijn ouders.",
    "x": "zijn",
-   "why": "Several people: dit zijn.",
-   "lesson": "a1-04-l3",
-   "en": "These are my parents."
+   "why": "Dit zijn = these are.",
+   "en": "These are my parents.",
+   "kind": "gap",
+   "lesson": "a1-04-l3"
   },
   {
    "kind": "type",

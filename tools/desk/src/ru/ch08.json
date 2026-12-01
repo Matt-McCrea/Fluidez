@@ -34,8 +34,8 @@
   {
    "id": "a1-08-l1",
    "title": "One, two, five",
-   "canDo": "count to a hundred and beyond; say how many of something there are; ask how many",
-   "intro": "In Russian the noun changes with the number. After one it stays as it is. After two, three and four it takes the form you know from нет. After five and up it takes a plural form, and for now you learn that form for a short list of words only (рубле́й, часо́в, мину́т and a few more). You will count and ask ско́лько?",
+   "canDo": "count to a thousand, say how many of something there are, and ask how many",
+   "intro": "Here are the numbers, and how many with ско́лько. After a number the noun changes: one form after 1, one after 2, 3 and 4, and one after 5 and more.",
    "words": [
     {
      "x": "оди́н, одна́, одно́",
@@ -111,7 +111,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Counting"
+     "text": "Numbers"
     },
     {
      "t": "tabs",
@@ -124,6 +124,9 @@
          "head": [
           "Number",
           "Russian"
+         ],
+         "targetCols": [
+          1
          ],
          "rows": [
           [
@@ -170,9 +173,6 @@
            "10",
            "де́сять"
           ]
-         ],
-         "targetCols": [
-          1
          ]
         }
        ]
@@ -185,6 +185,9 @@
          "head": [
           "Number",
           "Russian"
+         ],
+         "targetCols": [
+          1
          ],
          "rows": [
           [
@@ -227,14 +230,11 @@
            "20",
            "два́дцать"
           ]
-         ],
-         "targetCols": [
-          1
          ]
         },
         {
          "t": "p",
-         "html": "From 11 to 19 the number ends in на́дцать (ten). The small number in front loses its last letter if that is ь or е: пять, пятна́дцать; четы́ре, четы́рнадцать. 12 is двена́дцать, from две."
+         "html": "11 to 19 end in <b>-надцать</b>. A last ь or е drops before it: <b>пять, пятна́дцать</b> (5, 15), <b>четы́ре, четы́рнадцать</b> (4, 14)."
         }
        ]
       },
@@ -246,6 +246,9 @@
          "head": [
           "Number",
           "Russian"
+         ],
+         "targetCols": [
+          1
          ],
          "rows": [
           [
@@ -296,14 +299,11 @@
            "1000",
            "ты́сяча"
           ]
-         ],
-         "targetCols": [
-          1
          ]
         },
         {
          "t": "p",
-         "html": "Bigger numbers are built in order: 21 is два́дцать оди́н, 45 is со́рок пять."
+         "html": "Put bigger numbers side by side: <b>два́дцать оди́н</b> (21), <b>со́рок пять</b> (45)."
         }
        ]
       }
@@ -314,40 +314,57 @@
      "text": "The noun after a number"
     },
     {
-     "t": "p",
-     "html": "The noun depends on the last number word. Look at the three groups."
-    },
-    {
      "t": "table",
      "head": [
       "Number",
-      "The noun is...",
+      "The noun is",
       "Example"
+     ],
+     "targetCols": [
+      2
      ],
      "rows": [
       [
        "1",
-       "as it is",
+       "in the basic form",
        "оди́н ключ, одна́ кни́га, одно́ окно́"
       ],
       [
        "2, 3, 4",
-       "in the form after нет",
+       "in the genitive",
        "два ключа́, две кни́ги, три окна́"
       ],
       [
        "5 to 20",
-       "in a plural form",
+       "in the genitive plural",
        "пять ключе́й, пять рубле́й"
       ]
-     ],
-     "targetCols": [
-      2
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "With feminine nouns, one is <b>одна́</b> and two is <b>две</b>: <b>одна́ кни́га</b> (one book), <b>две кни́ги</b> (two books). With neuter nouns one is <b>одно́</b>.",
+      "In bigger numbers the last word counts: <b>два́дцать оди́н ключ</b> (21 keys), <b>два́дцать два ключа́</b> (22 keys), <b>два́дцать пять ключе́й</b> (25 keys)."
      ]
     },
     {
      "t": "p",
-     "html": "Оди́н and два have she forms: одна́ кни́га, две кни́ги. Bigger numbers follow their last word: два́дцать оди́н ключ, два́дцать два ключа́, два́дцать пять ключе́й. The plural form after five and up takes time to learn, so for now learn it for these words only: рубле́й, часо́в, мину́т, дней, лет, челове́к, ключе́й, книг, киломе́тров."
+     "html": "The genitive plural has many endings. Learn these:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ключе́й</b>: keys",
+      "<b>книг</b>: books",
+      "<b>рубле́й</b>: roubles",
+      "<b>часо́в</b>: hours",
+      "<b>мину́т</b>: minutes",
+      "<b>дней</b>: days",
+      "<b>лет</b>: years",
+      "<b>киломе́тров</b>: kilometres",
+      "<b>челове́к</b>: people. Two people is <b>два челове́ка</b>."
+     ]
     },
     {
      "t": "ex",
@@ -395,7 +412,7 @@
     },
     {
      "t": "p",
-     "html": "Ско́лько asks how many or how much. The noun after it, and after мно́го (a lot), takes the same form as after пять."
+     "html": "After <b>ско́лько</b> (how many, how much) and <b>мно́го</b> (a lot), use the same form as after five:"
     },
     {
      "t": "ex",
@@ -418,15 +435,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Write пять, два́дцать and пятьдеся́т with the soft sign. Say со́рок for forty. People are counted with челове́к, not лю́ди: пять челове́к, два челове́ка."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>пять люде́й</b> is wrong for five people. Say <b>пять челове́к</b>.",
+      "40 doesn't come from 4: it is <b>со́рок</b>."
+     ]
     }
    ],
    "rules": [
-    "After 1 the noun stays as it is: оди́н ключ, одна́ кни́га.",
-    "After 2, 3, 4: the form after нет: два ключа́, три окна́.",
-    "After 5 and up: a plural form, learned for рубле́й, часо́в, мину́т, дней, лет, челове́к, ключе́й, книг.",
-    "Bigger numbers follow their last word: 22 ключа́, 25 ключе́й."
+    "1 + basic form: оди́н ключ, одна́ кни́га, одно́ окно́",
+    "2, 3, 4 + genitive: два ключа́, две кни́ги, три окна́",
+    "5 and more + genitive plural: пять ключе́й, пять книг",
+    "The last word counts: два́дцать два ключа́",
+    "How many keys?: Ско́лько ключе́й?"
    ],
    "sets": [
     {
@@ -443,7 +468,7 @@
         "два ключе́й"
        ],
        "answer": 1,
-       "why": "After два the noun takes the form you know from нет."
+       "why": "After 2, 3 and 4: genitive."
       },
       {
        "q": "Five keys.",
@@ -454,7 +479,7 @@
         "пять ключ"
        ],
        "answer": 0,
-       "why": "After пять comes the plural form ключе́й."
+       "why": "After 5: genitive plural."
       },
       {
        "q": "Three books.",
@@ -465,7 +490,7 @@
         "три кни́ги"
        ],
        "answer": 3,
-       "why": "After три comes the form after нет: кни́ги."
+       "why": "After 2, 3 and 4: genitive."
       },
       {
        "q": "One window.",
@@ -476,7 +501,7 @@
         "одно́ окна́"
        ],
        "answer": 2,
-       "why": "Окно́ is an it word, so одно́."
+       "why": "Окно́ is neuter: одно́."
       },
       {
        "q": "Forty.",
@@ -487,7 +512,7 @@
         "де́сять"
        ],
        "answer": 1,
-       "why": "Со́рок is the odd one for forty."
+       "why": "со́рок = 40."
       },
       {
        "q": "How many keys?",
@@ -498,7 +523,7 @@
         "Ско́лько ключ?"
        ],
        "answer": 0,
-       "why": "After ско́лько comes the plural form."
+       "why": "After ско́лько: genitive plural."
       }
      ]
     },
@@ -512,21 +537,21 @@
        "x": "кни́га",
        "alts": [],
        "en": "I have one book.",
-       "why": "After one the noun stays as it is."
+       "why": "After 1: the basic form."
       },
       {
        "q": "У вас три ___? (окно́)",
        "x": "окна́",
        "alts": [],
        "en": "Do you have three windows? (polite)",
-       "why": "After три comes the form after нет."
+       "why": "After 3: genitive."
       },
       {
        "q": "Здесь две ___. (ко́мната)",
        "x": "ко́мнаты",
        "alts": [],
        "en": "There are two rooms here.",
-       "why": "After две: а becomes ы."
+       "why": "After 2: genitive."
       },
       {
        "q": "У Ти́мы пять ___. (ключ)",
@@ -574,28 +599,28 @@
        "en": "Three keys.",
        "x": "Три ключа́.",
        "alts": [],
-       "why": "After три: the form after нет.",
+       "why": "After 3: genitive.",
        "tr": "Tri klyuchá."
       },
       {
        "en": "Five books.",
        "x": "Пять книг.",
        "alts": [],
-       "why": "After пять comes книг.",
+       "why": "After 5: книг.",
        "tr": "Pyatʹ knik."
       },
       {
        "en": "Two rooms.",
        "x": "Две ко́мнаты.",
        "alts": [],
-       "why": "Две, because ко́мната is a she word.",
+       "why": "Ко́мната is feminine, so две.",
        "tr": "Dve kómnaty."
       },
       {
        "en": "One key, two keys, five keys.",
        "x": "Оди́н ключ, два ключа́, пять ключе́й.",
        "alts": [],
-       "why": "The noun changes at 1, 2 and 5.",
+       "why": "The noun changes after 1, 2 and 5.",
        "tr": "Adín klyuch, dva klyuchá, pyatʹ klyuchéy."
       },
       {
@@ -614,7 +639,7 @@
        "alts": [
         "У меня́ есть два́дцать оди́н ключ."
        ],
-       "why": "Follow the last word: оди́н ключ.",
+       "why": "The last word is оди́н, so ключ.",
        "tr": "U minyá dváttsatʹ adín klyuch."
       },
       {
@@ -662,8 +687,8 @@
   {
    "id": "a1-08-l2",
    "title": "What time?",
-   "canDo": "ask and say the time; say when something happens; say the day of the week; suggest a time to meet",
-   "intro": "Telling the time is easier than you might expect. You say the hour with a number and the word час (hour), and you can say minutes as plain numbers. To say when, Russian uses в: в семь часо́в is at seven o'clock, and the days of the week take в too, in a slightly changed form. You will ask the time, say when things happen and suggest a time to meet.",
+   "canDo": "ask and say the time, say when something happens, say the day of the week, and suggest a time to meet",
+   "intro": "For the time, use a number and час (hour). For at a time and on a day, use в.",
    "words": [
     {
      "x": "когда́",
@@ -743,7 +768,7 @@
     },
     {
      "t": "p",
-     "html": "There are two questions: Кото́рый час? and Ско́лько вре́мени? You answer Сейча́с and the hour. Час follows the number rules from the last lesson: час, два часа́, пять часо́в."
+     "html": "There are two ways to ask What time is it?: <b>Кото́рый час?</b> and <b>Ско́лько вре́мени?</b> Answer with <b>сейча́с</b> (now) and the hour:"
     },
     {
      "t": "table",
@@ -779,7 +804,7 @@
     },
     {
      "t": "p",
-     "html": "For minutes you add the number after the hour: 2:30 is Сейча́с два три́дцать. A length of time follows the same rules: одна́ мину́та, две мину́ты, пять мину́т."
+     "html": "For minutes, add the number: <b>два три́дцать</b> is two thirty. Minute changes after numbers too: <b>одна́ мину́та</b> (one minute), <b>две мину́ты</b> (two minutes), <b>пять мину́т</b> (five minutes)."
     },
     {
      "t": "ex",
@@ -811,8 +836,20 @@
      "text": "When? At what time?"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>Когда́?</b>: When?",
+      "<b>Во ско́лько?</b>: At what time?",
+      "<b>в семь часо́в</b>: at seven o'clock",
+      "<b>в семь утра́</b>: at seven in the morning",
+      "<b>в три дня</b>: at three in the afternoon",
+      "<b>в де́вять ве́чера</b>: at nine in the evening",
+      "<b>в час но́чи</b>: at one in the morning"
+     ]
+    },
+    {
      "t": "p",
-     "html": "Когда́? asks when, and Во ско́лько? asks at what time. For a time you say в and the hour: в три часа́, в семь часо́в. To tell morning from evening put a little word after the hour: утра́ for morning, дня for afternoon, ве́чера for evening, но́чи for night. Learn them as they are."
+     "html": "You can also keep the word for hour, as here:"
     },
     {
      "t": "ex",
@@ -841,7 +878,7 @@
     },
     {
      "t": "note",
-     "html": "From... to... is с девяти́ до шести́ in words. The numbers change after с and до, so learn it as a chunk. In digits it is с 9 до 18."
+     "html": "From nine to six is <b>с девяти́ до шести́</b>, because numbers change after с and до. In digits it is <b>с 9 до 18</b>."
     },
     {
      "t": "h",
@@ -849,7 +886,7 @@
     },
     {
      "t": "p",
-     "html": "Days have no capital letter. On a day is в plus the day. Words in а change to у, as with the things you see: в сре́ду, в пя́тницу, в суббо́ту. The others stay as they are. Вто́рник takes во."
+     "html": "<b>в + day</b>. Days in <b>а</b> change to <b>у</b>, and the others stay the same. Days have no capital letter."
     },
     {
      "t": "table",
@@ -893,12 +930,16 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Tuesday takes <b>во</b>: <b>во вто́рник</b>."
+    },
+    {
      "t": "h",
-     "text": "Let us say five"
+     "text": "Suggesting a time"
     },
     {
      "t": "p",
-     "html": "To suggest a time say Дава́йте в пять, let us say five. It also works with a day. To one friend it is дава́й: Дава́й в пять."
+     "html": "<b>Дава́йте в + time or day</b> is let's say. To a friend it is <b>дава́й</b>: <b>Дава́й в пять</b>, Let's say five."
     },
     {
      "t": "ex",
@@ -922,16 +963,17 @@
     }
    ],
    "rules": [
-    "Кото́рый час? Сейча́с пять часо́в. Час, два часа́, пять часо́в.",
-    "At a time: в семь часо́в; add утра́, дня, ве́чера, но́чи.",
-    "On a day: в понеде́льник, во вто́рник, в сре́ду, в пя́тницу, в суббо́ту.",
-    "Дава́йте в пять: let us say five. To a friend: Дава́й в пять."
+    "What time is it?: Кото́рый час? / Ско́лько вре́мени?",
+    "o'clock: час, два часа́, пять часо́в",
+    "at seven: в семь часо́в + утра́, дня, ве́чера, но́чи",
+    "on a day: в понеде́льник, во вто́рник, в сре́ду, в пя́тницу",
+    "Let's say five: Дава́йте в пять. (to a friend: Дава́й в пять.)"
    ],
    "sets": [
     {
      "kind": "choose",
      "title": "Which is right?",
-     "help": "Choose the sentence a Russian would say.",
+     "help": "Choose the right Russian.",
      "items": [
       {
        "q": "It is five o'clock.",
@@ -942,7 +984,7 @@
         "Сейча́с пять часо́в."
        ],
        "answer": 3,
-       "why": "After пять comes часо́в."
+       "why": "After 5: часо́в."
       },
       {
        "q": "On Wednesday.",
@@ -953,7 +995,7 @@
         "на сре́ду"
        ],
        "answer": 2,
-       "why": "Words in а change to у after в."
+       "why": "а becomes у."
       },
       {
        "q": "On Tuesday.",
@@ -964,7 +1006,7 @@
         "со вто́рника"
        ],
        "answer": 1,
-       "why": "Вто́рник takes во."
+       "why": "Tuesday takes во."
       },
       {
        "q": "What time is it?",
@@ -975,7 +1017,7 @@
         "Ско́лько сто́ит?"
        ],
        "answer": 0,
-       "why": "Кото́рый час? asks the time now."
+       "why": "Во ско́лько? = At what time?"
       },
       {
        "q": "At three in the afternoon.",
@@ -986,7 +1028,7 @@
         "в три часа́ дня"
        ],
        "answer": 3,
-       "why": "After три comes часа́."
+       "why": "After 3: часа́."
       },
       {
        "q": "On Saturday.",
@@ -997,7 +1039,7 @@
         "в суббо́ты"
        ],
        "answer": 2,
-       "why": "After в the а changes to у."
+       "why": "а becomes у."
       }
      ]
     },
@@ -1025,7 +1067,7 @@
        "x": "пя́тницу",
        "alts": [],
        "en": "Let's say Friday.",
-       "why": "А becomes у after в."
+       "why": "а becomes у."
       },
       {
        "q": "Дава́йте в ___. (понеде́льник)",
@@ -1046,14 +1088,14 @@
        "x": "Во",
        "alts": [],
        "en": "At what time?",
-       "why": "Во ско́лько is the question for a time."
+       "why": "Во ско́лько? = At what time?"
       },
       {
        "q": "В семь часо́в ___. (evening)",
        "x": "ве́чера",
        "alts": [],
        "en": "At seven in the evening.",
-       "why": "Ве́чера goes after the hour."
+       "why": "ве́чера = in the evening."
       },
       {
        "q": "У нас есть пять ___. (мину́та)",
@@ -1075,7 +1117,7 @@
        "alts": [
         "Ско́лько вре́мени?"
        ],
-       "why": "Two questions mean the same.",
+       "why": "You can also say Ско́лько вре́мени?",
        "tr": "Katóryy chas?"
       },
       {
@@ -1095,7 +1137,7 @@
         "Два три́дцать.",
         "Сейча́с полови́на тре́тьего."
        ],
-       "why": "Hour, then minutes as numbers.",
+       "why": "The hour, then the minutes.",
        "tr": "Sichás dva tríttsatʹ."
       },
       {
@@ -1104,7 +1146,7 @@
        "alts": [
         "В кото́ром часу́?"
        ],
-       "why": "The question for a time.",
+       "why": "во ско́лько = at what time.",
        "tr": "Va skólʹka?"
       },
       {
@@ -1113,7 +1155,7 @@
        "alts": [
         "В де́вять часо́в ве́чера."
        ],
-       "why": "В and the hour, then ве́чера.",
+       "why": "ве́чера = in the evening.",
        "tr": "V dévitʹ véchira."
       },
       {
@@ -1124,7 +1166,7 @@
         "В пять часо́в в пя́тницу.",
         "В пять в пя́тницу."
        ],
-       "why": "В пя́тницу: а becomes у.",
+       "why": "пя́тница, в пя́тницу.",
        "tr": "F pyátnitsu f pyatʹ."
       },
       {
@@ -1133,7 +1175,7 @@
        "alts": [
         "Дава́й в суббо́ту."
        ],
-       "why": "Дава́йте plus в and the day.",
+       "why": "суббо́та, в суббо́ту.",
        "tr": "Daváyti f subbótu."
       }
      ]
@@ -1183,8 +1225,8 @@
   {
    "id": "a1-08-l3",
    "title": "At the market",
-   "canDo": "ask the price of things; ask for amounts of food; say that something is expensive or cheap; pay by card",
-   "intro": "At a market you ask the price, say how much you want and pay. Ско́лько сто́ит? asks how much it is. For amounts Russian puts the thing in the form you know from нет, so литр молока́ is a litre of milk. The word for rouble changes with the number, like the words in the last lesson. By the end you can shop, say what is expensive and pay by card.",
+   "canDo": "ask the price of things, ask for amounts of food, say something is expensive or cheap, and pay by card",
+   "intro": "These are phrases for shopping. To ask the price, use ско́лько сто́ит. For amounts, use the measure and the genitive.",
    "words": [
     {
      "x": "ско́лько сто́ит?",
@@ -1263,8 +1305,15 @@
      "text": "How much is it?"
     },
     {
+     "t": "list",
+     "items": [
+      "<b>Ско́лько сто́ит?</b>: How much is it?",
+      "<b>Ско́лько сто́ят?</b>: How much are they?"
+     ]
+    },
+    {
      "t": "p",
-     "html": "Ско́лько сто́ит? asks the price of one thing and ско́лько сто́ят? asks the price of several. The answer is the price with рубль, which follows the number rules: оди́н рубль, два рубля́, пять рубле́й. For 21, 31 and so on use the last word."
+     "html": "<b>Рубль</b> (rouble) changes after numbers:"
     },
     {
      "t": "table",
@@ -1333,57 +1382,69 @@
     },
     {
      "t": "h",
-     "text": "How much of it?"
+     "text": "Amounts"
     },
     {
      "t": "p",
-     "html": "An amount is the measure first and then the thing in the form after нет. A litre of milk is литр молока́, word for word a litre of milk. Half a kilo is полкило́, one word."
+     "html": "<b>measure + genitive</b>:"
     },
     {
      "t": "table",
      "head": [
-      "Measure",
-      "Thing",
-      "Russian"
+      "Basic form",
+      "Amount",
+      "English"
+     ],
+     "targetCols": [
+      0,
+      1
      ],
      "rows": [
       [
-       "литр",
        "молоко́",
-       "литр молока́"
+       "литр молока́",
+       "a litre of milk"
       ],
       [
-       "килогра́мм",
        "сыр",
-       "килогра́мм сы́ра"
+       "килогра́мм сы́ра",
+       "a kilo of cheese"
       ],
       [
-       "кусо́к",
        "сыр",
-       "кусо́к сы́ра"
+       "кусо́к сы́ра",
+       "a piece of cheese"
       ],
       [
-       "буты́лка",
        "вода́",
-       "буты́лка воды́"
+       "буты́лка воды́",
+       "a bottle of water"
       ],
       [
-       "килогра́мм",
        "карто́шка",
-       "килогра́мм карто́шки"
+       "килогра́мм карто́шки",
+       "a kilo of potatoes"
       ]
-     ],
-     "targetCols": [
-      2
      ]
+    },
+    {
+     "t": "p",
+     "html": "Half a kilo is one word: <b>полкило́</b>. <b>Карто́шка</b> (potatoes) is singular and feminine."
     },
     {
      "t": "h",
      "text": "In a shop"
     },
     {
-     "t": "p",
-     "html": "Да́йте, пожа́луйста, is the polite way to ask for something. When you have everything, say Э́то всё and ask how to pay: Мо́жно ка́ртой? is can I pay by card, to be learned whole. До́рого means expensive and дёшево means cheap. To say you buy something use покупа́ть: я покупа́ю, ты покупа́ешь, они́ покупа́ют. It works like рабо́тать."
+     "t": "list",
+     "items": [
+      "<b>Да́йте, пожа́луйста, …</b>: Give me…, please",
+      "<b>Э́то всё.</b>: That's everything.",
+      "<b>Мо́жно ка́ртой?</b>: Can I pay by card?",
+      "<b>до́рого</b>: expensive",
+      "<b>дёшево</b>: cheap",
+      "<b>покупа́ть</b>: to buy. It is like рабо́тать: <b>я покупа́ю, ты покупа́ешь, они́ покупа́ют</b>."
+     ]
     },
     {
      "t": "ex",
@@ -1414,17 +1475,14 @@
        "tr": "Ya pakupáyu kartóshku."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "Карто́шка is a she word in the singular, and it means potatoes as a whole. Do not use a plural for it."
     }
    ],
    "rules": [
-    "Ско́лько сто́ит? one thing; ско́лько сто́ят? several.",
-    "Рубль: оди́н рубль, два рубля́, пять рубле́й.",
-    "Amount: measure + the form after нет: литр молока́, кусо́к сы́ра.",
-    "Да́йте, пожа́луйста; Э́то всё; Мо́жно ка́ртой?"
+    "How much is it?: Ско́лько сто́ит? / How much are they?: Ско́лько сто́ят?",
+    "rouble: оди́н рубль, два рубля́, пять рубле́й",
+    "measure + genitive: литр молока́, кусо́к сы́ра",
+    "That's everything: Э́то всё. / Can I pay by card?: Мо́жно ка́ртой?",
+    "expensive: до́рого / cheap: дёшево"
    ],
    "sets": [
     {
@@ -1441,7 +1499,7 @@
         "литр молоке́"
        ],
        "answer": 1,
-       "why": "After a measure the thing takes the form after нет."
+       "why": "measure + genitive."
       },
       {
        "q": "Five roubles.",
@@ -1474,10 +1532,10 @@
         "буты́лка воде́"
        ],
        "answer": 2,
-       "why": "After a measure: воды́."
+       "why": "measure + genitive."
       },
       {
-       "q": "Which one asks the price?",
+       "q": "You want to know the price. What do you ask?",
        "options": [
         "Кото́рый час?",
         "Ско́лько сто́ит?",
@@ -1485,10 +1543,10 @@
         "Ско́лько у вас?"
        ],
        "answer": 1,
-       "why": "Сто́ит is costs."
+       "why": "Ско́лько сто́ит? = How much is it?"
       },
       {
-       "q": "Which one means: Can I pay by card?",
+       "q": "You want to pay by card. What do you ask?",
        "options": [
         "Мо́жно ка́ртой?",
         "Э́то всё?",
@@ -1496,7 +1554,7 @@
         "Мо́жно меню́?"
        ],
        "answer": 0,
-       "why": "Learn Мо́жно ка́ртой? whole."
+       "why": "ка́ртой = by card."
       }
      ]
     },
@@ -1510,14 +1568,14 @@
        "x": "молока́",
        "alts": [],
        "en": "A litre of milk.",
-       "why": "After a measure: молока́."
+       "why": "measure + genitive."
       },
       {
        "q": "Кусо́к ___. (сыр)",
        "x": "сы́ра",
        "alts": [],
        "en": "A piece of cheese.",
-       "why": "After a measure: сы́ра."
+       "why": "measure + genitive."
       },
       {
        "q": "Килогра́мм ___. (карто́шка)",
@@ -1572,7 +1630,7 @@
        "en": "How much is the tea?",
        "x": "Ско́лько сто́ит чай?",
        "alts": [],
-       "why": "Ско́лько сто́ит? asks the price.",
+       "why": "сто́ит = costs.",
        "tr": "Skólʹka stóit chay?"
       },
       {
@@ -1581,7 +1639,7 @@
        "alts": [
         "До́рого."
        ],
-       "why": "До́рого is expensive.",
+       "why": "до́рого = expensive.",
        "tr": "Éta dóraga."
       },
       {
@@ -1593,7 +1651,7 @@
         "Мне, пожа́луйста, литр молока́.",
         "Да́йте литр молока́, пожа́луйста."
        ],
-       "why": "Measure, then the form after нет.",
+       "why": "measure + genitive.",
        "tr": "Litr malaká, pazhálsta."
       },
       {
@@ -1612,7 +1670,7 @@
         "Ка́ртой мо́жно?",
         "Мо́жно плати́ть ка́ртой?"
        ],
-       "why": "Learn it whole.",
+       "why": "ка́ртой = by card.",
        "tr": "Mózhna kártay?"
       },
       {
@@ -1621,7 +1679,6 @@
        "alts": [
         "Всё."
        ],
-       "why": "Э́то всё is that is all.",
        "tr": "Éta fsyo."
       },
       {
@@ -2575,12 +2632,12 @@
    "lesson": "a1-08-l2"
   },
   {
-   "kind": "gap",
    "q": "Литр ___. (молоко́)",
    "x": "молока́",
    "alts": [],
    "en": "A litre of milk.",
-   "why": "After a measure: молока́.",
+   "why": "measure + genitive.",
+   "kind": "gap",
    "lesson": "a1-08-l3"
   },
   {
@@ -2622,15 +2679,15 @@
    "lesson": "a1-08-l2"
   },
   {
-   "kind": "type",
    "en": "Can I pay by card?",
    "x": "Мо́жно ка́ртой?",
    "alts": [
     "Ка́ртой мо́жно?",
     "Мо́жно плати́ть ка́ртой?"
    ],
-   "why": "Learn it whole.",
+   "why": "ка́ртой = by card.",
    "tr": "Mózhna kártay?",
+   "kind": "type",
    "lesson": "a1-08-l3"
   },
   {

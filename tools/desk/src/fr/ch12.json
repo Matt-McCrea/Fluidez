@@ -14,8 +14,8 @@
   {
    "id": "a1-12-l1",
    "title": "To him, to her, to them",
-   "canDo": "Say to him, to her, to them, to me and to you with lui, leur, me, te, nous and vous.",
-   "intro": "You will be able to say to him, to her and to them: Je lui parle. Elle leur écrit. Some French verbs take à before the person, and with these verbs the small word is not le, la or les but lui and leur. You will use the same words in the past too, to tell what you said, gave and asked.",
+   "canDo": "say to him, to her, to them, to me and to you with lui, leur, me, te, nous and vous",
+   "intro": "When a verb takes à before a person, like parler à (to speak to), him and her are lui and them is leur: je lui parle, I speak to him or her.",
    "words": [
     {
      "x": "donner à",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "To someone"
-    },
-    {
-     "t": "p",
-     "html": "In chapter 10 le, la and les replaced a person: je le connais. But when the verb takes <b>à</b> before the person (<i>parler à Jeanne</i>), the small word changes: <b>je lui parle</b>, I speak to her. For several people it is <b>leur</b>, with no s."
+     "text": "To me, to him, to them"
     },
     {
      "t": "table",
@@ -136,7 +132,20 @@
     },
     {
      "t": "p",
-     "html": "They stand where le, la and les stood: before the verb, inside ne ... pas, and before the second of two verbs. <b>Je ne lui parle pas. Je vais lui répondre.</b> In the past they go before avoir, and the participle does not change: <b>je lui ai parlé, elle leur a écrit</b>."
+     "html": "<i>Leur</i> has no s before a verb. The pronoun goes before the verb:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>je ne lui parle pas</i>: I don't speak to him",
+      "<i>je vais lui répondre</i>: I'm going to answer him",
+      "<i>je lui ai parlé</i>: I spoke to him",
+      "<i>elle leur a écrit</i>: she wrote to them"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In the past the participle doesn't change."
     },
     {
      "t": "ex",
@@ -175,20 +184,20 @@
      ],
      "rows": [
       [
-       "parler à, répondre à",
-       "regarder, écouter"
+       "parler à (speak to), répondre à (answer)",
+       "regarder (look at), écouter (listen to)"
       ],
       [
-       "donner à, dire à",
-       "aider, connaître"
+       "donner à (give to), dire à (tell)",
+       "aider (help), connaître (know)"
       ],
       [
-       "écrire à, téléphoner à",
-       "attendre, chercher"
+       "écrire à (write to), téléphoner à (phone)",
+       "attendre (wait for), chercher (look for)"
       ],
       [
-       "demander à, pardonner à",
-       "voir, quitter, garder"
+       "demander à (ask), pardonner à (forgive)",
+       "voir (see), quitter (leave), garder (keep)"
       ]
      ],
      "targetCols": [
@@ -198,18 +207,19 @@
     },
     {
      "t": "p",
-     "html": "Compare <b>je le vois</b> (I see him) and <b>je lui parle</b> (I speak to him). <b>lui</b> means both <i>to him</i> and <i>to her</i>: the sentence tells you which. <b>plaire à</b> works the other way: <b>ça lui plaît</b> means he likes it."
+     "html": "<i>Plaire à</i> is to please, and it's how you say like: <i>ça me plaît</i> (I like it), <i>ça lui plaît</i> (he or she likes it)."
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Never <i>je lui vois</i> or <i>je la téléphone</i>. And leur never takes an s before a verb. For now use one small word at a time: say <i>je lui donne le paquet</i>, not two pronouns together."
+     "html": "<b>Watch out:</b> <i>je la téléphone</i> is wrong. It's <i>téléphoner <b>à</b></i>, so I phone her is <i>je <b>lui</b> téléphone.</i>"
     }
    ],
    "rules": [
-    "Verb + à + person: lui (one), leur (several).",
-    "Same place as le, la, les: before the verb.",
-    "Past: je lui ai parlé. The participle does not change.",
-    "parler, répondre, donner, dire, écrire, téléphoner, demander + à."
+    "to him, to her: lui. to them: leur",
+    "I speak to him: je lui parle",
+    "I'm going to answer him: je vais lui répondre",
+    "I spoke to him: je lui ai parlé",
+    "I like it: ça me plaît"
    ],
    "sets": [
     {
@@ -217,7 +227,7 @@
      "title": "Le, la, les or lui, leur?",
      "items": [
       {
-       "q": "Je ___ connais. (Jeanne)",
+       "q": "Je ___ connais. (her)",
        "options": [
         "la",
         "lui",
@@ -225,10 +235,10 @@
         "leur"
        ],
        "answer": 0,
-       "why": "Connaître has no à: direct pronoun la."
+       "why": "Connaître has no à, so la."
       },
       {
-       "q": "Je ___ parle. (to Jeanne)",
+       "q": "Je ___ parle. (to her)",
        "options": [
         "la",
         "lui",
@@ -236,7 +246,7 @@
         "leur"
        ],
        "answer": 1,
-       "why": "Parler à Jeanne: lui."
+       "why": "Parler à, so lui."
       },
       {
        "q": "Nina ___ écrit. (to Samia and Théo)",
@@ -247,10 +257,10 @@
         "leurs"
        ],
        "answer": 2,
-       "why": "Écrire à several people: leur, with no s."
+       "why": "Écrire à, several people, so leur."
       },
       {
-       "q": "Samia ___ aide. (helps Lucien)",
+       "q": "Samia ___ aide. (him)",
        "options": [
         "lui",
         "le",
@@ -258,7 +268,7 @@
         "l'"
        ],
        "answer": 3,
-       "why": "Aider has no à: direct pronoun, l' before a vowel."
+       "why": "Aider has no à, so le, l' before a vowel."
       },
       {
        "q": "Tu ___ réponds ? (to me)",
@@ -269,7 +279,7 @@
         "mes"
        ],
        "answer": 0,
-       "why": "Répondre à me: me goes before the verb."
+       "why": "To me = me, before the verb."
       },
       {
        "q": "Il ___ dit merci. (to us)",
@@ -280,7 +290,7 @@
         "lui"
        ],
        "answer": 2,
-       "why": "To us is nous."
+       "why": "To us = nous."
       },
       {
        "q": "Je ne ___ téléphone pas. (to him)",
@@ -291,10 +301,10 @@
         "leur"
        ],
        "answer": 1,
-       "why": "Téléphoner à him: lui."
+       "why": "Téléphoner à, so lui."
       },
       {
-       "q": "Nina ___ regarde. (looks at them)",
+       "q": "Nina ___ regarde. (at them)",
        "options": [
         "leur",
         "lui",
@@ -302,7 +312,7 @@
         "les"
        ],
        "answer": 3,
-       "why": "Regarder has no à: direct pronoun les."
+       "why": "Regarder has no à, so les."
       }
      ]
     },
@@ -311,52 +321,52 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Je ___ donne la clé. (to you, a friend)",
+       "q": "Je ___ donne la clé. (to you, tu)",
        "x": "te",
        "en": "I give you the key.",
-       "why": "To you (friend) is te."
+       "why": "To you = te."
       },
       {
        "q": "Elle ___ téléphone tous les jours. (to Claire)",
        "x": "lui",
        "en": "She phones her every day.",
-       "why": "Téléphoner à one person: lui."
+       "why": "Téléphoner à, one person, so lui."
       },
       {
        "q": "Je vais ___ répondre. (to him)",
        "x": "lui",
        "en": "I am going to answer him.",
-       "why": "The pronoun goes before the second verb."
+       "why": "To him = lui, before the infinitive."
       },
       {
        "q": "Nous ___ écrivons. (to them)",
        "x": "leur",
        "en": "We write to them.",
-       "why": "Several people: leur."
+       "why": "To them = leur."
       },
       {
        "q": "Jeanne ___ a donné un paquet. (to Lucien)",
        "x": "lui",
        "en": "Jeanne gave him a packet.",
-       "why": "Donner à one person: lui, before avoir."
+       "why": "Donner à, one person, so lui."
       },
       {
        "q": "Il ___ a dit la vérité. (to us)",
        "x": "nous",
        "en": "He told us the truth.",
-       "why": "To us is nous."
+       "why": "To us = nous."
       },
       {
        "q": "Ça ___ plaît beaucoup. (I like it)",
        "x": "me",
        "en": "I like it a lot.",
-       "why": "Plaire à: ça me plaît."
+       "why": "ça me plaît = I like it."
       },
       {
        "q": "Je ne ___ parle pas. (to them)",
        "x": "leur",
        "en": "I do not speak to them.",
-       "why": "Several people: leur."
+       "why": "To them = leur."
       }
      ]
     },
@@ -367,30 +377,30 @@
       {
        "en": "I am speaking to him.",
        "x": "Je lui parle.",
-       "why": "Parler à: lui."
+       "why": "To him = lui."
       },
       {
        "en": "She is writing to them.",
        "x": "Elle leur écrit.",
-       "why": "Several people: leur."
+       "why": "To them = leur."
       },
       {
-       "en": "I am going to answer you (a friend).",
+       "en": "I am going to answer you. (to a friend)",
        "x": "Je vais te répondre.",
-       "why": "Te goes before the second verb."
+       "why": "Te goes before the infinitive."
       },
       {
-       "en": "Do you (a friend) phone me?",
+       "en": "Are you phoning me? (to a friend)",
        "x": "Tu me téléphones ?",
        "alts": [
         "Est-ce que tu me téléphones ?"
        ],
-       "why": "Téléphoner à me: me."
+       "why": "Téléphoner à: me."
       },
       {
        "en": "He did not answer her.",
        "x": "Il ne lui a pas répondu.",
-       "why": "Lui goes before avoir, inside ne ... pas."
+       "why": "ne + lui + a + pas + répondu."
       },
       {
        "en": "We gave them a packet.",
@@ -403,7 +413,7 @@
       {
        "en": "I like it. (with plaire)",
        "x": "Ça me plaît.",
-       "why": "Plaire à: ça me plaît.",
+       "why": "ça me plaît = I like it.",
        "alts": [
         "Cela me plaît."
        ]
@@ -411,7 +421,7 @@
       {
        "en": "Samia asked him his name.",
        "x": "Samia lui a demandé son nom.",
-       "why": "Demander à him: lui."
+       "why": "Demander à: lui."
       }
      ]
     },
@@ -449,9 +459,9 @@
   },
   {
    "id": "a1-12-l2",
-   "title": "Joining it up",
-   "canDo": "Join sentences with qui, quand, parce que, donc and pendant que, and tell a story in order.",
-   "intro": "You will be able to join short sentences into a story: La femme qui arrive est Jeanne. Quand elle arrive, il sourit. You will use qui to say who or which, and small words such as quand, parce que, donc, alors and pendant que. They turn a list of sentences into a story with a start, a middle and an end.",
+   "title": "Joining sentences",
+   "canDo": "join sentences with qui, quand, parce que, donc and pendant que, and tell a story in order",
+   "intro": "To join sentences, use qui (who, which), quand (when), parce que (because), donc (so) and pendant que (while).",
    "words": [
     {
      "x": "qui (joining)",
@@ -517,26 +527,30 @@
     },
     {
      "t": "p",
-     "html": "<b>qui</b> joins two sentences when it replaces the <b>subject</b>. <i>La femme arrive. La femme est Jeanne.</i> becomes <b>la femme qui arrive est Jeanne</b>. English chooses who or which; French always says qui, for people and things. It does not shorten: qui a, not qu'a."
+     "html": "<i>Qui</i> is who or which, for people and things. It replaces the subject and never shortens: <i>une amie qui a une clé</i>, a friend who has a key."
     },
     {
      "t": "table",
      "head": [
       "Two sentences",
-      "One sentence"
+      "One sentence",
+      "Means"
      ],
      "rows": [
       [
        "J'ai un ami. Il habite à Nantes.",
-       "J'ai un ami qui habite à Nantes."
+       "J'ai un ami qui habite à Nantes.",
+       "I have a friend who lives in Nantes."
       ],
       [
        "Il y a une clé. Elle ouvre la porte.",
-       "Il y a une clé qui ouvre la porte."
+       "Il y a une clé qui ouvre la porte.",
+       "There is a key which opens the door."
       ],
       [
        "Nina regarde l'horloge. Elle ne marche pas.",
-       "Nina regarde l'horloge qui ne marche pas."
+       "Nina regarde l'horloge qui ne marche pas.",
+       "Nina looks at the clock which doesn't work."
       ]
      ],
      "targetCols": [
@@ -546,53 +560,66 @@
     },
     {
      "t": "p",
-     "html": "The verb after qui agrees with the word before it: <i>les cartes qui arrivent</i>. With <b>c'est ... qui</b> you insist on who did it: <b>C'est Lucien qui a répondu.</b> After moi or toi the verb still agrees with the person: <b>c'est moi qui suis en retard</b>."
+     "html": "<b>c'est ... qui</b>: it's ... who. <i>C'est Lucien qui a répondu</i>, It's Lucien who answered. The verb agrees with the person: <i>c'est moi qui suis en retard</i>, I'm the one who is late."
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> qui is only for the subject. <i>The man I see</i> needs another word, which comes in the next course. For now say two sentences: je vois un homme. Il est calme."
+     "html": "<b>Watch out:</b> <i>l'homme qui je vois</i> is wrong for the man I see. <i>Qui</i> is only for the subject. Here it's <i>que</i>: <i>l'homme que je vois.</i>"
     },
     {
      "t": "h",
-     "text": "Words that tell the story"
+     "text": "When, because, so, while"
     },
     {
      "t": "table",
      "head": [
       "Word",
-      "Use",
-      "Example"
+      "Means",
+      "Example",
+      "In English"
      ],
      "rows": [
       [
        "quand",
        "when",
-       "Quand elle arrive, il sourit."
+       "Quand elle arrive, il sourit.",
+       "When she arrives, he smiles."
       ],
       [
-       "parce que",
-       "because (parce qu' before a vowel)",
-       "Il sourit parce qu'elle arrive."
+       "parce que, parce qu'",
+       "because",
+       "Il sourit parce qu'elle arrive.",
+       "He smiles because she's arriving."
       ],
       [
        "donc",
-       "so, the result",
-       "Il est tard, donc je rentre."
+       "so",
+       "Il est tard, donc je rentre.",
+       "It's late, so I'm going home."
       ],
       [
        "alors",
        "so, then",
-       "Il pleut ; alors on prend le tram."
+       "Il pleut ; alors on prend le tram.",
+       "It's raining, so we take the tram."
       ],
       [
        "pendant que",
-       "while, with a verb",
-       "Nina lit pendant que Lucien écoute."
+       "while",
+       "Nina lit pendant que Lucien écoute.",
+       "Nina reads while Lucien listens."
       ],
       [
-       "puis, soudain",
-       "then, suddenly",
-       "D'abord on mange, puis on sort."
+       "d'abord, puis",
+       "first, then",
+       "D'abord on mange, puis on sort.",
+       "First we eat, then we go out."
+      ],
+      [
+       "soudain",
+       "suddenly",
+       "Soudain, il y a un bruit.",
+       "Suddenly there's a noise."
       ]
      ],
      "targetCols": [
@@ -601,12 +628,16 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<i>Pendant que</i> goes before a subject and verb. <i>Pendant</i> goes before a length of time: <i>pendant deux heures</i>, for two hours. For the order of a story, use <i>d'abord</i> (first), <i>puis</i> or <i>ensuite</i> (then) and <i>enfin</i> (finally)."
+    },
+    {
+     "t": "h",
+     "text": "In use"
+    },
+    {
      "t": "ex",
      "items": [
-      {
-       "x": "Soudain, il y a un bruit.",
-       "en": "Suddenly there is a noise."
-      },
       {
        "x": "Il ne dit rien parce qu'il a peur.",
        "en": "He says nothing because he is afraid."
@@ -620,17 +651,14 @@
        "en": "She smiles while he goes quiet."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Trap.</b> <b>parce que</b> gives the reason, <b>donc</b> gives the result: never swap them. And <b>pendant que</b> comes before a verb, <b>pendant</b> before a length of time: pendant deux heures. Tell a story in the order it happens: d'abord, puis, ensuite, enfin."
     }
    ],
    "rules": [
-    "qui replaces the subject: la femme qui arrive.",
-    "parce que = because, donc = so.",
-    "quand + verb = when. pendant que + verb = while.",
-    "c'est ... qui: c'est moi qui suis."
+    "who, which: qui. la femme qui arrive",
+    "when: quand",
+    "because: parce que. so: donc, alors",
+    "while: pendant que + subject + verb",
+    "It's me who: c'est moi qui suis"
    ],
    "sets": [
     {
@@ -646,7 +674,7 @@
         "parce que"
        ],
        "answer": 0,
-       "why": "It replaces the subject la carte: qui."
+       "why": "qui = which."
       },
       {
        "q": "Il ne répond pas ___ il a peur. (because)",
@@ -657,7 +685,7 @@
         "quand"
        ],
        "answer": 1,
-       "why": "The reason: parce que, shortened before il."
+       "why": "because = parce que, parce qu' before il."
       },
       {
        "q": "Il a peur, ___ il ne répond pas. (so)",
@@ -668,7 +696,7 @@
         "quand"
        ],
        "answer": 2,
-       "why": "The result: donc."
+       "why": "so = donc."
       },
       {
        "q": "Nina lit ___ Lucien écoute. (while)",
@@ -679,7 +707,7 @@
         "pendant que"
        ],
        "answer": 3,
-       "why": "Two things at the same time, with a verb: pendant que."
+       "why": "while = pendant que."
       },
       {
        "q": "___ elle arrive, il sourit.",
@@ -690,7 +718,7 @@
         "Pendant"
        ],
        "answer": 0,
-       "why": "At the time she arrives: quand."
+       "why": "quand = when."
       },
       {
        "q": "C'est Lucien ___ a répondu.",
@@ -701,7 +729,7 @@
         "donc"
        ],
        "answer": 1,
-       "why": "c'est ... qui."
+       "why": "c'est ... qui = it's ... who."
       },
       {
        "q": "C'est moi qui ___ en retard.",
@@ -723,7 +751,7 @@
         "puis"
        ],
        "answer": 3,
-       "why": "Next in the story: puis."
+       "why": "puis = then."
       }
      ]
     },
@@ -735,13 +763,13 @@
        "q": "Samia est une infirmière ___ travaille la nuit.",
        "x": "qui",
        "en": "Samia is a nurse who works at night.",
-       "why": "It replaces the subject."
+       "why": "qui = who."
       },
       {
        "q": "Je prends le tram ___ il pleut.",
        "x": "quand",
        "en": "I take the tram when it rains.",
-       "why": "At the time it rains."
+       "why": "quand = when."
       },
       {
        "q": "Il pleut, ___ je prends un manteau.",
@@ -750,19 +778,19 @@
         "alors"
        ],
        "en": "It is raining, so I take a coat.",
-       "why": "The result."
+       "why": "donc = so."
       },
       {
        "q": "Nous restons ici ___ nous sommes fatigués.",
        "x": "parce que",
        "en": "We stay here because we are tired.",
-       "why": "The reason."
+       "why": "parce que = because."
       },
       {
        "q": "Théo écoute de la musique ___ il travaille.",
        "x": "pendant que",
        "en": "Théo listens to music while he works.",
-       "why": "At the same time, with a verb."
+       "why": "pendant que = while."
       },
       {
        "q": "D'abord on mange, ___ on sort.",
@@ -771,13 +799,13 @@
         "ensuite"
        ],
        "en": "First we eat, then we go out.",
-       "why": "The next step."
+       "why": "puis = then."
       },
       {
        "q": "C'est toi ___ as la clé.",
        "x": "qui",
        "en": "You are the one who has the key.",
-       "why": "c'est ... qui."
+       "why": "c'est toi qui = you are the one who."
       },
       {
        "q": "Je suis en retard, ___ je me dépêche.",
@@ -786,7 +814,7 @@
         "alors"
        ],
        "en": "I am late, so I hurry.",
-       "why": "The result."
+       "why": "donc = so."
       }
      ]
     },
@@ -797,7 +825,7 @@
       {
        "en": "The woman who is arriving is Jeanne.",
        "x": "La femme qui arrive est Jeanne.",
-       "why": "Qui replaces the subject."
+       "why": "qui = who."
       },
       {
        "en": "I have a friend who lives in Nantes.",
@@ -805,7 +833,7 @@
        "alts": [
         "J'ai une amie qui habite à Nantes."
        ],
-       "why": "Qui replaces il."
+       "why": "qui = who."
       },
       {
        "en": "When Jeanne arrives, Lucien smiles.",
@@ -813,7 +841,7 @@
        "alts": [
         "Lucien sourit quand Jeanne arrive."
        ],
-       "why": "Quand + verb."
+       "why": "quand = when."
       },
       {
        "en": "He stays at home because he is tired.",
@@ -822,7 +850,7 @@
         "Il reste à la maison, parce qu'il est fatigué.",
         "Parce qu'il est fatigué, il reste à la maison."
        ],
-       "why": "The reason: parce que, which becomes parce qu' before il."
+       "why": "because = parce que, parce qu' before il."
       },
       {
        "en": "It is raining, so we are taking the tram.",
@@ -832,12 +860,12 @@
         "Il pleut, alors nous prenons le tram.",
         "Il pleut, alors on prend le tram."
        ],
-       "why": "The result: donc."
+       "why": "donc = so."
       },
       {
        "en": "Nina reads while Lucien listens.",
        "x": "Nina lit pendant que Lucien écoute.",
-       "why": "Pendant que + verb.",
+       "why": "pendant que = while.",
        "alts": [
         "Pendant que Lucien écoute, Nina lit."
        ]
@@ -845,7 +873,7 @@
       {
        "en": "It is Samia who is answering.",
        "x": "C'est Samia qui répond.",
-       "why": "c'est ... qui."
+       "why": "c'est ... qui = it's ... who."
       },
       {
        "en": "First we eat, then we go out.",
@@ -855,7 +883,7 @@
         "D'abord on mange, ensuite on sort.",
         "D'abord nous mangeons, ensuite nous sortons."
        ],
-       "why": "D'abord ... puis."
+       "why": "d'abord = first, puis = then."
       }
      ]
     },
@@ -893,10 +921,10 @@
   },
   {
    "id": "a1-12-l3",
-   "title": "Reading aloud and the whole dictation",
-   "canDo": "Read aloud with the right links, and check every ending in a long dictation.",
+   "title": "Reading aloud and checking a dictation",
+   "canDo": "read aloud with the right liaisons, and check every ending in a long dictation",
    "room": "sound and spelling",
-   "intro": "You will be able to read French aloud as one flowing line: the voice rises at the end of each group of words and falls at the end of the sentence, and words link where they should. You will know which links to make, such as les amis, and which not to make, such as les héros. You will also have a four-step check for a whole dictation.",
+   "intro": "When you read aloud, your voice goes up at the end of a group of words and down at the end of the sentence. This lesson also has the liaisons to make and how to check endings in a dictation.",
    "words": [
     {
      "x": "le haut",
@@ -950,53 +978,64 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Making it flow"
+     "text": "Reading in groups"
     },
     {
      "t": "p",
-     "html": "French does not stress single words. It says small <b>groups</b>: the voice rises a little at the end of each group and falls at the end of the sentence. Read in groups: <i>Jeanne est arrivée / sur son vélo rouge</i>. A <b>virgule</b> (comma) is a short breath, a <b>point</b> (full stop) a longer one."
+     "html": "Read in short groups, with your voice a little up at the end of each one: <i>Jeanne est arrivée / sur son vélo rouge</i> (Jeanne arrived on her red bicycle). Pause a little at a <i>virgule</i> (comma) and longer at a <i>point</i> (full stop)."
+    },
+    {
+     "t": "h",
+     "text": "Liaison"
     },
     {
      "t": "p",
-     "html": "A <b>liaison</b> is a final consonant that is silent on its own but sounds before a vowel. Make it after les, des, mes, un, nous, vous, ils, on, dans and très. Do not make it after <b>et</b>, or after a singular noun."
+     "html": "Liaison is saying a silent final consonant before a vowel. Make it after <i>les, des, mes, un, nous, vous, ils, on, dans</i> and <i>très</i>. Don't make it after <i>et</i> (and) or after a singular noun."
     },
     {
      "t": "table",
      "head": [
-      "Link?",
+      "Liaison?",
       "Example",
+      "Means",
       "You hear"
      ],
      "rows": [
       [
        "yes",
        "les amis",
+       "the friends",
        "lez ami"
       ],
       [
        "yes",
        "nous avons",
+       "we have",
        "nouz avon"
       ],
       [
        "yes",
        "un ami",
-       "un ami, with an n sound"
+       "a friend",
+       "un nami"
       ],
       [
        "yes",
        "très utile",
+       "very useful",
        "trèz utile"
       ],
       [
        "no",
        "et elle",
-       "e elle, without a t"
+       "and she",
+       "e elle, with no t"
       ],
       [
        "no",
-       "un enfant arrive",
-       "no link after a singular noun"
+       "l'enfant arrive",
+       "the child is arriving",
+       "no t after enfant"
       ]
      ],
      "targetCols": [
@@ -1009,7 +1048,7 @@
     },
     {
      "t": "p",
-     "html": "The letter h is never said, but it acts in two ways. A <b>silent h</b> acts like a vowel: <b>l'homme, les hommes</b> (you hear lez homme). An <b>aspirated h</b> acts like a consonant and blocks the link: <b>le héros, les héros</b> (no z), <b>le haut</b>. You can only learn which words they are, so learn the ones you meet."
+     "html": "You never hear the h. After a <b>silent h</b>, words act as if they began with a vowel: <i>l'homme</i> (the man), <i>les hommes</i> (the men, said <i>lez homme</i>). Before an <b>aspirated h</b> there is no liaison and no <i>l'</i>: <i>le héros, les héros</i> (the hero, the heroes, with no z), <i>le haut</i> (the top). Learn these words one by one."
     },
     {
      "t": "ex",
@@ -1030,11 +1069,11 @@
     },
     {
      "t": "h",
-     "text": "Check a whole text"
+     "text": "Checking a dictation"
     },
     {
      "t": "p",
-     "html": "A dictation is many small agreements at once. For each sentence do four things in this order: 1 find the verb and its subject, 2 count (one or several), 3 gender, 4 check the article, the noun, the adjective, the verb and the participle one by one. Then read it aloud once in groups, to catch any word you left out."
+     "html": "Check each sentence in this order:"
     },
     {
      "t": "table",
@@ -1047,22 +1086,22 @@
       [
        "subject",
        "who does it?",
-       "Les amies de Jeanne ..."
+       "les amies de Jeanne (Jeanne's friends)"
       ],
       [
-       "count",
+       "number",
        "one or several?",
-       "... sont ..."
+       "sont (are)"
       ],
       [
        "gender",
-       "man or woman?",
-       "... arrivées."
+       "masculine or feminine?",
+       "arrivées"
       ],
       [
-       "all words",
+       "every word",
        "article, noun, adjective, verb, participle",
-       "Les amies sont arrivées."
+       "Les amies de Jeanne sont arrivées."
       ]
      ],
      "targetCols": [
@@ -1071,14 +1110,14 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> The s of a plural adjective is silent too: <i>de grandes villes</i>. Count every word that goes with the noun, not only the verb."
+     "html": "The plural s is silent on adjectives too: <i>de grandes villes</i> (big towns)."
     }
    ],
    "rules": [
-    "Liaison: after les, des, un, nous, vous, ils, dans, très. Not after et or a singular noun.",
-    "A silent h acts like a vowel. An aspirated h (héros, haut) blocks the link.",
-    "Four steps: subject, count, gender, then every word.",
-    "Read aloud in groups; the voice falls at the end."
+    "liaison after les, des, un, nous, vous, ils, on, dans, très",
+    "no liaison after et or a singular noun",
+    "silent h: l'homme. aspirated h: le héros, le haut",
+    "check the subject, number, gender, then every word"
    ],
    "sets": [
     {
@@ -1086,7 +1125,7 @@
      "title": "Sound and spelling",
      "items": [
       {
-       "q": "Which two words are linked when you speak?",
+       "q": "Where do you make a liaison?",
        "options": [
         "les amis",
         "les héros",
@@ -1094,10 +1133,10 @@
         "Lucien arrive"
        ],
        "answer": 0,
-       "why": "After les, the s sounds before a vowel."
+       "why": "Amis begins with a vowel, so you hear the s of les."
       },
       {
-       "q": "Which pair has NO link?",
+       "q": "Where is there no liaison?",
        "options": [
         "les hommes",
         "vous êtes",
@@ -1105,10 +1144,10 @@
         "nous avons"
        ],
        "answer": 2,
-       "why": "Héros starts with an aspirated h, so there is no z."
+       "why": "Héros has an aspirated h."
       },
       {
-       "q": "Which word starts with an h that acts like a consonant?",
+       "q": "Which word has an aspirated h?",
        "options": [
         "l'homme",
         "le héros",
@@ -1116,10 +1155,10 @@
         "l'heure"
        ],
        "answer": 1,
-       "why": "Héros blocks the link. The others take l'."
+       "why": "Le héros. The others take l'."
       },
       {
-       "q": "Which is said with a link?",
+       "q": "Where do you make a liaison?",
        "options": [
         "très bon",
         "et utile",
@@ -1127,7 +1166,7 @@
         "très utile"
        ],
        "answer": 3,
-       "why": "Très links before a vowel."
+       "why": "Utile begins with a vowel, so you hear the s of très."
       },
       {
        "q": "Théo et Nina sont ___ en retard.",
@@ -1138,7 +1177,7 @@
         "arrivées"
        ],
        "answer": 0,
-       "why": "A man and a woman: masculine plural."
+       "why": "A man and a woman: -s."
       },
       {
        "q": "Les voix sont très ___.",
@@ -1160,7 +1199,7 @@
         "leur"
        ],
        "answer": 1,
-       "why": "Dire à: lui."
+       "why": "Dire à, so lui."
       },
       {
        "q": "Théo ne ___ comprend pas. (Nina)",
@@ -1171,7 +1210,7 @@
         "la"
        ],
        "answer": 3,
-       "why": "Comprendre has no à: direct pronoun la."
+       "why": "Comprendre has no à, so la."
       }
      ]
     },
@@ -1214,7 +1253,7 @@
        "q": "Les vieux amis se sont ___ (parler) longtemps.",
        "x": "parlé",
        "en": "The old friends talked to each other for a long time.",
-       "why": "Se parler never agrees."
+       "why": "Se parler: no ending."
       },
       {
        "q": "Jeanne, la meilleure horlogère de la rue, est ___ (partir) en mai.",
@@ -1245,7 +1284,7 @@
       {
        "en": "She did not say anything, and she stayed there.",
        "x": "Elle n'a rien dit, et elle est restée là.",
-       "why": "Rester takes être and she is a woman.",
+       "why": "rester takes être, and a woman: restée.",
        "alts": [
         "Elle n'a rien dit et est restée là."
        ]
@@ -1253,7 +1292,7 @@
       {
        "en": "He is a hero.",
        "x": "C'est un héros.",
-       "why": "With a noun after it, c'est."
+       "why": "He is, before a noun = c'est."
       },
       {
        "en": "Her voice is very beautiful.",
@@ -1269,7 +1308,7 @@
        "alts": [
         "On a une clé très utile."
        ],
-       "why": "Utile does not change in the feminine."
+       "why": "Utile is the same for masculine and feminine."
       },
       {
        "en": "The women went home.",
@@ -1283,7 +1322,7 @@
       {
        "en": "Théo and Karim talked to each other.",
        "x": "Théo et Karim se sont parlé.",
-       "why": "Se parler never agrees."
+       "why": "Se parler: no ending."
       },
       {
        "en": "At the edge of the water, she breathes.",
@@ -1291,7 +1330,7 @@
        "alts": [
         "Elle respire au bord de l'eau."
        ],
-       "why": "Au bord de, then l'eau."
+       "why": "au bord de = at the edge of."
       }
      ]
     },
@@ -2041,7 +2080,7 @@
     "pendant que"
    ],
    "answer": 3,
-   "why": "At the same time, with a verb.",
+   "why": "while = pendant que.",
    "kind": "choose",
    "lesson": "a1-12-l2"
   },
@@ -2135,7 +2174,7 @@
   {
    "en": "I am speaking to him.",
    "x": "Je lui parle.",
-   "why": "Parler à: lui.",
+   "why": "To him = lui.",
    "kind": "type",
    "lesson": "a1-12-l1"
   },

@@ -14,8 +14,8 @@
   {
    "id": "a1-11-l1",
    "title": "Since, for, ago",
-   "canDo": "Say how long something has gone on, how long ago it happened and when it will happen.",
-   "intro": "You will be able to say how long something has lasted, how long ago it happened and when it will happen: J'habite ici depuis six mois. Il est parti il y a trois ans. Elle arrive dans deux jours. French has a different small word for each idea, and one of them takes the present tense where English says has been.",
+   "canDo": "say how long something has gone on, how long ago it happened and when it will happen",
+   "intro": "Use depuis (for, since) when something is still going on, pendant (for) when it's finished, il y a for ago and dans for in. Depuis takes the present tense.",
    "words": [
     {
      "x": "depuis",
@@ -81,7 +81,7 @@
     },
     {
      "t": "p",
-     "html": "English says <i>I have lived here for six months</i>. French says <i>I live here since six months</i>: the <b>present</b> with <b>depuis</b>. The thing began in the past and is still true now."
+     "html": "<b>present + depuis</b>: <i>j'habite ici depuis six mois</i> is word for word I live here since six months."
     },
     {
      "t": "table",
@@ -112,16 +112,19 @@
      ]
     },
     {
-     "t": "p",
-     "html": "To ask, use <b>depuis quand</b> (since when) or <b>depuis combien de temps</b> (for how long). In speech the question word can come at the end: <b>Tu habites ici depuis quand ?</b>"
+     "t": "list",
+     "items": [
+      "<i>depuis quand ?</i>: since when?",
+      "<i>depuis combien de temps ?</i>: for how long?"
+     ]
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Do not use the perfect for something that is still true. Not <i>j'ai habité ici depuis six mois</i>, but <b>j'habite ici depuis six mois</b>."
+     "html": "<b>Watch out:</b> <i>J'ai habité ici depuis six mois</i> is wrong. If you still live there, use the present: <i>J'habite ici depuis six mois.</i>"
     },
     {
      "t": "h",
-     "text": "Finished or still to come"
+     "text": "Finished, or in the future"
     },
     {
      "t": "table",
@@ -134,27 +137,35 @@
      "rows": [
       [
        "pendant",
-       "how long something lasted",
+       "for, when it's finished",
        "J'ai attendu pendant deux heures.",
        "I waited for two hours."
       ],
       [
        "il y a",
-       "how long ago",
+       "ago",
        "Il est parti il y a trois ans.",
        "He left three years ago."
       ],
       [
        "dans",
-       "how long from now",
+       "in, from now",
        "Elle arrive dans deux jours.",
-       "She arrives in two days."
+       "She's arriving in two days."
       ]
      ],
      "targetCols": [
       0,
       2
      ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Il y a</i> is also there is. With a length of time, it's ago."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -182,24 +193,20 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>il y a</b> here is the same group of words as <i>there is</i>. Look at what follows: a length of time and a past tense means <i>ago</i>."
-    },
-    {
      "t": "note",
-     "html": "<b>an or année?</b> Use <b>an</b> after a number: deux ans. Use <b>année</b> for the year as a stretch of time: cette année."
+     "html": "Year is <i>an</i> after a number: <i>deux ans</i> (two years). After <i>cette</i> it's <i>année</i>: <i>cette année</i> (this year)."
     }
    ],
    "rules": [
-    "depuis + present: still going on.",
-    "pendant + perfect: a finished length of time.",
-    "il y a + a time: ago. dans + a time: from now.",
-    "Not j'ai habité depuis. Say j'habite depuis."
+    "I have lived here for six months: j'habite ici depuis six mois",
+    "I waited for two hours: j'ai attendu pendant deux heures",
+    "three years ago: il y a trois ans",
+    "in two days: dans deux jours"
    ],
    "sets": [
     {
      "kind": "choose",
-     "title": "Which little word?",
+     "title": "Which word?",
      "items": [
       {
        "q": "Lucien habite ici ___ quarante ans.",
@@ -210,7 +217,7 @@
         "dans"
        ],
        "answer": 2,
-       "why": "He still lives here: depuis with the present."
+       "why": "He still lives here: depuis."
       },
       {
        "q": "Jeanne est partie ___ trente ans. (thirty years ago)",
@@ -221,7 +228,7 @@
         "pendant"
        ],
        "answer": 0,
-       "why": "Counting back from now: il y a."
+       "why": "ago = il y a."
       },
       {
        "q": "Nina est restée à Nantes ___ deux jours.",
@@ -232,7 +239,7 @@
         "dans"
        ],
        "answer": 1,
-       "why": "A finished stay: pendant with the perfect."
+       "why": "The stay is finished: pendant."
       },
       {
        "q": "La carte arrive ___ deux jours.",
@@ -243,7 +250,7 @@
         "dans"
        ],
        "answer": 3,
-       "why": "Counting forward from now: dans."
+       "why": "in two days = dans deux jours."
       },
       {
        "q": "Tu travailles ici ___ quand ?",
@@ -254,7 +261,7 @@
         "il y a"
        ],
        "answer": 1,
-       "why": "It is still true, so depuis quand."
+       "why": "depuis quand = since when."
       },
       {
        "q": "J'ai dormi ___ dix heures. (for ten hours)",
@@ -265,7 +272,7 @@
         "il y a"
        ],
        "answer": 0,
-       "why": "A finished length of time: pendant."
+       "why": "It's finished: pendant."
       },
       {
        "q": "Samia est partie ___ une heure. (an hour ago)",
@@ -276,7 +283,7 @@
         "dans"
        ],
        "answer": 2,
-       "why": "An hour ago: il y a."
+       "why": "an hour ago = il y a une heure."
       },
       {
        "q": "Il habite à Besançon ___ 1994.",
@@ -287,7 +294,7 @@
         "depuis"
        ],
        "answer": 3,
-       "why": "Since a date and still true: depuis."
+       "why": "since 1994 = depuis 1994."
       }
      ]
     },
@@ -299,49 +306,49 @@
        "q": "J'habite à Besançon ___ octobre.",
        "x": "depuis",
        "en": "I have lived in Besançon since October.",
-       "why": "Since a date, still true."
+       "why": "since October = depuis octobre."
       },
       {
        "q": "Ils ont attendu ___ une heure.",
        "x": "pendant",
        "en": "They waited for an hour.",
-       "why": "A finished length of time."
+       "why": "It's finished: pendant."
       },
       {
        "q": "Elle est arrivée ___ trois jours.",
        "x": "il y a",
        "en": "She arrived three days ago.",
-       "why": "Counting back from now."
+       "why": "ago = il y a."
       },
       {
        "q": "Je pars ___ une semaine.",
        "x": "dans",
        "en": "I leave in a week.",
-       "why": "Counting forward from now."
+       "why": "in a week = dans une semaine."
       },
       {
        "q": "___ combien de temps est-ce que tu habites ici ?",
        "x": "Depuis",
        "en": "How long have you lived here?",
-       "why": "Still going on."
+       "why": "Still going on: depuis."
       },
       {
        "q": "Ça ___ trente ans que Lucien ne répare plus d'horloges.",
        "x": "fait",
        "en": "Lucien has not repaired clocks for thirty years now.",
-       "why": "The chunk is ça fait ... que."
+       "why": "ça fait trente ans que = for thirty years now."
       },
       {
        "q": "Nous travaillons ensemble ___ un mois.",
        "x": "depuis",
        "en": "We have worked together for a month.",
-       "why": "The work is still going on."
+       "why": "Still going on: depuis."
       },
       {
        "q": "Le magasin est fermé ___ trente ans.",
        "x": "depuis",
        "en": "The shop has been closed for thirty years.",
-       "why": "Still closed now."
+       "why": "Still closed: depuis."
       }
      ]
     },
@@ -355,17 +362,17 @@
        "alts": [
         "Ça fait six mois que j'habite ici."
        ],
-       "why": "Present with depuis."
+       "why": "present + depuis."
       },
       {
-       "en": "Since when have you (a friend) lived here?",
+       "en": "Since when have you lived here? (to a friend)",
        "x": "Tu habites ici depuis quand ?",
        "alts": [
         "Depuis quand tu habites ici ?",
         "Depuis quand est-ce que tu habites ici ?",
         "Depuis quand habites-tu ici ?"
        ],
-       "why": "Depuis quand asks since when."
+       "why": "depuis quand = since when."
       },
       {
        "en": "She left three years ago.",
@@ -373,7 +380,7 @@
        "alts": [
         "Il y a trois ans, elle est partie."
        ],
-       "why": "Il y a + time, with the perfect."
+       "why": "ago = il y a."
       },
       {
        "en": "We waited for two hours.",
@@ -383,7 +390,7 @@
         "On a attendu pendant deux heures.",
         "On a attendu deux heures."
        ],
-       "why": "A finished length of time."
+       "why": "It's finished: pendant."
       },
       {
        "en": "He arrives in three days.",
@@ -391,7 +398,7 @@
        "alts": [
         "Il va arriver dans trois jours."
        ],
-       "why": "Dans counts forward."
+       "why": "in three days = dans trois jours."
       },
       {
        "en": "The shop has been closed for thirty years.",
@@ -399,7 +406,7 @@
        "alts": [
         "Ça fait trente ans que le magasin est fermé."
        ],
-       "why": "Still closed, so depuis."
+       "why": "Still closed: depuis."
       },
       {
        "en": "I have known Samia for a year.",
@@ -407,7 +414,7 @@
        "alts": [
         "Ça fait un an que je connais Samia."
        ],
-       "why": "Still true, so present and depuis."
+       "why": "present + depuis."
       },
       {
        "en": "Lucien has not worked for thirty years.",
@@ -417,7 +424,7 @@
         "Depuis trente ans, Lucien ne travaille plus.",
         "Lucien n'a pas travaillé depuis trente ans."
        ],
-       "why": "Still true, so present and depuis."
+       "why": "present + depuis. ne ... plus = no longer."
       }
      ]
     },
@@ -461,9 +468,9 @@
   },
   {
    "id": "a1-11-l2",
-   "title": "We met, we saw each other again",
-   "canDo": "Tell what happened with reflexive verbs in the past, and use moi, toi, lui, elle after avec, sans, chez.",
-   "intro": "You will be able to tell what you did to yourself or with someone: Je me suis levée à six heures. Nous nous sommes retrouvés à la gare. Every reflexive verb takes être in the past. You will also use moi, toi, lui, elle, nous, vous and eux after words like avec, sans, chez and pour.",
+   "title": "Reflexive verbs in the past",
+   "canDo": "use reflexive verbs in the past, and use moi, toi, lui, elle after avec, sans and chez",
+   "intro": "Reflexive verbs take être in the past: je me suis levé, I got up. After avec (with), sans (without) and chez (at someone's place), use moi, toi, lui, elle, nous, vous, eux, elles.",
    "words": [
     {
      "x": "se rencontrer",
@@ -521,11 +528,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Reflexive verbs in the past"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "A reflexive verb has me, te, se, nous or vous before it: je me lève. In the past it <b>always</b> uses être, and the participle agrees with the subject, as with aller. Each time, me, te, se go before être."
+     "html": "<b>me, te, se, nous, vous, se + être + past participle</b>. The participle usually agrees with the subject."
     },
     {
      "t": "table",
@@ -564,6 +571,29 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Not: <i>ils ne se sont pas disputés</i>, they didn't quarrel."
+    },
+    {
+     "t": "h",
+     "text": "Each other"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>se rencontrer</i>: to meet. <i>Nous nous sommes rencontrés</i>, We met.",
+      "<i>se voir</i>: to see each other",
+      "<i>se retrouver</i>: to meet up",
+      "<i>se quitter</i>: to part",
+      "<i>se parler</i>: to talk to each other",
+      "<i>se téléphoner</i>: to phone each other"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With <i>se parler</i> and <i>se téléphoner</i> the participle doesn't change, because the verbs take à (<i>parler à</i>, to talk to): <i>elles se sont parlé</i>, they talked to each other."
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -590,63 +620,68 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap.</b> Never use avoir: not <i>je m'ai levé</i>. And with <b>se parler</b> and <b>se téléphoner</b> the participle does not change: <b>ils se sont parlé</b>, <b>elles se sont parlé</b>. You say <i>parler à</i>, so there is no ending to add. You will see why in the next chapter."
-    },
-    {
-     "t": "p",
-     "html": "For each other, the same pronouns work: <b>se voir, se parler, se retrouver, se quitter</b>. Nous nous sommes rencontrés means we met. The negative goes round the pronoun and être: <b>ils ne se sont pas disputés</b>."
+     "html": "<b>Watch out:</b> <i>je m'ai levé</i> is wrong. Use <i>être</i>: <i>je me <b>suis</b> levé.</i>"
     },
     {
      "t": "h",
      "text": "With him, without her, at their place"
     },
     {
-     "t": "p",
-     "html": "After avec, sans, chez, pour and other prepositions the pronoun changes to a <b>stressed</b> form, the same one you used after que."
-    },
-    {
      "t": "table",
      "head": [
       "Pronoun",
+      "Means",
       "Example",
       "In English"
      ],
      "rows": [
       [
        "moi",
+       "me",
        "Tu viens avec moi ?",
        "Are you coming with me?"
       ],
       [
        "toi",
+       "you",
        "Je pars sans toi.",
-       "I am leaving without you."
+       "I'm leaving without you."
       ],
       [
        "lui / elle",
+       "him / her",
        "Elle est partie sans lui.",
        "She left without him."
       ],
       [
+       "nous / vous",
+       "us / you",
+       "Il travaille avec nous.",
+       "He works with us."
+      ],
+      [
        "eux / elles",
+       "them (elles for women)",
        "Nous allons chez eux.",
-       "We are going to their place."
+       "We're going to their place."
       ]
      ],
      "targetCols": [
-      1
+      0,
+      2
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> Never <i>avec il</i>, <i>sans ils</i> or <i>chez ils</i>. After a preposition, always moi, toi, lui, elle, nous, vous, eux, elles. <b>chez moi</b> means at my place, at home."
+     "t": "p",
+     "html": "<i>Pour moi</i> is for me, and <i>chez moi</i> is at my place or at home."
     }
    ],
    "rules": [
-    "Reflexive verbs: me, te, se + être + participle.",
-    "The participle agrees with the subject: elle s'est levée.",
-    "se parler, se téléphoner: no ending.",
-    "After avec, sans, chez, pour: moi, toi, lui, elle, nous, vous, eux, elles."
+    "I got up: je me suis levé (man), levée (woman)",
+    "they didn't quarrel: ils ne se sont pas disputés",
+    "no ending: ils se sont parlé",
+    "with him, without them: avec lui, sans eux",
+    "at my place: chez moi"
    ],
    "sets": [
     {
@@ -662,7 +697,7 @@
         "a"
        ],
        "answer": 1,
-       "why": "A reflexive verb in the perfect: se + est, written s'est."
+       "why": "se + est = s'est."
       },
       {
        "q": "Je ___ suis dépêché.",
@@ -673,7 +708,7 @@
         "se"
        ],
        "answer": 0,
-       "why": "Je goes with me, and suis begins with a consonant."
+       "why": "je goes with me."
       },
       {
        "q": "Nina et Samia se sont ___ à la gare.",
@@ -706,7 +741,7 @@
         "parlées"
        ],
        "answer": 0,
-       "why": "Se parler: you say parler à, so no ending."
+       "why": "Se parler: no ending."
       },
       {
        "q": "Elle est partie sans ___. (him)",
@@ -717,7 +752,7 @@
         "eux"
        ],
        "answer": 1,
-       "why": "After a preposition, him is lui."
+       "why": "without him = sans lui."
       },
       {
        "q": "Nous habitons chez ___. (them)",
@@ -728,7 +763,7 @@
         "leur"
        ],
        "answer": 2,
-       "why": "After chez, them is eux."
+       "why": "at their place = chez eux."
       },
       {
        "q": "Tu viens avec ___ ? (me)",
@@ -739,7 +774,7 @@
         "moi"
        ],
        "answer": 3,
-       "why": "After avec, me is moi."
+       "why": "with me = avec moi."
       }
      ]
     },
@@ -775,25 +810,25 @@
        "q": "Tu t'___ trompé. (être)",
        "x": "es",
        "en": "You made a mistake.",
-       "why": "Tu goes with es."
+       "why": "tu goes with es."
       },
       {
        "q": "Samia ne veut pas partir sans ___. (him)",
        "x": "lui",
        "en": "Samia does not want to leave without him.",
-       "why": "After sans, him is lui."
+       "why": "without him = sans lui."
       },
       {
        "q": "Nous allons chez ___ ce soir. (them)",
        "x": "eux",
        "en": "We are going to their place tonight.",
-       "why": "After chez, them is eux."
+       "why": "to their place = chez eux."
       },
       {
        "q": "Elles se sont ___ pendant deux heures. (se parler)",
        "x": "parlé",
        "en": "They talked to each other for two hours.",
-       "why": "Se parler never agrees."
+       "why": "Se parler: no ending."
       }
      ]
     },
@@ -809,10 +844,10 @@
       {
        "en": "He hurried.",
        "x": "Il s'est dépêché.",
-       "why": "Il s'est, then the participle."
+       "why": "se + est = s'est."
       },
       {
-       "en": "They (two women) met up at the station.",
+       "en": "They met up at the station. (two women)",
        "x": "Elles se sont retrouvées à la gare.",
        "why": "Women only: -es."
       },
@@ -822,7 +857,7 @@
        "alts": [
         "On ne s'est pas parlé."
        ],
-       "why": "Se parler never agrees."
+       "why": "Se parler: no ending."
       },
       {
        "en": "I made a mistake. (a man speaking)",
@@ -832,7 +867,7 @@
       {
        "en": "I am leaving with him.",
        "x": "Je pars avec lui.",
-       "why": "After avec, him is lui.",
+       "why": "with him = avec lui.",
        "alts": [
         "Je vais partir avec lui."
        ]
@@ -843,12 +878,12 @@
        "alts": [
         "On va manger chez eux."
        ],
-       "why": "After chez, them is eux."
+       "why": "at their place = chez eux."
       },
       {
        "en": "Nina and Théo quarrelled.",
        "x": "Nina et Théo se sont disputés.",
-       "why": "A woman and a man: masculine plural."
+       "why": "A woman and a man: -s."
       }
      ]
     },
@@ -887,8 +922,8 @@
   {
    "id": "a1-11-l3",
    "title": "Polite questions",
-   "canDo": "Ask polite questions with vous, and write a short polite message.",
-   "intro": "You will be able to ask a polite question to someone you say vous to: Avez-vous une chambre ? Pouvez-vous répéter ? This is how you speak at a desk, write an email or stop a stranger in the street. You will also ask questions that start with a preposition, such as avec qui and de quoi, and close a polite message.",
+   "canDo": "ask polite questions with vous, and write a short polite message",
+   "intro": "For a polite question, put the verb first with a hyphen: avez-vous (do you have). You can also ask with avec qui (who with) and de quoi (about what), and end a polite message.",
    "words": [
     {
      "x": "pouvez-vous ... ?",
@@ -950,11 +985,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Verb first, with a hyphen"
+     "text": "Verb first"
     },
     {
      "t": "p",
-     "html": "Until now you asked with your voice or with est-ce que. A third way puts the verb first and joins it to the pronoun with a <b>hyphen</b>: <i>Vous avez une chambre ?</i> becomes <b>Avez-vous une chambre ?</b> It sounds formal, so use it with <b>vous</b>: at a desk, in an email, with a stranger."
+     "html": "<b>verb + hyphen + vous</b>. It's formal: use it at a desk, in an email or with a stranger."
     },
     {
      "t": "table",
@@ -996,8 +1031,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "With il, elle and on, if the verb ends in a vowel, add <b>-t-</b> so that two vowels do not meet: <b>parle-t-elle ?</b>, <b>a-t-il ?</b>, <b>y a-t-il ?</b> With je, do not use it: say est-ce que je peux ?"
+     "t": "list",
+     "items": [
+      "With <i>il, elle</i> and <i>on</i>, add <b>-t-</b> after a vowel: <i>parle-t-elle ?</i> (does she speak?), <i>y a-t-il ?</i> (is there?)",
+      "With <i>je</i>, use <i>est-ce que</i>: <i>Est-ce que je peux entrer ?</i> (Can I come in?)",
+      "With a name, use <i>est-ce que</i>: <i>Est-ce que Nina parle français ?</i> (Does Nina speak French?)"
+     ]
     },
     {
      "t": "ex",
@@ -1021,12 +1060,8 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap.</b> Choose one way, never two: not <i>Avez-vous est-ce que</i>. With a name, keep the plain order: <i>Est-ce que Nina parle français ?</i> Never <i>as-tu</i> in a message to a stranger."
-    },
-    {
      "t": "h",
-     "text": "Questions that start with a preposition"
+     "text": "Questions with a preposition"
     },
     {
      "t": "table",
@@ -1057,23 +1092,28 @@
      ]
     },
     {
-     "t": "p",
-     "html": "English can leave the little word at the end (<i>who with?</i>). French cannot: the preposition comes first, <b>avec qui</b>, never <i>qui avec</i>. If you see <b>Qui est-ce qui</b> at the start of a question, it means <i>who</i>."
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>Qui habitez-vous avec ?</i> is wrong. The preposition goes first: <i>Avec qui habitez-vous ?</i>"
     },
     {
      "t": "h",
      "text": "A polite message"
     },
     {
-     "t": "p",
-     "html": "Start with <b>Madame, Monsieur,</b>. Ask with vous. Then write <b>Je vous remercie.</b> and finish with <b>Cordialement,</b> and your name. Keep cordialement for people you do not know well, not for a friend."
+     "t": "list",
+     "items": [
+      "<i>Madame, Monsieur,</i>: Dear Sir or Madam,",
+      "<i>Je vous remercie.</i>: Thank you.",
+      "<i>Cordialement,</i>: Kind regards, (not to a friend)"
+     ]
     }
    ],
    "rules": [
-    "Verb + hyphen + pronoun: Avez-vous ? Pouvez-vous ?",
-    "il, elle, on after a vowel: add -t-: parle-t-elle ? y a-t-il ?",
-    "Preposition first: avec qui, à qui, de quoi.",
-    "Message: Madame, Monsieur, ... Cordialement."
+    "Do you have?: Avez-vous ?",
+    "Can you help me?: Pouvez-vous m'aider ?",
+    "Does she speak? Is there?: Parle-t-elle ? Y a-t-il ?",
+    "who with, about what: avec qui, de quoi",
+    "Kind regards: Cordialement"
    ],
    "sets": [
     {
@@ -1112,7 +1152,7 @@
         "a il"
        ],
        "answer": 2,
-       "why": "After a vowel, add -t- between the words."
+       "why": "a ends in a vowel, so add -t-."
       },
       {
        "q": "___ français, madame ? (Does she speak ...)",
@@ -1123,7 +1163,7 @@
         "Parle-t-elle"
        ],
        "answer": 3,
-       "why": "The verb ends in a vowel, so -t-."
+       "why": "parle ends in a vowel, so add -t-."
       },
       {
        "q": "___ est cette clé ? (Whose)",
@@ -1134,7 +1174,7 @@
         "Avec qui"
        ],
        "answer": 0,
-       "why": "The preposition comes first."
+       "why": "whose = à qui."
       },
       {
        "q": "___ habitez-vous ? (With whom)",
@@ -1145,7 +1185,7 @@
         "De qui"
        ],
        "answer": 1,
-       "why": "Avec comes first, then qui."
+       "why": "with whom = avec qui."
       },
       {
        "q": "Pouvez-vous ___ ? (repeat)",
@@ -1156,10 +1196,10 @@
         "répète"
        ],
        "answer": 2,
-       "why": "After pouvez-vous comes the infinitive."
+       "why": "pouvoir + infinitive."
       },
       {
-       "q": "Je vous remercie. ___ (to a stranger, ending an email)",
+       "q": "Je vous remercie. ___ (ending an email to a stranger)",
        "options": [
         "Salut",
         "Ça va",
@@ -1167,7 +1207,7 @@
         "Cordialement"
        ],
        "answer": 3,
-       "why": "Cordialement is the polite ending."
+       "why": "Cordialement = kind regards."
       }
      ]
     },
@@ -1197,7 +1237,7 @@
        "q": "Parle-___-elle anglais ?",
        "x": "t",
        "en": "Does she speak English?",
-       "why": "Between a vowel and elle, add -t-."
+       "why": "parle ends in a vowel, so add -t-."
       },
       {
        "q": "___ qui habitez-vous ?",
@@ -1238,7 +1278,7 @@
         "Vous pouvez m'aider, monsieur ?",
         "Est-ce que vous pouvez m'aider, monsieur ?"
        ],
-       "why": "Pouvez-vous, then the infinitive."
+       "why": "pouvez-vous + infinitive."
       },
       {
        "en": "Where do you live? (polite)",
@@ -1247,7 +1287,7 @@
         "Vous habitez où ?",
         "Où est-ce que vous habitez ?"
        ],
-       "why": "Question word, verb, hyphen, vous."
+       "why": "où + habitez-vous."
       },
       {
        "en": "How old are you? (polite)",
@@ -1256,7 +1296,7 @@
         "Vous avez quel âge ?",
         "Quel âge est-ce que vous avez ?"
        ],
-       "why": "Quel âge, avez, hyphen, vous."
+       "why": "quel âge + avez-vous."
       },
       {
        "en": "Do you have a room?",
@@ -1265,12 +1305,12 @@
         "Vous avez une chambre ?",
         "Est-ce que vous avez une chambre ?"
        ],
-       "why": "Verb first, hyphen, vous."
+       "why": "avez-vous = do you have."
       },
       {
        "en": "Is there a post office near the station?",
        "x": "Y a-t-il une poste près de la gare ?",
-       "why": "Add -t- between a and il.",
+       "why": "y a-t-il = is there.",
        "alts": [
         "Est-ce qu'il y a une poste près de la gare ?",
         "Il y a une poste près de la gare ?",
@@ -1285,7 +1325,7 @@
         "Est-ce qu'elle parle anglais ?",
         "Parle-t-elle l'anglais ?"
        ],
-       "why": "Add -t- after a vowel."
+       "why": "parle-t-elle = does she speak."
       },
       {
        "en": "Who do you live with? (polite)",
@@ -1294,7 +1334,7 @@
         "Vous habitez avec qui ?",
         "Avec qui est-ce que vous habitez ?"
        ],
-       "why": "The preposition comes first."
+       "why": "avec qui = who with."
       },
       {
        "en": "What are you talking about? (polite)",
@@ -1303,7 +1343,7 @@
         "Vous parlez de quoi ?",
         "De quoi est-ce que vous parlez ?"
        ],
-       "why": "De quoi comes first."
+       "why": "de quoi = about what."
       }
      ]
     },
@@ -2163,7 +2203,7 @@
     "Vous habitez où ?",
     "Où est-ce que vous habitez ?"
    ],
-   "why": "Question word, verb, hyphen, vous.",
+   "why": "où + habitez-vous.",
    "kind": "type",
    "lesson": "a1-11-l3"
   },

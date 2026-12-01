@@ -1,0 +1,2467 @@
+{
+ "gr-relativas-b1": {
+  "id": "gr-relativas-b1",
+  "title": "Relative clauses: who, where (que, quien, donde)",
+  "canDo": "add information with que, quien and donde",
+  "intro": "Que means that, which or who, for things and people. With no commas it says which one you mean; between commas it adds extra information, as in English.",
+  "words": [
+   {
+    "x": "que",
+    "en": "that, which, who"
+   },
+   {
+    "x": "quien / quienes",
+    "en": "who (after a preposition or commas)"
+   },
+   {
+    "x": "donde",
+    "en": "where"
+   },
+   {
+    "x": "el que / la que",
+    "en": "the one that"
+   },
+   {
+    "x": "lo que",
+    "en": "what, the thing that"
+   },
+   {
+    "x": "cuyo",
+    "en": "whose"
+   },
+   {
+    "x": "prestar",
+    "en": "to lend"
+   },
+   {
+    "x": "el idioma",
+    "en": "the language"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "No commas, says which one: <i>El carro que compré es rojo</i>, The car (that) I bought is red.",
+     "Commas, extra information: <i>Mi carro, que es rojo, está en el garaje</i>, My car, which is red, is in the garage."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "English can leave out that (the car I bought). Spanish always needs <i>que</i>."
+   },
+   {
+    "t": "h",
+    "text": "Quien and quienes"
+   },
+   {
+    "t": "p",
+    "html": "<i>Quien</i> (who, plural <i>quienes</i>) is only for people. It goes after a preposition, or between commas in formal writing: <i>la persona con quien hablé</i> (the person I spoke to). You can also say <i>la persona con la que hablé</i>."
+   },
+   {
+    "t": "h",
+    "text": "Donde"
+   },
+   {
+    "t": "p",
+    "html": "<i>Donde</i> is where, or in which: <i>la casa donde vivo</i> (the house where I live). If you don't mean where, use <i>que</i>: <i>la casa que compré</i> (the house I bought)."
+   },
+   {
+    "t": "h",
+    "text": "Lo que, el que, cuyo"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lo que</i>, what, the thing that: <i>Lo que necesito es tiempo</i>, What I need is time.",
+     "<i>el que</i>, <i>la que</i>, the one that: <i>El que compré es rojo</i>, The one I bought is red.",
+     "<i>cuyo</i>, whose (mostly in writing). It matches the noun after it: <i>un autor cuyos libros me gustan</i>, an author whose books I like."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "After <i>nadie</i> (nobody), the verb after <i>que</i> is in the subjunctive: <i>nadie que hable</i> (nobody who speaks)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El chico quien vive aquí</i> is wrong. With no preposition and no commas, who is <i>que</i>: <i>el chico que vive aquí</i>, the boy who lives here.",
+     "<i>La persona que trabajo con</i> is wrong. The preposition goes first: <i>la persona con quien trabajo</i>, the person I work with."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los libros que me prestaste son excelentes.",
+      "en": "The books you lent me are excellent."
+     },
+     {
+      "x": "Ana, que vive en Chile, viene a visitarnos en verano.",
+      "en": "Ana, who lives in Chile, is coming to visit us in summer."
+     },
+     {
+      "x": "No conozco a nadie que hable seis idiomas.",
+      "en": "I don't know anyone who speaks six languages."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "that, which, who: que",
+   "No commas, which one: El carro que compré es rojo.",
+   "Commas, extra information: Mi carro, que es rojo, está en el garaje.",
+   "Person after a preposition: con quien hablé",
+   "where: la casa donde vivo; what: lo que necesito"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which car is red?",
+      "options": [
+       "The one she sold last year",
+       "The one she bought last year",
+       "The one she wants to buy"
+      ],
+      "answer": 1,
+      "x": "El carro que compré el año pasado es rojo.",
+      "why": "El carro que compré = the car I bought."
+     },
+     {
+      "q": "What does he say about his sister?",
+      "options": [
+       "She lives in Chile",
+       "She's moving to Chile",
+       "She's visiting Chile"
+      ],
+      "answer": 0,
+      "x": "Mi hermana, que vive en Chile, viene en diciembre.",
+      "why": "Que vive en Chile = who lives in Chile."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "The person who spoke to me was very late.",
+       "The person I spoke to was very kind.",
+       "I spoke very kindly to the person."
+      ],
+      "answer": 1,
+      "x": "La persona con quien hablé fue muy amable.",
+      "why": "Con quien hablé = I spoke to. After a preposition, a person is quien."
+     },
+     {
+      "q": "\"Lo que más me gusta\": what does it mean?",
+      "options": [
+       "Who I like most",
+       "Why I like it so much",
+       "What I like most"
+      ],
+      "answer": 2,
+      "x": "Lo que más me gusta de Cartagena es el mar.",
+      "why": "Lo que = what, the thing that."
+     },
+     {
+      "q": "Where did they meet?",
+      "options": [
+       "At a friend's house",
+       "At a café",
+       "At work"
+      ],
+      "answer": 1,
+      "x": "Ese es el café donde nos conocimos.",
+      "why": "El café donde nos conocimos = the café where we met."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The books you lent me are excellent. (to a friend)",
+      "x": "Los libros que me prestaste son excelentes."
+     },
+     {
+      "en": "I have a friend who lives in Medellín.",
+      "x": "Tengo una amiga que vive en Medellín.",
+      "alts": [
+       "Tengo un amigo que vive en Medellín."
+      ]
+     },
+     {
+      "en": "This is the town where I was born.",
+      "x": "Este es el pueblo donde nací.",
+      "alts": [
+       "Este es el pueblo en el que nací."
+      ]
+     },
+     {
+      "en": "What I need is time.",
+      "x": "Lo que necesito es tiempo."
+     },
+     {
+      "en": "The person I work with is from Pasto.",
+      "x": "La persona con quien trabajo es de Pasto.",
+      "alts": [
+       "La persona con la que trabajo es de Pasto."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Ana, who lives in Chile, is coming to visit us in December.",
+      "x": "Ana, que vive en Chile, viene a visitarnos en diciembre.",
+      "alts": [
+       "Ana, quien vive en Chile, viene a visitarnos en diciembre."
+      ]
+     },
+     {
+      "en": "The man who sells arepas is my neighbour.",
+      "x": "El señor que vende arepas es mi vecino."
+     },
+     {
+      "en": "I don't understand what you're saying. (to a friend)",
+      "x": "No entiendo lo que dices.",
+      "alts": [
+       "No entiendo lo que estás diciendo."
+      ]
+     },
+     {
+      "en": "That's the café where we met.",
+      "x": "Ese es el café donde nos conocimos."
+     },
+     {
+      "en": "The letter I found is from my grandmother.",
+      "x": "La carta que encontré es de mi abuela."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about two people and one place that matter to you, one sentence each, with que, quien or donde.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(amig[oa]s?|herman[oa]s?|persona|señora?|mamá|papá|abuel[oa]s?|tí[oa]s?|prim[oa]s?|vecin[oa]s?|jef[ea]s?)(,)? (que|quien) ",
+        "label": "a person, with que or quien"
+       },
+       {
+        "type": "containsWord",
+        "word": "donde",
+        "label": "a place, with donde"
+       }
+      ],
+      "model": "Tengo una amiga que trabaja en un hospital de Cali. Mi abuelo, que tiene noventa años, todavía camina todos los días. Y el parque donde jugaba de niño queda a dos cuadras de mi casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The car I bought is red\": which one?",
+      "options": [
+       "El carro compré es rojo.",
+       "El carro que compré es rojo.",
+       "El carro quien compré es rojo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The boy who lives here\": which one?",
+      "options": [
+       "el chico quien vive aquí",
+       "el chico que vive aquí",
+       "el chico a quien vive aquí"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Oraciones de relativo: que, quien, donde",
+  "_test": [
+   [
+    "Which car does she mean?|Her only car, which happens to be red|The one she bought last year|A red car she wants to buy",
+    {
+     "q": "Which car is red?",
+     "options": [
+      "The one she sold last year",
+      "The one she bought last year",
+      "The one she wants to buy"
+     ],
+     "answer": 1,
+     "x": "El carro que compré el año pasado es rojo.",
+     "why": "El carro que compré = the car I bought."
+    }
+   ],
+   [
+    "What do the commas tell you?|He has one sister, and this is extra detail|He has several sisters in Chile|She is moving to Chile",
+    {
+     "q": "What does he say about his sister?",
+     "options": [
+      "She lives in Chile",
+      "She's moving to Chile",
+      "She's visiting Chile"
+     ],
+     "answer": 0,
+     "x": "Mi hermana, que vive en Chile, viene en diciembre.",
+     "why": "Que vive en Chile = who lives in Chile."
+    }
+   ],
+   [
+    "Why quien here?|Any person at all|A person, after con|A place",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "The person who spoke to me was very late.",
+      "The person I spoke to was very kind.",
+      "I spoke very kindly to the person."
+     ],
+     "answer": 1,
+     "x": "La persona con quien hablé fue muy amable.",
+     "why": "Con quien hablé = I spoke to. After a preposition, a person is quien."
+    }
+   ],
+   [
+    "What does lo que mean here?|Which one of the two cities|Asking a question about it|What, as in the thing that",
+    {
+     "q": "\"Lo que más me gusta\": what does it mean?",
+     "options": [
+      "Who I like most",
+      "Why I like it so much",
+      "What I like most"
+     ],
+     "answer": 2,
+     "x": "Lo que más me gusta de Cartagena es el mar.",
+     "why": "Lo que = what, the thing that."
+    }
+   ],
+   [
+    "Where did they meet?|At a friend's house|At a café|At work",
+    {
+     "q": "Where did they meet?",
+     "options": [
+      "At a friend's house",
+      "At a café",
+      "At work"
+     ],
+     "answer": 1,
+     "x": "Ese es el café donde nos conocimos.",
+     "why": "El café donde nos conocimos = the café where we met."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about two people and one place that matter to you, one sentence each, with que, quien or donde.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(amig[oa]s?|herman[oa]s?|persona|señora?|mamá|papá|abuel[oa]s?|tí[oa]s?|prim[oa]s?|vecin[oa]s?|jef[ea]s?)(,)? (que|quien) ",
+       "label": "a person, with que or quien"
+      },
+      {
+       "type": "containsWord",
+       "word": "donde",
+       "label": "a place, with donde"
+      }
+     ],
+     "model": "Tengo una amiga que trabaja en un hospital de Cali. Mi abuelo, que tiene noventa años, todavía camina todos los días. Y el parque donde jugaba de niño queda a dos cuadras de mi casa."
+    }
+   ],
+   [
+    "¿Cuál es más natural?|el chico quien vive aquí|el chico que vive aquí|el chico a quien vive aquí",
+    {
+     "q": "\"The boy who lives here\": which one?",
+     "options": [
+      "el chico quien vive aquí",
+      "el chico que vive aquí",
+      "el chico a quien vive aquí"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"El carro que compré es rojo\" (sin comas) es:|explicativa|especificativa|ninguna de las dos",
+    {
+     "q": "\"The car I bought is red\": which one?",
+     "options": [
+      "El carro compré es rojo.",
+      "El carro que compré es rojo.",
+      "El carro quien compré es rojo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-posicion-relativa-distancia-a2": {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "title": "Inside, outside, around and how far",
+  "canDo": "say where something is (inside, outside, around) and how far away",
+  "intro": "To say where something is, use position word + de + place: dentro de la caja (inside the box). For how far, use a + distance, or desde… hasta… (from… to…).",
+  "words": [
+   {
+    "x": "dentro (de)",
+    "en": "inside"
+   },
+   {
+    "x": "fuera (de)",
+    "en": "outside"
+   },
+   {
+    "x": "delante (de)",
+    "en": "in front (of)"
+   },
+   {
+    "x": "detrás (de)",
+    "en": "behind"
+   },
+   {
+    "x": "al fondo",
+    "en": "at the back, at the end"
+   },
+   {
+    "x": "alrededor de",
+    "en": "around"
+   },
+   {
+    "x": "a lo largo de",
+    "en": "along"
+   },
+   {
+    "x": "enfrente de",
+    "en": "opposite"
+   },
+   {
+    "x": "cerca / lejos",
+    "en": "near / far"
+   },
+   {
+    "x": "claro / oscuro",
+    "en": "light / dark"
+   },
+   {
+    "x": "la luz",
+    "en": "the light"
+   },
+   {
+    "x": "ver",
+    "en": "to see"
+   },
+   {
+    "x": "mirar",
+    "en": "to look at"
+   },
+   {
+    "x": "brillante",
+    "en": "bright, shiny"
+   },
+   {
+    "x": "azul claro",
+    "en": "light blue"
+   },
+   {
+    "x": "verde oscuro",
+    "en": "dark green"
+   },
+   {
+    "x": "el color",
+    "en": "the colour"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Position words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>dentro de</i>: inside",
+     "<i>fuera de</i>: outside",
+     "<i>debajo de</i>: under",
+     "<i>encima de</i>: on top of (also <i>arriba de</i> in much of Latin America)",
+     "<i>delante de</i>: in front of",
+     "<i>detrás de</i>: behind",
+     "<i>alrededor de</i>: around",
+     "<i>al fondo de</i>: at the back of, at the end of",
+     "<i>enfrente de</i>: opposite",
+     "<i>cerca de</i>, <i>lejos de</i>: near, far from",
+     "<i>a lo largo de</i>: along"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>El gato está debajo de la cama</i>, The cat is under the bed. <i>De</i> + <i>el</i> is <i>del</i>: <i>dentro del cajón</i>, inside the drawer."
+   },
+   {
+    "t": "p",
+    "html": "With no place after them, leave out <i>de</i>. In Colombia people then say <i>adentro</i> (inside) and <i>afuera</i> (outside): <i>Te espero afuera</i>, I'll wait for you outside."
+   },
+   {
+    "t": "p",
+    "html": "<i>Las afueras</i> are the outskirts of a city."
+   },
+   {
+    "t": "h",
+    "text": "How far"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Queda a dos cuadras</i>: It's two blocks away.",
+     "<i>¿Qué tan lejos queda la estación?</i>: How far is the station?",
+     "<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i>: How many kilometres is it from here to Valencia?",
+     "<i>Desde aquí hay dos kilómetros</i>: From here it's two kilometres."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sitting and standing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estar sentado</i>, <i>sentada</i>: to be sitting (a man, a woman)",
+     "<i>estar de pie</i>: to be standing (in Latin America also <i>estar parado</i>, <i>parada</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Views, light and colours"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una habitación con vista al mar</i>: a room with a sea view (<i>con vistas al mar</i> in Spain)",
+     "<i>El apartamento tiene mucha luz</i>: The flat gets a lot of light.",
+     "<i>azul claro</i>: light blue",
+     "<i>verde oscuro</i>: dark green",
+     "<i>ver</i>: to see; <i>mirar</i>: to look at"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Vino rojo</i> is wrong. Red wine is <i>vino tinto</i>. In Colombia <i>un tinto</i> is a small black coffee.",
+     "<i>Dentro la caja</i> is wrong. Inside the box needs <i>de</i>: <i>dentro de la caja</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vive en las afueras de la ciudad, no en el centro.",
+      "en": "She lives on the outskirts of the city, not downtown."
+     },
+     {
+      "x": "Deja las maletas dentro del armario, no fuera.",
+      "en": "Leave the suitcases inside the wardrobe, not outside."
+     },
+     {
+      "x": "Hay casi trescientos kilómetros desde Madrid hasta Valencia.",
+      "en": "It is nearly three hundred kilometres from Madrid to Valencia."
+     },
+     {
+      "x": "Desde la terraza hay unas vistas preciosas.",
+      "en": "There are beautiful views from the terrace."
+     },
+     {
+      "x": "Esta cocina no tiene mucha luz natural.",
+      "en": "This kitchen doesn't have much natural light."
+     },
+     {
+      "x": "Voy a pintar la pared de azul claro.",
+      "en": "I'm going to paint the wall light blue."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "position word + de + place: debajo de la cama",
+   "No place after it: Te espero afuera.",
+   "a + distance: Queda a dos cuadras.",
+   "from… to…: desde… hasta…",
+   "red wine: vino tinto"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is the kitchen?",
+      "options": [
+       "At the end of the hall",
+       "Next to the front door",
+       "Up the stairs"
+      ],
+      "answer": 0,
+      "x": "La cocina está al fondo del pasillo.",
+      "why": "Al fondo de = at the end of."
+     },
+     {
+      "q": "How far is the bakery?",
+      "options": [
+       "Three blocks away",
+       "On the third floor",
+       "Three minutes by car"
+      ],
+      "answer": 0,
+      "x": "La panadería queda a tres cuadras.",
+      "why": "A + distance: a tres cuadras = three blocks away."
+     },
+     {
+      "q": "Where is Laura waiting?",
+      "options": [
+       "Outside",
+       "Inside",
+       "Upstairs"
+      ],
+      "answer": 0,
+      "x": "Laura te espera afuera.",
+      "why": "Afuera = outside."
+     },
+     {
+      "q": "Does the flat get much light?",
+      "options": [
+       "Not much daylight",
+       "Yes, plenty of it",
+       "It has few lamps"
+      ],
+      "answer": 0,
+      "x": "El apartamento tiene poca luz.",
+      "why": "Poca luz = not much light."
+     },
+     {
+      "q": "What does Diego want?",
+      "options": [
+       "A black coffee",
+       "A glass of red wine",
+       "A cup of tea"
+      ],
+      "answer": 0,
+      "x": "Un tinto, por favor.",
+      "why": "In Colombia un tinto is a small black coffee. Red wine is vino tinto."
+     },
+     {
+      "q": "What can you see from the flat?",
+      "options": [
+       "The hills",
+       "The street",
+       "The river"
+      ],
+      "answer": 0,
+      "x": "Tiene vista a los cerros.",
+      "why": "Tiene vista a = it has a view of. Los cerros are the hills east of Bogotá."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The keys are inside the drawer.",
+      "x": "Las llaves están dentro del cajón."
+     },
+     {
+      "en": "I'll wait for you outside. (to a friend)",
+      "x": "Te espero afuera."
+     },
+     {
+      "en": "The bank is two blocks away.",
+      "x": "El banco queda a dos cuadras.",
+      "alts": [
+       "El banco está a dos cuadras."
+      ]
+     },
+     {
+      "en": "How far is the station?",
+      "x": "¿Qué tan lejos queda la estación?",
+      "alts": [
+       "¿Qué tan lejos está la estación?",
+       "¿A qué distancia [queda|está] la estación?"
+      ]
+     },
+     {
+      "en": "The flat gets lots of light.",
+      "x": "El apartamento tiene mucha luz."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The kitchen is at the back, and it gets lots of light.",
+      "x": "La cocina está al fondo, y tiene mucha luz."
+     },
+     {
+      "en": "Around the building there are shops and a bakery.",
+      "x": "Alrededor del edificio hay tiendas y una panadería.",
+      "alts": [
+       "Hay tiendas y una panadería alrededor del edificio."
+      ]
+     },
+     {
+      "en": "From my house to the office it's twenty minutes by bus.",
+      "x": "Desde mi casa hasta la oficina hay veinte minutos en bus.",
+      "alts": [
+       "[Desde mi casa hasta|De mi casa a] la oficina hay veinte minutos en bus."
+      ]
+     },
+     {
+      "en": "It has a view of the hills.",
+      "x": "Tiene vista a los cerros."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend about where you live: one thing inside it or around it, and how far it is from something useful.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "dentro",
+         "adentro",
+         "afuera",
+         "fuera de",
+         "alrededor",
+         "al fondo"
+        ],
+        "label": "a place word: dentro de, alrededor de, al fondo…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\ba\\s+(\\S+\\s+)?(cuadras?|minutos?|metros|kil[oó]metros)\\b",
+        "label": "how far, with a: a dos cuadras, a diez minutos"
+       }
+      ],
+      "model": "Vivo en un apartamento pequeño. Al fondo hay un balcón con vista al parque, y la estación queda a cinco minutos a pie."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Inside the box\": which one?",
+      "options": [
+       "dentro la caja",
+       "dentro de la caja",
+       "dentro en la caja"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"It's 50 metres from the station to my house\": ___ la estación ___ mi casa hay 50 metros.",
+      "options": [
+       "Desde / hasta",
+       "Entre / de",
+       "De / en"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Red wine\": which one?",
+      "options": [
+       "vino rojo",
+       "vino tinto",
+       "vino colorado"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The flat gets a lot of light\": El apartamento tiene mucha ___.",
+      "options": [
+       "vista",
+       "luz",
+       "clara"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El gato está ___ de la cama. (under)",
+      "x": "debajo"
+     },
+     {
+      "q": "Voy a ___ la pared de azul. (paint)",
+      "x": "pintar"
+     }
+    ]
+   }
+  ],
+  "te": "Dentro, fuera y a la vista",
+  "_test": [
+   [
+    "Where is the kitchen?|At the end of the hall|Next to the front door|Up the stairs",
+    {
+     "q": "Where is the kitchen?",
+     "options": [
+      "At the end of the hall",
+      "Next to the front door",
+      "Up the stairs"
+     ],
+     "answer": 0,
+     "x": "La cocina está al fondo del pasillo.",
+     "why": "Al fondo de = at the end of."
+    }
+   ],
+   [
+    "How far is the bakery?|Three blocks away|On the third floor|Three minutes by car",
+    {
+     "q": "How far is the bakery?",
+     "options": [
+      "Three blocks away",
+      "On the third floor",
+      "Three minutes by car"
+     ],
+     "answer": 0,
+     "x": "La panadería queda a tres cuadras.",
+     "why": "A + distance: a tres cuadras = three blocks away."
+    }
+   ],
+   [
+    "Where is Laura waiting?|Outside|Inside|Upstairs",
+    {
+     "q": "Where is Laura waiting?",
+     "options": [
+      "Outside",
+      "Inside",
+      "Upstairs"
+     ],
+     "answer": 0,
+     "x": "Laura te espera afuera.",
+     "why": "Afuera = outside."
+    }
+   ],
+   [
+    "Does the flat get much light?|Not much daylight|Yes, plenty of it|It has few lamps",
+    {
+     "q": "Does the flat get much light?",
+     "options": [
+      "Not much daylight",
+      "Yes, plenty of it",
+      "It has few lamps"
+     ],
+     "answer": 0,
+     "x": "El apartamento tiene poca luz.",
+     "why": "Poca luz = not much light."
+    }
+   ],
+   [
+    "What can you see from the flat?|The hills|The street|The river",
+    {
+     "q": "What can you see from the flat?",
+     "options": [
+      "The hills",
+      "The street",
+      "The river"
+     ],
+     "answer": 0,
+     "x": "Tiene vista a los cerros.",
+     "why": "Tiene vista a = it has a view of. Los cerros are the hills east of Bogotá."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend about where you live: one thing inside it or around it, and how far it is from something useful.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "dentro",
+        "adentro",
+        "afuera",
+        "fuera de",
+        "alrededor",
+        "al fondo"
+       ],
+       "label": "a place word: dentro de, alrededor de, al fondo…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\ba\\s+(\\S+\\s+)?(cuadras?|minutos?|metros|kil[oó]metros)\\b",
+       "label": "how far, with a: a dos cuadras, a diez minutos"
+      }
+     ],
+     "model": "Vivo en un apartamento pequeño. Al fondo hay un balcón con vista al parque, y la estación queda a cinco minutos a pie."
+    }
+   ],
+   [
+    "\"inside the box\": dentro needs de before its landmark. Which one?|dentro la caja|dentro de la caja|dentro en la caja",
+    {
+     "q": "\"Inside the box\": which one?",
+     "options": [
+      "dentro la caja",
+      "dentro de la caja",
+      "dentro en la caja"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Naming both ends of the distance: \"___ la estación ___ mi casa hay 50 metros.\"|Desde / hasta|Entre / de|De / en",
+    {
+     "q": "\"It's 50 metres from the station to my house\": ___ la estación ___ mi casa hay 50 metros.",
+     "options": [
+      "Desde / hasta",
+      "Entre / de",
+      "De / en"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Red wine:|vino rojo|vino tinto|vino colorado",
+    {
+     "q": "\"Red wine\": which one?",
+     "options": [
+      "vino rojo",
+      "vino tinto",
+      "vino colorado"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which word names how much daylight a room gets?|vistas|luz|mirar",
+    {
+     "q": "\"The flat gets a lot of light\": El apartamento tiene mucha ___.",
+     "options": [
+      "vista",
+      "luz",
+      "clara"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-describir-lugar-a2": {
+  "id": "gn-describir-lugar-a2",
+  "title": "Describing a place",
+  "canDo": "describe a place room by room and compare it with another",
+  "intro": "To describe a home, go through it in order with position words, say what you thought of it at first, and compare it with other places.",
+  "words": [
+   {
+    "x": "al fondo",
+    "en": "at the end, at the back"
+   },
+   {
+    "x": "a la izquierda / a la derecha",
+    "en": "on the left / on the right"
+   },
+   {
+    "x": "el pasillo",
+    "en": "the hallway"
+   },
+   {
+    "x": "la habitación",
+    "en": "the room"
+   },
+   {
+    "x": "alquilar",
+    "en": "to rent"
+   },
+   {
+    "x": "descuidado",
+    "en": "run-down, neglected"
+   },
+   {
+    "x": "situado",
+    "en": "located"
+   },
+   {
+    "x": "anterior",
+    "en": "previous"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Where things are"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>al entrar</i>: as you come in",
+     "<i>todo recto</i>: straight on (in Colombia also <i>derecho</i>)",
+     "<i>a la derecha</i>, <i>a la izquierda</i>: on the right, on the left",
+     "<i>al fondo</i>: at the back, at the end"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Use <i>está</i> or <i>están</i> with the (<i>A la derecha está el baño</i>, On the right is the bathroom) and <i>hay</i> for there is a (<i>Al fondo hay una silla</i>, At the back there is a chair)."
+   },
+   {
+    "t": "h",
+    "text": "What it was like at first"
+   },
+   {
+    "t": "p",
+    "html": "Use the imperfect for how it was (<i>era</i>, <i>estaba</i>, <i>había</i>) and the preterite for what you thought that day (<i>no me gustó</i>): <i>Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta</i>, When I first saw it I didn't like it because there was no light, but now I do."
+   },
+   {
+    "t": "h",
+    "text": "Comparing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es más pequeño que el otro</i>: It's smaller than the other one.",
+     "<i>Está mejor ubicado</i>: It's in a better spot (also <i>mejor situado</i>).",
+     "<i>Las casas de mis amigos son más grandes</i>: My friends' houses are bigger.",
+     "<i>Medellín tiene muy buen clima</i>: Medellín has very good weather."
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Mi apartamento",
+    "html": "Vivo en un apartamento en la calle Cádiz. Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta. Es bastante pequeño, pero está bien comunicado. Después de abrir la puerta hay un pasillo. Todo recto y a la derecha está, primero, el baño y, después, la cocina. A la izquierda están el dormitorio y la sala. En la sala como y estudio. A la derecha de la puerta hay una mesa redonda y dos sillas y a la izquierda hay un armario. Al fondo hay una silla y una mesa cuadrada. Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo."
+   },
+   {
+    "t": "h",
+    "text": "Before you send it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Position words, such as <i>a la derecha</i> (on the right) and <i>al fondo</i> (at the back).",
+     "What the place was like at first.",
+     "A comparison with another place."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Al fondo del pasillo, a la izquierda, está mi habitación.",
+      "en": "At the end of the hallway, on the left, is my room."
+     },
+     {
+      "x": "Cuando lo alquilamos estaba muy descuidado, pero ahora está muy bien.",
+      "en": "When we rented it it was very run-down, but now it's in great shape."
+     },
+     {
+      "x": "Es más pequeño que mi apartamento anterior, pero está mejor situado.",
+      "en": "It's smaller than my previous flat, but better located."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the bathroom is…: A la derecha está el baño.",
+   "there is a chair: Al fondo hay una silla.",
+   "How it was, imperfect: No había luz.",
+   "What you thought that day, preterite: No me gustó.",
+   "Comparing: Es más pequeño que el otro."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is the bathroom?",
+      "options": [
+       "End of the hall, left",
+       "By the door, on the right",
+       "Upstairs, on the left"
+      ],
+      "answer": 0,
+      "x": "Al fondo del pasillo, a la izquierda, está el baño.",
+      "why": "Al fondo = at the end. A la izquierda = on the left."
+     },
+     {
+      "q": "Did Sam like the flat the first time?",
+      "options": [
+       "No, not at first",
+       "Yes, straight away",
+       "He never saw it"
+      ],
+      "answer": 0,
+      "x": "Cuando lo vi por primera vez, no me gustó.",
+      "why": "No me gustó = I didn't like it."
+     },
+     {
+      "q": "What was the place like?",
+      "options": [
+       "Dark and empty",
+       "Dark and dirty",
+       "Small and empty"
+      ],
+      "answer": 0,
+      "x": "Era oscuro y no había muebles.",
+      "why": "Oscuro = dark. No había muebles = there was no furniture."
+     },
+     {
+      "q": "What does Laura say about Medellín?",
+      "options": [
+       "The weather is lovely",
+       "The people are kind",
+       "It has a good mayor"
+      ],
+      "answer": 0,
+      "x": "Medellín tiene muy buen clima.",
+      "why": "Buen clima = good weather."
+     },
+     {
+      "q": "What does Sam like about this flat?",
+      "options": [
+       "Where it is",
+       "How big it is",
+       "How cheap it is"
+      ],
+      "answer": 0,
+      "x": "Es más pequeño que el otro, pero está mejor ubicado.",
+      "why": "Mejor ubicado = in a better spot."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "As you come in, on the right, there's the kitchen.",
+      "x": "Al entrar, a la derecha, está la cocina.",
+      "alts": [
+       "Al entrar, a la derecha está la cocina.",
+       "Al entrar, la cocina está a la derecha."
+      ]
+     },
+     {
+      "en": "At the back there's a small balcony.",
+      "x": "Al fondo hay un balcón pequeño.",
+      "alts": [
+       "Al fondo hay un pequeño balcón."
+      ]
+     },
+     {
+      "en": "When I first saw it, I didn't like it. (the flat)",
+      "x": "Cuando lo vi por primera vez, no me gustó.",
+      "alts": [
+       "La primera vez que lo vi, no me gustó."
+      ]
+     },
+     {
+      "en": "It was very dark. (the flat)",
+      "x": "Era muy oscuro.",
+      "alts": [
+       "Estaba muy oscuro."
+      ]
+     },
+     {
+      "en": "Medellín has very good weather.",
+      "x": "Medellín tiene muy buen clima.",
+      "alts": [
+       "Medellín tiene un clima muy bueno."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "At the end of the hall, on the left, is the bathroom.",
+      "x": "Al fondo del pasillo, a la izquierda, está el baño."
+     },
+     {
+      "en": "When I arrived, the neighbourhood was very quiet.",
+      "x": "Cuando llegué, el barrio era muy tranquilo."
+     },
+     {
+      "en": "It was dark and there was no furniture.",
+      "x": "Era oscuro y no había muebles.",
+      "alts": [
+       "[Era|Estaba] oscuro y no había muebles."
+      ]
+     },
+     {
+      "en": "It's smaller than the other one, but it's in a better spot.",
+      "x": "Es más pequeño que el otro, pero está mejor ubicado."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a place you know well: what is where, what it was like the first time, and how it compares with another place.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a la derecha",
+         "a la izquierda",
+         "al fondo",
+         "al lado",
+         "al entrar",
+         "enfrente"
+        ],
+        "label": "where things are: al entrar, a la derecha, al fondo…"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperfecto",
+        "label": "how it was, in the imperfect: era, había…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "más",
+         "menos",
+         "mejor",
+         "peor"
+        ],
+        "label": "a comparison: más… que, mejor…"
+       }
+      ],
+      "model": "Al entrar, a la derecha, está la cocina, y al fondo está mi cuarto. Cuando llegué, no había muebles y era muy oscuro. Ahora es más bonito que mi apartamento anterior."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"On the right is the bathroom\": which one?",
+      "options": [
+       "A la derecha hay el baño.",
+       "A la derecha está el baño.",
+       "A la derecha es el baño."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"When we rented it, it was run-down\": Cuando lo alquilamos, ___ descuidado.",
+      "options": [
+       "está",
+       "estaba",
+       "estará"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describir un lugar: recorrido, anécdota y comparación",
+  "_test": [
+   [
+    "Where is the bathroom?|End of the hall, left|By the door, on the right|Upstairs, on the left",
+    {
+     "q": "Where is the bathroom?",
+     "options": [
+      "End of the hall, left",
+      "By the door, on the right",
+      "Upstairs, on the left"
+     ],
+     "answer": 0,
+     "x": "Al fondo del pasillo, a la izquierda, está el baño.",
+     "why": "Al fondo = at the end. A la izquierda = on the left."
+    }
+   ],
+   [
+    "Did Sam like the flat the first time?|No, not at first|Yes, straight away|He never saw it",
+    {
+     "q": "Did Sam like the flat the first time?",
+     "options": [
+      "No, not at first",
+      "Yes, straight away",
+      "He never saw it"
+     ],
+     "answer": 0,
+     "x": "Cuando lo vi por primera vez, no me gustó.",
+     "why": "No me gustó = I didn't like it."
+    }
+   ],
+   [
+    "Is this how the place was, or something that happened?|How it was then|What happened|How it is now",
+    {
+     "q": "What was the place like?",
+     "options": [
+      "Dark and empty",
+      "Dark and dirty",
+      "Small and empty"
+     ],
+     "answer": 0,
+     "x": "Era oscuro y no había muebles.",
+     "why": "Oscuro = dark. No había muebles = there was no furniture."
+    }
+   ],
+   [
+    "What is Laura saying about Medellín?|The weather is lovely|The people are kind|It has a good mayor",
+    {
+     "q": "What does Laura say about Medellín?",
+     "options": [
+      "The weather is lovely",
+      "The people are kind",
+      "It has a good mayor"
+     ],
+     "answer": 0,
+     "x": "Medellín tiene muy buen clima.",
+     "why": "Buen clima = good weather."
+    }
+   ],
+   [
+    "What does Sam like about this flat?|Where it is|How big it is|How cheap it is",
+    {
+     "q": "What does Sam like about this flat?",
+     "options": [
+      "Where it is",
+      "How big it is",
+      "How cheap it is"
+     ],
+     "answer": 0,
+     "x": "Es más pequeño que el otro, pero está mejor ubicado.",
+     "why": "Mejor ubicado = in a better spot."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a place you know well: what is where, what it was like the first time, and how it compares with another place.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a la derecha",
+        "a la izquierda",
+        "al fondo",
+        "al lado",
+        "al entrar",
+        "enfrente"
+       ],
+       "label": "where things are: al entrar, a la derecha, al fondo…"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperfecto",
+       "label": "how it was, in the imperfect: era, había…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "más",
+        "menos",
+        "mejor",
+        "peor"
+       ],
+       "label": "a comparison: más… que, mejor…"
+      }
+     ],
+     "model": "Al entrar, a la derecha, está la cocina, y al fondo está mi cuarto. Cuando llegué, no había muebles y era muy oscuro. Ahora es más bonito que mi apartamento anterior."
+    }
+   ],
+   [
+    "How do you walk a reader through a place instead of just listing its rooms?|a list with \"hay\"|position words: a la derecha, al fondo|the rent",
+    {
+     "q": "\"On the right is the bathroom\": which one?",
+     "options": [
+      "A la derecha hay el baño.",
+      "A la derecha está el baño.",
+      "A la derecha es el baño."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Describing how the place WAS back then (no había luz, estaba descuidado). Which tense?|the present|the imperfect|the future",
+    {
+     "q": "\"When we rented it, it was run-down\": Cuando lo alquilamos, ___ descuidado.",
+     "options": [
+      "está",
+      "estaba",
+      "estará"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-dirigirse-a2": {
+  "id": "fn-dirigirse-a2",
+  "title": "Getting attention and introducing other people",
+  "canDo": "address someone and introduce them to somebody else",
+  "intro": "To get someone's attention, use oye with people you call tú and oiga or disculpe with people you call usted. To introduce someone, use te presento a… or, formally, le presento a…",
+  "words": [
+   {
+    "x": "Perdone",
+    "en": "Excuse me (usted)"
+   },
+   {
+    "x": "Perdona",
+    "en": "Excuse me (tú)"
+   },
+   {
+    "x": "Oiga",
+    "en": "Excuse me (calling someone, usted)"
+   },
+   {
+    "x": "Oye",
+    "en": "Hey (calling someone, tú)"
+   },
+   {
+    "x": "¿Sabe dónde está…?",
+    "en": "Do you know where … is?"
+   },
+   {
+    "x": "¿Te importa si…?",
+    "en": "Do you mind if…?"
+   },
+   {
+    "x": "caerse",
+    "en": "to fall (se le cayó: you dropped it)"
+   },
+   {
+    "x": "la estación",
+    "en": "the station"
+   },
+   {
+    "x": "Te presento a…",
+    "en": "This is… (tú)"
+   },
+   {
+    "x": "Le presento a…",
+    "en": "May I introduce… (usted)"
+   },
+   {
+    "x": "Este es / Esta es…",
+    "en": "This is…"
+   },
+   {
+    "x": "un amigo mío",
+    "en": "a friend of mine"
+   },
+   {
+    "x": "el colega",
+    "en": "the colleague"
+   },
+   {
+    "x": "Encantado / Encantada.",
+    "en": "Pleased to meet you."
+   },
+   {
+    "x": "el director / la directora",
+    "en": "the director"
+   },
+   {
+    "x": "Disculpe",
+    "en": "Excuse me (usted)"
+   },
+   {
+    "x": "El gusto es mío.",
+    "en": "The pleasure is mine."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Getting attention"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Oye</i>: hey (<i>tú</i>)",
+     "<i>Oiga</i>: excuse me (<i>usted</i>)",
+     "<i>Perdona</i>, <i>disculpa</i>: excuse me, sorry (<i>tú</i>)",
+     "<i>Perdone</i>, <i>disculpe</i>: excuse me, sorry (<i>usted</i>)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Oye</i> or <i>oiga</i> alone can sound abrupt with a stranger. Add <i>disculpe</i> or <i>perdone</i>: <i>Oiga, disculpe, ¿sabe qué hora es?</i> (Excuse me, do you know what time it is?)"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdone, ¿sabe dónde está la estación?",
+      "en": "Excuse me, do you know where the station is? (usted)"
+     },
+     {
+      "x": "Oye, ¿tienes hora?",
+      "en": "Hey, do you have the time? (tú)"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Introducing someone"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te presento a Luis</i>: This is Luis. (<i>tú</i>)",
+     "<i>Te presento a mi hermana Luisa</i>: This is my sister Luisa.",
+     "<i>Te presento a Eloy. Es un amigo mío</i>: This is Eloy. He's a friend of mine.",
+     "<i>Le presento a la Sra. Lodeiro, nuestra nueva directora comercial</i>: May I introduce Mrs Lodeiro, our new sales director. (<i>usted</i>)",
+     "<i>Este es Carlos</i>, <i>Esta es Ana</i>: This is Carlos, This is Ana. (informal)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia <i>doctor</i> and <i>doctora</i> are also polite titles for bosses and professionals who are not medics."
+   },
+   {
+    "t": "h",
+    "text": "Answering"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mucho gusto</i>: Nice to meet you.",
+     "<i>Encantado</i>, <i>encantada</i>: Pleased to meet you. (a man, a woman)",
+     "<i>Igualmente</i>: You too.",
+     "<i>El gusto es mío</i>: The pleasure is mine."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te presento mi hermana</i> is wrong. Put <i>a</i> before the person: <i>Te presento a mi hermana</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdona, ¿te importa si me siento aquí?",
+      "en": "Excuse me, do you mind if I sit here?"
+     },
+     {
+      "x": "Oiga, se le cayó esto.",
+      "en": "Excuse me, you dropped this."
+     },
+     {
+      "x": "Te presento a mi amigo Carlos. Hola, encantado.",
+      "en": "This is my friend Carlos. Hi, pleased to meet you."
+     },
+     {
+      "x": "Le presento a mi colega, el Sr. Ruiz.",
+      "en": "May I introduce my colleague, Mr Ruiz."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Hey, excuse me: oye (tú), oiga (usted)",
+   "Excuse me, with a question: Disculpe, ¿sabe dónde…?",
+   "This is…: Te presento a… (tú)",
+   "May I introduce…: Le presento a… (usted)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who could Laura be talking to?",
+      "options": [
+       "A friend",
+       "An older stranger",
+       "Her new boss"
+      ],
+      "answer": 0,
+      "x": "Oye, ¿me pasas la sal?",
+      "why": "Oye and me pasas are tú."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "The time",
+       "The way",
+       "The price"
+      ],
+      "answer": 0,
+      "x": "Oiga, disculpe, ¿sabe qué hora es?",
+      "why": "¿Sabe qué hora es? = Do you know what time it is?"
+     },
+     {
+      "q": "Who is Ana to Diego?",
+      "options": [
+       "A friend from work",
+       "His sister from Cali",
+       "A friend from school"
+      ],
+      "answer": 0,
+      "x": "Diego, te presento a Ana, una amiga del trabajo.",
+      "why": "Una amiga del trabajo = a friend from work."
+     },
+     {
+      "q": "Who is Laura introducing Sam to?",
+      "options": [
+       "Someone she calls usted",
+       "Her little sister",
+       "A school friend"
+      ],
+      "answer": 0,
+      "x": "Doctora Ruiz, le presento a Sam.",
+      "why": "Le presento a = may I introduce, to someone you call usted."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "The pleasure is mine",
+       "I like it a lot",
+       "It's my turn to speak"
+      ],
+      "answer": 0,
+      "x": "El gusto es mío.",
+      "why": "People answer this to mucho gusto."
+     },
+     {
+      "q": "Is Doctor Gómez a medic?",
+      "options": [
+       "Not necessarily",
+       "Yes, always",
+       "No, never"
+      ],
+      "answer": 0,
+      "x": "El doctor Gómez es el jefe de Laura.",
+      "why": "In Colombia doctor is also a polite title for bosses and professionals."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Excuse me, do you know where the bank is? (to a stranger)",
+      "x": "Disculpe, ¿sabe dónde queda el banco?",
+      "alts": [
+       "[Disculpe|Perdón], ¿sabe dónde [queda|está] el banco?"
+      ]
+     },
+     {
+      "en": "Hey, Diego, have you got a minute?",
+      "x": "Oye, Diego, ¿tienes un minuto?"
+     },
+     {
+      "en": "This is Ana, a friend from work. (to a friend)",
+      "x": "Te presento a Ana, una amiga del trabajo."
+     },
+     {
+      "en": "Mr Gómez, may I introduce Laura.",
+      "x": "Señor Gómez, le presento a Laura."
+     },
+     {
+      "en": "The pleasure is mine.",
+      "x": "El gusto es mío."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Sir, excuse me! Is this umbrella yours?",
+      "x": "¡Señor, disculpe! ¿Esta sombrilla es suya?"
+     },
+     {
+      "en": "Dr Ruiz, this is Sam, a friend from Canada.",
+      "x": "Doctora Ruiz, le presento a Sam, un amigo de Canadá.",
+      "alts": [
+       "[Doctora|Doctor] Ruiz, le presento a Sam, un amigo de Canadá."
+      ]
+     },
+     {
+      "en": "Hey, excuse me, do you know what time it is? (to a stranger)",
+      "x": "Oiga, disculpe, ¿sabe qué hora es?"
+     },
+     {
+      "en": "Hey, can you pass me the salt? (to a friend)",
+      "x": "Oye, ¿me pasas la sal?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Introduce someone you know to a friend: their name and who they are. Then write what your friend answers.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(te|le) presento a",
+        "label": "te presento a… or le presento a…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "mucho gusto",
+         "encantado",
+         "encantada",
+         "igualmente",
+         "el gusto es"
+        ],
+        "label": "the answer: mucho gusto, igualmente…"
+       }
+      ],
+      "model": "Laura, te presento a Tom, un amigo del colegio. ¡Mucho gusto, Tom!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You need to ask an older stranger something. How do you get their attention?",
+      "options": [
+       "Oye",
+       "Oiga",
+       "¿Qué tal?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to call a friend over. What do you say?",
+      "options": [
+       "Disculpe, Diego.",
+       "Oye, Diego.",
+       "Señor Diego, perdone."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You introduce your boss to an important client. What do you say?",
+      "options": [
+       "Te presento a…",
+       "Le presento a…",
+       "Oye, esta es…"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"This is my sister Luisa\": which one?",
+      "options": [
+       "Te presento mi hermana Luisa.",
+       "Te presento a mi hermana Luisa.",
+       "Te presenta a mi hermana Luisa."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___, ¿sabe dónde está la estación? (perdonar, usted)",
+      "x": "Perdone",
+      "alts": [
+       "perdone"
+      ]
+     },
+     {
+      "q": "___ presento a la Sra. Lodeiro.",
+      "x": "Le",
+      "alts": [
+       "le"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Dirigirse a alguien y presentarlo",
+  "_test": [
+   [
+    "Who is Laura talking to?|A friend at the table|A waiter she doesn't know|Her new boss",
+    {
+     "q": "Who could Laura be talking to?",
+     "options": [
+      "A friend",
+      "An older stranger",
+      "Her new boss"
+     ],
+     "answer": 0,
+     "x": "Oye, ¿me pasas la sal?",
+     "why": "Oye and me pasas are tú."
+    }
+   ],
+   [
+    "How does this sound to a stranger?|Polite|Rude|Very casual",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "The time",
+      "The way",
+      "The price"
+     ],
+     "answer": 0,
+     "x": "Oiga, disculpe, ¿sabe qué hora es?",
+     "why": "¿Sabe qué hora es? = Do you know what time it is?"
+    }
+   ],
+   [
+    "Who is Ana to Diego?|A friend from work|His sister from Cali|A friend from school",
+    {
+     "q": "Who is Ana to Diego?",
+     "options": [
+      "A friend from work",
+      "His sister from Cali",
+      "A friend from school"
+     ],
+     "answer": 0,
+     "x": "Diego, te presento a Ana, una amiga del trabajo.",
+     "why": "Una amiga del trabajo = a friend from work."
+    }
+   ],
+   [
+    "Who is Laura introducing Sam to?|Someone she calls usted|Her little sister|A school friend",
+    {
+     "q": "Who is Laura introducing Sam to?",
+     "options": [
+      "Someone she calls usted",
+      "Her little sister",
+      "A school friend"
+     ],
+     "answer": 0,
+     "x": "Doctora Ruiz, le presento a Sam.",
+     "why": "Le presento a = may I introduce, to someone you call usted."
+    }
+   ],
+   [
+    "What is Sam saying back?|The pleasure is mine|I like it a lot|It's my turn to speak",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "The pleasure is mine",
+      "I like it a lot",
+      "It's my turn to speak"
+     ],
+     "answer": 0,
+     "x": "El gusto es mío.",
+     "why": "People answer this to mucho gusto."
+    }
+   ],
+   [
+    "Is Doctor Gómez a medic?|Not necessarily|Yes, always|No, never",
+    {
+     "q": "Is Doctor Gómez a medic?",
+     "options": [
+      "Not necessarily",
+      "Yes, always",
+      "No, never"
+     ],
+     "answer": 0,
+     "x": "El doctor Gómez es el jefe de Laura.",
+     "why": "In Colombia doctor is also a polite title for bosses and professionals."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Introduce someone you know to a friend: their name and who they are. Then write what your friend answers.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(te|le) presento a",
+       "label": "te presento a… or le presento a…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "mucho gusto",
+        "encantado",
+        "encantada",
+        "igualmente",
+        "el gusto es"
+       ],
+       "label": "the answer: mucho gusto, igualmente…"
+      }
+     ],
+     "model": "Laura, te presento a Tom, un amigo del colegio. ¡Mucho gusto, Tom!"
+    }
+   ],
+   [
+    "Getting the attention of an older stranger, respectfully:|Oye|Oiga|¿Qué tal?",
+    {
+     "q": "You need to ask an older stranger something. How do you get their attention?",
+     "options": [
+      "Oye",
+      "Oiga",
+      "¿Qué tal?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You introduce your boss to an important client. Which one?|Te presento a...|Le presento a...|Este es...",
+    {
+     "q": "You introduce your boss to an important client. What do you say?",
+     "options": [
+      "Te presento a…",
+      "Le presento a…",
+      "Oye, esta es…"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one also says how you know the person?|Te presento a Luis.|Te presento a mi hermana Luisa.|Hola, Luis.",
+    {
+     "q": "\"This is my sister Luisa\": which one?",
+     "options": [
+      "Te presento mi hermana Luisa.",
+      "Te presento a mi hermana Luisa.",
+      "Te presenta a mi hermana Luisa."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A cashier states the price without any opener first. Why does none get used?|Because an opener would be rude|Because the exchange is already under way|Because they do not know the customer",
+    {
+     "q": "You want to call a friend over. What do you say?",
+     "options": [
+      "Disculpe, Diego.",
+      "Oye, Diego.",
+      "Señor Diego, perdone."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-sitio": {
+  "id": "task-a2-sitio",
+  "title": "Practice: guide someone around your neighbourhood",
+  "canDo": "take someone along a route and say what is there and how far it is",
+  "intro": "Take someone around your neighbourhood: the route, what there is on the way, how far things are and why they're worth a visit. Short distances are usually in minutes or blocks.",
+  "words": [
+   {
+    "x": "dentro / fuera",
+    "en": "inside / outside"
+   },
+   {
+    "x": "al fondo",
+    "en": "at the back"
+   },
+   {
+    "x": "alrededor",
+    "en": "around"
+   },
+   {
+    "x": "enfrente",
+    "en": "opposite"
+   },
+   {
+    "x": "a cinco minutos caminando",
+    "en": "five minutes' walk away"
+   },
+   {
+    "x": "a dos manzanas",
+    "en": "two blocks away (Spain; a dos cuadras in Latin America)"
+   },
+   {
+    "x": "justo al lado",
+    "en": "right next door"
+   },
+   {
+    "x": "un poco más allá",
+    "en": "a bit further on"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write a walk through somewhere you know well, ten to fourteen sentences. Include three places worth stopping at and roughly how far apart they are."
+   },
+   {
+    "t": "h",
+    "text": "The route"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Empezamos en…</i>: We start at…",
+     "<i>Desde ahí seguimos derecho</i>: From there we go straight on.",
+     "<i>dentro</i>, <i>fuera</i>: inside, outside",
+     "<i>enfrente de</i>: opposite",
+     "<i>alrededor de</i>: around",
+     "<i>al fondo de</i>: at the far end of",
+     "<i>a lo largo de</i>: along"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How far"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a cinco minutos caminando</i>, <i>a cinco minutos a pie</i>: five minutes' walk away",
+     "<i>a dos cuadras</i>: two blocks away (in Spain, <i>a dos manzanas</i>)",
+     "<i>justo al lado</i>: right next door",
+     "<i>un poco más allá</i>: a bit further on"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Why go"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Vale la pena</i>: It's worth it.",
+     "<i>Hay que ir porque…</i>: You have to go because…"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "Empezamos en la plaza, que está justo enfrente del metro. Alrededor de la plaza hay tres o cuatro bares; el del fondo es el mejor para desayunar. Desde ahí bajamos por la calle principal, a lo largo del río, unos diez minutos caminando. A mano derecha verás un mercado pequeño que abre solo por las mañanas. Dentro hay un puesto de fruta buenísimo. Un poco más allá, a dos cuadras, está el parque. Si vas por la tarde, está lleno de gente. Al fondo del parque hay un mirador desde donde se ve toda la ciudad. Vale la pena subir."
+   },
+   {
+    "t": "h",
+    "text": "Before you send it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Ten sentences or more, along one route.",
+     "Three places worth stopping at.",
+     "At least four position words, such as <i>enfrente</i> (opposite) or <i>al fondo</i> (at the far end).",
+     "At least two distances.",
+     "A reason to visit at least one place."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Alrededor de la plaza hay tres o cuatro bares.",
+      "en": "There are three or four bars around the square."
+     },
+     {
+      "x": "A diez minutos caminando, a lo largo del río.",
+      "en": "Ten minutes on foot, along the river."
+     },
+     {
+      "x": "Al fondo del parque hay un mirador.",
+      "en": "At the far end of the park there's a viewpoint."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Position words: dentro, fuera, alrededor, al fondo, a lo largo de, enfrente",
+   "How far, with a: a cinco minutos caminando, a dos cuadras",
+   "right next door: justo al lado; a bit further on: un poco más allá",
+   "why go: Hay que ir porque…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How far is the market?",
+      "options": [
+       "Ten minutes' walk",
+       "Ten blocks away",
+       "Ten minutes by bus"
+      ],
+      "answer": 0,
+      "x": "El mercado queda a diez minutos a pie.",
+      "why": "A pie = on foot."
+     },
+     {
+      "q": "Where is the pharmacy?",
+      "options": [
+       "Next door to the bakery",
+       "Across from the bakery",
+       "Inside the bakery itself"
+      ],
+      "answer": 0,
+      "x": "Justo al lado de la panadería hay una droguería.",
+      "why": "Justo al lado de = right next to. A droguería is a pharmacy in Colombia."
+     },
+     {
+      "q": "Which café is the best?",
+      "options": [
+       "The one at the end",
+       "The first one",
+       "The middle one"
+      ],
+      "answer": 0,
+      "x": "Hay tres cafés; el del fondo es el mejor.",
+      "why": "El del fondo = the one at the far end."
+     },
+     {
+      "q": "Where is the market?",
+      "options": [
+       "A bit further on",
+       "Right next door",
+       "At the far end"
+      ],
+      "answer": 0,
+      "x": "Un poco más allá hay un mercado.",
+      "why": "Un poco más allá = a bit further on."
+     },
+     {
+      "q": "Why go on a Sunday?",
+      "options": [
+       "For the live music",
+       "Because it's quiet",
+       "It's open late"
+      ],
+      "answer": 0,
+      "x": "Hay que ir el domingo, porque hay música en vivo.",
+      "why": "Música en vivo = live music."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We start at the park, opposite my building.",
+      "x": "Empezamos en el parque, enfrente de mi edificio.",
+      "alts": [
+       "Empezamos en el parque, que [queda|está] enfrente de mi edificio."
+      ]
+     },
+     {
+      "en": "From there we go straight on for two blocks.",
+      "x": "Desde ahí seguimos derecho dos cuadras.",
+      "alts": [
+       "[Desde allí|De ahí] seguimos derecho dos cuadras."
+      ]
+     },
+     {
+      "en": "The market is ten minutes' walk away.",
+      "x": "El mercado queda a diez minutos a pie.",
+      "alts": [
+       "El mercado está a diez minutos a pie."
+      ]
+     },
+     {
+      "en": "A bit further on, there's a bakery.",
+      "x": "Un poco más allá hay una panadería.",
+      "alts": [
+       "Un poco más allá, hay una panadería."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Right next to the bakery there's a pharmacy.",
+      "x": "Justo al lado de la panadería hay una droguería."
+     },
+     {
+      "en": "A bit further on, on the left, is the market.",
+      "x": "Un poco más allá, a la izquierda, está el mercado."
+     },
+     {
+      "en": "You have to go on a Sunday, because there's live music. (nobody named)",
+      "x": "Hay que ir el domingo, porque hay música en vivo."
+     },
+     {
+      "en": "Around the park there are three cafés; the one at the far end is the best.",
+      "x": "Alrededor del parque hay tres cafés; el del fondo es el mejor."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend how to get from your door to one place near you: the route, how far it is and why it's worth going.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "derecho",
+         "a la derecha",
+         "a la izquierda",
+         "enfrente",
+         "al lado",
+         "al fondo",
+         "alrededor",
+         "más allá"
+        ],
+        "label": "the route: derecho, enfrente de…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\ba\\s+(\\S+\\s+)?(cuadras?|minutos?)\\b",
+        "label": "how far it is: a dos cuadras, a cinco minutos"
+       },
+       {
+        "type": "containsWord",
+        "word": "porque",
+        "label": "a reason to go, with porque"
+       }
+      ],
+      "model": "Sales de mi edificio y sigues derecho dos cuadras. Enfrente del parque hay una panadería, a cinco minutos de mi casa. Hay que ir porque el pan es buenísimo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"At the far end\": which one?",
+      "options": [
+       "al fondo",
+       "enfrente",
+       "alrededor"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Five minutes' walk away\": which one?",
+      "options": [
+       "a cinco minutos caminando",
+       "de cinco minutos caminando",
+       "con cinco minutos caminando"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Lleva a alguien por tu barrio",
+  "_test": [
+   [
+    "How far is the market?|Ten minutes' walk|Ten blocks away|Ten minutes by bus",
+    {
+     "q": "How far is the market?",
+     "options": [
+      "Ten minutes' walk",
+      "Ten blocks away",
+      "Ten minutes by bus"
+     ],
+     "answer": 0,
+     "x": "El mercado queda a diez minutos a pie.",
+     "why": "A pie = on foot."
+    }
+   ],
+   [
+    "Where is the pharmacy?|Next door to the bakery|Across from the bakery|Inside the bakery itself",
+    {
+     "q": "Where is the pharmacy?",
+     "options": [
+      "Next door to the bakery",
+      "Across from the bakery",
+      "Inside the bakery itself"
+     ],
+     "answer": 0,
+     "x": "Justo al lado de la panadería hay una droguería.",
+     "why": "Justo al lado de = right next to. A droguería is a pharmacy in Colombia."
+    }
+   ],
+   [
+    "Which café is the best?|The one at the end|The first one|The middle one",
+    {
+     "q": "Which café is the best?",
+     "options": [
+      "The one at the end",
+      "The first one",
+      "The middle one"
+     ],
+     "answer": 0,
+     "x": "Hay tres cafés; el del fondo es el mejor.",
+     "why": "El del fondo = the one at the far end."
+    }
+   ],
+   [
+    "Has Sam's friend heard of the market before?|No, it's news|Yes, she knows it well|She works there",
+    {
+     "q": "Where is the market?",
+     "options": [
+      "A bit further on",
+      "Right next door",
+      "At the far end"
+     ],
+     "answer": 0,
+     "x": "Un poco más allá hay un mercado.",
+     "why": "Un poco más allá = a bit further on."
+    }
+   ],
+   [
+    "Why go on a Sunday?|For the live music|Because it's quiet|It's open late",
+    {
+     "q": "Why go on a Sunday?",
+     "options": [
+      "For the live music",
+      "Because it's quiet",
+      "It's open late"
+     ],
+     "answer": 0,
+     "x": "Hay que ir el domingo, porque hay música en vivo.",
+     "why": "Música en vivo = live music."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend how to get from your door to one place near you: the route, how far it is and why it's worth going.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "derecho",
+        "a la derecha",
+        "a la izquierda",
+        "enfrente",
+        "al lado",
+        "al fondo",
+        "alrededor",
+        "más allá"
+       ],
+       "label": "the route: derecho, enfrente de…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\ba\\s+(\\S+\\s+)?(cuadras?|minutos?)\\b",
+       "label": "how far it is: a dos cuadras, a cinco minutos"
+      },
+      {
+       "type": "containsWord",
+       "word": "porque",
+       "label": "a reason to go, with porque"
+      }
+     ],
+     "model": "Sales de mi edificio y sigues derecho dos cuadras. Enfrente del parque hay una panadería, a cinco minutos de mi casa. Hay que ir porque el pan es buenísimo."
+    }
+   ],
+   [
+    "Which means \"at the far end\"?|al fondo|enfrente|alrededor",
+    {
+     "q": "\"At the far end\": which one?",
+     "options": [
+      "al fondo",
+      "enfrente",
+      "alrededor"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "How does Spanish usually measure a short walk?|in minutes|in metres|in kilometres",
+    {
+     "q": "\"Five minutes' walk away\": which one?",
+     "options": [
+      "a cinco minutos caminando",
+      "de cinco minutos caminando",
+      "con cinco minutos caminando"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Places and the people in them",
+  "goal": "I can describe a place and introduce people to each other.",
+  "canDo": [
+   "say who, which and where, with que, quien and donde",
+   "say inside, outside, around and how far away",
+   "describe your neighbourhood",
+   "get someone's attention and introduce people"
+  ]
+ }
+}

@@ -1,0 +1,2144 @@
+{
+ "gr-objeto-indirecto-a2": {
+  "id": "gr-objeto-indirecto-a2",
+  "title": "Indirect objects: me, te, le, les",
+  "canDo": "say who you give, write or lend something to",
+  "intro": "Me, te, le, nos and les say who something is for or who it happens to. They go before the verb: te doy (I give you).",
+  "words": [
+   {
+    "x": "me / te / le",
+    "en": "to me / to you / to him, her, you (usted)"
+   },
+   {
+    "x": "nos / les",
+    "en": "to us / to them, you (ustedes)"
+   },
+   {
+    "x": "a + person",
+    "en": "marks who it is done to or for"
+   },
+   {
+    "x": "dar",
+    "en": "to give"
+   },
+   {
+    "x": "robar",
+    "en": "to steal"
+   },
+   {
+    "x": "romper",
+    "en": "to break"
+   },
+   {
+    "x": "las gafas",
+    "en": "the glasses"
+   },
+   {
+    "x": "las llaves",
+    "en": "the keys"
+   },
+   {
+    "x": "la billetera",
+    "en": "the wallet"
+   },
+   {
+    "x": "prestar",
+    "en": "to lend"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Forms"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>me</i>: to me",
+     "<i>te</i>: to you (<i>tú</i>)",
+     "<i>le</i>: to him, to her, to you (<i>usted</i>)",
+     "<i>nos</i>: to us",
+     "<i>les</i>: to them, to you (<i>ustedes</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Giving, writing, lending"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te doy mi número</i>: I'll give you my number",
+     "<i>¿Me prestas tu lapicero?</i>: Can you lend me your pen?",
+     "<i>Les escribí una postal</i>: I wrote them a postcard"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With the person's name, say both <i>le</i> or <i>les</i> and <i>a</i> + person: <i>Le di la llave a Laura</i>, I gave Laura the key. <i>Les escribí a mis papás</i>, I wrote to my parents."
+   },
+   {
+    "t": "h",
+    "text": "Things that happen to someone"
+   },
+   {
+    "t": "p",
+    "html": "Use it where English has my, his or her for something that gets stolen, broken or lost, and for parts of the body. The thing takes <i>el</i> or <i>la</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me robaron la billetera</i>: They stole my wallet",
+     "<i>Le rompieron las gafas a Ana</i>: They broke Ana's glasses",
+     "<i>Se me perdieron las llaves</i>: I lost my keys",
+     "<i>Me duele la cabeza</i>: My head hurts"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Gustar and encantar"
+   },
+   {
+    "t": "p",
+    "html": "The pronoun stays even with <i>a</i> + person: <i>A mí me encanta comer fuera</i>, I love eating out."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Robaron mi billetera</i> is what English says. People say <i>Me robaron la billetera.</i>",
+     "<i>A mi mamá encanta el café</i> is wrong. It needs <i>le</i>: <i>A mi mamá le encanta el café</i>, My mum loves coffee."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Me puedes dar tu número?",
+      "en": "Can you give me your number?"
+     },
+     {
+      "x": "Se me perdieron las llaves.",
+      "en": "I've lost my keys."
+     },
+     {
+      "x": "A los niños les encantan los animales.",
+      "en": "Children love animals."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to me, you, him/her, us, them: me, te, le, nos, les",
+   "With the name, both: Le di la llave a Laura.",
+   "They stole my wallet: Me robaron la billetera.",
+   "My head hurts: Me duele la cabeza.",
+   "I love…: A mí me encanta…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who has the key now?",
+      "options": [
+       "Laura",
+       "I do",
+       "Nobody"
+      ],
+      "answer": 0,
+      "x": "Le di la llave a Laura.",
+      "why": "Le di a Laura = I gave Laura."
+     },
+     {
+      "q": "Who wrote to who?",
+      "options": [
+       "Diego wrote to Laura",
+       "Laura wrote to Diego",
+       "They both wrote"
+      ],
+      "answer": 0,
+      "x": "A Laura le escribió Diego.",
+      "why": "A Laura le = to Laura. Diego wrote."
+     },
+     {
+      "q": "Who did I write to?",
+      "options": [
+       "My parents",
+       "My father",
+       "My brothers"
+      ],
+      "answer": 0,
+      "x": "Les escribí a mis papás.",
+      "why": "Papás = parents, in Latin America."
+     },
+     {
+      "q": "Whose wallet was stolen?",
+      "options": [
+       "Diego's",
+       "Mine",
+       "Yours"
+      ],
+      "answer": 0,
+      "x": "Le robaron la billetera a Diego.",
+      "why": "Le… a Diego = it happened to Diego."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "If your head hurts",
+       "If her head hurts",
+       "If his head hurts"
+      ],
+      "answer": 0,
+      "x": "¿Te duele la cabeza?",
+      "why": "Te duele = your head hurts."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I gave Laura the key.",
+      "x": "Le di la llave a Laura.",
+      "alts": [
+       "Le di a Laura la llave."
+      ]
+     },
+     {
+      "en": "I wrote to my parents.",
+      "x": "Les escribí a mis papás.",
+      "alts": [
+       "Les escribí a mis padres."
+      ]
+     },
+     {
+      "en": "They stole my wallet.",
+      "x": "Me robaron la billetera."
+     },
+     {
+      "en": "Can you lend me your pen? (to a friend)",
+      "x": "¿Me prestas tu lapicero?",
+      "alts": [
+       "¿Me puedes prestar tu lapicero?",
+       "¿Me prestas tu esfero?"
+      ]
+     },
+     {
+      "en": "My head hurts.",
+      "x": "Me duele la cabeza."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Did you write to your mom? (to a friend)",
+      "x": "¿Le escribiste a tu mamá?",
+      "alts": [
+       "¿Le escribiste a tu [mamá|madre]?"
+      ]
+     },
+     {
+      "en": "Yes, I sent her a message last night.",
+      "x": "Sí, le mandé un mensaje anoche.",
+      "alts": [
+       "Sí, le [mandé|envié] un mensaje anoche."
+      ]
+     },
+     {
+      "en": "I gave the neighbours my number.",
+      "x": "Les di mi número a los vecinos.",
+      "alts": [
+       "Les di a los vecinos mi número."
+      ]
+     },
+     {
+      "en": "They stole Diego's wallet.",
+      "x": "Le robaron la billetera a Diego.",
+      "alts": [
+       "A Diego le robaron la billetera."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Who did you last give something to, or write to? Use le or les and the person's name.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(le|les)\\s+\\S+",
+        "label": "le or les before the verb"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\sa\\s+\\S+|\\sal\\s+\\S+",
+        "label": "a + person: a Laura, a mi hermano"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "what you did, in the preterite: di, escribí, mandé…"
+       }
+      ],
+      "model": "Ayer le mandé un mensaje a mi hermana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They stole my wallet\": which one?",
+      "options": [
+       "Me robaron la billetera.",
+       "Robaron la billetera a mí.",
+       "Robaron a mi billetera."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I love eating out\": which one?",
+      "options": [
+       "A mí encanta comer fuera.",
+       "A mí me encanta comer fuera.",
+       "Me encanta yo comer fuera."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El objeto indirecto",
+  "_test": [
+   [
+    "Who got the key?|Laura got it|The speaker kept it|Nobody",
+    {
+     "q": "Who has the key now?",
+     "options": [
+      "Laura",
+      "I do",
+      "Nobody"
+     ],
+     "answer": 0,
+     "x": "Le di la llave a Laura.",
+     "why": "Le di a Laura = I gave Laura."
+    }
+   ],
+   [
+    "Who wrote to whom?|Diego wrote to Laura|Laura wrote to Diego|They both wrote",
+    {
+     "q": "Who wrote to who?",
+     "options": [
+      "Diego wrote to Laura",
+      "Laura wrote to Diego",
+      "They both wrote"
+     ],
+     "answer": 0,
+     "x": "A Laura le escribió Diego.",
+     "why": "A Laura le = to Laura. Diego wrote."
+    }
+   ],
+   [
+    "Who did the speaker write to?|Both my parents|Only my father|My mom and my aunt",
+    {
+     "q": "Who did I write to?",
+     "options": [
+      "My parents",
+      "My father",
+      "My brothers"
+     ],
+     "answer": 0,
+     "x": "Les escribí a mis papás.",
+     "why": "Papás = parents, in Latin America."
+    }
+   ],
+   [
+    "Whose wallet was stolen?|Diego's|The speaker's|Nobody's yet",
+    {
+     "q": "Whose wallet was stolen?",
+     "options": [
+      "Diego's",
+      "Mine",
+      "Yours"
+     ],
+     "answer": 0,
+     "x": "Le robaron la billetera a Diego.",
+     "why": "Le… a Diego = it happened to Diego."
+    }
+   ],
+   [
+    "Whose head hurts?|The listener's|The speaker's|Someone else's",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "If your head hurts",
+      "If her head hurts",
+      "If his head hurts"
+     ],
+     "answer": 0,
+     "x": "¿Te duele la cabeza?",
+     "why": "Te duele = your head hurts."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Who did you last give something to, or write to? Use le or les and the person's name.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(le|les)\\s+\\S+",
+       "label": "le or les before the verb"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\sa\\s+\\S+|\\sal\\s+\\S+",
+       "label": "a + person: a Laura, a mi hermano"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "what you did, in the preterite: di, escribí, mandé…"
+      }
+     ],
+     "model": "Ayer le mandé un mensaje a mi hermana."
+    }
+   ],
+   [
+    "\"A mí\" does not replace the \"me\", both stay. Which one is right?|A mí encanta comer fuera.|A mí me encanta comer fuera.|Me encanta yo comer fuera.",
+    {
+     "q": "\"I love eating out\": which one?",
+     "options": [
+      "A mí encanta comer fuera.",
+      "A mí me encanta comer fuera.",
+      "Me encanta yo comer fuera."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Les robaron la cartera a muchas personas.\" What was actually stolen?|muchas personas|la cartera|both",
+    {
+     "q": "\"They stole my wallet\": which one?",
+     "options": [
+      "Me robaron la billetera.",
+      "Robaron la billetera a mí.",
+      "Robaron a mi billetera."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-pronombres-tonicos-a2": {
+  "id": "gr-pronombres-tonicos-a2",
+  "title": "Pronouns after prepositions (mí, ti, conmigo)",
+  "canDo": "use mí, ti and conmigo after a preposition",
+  "intro": "After para, sin, de and most prepositions, yo and tú become mí and ti: para mí (for me). With me is conmigo and with you is contigo.",
+  "words": [
+   {
+    "x": "mí",
+    "en": "me (after a preposition)"
+   },
+   {
+    "x": "ti",
+    "en": "you (after a preposition)"
+   },
+   {
+    "x": "conmigo",
+    "en": "with me"
+   },
+   {
+    "x": "contigo",
+    "en": "with you"
+   },
+   {
+    "x": "para mí",
+    "en": "for me"
+   },
+   {
+    "x": "sin ti",
+    "en": "without you"
+   },
+   {
+    "x": "a ella",
+    "en": "to her, for her"
+   },
+   {
+    "x": "el mensaje",
+    "en": "the message"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Forms"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>para mí</i>: for me",
+     "<i>sin ti</i>: without you",
+     "<i>para usted</i>: for you (formal)",
+     "<i>de él, de ella</i>: about him, about her",
+     "<i>para nosotros</i>: for us",
+     "<i>sin ellos</i>: without them"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Mí</i> has an accent. <i>Ti</i> doesn't. <i>Mi</i> with no accent is my."
+   },
+   {
+    "t": "h",
+    "text": "With"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>conmigo</i>: with me",
+     "<i>contigo</i>: with you",
+     "<i>con él, con ella, con usted</i>: with him, with her, with you (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Between and according to"
+   },
+   {
+    "t": "p",
+    "html": "<i>Entre</i> (between) and <i>según</i> (according to) keep <i>tú</i> and <i>yo</i>: <i>entre tú y yo</i>, between you and me."
+   },
+   {
+    "t": "h",
+    "text": "A mí me, a ti te"
+   },
+   {
+    "t": "p",
+    "html": "To stress who, add <i>a mí</i> or <i>a ti</i> and keep <i>me</i> or <i>te</i>: <i>A mí me gusta el café, a ti te gusta el té</i>, I like coffee, you like tea."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Con mí</i> and <i>con ti</i> are wrong. Say <i>conmigo</i> and <i>contigo</i>.",
+     "<i>Para yo</i> and <i>para tú</i> are wrong. Say <i>para mí</i> and <i>para ti</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Hay algún mensaje para mí?",
+      "en": "Is there any message for me?"
+     },
+     {
+      "x": "No puedo vivir sin ti.",
+      "en": "I can't live without you."
+     },
+     {
+      "x": "A ella le encanta el jazz; a mí, el rock.",
+      "en": "She loves jazz; I love rock."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "me, you after a preposition: para mí, sin ti",
+   "with me, with you: conmigo, contigo",
+   "between you and me: entre tú y yo",
+   "A mí me gusta: both stay"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is the coffee for?",
+      "options": [
+       "You",
+       "Me",
+       "Her"
+      ],
+      "answer": 0,
+      "x": "Este café es para ti.",
+      "why": "Para ti = for you."
+     },
+     {
+      "q": "Who is Diego going with?",
+      "options": [
+       "Me",
+       "You",
+       "Her"
+      ],
+      "answer": 0,
+      "x": "Diego va conmigo.",
+      "why": "Conmigo = with me."
+     },
+     {
+      "q": "Who does my sister talk about a lot?",
+      "options": [
+       "Me",
+       "Herself",
+       "You"
+      ],
+      "answer": 0,
+      "x": "Mi hermana habla mucho de mí.",
+      "why": "De mí = about me."
+     },
+     {
+      "q": "Laura says this. Who loves rock?",
+      "options": [
+       "Laura",
+       "Her friend",
+       "Both of them"
+      ],
+      "answer": 0,
+      "x": "A ella le encanta el jazz; a mí, el rock.",
+      "why": "A mí, el rock = I love rock."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I can't live without you",
+       "You can't live without me",
+       "I can't live with you"
+      ],
+      "answer": 0,
+      "x": "No puedo vivir sin ti.",
+      "why": "Puedo = I can. Sin ti = without you."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This coffee is for you. (to a friend)",
+      "x": "Este café es para ti."
+     },
+     {
+      "en": "Are you coming with me? (to a friend)",
+      "x": "¿Vienes conmigo?"
+     },
+     {
+      "en": "Yes, I'm going with you.",
+      "x": "Sí, voy contigo."
+     },
+     {
+      "en": "She always talks about me.",
+      "x": "Siempre habla de mí.",
+      "alts": [
+       "Ella siempre habla de mí."
+      ]
+     },
+     {
+      "en": "I like coffee, but she doesn't.",
+      "x": "A mí me gusta el café, pero a ella no.",
+      "alts": [
+       "Me gusta el café, pero a ella no."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I can't live without you. (to your partner)",
+      "x": "No puedo vivir sin ti."
+     },
+     {
+      "en": "She loves jazz; I love rock.",
+      "x": "A ella le encanta el jazz; a mí, el rock.",
+      "alts": [
+       "A ella le encanta el jazz y a mí me encanta el rock."
+      ]
+     },
+     {
+      "en": "Is there a message for me?",
+      "x": "¿Hay un mensaje para mí?",
+      "alts": [
+       "¿Hay [un|algún] mensaje para mí?"
+      ]
+     },
+     {
+      "en": "Diego is going with me.",
+      "x": "Diego va conmigo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences: who you like going out with (con), and something you would buy for a friend (para). Use conmigo or contigo if you can.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bcon(migo|tigo)?\\b",
+        "label": "con, conmigo or contigo"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpara\\s+\\S+",
+        "label": "para + person"
+       }
+      ],
+      "model": "Los sábados salgo con mi hermano. Este libro es para ti, Laura."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Are you coming with me?\": ¿Vienes ___?",
+      "options": [
+       "con mí",
+       "conmigo",
+       "con yo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"This present is for you\": Este regalo es para ___.",
+      "options": [
+       "tú",
+       "ti",
+       "te"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Pronombres tónicos: mí, ti, conmigo",
+  "_test": [
+   [
+    "Who is the coffee for?|For you|For me|For her",
+    {
+     "q": "Who is the coffee for?",
+     "options": [
+      "You",
+      "Me",
+      "Her"
+     ],
+     "answer": 0,
+     "x": "Este café es para ti.",
+     "why": "Para ti = for you."
+    }
+   ],
+   [
+    "Who is Diego going with?|With me|With you|With her",
+    {
+     "q": "Who is Diego going with?",
+     "options": [
+      "Me",
+      "You",
+      "Her"
+     ],
+     "answer": 0,
+     "x": "Diego va conmigo.",
+     "why": "Conmigo = with me."
+    }
+   ],
+   [
+    "Who does the sister talk about?|About me|About herself|About you",
+    {
+     "q": "Who does my sister talk about a lot?",
+     "options": [
+      "Me",
+      "Herself",
+      "You"
+     ],
+     "answer": 0,
+     "x": "Mi hermana habla mucho de mí.",
+     "why": "De mí = about me."
+    }
+   ],
+   [
+    "Who loves rock?|The speaker|She does|Both of them",
+    {
+     "q": "Laura says this. Who loves rock?",
+     "options": [
+      "Laura",
+      "Her friend",
+      "Both of them"
+     ],
+     "answer": 0,
+     "x": "A ella le encanta el jazz; a mí, el rock.",
+     "why": "A mí, el rock = I love rock."
+    }
+   ],
+   [
+    "Who can't manage without whom?|I can't, without you|You can't, without me|Nobody can",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I can't live without you",
+      "You can't live without me",
+      "I can't live with you"
+     ],
+     "answer": 0,
+     "x": "No puedo vivir sin ti.",
+     "why": "Puedo = I can. Sin ti = without you."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences: who you like going out with (con), and something you would buy for a friend (para). Use conmigo or contigo if you can.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bcon(migo|tigo)?\\b",
+       "label": "con, conmigo or contigo"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpara\\s+\\S+",
+       "label": "para + person"
+      }
+     ],
+     "model": "Los sábados salgo con mi hermano. Este libro es para ti, Laura."
+    }
+   ],
+   [
+    "\"with me\": con + mí fuses into one word. Which one?|con mí|conmigo|con yo",
+    {
+     "q": "\"Are you coming with me?\": ¿Vienes ___?",
+     "options": [
+      "con mí",
+      "conmigo",
+      "con yo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Este regalo es para ___.\" (you, singular informal)|tú|ti|te",
+    {
+     "q": "\"This present is for you\": Este regalo es para ___.",
+     "options": [
+      "tú",
+      "ti",
+      "te"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-pronombres-combinados-b1": {
+  "id": "gr-pronombres-combinados-b1",
+  "title": "Two pronouns together: te lo, se lo",
+  "canDo": "say it to me, it to you, it to him with two pronouns together",
+  "intro": "When you use two pronouns, the person goes first and the thing second: me lo (it to me), te la (it to you). Le and les become se: se lo (it to him, her or them).",
+  "words": [
+   {
+    "x": "me lo / te lo",
+    "en": "it to me / it to you"
+   },
+   {
+    "x": "se lo",
+    "en": "it to him, to her, to them"
+   },
+   {
+    "x": "dámelo",
+    "en": "give it to me"
+   },
+   {
+    "x": "Se lo di.",
+    "en": "I gave it to him/her."
+   },
+   {
+    "x": "¿Me lo pasas?",
+    "en": "Can you pass it to me?"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>me lo, me la</i>: it to me. <i>Me lo dio</i>, She gave it to me.",
+     "<i>te lo, te la</i>: it to you. <i>Te lo presto</i>, I'll lend it to you.",
+     "<i>nos lo, nos la</i>: it to us",
+     "<i>se lo, se la</i>: it to him, to her, to them, to you (<i>usted, ustedes</i>). <i>Se lo di</i>, I gave it to him."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For more than one thing, use <i>los</i> and <i>las</i>: <i>Te las di</i>, I gave them to you. To say who <i>se</i> is, add <i>a</i> + person: <i>Se lo di a Juan</i>, I gave it to Juan."
+   },
+   {
+    "t": "h",
+    "text": "Where they go"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Before the verb: <i>Te lo doy</i>, I'll give it to you.",
+     "With an infinitive, before the first verb or on the end: <i>Se lo voy a decir</i> or <i>Voy a decírselo</i>, I'm going to tell him.",
+     "With -ando and -iendo, the same: <i>Me lo está explicando</i> or <i>Está explicándomelo</i>, She's explaining it to me.",
+     "On the end of a command: <i>Pásamela</i>, Pass it to me. <i>Dáselo</i>, Give it to him."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "On the end they are one word with the verb, with an accent: <i>decírselo, explicándomelo, pásamela</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Le lo di</i> is wrong. It's <i>Se lo di.</i>",
+     "<i>Lo te presto</i> is wrong. The person goes first: <i>Te lo presto.</i>",
+     "<i>Le voy a decirlo</i> is wrong. Keep the two together: <i>Se lo voy a decir.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Me prestas tu carro? Sí, te lo presto.",
+      "en": "Will you lend me your car? Yes, I'll lend it to you."
+     },
+     {
+      "x": "Se lo expliqué a mis padres ayer.",
+      "en": "I explained it to my parents yesterday."
+     },
+     {
+      "x": "Está explicándomelo todo con mucha paciencia.",
+      "en": "She's explaining it all to me very patiently."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "person + thing: me lo, te la, nos los",
+   "le, les become se: Se lo di a Juan.",
+   "With two verbs: Se lo voy a decir, or Voy a decírselo.",
+   "With a command: Pásamela."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who has it now?",
+      "options": [
+       "I do",
+       "Juan",
+       "Nobody"
+      ],
+      "answer": 1,
+      "x": "Se lo di a Juan.",
+      "why": "Se lo di a Juan = I gave it to Juan."
+     },
+     {
+      "q": "Who is going to borrow it?",
+      "options": [
+       "I am",
+       "Juan is",
+       "You are"
+      ],
+      "answer": 2,
+      "x": "Te lo presto mañana.",
+      "why": "Te lo presto = I'll lend it to you."
+     },
+     {
+      "q": "Who has the money?",
+      "options": [
+       "The lady",
+       "I do",
+       "You do"
+      ],
+      "answer": 0,
+      "x": "¿La plata? Ya se la di a la señora.",
+      "why": "Se la di = I gave it to her. La is la plata."
+     },
+     {
+      "q": "When will you get it?",
+      "options": [
+       "Today",
+       "Tomorrow",
+       "You have it already"
+      ],
+      "answer": 1,
+      "x": "Voy a dártelo mañana.",
+      "why": "Dártelo = give it to you."
+     },
+     {
+      "q": "Who is she explaining it to?",
+      "options": [
+       "Them",
+       "You",
+       "Me"
+      ],
+      "answer": 2,
+      "x": "Está explicándomelo con mucha paciencia.",
+      "why": "Explicándomelo = explaining it to me."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Will you lend it to me? (the bike, to a friend)",
+      "x": "¿Me la prestas?"
+     },
+     {
+      "en": "I gave it to him yesterday. (the money)",
+      "x": "Se la di ayer.",
+      "alts": [
+       "Se lo di ayer."
+      ]
+     },
+     {
+      "en": "I'm going to give it to you tomorrow. (the book, to a friend)",
+      "x": "Te lo voy a dar mañana.",
+      "alts": [
+       "Voy a dártelo mañana."
+      ]
+     },
+     {
+      "en": "Pass it to me. (the key, to a friend)",
+      "x": "Pásamela.",
+      "alts": [
+       "Dámela."
+      ]
+     },
+     {
+      "en": "Give it to him. (the book, to a friend)",
+      "x": "Dáselo.",
+      "alts": [
+       "Dáselo a él.",
+       "Pásaselo.",
+       "Entrégaselo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I explained it to my parents yesterday.",
+      "x": "Se lo expliqué a mis papás ayer.",
+      "alts": [
+       "Se lo expliqué ayer a mis papás.",
+       "Se lo expliqué a mis padres ayer."
+      ]
+     },
+     {
+      "en": "The photos? I'll send them to you tonight. (to a friend)",
+      "x": "¿Las fotos? Te las mando esta noche.",
+      "alts": [
+       "¿Las fotos? Te las envío esta noche."
+      ]
+     },
+     {
+      "en": "I'm going to tell her tomorrow. (it)",
+      "x": "Se lo voy a decir mañana.",
+      "alts": [
+       "Voy a decírselo mañana."
+      ]
+     },
+     {
+      "en": "They sold them to us really cheap.",
+      "x": "Nos los vendieron muy baratos.",
+      "alts": [
+       "Nos los vendieron baratísimos."
+      ]
+     },
+     {
+      "en": "She's explaining it to me very patiently.",
+      "x": "Está explicándomelo con mucha paciencia.",
+      "alts": [
+       "Me lo está explicando con mucha paciencia."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend wants to borrow three of your things. Say yes to two and no to one, with two pronouns each time.",
+      "checks": [
+       {
+        "type": "cliticCluster",
+        "label": "two pronouns together: te lo, te la"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bno (te|se|me) (lo|la|los|las)\\b",
+        "label": "a no: no te lo presto"
+       }
+      ],
+      "model": "¿La bicicleta? Claro, te la presto. ¿El cargador? Te lo dejo en la mesa. ¿El carro? No, qué pena, no te lo presto."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I gave it to you\": which one?",
+      "options": [
+       "Lo te di.",
+       "Te lo di.",
+       "Di te lo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm going to tell him\": which one?",
+      "options": [
+       "Le voy a decirlo.",
+       "Se lo voy a decir.",
+       "Lo le voy a decir."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Combinación de pronombres átonos: te lo, se lo",
+  "_test": [
+   [
+    "Who gets it?|Me|Juan|Himself",
+    {
+     "q": "Who has it now?",
+     "options": [
+      "I do",
+      "Juan",
+      "Nobody"
+     ],
+     "answer": 1,
+     "x": "Se lo di a Juan.",
+     "why": "Se lo di a Juan = I gave it to Juan."
+    }
+   ],
+   [
+    "Which order is right?|Thing, then person|Either order works|Person, then thing",
+    {
+     "q": "Who is going to borrow it?",
+     "options": [
+      "I am",
+      "Juan is",
+      "You are"
+     ],
+     "answer": 2,
+     "x": "Te lo presto mañana.",
+     "why": "Te lo presto = I'll lend it to you."
+    }
+   ],
+   [
+    "Why se and not le?|Le turns into se before la|It's something she did to herself|It's a reflexive verb",
+    {
+     "q": "Who has the money?",
+     "options": [
+      "The lady",
+      "I do",
+      "You do"
+     ],
+     "answer": 0,
+     "x": "¿La plata? Ya se la di a la señora.",
+     "why": "Se la di = I gave it to her. La is la plata."
+    }
+   ],
+   [
+    "Who is she explaining it to?|To them|To you|To me",
+    {
+     "q": "Who is she explaining it to?",
+     "options": [
+      "Them",
+      "You",
+      "Me"
+     ],
+     "answer": 2,
+     "x": "Está explicándomelo con mucha paciencia.",
+     "why": "Explicándomelo = explaining it to me."
+    }
+   ],
+   [
+    "Where can the pair go?|Only in front of voy|Both places work|Only glued on",
+    {
+     "q": "When will you get it?",
+     "options": [
+      "Today",
+      "Tomorrow",
+      "You have it already"
+     ],
+     "answer": 1,
+     "x": "Voy a dártelo mañana.",
+     "why": "Dártelo = give it to you."
+    }
+   ],
+   [
+    "I gave it to him yesterday. (the money)|Se la di ayer.",
+    {
+     "en": "I gave it to him yesterday. (the money)",
+     "x": "Se la di ayer.",
+     "alts": [
+      "Se lo di ayer."
+     ]
+    }
+   ],
+   [
+    "Hand it to him. (the money, to a friend)|Dáselo.",
+    {
+     "en": "Give it to him. (the book, to a friend)",
+     "x": "Dáselo.",
+     "alts": [
+      "Dáselo a él.",
+      "Pásaselo.",
+      "Entrégaselo."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend wants to borrow three of your things. Say yes to two and no to one, with two pronouns each time.",
+     "checks": [
+      {
+       "type": "cliticCluster",
+       "label": "two pronouns together: te lo, te la"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bno (te|se|me) (lo|la|los|las)\\b",
+       "label": "a no: no te lo presto"
+      }
+     ],
+     "model": "¿La bicicleta? Claro, te la presto. ¿El cargador? Te lo dejo en la mesa. ¿El carro? No, qué pena, no te lo presto."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|Lo te di.|Te lo di.|Di te lo.",
+    {
+     "q": "\"I gave it to you\": which one?",
+     "options": [
+      "Lo te di.",
+      "Te lo di.",
+      "Di te lo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es correcto?|Le voy a decirlo.|Se lo voy a decir.|Lo le voy a decir.",
+    {
+     "q": "\"I'm going to tell him\": which one?",
+     "options": [
+      "Le voy a decirlo.",
+      "Se lo voy a decir.",
+      "Lo le voy a decir."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-posesivo-dativo-b1": {
+  "id": "gr-posesivo-dativo-b1",
+  "title": "Body parts and belongings without my, your",
+  "canDo": "say they cut my hair, they stole my phone, I dropped it",
+  "intro": "When something happens to your body or your things, use me, te, le, nos or les, and el or la instead of mi or su: Me cortaron el pelo (They cut my hair).",
+  "words": [
+   {
+    "x": "¿Te reviso el motor mientras esperas?",
+    "en": "Shall I check your engine while you wait?"
+   },
+   {
+    "x": "Le rompieron el brazo jugando al rugby.",
+    "en": "They broke his arm playing rugby."
+   },
+   {
+    "x": "Ese abrigo no es el mío, es el suyo.",
+    "en": "That coat isn't mine, it's hers."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Something someone does"
+   },
+   {
+    "t": "p",
+    "html": "<b>me, te, le, nos, les + verb + el, la, los, las + noun</b>"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me cortaron el pelo</i>: They cut my hair",
+     "<i>Me arreglaron el carro</i>: They fixed my car",
+     "<i>¿Te hago la cama?</i>: Shall I make your bed?",
+     "<i>Le robaron el celular a Laura</i>: They stole Laura's phone",
+     "<i>Me duele la cabeza</i>: My head hurts"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Accidents"
+   },
+   {
+    "t": "p",
+    "html": "<b>se + me, te, le, nos, les + verb</b>. The verb matches the thing: <i>Se me rompió un vaso</i>, I broke a glass. <i>Se me rompieron dos vasos</i>, I broke two glasses."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se me cayó el celular</i>: I dropped my phone",
+     "<i>Se le olvidaron las llaves</i>: He forgot his keys",
+     "<i>Se nos perdió el perro</i>: We lost our dog"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Mine, not yours"
+   },
+   {
+    "t": "p",
+    "html": "To say whose it is, use <i>el mío</i> (mine), <i>el tuyo</i> (yours), <i>el suyo</i> (his, hers): <i>Este cuadro no es el tuyo, es el mío</i>, This picture isn't yours, it's mine."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me duele mi cabeza</i> is wrong. It's <i>Me duele la cabeza.</i>",
+     "<i>Cortaron su pelo</i> sounds foreign. Say <i>Le cortaron el pelo</i>, They cut his hair."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Te reviso el motor mientras esperas?",
+      "en": "Shall I check your engine while you wait?"
+     },
+     {
+      "x": "Le rompieron el brazo jugando al rugby.",
+      "en": "They broke his arm playing rugby."
+     },
+     {
+      "x": "Ese abrigo no es el mío, es el suyo.",
+      "en": "That coat isn't mine, it's hers."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "They cut my hair: Me cortaron el pelo.",
+   "They stole his phone: Le robaron el celular.",
+   "I dropped it: Se me cayó.",
+   "He forgot his keys: Se le olvidaron las llaves."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Whose phone was stolen?",
+      "options": [
+       "Laura's",
+       "Mine",
+       "Yours"
+      ],
+      "answer": 0,
+      "x": "A Laura le robaron el celular.",
+      "why": "A Laura le robaron = they stole from Laura."
+     },
+     {
+      "q": "What happened to my phone?",
+      "options": [
+       "I dropped it",
+       "Someone stole it",
+       "I sold it"
+      ],
+      "answer": 0,
+      "x": "Se me cayó el celular.",
+      "why": "Se me cayó = I dropped it."
+     },
+     {
+      "q": "Who had the haircut?",
+      "options": [
+       "My son",
+       "I did",
+       "The hairdresser"
+      ],
+      "answer": 0,
+      "x": "Ayer le cortaron el pelo a mi hijo.",
+      "why": "Le… a mi hijo = my son's hair."
+     },
+     {
+      "q": "How many glasses broke?",
+      "options": [
+       "Two",
+       "One",
+       "None"
+      ],
+      "answer": 0,
+      "x": "Se me rompieron dos vasos.",
+      "why": "Dos vasos = two glasses, so rompieron."
+     },
+     {
+      "q": "What hurts?",
+      "options": [
+       "My head",
+       "Your head",
+       "Her head"
+      ],
+      "answer": 0,
+      "x": "Me duele la cabeza.",
+      "why": "Me duele la cabeza = my head hurts."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "They stole his phone.",
+      "x": "Le robaron el celular.",
+      "alts": [
+       "(A él) le robaron el celular.",
+       "Le robaron el [celular|teléfono].",
+       "Le robaron el celular a él."
+      ]
+     },
+     {
+      "en": "I dropped my phone.",
+      "x": "Se me cayó el celular.",
+      "alts": [
+       "Se me cayó el [celular|teléfono].",
+       "(A mí) se me cayó el celular.",
+       "El celular se me cayó."
+      ]
+     },
+     {
+      "en": "My son's stomach hurts.",
+      "x": "A mi hijo le duele el estómago.",
+      "alts": [
+       "A mi hijo le duele el estómago.",
+       "Le duele el estómago a mi hijo.",
+       "A mi hijo le está doliendo el estómago."
+      ]
+     },
+     {
+      "en": "Shall I wash your shirt? (to a friend)",
+      "x": "¿Te lavo la camisa?",
+      "alts": [
+       "¿(Yo) te lavo la camisa?",
+       "¿Te lavo la camisa (yo)?",
+       "¿Te lavo esa camisa?"
+      ]
+     },
+     {
+      "en": "He forgot his keys.",
+      "x": "Se le olvidaron las llaves.",
+      "alts": [
+       "(A él) se le olvidaron las llaves.",
+       "Se le olvidaron las llaves a él.",
+       "(A él) se le quedaron las llaves."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I dropped my phone and the screen broke.",
+      "x": "Se me cayó el celular y se me rompió la pantalla.",
+      "alts": [
+       "Se me cayó el [celular|teléfono] y se me rompió la pantalla.",
+       "(A mí) se me cayó el celular y se me rompió la pantalla.",
+       "Se me cayó el celular y se rompió la pantalla."
+      ]
+     },
+     {
+      "en": "They cut his hair very short.",
+      "x": "Le cortaron el pelo muy corto.",
+      "alts": [
+       "Le cortaron el pelo muy corto.",
+       "(A él) le cortaron el pelo muy corto.",
+       "Le cortaron el pelo bien corto."
+      ]
+     },
+     {
+      "en": "Our car broke down on the way.",
+      "x": "Se nos dañó el carro en el camino.",
+      "alts": [
+       "Se nos dañó el carro en el camino.",
+       "Se nos varó el carro en el camino.",
+       "Se nos dañó el carro por el camino."
+      ]
+     },
+     {
+      "en": "That jacket isn't mine, it's hers.",
+      "x": "Esa chaqueta no es mía, es de ella.",
+      "alts": [
+       "Esa chaqueta no es mía, es de ella.",
+       "Esa chaqueta no es la mía, es la de ella.",
+       "Esa chaqueta no es mía, es suya."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something you dropped, broke, lost or forgot.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bse\\s+(me|te|le|nos|les)\\s+\\S+",
+        "label": "se me…: se me cayó, se me olvidó"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "the preterite: cayó, rompió…"
+       },
+       {
+        "type": "minWords",
+        "n": 6,
+        "label": "at least six words"
+       }
+      ],
+      "model": "La semana pasada se me cayó el celular en la calle y se me rompió la pantalla."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"They cut his hair\": which one?",
+      "options": [
+       "Cortaron su pelo a él.",
+       "Le cortaron el pelo.",
+       "Cortaron el su pelo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"That coat isn't mine, it's hers\": Ese abrigo no es el mío, es ___.",
+      "options": [
+       "su",
+       "el suyo",
+       "el su"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El dativo posesivo: le cortaron el pelo",
+  "_test": [
+   [
+    "Whose phone was stolen?|Laura's own phone|The speaker's|The thief's",
+    {
+     "q": "Whose phone was stolen?",
+     "options": [
+      "Laura's",
+      "Mine",
+      "Yours"
+     ],
+     "answer": 0,
+     "x": "A Laura le robaron el celular.",
+     "why": "A Laura le robaron = they stole from Laura."
+    }
+   ],
+   [
+    "What happened to the speaker's phone?|She dropped it|It got stolen|She threw it away",
+    {
+     "q": "What happened to my phone?",
+     "options": [
+      "I dropped it",
+      "Someone stole it",
+      "I sold it"
+     ],
+     "answer": 0,
+     "x": "Se me cayó el celular.",
+     "why": "Se me cayó = I dropped it."
+    }
+   ],
+   [
+    "Who had the haircut?|My son did|I did|The hairdresser did",
+    {
+     "q": "Who had the haircut?",
+     "options": [
+      "My son",
+      "I did",
+      "The hairdresser"
+     ],
+     "answer": 0,
+     "x": "Ayer le cortaron el pelo a mi hijo.",
+     "why": "Le… a mi hijo = my son's hair."
+    }
+   ],
+   [
+    "How many glasses broke?|Two glasses|Only one|None of them",
+    {
+     "q": "How many glasses broke?",
+     "options": [
+      "Two",
+      "One",
+      "None"
+     ],
+     "answer": 0,
+     "x": "Se me rompieron dos vasos.",
+     "why": "Dos vasos = two glasses, so rompieron."
+    }
+   ],
+   [
+    "Which line sounds the most natural?|The middle one|The top one|The bottom line",
+    {
+     "q": "What hurts?",
+     "options": [
+      "My head",
+      "Your head",
+      "Her head"
+     ],
+     "answer": 0,
+     "x": "Me duele la cabeza.",
+     "why": "Me duele la cabeza = my head hurts."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something you dropped, broke, lost or forgot.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bse\\s+(me|te|le|nos|les)\\s+\\S+",
+       "label": "se me…: se me cayó, se me olvidó"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "the preterite: cayó, rompió…"
+      },
+      {
+       "type": "minWords",
+       "n": 6,
+       "label": "at least six words"
+      }
+     ],
+     "model": "La semana pasada se me cayó el celular en la calle y se me rompió la pantalla."
+    }
+   ],
+   [
+    "¿Cuál es la forma natural?|Cortaron su pelo al cero.|Le cortaron el pelo al cero.|Cortaron el su pelo al cero.",
+    {
+     "q": "\"They cut his hair\": which one?",
+     "options": [
+      "Cortaron su pelo a él.",
+      "Le cortaron el pelo.",
+      "Cortaron el su pelo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Ese abrigo no es el mío, es ___.\" (con artículo, como \"el mío\": hers)|su|el suyo|suyo",
+    {
+     "q": "\"That coat isn't mine, it's hers\": Ese abrigo no es el mío, es ___.",
+     "options": [
+      "su",
+      "el suyo",
+      "el su"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-pronombres": {
+  "id": "task-a2-pronombres",
+  "title": "Practice: rewrite without repeating nouns",
+  "canDo": "use pronouns so you don't repeat nouns",
+  "intro": "Write a paragraph that repeats a noun. Then write it again with lo, la, los, las (it, them), le, les (to him, to her, to them) and se lo (it to him).",
+  "words": [
+   {
+    "x": "lo / la / los / las",
+    "en": "it, him, her, them"
+   },
+   {
+    "x": "le / les",
+    "en": "to him, to her, to them"
+   },
+   {
+    "x": "se lo / se la",
+    "en": "it to him, it to her"
+   },
+   {
+    "x": "comprar",
+    "en": "to buy"
+   },
+   {
+    "x": "leer",
+    "en": "to read"
+   },
+   {
+    "x": "dar",
+    "en": "to give"
+   },
+   {
+    "x": "mañana",
+    "en": "tomorrow"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write a short paragraph that repeats one noun four or five times. Then rewrite it with pronouns. Keep both."
+   },
+   {
+    "t": "h",
+    "text": "Pronouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lo, la, los, las</i>: it, him, her, them. <i>Lo compré</i>, I bought it.",
+     "<i>le, les</i>: to him, to her, to them. <i>Le di el libro</i>, I gave her the book.",
+     "<i>se lo, se la, se los, se las</i>: it or them to him, to her, to them. <i>Se lo di</i>, I gave it to her."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Where they go"
+   },
+   {
+    "t": "p",
+    "html": "Before the verb, or on the end of an infinitive: <i>Lo voy a comprar</i> or <i>Voy a comprarlo</i>, I'm going to buy it."
+   },
+   {
+    "t": "model",
+    "title": "Before and after",
+    "html": "<b>Antes:</b> Compré el libro el martes. Leí el libro en dos días. Después le di el libro a mi hermana porque mi hermana quería el libro.<br><br><b>Después:</b> Compré el libro el martes y lo leí en dos días. Después se lo di a mi hermana, porque lo quería."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The first paragraph repeats one noun at least four times.",
+     "The second has at least three pronouns.",
+     "At least one is <i>le</i> or <i>se</i>.",
+     "One is on the end of an infinitive or an -ando or -iendo form.",
+     "The second is shorter and means the same."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Compré el libro y lo leí en dos días.",
+      "en": "I bought the book and read it in two days."
+     },
+     {
+      "x": "Se lo di a mi hermana.",
+      "en": "I gave it to my sister."
+     },
+     {
+      "x": "Voy a comprarlo mañana.",
+      "en": "I am going to buy it tomorrow."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "it, them: lo, la, los, las",
+   "to him, to her, to them: le, les",
+   "it to him: se lo",
+   "Lo voy a comprar, or Voy a comprarlo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did I read in two days?",
+      "options": [
+       "The book I bought",
+       "Two books",
+       "A letter"
+      ],
+      "answer": 0,
+      "x": "Compré un libro y lo leí en dos días.",
+      "why": "Lo = it, here el libro."
+     },
+     {
+      "q": "Who got the photos?",
+      "options": [
+       "Laura",
+       "I did",
+       "Laura's mum"
+      ],
+      "answer": 0,
+      "x": "¿Las fotos? Se las mandé a Laura.",
+      "why": "Se las mandé a Laura = I sent them to Laura."
+     },
+     {
+      "q": "Who am I going to call?",
+      "options": [
+       "A woman",
+       "A man",
+       "Some friends"
+      ],
+      "answer": 0,
+      "x": "Voy a llamarla mañana.",
+      "why": "Llamarla = call her."
+     },
+     {
+      "q": "Which one means the same?",
+      "options": [
+       "Lo voy a comprar.",
+       "Voy a lo comprar.",
+       "Voy lo a comprar."
+      ],
+      "answer": 0,
+      "x": "Voy a comprarlo.",
+      "why": "Lo goes before voy or on the end of comprar."
+     },
+     {
+      "q": "Who made the cake?",
+      "options": [
+       "I did",
+       "She did",
+       "He did"
+      ],
+      "answer": 0,
+      "x": "¿La torta? La hice yo.",
+      "why": "La hice yo = I made it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I bought the book and read it in two days.",
+      "x": "Compré el libro y lo leí en dos días."
+     },
+     {
+      "en": "I gave it to my sister. (the book)",
+      "x": "Se lo di a mi hermana."
+     },
+     {
+      "en": "I'm going to buy it tomorrow. (the shirt)",
+      "x": "Voy a comprarla mañana.",
+      "alts": [
+       "La voy a comprar mañana."
+      ]
+     },
+     {
+      "en": "The photos? I sent them to Laura.",
+      "x": "¿Las fotos? Se las mandé a Laura.",
+      "alts": [
+       "Se las mandé a Laura."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The cake? I made it.",
+      "x": "¿La torta? La hice yo."
+     },
+     {
+      "en": "I'm going to call her tomorrow.",
+      "x": "Voy a llamarla mañana.",
+      "alts": [
+       "La voy a llamar mañana."
+      ]
+     },
+     {
+      "en": "I bought a shirt on Saturday and I wear it a lot.",
+      "x": "Compré una camisa el sábado y la uso mucho.",
+      "alts": [
+       "El sábado compré una camisa y la uso mucho."
+      ]
+     },
+     {
+      "en": "I gave the book to Ana. I gave it to her on Monday.",
+      "x": "Le di el libro a Ana. Se lo di el lunes.",
+      "alts": [
+       "Le di el libro a Ana. El lunes se lo di."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about something you bought or made. Name it once, then use lo, la, los or las.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[.;,]\\s*|\\by\\s+|\\bno\\s+)(lo|la|los|las)\\s+\\S+|\\w{3,}(r|ndo)(lo|la|los|las)\\b",
+        "label": "lo, la, los or las"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two sentences"
+       }
+      ],
+      "model": "Compré una camisa el sábado. La compré en el centro y la uso mucho."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I gave it to Ana\" (the book): which one?",
+      "options": [
+       "Se lo di a Ana.",
+       "Le lo di a Ana.",
+       "Lo le di a Ana."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"I gave her the book\": ___ di el libro.",
+      "options": [
+       "Le",
+       "La",
+       "Lo"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Reescríbelo sin repetir el nombre",
+  "_test": [
+   [
+    "What did the speaker read in two days?|The book they bought|Two different books|A letter",
+    {
+     "q": "What did I read in two days?",
+     "options": [
+      "The book I bought",
+      "Two books",
+      "A letter"
+     ],
+     "answer": 0,
+     "x": "Compré un libro y lo leí en dos días.",
+     "why": "Lo = it, here el libro."
+    }
+   ],
+   [
+    "Who got the photos?|Laura|The speaker|Laura's mom",
+    {
+     "q": "Who got the photos?",
+     "options": [
+      "Laura",
+      "I did",
+      "Laura's mum"
+     ],
+     "answer": 0,
+     "x": "¿Las fotos? Se las mandé a Laura.",
+     "why": "Se las mandé a Laura = I sent them to Laura."
+    }
+   ],
+   [
+    "Who is the speaker going to call?|Her, a woman|Him, a man|A whole group",
+    {
+     "q": "Who am I going to call?",
+     "options": [
+      "A woman",
+      "A man",
+      "Some friends"
+     ],
+     "answer": 0,
+     "x": "Voy a llamarla mañana.",
+     "why": "Llamarla = call her."
+    }
+   ],
+   [
+    "Which says the same as Voy a comprarlo?|Lo voy a comprar.|Voy a lo comprar.|Voy lo a comprar.",
+    {
+     "q": "Which one means the same?",
+     "options": [
+      "Lo voy a comprar.",
+      "Voy a lo comprar.",
+      "Voy lo a comprar."
+     ],
+     "answer": 0,
+     "x": "Voy a comprarlo.",
+     "why": "Lo goes before voy or on the end of comprar."
+    }
+   ],
+   [
+    "What does la stand for?|The cake|The speaker|A woman",
+    {
+     "q": "Who made the cake?",
+     "options": [
+      "I did",
+      "She did",
+      "He did"
+     ],
+     "answer": 0,
+     "x": "¿La torta? La hice yo.",
+     "why": "La hice yo = I made it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about something you bought or made. Name it once, then use lo, la, los or las.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[.;,]\\s*|\\by\\s+|\\bno\\s+)(lo|la|los|las)\\s+\\S+|\\w{3,}(r|ndo)(lo|la|los|las)\\b",
+       "label": "lo, la, los or las"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two sentences"
+      }
+     ],
+     "model": "Compré una camisa el sábado. La compré en el centro y la uso mucho."
+    }
+   ],
+   [
+    "\"Le di el libro a Ana\", with both pronouns it becomes:|Se lo di.|Le lo di.|Lo le di.",
+    {
+     "q": "\"I gave it to Ana\" (the book): which one?",
+     "options": [
+      "Se lo di a Ana.",
+      "Le lo di a Ana.",
+      "Lo le di a Ana."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which replaces the PERSON something is given to?|le|lo|la",
+    {
+     "q": "\"I gave her the book\": ___ di el libro.",
+     "options": [
+      "Le",
+      "La",
+      "Lo"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "It, him, her, them",
+  "goal": "I can use pronouns such as le, lo and se lo instead of repeating a noun.",
+  "canDo": [
+   "say to him, to her and to them, with le and les",
+   "say with me and for me, with conmigo and para mí",
+   "use two pronouns together, as in te lo and se lo",
+   "talk about parts of the body without using my or your"
+  ]
+ }
+}

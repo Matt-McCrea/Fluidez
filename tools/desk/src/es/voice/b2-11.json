@@ -1,0 +1,3341 @@
+{
+ "gn-narrativa-b2": {
+  "id": "gn-narrativa-b2",
+  "title": "Telling a story: beginning, problem and ending",
+  "canDo": "tell a story with a clear beginning, problem and ending",
+  "intro": "Tell a story in this order: the scene, the problem, what people did, how it was solved, and how it ended.",
+  "words": [
+   {
+    "x": "Al despertar…",
+    "en": "On waking up…"
+   },
+   {
+    "x": "así que",
+    "en": "so"
+   },
+   {
+    "x": "Finalmente",
+    "en": "In the end"
+   },
+   {
+    "x": "el susto",
+    "en": "the fright, the scare"
+   },
+   {
+    "x": "el socorrista",
+    "en": "the lifeguard"
+   },
+   {
+    "x": "acabar bien",
+    "en": "to turn out fine"
+   },
+   {
+    "x": "resultar que",
+    "en": "to turn out that"
+   },
+   {
+    "x": "de repente",
+    "en": "suddenly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The five parts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The scene, in the imperfect: <i>De niña solía ir siempre a la playa</i>, As a girl I always used to go to the beach.",
+     "The problem, with <i>de repente</i> (suddenly): <i>De repente, la mujer se levantó asustada</i>, Suddenly the woman got up in a fright.",
+     "What people did, in the preterite: <i>Corrimos hasta la orilla</i>, We ran to the shore.",
+     "How it was solved: <i>Llamamos al socorrista</i>, We called the lifeguard.",
+     "The ending, with <i>finalmente</i> or <i>al final</i> (in the end): <i>Al final todo salió bien</i>, In the end everything turned out fine."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can stop to describe someone, in the imperfect: <i>No paraba de mover los brazos</i>, He kept moving his arms."
+   },
+   {
+    "t": "p",
+    "html": "To report an order in the past, use <b>dijo que + past subjunctive</b>: <i>Le dijo que descansara</i>, He told him to rest."
+   },
+   {
+    "t": "model",
+    "title": "El susto en la playa",
+    "html": "De niña solía ir siempre en verano a la playa. Recuerdo un día que hacía un calor horrible; me fui a nadar un rato y luego me tumbé en la arena y me dormí. Al despertar, había una señora a mi lado, sentada en una hamaca, mirando al infinito.<br><br>De repente, la mujer se levantó asustada porque había visto algo. Me di cuenta de que había un chico en el agua que, sin duda, tenía problemas: no paraba de mover los brazos, se hundía y volvía a salir a la superficie.<br><br>Nos pusimos de pie y corrimos hasta la orilla. Iba a meterme en el agua cuando alguien me gritó que no lo hiciera. No podíamos sacar al chico solos, así que llamamos al socorrista, que llegó enseguida y lo sacó del agua. Luego le dijo que descansara un rato, que así se pondría bien rápidamente.<br><br>Finalmente todo acabó bien: solo fue un susto."
+   },
+   {
+    "t": "h",
+    "text": "Before you finish"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Your story has all five parts.",
+     "You describe a person or a place.",
+     "You report something that someone said.",
+     "The last sentence says how it ended."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Al despertar, había una señora a mi lado.",
+      "en": "When I woke up, there was a lady next to me."
+     },
+     {
+      "x": "No podíamos sacarlo del agua, así que llamamos al socorrista.",
+      "en": "We couldn't get him out of the water, so we called the lifeguard."
+     },
+     {
+      "x": "Finalmente todo acabó bien, solo fue un susto.",
+      "en": "In the end everything turned out fine, it was just a scare."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The scene, imperfect: De niña solía ir a la playa.",
+   "The problem: De repente…",
+   "Reported order, dijo que + past subjunctive: Le dijo que descansara.",
+   "The ending: Finalmente… Al final…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How often did they go to the beach?",
+      "options": [
+       "Every December",
+       "Only one December",
+       "Several times a year"
+      ],
+      "answer": 0,
+      "x": "De niña, todos los diciembres íbamos a la playa en Santa Marta.",
+      "why": "Íbamos = we used to go."
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "The lady woke up with a scream",
+       "The lady sat down next to me",
+       "The lady got up in a fright"
+      ],
+      "answer": 2,
+      "x": "De repente, la señora que estaba a mi lado se levantó asustada.",
+      "why": "De repente = suddenly. Asustada = frightened."
+     },
+     {
+      "q": "What did he say to the boy?",
+      "options": [
+       "Rest for a while.",
+       "You have rested for a while.",
+       "Did you rest?"
+      ],
+      "answer": 0,
+      "x": "Luego le dijo al niño que descansara un rato.",
+      "why": "Le dijo que descansara = he told him to rest."
+     },
+     {
+      "q": "What was the boy doing?",
+      "options": [
+       "Waving hello from the beach",
+       "Moving his arms and going under",
+       "Getting out of the water quickly"
+      ],
+      "answer": 1,
+      "x": "Había un niño que, sin duda, tenía problemas: movía los brazos y se hundía.",
+      "why": "Se hundía = he was going under."
+     },
+     {
+      "q": "Was anyone hurt?",
+      "options": [
+       "No, it was just a scare",
+       "Yes, but it wasn't serious",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Al final todo salió bien: solo fue un susto.",
+      "why": "Un susto = a scare."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "As a girl, every December we went to the beach.",
+      "x": "De niña, todos los diciembres íbamos a la playa.",
+      "alts": [
+       "Cuando era niña, todos los diciembres íbamos a la playa."
+      ]
+     },
+     {
+      "en": "Suddenly, the lady got up in a fright.",
+      "x": "De repente, la señora se levantó asustada."
+     },
+     {
+      "en": "He told him to rest for a while.",
+      "x": "Le dijo que descansara un rato."
+     },
+     {
+      "en": "In the end everything turned out fine.",
+      "x": "Al final todo salió bien.",
+      "alts": [
+       "Finalmente todo salió bien."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We couldn't get him out on our own, so we called the lifeguard.",
+      "x": "No podíamos sacarlo solos, así que llamamos al salvavidas.",
+      "alts": [
+       "No pudimos sacarlo solos, así que llamamos al salvavidas."
+      ]
+     },
+     {
+      "en": "It was just a scare.",
+      "x": "Solo fue un susto.",
+      "alts": [
+       "Fue solo un susto."
+      ]
+     },
+     {
+      "en": "When I woke up, there was a lady next to me.",
+      "x": "Cuando me desperté, había una señora a mi lado.",
+      "alts": [
+       "Al despertar, había una señora a mi lado.",
+       "Cuando desperté, había una señora a mi lado."
+      ]
+     },
+     {
+      "en": "Someone shouted that nobody should move.",
+      "x": "Alguien gritó que no se moviera nadie.",
+      "alts": [
+       "Alguien gritó que nadie se moviera."
+      ]
+     },
+     {
+      "en": "Every Sunday we went to my grandparents' farm. One day, suddenly, the power went off. My grandfather told us not to be afraid.",
+      "x": "Todos los domingos íbamos a la finca de mis abuelos. Un día, de repente, se fue la luz. Mi abuelo nos dijo que no tuviéramos miedo."
+     },
+     {
+      "en": "The lifeguard was a very tall man with a calm voice.",
+      "x": "El salvavidas era un hombre altísimo con una voz tranquila.",
+      "alts": [
+       "El salvavidas era un hombre muy alto con una voz tranquila."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a short story from your childhood: the scene, the problem, what people did, how it was solved and how it ended. Describe someone, and report something someone said.",
+      "checks": [
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperfecto",
+        "label": "the scene in the imperfect: íbamos"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "what happened in the preterite: llamamos"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "de repente",
+         "de pronto",
+         "un día",
+         "en ese momento"
+        ],
+        "label": "the problem: de repente"
+       },
+       {
+        "type": "regex",
+        "pattern": "(dijo|pidió|gritó|explicó|contó) que",
+        "label": "what someone said: le dijo que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al final",
+         "finalmente",
+         "por fin",
+         "desde entonces"
+        ],
+        "label": "the ending: al final"
+       }
+      ],
+      "model": "Cuando tenía ocho años, pasábamos las vacaciones en la finca de mi tío. Una tarde jugábamos al escondido cerca del río. De repente, mi primo Felipe se resbaló y cayó al agua. Felipe era un niño flaquito y no sabía nadar bien. Mi hermana corrió a buscar a mi tío, que llegó enseguida y lo sacó. Después nos dijo que nunca más jugáramos solos cerca del río. Al final todo salió bien, pero desde entonces le tengo miedo al agua."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Suddenly, the phone rang\": which one?",
+      "options": [
+       "Al final, sonaba el teléfono.",
+       "De repente, sonó el teléfono.",
+       "De repente, sonaba un teléfono."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He told me to wait\": Me dijo que ___.",
+      "options": [
+       "esperé",
+       "espero",
+       "esperara"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "La macrofunción narrativa en B2: las cinco etapas del relato",
+  "_test": [
+   [
+    "Which stage is this?|The opening scene|The problem that breaks the calm|How it ended",
+    {
+     "q": "How often did they go to the beach?",
+     "options": [
+      "Every December",
+      "Only one December",
+      "Several times a year"
+     ],
+     "answer": 0,
+     "x": "De niña, todos los diciembres íbamos a la playa en Santa Marta.",
+     "why": "Íbamos = we used to go."
+    }
+   ],
+   [
+    "What does de repente bring in?|A description of the beach|The happy ending|The problem",
+    {
+     "q": "What happened?",
+     "options": [
+      "The lady woke up with a scream",
+      "The lady sat down next to me",
+      "The lady got up in a fright"
+     ],
+     "answer": 2,
+     "x": "De repente, la señora que estaba a mi lado se levantó asustada.",
+     "why": "De repente = suddenly. Asustada = frightened."
+    }
+   ],
+   [
+    "Why descansara and not descansa?|He reports an order|The boy is resting now|It's a question",
+    {
+     "q": "What did he say to the boy?",
+     "options": [
+      "Rest for a while.",
+      "You have rested for a while.",
+      "Did you rest?"
+     ],
+     "answer": 0,
+     "x": "Luego le dijo al niño que descansara un rato.",
+     "why": "Le dijo que descansara = he told him to rest."
+    }
+   ],
+   [
+    "What does this sentence do in the story?|Ends the story|Pauses to describe the scene|Reports what was said",
+    {
+     "q": "What was the boy doing?",
+     "options": [
+      "Waving hello from the beach",
+      "Moving his arms and going under",
+      "Getting out of the water quickly"
+     ],
+     "answer": 1,
+     "x": "Había un niño que, sin duda, tenía problemas: movía los brazos y se hundía.",
+     "why": "Se hundía = he was going under."
+    }
+   ],
+   [
+    "Why does the story end this way?|It closes the arc for the reader|It starts a second problem, a worse one|It describes him",
+    {
+     "q": "Was anyone hurt?",
+     "options": [
+      "No, it was just a scare",
+      "Yes, but it wasn't serious",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Al final todo salió bien: solo fue un susto.",
+     "why": "Un susto = a scare."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a short story from your childhood: the scene, the problem, what people did, how it was solved and how it ended. Describe someone, and report something someone said.",
+     "checks": [
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperfecto",
+       "label": "the scene in the imperfect: íbamos"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "what happened in the preterite: llamamos"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "de repente",
+        "de pronto",
+        "un día",
+        "en ese momento"
+       ],
+       "label": "the problem: de repente"
+      },
+      {
+       "type": "regex",
+       "pattern": "(dijo|pidió|gritó|explicó|contó) que",
+       "label": "what someone said: le dijo que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al final",
+        "finalmente",
+        "por fin",
+        "desde entonces"
+       ],
+       "label": "the ending: al final"
+      }
+     ],
+     "model": "Cuando tenía ocho años, pasábamos las vacaciones en la finca de mi tío. Una tarde jugábamos al escondido cerca del río. De repente, mi primo Felipe se resbaló y cayó al agua. Felipe era un niño flaquito y no sabía nadar bien. Mi hermana corrió a buscar a mi tío, que llegó enseguida y lo sacó. Después nos dijo que nunca más jugáramos solos cerca del río. Al final todo salió bien, pero desde entonces le tengo miedo al agua."
+    }
+   ],
+   [
+    "¿Cuál es la etapa que introduce el problema que rompe la calma inicial?|Situación final|Complicación|Resolución",
+    {
+     "q": "\"Suddenly, the phone rang\": which one?",
+     "options": [
+      "Al final, sonaba el teléfono.",
+      "De repente, sonó el teléfono.",
+      "De repente, sonaba un teléfono."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué puede insertarse dentro de una narración sin romper su hilo?|Solo diálogo directo|Una descripción o un diálogo en estilo indirecto|Nada, debe ser puramente narrativa",
+    {
+     "q": "\"He told me to wait\": Me dijo que ___.",
+     "options": [
+      "esperé",
+      "espero",
+      "esperara"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gn-descriptiva-personas-b2": {
+  "id": "gn-descriptiva-personas-b2",
+  "title": "Describing people with comparisons",
+  "canDo": "describe a person in detail, with comparisons",
+  "intro": "To describe someone, say who they are, give two or three details, and finish with a comparison or what you think of them.",
+  "words": [
+   {
+    "x": "Me encontré con…",
+    "en": "I ran into…"
+   },
+   {
+    "x": "aparentar",
+    "en": "to look (a certain age)"
+   },
+   {
+    "x": "delgado como un esqueleto",
+    "en": "thin as a rail"
+   },
+   {
+    "x": "parecer un palo",
+    "en": "to look like a stick"
+   },
+   {
+    "x": "ser como…",
+    "en": "to be like…"
+   },
+   {
+    "x": "una vieja amiga",
+    "en": "an old friend"
+   },
+   {
+    "x": "acabar de",
+    "en": "to have just"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Who they are"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ángel es el vecino del cuarto piso</i>: Ángel is the neighbour on the fourth floor",
+     "<i>Ayer me encontré con Eva, una vieja amiga</i>: Yesterday I ran into Eva, an old friend",
+     "<i>Es un chico celoso y posesivo</i>: He's a jealous, possessive man"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Details"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es de pelo rizado y ojos negros</i>: She has curly hair and dark eyes",
+     "<i>Aparenta diez años más</i>: He looks ten years older",
+     "<i>Es típico de él llegar tarde</i>: It's typical of him to arrive late"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Comparisons"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>fuerte como un toro</i>: as strong as an ox (<i>toro</i> is bull)",
+     "<i>lento como una tortuga</i>: as slow as a tortoise",
+     "<i>flaco como un palo</i>: as thin as a rake (<i>palo</i> is stick)",
+     "<i>delgado como un esqueleto</i>: as thin as a skeleton",
+     "<i>parece un palo</i>: he looks like a stick",
+     "<i>es como un sol</i>: she's a ray of sunshine",
+     "<i>es como tener un vigilante fantasma</i>: it's like having a ghost for a security guard"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Retrato de un vecino",
+    "html": "Ángel es un chico celoso y posesivo, casi obsesivo. Es característico de él aparecer con un pijama que le queda flojo, con la cara amarillenta y despeinado, para decir a cualquier vecino que baje el volumen de la radio o de la tele. Es como tener un vigilante fantasma. No es un grave problema, pero es muy desagradable."
+   },
+   {
+    "t": "h",
+    "text": "Before you finish"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The first sentence says who the person is.",
+     "There are two or three real details.",
+     "There is a comparison, or what you think of the person."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ayer me encontré con Eva, que es una vieja amiga mía que acaba de volver de Nueva York.",
+      "en": "Yesterday I ran into Eva, an old friend of mine who has just come back from New York."
+     },
+     {
+      "x": "Está delgada como un esqueleto y aparenta diez años más.",
+      "en": "She's as thin as a skeleton and looks ten years older."
+     },
+     {
+      "x": "Parece un palo, sus brazos son como espaguetis.",
+      "en": "She looks like a stick, her arms are like spaghetti."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Who: Ángel es el vecino del cuarto piso.",
+   "Details: Aparenta diez años más. Es de pelo rizado.",
+   "Comparison with como: fuerte como un toro",
+   "Comparison with parecer: Parece un palo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is Ángel?",
+      "options": [
+       "A neighbour",
+       "A fourth cousin",
+       "The caretaker"
+      ],
+      "answer": 0,
+      "x": "Ángel es el vecino del cuarto piso.",
+      "why": "El vecino del cuarto piso = the neighbour on the fourth floor."
+     },
+     {
+      "q": "How old does he look?",
+      "options": [
+       "Younger than he is",
+       "Older than he is",
+       "Exactly his age"
+      ],
+      "answer": 1,
+      "x": "Aparenta diez años más de los que tiene.",
+      "why": "Aparenta = he looks (an age)."
+     },
+     {
+      "q": "Does the writer like having Ángel as a neighbour?",
+      "options": [
+       "Yes, the building feels safer with him",
+       "We don't know, he is never there",
+       "No, he feels watched"
+      ],
+      "answer": 2,
+      "x": "Es como tener un vigilante fantasma en el edificio.",
+      "why": "Un vigilante fantasma = a ghost security guard."
+     },
+     {
+      "q": "What does he look like?",
+      "options": [
+       "He's very tall",
+       "He's very thin",
+       "He's very strong"
+      ],
+      "answer": 1,
+      "x": "Está flaco como un palo.",
+      "why": "Flaco como un palo = as thin as a rake."
+     },
+     {
+      "q": "What is my brother like?",
+      "options": [
+       "He's quiet",
+       "He's very old",
+       "He's slow"
+      ],
+      "answer": 2,
+      "x": "Mi hermano es lento como una tortuga.",
+      "why": "Lento como una tortuga = as slow as a tortoise."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Yesterday I ran into Eva, an old friend.",
+      "x": "Ayer me encontré con Eva, una vieja amiga.",
+      "alts": [
+       "Ayer me encontré a Eva, una vieja amiga."
+      ]
+     },
+     {
+      "en": "He looks ten years older.",
+      "x": "Aparenta diez años más.",
+      "alts": [
+       "Parece diez años mayor."
+      ]
+     },
+     {
+      "en": "My grandfather is as strong as an ox.",
+      "x": "Mi abuelo es fuerte como un toro."
+     },
+     {
+      "en": "It's typical of him to arrive late.",
+      "x": "Es típico de él llegar tarde."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "She's tall, with short grey hair.",
+      "x": "Es alta, de pelo corto y gris.",
+      "alts": [
+       "Es alta, con el pelo corto y gris."
+      ]
+     },
+     {
+      "en": "He's as thin as a rake.",
+      "x": "Está flaco como un palo.",
+      "alts": [
+       "Es flaco como un palo."
+      ]
+     },
+     {
+      "en": "My brother is as slow as a turtle.",
+      "x": "Mi hermano es lento como una tortuga."
+     },
+     {
+      "en": "It's like having a ghost in the house.",
+      "x": "Es como tener un fantasma en la casa."
+     },
+     {
+      "en": "Ángel is the neighbour on the fourth floor. He always turns up in his pyjamas. It's not a serious problem, but it's unpleasant.",
+      "x": "Ángel es el vecino del cuarto piso. Siempre aparece en pijama. No es un problema grave, pero es desagradable."
+     },
+     {
+      "en": "The new boss says little, but always very precisely.",
+      "x": "La nueva jefa habla poco, pero siempre con mucha precisión."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe someone you know well: who they are, two or three details, and a comparison or what they are like with other people.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(es|era) (un|una|el|la|mi)\\b",
+        "label": "who they are: es la hermana de…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "aparenta",
+         "típico de",
+         "de pelo",
+         "de ojos",
+         "mide",
+         "tiene "
+        ],
+        "label": "a detail: de pelo corto, aparenta"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "como un",
+         "como una",
+         "parece un",
+         "parece una",
+         "es como"
+        ],
+        "label": "a comparison: fuerte como un toro, es como…"
+       }
+      ],
+      "model": "Mi tía Rocío es la hermana menor de mi mamá. Es bajita, de pelo rizado y ojos negros, y aparenta mucho menos edad de la que tiene. Es típico de ella llegar a las fiestas con una torta hecha por ella misma. Es como un sol: cuando entra, todo el mundo sonríe."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He's as strong as an ox\": Es fuerte como un ___.",
+      "options": [
+       "toro",
+       "palo",
+       "hueso"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"She looks ten years older\": ___ diez años más.",
+      "options": [
+       "Se ve como",
+       "Mira",
+       "Aparenta"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Describir personas en B2: anclaje, aspectualización, puesta en relación",
+  "_test": [
+   [
+    "Which step is this?|Saying who he is|Comparing him|A concrete detail",
+    {
+     "q": "Who is Ángel?",
+     "options": [
+      "A neighbour",
+      "A fourth cousin",
+      "The caretaker"
+     ],
+     "answer": 0,
+     "x": "Ángel es el vecino del cuarto piso.",
+     "why": "El vecino del cuarto piso = the neighbour on the fourth floor."
+    }
+   ],
+   [
+    "How old does he look?|Younger than he is|Older than he is|Exactly his age",
+    {
+     "q": "How old does he look?",
+     "options": [
+      "Younger than he is",
+      "Older than he is",
+      "Exactly his age"
+     ],
+     "answer": 1,
+     "x": "Aparenta diez años más de los que tiene.",
+     "why": "Aparenta = he looks (an age)."
+    }
+   ],
+   [
+    "What does this comparison show?|That he works as a guard|Where he goes at night|How the writer feels about him",
+    {
+     "q": "Does the writer like having Ángel as a neighbour?",
+     "options": [
+      "Yes, the building feels safer with him",
+      "We don't know, he is never there",
+      "No, he feels watched"
+     ],
+     "answer": 2,
+     "x": "Es como tener un vigilante fantasma en el edificio.",
+     "why": "Un vigilante fantasma = a ghost security guard."
+    }
+   ],
+   [
+    "Which description is subjective?|Mide un metro ochenta|Está flaco como un palo|Tiene sesenta y tantos años",
+    {
+     "q": "What does he look like?",
+     "options": [
+      "He's very tall",
+      "He's very thin",
+      "He's very strong"
+     ],
+     "answer": 1,
+     "x": "Está flaco como un palo.",
+     "why": "Flaco como un palo = as thin as a rake."
+    }
+   ],
+   [
+    "Why una tortuga and not un perro?|Dogs are fast|Turtles are pets|The comparison is fixed",
+    {
+     "q": "What is my brother like?",
+     "options": [
+      "He's quiet",
+      "He's very old",
+      "He's slow"
+     ],
+     "answer": 2,
+     "x": "Mi hermano es lento como una tortuga.",
+     "why": "Lento como una tortuga = as slow as a tortoise."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe someone you know well: who they are, two or three details, and a comparison or what they are like with other people.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(es|era) (un|una|el|la|mi)\\b",
+       "label": "who they are: es la hermana de…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "aparenta",
+        "típico de",
+        "de pelo",
+        "de ojos",
+        "mide",
+        "tiene "
+       ],
+       "label": "a detail: de pelo corto, aparenta"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "como un",
+        "como una",
+        "parece un",
+        "parece una",
+        "es como"
+       ],
+       "label": "a comparison: fuerte como un toro, es como…"
+      }
+     ],
+     "model": "Mi tía Rocío es la hermana menor de mi mamá. Es bajita, de pelo rizado y ojos negros, y aparenta mucho menos edad de la que tiene. Es típico de ella llegar a las fiestas con una torta hecha por ella misma. Es como un sol: cuando entra, todo el mundo sonríe."
+    }
+   ],
+   [
+    "¿Qué hace el \"anclaje\" en una descripción de personas?|Compara con algo|Fija de quién se habla|Da la conclusión",
+    {
+     "q": "\"He's as strong as an ox\": Es fuerte como un ___.",
+     "options": [
+      "toro",
+      "palo",
+      "hueso"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Parece un palo, sus brazos son como espaguetis.\" ¿Qué punto de vista es?|Objetivo|Subjetivo|Ninguno",
+    {
+     "q": "\"She looks ten years older\": ___ diez años más.",
+     "options": [
+      "Se ve como",
+      "Mira",
+      "Aparenta"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gn-descriptiva-lugares-b2": {
+  "id": "gn-descriptiva-lugares-b2",
+  "title": "Describing places and rooms",
+  "canDo": "describe a place you know and tell a story about it",
+  "intro": "To describe a place, say what it's like, go through its parts in order, and compare it with somewhere else. You can finish with a story that happened there.",
+  "words": [
+   {
+    "x": "hallarse",
+    "en": "to be located"
+   },
+   {
+    "x": "luminoso",
+    "en": "bright"
+   },
+   {
+    "x": "espacioso",
+    "en": "spacious"
+   },
+   {
+    "x": "en comparación con",
+    "en": "compared to"
+   },
+   {
+    "x": "abuhardillado",
+    "en": "attic (room)"
+   },
+   {
+    "x": "el techo",
+    "en": "the ceiling"
+   },
+   {
+    "x": "la choza",
+    "en": "the shack"
+   },
+   {
+    "x": "componerse de",
+    "en": "to be made up of"
+   },
+   {
+    "x": "el desván",
+    "en": "the attic (Colombia: el altillo)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What it's like"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La casa resulta muy acogedora</i>: The house is very cosy",
+     "<i>Es luminosa y espaciosa</i>: It's bright and spacious",
+     "<i>Recuerdo aquella casa como un lugar mágico</i>: I remember that house as a magical place"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Where it is and its parts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se halla en el campo</i>, <i>Se encuentra en el campo</i>: It's in the countryside (<i>hallarse</i> is formal)",
+     "<i>a las afueras del pueblo</i>: on the outskirts of the town",
+     "<i>Se compone de dos pisos</i>: It's made up of two floors",
+     "<i>Por una escalera se llega al desván</i>: A staircase takes you up to the attic. In Colombia people say <i>el altillo</i>, and in Antioquia <i>el zarzo</i>.",
+     "<i>Al fondo está la cocina</i>: At the back is the kitchen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Comparing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>En comparación con mi casa, parece un palacio</i>: Compared to my house, it looks like a palace",
+     "<i>parece una choza</i>: it looks like a shack",
+     "<i>parece una caja de fósforos</i>: it looks like a matchbox"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "A story"
+   },
+   {
+    "t": "p",
+    "html": "Start with <i>un día</i>, <i>una tarde</i> or <i>una noche</i> (one day, one afternoon, one night) and the preterite: <i>Un día subí sola</i>, One day I went up on my own."
+   },
+   {
+    "t": "model",
+    "title": "La casa de mis abuelos",
+    "html": "Cuando mis hermanos y yo éramos pequeños, veraneábamos con mis abuelos en el campo. Recuerdo aquella casa como un lugar mágico. Se componía de dos pisos, más un desván y un sótano. Los dos pisos intermedios no tenían ningún interés para nosotros; eran «normales». Pero por una escalera estrecha de madera se llegaba al desván: una habitación abuhardillada con una sola ventana en el techo, llena de muebles antiguos, espejos, y un loro disecado. Un día subí sola, tropecé en la oscuridad y caí encima del loro. Me pareció que me hablaba, y salí corriendo asustadísima, hasta que descubrí que era mi hermano pequeño, escondido detrás."
+   },
+   {
+    "t": "h",
+    "text": "Before you finish"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The first sentence says what the place is like.",
+     "The parts come in order: floor by floor, or from outside to inside.",
+     "You compare the place with somewhere else.",
+     "You tell something that happened there."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La casa se halla en el campo, es luminosa y espaciosa.",
+      "en": "The house is in the countryside, bright and spacious."
+     },
+     {
+      "x": "En comparación con mi casa, aquel apartamento parece una choza.",
+      "en": "Compared to my house, that apartment looks like a shack."
+     },
+     {
+      "x": "Era una habitación abuhardillada con una sola ventana en el techo.",
+      "en": "It was an attic room with a single window in the ceiling."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "What it's like: La casa resulta muy acogedora.",
+   "Its parts: Se compone de dos pisos.",
+   "Comparing: En comparación con mi casa, parece un palacio.",
+   "A story: Un día… + preterite"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How does she remember the house?",
+      "options": [
+       "As an old place",
+       "As a magical place",
+       "As a place with a secret"
+      ],
+      "answer": 1,
+      "x": "Recuerdo aquella casa como un lugar mágico.",
+      "why": "Recuerdo … como = I remember … as."
+     },
+     {
+      "q": "How many floors did the house have?",
+      "options": [
+       "Two",
+       "One, with a patio",
+       "Three"
+      ],
+      "answer": 0,
+      "x": "Se componía de dos pisos, con un corredor alrededor del patio.",
+      "why": "Se componía de = it was made up of. Dos pisos = two floors."
+     },
+     {
+      "q": "What is the zarzo?",
+      "options": [
+       "The cellar under the kitchen",
+       "The attic",
+       "The garden at the back"
+      ],
+      "answer": 1,
+      "x": "Por una escalera estrecha se llegaba al zarzo.",
+      "why": "El zarzo = the attic, in Antioquia. Elsewhere, el altillo."
+     },
+     {
+      "q": "What happened when she went up?",
+      "options": [
+       "She felt something grab her foot",
+       "She fell and broke her foot in the dark",
+       "She found someone asleep"
+      ],
+      "answer": 0,
+      "x": "Un día subí sola, tropecé en la oscuridad y sentí que algo me agarraba el pie.",
+      "why": "Algo me agarraba el pie = something was grabbing my foot."
+     },
+     {
+      "q": "Which was smaller?",
+      "options": [
+       "The farmhouse",
+       "They were the same",
+       "The flat"
+      ],
+      "answer": 2,
+      "x": "En comparación con la finca, nuestro apartamento parecía una caja de fósforos.",
+      "why": "Una caja de fósforos = a matchbox."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I remember that house as a magical place.",
+      "x": "Recuerdo aquella casa como un lugar mágico.",
+      "alts": [
+       "Recuerdo esa casa como un lugar mágico."
+      ]
+     },
+     {
+      "en": "The building is made up of four floors.",
+      "x": "El edificio se compone de cuatro pisos.",
+      "alts": [
+       "El edificio está formado por cuatro pisos.",
+       "El edificio tiene cuatro pisos."
+      ]
+     },
+     {
+      "en": "The house is on the outskirts of the town.",
+      "x": "La casa se encuentra a las afueras del pueblo.",
+      "alts": [
+       "La casa [queda|está] a las afueras del pueblo."
+      ]
+     },
+     {
+      "en": "Compared with the farm, the flat seemed tiny.",
+      "x": "En comparación con la finca, el apartamento parecía diminuto.",
+      "alts": [
+       "En comparación con la finca, el apartamento parecía [diminuto|pequeñísimo|muy pequeño]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We spent the December holidays at the farm.",
+      "x": "Pasábamos las vacaciones de diciembre en la finca."
+     },
+     {
+      "en": "The flat is divided into two areas.",
+      "x": "El apartamento se divide en dos zonas."
+     },
+     {
+      "en": "Unlike the city, the farm was very quiet.",
+      "x": "A diferencia de la ciudad, la finca era muy tranquila."
+     },
+     {
+      "en": "It was bright, spacious and very cool.",
+      "x": "Era luminosa, espaciosa y muy fresca."
+     },
+     {
+      "en": "A narrow staircase led up to the attic. It was full of trunks and old furniture. One day I went up alone.",
+      "x": "Por una escalera estrecha se llegaba al altillo. Estaba lleno de baúles y muebles viejos. Un día subí sola.",
+      "alts": [
+       "Por una escalera estrecha se llegaba al [altillo|zarzo|ático]. Estaba lleno de baúles y muebles viejos. Un día subí [sola|solo]."
+      ]
+     },
+     {
+      "en": "There was a veranda full of flowers around the courtyard.",
+      "x": "Había un corredor lleno de flores alrededor del patio."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a place from your childhood: what it was like, its parts, a comparison with somewhere else, and a short story that happened there.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "recuerdo",
+         "me acuerdo de",
+         "era un lugar",
+         "era una casa",
+         "resulta"
+        ],
+        "label": "what it was like: Recuerdo aquella casa como…"
+       },
+       {
+        "type": "regex",
+        "pattern": "se (componía|compone|divide|dividía) (de|en)|tenía (dos|tres|cuatro) (pisos|cuartos|habitaciones)|(al|en el) (fondo|segundo piso|primer piso)",
+        "label": "its parts: se componía de, al fondo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en comparación con",
+         "a diferencia de",
+         "comparado con",
+         "más que",
+         "menos que"
+        ],
+        "label": "a comparison: en comparación con"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "un día",
+         "una vez",
+         "una noche",
+         "una tarde"
+        ],
+        "label": "a story: un día…"
+       }
+      ],
+      "model": "Recuerdo la casa de mi abuela en Popayán como un lugar enorme y blanco. Se componía de un solo piso, con cuartos alrededor de un patio con una fuente. Al fondo estaba la cocina, que siempre olía a café. En comparación con nuestro apartamento, parecía un palacio. Una tarde me escondí en el clóset de mi abuela y me quedé dormida; me buscaron durante dos horas."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The house is made up of two floors\": La casa se compone ___ dos pisos.",
+      "options": [
+       "de",
+       "en",
+       "por"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Compared to my house\": which one?",
+      "options": [
+       "Comparación de mi casa",
+       "En comparación con mi casa",
+       "En comparando con la casa mía"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Describir lugares en B2: de la planta a la anécdota",
+  "_test": [
+   [
+    "Which step opens the description?|A room-by-room tour|An overall impression|A comparison",
+    {
+     "q": "How does she remember the house?",
+     "options": [
+      "As an old place",
+      "As a magical place",
+      "As a place with a secret"
+     ],
+     "answer": 1,
+     "x": "Recuerdo aquella casa como un lugar mágico.",
+     "why": "Recuerdo … como = I remember … as."
+    }
+   ],
+   [
+    "What does se componía de give?|The house's parts, floor by floor|What it cost to build back in the day|Who lived there",
+    {
+     "q": "How many floors did the house have?",
+     "options": [
+      "Two",
+      "One, with a patio",
+      "Three"
+     ],
+     "answer": 0,
+     "x": "Se componía de dos pisos, con un corredor alrededor del patio.",
+     "why": "Se componía de = it was made up of. Dos pisos = two floors."
+    }
+   ],
+   [
+    "What is the zarzo?|The cellar underneath the kitchen|The attic, in Antioquia|The back garden",
+    {
+     "q": "What is the zarzo?",
+     "options": [
+      "The cellar under the kitchen",
+      "The attic",
+      "The garden at the back"
+     ],
+     "answer": 1,
+     "x": "Por una escalera estrecha se llegaba al zarzo.",
+     "why": "El zarzo = the attic, in Antioquia. Elsewhere, el altillo."
+    }
+   ],
+   [
+    "How does the description end?|With a small story from that room|With the price of the farm|With a list of rooms",
+    {
+     "q": "What happened when she went up?",
+     "options": [
+      "She felt something grab her foot",
+      "She fell and broke her foot in the dark",
+      "She found someone asleep"
+     ],
+     "answer": 0,
+     "x": "Un día subí sola, tropecé en la oscuridad y sentí que algo me agarraba el pie.",
+     "why": "Algo me agarraba el pie = something was grabbing my foot."
+    }
+   ],
+   [
+    "What is being compared?|Two different farms|The matches and the box|The flat and the farm",
+    {
+     "q": "Which was smaller?",
+     "options": [
+      "The farmhouse",
+      "They were the same",
+      "The flat"
+     ],
+     "answer": 2,
+     "x": "En comparación con la finca, nuestro apartamento parecía una caja de fósforos.",
+     "why": "Una caja de fósforos = a matchbox."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a place from your childhood: what it was like, its parts, a comparison with somewhere else, and a short story that happened there.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "recuerdo",
+        "me acuerdo de",
+        "era un lugar",
+        "era una casa",
+        "resulta"
+       ],
+       "label": "what it was like: Recuerdo aquella casa como…"
+      },
+      {
+       "type": "regex",
+       "pattern": "se (componía|compone|divide|dividía) (de|en)|tenía (dos|tres|cuatro) (pisos|cuartos|habitaciones)|(al|en el) (fondo|segundo piso|primer piso)",
+       "label": "its parts: se componía de, al fondo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en comparación con",
+        "a diferencia de",
+        "comparado con",
+        "más que",
+        "menos que"
+       ],
+       "label": "a comparison: en comparación con"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "un día",
+        "una vez",
+        "una noche",
+        "una tarde"
+       ],
+       "label": "a story: un día…"
+      }
+     ],
+     "model": "Recuerdo la casa de mi abuela en Popayán como un lugar enorme y blanco. Se componía de un solo piso, con cuartos alrededor de un patio con una fuente. Al fondo estaba la cocina, que siempre olía a café. En comparación con nuestro apartamento, parecía un palacio. Una tarde me escondí en el clóset de mi abuela y me quedé dormida; me buscaron durante dos horas."
+    }
+   ],
+   [
+    "¿Qué orden sigue típicamente el recorrido de un lugar?|Aleatorio|Lógico: planta por planta, de fuera hacia dentro|Alfabético",
+    {
+     "q": "\"The house is made up of two floors\": La casa se compone ___ dos pisos.",
+     "options": [
+      "de",
+      "en",
+      "por"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué distingue una descripción viva de una lista de habitaciones?|Usar más adjetivos|Incluir una pequeña anécdota ocurrida allí|Ser más larga",
+    {
+     "q": "\"Compared to my house\": which one?",
+     "options": [
+      "Comparación de mi casa",
+      "En comparación con mi casa",
+      "En comparando con la casa mía"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-presentacion-publica-b2": {
+  "id": "gn-presentacion-publica-b2",
+  "title": "Giving a longer talk",
+  "canDo": "give a talk in which you argue for something",
+  "intro": "These are phrases for a talk of several minutes: opening, pointing to the screen, giving your reasons and closing. Speak to the audience with ustedes.",
+  "words": [
+   {
+    "x": "Muchos de ustedes…",
+    "en": "Many of you…"
+   },
+   {
+    "x": "Resumiendo",
+    "en": "To sum up"
+   },
+   {
+    "x": "¿Podríamos añadir…?",
+    "en": "Could we add…?"
+   },
+   {
+    "x": "las cifras",
+    "en": "the figures"
+   },
+   {
+    "x": "el teletrabajo",
+    "en": "remote working"
+   },
+   {
+    "x": "a continuación",
+    "en": "next"
+   },
+   {
+    "x": "para concluir",
+    "en": "to conclude"
+   },
+   {
+    "x": "en definitiva",
+    "en": "in short, all in all"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Opening"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Buenos días a todos</i>: Good morning, everyone",
+     "<i>Antes de empezar, quiero mostrarles algo</i>: Before I start, I want to show you something",
+     "<i>Muchos de ustedes seguramente conocerán…</i>: Many of you probably know… The future here is a guess about now.",
+     "<i>Sin embargo, quisiera presentar algunos datos que, tal vez, sean una novedad</i>: However, I'd like to present some facts that may be new to you"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Pointing to the screen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>como pueden ver en la pantalla</i>: as you can see on the screen",
+     "<i>como pueden ver en la diapositiva</i>: as you can see on the slide",
+     "<i>como pueden ver en sus documentos</i>: as you can see in your handouts"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Giving reasons"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mi argumento es que…</i>: My argument is that…",
+     "<i>primero</i>, <i>segundo</i>, <i>tercero</i>: first, second, third",
+     "<i>a continuación</i>: next",
+     "<i>¿Podríamos añadir algo más? Sin duda, pero…</i>: Could we add anything else? Certainly, but…",
+     "<i>estos puntos bastan para…</i>: these points are enough to…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Closing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>resumiendo</i>, <i>en resumen</i>: to sum up",
+     "<i>para concluir</i>, <i>en conclusión</i>: to conclude, in conclusion",
+     "<i>en definitiva</i>, <i>en suma</i>: in short (formal)",
+     "<i>Si no tienen más preguntas, muchas gracias por su atención</i>: If you have no more questions, thank you very much for your attention"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Charla: el teletrabajo, cinco años después",
+    "html": "Buenos días a todos. Antes de empezar, quiero mostrarles algo. (Muestra un cuaderno de notas.) Esto era mi oficina en 2020: una libreta y una mesa de cocina. Muchos de ustedes seguramente conocerán las cifras generales sobre el teletrabajo. Sin embargo, quisiera presentar algunos datos que, tal vez, sean una novedad, como pueden ver en la pantalla.<br><br>Mi argumento hoy es que el teletrabajo no ha cumplido lo que prometía. Primero, los datos muestran que la productividad apenas ha cambiado. Segundo, el aislamiento social ha aumentado de forma notable. Y tercero, la frontera entre el trabajo y la vida personal se ha vuelto más difícil de trazar, no más fácil. ¿Podríamos añadir algo más? Sin duda, pero estos tres puntos bastan para cuestionar el entusiasmo inicial.<br><br>Resumiendo, el teletrabajo trajo libertad, pero también un costo que rara vez se menciona. Si no tienen más preguntas, muchas gracias por su atención."
+   },
+   {
+    "t": "h",
+    "text": "Before you finish"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You open with something to look at or a surprising fact.",
+     "You say what the audience probably knows, then add something new.",
+     "You point to the screen or to a document.",
+     "You give reasons for your argument.",
+     "You sum up and thank the audience."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Muchos de ustedes seguramente conocerán estas cifras.",
+      "en": "Many of you probably know these figures."
+     },
+     {
+      "x": "¿Podríamos añadir algo más?",
+      "en": "Could we add anything else?"
+     },
+     {
+      "x": "Resumiendo, el teletrabajo trajo libertad, pero también un costo.",
+      "en": "To sum up, remote work brought freedom, but also a cost."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Opening: Antes de empezar, quiero mostrarles algo.",
+   "What they know: Muchos de ustedes seguramente conocerán…",
+   "Pointing: Como pueden ver en la pantalla…",
+   "Closing: Resumiendo… En definitiva… En suma…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where did she work in 2020?",
+      "options": [
+       "With just a notebook",
+       "In a large office",
+       "In a notebook shop"
+      ],
+      "answer": 0,
+      "x": "Esta libreta fue mi oficina en 2020.",
+      "why": "La libreta = the notebook."
+     },
+     {
+      "q": "What does conocerán mean here?",
+      "options": [
+       "They'll learn about them later",
+       "They probably know them",
+       "They must learn them now"
+      ],
+      "answer": 1,
+      "x": "Muchos de ustedes seguramente conocerán las cifras.",
+      "why": "The future can be a guess about now: conocerán = they probably know."
+     },
+     {
+      "q": "You're giving a talk and want everyone to look at the screen. What do you say?",
+      "options": [
+       "Como puedes ver en la pantalla, señores...",
+       "Como puede ver en la pantalla...",
+       "Como pueden ver en la pantalla..."
+      ],
+      "answer": 2,
+      "why": "Pueden goes with ustedes, the whole audience."
+     },
+     {
+      "q": "Does she think she has given enough reasons?",
+      "options": [
+       "No, she wants to add a few more",
+       "Yes, these are enough",
+       "She isn't sure"
+      ],
+      "answer": 1,
+      "x": "¿Podríamos añadir algo más? Sin duda, pero estos puntos bastan.",
+      "why": "Bastan = they are enough."
+     },
+     {
+      "q": "What did remote work bring?",
+      "options": [
+       "Freedom, at a cost",
+       "Freedom and lower costs",
+       "Higher costs and no freedom"
+      ],
+      "answer": 0,
+      "x": "En definitiva, el teletrabajo trajo libertad, pero también un costo.",
+      "why": "En definitiva = in short. Un costo = a cost."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Before I start, I want to show you something. (to an audience)",
+      "x": "Antes de empezar, quiero mostrarles algo.",
+      "alts": [
+       "Antes de empezar, quisiera mostrarles algo."
+      ]
+     },
+     {
+      "en": "As you can see on the screen, sales fell. (to an audience)",
+      "x": "Como pueden ver en la pantalla, las ventas bajaron."
+     },
+     {
+      "en": "Many of you will probably know these figures.",
+      "x": "Muchos de ustedes seguramente conocerán estas cifras."
+     },
+     {
+      "en": "Could we add anything else?",
+      "x": "¿Podríamos añadir algo más?",
+      "alts": [
+       "¿Podríamos agregar algo más?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "My argument is that remote work did not deliver what it promised.",
+      "x": "Mi argumento es que el teletrabajo no cumplió lo que prometía."
+     },
+     {
+      "en": "Next, I'm going to present the results to you. (to an audience)",
+      "x": "A continuación, voy a presentarles los resultados.",
+      "alts": [
+       "A continuación, les voy a presentar los resultados."
+      ]
+     },
+     {
+      "en": "In short, we need more time.",
+      "x": "En definitiva, necesitamos más tiempo.",
+      "alts": [
+       "En resumen, necesitamos más tiempo.",
+       "Resumiendo, necesitamos más tiempo."
+      ]
+     },
+     {
+      "en": "Thank you very much for your attention.",
+      "x": "Muchas gracias por su atención."
+     },
+     {
+      "en": "First, productivity barely changed. Second, isolation increased. These two points are enough to question the enthusiasm.",
+      "x": "Primero, la productividad apenas cambió. Segundo, el aislamiento aumentó. Estos dos puntos bastan para cuestionar el entusiasmo.",
+      "alts": [
+       "[Primero|En primer lugar], la productividad apenas cambió. [Segundo|En segundo lugar], el aislamiento aumentó. Estos dos puntos bastan para cuestionar el entusiasmo."
+      ]
+     },
+     {
+      "en": "If you have any questions, I'll be happy to answer them.",
+      "x": "Si tienen alguna pregunta, con mucho gusto la respondo.",
+      "alts": [
+       "Si tienen alguna pregunta, con gusto la respondo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the opening and the closing of a short talk on a topic you know. Show something, say what the audience probably knows, point to a slide, and sum up.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "mostrarles",
+         "quiero enseñarles",
+         "antes de empezar",
+         "miren"
+        ],
+        "label": "something to show: quiero mostrarles algo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "muchos de ustedes",
+         "seguramente conocerán",
+         "como ya saben"
+        ],
+        "label": "what they probably know: muchos de ustedes"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "como pueden ver",
+         "en la pantalla",
+         "en la gráfica",
+         "en la diapositiva"
+        ],
+        "label": "a slide: como pueden ver en la pantalla"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "resumiendo",
+         "en definitiva",
+         "en suma",
+         "en resumen",
+         "para terminar"
+        ],
+        "label": "a summary: en definitiva"
+       }
+      ],
+      "model": "Buenas tardes. Antes de empezar, quiero mostrarles esta taza de café. Muchos de ustedes seguramente saben que Colombia exporta café desde hace más de un siglo. Sin embargo, como pueden ver en la pantalla, buena parte del café que se toma en el país es de baja calidad. En definitiva, exportamos lo mejor y nos quedamos con lo demás. Muchas gracias por su atención."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your talk is nearly over and you want to sum up. How do you start?",
+      "options": [
+       "Antes de empezar,...",
+       "En definitiva,...",
+       "A continuación,..."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Many of you probably know these figures\": Muchos de ustedes ___ estas cifras.",
+      "options": [
+       "conocerán",
+       "conocían",
+       "conozcan"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Una presentación pública (B2)",
+  "_test": [
+   [
+    "Why does she show a notebook?|To catch the room's attention|To sell them notebooks|Because she forgot her slides at home",
+    {
+     "q": "Where did she work in 2020?",
+     "options": [
+      "With just a notebook",
+      "In a large office",
+      "In a notebook shop"
+     ],
+     "answer": 0,
+     "x": "Esta libreta fue mi oficina en 2020.",
+     "why": "La libreta = the notebook."
+    }
+   ],
+   [
+    "What does conocerán mean here?|They will learn them later|They probably know them|They must learn them",
+    {
+     "q": "What does conocerán mean here?",
+     "options": [
+      "They'll learn about them later",
+      "They probably know them",
+      "They must learn them now"
+     ],
+     "answer": 1,
+     "x": "Muchos de ustedes seguramente conocerán las cifras.",
+     "why": "The future can be a guess about now: conocerán = they probably know."
+    }
+   ],
+   [
+    "Who is pueden?|Her boss, sitting at the front|One friend in the room|The whole audience, as ustedes",
+    {
+     "q": "You're giving a talk and want everyone to look at the screen. What do you say?",
+     "options": [
+      "Como puedes ver en la pantalla, señores...",
+      "Como puede ver en la pantalla...",
+      "Como pueden ver en la pantalla..."
+     ],
+     "answer": 2,
+     "why": "Pueden goes with ustedes, the whole audience."
+    }
+   ],
+   [
+    "What is ¿Podríamos añadir algo más? doing?|Inviting the audience to ask questions now|Checking her reasoning aloud|Asking for help",
+    {
+     "q": "Does she think she has given enough reasons?",
+     "options": [
+      "No, she wants to add a few more",
+      "Yes, these are enough",
+      "She isn't sure"
+     ],
+     "answer": 1,
+     "x": "¿Podríamos añadir algo más? Sin duda, pero estos puntos bastan.",
+     "why": "Bastan = they are enough."
+    }
+   ],
+   [
+    "Which words close the talk?|En definitiva|el teletrabajo|también",
+    {
+     "q": "What did remote work bring?",
+     "options": [
+      "Freedom, at a cost",
+      "Freedom and lower costs",
+      "Higher costs and no freedom"
+     ],
+     "answer": 0,
+     "x": "En definitiva, el teletrabajo trajo libertad, pero también un costo.",
+     "why": "En definitiva = in short. Un costo = a cost."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the opening and the closing of a short talk on a topic you know. Show something, say what the audience probably knows, point to a slide, and sum up.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "mostrarles",
+        "quiero enseñarles",
+        "antes de empezar",
+        "miren"
+       ],
+       "label": "something to show: quiero mostrarles algo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "muchos de ustedes",
+        "seguramente conocerán",
+        "como ya saben"
+       ],
+       "label": "what they probably know: muchos de ustedes"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "como pueden ver",
+        "en la pantalla",
+        "en la gráfica",
+        "en la diapositiva"
+       ],
+       "label": "a slide: como pueden ver en la pantalla"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "resumiendo",
+        "en definitiva",
+        "en suma",
+        "en resumen",
+        "para terminar"
+       ],
+       "label": "a summary: en definitiva"
+      }
+     ],
+     "model": "Buenas tardes. Antes de empezar, quiero mostrarles esta taza de café. Muchos de ustedes seguramente saben que Colombia exporta café desde hace más de un siglo. Sin embargo, como pueden ver en la pantalla, buena parte del café que se toma en el país es de baja calidad. En definitiva, exportamos lo mejor y nos quedamos con lo demás. Muchas gracias por su atención."
+    }
+   ],
+   [
+    "¿Qué movimiento distingue a una presentación larga de una breve?|el saludo inicial|la argumentación|la despedida",
+    {
+     "q": "Your talk is nearly over and you want to sum up. How do you start?",
+     "options": [
+      "Antes de empezar,...",
+      "En definitiva,...",
+      "A continuación,..."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¿Podríamos añadir algo más?\" es:|una pregunta retórica de control|una despedida|un saludo",
+    {
+     "q": "\"Many of you probably know these figures\": Muchos de ustedes ___ estas cifras.",
+     "options": [
+      "conocerán",
+      "conocían",
+      "conozcan"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-agradecer-b2": {
+  "id": "fn-agradecer-b2",
+  "title": "Saying thank you and wishing people well",
+  "canDo": "thank someone and wish them well",
+  "intro": "These are phrases for thanking someone for something big and for wishing people luck, health or a good time. Many wishes are que + subjunctive.",
+  "words": [
+   {
+    "x": "Te lo agradezco.",
+    "en": "I appreciate it."
+   },
+   {
+    "x": "No sé cómo agradecértelo.",
+    "en": "I don't know how to thank you."
+   },
+   {
+    "x": "Muy amable.",
+    "en": "That's very kind."
+   },
+   {
+    "x": "Muchísimas gracias por…",
+    "en": "Thank you so much for…"
+   },
+   {
+    "x": "agradecer",
+    "en": "to thank, to be grateful for"
+   },
+   {
+    "x": "sinceramente",
+    "en": "sincerely"
+   },
+   {
+    "x": "con mucho gusto",
+    "en": "my pleasure, you're welcome (Colombia)"
+   },
+   {
+    "x": "Crucemos los dedos.",
+    "en": "Let's keep our fingers crossed."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Saying thank you"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>gracias por + noun</b>: <i>gracias por tu ayuda</i>, thanks for your help",
+     "<b>gracias por + infinitive</b> or <b>haber + participle</b>: <i>gracias por venir</i>, <i>gracias por haber venido</i>, thanks for coming",
+     "<b>agradecer algo a alguien</b>, to be grateful to someone for something, with no <i>por</i>: <i>Te agradezco la ayuda</i>, I'm grateful for your help",
+     "<b>no sé cómo agradecértelo</b>: I don't know how to thank you. With <i>usted</i>, <i>agradecérselo</i>."
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Muchísimas gracias por haber venido tan rápido.",
+      "en": "Thank you so much for coming so quickly."
+     },
+     {
+      "x": "Te lo agradezco sinceramente.",
+      "en": "I'm sincerely grateful."
+     },
+     {
+      "x": "No sé cómo agradecértelo, de verdad.",
+      "en": "I really don't know how to thank you."
+     },
+     {
+      "x": "Muy amable, muchas gracias.",
+      "en": "That's very kind, thank you."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia the usual answer to thanks is <i>con mucho gusto</i>, <i>con gusto</i> or <i>a la orden</i> (you're welcome)."
+   },
+   {
+    "t": "h",
+    "text": "Wishing someone well"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Crucemos los dedos para que salga bien.",
+      "en": "Let's keep our fingers crossed that it goes well."
+     },
+     {
+      "x": "Que te lo pases muy bien en el viaje.",
+      "en": "Have a great time on the trip. (Spain; in Colombia, que la pases muy bien)"
+     },
+     {
+      "x": "Le deseo todo lo mejor en esta nueva etapa.",
+      "en": "I wish you all the best in this new stage. (formal)"
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Que te vaya bien</i> is I hope it goes well, for a trip or an interview."
+   },
+   {
+    "t": "h",
+    "text": "When someone is ill"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Que te pongas bien pronto.",
+      "en": "Get well soon."
+     },
+     {
+      "x": "Que se te pase pronto.",
+      "en": "I hope you feel better soon."
+     },
+     {
+      "x": "Que te recuperes enseguida, cuídate mucho.",
+      "en": "Get well soon, take good care of yourself."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia people also say <i>Que te mejores</i>, get well."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te agradezco por tu ayuda</i>: people do say it, but the careful form has no <i>por</i>: <i>Te agradezco tu ayuda</i>.",
+     "<i>Gracias para venir</i> is wrong. Thanks for is <i>gracias por</i>: <i>Gracias por venir</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No sé cómo darte las gracias por todo lo que has hecho.",
+      "en": "I don't know how to thank you for everything you've done."
+     },
+     {
+      "x": "Te agradezco muchísimo tu paciencia.",
+      "en": "I'm very grateful for your patience."
+     },
+     {
+      "x": "Muchas gracias, de verdad, significa mucho para mí.",
+      "en": "Thank you so much, really, it means a lot to me."
+     },
+     {
+      "x": "Aprovecha estos días, te lo mereces.",
+      "en": "Make the most of these days, you deserve it."
+     },
+     {
+      "x": "Pásatelo fenomenal en tus vacaciones.",
+      "en": "Have a wonderful time on your holiday. (Spain)"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "gracias por + haber + participle: Gracias por haber venido.",
+   "agradecer with no por: Te agradezco tu paciencia.",
+   "que + subjunctive for wishes: Que te vaya bien.",
+   "Illness: Que te mejores. Que te pongas bien pronto."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Someone says this to a doctor. What does it mean?",
+      "options": [
+       "I don't know whether to thank you or not.",
+       "I don't know how to thank you.",
+       "I don't know who to thank."
+      ],
+      "answer": 1,
+      "x": "No sé cómo agradecérselo.",
+      "why": "Agradecérselo = to thank you for it, with usted."
+     },
+     {
+      "q": "Doña Rosa says this to you. What had you said to her?",
+      "options": [
+       "Buenos días.",
+       "Muchas gracias.",
+       "Disculpe la molestia."
+      ],
+      "answer": 1,
+      "x": "Con mucho gusto, mija.",
+      "why": "Con mucho gusto = you're welcome, in Colombia."
+     },
+     {
+      "q": "Why would someone say this about a child?",
+      "options": [
+       "He is ill",
+       "He is going on a trip",
+       "He has an exam"
+      ],
+      "answer": 0,
+      "x": "Ay, que se mejore pronto.",
+      "why": "Que se mejore = I hope he gets better."
+     },
+     {
+      "q": "Has she come?",
+      "options": [
+       "No, but she'll come soon",
+       "No, she never came",
+       "Yes, she came quickly"
+      ],
+      "answer": 2,
+      "x": "Muchísimas gracias por haber venido tan rápido.",
+      "why": "Por haber venido = for coming, and she has come."
+     },
+     {
+      "q": "What are they hoping?",
+      "options": [
+       "That the fever stays away",
+       "That his finger gets better soon",
+       "That the doctor will come back"
+      ],
+      "answer": 0,
+      "x": "Crucemos los dedos para que no le vuelva la fiebre.",
+      "why": "Crucemos los dedos = let's keep our fingers crossed."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I don't know how to thank you. (to a friend)",
+      "x": "No sé cómo agradecértelo.",
+      "alts": [
+       "No sé cómo darte las gracias."
+      ]
+     },
+     {
+      "en": "Thank you so much for coming so quickly.",
+      "x": "Muchísimas gracias por haber venido tan rápido.",
+      "alts": [
+       "Muchas gracias por haber venido tan rápido.",
+       "Muchísimas gracias por venir tan rápido."
+      ]
+     },
+     {
+      "en": "My pleasure.",
+      "x": "Con mucho gusto.",
+      "alts": [
+       "Con gusto.",
+       "A la orden."
+      ]
+     },
+     {
+      "en": "Get well soon. (to a friend)",
+      "x": "Que te mejores pronto.",
+      "alts": [
+       "Que te recuperes pronto."
+      ]
+     },
+     {
+      "en": "Let's keep our fingers crossed.",
+      "x": "Crucemos los dedos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I sincerely appreciate your patience. (formal)",
+      "x": "Le agradezco sinceramente su paciencia.",
+      "alts": [
+       "Le agradezco [de corazón|mucho] su paciencia."
+      ]
+     },
+     {
+      "en": "Have a good trip! (to a friend)",
+      "x": "¡Que te vaya muy bien en el viaje!",
+      "alts": [
+       "¡Que te vaya bien en el viaje!",
+       "¡Buen viaje!"
+      ]
+     },
+     {
+      "en": "I wish you all the best in this new chapter. (formal)",
+      "x": "Le deseo todo lo mejor en esta nueva etapa.",
+      "alts": [
+       "Le deseo lo mejor en esta nueva etapa."
+      ]
+     },
+     {
+      "en": "That's very kind, thank you.",
+      "x": "Muy amable, muchas gracias."
+     },
+     {
+      "en": "Thank you so much for everything you did for us. You're an angel. I hope we see each other soon.",
+      "x": "Muchísimas gracias por todo lo que hizo por nosotros. Usted es un ángel. Ojalá nos veamos pronto.",
+      "alts": [
+       "Muchísimas gracias por todo lo que [hizo|hiciste] por nosotros. [Usted es|Eres] un ángel. Ojalá nos veamos pronto."
+      ]
+     },
+     {
+      "en": "Have a lovely weekend, all of you!",
+      "x": "¡Que la pasen muy bien el fin de semana!",
+      "alts": [
+       "¡Que pasen un buen fin de semana!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone did something big for you. Write them a message: thank them for it, say how much it meant, and wish them well with what they're doing next.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "gracias por [a-záéíóúñ]+",
+        "label": "thanks for something: gracias por haber venido"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no sé cómo agradec",
+         "de corazón",
+         "te lo agradezco",
+         "se lo agradezco",
+         "significa mucho"
+        ],
+        "label": "how much it meant: te lo agradezco de corazón"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "que te vaya",
+         "que le vaya",
+         "que la pases",
+         "que te mejores",
+         "crucemos los dedos",
+         "te deseo",
+         "le deseo",
+         "ojalá"
+        ],
+        "label": "a wish: que te vaya muy bien"
+       }
+      ],
+      "model": "Andrés, muchísimas gracias por haberme ayudado con el trasteo el domingo. No sé cómo agradecértelo: sin ti no habría terminado. Te lo agradezco de corazón. ¡Que te vaya muy bien en la entrevista del lunes! Crucemos los dedos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend looked after your children for a whole week. What do you say?",
+      "options": [
+       "A la orden, con gusto.",
+       "No sé cómo agradecértelo.",
+       "Que te recuperes enseguida."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Thanks for having come so quickly\": Gracias por ___ tan rápido.",
+      "options": [
+       "venido",
+       "haber venido",
+       "que vengas"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend has an exam tomorrow. What do you say?",
+      "options": [
+       "¡Que te pongas bien!",
+       "¡Que te mejores pronto!",
+       "¡Que te vaya bien!"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"I'm grateful for your help\": Te agradezco ___ ayuda.",
+      "options": [
+       "tu",
+       "para tu",
+       "de tu"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Te lo agradezco ___. (sinceramente)",
+      "x": "sinceramente"
+     },
+     {
+      "q": "Que te ___ pronto. (recuperar)",
+      "x": "recuperes"
+     }
+    ]
+   }
+  ],
+  "te": "Agradecer y desear",
+  "_test": [
+   [
+    "How big is the thanks?|A quick, everyday thanks for nothing much|Too big for ordinary words|Barely any",
+    {
+     "q": "Someone says this to a doctor. What does it mean?",
+     "options": [
+      "I don't know whether to thank you or not.",
+      "I don't know how to thank you.",
+      "I don't know who to thank."
+     ],
+     "answer": 1,
+     "x": "No sé cómo agradecérselo.",
+     "why": "Agradecérselo = to thank you for it, with usted."
+    }
+   ],
+   [
+    "What does con mucho gusto answer?|A greeting|Your thanks, the Colombian way|An apology for waking her at night",
+    {
+     "q": "Doña Rosa says this to you. What had you said to her?",
+     "options": [
+      "Buenos días.",
+      "Muchas gracias.",
+      "Disculpe la molestia."
+     ],
+     "answer": 1,
+     "x": "Con mucho gusto, mija.",
+     "why": "Con mucho gusto = you're welcome, in Colombia."
+    }
+   ],
+   [
+    "Which wish fits a sick child?|Que se mejore pronto|Que la pasen bien|Que le vaya bien en el viaje",
+    {
+     "q": "Why would someone say this about a child?",
+     "options": [
+      "He is ill",
+      "He is going on a trip",
+      "He has an exam"
+     ],
+     "answer": 0,
+     "x": "Ay, que se mejore pronto.",
+     "why": "Que se mejore = I hope he gets better."
+    }
+   ],
+   [
+    "Why haber venido?|She will come later|She never came|She already came",
+    {
+     "q": "Has she come?",
+     "options": [
+      "No, but she'll come soon",
+      "No, she never came",
+      "Yes, she came quickly"
+     ],
+     "answer": 2,
+     "x": "Muchísimas gracias por haber venido tan rápido.",
+     "why": "Por haber venido = for coming, and she has come."
+    }
+   ],
+   [
+    "What does crucemos los dedos do?|Hopes for luck, together|Makes a firm promise to you|Gives an order to the doctor",
+    {
+     "q": "What are they hoping?",
+     "options": [
+      "That the fever stays away",
+      "That his finger gets better soon",
+      "That the doctor will come back"
+     ],
+     "answer": 0,
+     "x": "Crucemos los dedos para que no le vuelva la fiebre.",
+     "why": "Crucemos los dedos = let's keep our fingers crossed."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone did something big for you. Write them a message: thank them for it, say how much it meant, and wish them well with what they're doing next.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "gracias por [a-záéíóúñ]+",
+       "label": "thanks for something: gracias por haber venido"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no sé cómo agradec",
+        "de corazón",
+        "te lo agradezco",
+        "se lo agradezco",
+        "significa mucho"
+       ],
+       "label": "how much it meant: te lo agradezco de corazón"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "que te vaya",
+        "que le vaya",
+        "que la pases",
+        "que te mejores",
+        "crucemos los dedos",
+        "te deseo",
+        "le deseo",
+        "ojalá"
+       ],
+       "label": "a wish: que te vaya muy bien"
+      }
+     ],
+     "model": "Andrés, muchísimas gracias por haberme ayudado con el trasteo el domingo. No sé cómo agradecértelo: sin ti no habría terminado. Te lo agradezco de corazón. ¡Que te vaya muy bien en la entrevista del lunes! Crucemos los dedos."
+    }
+   ],
+   [
+    "\"Gracias por ___ (venir) tan rápido.\" (infinitivo compuesto)|venir|haber venido|vengas",
+    {
+     "q": "\"Thanks for having come so quickly\": Gracias por ___ tan rápido.",
+     "options": [
+      "venido",
+      "haber venido",
+      "que vengas"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más HIPERBÓLICA/exagerada?|Gracias por tu ayuda.|No sé cómo agradecértelo.|Te lo agradezco.",
+    {
+     "q": "A friend looked after your children for a whole week. What do you say?",
+     "options": [
+      "A la orden, con gusto.",
+      "No sé cómo agradecértelo.",
+      "Que te recuperes enseguida."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Se puede usar \"que te pongas bien\" para desear suerte en un examen?|Sí, es general|No, es específico de enfermedad|Solo por escrito",
+    {
+     "q": "A friend has an exam tomorrow. What do you say?",
+     "options": [
+      "¡Que te pongas bien!",
+      "¡Que te mejores pronto!",
+      "¡Que te vaya bien!"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué gesto verbaliza \"crucemos los dedos\"?|Un saludo|Cruzar los dedos por suerte|Un aplauso",
+    {
+     "q": "\"I'm grateful for your help\": Te agradezco ___ ayuda.",
+     "options": [
+      "tu",
+      "para tu",
+      "de tu"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-deseos-b2": {
+  "id": "fn-deseos-b2",
+  "title": "Wishes, hopes and preferences (ojalá)",
+  "canDo": "talk about wishes, likes, preferences and plans",
+  "intro": "To say I hope or I wish, use ojalá + subjunctive. Here are also ways to talk about what you love, what you'd rather do, and plans.",
+  "words": [
+   {
+    "x": "Quisiera…",
+    "en": "I would like…"
+   },
+   {
+    "x": "Me ilusiona…",
+    "en": "I'm really looking forward to…"
+   },
+   {
+    "x": "Soñar con",
+    "en": "to dream of"
+   },
+   {
+    "x": "Me gustaría que…",
+    "en": "I'd like … to…"
+   },
+   {
+    "x": "intercambiar",
+    "en": "to exchange"
+   },
+   {
+    "x": "el deseo",
+    "en": "the wish"
+   },
+   {
+    "x": "Ojalá…",
+    "en": "I hope, I wish (+ subjunctive)"
+   },
+   {
+    "x": "¿Te provoca…?",
+    "en": "Do you fancy…? (Colombia)"
+   },
+   {
+    "x": "tener pensado",
+    "en": "to have planned"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Wishes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ojalá + present subjunctive</b>, I hope: <i>Ojalá me den la beca</i>, I hope they give me the scholarship.",
+     "<b>ojalá + past subjunctive</b>, I wish: <i>Ojalá pudiera ayudarte</i>, I wish I could help you.",
+     "<b>quería, querría, quisiera que + past subjunctive</b>: I'd like… to… <i>Quisiera</i> is the most polite.",
+     "<i>soñar con</i>: to dream of",
+     "<i>me ilusiona</i>: I'm really looking forward to. In Spain, <i>me hace ilusión</i>; in Colombia also <i>me emociona</i>.",
+     "<i>tener unas ganas enormes de</i> + infinitive: to be dying to"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Ojalá pudiera ayudarte.",
+      "en": "I wish I could help you."
+     },
+     {
+      "x": "Ojalá no hayan llegado todavía.",
+      "en": "I hope they haven't arrived yet."
+     },
+     {
+      "x": "Quisiéramos que este debate sirviera para intercambiar ideas.",
+      "en": "We would like this debate to be a chance to exchange ideas."
+     },
+     {
+      "x": "Me ilusiona mucho ser abuela.",
+      "en": "I'm so excited about being a grandmother."
+     },
+     {
+      "x": "Sueño con un mundo mejor.",
+      "en": "I dream of a better world."
+     },
+     {
+      "x": "Deseo un mundo más feliz.",
+      "en": "I wish for a happier world."
+     },
+     {
+      "x": "Tenía unas ganas enormes de conocer el norte de España.",
+      "en": "I was dying to see the north of Spain."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking about wishes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Te gustaría…?</i>: Would you like…? (now or later)",
+     "<i>¿Te habría gustado…?</i>, <i>¿Te hubiera gustado…?</i>: Would you have liked…?",
+     "<i>¿Hay algo que…?</i> + subjunctive: Is there anything you…?",
+     "<i>¿Te apetece…?</i>: Do you fancy…? In Colombia, <i>¿Te provoca…?</i>: <i>¿Te provoca un tinto?</i>, Do you fancy a coffee?"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Hay algo que te apetezca especialmente?",
+      "en": "Is there anything you especially feel like?"
+     },
+     {
+      "x": "¿Dónde te habría apetecido vivir?",
+      "en": "Where would you have liked to live?"
+     },
+     {
+      "x": "Si pudierais, ¿compraríais uno más grande?",
+      "en": "If you could, would you buy a bigger one? (vosotros, Spain)"
+     },
+     {
+      "x": "¿Querrías que te regalaran una cámara digital?",
+      "en": "Would you like to be given a digital camera?"
+     },
+     {
+      "x": "¿Desearías no haber ido a la fiesta?",
+      "en": "Do you wish you hadn't gone to the party?"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Likes and interests"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>entusiasmar</i>, <i>fascinar</i>, <i>apasionar</i>, <i>volver loco</i>: to love something. They work like <i>gustar</i>: <i>me fascina</i>, I love it.",
+     "With someone else's action, <b>que + subjunctive</b>: <i>Me fascina que bailen</i>, I love that they dance.",
+     "<i>disgustar</i>: to displease",
+     "<i>estar interesado en</i>, <i>tener interés en</i>: to be interested in"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Le gustó que te acordaras de su cumpleaños.",
+      "en": "She liked that you remembered her birthday."
+     },
+     {
+      "x": "Le entusiasmaba que lo llevaran de paseo por Sevilla.",
+      "en": "He loved being taken for walks around Seville."
+     },
+     {
+      "x": "Las últimas novelas ya no me apasionaron tanto.",
+      "en": "I didn't love the latest novels as much."
+     },
+     {
+      "x": "Estamos muy interesados en los avances de la ciencia.",
+      "en": "We're very interested in scientific progress."
+     },
+     {
+      "x": "Sus ideas no me disgustan del todo.",
+      "en": "I don't entirely dislike his ideas."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Preferences"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>prefiero que + present subjunctive</b>: I prefer (someone) to",
+     "<b>preferiría que + past subjunctive</b>: I'd rather (someone) did",
+     "<b>prefiero que… a que…</b>, both with the subjunctive: I prefer… to…",
+     "<b>el, la, los, las que más</b> or <b>menos + verb</b>: the one or ones I … most or least"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Preferiría que fuéramos a otro sitio, si no os importa.",
+      "en": "I'd rather we went somewhere else, if you don't mind. (vosotros, Spain)"
+     },
+     {
+      "x": "Prefiero que me digan la verdad a que me engañen.",
+      "en": "I'd rather people told me the truth than lied to me."
+     },
+     {
+      "x": "Me gusta más que vayas al campo que a la playa.",
+      "en": "I'd rather you went to the countryside than the beach."
+     },
+     {
+      "x": "De todas las ciudades de España, la que más me gusta es Oviedo.",
+      "en": "Of all the cities in Spain, the one I like most is Oviedo."
+     },
+     {
+      "x": "Habría preferido que hubiéramos visto otra película.",
+      "en": "I would have preferred it if we'd watched a different film."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Plans"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mi propósito es</i>, <i>tengo la idea de</i> + infinitive: my aim is to, I have the idea of",
+     "<i>tener pensado</i>, <i>tener planeado</i> + infinitive or noun: to have planned",
+     "<i>tener previsto</i>: the same, for more definite plans",
+     "<i>hacer lo posible por</i>, <i>hacer lo imposible por</i> + infinitive: to do everything you can to",
+     "A plan that failed, <b>imperfect + pero</b>: <i>Tenía pensado viajar, pero no me alcanzó la plata</i>, I'd planned to travel, but I didn't have enough money."
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Nuestro propósito es seguir ayudando a quienes lo necesiten.",
+      "en": "Our aim is to keep helping those who need it."
+     },
+     {
+      "x": "Voy a hacer lo posible por conseguir entradas para el concierto.",
+      "en": "I'll do what I can to get tickets for the concert."
+     },
+     {
+      "x": "Tengo la idea de traducirlo a varios idiomas.",
+      "en": "I have the idea of translating it into several languages."
+     },
+     {
+      "x": "Tenía previstos un par de proyectos, pero la dirección no los aceptó.",
+      "en": "I had a couple of projects planned, but management didn't approve them."
+     },
+     {
+      "x": "Aunque mi propósito era ayudarlas, solo conseguí empeorar la situación.",
+      "en": "Although my aim was to help them, I only made things worse."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking about plans"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué tienes pensado para el verano?",
+      "en": "What do you have planned for the summer?"
+     },
+     {
+      "x": "¿Tienen previsto algún concierto para el año que viene?",
+      "en": "Do you have any concerts planned for next year? (vosotros, Spain)"
+     },
+     {
+      "x": "Te veo muy contento. ¿Qué tienes en mente?",
+      "en": "You look really happy. What have you got in mind?"
+     },
+     {
+      "x": "¿Estás pensando en redecorar tu casa?",
+      "en": "Are you thinking about redecorating your house?"
+     },
+     {
+      "x": "¿Tienen pensado que vayamos todos?",
+      "en": "Are they planning for all of us to go?"
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sueño de viajar</i> is wrong. It's <i>soñar con</i>: <i>Sueño con viajar</i> (I dream of travelling).",
+     "<i>Estoy pensando de cambiar</i> is wrong. It's <i>pensar en</i>: <i>Estoy pensando en cambiar de trabajo</i> (I'm thinking of changing jobs)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Que la pases muy bien.",
+      "en": "Have a wonderful time."
+     },
+     {
+      "x": "¿Con qué vestido preferirías que fuera a la fiesta?",
+      "en": "Which dress would you prefer me to wear to the party?"
+     },
+     {
+      "x": "¿Os habría gustado hacerlo de otra manera?",
+      "en": "Would you have liked to do it differently? (vosotros, Spain)"
+     },
+     {
+      "x": "¿Habrías deseado que su reacción fuera distinta?",
+      "en": "Would you have wanted her reaction to be different?"
+     },
+     {
+      "x": "Nos fascina que hayas aprendido tan rápido.",
+      "en": "We love that you've learned so fast."
+     },
+     {
+      "x": "No tengo ningún interés en conocer ese país.",
+      "en": "I have no interest in visiting that country."
+     },
+     {
+      "x": "Está todo a mi gusto, gracias.",
+      "en": "Everything is to my liking, thank you."
+     },
+     {
+      "x": "Prefiero que hablemos en persona a que lo hagamos por teléfono.",
+      "en": "I'd rather we talked in person than over the phone."
+     },
+     {
+      "x": "De todos los comentarios, los que menos me interesaban eran los suyos.",
+      "en": "Of all the comments, the ones that interested me least were his."
+     },
+     {
+      "x": "Preferiría que no hubieras dicho nada.",
+      "en": "I'd rather you hadn't said anything."
+     },
+     {
+      "x": "Estamos planeando adoptar un niño cuando compremos el piso.",
+      "en": "We're planning to adopt a child once we buy the flat. (piso: Spain; Colombia, apartamento)"
+     },
+     {
+      "x": "No tengo en mente ser el máximo goleador, sino pasármelo bien.",
+      "en": "I don't intend to be the top scorer, just to have fun. (Spain; Colombia, pasarla bien)"
+     },
+     {
+      "x": "Tengo planeado cambiar de peinado en cuanto vuelva mi peluquero.",
+      "en": "I'm planning to change my hairstyle as soon as my hairdresser is back."
+     },
+     {
+      "x": "¿Cuáles son tus propósitos para este nuevo año?",
+      "en": "What are your resolutions for the new year?"
+     },
+     {
+      "x": "¿Tienes en mente alguna estrategia para este problema?",
+      "en": "Do you have any strategy in mind for this problem?"
+     },
+     {
+      "x": "¿Qué están planeando para las vacaciones?",
+      "en": "What are you planning for the holidays? (vosotros, Spain)"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I hope, ojalá + present subjunctive: Ojalá me den la beca.",
+   "I wish, ojalá + past subjunctive: Ojalá pudiera ayudarte.",
+   "Would you have liked…?: ¿Te habría gustado…?",
+   "prefiero que… a que…, both with the subjunctive",
+   "A failed plan: Tenía pensado viajar, pero…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does Juan have the scholarship?",
+      "options": [
+       "Yes, the letter has arrived",
+       "Not yet, but he hopes to get it",
+       "No, they turned him down"
+      ],
+      "answer": 1,
+      "x": "Ojalá me den la beca.",
+      "why": "Ojalá + present subjunctive = I hope."
+     },
+     {
+      "q": "Why isn't Juan travelling in December?",
+      "options": [
+       "He couldn't afford it",
+       "He went in November",
+       "He has to work at the end"
+      ],
+      "answer": 0,
+      "x": "Yo tenía pensado viajar en diciembre, pero al final no me alcanzó la plata.",
+      "why": "Tenía pensado = I'd planned to. No me alcanzó la plata = I didn't have enough money."
+     },
+     {
+      "q": "What does Mariana want to know?",
+      "options": [
+       "If something made him really angry",
+       "If he has to work this weekend",
+       "If he feels like doing anything"
+      ],
+      "answer": 2,
+      "x": "¿Y hay algo que te provoque hacer este fin de semana?",
+      "why": "In Colombia provocar = to fancy, to feel like."
+     },
+     {
+      "q": "What does Juan prefer?",
+      "options": [
+       "Going out in the cold",
+       "Going away somewhere warm",
+       "Staying at home"
+      ],
+      "answer": 2,
+      "x": "Preferiría que nos quedáramos en la casa a que saliéramos con este frío.",
+      "why": "Preferiría que … a que … = I'd rather … than …"
+     },
+     {
+      "q": "What does she love?",
+      "options": [
+       "Her parents still dance salsa",
+       "Dancing salsa with her parents",
+       "Her parents want to learn salsa"
+      ],
+      "answer": 0,
+      "x": "Me fascina que mis papás todavía bailen salsa.",
+      "why": "Todavía bailen = they still dance. Me fascina que takes the subjunctive."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I hope they give me the scholarship.",
+      "x": "Ojalá me den la beca."
+     },
+     {
+      "en": "I wish I could help you. (to a friend)",
+      "x": "Ojalá pudiera ayudarte."
+     },
+     {
+      "en": "I'm really looking forward to my sister's wedding.",
+      "x": "Me ilusiona mucho el matrimonio de mi hermana.",
+      "alts": [
+       "Me hace mucha ilusión el matrimonio de mi hermana.",
+       "Me emociona mucho el matrimonio de mi hermana."
+      ]
+     },
+     {
+      "en": "What do you have planned for December? (to a friend)",
+      "x": "¿Qué tienes pensado para diciembre?",
+      "alts": [
+       "¿Qué tienes planeado para diciembre?"
+      ]
+     },
+     {
+      "en": "Do you fancy a coffee? (to a friend)",
+      "x": "¿Te provoca un tinto?",
+      "alts": [
+       "¿Te provoca un café?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I dream of living abroad.",
+      "x": "Sueño con vivir en el exterior.",
+      "alts": [
+       "Sueño con vivir en el extranjero."
+      ]
+     },
+     {
+      "en": "I'd rather they told me the truth than lied to me.",
+      "x": "Prefiero que me digan la verdad a que me mientan.",
+      "alts": [
+       "Prefiero que me digan la verdad a que me engañen."
+      ]
+     },
+     {
+      "en": "I'll do what I can to get tickets.",
+      "x": "Voy a hacer lo posible por conseguir boletas.",
+      "alts": [
+       "Voy a hacer lo posible por conseguir [boletas|entradas]."
+      ]
+     },
+     {
+      "en": "Are you planning to travel this year? (to several people)",
+      "x": "¿Tienen previsto viajar este año?",
+      "alts": [
+       "¿Tienen pensado viajar este año?"
+      ]
+     },
+     {
+      "en": "My idea was for the party to be a surprise. But my brother told everyone. In the end, nobody was surprised.",
+      "x": "Mi idea era que la fiesta fuera sorpresa. Pero mi hermano se lo contó a todo el mundo. Al final, nadie se sorprendió."
+     },
+     {
+      "en": "I love that my parents still dance.",
+      "x": "Me fascina que mis papás todavía bailen.",
+      "alts": [
+       "Me encanta que mis papás todavía bailen."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about the coming year: one wish with ojalá, something you're looking forward to, a plan, and a plan from last year that didn't work out.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "ojalá",
+        "label": "a wish: ojalá + subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me hace ilusión",
+         "me hace mucha ilusión",
+         "me ilusiona",
+         "me emociona",
+         "me fascina",
+         "sueño con",
+         "me apasiona"
+        ],
+        "label": "something you're looking forward to: me ilusiona, me emociona"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "tengo pensado",
+         "tengo previsto",
+         "tengo planeado",
+         "voy a hacer lo posible"
+        ],
+        "label": "a plan: tengo pensado"
+       },
+       {
+        "type": "regex",
+        "pattern": "(tenía|tuve) (pensado|previsto|planeado)|mi idea era|mi plan era",
+        "label": "a plan that didn't work out: tenía pensado…, pero"
+       }
+      ],
+      "model": "Ojalá este año pueda terminar la maestría. Me ilusiona mucho ir al matrimonio de mi prima en Cartagena. Tengo pensado aprender a nadar en serio. El año pasado tenía previsto cambiar de trabajo, pero al final me quedé donde estaba."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I hope it doesn't rain\": which one?",
+      "options": [
+       "Ojalo que no llueva.",
+       "Ojalá no llueva.",
+       "Ojalá no lloverá."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I dream of living by the sea\": Sueño ___ vivir cerca del mar.",
+      "options": [
+       "de",
+       "a",
+       "con"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Would you have liked to travel more?\": which one?",
+      "options": [
+       "¿Te habría gustado viajar más?",
+       "¿Te gustaría viajar mucho más?",
+       "¿Te gustó viajar más?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"Is there anything you fancy?\": ¿Hay algo que te ___?",
+      "options": [
+       "apetece",
+       "apetezca",
+       "apetecerá"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He loved being taken for walks\": Le entusiasmaba que lo ___ de paseo.",
+      "options": [
+       "llevaban",
+       "llevaran",
+       "llevarán"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My brothers love dancing\": which one?",
+      "options": [
+       "Mis hermanos apasionan bailar.",
+       "Mis hermanos les apasionan bailar.",
+       "A mis hermanos les apasiona bailar."
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Ojalá ___ (poder) ayudarte. (pudiera)",
+      "x": "pudiera"
+     },
+     {
+      "q": "¿Dónde te ___ (haber) gustado vivir? (habría)",
+      "x": "habría"
+     },
+     {
+      "q": "Nos ___ que hayas venido. (fascinar)",
+      "x": "fascina"
+     },
+     {
+      "q": "Prefiero que lo hagamos hoy ___ que mañana. (a)",
+      "x": "a"
+     },
+     {
+      "q": "Mi propósito ___ ayudar, pero fracasé. (era)",
+      "x": "era"
+     },
+     {
+      "q": "¿Qué tienes ___ para el verano? (pensado)",
+      "x": "pensado"
+     }
+    ]
+   }
+  ],
+  "te": "Deseos, gustos, preferencias y planes",
+  "_test": [
+   [
+    "How likely does Juan think the scholarship is?|Already confirmed by letter|Possible, and he hopes so|Impossible",
+    {
+     "q": "Does Juan have the scholarship?",
+     "options": [
+      "Yes, the letter has arrived",
+      "Not yet, but he hopes to get it",
+      "No, they turned him down"
+     ],
+     "answer": 1,
+     "x": "Ojalá me den la beca.",
+     "why": "Ojalá + present subjunctive = I hope."
+    }
+   ],
+   [
+    "What happened to Juan's December plan?|It fell through|He's still going|He went in November",
+    {
+     "q": "Why isn't Juan travelling in December?",
+     "options": [
+      "He couldn't afford it",
+      "He went in November",
+      "He has to work at the end"
+     ],
+     "answer": 0,
+     "x": "Yo tenía pensado viajar en diciembre, pero al final no me alcanzó la plata.",
+     "why": "Tenía pensado = I'd planned to. No me alcanzó la plata = I didn't have enough money."
+    }
+   ],
+   [
+    "What is Mariana asking?|If something made him angry|If he has to work|If he feels like doing anything",
+    {
+     "q": "What does Mariana want to know?",
+     "options": [
+      "If something made him really angry",
+      "If he has to work this weekend",
+      "If he feels like doing anything"
+     ],
+     "answer": 2,
+     "x": "¿Y hay algo que te provoque hacer este fin de semana?",
+     "why": "In Colombia provocar = to fancy, to feel like."
+    }
+   ],
+   [
+    "What does Juan prefer?|Going out in the cold|Going to the cinema|Staying in at home",
+    {
+     "q": "What does Juan prefer?",
+     "options": [
+      "Going out in the cold",
+      "Going away somewhere warm",
+      "Staying at home"
+     ],
+     "answer": 2,
+     "x": "Preferiría que nos quedáramos en la casa a que saliéramos con este frío.",
+     "why": "Preferiría que … a que … = I'd rather … than …"
+    }
+   ],
+   [
+    "Why bailen and not bailan?|After me fascina que|It will happen next year|It's a question",
+    {
+     "q": "What does she love?",
+     "options": [
+      "Her parents still dance salsa",
+      "Dancing salsa with her parents",
+      "Her parents want to learn salsa"
+     ],
+     "answer": 0,
+     "x": "Me fascina que mis papás todavía bailen salsa.",
+     "why": "Todavía bailen = they still dance. Me fascina que takes the subjunctive."
+    }
+   ],
+   [
+    "I'm really looking forward to my sister's wedding.|Me hace mucha ilusión el matrimonio de mi hermana.",
+    {
+     "en": "I'm really looking forward to my sister's wedding.",
+     "x": "Me ilusiona mucho el matrimonio de mi hermana.",
+     "alts": [
+      "Me hace mucha ilusión el matrimonio de mi hermana.",
+      "Me emociona mucho el matrimonio de mi hermana."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about the coming year: one wish with ojalá, something you're looking forward to, a plan, and a plan from last year that didn't work out.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "ojalá",
+       "label": "a wish: ojalá + subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me hace ilusión",
+        "me hace mucha ilusión",
+        "me ilusiona",
+        "me emociona",
+        "me fascina",
+        "sueño con",
+        "me apasiona"
+       ],
+       "label": "something you're looking forward to: me ilusiona, me emociona"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "tengo pensado",
+        "tengo previsto",
+        "tengo planeado",
+        "voy a hacer lo posible"
+       ],
+       "label": "a plan: tengo pensado"
+      },
+      {
+       "type": "regex",
+       "pattern": "(tenía|tuve) (pensado|previsto|planeado)|mi idea era|mi plan era",
+       "label": "a plan that didn't work out: tenía pensado…, pero"
+      }
+     ],
+     "model": "Ojalá este año pueda terminar la maestría. Me ilusiona mucho ir al matrimonio de mi prima en Cartagena. Tengo pensado aprender a nadar en serio. El año pasado tenía previsto cambiar de trabajo, pero al final me quedé donde estaba."
+    }
+   ],
+   [
+    "\"¿Hay algo que te ___ (apetecer)?\"|apetece|apetezca|apetecerá",
+    {
+     "q": "\"Is there anything you fancy?\": ¿Hay algo que te ___?",
+     "options": [
+      "apetece",
+      "apetezca",
+      "apetecerá"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Le entusiasmaba que le ___ (llevar) de paseo.\"|llevaban|llevaran|llevarán",
+    {
+     "q": "\"He loved being taken for walks\": Le entusiasmaba que lo ___ de paseo.",
+     "options": [
+      "llevaban",
+      "llevaran",
+      "llevarán"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿\"Ojalá\" es un verbo que se conjuga?|Sí|No, es invariable|Solo en pasado",
+    {
+     "q": "\"I hope it doesn't rain\": which one?",
+     "options": [
+      "Ojalo que no llueva.",
+      "Ojalá no llueva.",
+      "Ojalá no lloverá."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué tipo de deseo describe típicamente \"soñar con\"?|Un deseo trivial e inmediato|Un deseo aspiracional, de largo plazo|Una orden",
+    {
+     "q": "\"I dream of living by the sea\": Sueño ___ vivir cerca del mar.",
+     "options": [
+      "de",
+      "a",
+      "con"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Cuál pregunta por un deseo del PASADO nunca cumplido?|¿Te gustaría viajar?|¿Te habría gustado viajar más de joven?|¿Quieres viajar?",
+    {
+     "q": "\"Would you have liked to travel more?\": which one?",
+     "options": [
+      "¿Te habría gustado viajar más?",
+      "¿Te gustaría viajar mucho más?",
+      "¿Te gustó viajar más?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué estructura comparte \"apasionar\" con \"gustar\"?|Ninguna|La cosa que agrada es el sujeto|La persona es siempre el sujeto",
+    {
+     "q": "\"My brothers love dancing\": which one?",
+     "options": [
+      "Mis hermanos apasionan bailar.",
+      "Mis hermanos les apasionan bailar.",
+      "A mis hermanos les apasiona bailar."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Stories, people, places and talks",
+  "goal": "I can tell a story, describe people and places in detail, and give a talk.",
+  "canDo": [
+   "tell a story from beginning to end",
+   "describe people and places in detail",
+   "give a talk and defend an opinion",
+   "thank people and wish them well",
+   "talk about wishes, hopes and preferences"
+  ]
+ }
+}

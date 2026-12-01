@@ -1,0 +1,2197 @@
+{
+ "gr-interrogativos-a1": {
+  "id": "gr-interrogativos-a1",
+  "title": "Question words (qué, quién, cuánto, dónde, cómo)",
+  "canDo": "ask with qué, quién, dónde, cuánto and cómo",
+  "intro": "Use these question words to ask for information. They always have a written accent, and cuánto changes to match the noun after it.",
+  "words": [
+   {
+    "x": "qué",
+    "en": "what"
+   },
+   {
+    "x": "quién / quiénes",
+    "en": "who (one person / more than one)"
+   },
+   {
+    "x": "dónde",
+    "en": "where"
+   },
+   {
+    "x": "cuánto / cuánta",
+    "en": "how much"
+   },
+   {
+    "x": "cuántos / cuántas",
+    "en": "how many"
+   },
+   {
+    "x": "cómo",
+    "en": "how"
+   },
+   {
+    "x": "¿Qué es esto?",
+    "en": "What is this?"
+   },
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?"
+   },
+   {
+    "x": "¿Cómo te llamas?",
+    "en": "What's your name? (literally: how do you call yourself?)"
+   },
+   {
+    "x": "el dinero",
+    "en": "the money"
+   },
+   {
+    "x": "la chica",
+    "en": "the girl"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Question words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>qué</b>, what: <i>¿Qué es esto?</i> What is this?",
+     "<b>quién</b>, who (one person): <i>¿Quién es esa chica?</i> Who is that girl?",
+     "<b>quiénes</b>, who (several people): <i>¿Quiénes son ellos?</i> Who are they?",
+     "<b>dónde</b>, where: <i>¿Dónde vives?</i> Where do you live?",
+     "<b>cuánto</b>, how much: <i>¿Cuánto cuesta?</i> How much does it cost?",
+     "<b>cómo</b>, how: <i>¿Cómo estás?</i> How are you?",
+     "<i>¿Cómo te llamas?</i> What's your name? It literally means how do you call yourself?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How much, how many"
+   },
+   {
+    "t": "p",
+    "html": "<b>Cuánto</b> matches the noun. Without a noun it doesn't change."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cuánto dinero</i>: how much money",
+     "<i>cuánta gente</i>: how many people",
+     "<i>cuántos años</i>: how many years",
+     "<i>cuántas hermanas</i>: how many sisters"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The accent stays when the question is part of a longer sentence: <i>No sé dónde vive</i>, I don't know where he lives. Without an accent, <i>que</i> means that and <i>como</i> means like or as."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué es tu nombre?</i> is wrong. Say <i>¿Cómo te llamas?</i>",
+     "<i>Cuánto hermanas</i> is wrong: <i>¿Cuántas hermanas tienes?</i>",
+     "<i>Quiéna</i> doesn't exist. <i>Quién</i> is the same for men and women."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué estudias?",
+      "en": "What do you study?"
+     },
+     {
+      "x": "¿Quiénes son esos chicos?",
+      "en": "Who are those boys?"
+     },
+     {
+      "x": "¿Cuánto dinero tienes?",
+      "en": "How much money do you have?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "what: qué; who: quién, quiénes; where: dónde; how: cómo",
+   "how much: cuánto, cuánta",
+   "how many: cuántos, cuántas",
+   "What's your name?: ¿Cómo te llamas?",
+   "Question words have an accent: No sé dónde vive."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this person want to know?",
+      "options": [
+       "Where you work",
+       "When you work",
+       "Who you work with"
+      ],
+      "answer": 0,
+      "x": "¿Dónde trabajas?",
+      "why": "Dónde = where."
+     },
+     {
+      "q": "What does this person want to know?",
+      "options": [
+       "Who the man is",
+       "What the man does",
+       "Where the man is"
+      ],
+      "answer": 0,
+      "x": "¿Quién es ese señor?",
+      "why": "Quién = who."
+     },
+     {
+      "q": "Who is this about?",
+      "options": [
+       "Your sisters",
+       "Your brothers",
+       "Your children"
+      ],
+      "answer": 0,
+      "x": "¿Cuántas hermanas tienes?",
+      "why": "Hermanas = sisters."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "How much it is",
+       "How big it is",
+       "What time it is"
+      ],
+      "answer": 0,
+      "x": "¿Cuánto cuesta el café?",
+      "why": "Cuánto cuesta = how much does it cost."
+     },
+     {
+      "q": "What does he want to know?",
+      "options": [
+       "What you study",
+       "Where you study",
+       "Why you study"
+      ],
+      "answer": 0,
+      "x": "¿Qué estudias?",
+      "why": "Qué = what."
+     },
+     {
+      "q": "Which answer fits?",
+      "options": [
+       "Me llamo Ana.",
+       "Muy bien, gracias.",
+       "Soy de Cali."
+      ],
+      "answer": 0,
+      "x": "¿Cómo te llamas?",
+      "why": "¿Cómo te llamas? = What's your name?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Where do you live? (to a friend)",
+      "x": "¿Dónde vives?"
+     },
+     {
+      "en": "Who is that girl?",
+      "x": "¿Quién es esa chica?"
+     },
+     {
+      "en": "How much money do you have? (to a friend)",
+      "x": "¿Cuánto dinero tienes?"
+     },
+     {
+      "en": "What do you study? (to a friend)",
+      "x": "¿Qué estudias?"
+     },
+     {
+      "en": "How many sisters do you have? (to a friend)",
+      "x": "¿Cuántas hermanas tienes?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two questions you would really ask a new neighbour, with two different question words.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "written as questions, with ¿ and ?"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\?[^?]*\\?",
+        "label": "two questions"
+       },
+       {
+        "type": "regex",
+        "pattern": "(qué|quién|quiénes|dónde|cómo|cuánt[oa]s?)",
+        "label": "a question word with its accent"
+       }
+      ],
+      "model": "¿Cómo te llamas? ¿Dónde trabajas?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to know who someone is. What do you ask?",
+      "options": [
+       "¿Qué es esto?",
+       "¿Quién es esa chica?",
+       "¿Dónde vives?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Which question goes with the answer \"Tengo dos hermanas\"?",
+      "options": [
+       "¿Cuánto hermanas tienes?",
+       "¿Cuántas hermanas tienes?",
+       "¿Cuántos hermanas tienes?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Los interrogativos: qué, quién, cuánto, dónde, cómo",
+  "_test": [
+   [
+    "What does the speaker want to know?|Where you work|When you work|Who you work with",
+    {
+     "q": "What does this person want to know?",
+     "options": [
+      "Where you work",
+      "When you work",
+      "Who you work with"
+     ],
+     "answer": 0,
+     "x": "¿Dónde trabajas?",
+     "why": "Dónde = where."
+    }
+   ],
+   [
+    "What does the speaker want to know?|Who the man is|What the man does|Where the man is",
+    {
+     "q": "What does this person want to know?",
+     "options": [
+      "Who the man is",
+      "What the man does",
+      "Where the man is"
+     ],
+     "answer": 0,
+     "x": "¿Quién es ese señor?",
+     "why": "Quién = who."
+    }
+   ],
+   [
+    "What is being counted?|Sisters|Brothers|Years",
+    {
+     "q": "Who is this about?",
+     "options": [
+      "Your sisters",
+      "Your brothers",
+      "Your children"
+     ],
+     "answer": 0,
+     "x": "¿Cuántas hermanas tienes?",
+     "why": "Hermanas = sisters."
+    }
+   ],
+   [
+    "What does she want to know?|How much it is|How big it is|What time it is",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "How much it is",
+      "How big it is",
+      "What time it is"
+     ],
+     "answer": 0,
+     "x": "¿Cuánto cuesta el café?",
+     "why": "Cuánto cuesta = how much does it cost."
+    }
+   ],
+   [
+    "What does he want to know?|What you study|Where you study|Why you study",
+    {
+     "q": "What does he want to know?",
+     "options": [
+      "What you study",
+      "Where you study",
+      "Why you study"
+     ],
+     "answer": 0,
+     "x": "¿Qué estudias?",
+     "why": "Qué = what."
+    }
+   ],
+   [
+    "What is the question about?|Your first name|How you are|What you call it",
+    {
+     "q": "Which answer fits?",
+     "options": [
+      "Me llamo Ana.",
+      "Muy bien, gracias.",
+      "Soy de Cali."
+     ],
+     "answer": 0,
+     "x": "¿Cómo te llamas?",
+     "why": "¿Cómo te llamas? = What's your name?"
+    }
+   ],
+   [
+    "Which question asks about a PERSON?|¿Qué es esto?|¿Quién es esa chica?|¿Dónde vives?",
+    {
+     "q": "You want to know who someone is. What do you ask?",
+     "options": [
+      "¿Qué es esto?",
+      "¿Quién es esa chica?",
+      "¿Dónde vives?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which question does \"Tengo dos hermanas\" answer?|¿Cuánto hermanas tienes?|¿Cuántas hermanas tienes?|¿Cuántos hermanas tienes?",
+    {
+     "q": "Which question goes with the answer \"Tengo dos hermanas\"?",
+     "options": [
+      "¿Cuánto hermanas tienes?",
+      "¿Cuántas hermanas tienes?",
+      "¿Cuántos hermanas tienes?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-entonacion-a1": {
+  "id": "dc-entonacion-a1",
+  "title": "Questions and polite you",
+  "canDo": "ask a yes or no question, use usted, and say what you think with creo que",
+  "intro": "To ask a yes or no question, use the same words as the statement and let your voice rise at the end. There is no word for do.",
+  "words": [
+   {
+    "x": "Es alemán.",
+    "en": "He's German."
+   },
+   {
+    "x": "¿Tienes hambre?",
+    "en": "Are you hungry?"
+   },
+   {
+    "x": "¿Qué hora es?",
+    "en": "What time is it?"
+   },
+   {
+    "x": "Vive en Madrid.",
+    "en": "He lives in Madrid."
+   },
+   {
+    "x": "¿Dónde vive?",
+    "en": "Where does he live?"
+   },
+   {
+    "x": "el director",
+    "en": "the director"
+   },
+   {
+    "x": "nuevo",
+    "en": "new"
+   },
+   {
+    "x": "usted",
+    "en": "you (polite, one person)"
+   },
+   {
+    "x": "¿A qué se dedica usted?",
+    "en": "What do you do for a living?"
+   },
+   {
+    "x": "Creo que…",
+    "en": "I think…"
+   },
+   {
+    "x": "difícil",
+    "en": "difficult"
+   },
+   {
+    "x": "el examen",
+    "en": "the exam"
+   },
+   {
+    "x": "No estoy seguro.",
+    "en": "I'm not sure."
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Statements and questions"
+   },
+   {
+    "t": "p",
+    "html": "The arrows show your voice: ↓ goes down at the end, ↑ goes up."
+   },
+   {
+    "t": "list",
+    "items": [
+     "Statement: <i>Es alemán ↓</i> He's German.",
+     "Yes or no question: <i>¿Es alemán ↑?</i> Is he German?",
+     "With a question word: <i>¿Qué hora es ↓?</i> What time is it?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In writing, a question starts with <i>¿</i> and ends with <i>?</i>"
+   },
+   {
+    "t": "h",
+    "text": "Usted"
+   },
+   {
+    "t": "p",
+    "html": "<i>Usted</i> is you for a stranger, someone older or a formal situation. It takes the he/she form of the verb:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Es usted el nuevo director?</i>: Are you the new director?",
+     "<i>¿A qué se dedica usted?</i>: What do you do for a living?",
+     "<i>¿A qué te dedicas?</i>: the same, to someone you call <i>tú</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I think"
+   },
+   {
+    "t": "p",
+    "html": "<b>Creo que</b> + a sentence means I think: <i>Creo que es muy difícil</i>, I think it's very difficult. The <i>que</i> can't be left out."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Creo es difícil</i> is wrong: <i>Creo <b>que</b> es difícil.</i>",
+     "<i>Usted trabajas</i> is wrong: <i>Usted trabaja</i>, you work."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Vive en Madrid. ↓",
+      "en": "He lives in Madrid."
+     },
+     {
+      "x": "¿Vive en Madrid? ↑",
+      "en": "Does he live in Madrid?"
+     },
+     {
+      "x": "¿Dónde vive? ↓",
+      "en": "Where does he live?"
+     },
+     {
+      "x": "Buenos días, ¿a qué se dedica usted?",
+      "en": "Good morning, what do you do?"
+     },
+     {
+      "x": "Creo que el examen es el jueves, pero no estoy seguro.",
+      "en": "I think the exam is on Thursday, but I'm not sure."
+     },
+     {
+      "x": "Por favor, ¿tiene usted hora?",
+      "en": "Excuse me, do you have the time?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Statement, voice down: Es alemán.",
+   "Yes or no question, voice up: ¿Tienes hambre?",
+   "Question word, voice down: ¿Qué hora es?",
+   "What do you do? (usted): ¿A qué se dedica usted?",
+   "I think…: Creo que…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which answer fits?",
+      "options": [
+       "Sí, un poco.",
+       "Sí, es alemán.",
+       "Son las tres."
+      ],
+      "answer": 0,
+      "x": "¿Tienes hambre?",
+      "why": "¿Tienes hambre? = Are you hungry?"
+     },
+     {
+      "q": "Does this person know where Ana lives?",
+      "options": [
+       "No, it's a question",
+       "Yes, in Medellín",
+       "Yes, with Ana"
+      ],
+      "answer": 0,
+      "x": "¿Ana vive en Medellín?",
+      "why": "¿Ana vive en Medellín? = Does Ana live in Medellín?"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I think it's very hard",
+       "It's very hard to believe",
+       "I know it's very hard"
+      ],
+      "answer": 0,
+      "x": "Creo que es muy difícil.",
+      "why": "Creo que = I think."
+     },
+     {
+      "q": "Who could you ask this?",
+      "options": [
+       "Someone you don't know",
+       "Someone you know very well",
+       "Your brother"
+      ],
+      "answer": 0,
+      "x": "¿Usted es el nuevo director?",
+      "why": "Usted is the polite you."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Are you hungry? (to a friend)",
+      "x": "¿Tienes hambre?"
+     },
+     {
+      "en": "Does he live in Bogotá?",
+      "x": "¿Vive en Bogotá?"
+     },
+     {
+      "en": "I think it's very difficult.",
+      "x": "Creo que es muy difícil."
+     },
+     {
+      "en": "Are you the new teacher? (a man, formal)",
+      "x": "¿Usted es el nuevo profesor?",
+      "alts": [
+       "¿Es usted el nuevo profesor?",
+       "¿Es el nuevo profesor?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one yes or no question you could really ask someone today.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "with ¿ at the start and ? at the end"
+       },
+       {
+        "type": "regex",
+        "pattern": "^\\s*¿\\s*(?!(qu[eé]|qui[eé]n|d[oó]nde|c[oó]mo|cu[aá]nt|cu[aá]l|cu[aá]ndo|por qu))",
+        "label": "no question word at the start"
+       }
+      ],
+      "model": "¿Tienes tiempo mañana?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Is he German?\": which one?",
+      "options": [
+       "¿Es alemán?",
+       "Es alemán.",
+       "¿Qué es alemán?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"What time is it?\": which one?",
+      "options": [
+       "¿Es hora?",
+       "¿Qué hora es?",
+       "¿Dónde es la hora?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Does he live in Cali?\": which one?",
+      "options": [
+       "¿Hace vive en Cali?",
+       "¿Vive en Cali?",
+       "Vive en Cali."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You meet the company director for the first time. What do you ask?",
+      "options": [
+       "¿A qué te dedicas tú?",
+       "¿A qué se dedica usted?",
+       "¿A qué se dedican ellos?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I think it's very difficult\": which one?",
+      "options": [
+       "Creo es muy difícil.",
+       "Creo que es muy difícil.",
+       "Creo que está muy difícil él."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "La entonación y la cortesía",
+  "_test": [
+   [
+    "Does the speaker know where Ana lives?|No, he is asking|Yes, he is telling|Yes, she told him",
+    {
+     "q": "Does this person know where Ana lives?",
+     "options": [
+      "No, it's a question",
+      "Yes, in Medellín",
+      "Yes, with Ana"
+     ],
+     "answer": 0,
+     "x": "¿Ana vive en Medellín?",
+     "why": "¿Ana vive en Medellín? = Does Ana live in Medellín?"
+    }
+   ],
+   [
+    "How does this person put it?|Softly, as a view|Certain, as a fact|Angry about it",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I think it's very hard",
+      "It's very hard to believe",
+      "I know it's very hard"
+     ],
+     "answer": 0,
+     "x": "Creo que es muy difícil.",
+     "why": "Creo que = I think."
+    }
+   ],
+   [
+    "Who is the speaker talking to?|Someone new to them|An old friend|Their brother",
+    {
+     "q": "Who could you ask this?",
+     "options": [
+      "Someone you don't know",
+      "Someone you know very well",
+      "Your brother"
+     ],
+     "answer": 0,
+     "x": "¿Usted es el nuevo director?",
+     "why": "Usted is the polite you."
+    }
+   ],
+   [
+    "Is Laura telling you or asking you?|Asking a question|Telling you a fact|Giving an order",
+    {
+     "q": "Which answer fits?",
+     "options": [
+      "Sí, un poco.",
+      "Sí, es alemán.",
+      "Son las tres."
+     ],
+     "answer": 0,
+     "x": "¿Tienes hambre?",
+     "why": "¿Tienes hambre? = Are you hungry?"
+    }
+   ],
+   [
+    "Ask: Does he live in Bogotá?|¿Vive en Bogotá?",
+    {
+     "en": "Does he live in Bogotá?",
+     "x": "¿Vive en Bogotá?"
+    }
+   ],
+   [
+    "Ask a stranger: Are you the new teacher? (polite)|¿Usted es el nuevo profesor?",
+    {
+     "en": "Are you the new teacher? (a man, formal)",
+     "x": "¿Usted es el nuevo profesor?",
+     "alts": [
+      "¿Es usted el nuevo profesor?",
+      "¿Es el nuevo profesor?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one yes or no question you could really ask someone today.",
+     "checks": [
+      {
+       "type": "question",
+       "label": "with ¿ at the start and ? at the end"
+      },
+      {
+       "type": "regex",
+       "pattern": "^\\s*¿\\s*(?!(qu[eé]|qui[eé]n|d[oó]nde|c[oó]mo|cu[aá]nt|cu[aá]l|cu[aá]ndo|por qu))",
+       "label": "no question word at the start"
+      }
+     ],
+     "model": "¿Tienes tiempo mañana?"
+    }
+   ],
+   [
+    "You are talking to the company director, whom you have never met. What do you ask?|¿A qué te dedicas?|¿A qué se dedica usted?|¿Qué haces?",
+    {
+     "q": "You meet the company director for the first time. What do you ask?",
+     "options": [
+      "¿A qué te dedicas tú?",
+      "¿A qué se dedica usted?",
+      "¿A qué se dedican ellos?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one softens an opinion rather than stating it flat?|Es muy difícil.|Creo que es muy difícil.|Seguro que es difícil.",
+    {
+     "q": "\"I think it's very difficult\": which one?",
+     "options": [
+      "Creo es muy difícil.",
+      "Creo que es muy difícil.",
+      "Creo que está muy difícil él."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "To turn \"Es alemán.\" into a yes/no question, your voice must…|fall at the end|rise at the end|stay level",
+    {
+     "q": "\"Is he German?\": which one?",
+     "options": [
+      "¿Es alemán?",
+      "Es alemán.",
+      "¿Qué es alemán?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"¿Qué hora es?\" asked plainly, with no surprise: what does the voice do at the end?|Rises|Falls|Nothing: it stays level",
+    {
+     "q": "\"What time is it?\": which one?",
+     "options": [
+      "¿Es hora?",
+      "¿Qué hora es?",
+      "¿Dónde es la hora?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Vive en Madrid.\" said as a plain statement ends with the voice…|rising|falling|level",
+    {
+     "q": "\"Does he live in Cali?\": which one?",
+     "options": [
+      "¿Hace vive en Cali?",
+      "¿Vive en Cali?",
+      "Vive en Cali."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-pronombre-sujeto-a1": {
+  "id": "gr-pronombre-sujeto-a1",
+  "title": "Subject pronouns (yo, tú, usted)",
+  "canDo": "know when to say yo and when to leave it out",
+  "intro": "Yo is I, tú is you, and so on. Spanish usually leaves these words out, because the verb ending already shows who it is.",
+  "words": [
+   {
+    "x": "yo",
+    "en": "I"
+   },
+   {
+    "x": "tú",
+    "en": "you (one person, informal)"
+   },
+   {
+    "x": "él / ella",
+    "en": "he / she"
+   },
+   {
+    "x": "usted",
+    "en": "you (one person, polite)"
+   },
+   {
+    "x": "nosotros / nosotras",
+    "en": "we"
+   },
+   {
+    "x": "ellos / ellas",
+    "en": "they"
+   },
+   {
+    "x": "ustedes",
+    "en": "you (more than one)"
+   },
+   {
+    "x": "Trabajo en un hospital.",
+    "en": "I work at a hospital."
+   },
+   {
+    "x": "Llueve.",
+    "en": "It's raining."
+   },
+   {
+    "x": "Tiene razón.",
+    "en": "You're right / He's right."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Forms"
+   },
+   {
+    "t": "table",
+    "head": [
+     "English",
+     "Spanish"
+    ],
+    "rows": [
+     [
+      "I",
+      "yo"
+     ],
+     [
+      "you (a friend)",
+      "tú"
+     ],
+     [
+      "he, she, you (polite)",
+      "él, ella, usted"
+     ],
+     [
+      "we",
+      "nosotros, nosotras"
+     ],
+     [
+      "they, you (all)",
+      "ellos, ellas, ustedes"
+     ],
+     [
+      "you (all), only in Spain",
+      "vosotros, vosotras"
+     ]
+    ],
+    "targetCols": [
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Nosotras</i> and <i>ellas</i> are for women only. A mixed group is <i>nosotros</i> or <i>ellos</i>."
+   },
+   {
+    "t": "h",
+    "text": "Usted and ustedes"
+   },
+   {
+    "t": "p",
+    "html": "<i>Usted</i> means you, but it takes the he/she form of the verb. <i>Ustedes</i> takes the they form."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>usted trabaja</i>: you work",
+     "<i>usted vive</i>: you live",
+     "<i>usted es</i>: you are",
+     "<i>ustedes trabajan</i>: you (all) work"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When to use them"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Usually leave them out: <i>Trabajo en un hospital</i>, I work in a hospital.",
+     "Use them to compare people: <i>Yo prefiero café, ella prefiere té</i>, I prefer coffee, she prefers tea.",
+     "Use them when it isn't clear who you mean: <i>¿Usted vive aquí?</i>, Do you live here?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "There is no word for it in <i>Llueve</i> (it's raining) or <i>Es tarde</i> (it's late).",
+     "<i>Usted trabajas</i> is wrong: <i>Usted trabaja.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿De dónde eres? Soy de Chile.",
+      "en": "Where are you from? I'm from Chile."
+     },
+     {
+      "x": "Nosotros vamos al cine, ¿y ustedes?",
+      "en": "We're going to the cinema, and you (all)?"
+     },
+     {
+      "x": "Usted tiene razón, señora.",
+      "en": "You are right, madam."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Usually no pronoun: Trabajo en un hospital.",
+   "To compare: Yo prefiero café, ella prefiere té.",
+   "usted + he/she form: usted trabaja",
+   "ustedes + they form: ustedes trabajan",
+   "No word for it: Llueve. Es tarde."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who works in a hospital?",
+      "options": [
+       "I do",
+       "She does",
+       "You do"
+      ],
+      "answer": 0,
+      "x": "Trabajo en un hospital.",
+      "why": "Trabajo = I work."
+     },
+     {
+      "q": "Who could you say this to?",
+      "options": [
+       "An older man you don't know",
+       "Your best friend",
+       "A group of people"
+      ],
+      "answer": 0,
+      "x": "Usted tiene razón.",
+      "why": "Usted = you, to one person, polite."
+     },
+     {
+      "q": "How many people are you asking?",
+      "options": [
+       "More than one",
+       "Only one",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "¿Ustedes son de aquí?",
+      "why": "Ustedes = you, several people."
+     },
+     {
+      "q": "Where does she live?",
+      "options": [
+       "In Lima",
+       "In Cali",
+       "In both"
+      ],
+      "answer": 0,
+      "x": "Yo vivo en Cali, ella vive en Lima.",
+      "why": "Ella vive en Lima = she lives in Lima."
+     },
+     {
+      "q": "Who could you ask this?",
+      "options": [
+       "A stranger",
+       "A close friend",
+       "Two friends"
+      ],
+      "answer": 0,
+      "x": "¿Tiene hora?",
+      "why": "Tiene is the usted form. With a friend it is tienes."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I work in a bank.",
+      "x": "Trabajo en un banco."
+     },
+     {
+      "en": "Do you live here? (formal)",
+      "x": "¿Usted vive aquí?",
+      "alts": [
+       "¿Vive (usted) aquí?",
+       "¿Vive aquí usted?"
+      ]
+     },
+     {
+      "en": "Do you live here? (to a friend)",
+      "x": "¿Vives aquí?",
+      "alts": [
+       "¿Tú vives aquí?"
+      ]
+     },
+     {
+      "en": "I live in Cali, she lives in Lima.",
+      "x": "Yo vivo en Cali, ella vive en Lima.",
+      "alts": [
+       "Yo vivo en Cali y ella vive en Lima."
+      ]
+     },
+     {
+      "en": "You're right, ma'am.",
+      "x": "Usted tiene razón, señora.",
+      "alts": [
+       "Tiene razón, señora."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one true sentence comparing yourself with someone you know.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[^a-záéíóúñ])yo(?![a-záéíóúñ])",
+        "label": "yo"
+       },
+       {
+        "type": "regex",
+        "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras)(?![a-záéíóúñ])",
+        "label": "the other person: él, ella, tú…"
+       },
+       {
+        "type": "person",
+        "person": "yo",
+        "label": "a verb for yo"
+       }
+      ],
+      "model": "Yo trabajo en una oficina; mi hermana no, ella estudia."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone asks where you work. What do you say?",
+      "options": [
+       "Trabaja en un banco.",
+       "Trabajo en un banco.",
+       "Trabajas en un banco."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"You work a lot, ma'am\": Usted ___ mucho.",
+      "options": [
+       "trabajas",
+       "trabaja",
+       "trabajan"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Los pronombres sujeto",
+  "_test": [
+   [
+    "Who works in a hospital?|The speaker|Her sister|The listener",
+    {
+     "q": "Who works in a hospital?",
+     "options": [
+      "I do",
+      "She does",
+      "You do"
+     ],
+     "answer": 0,
+     "x": "Trabajo en un hospital.",
+     "why": "Trabajo = I work."
+    }
+   ],
+   [
+    "Who is the speaker talking to?|An older man she meets|Her best friend|A whole group",
+    {
+     "q": "Who could you say this to?",
+     "options": [
+      "An older man you don't know",
+      "Your best friend",
+      "A group of people"
+     ],
+     "answer": 0,
+     "x": "Usted tiene razón.",
+     "why": "Usted = you, to one person, polite."
+    }
+   ],
+   [
+    "How many people is the speaker asking?|More than one|Only one person|Only herself",
+    {
+     "q": "How many people are you asking?",
+     "options": [
+      "More than one",
+      "Only one",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "¿Ustedes son de aquí?",
+     "why": "Ustedes = you, several people."
+    }
+   ],
+   [
+    "What is different about the two people?|Where they live|Where they're from|Where they work",
+    {
+     "q": "Where does she live?",
+     "options": [
+      "In Lima",
+      "In Cali",
+      "In both"
+     ],
+     "answer": 0,
+     "x": "Yo vivo en Cali, ella vive en Lima.",
+     "why": "Ella vive en Lima = she lives in Lima."
+    }
+   ],
+   [
+    "Who is being asked?|One stranger|A close friend|Two friends",
+    {
+     "q": "Who could you ask this?",
+     "options": [
+      "A stranger",
+      "A close friend",
+      "Two friends"
+     ],
+     "answer": 0,
+     "x": "¿Tiene hora?",
+     "why": "Tiene is the usted form. With a friend it is tienes."
+    }
+   ],
+   [
+    "Ask a stranger: Do you live here? (polite)|¿Usted vive aquí?",
+    {
+     "en": "Do you live here? (formal)",
+     "x": "¿Usted vive aquí?",
+     "alts": [
+      "¿Vive (usted) aquí?",
+      "¿Vive aquí usted?"
+     ]
+    }
+   ],
+   [
+    "Ask a friend: Do you live here? (to a friend)|¿Vives aquí?",
+    {
+     "en": "Do you live here? (to a friend)",
+     "x": "¿Vives aquí?",
+     "alts": [
+      "¿Tú vives aquí?"
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one true sentence comparing yourself with someone you know.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[^a-záéíóúñ])yo(?![a-záéíóúñ])",
+       "label": "yo"
+      },
+      {
+       "type": "regex",
+       "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras)(?![a-záéíóúñ])",
+       "label": "the other person: él, ella, tú…"
+      },
+      {
+       "type": "person",
+       "person": "yo",
+       "label": "a verb for yo"
+      }
+     ],
+     "model": "Yo trabajo en una oficina; mi hermana no, ella estudia."
+    }
+   ],
+   [
+    "Which is the natural, neutral way to say \"I work in a bank\"?|Yo trabajo en un banco.|Trabajo en un banco.|Yo, trabajo en un banco.",
+    {
+     "q": "Someone asks where you work. What do you say?",
+     "options": [
+      "Trabaja en un banco.",
+      "Trabajo en un banco.",
+      "Trabajas en un banco."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "When IS the subject pronoun worth saying?|Always, to be clear|To contrast one person with another|Never in Spanish",
+    {
+     "q": "\"You work a lot, ma'am\": Usted ___ mucho.",
+     "options": [
+      "trabajas",
+      "trabaja",
+      "trabajan"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-pedir-informacion-a1": {
+  "id": "fn-pedir-informacion-a1",
+  "title": "Asking for and giving basic information",
+  "canDo": "ask a stranger for information and understand the answer",
+  "intro": "Use these questions to ask for information and to check what you heard. Answer why with porque (because) or with para (to, in order to) + an infinitive (trabajar, to work).",
+  "words": [
+   {
+    "x": "¿Quién es?",
+    "en": "Who is it?"
+   },
+   {
+    "x": "¿Cómo te llamas?",
+    "en": "What's your name?"
+   },
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?"
+   },
+   {
+    "x": "¿De dónde eres?",
+    "en": "Where are you from?"
+   },
+   {
+    "x": "¿Cuántos años tienes?",
+    "en": "How old are you?"
+   },
+   {
+    "x": "¿Qué hora es?",
+    "en": "What time is it?"
+   },
+   {
+    "x": "¿Por qué…?",
+    "en": "Why…?"
+   },
+   {
+    "x": "porque",
+    "en": "because"
+   },
+   {
+    "x": "para",
+    "en": "(in order) to, for"
+   },
+   {
+    "x": "¿Té o café?",
+    "en": "Tea or coffee?"
+   },
+   {
+    "x": "Soy…",
+    "en": "I am…"
+   },
+   {
+    "x": "Vivo en…",
+    "en": "I live in…"
+   },
+   {
+    "x": "Trabajo en…",
+    "en": "I work at…"
+   },
+   {
+    "x": "aquí",
+    "en": "here"
+   },
+   {
+    "x": "temprano",
+    "en": "early"
+   },
+   {
+    "x": "la mesa",
+    "en": "the table"
+   },
+   {
+    "x": "el diccionario",
+    "en": "the dictionary"
+   },
+   {
+    "x": "¿Cómo se escribe?",
+    "en": "How do you spell it?"
+   },
+   {
+    "x": "¿Qué significa…?",
+    "en": "What does … mean?"
+   },
+   {
+    "x": "Más despacio, por favor.",
+    "en": "Slower, please."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Questions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Quién es?</i>: Who is it?",
+     "<i>¿Dónde está el diccionario?</i>: Where is the dictionary?",
+     "<i>¿De dónde eres?</i>: Where are you from?",
+     "<i>¿Cuántos años tienes?</i>: How old are you?",
+     "<i>¿Qué hora es?</i>: What time is it?",
+     "<i>¿A qué hora te levantas?</i>: What time do you get up?",
+     "<i>¿A qué te dedicas?</i>: What do you do for a living?",
+     "<i>¿Por qué estudias español?</i>: Why do you study Spanish?",
+     "<i>¿Té o café?</i>: Tea or coffee?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "When you didn't understand"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Perdón, no te entendí</i>: Sorry, I didn't understand you",
+     "<i>¿Puedes repetir, por favor?</i>: Can you say that again, please?",
+     "<i>Más despacio, por favor</i>: Slower, please",
+     "<i>¿Cómo se dice en español?</i>: How do you say it in Spanish?",
+     "<i>¿Qué significa esta palabra?</i>: What does this word mean?",
+     "<i>¿Cómo se escribe?</i>: How do you spell it?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Answers"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Soy profesor de francés</i>: I'm a French teacher",
+     "<i>Aquí, en la mesa</i>: Here, on the table",
+     "<i>Temprano</i>: Early",
+     "<i>Tengo veinte años</i>: I'm twenty"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Why"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>porque</b> + a sentence, because: <i>Estudio español porque quiero trabajar en Chile</i>, I study Spanish because I want to work in Chile.",
+     "<b>para</b> + infinitive, to: <i>Estudio español para trabajar en Chile</i>, I study Spanish to work in Chile."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Por qué?</i> is why: two words and an accent. <i>Porque</i> is because: one word, no accent.",
+     "<i>Estudio español a trabajar en Chile</i> is wrong. For to with the meaning in order to, use <i>para</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿De dónde eres? Soy de Perú.",
+      "en": "Where are you from? I'm from Peru."
+     },
+     {
+      "x": "¿Cuántos años tienes? Tengo veinte años.",
+      "en": "How old are you? I'm twenty."
+     },
+     {
+      "x": "¿Té o café? Café, por favor.",
+      "en": "Tea or coffee? Coffee, please."
+     },
+     {
+      "x": "¿Por qué estudias español? Porque me gusta.",
+      "en": "Why do you study Spanish? Because I like it."
+     },
+     {
+      "x": "Voy a clase para aprender español.",
+      "en": "I go to class (in order) to learn Spanish."
+     },
+     {
+      "x": "¿Qué hora es? Son las seis.",
+      "en": "What time is it? It's six o'clock."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Why? Because…: ¿Por qué? Porque…",
+   "to (in order to): para + infinitive",
+   "How do you say it?: ¿Cómo se dice?",
+   "What does it mean?: ¿Qué significa?",
+   "Slower, please: Más despacio, por favor."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does Laura want to know?",
+      "options": [
+       "How to spell your name",
+       "How to pronounce your name",
+       "What your name means"
+      ],
+      "answer": 0,
+      "x": "¿Cómo se escribe tu nombre?",
+      "why": "¿Cómo se escribe? = How do you spell it?"
+     },
+     {
+      "q": "Why is this person studying Spanish?",
+      "options": [
+       "To work in Chile",
+       "To go on holiday in Chile",
+       "To leave Chile"
+      ],
+      "answer": 0,
+      "x": "Estudio español para trabajar en Chile.",
+      "why": "Para trabajar = to work."
+     },
+     {
+      "q": "Why does Ana study Spanish?",
+      "options": [
+       "She wants to live here",
+       "She was born here",
+       "She works here"
+      ],
+      "answer": 0,
+      "x": "Porque quiero vivir aquí.",
+      "why": "Porque quiero vivir aquí = because I want to live here."
+     },
+     {
+      "q": "A friend says this to you. What does she want?",
+      "options": [
+       "You to speak slower",
+       "You to speak louder",
+       "You to write it down"
+      ],
+      "answer": 0,
+      "x": "Más despacio, por favor.",
+      "why": "Más despacio = slower."
+     },
+     {
+      "q": "Which question goes with this answer?",
+      "options": [
+       "¿Por qué estudias español?",
+       "¿Dónde estudias español?",
+       "¿Qué significa español?"
+      ],
+      "answer": 0,
+      "x": "Porque me gusta.",
+      "why": "Porque me gusta = because I like it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "How do you spell it?",
+      "x": "¿Cómo se escribe?"
+     },
+     {
+      "en": "What does this word mean?",
+      "x": "¿Qué significa esta palabra?"
+     },
+     {
+      "en": "I study Spanish to work in Chile.",
+      "x": "Estudio español para trabajar en Chile."
+     },
+     {
+      "en": "I study Spanish because I want to live here.",
+      "x": "Estudio español porque quiero vivir aquí."
+     },
+     {
+      "en": "Slower, please.",
+      "x": "Más despacio, por favor."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Why are you learning Spanish? Write your true answer, with para or porque.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "para",
+         "porque"
+        ],
+        "label": "para or porque"
+       },
+       {
+        "type": "minWords",
+        "n": 4,
+        "label": "at least four words"
+       }
+      ],
+      "model": "Estudio español para hablar con mis amigos de Bogotá."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Where do you live?\": which one is spelt correctly?",
+      "options": [
+       "¿Donde vives?",
+       "¿Dónde vives?",
+       "¿Dondé vives?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone asks \"¿Cuántos años tienes?\" What do you say?",
+      "options": [
+       "Soy veinte años.",
+       "Tengo veinte años.",
+       "Es veinte años."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I study English to work in London\": Estudio inglés ___ trabajar en Londres.",
+      "options": [
+       "porque",
+       "para",
+       "por qué"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I'm not going because I'm ill\": No voy ___ estoy enfermo.",
+      "options": [
+       "para",
+       "por qué",
+       "porque"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "¿___ hora es?",
+      "x": "qué",
+      "alts": [
+       "Qué"
+      ]
+     },
+     {
+      "q": "Voy a clase ___ aprender español.",
+      "x": "para"
+     }
+    ]
+   }
+  ],
+  "te": "Pedir y dar información",
+  "_test": [
+   [
+    "What does Laura want to know?|The spelling|The meaning|How to say it",
+    {
+     "q": "What does Laura want to know?",
+     "options": [
+      "How to spell your name",
+      "How to pronounce your name",
+      "What your name means"
+     ],
+     "answer": 0,
+     "x": "¿Cómo se escribe tu nombre?",
+     "why": "¿Cómo se escribe? = How do you spell it?"
+    }
+   ],
+   [
+    "Is this a goal or a reason?|A goal: to work there|A reason: he works there|A wish to leave Chile",
+    {
+     "q": "Why is this person studying Spanish?",
+     "options": [
+      "To work in Chile",
+      "To go on holiday in Chile",
+      "To leave Chile"
+     ],
+     "answer": 0,
+     "x": "Estudio español para trabajar en Chile.",
+     "why": "Para trabajar = to work."
+    }
+   ],
+   [
+    "Why does Ana study Spanish?|She wants to stay|She lives here now|To go back home",
+    {
+     "q": "Why does Ana study Spanish?",
+     "options": [
+      "She wants to live here",
+      "She was born here",
+      "She works here"
+     ],
+     "answer": 0,
+     "x": "Porque quiero vivir aquí.",
+     "why": "Porque quiero vivir aquí = because I want to live here."
+    }
+   ],
+   [
+    "What does the speaker need?|For you to speak slower|A pen to write with|A bit more time",
+    {
+     "q": "A friend says this to you. What does she want?",
+     "options": [
+      "You to speak slower",
+      "You to speak louder",
+      "You to write it down"
+     ],
+     "answer": 0,
+     "x": "Más despacio, por favor.",
+     "why": "Más despacio = slower."
+    }
+   ],
+   [
+    "Is this the question or the answer?|The answer|The question|Neither one",
+    {
+     "q": "Which question goes with this answer?",
+     "options": [
+      "¿Por qué estudias español?",
+      "¿Dónde estudias español?",
+      "¿Qué significa español?"
+     ],
+     "answer": 0,
+     "x": "Porque me gusta.",
+     "why": "Porque me gusta = because I like it."
+    }
+   ],
+   [
+    "I'm learning Spanish to work in Chile.|Estudio español para trabajar en Chile.",
+    {
+     "en": "I study Spanish to work in Chile.",
+     "x": "Estudio español para trabajar en Chile."
+    }
+   ],
+   [
+    "I'm learning Spanish because I want to live here.|Estudio español porque quiero vivir aquí.",
+    {
+     "en": "I study Spanish because I want to live here.",
+     "x": "Estudio español porque quiero vivir aquí."
+    }
+   ],
+   [
+    "Which one spells the question word correctly?|¿Donde vives?|¿Dónde vives?|¿Dondé vives?",
+    {
+     "q": "\"Where do you live?\": which one is spelt correctly?",
+     "options": [
+      "¿Donde vives?",
+      "¿Dónde vives?",
+      "¿Dondé vives?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "How do you answer \"¿Cuántos años tienes?\"|Soy veinte años.|Tengo veinte años.|Es veinte años.",
+    {
+     "q": "Someone asks \"¿Cuántos años tienes?\" What do you say?",
+     "options": [
+      "Soy veinte años.",
+      "Tengo veinte años.",
+      "Es veinte años."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Estudio inglés ___ trabajar en Londres\" (purpose)|porque|para|por qué",
+    {
+     "q": "\"I study English to work in London\": Estudio inglés ___ trabajar en Londres.",
+     "options": [
+      "porque",
+      "para",
+      "por qué"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"No voy ___ estoy enfermo\" (reason)|para|por qué|porque",
+    {
+     "q": "\"I'm not going because I'm ill\": No voy ___ estoy enfermo.",
+     "options": [
+      "para",
+      "por qué",
+      "porque"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "task-preguntar": {
+  "id": "task-preguntar",
+  "title": "Practice: ask five real questions",
+  "canDo": "ask five questions and understand the answers",
+  "intro": "Write a short interview with five questions and five answers, with someone you know or someone made up.",
+  "words": [
+   {
+    "x": "qué",
+    "en": "what"
+   },
+   {
+    "x": "dónde",
+    "en": "where"
+   },
+   {
+    "x": "quién",
+    "en": "who"
+   },
+   {
+    "x": "cuántos",
+    "en": "how many"
+   },
+   {
+    "x": "cómo",
+    "en": "how"
+   },
+   {
+    "x": "por qué",
+    "en": "why"
+   },
+   {
+    "x": "¿Y tú?",
+    "en": "And you?"
+   },
+   {
+    "x": "No entiendo.",
+    "en": "I don't understand."
+   },
+   {
+    "x": "¿Puedes repetir?",
+    "en": "Can you repeat that?"
+   },
+   {
+    "x": "Más despacio, por favor.",
+    "en": "Slower, please."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to include"
+   },
+   {
+    "t": "list",
+    "items": [
+     "one question with <i>qué</i> or <i>cómo</i>, one with <i>dónde</i> and one with <i>cuántos</i>",
+     "one yes or no question",
+     "one answer you don't understand, so you ask to hear it again",
+     "<i>¿</i> at the start and <i>?</i> at the end of every question"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "One way to do it"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sam: ¿Cómo te llamas?",
+      "en": "Sam: What's your name?"
+     },
+     {
+      "x": "Paula: Paula.",
+      "en": "Paula: Paula."
+     },
+     {
+      "x": "Sam: ¿Dónde vives, Paula?",
+      "en": "Sam: Where do you live, Paula?"
+     },
+     {
+      "x": "Paula: En Chapinero.",
+      "en": "Paula: In Chapinero."
+     },
+     {
+      "x": "Sam: ¿Cuántos hermanos tienes?",
+      "en": "Sam: How many brothers and sisters do you have?"
+     },
+     {
+      "x": "Paula: Tres.",
+      "en": "Paula: Three."
+     },
+     {
+      "x": "Sam: ¿Trabajas aquí?",
+      "en": "Sam: Do you work here?"
+     },
+     {
+      "x": "Paula: No, estudio.",
+      "en": "Paula: No, I study."
+     },
+     {
+      "x": "Sam: Perdona, ¿puedes repetir? Más despacio, por favor.",
+      "en": "Sam: Sorry, can you repeat that? Slower, please."
+     },
+     {
+      "x": "Paula: Soy estudiante.",
+      "en": "Paula: I'm a student."
+     },
+     {
+      "x": "Sam: Ah, bueno. ¿Qué estudias?",
+      "en": "Sam: Oh, OK. What do you study?"
+     },
+     {
+      "x": "Paula: Historia.",
+      "en": "Paula: History."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hermanos</i> means brothers, or brothers and sisters together."
+   }
+  ],
+  "rules": [
+   "Where do you live?: ¿Dónde vives?",
+   "How many…?: ¿Cuántos…? / ¿Cuántas…?",
+   "Do you work here?: ¿Trabajas aquí?",
+   "Sorry, can you repeat that?: Perdona, ¿puedes repetir?",
+   "I don't understand: No entiendo."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Which answer fits?",
+      "options": [
+       "No, estudio.",
+       "En Chapinero.",
+       "Tres hermanos."
+      ],
+      "answer": 0,
+      "x": "¿Trabajas aquí?",
+      "why": "¿Trabajas aquí? = Do you work here?"
+     },
+     {
+      "q": "Which answer fits?",
+      "options": [
+       "Tengo tres.",
+       "Me llamo Paula.",
+       "Sí, trabajo aquí."
+      ],
+      "answer": 0,
+      "x": "¿Cuántos hermanos tienes?",
+      "why": "¿Cuántos hermanos tienes? = How many brothers and sisters do you have?"
+     },
+     {
+      "q": "What does this person want?",
+      "options": [
+       "To hear it again",
+       "To go home",
+       "To ask your name"
+      ],
+      "answer": 0,
+      "x": "Perdón, no entiendo. ¿Puedes repetir?",
+      "why": "¿Puedes repetir? = Can you repeat that?"
+     },
+     {
+      "q": "What do we know about Paula?",
+      "options": [
+       "Where she lives",
+       "Where she works",
+       "Where she studies"
+      ],
+      "answer": 0,
+      "x": "¿Dónde vives, Paula?\nEn Chapinero.",
+      "why": "¿Dónde vives? = Where do you live?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you work here? (to a friend)",
+      "x": "¿Trabajas aquí?"
+     },
+     {
+      "en": "How many brothers and sisters do you have? (to a friend)",
+      "x": "¿Cuántos hermanos tienes?"
+     },
+     {
+      "en": "Sorry, can you say that again?",
+      "x": "Perdón, ¿puedes repetir?",
+      "alts": [
+       "[Perdón|Disculpa|Disculpe], ¿[puedes|puede] repetir(, por favor)?"
+      ]
+     },
+     {
+      "en": "I don't understand.",
+      "x": "No entiendo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one question you would ask someone you meet this week, and your own answer to it.",
+      "checks": [
+       {
+        "type": "question",
+        "label": "a question, with ¿ and ?"
+       },
+       {
+        "type": "person",
+        "person": "yo",
+        "label": "your own answer, with a verb for yo"
+       }
+      ],
+      "model": "¿Dónde vives? Vivo en Toronto, cerca del lago."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to know if a friend works here. What do you ask?",
+      "options": [
+       "¿Trabajas aquí?",
+       "¿Dónde trabajas?",
+       "¿Trabajo aquí?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You didn't understand what someone said. What do you say?",
+      "options": [
+       "¿Puedes repetir?",
+       "¿Puedes contestar?",
+       "¿Puedes preguntar?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Pregunta cinco cosas",
+  "_test": [
+   [
+    "What kind of answer does this question want?|A yes or a no|The name of a place|A number",
+    {
+     "q": "Which answer fits?",
+     "options": [
+      "No, estudio.",
+      "En Chapinero.",
+      "Tres hermanos."
+     ],
+     "answer": 0,
+     "x": "¿Trabajas aquí?",
+     "why": "¿Trabajas aquí? = Do you work here?"
+    }
+   ],
+   [
+    "What kind of answer does Paula expect?|A number|A name|A yes or a no",
+    {
+     "q": "Which answer fits?",
+     "options": [
+      "Tengo tres.",
+      "Me llamo Paula.",
+      "Sí, trabajo aquí."
+     ],
+     "answer": 0,
+     "x": "¿Cuántos hermanos tienes?",
+     "why": "¿Cuántos hermanos tienes? = How many brothers and sisters do you have?"
+    }
+   ],
+   [
+    "What has gone wrong?|He didn't catch what was said|He disagrees with it|He wants to leave",
+    {
+     "q": "What does this person want?",
+     "options": [
+      "To hear it again",
+      "To go home",
+      "To ask your name"
+     ],
+     "answer": 0,
+     "x": "Perdón, no entiendo. ¿Puedes repetir?",
+     "why": "¿Puedes repetir? = Can you repeat that?"
+    }
+   ],
+   [
+    "Where does Paula live?|In Chapinero|She won't say|She studies there",
+    {
+     "q": "What do we know about Paula?",
+     "options": [
+      "Where she lives",
+      "Where she works",
+      "Where she studies"
+     ],
+     "answer": 0,
+     "x": "¿Dónde vives, Paula?\nEn Chapinero.",
+     "why": "¿Dónde vives? = Where do you live?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one question you would ask someone you meet this week, and your own answer to it.",
+     "checks": [
+      {
+       "type": "question",
+       "label": "a question, with ¿ and ?"
+      },
+      {
+       "type": "person",
+       "person": "yo",
+       "label": "your own answer, with a verb for yo"
+      }
+     ],
+     "model": "¿Dónde vives? Vivo en Toronto, cerca del lago."
+    }
+   ],
+   [
+    "You did not catch what someone said. Which do you say?|¿Puedes repetir?|¿Puedes contestar?|¿Puedes preguntar?",
+    {
+     "q": "You didn't understand what someone said. What do you say?",
+     "options": [
+      "¿Puedes repetir?",
+      "¿Puedes contestar?",
+      "¿Puedes preguntar?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which one is a question with NO question word (just the voice)?|¿Trabajas aquí?|¿Dónde trabajas?|¿Cuántos hermanos tienes?",
+    {
+     "q": "You want to know if a friend works here. What do you ask?",
+     "options": [
+      "¿Trabajas aquí?",
+      "¿Dónde trabajas?",
+      "¿Trabajo aquí?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Ask a question",
+  "goal": "I can ask questions, and say when I have not understood.",
+  "canDo": [
+   "ask what, who, where, how and how much",
+   "ask a yes or no question",
+   "say you don't understand and ask someone to repeat",
+   "ask a stranger for information"
+  ]
+ }
+}

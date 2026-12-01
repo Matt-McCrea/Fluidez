@@ -1,0 +1,3094 @@
+{
+ "gender-articles": {
+  "id": "gender-articles",
+  "title": "Noun gender and articles (el, la)",
+  "canDo": "use the right word for the and a: el, la, un, una",
+  "intro": "Every Spanish noun is masculine or feminine, things too. The words for the and a, and adjectives, match the noun.",
+  "words": [
+   {
+    "x": "el / la",
+    "en": "the (masculine / feminine, one thing)"
+   },
+   {
+    "x": "los / las",
+    "en": "the (masculine / feminine, more than one)"
+   },
+   {
+    "x": "un / una",
+    "en": "a, an"
+   },
+   {
+    "x": "unos / unas",
+    "en": "some"
+   },
+   {
+    "x": "el libro",
+    "en": "the book"
+   },
+   {
+    "x": "la casa",
+    "en": "the house"
+   },
+   {
+    "x": "la mesa",
+    "en": "the table"
+   },
+   {
+    "x": "verde",
+    "en": "green"
+   },
+   {
+    "x": "el carro",
+    "en": "the car"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The and a"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "masculine",
+     "feminine"
+    ],
+    "rows": [
+     [
+      "the",
+      "el libro",
+      "la casa"
+     ],
+     [
+      "the, plural",
+      "los libros",
+      "las casas"
+     ],
+     [
+      "a",
+      "un libro",
+      "una casa"
+     ],
+     [
+      "some",
+      "unos libros",
+      "unas casas"
+     ]
+    ],
+    "targetCols": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Libro</i> is book, <i>casa</i> is house. Learn each noun with <i>el</i> or <i>la</i>."
+   },
+   {
+    "t": "h",
+    "text": "Masculine or feminine"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Most nouns in <b>-o</b> are masculine: <i>el gato</i>, the cat.",
+     "Most nouns in <b>-a</b> are feminine: <i>la mesa</i>, the table.",
+     "For people it follows the person: <i>el doctor</i>, <i>la doctora</i>, the doctor."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Exceptions:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el día</i>: the day",
+     "<i>el mapa</i>: the map",
+     "<i>el problema</i>: the problem",
+     "<i>la mano</i>: the hand",
+     "<i>la foto</i>: the photo"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "p",
+    "html": "Adjectives go after the noun and match it: <i>las casas blancas</i>, the white houses. Those in <b>-e</b> or a consonant are usually the same for masculine and feminine: <i>un carro verde</i>, a green car, <i>una casa verde</i>, a green house."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La niña pequeña tiene un gato negro.",
+      "en": "The little girl has a black cat."
+     },
+     {
+      "x": "Los carros rojos son rápidos.",
+      "en": "The red cars are fast."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "the: el, la, los, las",
+   "a, some: un, una, unos, unas",
+   "Most in o are masculine, most in a feminine: el libro, la casa",
+   "Everything matches: las casas blancas",
+   "Exceptions: el día, el mapa, el problema, la mano, la foto"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many cats does this person have?",
+      "options": [
+       "More than one",
+       "Only one cat",
+       "None at all"
+      ],
+      "answer": 0,
+      "x": "Tengo unos gatos negros.",
+      "why": "Unos gatos = some cats."
+     },
+     {
+      "q": "Is the house big?",
+      "options": [
+       "No, it's small",
+       "Yes, very big",
+       "No, and it's ugly"
+      ],
+      "answer": 0,
+      "x": "La casa es pequeña, pero bonita.",
+      "why": "Pequeña = small."
+     },
+     {
+      "q": "Is the doctor a man or a woman?",
+      "options": [
+       "A woman",
+       "A man",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "La doctora Ruiz es muy amable.",
+      "why": "La doctora is a woman. A man is el doctor."
+     },
+     {
+      "q": "Which chair does Laura want?",
+      "options": [
+       "The red one",
+       "The black one",
+       "Both of them"
+      ],
+      "answer": 0,
+      "x": "Quiero la silla roja, no la negra.",
+      "why": "La silla roja = the red chair."
+     },
+     {
+      "q": "How many tables are there?",
+      "options": [
+       "Two",
+       "One",
+       "Three"
+      ],
+      "answer": 0,
+      "x": "Hay dos mesas blancas.",
+      "why": "Dos mesas = two tables."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "the white house",
+      "x": "la casa blanca"
+     },
+     {
+      "en": "the white houses",
+      "x": "las casas blancas"
+     },
+     {
+      "en": "a black cat",
+      "x": "un gato negro"
+     },
+     {
+      "en": "The new cars are expensive.",
+      "x": "Los carros nuevos son caros."
+     },
+     {
+      "en": "The kitchen is very small.",
+      "x": "La cocina es muy pequeña."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe three things in the room where you are, each with an adjective. Make one of them plural.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(el|la|un|una)\\s+[a-záéíóúñ]+\\s+[a-záéíóúñ]+",
+        "label": "el, la, un or una + a noun + an adjective"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(los|las|unos|unas)\\s+[a-záéíóúñ]+s\\b",
+        "label": "a plural, with los or las"
+       }
+      ],
+      "model": "Hay una mesa blanca y una lámpara pequeña. Las sillas negras son nuevas."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ inglés es el idioma de Tomás.",
+      "x": "El",
+      "en": "English is Tomás's language."
+     },
+     {
+      "q": "El pan de Vale ___.",
+      "x": "me encanta",
+      "en": "I love Vale's bread."
+     },
+     {
+      "q": "___, Hernando. Un tinto.",
+      "x": "Listo",
+      "en": "There you go, Hernando. A coffee."
+     },
+     {
+      "q": "___ leche es de la señora.",
+      "x": "La",
+      "en": "The milk is the lady's."
+     },
+     {
+      "q": "Mariana escribe reportes sobre ___ barrio.",
+      "x": "el",
+      "en": "Mariana writes reports about the neighbourhood."
+     },
+     {
+      "q": "Somos amigos de ___ Restrepo.",
+      "x": "los",
+      "en": "We're friends of the Restrepo family."
+     },
+     {
+      "q": "¿___ Camila?\nEs rubia y muy alta.",
+      "x": "Cómo es",
+      "en": "What's Camila like?\nShe's blonde and very tall."
+     },
+     {
+      "q": "Nuestros apellidos son ___ para los canadienses.",
+      "x": "difíciles",
+      "en": "Our surnames are difficult for Canadians."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Into Spanish",
+    "items": [
+     {
+      "en": "How much does the café cost? Rosa's café?",
+      "x": "¿Cuánto cuesta el café? ¿El café de Rosa?"
+     },
+     {
+      "en": "I don't understand the customers' names.",
+      "x": "No entiendo los nombres de los clientes."
+     },
+     {
+      "en": "We have two computers in the office.",
+      "x": "Tenemos dos computadoras en la oficina."
+     },
+     {
+      "en": "We have a Japanese customer at the bank.",
+      "x": "Tenemos un cliente japonés en el banco."
+     }
+    ]
+   }
+  ],
+  "te": "El género y los artículos",
+  "_test": [
+   [
+    "How many cats?|More than one|Just the one cat|None at all",
+    {
+     "q": "How many cats does this person have?",
+     "options": [
+      "More than one",
+      "Only one cat",
+      "None at all"
+     ],
+     "answer": 0,
+     "x": "Tengo unos gatos negros.",
+     "why": "Unos gatos = some cats."
+    }
+   ],
+   [
+    "Is the house big?|No, small but nice|Yes, and nice|No, and ugly",
+    {
+     "q": "Is the house big?",
+     "options": [
+      "No, it's small",
+      "Yes, very big",
+      "No, and it's ugly"
+     ],
+     "answer": 0,
+     "x": "La casa es pequeña, pero bonita.",
+     "why": "Pequeña = small."
+    }
+   ],
+   [
+    "Is the doctor a man or a woman?|A woman|A man|We can't tell",
+    {
+     "q": "Is the doctor a man or a woman?",
+     "options": [
+      "A woman",
+      "A man",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "La doctora Ruiz es muy amable.",
+     "why": "La doctora is a woman. A man is el doctor."
+    }
+   ],
+   [
+    "Which chair does Laura want?|The red one|The black one|Both of them",
+    {
+     "q": "Which chair does Laura want?",
+     "options": [
+      "The red one",
+      "The black one",
+      "Both of them"
+     ],
+     "answer": 0,
+     "x": "Quiero la silla roja, no la negra.",
+     "why": "La silla roja = the red chair."
+    }
+   ],
+   [
+    "How many tables are there?|Two|One|Three",
+    {
+     "q": "How many tables are there?",
+     "options": [
+      "Two",
+      "One",
+      "Three"
+     ],
+     "answer": 0,
+     "x": "Hay dos mesas blancas.",
+     "why": "Dos mesas = two tables."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe three things in the room where you are, each with an adjective. Make one of them plural.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(el|la|un|una)\\s+[a-záéíóúñ]+\\s+[a-záéíóúñ]+",
+       "label": "el, la, un or una + a noun + an adjective"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(los|las|unos|unas)\\s+[a-záéíóúñ]+s\\b",
+       "label": "a plural, with los or las"
+      }
+     ],
+     "model": "Hay una mesa blanca y una lámpara pequeña. Las sillas negras son nuevas."
+    }
+   ]
+  ]
+ },
+ "fn-no-entiendo-a1": {
+  "id": "fn-no-entiendo-a1",
+  "title": "Saying you don't understand",
+  "canDo": "say you have not understood, and get people to slow down, repeat or explain",
+  "intro": "When people speak too fast, use these phrases to say you don't understand and to ask them to slow down, repeat or explain a word.",
+  "words": [
+   {
+    "x": "No entiendo.",
+    "en": "I don't understand."
+   },
+   {
+    "x": "¿Cómo?",
+    "en": "Sorry? What did you say?"
+   },
+   {
+    "x": "Más despacio, por favor.",
+    "en": "Slower, please."
+   },
+   {
+    "x": "¿Me repites?",
+    "en": "Can you say that again? (tú)"
+   },
+   {
+    "x": "¿Puede repetir, por favor?",
+    "en": "Can you repeat that, please? (usted)"
+   },
+   {
+    "x": "¿Cómo se dice…?",
+    "en": "How do you say…?"
+   },
+   {
+    "x": "¿Qué significa…?",
+    "en": "What does … mean?"
+   },
+   {
+    "x": "¿Cómo se escribe?",
+    "en": "How do you spell it?"
+   },
+   {
+    "x": "otra vez",
+    "en": "again"
+   },
+   {
+    "x": "chévere",
+    "en": "great (Colombia)"
+   },
+   {
+    "x": "No sé.",
+    "en": "I don't know."
+   },
+   {
+    "x": "¿Habla inglés?",
+    "en": "Do you speak English? (usted)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "I don't understand"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No entiendo</i>: I don't understand",
+     "<i>Perdón, no entiendo</i>: Sorry, I don't understand",
+     "<i>No entiendo la última palabra</i>: I don't understand the last word",
+     "<i>¿Cómo?</i>: Sorry, what?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Slower, again"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Más despacio, por favor</i>: Slower, please",
+     "<i>¿Me repites, porfa?</i>: Can you say that again, please? (<i>tú</i>; <i>porfa</i> is short for <i>por favor</i>)",
+     "<i>¿Puede repetir, por favor?</i>: Can you repeat that, please? (<i>usted</i>)",
+     "<i>¿Podría repetir, por favor?</i>: Could you repeat that, please? (<i>usted</i>, very polite)",
+     "<i>¿Podría hablar más despacio?</i>: Could you speak more slowly? (<i>usted</i>, very polite)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking about a word"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cómo se dice \"receipt\" en español?</i>: How do you say receipt in Spanish?",
+     "<i>¿Qué significa \"chévere\"?</i>: What does <i>chévere</i> mean? (great, in Colombia)",
+     "<i>¿Cómo se escribe?</i>: How do you spell it?",
+     "<i>¿Habla inglés?</i>: Do you speak English? (<i>usted</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No entiendo</i> is I don't understand. <i>No sé</i> is I don't know.",
+     "<i>¿Qué?</i> on its own can sound rude to a stranger. Say <i>¿Cómo?</i> or <i>Perdón, ¿cómo?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdón, no entiendo. ¿Puede hablar más despacio?",
+      "en": "Sorry, I don't understand. Can you speak more slowly?"
+     },
+     {
+      "x": "¿Cómo se dice \"receipt\" en español? Se dice \"recibo\".",
+      "en": "How do you say \"receipt\" in Spanish? You say \"recibo\"."
+     },
+     {
+      "x": "¿Qué significa \"chévere\"? Significa \"muy bueno\".",
+      "en": "What does \"chévere\" mean? It means \"very good\"."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Sorry, I don't understand: Perdón, no entiendo.",
+   "Slower, please: Más despacio, por favor.",
+   "Can you say that again?: ¿Me repites? (tú) / ¿Puede repetir? (usted)",
+   "How do you say…?: ¿Cómo se dice…?",
+   "What does … mean?: ¿Qué significa…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A friend says this to you. What does she want?",
+      "options": [
+       "To hear it again",
+       "To go more slowly",
+       "To know a word"
+      ],
+      "answer": 0,
+      "x": "¿Me repites, por favor?",
+      "why": "¿Me repites? = Can you say that again?"
+     },
+     {
+      "q": "What does Sam want to know?",
+      "options": [
+       "The Spanish word",
+       "What a word means",
+       "How to spell it"
+      ],
+      "answer": 0,
+      "x": "¿Cómo se dice “bill” en español?",
+      "why": "¿Cómo se dice…? = How do you say…?"
+     },
+     {
+      "q": "What does Ana want to know?",
+      "options": [
+       "What it means",
+       "How to spell it",
+       "Who said it"
+      ],
+      "answer": 0,
+      "x": "¿Qué significa “chévere”?",
+      "why": "¿Qué significa…? = What does … mean?"
+     },
+     {
+      "q": "Who could Sam be talking to?",
+      "options": [
+       "A woman at the bank",
+       "A close friend",
+       "His little brother"
+      ],
+      "answer": 0,
+      "x": "Perdón, ¿puede repetir, por favor?",
+      "why": "¿Puede…? is the usted form."
+     },
+     {
+      "q": "Laura says this to Diego. How is he talking?",
+      "options": [
+       "Too fast",
+       "Too quietly",
+       "In English"
+      ],
+      "answer": 0,
+      "x": "Más despacio, por favor.",
+      "why": "Más despacio = slower."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Sorry, I don't understand.",
+      "x": "Perdón, no entiendo.",
+      "alts": [
+       "Perdón, (yo) no entiendo.",
+       "[Disculpa|Disculpe|Lo siento], (yo) no entiendo.",
+       "Perdón, no te entiendo."
+      ]
+     },
+     {
+      "en": "Slower, please.",
+      "x": "Más despacio, por favor.",
+      "alts": [
+       "Por favor, más despacio.",
+       "¿Más despacio, por favor?",
+       "¿Puede hablar más despacio(, por favor)?",
+       "¿Puedes hablar más despacio(, por favor)?"
+      ]
+     },
+     {
+      "en": "Can you say that again? (to a friend)",
+      "x": "¿Me repites?",
+      "alts": [
+       "¿Me repites(, por favor)?",
+       "¿Me lo repites(, por favor)?",
+       "¿Me puedes repetir(, por favor)?",
+       "¿Puedes repetir(, por favor)?"
+      ]
+     },
+     {
+      "en": "How do you say this in Spanish?",
+      "x": "¿Cómo se dice esto en español?",
+      "alts": [
+       "¿Cómo se dice [esto|eso] en español?",
+       "¿[Esto|Eso] cómo se dice en español?",
+       "¿Cómo se dice [esto|eso]?"
+      ]
+     },
+     {
+      "en": "Can you repeat that, please? (to someone you call usted)",
+      "x": "¿Puede repetir, por favor?",
+      "alts": [
+       "¿Puede repetir(, por favor)?",
+       "¿Me puede repetir(, por favor)?",
+       "¿Podría repetir(, por favor)?",
+       "Por favor, ¿puede repetir?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone is talking too fast. Write what you would say: you don't understand, and what you would like them to do.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "no entiendo",
+        "label": "no entiendo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "despacio",
+         "repet",
+         "se dice",
+         "significa",
+         "se escribe"
+        ],
+        "label": "what you want: más despacio, ¿me repites?, ¿cómo se dice…?"
+       }
+      ],
+      "model": "Perdón, no entiendo. ¿Más despacio, por favor?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You understand the question but you don't know the answer. What do you say?",
+      "options": [
+       "No entiendo nada.",
+       "No sé, la verdad.",
+       "¿Me lo repites?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to know the Spanish for \"receipt\". What do you ask?",
+      "options": [
+       "¿Qué significa \"receipt\"?",
+       "¿Cómo se dice \"receipt\"?",
+       "¿Cómo se escribe \"receipt\"?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You didn't hear what the woman at the bank said. What do you say?",
+      "options": [
+       "¿Qué? No entiendo nada de lo que dices.",
+       "¿Podría repetir, por favor?",
+       "¿Cómo se escribe?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "No entiendo: frases para sobrevivir",
+  "_test": [
+   [
+    "A friend says this to you. What does she want?|To hear it again|To go more slowly|To know a word",
+    {
+     "q": "A friend says this to you. What does she want?",
+     "options": [
+      "To hear it again",
+      "To go more slowly",
+      "To know a word"
+     ],
+     "answer": 0,
+     "x": "¿Me repites, por favor?",
+     "why": "¿Me repites? = Can you say that again?"
+    }
+   ],
+   [
+    "Sam says this. What is he asking for?|The Spanish word|What a word means|How to spell it",
+    {
+     "q": "What does Sam want to know?",
+     "options": [
+      "The Spanish word",
+      "What a word means",
+      "How to spell it"
+     ],
+     "answer": 0,
+     "x": "¿Cómo se dice “bill” en español?",
+     "why": "¿Cómo se dice…? = How do you say…?"
+    }
+   ],
+   [
+    "Ana hears a new word and asks this. What does she want?|What it means|How to spell it|Who said it",
+    {
+     "q": "What does Ana want to know?",
+     "options": [
+      "What it means",
+      "How to spell it",
+      "Who said it"
+     ],
+     "answer": 0,
+     "x": "¿Qué significa “chévere”?",
+     "why": "¿Qué significa…? = What does … mean?"
+    }
+   ],
+   [
+    "Who is Sam talking to?|Someone he calls usted|A close friend|His little brother at home",
+    {
+     "q": "Who could Sam be talking to?",
+     "options": [
+      "A woman at the bank",
+      "A close friend",
+      "His little brother"
+     ],
+     "answer": 0,
+     "x": "Perdón, ¿puede repetir, por favor?",
+     "why": "¿Puede…? is the usted form."
+    }
+   ],
+   [
+    "Diego talks very fast. What does Laura ask him?|To talk more slowly|To talk a bit louder|To talk in English",
+    {
+     "q": "Laura says this to Diego. How is he talking?",
+     "options": [
+      "Too fast",
+      "Too quietly",
+      "In English"
+     ],
+     "answer": 0,
+     "x": "Más despacio, por favor.",
+     "why": "Más despacio = slower."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone is talking too fast. Write what you would say: you don't understand, and what you would like them to do.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "no entiendo",
+       "label": "no entiendo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "despacio",
+        "repet",
+        "se dice",
+        "significa",
+        "se escribe"
+       ],
+       "label": "what you want: más despacio, ¿me repites?, ¿cómo se dice…?"
+      }
+     ],
+     "model": "Perdón, no entiendo. ¿Más despacio, por favor?"
+    }
+   ],
+   [
+    "You heard the question clearly but have no idea of the answer. You say:|No entiendo nada.|No sé, la verdad.|¿Me lo repites?",
+    {
+     "q": "You understand the question but you don't know the answer. What do you say?",
+     "options": [
+      "No entiendo nada.",
+      "No sé, la verdad.",
+      "¿Me lo repites?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You want the Spanish word for \"receipt\". You ask:|¿Qué significa \"receipt\"?|¿Cómo se dice \"receipt\"?|¿Cómo se escribe \"receipt\"?",
+    {
+     "q": "You want to know the Spanish for \"receipt\". What do you ask?",
+     "options": [
+      "¿Qué significa \"receipt\"?",
+      "¿Cómo se dice \"receipt\"?",
+      "¿Cómo se escribe \"receipt\"?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "At a bank counter you missed what the clerk said. The polite way to ask again:|¿Qué? No entiendo nada de lo que dices.|¿Podría repetir, por favor?|¿Me repites?",
+    {
+     "q": "You didn't hear what the woman at the bank said. What do you say?",
+     "options": [
+      "¿Qué? No entiendo nada de lo que dices.",
+      "¿Podría repetir, por favor?",
+      "¿Cómo se escribe?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-presente-yo-irregular-a1": {
+  "id": "gr-presente-yo-irregular-a1",
+  "title": "The present: irregular yo (tengo, hago)",
+  "canDo": "say what you do with hago, salgo, pongo, tengo, vengo, digo, traigo and conozco",
+  "intro": "Some common verbs are irregular only in the yo form in the present. Many of them have a g there: salgo, I go out.",
+  "words": [
+   {
+    "x": "tengo",
+    "en": "I have (tener)"
+   },
+   {
+    "x": "hago",
+    "en": "I do, I make (hacer)"
+   },
+   {
+    "x": "pongo",
+    "en": "I put (poner)"
+   },
+   {
+    "x": "salgo",
+    "en": "I go out, I leave (salir)"
+   },
+   {
+    "x": "vengo",
+    "en": "I come (venir)"
+   },
+   {
+    "x": "digo",
+    "en": "I say (decir)"
+   },
+   {
+    "x": "traigo",
+    "en": "I bring (traer)"
+   },
+   {
+    "x": "conozco",
+    "en": "I know a person or a place (conocer)"
+   },
+   {
+    "x": "sé",
+    "en": "I know a fact (saber)"
+   },
+   {
+    "x": "doy",
+    "en": "I give (dar)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>salgo</b>: I go out",
+     "<i>sales</i>: you go out (<i>tú</i>)",
+     "<i>sale</i>: he or she goes out, you go out (<i>usted</i>)",
+     "<i>salimos</i>: we go out",
+     "<i>salen</i>: they go out, you go out (<i>ustedes</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Yo with g"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>hacer</i> (to do, to make): <b>hago</b>",
+     "<i>poner</i> (to put): <b>pongo</b>",
+     "<i>salir</i> (to go out, to leave): <b>salgo</b>",
+     "<i>traer</i> (to bring): <b>traigo</b>",
+     "<i>tener</i> (to have): <b>tengo</b>, tienes, tiene, tenemos, tienen",
+     "<i>venir</i> (to come): <b>vengo</b>, vienes, viene, venimos, vienen",
+     "<i>decir</i> (to say): <b>digo</b>, dices, dice, decimos, dicen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Other yo forms"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>conocer</i> (to know a person or place): <b>conozco</b>",
+     "<i>parecer</i> (to seem): <b>parezco</b>",
+     "<i>saber</i> (to know a fact): <b>sé</b>",
+     "<i>ver</i> (to see): <b>veo</b>",
+     "<i>dar</i> (to give): <b>doy</b>",
+     "<i>ser</i>, <i>estar</i> (to be): <b>soy</b>, <b>estoy</b>",
+     "<i>ir</i> (to go): <b>voy</b>"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Most verbs in a vowel + <i>-cer</i> have <i>-zco</i> like <i>conozco</i>. With a person, <i>conocer</i> takes <i>a</i>: <i>No conozco a tu hermana</i>, I don't know your sister."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Only <i>yo</i> has the g: <i>salgo</i>, but <i>sales</i>. <i>Salges</i> is wrong.",
+     "<i>Sé Bogotá</i> is wrong. For a person or a place use <i>conocer</i>: <i>Conozco Bogotá</i>, I know Bogotá."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Salgo de casa a las siete y llego a la oficina a las ocho.",
+      "en": "I leave home at seven and get to the office at eight."
+     },
+     {
+      "x": "Los domingos hago arepas para toda la familia.",
+      "en": "On Sundays I make arepas for the whole family."
+     },
+     {
+      "x": "No conozco a tu hermana, pero sé dónde trabaja.",
+      "en": "I don't know your sister, but I know where she works."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I do, I put, I go out: hago, pongo, salgo",
+   "I bring, I have, I come, I say: traigo, tengo, vengo, digo",
+   "Only yo has the g: salgo, sales, sale, salimos, salen",
+   "I know a person or place: conozco",
+   "I know a fact: sé"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is going out with Laura?",
+      "options": [
+       "I am",
+       "You are",
+       "Diego is"
+      ],
+      "answer": 0,
+      "x": "Esta noche salgo con Laura.",
+      "why": "Salgo = I go out."
+     },
+     {
+      "q": "Who makes dinner?",
+      "options": [
+       "My brother",
+       "I do",
+       "We all do"
+      ],
+      "answer": 0,
+      "x": "Mi hermano hace la cena.",
+      "why": "Mi hermano hace = my brother makes."
+     },
+     {
+      "q": "Laura asks what you do on Sundays. Which answer fits?",
+      "options": [
+       "Hago deporte.",
+       "Haces deporte.",
+       "Hace deporte."
+      ],
+      "answer": 0,
+      "x": "¿Qué haces los domingos?",
+      "why": "¿Qué haces? = What do you do? Hago = I do."
+     },
+     {
+      "q": "Diego says this to you. Who is bringing the juice?",
+      "options": [
+       "You are",
+       "Diego is",
+       "Both of you"
+      ],
+      "answer": 0,
+      "x": "Yo traigo el pan y tú traes el jugo.",
+      "why": "Tú traes = you bring."
+     },
+     {
+      "q": "Which city does Ana know?",
+      "options": [
+       "Medellín",
+       "Cali",
+       "Both"
+      ],
+      "answer": 0,
+      "x": "Conozco Medellín, pero no conozco Cali.",
+      "why": "Conozco = I know, I have been there."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I go out with friends on Saturdays.",
+      "x": "Los sábados salgo con amigos.",
+      "alts": [
+       "Los sábados (yo) salgo con (mis) amigos.",
+       "(Yo) salgo con (mis) amigos los sábados.",
+       "Los sábados salgo con [unos amigos|mis amigos]."
+      ]
+     },
+     {
+      "en": "I make dinner.",
+      "x": "Hago la cena.",
+      "alts": [
+       "(Yo) hago la [cena|comida].",
+       "La [cena|comida] la hago yo.",
+       "Yo hago la cena."
+      ]
+     },
+     {
+      "en": "I put the keys on the table.",
+      "x": "Pongo las llaves en la mesa.",
+      "alts": [
+       "(Yo) pongo las llaves [en|sobre] la mesa.",
+       "Las llaves las pongo en la mesa.",
+       "Yo pongo las llaves en la mesa."
+      ]
+     },
+     {
+      "en": "I don't know Bogotá.",
+      "x": "No conozco Bogotá.",
+      "alts": [
+       "(Yo) no conozco Bogotá.",
+       "No conozco a Bogotá.",
+       "Bogotá no la conozco."
+      ]
+     },
+     {
+      "en": "What do you do on Sundays? (to a friend)",
+      "x": "¿Qué haces los domingos?",
+      "alts": [
+       "¿(Y) qué haces los domingos?",
+       "¿Tú qué haces los domingos?",
+       "Los domingos, ¿qué haces?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "What do you do on Saturdays? Write one or two true sentences with at least two of hago, salgo, pongo, tengo, vengo.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(hago|salgo|pongo|tengo|vengo|digo|traigo|conozco)\\b[\\s\\S]*\\b(hago|salgo|pongo|tengo|vengo|digo|traigo|conozco)\\b",
+        "label": "two of these yo forms: hago, salgo, tengo…"
+       },
+       {
+        "type": "minWords",
+        "n": 6,
+        "label": "at least six words"
+       }
+      ],
+      "model": "Los sábados hago ejercicio por la mañana y por la noche salgo con mis amigos."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Yo ___ la mesa antes de cenar. (poner)",
+      "x": "pongo"
+     },
+     {
+      "q": "¿Qué haces los sábados? Yo ___ ejercicio. (hacer)",
+      "x": "hago"
+     }
+    ]
+   }
+  ],
+  "te": "Tengo, hago, pongo, salgo: el yo irregular",
+  "_test": [
+   [
+    "Who makes dinner?|The brother|The speaker|Everyone at home",
+    {
+     "q": "Who makes dinner?",
+     "options": [
+      "My brother",
+      "I do",
+      "We all do"
+     ],
+     "answer": 0,
+     "x": "Mi hermano hace la cena.",
+     "why": "Mi hermano hace = my brother makes."
+    }
+   ],
+   [
+    "Laura asks what you do on Sundays. Which answer fits?|Hago deporte.|Haces deporte.|Hace deporte.",
+    {
+     "q": "Laura asks what you do on Sundays. Which answer fits?",
+     "options": [
+      "Hago deporte.",
+      "Haces deporte.",
+      "Hace deporte."
+     ],
+     "answer": 0,
+     "x": "¿Qué haces los domingos?",
+     "why": "¿Qué haces? = What do you do? Hago = I do."
+    }
+   ],
+   [
+    "Who brings the juice?|The one listening|Diego, who is speaking|Diego's mom",
+    {
+     "q": "Diego says this to you. Who is bringing the juice?",
+     "options": [
+      "You are",
+      "Diego is",
+      "Both of you"
+     ],
+     "answer": 0,
+     "x": "Yo traigo el pan y tú traes el jugo.",
+     "why": "Tú traes = you bring."
+    }
+   ],
+   [
+    "Which city has Ana been to?|Medellín, not Cali|Cali, not Medellín|Both of the cities",
+    {
+     "q": "Which city does Ana know?",
+     "options": [
+      "Medellín",
+      "Cali",
+      "Both"
+     ],
+     "answer": 0,
+     "x": "Conozco Medellín, pero no conozco Cali.",
+     "why": "Conozco = I know, I have been there."
+    }
+   ],
+   [
+    "Who is going out tonight?|The speaker and Laura|Only Laura, tonight|Laura and her whole family",
+    {
+     "q": "Who is going out with Laura?",
+     "options": [
+      "I am",
+      "You are",
+      "Diego is"
+     ],
+     "answer": 0,
+     "x": "Esta noche salgo con Laura.",
+     "why": "Salgo = I go out."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "What do you do on Saturdays? Write one or two true sentences with at least two of hago, salgo, pongo, tengo, vengo.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(hago|salgo|pongo|tengo|vengo|digo|traigo|conozco)\\b[\\s\\S]*\\b(hago|salgo|pongo|tengo|vengo|digo|traigo|conozco)\\b",
+       "label": "two of these yo forms: hago, salgo, tengo…"
+      },
+      {
+       "type": "minWords",
+       "n": 6,
+       "label": "at least six words"
+      }
+     ],
+     "model": "Los sábados hago ejercicio por la mañana y por la noche salgo con mis amigos."
+    }
+   ]
+  ]
+ },
+ "gr-numero-sustantivos-a1": {
+  "id": "gr-numero-sustantivos-a1",
+  "title": "Making nouns plural",
+  "canDo": "make nouns plural",
+  "intro": "Add -s to a noun that ends in a vowel and -es to one that ends in a consonant. The article and the adjective go plural too.",
+  "words": [
+   {
+    "x": "el libro / los libros",
+    "en": "the book / the books"
+   },
+   {
+    "x": "la casa / las casas",
+    "en": "the house / the houses"
+   },
+   {
+    "x": "el profesor / los profesores",
+    "en": "the teacher / the teachers"
+   },
+   {
+    "x": "el lápiz / los lápices",
+    "en": "the pencil / the pencils"
+   },
+   {
+    "x": "el lunes / los lunes",
+    "en": "Monday / Mondays"
+   },
+   {
+    "x": "la ciudad / las ciudades",
+    "en": "the city / the cities"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Singular",
+     "Plural",
+     "English",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "la mesa",
+      "las mesas",
+      "the table, the tables",
+      "vowel: + s"
+     ],
+     [
+      "el libro",
+      "los libros",
+      "the book, the books",
+      "vowel: + s"
+     ],
+     [
+      "el café",
+      "los cafés",
+      "the coffee, the coffees",
+      "vowel: + s"
+     ],
+     [
+      "el hotel",
+      "los hoteles",
+      "the hotel, the hotels",
+      "consonant: + es"
+     ],
+     [
+      "la ciudad",
+      "las ciudades",
+      "the city, the cities",
+      "consonant: + es"
+     ],
+     [
+      "el autobús",
+      "los autobuses",
+      "the bus, the buses",
+      "+ es, no accent"
+     ],
+     [
+      "la canción",
+      "las canciones",
+      "the song, the songs",
+      "+ es, no accent"
+     ],
+     [
+      "el inglés",
+      "los ingleses",
+      "the English person, the English",
+      "+ es, no accent"
+     ],
+     [
+      "el lápiz",
+      "los lápices",
+      "the pencil, the pencils",
+      "z changes to c"
+     ],
+     [
+      "el lunes",
+      "los lunes",
+      "Monday, Mondays",
+      "no change"
+     ]
+    ],
+    "targetCols": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Words with a written accent on the last syllable before <i>-n</i> or <i>-s</i> lose it in the plural. Words that end in an unstressed vowel + <i>-s</i>, like <i>lunes</i>, don't change."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Los hotels</i> is wrong. After a consonant add <i>-es</i>: <i>los hoteles.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Compré dos tiquetes de autobús para los ingleses.",
+      "en": "I bought two bus tickets for the English people."
+     },
+     {
+      "x": "Hay tres hoteles cerca de la estación.",
+      "en": "There are three hotels near the station."
+     },
+     {
+      "x": "Necesito dos lápices y un borrador.",
+      "en": "I need two pencils and an eraser."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "vowel + s: mesa, mesas",
+   "consonant + es: hotel, hoteles",
+   "z changes to c: lápiz, lápices",
+   "The accent goes: autobús, autobuses",
+   "No change: el lunes, los lunes"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many hotels are there?",
+      "options": [
+       "One",
+       "Two",
+       "Three"
+      ],
+      "answer": 0,
+      "x": "Hay un hotel y dos hostales.",
+      "why": "Un hotel = one hotel."
+     },
+     {
+      "q": "When does Laura have English class?",
+      "options": [
+       "Every Monday",
+       "Next Monday only",
+       "Last Monday"
+      ],
+      "answer": 0,
+      "x": "Los lunes tengo clase de inglés.",
+      "why": "Los lunes = on Mondays."
+     },
+     {
+      "q": "What does Diego need?",
+      "options": [
+       "Two pencils",
+       "A pencil",
+       "Two notebooks"
+      ],
+      "answer": 0,
+      "x": "Necesito dos lápices.",
+      "why": "Lápices = pencils."
+     },
+     {
+      "q": "How long did Ana live in Cali?",
+      "options": [
+       "Six months",
+       "Six years",
+       "Six weeks"
+      ],
+      "answer": 0,
+      "x": "Viví seis meses en Cali.",
+      "why": "Meses = months."
+     },
+     {
+      "q": "How many times did Sam call?",
+      "options": [
+       "Three times",
+       "At three",
+       "For three hours"
+      ],
+      "answer": 0,
+      "x": "Llamé tres veces.",
+      "why": "Tres veces = three times."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "the hotels",
+      "x": "los hoteles"
+     },
+     {
+      "en": "two pencils",
+      "x": "dos lápices"
+     },
+     {
+      "en": "the songs",
+      "x": "las canciones"
+     },
+     {
+      "en": "There are three new hotels.",
+      "x": "Hay tres hoteles nuevos."
+     },
+     {
+      "en": "I lived in Bogotá for three months.",
+      "x": "Viví tres meses en Bogotá.",
+      "alts": [
+       "Viví en Bogotá tres meses.",
+       "Viví en Bogotá por tres meses."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "What do you have more than one of, at home or at work? Write one or two true sentences with Tengo or Hay and a number.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|muchos|muchas|unos|unas|\\d+)\\s+[a-záéíóúñ]+s\\b",
+        "label": "a number and a plural noun"
+       },
+       {
+        "type": "minWords",
+        "n": 5,
+        "label": "at least five words"
+       }
+      ],
+      "model": "En mi casa hay dos computadores y tres celulares viejos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The hotels\": los ___",
+      "options": [
+       "hotels",
+       "hoteles",
+       "hotele"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The buses\": los ___",
+      "options": [
+       "autobuses",
+       "autobúses",
+       "autobuss"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "El plural de los sustantivos",
+  "_test": [
+   [
+    "How many hotels are there?|One|Two|Three",
+    {
+     "q": "How many hotels are there?",
+     "options": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "answer": 0,
+     "x": "Hay un hotel y dos hostales.",
+     "why": "Un hotel = one hotel."
+    }
+   ],
+   [
+    "Does Laura mean one Monday, or every Monday?|Every Monday|This Monday|Last Monday",
+    {
+     "q": "When does Laura have English class?",
+     "options": [
+      "Every Monday",
+      "Next Monday only",
+      "Last Monday"
+     ],
+     "answer": 0,
+     "x": "Los lunes tengo clase de inglés.",
+     "why": "Los lunes = on Mondays."
+    }
+   ],
+   [
+    "What does Diego need?|Two pencils|A pencil|Two notebooks",
+    {
+     "q": "What does Diego need?",
+     "options": [
+      "Two pencils",
+      "A pencil",
+      "Two notebooks"
+     ],
+     "answer": 0,
+     "x": "Necesito dos lápices.",
+     "why": "Lápices = pencils."
+    }
+   ],
+   [
+    "How long did Ana live in Cali?|Six months|Six years|Six weeks",
+    {
+     "q": "How long did Ana live in Cali?",
+     "options": [
+      "Six months",
+      "Six years",
+      "Six weeks"
+     ],
+     "answer": 0,
+     "x": "Viví seis meses en Cali.",
+     "why": "Meses = months."
+    }
+   ],
+   [
+    "How many times did Sam call?|Three times|At three|For three hours",
+    {
+     "q": "How many times did Sam call?",
+     "options": [
+      "Three times",
+      "At three",
+      "For three hours"
+     ],
+     "answer": 0,
+     "x": "Llamé tres veces.",
+     "why": "Tres veces = three times."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "What do you have more than one of, at home or at work? Write one or two true sentences with Tengo or Hay and a number.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|muchos|muchas|unos|unas|\\d+)\\s+[a-záéíóúñ]+s\\b",
+       "label": "a number and a plural noun"
+      },
+      {
+       "type": "minWords",
+       "n": 5,
+       "label": "at least five words"
+      }
+     ],
+     "model": "En mi casa hay dos computadores y tres celulares viejos."
+    }
+   ],
+   [
+    "The plural of \"hotel\" is:|hotels|hoteles|hotele",
+    {
+     "q": "\"The hotels\": los ___",
+     "options": [
+      "hotels",
+      "hoteles",
+      "hotele"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "The plural of \"autobús\" is (watch the accent):|autobuses|autobúses|autobuss",
+    {
+     "q": "\"The buses\": los ___",
+     "options": [
+      "autobuses",
+      "autobúses",
+      "autobuss"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-genero-adjetivo-a1": {
+  "id": "gr-genero-adjetivo-a1",
+  "title": "Adjective agreement: masculine and feminine",
+  "canDo": "make an adjective agree with what it describes",
+  "intro": "Adjectives match the person or thing they describe. Those in -o change to -a for feminine, and most others don't change.",
+  "words": [
+   {
+    "x": "alto / alta",
+    "en": "tall"
+   },
+   {
+    "x": "guapo / guapa",
+    "en": "good-looking"
+   },
+   {
+    "x": "feliz",
+    "en": "happy (same for both)"
+   },
+   {
+    "x": "español / española",
+    "en": "Spanish"
+   },
+   {
+    "x": "alemán / alemana",
+    "en": "German"
+   },
+   {
+    "x": "francés / francesa",
+    "en": "French"
+   },
+   {
+    "x": "el chico / la chica",
+    "en": "the boy / the girl"
+   },
+   {
+    "x": "los ojos",
+    "en": "the eyes"
+   },
+   {
+    "x": "el pelo",
+    "en": "the hair"
+   },
+   {
+    "x": "azul",
+    "en": "blue"
+   },
+   {
+    "x": "corto",
+    "en": "short"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Masculine",
+     "Feminine",
+     "English",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "un chico alto",
+      "una chica alta",
+      "a tall boy, a tall girl",
+      "o changes to a"
+     ],
+     [
+      "un libro bonito",
+      "una casa bonita",
+      "a pretty book, a pretty house",
+      "o changes to a"
+     ],
+     [
+      "un hombre feliz",
+      "una mujer feliz",
+      "a happy man, a happy woman",
+      "consonant: no change"
+     ],
+     [
+      "un señor amable",
+      "una señora amable",
+      "a kind man, a kind woman",
+      "e: no change"
+     ],
+     [
+      "un chico español",
+      "una chica española",
+      "a Spanish boy, a Spanish girl",
+      "nationality: + a"
+     ],
+     [
+      "un profesor alemán",
+      "una profesora alemana",
+      "a German teacher",
+      "nationality: + a, no accent"
+     ],
+     [
+      "un amigo francés",
+      "una amiga francesa",
+      "a French friend",
+      "nationality: + a, no accent"
+     ],
+     [
+      "un hombre trabajador",
+      "una mujer trabajadora",
+      "a hard-working man, woman",
+      "-dor: + a"
+     ]
+    ],
+    "targetCols": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Azul</i> (blue) and <i>joven</i> (young) don't change either. For plurals add <i>-s</i> or <i>-es</i>: <i>altos</i>, <i>altas</i>, <i>azules</i>. A mixed group takes <i>-os</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ella es feliza</i> is wrong: <i>Ella es feliz</i>, She is happy.",
+     "<i>Ella es alemán</i> is wrong: <i>Ella es alemana</i>, She is German."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mi vecina es una mujer muy feliz.",
+      "en": "My neighbour is a very happy woman."
+     },
+     {
+      "x": "La profesora es alemana y el profesor es francés.",
+      "en": "The teacher (f) is German and the teacher (m) is French."
+     },
+     {
+      "x": "Tiene los ojos azules y el pelo corto.",
+      "en": "She has blue eyes and short hair."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "o changes to a: alto, alta",
+   "e or consonant, no change: amable, feliz, azul",
+   "Nationalities add a: español, española",
+   "The accent goes: alemán, alemana",
+   "-dor adds a: trabajador, trabajadora"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is Ana talking about a man or a woman?",
+      "options": [
+       "A woman",
+       "A man",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "Es muy alta.",
+      "why": "Alta = tall, for a woman. A man is alto."
+     },
+     {
+      "q": "Is this about a man or a woman?",
+      "options": [
+       "We can't tell",
+       "A woman",
+       "A man"
+      ],
+      "answer": 0,
+      "x": "Es muy amable.",
+      "why": "Amable is the same for both."
+     },
+     {
+      "q": "Is the new student a man or a woman?",
+      "options": [
+       "A woman",
+       "A man",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "Es inglesa.",
+      "why": "Inglesa = English, for a woman. A man is inglés."
+     },
+     {
+      "q": "How many people are tired?",
+      "options": [
+       "More than one",
+       "Just one man",
+       "Just one woman"
+      ],
+      "answer": 0,
+      "x": "Están cansados.",
+      "why": "Están = they are. Cansados is plural."
+     },
+     {
+      "q": "Who are these friends?",
+      "options": [
+       "Women",
+       "Men and women",
+       "Men"
+      ],
+      "answer": 0,
+      "x": "Mis amigas son muy simpáticas.",
+      "why": "Amigas and simpáticas: all women."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Laura is tall.",
+      "x": "Laura es alta."
+     },
+     {
+      "en": "Ana is very happy.",
+      "x": "Ana es muy feliz."
+     },
+     {
+      "en": "She's English.",
+      "x": "Es inglesa.",
+      "alts": [
+       "Ella es inglesa."
+      ]
+     },
+     {
+      "en": "My friends are very nice.",
+      "x": "Mis amigos son muy simpáticos.",
+      "alts": [
+       "Mis amigas son muy simpáticas."
+      ]
+     },
+     {
+      "en": "The house is new.",
+      "x": "La casa es nueva."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a man and a woman you know, with one adjective for each.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bes (muy )?[a-záéíóúñ]+o\\b",
+        "label": "a man, with es and an adjective in -o"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bes (muy )?[a-záéíóúñ]+a\\b",
+        "label": "a woman, with es and an adjective in -a"
+       }
+      ],
+      "model": "Mi papá es alto y muy simpático. Mi mamá es baja y muy alegre."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My neighbour is very happy\": Mi vecina es muy ___.",
+      "options": [
+       "feliza",
+       "feliz",
+       "felizo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The teacher (a woman) is German\": La profesora es ___.",
+      "options": [
+       "alemán",
+       "alemana",
+       "alemano"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El género del adjetivo",
+  "_test": [
+   [
+    "Who is Ana talking about?|It's a woman|It's a man|We can't tell",
+    {
+     "q": "Is Ana talking about a man or a woman?",
+     "options": [
+      "A woman",
+      "A man",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "Es muy alta.",
+     "why": "Alta = tall, for a woman. A man is alto."
+    }
+   ],
+   [
+    "And this time?|We can't tell|It's a woman|It's a man",
+    {
+     "q": "Is this about a man or a woman?",
+     "options": [
+      "We can't tell",
+      "A woman",
+      "A man"
+     ],
+     "answer": 0,
+     "x": "Es muy amable.",
+     "why": "Amable is the same for both."
+    }
+   ],
+   [
+    "Is the new student a man or a woman?|It's a woman|It's a man|Either one",
+    {
+     "q": "Is the new student a man or a woman?",
+     "options": [
+      "A woman",
+      "A man",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "Es inglesa.",
+     "why": "Inglesa = English, for a woman. A man is inglés."
+    }
+   ],
+   [
+    "How many people are tired?|More than one|Just one man|Just one woman",
+    {
+     "q": "How many people are tired?",
+     "options": [
+      "More than one",
+      "Just one man",
+      "Just one woman"
+     ],
+     "answer": 0,
+     "x": "Están cansados.",
+     "why": "Están = they are. Cansados is plural."
+    }
+   ],
+   [
+    "Who is coming to dinner?|Only women|Men and women|Only men",
+    {
+     "q": "Who are these friends?",
+     "options": [
+      "Women",
+      "Men and women",
+      "Men"
+     ],
+     "answer": 0,
+     "x": "Mis amigas son muy simpáticas.",
+     "why": "Amigas and simpáticas: all women."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a man and a woman you know, with one adjective for each.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bes (muy )?[a-záéíóúñ]+o\\b",
+       "label": "a man, with es and an adjective in -o"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bes (muy )?[a-záéíóúñ]+a\\b",
+       "label": "a woman, with es and an adjective in -a"
+      }
+     ],
+     "model": "Mi papá es alto y muy simpático. Mi mamá es baja y muy alegre."
+    }
+   ],
+   [
+    "\"Mi vecina es muy ___.\" (happy)|feliza|feliz|felizo",
+    {
+     "q": "\"My neighbour is very happy\": Mi vecina es muy ___.",
+     "options": [
+      "feliza",
+      "feliz",
+      "felizo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"La profesora es ___.\" (German, feminine)|alemán|alemana|alemano",
+    {
+     "q": "\"The teacher (a woman) is German\": La profesora es ___.",
+     "options": [
+      "alemán",
+      "alemana",
+      "alemano"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-cantidad-numerica-a1": {
+  "id": "nt-cantidad-numerica-a1",
+  "title": "Numbers, first and second, more and less",
+  "canDo": "say how many, how much and which floor, exactly or roughly",
+  "intro": "Numbers for how many and which one, and words for quantity: more, less, a lot, a little.",
+  "words": [
+   {
+    "x": "uno, dos, tres…",
+    "en": "one, two, three…"
+   },
+   {
+    "x": "primero, segundo, tercero",
+    "en": "first, second, third"
+   },
+   {
+    "x": "cuarto",
+    "en": "fourth"
+   },
+   {
+    "x": "el piso",
+    "en": "the floor"
+   },
+   {
+    "x": "la vez",
+    "en": "the time (occasion)"
+   },
+   {
+    "x": "el habitante",
+    "en": "the inhabitant"
+   },
+   {
+    "x": "¿Cuántos?",
+    "en": "How many?"
+   },
+   {
+    "x": "Somos cinco.",
+    "en": "There are five of us."
+   },
+   {
+    "x": "muy",
+    "en": "very"
+   },
+   {
+    "x": "más",
+    "en": "more"
+   },
+   {
+    "x": "menos",
+    "en": "less, fewer"
+   },
+   {
+    "x": "más o menos",
+    "en": "roughly, more or less"
+   },
+   {
+    "x": "bastante",
+    "en": "quite a lot, enough"
+   },
+   {
+    "x": "poco / poca",
+    "en": "little, not much"
+   },
+   {
+    "x": "mucho / mucha",
+    "en": "a lot of"
+   },
+   {
+    "x": "un poco más",
+    "en": "a little more"
+   },
+   {
+    "x": "el pan",
+    "en": "the bread"
+   },
+   {
+    "x": "la gente",
+    "en": "the people"
+   },
+   {
+    "x": "el tiempo",
+    "en": "the time"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "How many"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuántos son?</i>: How many are there?",
+     "<i>Somos cinco</i>: There are five of us",
+     "<i>Mi edificio tiene cuatro pisos</i>: My building has four floors",
+     "<i>Mi ciudad tiene 150.000 habitantes</i>: My city has 150,000 inhabitants"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia a full stop is for thousands and a comma for decimals: 1.500,50 is 1,500.50 in English. Mexico writes numbers the English way."
+   },
+   {
+    "t": "h",
+    "text": "First, second, third"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>primero</i>: first",
+     "<i>segundo</i>: second",
+     "<i>tercero</i>: third",
+     "<i>cuarto</i>: fourth"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "They match the noun: <i>la tercera vez</i>, the third time. <i>Primero</i> and <i>tercero</i> lose the <i>-o</i> before a masculine noun: <i>el primer piso</i>, the first floor."
+   },
+   {
+    "t": "p",
+    "html": "<i>Vivimos en el cuarto piso</i>: We live on the fourth floor. <i>El piso cuatro</i> means the same."
+   },
+   {
+    "t": "h",
+    "text": "More, less, a lot, a little"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>muy</i> + adjective, very: <i>muy alto</i>, very tall",
+     "<i>más</i>, more: <i>Más pan, por favor</i>, More bread, please",
+     "<i>un poco más de</i>, a little more: <i>Un poco más de arroz</i>, A little more rice",
+     "<i>menos</i>, less: <i>Tengo menos tiempo hoy</i>, I have less time today",
+     "<i>mucho, mucha</i>, a lot of: <i>Hay mucha gente</i>, There are a lot of people",
+     "<i>poco, poca</i>, not much, not many: <i>Hay poca gente hoy</i>, There aren't many people today",
+     "<i>bastante</i>, quite a lot of: <i>Tengo bastante dinero</i>, I have quite a lot of money",
+     "<i>más o menos</i>, roughly: <i>Tiene más o menos 25.000 habitantes</i>, It has roughly 25,000 inhabitants"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El cuatro piso</i> is wrong for the fourth floor: <i>el cuarto piso.</i>",
+     "<i>Gente</i> (people) is singular: <i>Hay mucha gente</i>. <i>Hay muchos gente</i> is wrong."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Cuántos años tienes? Tengo veinte años.",
+      "en": "How old are you? I'm twenty."
+     },
+     {
+      "x": "Es la tercera vez que visito Lima.",
+      "en": "It's the third time I've visited Lima."
+     },
+     {
+      "x": "Somos cinco en mi familia.",
+      "en": "There are five of us in my family."
+     },
+     {
+      "x": "¿Cuánta gente hay en la fiesta? Bastante.",
+      "en": "How many people are at the party? Quite a few."
+     },
+     {
+      "x": "Necesito un poco más de tiempo.",
+      "en": "I need a little more time."
+     },
+     {
+      "x": "Este pueblo tiene más o menos mil habitantes.",
+      "en": "This town has roughly a thousand inhabitants."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "There are five of us: Somos cinco.",
+   "on the fourth floor: en el cuarto piso",
+   "more, less, roughly: más, menos, más o menos",
+   "a lot of people: mucha gente",
+   "150,000 is written 150.000 in Colombia"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many people live in Laura's house?",
+      "options": [
+       "Four",
+       "Five",
+       "Forty"
+      ],
+      "answer": 0,
+      "x": "Somos cuatro en casa.",
+      "why": "Somos cuatro = there are four of us."
+     },
+     {
+      "q": "What does this say about Diego's building?",
+      "options": [
+       "It has four floors",
+       "He lives on the fourth floor",
+       "It's on Fourth Street"
+      ],
+      "answer": 0,
+      "x": "Mi edificio tiene cuatro pisos.",
+      "why": "Cuatro pisos = four floors. The fourth floor = el cuarto piso."
+     },
+     {
+      "q": "How much is lunch?",
+      "options": [
+       "Fifteen thousand pesos",
+       "Fifteen pesos",
+       "A hundred and fifty pesos"
+      ],
+      "answer": 0,
+      "x": "El almuerzo cuesta 15.000 pesos.",
+      "why": "15.000 = fifteen thousand."
+     },
+     {
+      "q": "How busy is the café today?",
+      "options": [
+       "Quiet",
+       "Very busy",
+       "Closed"
+      ],
+      "answer": 0,
+      "x": "Hoy hay poca gente en el café.",
+      "why": "Poca gente = not many people."
+     },
+     {
+      "q": "How many students does Ana have?",
+      "options": [
+       "About twenty",
+       "Exactly twenty",
+       "Far more than twenty"
+      ],
+      "answer": 0,
+      "x": "Tengo más o menos veinte estudiantes.",
+      "why": "Más o menos = roughly."
+     },
+     {
+      "q": "What does Sam want?",
+      "options": [
+       "A bit more rice",
+       "A bit less rice",
+       "No more rice, thanks"
+      ],
+      "answer": 0,
+      "x": "Un poco más de arroz, por favor.",
+      "why": "Un poco más = a little more."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "There are five of us in my family.",
+      "x": "Somos cinco en mi familia.",
+      "alts": [
+       "En mi familia somos cinco."
+      ]
+     },
+     {
+      "en": "I live on the fourth floor.",
+      "x": "Vivo en el cuarto piso."
+     },
+     {
+      "en": "There are a lot of people in the street.",
+      "x": "Hay mucha gente en la calle.",
+      "alts": [
+       "En la calle hay mucha gente."
+      ]
+     },
+     {
+      "en": "The town has roughly a thousand inhabitants.",
+      "x": "El pueblo tiene más o menos mil habitantes."
+     },
+     {
+      "en": "A little more bread, please.",
+      "x": "Un poco más de pan, por favor."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "How many of you are there in your family, and roughly how many people live in your town or city?",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bsomos\\b",
+        "label": "how many of you, with somos"
+       },
+       {
+        "type": "containsWord",
+        "word": "más o menos",
+        "label": "a rough number, with más o menos"
+       }
+      ],
+      "model": "En mi familia somos cuatro. Mi ciudad tiene más o menos 300.000 habitantes."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We live on the fourth floor\": Vivimos en el ___ piso.",
+      "options": [
+       "cuatro",
+       "cuarto",
+       "cuartro"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There are five of us in my family\": Somos ___ en mi familia.",
+      "options": [
+       "quinto",
+       "cinco",
+       "quinta"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"A lot of people\": which one?",
+      "options": [
+       "muchos gente",
+       "mucha gente",
+       "mucho gente"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Roughly 25,000\": which one?",
+      "options": [
+       "muy 25.000",
+       "más o menos 25.000",
+       "poco 25.000"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Mi ciudad tiene 150___000 habitantes. (the mark Colombia puts between thousands)",
+      "x": "."
+     },
+     {
+      "q": "___ pan, por favor. (more)",
+      "x": "Más",
+      "alts": [
+       "más"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Cantidad: números, más y menos",
+  "_test": [
+   [
+    "How many people live in Laura's house, counting her?|Four, with her|Four, plus Laura|Forty",
+    {
+     "q": "How many people live in Laura's house?",
+     "options": [
+      "Four",
+      "Five",
+      "Forty"
+     ],
+     "answer": 0,
+     "x": "Somos cuatro en casa.",
+     "why": "Somos cuatro = there are four of us."
+    }
+   ],
+   [
+    "What does Diego tell you about his building?|It has four floors|He's on the fourth floor|It's on Fourth Street",
+    {
+     "q": "What does this say about Diego's building?",
+     "options": [
+      "It has four floors",
+      "He lives on the fourth floor",
+      "It's on Fourth Street"
+     ],
+     "answer": 0,
+     "x": "Mi edificio tiene cuatro pisos.",
+     "why": "Cuatro pisos = four floors. The fourth floor = el cuarto piso."
+    }
+   ],
+   [
+    "How much is lunch?|Fifteen thousand pesos|Fifteen pesos|A hundred and fifty pesos",
+    {
+     "q": "How much is lunch?",
+     "options": [
+      "Fifteen thousand pesos",
+      "Fifteen pesos",
+      "A hundred and fifty pesos"
+     ],
+     "answer": 0,
+     "x": "El almuerzo cuesta 15.000 pesos.",
+     "why": "15.000 = fifteen thousand."
+    }
+   ],
+   [
+    "How busy is the café today?|Quiet|Packed with people|Closed for the day",
+    {
+     "q": "How busy is the café today?",
+     "options": [
+      "Quiet",
+      "Very busy",
+      "Closed"
+     ],
+     "answer": 0,
+     "x": "Hoy hay poca gente en el café.",
+     "why": "Poca gente = not many people."
+    }
+   ],
+   [
+    "Is Ana giving an exact number?|No, it's about twenty|Yes, exactly twenty|No, over twenty",
+    {
+     "q": "How many students does Ana have?",
+     "options": [
+      "About twenty",
+      "Exactly twenty",
+      "Far more than twenty"
+     ],
+     "answer": 0,
+     "x": "Tengo más o menos veinte estudiantes.",
+     "why": "Más o menos = roughly."
+    }
+   ],
+   [
+    "What does Sam want?|A bit more rice|A bit less rice|No more rice, thanks",
+    {
+     "q": "What does Sam want?",
+     "options": [
+      "A bit more rice",
+      "A bit less rice",
+      "No more rice, thanks"
+     ],
+     "answer": 0,
+     "x": "Un poco más de arroz, por favor.",
+     "why": "Un poco más = a little more."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "How many of you are there in your family, and roughly how many people live in your town or city?",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bsomos\\b",
+       "label": "how many of you, with somos"
+      },
+      {
+       "type": "containsWord",
+       "word": "más o menos",
+       "label": "a rough number, with más o menos"
+      }
+     ],
+     "model": "En mi familia somos cuatro. Mi ciudad tiene más o menos 300.000 habitantes."
+    }
+   ],
+   [
+    "\"Vivimos en el ___ piso.\" (4th)|cuatro|cuarto|cuartro",
+    {
+     "q": "\"We live on the fourth floor\": Vivimos en el ___ piso.",
+     "options": [
+      "cuatro",
+      "cuarto",
+      "cuartro"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Somos ___ en mi familia.\": five of us, an exact count|quinto|cinco|quinta",
+    {
+     "q": "\"There are five of us in my family\": Somos ___ en mi familia.",
+     "options": [
+      "quinto",
+      "cinco",
+      "quinta"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"a lot of people\": gente is feminine AND singular, so:|muchos gente|mucha gente|mucho gente",
+    {
+     "q": "\"A lot of people\": which one?",
+     "options": [
+      "muchos gente",
+      "mucha gente",
+      "mucho gente"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "To say \"roughly 25,000\" (could be a bit over or a bit under):|casi 25.000|más o menos 25.000|poco 25.000",
+    {
+     "q": "\"Roughly 25,000\": which one?",
+     "options": [
+      "muy 25.000",
+      "más o menos 25.000",
+      "poco 25.000"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-adverbios-afirmacion-negacion-a1": {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "title": "Yes, no, me too, me neither",
+  "canDo": "say yes, no, me too and me neither",
+  "intro": "To agree with a positive sentence use también. To agree with a negative sentence use tampoco.",
+  "words": [
+   {
+    "x": "sí",
+    "en": "yes"
+   },
+   {
+    "x": "no",
+    "en": "no"
+   },
+   {
+    "x": "también",
+    "en": "too, as well"
+   },
+   {
+    "x": "tampoco",
+    "en": "neither, not either"
+   },
+   {
+    "x": "Yo también.",
+    "en": "Me too."
+   },
+   {
+    "x": "Yo tampoco.",
+    "en": "Me neither."
+   },
+   {
+    "x": "Tengo hambre.",
+    "en": "I'm hungry."
+   },
+   {
+    "x": "el carro",
+    "en": "the car"
+   },
+   {
+    "x": "fumar",
+    "en": "to smoke"
+   },
+   {
+    "x": "Yo sí.",
+    "en": "I do. / I am."
+   },
+   {
+    "x": "Yo no.",
+    "en": "I don't. / I'm not."
+   },
+   {
+    "x": "A mí también.",
+    "en": "Me too. (after me gusta)"
+   },
+   {
+    "x": "A mí tampoco.",
+    "en": "Me neither. (after no me gusta)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Yes and no"
+   },
+   {
+    "t": "p",
+    "html": "For a negative answer you often say <i>no</i> twice, like no and not in English: <i>No, no soy alemán</i>, No, I'm not German."
+   },
+   {
+    "t": "h",
+    "text": "Me too, me neither"
+   },
+   {
+    "t": "table",
+    "head": [
+     "One person says",
+     "You answer",
+     "English"
+    ],
+    "rows": [
+     [
+      "Tengo hambre.",
+      "Yo también.",
+      "I'm hungry. Me too."
+     ],
+     [
+      "Tengo hambre.",
+      "Yo no.",
+      "I'm hungry. I'm not."
+     ],
+     [
+      "No fumo.",
+      "Yo tampoco.",
+      "I don't smoke. Me neither."
+     ],
+     [
+      "No fumo.",
+      "Yo sí.",
+      "I don't smoke. I do."
+     ],
+     [
+      "Me gusta el café.",
+      "A mí también.",
+      "I like coffee. Me too."
+     ],
+     [
+      "No me gusta el frío.",
+      "A mí tampoco.",
+      "I don't like the cold. Me neither."
+     ]
+    ],
+    "targetCols": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "After <i>me gusta</i> say <i>a mí</i>, because <i>me gusta</i> means it pleases me."
+   },
+   {
+    "t": "p",
+    "html": "With a verb: <i>Yo también estudio español</i>, I study Spanish too. <i>Yo tampoco fumo</i> or <i>No fumo tampoco</i>, I don't smoke either."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Yo no también</i> is wrong: <i>Yo tampoco.</i>",
+     "<i>Yo no tampoco fumo</i> is wrong. Before the verb, <i>tampoco</i> takes no <i>no</i>: <i>Yo tampoco fumo.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Te gusta el café? Sí, mucho.",
+      "en": "\"Do you like coffee?\" \"Yes, a lot.\""
+     },
+     {
+      "x": "Estudio español. Yo también.",
+      "en": "\"I'm studying Spanish.\" \"Me too.\""
+     },
+     {
+      "x": "No como carne. Yo tampoco.",
+      "en": "\"I don't eat meat.\" \"Me neither.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Me too: Yo también. / A mí también.",
+   "Me neither: Yo tampoco. / A mí tampoco.",
+   "I do: Yo sí. I don't: Yo no.",
+   "I don't smoke either: Yo tampoco fumo. / No fumo tampoco."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Does the second person work on Mondays?",
+      "options": [
+       "No, they don't",
+       "Yes, they do",
+       "Only sometimes"
+      ],
+      "answer": 0,
+      "x": "No trabajo los lunes.\nYo tampoco.",
+      "why": "Yo tampoco = me neither."
+     },
+     {
+      "q": "Does the second person have a car?",
+      "options": [
+       "Yes, they have one",
+       "No, they don't",
+       "They want one"
+      ],
+      "answer": 0,
+      "x": "No tengo carro.\nYo sí.",
+      "why": "Yo sí = I do."
+     },
+     {
+      "q": "Is the second person hungry?",
+      "options": [
+       "No, they aren't",
+       "Yes, very hungry",
+       "They are thirsty"
+      ],
+      "answer": 0,
+      "x": "Tengo hambre.\nYo no.",
+      "why": "Yo no = I'm not."
+     },
+     {
+      "q": "Who likes coffee?",
+      "options": [
+       "Both of them",
+       "Only the first person",
+       "Neither of them"
+      ],
+      "answer": 0,
+      "x": "Me gusta el café.\nA mí también.",
+      "why": "A mí también = me too."
+     },
+     {
+      "q": "Does Laura speak English?",
+      "options": [
+       "No, she doesn't",
+       "Yes, she does",
+       "She is learning"
+      ],
+      "answer": 0,
+      "x": "No hablo inglés.\nLaura tampoco.",
+      "why": "Laura tampoco = Laura doesn't either."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Me too. (to: Tengo hambre.)",
+      "x": "Yo también."
+     },
+     {
+      "en": "Me neither. (to: No como carne.)",
+      "x": "Yo tampoco."
+     },
+     {
+      "en": "I do. (to: No tengo carro.)",
+      "x": "Yo sí."
+     },
+     {
+      "en": "Me neither. (to: No me gusta el frío.)",
+      "x": "A mí tampoco."
+     },
+     {
+      "en": "I study Spanish too.",
+      "x": "Yo también estudio español.",
+      "alts": [
+       "También estudio español.",
+       "Yo estudio español también."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write one true thing you don't do, and what a friend of yours would answer: yo tampoco or yo sí.",
+      "checks": [
+       {
+        "type": "negation",
+        "label": "a sentence with no"
+       },
+       {
+        "type": "regex",
+        "pattern": "(también|tambien|tampoco|yo s[ií]\\b|yo no\\b)",
+        "label": "your friend's answer: yo tampoco or yo sí"
+       }
+      ],
+      "model": "No tomo café en la noche. Yo tampoco."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend says \"No me gusta\". You don't like it either. What do you say?",
+      "options": [
+       "A mí también.",
+       "A mí tampoco.",
+       "A mí no también."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend says \"Tengo sed\" (I'm thirsty). You are thirsty too. What do you say?",
+      "options": [
+       "Yo tampoco.",
+       "Yo también.",
+       "Yo sí no."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Sí, no, también, tampoco",
+  "_test": [
+   [
+    "Does the second person work on Mondays?|No, they don't|Yes, they do|Only sometimes",
+    {
+     "q": "Does the second person work on Mondays?",
+     "options": [
+      "No, they don't",
+      "Yes, they do",
+      "Only sometimes"
+     ],
+     "answer": 0,
+     "x": "No trabajo los lunes.\nYo tampoco.",
+     "why": "Yo tampoco = me neither."
+    }
+   ],
+   [
+    "Does the second person have a car?|Yes, they have one|No, they don't|They want one",
+    {
+     "q": "Does the second person have a car?",
+     "options": [
+      "Yes, they have one",
+      "No, they don't",
+      "They want one"
+     ],
+     "answer": 0,
+     "x": "No tengo carro.\nYo sí.",
+     "why": "Yo sí = I do."
+    }
+   ],
+   [
+    "Is the second person hungry?|No, they aren't|Yes, very hungry|They are thirsty",
+    {
+     "q": "Is the second person hungry?",
+     "options": [
+      "No, they aren't",
+      "Yes, very hungry",
+      "They are thirsty"
+     ],
+     "answer": 0,
+     "x": "Tengo hambre.\nYo no.",
+     "why": "Yo no = I'm not."
+    }
+   ],
+   [
+    "Who else likes coffee?|The second person|Nobody else here|Only the first one",
+    {
+     "q": "Who likes coffee?",
+     "options": [
+      "Both of them",
+      "Only the first person",
+      "Neither of them"
+     ],
+     "answer": 0,
+     "x": "Me gusta el café.\nA mí también.",
+     "why": "A mí también = me too."
+    }
+   ],
+   [
+    "Does Laura speak English?|No, she doesn't|Yes, she does|She is learning",
+    {
+     "q": "Does Laura speak English?",
+     "options": [
+      "No, she doesn't",
+      "Yes, she does",
+      "She is learning"
+     ],
+     "answer": 0,
+     "x": "No hablo inglés.\nLaura tampoco.",
+     "why": "Laura tampoco = Laura doesn't either."
+    }
+   ],
+   [
+    "Your friend says Tengo hambre. Say: Me too.|Yo también.",
+    {
+     "en": "Me too. (to: Tengo hambre.)",
+     "x": "Yo también."
+    }
+   ],
+   [
+    "Your friend says No como carne. Say: Me neither.|Yo tampoco.",
+    {
+     "en": "Me neither. (to: No como carne.)",
+     "x": "Yo tampoco."
+    }
+   ],
+   [
+    "Your friend says No tengo carro. Say that you do.|Yo sí.",
+    {
+     "en": "I do. (to: No tengo carro.)",
+     "x": "Yo sí."
+    }
+   ],
+   [
+    "Your friend says No me gusta el frío. Say: Me neither.|A mí tampoco.",
+    {
+     "en": "Me neither. (to: No me gusta el frío.)",
+     "x": "A mí tampoco."
+    }
+   ],
+   [
+    "I'm learning Spanish too.|Yo también estudio español.",
+    {
+     "en": "I study Spanish too.",
+     "x": "Yo también estudio español.",
+     "alts": [
+      "También estudio español.",
+      "Yo estudio español también."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write one true thing you don't do, and what a friend of yours would answer: yo tampoco or yo sí.",
+     "checks": [
+      {
+       "type": "negation",
+       "label": "a sentence with no"
+      },
+      {
+       "type": "regex",
+       "pattern": "(también|tambien|tampoco|yo s[ií]\\b|yo no\\b)",
+       "label": "your friend's answer: yo tampoco or yo sí"
+      }
+     ],
+     "model": "No tomo café en la noche. Yo tampoco."
+    }
+   ],
+   [
+    "Agreeing with \"No me gusta\": how do you say \"I don't like it either\"?|A mí también.|A mí tampoco.|A mí no también.",
+    {
+     "q": "A friend says \"No me gusta\". You don't like it either. What do you say?",
+     "options": [
+      "A mí también.",
+      "A mí tampoco.",
+      "A mí no también."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Agreeing with \"Tengo sed\": how do you say \"me too\"?|Yo tampoco.|Yo también.|Yo sí no.",
+    {
+     "q": "A friend says \"Tengo sed\" (I'm thirsty). You are thirsty too. What do you say?",
+     "options": [
+      "Yo tampoco.",
+      "Yo también.",
+      "Yo sí no."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Nouns, adjectives and numbers",
+  "goal": "I can talk about things in the singular and the plural, describe them, and count.",
+  "canDo": [
+   "use el and la, and make plurals",
+   "make an adjective agree with its noun",
+   "say what you have and do, with tengo, hago and other verbs with an irregular yo form",
+   "count and say how many",
+   "ask someone to slow down, repeat or explain"
+  ]
+ }
+}

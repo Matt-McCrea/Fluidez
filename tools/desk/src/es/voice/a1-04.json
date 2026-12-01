@@ -1,0 +1,3357 @@
+{
+ "gr-posesivos-forma-a1": {
+  "id": "gr-posesivos-forma-a1",
+  "title": "Possessives: my, your, his (mi, tu, su)",
+  "canDo": "say whose something is with mi, tu, su",
+  "intro": "Mi, tu and su go before the noun, like my, your and his. They match the thing that is owned.",
+  "words": [
+   {
+    "x": "mi / mis",
+    "en": "my"
+   },
+   {
+    "x": "tu / tus",
+    "en": "your (tú)"
+   },
+   {
+    "x": "su / sus",
+    "en": "his, her, your (usted), their"
+   },
+   {
+    "x": "nuestro / nuestra",
+    "en": "our"
+   },
+   {
+    "x": "de él / de ella",
+    "en": "his / hers (literally: of him / of her)"
+   },
+   {
+    "x": "la casa",
+    "en": "the house"
+   },
+   {
+    "x": "el libro",
+    "en": "the book"
+   },
+   {
+    "x": "mi hermano",
+    "en": "my brother"
+   },
+   {
+    "x": "el hermano de Ana",
+    "en": "Ana's brother"
+   },
+   {
+    "x": "¿De quién es esto?",
+    "en": "Whose is this?"
+   },
+   {
+    "x": "Es mío.",
+    "en": "It's mine."
+   },
+   {
+    "x": "de",
+    "en": "of, belonging to"
+   },
+   {
+    "x": "el teléfono",
+    "en": "the phone"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "table",
+    "head": [
+     "One thing",
+     "More than one",
+     "English"
+    ],
+    "rows": [
+     [
+      "mi libro",
+      "mis libros",
+      "my book, my books"
+     ],
+     [
+      "tu casa",
+      "tus casas",
+      "your house, your houses (tú)"
+     ],
+     [
+      "su casa",
+      "sus casas",
+      "his, her, their, your (usted, ustedes) house, houses"
+     ],
+     [
+      "nuestro libro",
+      "nuestros libros",
+      "our book, our books"
+     ],
+     [
+      "nuestra casa",
+      "nuestras casas",
+      "our house, our houses"
+     ]
+    ],
+    "targetCols": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Only <i>nuestro</i> has a feminine form."
+   },
+   {
+    "t": "h",
+    "text": "His, hers or theirs"
+   },
+   {
+    "t": "p",
+    "html": "When <i>su</i> isn't clear, use <b>de</b> + the person:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la casa de él</i>: his house",
+     "<i>la casa de ella</i>: her house",
+     "<i>la casa de ellos</i>: their house",
+     "<i>el hermano de Ana</i>: Ana's brother"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Whose is it?"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿De quién es esto?</i>: Whose is this?",
+     "<i>Es de mi hermana</i>: It's my sister's",
+     "<i>Es mío</i>: It's mine (for a masculine thing)",
+     "<i>Es mía</i>: It's mine (for a feminine thing)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ana's hermano</i> is wrong. Spanish has no 's: <i>el hermano de Ana.</i>",
+     "<i>Es mi</i> is wrong for it's mine: <i>Es mío.</i>",
+     "<i>El mi libro</i> is wrong: <i>mi libro.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Nuestra profesora es muy paciente.",
+      "en": "Our teacher is very patient."
+     },
+     {
+      "x": "Sus padres viven en Chile: los de ella, no los de él.",
+      "en": "Her parents live in Chile: hers, not his."
+     },
+     {
+      "x": "¿Tienes tus llaves y tu billetera?",
+      "en": "Do you have your keys and your wallet?"
+     },
+     {
+      "x": "¿Dónde está mi teléfono?",
+      "en": "Where is my phone?"
+     },
+     {
+      "x": "¿De quién son estas llaves? Son mías.",
+      "en": "Whose keys are these? They're mine."
+     },
+     {
+      "x": "Nuestra casa tiene un jardín pequeño.",
+      "en": "Our house has a small garden."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "my: mi, mis; your: tu, tus",
+   "his, her, their, your (usted): su, sus",
+   "our: nuestro, nuestra, nuestros, nuestras",
+   "Ana's brother: el hermano de Ana",
+   "Whose is this?: ¿De quién es esto?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Laura finds a phone and Ana says this. Whose is it?",
+      "options": [
+       "Diego's",
+       "Ana's",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Es de Diego.",
+      "why": "Es de Diego = it's Diego's."
+     },
+     {
+      "q": "Who could you ask this?",
+      "options": [
+       "A friend",
+       "A stranger",
+       "A group"
+      ],
+      "answer": 0,
+      "x": "¿Este es tu carro?",
+      "why": "Tu = your, for someone you call tú."
+     },
+     {
+      "q": "Whose house is it?",
+      "options": [
+       "Ours",
+       "Theirs",
+       "Mine"
+      ],
+      "answer": 0,
+      "x": "Es nuestra casa.",
+      "why": "Nuestra = our."
+     },
+     {
+      "q": "Diego is talking about Laura and Sam. Whose flat is it?",
+      "options": [
+       "It could be his or hers",
+       "It can only be Laura's",
+       "It can only be Sam's"
+      ],
+      "answer": 0,
+      "x": "Es su apartamento.",
+      "why": "Su = his, her or their."
+     },
+     {
+      "q": "What does the man at the airport want to know?",
+      "options": [
+       "Whose suitcase it is",
+       "Who you are",
+       "Where the suitcase is"
+      ],
+      "answer": 0,
+      "x": "¿De quién es esta maleta?",
+      "why": "¿De quién es…? = Whose is…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "My parents live in Cali.",
+      "x": "Mis papás viven en Cali.",
+      "alts": [
+       "Mis padres viven en Cali."
+      ]
+     },
+     {
+      "en": "It's Laura's car.",
+      "x": "Es el carro de Laura."
+     },
+     {
+      "en": "Whose is this?",
+      "x": "¿De quién es esto?"
+     },
+     {
+      "en": "Our house is small.",
+      "x": "Nuestra casa es pequeña."
+     },
+     {
+      "en": "Have you got your keys? (to a friend)",
+      "x": "¿Tienes tus llaves?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences: where someone in your family lives, and something that belongs to one of them.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(mi|mis)\\s",
+        "label": "mi or mis"
+       },
+       {
+        "type": "regex",
+        "pattern": "[Dd]e (mi|mis|tu|su|[A-ZÁÉÍÓÚÑ])",
+        "flags": "u",
+        "label": "whose it is, with de: de mi hermana, de Laura"
+       }
+      ],
+      "model": "Mis papás viven en Toronto. El carro rojo es de mi hermana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"My house\": which one?",
+      "options": [
+       "mia casa",
+       "mi casa",
+       "mis casa"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Our teacher is very patient\": ___ profesora es muy paciente.",
+      "options": [
+       "Nuestro",
+       "Nuestra",
+       "Nuestros"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to be clear that it's her house. Which one?",
+      "options": [
+       "su casa",
+       "la casa de ella",
+       "la su casa"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"My book\": which one?",
+      "options": [
+       "libro mi",
+       "mi libro",
+       "el mi libro"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Whose book is this?\": ¿___ es este libro?",
+      "options": [
+       "Cuyo",
+       "De quién",
+       "Quién"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Los posesivos: mi, tu, su y dónde van",
+  "_test": [
+   [
+    "Laura finds a phone on the table. What does Ana tell her?|It belongs to Diego|Diego sent it|It's for Diego",
+    {
+     "q": "Laura finds a phone and Ana says this. Whose is it?",
+     "options": [
+      "Diego's",
+      "Ana's",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Es de Diego.",
+     "why": "Es de Diego = it's Diego's."
+    }
+   ],
+   [
+    "Who is Ana talking to?|A friend|A stranger, politely|A group",
+    {
+     "q": "Who could you ask this?",
+     "options": [
+      "A friend",
+      "A stranger",
+      "A group"
+     ],
+     "answer": 0,
+     "x": "¿Este es tu carro?",
+     "why": "Tu = your, for someone you call tú."
+    }
+   ],
+   [
+    "Whose house is it?|Ours|Theirs|Mine",
+    {
+     "q": "Whose house is it?",
+     "options": [
+      "Ours",
+      "Theirs",
+      "Mine"
+     ],
+     "answer": 0,
+     "x": "Es nuestra casa.",
+     "why": "Nuestra = our."
+    }
+   ],
+   [
+    "Diego is talking about Laura and Sam. Whose apartment is it?|We can't be sure|Only Laura's|Only Sam's",
+    {
+     "q": "Diego is talking about Laura and Sam. Whose flat is it?",
+     "options": [
+      "It could be his or hers",
+      "It can only be Laura's",
+      "It can only be Sam's"
+     ],
+     "answer": 0,
+     "x": "Es su apartamento.",
+     "why": "Su = his, her or their."
+    }
+   ],
+   [
+    "What does the man at the airport want to know?|Who it belongs to|Who you are|Where it's from",
+    {
+     "q": "What does the man at the airport want to know?",
+     "options": [
+      "Whose suitcase it is",
+      "Who you are",
+      "Where the suitcase is"
+     ],
+     "answer": 0,
+     "x": "¿De quién es esta maleta?",
+     "why": "¿De quién es…? = Whose is…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences: where someone in your family lives, and something that belongs to one of them.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(mi|mis)\\s",
+       "label": "mi or mis"
+      },
+      {
+       "type": "regex",
+       "pattern": "[Dd]e (mi|mis|tu|su|[A-ZÁÉÍÓÚÑ])",
+       "flags": "u",
+       "label": "whose it is, with de: de mi hermana, de Laura"
+      }
+     ],
+     "model": "Mis papás viven en Toronto. El carro rojo es de mi hermana."
+    }
+   ],
+   [
+    "\"my house\": casa is feminine, so which is right?|mia casa|mi casa|mis casa",
+    {
+     "q": "\"My house\": which one?",
+     "options": [
+      "mia casa",
+      "mi casa",
+      "mis casa"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"___ profesora es muy paciente.\" (our, feminine)|Nuestro|Nuestra|Nuestros",
+    {
+     "q": "\"Our teacher is very patient\": ___ profesora es muy paciente.",
+     "options": [
+      "Nuestro",
+      "Nuestra",
+      "Nuestros"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Su casa\" could be his, hers or theirs. Which version says clearly that it is HERS?|la casa suya|la casa de ella|la su casa",
+    {
+     "q": "You want to be clear that it's her house. Which one?",
+     "options": [
+      "su casa",
+      "la casa de ella",
+      "la su casa"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is \"my book\"?|libro mi|mi libro|el mi libro",
+    {
+     "q": "\"My book\": which one?",
+     "options": [
+      "libro mi",
+      "mi libro",
+      "el mi libro"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¿___ es este libro?\" (asking whose)|Cuyo|De quién|Quién",
+    {
+     "q": "\"Whose book is this?\": ¿___ es este libro?",
+     "options": [
+      "Cuyo",
+      "De quién",
+      "Quién"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-familia-a1": {
+  "id": "nt-familia-a1",
+  "title": "Talking about your family",
+  "canDo": "say who is in your family, how many there are, and how old they are",
+  "intro": "Use tener to say who you have in your family and how old they are, and somos to say how many you are.",
+  "words": [
+   {
+    "x": "el hermano / la hermana",
+    "en": "the brother / the sister"
+   },
+   {
+    "x": "los hermanos",
+    "en": "the siblings (or the brothers)"
+   },
+   {
+    "x": "el padre / la madre",
+    "en": "the father / the mother"
+   },
+   {
+    "x": "los padres",
+    "en": "the parents"
+   },
+   {
+    "x": "los abuelos",
+    "en": "the grandparents"
+   },
+   {
+    "x": "el hijo / la hija",
+    "en": "the son / the daughter"
+   },
+   {
+    "x": "la pareja",
+    "en": "the partner"
+   },
+   {
+    "x": "mayor",
+    "en": "older"
+   },
+   {
+    "x": "menor",
+    "en": "younger"
+   },
+   {
+    "x": "hijo único",
+    "en": "an only child"
+   },
+   {
+    "x": "la hermana mayor",
+    "en": "the older sister"
+   },
+   {
+    "x": "el hermano pequeño",
+    "en": "the little brother"
+   },
+   {
+    "x": "los papás",
+    "en": "the parents, mum and dad"
+   },
+   {
+    "x": "el hermano menor",
+    "en": "the younger brother"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The conversation"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Tienes hermanos?",
+      "en": "Do you have brothers or sisters?"
+     },
+     {
+      "x": "Sí, dos. Una hermana mayor y un hermano pequeño.",
+      "en": "Yes, two. An older sister and a little brother."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Family words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mis hermanos</i>: my brothers, or my brothers and sisters",
+     "<i>mis hermanas</i>: my sisters",
+     "<i>mis padres</i>, <i>mis papás</i>: my parents",
+     "<i>mis abuelos</i>: my grandparents",
+     "<i>mis hijos</i>: my sons, or my sons and daughters",
+     "<i>mis primos</i>: my cousins"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The masculine plural is also for men and women together. To find out, people ask <i>¿Chicos o chicas?</i> (Boys or girls?)"
+   },
+   {
+    "t": "h",
+    "text": "Talking about them"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo dos hermanos</i>: I have two brothers (or a brother and a sister)",
+     "<i>Tengo una hermana mayor</i>: I have an older sister",
+     "<i>Mi hermano menor tiene quince años</i>: My younger brother is fifteen",
+     "<i>Somos cuatro en casa</i>: There are four of us at home",
+     "<i>Soy hijo único</i>, <i>Soy hija única</i>: I'm an only child (a man, a woman)",
+     "<i>Mis padres están separados</i>: My parents are separated",
+     "<i>Vivo con mi pareja</i>: I live with my partner (a man or a woman)",
+     "<i>¿Y tus abuelos, viven cerca?</i>: And your grandparents, do they live nearby?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Mayor</i> is older and <i>menor</i> is younger. <i>Pequeño</i> for a younger brother is more common in Spain."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Parientes</i> means relatives. Parents are <i>padres</i> or <i>papás</i>.",
+     "<i>Son cuatro de nosotros</i> is wrong for there are four of us: <i>Somos cuatro.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Tienes hermanos? Sí, dos. Una hermana mayor y un hermano pequeño.",
+      "en": "Do you have siblings? Yes, two. An older sister and a little brother."
+     },
+     {
+      "x": "Somos cinco: mis padres, mis dos hermanas y yo.",
+      "en": "There are five of us: my parents, my two sisters and me."
+     },
+     {
+      "x": "Mi abuela tiene ochenta y dos años y vive sola.",
+      "en": "My grandmother is eighty-two and lives alone."
+     },
+     {
+      "x": "Soy hija única, pero tengo muchos primos.",
+      "en": "I'm an only child, but I have a lot of cousins."
+     },
+     {
+      "x": "Mi hermano está casado y tiene un bebé.",
+      "en": "My brother is married and has a baby."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "brothers, or brothers and sisters: hermanos",
+   "parents: padres, papás",
+   "older, younger: mayor, menor",
+   "There are four of us: Somos cuatro.",
+   "He's fifteen: Tiene quince años."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What do we know about Diego?",
+      "options": [
+       "There are four children in his family",
+       "He has three sons",
+       "He has three sisters and no brothers"
+      ],
+      "answer": 0,
+      "x": "Tengo tres hermanos.",
+      "why": "Tres hermanos = three brothers, or brothers and sisters. With Diego, four."
+     },
+     {
+      "q": "What does Laura have?",
+      "options": [
+       "Two sisters",
+       "A brother and a sister",
+       "Two brothers"
+      ],
+      "answer": 0,
+      "x": "Tengo dos hermanas.",
+      "why": "Hermanas = sisters."
+     },
+     {
+      "q": "Who is older?",
+      "options": [
+       "I am",
+       "My brother",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "Mi hermano menor tiene quince años.",
+      "why": "Hermano menor = younger brother."
+     },
+     {
+      "q": "Who lives in Cali?",
+      "options": [
+       "Her parents",
+       "Her grandparents",
+       "Her relatives"
+      ],
+      "answer": 0,
+      "x": "Mis papás viven en Cali.",
+      "why": "Papás = parents."
+     },
+     {
+      "q": "Does Sam have brothers or sisters?",
+      "options": [
+       "No, none",
+       "Yes, a brother",
+       "Yes, a sister"
+      ],
+      "answer": 0,
+      "x": "Soy hijo único.",
+      "why": "Hijo único = an only child."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you have any brothers or sisters? (to a friend)",
+      "x": "¿Tienes hermanos?"
+     },
+     {
+      "en": "I have an older sister.",
+      "x": "Tengo una hermana mayor."
+     },
+     {
+      "en": "There are four of us.",
+      "x": "Somos cuatro."
+     },
+     {
+      "en": "My grandfather is eighty.",
+      "x": "Mi abuelo tiene ochenta años."
+     },
+     {
+      "en": "I'm an only child. (a woman)",
+      "x": "Soy hija única."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Do you have brothers or sisters? Say how many, who they are and how old one of them is. If you have none, say so and write about a cousin or a parent.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "tengo",
+         "soy hij",
+         "somos"
+        ],
+        "label": "your answer: tengo, somos, or soy hijo único / hija única"
+       },
+       {
+        "type": "containsWord",
+        "word": "años",
+        "label": "an age, with años"
+       }
+      ],
+      "model": "Sí, tengo un hermano mayor. Tiene treinta y cinco años y vive en Montreal."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I have two sisters\": which one?",
+      "options": [
+       "Tengo dos hermanas.",
+       "Tengo dos hermanos.",
+       "Soy dos hermanas."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"There are four of us\": which one?",
+      "options": [
+       "Somos cuatro.",
+       "Estamos cuatro.",
+       "Somos de cuatro."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"My older sister\": which one?",
+      "options": [
+       "mi hermana mayor",
+       "mi hermana grande",
+       "mi hermana vieja"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "La familia: quién es quién",
+  "_test": [
+   [
+    "Diego says this. What do you know?|Three, boys or girls|Three boys only|Three girls only",
+    {
+     "q": "What do we know about Diego?",
+     "options": [
+      "There are four children in his family",
+      "He has three sons",
+      "He has three sisters and no brothers"
+     ],
+     "answer": 0,
+     "x": "Tengo tres hermanos.",
+     "why": "Tres hermanos = three brothers, or brothers and sisters. With Diego, four."
+    }
+   ],
+   [
+    "And Laura?|Two sisters|A brother and a sister|Two brothers",
+    {
+     "q": "What does Laura have?",
+     "options": [
+      "Two sisters",
+      "A brother and a sister",
+      "Two brothers"
+     ],
+     "answer": 0,
+     "x": "Tengo dos hermanas.",
+     "why": "Hermanas = sisters."
+    }
+   ],
+   [
+    "Who is older?|The speaker|The brother|We can't tell",
+    {
+     "q": "Who is older?",
+     "options": [
+      "I am",
+      "My brother",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "Mi hermano menor tiene quince años.",
+     "why": "Hermano menor = younger brother."
+    }
+   ],
+   [
+    "Who lives in Cali?|Her parents|Two fathers|Her relatives",
+    {
+     "q": "Who lives in Cali?",
+     "options": [
+      "Her parents",
+      "Her grandparents",
+      "Her relatives"
+     ],
+     "answer": 0,
+     "x": "Mis papás viven en Cali.",
+     "why": "Papás = parents."
+    }
+   ],
+   [
+    "Does Sam have brothers or sisters?|No, none|Yes, one brother|Yes, one son",
+    {
+     "q": "Does Sam have brothers or sisters?",
+     "options": [
+      "No, none",
+      "Yes, a brother",
+      "Yes, a sister"
+     ],
+     "answer": 0,
+     "x": "Soy hijo único.",
+     "why": "Hijo único = an only child."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Do you have brothers or sisters? Say how many, who they are and how old one of them is. If you have none, say so and write about a cousin or a parent.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "tengo",
+        "soy hij",
+        "somos"
+       ],
+       "label": "your answer: tengo, somos, or soy hijo único / hija única"
+      },
+      {
+       "type": "containsWord",
+       "word": "años",
+       "label": "an age, with años"
+      }
+     ],
+     "model": "Sí, tengo un hermano mayor. Tiene treinta y cinco años y vive en Montreal."
+    }
+   ],
+   [
+    "Which means \"there are four of us\"?|Somos cuatro.|Estamos cuatro.|Somos de cuatro.",
+    {
+     "q": "\"There are four of us\": which one?",
+     "options": [
+      "Somos cuatro.",
+      "Estamos cuatro.",
+      "Somos de cuatro."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which means \"my older sister\"?|mi hermana mayor|mi hermana grande|mi hermana vieja",
+    {
+     "q": "\"My older sister\": which one?",
+     "options": [
+      "mi hermana mayor",
+      "mi hermana grande",
+      "mi hermana vieja"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Someone says \"tengo tres hermanos\". What do you know?|How many, but not whether they are brothers or sisters|That all three are brothers|That all three are sisters",
+    {
+     "q": "\"I have two sisters\": which one?",
+     "options": [
+      "Tengo dos hermanas.",
+      "Tengo dos hermanos.",
+      "Soy dos hermanas."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-existencia-a1": {
+  "id": "nt-existencia-a1",
+  "title": "There is and there are (hay)",
+  "canDo": "say what there is somewhere, with hay",
+  "intro": "Use hay for there is and there are. To say where something is, use estar.",
+  "words": [
+   {
+    "x": "hay",
+    "en": "there is, there are"
+   },
+   {
+    "x": "estar",
+    "en": "to be (in a place)"
+   },
+   {
+    "x": "tener",
+    "en": "to have"
+   },
+   {
+    "x": "con",
+    "en": "with"
+   },
+   {
+    "x": "sin",
+    "en": "without"
+   },
+   {
+    "x": "el barrio",
+    "en": "the neighbourhood"
+   },
+   {
+    "x": "la habitación",
+    "en": "the room, the bedroom"
+   },
+   {
+    "x": "el azúcar",
+    "en": "the sugar"
+   },
+   {
+    "x": "cerca",
+    "en": "nearby"
+   },
+   {
+    "x": "la entrada",
+    "en": "the entrance"
+   },
+   {
+    "x": "la salida",
+    "en": "the exit"
+   },
+   {
+    "x": "abrir",
+    "en": "to open"
+   },
+   {
+    "x": "cerrar",
+    "en": "to close"
+   },
+   {
+    "x": "abierto",
+    "en": "open"
+   },
+   {
+    "x": "cerrado",
+    "en": "closed"
+   },
+   {
+    "x": "la tienda",
+    "en": "the shop"
+   },
+   {
+    "x": "el museo",
+    "en": "the museum"
+   },
+   {
+    "x": "a la izquierda",
+    "en": "on the left"
+   },
+   {
+    "x": "el cuarto",
+    "en": "the room, the bedroom"
+   },
+   {
+    "x": "la droguería",
+    "en": "the pharmacy (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Hay or está"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>hay</b> + <i>un, una</i>, a number, <i>mucho</i>, or a noun on its own: <i>Hay una farmacia</i>, There's a pharmacy. <i>Hay pan</i>, There's bread.",
+     "<b>está</b> with <i>el, la, mi</i> or a name: <i>La farmacia está en esta calle</i>, The pharmacy is on this street. <i>Luisa no está aquí</i>, Luisa isn't here."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hay</i> never changes: <i>Hay dos farmacias</i>, There are two pharmacies. In Colombia a pharmacy is usually a <i>droguería</i>."
+   },
+   {
+    "t": "h",
+    "text": "Has, with, without"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>tener</b>: <i>Mi casa tiene tres habitaciones</i>, My house has three bedrooms.",
+     "<b>con</b>: <i>un café con leche</i>, a coffee with milk",
+     "<b>sin</b>: <i>Sin azúcar, por favor</i>, No sugar, please."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Open and closed"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La entrada está a la izquierda</i>: The entrance is on the left",
+     "<i>La salida está al fondo</i>: The exit is at the back",
+     "<i>La tienda abre a las nueve y cierra a las ocho</i>: The shop opens at nine and closes at eight",
+     "<i>La tienda está abierta</i>: The shop is open",
+     "<i>Está cerrado los domingos</i>: It's closed on Sundays"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Entrada</i> is also a ticket: <i>una entrada de cine</i>, a cinema ticket."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hay la farmacia</i> is wrong. With <i>el</i> or <i>la</i> use <i>estar</i>: <i>La farmacia está aquí.</i>",
+     "<i>La tienda es cerrada</i> is wrong. Open and closed take <i>estar</i>: <i>La tienda está cerrada.</i>",
+     "<i>Mi barrio hay dos farmacias</i> is wrong: <i>En mi barrio hay dos farmacias</i>, or <i>Mi barrio tiene dos farmacias.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Hay una farmacia por aquí? Sí, la farmacia está al lado del banco.",
+      "en": "Is there a pharmacy near here? Yes, the pharmacy is next to the bank."
+     },
+     {
+      "x": "En esta calle no hay ningún restaurante.",
+      "en": "There is no restaurant on this street."
+     },
+     {
+      "x": "Mi habitación tiene una ventana muy grande.",
+      "en": "My room has a very big window."
+     },
+     {
+      "x": "¿A qué hora cierra el museo? Cierra a las seis.",
+      "en": "What time does the museum close? It closes at six."
+     },
+     {
+      "x": "Hoy está cerrado por vacaciones.",
+      "en": "It's closed today for the holidays."
+     },
+     {
+      "x": "La salida de emergencia está al final del pasillo.",
+      "en": "The emergency exit is at the end of the corridor."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "There is, there are: hay",
+   "The pharmacy is…: La farmacia está…",
+   "It has three bedrooms: Tiene tres habitaciones.",
+   "with, without: con, sin",
+   "It's open, it's closed: Está abierto. Está cerrado."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is there any milk?",
+      "options": [
+       "No, none",
+       "Yes, a little",
+       "Yes, in the fridge"
+      ],
+      "answer": 0,
+      "x": "No hay leche.",
+      "why": "No hay = there isn't any."
+     },
+     {
+      "q": "What does Diego say about the pharmacy?",
+      "options": [
+       "It's on the corner",
+       "It's closed",
+       "It's big"
+      ],
+      "answer": 0,
+      "x": "La droguería está en la esquina.",
+      "why": "Está en la esquina = it's on the corner."
+     },
+     {
+      "q": "How does don Jorge take his coffee?",
+      "options": [
+       "With no sugar",
+       "With extra sugar",
+       "With milk"
+      ],
+      "answer": 0,
+      "x": "Un tinto sin azúcar, por favor.",
+      "why": "Sin azúcar = without sugar."
+     },
+     {
+      "q": "Can you go in right now?",
+      "options": [
+       "No, it's closed",
+       "Yes, it's open",
+       "No, it's full"
+      ],
+      "answer": 0,
+      "x": "El museo está cerrado.",
+      "why": "Está cerrado = it's closed."
+     },
+     {
+      "q": "When is the shop open?",
+      "options": [
+       "From nine to six",
+       "From six to nine",
+       "At nine, for an hour"
+      ],
+      "answer": 0,
+      "x": "La tienda abre a las nueve y cierra a las seis.",
+      "why": "Abre = it opens. Cierra = it closes."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Is there a pharmacy around here?",
+      "x": "¿Hay una droguería por aquí?",
+      "alts": [
+       "¿Hay una farmacia por [aquí|acá]?",
+       "¿Hay una droguería por acá?"
+      ]
+     },
+     {
+      "en": "There are two parks in my neighbourhood.",
+      "x": "En mi barrio hay dos parques.",
+      "alts": [
+       "Hay dos parques en mi barrio."
+      ]
+     },
+     {
+      "en": "My apartment has three bedrooms.",
+      "x": "Mi apartamento tiene tres cuartos.",
+      "alts": [
+       "Mi apartamento tiene tres habitaciones."
+      ]
+     },
+     {
+      "en": "A coffee with milk, no sugar, please.",
+      "x": "Un café con leche, sin azúcar, por favor."
+     },
+     {
+      "en": "The shop is closed.",
+      "x": "La tienda está cerrada."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences about where you live: what there is nearby, and what your home has.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bhay\\b",
+        "label": "what there is nearby, with hay"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btiene\\b",
+        "label": "what your home has, with tiene"
+       }
+      ],
+      "model": "En mi calle hay una panadería y un parque. Mi apartamento tiene dos cuartos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"There's a bank in the square\": ___ un banco en la plaza.",
+      "options": [
+       "Hay",
+       "Está",
+       "Tiene"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"The bank is in the square\": El banco ___ en la plaza.",
+      "options": [
+       "hay",
+       "está",
+       "tiene"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The shop opens at nine\": La tienda ___ a las nueve.",
+      "options": [
+       "está abierta",
+       "abre",
+       "es abierta"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Luisa no ___ aquí.",
+      "x": "está"
+     },
+     {
+      "q": "La ___ está al final del pasillo. (exit)",
+      "x": "salida"
+     }
+    ]
+   }
+  ],
+  "te": "Hay, está, y entrar o salir",
+  "_test": [
+   [
+    "Is there any milk?|No, none at all|Yes, a little|It's in the fridge",
+    {
+     "q": "Is there any milk?",
+     "options": [
+      "No, none",
+      "Yes, a little",
+      "Yes, in the fridge"
+     ],
+     "answer": 0,
+     "x": "No hay leche.",
+     "why": "No hay = there isn't any."
+    }
+   ],
+   [
+    "Has Diego mentioned this pharmacy before?|Yes, they know it|No, it's new to them|There isn't one",
+    {
+     "q": "What does Diego say about the pharmacy?",
+     "options": [
+      "It's on the corner",
+      "It's closed",
+      "It's big"
+     ],
+     "answer": 0,
+     "x": "La droguería está en la esquina.",
+     "why": "Está en la esquina = it's on the corner."
+    }
+   ],
+   [
+    "How does don Jorge take his coffee?|With no sugar|With extra sugar|With milk",
+    {
+     "q": "How does don Jorge take his coffee?",
+     "options": [
+      "With no sugar",
+      "With extra sugar",
+      "With milk"
+     ],
+     "answer": 0,
+     "x": "Un tinto sin azúcar, por favor.",
+     "why": "Sin azúcar = without sugar."
+    }
+   ],
+   [
+    "Can you go in right now?|No, it's closed|Yes, it's open|Only at nine",
+    {
+     "q": "Can you go in right now?",
+     "options": [
+      "No, it's closed",
+      "Yes, it's open",
+      "No, it's full"
+     ],
+     "answer": 0,
+     "x": "El museo está cerrado.",
+     "why": "Está cerrado = it's closed."
+    }
+   ],
+   [
+    "When can you shop there?|From nine to six|From six to nine|At nine, for an hour",
+    {
+     "q": "When is the shop open?",
+     "options": [
+      "From nine to six",
+      "From six to nine",
+      "At nine, for an hour"
+     ],
+     "answer": 0,
+     "x": "La tienda abre a las nueve y cierra a las seis.",
+     "why": "Abre = it opens. Cierra = it closes."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences about where you live: what there is nearby, and what your home has.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bhay\\b",
+       "label": "what there is nearby, with hay"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btiene\\b",
+       "label": "what your home has, with tiene"
+      }
+     ],
+     "model": "En mi calle hay una panadería y un parque. Mi apartamento tiene dos cuartos."
+    }
+   ],
+   [
+    "First time you mention it: \"___ un banco en la plaza.\"|Hay|Está|Tiene",
+    {
+     "q": "\"There's a bank in the square\": ___ un banco en la plaza.",
+     "options": [
+      "Hay",
+      "Está",
+      "Tiene"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "You were already talking about the bank: \"El banco ___ en la plaza.\"|hay|está|tiene",
+    {
+     "q": "\"The bank is in the square\": El banco ___ en la plaza.",
+     "options": [
+      "hay",
+      "está",
+      "tiene"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "The act of opening, not the state: \"La tienda ___ a las nueve.\"|está abierta|abre|es abierta",
+    {
+     "q": "\"The shop opens at nine\": La tienda ___ a las nueve.",
+     "options": [
+      "está abierta",
+      "abre",
+      "es abierta"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-presente-irregular-a2": {
+  "id": "gr-presente-irregular-a2",
+  "title": "The present: stem changing verbs (quiero, puedo)",
+  "canDo": "use common irregular verbs in the present: quiero, puedo, duermo, pido, conozco",
+  "intro": "Many common verbs change a vowel in the present in every form except nosotros: quiero, queremos. Others are irregular only in yo.",
+  "words": [
+   {
+    "x": "querer → quiero",
+    "en": "to want → I want"
+   },
+   {
+    "x": "poder → puedo",
+    "en": "to be able → I can"
+   },
+   {
+    "x": "dormir → duermo",
+    "en": "to sleep → I sleep"
+   },
+   {
+    "x": "jugar → juego",
+    "en": "to play → I play"
+   },
+   {
+    "x": "pedir → pido",
+    "en": "to ask for → I ask for"
+   },
+   {
+    "x": "tener → tengo",
+    "en": "to have → I have"
+   },
+   {
+    "x": "hacer → hago",
+    "en": "to do → I do"
+   },
+   {
+    "x": "salir → salgo",
+    "en": "to go out → I go out"
+   },
+   {
+    "x": "conocer → conozco",
+    "en": "to know → I know"
+   },
+   {
+    "x": "decir → digo",
+    "en": "to say → I say"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Vowel changes"
+   },
+   {
+    "t": "table",
+    "head": [
+     "",
+     "e to ie: querer (to want)",
+     "o to ue: dormir (to sleep)",
+     "e to i: pedir (to ask for)",
+     "u to ue: jugar (to play)"
+    ],
+    "rows": [
+     [
+      "yo",
+      "quiero",
+      "duermo",
+      "pido",
+      "juego"
+     ],
+     [
+      "tú",
+      "quieres",
+      "duermes",
+      "pides",
+      "juegas"
+     ],
+     [
+      "él/ella/usted",
+      "quiere",
+      "duerme",
+      "pide",
+      "juega"
+     ],
+     [
+      "nosotros",
+      "queremos",
+      "dormimos",
+      "pedimos",
+      "jugamos"
+     ],
+     [
+      "ellos/ustedes",
+      "quieren",
+      "duermen",
+      "piden",
+      "juegan"
+     ]
+    ],
+    "targetCols": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "t": "p",
+    "html": "The same changes:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>preferir</i> (to prefer): prefiero",
+     "<i>empezar</i> (to start): empiezo",
+     "<i>pensar</i> (to think): pienso",
+     "<i>poder</i> (can): puedo",
+     "<i>volver</i> (to come back): vuelvo",
+     "<i>costar</i> (to cost): cuesta",
+     "<i>servir</i> (to serve): sirvo",
+     "<i>repetir</i> (to repeat): repito"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Only -ir verbs change e to i. You can't tell from the infinitive whether a verb changes, so learn the yo form with it: <i>querer</i>, <i>quiero</i>."
+   },
+   {
+    "t": "h",
+    "text": "Irregular yo"
+   },
+   {
+    "t": "list",
+    "items": [
+     "with g: <i>pongo</i> (I put), <i>salgo</i> (I go out), <i>hago</i> (I do), <i>traigo</i> (I bring), <i>valgo</i> (I am worth)",
+     "with zc: <i>conozco</i> (I know), <i>parezco</i> (I seem), <i>conduzco</i> (I drive), <i>traduzco</i> (I translate)",
+     "The other forms are regular: <i>conozco, conoces, conoce, conocemos, conocen</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Irregular yo and a vowel change"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener</i> (to have): tengo, tienes, tiene, tenemos, tienen",
+     "<i>venir</i> (to come): vengo, vienes, viene, venimos, vienen",
+     "<i>decir</i> (to say): digo, dices, dice, decimos, dicen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Spelling changes in yo"
+   },
+   {
+    "t": "p",
+    "html": "These only keep the sound: <i>recoger</i> (to pick up), <i>recojo</i>. <i>Seguir</i> (to follow, to carry on), <i>sigo</i>. <i>Vencer</i> (to defeat), <i>venzo</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quieremos</i> and <i>duermimos</i> are wrong. Nosotros doesn't change: <i>queremos</i> (we want), <i>dormimos</i> (we sleep)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Quiero un café, pero mi hermano prefiere un té.",
+      "en": "I want a coffee, but my brother prefers a tea."
+     },
+     {
+      "x": "Los sábados juego al fútbol y luego duermo toda la tarde.",
+      "en": "On Saturdays I play football and then sleep all afternoon."
+     },
+     {
+      "x": "No conozco esta ciudad, pero conocemos un restaurante muy bueno.",
+      "en": "I don't know this city, but we know a very good restaurant."
+     },
+     {
+      "x": "¿Cuánto cuesta? No puedo decírtelo, no tengo la lista de precios.",
+      "en": "How much does it cost? I can't tell you, I don't have the price list."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "e to ie: quiero, quieres, quiere, queremos, quieren",
+   "o to ue: duermo, dormimos",
+   "e to i (-ir verbs): pido, pedimos",
+   "Only yo: salgo, hago, conozco",
+   "Both: tengo, tienes; vengo, vienes; digo, dices"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who wants to go out?",
+      "options": [
+       "We do",
+       "I do",
+       "They do"
+      ],
+      "answer": 0,
+      "x": "Queremos salir esta noche.",
+      "why": "Queremos = we want."
+     },
+     {
+      "q": "Two friends say this. Are they going tonight?",
+      "options": [
+       "No, they can't",
+       "Yes, they are",
+       "They don't know"
+      ],
+      "answer": 0,
+      "x": "No podemos ir esta noche.",
+      "why": "No podemos = we can't."
+     },
+     {
+      "q": "What does this person order?",
+      "options": [
+       "Always the same thing",
+       "Something new each time",
+       "Nothing at all"
+      ],
+      "answer": 0,
+      "x": "Siempre pido lo mismo.",
+      "why": "Pido = I order, I ask for."
+     },
+     {
+      "q": "Which place does Sam know?",
+      "options": [
+       "Cali",
+       "The coast",
+       "Both"
+      ],
+      "answer": 0,
+      "x": "Conozco Cali, pero no conozco la costa.",
+      "why": "Conozco = I know."
+     },
+     {
+      "q": "Who is coming at eight?",
+      "options": [
+       "They are",
+       "She is",
+       "We are"
+      ],
+      "answer": 0,
+      "x": "Vienen a las ocho.",
+      "why": "Vienen = they come."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We want a juice.",
+      "x": "Queremos un jugo."
+     },
+     {
+      "en": "On Saturdays I sleep until ten.",
+      "x": "Los sábados duermo hasta las diez."
+     },
+     {
+      "en": "I always order the same thing.",
+      "x": "Siempre pido lo mismo."
+     },
+     {
+      "en": "I don't know your brother. (to a friend)",
+      "x": "No conozco a tu hermano."
+     },
+     {
+      "en": "I go out at eight and come back at six.",
+      "x": "Salgo a las ocho y vuelvo a las seis."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Laura wants a black coffee.",
+      "x": "Laura quiere un tinto."
+     },
+     {
+      "en": "Then I do the food shopping and go out with Diego.",
+      "x": "Después hago mercado y salgo con Diego.",
+      "alts": [
+       "[Después|Luego] hago mercado y salgo con Diego."
+      ]
+     },
+     {
+      "en": "I know Cali, but I don't know the coast.",
+      "x": "Conozco Cali, pero no conozco la costa."
+     },
+     {
+      "en": "They're coming at eight.",
+      "x": "Vienen a las ocho."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe your weekend in two sentences, with verbs like duermo, juego, salgo and hago.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "quiero",
+         "puedo",
+         "duermo",
+         "juego",
+         "vuelvo",
+         "empiezo",
+         "prefiero",
+         "pido",
+         "sigo",
+         "pienso",
+         "entiendo"
+        ],
+        "label": "a verb with a vowel change: duermo, juego, prefiero…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "tengo",
+         "hago",
+         "salgo",
+         "pongo",
+         "traigo",
+         "vengo",
+         "digo",
+         "conozco"
+        ],
+        "label": "an irregular yo form: tengo, hago, salgo…"
+       }
+      ],
+      "model": "Los sábados duermo hasta tarde y después hago mercado. Los domingos salgo con amigos o juego fútbol."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We want to leave early\": Nosotros ___ salir temprano.",
+      "options": [
+       "queremos",
+       "quieremos",
+       "quierimos"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"We sleep a lot\": which one?",
+      "options": [
+       "Duermimos mucho.",
+       "Dormimos mucho.",
+       "Dormemos mucho."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Yo ___ ocho horas cada noche. (dormir)",
+      "x": "duermo"
+     },
+     {
+      "q": "Yo no ___ a esa persona. (conocer)",
+      "x": "conozco"
+     },
+     {
+      "q": "Los domingos yo ___ al tenis. (jugar)",
+      "x": "juego"
+     }
+    ]
+   }
+  ],
+  "te": "El presente irregular: la bota y el yo raro",
+  "_test": [
+   [
+    "Who wants to go out?|We do|I do|They do",
+    {
+     "q": "Who wants to go out?",
+     "options": [
+      "We do",
+      "I do",
+      "They do"
+     ],
+     "answer": 0,
+     "x": "Queremos salir esta noche.",
+     "why": "Queremos = we want."
+    }
+   ],
+   [
+    "Who is ordering?|The speaker|A friend|The waiter",
+    {
+     "q": "What does this person order?",
+     "options": [
+      "Always the same thing",
+      "Something new each time",
+      "Nothing at all"
+     ],
+     "answer": 0,
+     "x": "Siempre pido lo mismo.",
+     "why": "Pido = I order, I ask for."
+    }
+   ],
+   [
+    "What does Sam know?|Cali, not the coast|The coast, not Cali|Both places",
+    {
+     "q": "Which place does Sam know?",
+     "options": [
+      "Cali",
+      "The coast",
+      "Both"
+     ],
+     "answer": 0,
+     "x": "Conozco Cali, pero no conozco la costa.",
+     "why": "Conozco = I know."
+    }
+   ],
+   [
+    "One person, or a group?|A group|One person|Just me",
+    {
+     "q": "Who is coming at eight?",
+     "options": [
+      "They are",
+      "She is",
+      "We are"
+     ],
+     "answer": 0,
+     "x": "Vienen a las ocho.",
+     "why": "Vienen = they come."
+    }
+   ],
+   [
+    "Which one is right?|The first|The second|Both of them",
+    {
+     "q": "Two friends say this. Are they going tonight?",
+     "options": [
+      "No, they can't",
+      "Yes, they are",
+      "They don't know"
+     ],
+     "answer": 0,
+     "x": "No podemos ir esta noche.",
+     "why": "No podemos = we can't."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe your weekend in two sentences, with verbs like duermo, juego, salgo and hago.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "quiero",
+        "puedo",
+        "duermo",
+        "juego",
+        "vuelvo",
+        "empiezo",
+        "prefiero",
+        "pido",
+        "sigo",
+        "pienso",
+        "entiendo"
+       ],
+       "label": "a verb with a vowel change: duermo, juego, prefiero…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "tengo",
+        "hago",
+        "salgo",
+        "pongo",
+        "traigo",
+        "vengo",
+        "digo",
+        "conozco"
+       ],
+       "label": "an irregular yo form: tengo, hago, salgo…"
+      }
+     ],
+     "model": "Los sábados duermo hasta tarde y después hago mercado. Los domingos salgo con amigos o juego fútbol."
+    }
+   ],
+   [
+    "Nosotros ___ salir temprano. (querer)|queremos|quieremos|quierimos",
+    {
+     "q": "\"We want to leave early\": Nosotros ___ salir temprano.",
+     "options": [
+      "queremos",
+      "quieremos",
+      "quierimos"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "In quiero/quieres/queremos, which form keeps the vowel unchanged?|yo|nosotros|ellos",
+    {
+     "q": "\"We sleep a lot\": which one?",
+     "options": [
+      "Duermimos mucho.",
+      "Dormimos mucho.",
+      "Dormemos mucho."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-infinitivo-usos-a1": {
+  "id": "gr-infinitivo-usos-a1",
+  "title": "The infinitive: want to, can, like to",
+  "canDo": "say what you want to do, can do and have to do",
+  "intro": "The infinitive is the basic form of a verb: estudiar (to study). Use it after verbs like quiero (I want) and puedo (I can), and as a noun, where English has -ing.",
+  "words": [
+   {
+    "x": "estudiar",
+    "en": "to study"
+   },
+   {
+    "x": "viajar",
+    "en": "to travel"
+   },
+   {
+    "x": "salir",
+    "en": "to go out"
+   },
+   {
+    "x": "leer",
+    "en": "to read"
+   },
+   {
+    "x": "quedarse",
+    "en": "to stay in"
+   },
+   {
+    "x": "querer",
+    "en": "to want"
+   },
+   {
+    "x": "preferir",
+    "en": "to prefer"
+   },
+   {
+    "x": "divertido",
+    "en": "fun"
+   },
+   {
+    "x": "el idioma",
+    "en": "the language"
+   },
+   {
+    "x": "poder",
+    "en": "can, to be able to"
+   },
+   {
+    "x": "tener que",
+    "en": "to have to"
+   },
+   {
+    "x": "necesitar",
+    "en": "to need"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "p",
+    "html": "Infinitives end in <i>-ar</i>, <i>-er</i> or <i>-ir</i>: <i>estudiar</i> (to study), <i>comer</i> (to eat), <i>vivir</i> (to live)."
+   },
+   {
+    "t": "h",
+    "text": "After another verb"
+   },
+   {
+    "t": "p",
+    "html": "Only the first verb changes."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quiero ir a España</i>: I want to go to Spain",
+     "<i>Prefiero estudiar en casa</i>: I prefer to study at home",
+     "<i>No puedo ir</i>: I can't go",
+     "<i>Necesitamos comprar pan</i>: We need to buy bread",
+     "<i>Me gusta viajar</i>: I like travelling",
+     "<i>Tengo que trabajar</i>: I have to work. <i>Tener</i> takes <i>que</i> here.",
+     "<i>Quiero aprender a bailar</i>: I want to learn to dance. <i>Aprender</i> takes <i>a</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "As a noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estudiar español es divertido</i>: Studying Spanish is fun",
+     "<i>Es importante dormir bien</i>: It's important to sleep well",
+     "<i>¿Qué quieres hacer? Estudiar.</i>: What do you want to do? Study."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Estudiando es importante</i> is wrong. For studying as a noun use the infinitive: <i>Estudiar es importante.</i>",
+     "<i>Tengo trabajar</i> is wrong: <i>Tengo <b>que</b> trabajar.</i>",
+     "<i>Quiero a ir</i> is wrong. <i>Quiero</i>, <i>puedo</i> and <i>necesito</i> take the infinitive directly: <i>Quiero ir.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Aprender un idioma nuevo requiere tiempo.",
+      "en": "Learning a new language takes time."
+     },
+     {
+      "x": "Quiero viajar a Argentina el año que viene.",
+      "en": "I want to travel to Argentina next year."
+     },
+     {
+      "x": "¿Qué prefieres, quedarte o salir? Salir.",
+      "en": "\"What do you prefer, staying in or going out?\" \"Going out.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I want to…: quiero + infinitive",
+   "I can…: puedo + infinitive",
+   "I have to…: tengo que + infinitive",
+   "Studying is fun: Estudiar es divertido."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Can Diego come?",
+      "options": [
+       "No, he has to study",
+       "Yes, after studying",
+       "No, he's ill"
+      ],
+      "answer": 0,
+      "x": "Hoy no puedo ir. Tengo que estudiar.",
+      "why": "No puedo = I can't. Tengo que estudiar = I have to study."
+     },
+     {
+      "q": "What does Laura want?",
+      "options": [
+       "To learn to dance salsa",
+       "To teach people to dance salsa",
+       "To watch people dance salsa"
+      ],
+      "answer": 0,
+      "x": "Quiero aprender a bailar salsa.",
+      "why": "Quiero aprender a bailar = I want to learn to dance."
+     },
+     {
+      "q": "What does Ana find hard?",
+      "options": [
+       "Finding a flat",
+       "Living in Bogotá",
+       "Paying the rent"
+      ],
+      "answer": 0,
+      "x": "Encontrar apartamento en Bogotá es difícil.",
+      "why": "Encontrar = finding."
+     },
+     {
+      "q": "Who needs to buy bread?",
+      "options": [
+       "We do",
+       "I do",
+       "They do"
+      ],
+      "answer": 0,
+      "x": "Necesitamos comprar pan.",
+      "why": "Necesitamos = we need."
+     },
+     {
+      "q": "Who does Sam need to call?",
+      "options": [
+       "His mum",
+       "His sister",
+       "His boss"
+      ],
+      "answer": 0,
+      "x": "Tengo que llamar a mi mamá.",
+      "why": "Tengo que llamar = I have to call."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you want to go out on Saturday? (to a friend)",
+      "x": "¿Quieres salir el sábado?"
+     },
+     {
+      "en": "I can't. I have to work.",
+      "x": "No puedo. Tengo que trabajar."
+     },
+     {
+      "en": "We need to buy bread.",
+      "x": "Necesitamos comprar pan."
+     },
+     {
+      "en": "Learning a language is hard.",
+      "x": "Aprender un idioma es difícil.",
+      "alts": [
+       "Es difícil aprender un idioma."
+      ]
+     },
+     {
+      "en": "It's important to sleep well.",
+      "x": "Es importante dormir bien.",
+      "alts": [
+       "Dormir bien es importante."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two true sentences: something you want to do this year, and something you have to do this week.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bquiero\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+        "label": "quiero + infinitive"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btengo que\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+        "label": "tengo que + infinitive"
+       }
+      ],
+      "model": "Este año quiero viajar a Colombia. Esta semana tengo que terminar un proyecto en el trabajo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Reading is fun\": which one?",
+      "options": [
+       "Leyendo es divertido.",
+       "Leer es divertido.",
+       "Lee es divertido."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I like travelling\": which one?",
+      "options": [
+       "Me gusta viajando.",
+       "Me gusta viajar.",
+       "Me gusta viajo."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El infinitivo: cuándo se usa solo",
+  "_test": [
+   [
+    "Can Diego come?|No, he has to study|Yes, after studying|No, he's not feeling well",
+    {
+     "q": "Can Diego come?",
+     "options": [
+      "No, he has to study",
+      "Yes, after studying",
+      "No, he's ill"
+     ],
+     "answer": 0,
+     "x": "Hoy no puedo ir. Tengo que estudiar.",
+     "why": "No puedo = I can't. Tengo que estudiar = I have to study."
+    }
+   ],
+   [
+    "What does Laura want?|To learn salsa|To teach salsa|To watch a salsa show",
+    {
+     "q": "What does Laura want?",
+     "options": [
+      "To learn to dance salsa",
+      "To teach people to dance salsa",
+      "To watch people dance salsa"
+     ],
+     "answer": 0,
+     "x": "Quiero aprender a bailar salsa.",
+     "why": "Quiero aprender a bailar = I want to learn to dance."
+    }
+   ],
+   [
+    "What does Ana find hard?|Finding an apartment|Living in Bogotá|Paying the rent every month",
+    {
+     "q": "What does Ana find hard?",
+     "options": [
+      "Finding a flat",
+      "Living in Bogotá",
+      "Paying the rent"
+     ],
+     "answer": 0,
+     "x": "Encontrar apartamento en Bogotá es difícil.",
+     "why": "Encontrar = finding."
+    }
+   ],
+   [
+    "Who needs to buy bread?|We do|I do|They do",
+    {
+     "q": "Who needs to buy bread?",
+     "options": [
+      "We do",
+      "I do",
+      "They do"
+     ],
+     "answer": 0,
+     "x": "Necesitamos comprar pan.",
+     "why": "Necesitamos = we need."
+    }
+   ],
+   [
+    "What does Sam have to do?|Call his mum|Visit his mum|Wait for his mum",
+    {
+     "q": "Who does Sam need to call?",
+     "options": [
+      "His mum",
+      "His sister",
+      "His boss"
+     ],
+     "answer": 0,
+     "x": "Tengo que llamar a mi mamá.",
+     "why": "Tengo que llamar = I have to call."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two true sentences: something you want to do this year, and something you have to do this week.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bquiero\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+       "label": "quiero + infinitive"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btengo que\\s+[a-záéíóúñ]+(ar|er|ir)\\b",
+       "label": "tengo que + infinitive"
+      }
+     ],
+     "model": "Este año quiero viajar a Colombia. Esta semana tengo que terminar un proyecto en el trabajo."
+    }
+   ]
+  ]
+ },
+ "gr-ir-a-infinitivo-a1": {
+  "id": "gr-ir-a-infinitivo-a1",
+  "title": "Going to: near future (voy a)",
+  "canDo": "say what you are going to do",
+  "intro": "To say what you are going to do, use ir + a + infinitive. The infinitive is the basic form of a verb: comer (to eat), trabajar (to work).",
+  "words": [
+   {
+    "x": "voy a",
+    "en": "I am going to"
+   },
+   {
+    "x": "vas a",
+    "en": "you are going to (tú)"
+   },
+   {
+    "x": "va a",
+    "en": "he or she is going to; you are going to (usted)"
+   },
+   {
+    "x": "vamos a",
+    "en": "we are going to; let's"
+   },
+   {
+    "x": "van a",
+    "en": "they are going to; you are going to (ustedes)"
+   },
+   {
+    "x": "¿Qué vas a hacer?",
+    "en": "What are you going to do?"
+   },
+   {
+    "x": "el fin de semana",
+    "en": "the weekend, at the weekend"
+   },
+   {
+    "x": "mañana",
+    "en": "tomorrow"
+   },
+   {
+    "x": "esta noche",
+    "en": "tonight"
+   },
+   {
+    "x": "más tarde",
+    "en": "later"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Form"
+   },
+   {
+    "t": "p",
+    "html": "<b>ir + a + infinitive</b>. <i>A</i> means to, so it matches English word for word: <i>voy a comer</i>, I am going to eat. Only <i>ir</i> changes:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>voy a</b> <i>comer</i>: I am going to eat",
+     "<b>vas a</b> <i>comer</i>: you are going to eat (<i>tú</i>)",
+     "<b>va a</b> <i>comer</i>: he or she is going to eat, or you are (<i>usted</i>)",
+     "<b>vamos a</b> <i>comer</i>: we are going to eat",
+     "<b>van a</b> <i>comer</i>: they are going to eat, or you all are (<i>ustedes</i>)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For no, put <i>no</i> before <i>ir</i>: <i>No voy a trabajar mañana</i>, I'm not going to work tomorrow."
+   },
+   {
+    "t": "p",
+    "html": "<i>Vamos a</i> is also let's: <i>¡Vamos a comer!</i>, Let's eat!"
+   },
+   {
+    "t": "h",
+    "text": "Time words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>mañana</i>: tomorrow",
+     "<i>esta noche</i>: tonight",
+     "<i>más tarde</i>: later",
+     "<i>el fin de semana</i>: at the weekend (no word for at)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "They go at the start or at the end: <i>Esta noche vamos a cocinar en casa. Voy a estudiar más tarde.</i> (Tonight we're going to cook at home. I'm going to study later.)"
+   },
+   {
+    "t": "h",
+    "text": "Asking about plans"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué vas a hacer?</i>: What are you going to do? (<i>tú</i>)",
+     "<i>¿Qué va a hacer?</i>: the same, to someone you call <i>usted</i>",
+     "<i>¿Qué van a hacer?</i>: the same, to several people"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hacer</i> means to do. Answer with your own verb: <i>Voy a descansar</i>, I'm going to rest."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué vas a hacer el fin de semana?",
+      "en": "What are you going to do at the weekend?"
+     },
+     {
+      "x": "Esta noche vamos a ver una película en casa.",
+      "en": "Tonight we are going to watch a film at home."
+     },
+     {
+      "x": "Mañana Laura no va a trabajar.",
+      "en": "Laura is not going to work tomorrow."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ir + a + infinitive: voy a comer",
+   "Only ir changes: voy, vas, va, vamos, van",
+   "No goes first: No voy a trabajar mañana.",
+   "Vamos a also means let's: ¡Vamos a comer!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is going to cook tonight?",
+      "options": [
+       "Laura's parents",
+       "Laura herself",
+       "Laura and her parents"
+      ],
+      "answer": 0,
+      "x": "Esta noche mis papás van a cocinar.",
+      "why": "Mis papás van a cocinar = my parents are going to cook."
+     },
+     {
+      "q": "When is Diego going to call?",
+      "options": [
+       "Later on today",
+       "Right this minute",
+       "Tomorrow"
+      ],
+      "answer": 0,
+      "x": "Voy a llamar más tarde.",
+      "why": "Más tarde = later."
+     },
+     {
+      "q": "Sam says this. Who is going to watch a film?",
+      "options": [
+       "Sam and others",
+       "Only Sam",
+       "Everyone but Sam"
+      ],
+      "answer": 0,
+      "x": "Esta noche vamos a ver una película.",
+      "why": "Vamos = we, so Sam too."
+     },
+     {
+      "q": "When is the trip?",
+      "options": [
+       "This coming weekend",
+       "Last weekend",
+       "Every single weekend"
+      ],
+      "answer": 0,
+      "x": "Mis amigos van a viajar el fin de semana.",
+      "why": "Van a viajar = they are going to travel."
+     },
+     {
+      "q": "Is Ana going to work tomorrow?",
+      "options": [
+       "No, she isn't",
+       "Yes, all day",
+       "Yes, but later on"
+      ],
+      "answer": 0,
+      "x": "Mañana no voy a trabajar.",
+      "why": "No voy a trabajar = I'm not going to work."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "It's going to rain!",
+       "It rained!",
+       "It's raining!"
+      ],
+      "answer": 0,
+      "x": "¡Uy, va a llover!",
+      "why": "Va a llover = it's going to rain."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm going to rest.",
+      "x": "Voy a descansar."
+     },
+     {
+      "en": "What are you going to do at the weekend? (to a friend)",
+      "x": "¿Qué vas a hacer el fin de semana?",
+      "alts": [
+       "¿Qué vas a hacer este fin de semana?"
+      ]
+     },
+     {
+      "en": "Tonight we're going to cook at home.",
+      "x": "Esta noche vamos a cocinar en casa.",
+      "alts": [
+       "Vamos a cocinar en casa esta noche."
+      ]
+     },
+     {
+      "en": "They're going to travel tomorrow.",
+      "x": "Mañana van a viajar.",
+      "alts": [
+       "Van a viajar mañana."
+      ]
+     },
+     {
+      "en": "I'm not going to work tomorrow.",
+      "x": "Mañana no voy a trabajar.",
+      "alts": [
+       "No voy a trabajar mañana."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "What are you going to do tonight or this weekend? Write one or two true sentences with voy a or vamos a.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "voy a",
+         "vamos a"
+        ],
+        "label": "voy a or vamos a"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(voy|vamos) a\\s+[a-záéíóúñ]*(ar|er|ir)(me|te|se|nos|lo|la|los|las|le|les)?\\b",
+        "label": "an infinitive after a: voy a descansar"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "mañana",
+         "esta noche",
+         "más tarde",
+         "fin de semana",
+         "hoy"
+        ],
+        "label": "when: esta noche, mañana, el fin de semana"
+       }
+      ],
+      "model": "Esta noche voy a cocinar en casa, y el fin de semana vamos a ir a la playa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I am going to eat\": which one?",
+      "options": [
+       "Voy comer.",
+       "Voy a comer.",
+       "Voy a como."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend asks about your weekend and you want to rest. What do you say?",
+      "options": [
+       "Voy a descansar.",
+       "Vas a descansar.",
+       "Descansé."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Voy a + verbo: planes y lo que va a pasar",
+  "_test": [
+   [
+    "Laura tells you about tonight. Who is going to cook?|Laura's parents|Laura herself|Laura and her parents",
+    {
+     "q": "Who is going to cook tonight?",
+     "options": [
+      "Laura's parents",
+      "Laura herself",
+      "Laura and her parents"
+     ],
+     "answer": 0,
+     "x": "Esta noche mis papás van a cocinar.",
+     "why": "Mis papás van a cocinar = my parents are going to cook."
+    }
+   ],
+   [
+    "Diego texts you this. When is he going to call?|Later on today|Right this minute|Tomorrow",
+    {
+     "q": "When is Diego going to call?",
+     "options": [
+      "Later on today",
+      "Right this minute",
+      "Tomorrow"
+     ],
+     "answer": 0,
+     "x": "Voy a llamar más tarde.",
+     "why": "Más tarde = later."
+    }
+   ],
+   [
+    "Sam says this. Who is watching a film tonight?|Sam and others|Only Sam|Everyone but Sam",
+    {
+     "q": "Sam says this. Who is going to watch a film?",
+     "options": [
+      "Sam and others",
+      "Only Sam",
+      "Everyone but Sam"
+     ],
+     "answer": 0,
+     "x": "Esta noche vamos a ver una película.",
+     "why": "Vamos = we, so Sam too."
+    }
+   ],
+   [
+    "When is the trip?|This coming weekend|Last weekend|Every single weekend",
+    {
+     "q": "When is the trip?",
+     "options": [
+      "This coming weekend",
+      "Last weekend",
+      "Every single weekend"
+     ],
+     "answer": 0,
+     "x": "Mis amigos van a viajar el fin de semana.",
+     "why": "Van a viajar = they are going to travel."
+    }
+   ],
+   [
+    "Ana says this. Is she going to work tomorrow?|No, she isn't|Yes, all day|Yes, but later on",
+    {
+     "q": "Is Ana going to work tomorrow?",
+     "options": [
+      "No, she isn't",
+      "Yes, all day",
+      "Yes, but later on"
+     ],
+     "answer": 0,
+     "x": "Mañana no voy a trabajar.",
+     "why": "No voy a trabajar = I'm not going to work."
+    }
+   ],
+   [
+    "What is about to happen?|It's about to rain|It rained earlier|It's raining hard now",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "It's going to rain!",
+      "It rained!",
+      "It's raining!"
+     ],
+     "answer": 0,
+     "x": "¡Uy, va a llover!",
+     "why": "Va a llover = it's going to rain."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "What are you going to do tonight or this weekend? Write one or two true sentences with voy a or vamos a.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "voy a",
+        "vamos a"
+       ],
+       "label": "voy a or vamos a"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(voy|vamos) a\\s+[a-záéíóúñ]*(ar|er|ir)(me|te|se|nos|lo|la|los|las|le|les)?\\b",
+       "label": "an infinitive after a: voy a descansar"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "mañana",
+        "esta noche",
+        "más tarde",
+        "fin de semana",
+        "hoy"
+       ],
+       "label": "when: esta noche, mañana, el fin de semana"
+      }
+     ],
+     "model": "Esta noche voy a cocinar en casa, y el fin de semana vamos a ir a la playa."
+    }
+   ],
+   [
+    "\"Mañana voy a trabajar.\" When is the work?|Yesterday|Tomorrow|Every day",
+    {
+     "q": "A friend asks about your weekend and you want to rest. What do you say?",
+     "options": [
+      "Voy a descansar.",
+      "Vas a descansar.",
+      "Descansé."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-dirigirse-a1": {
+  "id": "fn-dirigirse-a1",
+  "title": "Tú or usted: what to call people",
+  "canDo": "choose between tú and usted, greet people and introduce them",
+  "intro": "Tú is you for friends and family. Usted is you for strangers, older people and formal situations, and takes the he/she form of the verb.",
+  "words": [
+   {
+    "x": "hola",
+    "en": "hi"
+   },
+   {
+    "x": "buenos días",
+    "en": "good morning"
+   },
+   {
+    "x": "buenas tardes",
+    "en": "good afternoon"
+   },
+   {
+    "x": "buenas noches",
+    "en": "good evening, good night"
+   },
+   {
+    "x": "señor",
+    "en": "Mr, sir"
+   },
+   {
+    "x": "señora",
+    "en": "Mrs, madam"
+   },
+   {
+    "x": "el apellido",
+    "en": "the surname"
+   },
+   {
+    "x": "por favor",
+    "en": "please"
+   },
+   {
+    "x": "Perdón",
+    "en": "Excuse me"
+   },
+   {
+    "x": "¿Qué tal?",
+    "en": "How are you?"
+   },
+   {
+    "x": "Encantado / Encantada.",
+    "en": "Pleased to meet you (man / woman speaking)."
+   },
+   {
+    "x": "Mucho gusto.",
+    "en": "Nice to meet you."
+   },
+   {
+    "x": "Te presento a…",
+    "en": "This is… (introducing someone, tú)"
+   },
+   {
+    "x": "Este es… / Esta es…",
+    "en": "This is… (a man / a woman)"
+   },
+   {
+    "x": "mi hermana",
+    "en": "my sister"
+   },
+   {
+    "x": "don / doña",
+    "en": "respectful, before a first name (man / woman)"
+   },
+   {
+    "x": "Le presento a…",
+    "en": "This is… (introducing someone, usted)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Tú and usted"
+   },
+   {
+    "t": "table",
+    "head": [
+     "tú",
+     "usted",
+     "English"
+    ],
+    "rows": [
+     [
+      "¿Cómo estás?",
+      "¿Cómo está?",
+      "How are you?"
+     ],
+     [
+      "¿Tienes hora?",
+      "¿Tiene hora?",
+      "Have you got the time?"
+     ],
+     [
+      "Te presento a mi hermana.",
+      "Le presento a mi hermana.",
+      "This is my sister."
+     ]
+    ],
+    "targetCols": [
+     0,
+     1
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Bogotá many people also say <i>usted</i> to friends and family. If you aren't sure, use the one they use with you."
+   },
+   {
+    "t": "h",
+    "text": "Names and titles"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hola, Maite</i>: Hi, Maite (first name, with people you know)",
+     "<i>señor López</i>: Mr López",
+     "<i>señora García</i>: Mrs García",
+     "<i>don Antonio</i>, <i>doña Ana</i>: polite, with a first name",
+     "<i>Perdón, señor</i>: Excuse me, sir"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Greetings"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Buenos días</i>: Good morning",
+     "<i>Buenas tardes</i>: Good afternoon",
+     "<i>Buenas noches</i>: Good evening, good night"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You can say these to anyone."
+   },
+   {
+    "t": "h",
+    "text": "Introductions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Este es Marcos</i>, <i>Esta es Laura</i>: This is Marcos, this is Laura",
+     "<i>Hola, ¿qué tal?</i>: Hi, how are you?",
+     "<i>Mucho gusto</i>: Nice to meet you",
+     "<i>Encantado</i>, <i>Encantada</i>: Pleased to meet you (a man says <i>encantado</i>, a woman <i>encantada</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Buenos tardes</i> is wrong. <i>Tarde</i> and <i>noche</i> are feminine: <i>Buenas tardes, buenas noches.</i>",
+     "<i>Señor</i> goes with the surname: <i>señor López</i>. With a first name use <i>don</i> or <i>doña</i>: <i>don Antonio.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Buenas tardes, ¿está la señora López?",
+      "en": "Good afternoon, is Mrs López in?"
+     },
+     {
+      "x": "Hola, ¿qué tal, Antonio?",
+      "en": "Hi, how are you, Antonio?"
+     },
+     {
+      "x": "Perdón, señor, ¿tiene la hora?",
+      "en": "Excuse me, sir, do you have the time?"
+     },
+     {
+      "x": "Te presento a mi hermana, Laura. Hola, encantada.",
+      "en": "This is my sister, Laura. Hi, pleased to meet you."
+     },
+     {
+      "x": "Este es Marcos. Hola, ¿qué tal?",
+      "en": "This is Marcos. Hi, how's it going?"
+     },
+     {
+      "x": "Mucho gusto. Encantado.",
+      "en": "Nice to meet you. Likewise."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tú: ¿Cómo estás?",
+   "usted: ¿Cómo está?",
+   "with a surname: señor López, señora García",
+   "with a first name: don Antonio, doña Ana",
+   "Pleased to meet you: Encantado (a man) / Encantada (a woman)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who could you greet like this?",
+      "options": [
+       "A man you don't know well",
+       "Your best friend",
+       "Your brother"
+      ],
+      "answer": 0,
+      "x": "Buenos días, señor López.",
+      "why": "Buenos días, señor López = Good morning, Mr López."
+     },
+     {
+      "q": "Who says this, a man or a woman?",
+      "options": [
+       "A man",
+       "A woman",
+       "We can't tell"
+      ],
+      "answer": 0,
+      "x": "Encantado.",
+      "why": "A man says encantado, a woman encantada."
+     },
+     {
+      "q": "You are introducing your sister. Who could you say this to?",
+      "options": [
+       "Your boss",
+       "A close friend",
+       "A little child"
+      ],
+      "answer": 0,
+      "x": "Le presento a mi hermana, Laura.",
+      "why": "Le presento is the usted form. To a friend, te presento."
+     },
+     {
+      "q": "What time of day is it?",
+      "options": [
+       "Afternoon",
+       "Morning",
+       "Night"
+      ],
+      "answer": 0,
+      "x": "Buenas tardes, ¿está la señora López?",
+      "why": "Buenas tardes = good afternoon."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Good morning, Mr López.",
+      "x": "Buenos días, señor López."
+     },
+     {
+      "en": "This is my sister, Laura. (with presentar, to a friend)",
+      "x": "Te presento a mi hermana, Laura.",
+      "alts": [
+       "Te presento a mi hermana Laura."
+      ]
+     },
+     {
+      "en": "Pleased to meet you. (a woman speaking)",
+      "x": "Encantada.",
+      "alts": [
+       "Mucho gusto."
+      ]
+     },
+     {
+      "en": "Good afternoon, Mrs García.",
+      "x": "Buenas tardes, señora García."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write how you would greet a neighbour, a colleague or a teacher this week, with their name.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "hola",
+         "buenos días",
+         "buenas tardes",
+         "buenas noches"
+        ],
+        "label": "a greeting"
+       },
+       {
+        "type": "regex",
+        "pattern": "([Hh]ola|[Dd][ií]as|[Tt]ardes|[Nn]oches),?\\s+(se[ñn]ora?\\s+|don\\s+|doña\\s+)?[A-ZÁÉÍÓÚÑ]",
+        "flags": "u",
+        "label": "a name, or señor or señora and a surname"
+       }
+      ],
+      "model": "Buenos días, señora Ruiz. ¿Cómo está?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You go into an office in the morning and don't know anyone. What do you say?",
+      "options": [
+       "¡Quiubo!",
+       "Buenos días.",
+       "Hasta mañana."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to be polite to Antonio López, a stranger. What do you call him?",
+      "options": [
+       "Antonio",
+       "señor López",
+       "don López"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A woman meets someone for the first time. What does she say?",
+      "options": [
+       "Encantado.",
+       "Encantada.",
+       "Encanto."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend says \"Te presento a Marcos\". What do you say to Marcos?",
+      "options": [
+       "Hola, ¿qué tal?",
+       "Chao, hasta luego.",
+       "Perdón, señor."
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ tardes, ¿está la señora López?",
+      "x": "Buenas",
+      "alts": [
+       "buenas"
+      ]
+     },
+     {
+      "q": "Te presento a Laura. Hola, ___.",
+      "x": "encantada",
+      "alts": [
+       "encantado"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Dirigirse a alguien y responder",
+  "_test": [
+   [
+    "How well does the speaker know Mr López?|Not well at all|He's a best friend|He's her brother",
+    {
+     "q": "Who could you greet like this?",
+     "options": [
+      "A man you don't know well",
+      "Your best friend",
+      "Your brother"
+     ],
+     "answer": 0,
+     "x": "Buenos días, señor López.",
+     "why": "Buenos días, señor López = Good morning, Mr López."
+    }
+   ],
+   [
+    "Who says this, a man or a woman?|A man|A woman|We can't tell",
+    {
+     "q": "Who says this, a man or a woman?",
+     "options": [
+      "A man",
+      "A woman",
+      "We can't tell"
+     ],
+     "answer": 0,
+     "x": "Encantado.",
+     "why": "A man says encantado, a woman encantada."
+    }
+   ],
+   [
+    "Who is the speaker introducing her sister to?|Her boss at work|Her best friend|A little child",
+    {
+     "q": "You are introducing your sister. Who could you say this to?",
+     "options": [
+      "Your boss",
+      "A close friend",
+      "A little child"
+     ],
+     "answer": 0,
+     "x": "Le presento a mi hermana, Laura.",
+     "why": "Le presento is the usted form. To a friend, te presento."
+    }
+   ],
+   [
+    "What time of day is it?|Afternoon|Morning|Late night",
+    {
+     "q": "What time of day is it?",
+     "options": [
+      "Afternoon",
+      "Morning",
+      "Night"
+     ],
+     "answer": 0,
+     "x": "Buenas tardes, ¿está la señora López?",
+     "why": "Buenas tardes = good afternoon."
+    }
+   ],
+   [
+    "Greet Mr López in the morning.|Buenos días, señor López.",
+    {
+     "en": "Good morning, Mr López.",
+     "x": "Buenos días, señor López."
+    }
+   ],
+   [
+    "Introduce your sister Laura. (to a friend)|Te presento a mi hermana, Laura.",
+    {
+     "en": "This is my sister, Laura. (with presentar, to a friend)",
+     "x": "Te presento a mi hermana, Laura.",
+     "alts": [
+      "Te presento a mi hermana Laura."
+     ]
+    }
+   ],
+   [
+    "You are a woman. Say: Pleased to meet you.|Encantada.",
+    {
+     "en": "Pleased to meet you. (a woman speaking)",
+     "x": "Encantada.",
+     "alts": [
+      "Mucho gusto."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write how you would greet a neighbour, a colleague or a teacher this week, with their name.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "hola",
+        "buenos días",
+        "buenas tardes",
+        "buenas noches"
+       ],
+       "label": "a greeting"
+      },
+      {
+       "type": "regex",
+       "pattern": "([Hh]ola|[Dd][ií]as|[Tt]ardes|[Nn]oches),?\\s+(se[ñn]ora?\\s+|don\\s+|doña\\s+)?[A-ZÁÉÍÓÚÑ]",
+       "flags": "u",
+       "label": "a name, or señor or señora and a surname"
+      }
+     ],
+     "model": "Buenos días, señora Ruiz. ¿Cómo está?"
+    }
+   ],
+   [
+    "You walk into an office where you know nobody. How do you address the receptionist?|Hola, tío.|Buenos días.|¿Qué tal?",
+    {
+     "q": "You go into an office in the morning and don't know anyone. What do you say?",
+     "options": [
+      "¡Quiubo!",
+      "Buenos días.",
+      "Hasta mañana."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Which one is the standard formal way to address Antonio López?|Señor Antonio|Señor López|Señor Maite",
+    {
+     "q": "You want to be polite to Antonio López, a stranger. What do you call him?",
+     "options": [
+      "Antonio",
+      "señor López",
+      "don López"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "A woman is introduced to someone. What does she say?|Encantado.|Encantada.|Encanto.",
+    {
+     "q": "A woman meets someone for the first time. What does she say?",
+     "options": [
+      "Encantado.",
+      "Encantada.",
+      "Encanto."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Someone introduces you to a friend. Which one-word reply is already enough?|Hola.|Adiós.|Perdón.",
+    {
+     "q": "A friend says \"Te presento a Marcos\". What do you say to Marcos?",
+     "options": [
+      "Hola, ¿qué tal?",
+      "Chao, hasta luego.",
+      "Perdón, señor."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Family, wants and plans",
+  "goal": "I can talk about my family and say what I want, what I can do and what I am going to do.",
+  "canDo": [
+   "talk about your family and say whose something is",
+   "say what there is in a place, with hay",
+   "say what you want and what you can do",
+   "say what you are going to do",
+   "choose between tú and usted"
+  ]
+ }
+}

@@ -1,0 +1,3420 @@
+{
+ "fn-felicitar-b1": {
+  "id": "fn-felicitar-b1",
+  "title": "Congratulations for achievements and special days",
+  "canDo": "congratulate someone on something they did, on a birthday and on a holiday",
+  "intro": "What to say when someone does something well, has a birthday or celebrates a holiday.",
+  "words": [
+   {
+    "x": "¡Buen trabajo!",
+    "en": "Good job!"
+   },
+   {
+    "x": "¡Bien hecho!",
+    "en": "Well done!"
+   },
+   {
+    "x": "¡Felicitaciones!",
+    "en": "Congratulations!"
+   },
+   {
+    "x": "¡Feliz cumpleaños!",
+    "en": "Happy birthday!"
+   },
+   {
+    "x": "Que cumplas muchos más.",
+    "en": "Many happy returns."
+   },
+   {
+    "x": "¡Feliz Navidad!",
+    "en": "Merry Christmas!"
+   },
+   {
+    "x": "¡Feliz Año Nuevo!",
+    "en": "Happy New Year!"
+   },
+   {
+    "x": "el logro",
+    "en": "the achievement"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Something done well"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Felicitaciones!</i>: Congratulations!",
+     "<i>¡Felicitaciones por el grado!</i>: Congratulations on your graduation! (on is <i>por</i>)",
+     "<i>¡Felicitaciones por el ascenso!</i>: Congratulations on the promotion!",
+     "<i>¡Buen trabajo!</i>: Good job!",
+     "<i>¡Bien hecho!</i>: Well done!",
+     "<i>Te lo mereces</i>: You deserve it."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In many other countries people say <i>felicidades</i> too."
+   },
+   {
+    "t": "h",
+    "text": "Birthdays and anniversaries"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Feliz cumpleaños!</i>: Happy birthday!",
+     "<i>Que cumplas muchos más</i>: Many happy returns.",
+     "<i>¡Feliz aniversario!</i>: Happy anniversary!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Holidays"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Feliz Navidad!</i>: Merry Christmas!",
+     "<i>¡Feliz Año Nuevo!</i>: Happy New Year!",
+     "<i>¡Felices fiestas!</i>: Happy holidays! (Christmas and New Year)",
+     "<i>¡Felices Pascuas!</i>: Happy Easter!",
+     "<i>¡Feliz Día de la Madre!</i>: Happy Mother's Day!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Felicitaciones en el ascenso</i> is wrong. Use <i>por</i>: <i>Felicitaciones por el ascenso.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Buen trabajo con el informe!",
+      "en": "Good work on the report!"
+     },
+     {
+      "x": "¡Feliz cumpleaños! Que cumplas muchos más.",
+      "en": "Happy birthday! Many happy returns."
+     },
+     {
+      "x": "Felices Pascuas a toda la familia.",
+      "en": "Happy Easter to the whole family."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Congratulations on...: Felicitaciones por…",
+   "Good job! Well done!: ¡Buen trabajo! ¡Bien hecho!",
+   "You deserve it: Te lo mereces.",
+   "Many happy returns: Que cumplas muchos más.",
+   "Merry Christmas! Happy holidays!: ¡Feliz Navidad! ¡Felices fiestas!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is she congratulating Andrés on?",
+      "options": [
+       "His birthday",
+       "His graduation",
+       "His new baby"
+      ],
+      "answer": 1,
+      "x": "¡Felicitaciones por el grado, Andrés!",
+      "why": "El grado = the graduation."
+     },
+     {
+      "q": "When do people say this?",
+      "options": [
+       "When someone gets a job",
+       "On someone's birthday",
+       "At Christmas"
+      ],
+      "answer": 1,
+      "x": "Que cumplas muchos más.",
+      "why": "Que cumplas muchos más = many happy returns."
+     },
+     {
+      "q": "What did she do well?",
+      "options": [
+       "A report",
+       "A party",
+       "An exam"
+      ],
+      "answer": 0,
+      "x": "¡Buen trabajo con el informe!",
+      "why": "El informe = the report."
+     },
+     {
+      "q": "When do people say this?",
+      "options": [
+       "When someone gets married",
+       "When someone is promoted",
+       "At the end of the year"
+      ],
+      "answer": 2,
+      "x": "¡Felices fiestas a toda la familia!",
+      "why": "Felices fiestas = happy holidays."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Congratulations! You were lucky.",
+       "Congratulations! You owe me one.",
+       "Congratulations! You deserve it."
+      ],
+      "answer": 2,
+      "x": "¡Felicitaciones! Te lo mereces.",
+      "why": "Merecer = to deserve."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Congratulations on the promotion!",
+      "x": "¡Felicitaciones por el ascenso!",
+      "alts": [
+       "¡Felicidades por el ascenso!"
+      ]
+     },
+     {
+      "en": "Happy birthday! Many happy returns.",
+      "x": "¡Feliz cumpleaños! Que cumplas muchos más."
+     },
+     {
+      "en": "Good work on the report!",
+      "x": "¡Buen trabajo con el informe!",
+      "alts": [
+       "¡Buen trabajo con el reporte!"
+      ]
+     },
+     {
+      "en": "Well done! You deserve it. (to a friend)",
+      "x": "¡Bien hecho! Te lo mereces.",
+      "alts": [
+       "¡Muy bien hecho! Te lo mereces."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Merry Christmas and Happy New Year!",
+      "x": "¡Feliz Navidad y feliz año!",
+      "alts": [
+       "¡Feliz Navidad y feliz año nuevo!",
+       "¡Feliz Navidad y próspero año nuevo!"
+      ]
+     },
+     {
+      "en": "Happy holidays to the whole family!",
+      "x": "¡Felices fiestas a toda la familia!"
+     },
+     {
+      "en": "Congratulations on the baby!",
+      "x": "¡Felicidades por el bebé!",
+      "alts": [
+       "¡Felicitaciones por el bebé!"
+      ]
+     },
+     {
+      "en": "Congratulations on your graduation, Andrés!",
+      "x": "¡Felicitaciones por el grado, Andrés!",
+      "alts": [
+       "¡[Felicitaciones|Felicidades] por [el grado|tu grado], Andrés!"
+      ]
+     },
+     {
+      "en": "Have a lovely day! (to a friend)",
+      "x": "¡Que tengas un lindo día!",
+      "alts": [
+       "¡Que tengas un buen día!",
+       "¡Que tengas un día muy lindo!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two short messages: one to congratulate someone you know on something they did, and one for a birthday or a holiday.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "felicitaciones por|felicidades por|bien hecho|buen trabajo",
+        "label": "for something they did: felicitaciones por"
+       },
+       {
+        "type": "regex",
+        "pattern": "feliz (cumpleaños|cumple|navidad|año)|felices fiestas",
+        "label": "for a birthday or a holiday: feliz cumpleaños"
+       }
+      ],
+      "model": "¡Felicitaciones por el trabajo nuevo, Carolina! Te lo mereces. Y para mi primo: ¡Feliz cumpleaños! Que cumplas muchos más."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend has just passed a hard exam. What do you say?",
+      "options": [
+       "¡Feliz Navidad!",
+       "¡Que cumplas muchos más!",
+       "¡Felicitaciones!"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "You have said feliz cumpleaños. What else can you say?",
+      "options": [
+       "Que cumplas muchos más.",
+       "Bien hecho.",
+       "Buen trabajo."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Felicitar: por un logro y en fechas señaladas",
+  "_test": [
+   [
+    "What is she congratulating him on?|His birthday party|Finishing his degree|A new baby",
+    {
+     "q": "What is she congratulating Andrés on?",
+     "options": [
+      "His birthday",
+      "His graduation",
+      "His new baby"
+     ],
+     "answer": 1,
+     "x": "¡Felicitaciones por el grado, Andrés!",
+     "why": "El grado = the graduation."
+    }
+   ],
+   [
+    "When would you say this?|When someone gets a job|On someone's birthday|At Christmas dinner",
+    {
+     "q": "When do people say this?",
+     "options": [
+      "When someone gets a job",
+      "On someone's birthday",
+      "At Christmas"
+     ],
+     "answer": 1,
+     "x": "Que cumplas muchos más.",
+     "why": "Que cumplas muchos más = many happy returns."
+    }
+   ],
+   [
+    "What is this line doing?|It praises the work she did|It's a Christmas greeting|It's a birthday wish",
+    {
+     "q": "What did she do well?",
+     "options": [
+      "A report",
+      "A party",
+      "An exam"
+     ],
+     "answer": 0,
+     "x": "¡Buen trabajo con el informe!",
+     "why": "El informe = the report."
+    }
+   ],
+   [
+    "When do people say this?|When someone gets married|When a colleague is promoted|At the end of the year",
+    {
+     "q": "When do people say this?",
+     "options": [
+      "When someone gets married",
+      "When someone is promoted",
+      "At the end of the year"
+     ],
+     "answer": 2,
+     "x": "¡Felices fiestas a toda la familia!",
+     "why": "Felices fiestas = happy holidays."
+    }
+   ],
+   [
+    "What does Te lo mereces add?|You were lucky this time|You owe me|You deserve it",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Congratulations! You were lucky.",
+      "Congratulations! You owe me one.",
+      "Congratulations! You deserve it."
+     ],
+     "answer": 2,
+     "x": "¡Felicitaciones! Te lo mereces.",
+     "why": "Merecer = to deserve."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two short messages: one to congratulate someone you know on something they did, and one for a birthday or a holiday.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "felicitaciones por|felicidades por|bien hecho|buen trabajo",
+       "label": "for something they did: felicitaciones por"
+      },
+      {
+       "type": "regex",
+       "pattern": "feliz (cumpleaños|cumple|navidad|año)|felices fiestas",
+       "label": "for a birthday or a holiday: feliz cumpleaños"
+      }
+     ],
+     "model": "¡Felicitaciones por el trabajo nuevo, Carolina! Te lo mereces. Y para mi primo: ¡Feliz cumpleaños! Que cumplas muchos más."
+    }
+   ],
+   [
+    "¿Cuál es una fórmula fija de una fecha señalada?|Bien hecho.|Feliz Navidad.|Buen trabajo.",
+    {
+     "q": "Your friend has just passed a hard exam. What do you say?",
+     "options": [
+      "¡Feliz Navidad!",
+      "¡Que cumplas muchos más!",
+      "¡Felicitaciones!"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué se dice, además de \"feliz cumpleaños\"?|Que cumplas muchos más.|Bien hecho.|Buen trabajo.",
+    {
+     "q": "You have said feliz cumpleaños. What else can you say?",
+     "options": [
+      "Que cumplas muchos más.",
+      "Bien hecho.",
+      "Buen trabajo."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-buenos-deseos-b1": {
+  "id": "fn-buenos-deseos-b1",
+  "title": "Wishing people well (que te diviertas)",
+  "canDo": "wish someone well when they go out, travel, rest or are ill",
+  "intro": "To wish someone well, use que + subjunctive (Que te diviertas) or the command form (Diviértete). Both are equally polite.",
+  "words": [
+   {
+    "x": "Que te diviertas.",
+    "en": "Have a good time."
+   },
+   {
+    "x": "Que descanses.",
+    "en": "Sleep well."
+   },
+   {
+    "x": "Que te mejores.",
+    "en": "Get well soon."
+   },
+   {
+    "x": "Que tengas suerte.",
+    "en": "Good luck."
+   },
+   {
+    "x": "Cuídate.",
+    "en": "Take care."
+   },
+   {
+    "x": "¡Buen viaje!",
+    "en": "Have a good trip!"
+   },
+   {
+    "x": "merecerse",
+    "en": "to deserve"
+   },
+   {
+    "x": "la recuperación",
+    "en": "the recovery"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Que + subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Que te diviertas</i>: Have a good time.",
+     "<i>Que descanses</i>: Sleep well. Have a good rest.",
+     "<i>Que te mejores</i>: Get well soon.",
+     "<i>Que te recuperes pronto</i>: I hope you recover soon.",
+     "<i>Que tengas suerte</i>: Good luck.",
+     "<i>Que te vaya bien</i>: I hope it goes well. Take care. To someone you call <i>usted</i>: <i>Que le vaya bien</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Commands"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Diviértete</i>: Have fun.",
+     "<i>Descansa, te lo mereces</i>: Get some rest, you deserve it.",
+     "<i>Cuídate</i>: Take care. To someone you call <i>usted</i>: <i>Cuídese</i>.",
+     "<i>Mejórate pronto</i>: Get well soon."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Trips and formal wishes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Buen viaje!</i>: Have a good trip!",
+     "<i>Le deseamos una pronta recuperación</i>: We wish you a speedy recovery. (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Que te diviertes</i> is wrong. A wish with <i>que</i> needs the subjunctive: <i>Que te diviertas.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Cuídate mucho por allí.",
+      "en": "Take good care of yourself over there."
+     },
+     {
+      "x": "Que descanses, mañana es un día largo.",
+      "en": "Sleep well, tomorrow is a long day."
+     },
+     {
+      "x": "Que te mejores, te extrañamos en la oficina.",
+      "en": "Get well soon, we miss you at the office."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Have a good time: Que te diviertas. Diviértete.",
+   "Sleep well: Que descanses.",
+   "Get well soon: Que te mejores.",
+   "Take care: Cuídate. (usted: Cuídese.)",
+   "que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who would you say this to?",
+      "options": [
+       "Someone who is ill",
+       "Someone going on a trip",
+       "Someone having a baby"
+      ],
+      "answer": 0,
+      "x": "Que te mejores pronto.",
+      "why": "Que te mejores = get well soon."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Wake up, you're late.",
+       "Get some rest, you deserve it.",
+       "You slept well, I can tell."
+      ],
+      "answer": 1,
+      "x": "Descansa, te lo mereces.",
+      "why": "Descansa = get some rest."
+     },
+     {
+      "q": "Which one says the same?",
+      "options": [
+       "Diviértete en la fiesta.",
+       "Te divertiste en la fiesta.",
+       "No te diviertas en la fiesta."
+      ],
+      "answer": 0,
+      "x": "Que te diviertas en la fiesta.",
+      "why": "Que te diviertas and diviértete both mean have fun."
+     },
+     {
+      "q": "Who is she talking to?",
+      "options": [
+       "Her brother",
+       "Her best friend",
+       "An older neighbour"
+      ],
+      "answer": 2,
+      "x": "Que le vaya muy bien, don Jorge.",
+      "why": "Le vaya = usted. Don is for an older man."
+     },
+     {
+      "q": "When do people say Que descanses?",
+      "options": [
+       "At bedtime",
+       "At breakfast",
+       "At a party"
+      ],
+      "answer": 0,
+      "x": "Bueno, me voy a dormir. Que descanses.",
+      "why": "Que descanses = sleep well, have a good rest."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Have fun at the party! (to a friend)",
+      "x": "¡Que te diviertas en la fiesta!",
+      "alts": [
+       "¡Diviértete en la fiesta!",
+       "¡Que te diviertas mucho en la fiesta!"
+      ]
+     },
+     {
+      "en": "Get well soon. (to a friend)",
+      "x": "Que te mejores pronto.",
+      "alts": [
+       "Mejórate pronto."
+      ]
+     },
+     {
+      "en": "Sleep well, tomorrow is a long day. (to a friend)",
+      "x": "Que descanses, mañana es un día largo.",
+      "alts": [
+       "Descansa, mañana es un día largo."
+      ]
+     },
+     {
+      "en": "Take good care of yourself over there. (to a friend)",
+      "x": "Cuídate mucho por allá.",
+      "alts": [
+       "Cuídate mucho allá."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Have a good trip!",
+      "x": "¡Buen viaje!",
+      "alts": [
+       "¡Que tengas buen viaje!",
+       "¡Feliz viaje!"
+      ]
+     },
+     {
+      "en": "Good luck with the exam! (to a friend)",
+      "x": "¡Mucha suerte en el examen!",
+      "alts": [
+       "¡Mucha suerte con el examen!",
+       "¡Suerte en el examen!",
+       "¡Que te vaya bien en el examen!"
+      ]
+     },
+     {
+      "en": "We wish you a speedy recovery.",
+      "x": "Le deseamos una pronta recuperación.",
+      "alts": [
+       "Le deseamos una rápida recuperación."
+      ]
+     },
+     {
+      "en": "Hope it goes very well for you, don Jorge.",
+      "x": "Que le vaya muy bien, don Jorge.",
+      "alts": [
+       "Espero que le vaya muy bien, don Jorge."
+      ]
+     },
+     {
+      "en": "Get some rest, you deserve it. (to a friend)",
+      "x": "Descansa, te lo mereces.",
+      "alts": [
+       "Que descanses, te lo mereces."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write wishes for three people you know: one who is going out, one who is ill and one who is travelling. Use que + subjunctive and a command at least once each.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bque (te|le|se) [a-záéíóúñ]+|\\bque (descanses|descanse|tengas|tenga)\\b",
+        "label": "que + subjunctive: que te mejores"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(diviértete|descansa|cuídate|disfruta|mejórate|cuídese)\\b",
+        "label": "a command: cuídate"
+       },
+       {
+        "type": "regex",
+        "pattern": "buen viaje|feliz viaje",
+        "label": "for the trip: buen viaje"
+       }
+      ],
+      "model": "A Laura, que sale esta noche: ¡Que te diviertas! A mi papá, que tiene gripa: Que te mejores pronto. Y a mi prima, que viaja mañana: ¡Buen viaje, cuídate mucho!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friend is off to a party. What do you say?",
+      "options": [
+       "Que te diviertas.",
+       "Que te mejores.",
+       "Que te diviertes."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Your friend is ill. What do you say?",
+      "options": [
+       "Que te diviertas.",
+       "Que te mejores.",
+       "Buen viaje."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Formular buenos deseos: dos formas, un mismo deseo",
+  "_test": [
+   [
+    "Who is she wishing well?|Someone who is ill in bed|Someone going on a trip|Someone having a baby",
+    {
+     "q": "Who would you say this to?",
+     "options": [
+      "Someone who is ill",
+      "Someone going on a trip",
+      "Someone having a baby"
+     ],
+     "answer": 0,
+     "x": "Que te mejores pronto.",
+     "why": "Que te mejores = get well soon."
+    }
+   ],
+   [
+    "Is this an order?|Yes, she's angry|No, just a kind wish|Yes, a doctor's order",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Wake up, you're late.",
+      "Get some rest, you deserve it.",
+      "You slept well, I can tell."
+     ],
+     "answer": 1,
+     "x": "Descansa, te lo mereces.",
+     "why": "Descansa = get some rest."
+    }
+   ],
+   [
+    "Which says the same as Que te diviertas?|Diviértete en la fiesta.|Te divertiste en la fiesta.|No te diviertas en la fiesta.",
+    {
+     "q": "Which one says the same?",
+     "options": [
+      "Diviértete en la fiesta.",
+      "Te divertiste en la fiesta.",
+      "No te diviertas en la fiesta."
+     ],
+     "answer": 0,
+     "x": "Que te diviertas en la fiesta.",
+     "why": "Que te diviertas and diviértete both mean have fun."
+    }
+   ],
+   [
+    "Who is she talking to?|Her brother|Her best friend from school|An older neighbour",
+    {
+     "q": "Who is she talking to?",
+     "options": [
+      "Her brother",
+      "Her best friend",
+      "An older neighbour"
+     ],
+     "answer": 2,
+     "x": "Que le vaya muy bien, don Jorge.",
+     "why": "Le vaya = usted. Don is for an older man."
+    }
+   ],
+   [
+    "When do you say Que descanses?|At bedtime, or after a long day|At breakfast with the family|At a party",
+    {
+     "q": "When do people say Que descanses?",
+     "options": [
+      "At bedtime",
+      "At breakfast",
+      "At a party"
+     ],
+     "answer": 0,
+     "x": "Bueno, me voy a dormir. Que descanses.",
+     "why": "Que descanses = sleep well, have a good rest."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write wishes for three people you know: one who is going out, one who is ill and one who is travelling. Use que + subjunctive and a command at least once each.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bque (te|le|se) [a-záéíóúñ]+|\\bque (descanses|descanse|tengas|tenga)\\b",
+       "label": "que + subjunctive: que te mejores"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(diviértete|descansa|cuídate|disfruta|mejórate|cuídese)\\b",
+       "label": "a command: cuídate"
+      },
+      {
+       "type": "regex",
+       "pattern": "buen viaje|feliz viaje",
+       "label": "for the trip: buen viaje"
+      }
+     ],
+     "model": "A Laura, que sale esta noche: ¡Que te diviertas! A mi papá, que tiene gripa: Que te mejores pronto. Y a mi prima, que viaja mañana: ¡Buen viaje, cuídate mucho!"
+    }
+   ],
+   [
+    "A alguien que está enfermo le dices:|Que te diviertas.|Que te mejores.|Buen viaje.",
+    {
+     "q": "Your friend is ill. What do you say?",
+     "options": [
+      "Que te diviertas.",
+      "Que te mejores.",
+      "Buen viaje."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿\"Diviértete\" y \"Que te diviertas\" significan cosas distintas?|sí, diviértete es más formal|no, expresan el mismo deseo de dos formas|sí, que te diviertas es una orden",
+    {
+     "q": "Your friend is off to a party. What do you say?",
+     "options": [
+      "Que te diviertas.",
+      "Que te mejores.",
+      "Que te diviertes."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-saludar-responder-b1": {
+  "id": "fn-saludar-responder-b1",
+  "title": "Greeting and replying, spoken and written",
+  "canDo": "greet someone and reply, and start a formal email",
+  "intro": "How to ask how things are going, how to answer, and how to start a letter or an email.",
+  "words": [
+   {
+    "x": "¿Qué tal?",
+    "en": "How's it going?"
+   },
+   {
+    "x": "¿Cómo te va?",
+    "en": "How are things?"
+   },
+   {
+    "x": "¡Cuánto tiempo!",
+    "en": "Long time no see!"
+   },
+   {
+    "x": "Me alegro de verte.",
+    "en": "Good to see you."
+   },
+   {
+    "x": "Igualmente.",
+    "en": "Likewise."
+   },
+   {
+    "x": "Aquí andamos.",
+    "en": "Getting by."
+   },
+   {
+    "x": "Ya ves.",
+    "en": "You know how it is."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Greetings"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué tal?</i>: How's it going?",
+     "<i>¿Cómo estás? ¿Cómo te va?</i>: How are you? How are things?",
+     "<i>¿Qué más? ¿Cómo vas?</i>: How are things? (Colombia)",
+     "<i>¡Cuánto tiempo!</i>: Long time no see!",
+     "<i>Me alegro de verte</i>: Good to see you."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Answers"
+   },
+   {
+    "t": "p",
+    "html": "It's polite to ask back: <i>¿y tú?</i>, or <i>¿y usted?</i>"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Bien, gracias, como siempre, ¿y tú?</i>: Fine, thanks, as always, and you?",
+     "<i>Mucho mejor, gracias</i>: Much better, thanks.",
+     "<i>Regular. ¿Y tú?</i>: So-so. And you?",
+     "<i>Ahí vamos. Aquí andamos</i>: Getting by.",
+     "<i>Ya ves</i>: You know how it is.",
+     "<i>Igualmente</i>: Likewise."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Letters and emails"
+   },
+   {
+    "t": "p",
+    "html": "Use a colon after the name."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hola, Ana:</i> Hi Ana",
+     "<i>Querida Ana:</i> Dear Ana (a friend or family)",
+     "<i>Estimado Pedro:</i> Dear Pedro (a work contact, first name)",
+     "<i>Estimado Sr. Antúnez: Estimada señora Rojas:</i> Dear Mr Antúnez, Dear Mrs Rojas (formal)",
+     "<i>Señor López:</i> Mr López (very formal)",
+     "<i>Estimados señores:</i> Dear Sir or Madam (a company)",
+     "<i>Muy Sr. mío:</i> Dear Sir (old-fashioned)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Qué tal?</i> is too informal to start a formal email. Use <i>Estimado Sr. Antúnez:</i>",
+     "<i>Querido señor</i> is wrong in a formal email. <i>Querido</i> is only for people you're close to: <i>Estimado señor.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Cómo estás? Mucho mejor, gracias, ¿y tú?",
+      "en": "How are you? Much better, thanks, and you?"
+     },
+     {
+      "x": "Bueno, regular. ¿Y tú?",
+      "en": "Well, so-so. And you?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "How are things?: ¿Qué tal? ¿Cómo te va? ¿Qué más?",
+   "Long time no see!: ¡Cuánto tiempo!",
+   "Fine, thanks, and you?: Bien, gracias, ¿y tú?",
+   "Dear Mr...: Estimado Sr. Antúnez:",
+   "Dear Ana (a friend): Querida Ana:"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How is he doing?",
+      "options": [
+       "Really well",
+       "So-so",
+       "He's ill"
+      ],
+      "answer": 1,
+      "x": "¿Cómo vas?\nAhí vamos.",
+      "why": "Ahí vamos = getting by."
+     },
+     {
+      "q": "Where would you see this?",
+      "options": [
+       "On a shop window",
+       "In a text to a close friend",
+       "At the top of a formal email"
+      ],
+      "answer": 2,
+      "x": "Estimada señora Rojas:",
+      "why": "Estimada señora Rojas = Dear Mrs Rojas."
+     },
+     {
+      "q": "What is Felipe asking?",
+      "options": [
+       "How things are going",
+       "What else you want",
+       "Where you live"
+      ],
+      "answer": 0,
+      "x": "¿Qué más? ¿Cómo va todo?",
+      "why": "In Colombia ¿Qué más? = How are things?"
+     },
+     {
+      "q": "A friend asks you this. Which answer fits?",
+      "options": [
+       "Bien, gracias, ¿y tú?",
+       "Bien, gracias, ¿y yo?",
+       "Mucho gusto, ¿y tú?"
+      ],
+      "answer": 0,
+      "x": "¿Cómo estás?",
+      "why": "¿Y tú? = And you?"
+     },
+     {
+      "q": "Who is this message to?",
+      "options": [
+       "A company",
+       "A close friend",
+       "A stranger"
+      ],
+      "answer": 1,
+      "x": "Querida Ana:",
+      "why": "Querida is for people you're close to."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Long time no see! How are things?",
+      "x": "¡Cuánto tiempo! ¿Qué más?",
+      "alts": [
+       "¡Cuánto tiempo! ¿Qué tal?",
+       "¡Cuánto tiempo! ¿Cómo estás?",
+       "¡Cuánto tiempo! ¿Cómo vas?"
+      ]
+     },
+     {
+      "en": "Much better, thanks, and you? (to a friend)",
+      "x": "Mucho mejor, gracias, ¿y tú?"
+     },
+     {
+      "en": "Dear Mrs Rojas",
+      "x": "Estimada señora Rojas:",
+      "alts": [
+       "Estimada señora Rojas"
+      ]
+     },
+     {
+      "en": "Getting by, and you? (to someone you call usted)",
+      "x": "Ahí vamos, ¿y usted?",
+      "alts": [
+       "Ahí vamos, ¿y usted cómo está?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Fine, thanks, as always, and you? (to a friend)",
+      "x": "Bien, gracias, como siempre, ¿y tú?"
+     },
+     {
+      "en": "Dear Sirs",
+      "x": "Señores:",
+      "alts": [
+       "Estimados señores:",
+       "Respetados señores:"
+      ]
+     },
+     {
+      "en": "So-so. And you? (to a friend)",
+      "x": "Regular. ¿Y tú?",
+      "alts": [
+       "Más o menos. ¿Y tú?"
+      ]
+     },
+     {
+      "en": "Hi, Felipe",
+      "x": "Hola, Felipe:",
+      "alts": [
+       "Hola, Felipe"
+      ]
+     },
+     {
+      "en": "Good to see you! (to a friend)",
+      "x": "¡Qué bueno verte!",
+      "alts": [
+       "¡Me alegra verte!",
+       "¡Qué gusto verte!",
+       "¡Me alegro de verte!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the first two lines of two messages: one to a friend you haven't seen for ages, and one to a landlord you've never met.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(hola|querid[oa]),? [a-záéíóúñ]+:",
+        "label": "to the friend: Hola, Ana:"
+       },
+       {
+        "type": "regex",
+        "pattern": "estimad[oa]|respetad[oa]|apreciad[oa]",
+        "label": "to the landlord: Estimado señor…:"
+       }
+      ],
+      "model": "Hola, Juliana: ¡Cuánto tiempo! ¿Cómo vas con el trabajo nuevo? Estimado señor Gómez: Le escribo por el apartamento de la calle 45."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're writing a formal email. How do you start?",
+      "options": [
+       "¿Qué tal, Pedro?",
+       "Estimado Sr. Antúnez:",
+       "Querido señor:"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You run into a friend you haven't seen for a year. What do you say?",
+      "options": [
+       "¡Cuánto tiempo!",
+       "¡Ya ves!",
+       "Estimada amiga:"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Saludar y responder: la lengua escrita añade un registro",
+  "_test": [
+   [
+    "How is he doing?|Wonderful, thanks|Getting by, so-so|Sick in bed",
+    {
+     "q": "How is he doing?",
+     "options": [
+      "Really well",
+      "So-so",
+      "He's ill"
+     ],
+     "answer": 1,
+     "x": "¿Cómo vas?\nAhí vamos.",
+     "why": "Ahí vamos = getting by."
+    }
+   ],
+   [
+    "Where would you see this?|Shouted across a busy street|In a quick text to a close friend|At the top of a formal email",
+    {
+     "q": "Where would you see this?",
+     "options": [
+      "On a shop window",
+      "In a text to a close friend",
+      "At the top of a formal email"
+     ],
+     "answer": 2,
+     "x": "Estimada señora Rojas:",
+     "why": "Estimada señora Rojas = Dear Mrs Rojas."
+    }
+   ],
+   [
+    "What is Felipe asking?|How things are going|What else to buy|Where you live",
+    {
+     "q": "What is Felipe asking?",
+     "options": [
+      "How things are going",
+      "What else you want",
+      "Where you live"
+     ],
+     "answer": 0,
+     "x": "¿Qué más? ¿Cómo va todo?",
+     "why": "In Colombia ¿Qué más? = How are things?"
+    }
+   ],
+   [
+    "Is this warm or distant?|Distant|Warm, to a friend|Formal, to a company",
+    {
+     "q": "Who is this message to?",
+     "options": [
+      "A company",
+      "A close friend",
+      "A stranger"
+     ],
+     "answer": 1,
+     "x": "Querida Ana:",
+     "why": "Querida is for people you're close to."
+    }
+   ],
+   [
+    "What's missing from this reply?|Handing it back|A thank you|The person's name",
+    {
+     "q": "A friend asks you this. Which answer fits?",
+     "options": [
+      "Bien, gracias, ¿y tú?",
+      "Bien, gracias, ¿y yo?",
+      "Mucho gusto, ¿y tú?"
+     ],
+     "answer": 0,
+     "x": "¿Cómo estás?",
+     "why": "¿Y tú? = And you?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the first two lines of two messages: one to a friend you haven't seen for ages, and one to a landlord you've never met.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(hola|querid[oa]),? [a-záéíóúñ]+:",
+       "label": "to the friend: Hola, Ana:"
+      },
+      {
+       "type": "regex",
+       "pattern": "estimad[oa]|respetad[oa]|apreciad[oa]",
+       "label": "to the landlord: Estimado señor…:"
+      }
+     ],
+     "model": "Hola, Juliana: ¡Cuánto tiempo! ¿Cómo vas con el trabajo nuevo? Estimado señor Gómez: Le escribo por el apartamento de la calle 45."
+    }
+   ],
+   [
+    "¿Cuál se usa para ABRIR una carta formal, nunca en voz alta?|¿Qué tal?|Estimado Sr. Antúnez:|¿Cómo estás?",
+    {
+     "q": "You're writing a formal email. How do you start?",
+     "options": [
+      "¿Qué tal, Pedro?",
+      "Estimado Sr. Antúnez:",
+      "Querido señor:"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es MÁS formal?|Estimado Pedro:|Estimado Sr. Antúnez:|¿Qué tal, Pedro?",
+    {
+     "q": "You run into a friend you haven't seen for a year. What do you say?",
+     "options": [
+      "¡Cuánto tiempo!",
+      "¡Ya ves!",
+      "Estimada amiga:"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-disculparse-b1": {
+  "id": "fn-disculparse-b1",
+  "title": "Apologising and explaining why (es que)",
+  "canDo": "say sorry and explain why",
+  "intro": "To say sorry and give a reason, use an apology + es que (it's just that): Disculpa, es que…",
+  "words": [
+   {
+    "x": "Lo siento mucho.",
+    "en": "I'm very sorry."
+   },
+   {
+    "x": "Perdona / Perdone.",
+    "en": "Sorry. (tú / usted)"
+   },
+   {
+    "x": "Siento + infinitivo",
+    "en": "Sorry for -ing"
+   },
+   {
+    "x": "Fue culpa mía.",
+    "en": "It was my fault."
+   },
+   {
+    "x": "No era mi intención.",
+    "en": "I didn't mean to."
+   },
+   {
+    "x": "Te pido disculpas.",
+    "en": "I apologise."
+   },
+   {
+    "x": "disculparse",
+    "en": "to apologise"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Saying sorry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo siento, de verdad. Lo siento mucho</i>: I'm really sorry. I'm very sorry.",
+     "<i>Perdona, disculpa, perdóname</i>: Sorry. Forgive me. (<i>tú</i>)",
+     "<i>Perdone, disculpe, perdóneme</i>: Sorry. Forgive me. (<i>usted</i>)",
+     "<i>Qué pena contigo, qué pena con usted</i>: I'm so sorry. (Colombia)",
+     "<i>Te pido disculpas por no llamarte</i>: I'm sorry for not calling you.",
+     "<i>Siento llegar tarde</i>: Sorry for being late. (<b>siento + infinitive</b>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Giving a reason"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Es que se me hizo tarde</i>: It's just that I ran late.",
+     "<i>Es que había mucho tráfico, había un trancón</i>: There was a lot of traffic, a traffic jam (Colombia).",
+     "<i>Es que se me olvidó por completo</i>: I completely forgot."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Taking the blame"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fue culpa mía</i>: It was my fault.",
+     "<i>No era mi intención. No fue mi intención</i>: I didn't mean to."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo siento por no llamarte</i> isn't natural. Say <i>Siento no haberte llamado</i> or <i>Te pido disculpas por no llamarte.</i>",
+     "Don't mix <i>tú</i> and <i>usted</i>: <i>Disculpe, es que no te vi</i> is wrong. <i>Disculpe, es que no lo vi.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdóneme, es que no lo había visto llegar.",
+      "en": "Forgive me, I hadn't seen you arrive."
+     },
+     {
+      "x": "Disculpa, es que tenía el celular en silencio.",
+      "en": "Sorry, my phone was on silent."
+     },
+     {
+      "x": "Lo siento, de verdad, es que no encontraba las llaves.",
+      "en": "I'm really sorry, I couldn't find my keys."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I'm really sorry: Lo siento, de verdad. Qué pena contigo.",
+   "Sorry: disculpa, perdóname (tú); disculpe, perdóneme (usted)",
+   "It's just that...: es que…",
+   "I'm sorry for not calling you: Te pido disculpas por no llamarte.",
+   "It was my fault: Fue culpa mía."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why was she late?",
+      "options": [
+       "She overslept",
+       "There was a traffic jam",
+       "She got lost"
+      ],
+      "answer": 1,
+      "x": "Qué pena, es que había un trancón terrible.",
+      "why": "Un trancón = a traffic jam, in Colombia."
+     },
+     {
+      "q": "Who could he be talking to?",
+      "options": [
+       "A stranger",
+       "His brother",
+       "His best friend"
+      ],
+      "answer": 0,
+      "x": "Disculpe, es que no lo vi.",
+      "why": "Disculpe and lo = usted."
+     },
+     {
+      "q": "What is she apologising for?",
+      "options": [
+       "Calling too late",
+       "Not calling",
+       "Forgetting a birthday"
+      ],
+      "answer": 1,
+      "x": "Te pido disculpas por no llamarte.",
+      "why": "Por no llamarte = for not calling you."
+     },
+     {
+      "q": "Laura says this. Whose fault was it?",
+      "options": [
+       "Her friend's",
+       "Nobody's",
+       "Laura's"
+      ],
+      "answer": 2,
+      "x": "Fue culpa mía, no fue mi intención.",
+      "why": "Fue culpa mía = it was my fault."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I'm so sorry, I kept you waiting.",
+       "How sad, you had to wait.",
+       "Shame on you, you made me wait."
+      ],
+      "answer": 0,
+      "x": "Qué pena contigo, te hice esperar.",
+      "why": "In Colombia qué pena = I'm so sorry."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm really sorry, it's just that I ran late.",
+      "x": "Lo siento, de verdad, es que se me hizo tarde.",
+      "alts": [
+       "Lo siento mucho, es que se me hizo tarde.",
+       "De verdad lo siento, es que se me hizo tarde."
+      ]
+     },
+     {
+      "en": "Sorry, it's just that I didn't see you. (to someone you call usted)",
+      "x": "Disculpe, es que no lo vi.",
+      "alts": [
+       "Disculpe, es que no la vi.",
+       "Perdone, es que no [lo|la] vi."
+      ]
+     },
+     {
+      "en": "I'm sorry for not calling you. (to a friend)",
+      "x": "Te pido disculpas por no llamarte.",
+      "alts": [
+       "Te pido perdón por no llamarte.",
+       "Perdón por no llamarte.",
+       "Disculpa por no llamarte."
+      ]
+     },
+     {
+      "en": "It was my fault.",
+      "x": "Fue culpa mía.",
+      "alts": [
+       "Fue mi culpa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I apologise for the delay. (to a customer)",
+      "x": "Le pido disculpas por la demora.",
+      "alts": [
+       "Le pido disculpas por el retraso.",
+       "Le pido perdón por la demora."
+      ]
+     },
+     {
+      "en": "Forgive me, I completely forgot. (to a friend)",
+      "x": "Perdóname, se me olvidó por completo.",
+      "alts": [
+       "Perdóname, es que se me olvidó por completo.",
+       "Perdóname, se me olvidó completamente."
+      ]
+     },
+     {
+      "en": "I didn't mean to.",
+      "x": "No fue mi intención.",
+      "alts": [
+       "No era mi intención."
+      ]
+     },
+     {
+      "en": "Sorry, my phone was on silent. (to a friend)",
+      "x": "Perdón, es que tenía el celular en silencio.",
+      "alts": [
+       "[Disculpa|Perdona|Perdón], (es que) tenía el celular en silencio."
+      ]
+     },
+     {
+      "en": "I'm so sorry I made you wait. (to someone you call usted)",
+      "x": "Qué pena con usted, lo hice esperar.",
+      "alts": [
+       "Qué pena con usted, la hice esperar.",
+       "Disculpe, [lo|la] hice esperar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Apologise to a friend for something real. Say sorry, give the reason with es que and say it was your fault.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "lo siento|perd[oó]n|disculpa|qu[eé] pena",
+        "label": "sorry: lo siento, perdón, qué pena"
+       },
+       {
+        "type": "containsWord",
+        "word": "es que",
+        "label": "the reason: es que"
+       },
+       {
+        "type": "regex",
+        "pattern": "culpa mía|mi culpa|no fue mi intención",
+        "label": "your fault: fue culpa mía"
+       }
+      ],
+      "model": "Qué pena contigo por lo del sábado. Es que se me olvidó por completo que habíamos quedado. Fue culpa mía, no fue mi intención dejarte esperando."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're late to meet a friend. What do you say?",
+      "options": [
+       "Disculpe, es que no lo vi llegar.",
+       "Lo siento, es que se me hizo tarde.",
+       "Lo siento, es que no pasa nada."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You bump into an older man. What do you say?",
+      "options": [
+       "Perdóname",
+       "Perdóneme",
+       "Perdona"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Disculparse con una razón: \"es que...\"",
+  "_test": [
+   [
+    "Why was she late?|She overslept|A terrible traffic jam|She went to the wrong café",
+    {
+     "q": "Why was she late?",
+     "options": [
+      "She overslept",
+      "There was a traffic jam",
+      "She got lost"
+     ],
+     "answer": 1,
+     "x": "Qué pena, es que había un trancón terrible.",
+     "why": "Un trancón = a traffic jam, in Colombia."
+    }
+   ],
+   [
+    "Who is he talking to?|Someone he calls usted|A friend from school|His little sister, at home",
+    {
+     "q": "Who could he be talking to?",
+     "options": [
+      "A stranger",
+      "His brother",
+      "His best friend"
+     ],
+     "answer": 0,
+     "x": "Disculpe, es que no lo vi.",
+     "why": "Disculpe and lo = usted."
+    }
+   ],
+   [
+    "What is she apologising for?|Calling at two in the morning|Not calling him|Forgetting his birthday party",
+    {
+     "q": "What is she apologising for?",
+     "options": [
+      "Calling too late",
+      "Not calling",
+      "Forgetting a birthday"
+     ],
+     "answer": 1,
+     "x": "Te pido disculpas por no llamarte.",
+     "why": "Por no llamarte = for not calling you."
+    }
+   ],
+   [
+    "Is she taking the blame?|No, it was his|Nobody's, it was bad luck|Yes, she owns it",
+    {
+     "q": "Laura says this. Whose fault was it?",
+     "options": [
+      "Her friend's",
+      "Nobody's",
+      "Laura's"
+     ],
+     "answer": 2,
+     "x": "Fue culpa mía, no fue mi intención.",
+     "why": "Fue culpa mía = it was my fault."
+    }
+   ],
+   [
+    "What does Qué pena contigo mean here?|I'm sorry about this|How sad for you|You should be ashamed",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I'm so sorry, I kept you waiting.",
+      "How sad, you had to wait.",
+      "Shame on you, you made me wait."
+     ],
+     "answer": 0,
+     "x": "Qué pena contigo, te hice esperar.",
+     "why": "In Colombia qué pena = I'm so sorry."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Apologise to a friend for something real. Say sorry, give the reason with es que and say it was your fault.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "lo siento|perd[oó]n|disculpa|qu[eé] pena",
+       "label": "sorry: lo siento, perdón, qué pena"
+      },
+      {
+       "type": "containsWord",
+       "word": "es que",
+       "label": "the reason: es que"
+      },
+      {
+       "type": "regex",
+       "pattern": "culpa mía|mi culpa|no fue mi intención",
+       "label": "your fault: fue culpa mía"
+      }
+     ],
+     "model": "Qué pena contigo por lo del sábado. Es que se me olvidó por completo que habíamos quedado. Fue culpa mía, no fue mi intención dejarte esperando."
+    }
+   ],
+   [
+    "¿Cuál es la forma de USTED?|Perdóname|Perdóneme|Perdona",
+    {
+     "q": "You bump into an older man. What do you say?",
+     "options": [
+      "Perdóname",
+      "Perdóneme",
+      "Perdona"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué se añade aquí a una disculpa simple?|Nada nuevo|Una razón introducida con \"es que\"|Un gesto",
+    {
+     "q": "You're late to meet a friend. What do you say?",
+     "options": [
+      "Disculpe, es que no lo vi llegar.",
+      "Lo siento, es que se me hizo tarde.",
+      "Lo siento, es que no pasa nada."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-responder-disculpa-b1": {
+  "id": "fn-responder-disculpa-b1",
+  "title": "Accepting an apology",
+  "canDo": "tell someone who says sorry that it's fine",
+  "intro": "When someone says sorry, these phrases mean it's fine, don't worry.",
+  "words": [
+   {
+    "x": "No pasa nada.",
+    "en": "It's fine."
+   },
+   {
+    "x": "No te preocupes.",
+    "en": "Don't worry about it."
+   },
+   {
+    "x": "No importa.",
+    "en": "It doesn't matter."
+   },
+   {
+    "x": "Da igual.",
+    "en": "Never mind."
+   },
+   {
+    "x": "Olvídalo.",
+    "en": "Forget it."
+   },
+   {
+    "x": "Tranquilo.",
+    "en": "It's OK."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "It's fine"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No pasa nada</i>: It's fine.",
+     "<i>No importa, de verdad</i>: It doesn't matter, really.",
+     "<i>No es nada</i>: It's nothing.",
+     "<i>No tiene importancia</i>: It's not important.",
+     "<i>No tiene la menor importancia</i>: It's really not a problem at all. (formal)",
+     "<i>Da igual</i>: Never mind.",
+     "<i>Olvídalo</i>: Forget it."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Don't worry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No te preocupes</i>: Don't worry. To someone you call <i>usted</i>: <i>No se preocupe</i>.",
+     "<i>Tranquilo, tranquila</i>: It's OK, don't worry. (<i>-o</i> to a man, <i>-a</i> to a woman)",
+     "<i>Fresco, fresca</i>: No worries. (Colombia, to a friend)",
+     "<i>Son cosas que pasan</i>: These things happen."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdona el retraso. No pasa nada.",
+      "en": "\"Sorry for being late.\" \"It's fine.\""
+     },
+     {
+      "x": "Siento haberte molestado. No es nada.",
+      "en": "\"Sorry to bother you.\" \"It's nothing.\""
+     },
+     {
+      "x": "Disculpe las molestias. No tiene importancia.",
+      "en": "\"Sorry for the inconvenience.\" \"It's no trouble at all.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It's fine: No pasa nada.",
+   "It doesn't matter: No importa.",
+   "Don't worry: No te preocupes. No se preocupe.",
+   "It's OK: Tranquilo. Tranquila.",
+   "These things happen: Son cosas que pasan."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is she upset?",
+      "options": [
+       "Yes, very",
+       "A little",
+       "No, it's fine"
+      ],
+      "answer": 2,
+      "x": "Tranquila, no pasa nada.",
+      "why": "No pasa nada = it's fine."
+     },
+     {
+      "q": "Who could he be talking to?",
+      "options": [
+       "A close friend",
+       "A customer",
+       "His little sister"
+      ],
+      "answer": 1,
+      "x": "No se preocupe, no tiene importancia.",
+      "why": "No se preocupe = don't worry, with usted."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "No worries, these things happen.",
+       "Hurry up, something is happening.",
+       "Careful, it could happen again."
+      ],
+      "answer": 0,
+      "x": "Fresca, son cosas que pasan.",
+      "why": "Fresca = no worries, said to a woman."
+     },
+     {
+      "q": "Who could you say this to?",
+      "options": [
+       "Your bank manager",
+       "A friend in Colombia",
+       "An older lady you've just met"
+      ],
+      "answer": 1,
+      "x": "Fresco, no pasa nada.",
+      "why": "Fresco = no worries, between friends."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Don't worry, I'll pay you.",
+       "Don't go, really.",
+       "Don't worry, really."
+      ],
+      "answer": 2,
+      "x": "No te preocupes, de verdad.",
+      "why": "No te preocupes = don't worry."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's fine, don't worry. (to a friend)",
+      "x": "No pasa nada, tranquilo.",
+      "alts": [
+       "No pasa nada, [tranquilo|tranquila].",
+       "[Tranquilo|Tranquila], no pasa nada.",
+       "No pasa nada, no te preocupes."
+      ]
+     },
+     {
+      "en": "Don't worry, these things happen. (to a friend)",
+      "x": "No te preocupes, son cosas que pasan."
+     },
+     {
+      "en": "It's nothing, don't worry. (to someone you call usted)",
+      "x": "No es nada, no se preocupe.",
+      "alts": [
+       "No pasa nada, no se preocupe."
+      ]
+     },
+     {
+      "en": "It doesn't matter, really.",
+      "x": "No importa, de verdad.",
+      "alts": [
+       "De verdad, no importa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's really not important at all.",
+      "x": "No tiene la menor importancia.",
+      "alts": [
+       "No tiene ninguna importancia."
+      ]
+     },
+     {
+      "en": "Forget it. (to a friend)",
+      "x": "Olvídalo.",
+      "alts": [
+       "Tranquilo, olvídalo.",
+       "Olvídate de eso."
+      ]
+     },
+     {
+      "en": "No worries, it's fine. (to a friend)",
+      "x": "Fresco, no pasa nada.",
+      "alts": [
+       "[Fresco|Fresca|Tranquilo|Tranquila], no pasa nada."
+      ]
+     },
+     {
+      "en": "Thanks for telling me.",
+      "x": "Gracias por decírmelo."
+     },
+     {
+      "en": "Sorry for the trouble. (to someone you call usted)",
+      "x": "Disculpe las molestias.",
+      "alts": [
+       "Disculpe la molestia.",
+       "Perdone las molestias."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Two people say sorry to you: a friend who forgot your birthday, and a delivery man who came late. Reply to each in a line or two.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "no pasa nada|no importa|no es nada|no tiene importancia|son cosas que pasan",
+        "label": "it's fine: no pasa nada"
+       },
+       {
+        "type": "regex",
+        "pattern": "no se preocupe|no te preocupes|tranquil[oa]|fresc[oa]",
+        "label": "don't worry: tranquilo, no se preocupe"
+       }
+      ],
+      "model": "Fresca, son cosas que pasan. ¡Nos tomamos algo el sábado! Y al señor del domicilio: No se preocupe, no pasa nada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend says sorry for being late, and you don't mind. What do you say?",
+      "options": [
+       "Lo siento mucho.",
+       "No pasa nada.",
+       "Fue culpa mía."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "An older man bumps into you and says sorry. What do you say?",
+      "options": [
+       "No se preocupe.",
+       "No te preocupes.",
+       "Fresco."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Responder a una disculpa",
+  "_test": [
+   [
+    "Is she upset?|Yes, very upset|She's furious|No, it's fine",
+    {
+     "q": "Is she upset?",
+     "options": [
+      "Yes, very",
+      "A little",
+      "No, it's fine"
+     ],
+     "answer": 2,
+     "x": "Tranquila, no pasa nada.",
+     "why": "No pasa nada = it's fine."
+    }
+   ],
+   [
+    "Who is he talking to?|A close friend from work|Someone he calls usted|His dog",
+    {
+     "q": "Who could he be talking to?",
+     "options": [
+      "A close friend",
+      "A customer",
+      "His little sister"
+     ],
+     "answer": 1,
+     "x": "No se preocupe, no tiene importancia.",
+     "why": "No se preocupe = don't worry, with usted."
+    }
+   ],
+   [
+    "What does Son cosas que pasan say?|It happens to everyone|It must never happen again|Things are going well",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "No worries, these things happen.",
+      "Hurry up, something is happening.",
+      "Careful, it could happen again."
+     ],
+     "answer": 0,
+     "x": "Fresca, son cosas que pasan.",
+     "why": "Fresca = no worries, said to a woman."
+    }
+   ],
+   [
+    "Where would you hear Fresco?|In a formal letter to a bank|Between friends in Colombia|At the fish counter",
+    {
+     "q": "Who could you say this to?",
+     "options": [
+      "Your bank manager",
+      "A friend in Colombia",
+      "An older lady you've just met"
+     ],
+     "answer": 1,
+     "x": "Fresco, no pasa nada.",
+     "why": "Fresco = no worries, between friends."
+    }
+   ],
+   [
+    "What is she focusing on?|The broken glass|The price|The person",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Don't worry, I'll pay you.",
+      "Don't go, really.",
+      "Don't worry, really."
+     ],
+     "answer": 2,
+     "x": "No te preocupes, de verdad.",
+     "why": "No te preocupes = don't worry."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Two people say sorry to you: a friend who forgot your birthday, and a delivery man who came late. Reply to each in a line or two.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "no pasa nada|no importa|no es nada|no tiene importancia|son cosas que pasan",
+       "label": "it's fine: no pasa nada"
+      },
+      {
+       "type": "regex",
+       "pattern": "no se preocupe|no te preocupes|tranquil[oa]|fresc[oa]",
+       "label": "don't worry: tranquilo, no se preocupe"
+      }
+     ],
+     "model": "Fresca, son cosas que pasan. ¡Nos tomamos algo el sábado! Y al señor del domicilio: No se preocupe, no pasa nada."
+    }
+   ],
+   [
+    "¿Qué hacen estas respuestas: aceptar formalmente o minimizar?|aceptan formalmente la disculpa|minimizan el problema|piden más explicación",
+    {
+     "q": "A friend says sorry for being late, and you don't mind. What do you say?",
+     "options": [
+      "Lo siento mucho.",
+      "No pasa nada.",
+      "Fue culpa mía."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es la más formal?|No pasa nada.|No tiene la menor importancia.|No importa.",
+    {
+     "q": "An older man bumps into you and says sorry. What do you say?",
+     "options": [
+      "No se preocupe.",
+      "No te preocupes.",
+      "Fresco."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-reprochar-b1": {
+  "id": "fn-reprochar-b1",
+  "title": "Telling someone off gently",
+  "canDo": "tell someone politely that you don't like something they did",
+  "intro": "To tell someone you don't like what they did or keep doing, use me parece mal que or no está bien que + subjunctive.",
+  "words": [
+   {
+    "x": "Podrías haber…",
+    "en": "You could have…"
+   },
+   {
+    "x": "Deberías haber…",
+    "en": "You should have…"
+   },
+   {
+    "x": "¿Cómo pudiste…?",
+    "en": "How could you…?"
+   },
+   {
+    "x": "Me parece mal que…",
+    "en": "I think it's wrong that…"
+   },
+   {
+    "x": "No hay derecho.",
+    "en": "It's not right."
+   },
+   {
+    "x": "el reproche",
+    "en": "the reproach"
+   },
+   {
+    "x": "avisar",
+    "en": "to let someone know"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "I don't think it's right"
+   },
+   {
+    "t": "p",
+    "html": "All of these take the subjunctive: <i>llegues</i> for something they do, <i>hayas llegado</i> for something they did."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me parece mal que llegues siempre tarde</i>: I think it's wrong that you're always late.",
+     "<i>Me parece mal que nunca me hagas regalos</i>: I don't like that you never give me presents.",
+     "<i>No está bien que hables así de tus compañeros</i>: It's not right to talk about your colleagues like that.",
+     "<i>Está muy mal que no me hayas avisado</i>: It's really not OK that you didn't let me know.",
+     "<i>No resulta admisible que se repita esta situación</i>: It is not acceptable for this situation to happen again. (very formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Other phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Por qué no me avisaste?</i>: Why didn't you let me know?",
+     "<i>Podrías haberme avisado</i>: You could have let me know.",
+     "<i>Deberías haberme avisado</i>: You should have let me know.",
+     "<i>¿Cómo pudiste olvidarlo?</i>: How could you forget?",
+     "<i>¡No hay derecho!</i>: It's not right! It's so unfair!",
+     "<i>La próxima vez, avísame, ¿sí?</i>: Next time, let me know, OK?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me parece mal que llegas tarde</i> is wrong. After <i>me parece mal que</i>, use the subjunctive: <i>que llegues tarde.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me parece fatal que no hayas llamado en toda la semana.",
+      "en": "I think it's terrible you haven't called all week."
+     },
+     {
+      "x": "No está bien que rompas tus promesas.",
+      "en": "It's not right to break your promises."
+     },
+     {
+      "x": "Está mal que trates así a la gente.",
+      "en": "It's wrong to treat people like that."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I think it's wrong that...: Me parece mal que + subjunctive",
+   "It's not right that...: No está bien que + subjunctive",
+   "You should have let me know: Deberías haberme avisado.",
+   "Next time, let me know: La próxima vez, avísame."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How often is her friend late?",
+      "options": [
+       "Just once",
+       "Always",
+       "Never"
+      ],
+      "answer": 1,
+      "x": "Me parece mal que llegues siempre tarde.",
+      "why": "Siempre = always."
+     },
+     {
+      "q": "What does her friend do wrong?",
+      "options": [
+       "Calls too much",
+       "Doesn't let her know",
+       "Arrives late"
+      ],
+      "answer": 1,
+      "x": "Me parece mal que no me avises.",
+      "why": "Que no me avises = that you don't let me know."
+     },
+     {
+      "q": "What does he want to know?",
+      "options": [
+       "Why you let him know",
+       "When you'll let him know",
+       "Why you didn't let him know"
+      ],
+      "answer": 2,
+      "x": "¿Por qué no me avisaste?",
+      "why": "¿Por qué no me avisaste? = Why didn't you let me know?"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "That's the wrong way!",
+       "It's so unfair!",
+       "You have no right to speak!"
+      ],
+      "answer": 1,
+      "x": "¡No hay derecho!",
+      "why": "No hay derecho = it's not right, it's unfair."
+     },
+     {
+      "q": "What does she want?",
+      "options": [
+       "To be told next time",
+       "An apology now",
+       "Her money back"
+      ],
+      "answer": 0,
+      "x": "La próxima vez, avísame, ¿sí?",
+      "why": "Avísame = let me know."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I don't think it's right that you're always late. (to a friend)",
+      "x": "Me parece mal que llegues siempre tarde.",
+      "alts": [
+       "Me parece mal que siempre llegues tarde.",
+       "No me parece bien que [llegues siempre tarde|siempre llegues tarde]."
+      ]
+     },
+     {
+      "en": "Why didn't you tell me? (to a friend)",
+      "x": "¿Por qué no me avisaste?",
+      "alts": [
+       "¿Por qué no me dijiste?",
+       "¿Por qué no me contaste?"
+      ]
+     },
+     {
+      "en": "Next time, let me know, OK? (to a friend)",
+      "x": "La próxima vez, avísame, ¿sí?",
+      "alts": [
+       "La próxima vez avísame, ¿sí?",
+       "La próxima vez, avísame, ¿[listo|bueno]?"
+      ]
+     },
+     {
+      "en": "It's not right that you talk like that about your colleagues. (to a friend)",
+      "x": "No está bien que hables así de tus compañeros.",
+      "alts": [
+       "No está bien que hables así de tus colegas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's wrong that you treat people like that. (to a friend)",
+      "x": "Está mal que trates así a la gente.",
+      "alts": [
+       "Está mal que trates a la gente así."
+      ]
+     },
+     {
+      "en": "How could you forget? (to a friend)",
+      "x": "¿Cómo pudiste olvidarlo?",
+      "alts": [
+       "¿Cómo se te pudo olvidar?",
+       "¿Cómo pudiste olvidarte?"
+      ]
+     },
+     {
+      "en": "You should call your mum more often. (to a friend)",
+      "x": "Deberías llamar a tu mamá más seguido.",
+      "alts": [
+       "Deberías llamar a tu mamá más a menudo.",
+       "Deberías llamar más seguido a tu mamá."
+      ]
+     },
+     {
+      "en": "It's not fair!",
+      "x": "¡No hay derecho!",
+      "alts": [
+       "¡No es justo!"
+      ]
+     },
+     {
+      "en": "I think it's good that you're telling me now. (to a friend)",
+      "x": "Me parece bien que me lo digas ahora."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone you know has a habit you don't like. Tell them gently with me parece mal que or no está bien que, and say what you'd like next time.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(me parece mal|no está bien|está mal|no me parece bien) que",
+        "label": "me parece mal que or no está bien que"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "presubj",
+        "label": "the habit in the subjunctive: que no me avises"
+       },
+       {
+        "type": "regex",
+        "pattern": "la próxima vez|deberías",
+        "label": "next time: la próxima vez or deberías"
+       }
+      ],
+      "model": "Sebastián, me parece mal que invites gente sin avisarme. La próxima vez, escríbeme antes, ¿sí?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I don't like that you never give me presents\": Me parece mal que nunca me ___ regalos.",
+      "options": [
+       "haces",
+       "hagas",
+       "harás"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your friend came without telling you. What do you say?",
+      "options": [
+       "La próxima vez, avísame, ¿sí?",
+       "La próxima vez, te aviso, ¿sí?",
+       "Qué bien que me avisaste."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Reprochar",
+  "_test": [
+   [
+    "What is she complaining about?|One late arrival|Always arriving late|Arriving early",
+    {
+     "q": "How often is her friend late?",
+     "options": [
+      "Just once",
+      "Always",
+      "Never"
+     ],
+     "answer": 1,
+     "x": "Me parece mal que llegues siempre tarde.",
+     "why": "Siempre = always."
+    }
+   ],
+   [
+    "Why avises and not avisas?|It's about last Saturday only|It comes after a judgement|It's a question to her",
+    {
+     "q": "What does her friend do wrong?",
+     "options": [
+      "Calls too much",
+      "Doesn't let her know",
+      "Arrives late"
+     ],
+     "answer": 1,
+     "x": "Me parece mal que no me avises.",
+     "why": "Que no me avises = that you don't let me know."
+    }
+   ],
+   [
+    "Is this a habit or one event?|A habit|A future plan|One event",
+    {
+     "q": "What does he want to know?",
+     "options": [
+      "Why you let him know",
+      "When you'll let him know",
+      "Why you didn't let him know"
+     ],
+     "answer": 2,
+     "x": "¿Por qué no me avisaste?",
+     "why": "¿Por qué no me avisaste? = Why didn't you let me know?"
+    }
+   ],
+   [
+    "How strong is this?|Very mild, almost a joke|It's really unfair|A polite request",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "That's the wrong way!",
+      "It's so unfair!",
+      "You have no right to speak!"
+     ],
+     "answer": 1,
+     "x": "¡No hay derecho!",
+     "why": "No hay derecho = it's not right, it's unfair."
+    }
+   ],
+   [
+    "What is she asking for?|Warning next time|An apology right now|Some money back",
+    {
+     "q": "What does she want?",
+     "options": [
+      "To be told next time",
+      "An apology now",
+      "Her money back"
+     ],
+     "answer": 0,
+     "x": "La próxima vez, avísame, ¿sí?",
+     "why": "Avísame = let me know."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone you know has a habit you don't like. Tell them gently with me parece mal que or no está bien que, and say what you'd like next time.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(me parece mal|no está bien|está mal|no me parece bien) que",
+       "label": "me parece mal que or no está bien que"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "presubj",
+       "label": "the habit in the subjunctive: que no me avises"
+      },
+      {
+       "type": "regex",
+       "pattern": "la próxima vez|deberías",
+       "label": "next time: la próxima vez or deberías"
+      }
+     ],
+     "model": "Sebastián, me parece mal que invites gente sin avisarme. La próxima vez, escríbeme antes, ¿sí?"
+    }
+   ],
+   [
+    "\"Me parece mal que nunca me ___ regalos.\" (hacer)|haces|hagas|harás",
+    {
+     "q": "\"I don't like that you never give me presents\": Me parece mal que nunca me ___ regalos.",
+     "options": [
+      "haces",
+      "hagas",
+      "harás"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es un REPROCHE, no una opinión general?|Está mal mentir.|Está muy mal que no me cuentes tus problemas.|Mentir es incorrecto.",
+    {
+     "q": "Your friend came without telling you. What do you say?",
+     "options": [
+      "La próxima vez, avísame, ¿sí?",
+      "La próxima vez, te aviso, ¿sí?",
+      "Qué bien que me avisaste."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-advertir-b1": {
+  "id": "fn-advertir-b1",
+  "title": "Warning someone",
+  "canDo": "warn someone and say why",
+  "intro": "To warn someone, use cuidado con + noun, no + subjunctive (No toques eso, Don't touch that), or give the reason first and then the warning with así que.",
+  "words": [
+   {
+    "x": "¡Cuidado!",
+    "en": "Careful!"
+   },
+   {
+    "x": "¡Ojo!",
+    "en": "Watch out!"
+   },
+   {
+    "x": "Ten cuidado con…",
+    "en": "Be careful with…"
+   },
+   {
+    "x": "Te aviso de que…",
+    "en": "I'm warning you that…"
+   },
+   {
+    "x": "No vayas a…",
+    "en": "Don't go and…"
+   },
+   {
+    "x": "Que no se te olvide.",
+    "en": "Don't forget."
+   },
+   {
+    "x": "advertir",
+    "en": "to warn"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Careful"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Cuidado con el escalón!</i>: Watch out for the step!",
+     "<i>Ten cuidado con esos cristales</i>: Be careful with that glass.",
+     "<i>Ten cuidado al manejar</i>: Be careful when you drive. (<b>al + infinitive</b>)",
+     "<i>¡Ojo! ¡Ojo con el perro!</i>: Watch out! Watch out for the dog!",
+     "<i>¡Pilas con la maleta!</i>: Keep an eye on your suitcase! (Colombia, informal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Don't"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No te subas ahí</i>: Don't climb up there.",
+     "<i>No toques eso, está muy caliente</i>: Don't touch that, it's very hot.",
+     "<i>No vayas a perder las llaves</i>: Don't go and lose the keys. (<b>no vayas a + infinitive</b>)",
+     "<i>Que no se te olvide la cédula</i>: Don't forget your ID card."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "With a reason"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tienes fiebre, así que no te levantes</i>: You have a fever, so don't get up.",
+     "<i>Ese cuchillo corta mucho, te puedes hacer daño</i>: That knife is very sharp, you could hurt yourself.",
+     "<i>Está lloviendo mucho, así que ten cuidado al conducir</i>: It's raining hard, so be careful driving."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Formal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Te aviso de que…</i>: I'm warning you that…",
+     "<i>Le informamos de que el suelo puede estar resbaladizo</i>: Please note that the floor may be slippery."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sé cuidado</i> is wrong for be careful. Use <i>tener</i>: <i>Ten cuidado.</i>",
+     "<i>No toca eso</i> is wrong to a friend. Use the subjunctive after <i>no</i>: <i>No toques eso.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Cuidado con el perro, a veces muerde.",
+      "en": "Watch out for the dog, it sometimes bites."
+     },
+     {
+      "x": "Está muy resbaladizo, así que ten cuidado.",
+      "en": "It's very slippery, so be careful."
+     },
+     {
+      "x": "No cruces ahí, no hay semáforo.",
+      "en": "Don't cross there, there's no traffic light."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Watch out for...: Cuidado con… Ojo con…",
+   "Be careful: Ten cuidado.",
+   "Don't touch that: No toques eso.",
+   "It's slippery, so be careful: Está resbaladizo, así que ten cuidado.",
+   "Don't forget...: Que no se te olvide…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What should you keep an eye on?",
+      "options": [
+       "The driver",
+       "Your suitcase",
+       "The ticket"
+      ],
+      "answer": 1,
+      "x": "¡Pilas con la maleta en el bus!",
+      "why": "¡Pilas con...! = watch out for, in Colombia."
+     },
+     {
+      "q": "Why shouldn't you touch it?",
+      "options": [
+       "It's her favourite cup",
+       "It might break",
+       "It's very hot"
+      ],
+      "answer": 2,
+      "x": "No toques eso, está muy caliente.",
+      "why": "Está muy caliente = it's very hot."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Don't go and lose the keys.",
+       "Don't go out without the keys.",
+       "Don't look for the keys."
+      ],
+      "answer": 0,
+      "x": "No vayas a perder las llaves.",
+      "why": "No vayas a + infinitive = don't go and..."
+     },
+     {
+      "q": "Why do you have to be careful?",
+      "options": [
+       "It's dark",
+       "It's hot",
+       "It's slippery"
+      ],
+      "answer": 2,
+      "x": "Está muy resbaloso, así que ten cuidado.",
+      "why": "Resbaloso = slippery."
+     },
+     {
+      "q": "What should you take with you?",
+      "options": [
+       "An umbrella",
+       "Your ID card",
+       "Your keys"
+      ],
+      "answer": 1,
+      "x": "Que no se te olvide la cédula.",
+      "why": "La cédula = the ID card, in Colombia."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Watch out for the dog, it sometimes bites.",
+      "x": "Cuidado con el perro, a veces muerde.",
+      "alts": [
+       "[Ojo|Ten cuidado] con el perro, a veces muerde."
+      ]
+     },
+     {
+      "en": "Don't touch that, it's very hot. (to a friend)",
+      "x": "No toques eso, está muy caliente."
+     },
+     {
+      "en": "It's raining, so drive slowly. (to a friend)",
+      "x": "Está lloviendo, así que maneja despacio.",
+      "alts": [
+       "Está lloviendo, así que maneja con cuidado.",
+       "Está lloviendo, entonces maneja despacio."
+      ]
+     },
+     {
+      "en": "Don't forget your ID card. (to a friend)",
+      "x": "Que no se te olvide la cédula.",
+      "alts": [
+       "No se te olvide la cédula.",
+       "No olvides la cédula."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Don't cross there, there's no traffic light. (to a friend)",
+      "x": "No cruces ahí, no hay semáforo.",
+      "alts": [
+       "No cruces por ahí, no hay semáforo."
+      ]
+     },
+     {
+      "en": "Careful with that knife, it's very sharp. (to a friend)",
+      "x": "Cuidado con ese cuchillo, corta mucho.",
+      "alts": [
+       "[Ojo|Ten cuidado] con ese cuchillo, corta mucho."
+      ]
+     },
+     {
+      "en": "I'm warning you that the bank closes at four. (to a friend)",
+      "x": "Te aviso que el banco cierra a las cuatro.",
+      "alts": [
+       "Te aviso de que el banco cierra a las cuatro."
+      ]
+     },
+     {
+      "en": "Don't go and lose the keys. (to a friend)",
+      "x": "No vayas a perder las llaves."
+     },
+     {
+      "en": "Caution: wet floor.",
+      "x": "Precaución: piso mojado.",
+      "alts": [
+       "Cuidado: piso mojado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend is visiting your city for the first time. Give three warnings. In one of them, give the reason first and then así que.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "cuidado|ojo|pilas",
+        "label": "cuidado, ojo or pilas"
+       },
+       {
+        "type": "containsWord",
+        "word": "así que",
+        "label": "a reason, then así que"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bno [a-záéíóúñ]+(es|as)\\b|que no se te olvide|no vayas a",
+        "label": "don't: no toques, no vayas a"
+       }
+      ],
+      "model": "¡Ojo con el celular en Transmilenio! En la tarde llueve casi siempre, así que lleva un paraguas. Y no camines solo de noche por el centro."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There's a step your friend hasn't seen. What do you say?",
+      "options": [
+       "¡Cuidado en el escalón!",
+       "¡Cuidado con el escalón!",
+       "¡Cuidado al escalón!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"You have a fever, so don't get up\": Tienes fiebre, así que no te ___.",
+      "options": [
+       "levantes",
+       "levantas",
+       "levanta"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Advertir",
+  "_test": [
+   [
+    "What should she watch?|The driver|Her bag on the bus|The price of the ticket",
+    {
+     "q": "What should you keep an eye on?",
+     "options": [
+      "The driver",
+      "Your suitcase",
+      "The ticket"
+     ],
+     "answer": 1,
+     "x": "¡Pilas con la maleta en el bus!",
+     "why": "¡Pilas con...! = watch out for, in Colombia."
+    }
+   ],
+   [
+    "Why shouldn't he touch it?|It's her favourite cup|It's about to break|It's very hot",
+    {
+     "q": "Why shouldn't you touch it?",
+     "options": [
+      "It's her favourite cup",
+      "It might break",
+      "It's very hot"
+     ],
+     "answer": 2,
+     "x": "No toques eso, está muy caliente.",
+     "why": "Está muy caliente = it's very hot."
+    }
+   ],
+   [
+    "What does she mean?|Don't go and lose the keys|Don't go out|Go back and look for the keys",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Don't go and lose the keys.",
+      "Don't go out without the keys.",
+      "Don't look for the keys."
+     ],
+     "answer": 0,
+     "x": "No vayas a perder las llaves.",
+     "why": "No vayas a + infinitive = don't go and..."
+    }
+   ],
+   [
+    "What comes first in this warning?|The order|A threat of a fine|The reason why",
+    {
+     "q": "Why do you have to be careful?",
+     "options": [
+      "It's dark",
+      "It's hot",
+      "It's slippery"
+     ],
+     "answer": 2,
+     "x": "Está muy resbaloso, así que ten cuidado.",
+     "why": "Resbaloso = slippery."
+    }
+   ],
+   [
+    "What mustn't he forget?|His umbrella|His identity card|His house keys",
+    {
+     "q": "What should you take with you?",
+     "options": [
+      "An umbrella",
+      "Your ID card",
+      "Your keys"
+     ],
+     "answer": 1,
+     "x": "Que no se te olvide la cédula.",
+     "why": "La cédula = the ID card, in Colombia."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend is visiting your city for the first time. Give three warnings. In one of them, give the reason first and then así que.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "cuidado|ojo|pilas",
+       "label": "cuidado, ojo or pilas"
+      },
+      {
+       "type": "containsWord",
+       "word": "así que",
+       "label": "a reason, then así que"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bno [a-záéíóúñ]+(es|as)\\b|que no se te olvide|no vayas a",
+       "label": "don't: no toques, no vayas a"
+      }
+     ],
+     "model": "¡Ojo con el celular en Transmilenio! En la tarde llueve casi siempre, así que lleva un paraguas. Y no camines solo de noche por el centro."
+    }
+   ],
+   [
+    "¿Cuál explica el motivo ANTES de advertir?|¡Cuidado!|Tienes fiebre, así que no te levantes.|No te subas ahí.",
+    {
+     "q": "There's a step your friend hasn't seen. What do you say?",
+     "options": [
+      "¡Cuidado en el escalón!",
+      "¡Cuidado con el escalón!",
+      "¡Cuidado al escalón!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"___ con el perro.\" (cuidado)|Cuidado|Cuida|Cuidando",
+    {
+     "q": "\"You have a fever, so don't get up\": Tienes fiebre, así que no te ___.",
+     "options": [
+      "levantes",
+      "levantas",
+      "levanta"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-b1-cortesia": {
+  "id": "task-b1-cortesia",
+  "title": "Practice: messages for five social occasions",
+  "canDo": "congratulate someone, wish them well, make a toast, apologise and tell someone off gently",
+  "intro": "Write five short messages with the usual phrases, and add one detail of your own to each.",
+  "words": [
+   {
+    "x": "¡Felicitaciones!",
+    "en": "Congratulations!"
+   },
+   {
+    "x": "Que te mejores.",
+    "en": "Get well soon."
+   },
+   {
+    "x": "Igualmente.",
+    "en": "Same to you."
+   },
+   {
+    "x": "Lo siento mucho.",
+    "en": "I'm very sorry."
+   },
+   {
+    "x": "No pasa nada.",
+    "en": "It's fine."
+   },
+   {
+    "x": "¡Salud!",
+    "en": "Cheers!"
+   },
+   {
+    "x": "Gracias por todo.",
+    "en": "Thanks for everything."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Congratulate someone.",
+     "Wish someone well, with <i>que</i> + subjunctive.",
+     "Write a toast.",
+     "Apologise for something real. Say what for, give the reason and offer something.",
+     "Tell someone gently that you didn't like something they did."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Felicitaciones por el premio!</i>: Congratulations on the prize!",
+     "<i>Que tengas un viaje increíble</i>: Have an amazing trip.",
+     "<i>¡Por Marta! ¡Salud!</i>: To Marta! Cheers!",
+     "<i>Qué pena por lo del viernes, es que se me olvidó</i>: So sorry about Friday, it's just that I forgot.",
+     "<i>Me parece mal que siempre me lo cuentes tarde</i>: I don't like that you always tell me late.",
+     "<i>Podrías haberme avisado</i>: You could have told me. (<b>podrías</b> or <b>deberías + haber + participle</b>)"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Five messages",
+    "html": "<b>Felicitación:</b> ¡Felicitaciones por el premio! Te lo mereces más que nadie, de verdad.<br><br><b>Buenos deseos:</b> Que tengas un viaje estupendo y que descanses mucho, que falta te hace.<br><br><b>Brindis:</b> Bueno, ¿brindamos? Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud!<br><br><b>Disculpa:</b> Perdona por lo del viernes. Se me pasó completamente, no tengo excusa. ¿Te viene bien que lo dejemos para el jueves?<br><br><b>Reproche:</b> Oye, podrías haberme avisado. No me habría enterado por terceros, que es lo que me ha molestado."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Que tengas un viaje estupendo.",
+      "en": "Have a wonderful trip."
+     },
+     {
+      "x": "Podrías haberme avisado.",
+      "en": "You could have told me."
+     },
+     {
+      "x": "Perdona por lo del viernes.",
+      "en": "Sorry about Friday."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Have a wonderful trip: Que tengas un viaje estupendo.",
+   "You could have told me: Podrías haberme avisado.",
+   "Sorry about Friday: Perdona por lo del viernes.",
+   "To Marta! Cheers!: ¡Por Marta! ¡Salud!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How old is Marta today?",
+      "options": [
+       "Thirty",
+       "Forty",
+       "Fifty"
+      ],
+      "answer": 1,
+      "x": "Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud!",
+      "why": "Cumple cuarenta y no los aparenta = she's turning forty and doesn't look it."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "What a sad Friday.",
+       "So sorry about Friday.",
+       "What a pity it isn't Friday."
+      ],
+      "answer": 1,
+      "x": "Qué pena por lo del viernes.",
+      "why": "In Colombia qué pena = I'm so sorry."
+     },
+     {
+      "q": "What's the problem?",
+      "options": [
+       "You never say anything",
+       "You always say it late",
+       "You told everyone else"
+      ],
+      "answer": 1,
+      "x": "Me parece mal que siempre me lo cuentes tarde.",
+      "why": "Siempre tarde = always late."
+     },
+     {
+      "q": "You're writing to a client you call usted. What do you say?",
+      "options": [
+       "Disculpa la demora. Cuídate mucho.",
+       "Disculpe la demora. Cuídate mucho.",
+       "Disculpe la demora. Cuídese mucho."
+      ],
+      "answer": 2,
+      "why": "Disculpe and cuídese = usted."
+     },
+     {
+      "q": "What is your friend going to do?",
+      "options": [
+       "Travel",
+       "Get married",
+       "Start a job"
+      ],
+      "answer": 0,
+      "x": "Que tengas un viaje increíble.",
+      "why": "Que tengas un viaje increíble = have an amazing trip."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Congratulations on the prize! You deserve it. (to a friend)",
+      "x": "¡Felicitaciones por el premio! Te lo mereces.",
+      "alts": [
+       "¡Felicidades por el premio! Te lo mereces."
+      ]
+     },
+     {
+      "en": "Have an amazing trip. (to a friend)",
+      "x": "Que tengas un viaje increíble.",
+      "alts": [
+       "¡Que tengas un viaje increíble!",
+       "Que tengas un viaje buenísimo."
+      ]
+     },
+     {
+      "en": "So sorry about Friday, it's just that I forgot. (to a friend)",
+      "x": "Qué pena por lo del viernes, es que se me olvidó.",
+      "alts": [
+       "[Perdón|Lo siento] por lo del viernes, es que se me olvidó."
+      ]
+     },
+     {
+      "en": "Next time, tell me before. (to a friend)",
+      "x": "La próxima vez, dime antes.",
+      "alts": [
+       "La próxima vez, avísame antes.",
+       "La próxima vez dime antes."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "To Marta, who turns forty today and doesn't look it. Cheers!",
+      "x": "Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud!",
+      "alts": [
+       "¡Por Marta, que hoy cumple cuarenta y no los aparenta! ¡Salud!"
+      ]
+     },
+     {
+      "en": "Is Thursday good for you? (to a friend)",
+      "x": "¿Te sirve el jueves?",
+      "alts": [
+       "¿Te queda bien el jueves?",
+       "¿Te parece bien el jueves?"
+      ]
+     },
+     {
+      "en": "Thanks for everything.",
+      "x": "Gracias por todo.",
+      "alts": [
+       "Muchas gracias por todo."
+      ]
+     },
+     {
+      "en": "I don't think it's right to find out from other people.",
+      "x": "Me parece mal enterarme por otros.",
+      "alts": [
+       "Me parece mal enterarme por otras personas."
+      ]
+     },
+     {
+      "en": "Rest a lot, you need it. (to a friend)",
+      "x": "Descansa mucho, que te hace falta.",
+      "alts": [
+       "Descansa mucho, lo necesitas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write the five messages: congratulate someone, wish someone well, make a toast, apologise for something real, and tell someone off gently. Two or three lines each.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "felicitaciones|felicidades|bien hecho",
+        "label": "congratulations: felicitaciones"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bque (te|le) [a-záéíóúñ]+|\\bque (tengas|descanses)",
+        "label": "a wish: que tengas, que descanses"
+       },
+       {
+        "type": "regex",
+        "pattern": "salud|brindo|brindemos|brindis",
+        "label": "a toast: salud"
+       },
+       {
+        "type": "containsWord",
+        "word": "es que",
+        "label": "the reason for the apology: es que"
+       },
+       {
+        "type": "regex",
+        "pattern": "(me parece mal|no está bien|está mal) que",
+        "label": "me parece mal que, no está bien que"
+       }
+      ],
+      "model": "¡Felicitaciones por el premio, Andrea! Te lo mereces más que nadie. Que tengas un viaje increíble y que descanses mucho, que te hace falta. Bueno, ¿brindamos? Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud! Qué pena por lo del viernes. Es que se me olvidó por completo, no tengo excusa. ¿Te sirve el jueves? Oye, me parece mal que siempre me entere de tus planes por otros. La próxima vez, cuéntame tú, ¿sí?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Have a wonderful trip\": Que ___ un viaje estupendo.",
+      "options": [
+       "tengas",
+       "tienes",
+       "tener"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Your friend cancelled and you found out too late. What do you say?",
+      "options": [
+       "Te lo mereces.",
+       "Podrías haberme avisado.",
+       "Perdona por lo del viernes."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Escribe en cinco ocasiones sociales",
+  "_test": [
+   [
+    "Which text is this?|An apology|A birthday toast|A gentle reproach",
+    {
+     "q": "How old is Marta today?",
+     "options": [
+      "Thirty",
+      "Forty",
+      "Fifty"
+     ],
+     "answer": 1,
+     "x": "Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud!",
+     "why": "Cumple cuarenta y no los aparenta = she's turning forty and doesn't look it."
+    }
+   ],
+   [
+    "What does this apology still need?|A toast to close it|A reason|A sign-off with a kiss",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "What a sad Friday.",
+      "So sorry about Friday.",
+      "What a pity it isn't Friday."
+     ],
+     "answer": 1,
+     "x": "Qué pena por lo del viernes.",
+     "why": "In Colombia qué pena = I'm so sorry."
+    }
+   ],
+   [
+    "Is this reproach about a habit?|No, it was only last week|Yes, every time|It's about something next year",
+    {
+     "q": "What's the problem?",
+     "options": [
+      "You never say anything",
+      "You always say it late",
+      "You told everyone else"
+     ],
+     "answer": 1,
+     "x": "Me parece mal que siempre me lo cuentes tarde.",
+     "why": "Siempre tarde = always late."
+    }
+   ],
+   [
+    "Which of the five is this?|The wish for the trip|The apology for Friday|The reproach",
+    {
+     "q": "What is your friend going to do?",
+     "options": [
+      "Travel",
+      "Get married",
+      "Start a job"
+     ],
+     "answer": 0,
+     "x": "Que tengas un viaje increíble.",
+     "why": "Que tengas un viaje increíble = have an amazing trip."
+    }
+   ],
+   [
+    "What's wrong with this message to a client?|There's no apology|It's too long|It mixes usted and tú",
+    {
+     "q": "You're writing to a client you call usted. What do you say?",
+     "options": [
+      "Disculpa la demora. Cuídate mucho.",
+      "Disculpe la demora. Cuídate mucho.",
+      "Disculpe la demora. Cuídese mucho."
+     ],
+     "answer": 2,
+     "why": "Disculpe and cuídese = usted."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write the five messages: congratulate someone, wish someone well, make a toast, apologise for something real, and tell someone off gently. Two or three lines each.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "felicitaciones|felicidades|bien hecho",
+       "label": "congratulations: felicitaciones"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bque (te|le) [a-záéíóúñ]+|\\bque (tengas|descanses)",
+       "label": "a wish: que tengas, que descanses"
+      },
+      {
+       "type": "regex",
+       "pattern": "salud|brindo|brindemos|brindis",
+       "label": "a toast: salud"
+      },
+      {
+       "type": "containsWord",
+       "word": "es que",
+       "label": "the reason for the apology: es que"
+      },
+      {
+       "type": "regex",
+       "pattern": "(me parece mal|no está bien|está mal) que",
+       "label": "me parece mal que, no está bien que"
+      }
+     ],
+     "model": "¡Felicitaciones por el premio, Andrea! Te lo mereces más que nadie. Que tengas un viaje increíble y que descanses mucho, que te hace falta. Bueno, ¿brindamos? Por Marta, que hoy cumple cuarenta y no los aparenta. ¡Salud! Qué pena por lo del viernes. Es que se me olvidó por completo, no tengo excusa. ¿Te sirve el jueves? Oye, me parece mal que siempre me entere de tus planes por otros. La próxima vez, cuéntame tú, ¿sí?"
+    }
+   ],
+   [
+    "Good wishes take which form?|Que + subjunctive|Que + indicative|Que + infinitive",
+    {
+     "q": "\"Have a wonderful trip\": Que ___ un viaje estupendo.",
+     "options": [
+      "tengas",
+      "tienes",
+      "tener"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which is a gentle reproach?|Podrías haberme avisado.|No me avisaste.|Nunca me avisas.",
+    {
+     "q": "Your friend cancelled and you found out too late. What do you say?",
+     "options": [
+      "Te lo mereces.",
+      "Podrías haberme avisado.",
+      "Perdona por lo del viernes."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Courtesy and celebrations",
+  "goal": "I can congratulate someone, apologise, wish them well and warn them.",
+  "canDo": [
+   "congratulate someone and wish them well",
+   "greet people and reply, in speech and in writing",
+   "apologise, explain why and accept an apology",
+   "tell someone gently that you are unhappy with them",
+   "warn someone"
+  ]
+ }
+}

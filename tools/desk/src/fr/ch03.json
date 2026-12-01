@@ -15,7 +15,7 @@
    "id": "a1-03-l1",
    "title": "Everyday verbs",
    "canDo": "say what you do, where you live and work; use any regular -er verb in the present; say we with on",
-   "intro": "Most French verbs end in -er, and they all work the same way. Learn one and you can use hundreds. You take off the -er, add an ending that matches who is doing the action, and that is the whole present tense. There is only one present in French: it means both I speak and I am speaking. Here you meet nine very common verbs and the endings that go with them.",
+   "intro": "Most French verbs end in -er. For the present, take off -er and add an ending. The present means both I speak and I am speaking.",
    "words": [
     {
      "x": "parler",
@@ -81,7 +81,7 @@
     },
     {
      "t": "p",
-     "html": "Take <b>parler</b> ('to speak'). Remove <b>-er</b> to get <b>parl-</b>, then add the ending for each person."
+     "html": "<i>parler</i> (to speak): <b>parl- + ending</b>"
     },
     {
      "t": "table",
@@ -135,7 +135,7 @@
     },
     {
      "t": "p",
-     "html": "Four of the six forms sound exactly the same: <i>je parle, tu parles, il parle, ils parlent</i>. The endings -e, -es and -ent are written but never heard, so you cannot hear who is speaking from the verb. Before a vowel or a silent h, <b>je</b> becomes <b>j'</b>: <i>j'habite, j'écoute, j'arrive</i>."
+     "html": "The endings -e, -es and -ent are silent, so <i>je parle, tu parles, il parle, ils parlent</i> all sound the same. Before a vowel or a silent h, <b>je</b> becomes <b>j'</b>: <i>j'habite</i> (I live), <i>j'écoute</i> (I listen)."
     },
     {
      "t": "ex",
@@ -160,15 +160,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> there is no 'am' or 'are' in front. Say <i>je parle</i>, not <i>je suis parler</i>. The same form means I speak and I am speaking."
+     "html": "<b>Watch out:</b> <i>je suis parler</i> is wrong for I am speaking. Say <i>je parle.</i>"
     },
     {
      "t": "h",
-     "text": "Verbs that need no little word"
+     "text": "Verbs and prepositions"
     },
     {
      "t": "p",
-     "html": "In English you look <i>at</i> a thing, look <i>for</i> a thing and listen <i>to</i> it. In French the verb takes the thing directly. But <b>habiter</b> uses <b>à</b> before a town."
+     "html": "<i>Regarder</i>, <i>chercher</i> and <i>écouter</i> have no word for at, for or to. <i>Habiter</i> takes <b>à</b> before a town."
     },
     {
      "t": "table",
@@ -204,23 +204,23 @@
     },
     {
      "t": "h",
-     "text": "We, and the sound of ils"
+     "text": "On and nous"
     },
     {
      "t": "p",
-     "html": "In everyday speech, <b>on</b> means we and takes the <i>il</i> form: <i>on parle anglais</i>. <b>Nous</b> is for writing and careful speech: <i>nous parlons anglais</i>. Choose one for the same people in a sentence, never both. When a verb starts with a vowel, <b>ils</b> and <b>elles</b> link with a z sound: <i>ils habitent</i> has a z, but <i>il habite</i> has none."
+     "html": "Both mean we. People say <i>on</i>, with the <i>il</i> form: <i>on parle anglais</i> (we speak English). <i>Nous</i> is for writing and formal speech: <i>nous parlons anglais</i>."
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>ils parlent</i> sounds just like <i>il parle</i>. When you write, check the subject: one person or several? The -ent is silent but required."
+     "html": "Before a vowel or a silent h, the s of <i>ils</i> and <i>elles</i> is said like z: <i>ils habitent</i> (they live), but <i>il habite</i> (he lives) has no z. <i>Ils parlent</i> and <i>il parle</i> sound the same."
     }
    ],
    "rules": [
-    "-er verbs: -e, -es, -e, -ons, -ez, -ent; j' before a vowel or silent h",
-    "one present: I speak and I am speaking",
-    "regarder, chercher, écouter take no little word",
-    "habiter à + town",
-    "on = we in speech, takes the il form"
+    "-er verbs: -e, -es, -e, -ons, -ez, -ent",
+    "I speak, I am speaking: je parle",
+    "look at, look for, listen to: regarder, chercher, écouter",
+    "live in + town: habiter à",
+    "we: on + il form, or nous"
    ],
    "sets": [
     {
@@ -289,7 +289,7 @@
         "Je suis chercher une clé."
        ],
        "answer": 0,
-       "why": "Chercher takes the thing directly, and there is no am."
+       "why": "Chercher = to look for."
       },
       {
        "q": "She lives in Besançon.",
@@ -299,7 +299,7 @@
         "Elle est habite à Besançon."
        ],
        "answer": 1,
-       "why": "Habiter takes à before a town."
+       "why": "Live in a town = habiter à."
       },
       {
        "q": "We listen to the music.",
@@ -309,7 +309,7 @@
         "Nous écoutons la musique."
        ],
        "answer": 2,
-       "why": "Nous goes with -ons, and écouter takes no little word."
+       "why": "Écouter = to listen to, and nous goes with -ons."
       },
       {
        "q": "The children speak English.",
@@ -319,10 +319,10 @@
         "Les enfants parlons anglais."
        ],
        "answer": 0,
-       "why": "A plural subject takes -ent."
+       "why": "The children = they, so -ent."
       },
       {
-       "q": "Do you (to a friend) work here?",
+       "q": "Do you work here? (to a friend)",
        "options": [
         "Tu travaille ici ?",
         "Tu travailles ici ?",
@@ -339,7 +339,7 @@
         "Je regarde l'horloge."
        ],
        "answer": 2,
-       "why": "Regarder takes the thing directly."
+       "why": "Regarder = to look at."
       },
       {
        "q": "We speak a little English (use on).",
@@ -349,7 +349,7 @@
         "On parlez un peu anglais."
        ],
        "answer": 0,
-       "why": "On takes the il form."
+       "why": "On takes the il form: parle."
       }
      ]
     },
@@ -376,7 +376,7 @@
        ]
       },
       {
-       "en": "Are you (to a stranger) looking for the key?",
+       "en": "Are you looking for the key? (to a stranger)",
        "x": "Vous cherchez la clé ?",
        "alts": [
         "Est-ce que vous cherchez la clé ?",
@@ -434,9 +434,9 @@
   },
   {
    "id": "a1-03-l2",
-   "title": "Not, and not any",
-   "canDo": "say what you do not do; say I do not have a brother, with de; say what you like and dislike",
-   "intro": "To say no to a verb, French wraps it: ne goes before the verb and pas goes after it. A small change follows: after pas, un, une and des turn into de. Then you will say what you like and hate, with three verbs: aimer, adorer, détester. You will also meet si, the special yes that answers a question with a no in it.",
+   "title": "Saying not, and what you like",
+   "canDo": "say what you don't do and don't have; say what you like and dislike",
+   "intro": "For not, use ne + verb + pas. After pas, un, une and des become de. You can also say what you like with aimer, adorer and détester.",
    "words": [
     {
      "x": "aimer",
@@ -502,30 +502,35 @@
     },
     {
      "t": "p",
-     "html": "Put <b>ne</b> before the verb and <b>pas</b> after it. Before a vowel or a silent h, <b>ne</b> becomes <b>n'</b>."
+     "html": "<b>ne + verb + pas</b>. Before a vowel or a silent h, <b>ne</b> becomes <b>n'</b>."
     },
     {
      "t": "table",
      "head": [
       "Yes",
-      "No"
+      "No",
+      "The no means"
      ],
      "rows": [
       [
        "Je parle anglais.",
-       "Je ne parle pas anglais."
+       "Je ne parle pas anglais.",
+       "I don't speak English."
       ],
       [
        "Tu habites ici.",
-       "Tu n'habites pas ici."
+       "Tu n'habites pas ici.",
+       "You don't live here."
       ],
       [
        "Nous cherchons la clé.",
-       "Nous ne cherchons pas la clé."
+       "Nous ne cherchons pas la clé.",
+       "We aren't looking for the key."
       ],
       [
        "Elle travaille.",
-       "Elle ne travaille pas."
+       "Elle ne travaille pas.",
+       "She isn't working."
       ]
      ],
      "targetCols": [
@@ -535,7 +540,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> do not drop <i>ne</i> in writing. In speech you will hear <i>je sais pas</i> (I don't know) or <i>j'aime pas</i>, with ne dropped. You will hear it all the time. Recognise it, but write <i>ne</i>."
+     "html": "In speech people often drop <i>ne</i>: <i>j'aime pas</i> (I don't like), <i>je sais pas</i> (I don't know). Write it."
     },
     {
      "t": "h",
@@ -543,47 +548,58 @@
     },
     {
      "t": "p",
-     "html": "Say what you do not have, and un, une, des turn into <b>de</b> (or <b>d'</b> before a vowel). The idea is none of them, so there is nothing left to count. But after <b>être</b> nothing changes: you are not naming what exists, you are saying what it is. <b>le, la, les</b> never change."
+     "html": "After <b>pas</b>, <i>un, une</i> and <i>des</i> become <b>de</b> (<b>d'</b> before a vowel). After <i>être</i> they stay the same. <i>Le, la</i> and <i>les</i> always stay the same."
     },
     {
      "t": "table",
      "head": [
       "Yes",
-      "No"
+      "No",
+      "The no means"
      ],
      "rows": [
       [
        "J'ai un frère.",
-       "Je n'ai pas de frère."
+       "Je n'ai pas de frère.",
+       "I don't have a brother."
       ],
       [
        "J'ai des clés.",
-       "Je n'ai pas de clés."
+       "Je n'ai pas de clés.",
+       "I don't have any keys."
       ],
       [
        "Il y a une clé.",
-       "Il n'y a pas de clé."
+       "Il n'y a pas de clé.",
+       "There is no key."
       ],
       [
        "C'est un problème.",
-       "Ce n'est pas un problème."
+       "Ce n'est pas un problème.",
+       "It isn't a problem."
       ],
       [
        "J'aime le café.",
-       "Je n'aime pas le café."
+       "Je n'aime pas le café.",
+       "I don't like coffee."
       ]
      ],
      "targetCols": [
+      0,
       1
      ]
     },
     {
      "t": "h",
-     "text": "Liking and hating"
+     "text": "Likes and dislikes"
     },
     {
-     "t": "p",
-     "html": "<b>Aimer, adorer, détester</b> go with <b>le, la, les</b> when you speak of things in general. You need the little word: <i>J'aime le thé</i> means I like tea. After them you can put a verb in <b>-er</b> as it stands: <i>J'aime marcher</i>. <b>Beaucoup</b> goes after the verb: <i>J'aime beaucoup la musique</i>."
+     "t": "list",
+     "items": [
+      "<b>aimer, adorer, détester + le, la, les + noun</b>: <i>J'aime le thé</i>, I like tea.",
+      "<b>aimer, adorer, détester + infinitive</b> (the basic form of a verb: marcher, to walk): <i>J'aime marcher</i>, I like walking.",
+      "<b>aimer beaucoup</b>: to like a lot. <i>Beaucoup</i> goes straight after the verb."
+     ]
     },
     {
      "t": "ex",
@@ -607,20 +623,24 @@
      ]
     },
     {
+     "t": "h",
+     "text": "Oui and si"
+    },
+    {
      "t": "p",
-     "html": "A question with a no in it is answered with <b>si</b> when the answer is yes: <i>Tu n'aimes pas le café ? Si, j'aime le café.</i> Use <b>oui</b> after a question without a no."
+     "html": "Both mean yes. <i>Si</i> answers a question with not in it: <i>Tu n'aimes pas le café ? Si, j'aime le café.</i> (Don't you like coffee? Yes, I do like coffee.)"
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>j'aime café</i> is wrong. French wants the little word: <i>j'aime le café</i>. And <i>beaucoup</i> never goes before the verb."
+     "html": "<b>Watch out:</b> <i>J'aime café</i> is wrong. I like coffee is <i>J'aime <b>le</b> café.</i>"
     }
    ],
    "rules": [
-    "ne (n') + verb + pas",
-    "after pas: un, une, des become de or d' (but not after être)",
-    "le, la, les never change after pas",
-    "aimer, adorer, détester + le, la, les or an infinitive",
-    "si answers a question with a no in it"
+    "not: ne (n') + verb + pas",
+    "after pas: un, une, des become de (d'), but not after être",
+    "I like tea: j'aime le thé",
+    "I like walking: j'aime marcher",
+    "yes, to a question with not: si"
    ],
    "sets": [
     {
@@ -700,27 +720,27 @@
         "Ce n'est pas un problème."
        ],
        "answer": 2,
-       "why": "After être, un stays."
+       "why": "After être, un stays: pas un."
       },
       {
-       "q": "Someone asks « Tu n'aimes pas le café ? » You do like it. Which answer?",
+       "q": "Someone asks « Tu n'aimes pas le café ? ». You do like it. What do you say?",
        "options": [
         "Si, j'aime le café.",
         "Oui, j'aime le café.",
         "Non, j'aime le café."
        ],
        "answer": 0,
-       "why": "Si answers a question with a no in it."
+       "why": "The question has not in it, so yes = si."
       },
       {
-       "q": "Someone asks « Tu aimes le thé ? » You do like it. Which answer?",
+       "q": "Someone asks « Tu aimes le thé ? ». You do like it. What do you say?",
        "options": [
         "Si, j'aime le thé.",
         "Oui, j'aime le thé.",
         "Non, j'aime le thé."
        ],
        "answer": 1,
-       "why": "The question has no ne ... pas in it, so oui."
+       "why": "The question has no not in it, so yes = oui."
       },
       {
        "q": "I like coffee a lot.",
@@ -730,7 +750,7 @@
         "J'aime beaucoup le café."
        ],
        "answer": 2,
-       "why": "Beaucoup goes straight after the verb, and le stays."
+       "why": "Beaucoup goes straight after the verb, then le café."
       },
       {
        "q": "She does not live here.",
@@ -750,7 +770,7 @@
         "J'adore le marcher."
        ],
        "answer": 1,
-       "why": "After adorer you can use the infinitive as it stands."
+       "why": "Adorer + infinitive: marcher."
       }
      ]
     },
@@ -830,12 +850,12 @@
   {
    "id": "a1-03-l3",
    "title": "Asking questions",
-   "canDo": "ask yes or no questions three ways; ask who, where, when, how, why, how many, what; count from thirty to sixty-nine",
-   "intro": "A question can be as simple as a rising voice at the end of a sentence. This lesson adds two more ways to ask: est-ce que in front, and the question word at the end, which is what people say all the time. You will meet the seven question words you need most, learn to answer why with parce que, and count from thirty to sixty-nine so you can give a phone number or an address.",
+   "canDo": "ask yes or no questions; ask who, where, when, how, why, how many and what; count from thirty to sixty-nine",
+   "intro": "Two ways to ask: say the sentence with your voice going up, or put est-ce que in front. Both work with question words too. The numbers from thirty to sixty-nine are here as well.",
    "words": [
     {
      "x": "est-ce que",
-     "en": "(opens a yes or no question)"
+     "en": "(starts a question)"
     },
     {
      "x": "qu'est-ce que",
@@ -897,26 +917,30 @@
     },
     {
      "t": "p",
-     "html": "There are three shapes you can use now. The first is the one you know: say the sentence with a rising voice. The second puts <b>est-ce que</b> at the front (<b>est-ce qu'</b> before a vowel) and leaves the sentence as it is. The third is spoken: the question word moves to the end."
+     "html": "Say a statement with your voice going up, or put <b>est-ce que</b> in front (<b>est-ce qu'</b> before a vowel). The word order stays the same."
     },
     {
      "t": "table",
      "head": [
-      "Rising voice",
-      "With est-ce que"
+      "Voice going up",
+      "With est-ce que",
+      "Means"
      ],
      "rows": [
       [
        "Tu parles anglais ?",
-       "Est-ce que tu parles anglais ?"
+       "Est-ce que tu parles anglais ?",
+       "Do you speak English?"
       ],
       [
        "Vous habitez ici ?",
-       "Est-ce que vous habitez ici ?"
+       "Est-ce que vous habitez ici ?",
+       "Do you live here?"
       ],
       [
        "Elle travaille ?",
-       "Est-ce qu'elle travaille ?"
+       "Est-ce qu'elle travaille ?",
+       "Is she working?"
       ]
      ],
      "targetCols": [
@@ -925,19 +949,19 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> after <i>est-ce que</i> the order is the same as in a statement: <i>Est-ce que tu parles</i>, not <i>est-ce que parles tu</i>."
-    },
-    {
      "t": "h",
      "text": "Question words"
+    },
+    {
+     "t": "p",
+     "html": "In everyday speech the question word often goes at the end. With <b>est-ce que</b> it goes first."
     },
     {
      "t": "table",
      "head": [
       "Word",
       "Means",
-      "At the end",
+      "At the end (spoken)",
       "With est-ce que"
      ],
      "rows": [
@@ -978,7 +1002,7 @@
        "Combien de frères est-ce que tu as ?"
       ],
       [
-       "qu'est-ce que",
+       "quoi, qu'est-ce que",
        "what",
        "Tu cherches quoi ?",
        "Qu'est-ce que tu cherches ?"
@@ -989,8 +1013,11 @@
      ]
     },
     {
-     "t": "p",
-     "html": "When 'what' moves to the end it becomes <b>quoi</b>: <i>Tu cherches quoi ?</i> Answer <b>pourquoi</b> with <b>parce que</b> ('because'): <i>Parce qu'elle travaille ici.</i> Before a vowel it becomes <b>parce qu'</b>. <b>Quel</b> and <b>quelle</b> mean 'which' or 'what'. They stand before a noun or before <i>est</i> and agree with the noun: <i>quel numéro, quelle adresse</i>."
+     "t": "list",
+     "items": [
+      "<b>parce que</b>, <b>parce qu'</b> before a vowel: because. <i>Parce qu'elle travaille ici</i>, Because she works here.",
+      "<b>quel</b> (masculine), <b>quelle</b> (feminine): which, what. They go before a noun or before <i>est</i>: <i>quel numéro</i> (which number), <i>quelle adresse</i> (which address)."
+     ]
     },
     {
      "t": "ex",
@@ -1015,11 +1042,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>où</i> (where) has a grave accent, and <i>ou</i> without it means 'or'. Watch <i>qu'est-ce que</i> too: <i>que tu cherches ?</i> is not a question, and <i>pourquoi</i> and <i>parce que</i> are not the same word."
+     "html": "<b>Watch out:</b> <i>où</i> with an accent is where. <i>Ou</i> without it is or."
     },
     {
      "t": "h",
-     "text": "Thirty to sixty-nine"
+     "text": "Numbers from 30 to 69"
     },
     {
      "t": "table",
@@ -1067,14 +1094,14 @@
     },
     {
      "t": "p",
-     "html": "Say <b>et un</b> for 31, 41, 51 and 61: <i>quarante et un</i>. For the others, add the units with a hyphen: <i>trente-deux, cinquante-six</i>."
+     "html": "31, 41, 51 and 61 have <b>et un</b>: <i>quarante et un</i> (41). The others have a hyphen: <i>cinquante-six</i> (56)."
     }
    ],
    "rules": [
-    "rising voice, est-ce que, or the question word at the end",
-    "qui, où, quand, comment, pourquoi, combien de, qu'est-ce que",
-    "parce que (parce qu') answers pourquoi",
-    "quel / quelle agrees with the noun",
+    "Do you speak English?: Tu parles anglais ? or Est-ce que tu parles anglais ?",
+    "who, where, when, how, why: qui, où, quand, comment, pourquoi",
+    "how many, what: combien de, qu'est-ce que",
+    "because: parce que (parce qu')",
     "30 trente, 40 quarante, 50 cinquante, 60 soixante"
    ],
    "sets": [
@@ -1083,57 +1110,57 @@
      "title": "Pick the right question word",
      "items": [
       {
-       "q": "You ask where someone lives. Which question?",
+       "q": "You want to know where someone lives. What do you ask?",
        "options": [
         "Quand est-ce que tu habites ?",
         "Pourquoi est-ce que tu habites ?",
         "Où est-ce que tu habites ?"
        ],
        "answer": 2,
-       "why": "Où asks where."
+       "why": "Où = where."
       },
       {
-       "q": "You ask when someone arrives. Which?",
+       "q": "You want to know when someone arrives. What do you ask?",
        "options": [
         "Quand est-ce que tu arrives ?",
         "Où est-ce que tu arrives ?",
         "Comment est-ce que tu arrives ?"
        ],
        "answer": 0,
-       "why": "Quand asks when."
+       "why": "Quand = when."
       },
       {
-       "q": "The answer: « Parce que j'aime la musique. » Which question?",
+       "q": "The answer is « Parce que j'aime la musique. » What was the question?",
        "options": [
         "Où est-ce que tu écoutes la musique ?",
         "Pourquoi est-ce que tu écoutes la musique ?",
         "Quand est-ce que tu écoutes la musique ?"
        ],
        "answer": 1,
-       "why": "Parce que answers pourquoi."
+       "why": "Pourquoi = why, parce que = because."
       },
       {
-       "q": "You ask how many brothers someone has. Which?",
+       "q": "You want to know how many brothers someone has. What do you ask?",
        "options": [
         "Tu as pourquoi des frères ?",
         "Tu as comment de frères ?",
         "Tu as combien de frères ?"
        ],
        "answer": 2,
-       "why": "Combien de means how many."
+       "why": "Combien de = how many."
       },
       {
-       "q": "You ask what someone looks for. Which?",
+       "q": "You want to know what someone is looking for. What do you ask?",
        "options": [
         "Qu'est-ce que tu cherches ?",
         "Est-ce que tu cherches ?",
         "Que tu cherches ?"
        ],
        "answer": 0,
-       "why": "Qu'est-ce que means what."
+       "why": "Qu'est-ce que = what."
       },
       {
-       "q": "You ask which number it is. Which?",
+       "q": "\"What is the number?\": which one?",
        "options": [
         "Quelle est le numéro ?",
         "Quel est le numéro ?",
@@ -1143,7 +1170,7 @@
        "why": "Numéro is masculine, so quel."
       },
       {
-       "q": "You ask which address it is. Which?",
+       "q": "\"What is the address?\": which one?",
        "options": [
         "Quel est l'adresse ?",
         "Qu'est-ce que l'adresse ?",
@@ -1153,14 +1180,14 @@
        "why": "Adresse is feminine, so quelle."
       },
       {
-       "q": "You ask who it is. Which?",
+       "q": "You want to know who it is. What do you ask?",
        "options": [
         "Qui est-ce ?",
         "Où est-ce ?",
         "Qu'est-ce ?"
        ],
        "answer": 0,
-       "why": "Qui is who."
+       "why": "Qui = who."
       }
      ]
     },
@@ -1211,7 +1238,7 @@
         "parce que"
        ],
        "en": "Why? Because I am looking for a key.",
-       "why": "Parce que answers pourquoi."
+       "why": "Parce que = because."
       },
       {
        "q": "___ tu cherches ? (what)",
@@ -1223,19 +1250,19 @@
        "why": "Qu'est-ce que means what."
       },
       {
-       "q": "___ tu parles anglais ? (yes or no, three words)",
+       "q": "___ tu parles anglais ? (three words)",
        "x": "Est-ce que",
        "alts": [
         "est-ce que"
        ],
        "en": "Do you speak English?",
-       "why": "Est-ce que opens a yes or no question."
+       "why": "Est-ce que + statement makes a yes or no question."
       },
       {
-       "q": "Samia ___ comment ? (what is her name, at the end)",
+       "q": "Samia ___ comment ? (what is her name)",
        "x": "s'appelle",
        "en": "What is Samia called?",
-       "why": "She is elle, so s'appelle."
+       "why": "Elle s'appelle = her name is."
       }
      ]
     },

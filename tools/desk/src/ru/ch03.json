@@ -14,8 +14,8 @@
   {
    "id": "a1-03-l1",
    "title": "Letters 3",
-   "canDo": "read every letter of the alphabet, including the soft and hard signs, and spot the stressed vowel",
-   "intro": "Seven letters finish the alphabet: ы, э, ю, я, ё and two signs that make no sound of their own, ь and ъ. The vowels come in hard and soft pairs, and the soft one either adds a y or softens the consonant before it. You will also hear what happens to е and я without the stress. After this you can read any Russian line aloud when its stress is marked.",
+   "canDo": "read every letter of the Russian alphabet, including the soft and hard signs",
+   "intro": "These are the last seven letters: ы, э, ю, я, ё and two signs with no sound of their own, ь and ъ. You also see how unstressed е and я are said.",
    "words": [
     {
      "x": "ты",
@@ -148,7 +148,7 @@
     },
     {
      "t": "p",
-     "html": "Five vowel sounds each have two letters, a hard one and a soft one. At the start of a word, after a vowel, or after ь or ъ, the soft one begins with a y sound: <b>моя́</b>, <b>юг</b>. After a consonant it adds no full y; it softens the consonant: <b>тётя</b>. <b>И</b> never adds a y."
+     "html": "Five vowel sounds have two letters, a hard one and a soft one:"
     },
     {
      "t": "table",
@@ -187,15 +187,38 @@
     },
     {
      "t": "p",
-     "html": "<b>Ь</b> softens the consonant before it. Leave it out and you may say another word: <b>мать</b> is mother, but without its ь it is checkmate. <b>Ъ</b> is rare. It marks a break before a soft vowel, so the y is heard: <b>подъе́зд</b> is <i>padyést</i>."
+     "html": "At the start of a word, after a vowel, and after ь or ъ, the soft letter begins with a y: <b>моя́</b> (my) is <i>mayá</i>. After a consonant it softens the consonant: <b>тётя</b> (aunt). <b>И</b> never adds a y."
     },
     {
      "t": "h",
-     "text": "Unstressed е and я, and a voice that spreads"
+     "text": "The two signs"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ь</b> softens the consonant before it. <b>Мать</b> is mother, but <b>мат</b> is checkmate.",
+      "<b>ъ</b> is rare. It keeps the consonant and the vowel apart, so you hear the y: <b>подъе́зд</b> is <i>padyést</i>."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Unstressed е and я"
     },
     {
      "t": "p",
-     "html": "Without the stress, <b>е</b> and <b>я</b> weaken to a short <i>i</i>: <b>язы́к</b> is <i>yizýk</i>, <b>сестра́</b> is <i>sistrá</i> and <b>семья́</b> is <i>simyá</i>. At the end of a word я stays a weak <i>ya</i>: <b>тётя</b>. Consonants copy the voice of the next one: the к of <b>вокза́л</b> becomes g before з, <i>vagzál</i>, and the в of <b>вто́рник</b> (Tuesday) becomes f before т, <i>ftórnik</i>."
+     "html": "Without the stress, <b>е</b> and <b>я</b> are a short <i>i</i>: <b>язы́к</b> (language) is <i>yizýk</i> and <b>семья́</b> (family) is <i>simyá</i>. At the end of a word, я is a weak <i>ya</i>: <b>тётя</b>."
+    },
+    {
+     "t": "h",
+     "text": "Two consonants together"
+    },
+    {
+     "t": "p",
+     "html": "A consonant can change before another one. In <b>вокза́л</b> (station) the к is said g before з: <i>vagzál</i>. In <b>вто́рник</b> (Tuesday) the в is said f before т: <i>ftórnik</i>."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -234,14 +257,15 @@
     },
     {
      "t": "note",
-     "html": "In italics and handwriting some letters change shape: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. You will see this on menus and signs. Russians usually print <b>ё</b> as plain е; this course keeps the dots, because ё carries the stress."
+     "html": "In italics and handwriting some letters change shape, for example on menus and signs: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. Russians usually print <b>ё</b> as е, but here it keeps its dots."
     }
    ],
    "rules": [
     "ы is a deep i, э is e, ю is yu, я is ya, ё is yo.",
-    "Ь softens the consonant before it, Ъ keeps it apart.",
+    "ь softens the consonant before it.",
+    "ъ keeps the consonant and the vowel apart.",
     "Unstressed е and я are said i.",
-    "Ё is always stressed."
+    "ё is always stressed."
    ],
    "sets": [
     {
@@ -260,17 +284,17 @@
        "why": "Ы is the deep sound. И is ee."
       },
       {
-       "q": "What does Э make?",
+       "q": "Which sound does Э make?",
        "options": [
         "ee, as in see",
         "e, as in met",
         "a, as in cat"
        ],
        "answer": 1,
-       "why": "Э is a plain e. Е is ye."
+       "why": "Э is e. Е is ye."
       },
       {
-       "q": "What does Я make?",
+       "q": "Which sound does Я make?",
        "options": [
         "yu, as in you",
         "yo, as in yonder",
@@ -280,34 +304,34 @@
        "why": "Я is ya."
       },
       {
-       "q": "What does Ё always do?",
+       "q": "Which letter is always stressed?",
        "options": [
-        "It carries the stress",
-        "It is never stressed",
-        "It is silent"
+        "Ё",
+        "Ю",
+        "Я"
        ],
        "answer": 0,
        "why": "Ё is always stressed."
       },
       {
-       "q": "What does the soft sign Ь do?",
+       "q": "Which letter softens the consonant before it and has no sound?",
        "options": [
-        "Is said like ee",
-        "Softens the letter before it",
-        "Makes the vowel long"
+        "Ъ",
+        "Ь",
+        "Ы"
        ],
        "answer": 1,
-       "why": "Ь has no sound; it softens."
+       "why": "Ь is the soft sign: мать."
       },
       {
-       "q": "What does the hard sign Ъ do?",
+       "q": "How is подъе́зд said?",
        "options": [
-        "Softens the consonant before it",
-        "Is said like a short ee",
-        "Separates a consonant and a vowel"
+        "pazhést",
+        "padést",
+        "padyést"
        ],
        "answer": 2,
-       "why": "Ъ marks a break."
+       "why": "After ъ you hear the y of е."
       },
       {
        "q": "What does this word mean?",
@@ -317,7 +341,7 @@
         "floor"
        ],
        "answer": 0,
-       "why": "Подъе́зд is the entrance of a block.",
+       "why": "подъе́зд = entrance to a block of flats.",
        "x": "подъе́зд",
        "tr": "padyést"
       },
@@ -329,7 +353,7 @@
         "south"
        ],
        "answer": 1,
-       "why": "Язы́к is language, said yizýk.",
+       "why": "язы́к = language or tongue.",
        "x": "язы́к",
        "tr": "yizýk"
       }
@@ -483,8 +507,8 @@
   {
    "id": "a1-03-l2",
    "title": "Here and there",
-   "canDo": "ask where something is and answer with здесь, там, спра́ва, сле́ва or до́ма, and join ideas with и, а and но",
-   "intro": "Где means where. You answer with a place word like здесь (here), там (there) or до́ма (at home), or just point with вот. For a thing, the answer uses он, она́ or оно́ for it. This lesson also gives three small words for joining ideas: и for adding, а for setting two things side by side, and но for going against what was expected.",
+   "canDo": "ask where something is, answer with words like here, on the left and at home, and join ideas with and, but and too",
+   "intro": "To ask where something is, use где (where) and the noun. Answer with a place word. There is no word for is.",
    "words": [
     {
      "x": "где",
@@ -564,7 +588,7 @@
     },
     {
      "t": "p",
-     "html": "Put <b>где</b> first and name what you are looking for: <b>Где ключ?</b> Answer with a place word, or with <b>Вот он</b> for something you can point at. There is no verb to be here, so never <b>где есть</b>. If someone is at home, say <b>до́ма</b>, not здесь."
+     "html": "<b>Где ключ?</b> is Where is the key? Answer with one of these:"
     },
     {
      "t": "table",
@@ -617,7 +641,19 @@
     },
     {
      "t": "p",
-     "html": "Things are he, she or it, so the answer matches the thing: <b>Где ключ? Вот он.</b> <b>Где ко́мната? Вот она́.</b> <b>Где окно́? Вот оно́.</b> After где, э́то is no answer."
+     "html": "You can also point with <b>вот</b>. For a thing, use <b>он</b>, <b>она́</b> or <b>оно́</b>:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Где ключ? Вот он.</b>: Where is the key? Here it is.",
+      "<b>Где ко́мната? Вот она́.</b>: Where is the room? Here it is.",
+      "<b>Где окно́? Вот оно́.</b>: Where is the window? Here it is."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -626,16 +662,6 @@
        "x": "Где Э́мма? Она́ до́ма.",
        "en": "Where is Emma? She is at home.",
        "tr": "Gde Émma? Aná dóma."
-      },
-      {
-       "x": "Где ключ? Вот он.",
-       "en": "Where is the key? Here it is.",
-       "tr": "Gde klyuch? Vot on."
-      },
-      {
-       "x": "Где окно́? Вот оно́.",
-       "en": "Where is the window? Here it is.",
-       "tr": "Gde aknó? Vot anó."
       },
       {
        "x": "Где стол? Он спра́ва.",
@@ -651,14 +677,15 @@
     },
     {
      "t": "h",
-     "text": "And, but, while, too"
+     "text": "And, but, too"
     },
     {
      "t": "table",
      "head": [
       "Word",
-      "Job",
-      "Example"
+      "Meaning",
+      "Example",
+      "English"
      ],
      "targetCols": [
       0,
@@ -667,41 +694,56 @@
      "rows": [
       [
        "и",
-       "adds one thing to another",
-       "Вот стол и шкаф. (Vot stol i shkaf.)"
+       "and",
+       "Вот стол и шкаф. (Vot stol i shkaf.)",
+       "Here are the table and the cupboard."
       ],
       [
        "а",
-       "sets two things side by side",
-       "Я здесь, а он там. (Ya zdesʹ, a on tam.)"
+       "and, while",
+       "Я здесь, а он там. (Ya zdesʹ, a on tam.)",
+       "I am here and he is there."
       ],
       [
        "но",
-       "goes against what you expect",
-       "Э́то ключ, но не мой. (Éta klyuch, no ni moy.)"
+       "but",
+       "Э́то ключ, но не мой. (Éta klyuch, no ni moy.)",
+       "It is a key, but not mine."
       ],
       [
        "то́же",
        "too, also",
-       "Я то́же до́ма. (Ya tózhy dóma.)"
+       "Я то́же до́ма. (Ya tózhy dóma.)",
+       "I am at home too."
       ]
      ]
     },
     {
      "t": "p",
-     "html": "Where English has one <i>and</i>, Russian has two. <b>И</b> adds: both things are true together. <b>А</b> compares: I am here, and he is there. If you could say <i>while</i> or <i>whereas</i>, use <b>а</b>. <b>Но</b> is <i>but</i>, for something you did not expect. Question words so far: <b>кто</b>, <b>что</b>, <b>чей</b>, <b>где</b>."
+     "html": "Both <b>и</b> and <b>а</b> are and. Use <b>и</b> to add one thing to another. Use <b>а</b> to compare two people or things, where English could say while."
     },
     {
      "t": "model",
      "title": "Where is everything?",
      "html": "<b>Э́мма:</b> Ве́ра, где ключ?<br><b>Ве́ра:</b> Вот он, спра́ва.<br><b>Э́мма:</b> А где ча́йник?<br><b>Ве́ра:</b> Он там, сле́ва. Ти́ма, а где Кекс? Он до́ма?<br><b>Ти́ма:</b> Кекс до́ма, но не здесь.<br><b>Э́мма:</b> Вот он, ря́дом."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Где есть ключ?</b> is wrong. Say <b>Где ключ?</b>",
+      "Here it is (the key) is <b>Вот он</b>. <b>Э́то</b> (this is) doesn't answer <b>где</b>."
+     ]
     }
    ],
    "rules": [
-    "Где ключ? Он здесь. Never где есть.",
-    "Answer for a thing with он, она́ or оно́, not э́то.",
-    "и adds, а sets side by side, но goes against what you expect.",
-    "то́же means too."
+    "Where is the key?: Где ключ?",
+    "Here it is: Вот он / Вот она́ / Вот оно́",
+    "и: and / а: and, while (comparing) / но: but",
+    "too: то́же"
    ],
    "sets": [
     {
@@ -710,14 +752,14 @@
      "help": "Choose the right answer.",
      "items": [
       {
-       "q": "How do you ask where Emma is?",
+       "q": "You are looking for Emma. What do you ask?",
        "options": [
         "Кто Э́мма?",
         "Чей Э́мма?",
         "Где Э́мма?"
        ],
        "answer": 2,
-       "why": "Где is where."
+       "why": "где = where."
       },
       {
        "q": "Which answer fits this question?",
@@ -744,24 +786,24 @@
        "tr": "Gde aknó?"
       },
       {
-       "q": "Which word means at home?",
+       "q": "\"at home\": which one?",
        "options": [
         "здесь",
         "ря́дом",
         "до́ма"
        ],
        "answer": 2,
-       "why": "До́ма is at home."
+       "why": "до́ма = at home."
       },
       {
-       "q": "Which word means on the left?",
+       "q": "\"on the left\": which one?",
        "options": [
         "сле́ва",
         "спра́ва",
         "ря́дом"
        ],
        "answer": 0,
-       "why": "Сле́ва is left; спра́ва is right."
+       "why": "сле́ва = on the left, спра́ва = on the right."
       },
       {
        "q": "Я здесь, ___ он там.",
@@ -771,7 +813,7 @@
         "то́же"
        ],
        "answer": 1,
-       "why": "А compares two people or places."
+       "why": "а = and, when you compare."
       },
       {
        "q": "Э́то ключ, ___ э́то не мой ключ.",
@@ -781,7 +823,7 @@
         "но"
        ],
        "answer": 2,
-       "why": "Но goes against what you expect."
+       "why": "но = but."
       },
       {
        "q": "Вот стол ___ шкаф.",
@@ -791,7 +833,7 @@
         "то́же"
        ],
        "answer": 0,
-       "why": "И joins the two things."
+       "why": "и = and."
       }
      ]
     },
@@ -853,43 +895,43 @@
       {
        "q": "Где Э́мма? Она́ ___. (at home)",
        "x": "до́ма",
-       "why": "До́ма is at home.",
+       "why": "до́ма = at home.",
        "tr": "dóma"
       },
       {
        "q": "Где стол? Он ___. (on the right)",
        "x": "спра́ва",
-       "why": "Спра́ва is on the right.",
+       "why": "спра́ва = on the right.",
        "tr": "správa"
       },
       {
        "q": "Где окно́? Оно́ ___. (on the left)",
        "x": "сле́ва",
-       "why": "Сле́ва is on the left.",
+       "why": "сле́ва = on the left.",
        "tr": "sléva"
       },
       {
        "q": "Где ключ? ___ он. (Here it is.)",
        "x": "Вот",
-       "why": "Вот points at it.",
+       "why": "вот = here is.",
        "tr": "Vot"
       },
       {
        "q": "___ Ве́ра? Она́ тут. (where)",
        "x": "Где",
-       "why": "Где is where.",
+       "why": "где = where.",
        "tr": "Gde"
       },
       {
        "q": "Я здесь, ___ он там. (and, comparing)",
        "x": "а",
-       "why": "А compares two people or places.",
+       "why": "а = and, when you compare.",
        "tr": "a"
       },
       {
        "q": "Э́мма до́ма, и Ве́ра ___ до́ма. (too)",
        "x": "то́же",
-       "why": "То́же is too.",
+       "why": "то́же = too.",
        "tr": "tózhy"
       }
      ]
@@ -946,8 +988,8 @@
   {
    "id": "a1-03-l3",
    "title": "In and on",
-   "canDo": "say where things and people are, with в and на and the prepositional case, and say where you live",
-   "intro": "The first case you learn has one job: it says where. Put в (in) or на (on, at) before a noun, and change the end of the noun, usually to е: на столе́, в ко́мнате. Some nouns take и instead, and a few short words take у. You will also meet я живу́, I live, as a ready phrase.",
+   "canDo": "say where things and people are, with в and на, and say where you live",
+   "intro": "To say where something is, use в (in) or на (on, at) and change the end of the noun, usually to -е. This form is called the prepositional case.",
    "words": [
     {
      "x": "в",
@@ -1023,11 +1065,38 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Where? A new ending"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "After <b>в</b> (in) and <b>на</b> (on, at) the noun changes its ending. The new form is called the <b>prepositional</b> case, and here it answers <b>где?</b> Most nouns take <b>-е</b>. Feminine nouns in <b>ь</b>, like <b>тетра́дь</b> (exercise book), and nouns in <b>ия</b> and <b>ие</b>, like <b>Росси́я</b> and <b>зда́ние</b> (building), take <b>-и</b>."
+     "html": "<b>в</b> or <b>на</b> + the prepositional:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "The word ends in",
+      "Ending",
+      "Example"
+     ],
+     "targetCols": [
+      2
+     ],
+     "rows": [
+      [
+       "most nouns",
+       "-е",
+       "в Москве́, на вокза́ле"
+      ],
+      [
+       "ь (feminine), ия, ие",
+       "-и",
+       "в тетра́ди, в Росси́и, в зда́нии"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Here <b>тетра́дь</b> is exercise book and <b>зда́ние</b> is building. More examples:"
     },
     {
      "t": "table",
@@ -1079,35 +1148,29 @@
      ]
     },
     {
-     "t": "table",
-     "head": [
-      "The word ends in",
-      "Ending",
-      "Example"
-     ],
-     "targetCols": [
-      2
-     ],
-     "rows": [
-      [
-       "most nouns",
-       "-е",
-       "в Москве́, на вокза́ле"
-      ],
-      [
-       "ь (feminine), ия, ие",
-       "-и",
-       "в тетра́ди, в Росси́и, в зда́нии"
-      ]
+     "t": "h",
+     "text": "Special forms"
+    },
+    {
+     "t": "list",
+     "items": [
+      "A few words take a stressed <b>у</b>: <b>в саду́</b> (in the garden), <b>в шкафу́</b> (in the cupboard).",
+      "Some words never change: <b>в кафе́</b> (in the cafe), <b>в метро́</b> (in the metro), <b>на фо́то</b> (in the photo)."
      ]
     },
     {
      "t": "h",
-     "text": "Two odd ones and a few fixed places"
+     "text": "Places with на"
     },
     {
-     "t": "p",
-     "html": "Two words take a stressed <b>у</b>: <b>в саду́</b> (in the garden) and <b>в шкафу́</b> (in the cupboard). Some places always go with <b>на</b>: <b>на рабо́те</b> (at work), <b>на у́лице</b> (outside, in the street), <b>на вокза́ле</b> (at the station), <b>на этаже́</b> (on the floor). Words like <b>кафе́</b>, <b>метро́</b> and <b>фо́то</b> never change: <b>в кафе́</b>, <b>в метро́</b>."
+     "t": "list",
+     "items": [
+      "<b>на рабо́те</b>: at work",
+      "<b>на у́лице</b>: outside, in the street",
+      "<b>на вокза́ле</b>: at the station",
+      "<b>на этаже́</b>: on the floor (storey)",
+      "<b>на ку́хне</b>: in the kitchen. You also hear <b>в ку́хне</b>."
+     ]
     },
     {
      "t": "ex",
@@ -1141,21 +1204,32 @@
     },
     {
      "t": "h",
-     "text": "I live"
+     "text": "Where you live"
     },
     {
-     "t": "p",
-     "html": "For now take <b>я живу́</b> and <b>вы живёте</b> as ready phrases. <b>Где вы живёте?</b> asks politely where someone lives. Chapter 4 shows how verbs work."
+     "t": "list",
+     "items": [
+      "<b>Где вы живёте?</b>: Where do you live? (polite)",
+      "<b>Я живу́ в То́мске.</b>: I live in Tomsk."
+     ]
     },
     {
-     "t": "note",
-     "html": "Do not leave the noun unchanged: for <i>in the house</i>, в дом is wrong and <b>в до́ме</b> is right. Write <b>в Ирла́ндии</b>, not в Ирла́ндие. You will also hear <b>в ку́хне</b>, but <b>на ку́хне</b> is the safe choice."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Он в дом</b> is wrong for He's in the house. The ending changes: <b>Он в до́ме</b>.",
+      "<b>в Ирла́ндие</b> is wrong. Nouns in ия take -и: <b>в Ирла́ндии</b> (in Ireland)."
+     ]
     }
    ],
    "rules": [
-    "в or на plus the prepositional answers где?",
-    "Most nouns take -е. Feminine ь nouns and words like Росси́я take -и.",
-    "Learn: в саду́, в шкафу́, на рабо́те, на у́лице, на ку́хне.",
+    "в / на + prepositional: в ко́мнате, на столе́",
+    "Most nouns take -е: в То́мске",
+    "Feminine ь, ия and ие take -и: в Росси́и",
+    "Special: в саду́, в шкафу́, на рабо́те, на у́лице, на ку́хне",
     "кафе́, метро́, фо́то never change."
    ],
    "sets": [
@@ -1192,7 +1266,7 @@
         "на саду́"
        ],
        "answer": 0,
-       "why": "В саду́ is one of the two words with -у."
+       "why": "Сад takes -у: в саду́."
       },
       {
        "q": "Я живу́ ___ (in Tomsk).",
@@ -1232,7 +1306,7 @@
         "на шкафу́"
        ],
        "answer": 1,
-       "why": "В шкафу́ is the other -у word."
+       "why": "Шкаф takes -у: в шкафу́."
       },
       {
        "q": "Я живу́ ___ (in Ireland).",
@@ -1242,7 +1316,7 @@
         "в Ирла́ндии"
        ],
        "answer": 2,
-       "why": "Words like Ирла́ндия take -и."
+       "why": "Nouns in ия take -и."
       }
      ]
     },
@@ -2298,20 +2372,20 @@
    "lesson": "a1-03-l2"
   },
   {
-   "kind": "gap",
    "q": "Где Э́мма? Она́ ___. (at home)",
    "x": "до́ма",
-   "why": "До́ма is at home.",
-   "lesson": "a1-03-l2",
-   "tr": "dóma"
+   "why": "до́ма = at home.",
+   "tr": "dóma",
+   "kind": "gap",
+   "lesson": "a1-03-l2"
   },
   {
-   "kind": "gap",
    "q": "Я здесь, ___ он там. (and, comparing)",
    "x": "а",
-   "why": "А compares two people or places.",
-   "lesson": "a1-03-l2",
-   "tr": "a"
+   "why": "а = and, when you compare.",
+   "tr": "a",
+   "kind": "gap",
+   "lesson": "a1-03-l2"
   },
   {
    "kind": "gap",

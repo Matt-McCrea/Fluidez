@@ -16,7 +16,7 @@
    "id": "a1-01-1",
    "title": "Hello, thank you, goodbye",
    "canDo": "Greet someone, answer a greeting, say please and thank you.",
-   "intro": "After this lesson you can greet people at any time of day, answer them, say please and thank you, and say goodbye. Arabic greetings come in pairs: one person says the first half and the other gives a fixed reply. Learn each one whole, as a single piece. Next to the Arabic script you will see its sound in Latin letters. Rely on that for now; the Arabic letters begin in lesson 3.",
+   "intro": "Say hello at any time of day, answer a greeting, say please, thank you and goodbye. Many Arabic greetings have a fixed reply. The Latin letters show the sound; the Arabic letters start in lesson 3.",
    "words": [
     {
      "x": "مَرْحَبًا",
@@ -91,7 +91,7 @@
     },
     {
      "t": "p",
-     "html": "Every sign stands for one sound, always the same one. A line over a vowel means you hold it about twice as long. Two of the same consonant mean you stay on it, as in <i>ten names</i>. The sign <b>l-</b> or <b>n-</b> before a word belongs to the word before it: <i>ṣabāḥu l-khayr</i> is said in one breath."
+     "html": "Each sign is always the same sound. A line over a vowel means it's long, about twice as long. A double consonant is held, like the two n's in <i>ten names</i>. <b>l-</b> or <b>n-</b> at the start of a word joins the word before: <i>ṣabāḥu l-khayr</i> is said without a break."
     },
     {
      "t": "table",
@@ -206,7 +206,7 @@
     },
     {
      "t": "p",
-     "html": "Good morning is literally <i>morning of goodness</i>, and the reply is <i>morning of light</i>. So the second word changes in the reply. Put <b>يَا</b> yā before a name when you call or greet someone."
+     "html": "<b>صَبَاحُ الْخَيْرِ</b> ṣabāḥu l-khayr, good morning, is literally <i>morning of goodness</i>. The reply, <b>صَبَاحُ النُّورِ</b> ṣabāḥu n-nūr, is <i>morning of light</i>. Put <b>يَا</b> yā before a name when you talk to someone."
     },
     {
      "t": "ex",
@@ -240,15 +240,22 @@
     },
     {
      "t": "h",
-     "text": "Please: one vowel changes"
+     "text": "Please"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>مِنْ فَضْلِكَ</b> min faḍlika: please (to a man)",
+      "<b>مِنْ فَضْلِكِ</b> min faḍliki: please (to a woman)"
+     ]
     },
     {
      "t": "p",
-     "html": "To a man say <b>مِنْ فَضْلِكَ</b> min faḍlika, to a woman <b>مِنْ فَضْلِكِ</b> min faḍliki. The end means <i>your</i>: -ka for a man, -ki for a woman. You will meet this pair everywhere."
+     "html": "The end means <i>your</i>: -ka for a man, -ki for a woman."
     },
     {
      "t": "note",
-     "html": "Do not answer masāʾu l-khayr with itself: the reply is masāʾu n-nūr. And do not swap ḥ for h, skip ʿ in naʿam and ʿafwan, or shorten the long ā of salām."
+     "html": "Don't say a plain h for ḥ, don't leave out ʿ in naʿam and ʿafwan, and hold the long ā of salām."
     },
     {
      "t": "h",
@@ -256,7 +263,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Fuṣḥā</b> is the standard Arabic of books, news and signs; you learn to speak and write it here. <b>Shāmī</b> is what people speak at home in Jordan, Syria, Lebanon and Palestine. <b>Maṣrī</b> is what they speak in Egypt. You only need to recognise the last two."
+     "html": "<b>Fuṣḥā</b> is the standard Arabic of books, news and signs. It's the one you learn to speak and write here. <b>Shāmī</b> is spoken in Jordan, Syria, Lebanon and Palestine, <b>maṣrī</b> in Egypt. You only need to recognise those two."
     },
     {
      "t": "table",
@@ -306,10 +313,11 @@
     }
    ],
    "rules": [
-    "Greetings come in pairs: ṣabāḥu l-khayr gets ṣabāḥu n-nūr, masāʾu l-khayr gets masāʾu n-nūr.",
-    "As-salāmu ʿalaykum gets wa ʿalaykumu s-salām.",
-    "Please is min faḍlika to a man, min faḍliki to a woman.",
-    "A line over a vowel (ā ī ū) means hold it long."
+    "Good morning: ṣabāḥu l-khayr, reply ṣabāḥu n-nūr",
+    "Good evening: masāʾu l-khayr, reply masāʾu n-nūr",
+    "Peace be upon you: as-salāmu ʿalaykum, reply wa ʿalaykumu s-salām",
+    "Please: min faḍlika (to a man), min faḍliki (to a woman)",
+    "ā ī ū are long"
    ],
    "sets": [
     {
@@ -326,7 +334,7 @@
        ],
        "answer": 1,
        "tr": "masāʾu l-khayr",
-       "why": "The reply swaps l-khayr for n-nūr and keeps the evening."
+       "why": "The reply to masāʾu l-khayr is masāʾu n-nūr."
       },
       {
        "q": "as-salāmu ʿalaykum. Someone says this to you. What do you answer?",
@@ -338,7 +346,7 @@
        ],
        "answer": 0,
        "tr": "as-salāmu ʿalaykum",
-       "why": "This greeting has its own reply, the same words turned round."
+       "why": "The reply is the same words in the other order, with wa (and)."
       },
       {
        "q": "shukran. Someone says this to you. What do you answer?",
@@ -350,7 +358,7 @@
        ],
        "answer": 2,
        "tr": "shukran",
-       "why": "ʿafwan is the answer to thanks."
+       "why": "ʿafwan = you're welcome."
       },
       {
        "q": "ṣabāḥu l-khayr. Someone says this to you. What do you answer?",
@@ -362,7 +370,7 @@
        ],
        "answer": 2,
        "tr": "ṣabāḥu l-khayr",
-       "why": "Morning gets a morning reply, with light."
+       "why": "The reply to ṣabāḥu l-khayr is ṣabāḥu n-nūr."
       },
       {
        "q": "You want a favour from a woman. How do you say please?",
@@ -372,7 +380,7 @@
         "شُكْرًا shukran"
        ],
        "answer": 0,
-       "why": "The ending -ki is for a woman."
+       "why": "-ki is for a woman."
       },
       {
        "q": "You are walking out of a shop. What do you say?",
@@ -382,7 +390,7 @@
         "مَسَاءُ النُّورِ masāʾu n-nūr"
        ],
        "answer": 1,
-       "why": "maʿa s-salāma is goodbye."
+       "why": "maʿa s-salāma = goodbye."
       },
       {
        "q": "A visitor is at your door. What do you say?",
@@ -392,7 +400,7 @@
         "أَهْلًا وَسَهْلًا ahlan wa sahlan"
        ],
        "answer": 2,
-       "why": "ahlan wa sahlan welcomes someone in."
+       "why": "ahlan wa sahlan = welcome."
       },
       {
        "q": "You want a favour from a man. How do you say please?",
@@ -402,7 +410,7 @@
         "مِنْ فَضْلِكِ min faḍliki"
        ],
        "answer": 1,
-       "why": "The ending -ka is for a man."
+       "why": "-ka is for a man."
       }
      ]
     },
@@ -418,7 +426,7 @@
         "ḥ"
        ],
        "answer": 2,
-       "why": "The dot under ḥ marks the strong one, as in marḥaban."
+       "why": "ḥ, with a dot under it, as in marḥaban."
       },
       {
        "q": "Which sign is the end of Scottish loch?",
@@ -428,7 +436,7 @@
         "th"
        ],
        "answer": 0,
-       "why": "kh is one rough sound at the back of the mouth."
+       "why": "kh, as in khayr."
       },
       {
        "q": "In which word do you hold a vowel long?",
@@ -438,7 +446,7 @@
         "shukran"
        ],
        "answer": 1,
-       "why": "Only salām has a line, over its second a."
+       "why": "The line over ā means it's long."
       },
       {
        "q": "Which sign is a squeeze in the throat while the voice goes on?",
@@ -448,7 +456,7 @@
         "ʿ"
        ],
        "answer": 2,
-       "why": "ʿ is a real consonant. Do not skip it."
+       "why": "ʿ, as in naʿam. It's a real consonant, so don't skip it."
       },
       {
        "q": "Which sign sounds like the th in this?",
@@ -458,7 +466,7 @@
         "kh"
        ],
        "answer": 1,
-       "why": "dh has voice, th does not."
+       "why": "dh is the th in this, th is the th in think."
       },
       {
        "q": "You see tt in the middle of a word. What do you do?",
@@ -604,7 +612,7 @@
        ],
        "en": "Good morning. (you speak first) (ṣabāḥu ___)",
        "tr": "ṣabāḥu l-khayr",
-       "why": "The first half of the pair is goodness, khayr."
+       "why": "ṣabāḥu l-khayr = good morning. Khayr is goodness."
       },
       {
        "q": "مَسَاءُ ___",
@@ -619,7 +627,7 @@
        ],
        "en": "Good evening. (you answer) (masāʾu ___)",
        "tr": "masāʾu n-nūr",
-       "why": "The reply is light, nūr."
+       "why": "The reply is with n-nūr, light."
       },
       {
        "q": "أَهْلًا ___",
@@ -629,7 +637,7 @@
        ],
        "en": "Welcome. (ahlan ___)",
        "tr": "ahlan wa sahlan",
-       "why": "The two words always go together."
+       "why": "ahlan wa sahlan = welcome."
       },
       {
        "q": "وَعَلَيْكُمُ ___",
@@ -644,7 +652,7 @@
        ],
        "en": "And upon you peace. (the reply) (wa ʿalaykumu ___)",
        "tr": "wa ʿalaykumu s-salām",
-       "why": "The reply turns the greeting round."
+       "why": "As-salām = peace."
       },
       {
        "q": "___ فَضْلِكَ",
@@ -654,7 +662,7 @@
        ],
        "en": "Please. (to a man) (___ faḍlika)",
        "tr": "min faḍlika",
-       "why": "min faḍlika is one fixed phrase."
+       "why": "min faḍlika = please, to a man."
       },
       {
        "q": "___ السَّلَامَةِ",
@@ -666,7 +674,7 @@
        ],
        "en": "Goodbye. (___ s-salāma)",
        "tr": "maʿa s-salāma",
-       "why": "maʿa means with: go with safety."
+       "why": "maʿa = with: with safety."
       },
       {
        "q": "السَّلَامُ ___",
@@ -678,7 +686,7 @@
        ],
        "en": "Peace be upon you. (as-salāmu ___)",
        "tr": "as-salāmu ʿalaykum",
-       "why": "ʿalaykum means upon you."
+       "why": "ʿalaykum = upon you."
       }
      ]
     }
@@ -688,7 +696,7 @@
    "id": "a1-01-2",
    "title": "I am, you are",
    "canDo": "Say who you are, where you are from and how you are, and ask someone else.",
-   "intro": "You will say your name, your job, where you are from and how you are, and ask other people the same. Arabic has no word for am, is or are in the present: you put the two halves side by side, so I am Nora is just I Nora. The word for you is anta to a man and anti to a woman, and a word for a person changes when that person is a woman.",
+   "intro": "Say your name, your job, where you are from and how you are, and ask someone else. There is no word for am, is or are: I am Nora is anā Nūrā, I Nora. You is anta to a man and anti to a woman.",
    "words": [
     {
      "x": "أَنَا",
@@ -737,7 +745,7 @@
     },
     {
      "x": "هَلْ",
-     "en": "(opens a yes or no question)",
+     "en": "(starts a yes or no question)",
      "tr": "hal"
     },
     {
@@ -768,7 +776,7 @@
     },
     {
      "t": "p",
-     "html": "Say who, then say what. Nothing goes between. There is no word for <i>a</i> either, so <i>I am an engineer</i> is two words."
+     "html": "Who + what, with nothing in between. There is no word for <i>a</i> either, so <i>I am an engineer</i> is two words."
     },
     {
      "t": "table",
@@ -844,7 +852,15 @@
     },
     {
      "t": "p",
-     "html": "Put <b>هَلْ</b> hal in front of a statement and it becomes a yes or no question. Other questions start with their own word: <b>مَا</b> mā what, <b>مِنْ أَيْنَ</b> min ayna from where, <b>كَيْفَ</b> kayfa how. Never put hal together with one of these."
+     "html": "For a yes or no question, put <b>هَلْ</b> hal before the sentence. Other questions start with a question word and have no hal:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>مَا</b> mā: what",
+      "<b>مِنْ أَيْنَ</b> min ayna: from where",
+      "<b>كَيْفَ</b> kayfa: how"
+     ]
     },
     {
      "t": "table",
@@ -881,11 +897,11 @@
     },
     {
      "t": "h",
-     "text": "A woman: add ة"
+     "text": "For a woman, add ة"
     },
     {
      "t": "p",
-     "html": "Words for people and descriptions add <b>ة</b>, said -a, for a woman. Nora is <i>muhandisa</i>, never <i>muhandis</i>."
+     "html": "Words for people and adjectives add <b>ة</b>, said -a, for a woman. Sami is <b>مُهَنْدِسٌ</b> muhandis, Nora is <b>مُهَنْدِسَةٌ</b> muhandisa."
     },
     {
      "t": "table",
@@ -917,15 +933,15 @@
     },
     {
      "t": "h",
-     "text": "The last short mark"
+     "text": "The last mark"
     },
     {
      "t": "p",
-     "html": "In a sentence you see one more mark at the end of many words: <b>مُهَنْدِسٌ</b>, in full <i>muhandisun</i>. That last short mark is grammar. Textbooks and newsreaders say it; at a pause, and in ordinary speech, people leave it off. You will never be marked wrong for saying or typing a word without it. The vowels of anta, anti, huwa and -ka, -ki stay: they tell you who."
+     "html": "In a sentence many words have one more mark at the end: <b>مُهَنْدِسٌ</b>, in full <i>muhandisun</i>. It is a grammar ending. Newsreaders say it; in everyday speech, and before a pause, people leave it off. You can leave it off too, in speech and in the exercises. The last vowels of anta, anti, huwa, -ka and -ki stay, because they show who it is."
     },
     {
-     "t": "note",
-     "html": "Nora is a woman, so she says <b>أَنَا مُهَنْدِسَةٌ</b>. And to a woman it is anti, not anta."
+     "t": "h",
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -975,10 +991,11 @@
     }
    ],
    "rules": [
-    "No word for am, is, are, and no word for a: anā muhandis, I am an engineer.",
-    "You is anta to a man, anti to a woman; your is -ka to a man, -ki to a woman.",
-    "Add ة (-a) when the person is a woman: muhandisa, jāra, jadīda.",
-    "Hal opens a yes or no question. Never use it with mā, kayfa or min ayna."
+    "No am, is, are, and no a: anā muhandis, I am an engineer",
+    "You: anta (to a man), anti (to a woman)",
+    "Your: -ka (to a man), -ki (to a woman)",
+    "For a woman add ة (-a): muhandisa, jāra, jadīda",
+    "hal + sentence: a yes or no question"
    ],
    "sets": [
     {
@@ -993,17 +1010,17 @@
         "هَلْ أَنْتِ جَدِيدَةٌ؟ hal anti jadīda?"
        ],
        "answer": 2,
-       "why": "To a woman both words change: anti and jadīda."
+       "why": "To a woman both words change: anti, jadīda."
       },
       {
-       "q": "Nora says she is an engineer. Which is right?",
+       "q": "Nora says what her job is. Which is right?",
        "options": [
         "أَنَا مُهَنْدِسَةٌ anā muhandisa",
         "أَنَا مُهَنْدِسٌ anā muhandis",
         "هِيَ مُهَنْدِسَةٌ hiya muhandisa"
        ],
        "answer": 0,
-       "why": "She speaks of herself, so anā, and she is a woman, so ة."
+       "why": "anā = I, and a woman is muhandisa."
       },
       {
        "q": "You ask a man his name. Which is right?",
@@ -1013,7 +1030,7 @@
         "هَلِ اسْمُكَ؟ hali smuka?"
        ],
        "answer": 1,
-       "why": "-ka is for a man, and what is mā."
+       "why": "-ka is for a man. What is mā."
       },
       {
        "q": "You say that Sami is new. Which is right?",
@@ -1023,7 +1040,7 @@
         "هُوَ جَدِيدٌ huwa jadīd"
        ],
        "answer": 2,
-       "why": "He is huwa, and the word stays without ة."
+       "why": "huwa = he, and for a man there is no ة."
       },
       {
        "q": "You ask a woman how she is. Which is right?",
@@ -1033,7 +1050,7 @@
         "هَلْ حَالُكِ؟ hal ḥāluki?"
        ],
        "answer": 0,
-       "why": "-ki is for a woman, and how is kayfa."
+       "why": "-ki is for a woman. How is kayfa."
       },
       {
        "q": "You ask a man where he is from. Which is right?",
@@ -1053,7 +1070,7 @@
         "هِيَ جَارَةٌ hiya jāra"
        ],
        "answer": 2,
-       "why": "She is hiya, and jāra has ة for a woman."
+       "why": "hiya = she, and a woman is jāra."
       },
       {
        "q": "Someone has just told you their name for the first time. What do you say?",
@@ -1063,7 +1080,7 @@
         "بِخَيْرٍ bi-khayr"
        ],
        "answer": 0,
-       "why": "tasharrafnā is nice to meet you."
+       "why": "tasharrafnā = nice to meet you."
       }
      ]
     },
@@ -1080,7 +1097,7 @@
        ],
        "en": "I am Nora. (___ Nūrā.)",
        "tr": "anā Nūrā.",
-       "why": "I is anā, and no word for am follows."
+       "why": "anā = I am. There is no word for am."
       },
       {
        "q": "مَا ___ يَا سَامِي؟",
@@ -1091,7 +1108,7 @@
        ],
        "en": "What is your name, Sami? (mā ___ yā Sāmī?)",
        "tr": "mā smuka yā Sāmī?",
-       "why": "Your name to a man ends in -ka."
+       "why": "Your, to a man, ends in -ka."
       },
       {
        "q": "___ أَنْتِ جَدِيدَةٌ؟",
@@ -1101,7 +1118,7 @@
        ],
        "en": "Are you new? (to a woman) (___ anti jadīda?)",
        "tr": "hal anti jadīda?",
-       "why": "hal turns the statement into a yes or no question."
+       "why": "hal + sentence = a yes or no question."
       },
       {
        "q": "مِنْ ___ أَنْتَ؟",
@@ -1111,7 +1128,7 @@
        ],
        "en": "Where are you from? (to a man) (min ___ anta?)",
        "tr": "min ayna anta?",
-       "why": "min ayna: from where."
+       "why": "min ayna = from where."
       },
       {
        "q": "كَيْفَ ___ يَا دِينَا؟",
@@ -1142,7 +1159,7 @@
        ],
        "en": "She is an engineer from Britain. (hiya ___ min Birīṭāniyā.)",
        "tr": "hiya muhandisatun min Birīṭāniyā.",
-       "why": "She is a woman, so the word has ة."
+       "why": "A woman, so the word has ة."
       },
       {
        "q": "أَنَا ___، شُكْرًا.",
@@ -1153,7 +1170,7 @@
        ],
        "en": "I am fine, thank you. (anā ___, shukran.)",
        "tr": "anā bi-khayr, shukran.",
-       "why": "bi-khayr never changes."
+       "why": "bi-khayr is the same for men and women."
       },
       {
        "q": "___ دِينَا.",
@@ -1164,7 +1181,7 @@
        ],
        "en": "My name is Dina. (___ Dīnā.)",
        "tr": "ismī Dīnā.",
-       "why": "ismī is one word: my name."
+       "why": "ismī = my name, in one word."
       }
      ]
     },
@@ -1254,7 +1271,7 @@
         "huwa jarun jadid",
         "huwa jar jadid"
        ],
-       "why": "The describing word comes after the person."
+       "why": "The adjective comes after the noun."
       },
       {
        "en": "Are you Sami?",
@@ -1288,15 +1305,15 @@
      "title": "Now you",
      "items": [
       {
-       "prompt": "Say your name and where you are from, in two short sentences.",
+       "prompt": "Write your name and where you are from, in two short sentences.",
        "checks": [
         {
-         "label": "Two sentences",
+         "label": "two sentences",
          "type": "minSentences",
          "n": 2
         },
         {
-         "label": "Say my name is, or I am",
+         "label": "your name, with ismī or anā",
          "type": "contains",
          "any": [
           "اِسْمِي",
@@ -1310,7 +1327,7 @@
          ]
         },
         {
-         "label": "Use min for from",
+         "label": "where you are from, with min",
          "type": "contains",
          "any": [
           "مِنْ",
@@ -1329,7 +1346,7 @@
    "id": "a1-01-3",
    "title": "Letters 1",
    "canDo": "Read short words written with the first fourteen letters.",
-   "intro": "You will read and write your first fourteen letters and whole words made of them. Arabic runs from right to left, and the letters of a word join up like handwriting, so each letter has up to four shapes: alone, at the start, in the middle and at the end. Short vowels are not letters. They are small marks above or below, which books for learners print and everyday Arabic leaves out.",
+   "intro": "Read and write fourteen letters and words made of them. Arabic runs from right to left and the letters join, so a letter can have four shapes: alone, start, middle and end. Short vowels are small marks above or below; everyday Arabic leaves them out.",
    "words": [
     {
      "x": "بَاب",
@@ -1404,7 +1421,7 @@
     },
     {
      "t": "p",
-     "html": "Read each word from the right. The body of the letter stays the same; it only gains or loses a tail. Dots are part of the letter: where they stand matters as much as how many there are."
+     "html": "Read from the right. The main part of a letter stays the same; only the tail at the end changes. The dots are part of the letter: their number and their place both matter."
     },
     {
      "t": "table",
@@ -1524,7 +1541,7 @@
     },
     {
      "t": "p",
-     "html": "Six letters never join to the letter after them: <b>ا د ذ ر ز و</b>. After them you see a small gap inside the word. It is not a space: <b>بَارِد</b> bārid is one word."
+     "html": "Six letters never join to the letter after them: <b>ا د ذ ر ز و</b>. That leaves a small gap inside the word: <b>بَارِد</b> bārid, cold, is one word."
     },
     {
      "t": "h",
@@ -1590,7 +1607,7 @@
     },
     {
      "t": "p",
-     "html": "A word cannot begin with a bare vowel, so أ carries the first one: <b>أَنَا</b> anā, <b>أَخ</b> akh. The word <b>وَ</b> wa, <i>and</i>, is written onto the next word with no space."
+     "html": "A vowel at the start of a word is written with أ: <b>أَنَا</b> anā (I), <b>أَخ</b> akh (brother). <b>وَ</b> wa, <i>and</i>, is joined to the next word with no space."
     },
     {
      "t": "h",
@@ -1628,18 +1645,19 @@
     },
     {
      "t": "p",
-     "html": "The double curl ـٌ at the end is the grammar ending -un from lesson 2. Read it or leave it off."
+     "html": "The double curl ـٌ at the end is the ending -un from lesson 2. You can read it or leave it off."
     },
     {
      "t": "note",
-     "html": "بَيْت has an a before its ي, so it is bayt. Read بِيت it would be bīt. Everyday Arabic drops the small marks: you will meet these words as بيت, بنت, نور."
+     "html": "بَيْت is bayt, with a before ي. بِيت would be bīt. In everyday Arabic you see the words without marks: بيت (bayt), بنت (bint), نور (nūr)."
     }
    ],
    "rules": [
-    "Read from right to left; letters join, and change only their tail.",
+    "Read from right to left.",
     "ا د ذ ر ز و never join to the next letter.",
-    "ب one dot below, ت two above, ث three above, ن one above, ي two below.",
-    "Long vowels are letters (ا ي و); short ones are marks."
+    "ب one dot below, ت two above, ث three above, ن one above, ي two below",
+    "ج dot inside, ح no dot, خ dot on top",
+    "Long vowels are letters (ا ي و), short vowels are marks."
    ],
    "sets": [
     {
@@ -1656,7 +1674,7 @@
        ],
        "answer": 1,
        "tr": "bayt",
-       "why": "a, then ي with a circle, gives ay."
+       "why": "a + ي with a circle = ay."
       },
       {
        "q": "How do you read this word?",
@@ -1668,7 +1686,7 @@
        ],
        "answer": 0,
        "tr": "bint",
-       "why": "One dot above in the middle is n, and the mark below is i."
+       "why": "One dot above in the middle is n. The mark below is i."
       },
       {
        "q": "How do you read this word?",
@@ -1680,7 +1698,7 @@
        ],
        "answer": 2,
        "tr": "jār",
-       "why": "The dot is inside the letter: ج is j. The ا makes a long."
+       "why": "ج, with the dot inside, is j. ا makes the a long."
       },
       {
        "q": "How do you read this word?",
@@ -1692,7 +1710,7 @@
        ],
        "answer": 1,
        "tr": "barīd",
-       "why": "The mark below and ي make long ī."
+       "why": "The mark below + ي = ī."
       },
       {
        "q": "How do you read this word?",
@@ -1704,7 +1722,7 @@
        ],
        "answer": 0,
        "tr": "bārid",
-       "why": "ا makes the first a long; the i is only a mark, so it is short."
+       "why": "ا makes the first a long. The i is only a mark, so it's short."
       },
       {
        "q": "How do you read this word?",
@@ -1716,7 +1734,7 @@
        ],
        "answer": 2,
        "tr": "khubz",
-       "why": "A dot on top makes خ, kh."
+       "why": "خ, with a dot on top, is kh."
       },
       {
        "q": "How do you read this word?",
@@ -1728,7 +1746,7 @@
        ],
        "answer": 0,
        "tr": "zayt",
-       "why": "The dot makes ز, z, and a with ي gives ay."
+       "why": "ز, with a dot, is z. a + ي = ay."
       },
       {
        "q": "How do you read this word?",

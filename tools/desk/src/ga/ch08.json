@@ -15,7 +15,7 @@
    "id": "a1-08-l1",
    "title": "Feelings on you: tá ocras orm",
    "canDo": "say how you feel and ask what is wrong with someone",
-   "intro": "You will be able to say you are hungry, thirsty, sad, afraid or worried, and to ask what is wrong with someone. In English you are hungry. In Irish hunger is a thing, and it is on you: \"Tá ocras orm\", word for word there is hunger on me. The word \"orm\" is \"ar\", on, joined with me, and it changes for each person, like \"agam\" and \"liom\".",
+   "intro": "In Irish a feeling is on you: tá + feeling + orm (on me). Ar is on, and on me, on you and so on are one word each.",
    "words": [
     {
      "x": "ocras (m)",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A feeling is on you"
-    },
-    {
-     "t": "p",
-     "html": "Say <i>tá</i>, then the feeling, then who it is on. You already know <i>tuirseach</i>, tired. The noun <i>tuirse</i>, tiredness, gives a second way to say it: <i>Tá mé tuirseach</i> and <i>Tá tuirse orm</i> are both fine."
+     "text": "tá + feeling + orm"
     },
     {
      "t": "table",
@@ -132,8 +128,12 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Tired has two forms: <i>Tá mé tuirseach</i> and <i>Tá tuirse orm</i> (tuirse is tiredness). Cold is an adjective: <i>Tá mé fuar</i>, I'm cold."
+    },
+    {
      "t": "h",
-     "text": "On each person"
+     "text": "On me, on you, on him"
     },
     {
      "t": "table",
@@ -185,15 +185,19 @@
     },
     {
      "t": "p",
-     "html": "With a name, <i>ar</i> brings séimhiú: <i>ar Sheán, ar Mháire</i>. Names with n, r, l or a vowel stay as they are: <i>ar Nóra, ar Róisín, ar Liam, ar Eoin</i>."
+     "html": "<i>Ar</i> + name takes a séimhiú: <i>ar Sheán</i>, <i>ar Mháire</i>. Names with n, r, l or a vowel don't change: <i>ar Nóra</i>, <i>ar Eoin</i>."
     },
     {
      "t": "h",
      "text": "Questions and answers"
     },
     {
-     "t": "p",
-     "html": "This is <i>tá</i>, so the question is <i>An bhfuil ocras ort?</i> and the answer is <i>Tá</i> or <i>Níl</i>. To ask what is wrong, say <i>Cad atá ort?</i>, what is on you? When you meet someone new, a useful chunk is <i>Tá áthas orm bualadh leat</i>, I am happy to meet you."
+     "t": "list",
+     "items": [
+      "<i>An bhfuil ocras ort?</i>: Are you hungry? Answer <i>Tá</i> or <i>Níl</i>.",
+      "<i>Cad atá ort?</i>: What's wrong with you?",
+      "<i>Tá áthas orm bualadh leat</i>: I'm happy to meet you"
+     ]
     },
     {
      "t": "ex",
@@ -222,15 +226,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: <i>Tá mé ocras</i> says that you are hunger, and <i>Tá ocras agam</i> uses the wrong small word. Feelings go with <i>ar</i>. Hot and cold are different: they stay plain words after <i>tá</i>, as in <i>Tá mé fuar</i>, I am cold."
+     "html": "<b>Watch out.</b> <i>Tá mé ocras</i> and <i>Tá ocras agam</i> are wrong. Feelings take ar: <i>Tá ocras orm</i>, I'm hungry."
     }
    ],
    "rules": [
-    "A feeling is on you: Tá ocras orm.",
-    "orm, ort, air, uirthi, orainn, oraibh, orthu.",
-    "ar + name takes séimhiú: ar Sheán, ar Mháire.",
-    "An bhfuil ocras ort? Tá. / Níl.",
-    "Cold stays with tá: Tá mé fuar."
+    "I'm hungry: Tá ocras orm.",
+    "orm, ort, air, uirthi, orainn, oraibh, orthu",
+    "ar + name takes séimhiú: ar Sheán, ar Mháire",
+    "Are you hungry?: An bhfuil ocras ort? Tá. / Níl.",
+    "I'm cold: Tá mé fuar."
    ],
    "sets": [
     {
@@ -264,7 +268,7 @@
         "Tá tart ar Seán.",
         "Tá tart ag Seán."
        ],
-       "why": "Ar with a name brings séimhiú: Sheán.",
+       "why": "Ar + name takes séimhiú: Sheán.",
        "answer": 0
       },
       {
@@ -274,18 +278,19 @@
         "Cad atá ort?",
         "Cad atá leat?"
        ],
-       "why": "What is on you: Cad atá ort?",
+       "why": "Cad atá ort? = What's wrong with you?",
        "answer": 1
       },
       {
-       "q": "An bhfuil ocras ort? You are hungry.",
+       "q": "Someone asks if you are hungry, and you are. What do you answer?",
        "options": [
         "Tá.",
         "Is ea.",
         "Is maith."
        ],
        "why": "The question has an bhfuil, so the answer is Tá.",
-       "answer": 0
+       "answer": 0,
+       "x": "An bhfuil ocras ort?"
       },
       {
        "q": "We are worried.",
@@ -304,7 +309,7 @@
         "Tá fuar orm.",
         "Is mé fuar."
        ],
-       "why": "Cold is a plain word after tá and not a thing on you.",
+       "why": "Cold is an adjective: tá mé fuar.",
        "answer": 0
       },
       {
@@ -345,13 +350,13 @@
        "q": "Tá imní ar ___. (Máire)",
        "x": "Mháire",
        "en": "Máire is worried.",
-       "why": "Ar with a name brings séimhiú."
+       "why": "Ar + name takes séimhiú."
       },
       {
        "q": "Cad ___ ort?",
        "x": "atá",
        "en": "What is wrong with you?",
-       "why": "The chunk is Cad atá ort?"
+       "why": "Cad atá ort? = What's wrong with you?"
       },
       {
        "q": "Níl ___ orainn.",
@@ -487,7 +492,7 @@
    "id": "a1-08-l2",
    "title": "At the doctor: pain and need",
    "canDo": "tell a doctor what is wrong and say what you need",
-   "intro": "You will be able to tell a doctor what hurts and to say what you need or want. A pain is in a part of you: \"Tá pian i mo dhroim\", there is a pain in my back. Wanting uses one more small word, \"ó\", from. \"Tá dochtúir uaim\" is word for word a doctor is from me, and it means that I need or want a doctor.",
+   "intro": "To say what hurts, use tá pian i mo + part of the body. To say what you want or need, use tá + thing + uaim (from me).",
    "words": [
     {
      "x": "pian (f)",
@@ -553,7 +558,7 @@
     },
     {
      "t": "p",
-     "html": "Use <i>i</i>, in, and <i>mo</i>, my. <i>Mo</i> and <i>do</i> bring séimhiú, as in chapter 5. For his and her, <i>i</i> joins with <i>a</i> to make <i>ina</i>: with séimhiú it is his, with no change it is hers."
+     "html": "<i>i mo</i> (in my) and <i>i do</i> (in your) take a séimhiú. <i>Ina</i> with a séimhiú is in his, with no change it's in her."
     },
     {
      "t": "table",
@@ -604,7 +609,14 @@
     },
     {
      "t": "p",
-     "html": "An l shows no change in writing, so <i>ina lámh</i> can be his or hers. Headaches and colds work like feelings, with <i>ar</i>: <i>Tá tinneas cinn orm</i> (the two words are one chunk), <i>Tá slaghdán air</i>. <i>Tinn</i> is a plain word: <i>Tá mé tinn</i>, I am sick."
+     "html": "l shows no change, so <i>ina lámh</i> is in his hand or in her hand. Sick is an adjective: <i>Tá mé tinn</i>, I'm sick. Headaches and colds take <i>ar</i>:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá tinneas cinn orm</i>: I have a headache",
+      "<i>Tá slaghdán air</i>: He has a cold"
+     ]
     },
     {
      "t": "h",
@@ -660,11 +672,11 @@
     },
     {
      "t": "p",
-     "html": "With a name use <i>ó</i> and séimhiú: <i>Tá caife ó Sheán</i>, Seán wants coffee. In a café <i>Ba mhaith liom</i> is softer; <i>Tá X uaim</i> is a plain need."
+     "html": "With a name use <i>ó</i> + séimhiú: <i>Tá caife ó Sheán</i>, Seán wants coffee. In a café <i>Ba mhaith liom</i> (I would like) is more polite."
     },
     {
      "t": "h",
-     "text": "Three small words, three meanings"
+     "text": "agam, uaim and orm"
     },
     {
      "t": "ex",
@@ -693,15 +705,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: <i>Tá pian agam i droim</i> is English in Irish words. Say <i>Tá pian i mo dhroim</i>. And keep <i>orm</i> (how you feel) away from <i>uaim</i> (what you want): <i>Cad atá ort?</i> is what is wrong, <i>Cad atá uait?</i> is what do you want."
+     "html": "<b>Watch out.</b> <i>Cad atá ort?</i> is What's wrong with you? <i>Cad atá uait?</i> is What do you want?"
     }
    ],
    "rules": [
-    "Tá pian i mo dhroim: pain in my back; mo and do take séimhiú.",
-    "ina cheann = in his head, ina ceann = in her head.",
-    "Tá tinneas cinn orm, tá slaghdán orm: with ar.",
-    "Tá X uaim = I want or need X.",
-    "agam = I have, uaim = I want, orm = I feel."
+    "I have a pain in my back: Tá pian i mo dhroim.",
+    "ina cheann = in his head, ina ceann = in her head",
+    "I have a headache, a cold: Tá tinneas cinn orm, tá slaghdán orm.",
+    "I want or need a doctor: Tá dochtúir uaim.",
+    "agam = I have, uaim = I want, orm = I feel"
    ],
    "sets": [
     {
@@ -715,7 +727,7 @@
         "Tá pian ar mo dhroim.",
         "Tá pian i mo dhroim."
        ],
-       "why": "A pain is in a part of you, and mo brings séimhiú.",
+       "why": "Pain is i (in), and mo takes séimhiú.",
        "answer": 2
       },
       {
@@ -785,7 +797,7 @@
         "Tá mé tinn.",
         "Is mé tinn."
        ],
-       "why": "Tinn is a plain word after tá.",
+       "why": "Tinn is an adjective: tá mé tinn.",
        "answer": 1
       }
      ]
@@ -798,13 +810,13 @@
        "q": "Tá pian i mo ___. (ceann)",
        "x": "cheann",
        "en": "I have a pain in my head.",
-       "why": "Mo brings séimhiú: ch."
+       "why": "Mo takes séimhiú: ch."
       },
       {
        "q": "An bhfuil pian i do ___? (bolg)",
        "x": "bholg",
        "en": "Do you have a pain in your stomach?",
-       "why": "Do brings séimhiú: bh."
+       "why": "Do takes séimhiú: bh."
       },
       {
        "q": "Tá slaghdán ___ Mháire.",
@@ -816,7 +828,7 @@
        "q": "Tá pian ina ___. (droim)",
        "x": "droim",
        "en": "She has a pain in her back.",
-       "why": "Ina for her brings no change."
+       "why": "Ina for her makes no change."
       },
       {
        "q": "Tá anraith ___.",
@@ -834,7 +846,7 @@
        "q": "Tá tinneas ___ orm.",
        "x": "cinn",
        "en": "I have a headache.",
-       "why": "The chunk is tinneas cinn."
+       "why": "tinneas cinn = headache."
       },
       {
        "q": "Tá bord ___, le do thoil.",
@@ -847,67 +859,73 @@
     {
      "kind": "choose",
      "title": "Have, want or feel?",
-     "help": "Read the small word and pick the meaning.",
+     "help": "Pick the meaning.",
      "items": [
       {
-       "q": "Tá tae agam. What does it say?",
+       "q": "What does this mean?",
        "options": [
         "I have tea.",
         "I want tea.",
         "I like tea."
        ],
        "why": "Agam is at me: I have.",
-       "answer": 0
+       "answer": 0,
+       "x": "Tá tae agam."
       },
       {
-       "q": "Tá caife uathu. What does it say?",
+       "q": "What does this mean?",
        "options": [
         "They have coffee.",
         "They love coffee.",
         "They want coffee."
        ],
        "why": "Uathu is from them: they want.",
-       "answer": 2
+       "answer": 2,
+       "x": "Tá caife uathu."
       },
       {
-       "q": "Tá tuirse uirthi. What does it say?",
+       "q": "What does this mean?",
        "options": [
         "She is tired.",
         "She is angry.",
         "She is thirsty."
        ],
-       "why": "Tuirse is tiredness, and it is on her.",
-       "answer": 0
+       "why": "tuirse = tiredness; uirthi = on her.",
+       "answer": 0,
+       "x": "Tá tuirse uirthi."
       },
       {
-       "q": "Cad atá air? What does it ask?",
+       "q": "What does this mean?",
        "options": [
         "What does he have?",
         "What does he want?",
         "What is wrong with him?"
        ],
-       "why": "What is on him is what is wrong with him.",
-       "answer": 2
+       "why": "air = on him.",
+       "answer": 2,
+       "x": "Cad atá air?"
       },
       {
-       "q": "Tá carr ó Sheán. What does it say?",
+       "q": "What does this mean?",
        "options": [
         "Seán has a car.",
         "Seán needs a car.",
         "Seán is in a car."
        ],
-       "why": "Ó and a name is what that person wants or needs.",
-       "answer": 1
+       "why": "ó = from: Seán wants or needs it.",
+       "answer": 1,
+       "x": "Tá carr ó Sheán."
       },
       {
-       "q": "Is maith léi uisce. What does it say?",
+       "q": "What does this mean?",
        "options": [
         "She has water.",
         "She needs water.",
         "She likes water."
        ],
-       "why": "Le goes with liking.",
-       "answer": 2
+       "why": "Is maith léi = she likes.",
+       "answer": 2,
+       "x": "Is maith léi uisce."
       }
      ]
     },
@@ -973,7 +991,7 @@
        "alts": [
         "Inniu tá Nóra tinn."
        ],
-       "why": "Tinn is a plain word after tá."
+       "why": "Tinn is an adjective, after tá."
       },
       {
        "en": "He has a pain in his leg.",
@@ -988,7 +1006,7 @@
    "id": "a1-08-l3",
    "title": "Describing: big, small, blue",
    "canDo": "describe people and things with adjectives in the right place and form",
-   "intro": "You will be able to describe people, clothes and things: a big box, a small window, a blue hat. The describing word comes after the thing: \"bosca mór\", a box big. After a masculine word it stays as it is. After a feminine word it takes séimhiú, the added h: \"fuinneog bheag\", a small window. After \"tá\" it never changes at all.",
+   "intro": "Adjectives (words like big, small, blue) go after the noun. After a masculine noun they don't change. After a feminine noun they take a séimhiú.",
    "words": [
     {
      "x": "mór",
@@ -1050,11 +1068,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "After the noun"
-    },
-    {
-     "t": "p",
-     "html": "First the thing, then the word that describes it. There is no word for a, so <i>hata dubh</i> is a black hat and <i>an hata dubh</i> is the black hat."
+     "text": "noun + adjective"
     },
     {
      "t": "table",
@@ -1109,7 +1123,7 @@
     },
     {
      "t": "p",
-     "html": "The rule is the same with <i>an</i>: <i>an fhuinneog bheag</i>. Say the feminine column aloud until the h comes by itself. Vowels, l, n and r have nothing to show."
+     "html": "It's the same with <i>an</i>: <i>an hata dubh</i> (the black hat), <i>an fhuinneog bheag</i> (the small window). Vowels, l, n and r don't change."
     },
     {
      "t": "h",
@@ -1117,7 +1131,7 @@
     },
     {
      "t": "p",
-     "html": "When the sentence says what something is like, <i>tá</i> comes first and the word keeps its plain form: <i>Tá an fhuinneog beag.</i> Compare <i>an fhuinneog bheag</i>, the small window, which is not yet a sentence. <i>Álainn</i> takes <i>go</i> here: <i>Tá an trá go hálainn.</i>"
+     "html": "After <i>tá</i> the adjective doesn't change: <i>Tá an fhuinneog beag</i>, The window is small. <i>Álainn</i> (beautiful) takes <i>go</i>: <i>Tá an trá go hálainn</i>, The beach is beautiful."
     },
     {
      "t": "h",
@@ -1125,15 +1139,33 @@
     },
     {
      "t": "p",
-     "html": "After a plural that ends in a vowel, add a to the adjective: <i>bróga dubha, boscaí móra, bláthanna bána, úlla dearga, hataí gorma</i>. <i>Buí</i>, <i>nua</i> and <i>fada</i> already end in a vowel and stay the same: <i>bláthanna buí</i>."
+     "html": "After a plural that ends in a vowel, add a to the adjective:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>bróga dubha</i>: black shoes",
+      "<i>boscaí móra</i>: big boxes",
+      "<i>bláthanna bána</i>: white flowers",
+      "<i>úlla dearga</i>: red apples",
+      "<i>hataí gorma</i>: blue hats"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Buí</i> (yellow), <i>nua</i> (new) and <i>fada</i> (long) already end in a vowel and stay the same: <i>bláthanna buí</i>, yellow flowers."
     },
     {
      "t": "h",
      "text": "Very, too, and clothes"
     },
     {
-     "t": "p",
-     "html": "<i>An-</i> with a hyphen means very and brings séimhiú: <i>an-mhór, an-bheag, an-fhuar</i>. It does nothing to d, t, s: <i>an-deas, an-te</i> (very hot). <i>Ró</i> means too. It is joined on and brings séimhiú: <i>rómhór, róbheag</i>. Clothes are on you: <i>Tá hata gorm air</i>, he has a blue hat on."
+     "t": "list",
+     "items": [
+      "<b>an-</b> (very), with a hyphen, + séimhiú: <i>an-mhór</i> (very big), <i>an-fhuar</i> (very cold). Not on d, t, s: <i>an-deas</i> (very nice), <i>an-te</i> (very hot).",
+      "<b>ró</b> (too), joined on, + séimhiú: <i>rómhór</i> (too big), <i>róbheag</i> (too small).",
+      "Clothes are on you: <i>Tá hata gorm air</i>, He has a blue hat on."
+     ]
     },
     {
      "t": "ex",
@@ -1162,15 +1194,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: <i>gorm bosca</i> is English order, and <i>fuinneog beag</i> has lost its h. A describing word is not a sentence: <i>Tá an fhuinneog bheag</i> sounds unfinished, so say <i>Tá an fhuinneog beag</i>."
+     "html": "<b>Watch out.</b> <i>Gorm hata</i> is wrong: <i>hata gorm</i>, a blue hat. <i>Fuinneog beag</i> is wrong: <i>fuinneog bheag</i>, a small window."
     }
    ],
    "rules": [
-    "The adjective follows the noun: bosca mór.",
-    "Feminine singular takes séimhiú: fuinneog bheag, an bhean óg.",
-    "After tá it never changes: Tá an fhuinneog beag.",
-    "Plural in a vowel: add a: bróga dubha, boscaí móra.",
-    "an- is very: an-mhór, but an-deas; ró is too: rómhór."
+    "noun + adjective: bosca mór = a big box",
+    "Feminine singular takes séimhiú: fuinneog bheag, an bhean óg",
+    "After tá no change: Tá an fhuinneog beag.",
+    "Plural in a vowel, add a: bróga dubha, boscaí móra",
+    "very: an-mhór, an-deas; too: rómhór"
    ],
    "sets": [
     {
@@ -1204,7 +1236,7 @@
         "Tá an tsráid ciúin.",
         "Is an tsráid ciúin."
        ],
-       "why": "After tá the adjective keeps its plain form.",
+       "why": "After tá the adjective does not change.",
        "answer": 1
       },
       {
@@ -1244,7 +1276,7 @@
         "rómór",
         "an-mhór"
        ],
-       "why": "Ró is too and brings séimhiú; an- is very.",
+       "why": "ró = too, with séimhiú; an- = very.",
        "answer": 0
       },
       {
@@ -1280,7 +1312,7 @@
        "q": "an bhean ___ (óg)",
        "x": "óg",
        "en": "the young woman",
-       "why": "A vowel has nothing to show."
+       "why": "A vowel does not change."
       },
       {
        "q": "Tá na boscaí ___ san oifig. (mór)",
@@ -1298,7 +1330,7 @@
        "q": "Tá sé an-___ inniu. (fuar)",
        "x": "fhuar",
        "en": "It is very cold today.",
-       "why": "An- brings séimhiú: fh."
+       "why": "An- takes séimhiú: fh."
       },
       {
        "q": "Is maith liom na húlla ___. (dearg)",
@@ -1331,7 +1363,7 @@
       {
        "en": "The box is very big.",
        "x": "Tá an bosca an-mhór.",
-       "why": "An- brings séimhiú: mhór."
+       "why": "An- takes séimhiú: mhór."
       },
       {
        "en": "She is a young woman.",

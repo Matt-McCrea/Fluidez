@@ -1,0 +1,4491 @@
+{
+ "nt-necesidad-contingencia-b2": {
+  "id": "nt-necesidad-contingencia-b2",
+  "title": "Essential, inevitable or by chance",
+  "canDo": "say what is essential, what was bound to happen and what was chance",
+  "intro": "Words for what you need, what you can't avoid, and what happens by chance.",
+  "words": [
+   {
+    "x": "imprescindible",
+    "en": "essential, vital"
+   },
+   {
+    "x": "inevitablemente",
+    "en": "inevitably"
+   },
+   {
+    "x": "por casualidad",
+    "en": "by chance"
+   },
+   {
+    "x": "el azar",
+    "en": "chance"
+   },
+   {
+    "x": "depender de",
+    "en": "to depend on"
+   },
+   {
+    "x": "hacer falta",
+    "en": "to be needed"
+   },
+   {
+    "x": "prescindir de",
+    "en": "to do without"
+   },
+   {
+    "x": "de casualidad",
+    "en": "by any chance"
+   },
+   {
+    "x": "inevitable",
+    "en": "inevitable"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Needed or not"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>imprescindible</i>, <i>esencial</i>, <i>fundamental</i>: essential. <i>Imprescindible</i> is the strongest.",
+     "<i>necesario</i>: necessary",
+     "<i>hacer falta</i>: to be needed. <i>Hace falta más tiempo.</i> More time is needed.",
+     "<i>No es necesario.</i>, <i>No hace falta.</i>: You don't have to.",
+     "<i>prescindir de</i>: to do without. <i>No podemos prescindir de ella.</i> We can't do without her.",
+     "<i>depender de</i>: to depend on"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>que</i>, use the subjunctive: <i>Es imprescindible que traigas la cédula</i> (It's essential that you bring your ID)."
+   },
+   {
+    "t": "h",
+    "text": "Inevitable"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>inevitablemente</i>: inevitably",
+     "<i>Era inevitable que</i> + imperfect subjunctive: It was bound to. <i>Era inevitable que se inundara la calle.</i> The street was bound to flood."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "By chance"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>por casualidad</i>: by chance",
+     "<i>¿De casualidad tienes un cargador?</i>: Do you happen to have a charger? You can also say <i>por casualidad</i>.",
+     "<i>¡Qué casualidad!</i>: What a coincidence!",
+     "<i>el azar</i>: chance"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Depende en el precio</i> is wrong. It's <i>depender de</i>: <i>Depende del precio.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El agua es una necesidad básica.",
+      "en": "Water is a basic need."
+     },
+     {
+      "x": "Su experiencia es imprescindible para el proyecto.",
+      "en": "His experience is essential for the project."
+     },
+     {
+      "x": "Inevitablemente, el precio subirá.",
+      "en": "Inevitably, the price will go up."
+     },
+     {
+      "x": "¿Sabes por casualidad dónde está la llave?",
+      "en": "Do you happen to know where the key is?"
+     },
+     {
+      "x": "La confianza es esencial en cualquier relación.",
+      "en": "Trust is essential in any relationship."
+     },
+     {
+      "x": "Inevitablemente, alguien tenía que decírselo.",
+      "en": "Inevitably, someone had to tell him."
+     },
+     {
+      "x": "Nos encontramos por casualidad en el mercado.",
+      "en": "We ran into each other by chance at the market."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "essential: imprescindible, esencial, fundamental",
+   "do without: prescindir de",
+   "inevitably: inevitablemente",
+   "by chance: por casualidad",
+   "Do you happen to…?: ¿De casualidad…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Can you rent it without a co-signer?",
+      "options": [
+       "No",
+       "Yes, easily",
+       "Only if you pay more"
+      ],
+      "answer": 0,
+      "x": "Es imprescindible presentar un codeudor.",
+      "why": "Imprescindible = essential. Un codeudor = a co-signer."
+     },
+     {
+      "q": "Do you have to leave a deposit?",
+      "options": [
+       "Yes, a big one",
+       "No, you don't",
+       "Only in cash"
+      ],
+      "answer": 1,
+      "x": "No es necesario dejar depósito.",
+      "why": "No es necesario = you don't have to."
+     },
+     {
+      "q": "What does the writer want to know?",
+      "options": [
+       "How much the flat costs",
+       "Who owns the flat",
+       "Whether the flat is free"
+      ],
+      "answer": 2,
+      "x": "¿De casualidad el apartamento todavía está disponible?",
+      "why": "¿De casualidad…? = by any chance? Disponible = available."
+     },
+     {
+      "q": "Did they plan to meet?",
+      "options": [
+       "No, it was chance",
+       "Yes, for weeks",
+       "Yes, at noon"
+      ],
+      "answer": 0,
+      "x": "Nos encontramos por casualidad en el aeropuerto.",
+      "why": "Por casualidad = by chance."
+     },
+     {
+      "q": "Could the flood have been avoided?",
+      "options": [
+       "Yes, easily",
+       "Yes, with luck",
+       "No"
+      ],
+      "answer": 2,
+      "x": "Era inevitable que se inundara la calle.",
+      "why": "Era inevitable que = it was bound to."
+     },
+     {
+      "q": "What can't the team do?",
+      "options": [
+       "Hire Marta",
+       "Manage without Marta",
+       "Talk to Marta"
+      ],
+      "answer": 1,
+      "x": "No podemos prescindir de Marta.",
+      "why": "Prescindir de = to do without."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's essential that you bring your ID. (to a friend)",
+      "x": "Es imprescindible que traigas la cédula.",
+      "alts": [
+       "Es [imprescindible|fundamental|esencial] que traigas [la|tu] cédula."
+      ]
+     },
+     {
+      "en": "Do you happen to have a charger? (to a friend)",
+      "x": "¿De casualidad tienes un cargador?",
+      "alts": [
+       "¿Por casualidad tienes un cargador?",
+       "¿Tienes (un) cargador, [por|de] casualidad?"
+      ]
+     },
+     {
+      "en": "We can't do without her.",
+      "x": "No podemos prescindir de ella."
+     },
+     {
+      "en": "Inevitably, the price will go up.",
+      "x": "Inevitablemente, el precio va a subir.",
+      "alts": [
+       "Inevitablemente, el precio [va a subir|subirá]."
+      ]
+     },
+     {
+      "en": "What a coincidence!",
+      "x": "¡Qué casualidad!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's not necessary to leave a deposit.",
+      "x": "No es necesario dejar depósito.",
+      "alts": [
+       "No es necesario dejar (un) depósito.",
+       "No hace falta dejar (un) depósito."
+      ]
+     },
+     {
+      "en": "Trust is essential in any relationship.",
+      "x": "La confianza es fundamental en cualquier relación.",
+      "alts": [
+       "La confianza es [fundamental|esencial|imprescindible] en cualquier relación."
+      ]
+     },
+     {
+      "en": "It was inevitable that someone would tell him.",
+      "x": "Era inevitable que alguien se lo dijera.",
+      "alts": [
+       "Era inevitable que alguien se lo [dijera|contara]."
+      ]
+     },
+     {
+      "en": "I found the photo by chance in an old book.",
+      "x": "Encontré la foto por casualidad en un libro viejo.",
+      "alts": [
+       "Encontré la foto [por|de] casualidad en un libro viejo.",
+       "Por casualidad encontré la foto en un libro viejo."
+      ]
+     },
+     {
+      "en": "To travel, it's essential to have a valid passport. A visa isn't necessary. Do you happen to know where the consulate is? (to a friend)",
+      "x": "Para viajar, es imprescindible tener el pasaporte vigente. No es necesaria la visa. ¿De casualidad sabes dónde queda el consulado?",
+      "alts": [
+       "Para viajar, es [imprescindible|fundamental|esencial] tener (el) pasaporte vigente. [No es necesaria la visa|La visa no es necesaria|No hace falta la visa]. ¿[De|Por] casualidad sabes dónde [queda|está] el consulado?"
+      ]
+     },
+     {
+      "en": "The company can't do without his experience.",
+      "x": "La empresa no puede prescindir de su experiencia."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're writing a message about something you organise: a trip, a class or a room to rent. Say what is essential and what isn't, then ask whether the person happens to have something you need.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "imprescindible",
+         "fundamental",
+         "esencial"
+        ],
+        "label": "what is essential: imprescindible or fundamental"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no es necesario",
+         "no es necesaria",
+         "no hace falta"
+        ],
+        "label": "what isn't: no es necesario"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "de casualidad",
+         "por casualidad"
+        ],
+        "label": "do you happen to: de casualidad"
+       }
+      ],
+      "model": "Para el paseo es imprescindible llevar impermeable. No es necesario llevar comida. ¿De casualidad tienes una carpa?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We can't do without you\": No podemos ___ ti.",
+      "options": [
+       "depender de",
+       "prescindir de",
+       "hacer falta"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You'd like to borrow a charger. What do you say?",
+      "options": [
+       "¿Inevitablemente tienes un cargador?",
+       "¿De casualidad tienes un cargador?",
+       "¿Qué casualidad de cargador?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Necesidad y azar: imprescindible, inevitablemente, por casualidad",
+  "_test": [
+   [
+    "Can you rent it without a co-signer?|No, not at all|Yes, easily|Only if you pay more",
+    {
+     "q": "Can you rent it without a co-signer?",
+     "options": [
+      "No",
+      "Yes, easily",
+      "Only if you pay more"
+     ],
+     "answer": 0,
+     "x": "Es imprescindible presentar un codeudor.",
+     "why": "Imprescindible = essential. Un codeudor = a co-signer."
+    }
+   ],
+   [
+    "Do you have to leave a deposit?|Yes, a big one up front|No, you don't|Only in cash",
+    {
+     "q": "Do you have to leave a deposit?",
+     "options": [
+      "Yes, a big one",
+      "No, you don't",
+      "Only in cash"
+     ],
+     "answer": 1,
+     "x": "No es necesario dejar depósito.",
+     "why": "No es necesario = you don't have to."
+    }
+   ],
+   [
+    "Why does the writer add de casualidad?|To doubt the landlord's word|To sound rude|To soften the question",
+    {
+     "q": "What does the writer want to know?",
+     "options": [
+      "How much the flat costs",
+      "Who owns the flat",
+      "Whether the flat is free"
+     ],
+     "answer": 2,
+     "x": "¿De casualidad el apartamento todavía está disponible?",
+     "why": "¿De casualidad…? = by any chance? Disponible = available."
+    }
+   ],
+   [
+    "Did they plan to meet?|No, they met purely by chance|Yes, for weeks|Yes, at the gate, at noon",
+    {
+     "q": "Did they plan to meet?",
+     "options": [
+      "No, it was chance",
+      "Yes, for weeks",
+      "Yes, at noon"
+     ],
+     "answer": 0,
+     "x": "Nos encontramos por casualidad en el aeropuerto.",
+     "why": "Por casualidad = by chance."
+    }
+   ],
+   [
+    "Could the flood have been avoided?|Yes, quite easily|Only by luck|No, it was bound to",
+    {
+     "q": "Could the flood have been avoided?",
+     "options": [
+      "Yes, easily",
+      "Yes, with luck",
+      "No"
+     ],
+     "answer": 2,
+     "x": "Era inevitable que se inundara la calle.",
+     "why": "Era inevitable que = it was bound to."
+    }
+   ],
+   [
+    "What can't the team do?|Hire a second Marta|Work without Marta|Talk to Marta",
+    {
+     "q": "What can't the team do?",
+     "options": [
+      "Hire Marta",
+      "Manage without Marta",
+      "Talk to Marta"
+     ],
+     "answer": 1,
+     "x": "No podemos prescindir de Marta.",
+     "why": "Prescindir de = to do without."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're writing a message about something you organise: a trip, a class or a room to rent. Say what is essential and what isn't, then ask whether the person happens to have something you need.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "imprescindible",
+        "fundamental",
+        "esencial"
+       ],
+       "label": "what is essential: imprescindible or fundamental"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no es necesario",
+        "no es necesaria",
+        "no hace falta"
+       ],
+       "label": "what isn't: no es necesario"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "de casualidad",
+        "por casualidad"
+       ],
+       "label": "do you happen to: de casualidad"
+      }
+     ],
+     "model": "Para el paseo es imprescindible llevar impermeable. No es necesario llevar comida. ¿De casualidad tienes una carpa?"
+    }
+   ],
+   [
+    "¿Cuál es MÁS fuerte que \"necesario\"?|básico|imprescindible|posible",
+    {
+     "q": "\"We can't do without you\": No podemos ___ ti.",
+     "options": [
+      "depender de",
+      "prescindir de",
+      "hacer falta"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¿Sabes por casualidad dónde está Juan?\": ¿qué función tiene \"por casualidad\" aquí?|Dudar de la persona|Suavizar la pregunta|Ninguna",
+    {
+     "q": "You'd like to borrow a charger. What do you say?",
+     "options": [
+      "¿Inevitablemente tienes un cargador?",
+      "¿De casualidad tienes un cargador?",
+      "¿Qué casualidad de cargador?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-permanencia-b2": {
+  "id": "nt-permanencia-b2",
+  "title": "Stable, fixed and lasting",
+  "canDo": "say that something is stable, fixed or lasting, or that it survived",
+  "intro": "Words for things that last, and for surviving or putting up with something.",
+  "words": [
+   {
+    "x": "estable",
+    "en": "stable"
+   },
+   {
+    "x": "fijo",
+    "en": "fixed, permanent"
+   },
+   {
+    "x": "sobrevivir",
+    "en": "to survive"
+   },
+   {
+    "x": "mantenerse",
+    "en": "to keep, to stay"
+   },
+   {
+    "x": "duradero",
+    "en": "lasting"
+   },
+   {
+    "x": "permanecer",
+    "en": "to remain"
+   },
+   {
+    "x": "temporal",
+    "en": "temporary"
+   },
+   {
+    "x": "resistir",
+    "en": "to withstand"
+   },
+   {
+    "x": "aguantar",
+    "en": "to bear, to put up with"
+   },
+   {
+    "x": "a término fijo",
+    "en": "fixed-term (Colombia)"
+   },
+   {
+    "x": "a término indefinido",
+    "en": "permanent, open-ended (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Stable, fixed, lasting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>estable</i>: stable. <i>un trabajo estable</i>: a stable job",
+     "<i>fijo</i>: fixed. <i>una residencia fija</i>: a fixed address. <i>un horario fijo</i>: fixed hours",
+     "<i>permanente</i>: permanent. <i>una exposición permanente</i>: a permanent exhibition",
+     "<i>duradero</i>: lasting",
+     "<i>temporal</i>: temporary",
+     "<i>inmortal</i>: immortal",
+     "<i>la estabilidad</i>: stability"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Contracts in Colombia"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un contrato a término fijo</i>: a fixed-term contract, with an end date",
+     "<i>un contrato a término indefinido</i>: a permanent contract"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Remaining"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>permanecer</i>: to remain (formal)",
+     "<i>mantenerse</i>: to stay, to keep. <i>mantenerse en forma</i>: to keep fit"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Surviving and withstanding"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sobrevivir a</i>: to survive. <i>Sobrevivió a la crisis.</i> It survived the crisis.",
+     "<i>resistir</i>: to withstand. <i>Resistió el terremoto.</i> It withstood the earthquake.",
+     "<i>aguantar</i>: to bear, to put up with. <i>Ya no aguanto este frío.</i> I can't stand this cold any more."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sobrevivió la crisis</i> is wrong. Use <i>a</i>: <i>Sobrevivió a la crisis.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Después de años de esfuerzo, por fin tiene un trabajo estable.",
+      "en": "After years of effort, she finally has a stable job."
+     },
+     {
+      "x": "Necesitamos una residencia fija para solicitar el permiso.",
+      "en": "We need a fixed address to apply for the permit."
+     },
+     {
+      "x": "Su fama parece inmortal, décadas después.",
+      "en": "His fame seems immortal, decades later."
+     },
+     {
+      "x": "La empresa sobrevivió a la crisis financiera.",
+      "en": "The company survived the financial crisis."
+     },
+     {
+      "x": "El puente resistió el terremoto sin daños.",
+      "en": "The bridge withstood the earthquake without damage."
+     },
+     {
+      "x": "Después de mudarse tantas veces, quiere una casa fija.",
+      "en": "After moving so many times, she wants a permanent home."
+     },
+     {
+      "x": "La especie ha logrado sobrevivir gracias a su capacidad de adaptación.",
+      "en": "The species has managed to survive thanks to its ability to adapt."
+     },
+     {
+      "x": "La estabilidad económica del país mejoró este año.",
+      "en": "The country's economic stability improved this year."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a stable job, fixed hours: un trabajo estable, un horario fijo",
+   "a permanent contract: un contrato a término indefinido",
+   "survive: sobrevivir a",
+   "withstand: resistir",
+   "put up with: aguantar"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How long is the brother's contract?",
+      "options": [
+       "Until a set date",
+       "For life",
+       "Until he retires"
+      ],
+      "answer": 0,
+      "x": "El mío es a término fijo.",
+      "why": "A término fijo = fixed-term."
+     },
+     {
+      "q": "What are the hours?",
+      "options": [
+       "Different every week",
+       "Weekends only",
+       "The same every week"
+      ],
+      "answer": 2,
+      "x": "Horario fijo de lunes a viernes.",
+      "why": "Horario fijo = fixed hours."
+     },
+     {
+      "q": "What happened to the company?",
+      "options": [
+       "It closed in the pandemic",
+       "It opened in the pandemic",
+       "It got through the pandemic"
+      ],
+      "answer": 2,
+      "x": "La empresa sobrevivió a la pandemia.",
+      "why": "Sobrevivió a = it survived."
+     },
+     {
+      "q": "What happened to the bridge?",
+      "options": [
+       "It fell down",
+       "It stayed standing",
+       "It was rebuilt"
+      ],
+      "answer": 1,
+      "x": "El puente resistió el terremoto.",
+      "why": "Resistió = it withstood."
+     },
+     {
+      "q": "How does she feel about the cold?",
+      "options": [
+       "She can't stand it",
+       "She's got used to it",
+       "She likes it"
+      ],
+      "answer": 0,
+      "x": "Ya no aguanto este frío.",
+      "why": "Ya no aguanto = I can't stand any more."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She finally has a stable job.",
+      "x": "Por fin tiene un trabajo estable.",
+      "alts": [
+       "Por fin tiene un [trabajo|empleo] estable.",
+       "Ya tiene un trabajo estable por fin."
+      ]
+     },
+     {
+      "en": "The company survived the crisis.",
+      "x": "La empresa sobrevivió a la crisis."
+     },
+     {
+      "en": "The bridge withstood the earthquake.",
+      "x": "El puente resistió el terremoto."
+     },
+     {
+      "en": "I have a permanent contract.",
+      "x": "Tengo un contrato a término indefinido.",
+      "alts": [
+       "Tengo (un) contrato a término indefinido.",
+       "Tengo un contrato indefinido."
+      ]
+     },
+     {
+      "en": "I can't stand the heat any more.",
+      "x": "Ya no aguanto el calor.",
+      "alts": [
+       "No aguanto más el calor.",
+       "Ya no soporto el calor."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We need a fixed address to apply for the permit.",
+      "x": "Necesitamos una dirección fija para solicitar el permiso.",
+      "alts": [
+       "Necesitamos [una dirección fija|un domicilio fijo] para [solicitar|pedir|tramitar] el permiso."
+      ]
+     },
+     {
+      "en": "His fame seems immortal, decades later.",
+      "x": "Su fama parece inmortal, décadas después.",
+      "alts": [
+       "Su fama parece inmortal décadas después."
+      ]
+     },
+     {
+      "en": "The species has managed to survive thanks to its ability to adapt.",
+      "x": "La especie ha logrado sobrevivir gracias a su capacidad de adaptación.",
+      "alts": [
+       "La especie [ha logrado|logró] sobrevivir gracias a su capacidad de adaptación."
+      ]
+     },
+     {
+      "en": "It's a temporary job, only for three months.",
+      "x": "Es un trabajo temporal, solo por tres meses.",
+      "alts": [
+       "Es un trabajo temporal, solo [por|de|para] tres meses."
+      ]
+     },
+     {
+      "en": "My sister has had a fixed-term contract for two years. She wants something more stable. The company is solid: it survived two crises.",
+      "x": "Mi hermana lleva dos años con un contrato a término fijo. Quiere algo más estable. La empresa es sólida: sobrevivió a dos crisis.",
+      "alts": [
+       "Mi hermana lleva dos años con (un) contrato a término fijo. Quiere algo más estable. La empresa es sólida[:|,|;|.] [sobrevivió|ha sobrevivido] a dos crisis."
+      ]
+     },
+     {
+      "en": "The material withstands high temperatures.",
+      "x": "El material resiste altas temperaturas.",
+      "alts": [
+       "El material resiste temperaturas altas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of something in your life that has lasted: a job, a friendship, a place, a habit. Say that it's stable or lasting, and what it has survived or what you've had to put up with.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "estable",
+         "fijo",
+         "fija",
+         "permanente",
+         "duradero",
+         "duradera"
+        ],
+        "label": "lasting: estable, fijo or duradero"
+       },
+       {
+        "type": "regex",
+        "pattern": "sobreviv[a-záéíóúñ]* a |resist[a-záéíóúñ]+|aguant[a-záéíóúñ]+",
+        "label": "surviving or putting up with it: sobrevivir a, resistir or aguantar"
+       }
+      ],
+      "model": "Mi amistad con Camila es muy estable. Sobrevivió a dos mudanzas y a mil kilómetros de distancia."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The company survived the crisis\": which one?",
+      "options": [
+       "La empresa sobrevivió la crisis.",
+       "La empresa sobrevivió a la crisis.",
+       "La empresa sobrevivió de la crisis."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In Colombia, \"a permanent contract\": which one?",
+      "options": [
+       "un contrato a término indefinido",
+       "un contrato a término fijo",
+       "un contrato temporal"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Permanencia: estable, fijo, sobrevivir",
+  "_test": [
+   [
+    "How long is the brother's contract?|Until a set date|For life|Until he retires at sixty",
+    {
+     "q": "How long is the brother's contract?",
+     "options": [
+      "Until a set date",
+      "For life",
+      "Until he retires"
+     ],
+     "answer": 0,
+     "x": "El mío es a término fijo.",
+     "why": "A término fijo = fixed-term."
+    }
+   ],
+   [
+    "What kind of hours does the job have?|A new rota every week|Weekends only|The same every week",
+    {
+     "q": "What are the hours?",
+     "options": [
+      "Different every week",
+      "Weekends only",
+      "The same every week"
+     ],
+     "answer": 2,
+     "x": "Horario fijo de lunes a viernes.",
+     "why": "Horario fijo = fixed hours."
+    }
+   ],
+   [
+    "Could the company have closed?|No, it was never at any risk|It closed for good|Yes, but it came through",
+    {
+     "q": "What happened to the company?",
+     "options": [
+      "It closed in the pandemic",
+      "It opened in the pandemic",
+      "It got through the pandemic"
+     ],
+     "answer": 2,
+     "x": "La empresa sobrevivió a la pandemia.",
+     "why": "Sobrevivió a = it survived."
+    }
+   ],
+   [
+    "What did the bridge do?|It fell down|It held up through the quake|It was rebuilt later",
+    {
+     "q": "What happened to the bridge?",
+     "options": [
+      "It fell down",
+      "It stayed standing",
+      "It was rebuilt"
+     ],
+     "answer": 1,
+     "x": "El puente resistió el terremoto.",
+     "why": "Resistió = it withstood."
+    }
+   ],
+   [
+    "What is the speaker saying?|She can't stand the cold|She survived the cold|She'll stay out in the cold",
+    {
+     "q": "How does she feel about the cold?",
+     "options": [
+      "She can't stand it",
+      "She's got used to it",
+      "She likes it"
+     ],
+     "answer": 0,
+     "x": "Ya no aguanto este frío.",
+     "why": "Ya no aguanto = I can't stand any more."
+    }
+   ],
+   [
+    "I can't stand the heat anymore.|Ya no aguanto el calor.",
+    {
+     "en": "I can't stand the heat any more.",
+     "x": "Ya no aguanto el calor.",
+     "alts": [
+      "No aguanto más el calor.",
+      "Ya no soporto el calor."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of something in your life that has lasted: a job, a friendship, a place, a habit. Say that it's stable or lasting, and what it has survived or what you've had to put up with.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "estable",
+        "fijo",
+        "fija",
+        "permanente",
+        "duradero",
+        "duradera"
+       ],
+       "label": "lasting: estable, fijo or duradero"
+      },
+      {
+       "type": "regex",
+       "pattern": "sobreviv[a-záéíóúñ]* a |resist[a-záéíóúñ]+|aguant[a-záéíóúñ]+",
+       "label": "surviving or putting up with it: sobrevivir a, resistir or aguantar"
+      }
+     ],
+     "model": "Mi amistad con Camila es muy estable. Sobrevivió a dos mudanzas y a mil kilómetros de distancia."
+    }
+   ],
+   [
+    "¿Qué adjetivo va mejor con \"trabajo\"?|estable|inmortal|asqueroso",
+    {
+     "q": "\"The company survived the crisis\": which one?",
+     "options": [
+      "La empresa sobrevivió la crisis.",
+      "La empresa sobrevivió a la crisis.",
+      "La empresa sobrevivió de la crisis."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Sobrevivir a algo\" implica...|que la cosa podría haber terminado/desaparecido|que la cosa es aburrida|que la cosa es nueva",
+    {
+     "q": "In Colombia, \"a permanent contract\": which one?",
+     "options": [
+      "un contrato a término indefinido",
+      "un contrato a término fijo",
+      "un contrato temporal"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-existencia-b2": {
+  "id": "nt-existencia-b2",
+  "title": "Setting up, removing and causing",
+  "canDo": "talk about setting things up, getting rid of things and what caused something",
+  "intro": "Verbs for setting something up, getting rid of it, and causing it.",
+  "words": [
+   {
+    "x": "crear",
+    "en": "to create"
+   },
+   {
+    "x": "eliminar",
+    "en": "to eliminate"
+   },
+   {
+    "x": "provocar",
+    "en": "to cause, to provoke"
+   },
+   {
+    "x": "surgir",
+    "en": "to arise"
+   },
+   {
+    "x": "desaparecer",
+    "en": "to disappear"
+   },
+   {
+    "x": "existir",
+    "en": "to exist"
+   },
+   {
+    "x": "la aparición",
+    "en": "the appearance, the emergence"
+   },
+   {
+    "x": "ocasionar",
+    "en": "to cause"
+   },
+   {
+    "x": "montar",
+    "en": "to set up"
+   },
+   {
+    "x": "establecer",
+    "en": "to establish"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Creating and setting up"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>crear</i>: to create",
+     "<i>montar un negocio</i>: to set up a business",
+     "<i>establecer una norma</i>: to establish a rule",
+     "<i>fundar</i>: to found",
+     "<i>dar a luz</i>: to give birth. <i>Dio a luz a mellizos.</i> She gave birth to twins.",
+     "<i>surgir</i>: to arise, to come up"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Removing and disappearing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>eliminar</i>: to eliminate, to scrap (a charge, a rule)",
+     "<i>suprimir</i>: to abolish, to remove (formal)",
+     "<i>borrar</i>: to erase, to delete (a mark, a file, a memory)",
+     "<i>desaparecer</i>: to disappear",
+     "<i>inexistente</i>: non-existent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Causing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>causar</i>, <i>ocasionar</i>: to cause",
+     "<i>generar</i>: to generate, to cause",
+     "<i>provocar</i>: to cause, to provoke",
+     "<i>ser provocado por</i>: to be caused by. <i>El incendio fue provocado por un cigarrillo.</i> The fire was caused by a cigarette."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia <i>me provoca</i> also means I feel like: <i>Me provoca un helado</i> (I feel like an ice cream)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "En esta región las lluvias son casi inexistentes.",
+      "en": "In this region rainfall is almost non-existent."
+     },
+     {
+      "x": "La lluvia borró cualquier huella del incendio.",
+      "en": "The rain erased any trace of the fire."
+     },
+     {
+      "x": "El retraso ocasionó muchas quejas.",
+      "en": "The delay caused a lot of complaints."
+     },
+     {
+      "x": "La ley establece nuevas normas de seguridad.",
+      "en": "The law establishes new safety rules."
+     },
+     {
+      "x": "Montaron un negocio de reparto a domicilio.",
+      "en": "They set up a home delivery business."
+     },
+     {
+      "x": "El terremoto ocasionó graves daños en la zona.",
+      "en": "The earthquake caused serious damage in the area."
+     },
+     {
+      "x": "Dio a luz a mellizos en el hospital central.",
+      "en": "She gave birth to twins at the central hospital."
+     },
+     {
+      "x": "La empresa estableció un nuevo protocolo.",
+      "en": "The company established a new protocol."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "set up a business: montar un negocio",
+   "establish a rule: establecer una norma",
+   "scrap, erase: eliminar, borrar",
+   "cause: causar, ocasionar, provocar",
+   "be caused by: ser provocado por"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What caused the traffic jam?",
+      "options": [
+       "Heavy rain",
+       "A fallen tree",
+       "A broken bridge"
+      ],
+      "answer": 1,
+      "x": "Un árbol caído provocó un trancón de tres horas.",
+      "why": "Provocó = caused. Un trancón = a traffic jam."
+     },
+     {
+      "q": "What did the neighbours do?",
+      "options": [
+       "Set up a kitchen",
+       "Closed a kitchen",
+       "Ate in a restaurant"
+      ],
+      "answer": 0,
+      "x": "Varios vecinos montaron una cocina comunitaria.",
+      "why": "Montar = to set up."
+     },
+     {
+      "q": "How did people react to what was said?",
+      "options": [
+       "Nobody noticed",
+       "Everyone agreed",
+       "There was an argument"
+      ],
+      "answer": 2,
+      "x": "Sus declaraciones provocaron una gran polémica.",
+      "why": "Provocar una polémica = to cause a controversy."
+     },
+     {
+      "q": "What happened to the toll?",
+      "options": [
+       "It went up",
+       "It was scrapped",
+       "It was doubled"
+      ],
+      "answer": 1,
+      "x": "El gobierno eliminó el cobro del peaje.",
+      "why": "Eliminar = to scrap. El peaje = the toll."
+     },
+     {
+      "q": "What started the fire?",
+      "options": [
+       "A stove",
+       "The heat",
+       "A cigarette"
+      ],
+      "answer": 2,
+      "x": "El incendio fue provocado por un cigarrillo.",
+      "why": "Provocado por = caused by."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The delay caused a lot of complaints.",
+      "x": "El retraso ocasionó muchas quejas.",
+      "alts": [
+       "El retraso [ocasionó|causó|provocó|generó] muchas quejas."
+      ]
+     },
+     {
+      "en": "His statements caused a controversy.",
+      "x": "Sus declaraciones provocaron una polémica.",
+      "alts": [
+       "Sus declaraciones [provocaron|generaron|causaron] una polémica."
+      ]
+     },
+     {
+      "en": "They set up a delivery business.",
+      "x": "Montaron un negocio de domicilios.",
+      "alts": [
+       "Montaron un negocio de [domicilios|entregas a domicilio]."
+      ]
+     },
+     {
+      "en": "The law establishes new safety rules.",
+      "x": "La ley establece nuevas normas de seguridad.",
+      "alts": [
+       "La ley establece [nuevas normas|normas nuevas] de seguridad."
+      ]
+     },
+     {
+      "en": "The fire was caused by a cigarette.",
+      "x": "El incendio fue provocado por un cigarrillo.",
+      "alts": [
+       "El incendio fue [provocado|causado|ocasionado] por un cigarrillo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The rain caused floods in the south of the city.",
+      "x": "La lluvia ocasionó inundaciones en el sur de la ciudad.",
+      "alts": [
+       "La lluvia [ocasionó|causó|provocó] inundaciones en el sur de la ciudad.",
+       "Las lluvias [ocasionaron|causaron|provocaron] inundaciones en el sur de la ciudad."
+      ]
+     },
+     {
+      "en": "She gave birth to twins at the central hospital.",
+      "x": "Dio a luz a mellizos en el hospital central.",
+      "alts": [
+       "Dio a luz [a mellizos|a gemelos] en el hospital central."
+      ]
+     },
+     {
+      "en": "I deleted the file by mistake.",
+      "x": "Borré el archivo por error.",
+      "alts": [
+       "Borré el archivo [por error|sin querer]."
+      ]
+     },
+     {
+      "en": "In this region the rains are almost nonexistent.",
+      "x": "En esta región las lluvias son casi inexistentes."
+     },
+     {
+      "en": "My grandfather founded the company fifty years ago. Years later, the crisis caused many problems. My mother eliminated two departments and created a new one.",
+      "x": "Mi abuelo fundó la empresa hace cincuenta años. Años después, la crisis ocasionó muchos problemas. Mi mamá eliminó dos departamentos y creó uno nuevo.",
+      "alts": [
+       "Mi abuelo fundó la empresa hace cincuenta años. Años después, la crisis [ocasionó|causó|generó|provocó] muchos problemas. Mi mamá eliminó dos departamentos y creó uno nuevo."
+      ]
+     },
+     {
+      "en": "The new rule generated a lot of debate.",
+      "x": "La nueva norma generó mucho debate.",
+      "alts": [
+       "La nueva norma [generó|provocó|causó] mucho debate."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short news item about something that happened in your town or at work: what caused it, and what someone set up or got rid of because of it.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "ocasionó",
+         "provocó",
+         "causó",
+         "generó",
+         "ocasionaron",
+         "provocaron",
+         "causaron",
+         "generaron"
+        ],
+        "label": "a cause: ocasionó, provocó or generó"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "estableció",
+         "establecieron",
+         "montó",
+         "montaron",
+         "creó",
+         "crearon",
+         "fundó",
+         "eliminó",
+         "eliminaron"
+        ],
+        "label": "something set up or removed: estableció, montó or eliminó"
+       }
+      ],
+      "model": "La protesta de los transportadores ocasionó un trancón enorme. La empresa estableció el trabajo desde la casa por dos días."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The delay caused complaints\": El retraso ___ quejas.",
+      "options": [
+       "borró",
+       "ocasionó",
+       "montó"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"They set up a business\": which one?",
+      "options": [
+       "Eliminaron un negocio.",
+       "Montaron un negocio.",
+       "Dieron a luz un negocio."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Existencia e inexistencia: crear, eliminar, provocar",
+  "_test": [
+   [
+    "What caused the traffic jam?|The rain on its own|A fallen tree|A bridge",
+    {
+     "q": "What caused the traffic jam?",
+     "options": [
+      "Heavy rain",
+      "A fallen tree",
+      "A broken bridge"
+     ],
+     "answer": 1,
+     "x": "Un árbol caído provocó un trancón de tres horas.",
+     "why": "Provocó = caused. Un trancón = a traffic jam."
+    }
+   ],
+   [
+    "What did the neighbours do?|Set up a kitchen|Closed a kitchen|Ate in a big restaurant",
+    {
+     "q": "What did the neighbours do?",
+     "options": [
+      "Set up a kitchen",
+      "Closed a kitchen",
+      "Ate in a restaurant"
+     ],
+     "answer": 0,
+     "x": "Varios vecinos montaron una cocina comunitaria.",
+     "why": "Montar = to set up."
+    }
+   ],
+   [
+    "Why does the reporter choose provocaron?|It's the only verb that works|It sounds more neutral|It hints they stirred it up",
+    {
+     "q": "How did people react to what was said?",
+     "options": [
+      "Nobody noticed",
+      "Everyone agreed",
+      "There was an argument"
+     ],
+     "answer": 2,
+     "x": "Sus declaraciones provocaron una gran polémica.",
+     "why": "Provocar una polémica = to cause a controversy."
+    }
+   ],
+   [
+    "What happened to the toll?|It went up a lot|It was dropped|It doubled",
+    {
+     "q": "What happened to the toll?",
+     "options": [
+      "It went up",
+      "It was scrapped",
+      "It was doubled"
+     ],
+     "answer": 1,
+     "x": "El gobierno eliminó el cobro del peaje.",
+     "why": "Eliminar = to scrap. El peaje = the toll."
+    }
+   ],
+   [
+    "What started the fire?|A neighbour's stove|The heat wave|A cigarette, says the text",
+    {
+     "q": "What started the fire?",
+     "options": [
+      "A stove",
+      "The heat",
+      "A cigarette"
+     ],
+     "answer": 2,
+     "x": "El incendio fue provocado por un cigarrillo.",
+     "why": "Provocado por = caused by."
+    }
+   ],
+   [
+    "His statements provoked a controversy.|Sus declaraciones provocaron una polémica.",
+    {
+     "en": "His statements caused a controversy.",
+     "x": "Sus declaraciones provocaron una polémica.",
+     "alts": [
+      "Sus declaraciones [provocaron|generaron|causaron] una polémica."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short news item about something that happened in your town or at work: what caused it, and what someone set up or got rid of because of it.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "ocasionó",
+        "provocó",
+        "causó",
+        "generó",
+        "ocasionaron",
+        "provocaron",
+        "causaron",
+        "generaron"
+       ],
+       "label": "a cause: ocasionó, provocó or generó"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "estableció",
+        "establecieron",
+        "montó",
+        "montaron",
+        "creó",
+        "crearon",
+        "fundó",
+        "eliminó",
+        "eliminaron"
+       ],
+       "label": "something set up or removed: estableció, montó or eliminó"
+      }
+     ],
+     "model": "La protesta de los transportadores ocasionó un trancón enorme. La empresa estableció el trabajo desde la casa por dos días."
+    }
+   ],
+   [
+    "¿Cuál sugiere una causa más deliberada/provocadora?|ocasionar|provocar|ninguna diferencia",
+    {
+     "q": "\"The delay caused complaints\": El retraso ___ quejas.",
+     "options": [
+      "borró",
+      "ocasionó",
+      "montó"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál significa específicamente \"empezar un negocio\"?|establecer|montar|borrar",
+    {
+     "q": "\"They set up a business\": which one?",
+     "options": [
+      "Eliminaron un negocio.",
+      "Montaron un negocio.",
+      "Dieron a luz un negocio."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-acontecimiento-b2": {
+  "id": "nt-acontecimiento-b2",
+  "title": "Happening, chance and cancelling",
+  "canDo": "say that something happened, that it was chance, or that it was called off",
+  "intro": "Verbs for happening, postponing and cancelling, and phrases for coincidences.",
+  "words": [
+   {
+    "x": "ocurrir",
+    "en": "to happen"
+   },
+   {
+    "x": "tener lugar",
+    "en": "to take place"
+   },
+   {
+    "x": "la casualidad",
+    "en": "the coincidence"
+   },
+   {
+    "x": "por casualidad",
+    "en": "by chance"
+   },
+   {
+    "x": "suspender",
+    "en": "to call off, to stop"
+   },
+   {
+    "x": "aplazar",
+    "en": "to postpone"
+   },
+   {
+    "x": "el acontecimiento",
+    "en": "the event"
+   },
+   {
+    "x": "desarrollarse",
+    "en": "to unfold"
+   },
+   {
+    "x": "producirse",
+    "en": "to happen, to occur (news)"
+   },
+   {
+    "x": "el paro",
+    "en": "the strike (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "To happen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pasar</i>: to happen (everyday)",
+     "<i>ocurrir</i>, <i>suceder</i>: to happen, to occur",
+     "<i>producirse</i>: to occur (formal, in the news). <i>El accidente se produjo de madrugada.</i> The accident occurred in the early hours.",
+     "<i>tener lugar</i>: to take place",
+     "<i>desarrollarse</i>: to unfold, to go"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Chance"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la casualidad</i>, <i>la coincidencia</i>: coincidence",
+     "<i>por casualidad</i>, <i>por pura casualidad</i>: by chance, by pure chance",
+     "<i>¡Qué casualidad!</i>: What a coincidence!",
+     "<i>Fue una casualidad que</i> + subjunctive: It was a coincidence that. <i>Fue una casualidad que nos encontráramos.</i> It was a coincidence that we met."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Postponing and cancelling"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>aplazar</i>, <i>posponer</i>: to postpone",
+     "<i>suspender</i>: to call off, to stop halfway",
+     "<i>cancelar</i>: to cancel",
+     "<i>levantar un paro</i>: to call off a strike (Colombia). In Spain, <i>desconvocar una huelga</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Casualidad</i> is never a casualty. A casualty is <i>una víctima</i>.",
+     "<i>Suspender un examen</i> is to fail an exam only in Spain. In Colombia it's <i>perder un examen</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El accidente se produjo por causas desconocidas.",
+      "en": "The accident occurred for unknown reasons."
+     },
+     {
+      "x": "Ocurrió cuando menos lo esperábamos.",
+      "en": "It happened when we least expected it."
+     },
+     {
+      "x": "Suspendieron la representación por lluvia.",
+      "en": "They called off the performance because of rain."
+     },
+     {
+      "x": "Desconvocaron la huelga a última hora.",
+      "en": "They called off the strike at the last minute. (Spain)"
+     },
+     {
+      "x": "Se produjeron varios incidentes durante la manifestación.",
+      "en": "Several incidents occurred during the demonstration."
+     },
+     {
+      "x": "Suspendieron el partido por el mal tiempo.",
+      "en": "They called off the match because of bad weather."
+     },
+     {
+      "x": "Qué casualidad encontrarte aquí.",
+      "en": "What a coincidence running into you here."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "happen: pasar, ocurrir, suceder. In the news: producirse",
+   "take place: tener lugar",
+   "by chance: por casualidad",
+   "postpone: aplazar. Call off: suspender",
+   "call off a strike: levantar un paro"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What happened to the concert?",
+      "options": [
+       "It'll be on another day",
+       "It went ahead in the rain",
+       "It was cancelled for good"
+      ],
+      "answer": 0,
+      "x": "El concierto se aplazó por la lluvia.",
+      "why": "Se aplazó = it was postponed."
+     },
+     {
+      "q": "When was the decision made?",
+      "options": [
+       "Two hours later",
+       "Two hours earlier",
+       "At two o'clock"
+      ],
+      "answer": 1,
+      "x": "La decisión se produjo dos horas antes.",
+      "why": "Dos horas antes = two hours earlier. Se produjo = it happened (news)."
+     },
+     {
+      "q": "Did anyone want both on the same day?",
+      "options": [
+       "No, it's chance",
+       "Yes, the organisers",
+       "Yes, the fans"
+      ],
+      "answer": 0,
+      "x": "Por pura casualidad, la nueva fecha coincide con el partido.",
+      "why": "Por pura casualidad = by pure chance."
+     },
+     {
+      "q": "What happened to the strike?",
+      "options": [
+       "It started",
+       "It was called off",
+       "It spread"
+      ],
+      "answer": 1,
+      "x": "El paro de transportadores se levantó anoche.",
+      "why": "Levantar un paro = to call off a strike."
+     },
+     {
+      "q": "What will happen with the match?",
+      "options": [
+       "It won't be played",
+       "It'll start again",
+       "It'll finish on Tuesday"
+      ],
+      "answer": 2,
+      "x": "Suspendieron el partido y lo van a terminar el martes.",
+      "why": "Suspendieron = they stopped it. Lo van a terminar = they're going to finish it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "What happened last night?",
+      "x": "¿Qué pasó anoche?"
+     },
+     {
+      "en": "The accident occurred at dawn. (in the news)",
+      "x": "El accidente se produjo de madrugada.",
+      "alts": [
+       "El accidente [se produjo|ocurrió] de madrugada."
+      ]
+     },
+     {
+      "en": "What a coincidence running into you here!",
+      "x": "¡Qué casualidad encontrarte aquí!",
+      "alts": [
+       "¡Qué casualidad [encontrarte|verte] [aquí|acá]!"
+      ]
+     },
+     {
+      "en": "They postponed the meeting until Monday.",
+      "x": "Aplazaron la reunión para el lunes.",
+      "alts": [
+       "[Aplazaron|Pospusieron|Corrieron|Pasaron] la reunión [para|hasta] el lunes."
+      ]
+     },
+     {
+      "en": "It happened when we least expected it.",
+      "x": "Ocurrió cuando menos lo esperábamos.",
+      "alts": [
+       "[Ocurrió|Pasó|Sucedió] cuando menos lo esperábamos."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Several incidents occurred during the demonstration.",
+      "x": "Se produjeron varios incidentes durante la manifestación.",
+      "alts": [
+       "[Se produjeron|Ocurrieron|Hubo] varios incidentes durante la [manifestación|marcha]."
+      ]
+     },
+     {
+      "en": "They called off the match because of the bad weather.",
+      "x": "Suspendieron el partido por el mal tiempo.",
+      "alts": [
+       "Suspendieron el partido [por el|debido al] mal tiempo."
+      ]
+     },
+     {
+      "en": "It was a coincidence that we met at the airport.",
+      "x": "Fue una casualidad que nos encontráramos en el aeropuerto.",
+      "alts": [
+       "Fue una casualidad que nos [encontráramos|viéramos] en el aeropuerto.",
+       "Fue (una) casualidad encontrarnos en el aeropuerto."
+      ]
+     },
+     {
+      "en": "The strike was lifted last night.",
+      "x": "El paro se levantó anoche.",
+      "alts": [
+       "Anoche se levantó el paro.",
+       "Levantaron el paro anoche."
+      ]
+     },
+     {
+      "en": "The concert was postponed because of the rain. Luckily, nothing happened during the evacuation. The new date is the 20th.",
+      "x": "El concierto se aplazó por la lluvia. Por suerte, no pasó nada durante la evacuación. La nueva fecha es el 20.",
+      "alts": [
+       "El concierto se [aplazó|pospuso] por la lluvia. Por suerte, no [pasó|ocurrió] nada durante la evacuación. La nueva fecha es el 20."
+      ]
+     },
+     {
+      "en": "The fire broke out in a warehouse in the south of the city.",
+      "x": "El incendio se produjo en una bodega del sur de la ciudad.",
+      "alts": [
+       "El incendio se produjo en una bodega en el sur de la ciudad.",
+       "El incendio [ocurrió|empezó] en una bodega del sur de la ciudad."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short news item about something that happened in your area: what happened, whether it was chance, and what was postponed or called off.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "se produj(o|eron)|ocurri(ó|o|eron)|sucedi(ó|o|eron)",
+        "label": "the event: se produjo or ocurrió"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "casualidad",
+         "coincidencia",
+         "por suerte",
+         "de pura suerte"
+        ],
+        "label": "chance: por casualidad or fue una casualidad"
+       },
+       {
+        "type": "regex",
+        "pattern": "(aplaz|pospus|pospon|suspend|cancel|levant)",
+        "label": "a change of plan: se aplazó, suspendieron or se levantó"
+       }
+      ],
+      "model": "El viernes se produjo un apagón en todo el barrio. Según la empresa de energía, fue una casualidad: un árbol cayó sobre los cables. Por eso suspendieron las clases en el colegio y aplazaron la feria hasta el domingo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You bump into a friend on holiday. What do you say?",
+      "options": [
+       "¡Qué paro!",
+       "¡Qué casualidad!",
+       "¡Qué víctima!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The meeting was postponed\": La reunión ___.",
+      "options": [
+       "se aplazó",
+       "se produjo",
+       "tuvo lugar"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Acontecimiento: ocurrir, casualidad, suspender",
+  "_test": [
+   [
+    "What happened to the concert?|It's on a later date now|It went ahead|It was cancelled for good",
+    {
+     "q": "What happened to the concert?",
+     "options": [
+      "It'll be on another day",
+      "It went ahead in the rain",
+      "It was cancelled for good"
+     ],
+     "answer": 0,
+     "x": "El concierto se aplazó por la lluvia.",
+     "why": "Se aplazó = it was postponed."
+    }
+   ],
+   [
+    "Where would you read se produjo?|Texting|In a news report|On a birthday card",
+    {
+     "q": "When was the decision made?",
+     "options": [
+      "Two hours later",
+      "Two hours earlier",
+      "At two o'clock"
+     ],
+     "answer": 1,
+     "x": "La decisión se produjo dos horas antes.",
+     "why": "Dos horas antes = two hours earlier. Se produjo = it happened (news)."
+    }
+   ],
+   [
+    "What does por pura casualidad say about the clash?|Nobody planned it at all|People got hurt|It was done on purpose",
+    {
+     "q": "Did anyone want both on the same day?",
+     "options": [
+      "No, it's chance",
+      "Yes, the organisers",
+      "Yes, the fans"
+     ],
+     "answer": 0,
+     "x": "Por pura casualidad, la nueva fecha coincide con el partido.",
+     "why": "Por pura casualidad = by pure chance."
+    }
+   ],
+   [
+    "What happened to the strike?|It started up|It was called off|It spread to other cities",
+    {
+     "q": "What happened to the strike?",
+     "options": [
+      "It started",
+      "It was called off",
+      "It spread"
+     ],
+     "answer": 1,
+     "x": "El paro de transportadores se levantó anoche.",
+     "why": "Levantar un paro = to call off a strike."
+    }
+   ],
+   [
+    "What will they do with the match?|Forget about it|Replay it from the start|Finish it Tuesday",
+    {
+     "q": "What will happen with the match?",
+     "options": [
+      "It won't be played",
+      "It'll start again",
+      "It'll finish on Tuesday"
+     ],
+     "answer": 2,
+     "x": "Suspendieron el partido y lo van a terminar el martes.",
+     "why": "Suspendieron = they stopped it. Lo van a terminar = they're going to finish it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short news item about something that happened in your area: what happened, whether it was chance, and what was postponed or called off.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "se produj(o|eron)|ocurri(ó|o|eron)|sucedi(ó|o|eron)",
+       "label": "the event: se produjo or ocurrió"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "casualidad",
+        "coincidencia",
+        "por suerte",
+        "de pura suerte"
+       ],
+       "label": "chance: por casualidad or fue una casualidad"
+      },
+      {
+       "type": "regex",
+       "pattern": "(aplaz|pospus|pospon|suspend|cancel|levant)",
+       "label": "a change of plan: se aplazó, suspendieron or se levantó"
+      }
+     ],
+     "model": "El viernes se produjo un apagón en todo el barrio. Según la empresa de energía, fue una casualidad: un árbol cayó sobre los cables. Por eso suspendieron las clases en el colegio y aplazaron la feria hasta el domingo."
+    }
+   ],
+   [
+    "\"Casualidad\" en español significa...|Víctima de un accidente|Coincidencia, azar|Informalidad",
+    {
+     "q": "You bump into a friend on holiday. What do you say?",
+     "options": [
+      "¡Qué paro!",
+      "¡Qué casualidad!",
+      "¡Qué víctima!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál suena más formal/periodístico?|ocurrir|producirse|pasar",
+    {
+     "q": "\"The meeting was postponed\": La reunión ___.",
+     "options": [
+      "se aplazó",
+      "se produjo",
+      "tuvo lugar"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-anticipacion-b2": {
+  "id": "nt-anticipacion-b2",
+  "title": "In advance and ahead of time",
+  "canDo": "say that something is early, brought forward or done in advance",
+  "intro": "Words for getting up early, bringing something forward, and doing things in advance.",
+  "words": [
+   {
+    "x": "adelantar",
+    "en": "to bring forward"
+   },
+   {
+    "x": "estar adelantado",
+    "en": "to be fast (a clock)"
+   },
+   {
+    "x": "con tiempo",
+    "en": "with time to spare"
+   },
+   {
+    "x": "por adelantado",
+    "en": "in advance"
+   },
+   {
+    "x": "madrugar",
+    "en": "to get up very early"
+   },
+   {
+    "x": "prever",
+    "en": "to foresee"
+   },
+   {
+    "x": "puntual",
+    "en": "on time"
+   },
+   {
+    "x": "trasnochar",
+    "en": "to stay up late"
+   },
+   {
+    "x": "antes de tiempo",
+    "en": "too early, ahead of time"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Early and late"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>madrugar</i>: to get up very early",
+     "<i>Me toca madrugar.</i>: I have to get up early.",
+     "<i>trasnochar</i>: to stay up late"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Bringing forward"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>adelantar</i>: to bring forward. <i>Adelantamos la reunión para el lunes.</i> We brought the meeting forward to Monday.",
+     "<i>adelantar el reloj</i>: to put the clock forward",
+     "<i>Mi reloj está adelantado.</i>: My watch is fast.",
+     "<i>aplazar</i>: to put off",
+     "<i>prever</i>: to foresee. <i>la hora prevista</i>: the scheduled time"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In advance"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>con tiempo</i>: with time to spare",
+     "<i>por adelantado</i>: in advance",
+     "<i>antes de la hora</i>: before the scheduled time",
+     "<i>antes de tiempo</i>: too early, ahead of time. For a baby, premature.",
+     "<i>puntual</i>: on time. <i>ganar tiempo</i>: to gain time"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tuve que madrugar para tomar el primer vuelo.",
+      "en": "I had to get up very early to catch the first flight."
+     },
+     {
+      "x": "Creo que tu reloj está adelantado diez minutos.",
+      "en": "I think your watch is ten minutes fast."
+     },
+     {
+      "x": "Sal de casa con tiempo si quieres llegar puntual.",
+      "en": "Leave home with plenty of time if you want to arrive on time."
+     },
+     {
+      "x": "Hay que pagar el depósito por adelantado.",
+      "en": "The deposit has to be paid in advance."
+     },
+     {
+      "x": "El bebé nació antes de tiempo.",
+      "en": "The baby was born prematurely."
+     },
+     {
+      "x": "Ganamos tiempo saliendo antes del tráfico.",
+      "en": "We gained time by leaving before the traffic."
+     },
+     {
+      "x": "El vuelo salió antes de la hora prevista.",
+      "en": "The flight left before the scheduled time."
+     },
+     {
+      "x": "Reserva el hotel por adelantado para conseguir mejor precio.",
+      "en": "Book the hotel in advance to get a better price."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "get up very early: madrugar",
+   "bring forward: adelantar. Put off: aplazar",
+   "My watch is fast: Mi reloj está adelantado.",
+   "with time to spare: con tiempo",
+   "in advance: por adelantado"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What do they have to do?",
+      "options": [
+       "Get up very early",
+       "Sleep at the airport",
+       "Change the flight"
+      ],
+      "answer": 0,
+      "x": "El vuelo es a las seis, así que nos toca madrugar.",
+      "why": "Madrugar = to get up very early. Nos toca = we have to."
+     },
+     {
+      "q": "When do you pay for this hotel?",
+      "options": [
+       "After the stay",
+       "Before the stay",
+       "When you arrive"
+      ],
+      "answer": 1,
+      "x": "El hotel se paga por adelantado; ya lo pagué.",
+      "why": "Por adelantado = in advance."
+     },
+     {
+      "q": "What's wrong with Mum's watch?",
+      "options": [
+       "It's slow",
+       "It's stopped",
+       "It's fast"
+      ],
+      "answer": 2,
+      "x": "Mi reloj está adelantado diez minutos.",
+      "why": "Estar adelantado = to be fast, for a watch."
+     },
+     {
+      "q": "When is the meeting now?",
+      "options": [
+       "The Friday before",
+       "The Friday after",
+       "On Monday"
+      ],
+      "answer": 0,
+      "x": "La reunión del lunes la adelanté para el viernes.",
+      "why": "Adelantar = to bring forward."
+     },
+     {
+      "q": "When was the baby born?",
+      "options": [
+       "Late",
+       "Early",
+       "On the day"
+      ],
+      "answer": 1,
+      "x": "El bebé nació antes de tiempo.",
+      "why": "Antes de tiempo = early, before the due date."
+     },
+     {
+      "q": "When does Mum want them at the airport?",
+      "options": [
+       "At the last minute",
+       "Exactly on time",
+       "Early"
+      ],
+      "answer": 2,
+      "x": "Lleguen al aeropuerto con tiempo.",
+      "why": "Con tiempo = with time to spare."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We brought the meeting forward to Monday.",
+      "x": "Adelantamos la reunión para el lunes.",
+      "alts": [
+       "Adelantamos la reunión [para el|al] lunes."
+      ]
+     },
+     {
+      "en": "I think your watch is ten minutes fast. (to a friend)",
+      "x": "Creo que tu reloj está adelantado diez minutos."
+     },
+     {
+      "en": "Leave home with plenty of time. (to a friend)",
+      "x": "Sal de la casa con tiempo.",
+      "alts": [
+       "Sal de [la casa|casa] con tiempo.",
+       "Sal de la casa con suficiente tiempo."
+      ]
+     },
+     {
+      "en": "The deposit has to be paid in advance.",
+      "x": "Hay que pagar el depósito por adelantado.",
+      "alts": [
+       "El depósito se [paga|tiene que pagar] por adelantado."
+      ]
+     },
+     {
+      "en": "I have to get up very early tomorrow.",
+      "x": "Mañana me toca madrugar.",
+      "alts": [
+       "Me toca madrugar mañana.",
+       "Mañana tengo que madrugar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The flight left ahead of the scheduled time.",
+      "x": "El vuelo salió antes de la hora prevista.",
+      "alts": [
+       "El vuelo salió antes de la hora [prevista|programada]."
+      ]
+     },
+     {
+      "en": "Book the hotel in advance to get a better price. (to a friend)",
+      "x": "Reserva el hotel por adelantado para conseguir mejor precio.",
+      "alts": [
+       "Reserva el hotel [por adelantado|con anticipación] para conseguir [mejor precio|un mejor precio]."
+      ]
+     },
+     {
+      "en": "We pay the rent in advance.",
+      "x": "Pagamos el arriendo por adelantado.",
+      "alts": [
+       "Pagamos el arriendo anticipado."
+      ]
+     },
+     {
+      "en": "We gained time by leaving before the traffic.",
+      "x": "Ganamos tiempo saliendo antes del tráfico.",
+      "alts": [
+       "Ganamos tiempo saliendo antes del [tráfico|trancón]."
+      ]
+     },
+     {
+      "en": "Last night I stayed up late, and today I had to get up very early. The meeting was moved forward to eight. I got there on time, but half asleep.",
+      "x": "Anoche trasnoché, y hoy me tocó madrugar. La reunión la adelantaron para las ocho. Llegué a tiempo, pero medio dormido.",
+      "alts": [
+       "Anoche trasnoché, y hoy me tocó madrugar. [La reunión la adelantaron|Adelantaron la reunión] para las ocho. Llegué a tiempo, pero medio [dormido|dormida]."
+      ]
+     },
+     {
+      "en": "He arrived early, without warning.",
+      "x": "Llegó antes de tiempo, sin avisar.",
+      "alts": [
+       "Llegó [antes de tiempo|antes de la hora|temprano], sin avisar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a week when your plans changed: something brought forward or put off, an early start or a late night, and something you paid for or did in advance.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "adelant(é|e|aron|ó|o|amos|ar)\\b|aplaz|pospus|pospon|corr(imos|ieron|ió) (la|el)",
+        "label": "a change of plan: la adelanté or la aplazaron"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "madrug",
+         "trasnoch"
+        ],
+        "label": "an early start or a late night: madrugar or trasnochar"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "por adelantado",
+         "con tiempo",
+         "antes de tiempo",
+         "antes de la hora"
+        ],
+        "label": "in advance: por adelantado or con tiempo"
+       }
+      ],
+      "model": "El lunes me tocó madrugar porque adelantaron mi turno en el hospital. El martes trasnoché terminando un informe. El viernes aplazamos la cena con mis amigos, pero yo ya había pagado la reserva por adelantado."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Yesterday I brought the meeting forward to Monday\": Ayer ___ la reunión para el lunes.",
+      "options": [
+       "Adelanté",
+       "Adelanto",
+       "Estoy adelantado"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"My watch is five minutes fast\": Mi reloj ___ cinco minutos.",
+      "options": [
+       "es adelantado",
+       "está adelantado",
+       "está por adelantado"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Anticipación: adelantar, con tiempo, por adelantado",
+  "_test": [
+   [
+    "What does nos toca madrugar mean?|They must be up before dawn|Sleep in|They'll stay up all night again",
+    {
+     "q": "What do they have to do?",
+     "options": [
+      "Get up very early",
+      "Sleep at the airport",
+      "Change the flight"
+     ],
+     "answer": 0,
+     "x": "El vuelo es a las seis, así que nos toca madrugar.",
+     "why": "Madrugar = to get up very early. Nos toca = we have to."
+    }
+   ],
+   [
+    "When was the hotel paid?|After the stay|Before the stay|Half at the door, half later",
+    {
+     "q": "When do you pay for this hotel?",
+     "options": [
+      "After the stay",
+      "Before the stay",
+      "When you arrive"
+     ],
+     "answer": 1,
+     "x": "El hotel se paga por adelantado; ya lo pagué.",
+     "why": "Por adelantado = in advance."
+    }
+   ],
+   [
+    "What's wrong with Mom's watch?|It's ten minutes behind|It's stopped|It's ten minutes fast",
+    {
+     "q": "What's wrong with Mum's watch?",
+     "options": [
+      "It's slow",
+      "It's stopped",
+      "It's fast"
+     ],
+     "answer": 2,
+     "x": "Mi reloj está adelantado diez minutos.",
+     "why": "Estar adelantado = to be fast, for a watch."
+    }
+   ],
+   [
+    "Which way did the meeting move?|Earlier, to Friday|Later, to next Monday|Nowhere",
+    {
+     "q": "When is the meeting now?",
+     "options": [
+      "The Friday before",
+      "The Friday after",
+      "On Monday"
+     ],
+     "answer": 0,
+     "x": "La reunión del lunes la adelanté para el viernes.",
+     "why": "Adelantar = to bring forward."
+    }
+   ],
+   [
+    "Is antes de tiempo good news here?|Neutral, just early|Too soon, a worry|On the exact day",
+    {
+     "q": "When was the baby born?",
+     "options": [
+      "Late",
+      "Early",
+      "On the day"
+     ],
+     "answer": 1,
+     "x": "El bebé nació antes de tiempo.",
+     "why": "Antes de tiempo = early, before the due date."
+    }
+   ],
+   [
+    "What does Mom want?|Stay home|Arrive at the very last minute|Arrive with time spare",
+    {
+     "q": "When does Mum want them at the airport?",
+     "options": [
+      "At the last minute",
+      "Exactly on time",
+      "Early"
+     ],
+     "answer": 2,
+     "x": "Lleguen al aeropuerto con tiempo.",
+     "why": "Con tiempo = with time to spare."
+    }
+   ],
+   [
+    "We moved the meeting forward to Monday.|Adelantamos la reunión para el lunes.",
+    {
+     "en": "We brought the meeting forward to Monday.",
+     "x": "Adelantamos la reunión para el lunes.",
+     "alts": [
+      "Adelantamos la reunión [para el|al] lunes."
+     ]
+    }
+   ],
+   [
+    "I have to get up early tomorrow.|Mañana me toca madrugar.",
+    {
+     "en": "I have to get up very early tomorrow.",
+     "x": "Mañana me toca madrugar.",
+     "alts": [
+      "Me toca madrugar mañana.",
+      "Mañana tengo que madrugar."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a week when your plans changed: something brought forward or put off, an early start or a late night, and something you paid for or did in advance.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "adelant(é|e|aron|ó|o|amos|ar)\\b|aplaz|pospus|pospon|corr(imos|ieron|ió) (la|el)",
+       "label": "a change of plan: la adelanté or la aplazaron"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "madrug",
+        "trasnoch"
+       ],
+       "label": "an early start or a late night: madrugar or trasnochar"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "por adelantado",
+        "con tiempo",
+        "antes de tiempo",
+        "antes de la hora"
+       ],
+       "label": "in advance: por adelantado or con tiempo"
+      }
+     ],
+     "model": "El lunes me tocó madrugar porque adelantaron mi turno en el hospital. El martes trasnoché terminando un informe. El viernes aplazamos la cena con mis amigos, pero yo ya había pagado la reserva por adelantado."
+    }
+   ],
+   [
+    "\"Ayer ___ la reunión al lunes.\" (moverla antes)|Adelanté|Adelanto|Estoy adelantado",
+    {
+     "q": "\"Yesterday I brought the meeting forward to Monday\": Ayer ___ la reunión para el lunes.",
+     "options": [
+      "Adelanté",
+      "Adelanto",
+      "Estoy adelantado"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Mi reloj ___ cinco minutos.\" (estado resultante)|adelanta|está adelantado|adelantó",
+    {
+     "q": "\"My watch is five minutes fast\": Mi reloj ___ cinco minutos.",
+     "options": [
+      "es adelantado",
+      "está adelantado",
+      "está por adelantado"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-simultaneidad-b2": {
+  "id": "nt-simultaneidad-b2",
+  "title": "At the same time, meanwhile",
+  "canDo": "say that two things happen at the same time, and that you agree",
+  "intro": "Phrases for at the same time and meanwhile, and the verb coincidir: to coincide, or to agree.",
+  "words": [
+   {
+    "x": "a la vez",
+    "en": "at the same time"
+   },
+   {
+    "x": "mientras tanto",
+    "en": "meanwhile"
+   },
+   {
+    "x": "coincidir",
+    "en": "to coincide, to agree"
+   },
+   {
+    "x": "simultáneo",
+    "en": "simultaneous"
+   },
+   {
+    "x": "en tiempo real",
+    "en": "in real time"
+   },
+   {
+    "x": "al mismo tiempo",
+    "en": "at the same time"
+   },
+   {
+    "x": "la coincidencia",
+    "en": "the coincidence"
+   },
+   {
+    "x": "entretanto",
+    "en": "meanwhile (written)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "At the same time"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a la vez</i>, <i>al mismo tiempo</i>: at the same time. In Colombia also <i>al tiempo</i>",
+     "<i>mientras tanto</i>: meanwhile",
+     "<i>entretanto</i>: meanwhile (written)",
+     "<i>simultáneo</i>: simultaneous. <i>la traducción simultánea</i>: simultaneous translation",
+     "<i>simultáneamente</i>: simultaneously",
+     "<i>en tiempo real</i>: in real time"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Coincidir"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>coincidir con</i>: to coincide with. <i>Nuestros horarios coinciden los martes.</i> Our schedules coincide on Tuesdays.",
+     "<i>coincidir en que</i>: to agree that. <i>Coincidimos en que es caro.</i> We agree that it's expensive.",
+     "<i>Coincido contigo en eso.</i>: I agree with you on that.",
+     "<i>la coincidencia</i>: the coincidence",
+     "<i>una coincidencia de gustos</i>: similar tastes"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Mientras tanto yo cocinaba, ella leía</i> is wrong. Before a verb, while is <i>mientras</i>: <i>Mientras yo cocinaba, ella leía.</i> (While I was cooking, she was reading.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Descubrimos una coincidencia de gustos musicales.",
+      "en": "We discovered we had similar tastes in music."
+     },
+     {
+      "x": "La traducción simultánea permite seguir la conferencia en tiempo real.",
+      "en": "Simultaneous translation lets you follow the conference in real time."
+     },
+     {
+      "x": "Estudia y trabaja a la vez.",
+      "en": "She studies and works at the same time."
+     },
+     {
+      "x": "Yo preparaba la cena; mientras tanto, ella ponía la mesa.",
+      "en": "I was making dinner; meanwhile, she was setting the table."
+     },
+     {
+      "x": "Los dos vuelos coinciden en la misma puerta de embarque.",
+      "en": "The two flights are at the same boarding gate."
+     },
+     {
+      "x": "No se puede hacer todo a la vez.",
+      "en": "You can't do everything at once."
+     },
+     {
+      "x": "Ella terminaba su turno; mientras tanto, yo empezaba el mío.",
+      "en": "She was finishing her shift; meanwhile, I was starting mine."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "at the same time: a la vez, al mismo tiempo",
+   "meanwhile: mientras tanto",
+   "coincide with: coincidir con",
+   "agree that: coincidir en que",
+   "simultaneous: simultáneo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does her daughter do while she has breakfast?",
+      "options": [
+       "She studies",
+       "She sleeps",
+       "She talks"
+      ],
+      "answer": 0,
+      "x": "Mi hija desayuna y repasa para el examen a la vez.",
+      "why": "A la vez = at the same time. Repasar = to revise."
+     },
+     {
+      "q": "Who dresses the kids?",
+      "options": [
+       "She does, later",
+       "Her husband",
+       "They do it themselves"
+      ],
+      "answer": 1,
+      "x": "Yo preparo el desayuno; mientras tanto, mi esposo viste a los niños.",
+      "why": "Mientras tanto = meanwhile. Mi esposo = my husband."
+     },
+     {
+      "q": "Did anyone plan the bus times like that?",
+      "options": [
+       "Yes, the school",
+       "Yes, she did",
+       "No, it's chance"
+      ],
+      "answer": 2,
+      "x": "Por pura coincidencia, los dos buses pasan al mismo tiempo.",
+      "why": "Por pura coincidencia = by pure coincidence."
+     },
+     {
+      "q": "What do the couple think of that day?",
+      "options": [
+       "They disagree about it",
+       "It's the most chaotic",
+       "It's the calmest"
+      ],
+      "answer": 1,
+      "x": "Mi esposo y yo coincidimos en que es el día más caótico.",
+      "why": "Coincidir en que = to agree that."
+     },
+     {
+      "q": "What does this person want?",
+      "options": [
+       "Not to cancel it",
+       "To cancel it",
+       "To spend more on it"
+      ],
+      "answer": 0,
+      "x": "Coincido contigo en que es caro, pero no en que debamos cancelarlo.",
+      "why": "Coincido en que es caro = I agree that it's expensive. No en que debamos cancelarlo = not that we should cancel it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She studies and works at the same time.",
+      "x": "Estudia y trabaja a la vez.",
+      "alts": [
+       "Estudia y trabaja al mismo tiempo."
+      ]
+     },
+     {
+      "en": "I was making dinner; meanwhile, she was setting the table.",
+      "x": "Yo preparaba la comida; mientras tanto, ella ponía la mesa.",
+      "alts": [
+       "Yo [preparaba|hacía] la [comida|cena][;|,|.] mientras tanto, ella ponía la mesa."
+      ]
+     },
+     {
+      "en": "Our schedules coincide on Tuesdays.",
+      "x": "Nuestros horarios coinciden los martes.",
+      "alts": [
+       "Los martes nuestros horarios coinciden."
+      ]
+     },
+     {
+      "en": "I agree with you on almost everything. (to a friend)",
+      "x": "Coincido contigo en casi todo."
+     },
+     {
+      "en": "You can't do everything at once.",
+      "x": "No se puede hacer todo a la vez.",
+      "alts": [
+       "No se puede hacer todo al mismo tiempo.",
+       "No puedes hacer todo a la vez."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Our holidays coincided by chance.",
+      "x": "Nuestras vacaciones coincidieron por casualidad."
+     },
+     {
+      "en": "They organised both events simultaneously on purpose.",
+      "x": "Organizaron los dos eventos simultáneamente a propósito.",
+      "alts": [
+       "Organizaron los dos eventos [simultáneamente|al mismo tiempo] a propósito."
+      ]
+     },
+     {
+      "en": "He cooks and listens to music at the same time.",
+      "x": "Cocina y escucha música a la vez.",
+      "alts": [
+       "Cocina y escucha música al mismo tiempo."
+      ]
+     },
+     {
+      "en": "We agree that the problem is transport.",
+      "x": "Coincidimos en que el problema es el transporte."
+     },
+     {
+      "en": "I was packing; meanwhile, he was calling a taxi. By coincidence, my sister arrived at the same time. In the end she took us to the airport.",
+      "x": "Yo hacía las maletas; mientras tanto, él pedía un taxi. Por coincidencia, mi hermana llegó al mismo tiempo. Al final, ella nos llevó al aeropuerto.",
+      "alts": [
+       "Yo [hacía|empacaba] las maletas[;|,|.] mientras tanto, él [pedía|llamaba] un taxi. Por [coincidencia|casualidad], mi hermana llegó al mismo tiempo. Al final, ella nos llevó al aeropuerto."
+      ]
+     },
+     {
+      "en": "I ran into Laura at the bank.",
+      "x": "Coincidí con Laura en el banco.",
+      "alts": [
+       "Me encontré [con|a] Laura en el banco."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a busy moment at home or at work: who does two things at once, what someone else does meanwhile, and something you all agree on.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a la vez",
+         "al mismo tiempo",
+         "al tiempo",
+         "simultáneamente"
+        ],
+        "label": "two things at once: a la vez"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "mientras tanto",
+         "entretanto"
+        ],
+        "label": "meanwhile: mientras tanto"
+       },
+       {
+        "type": "regex",
+        "pattern": "coincid",
+        "label": "what you agree on: coincidimos en que"
+       }
+      ],
+      "model": "Los lunes en mi oficina todo pasa a la vez. Mi jefa contesta correos y habla por teléfono al mismo tiempo. Yo preparo el informe; mientras tanto, mi compañero organiza la sala. Todos coincidimos en que el lunes debería empezar a las diez."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I agree with you\": which one?",
+      "options": [
+       "Coincido contigo.",
+       "Coincido a la vez.",
+       "Soy una coincidencia."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"She studies and works at the same time\": Estudia y trabaja ___.",
+      "options": [
+       "a la vez",
+       "mientras tanto",
+       "entretanto"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Simultaneidad: mientras tanto, a la vez, coincidir",
+  "_test": [
+   [
+    "Who does two things at once?|Her daughter|Her husband|Nobody, they take turns",
+    {
+     "q": "What does her daughter do while she has breakfast?",
+     "options": [
+      "She studies",
+      "She sleeps",
+      "She talks"
+     ],
+     "answer": 0,
+     "x": "Mi hija desayuna y repasa para el examen a la vez.",
+     "why": "A la vez = at the same time. Repasar = to revise."
+    }
+   ],
+   [
+    "Who dresses the kids?|She does it later on|Her husband, meanwhile|The kids do it all by themselves",
+    {
+     "q": "Who dresses the kids?",
+     "options": [
+      "She does, later",
+      "Her husband",
+      "They do it themselves"
+     ],
+     "answer": 1,
+     "x": "Yo preparo el desayuno; mientras tanto, mi esposo viste a los niños.",
+     "why": "Mientras tanto = meanwhile. Mi esposo = my husband."
+    }
+   ],
+   [
+    "Did anyone plan the buses?|Yes, the school did|She planned it|No, it's chance",
+    {
+     "q": "Did anyone plan the bus times like that?",
+     "options": [
+      "Yes, the school",
+      "Yes, she did",
+      "No, it's chance"
+     ],
+     "answer": 2,
+     "x": "Por pura coincidencia, los dos buses pasan al mismo tiempo.",
+     "why": "Por pura coincidencia = by pure coincidence."
+    }
+   ],
+   [
+    "What do she and her husband do?|Argue|They agree on it|Meet by chance in town",
+    {
+     "q": "What do the couple think of that day?",
+     "options": [
+      "They disagree about it",
+      "It's the most chaotic",
+      "It's the calmest"
+     ],
+     "answer": 1,
+     "x": "Mi esposo y yo coincidimos en que es el día más caótico.",
+     "why": "Coincidir en que = to agree that."
+    }
+   ],
+   [
+    "How far does the speaker agree?|In part|Fully|Not at all",
+    {
+     "q": "What does this person want?",
+     "options": [
+      "Not to cancel it",
+      "To cancel it",
+      "To spend more on it"
+     ],
+     "answer": 0,
+     "x": "Coincido contigo en que es caro, pero no en que debamos cancelarlo.",
+     "why": "Coincido en que es caro = I agree that it's expensive. No en que debamos cancelarlo = not that we should cancel it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a busy moment at home or at work: who does two things at once, what someone else does meanwhile, and something you all agree on.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a la vez",
+        "al mismo tiempo",
+        "al tiempo",
+        "simultáneamente"
+       ],
+       "label": "two things at once: a la vez"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "mientras tanto",
+        "entretanto"
+       ],
+       "label": "meanwhile: mientras tanto"
+      },
+      {
+       "type": "regex",
+       "pattern": "coincid",
+       "label": "what you agree on: coincidimos en que"
+      }
+     ],
+     "model": "Los lunes en mi oficina todo pasa a la vez. Mi jefa contesta correos y habla por teléfono al mismo tiempo. Yo preparo el informe; mientras tanto, mi compañero organiza la sala. Todos coincidimos en que el lunes debería empezar a las diez."
+    }
+   ],
+   [
+    "\"Estudia y trabaja ___\" (la MISMA persona, dos cosas): ¿cuál es natural?|a la vez|mientras tanto|entretanto",
+    {
+     "q": "\"She studies and works at the same time\": Estudia y trabaja ___.",
+     "options": [
+      "a la vez",
+      "mientras tanto",
+      "entretanto"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Coincidir\" implica normalmente...|algo planeado con precisión|una casualidad|algo obligatorio",
+    {
+     "q": "\"I agree with you\": which one?",
+     "options": [
+      "Coincido contigo.",
+      "Coincido a la vez.",
+      "Soy una coincidencia."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-repeticion-b2": {
+  "id": "nt-repeticion-b2",
+  "title": "Routines and doing things again",
+  "canDo": "talk about habits, cycles and doing something again",
+  "intro": "To say someone does something again, use volver a + infinitive. The other words here are for habits, routines and cycles.",
+  "words": [
+   {
+    "x": "una y otra vez",
+    "en": "over and over"
+   },
+   {
+    "x": "volver a + infinitivo",
+    "en": "to do again"
+   },
+   {
+    "x": "la rutina",
+    "en": "the routine"
+   },
+   {
+    "x": "el ciclo",
+    "en": "the cycle"
+   },
+   {
+    "x": "la manía",
+    "en": "the odd habit"
+   },
+   {
+    "x": "el vicio",
+    "en": "the bad habit, the vice"
+   },
+   {
+    "x": "soler",
+    "en": "to usually do"
+   },
+   {
+    "x": "repetirse",
+    "en": "to repeat itself"
+   },
+   {
+    "x": "la costumbre",
+    "en": "the habit"
+   },
+   {
+    "x": "de nuevo",
+    "en": "again"
+   },
+   {
+    "x": "insistir en",
+    "en": "to insist on"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Again"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>volver a</i> + infinitive: to do again. <i>Volvió a llamar.</i> He called again.",
+     "<i>Nunca volvió a escribir.</i>: She never wrote again.",
+     "<i>otra vez</i>, <i>de nuevo</i>: again. <i>Nuevamente</i> is more formal.",
+     "<i>una vez más</i>: once more",
+     "<i>una y otra vez</i>: over and over",
+     "<i>repetirse</i>: to repeat itself"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Habits"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>soler</i> + infinitive: to usually do. <i>Suelo madrugar.</i> I usually get up early.",
+     "<i>tener la costumbre de</i>, <i>el hábito de</i>: to have a habit of",
+     "<i>tener la manía de</i>: to have an odd or annoying habit of",
+     "<i>el vicio</i>: the bad habit, the vice",
+     "<i>la rutina</i>: the routine"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cycles and rhythm"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el ciclo</i>: the cycle. <i>un proceso cíclico</i>: a cyclical process",
+     "<i>el ritmo</i>: the rhythm, the pace. <i>un sonido rítmico</i>: a rhythmic sound",
+     "<i>un trabajo repetitivo</i>: a repetitive job",
+     "<i>un procedimiento rutinario</i>: a routine procedure"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Insisting and copying"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>insistir en</i>: to insist on, to keep repeating",
+     "<i>imitar</i>: to imitate",
+     "<i>recrear</i>: to recreate"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Fumar es un vicio difícil de dejar.",
+      "en": "Smoking is a hard habit to give up."
+     },
+     {
+      "x": "Tiene la manía de revisar el celular cada cinco minutos.",
+      "en": "He has an annoying habit of checking his phone every five minutes."
+     },
+     {
+      "x": "El ciclo económico atraviesa fases de crecimiento y recesión.",
+      "en": "The economic cycle goes through phases of growth and recession."
+     },
+     {
+      "x": "Lo intentamos una y otra vez hasta que funcionó.",
+      "en": "We tried over and over until it worked."
+     },
+     {
+      "x": "El museo quiso recrear el ambiente del siglo XIX.",
+      "en": "The museum wanted to recreate the atmosphere of the 19th century."
+     },
+     {
+      "x": "Insistió en la misma idea durante toda la reunión.",
+      "en": "He kept repeating the same idea throughout the meeting."
+     },
+     {
+      "x": "El ritmo de la música invitaba a bailar.",
+      "en": "The rhythm of the music made you want to dance."
+     },
+     {
+      "x": "Perdí todo el documento y tuve que empezar de nuevo.",
+      "en": "I lost the whole document and had to start again."
+     },
+     {
+      "x": "La banda imita el estilo de los grandes clásicos.",
+      "en": "The band imitates the style of the great classics."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "do again: volver a + infinitive",
+   "usually do: soler + infinitive",
+   "have a habit of: tener la costumbre de",
+   "an odd habit, a bad habit: la manía, el vicio",
+   "over and over: una y otra vez"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How often does he look at his phone?",
+      "options": [
+       "Once a day",
+       "Far too often",
+       "Hardly ever"
+      ],
+      "answer": 1,
+      "x": "Tiene la manía de revisar el celular cada cinco minutos.",
+      "why": "Tener la manía de = to have an annoying habit of."
+     },
+     {
+      "q": "What happens the next day?",
+      "options": [
+       "He stops",
+       "He says sorry",
+       "He does it again"
+      ],
+      "answer": 2,
+      "x": "Al día siguiente vuelve a hacerlo.",
+      "why": "Volver a + infinitive = to do again."
+     },
+     {
+      "q": "When does he run?",
+      "options": [
+       "Every morning",
+       "Some mornings",
+       "He used to run"
+      ],
+      "answer": 0,
+      "x": "Tiene la costumbre de correr todas las mañanas.",
+      "why": "Tener la costumbre de = to have a habit of."
+     },
+     {
+      "q": "How many times did they try?",
+      "options": [
+       "Once",
+       "Many times",
+       "Twice"
+      ],
+      "answer": 1,
+      "x": "Lo intentamos una y otra vez hasta que funcionó.",
+      "why": "Una y otra vez = over and over."
+     },
+     {
+      "q": "Has he called since the dinner?",
+      "options": [
+       "Yes, the next day",
+       "No",
+       "Yes, many times"
+      ],
+      "answer": 1,
+      "x": "Nunca volvió a llamar después de esa cena.",
+      "why": "Nunca volvió a llamar = he never called again."
+     },
+     {
+      "q": "What did this person have to do?",
+      "options": [
+       "Start again",
+       "Start a new job",
+       "Start early"
+      ],
+      "answer": 0,
+      "x": "Tuve que empezar de nuevo.",
+      "why": "De nuevo = again."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He called again.",
+      "x": "Volvió a llamar.",
+      "alts": [
+       "Llamó otra vez.",
+       "Llamó de nuevo."
+      ]
+     },
+     {
+      "en": "She never wrote again.",
+      "x": "Nunca volvió a escribir.",
+      "alts": [
+       "No volvió a escribir nunca.",
+       "Nunca más escribió."
+      ]
+     },
+     {
+      "en": "He has a habit of checking his phone every five minutes.",
+      "x": "Tiene la manía de revisar el celular cada cinco minutos.",
+      "alts": [
+       "Tiene la [manía|costumbre] de revisar el celular cada cinco minutos."
+      ]
+     },
+     {
+      "en": "We tried over and over until it worked.",
+      "x": "Lo intentamos una y otra vez hasta que funcionó."
+     },
+     {
+      "en": "Smoking is a hard vice to give up.",
+      "x": "Fumar es un vicio difícil de dejar."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I lost the whole document and had to start over.",
+      "x": "Perdí todo el documento y tuve que empezar de nuevo.",
+      "alts": [
+       "Perdí todo el documento y tuve que [empezar de nuevo|volver a empezar|empezar otra vez]."
+      ]
+     },
+     {
+      "en": "The rhythm of the music made people want to dance.",
+      "x": "El ritmo de la música invitaba a bailar."
+     },
+     {
+      "en": "It's just a quirk of his; don't make a big deal of it.",
+      "x": "Es una manía suya; no le des importancia.",
+      "alts": [
+       "Es una manía suya[;|,|.] no le des importancia."
+      ]
+     },
+     {
+      "en": "A repetitive job can be exhausting.",
+      "x": "Un trabajo repetitivo puede ser agotador.",
+      "alts": [
+       "Un trabajo repetitivo puede [ser|resultar] agotador."
+      ]
+     },
+     {
+      "en": "I've told him over and over. He promises he won't do it again. And the next day he does it again.",
+      "x": "Se lo he dicho una y otra vez. Promete que no lo va a volver a hacer. Y al día siguiente vuelve a hacerlo.",
+      "alts": [
+       "Se lo [he dicho|dije] una y otra vez. Promete que no [lo va a volver a hacer|va a volver a hacerlo|lo volverá a hacer]. Y al día siguiente [vuelve a hacerlo|lo vuelve a hacer]."
+      ]
+     },
+     {
+      "en": "The museum wanted to recreate the atmosphere of the nineteenth century.",
+      "x": "El museo quiso recrear el ambiente del siglo XIX.",
+      "alts": [
+       "El museo quiso recrear el ambiente del siglo diecinueve."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about someone you live or work with: one ordinary habit, one odd or bad habit, and something they keep doing again.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "la costumbre de",
+         "el hábito de"
+        ],
+        "label": "an ordinary habit: tiene la costumbre de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "la manía de",
+         "el vicio de",
+         "un vicio",
+         "una manía",
+         "su único vicio"
+        ],
+        "label": "an odd or bad habit: la manía de or el vicio de"
+       },
+       {
+        "type": "regex",
+        "pattern": "(vuelve|vuelven|volvió|volvieron|vuelvo|volví|volver) a [a-záéíóúñ]+r\\b|una y otra vez",
+        "label": "again: vuelve a hacerlo or una y otra vez"
+       }
+      ],
+      "model": "Mi hermana tiene la costumbre de leer antes de dormir. También tiene la manía de ordenar los libros por colores. Su único vicio es el chocolate. Le dije que lo dejara, pero cada noche vuelve a comer una barra entera."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He called again\": which one?",
+      "options": [
+       "Suele llamar.",
+       "Volvió a llamar.",
+       "Insistió en llamar."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We tried over and over\": Lo intentamos ___.",
+      "options": [
+       "una vez más",
+       "una y otra vez",
+       "de vez en cuando"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Lo intentó ___ hasta lograrlo. (over and over)",
+      "x": "una y otra vez"
+     },
+     {
+      "q": "Ha vuelto a ___ lo mismo otra vez. (decir)",
+      "x": "decir"
+     }
+    ]
+   }
+  ],
+  "te": "Repetición: rutina, ciclo, una y otra vez",
+  "_test": [
+   [
+    "How does the writer see the phone checking?|A healthy routine|An odd, fixed quirk|Something he did once",
+    {
+     "q": "How often does he look at his phone?",
+     "options": [
+      "Once a day",
+      "Far too often",
+      "Hardly ever"
+     ],
+     "answer": 1,
+     "x": "Tiene la manía de revisar el celular cada cinco minutos.",
+     "why": "Tener la manía de = to have an annoying habit of."
+    }
+   ],
+   [
+    "What happens the next day?|He stops for good|He apologises|He does it again",
+    {
+     "q": "What happens the next day?",
+     "options": [
+      "He stops",
+      "He says sorry",
+      "He does it again"
+     ],
+     "answer": 2,
+     "x": "Al día siguiente vuelve a hacerlo.",
+     "why": "Volver a + infinitive = to do again."
+    }
+   ],
+   [
+    "How is his running described?|As a plain habit|As a vice|As a quirk to hide",
+    {
+     "q": "When does he run?",
+     "options": [
+      "Every morning",
+      "Some mornings",
+      "He used to run"
+     ],
+     "answer": 0,
+     "x": "Tiene la costumbre de correr todas las mañanas.",
+     "why": "Tener la costumbre de = to have a habit of."
+    }
+   ],
+   [
+    "How many times did they try?|Once|Over and over|Exactly twice, then gave up",
+    {
+     "q": "How many times did they try?",
+     "options": [
+      "Once",
+      "Many times",
+      "Twice"
+     ],
+     "answer": 1,
+     "x": "Lo intentamos una y otra vez hasta que funcionó.",
+     "why": "Una y otra vez = over and over."
+    }
+   ],
+   [
+    "Did he ever call again?|Yes, the next morning|No, never again|Yes",
+    {
+     "q": "Has he called since the dinner?",
+     "options": [
+      "Yes, the next day",
+      "No",
+      "Yes, many times"
+     ],
+     "answer": 1,
+     "x": "Nunca volvió a llamar después de esa cena.",
+     "why": "Nunca volvió a llamar = he never called again."
+    }
+   ],
+   [
+    "What does empezar de nuevo mean?|Start over|Begin a new job|Stop",
+    {
+     "q": "What did this person have to do?",
+     "options": [
+      "Start again",
+      "Start a new job",
+      "Start early"
+     ],
+     "answer": 0,
+     "x": "Tuve que empezar de nuevo.",
+     "why": "De nuevo = again."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about someone you live or work with: one ordinary habit, one odd or bad habit, and something they keep doing again.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "la costumbre de",
+        "el hábito de"
+       ],
+       "label": "an ordinary habit: tiene la costumbre de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "la manía de",
+        "el vicio de",
+        "un vicio",
+        "una manía",
+        "su único vicio"
+       ],
+       "label": "an odd or bad habit: la manía de or el vicio de"
+      },
+      {
+       "type": "regex",
+       "pattern": "(vuelve|vuelven|volvió|volvieron|vuelvo|volví|volver) a [a-záéíóúñ]+r\\b|una y otra vez",
+       "label": "again: vuelve a hacerlo or una y otra vez"
+      }
+     ],
+     "model": "Mi hermana tiene la costumbre de leer antes de dormir. También tiene la manía de ordenar los libros por colores. Su único vicio es el chocolate. Le dije que lo dejara, pero cada noche vuelve a comer una barra entera."
+    }
+   ],
+   [
+    "¿Cuál de estas palabras es negativa?|hábito|vicio|ritmo",
+    {
+     "q": "\"He called again\": which one?",
+     "options": [
+      "Suele llamar.",
+      "Volvió a llamar.",
+      "Insistió en llamar."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué palabra describe un patrón que se cierra y vuelve a empezar?|manía|ciclo|insistencia",
+    {
+     "q": "\"We tried over and over\": Lo intentamos ___.",
+     "options": [
+      "una vez más",
+      "una y otra vez",
+      "de vez en cuando"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-presencia-ausencia-b2": {
+  "id": "nt-presencia-ausencia-b2",
+  "title": "Attending and being absent",
+  "canDo": "say who attended, who was missing and who took part online",
+  "intro": "Words for who was there, who wasn't, and what is in plain sight.",
+  "words": [
+   {
+    "x": "asistir a",
+    "en": "to attend"
+   },
+   {
+    "x": "faltar a",
+    "en": "to miss (a class, a meeting)"
+   },
+   {
+    "x": "el asistente",
+    "en": "the attendee"
+   },
+   {
+    "x": "a la vista",
+    "en": "in plain sight"
+   },
+   {
+    "x": "a distancia",
+    "en": "remotely"
+   },
+   {
+    "x": "ausente",
+    "en": "absent"
+   },
+   {
+    "x": "presente",
+    "en": "present"
+   },
+   {
+    "x": "participar en",
+    "en": "to take part in"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "There or not there"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>asistir a</i>: to attend",
+     "<i>el asistente</i>, <i>la asistente</i>: the attendee",
+     "<i>participar en</i>: to take part in",
+     "<i>faltar a</i>: to miss (a class, a meeting). <i>Faltó a clase.</i> He missed class.",
+     "<i>presente</i>, <i>ausente</i>: present, absent",
+     "<i>en presencia de</i>, <i>en ausencia de</i>: in the presence of, in the absence of (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Remotely, in sight"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a distancia</i>: remotely. <i>un curso a distancia</i>: a distance course",
+     "<i>a la vista</i>: in plain sight. <i>a la vista de todos</i>: where everyone can see it"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Asistir a</i> is not to assist. I helped my cousin is <i>Ayudé a mi prima.</i>",
+     "<i>Asistí la reunión</i> is wrong. Use <i>a</i>: <i>Asistí a la reunión.</i> (I attended the meeting.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los asistentes al congreso superaron las mil personas.",
+      "en": "More than a thousand people attended the conference."
+     },
+     {
+      "x": "Faltó a clase tres veces esta semana.",
+      "en": "He missed class three times this week."
+     },
+     {
+      "x": "Hizo un curso a distancia mientras viajaba.",
+      "en": "She did a distance course while travelling."
+     },
+     {
+      "x": "Tu celular está a la vista, encima de la mesa.",
+      "en": "Your phone is in plain sight, on the table."
+     },
+     {
+      "x": "La firma se realizó en presencia de un notario.",
+      "en": "The signing took place in the presence of a notary."
+     },
+     {
+      "x": "Participó activamente en el debate.",
+      "en": "She took an active part in the debate."
+     },
+     {
+      "x": "El documento quedó a la vista de todos.",
+      "en": "The document was left where everyone could see it."
+     },
+     {
+      "x": "Faltaron dos alumnos al examen.",
+      "en": "Two students missed the exam."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "attend: asistir a",
+   "miss: faltar a",
+   "take part in: participar en",
+   "remotely: a distancia",
+   "in plain sight: a la vista"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who was at the meeting?",
+      "options": [
+       "Forty-two helpers",
+       "Forty-two people",
+       "Everyone but forty-two people"
+      ],
+      "answer": 1,
+      "x": "A la reunión de padres asistieron cuarenta y dos personas.",
+      "why": "Asistir a = to attend."
+     },
+     {
+      "q": "What do we know about the representatives of three classes?",
+      "options": [
+       "They came late",
+       "They sent a note",
+       "They didn't come"
+      ],
+      "answer": 2,
+      "x": "Faltaron los representantes de tres cursos, sin avisar.",
+      "why": "Faltar = to be missing, not to come. Sin avisar = without saying."
+     },
+     {
+      "q": "Where was Mrs Díaz?",
+      "options": [
+       "In the room",
+       "Online",
+       "On her way"
+      ],
+      "answer": 1,
+      "x": "La señora Díaz participó a distancia, desde Medellín.",
+      "why": "A distancia = remotely."
+     },
+     {
+      "q": "Where are the documents?",
+      "options": [
+       "On the notice board",
+       "In a drawer",
+       "In an email"
+      ],
+      "answer": 0,
+      "x": "Los documentos quedaron a la vista de todos en la cartelera.",
+      "why": "La cartelera = the notice board. A la vista de todos = where everyone can see them."
+     },
+     {
+      "q": "What did this person do?",
+      "options": [
+       "Helped at a wedding",
+       "Went to a wedding",
+       "Missed a wedding"
+      ],
+      "answer": 1,
+      "x": "Asistí a la boda de mi prima en Cali.",
+      "why": "Asistir a = to attend."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He missed class three times this week.",
+      "x": "Faltó a clase tres veces esta semana.",
+      "alts": [
+       "Faltó tres veces a clase esta semana."
+      ]
+     },
+     {
+      "en": "I attended the conference in Medellín.",
+      "x": "Asistí a la conferencia en Medellín.",
+      "alts": [
+       "Asistí al congreso en Medellín."
+      ]
+     },
+     {
+      "en": "She did a distance course.",
+      "x": "Hizo un curso a distancia.",
+      "alts": [
+       "Hizo un curso virtual."
+      ]
+     },
+     {
+      "en": "Your phone is in plain sight, on the table. (to a friend)",
+      "x": "Tu celular está a la vista, encima de la mesa.",
+      "alts": [
+       "Tu celular está a la vista, [encima de|sobre] la mesa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Attendees at the conference exceeded a thousand.",
+      "x": "Los asistentes al congreso superaron las mil personas.",
+      "alts": [
+       "Los asistentes al [congreso|evento] [superaron|pasaron] las mil personas."
+      ]
+     },
+     {
+      "en": "She participated actively in the debate.",
+      "x": "Participó activamente en el debate."
+     },
+     {
+      "en": "He missed the meeting without notice.",
+      "x": "Faltó a la reunión sin avisar."
+     },
+     {
+      "en": "The signing took place in the presence of a notary.",
+      "x": "La firma se realizó en presencia de un notario.",
+      "alts": [
+       "La firma se [realizó|hizo] en presencia de un notario."
+      ]
+     },
+     {
+      "en": "About two thousand people attended the concert. Some came from other cities. Only the singer was missing: she was ill.",
+      "x": "Al concierto asistieron unas dos mil personas. Algunas vinieron de otras ciudades. Solo faltó la cantante: estaba enferma.",
+      "alts": [
+       "[Al concierto asistieron unas dos mil personas|Unas dos mil personas asistieron al concierto]. Algunas vinieron de otras ciudades. Solo faltó la cantante[:|;|,|.] estaba enferma."
+      ]
+     },
+     {
+      "en": "Two students were absent from the exam.",
+      "x": "Faltaron dos estudiantes al examen.",
+      "alts": [
+       "Dos estudiantes faltaron al examen.",
+       "Faltaron dos alumnos al examen."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a meeting, class or party you went to: how many people came, who missed it, who took part from far away, and something that was left in plain sight.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "asist(ieron|ió|io|í|imos)|los asistentes",
+        "label": "who came: asistieron"
+       },
+       {
+        "type": "regex",
+        "pattern": "falt(ó|o|aron|é|amos) a",
+        "label": "who missed it: faltó a"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a distancia",
+         "a la vista",
+         "en presencia de",
+         "en ausencia de"
+        ],
+        "label": "remotely or in sight: a distancia or a la vista"
+       }
+      ],
+      "model": "A la clase de yoga asistieron doce personas. Faltó a la clase la profesora titular, y la reemplazó un estudiante. Dos compañeras participaron a distancia desde Cali. Al final, alguien dejó una chaqueta roja a la vista de todos en la entrada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He missed the meeting\": which one?",
+      "options": [
+       "Asistió a la reunión.",
+       "Faltó a la reunión.",
+       "Participó en la reunión."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I attended the conference\": which one?",
+      "options": [
+       "Asistí el congreso.",
+       "Asistí al congreso.",
+       "Ayudé al congreso."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Presencia y ausencia: asistir, faltar, a la vista",
+  "_test": [
+   [
+    "How many people were at the meeting?|Forty-two helped|Forty-two of them came|Forty-two missed it, sadly",
+    {
+     "q": "Who was at the meeting?",
+     "options": [
+      "Forty-two helpers",
+      "Forty-two people",
+      "Everyone but forty-two people"
+     ],
+     "answer": 1,
+     "x": "A la reunión de padres asistieron cuarenta y dos personas.",
+     "why": "Asistir a = to attend."
+    }
+   ],
+   [
+    "What did three classes' representatives do?|They came late|They sent a long note|They didn't come",
+    {
+     "q": "What do we know about the representatives of three classes?",
+     "options": [
+      "They came late",
+      "They sent a note",
+      "They didn't come"
+     ],
+     "answer": 2,
+     "x": "Faltaron los representantes de tres cursos, sin avisar.",
+     "why": "Faltar = to be missing, not to come. Sin avisar = without saying."
+    }
+   ],
+   [
+    "Where was Mrs Díaz?|In the room|In Medellín, online|Nowhere, she missed it",
+    {
+     "q": "Where was Mrs Díaz?",
+     "options": [
+      "In the room",
+      "Online",
+      "On her way"
+     ],
+     "answer": 1,
+     "x": "La señora Díaz participó a distancia, desde Medellín.",
+     "why": "A distancia = remotely."
+    }
+   ],
+   [
+    "What does a la vista de todos mean?|Where anyone can see|Hidden in a drawer|Sent by email to all the parents",
+    {
+     "q": "Where are the documents?",
+     "options": [
+      "On the notice board",
+      "In a drawer",
+      "In an email"
+     ],
+     "answer": 0,
+     "x": "Los documentos quedaron a la vista de todos en la cartelera.",
+     "why": "La cartelera = the notice board. A la vista de todos = where everyone can see them."
+    }
+   ],
+   [
+    "What does asistí mean here?|I helped|I was a guest|I organised all of it",
+    {
+     "q": "What did this person do?",
+     "options": [
+      "Helped at a wedding",
+      "Went to a wedding",
+      "Missed a wedding"
+     ],
+     "answer": 1,
+     "x": "Asistí a la boda de mi prima en Cali.",
+     "why": "Asistir a = to attend."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a meeting, class or party you went to: how many people came, who missed it, who took part from far away, and something that was left in plain sight.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "asist(ieron|ió|io|í|imos)|los asistentes",
+       "label": "who came: asistieron"
+      },
+      {
+       "type": "regex",
+       "pattern": "falt(ó|o|aron|é|amos) a",
+       "label": "who missed it: faltó a"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a distancia",
+        "a la vista",
+        "en presencia de",
+        "en ausencia de"
+       ],
+       "label": "remotely or in sight: a distancia or a la vista"
+      }
+     ],
+     "model": "A la clase de yoga asistieron doce personas. Faltó a la clase la profesora titular, y la reemplazó un estudiante. Dos compañeras participaron a distancia desde Cali. Al final, alguien dejó una chaqueta roja a la vista de todos en la entrada."
+    }
+   ],
+   [
+    "\"Faltó a la reunión\" implica...|Que llegó tarde|Que no fue, aunque se le esperaba|Que participó mucho",
+    {
+     "q": "\"He missed the meeting\": which one?",
+     "options": [
+      "Asistió a la reunión.",
+      "Faltó a la reunión.",
+      "Participó en la reunión."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué significa \"a la vista\"?|A distancia|Visible, en un lugar donde se puede ver|Ausente",
+    {
+     "q": "\"I attended the conference\": which one?",
+     "options": [
+      "Asistí el congreso.",
+      "Asistí al congreso.",
+      "Ayudé al congreso."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-disponibilidad-b2": {
+  "id": "nt-disponibilidad-b2",
+  "title": "Available, sold out, left over",
+  "canDo": "say what is available, what has run out and what is left over",
+  "intro": "Words for what is available, what has run out, what's missing and what's left over.",
+  "words": [
+   {
+    "x": "estar disponible",
+    "en": "to be available"
+   },
+   {
+    "x": "quedar",
+    "en": "to be left"
+   },
+   {
+    "x": "agotarse",
+    "en": "to run out, to sell out"
+   },
+   {
+    "x": "a mano",
+    "en": "to hand"
+   },
+   {
+    "x": "disponer de",
+    "en": "to have available (formal)"
+   },
+   {
+    "x": "escaso",
+    "en": "scarce"
+   },
+   {
+    "x": "la escasez",
+    "en": "the shortage"
+   },
+   {
+    "x": "contar con",
+    "en": "to have, to count on"
+   },
+   {
+    "x": "faltar",
+    "en": "to be missing"
+   },
+   {
+    "x": "sobrar",
+    "en": "to be left over, to be spare"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Available"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>disponible</i>: available (people and things)",
+     "<i>libre</i>, <i>desocupado</i>: free (a room, a seat)",
+     "<i>vacante</i>: vacant (a job)",
+     "<i>listo</i>: ready. <i>El carro ya está listo.</i> The car's ready.",
+     "<i>estar dispuesto a</i>: to be willing to",
+     "<i>a mano</i>: to hand"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Left, missing, spare"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quedan dos habitaciones.</i>: There are two rooms left.",
+     "<i>Nos faltan diez sillas.</i>: We're ten chairs short.",
+     "<i>Nos sobran tres boletas.</i>: We have three tickets spare."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "They work like <i>gustar</i>: the verb agrees with the thing, and <i>me, te, le, nos, les</i> is the person."
+   },
+   {
+    "t": "h",
+    "text": "Running out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>agotarse</i>: to run out, to sell out. <i>Se agotaron las boletas.</i> The tickets sold out.",
+     "<i>agotado</i>: sold out",
+     "<i>escaso</i>, <i>la escasez</i>: scarce, the shortage"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Having and counting on"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>contar con</i>: to have (formal). <i>El hotel cuenta con piscina.</i> The hotel has a pool.",
+     "<i>Cuenta conmigo.</i>: Count on me.",
+     "<i>disponer de</i>: to have available (formal)",
+     "<i>tener acceso a</i>: to have access to"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cuenta en mí</i> is wrong for count on me. It's <i>contar con</i>: <i>Cuenta conmigo.</i>",
+     "<i>Vacante</i> is for jobs. For a hotel room, say <i>disponible</i> or <i>libre</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No hay nadie disponible ahora mismo.",
+      "en": "There's nobody available right now."
+     },
+     {
+      "x": "Se agotó la mercancía en dos horas.",
+      "en": "The stock sold out in two hours."
+     },
+     {
+      "x": "Es el último asiento que queda.",
+      "en": "It's the last seat left."
+     },
+     {
+      "x": "Contamos con el apoyo de todo el equipo.",
+      "en": "We have the support of the whole team."
+     },
+     {
+      "x": "El carro ya está listo, podemos salir esta tarde.",
+      "en": "The car's ready now, we can leave this afternoon."
+     },
+     {
+      "x": "El cargo de director ha quedado vacante.",
+      "en": "The position of director is now vacant."
+     },
+     {
+      "x": "No tenemos acceso a esos datos todavía.",
+      "en": "We don't have access to that data yet."
+     },
+     {
+      "x": "No está dispuesto a cambiar de opinión.",
+      "en": "He's not willing to change his mind."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "available, vacant (a job): disponible, vacante",
+   "be left, be missing, be spare: quedar, faltar, sobrar",
+   "sell out: agotarse",
+   "have, count on: contar con",
+   "have access to: tener acceso a"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many rooms can still be booked?",
+      "options": [
+       "Two",
+       "None",
+       "All of them"
+      ],
+      "answer": 0,
+      "x": "Para esas fechas solo quedan dos habitaciones disponibles.",
+      "why": "Solo quedan dos = there are only two left."
+     },
+     {
+      "q": "What happened to the sea-view rooms?",
+      "options": [
+       "They're being cleaned",
+       "They're on offer",
+       "They're all taken"
+      ],
+      "answer": 2,
+      "x": "Las habitaciones con vista al mar ya se agotaron.",
+      "why": "Agotarse = to sell out."
+     },
+     {
+      "q": "What does the hotel have besides a gym and parking?",
+      "options": [
+       "A restaurant",
+       "A pool",
+       "A garden"
+      ],
+      "answer": 1,
+      "x": "El hotel cuenta con piscina, gimnasio y parqueadero gratuito.",
+      "why": "Contar con = to have."
+     },
+     {
+      "q": "What's the problem with chairs and glasses?",
+      "options": [
+       "Not enough chairs",
+       "Not enough glasses",
+       "Not enough of both"
+      ],
+      "answer": 0,
+      "x": "Nos faltan diez sillas, pero nos sobran treinta vasos.",
+      "why": "Nos faltan = we're short of. Nos sobran = we have spare."
+     },
+     {
+      "q": "What happened in March?",
+      "options": [
+       "They hired a new director",
+       "There was no director any more",
+       "The director moved house"
+      ],
+      "answer": 1,
+      "x": "El cargo de director quedó vacante en marzo.",
+      "why": "Vacante = vacant. El cargo = the position."
+     },
+     {
+      "q": "What does the hotel say?",
+      "options": [
+       "Count on us",
+       "Pay us later",
+       "Tell us about you"
+      ],
+      "answer": 0,
+      "x": "Cuente con nosotros para cualquier cosa.",
+      "why": "Contar con = to count on."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "There's nobody available right now.",
+      "x": "No hay nadie disponible en este momento.",
+      "alts": [
+       "No hay nadie disponible [ahora mismo|ahorita|en este momento]."
+      ]
+     },
+     {
+      "en": "The tickets sold out in two hours.",
+      "x": "Las boletas se agotaron en dos horas.",
+      "alts": [
+       "Las [boletas|entradas] se agotaron en dos horas."
+      ]
+     },
+     {
+      "en": "We're ten chairs short.",
+      "x": "Nos faltan diez sillas."
+     },
+     {
+      "en": "We have three tickets spare.",
+      "x": "Nos sobran tres boletas.",
+      "alts": [
+       "Nos sobran tres [boletas|entradas]."
+      ]
+     },
+     {
+      "en": "Count on me. (to a friend)",
+      "x": "Cuenta conmigo."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's the last seat left.",
+      "x": "Es el último puesto que queda.",
+      "alts": [
+       "Es el último [puesto|asiento|cupo] que queda."
+      ]
+     },
+     {
+      "en": "We have the support of the whole team.",
+      "x": "Contamos con el apoyo de todo el equipo."
+     },
+     {
+      "en": "We don't have access to that data yet.",
+      "x": "Todavía no tenemos acceso a esos datos.",
+      "alts": [
+       "No tenemos acceso a esos datos todavía.",
+       "Aún no tenemos acceso a esos datos."
+      ]
+     },
+     {
+      "en": "He's not willing to change his mind.",
+      "x": "No está dispuesto a cambiar de opinión."
+     },
+     {
+      "en": "The car is ready; we can leave this afternoon. There are only two places left on the tour. And the flat has parking.",
+      "x": "El carro ya está listo; podemos salir esta tarde. Solo quedan dos cupos en el tour. Y el apartamento dispone de parqueadero.",
+      "alts": [
+       "El carro ya está listo[;|,|.] podemos salir esta tarde. Solo quedan dos cupos en el tour. Y el apartamento [dispone de|tiene|cuenta con] parqueadero."
+      ]
+     },
+     {
+      "en": "The director's post has fallen vacant.",
+      "x": "El cargo de director quedó vacante.",
+      "alts": [
+       "El cargo de director [quedó|ha quedado] vacante."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're organising a party or a trip. Write a message saying what you're short of or have spare, what sold out, and what the place has.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(me|te|le|nos|les) (quedan|queda|faltan|falta|sobran|sobra)",
+        "label": "left, short or spare: nos quedan, nos faltan or nos sobra"
+       },
+       {
+        "type": "regex",
+        "pattern": "se agot(ó|o|aron)|agotad[oa]s?",
+        "label": "sold out: se agotaron"
+       },
+       {
+        "type": "regex",
+        "pattern": "cuenta con|cuentan con|dispone de|disponen de|tiene acceso|tienen acceso",
+        "label": "what the place has: cuenta con or dispone de"
+       }
+      ],
+      "model": "Para el paseo a Villa de Leyva nos faltan dos personas para llenar el bus. Nos sobra comida, así que no traigan nada. Las boletas del museo se agotaron, pero el hotel cuenta con piscina y zona de juegos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We have three tickets spare\": Nos ___ tres boletas.",
+      "options": [
+       "faltan",
+       "sobran",
+       "agotan"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The tickets sold out\": Las boletas ___.",
+      "options": [
+       "se agotaron",
+       "sobraron",
+       "quedaron vacantes"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Disponibilidad: agotarse, contar con, estar listo",
+  "_test": [
+   [
+    "How many rooms can still be booked?|Two, no more|None at all|Two hundred or so",
+    {
+     "q": "How many rooms can still be booked?",
+     "options": [
+      "Two",
+      "None",
+      "All of them"
+     ],
+     "answer": 0,
+     "x": "Para esas fechas solo quedan dos habitaciones disponibles.",
+     "why": "Solo quedan dos = there are only two left."
+    }
+   ],
+   [
+    "What happened to the sea-view rooms?|They're being cleaned|They're on offer|They're all taken",
+    {
+     "q": "What happened to the sea-view rooms?",
+     "options": [
+      "They're being cleaned",
+      "They're on offer",
+      "They're all taken"
+     ],
+     "answer": 2,
+     "x": "Las habitaciones con vista al mar ya se agotaron.",
+     "why": "Agotarse = to sell out."
+    }
+   ],
+   [
+    "What does cuenta con piscina mean?|It counts its pools|It has a pool|Pool",
+    {
+     "q": "What does the hotel have besides a gym and parking?",
+     "options": [
+      "A restaurant",
+      "A pool",
+      "A garden"
+     ],
+     "answer": 1,
+     "x": "El hotel cuenta con piscina, gimnasio y parqueadero gratuito.",
+     "why": "Contar con = to have."
+    }
+   ],
+   [
+    "What's the problem with chairs and glasses?|Short of chairs, spare glasses|Spare chairs and too few glasses for everyone|Fine",
+    {
+     "q": "What's the problem with chairs and glasses?",
+     "options": [
+      "Not enough chairs",
+      "Not enough glasses",
+      "Not enough of both"
+     ],
+     "answer": 0,
+     "x": "Nos faltan diez sillas, pero nos sobran treinta vasos.",
+     "why": "Nos faltan = we're short of. Nos sobran = we have spare."
+    }
+   ],
+   [
+    "What can be vacante?|A hotel room|A job or post|A seat on the bus",
+    {
+     "q": "What happened in March?",
+     "options": [
+      "They hired a new director",
+      "There was no director any more",
+      "The director moved house"
+     ],
+     "answer": 1,
+     "x": "El cargo de director quedó vacante en marzo.",
+     "why": "Vacante = vacant. El cargo = the position."
+    }
+   ],
+   [
+    "What is the hotel offering at the end?|Help whenever needed|A discount|A count of the guests",
+    {
+     "q": "What does the hotel say?",
+     "options": [
+      "Count on us",
+      "Pay us later",
+      "Tell us about you"
+     ],
+     "answer": 0,
+     "x": "Cuente con nosotros para cualquier cosa.",
+     "why": "Contar con = to count on."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're organising a party or a trip. Write a message saying what you're short of or have spare, what sold out, and what the place has.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(me|te|le|nos|les) (quedan|queda|faltan|falta|sobran|sobra)",
+       "label": "left, short or spare: nos quedan, nos faltan or nos sobra"
+      },
+      {
+       "type": "regex",
+       "pattern": "se agot(ó|o|aron)|agotad[oa]s?",
+       "label": "sold out: se agotaron"
+      },
+      {
+       "type": "regex",
+       "pattern": "cuenta con|cuentan con|dispone de|disponen de|tiene acceso|tienen acceso",
+       "label": "what the place has: cuenta con or dispone de"
+      }
+     ],
+     "model": "Para el paseo a Villa de Leyva nos faltan dos personas para llenar el bus. Nos sobra comida, así que no traigan nada. Las boletas del museo se agotaron, pero el hotel cuenta con piscina y zona de juegos."
+    }
+   ],
+   [
+    "¿Cuál es el opuesto de \"sobrar\" en este contexto?|agotarse|faltar|contar con",
+    {
+     "q": "\"We have three tickets spare\": Nos ___ tres boletas.",
+     "options": [
+      "faltan",
+      "sobran",
+      "agotan"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿\"Vacante\" se aplica normalmente a...?|un puesto de trabajo|una habitación de hotel|un producto en tienda",
+    {
+     "q": "\"The tickets sold out\": Las boletas ___.",
+     "options": [
+      "se agotaron",
+      "sobraron",
+      "quedaron vacantes"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Events, needs and time",
+  "goal": "I can talk about what is needed, what happens and when it happens.",
+  "canDo": [
+   "say something is essential, inevitable or a coincidence",
+   "talk about creating, eliminating and causing things",
+   "say an event takes place or is cancelled",
+   "say in advance, at the same time and meanwhile",
+   "say someone is present or absent, or something is available"
+  ]
+ }
+}

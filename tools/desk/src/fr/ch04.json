@@ -14,8 +14,8 @@
   {
    "id": "a1-04-l1",
    "title": "My, your, his, her",
-   "canDo": "Say whose something is and name the people in a family.",
-   "intro": "You will name your family and say whose things are whose: my mother, your key, her brother, their house. In French these little words agree with the thing owned, not with the owner. So mon, ma and mes all mean my, and son and sa both mean his or her. The table below does the work, and the family words come with it.",
+   "canDo": "say whose something is; name the people in a family",
+   "intro": "The words for my, your and his change with the noun after them: masculine, feminine or plural. So mon, ma and mes all mean my, and son and sa both mean his or her.",
    "words": [
     {
      "x": "la famille",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Mon, ma, mes: the thing decides"
-    },
-    {
-     "t": "p",
-     "html": "In English <i>my</i> never changes. In French the word changes with the noun that follows it: a masculine noun, a feminine noun, or a plural. It does not matter who the owner is."
+     "text": "My, your, his, her"
     },
     {
      "t": "table",
@@ -137,7 +133,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Son père</b> can be his father or her father. Only the situation tells you which. Samia has a brother: <i>son frère</i> is her brother. Théo has a mother: <i>sa mère</i> is his mother, and <i>sa</i> is feminine because <i>mère</i> is."
+     "html": "<i>Son père</i> is his father or her father. <i>Sa mère</i> is his mother or her mother: <i>sa</i> because <i>mère</i> is feminine."
     },
     {
      "t": "ex",
@@ -165,16 +161,20 @@
      ]
     },
     {
+     "t": "p",
+     "html": "<b>leur</b>: their, one thing. <b>leurs</b>: their, several things. <i>leur chat</i> (their cat), <i>leurs chats</i> (their cats)"
+    },
+    {
      "t": "note",
-     "html": "<b>Trap:</b> a feminine word that starts with a vowel takes <i>mon, ton, son</i>, because <i>ma amie</i> is hard to say: <i>mon amie, ton adresse, son école</i>. The word is still feminine. Also, <i>leur</i> has no s for one thing and <i>leurs</i> has an s for several: <i>leur chat, leurs chats</i>."
+     "html": "<b>Watch out:</b> <i>ma amie</i> is wrong. Before a vowel, a feminine noun takes <i>mon, ton, son</i>: <i>mon amie</i> (my friend), <i>ton adresse</i> (your address), <i>son école</i> (his or her school)."
     },
     {
      "t": "h",
-     "text": "Samia's key: use de"
+     "text": "Samia's key"
     },
     {
      "t": "p",
-     "html": "French has no <i>'s</i>. Say the thing first and the owner second, joined by <i>de</i>. Before a vowel it becomes <i>d'</i>. Never write <i>Samia clé</i>."
+     "html": "There is no 's in French: <b>thing + de + owner</b>, <b>d'</b> before a vowel."
     },
     {
      "t": "ex",
@@ -194,15 +194,23 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> <i>fils</i> is said with a final s sound, unlike <i>fil</i> (a thread). It is the odd one out. And <i>mes parents</i> normally means my mother and father. For relatives in general, say <i>ma famille</i>."
+     "t": "h",
+     "text": "Family words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>fils</i> (son) is said <i>feess</i>: you hear the s.",
+      "<i>mes parents</i>: usually my mother and father. For relatives, say <i>ma famille</i> (my family)."
+     ]
     }
    ],
    "rules": [
-    "mon, ma, mes follow the noun owned, not the owner",
-    "son, sa, ses = his or her",
-    "before a vowel use mon, ton, son: mon amie",
-    "owner after the thing: la clé de Samia"
+    "my: mon père, ma mère, mes parents",
+    "his, her: son père, sa mère, ses parents",
+    "their: leur chat, leurs chats",
+    "before a vowel, mon, ton, son: mon amie",
+    "Samia's key: la clé de Samia"
    ],
    "sets": [
     {
@@ -237,7 +245,7 @@
         "ses sœur"
        ],
        "answer": 0,
-       "why": "sœur is feminine, so sa, whoever owns her."
+       "why": "sœur is feminine, so sa."
       },
       {
        "q": "our daughter",
@@ -247,7 +255,7 @@
         "notre fille"
        ],
        "answer": 2,
-       "why": "One daughter, so notre. Votre means your."
+       "why": "One daughter, so notre. Votre = your."
       },
       {
        "q": "their photos",
@@ -257,7 +265,7 @@
         "leurs photo"
        ],
        "answer": 0,
-       "why": "Several photos, so leurs and photos both take s."
+       "why": "Several photos, so leurs photos."
       },
       {
        "q": "my friend (a woman)",
@@ -277,7 +285,7 @@
         "ton fils"
        ],
        "answer": 0,
-       "why": "One son and vous, so votre."
+       "why": "One son, so votre."
       },
       {
        "q": "his grandmother",
@@ -365,7 +373,7 @@
        ]
       },
       {
-       "en": "Do you (tu) have your photos?",
+       "en": "Do you have your photos? (to a friend)",
        "x": "Tu as tes photos ?",
        "alts": [
         "Est-ce que tu as tes photos ?",
@@ -416,8 +424,8 @@
   {
    "id": "a1-04-l2",
    "title": "Describing",
-   "canDo": "Describe people and things and make the adjective agree.",
-   "intro": "Now you can say what people and things are like: a small white house, a kind neighbour, happy children. In French the describing word, the adjective, changes to match the noun: feminine, plural, or both. Most adjectives come after the noun, but a short list of common ones come before it. You will also learn the colours and how to say very and too.",
+   "canDo": "describe people and things",
+   "intro": "Adjectives change with the noun: add -e for feminine and -s for plural. Most go after the noun, but a few common ones go before it.",
    "words": [
     {
      "x": "petit / petite",
@@ -479,11 +487,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The adjective copies the noun"
+     "text": "Feminine and plural"
     },
     {
      "t": "p",
-     "html": "For a feminine noun add <b>-e</b>. For a plural add <b>-s</b>, unless it already ends in -s or -x. An adjective that already ends in <b>-e</b> does not take another one: <i>un magasin rouge, une porte rouge</i>. Some adjectives change a little more."
+     "html": "Feminine: add <b>-e</b>. Plural: add <b>-s</b>. With no change: an adjective that ends in <b>-e</b> in the feminine (<i>une porte rouge</i>, a red door), and one that ends in <b>-s</b> or <b>-x</b> in the plural (<i>des chats gris</i>, grey cats). Some change more:"
     },
     {
      "t": "table",
@@ -560,8 +568,8 @@
      ]
     },
     {
-     "t": "note",
-     "html": "<b>Trap:</b> the adjective agrees even after <i>est</i> and <i>sont</i>. A man says <i>je suis heureux</i> and a woman says <i>je suis heureuse</i>. The same goes for <i>elle est grande</i>."
+     "t": "p",
+     "html": "They also change after <i>est</i> and <i>sont</i> (is, are): a man says <i>je suis heureux</i> (I'm happy), a woman <i>je suis heureuse</i>."
     },
     {
      "t": "h",
@@ -569,7 +577,24 @@
     },
     {
      "t": "p",
-     "html": "The usual place is after the noun: <i>une porte rouge, une amie anglaise</i>. Colours and nationalities always go after. These short, very common ones go before: <b>petit, grand, beau, bon, vieux, jeune, nouveau, joli</b>."
+     "html": "Most adjectives go after the noun, and colours and nationalities always do: <i>une porte rouge</i> (a red door), <i>une amie anglaise</i> (an English friend). These go before it:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>petit</i>: small",
+      "<i>grand</i>: big",
+      "<i>beau</i>: beautiful, handsome",
+      "<i>joli</i>: pretty",
+      "<i>bon</i>: good",
+      "<i>vieux</i>: old",
+      "<i>jeune</i>: young",
+      "<i>nouveau</i>: new"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Three have a special form before a masculine singular noun that starts with a vowel or a silent h:"
     },
     {
      "t": "table",
@@ -582,21 +607,21 @@
      "rows": [
       [
        "beautiful",
-       "un beau chat",
-       "un bel immeuble",
-       "une belle porte"
+       "un beau chat (cat)",
+       "un bel immeuble (block of flats)",
+       "une belle porte (door)"
       ],
       [
        "old",
-       "un vieux chat",
-       "un vieil ami",
-       "une vieille enseigne"
+       "un vieux chat (cat)",
+       "un vieil ami (friend)",
+       "une vieille enseigne (shop sign)"
       ],
       [
        "new",
-       "un nouveau voisin",
-       "un nouvel ami",
-       "une nouvelle clé"
+       "un nouveau voisin (neighbour)",
+       "un nouvel ami (friend)",
+       "une nouvelle clé (key)"
       ]
      ],
      "targetCols": [
@@ -607,7 +632,11 @@
     },
     {
      "t": "p",
-     "html": "The middle column is only for a masculine singular noun that starts with a vowel. Plurals are simple: <i>de beaux immeubles, de vieux amis, de nouvelles clés</i>. When <i>des</i> would stand before an adjective and a noun, careful French says <i>de</i>: <i>de vieux amis</i>. You will also hear <i>des</i>, and both are fine for now."
+     "html": "In the plural, <i>des</i> usually becomes <i>de</i> before an adjective: <i>de vieux amis</i> (old friends), <i>de nouvelles clés</i> (new keys). In speech you also hear <i>des</i>."
+    },
+    {
+     "t": "h",
+     "text": "In use"
     },
     {
      "t": "ex",
@@ -628,10 +657,11 @@
     }
    ],
    "rules": [
-    "feminine: add e; plural: add s",
-    "rouge, jeune, triste: no change for feminine",
-    "before the noun: petit, grand, beau, bon, vieux, jeune, nouveau, joli",
-    "bel, vieil, nouvel before a masculine vowel word"
+    "feminine: add e. plural: add s",
+    "ends in -e, same feminine: rouge, jeune, triste",
+    "after the noun: une porte rouge",
+    "before the noun: petit, grand, beau, joli, bon, vieux, jeune, nouveau",
+    "before a vowel, masculine: bel, vieil, nouvel"
    ],
    "sets": [
     {
@@ -727,7 +757,7 @@
       {
        "q": "La porte est ___. (red)",
        "x": "rouge",
-       "why": "rouge stays the same."
+       "why": "rouge is the same for masculine and feminine."
       },
       {
        "q": "Samia a un chat ___. (black)",
@@ -755,7 +785,7 @@
       {
        "q": "C'est une ___ maison. (small)",
        "x": "petite",
-       "why": "petite comes before the noun here and is feminine."
+       "why": "maison is feminine, so petite."
       },
       {
        "q": "Il y a un ___ escalier dans la cour. (old)",
@@ -775,8 +805,7 @@
      "items": [
       {
        "en": "Make it plural: Le petit chat est noir.",
-       "x": "Les petits chats sont noirs.",
-       "why": "Article, noun, adjectives and verb all change."
+       "x": "Les petits chats sont noirs."
       },
       {
        "en": "Make it feminine: Mon ami est gentil.",
@@ -850,8 +879,8 @@
   {
    "id": "a1-04-l3",
    "title": "Endings you hear and endings you don't",
-   "canDo": "Hear which endings are said, and spell the words that sound alike.",
-   "intro": "Much of French spelling is silent. In this lesson you learn when an ending changes what you hear, as in petit and petite, and when it does not, as in bleu and bleue. You also meet the pairs of words that sound the same, like a and à, and a quick test to pick the right one when you write.",
+   "canDo": "hear which endings are said; spell the words that sound alike",
+   "intro": "You hear some feminine endings and not others. Some common words also sound the same or nearly the same, like a (has) and à (to), and swapping in another word helps you choose the spelling.",
    "words": [
     {
      "x": "vert / verte",
@@ -909,11 +938,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "When the e makes you hear a consonant"
+     "text": "Feminine endings"
     },
     {
      "t": "p",
-     "html": "In the masculine the last consonant is usually silent. The feminine <b>-e</b> wakes it up. So you hear a difference in <i>petit / petite, vert / verte, gris / grise, grand / grande</i>. When the masculine already ends in a vowel, adding <b>-e</b> changes nothing you can hear: <i>bleu / bleue, joli / jolie, fermé / fermée</i>."
+     "html": "After a silent consonant, the feminine <b>-e</b> makes you hear that consonant: <i>petit, petite</i> (small). After a vowel, you hear no change: <i>bleu, bleue</i> (blue)."
     },
     {
      "t": "table",
@@ -923,20 +952,20 @@
      ],
      "rows": [
       [
-       "petit, petite",
-       "bleu, bleue"
+       "petit, petite (small)",
+       "bleu, bleue (blue)"
       ],
       [
-       "vert, verte",
-       "joli, jolie"
+       "vert, verte (green)",
+       "joli, jolie (pretty)"
       ],
       [
-       "content, contente",
-       "fermé, fermée"
+       "content, contente (pleased)",
+       "fermé, fermée (closed)"
       ],
       [
-       "gris, grise",
-       "fatigué, fatiguée"
+       "gris, grise (grey)",
+       "fatigué, fatiguée (tired)"
       ]
      ],
      "targetCols": [
@@ -946,61 +975,54 @@
     },
     {
      "t": "p",
-     "html": "Verbs have silent endings too: <i>parle, parles, parlent</i> sound identical, and so do the plural endings of nouns and adjectives. You write them because of the grammar, not because you hear them. Ask yourself who or what the sentence is about."
+     "html": "The plural -s is silent, and so are -e, -es and -ent on verbs: <i>parle, parles, parlent</i> sound the same."
     },
     {
      "t": "h",
-     "text": "Words that sound the same, or nearly"
+     "text": "Words that sound alike"
     },
     {
      "t": "table",
      "head": [
-      "sound",
-      "one",
-      "other",
+      "first word",
+      "second word",
       "how to choose"
      ],
      "rows": [
       [
-       "a",
        "a (has)",
        "à (to, in, at)",
-       "say it with nous: nous avons fits a"
+       "if you can say avons (have) there, write a"
       ],
       [
-       "e",
-       "et (and)",
        "est (is)",
-       "nous sommes fits est"
+       "et (and)",
+       "if you can say sommes (are) there, write est"
       ],
       [
-       "son",
-       "son (his, her)",
        "sont (are)",
-       "nous sommes fits sont"
+       "son (his, her)",
+       "if you can say sommes (are) there, write sont"
       ],
       [
-       "on",
-       "on (we, one)",
        "ont (have)",
-       "nous avons fits ont"
+       "on (we)",
+       "if you can say avons (have) there, write ont"
       ],
       [
-       "ou",
        "ou (or)",
        "où (where)",
        "où asks about a place"
       ],
       [
-       "mais",
        "mes (my)",
        "mais (but)",
-       "mais joins two ideas"
+       "mes goes before a plural noun"
       ]
      ],
      "targetCols": [
-      1,
-      2
+      0,
+      1
      ]
     },
     {
@@ -1026,15 +1048,15 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> you will hear <i>t'es</i> for <i>tu es</i> in everyday speech. Know it when you hear it, but write <i>tu es</i>. And <i>à</i> and <i>où</i> keep their accents: without them you have written a different word."
+     "html": "In everyday speech people say <i>t'es</i> for <i>tu es</i> (you are). Write <i>tu es</i>."
     }
    ],
    "rules": [
-    "a (has) / à (to, at): try nous avons",
-    "et (and) / est (is): try nous sommes",
-    "son (his) / sont (are): try nous sommes",
-    "on (we) / ont (have): try nous avons",
-    "ou (or) / où (where); feminine -e is heard after a consonant, not after a vowel"
+    "a: has. à: to, in, at",
+    "et: and. est: is",
+    "son: his, her. sont: are",
+    "on: we. ont: have. ou: or. où: where",
+    "You hear the consonant before a feminine -e: petit, petite."
    ],
    "sets": [
     {
@@ -1049,7 +1071,7 @@
         "as"
        ],
        "answer": 1,
-       "why": "Nous avons fits: a is the verb."
+       "why": "a = has."
       },
       {
        "q": "Nina est anglaise ___ Samia est française.",
@@ -1059,7 +1081,7 @@
         "et"
        ],
        "answer": 2,
-       "why": "It joins two sentences: and."
+       "why": "et = and."
       },
       {
        "q": "Ils ___ un chat gris.",
@@ -1069,7 +1091,7 @@
         "sont"
        ],
        "answer": 1,
-       "why": "Nous avons fits: ont."
+       "why": "ont = have."
       },
       {
        "q": "Samia est ___ Besançon.",
@@ -1079,7 +1101,7 @@
         "à"
        ],
        "answer": 2,
-       "why": "It is a place, so à."
+       "why": "à = in, before a town."
       },
       {
        "q": "Ce ___ mes parents.",
@@ -1089,7 +1111,7 @@
         "ont"
        ],
        "answer": 0,
-       "why": "Nous sommes fits: sont."
+       "why": "Ce sont = they are."
       },
       {
        "q": "___ est Samia ? Elle est ici.",
@@ -1099,7 +1121,7 @@
         "Où"
        ],
        "answer": 2,
-       "why": "It asks about a place: où."
+       "why": "où = where."
       },
       {
        "q": "Tu parles français ___ anglais ? (or)",
@@ -1109,7 +1131,7 @@
         "et"
        ],
        "answer": 0,
-       "why": "Or, without an accent: ou."
+       "why": "ou = or, with no accent."
       },
       {
        "q": "Ce sont ___ amis. (my)",
@@ -1119,7 +1141,7 @@
         "met"
        ],
        "answer": 1,
-       "why": "my: mes."
+       "why": "mes = my."
       }
      ]
     },
@@ -1130,37 +1152,37 @@
       {
        "q": "Samia ___ une amie anglaise. (has)",
        "x": "a",
-       "why": "Nous avons fits."
+       "why": "a = has."
       },
       {
        "q": "Nina habite ___ Besançon.",
        "x": "à",
-       "why": "A place: à."
+       "why": "à = in, before a town."
       },
       {
        "q": "Ils ___ une grande maison.",
        "x": "ont",
-       "why": "Nous avons fits."
+       "why": "ont = have."
       },
       {
        "q": "Ils ___ gentils.",
        "x": "sont",
-       "why": "Nous sommes fits."
+       "why": "sont = are."
       },
       {
        "q": "Mon père ___ ma mère sont jeunes.",
        "x": "et",
-       "why": "It means and."
+       "why": "et = and."
       },
       {
        "q": "Il ___ petit.",
        "x": "est",
-       "why": "Nous sommes fits."
+       "why": "est = is."
       },
       {
        "q": "Vous êtes à Paris ___ à Lyon ? (or)",
        "x": "ou",
-       "why": "It means or."
+       "why": "ou = or."
       },
       {
        "q": "___ sont mes clés ?",
@@ -1168,7 +1190,7 @@
        "alts": [
         "où"
        ],
-       "why": "It asks where."
+       "why": "où = where."
       }
      ]
     },

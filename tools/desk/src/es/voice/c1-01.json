@@ -1,0 +1,2886 @@
+{
+ "gr-tiempos-indicativo-c1": {
+  "id": "gr-tiempos-indicativo-c1",
+  "title": "Special uses of the indicative tenses",
+  "canDo": "use the present, imperfect, future and past perfect for more than time",
+  "intro": "Some tenses have extra uses: the present to tell a story from the past, the future to guess or to say may well, and the past perfect for plans that didn't happen.",
+  "words": [
+   {
+    "x": "Cervantes publica en 1605.",
+    "en": "Cervantes publishes in 1605."
+   },
+   {
+    "x": "Será trabajador, pero…",
+    "en": "He may well be hard-working, but…"
+   },
+   {
+    "x": "Había pensado…",
+    "en": "I had been thinking of…"
+   },
+   {
+    "x": "¿No me habré dejado…?",
+    "en": "I haven't left…, have I?"
+   },
+   {
+    "x": "el presente histórico",
+    "en": "the historic present"
+   },
+   {
+    "x": "el futuro de conjetura",
+    "en": "the future for guessing"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Present for the past"
+   },
+   {
+    "t": "p",
+    "html": "You can tell history or a story in the present: <i>Colón llega a América en 1492</i> (Columbus reaches America in 1492). This is called the historic present."
+   },
+   {
+    "t": "h",
+    "text": "Imperfect"
+   },
+   {
+    "t": "list",
+    "items": [
+     "An excuse: <i>¡Y yo qué sabía!</i> How was I supposed to know!",
+     "Surprise: <i>¡Uy, estabas aquí!</i> Oh, you're here!",
+     "A reproach: <i>¿Tú no tenías que hacer las tareas?</i> Weren't you supposed to be doing your homework?",
+     "Something someone told you, with a present or future time: <i>María se casaba mañana.</i> María is getting married tomorrow, or so I heard."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Future and conditional"
+   },
+   {
+    "t": "list",
+    "items": [
+     "may well, now: <i>Será muy listo, pero…</i> He may well be clever, but…",
+     "may well have been, in the past: <i>Sería muy listo, pero…</i> He may well have been clever, but…",
+     "an order: <i>Harás lo que te diga.</i> You'll do as I say."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Future perfect and conditional perfect"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Habrá estudiado mucho, pero…</i>: He may well have studied a lot, but…",
+     "<i>Habría estudiado mucho, pero…</i>: the same, about an earlier time in the past",
+     "A guess: <i>Habrá tenido sus motivos.</i> He must have had his reasons.",
+     "A worry, with <i>no</i>: <i>¿No me habré olvidado de algo?</i> I haven't forgotten anything, have I?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Past perfect for what didn't happen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Había pensado dejar el trabajo.</i>: I had been thinking of leaving the job. You understand that I didn't.",
+     "<i>Había estado a punto de equivocarse.</i>: He had been about to make a mistake."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Perfect or preterite"
+   },
+   {
+    "t": "p",
+    "html": "In much of Latin America, the Canaries and north-west Spain, people use the preterite even for today: <i>Hoy llegué tarde</i> (I was late today), <i>Este año no pude ir</i> (I couldn't go this year). Elsewhere in Spain they say <i>Hoy he llegado tarde</i>."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "En 1969, el hombre llega por primera vez a la Luna.",
+      "en": "In 1969, man reaches the Moon for the first time."
+     },
+     {
+      "x": "Habrá tenido sus motivos, pero no avisó a nadie.",
+      "en": "He may well have had his reasons, but he didn't tell anyone."
+     },
+     {
+      "x": "Había estado a punto de perder el vuelo por diez minutos.",
+      "en": "He had come within ten minutes of missing the flight."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Historic present: Colón llega a América en 1492.",
+   "He may well be clever, but: Será muy listo, pero…",
+   "He must have had his reasons: Habrá tenido sus motivos.",
+   "I haven't forgotten anything, have I?: ¿No me habré olvidado de algo?",
+   "I had been thinking of leaving: Había pensado irme."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did this person leave?",
+      "options": [
+       "Yes",
+       "No",
+       "Yes, but came back"
+      ],
+      "answer": 1,
+      "x": "Había pensado irme, pero al final me quedé.",
+      "why": "Al final me quedé = in the end I stayed."
+     },
+     {
+      "q": "What does she think about her brother?",
+      "options": [
+       "He probably had reasons",
+       "He'll write one day",
+       "He had no reason"
+      ],
+      "answer": 0,
+      "x": "Habrá tenido sus motivos, pero nunca escribió.",
+      "why": "Habrá tenido = he must have had."
+     },
+     {
+      "q": "What is she worried about?",
+      "options": [
+       "Losing her keys tomorrow",
+       "Someone stealing her keys",
+       "Having left her keys"
+      ],
+      "answer": 2,
+      "x": "¿No me habré dejado las llaves en la mesa?",
+      "why": "¿No me habré dejado…? = I haven't left…, have I?"
+     },
+     {
+      "q": "What does she say about her cousin?",
+      "options": [
+       "He was stupid but worked hard",
+       "He was clever, perhaps, but lazy",
+       "He was clever and worked hard"
+      ],
+      "answer": 1,
+      "x": "Sería muy listo, pero nunca trabajó un solo día.",
+      "why": "Sería muy listo, pero… = he may well have been clever, but…"
+     },
+     {
+      "q": "When did the letter arrive?",
+      "options": [
+       "In 1985",
+       "This morning",
+       "It hasn't arrived"
+      ],
+      "answer": 0,
+      "x": "En el 85 me llega una carta de Nueva York.",
+      "why": "Me llega is present, but it tells a story from 1985."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He must have had his reasons.",
+      "x": "Habrá tenido sus motivos.",
+      "alts": [
+       "Habrá tenido sus [motivos|razones]."
+      ]
+     },
+     {
+      "en": "I had been thinking of leaving, but in the end I stayed.",
+      "x": "Había pensado irme, pero al final me quedé.",
+      "alts": [
+       "Había pensado [irme|marcharme], pero [al final|finalmente] me quedé."
+      ]
+     },
+     {
+      "en": "I haven't left the keys inside, have I?",
+      "x": "¿No me habré dejado las llaves adentro?",
+      "alts": [
+       "¿No [me habré dejado|habré dejado] las llaves [adentro|dentro]?"
+      ]
+     },
+     {
+      "en": "He may well have been clever, but he never worked.",
+      "x": "Sería muy listo, pero nunca trabajó.",
+      "alts": [
+       "Sería muy [listo|inteligente], pero nunca trabajó."
+      ]
+     },
+     {
+      "en": "In '85 a letter arrives for me from New York.",
+      "x": "En el 85 me llega una carta de Nueva York.",
+      "alts": [
+       "En el [85|ochenta y cinco] me llega una carta de Nueva York."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In 1985 my uncle sells the shop and leaves for New York without telling anyone.",
+      "x": "En 1985 mi tío vende la tienda y se va para Nueva York sin avisarle a nadie.",
+      "alts": [
+       "En 1985 mi tío vende la tienda y se va [para|a] Nueva York sin [avisarle|decirle] a nadie."
+      ]
+     },
+     {
+      "en": "She must have had her reasons, but she could at least have called us.",
+      "x": "Habrá tenido sus motivos, pero por lo menos nos habría podido llamar.",
+      "alts": [
+       "Habrá tenido sus [motivos|razones], pero [por lo menos|al menos] [nos habría podido llamar|habría podido llamarnos|podría habernos llamado|nos podría haber llamado]."
+      ]
+     },
+     {
+      "en": "I haven't left the stove on, have I? We've been out of the house for three hours.",
+      "x": "¿No habré dejado la estufa prendida? Llevamos tres horas fuera de la casa.",
+      "alts": [
+       "¿No [habré|me habré] dejado la estufa prendida? Llevamos tres horas [fuera de la casa|fuera de casa|afuera]."
+      ]
+     },
+     {
+      "en": "Your cousin may well have been charming, but he never paid anyone back a single peso.",
+      "x": "Tu primo sería muy encantador, pero nunca le devolvió ni un peso a nadie.",
+      "alts": [
+       "Tu primo sería muy [encantador|simpático|querido], pero nunca le devolvió ni un peso a nadie.",
+       "Tu primo sería muy [encantador|simpático|querido], pero nunca le devolvió a nadie ni un peso."
+      ]
+     },
+     {
+      "en": "I had come close to selling the apartment when the bank called me with a better offer.",
+      "x": "Había estado a punto de vender el apartamento cuando el banco me llamó con una oferta mejor.",
+      "alts": [
+       "Había estado a punto de vender el apartamento cuando el banco me llamó con una [oferta mejor|mejor oferta]."
+      ]
+     },
+     {
+      "en": "So I get to the airport and the flight is cancelled. I call my brother and he doesn't answer.",
+      "x": "Llego al aeropuerto y el vuelo está cancelado. Llamo a mi hermano y no me contesta.",
+      "alts": [
+       "Llego al aeropuerto y el vuelo [está cancelado|lo cancelaron]. Llamo a mi hermano y no me [contesta|responde]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a family story in three sentences: something that happened, told in the present; a plan that never happened; and a guess about why someone did something.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(había|habías|habíamos|habían) (pensado|estado a punto)",
+        "label": "a plan that never happened: había pensado"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bhabr(á|é|ás|án|emos)\\s+[a-z]+(ado|ido|isto|ito|echo|icho|uesto|uelto)\\b",
+        "label": "a guess about the past: habrá tenido"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "three sentences or more"
+       }
+      ],
+      "model": "En el 2010 mi papá recibe una oferta en Panamá. Había pensado aceptarla, pero mi abuela se enfermó y al final se quedó. Mi tío nunca vino a visitarla; habrá tenido sus motivos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He may well be clever, but he doesn't work\": which one?",
+      "options": [
+       "Es muy listo porque no trabaja.",
+       "Será muy listo, pero no trabaja.",
+       "Fue muy listo, pero no trabaja."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I haven't left the keys, have I?\": which one?",
+      "options": [
+       "¿No me habré dejado las llaves?",
+       "¿No me dejaré las llaves?",
+       "¿No me dejaría las llaves?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Tiempos verbales de indicativo en C1: cada tiempo, su objeción",
+  "_test": [
+   [
+    "Did Gloria go to New York?|Yes, for many years|No, it never happened at all|Yes, but she came back",
+    {
+     "q": "Did this person leave?",
+     "options": [
+      "Yes",
+      "No",
+      "Yes, but came back"
+     ],
+     "answer": 1,
+     "x": "Había pensado irme, pero al final me quedé.",
+     "why": "Al final me quedé = in the end I stayed."
+    }
+   ],
+   [
+    "What is she saying about her brother?|He probably had reasons|He wrote to her every week|He will have reasons soon",
+    {
+     "q": "What does she think about her brother?",
+     "options": [
+      "He probably had reasons",
+      "He'll write one day",
+      "He had no reason"
+     ],
+     "answer": 0,
+     "x": "Habrá tenido sus motivos, pero nunca escribió.",
+     "why": "Habrá tenido = he must have had."
+    }
+   ],
+   [
+    "What is she afraid of?|Losing them on the bus later|Someone stealing them|Having left them behind",
+    {
+     "q": "What is she worried about?",
+     "options": [
+      "Losing her keys tomorrow",
+      "Someone stealing her keys",
+      "Having left her keys"
+     ],
+     "answer": 2,
+     "x": "¿No me habré dejado las llaves en la mesa?",
+     "why": "¿No me habré dejado…? = I haven't left…, have I?"
+    }
+   ],
+   [
+    "Is she praising her cousin?|Yes, warmly and without reserve|She grants it, then objects|No, she calls him slow-witted",
+    {
+     "q": "What does she say about her cousin?",
+     "options": [
+      "He was stupid but worked hard",
+      "He was clever, perhaps, but lazy",
+      "He was clever and worked hard"
+     ],
+     "answer": 1,
+     "x": "Sería muy listo, pero nunca trabajó un solo día.",
+     "why": "Sería muy listo, pero… = he may well have been clever, but…"
+    }
+   ],
+   [
+    "When did the letter arrive?|Decades ago, in 1985|Only this morning|It's still on its way",
+    {
+     "q": "When did the letter arrive?",
+     "options": [
+      "In 1985",
+      "This morning",
+      "It hasn't arrived"
+     ],
+     "answer": 0,
+     "x": "En el 85 me llega una carta de Nueva York.",
+     "why": "Me llega is present, but it tells a story from 1985."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a family story in three sentences: something that happened, told in the present; a plan that never happened; and a guess about why someone did something.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(había|habías|habíamos|habían) (pensado|estado a punto)",
+       "label": "a plan that never happened: había pensado"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bhabr(á|é|ás|án|emos)\\s+[a-z]+(ado|ido|isto|ito|echo|icho|uesto|uelto)\\b",
+       "label": "a guess about the past: habrá tenido"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "three sentences or more"
+      }
+     ],
+     "model": "En el 2010 mi papá recibe una oferta en Panamá. Había pensado aceptarla, pero mi abuela se enfermó y al final se quedó. Mi tío nunca vino a visitarla; habrá tenido sus motivos."
+    }
+   ],
+   [
+    "\"Había pensado dejar el trabajo, pero...\" ¿Llegó a dejarlo?|Sí, es lo que cuenta la frase|No: el pluscuamperfecto de conato implica que no se completó|Es imposible saberlo",
+    {
+     "q": "\"He may well be clever, but he doesn't work\": which one?",
+     "options": [
+      "Es muy listo porque no trabaja.",
+      "Será muy listo, pero no trabaja.",
+      "Fue muy listo, pero no trabaja."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Será muy listo, pero...\" ¿Qué hace el futuro aquí?|Predice el futuro de esa persona|Concede un punto antes de objetar|Pregunta por su inteligencia",
+    {
+     "q": "\"I haven't left the keys, have I?\": which one?",
+     "options": [
+      "¿No me habré dejado las llaves?",
+      "¿No me dejaré las llaves?",
+      "¿No me dejaría las llaves?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "dc-imperfecto-modal-c1": {
+  "id": "dc-imperfecto-modal-c1",
+  "title": "The imperfect for excuses and politeness",
+  "canDo": "use the imperfect to ask politely, make excuses and show surprise",
+  "intro": "The imperfect isn't always about the past. People also use it for polite requests, excuses, surprise and reproaches.",
+  "words": [
+   {
+    "x": "¡Y yo qué sabía!",
+    "en": "How was I supposed to know!"
+   },
+   {
+    "x": "¿No te habías ido?",
+    "en": "Hadn't you left?"
+   },
+   {
+    "x": "¿Tú no tenías un examen mañana?",
+    "en": "Don't you have an exam tomorrow?"
+   },
+   {
+    "x": "Yo venía a ver si…",
+    "en": "I was wondering if…"
+   },
+   {
+    "x": "Quería preguntarle…",
+    "en": "I wanted to ask you… (polite)"
+   },
+   {
+    "x": "el imperfecto de cortesía",
+    "en": "the polite imperfect"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Polite requests"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quería preguntarle una cosa.</i>: I wanted to ask you something. More polite than <i>quiero</i>.",
+     "<i>Venía a ver si me podía prestar una escalera.</i>: I was wondering if you could lend me a ladder.",
+     "<i>Le escribía para…</i>: I'm writing to…"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Excuses"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Y yo qué sabía!</i>: How was I supposed to know!",
+     "<i>¡Y yo qué iba a saber!</i>: the same",
+     "<i>¡Y yo qué sabía que era el lunes!</i>: How was I supposed to know it was on Monday!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Surprise and reproaches"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Uy, estabas aquí! ¿No te habías ido?</i>: Oh, you're here! Hadn't you left?",
+     "<i>¿Tú no tenías un examen mañana?</i>: Don't you have an exam tomorrow? Often a reproach: you should be studying."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Como + subjunctive"
+   },
+   {
+    "t": "p",
+    "html": "<i>Como</i> + subjunctive means if, for a threat or something you're afraid of. With the perfect subjunctive, it's about something that may have happened already: <i>Como se haya olvidado, no llegamos</i> (If he's forgotten, we won't make it)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quise preguntarle una cosa</i> is wrong as a polite request. The preterite means I tried to: use <i>quería</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Yo venía a ver si podían atenderme.",
+      "en": "I was wondering if you could see me."
+     },
+     {
+      "x": "Le escribía para interesarme por el estado del expediente.",
+      "en": "I am writing to enquire about the status of the file."
+     },
+     {
+      "x": "Le pusiste sal dos veces. ¡Y yo qué sabía que ya la habías puesto!",
+      "en": "You put salt in twice. How was I supposed to know you already had!"
+     },
+     {
+      "x": "Buenos días, quería consultarle una duda sobre la factura.",
+      "en": "Good morning, I wanted to ask you something about the invoice."
+     },
+     {
+      "x": "Anda, estabas aquí; ¿no te habías ido?",
+      "en": "Oh, you're here. Hadn't you left? (Spain)"
+     },
+     {
+      "x": "Como no hayan salido ya, llegarán tardísimo.",
+      "en": "If they haven't left already, they'll be terribly late."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Polite request: Quería preguntarle una cosa.",
+   "I was wondering if: Venía a ver si…",
+   "Excuse: ¡Y yo qué sabía!",
+   "Surprise: ¡Uy, estabas aquí!",
+   "Como + subjunctive, if: Como se haya olvidado, no llegamos."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A mother finds her son watching TV on Saturday night. What does she want?",
+      "options": [
+       "For him to study",
+       "To know how his exam went",
+       "To change the date of the exam"
+      ],
+      "answer": 0,
+      "x": "¿Tú no tenías examen el lunes?",
+      "why": "¿Tú no tenías examen? = Don't you have an exam?"
+     },
+     {
+      "q": "What does the neighbour want?",
+      "options": [
+       "To return a ladder",
+       "To borrow a ladder",
+       "To sell a ladder"
+      ],
+      "answer": 1,
+      "x": "Venía a ver si me podían prestar una escalera.",
+      "why": "Venía a ver si = I was wondering if. Prestar = to lend."
+     },
+     {
+      "q": "Did the boy know the day?",
+      "options": [
+       "Yes",
+       "Yes, but he forgot",
+       "No"
+      ],
+      "answer": 2,
+      "x": "¡Y yo qué sabía que era el lunes!",
+      "why": "¡Y yo qué sabía! = How was I supposed to know!"
+     },
+     {
+      "q": "Where did she think her grandmother was?",
+      "options": [
+       "Somewhere else",
+       "In this room",
+       "On the phone"
+      ],
+      "answer": 0,
+      "x": "¡Uy, abuela! ¿Usted estaba aquí?",
+      "why": "¿Usted estaba aquí? = You're here?"
+     },
+     {
+      "q": "At the bank, you want to ask politely about a charge. What do you say?",
+      "options": [
+       "Quise preguntarle por un cobro.",
+       "Quería preguntarle por un cobro.",
+       "Querré preguntarle por un cobro."
+      ],
+      "answer": 1,
+      "why": "Quería = the polite I want."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I wanted to ask you something. (to someone you call usted)",
+      "x": "Quería preguntarle una cosa.",
+      "alts": [
+       "Quería preguntarle [una cosa|algo]."
+      ]
+     },
+     {
+      "en": "How was I supposed to know!",
+      "x": "¡Y yo qué sabía!",
+      "alts": [
+       "¡(Y) yo qué iba a saber!"
+      ]
+     },
+     {
+      "en": "Hello, I was wondering if you could lend me a ladder. (to a neighbour you call usted)",
+      "x": "Buenas, venía a ver si me podía prestar una escalera.",
+      "alts": [
+       "[Buenas|Buenos días|Buenas tardes], venía a ver si me podía prestar una escalera.",
+       "[Buenas|Buenos días|Buenas tardes], venía a ver si podía prestarme una escalera."
+      ]
+     },
+     {
+      "en": "Don't you have an exam tomorrow? (to your son)",
+      "x": "¿Tú no tenías examen mañana?",
+      "alts": [
+       "¿(Tú) no tenías (un) examen mañana?"
+      ]
+     },
+     {
+      "en": "Grandma! You're here? I thought you had left.",
+      "x": "¡Abuela! ¿Usted estaba aquí? Pensé que se había ido.",
+      "alts": [
+       "¡Abuela! ¿Usted estaba aquí? [Pensé|Creí|Pensaba] que se había ido."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Good morning, I wanted to ask you about a charge that appeared on my card.",
+      "x": "Buenos días, quería preguntarle por un cobro que me apareció en la tarjeta.",
+      "alts": [
+       "Buenos días, quería preguntarle [por|sobre] un cobro que me apareció en la tarjeta.",
+       "Buenos días, quería preguntarle [por|sobre] un cobro que apareció en mi tarjeta."
+      ]
+     },
+     {
+      "en": "How was I supposed to know the meeting was at eight! Nobody sent me the invitation.",
+      "x": "¡Y yo qué sabía que la reunión era a las ocho! Nadie me mandó la invitación.",
+      "alts": [
+       "¡(Y) yo qué sabía que la reunión era a las ocho! Nadie me [mandó|envió] la invitación."
+      ]
+     },
+     {
+      "en": "Weren't you on a diet? That's the third piece of cake you've eaten this afternoon.",
+      "x": "¿Tú no estabas a dieta? Es el tercer pedazo de torta que te comes esta tarde.",
+      "alts": [
+       "¿(Tú) no estabas a dieta? (Ya) es el tercer [pedazo|pedacito] de torta que te comes esta tarde."
+      ]
+     },
+     {
+      "en": "I was wondering if the doctor could see me today, even for five minutes.",
+      "x": "Venía a ver si el médico me podía atender hoy, aunque fuera cinco minutos.",
+      "alts": [
+       "Venía a ver si el [médico|doctor] me podía atender hoy, aunque [fuera|sea] (por) cinco minutos.",
+       "Venía a ver si el [médico|doctor] podía atenderme hoy, aunque [fuera|sea] (por) cinco minutos."
+      ]
+     },
+     {
+      "en": "Oh, you were here! I thought you'd already left for the airport.",
+      "x": "¡Uy, estabas aquí! Pensé que ya te habías ido para el aeropuerto.",
+      "alts": [
+       "¡Uy, (tú) estabas aquí! [Pensé|Creí|Pensaba] que ya te habías ido [para el|al] aeropuerto."
+      ]
+     },
+     {
+      "en": "Weren't you the one who was going to buy the tickets? Now there are none left for Saturday.",
+      "x": "¿No eras tú el que iba a comprar las boletas? Ahora no quedan para el sábado.",
+      "alts": [
+       "¿No eras tú [el que|quien] iba a comprar las boletas? Ahora (ya) no quedan para el sábado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You knock on a neighbour's door to borrow something, and find out you missed something that day. Write the polite request and your excuse.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "quería",
+         "venía a ver",
+         "venía a preguntar"
+        ],
+        "label": "a polite request: quería or venía a ver si"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "yo qué sabía",
+         "yo qué iba a saber"
+        ],
+        "label": "an excuse: ¡y yo qué sabía!"
+       }
+      ],
+      "model": "Buenas, venía a ver si me podía prestar un taladro. ¿La reunión de vecinos era hoy? ¡Y yo qué sabía! Nadie me avisó."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone blames you for something nobody told you about. What do you say?",
+      "options": [
+       "¡Y yo qué supe!",
+       "¡Y yo qué sabía!",
+       "¡Y yo qué sabré!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You go into an office to ask for something. What do you say?",
+      "options": [
+       "Quise preguntarle una cosa.",
+       "Querré preguntarle una cosa.",
+       "Quería preguntarle una cosa."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "El imperfecto que no habla del pasado",
+  "_test": [
+   [
+    "What does the mother mean?|Turn that off and study|How did last week's go?|I'd forgotten your exam",
+    {
+     "q": "A mother finds her son watching TV on Saturday night. What does she want?",
+     "options": [
+      "For him to study",
+      "To know how his exam went",
+      "To change the date of the exam"
+     ],
+     "answer": 0,
+     "x": "¿Tú no tenías examen el lunes?",
+     "why": "¿Tú no tenías examen? = Don't you have an exam?"
+    }
+   ],
+   [
+    "Why does the neighbour say venía?|He had already come round before|To make his request gentle|He changed his mind about it",
+    {
+     "q": "What does the neighbour want?",
+     "options": [
+      "To return a ladder",
+      "To borrow a ladder",
+      "To sell a ladder"
+     ],
+     "answer": 1,
+     "x": "Venía a ver si me podían prestar una escalera.",
+     "why": "Venía a ver si = I was wondering if. Prestar = to lend."
+    }
+   ],
+   [
+    "What is the boy doing?|Asking which day the exam falls on|Admitting that he knew|Defending himself from blame",
+    {
+     "q": "Did the boy know the day?",
+     "options": [
+      "Yes",
+      "Yes, but he forgot",
+      "No"
+     ],
+     "answer": 2,
+     "x": "¡Y yo qué sabía que era el lunes!",
+     "why": "¡Y yo qué sabía! = How was I supposed to know!"
+    }
+   ],
+   [
+    "What had she assumed?|That her grandmother had gone|That her grandmother was ill|That she was on her way",
+    {
+     "q": "Where did she think her grandmother was?",
+     "options": [
+      "Somewhere else",
+      "In this room",
+      "On the phone"
+     ],
+     "answer": 0,
+     "x": "¡Uy, abuela! ¿Usted estaba aquí?",
+     "why": "¿Usted estaba aquí? = You're here?"
+    }
+   ],
+   [
+    "Which opener fits a bank counter?|Quise preguntarle por un cobro.|Quería preguntarle por un cobro.|Quiero preguntarle sobre un cobro.",
+    {
+     "q": "At the bank, you want to ask politely about a charge. What do you say?",
+     "options": [
+      "Quise preguntarle por un cobro.",
+      "Quería preguntarle por un cobro.",
+      "Querré preguntarle por un cobro."
+     ],
+     "answer": 1,
+     "why": "Quería = the polite I want."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You knock on a neighbour's door to borrow something, and find out you missed something that day. Write the polite request and your excuse.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "quería",
+        "venía a ver",
+        "venía a preguntar"
+       ],
+       "label": "a polite request: quería or venía a ver si"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "yo qué sabía",
+        "yo qué iba a saber"
+       ],
+       "label": "an excuse: ¡y yo qué sabía!"
+      }
+     ],
+     "model": "Buenas, venía a ver si me podía prestar un taladro. ¿La reunión de vecinos era hoy? ¡Y yo qué sabía! Nadie me avisó."
+    }
+   ],
+   [
+    "«¡Y yo qué sabía!» ¿Qué hace el hablante?|Informa de lo que sabía antes|Se defiende de una acusación|Pregunta por una información",
+    {
+     "q": "Someone blames you for something nobody told you about. What do you say?",
+     "options": [
+      "¡Y yo qué supe!",
+      "¡Y yo qué sabía!",
+      "¡Y yo qué sabré!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Entras en una oficina a pedir algo. ¿Cuál suena mejor?|Quiero preguntarle una cosa.|Quería preguntarle una cosa.|Querré preguntarle una cosa.",
+    {
+     "q": "You go into an office to ask for something. What do you say?",
+     "options": [
+      "Quise preguntarle una cosa.",
+      "Querré preguntarle una cosa.",
+      "Quería preguntarle una cosa."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-tiempos-subjuntivo-c1": {
+  "id": "gr-tiempos-subjuntivo-c1",
+  "title": "Subjunctive after no, wishes and purpose",
+  "canDo": "choose indicative or subjunctive after no, and use the subjunctive for wishes",
+  "intro": "After some negative verbs, and after no... porque, you can use either mood, and the meaning changes: the indicative for a fact, the subjunctive for something you doubt, deny or don't state.",
+  "words": [
+   {
+    "x": "No creo que sepa…",
+    "en": "I don't think he knows…"
+   },
+   {
+    "x": "No niega que ha llegado…",
+    "en": "He doesn't deny he has arrived…"
+   },
+   {
+    "x": "no porque… sino porque…",
+    "en": "not because… but because…"
+   },
+   {
+    "x": "No pienso que se haya enterado.",
+    "en": "I don't think he's found out."
+   },
+   {
+    "x": "la negación",
+    "en": "the negation"
+   },
+   {
+    "x": "el modo",
+    "en": "the mood (indicative or subjunctive)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "No… porque"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No se marcha porque está cansado.</i>: He isn't leaving, because he's tired.",
+     "<i>No se marcha porque esté cansado.</i>: He isn't leaving because he's tired. He is leaving, for another reason.",
+     "<i>No me voy porque me paguen mal, sino porque aquí no puedo crecer.</i>: I'm not leaving because they pay me badly, but because I can't grow here."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No niego que, no digo que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No niega que es él.</i>: He doesn't deny it's him. It is him.",
+     "<i>No niega que sea él.</i>: He doesn't deny it's him. Maybe it is, maybe it isn't.",
+     "<i>No dije que el cliente fuera difícil.</i>: I didn't say the client was difficult."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No veo que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No ve que hay un letrero ahí.</i>: He doesn't see that there's a sign there. There is one.",
+     "<i>No ve que haya un letrero ahí.</i>: He doesn't think there's a sign there.",
+     "<i>No veo que tengas motivos.</i>: I don't think you have any reason to."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No creo que se haya…"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Pienso que se habrá quedado dormido.</i>: I think he's probably fallen asleep.",
+     "<i>No pienso que se haya quedado dormido.</i>: I don't think he's fallen asleep. <i>Habrá</i> becomes <i>haya</i>.",
+     "<i>No pensaba que se hubiera quedado dormido.</i>: I didn't think he had fallen asleep."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Wishes and orders"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Quién tuviera tus años!</i>: If only I were your age! <i>Quién</i> + imperfect subjunctive, third person.",
+     "<i>¡Que te calles de una vez!</i>: Just shut up, will you! <i>Que</i> + present subjunctive for an impatient order.",
+     "<i>¡Así te lleves un buen susto!</i>: I hope you get a good scare! <i>Así</i> + subjunctive for wishing something bad.",
+     "<i>¡Así se llevara un buen susto!</i>: I wish he'd get a good scare!"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Purpose"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>para que</i>: so that",
+     "<i>a fin de que</i>, <i>con el fin de que</i>: so that (formal)",
+     "<i>con la intención de que</i>, <i>con la finalidad de que</i>: with the intention that (formal)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "All of them take the subjunctive."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No dice que esté de acuerdo, solo que lo entiende.",
+      "en": "He's not saying he agrees, only that he understands it."
+     },
+     {
+      "x": "No trabaja los sábados porque se lo exijan, sino porque quiere.",
+      "en": "He works Saturdays not because they make him, but because he wants to."
+     },
+     {
+      "x": "¡Quién pudiera estar allí en este momento!",
+      "en": "If only I could be there right now!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "No… porque + indicative, it's a fact: No se marcha porque está cansado.",
+   "No… porque + subjunctive, not the reason: No se marcha porque esté cansado.",
+   "No niega que es él, a fact. No niega que sea él, maybe.",
+   "If only I were your age: ¡Quién tuviera tus años!",
+   "so that: a fin de que, con el fin de que + subjunctive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is he leaving?",
+      "options": [
+       "Yes, but not because of the pay",
+       "No, he's staying",
+       "Yes, because of the pay"
+      ],
+      "answer": 0,
+      "x": "No me voy porque me paguen poco.",
+      "why": "Porque me paguen, subjunctive = that isn't the reason."
+     },
+     {
+      "q": "Is he leaving?",
+      "options": [
+       "Yes, the pay is bad",
+       "No, the pay is good",
+       "Yes, for a new job"
+      ],
+      "answer": 1,
+      "x": "No me voy porque me pagan bien.",
+      "why": "Porque me pagan, indicative = it's a fact. He isn't leaving."
+     },
+     {
+      "q": "Was she late?",
+      "options": [
+       "No",
+       "Maybe, she isn't sure",
+       "Yes"
+      ],
+      "answer": 2,
+      "x": "No niego que llegué tarde varias veces.",
+      "why": "Que llegué, indicative = it's a fact."
+     },
+     {
+      "q": "Did he say the client was difficult?",
+      "options": [
+       "No",
+       "Yes, and he still thinks so",
+       "Yes, but only once"
+      ],
+      "answer": 0,
+      "x": "Yo no dije que el cliente fuera difícil.",
+      "why": "No dije que + subjunctive = I didn't say that."
+     },
+     {
+      "q": "What does this person think about Carlos?",
+      "options": [
+       "He knows",
+       "He doesn't know yet",
+       "He'll never know"
+      ],
+      "answer": 1,
+      "x": "No creo que Carlos se haya enterado todavía.",
+      "why": "Enterarse = to find out. No creo que se haya enterado = I don't think he's found out."
+     },
+     {
+      "q": "What does this person wish?",
+      "options": [
+       "To know you better",
+       "To live like you",
+       "To be your age"
+      ],
+      "answer": 2,
+      "x": "¡Quién tuviera tus años y tu energía!",
+      "why": "¡Quién tuviera tus años! = If only I were your age!"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm not leaving because they pay me badly, but because I can't grow here.",
+      "x": "No me voy porque me paguen mal, sino porque aquí no puedo crecer.",
+      "alts": [
+       "No me voy porque me paguen [mal|poco], sino porque aquí no puedo crecer.",
+       "No me voy porque me paguen [mal|poco], sino porque no puedo crecer aquí."
+      ]
+     },
+     {
+      "en": "I don't deny I made mistakes.",
+      "x": "No niego que cometí errores.",
+      "alts": [
+       "No niego que [cometí|he cometido] errores."
+      ]
+     },
+     {
+      "en": "I never said the team was bad.",
+      "x": "Nunca dije que el equipo fuera malo.",
+      "alts": [
+       "(Yo) nunca dije que el equipo fuera malo.",
+       "(Yo) no dije nunca que el equipo fuera malo."
+      ]
+     },
+     {
+      "en": "I don't think he's found out yet.",
+      "x": "No creo que se haya enterado todavía.",
+      "alts": [
+       "No creo que [se haya enterado todavía|todavía se haya enterado|se haya enterado aún|aún se haya enterado]."
+      ]
+     },
+     {
+      "en": "If only I were your age!",
+      "x": "¡Quién tuviera tus años!",
+      "alts": [
+       "¡Quién tuviera tu edad!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "She isn't studying law because her parents make her, but because she likes it.",
+      "x": "No estudia derecho porque sus papás la obliguen, sino porque le gusta.",
+      "alts": [
+       "No estudia derecho porque sus [papás|padres] la obliguen, sino porque le gusta."
+      ]
+     },
+     {
+      "en": "I saw no sign that there was any problem with the contract when I signed it.",
+      "x": "No vi que hubiera ningún problema con el contrato cuando lo firmé.",
+      "alts": [
+       "No vi que hubiera ningún problema [con el|en el] contrato cuando lo firmé."
+      ]
+     },
+     {
+      "en": "My boss doesn't deny that the project is behind; she denies that it's our fault.",
+      "x": "Mi jefa no niega que el proyecto está atrasado; niega que sea culpa nuestra.",
+      "alts": [
+       "Mi jefa no niega que el proyecto está [atrasado|retrasado]; niega que sea [culpa nuestra|nuestra culpa]."
+      ]
+     },
+     {
+      "en": "I don't think Andrés has read the email yet, so don't say anything to him.",
+      "x": "No creo que Andrés haya leído el correo todavía, así que no le digas nada.",
+      "alts": [
+       "No creo que Andrés haya leído el correo [todavía|aún], así que no le digas nada.",
+       "No creo que Andrés [todavía|aún] haya leído el correo, así que no le digas nada."
+      ]
+     },
+     {
+      "en": "I'm not saying it because you're my friend. I'm saying it because it's true: your design was the best. (to a woman)",
+      "x": "No lo digo porque seas mi amiga. Lo digo porque es verdad: tu diseño era el mejor.",
+      "alts": [
+       "No lo digo porque seas mi amiga. Lo digo porque es verdad: tu diseño [era|fue] el mejor."
+      ]
+     },
+     {
+      "en": "If only I had your patience! In your place I would have quit a year ago.",
+      "x": "¡Quién tuviera tu paciencia! Yo en tu lugar habría renunciado hace un año.",
+      "alts": [
+       "¡Quién tuviera tu paciencia! (Yo) en tu lugar [habría|hubiera] renunciado hace un año."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're saying no to a job, a trip or a plan. In two or three sentences, say what isn't the reason, give the real one, and admit something.",
+      "checks": [
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "porque",
+        "label": "what isn't the reason, in the subjunctive: porque me dé miedo"
+       },
+       {
+        "type": "containsWord",
+        "word": "sino porque",
+        "label": "the real reason: sino porque"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "no niego que",
+         "no voy a negar que",
+         "reconozco que"
+        ],
+        "label": "what you admit: no niego que"
+       }
+      ],
+      "model": "No voy a ir a Cartagena porque me dé miedo volar, sino porque estoy sin plata. No niego que me encantaría ir."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "He is leaving, but not because he's tired. Which one?",
+      "options": [
+       "No se marcha porque está cansado.",
+       "No se marcha porque esté cansado.",
+       "Se marcha porque está cansado."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"If only I were your age!\": which one?",
+      "options": [
+       "¡Quién tiene tus años!",
+       "¡Quién tendrá tus años!",
+       "¡Quién tuviera tus años!"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Tiempos verbales de subjuntivo en C1: lo que decide la negación",
+  "_test": [
+   [
+    "Is the speaker leaving?|Yes, but not for the pay|No, he is staying where he is|Yes, because of the money",
+    {
+     "q": "Is he leaving?",
+     "options": [
+      "Yes, but not because of the pay",
+      "No, he's staying",
+      "Yes, because of the pay"
+     ],
+     "answer": 0,
+     "x": "No me voy porque me paguen poco.",
+     "why": "Porque me paguen, subjunctive = that isn't the reason."
+    }
+   ],
+   [
+    "And this time?|He's leaving, pay aside|He stays, the pay is good|He leaves for a new job",
+    {
+     "q": "Is he leaving?",
+     "options": [
+      "Yes, the pay is bad",
+      "No, the pay is good",
+      "Yes, for a new job"
+     ],
+     "answer": 1,
+     "x": "No me voy porque me pagan bien.",
+     "why": "Porque me pagan, indicative = it's a fact. He isn't leaving."
+    }
+   ],
+   [
+    "Does she admit she was late?|No, she denies it firmly|She isn't sure herself|Yes, it really happened",
+    {
+     "q": "Was she late?",
+     "options": [
+      "No",
+      "Maybe, she isn't sure",
+      "Yes"
+     ],
+     "answer": 2,
+     "x": "No niego que llegué tarde varias veces.",
+     "why": "Que llegué, indicative = it's a fact."
+    }
+   ],
+   [
+    "Did he say the client was difficult?|No, he never claimed that|Yes, and he still thinks so|Yes, but only the one time",
+    {
+     "q": "Did he say the client was difficult?",
+     "options": [
+      "No",
+      "Yes, and he still thinks so",
+      "Yes, but only once"
+     ],
+     "answer": 0,
+     "x": "Yo no dije que el cliente fuera difícil.",
+     "why": "No dije que + subjunctive = I didn't say that."
+    }
+   ],
+   [
+    "What does the speaker think about Carlos?|He knew all along|He probably hasn't heard|He'll hear tomorrow",
+    {
+     "q": "What does this person think about Carlos?",
+     "options": [
+      "He knows",
+      "He doesn't know yet",
+      "He'll never know"
+     ],
+     "answer": 1,
+     "x": "No creo que Carlos se haya enterado todavía.",
+     "why": "Enterarse = to find out. No creo que se haya enterado = I don't think he's found out."
+    }
+   ],
+   [
+    "What is the speaker wishing for?|To meet someone like you|To earn what you do|To be your age again",
+    {
+     "q": "What does this person wish?",
+     "options": [
+      "To know you better",
+      "To live like you",
+      "To be your age"
+     ],
+     "answer": 2,
+     "x": "¡Quién tuviera tus años y tu energía!",
+     "why": "¡Quién tuviera tus años! = If only I were your age!"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're saying no to a job, a trip or a plan. In two or three sentences, say what isn't the reason, give the real one, and admit something.",
+     "checks": [
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "porque",
+       "label": "what isn't the reason, in the subjunctive: porque me dé miedo"
+      },
+      {
+       "type": "containsWord",
+       "word": "sino porque",
+       "label": "the real reason: sino porque"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "no niego que",
+        "no voy a negar que",
+        "reconozco que"
+       ],
+       "label": "what you admit: no niego que"
+      }
+     ],
+     "model": "No voy a ir a Cartagena porque me dé miedo volar, sino porque estoy sin plata. No niego que me encantaría ir."
+    }
+   ],
+   [
+    "\"No se marcha porque esté cansado.\" ¿Qué se niega?|El hecho de marcharse|La causa (el cansancio), no el hecho de marcharse|Ambas cosas por igual",
+    {
+     "q": "He is leaving, but not because he's tired. Which one?",
+     "options": [
+      "No se marcha porque está cansado.",
+      "No se marcha porque esté cansado.",
+      "Se marcha porque está cansado."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"No niega que es él\" vs \"no niega que sea él\": ¿cuál introduce duda?|\"es él\" (indicativo)|\"sea él\" (subjuntivo)|Ninguna, son idénticas",
+    {
+     "q": "\"If only I were your age!\": which one?",
+     "options": [
+      "¡Quién tiene tus años!",
+      "¡Quién tendrá tus años!",
+      "¡Quién tuviera tus años!"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-nucleo-verbal-c1": {
+  "id": "gr-nucleo-verbal-c1",
+  "title": "Passives, verb phrases, ser and estar",
+  "canDo": "choose ser or estar with participles and use phrases like romper a and llevar leído",
+  "intro": "Use ser + participle for an action and estar + participle for the result. Also here: verb phrases such as romper a, and ser or estar with words like amable.",
+  "words": [
+   {
+    "x": "fue construido por",
+    "en": "was built by"
+   },
+   {
+    "x": "está construido con",
+    "en": "is built of"
+   },
+   {
+    "x": "romper a + infinitivo",
+    "en": "to burst out -ing"
+   },
+   {
+    "x": "estar por + infinitivo",
+    "en": "to be about to; to be still to be done"
+   },
+   {
+    "x": "ser generoso / estar generoso",
+    "en": "to be generous / to be generous that time"
+   },
+   {
+    "x": "la pasiva",
+    "en": "the passive"
+   },
+   {
+    "x": "la perífrasis",
+    "en": "the verb phrase"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Passives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser</b> + participle, the action: <i>La casa fue construida por un arquitecto.</i> The house was built by an architect.",
+     "<b>estar</b> + participle, the result: <i>La casa está construida en piedra.</i> The house is built of stone."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Some verbs, such as <i>tener</i>, have no passive. Others have one form for the action and another for the result:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Ha sido maldecido.</i> It has been cursed. <i>Está maldito.</i> It's cursed.",
+     "<i>Ha sido bendecido.</i> It has been blessed. <i>Está bendito.</i> It's blessed.",
+     "<i>Ha sido limpiado.</i> It has been cleaned. <i>Está limpio.</i> It's clean."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verb + infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>romper a</i>, <i>echarse a</i>: to burst out. <i>Rompió a llorar.</i> She burst into tears.",
+     "<i>echar a</i>: to start suddenly. <i>Echó a correr.</i> He broke into a run.",
+     "<i>acabar por</i>: to end up",
+     "<i>llegar a</i>: to go so far as to, to get to",
+     "<i>no alcanzar a</i>: not to manage to",
+     "<i>venir a</i>: about, roughly. <i>Viene a costar unos cien euros.</i> It costs about a hundred euros."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verb + gerund"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Va mejorando.</i>: It's gradually getting better.",
+     "<i>Vengo diciéndolo hace años.</i>: I've been saying so for years.",
+     "<i>Anda buscando trabajo.</i>: He's going around looking for work.",
+     "<i>Terminó aceptando.</i>: She ended up accepting."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verb + participle"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Llevo leídas cien páginas.</i>: I've read a hundred pages so far.",
+     "<i>Tengo escritas tres cartas.</i>: I have three letters written.",
+     "<i>Dejó dicho que venía.</i>: He left word that he was coming."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "With <i>llevar</i> and <i>tener</i> the participle agrees with the thing: <i>leídas</i>, for <i>páginas</i>."
+   },
+   {
+    "t": "h",
+    "text": "Ser or estar with behaviour"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>estar</b>, how someone was on one occasion: <i>Ayer estuviste muy amable.</i> You were very kind yesterday.",
+     "<b>ser</b>, when the act itself was kind: <i>Ha sido muy amable al invitarme.</i> It was very kind of you to invite me.",
+     "<i>Está interesante.</i>: It's interesting, about something you're watching or reading now (informal)",
+     "<i>Se mantuvo tranquilo.</i> He stayed calm. <i>Se mostró interesado.</i> He seemed interested."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Estar por, estar para, estar que"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La cocina está por terminar.</i>: The kitchen is still to be finished.",
+     "<i>Está por llover.</i>: It's about to rain. (Latin America)",
+     "<i>Está para salir.</i>: It's about to leave.",
+     "<i>Estoy por tu moción.</i>: I'm in favour of your motion.",
+     "<i>Estoy por irme.</i>: I've half a mind to leave. In Latin America also I'm about to leave.",
+     "<i>Está que arde.</i>: He's furious. It's red hot."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Las puertas están abiertas por el portero</i> is wrong. To say who did it, use <i>ser</i>: <i>Las puertas son abiertas por el portero.</i> (The doors are opened by the porter.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El contrato está firmado desde ayer.",
+      "en": "The contract has been signed since yesterday."
+     },
+     {
+      "x": "Al final acabó por confesarlo todo.",
+      "en": "In the end he ended up confessing everything."
+     },
+     {
+      "x": "Fue muy paciente al explicármelo dos veces.",
+      "en": "He was very patient in explaining it to me twice."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser + participle + por, the action: fue construida por",
+   "estar + participle, the result: está construida en piedra",
+   "burst out: romper a, echarse a. End up: acabar por",
+   "so far: Llevo leídas cien páginas.",
+   "still to be done: estar por + infinitive"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who built the house?",
+      "options": [
+       "A builder from Zapatoca",
+       "The people who live there",
+       "It doesn't say"
+      ],
+      "answer": 0,
+      "x": "La casa fue construida en 1890 por un maestro de Zapatoca.",
+      "why": "Fue construida por = it was built by. Un maestro = a master builder."
+     },
+     {
+      "q": "What does this tell you about the house?",
+      "options": [
+       "Who built it",
+       "What it's made of",
+       "When it was built"
+      ],
+      "answer": 1,
+      "x": "La casa está construida en tapia pisada.",
+      "why": "Está construida en = it's built of. Tapia pisada = rammed earth."
+     },
+     {
+      "q": "How much have they painted?",
+      "options": [
+       "Nothing yet",
+       "Three rooms",
+       "The whole house"
+      ],
+      "answer": 1,
+      "x": "Llevamos pintadas tres habitaciones.",
+      "why": "Llevamos pintadas = we've painted so far."
+     },
+     {
+      "q": "Is the kitchen finished?",
+      "options": [
+       "It was never started",
+       "Yes, they finished it today",
+       "No"
+      ],
+      "answer": 2,
+      "x": "La cocina está por terminar.",
+      "why": "Está por terminar = it's still to be finished."
+     },
+     {
+      "q": "Why is this person grateful to don Abel?",
+      "options": [
+       "He stayed until nine",
+       "He came at nine",
+       "He left before nine"
+      ],
+      "answer": 0,
+      "x": "Fue muy amable al quedarse hasta las nueve.",
+      "why": "Al quedarse = in staying."
+     },
+     {
+      "q": "What did his father do?",
+      "options": [
+       "He tore up the invoice",
+       "He burst out laughing",
+       "He broke something"
+      ],
+      "answer": 1,
+      "x": "Vio la factura y rompió a reír.",
+      "why": "Romper a reír = to burst out laughing."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The house was built in 1890.",
+      "x": "La casa fue construida en 1890.",
+      "alts": [
+       "La casa fue construida en 1890.",
+       "La casa se construyó en 1890."
+      ]
+     },
+     {
+      "en": "We've painted three rooms so far.",
+      "x": "Llevamos pintadas tres habitaciones.",
+      "alts": [
+       "Llevamos pintadas tres [habitaciones|piezas|alcobas].",
+       "Llevamos tres [habitaciones|piezas|alcobas] pintadas."
+      ]
+     },
+     {
+      "en": "The kitchen is still to be finished.",
+      "x": "La cocina está por terminar.",
+      "alts": [
+       "La cocina [todavía|aún] está por terminar.",
+       "La cocina está [todavía|aún] por terminar."
+      ]
+     },
+     {
+      "en": "He was very kind to stay until nine. (about the builder)",
+      "x": "Fue muy amable al quedarse hasta las nueve.",
+      "alts": [
+       "Fue muy amable [al quedarse|en quedarse|quedándose] hasta las nueve."
+      ]
+     },
+     {
+      "en": "In the end he ended up paying it. (the invoice)",
+      "x": "Al final acabó por pagarla.",
+      "alts": [
+       "Al final [acabó|terminó] por pagarla.",
+       "Al final [acabó|terminó] pagándola."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The bridge was built by the Spaniards, but today it is closed to lorries.",
+      "x": "El puente fue construido por los españoles, pero hoy está cerrado a los camiones.",
+      "alts": [
+       "El puente fue construido por los españoles, pero hoy está cerrado [a los|para los] camiones."
+      ]
+     },
+     {
+      "en": "My grandmother was very generous in lending us the house for the whole month.",
+      "x": "Mi abuela fue muy generosa al prestarnos la casa todo el mes.",
+      "alts": [
+       "Mi abuela fue muy generosa [al prestarnos|prestándonos] la casa (durante) todo el mes."
+      ]
+     },
+     {
+      "en": "I've written three letters to the mayor's office so far, and nobody has answered me.",
+      "x": "Llevo escritas tres cartas a la alcaldía y nadie me ha contestado.",
+      "alts": [
+       "Llevo escritas tres cartas a la alcaldía y nadie me ha [contestado|respondido].",
+       "Llevo tres cartas escritas a la alcaldía y nadie me ha [contestado|respondido]."
+      ]
+     },
+     {
+      "en": "When she heard the news, she burst into tears and couldn't stop for an hour.",
+      "x": "Cuando oyó la noticia, rompió a llorar y no pudo parar en una hora.",
+      "alts": [
+       "Cuando [oyó|escuchó] la noticia, [rompió|se echó] a llorar y no pudo parar [en|durante] una hora."
+      ]
+     },
+     {
+      "en": "The work comes to roughly forty million pesos. The roof is already done; the floors are still to be done.",
+      "x": "La obra viene a costar unos cuarenta millones de pesos. El techo ya está hecho; los pisos están por hacer.",
+      "alts": [
+       "La obra viene a costar unos cuarenta millones (de pesos). El techo ya está [hecho|listo]; los pisos están por hacer.",
+       "La obra [cuesta más o menos|sale en unos] cuarenta millones (de pesos). El techo ya está [hecho|listo]; los pisos están por hacer."
+      ]
+     },
+     {
+      "en": "After months of saying no, my father ended up selling the farm to his cousin.",
+      "x": "Después de meses diciendo que no, mi papá acabó por venderle la finca a su primo.",
+      "alts": [
+       "Después de meses diciendo que no, mi [papá|padre] [acabó|terminó] por venderle la finca a su primo.",
+       "Después de meses diciendo que no, mi [papá|padre] [acabó|terminó] vendiéndole la finca a su primo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a building you know well, or work in progress on one, in three sentences: who built it, what it's made of or what state it's in, and what has been done so far.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(fue|fueron) [a-z]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\b",
+        "label": "who built it: fue construida por"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(está|están|estaba|estaban) ([a-z]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\b|por [a-z]+r\\b)",
+        "label": "its state, or what is left to do: está hecha de, está por terminar"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(llevo|llevamos|lleva|llevan|tengo|tenemos|tiene) [a-z]+(ados|adas|idos|idas|ado|ada|ido|ida|tos|tas|chas|chos)\\b",
+        "label": "what has been done so far: llevamos pintadas tres"
+       }
+      ],
+      "model": "El edificio de mi abuela fue construido en 1960 por un arquitecto alemán. Está hecho de ladrillo y por dentro está muy deteriorado. Llevamos arregladas dos ventanas, pero el techo está por cambiar."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The house was built by an architect\": La casa ___ por un arquitecto.",
+      "options": [
+       "está construida",
+       "estuvo construida",
+       "fue construida"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"We've painted three rooms so far\": Llevamos ___ tres habitaciones.",
+      "options": [
+       "pintado",
+       "pintadas",
+       "pintar"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El núcleo del sintagma verbal en C1: pasivas, perífrasis y el reparto ser/estar",
+  "_test": [
+   [
+    "Who does por un maestro name?|The person who built it|The town the stone came from|The man who owns it today",
+    {
+     "q": "Who built the house?",
+     "options": [
+      "A builder from Zapatoca",
+      "The people who live there",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "x": "La casa fue construida en 1890 por un maestro de Zapatoca.",
+     "why": "Fue construida por = it was built by. Un maestro = a master builder."
+    }
+   ],
+   [
+    "What does está construida en tapia tell you?|Who built it|What it is made of|When it was finished",
+    {
+     "q": "What does this tell you about the house?",
+     "options": [
+      "Who built it",
+      "What it's made of",
+      "When it was built"
+     ],
+     "answer": 1,
+     "x": "La casa está construida en tapia pisada.",
+     "why": "Está construida en = it's built of. Tapia pisada = rammed earth."
+    }
+   ],
+   [
+    "How much painting is done?|None yet, it starts soon|Three rooms, and counting|Every room in the house",
+    {
+     "q": "How much have they painted?",
+     "options": [
+      "Nothing yet",
+      "Three rooms",
+      "The whole house"
+     ],
+     "answer": 1,
+     "x": "Llevamos pintadas tres habitaciones.",
+     "why": "Llevamos pintadas = we've painted so far."
+    }
+   ],
+   [
+    "Is the kitchen finished?|It was never started|Yes, they finished it today|No, it is still to be done",
+    {
+     "q": "Is the kitchen finished?",
+     "options": [
+      "It was never started",
+      "Yes, they finished it today",
+      "No"
+     ],
+     "answer": 2,
+     "x": "La cocina está por terminar.",
+     "why": "Está por terminar = it's still to be finished."
+    }
+   ],
+   [
+    "How did don Abel's kindness show?|In staying until nine|He is kind by nature|He was cheerful that day",
+    {
+     "q": "Why is this person grateful to don Abel?",
+     "options": [
+      "He stayed until nine",
+      "He came at nine",
+      "He left before nine"
+     ],
+     "answer": 0,
+     "x": "Fue muy amable al quedarse hasta las nueve.",
+     "why": "Al quedarse = in staying."
+    }
+   ],
+   [
+    "What did his father do?|He tore the invoice in two|He burst out laughing|He broke a window in anger",
+    {
+     "q": "What did his father do?",
+     "options": [
+      "He tore up the invoice",
+      "He burst out laughing",
+      "He broke something"
+     ],
+     "answer": 1,
+     "x": "Vio la factura y rompió a reír.",
+     "why": "Romper a reír = to burst out laughing."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a building you know well, or work in progress on one, in three sentences: who built it, what it's made of or what state it's in, and what has been done so far.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(fue|fueron) [a-z]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\b",
+       "label": "who built it: fue construida por"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(está|están|estaba|estaban) ([a-z]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\b|por [a-z]+r\\b)",
+       "label": "its state, or what is left to do: está hecha de, está por terminar"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(llevo|llevamos|lleva|llevan|tengo|tenemos|tiene) [a-z]+(ados|adas|idos|idas|ado|ada|ido|ida|tos|tas|chas|chos)\\b",
+       "label": "what has been done so far: llevamos pintadas tres"
+      }
+     ],
+     "model": "El edificio de mi abuela fue construido en 1960 por un arquitecto alemán. Está hecho de ladrillo y por dentro está muy deteriorado. Llevamos arregladas dos ventanas, pero el techo está por cambiar."
+    }
+   ],
+   [
+    "¿Cuál de estas frases es agramatical?|El libro fue escrito por ella.|Las puertas estarán abiertas por el portero.|El pueblo ha sido maldecido por la bruja.",
+    {
+     "q": "\"The house was built by an architect\": La casa ___ por un arquitecto.",
+     "options": [
+      "está construida",
+      "estuvo construida",
+      "fue construida"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Ha sido muy amable al invitarme.\" ¿Por qué se usa \"ser\" y no \"estar\"?|Porque la amabilidad es una cualidad permanente|Porque la amabilidad ES el acto mismo que se describe, no una ocasión aparte|Es indiferente, ambos son correctos",
+    {
+     "q": "\"We've painted three rooms so far\": Llevamos ___ tres habitaciones.",
+     "options": [
+      "pintado",
+      "pintadas",
+      "pintar"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-indefinido-perfecto-c1": {
+  "id": "dc-indefinido-perfecto-c1",
+  "title": "Preterite or present perfect in Spain and Latin America",
+  "canDo": "choose between fui and he ido, and understand how people in Spain choose",
+  "intro": "In Spain people use he ido for a time that includes now and fui for a finished time, and sometimes they swap the two on purpose. In Colombia and most of Latin America fui covers everything that is finished, even this morning.",
+  "words": [
+   {
+    "x": "Hoy he comido fuera.",
+    "en": "I ate out today. (Spain)"
+   },
+   {
+    "x": "Ayer comí fuera.",
+    "en": "I ate out yesterday."
+   },
+   {
+    "x": "Este año he viajado mucho.",
+    "en": "I've travelled a lot this year."
+   },
+   {
+    "x": "Mi abuelo ha sido siempre así.",
+    "en": "My grandfather has always been like that."
+   },
+   {
+    "x": "Se acabó.",
+    "en": "That's that."
+   },
+   {
+    "x": "la desviación",
+    "en": "the deviation from the rule"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The normal choice in Spain"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>present perfect</b> (he comido) for a time that includes now: <i>Hoy he comido fuera</i>, I ate out today",
+     "<b>preterite</b> (comí) for a finished time: <i>Ayer comí fuera</i>, I ate out yesterday"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Present perfect with a finished time"
+   },
+   {
+    "t": "p",
+    "html": "<i>El año pasado no he ido a ningún sitio de vacaciones</i> (Last year I didn't go anywhere on holiday). The usual form is <i>fui</i>. With <i>he ido</i> people in Spain show that it still bothers them."
+   },
+   {
+    "t": "h",
+    "text": "Preterite with a recent time"
+   },
+   {
+    "t": "p",
+    "html": "<i>Hace un momento fui a su despacho y no estaba</i> (A moment ago I went to his office and he wasn't there). The usual form in Spain is <i>he ido</i>. With <i>fui</i> the matter is over."
+   },
+   {
+    "t": "h",
+    "text": "Latin America"
+   },
+   {
+    "t": "p",
+    "html": "In Colombia and most of Latin America, and also in north-west Spain and the Canaries, <i>fui</i> is the normal form for both: <i>Hoy comí fuera</i> (I ate out today). The present perfect is mostly for what is true up to now:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Siempre he pensado que fue un error</i>: I have always thought it was a mistake",
+     "<i>No ha llegado todavía</i>: it still hasn't arrived",
+     "<i>Este mes hemos tenido tres retrasos</i>: this month we've had three delays"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Formal writing"
+   },
+   {
+    "t": "p",
+    "html": "Reports in Spain keep to the normal choice: <i>La comisión ha resuelto hoy el expediente iniciado en marzo</i> (The commission has today resolved the case opened in March). In Latin America <i>resolvió</i> is also fine there."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Este mes no he parado un solo día.",
+      "en": "I have not stopped a single day this month."
+     },
+     {
+      "x": "¿Has hablado con ella? Hablé esta mañana, pero ya está todo resuelto.",
+      "en": "Have you spoken to her? I spoke this morning, but it is all sorted now."
+     },
+     {
+      "x": "Siempre he creído que aquella decisión nos costó muy cara.",
+      "en": "I have always believed that that decision cost us dearly."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Spain, time that includes now: Hoy he comido fuera.",
+   "Spain, finished time: Ayer comí fuera.",
+   "Latin America, anything finished: Hoy comí fuera.",
+   "Everywhere, true up to now: Siempre he pensado…, No ha llegado todavía."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is this correct in Bogotá?",
+      "options": [
+       "No, today needs me he levantado",
+       "Yes, it's the normal form there",
+       "Only in very formal writing"
+      ],
+      "answer": 1,
+      "x": "Hoy me levanté a las cinco.",
+      "why": "In most of Latin America the preterite is used for anything finished, even this morning."
+     },
+     {
+      "q": "Is the month over?",
+      "options": [
+       "No, there could be more delays",
+       "Yes, it ended with three delays",
+       "It doesn't say"
+      ],
+      "answer": 0,
+      "x": "Este mes hemos tenido tres retrasos.",
+      "why": "Hemos tenido = we have had, up to now."
+     },
+     {
+      "q": "Has she ever been to San Andrés?",
+      "options": [
+       "Yes, when she was a girl",
+       "No, she hasn't",
+       "Yes, once for work"
+      ],
+      "answer": 1,
+      "x": "Nunca he ido a San Andrés.",
+      "why": "Nunca he ido = I have never been."
+     },
+     {
+      "q": "Where is this person probably from?",
+      "options": [
+       "Bogotá, Colombia",
+       "Lima, Peru",
+       "Madrid, Spain"
+      ],
+      "answer": 2,
+      "x": "Esta mañana he hablado con el proveedor.",
+      "why": "He hablado for this morning is normal in Spain. In Bogotá people say hablé."
+     },
+     {
+      "q": "What does the client want to know?",
+      "options": [
+       "If anything has come",
+       "When the parcel came",
+       "Who called the supplier"
+      ],
+      "answer": 0,
+      "x": "¿Ha llegado algo del proveedor?",
+      "why": "¿Ha llegado algo…? = Has anything arrived…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "This morning I spoke to the supplier.",
+      "x": "Esta mañana hablé con el proveedor.",
+      "alts": [
+       "Esta mañana hablé con el proveedor.",
+       "Hablé con el proveedor esta mañana."
+      ]
+     },
+     {
+      "en": "This month we've had three delays.",
+      "x": "Este mes hemos tenido tres retrasos.",
+      "alts": [
+       "Este mes hemos tenido tres [retrasos|demoras]."
+      ]
+     },
+     {
+      "en": "The material still hasn't arrived.",
+      "x": "El material todavía no ha llegado.",
+      "alts": [
+       "El material [todavía|aún] no ha llegado.",
+       "[Todavía|Aún] no ha llegado el material."
+      ]
+     },
+     {
+      "en": "I've never worked with them.",
+      "x": "Nunca he trabajado con ellos.",
+      "alts": [
+       "Nunca he trabajado con ellos.",
+       "No he trabajado nunca con ellos."
+      ]
+     },
+     {
+      "en": "Today I got up at five.",
+      "x": "Hoy me levanté a las cinco.",
+      "alts": [
+       "Hoy me levanté a las cinco (de la mañana)."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I have always thought that the decision to close the Cali office was a mistake.",
+      "x": "Siempre he pensado que la decisión de cerrar la oficina de Cali fue un error.",
+      "alts": [
+       "Siempre he [pensado|creído] que la decisión de cerrar la oficina de Cali fue un error."
+      ]
+     },
+     {
+      "en": "Have you been to Leticia? I went last year and the flight cost me a fortune.",
+      "x": "¿Has ido a Leticia? Yo fui el año pasado y el vuelo me salió carísimo.",
+      "alts": [
+       "¿Has ido (alguna vez) a Leticia? (Yo) fui el año pasado y el vuelo me salió [carísimo|muy caro].",
+       "¿Has estado (alguna vez) en Leticia? (Yo) fui el año pasado y el vuelo me salió [carísimo|muy caro]."
+      ]
+     },
+     {
+      "en": "This year it has rained more than ever, and the road to the farm is still closed.",
+      "x": "Este año ha llovido más que nunca, y la carretera a la finca sigue cerrada.",
+      "alts": [
+       "Este año ha llovido más que nunca, y la [carretera|vía] [a|hacia|de] la finca sigue cerrada."
+      ]
+     },
+     {
+      "en": "Did you speak to Laura? I called her an hour ago, but she still hasn't answered.",
+      "x": "¿Hablaste con Laura? La llamé hace una hora, pero todavía no me ha contestado.",
+      "alts": [
+       "¿Hablaste con Laura? La llamé hace una hora, pero [todavía|aún] no me ha [contestado|respondido].",
+       "¿Hablaste con Laura? La llamé hace una hora, pero no me ha [contestado|respondido] [todavía|aún]."
+      ]
+     },
+     {
+      "en": "We have had a difficult month. The supplier let us down twice, and the client still hasn't signed the new contract.",
+      "x": "Hemos tenido un mes difícil. El proveedor nos falló dos veces, y el cliente todavía no ha firmado el contrato nuevo.",
+      "alts": [
+       "Hemos tenido un mes difícil. El proveedor nos falló dos veces, y el cliente [todavía|aún] no ha firmado el [contrato nuevo|nuevo contrato]."
+      ]
+     },
+     {
+      "en": "I've been in Bogotá for six years and I've never got used to the cold.",
+      "x": "Llevo seis años en Bogotá y nunca me he acostumbrado al frío.",
+      "alts": [
+       "Llevo seis años [en Bogotá|viviendo en Bogotá] y nunca me he acostumbrado al frío.",
+       "Hace seis años que vivo en Bogotá y nunca me he acostumbrado al frío."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three lines for a work update: something you did today, something that hasn't happened yet, and something your team has never done.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(hoy|esta mañana|esta tarde)[^.]*[a-zñ](é|í|ó)(\\s|[.,;!?]|$)",
+        "label": "something you did today: esta mañana hablé"
+       },
+       {
+        "type": "regex",
+        "pattern": "(todavía|aún) no (ha|han|hemos|he|has)\\s",
+        "label": "something that hasn't happened yet: todavía no ha llegado"
+       },
+       {
+        "type": "regex",
+        "pattern": "nunca (he|ha|hemos|han|has)\\s",
+        "label": "something never done: nunca hemos..."
+       }
+      ],
+      "model": "Esta mañana hablé con el proveedor y le mandé las fotos. Todavía no ha llegado el material. Nunca hemos trabajado con un plazo tan corto."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "In Spain, which sentence sounds like a complaint that isn't over?",
+      "options": [
+       "El año pasado no fui a ningún sitio.",
+       "El año pasado no he ido a ningún sitio.",
+       "Hace dos años no fui a ningún sitio."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I've never worked with them\": Nunca ___ con ellos.",
+      "options": [
+       "he trabajado",
+       "trabajaba",
+       "trabajaré"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You are in Bogotá and you saw the doctor this morning. What do people there normally say?",
+      "options": [
+       "Hoy fui al médico.",
+       "Hoy iba al médico.",
+       "Hoy había ido al médico."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Indefinido o perfecto: acercar y alejar lo ocurrido",
+  "_test": [
+   [
+    "Is this Spanish from Bogotá a mistake?|Yes, today needs the other form|No, it's the normal form there|Only in very formal writing",
+    {
+     "q": "Is this correct in Bogotá?",
+     "options": [
+      "No, today needs me he levantado",
+      "Yes, it's the normal form there",
+      "Only in very formal writing"
+     ],
+     "answer": 1,
+     "x": "Hoy me levanté a las cinco.",
+     "why": "In most of Latin America the preterite is used for anything finished, even this morning."
+    }
+   ],
+   [
+    "Why hemos tenido?|The month is not over yet|The delays were long ago|It's more polite",
+    {
+     "q": "Is the month over?",
+     "options": [
+      "No, there could be more delays",
+      "Yes, it ended with three delays",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "x": "Este mes hemos tenido tres retrasos.",
+     "why": "Hemos tenido = we have had, up to now."
+    }
+   ],
+   [
+    "Has the speaker been to San Andrés?|Yes, once, as a little girl|Not once, up to this day|Only once, on a work trip",
+    {
+     "q": "Has she ever been to San Andrés?",
+     "options": [
+      "Yes, when she was a girl",
+      "No, she hasn't",
+      "Yes, once for work"
+     ],
+     "answer": 1,
+     "x": "Nunca he ido a San Andrés.",
+     "why": "Nunca he ido = I have never been."
+    }
+   ],
+   [
+    "Where is the speaker probably from?|Bogotá, Colombia|Lima, Peru|Madrid, Spain",
+    {
+     "q": "Where is this person probably from?",
+     "options": [
+      "Bogotá, Colombia",
+      "Lima, Peru",
+      "Madrid, Spain"
+     ],
+     "answer": 2,
+     "x": "Esta mañana he hablado con el proveedor.",
+     "why": "He hablado for this morning is normal in Spain. In Bogotá people say hablé."
+    }
+   ],
+   [
+    "What is the client asking?|What has come in up to now|When the parcel came in|Who the supplier wrote to first",
+    {
+     "q": "What does the client want to know?",
+     "options": [
+      "If anything has come",
+      "When the parcel came",
+      "Who called the supplier"
+     ],
+     "answer": 0,
+     "x": "¿Ha llegado algo del proveedor?",
+     "why": "¿Ha llegado algo…? = Has anything arrived…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three lines for a work update: something you did today, something that hasn't happened yet, and something your team has never done.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(hoy|esta mañana|esta tarde)[^.]*[a-zñ](é|í|ó)(\\s|[.,;!?]|$)",
+       "label": "something you did today: esta mañana hablé"
+      },
+      {
+       "type": "regex",
+       "pattern": "(todavía|aún) no (ha|han|hemos|he|has)\\s",
+       "label": "something that hasn't happened yet: todavía no ha llegado"
+      },
+      {
+       "type": "regex",
+       "pattern": "nunca (he|ha|hemos|han|has)\\s",
+       "label": "something never done: nunca hemos..."
+      }
+     ],
+     "model": "Esta mañana hablé con el proveedor y le mandé las fotos. Todavía no ha llegado el material. Nunca hemos trabajado con un plazo tan corto."
+    }
+   ],
+   [
+    "«El año pasado no he ido a ningún sitio.» ¿Por qué el perfecto y no el indefinido?|Es un error|El hablante presenta la queja como todavía vigente|El año pasado no ha terminado",
+    {
+     "q": "In Spain, which sentence sounds like a complaint that isn't over?",
+     "options": [
+      "El año pasado no fui a ningún sitio.",
+      "El año pasado no he ido a ningún sitio.",
+      "Hace dos años no fui a ningún sitio."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "«Hace un momento ___ a su despacho y no estaba.» El hablante quiere dar el episodio por cerrado.|he ido|fui|iba",
+    {
+     "q": "\"I've never worked with them\": Nunca ___ con ellos.",
+     "options": [
+      "he trabajado",
+      "trabajaba",
+      "trabajaré"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Un hablante de Buenos Aires dice «hoy fui al médico». ¿Qué ocurre?|Es un error de concordancia temporal|Es el uso normal de su variedad|Está alejando el episodio deliberadamente",
+    {
+     "q": "You are in Bogotá and you saw the doctor this morning. What do people there normally say?",
+     "options": [
+      "Hoy fui al médico.",
+      "Hoy iba al médico.",
+      "Hoy había ido al médico."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gr-formas-no-personales-c1": {
+  "id": "gr-formas-no-personales-c1",
+  "title": "Infinitive, gerund, participle in formal style",
+  "canDo": "use the infinitive, gerund and participle as freely as a careful writer",
+  "intro": "The infinitive (cerrar), gerund (cerrando) and past participle (cerrado) can be used without a conjugated verb: in exclamations, or in place of a clause with cuando, si or como.",
+  "words": [
+   {
+    "x": "una decisión que tomar",
+    "en": "a decision to make"
+   },
+   {
+    "x": "el nadar",
+    "en": "swimming (infinitive as a noun)"
+   },
+   {
+    "x": "Viniendo tú…",
+    "en": "With you coming…"
+   },
+   {
+    "x": "Cerrada la tienda…",
+    "en": "With the shop closed…"
+   },
+   {
+    "x": "al + infinitivo",
+    "en": "on (doing)"
+   },
+   {
+    "x": "habiendo + participio",
+    "en": "having (done)"
+   },
+   {
+    "x": "sentar bien",
+    "en": "to do someone good"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "exclamations: <i>¡Descansar tres meses! ¡Qué suerte!</i>, Three months' rest! How lucky!",
+     "rejecting an idea: <i>¿Decirle yo lo que pienso? Ni loco.</i>, Me, tell him what I think? No way.",
+     "after a noun or adjective with <i>de</i>: <i>su deseo de marcharse</i>, his wish to leave; <i>deseoso de verte</i>, eager to see you",
+     "<b>noun + que + infinitive</b>: <i>un problema que resolver</i>, a problem to solve",
+     "<b>al + infinitive</b>: <i>al salir</i>, on leaving",
+     "<b>de + infinitive</b>, if: <i>De haberlo sabido, no habría venido</i>, Had I known, I wouldn't have come"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The infinitive as a noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>los deberes</i>: duties (now an ordinary noun)",
+     "<i>el cantar de los pájaros</i>: the singing of the birds",
+     "<i>El cantar bien es una ventaja</i>: Singing well is an advantage"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The gerund"
+   },
+   {
+    "t": "list",
+    "items": [
+     "exclamations: <i>¡Siempre protestando por todo!</i>, Always complaining about everything!",
+     "rejecting an idea: <i>¿Yo pidiéndole perdón? Ni loco.</i>, Me apologising to him? No way.",
+     "a general order, informal: <i>¡Andando, que es gerundio!</i>, Let's get moving! (Spain)",
+     "how: <i>Me pidieron perdón cantando</i>, They apologised to me in song",
+     "when: <i>Llegando yo, apareció él</i>, As I was arriving, he turned up",
+     "if: <i>Estudiando más, lograrás aprobar</i>, If you study more, you'll manage to pass",
+     "reason: <i>Siendo así, lo mejor es pagar en dos partes</i>, That being so, it's best to pay in two parts",
+     "after a noun, literary: <i>Sus ojos mirándome con esa pena me conmovieron</i>, Her eyes looking at me so sadly moved me"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The past participle"
+   },
+   {
+    "t": "list",
+    "items": [
+     "state, with <i>estar</i>: <i>Este pueblo está maldito</i>, This town is cursed",
+     "exclamations: <i>¡Encerrada en estas cuatro paredes!</i>, Shut up inside these four walls!",
+     "echoing a word: <i>¿Confundido? No, estoy segurísimo.</i>, Confused? No, I'm absolutely sure.",
+     "once something is done: <i>Terminada la investigación, se cerró el caso</i>, Once the investigation was finished, the case was closed"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In the last one the participle comes first and matches its noun (<i>terminada la investigación</i>, <i>terminados los trámites</i>). You can add <i>una vez</i> (once): <i>Una vez terminada la investigación…</i>"
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Tengo el problema que resolver</i> is wrong. Que + infinitive goes after <i>un, mucho, algo, nada</i>: <i>Tengo un problema que resolver</i>.",
+     "<i>Cuando terminada la investigación</i> is wrong. Leave out <i>cuando</i>, or say <i>cuando se terminó</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No tengo nada que añadir.",
+      "en": "I don't have anything to add."
+     },
+     {
+      "x": "Acabada la reunión, todos se marcharon en silencio.",
+      "en": "With the meeting over, everyone left in silence."
+     },
+     {
+      "x": "¿Yo, pidiéndole perdón a él? Ni hablar.",
+      "en": "Me, apologizing to him? No way."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Rejecting an idea: ¿Yo, pagar? Ni loco.",
+   "Noun + que + infinitive: un problema que resolver",
+   "Had I known: De haberlo sabido",
+   "That being so: Siendo así",
+   "Once it was finished: Terminada la investigación"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "When did they vote on the painting?",
+      "options": [
+       "Before they discussed the budget",
+       "Once the budget was passed",
+       "Instead of passing the budget"
+      ],
+      "answer": 1,
+      "x": "Aprobado el presupuesto, se votó la pintura.",
+      "why": "Aprobado el presupuesto = once the budget was passed."
+     },
+     {
+      "q": "Did he know?",
+      "options": [
+       "No, he found out later",
+       "Yes, he knew already",
+       "Yes, but he had forgotten"
+      ],
+      "answer": 0,
+      "x": "De haber sabido, no habría votado a favor.",
+      "why": "De haber sabido = had I known."
+     },
+     {
+      "q": "Will don Julio agree to pay?",
+      "options": [
+       "Yes, if it's a small amount",
+       "Yes, he's offering to pay it all",
+       "No, he won't hear of it"
+      ],
+      "answer": 2,
+      "x": "¿Yo, pagar otra cuota extraordinaria? ¡Ni loco!",
+      "why": "¿Yo, pagar…? ¡Ni loco! = Me, pay…? No way!"
+     },
+     {
+      "q": "Which sentence is right?",
+      "options": [
+       "Tenemos el trabajo que hacer.",
+       "Tenemos mucho trabajo que hacer.",
+       "Tenemos mucho trabajo que hacemos."
+      ],
+      "answer": 1,
+      "x": "Hay que terminar antes de diciembre.",
+      "why": "Que + infinitive goes after words like mucho, algo or nada."
+     },
+     {
+      "q": "What does siendo así mean here?",
+      "options": [
+       "Since that's how it is",
+       "Once that is over",
+       "Even though it's true"
+      ],
+      "answer": 0,
+      "x": "Siendo así, lo mejor es pagar en dos partes.",
+      "why": "Siendo así = that being so."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "With the budget approved, they voted on the painting.",
+      "x": "Aprobado el presupuesto, se votó la pintura.",
+      "alts": [
+       "[Aprobado|Una vez aprobado] el presupuesto, se votó la pintura.",
+       "[Aprobado|Una vez aprobado] el presupuesto, votaron la pintura."
+      ]
+     },
+     {
+      "en": "Me, pay another levy? No way! (a man speaking)",
+      "x": "¿Yo, pagar otra cuota? ¡Ni loco!",
+      "alts": [
+       "¿Yo, pagar otra cuota? ¡[Ni loco|Ni de riesgos|Jamás]!"
+      ]
+     },
+     {
+      "en": "Had I known, I wouldn't have come.",
+      "x": "De haberlo sabido, no habría venido.",
+      "alts": [
+       "De haberlo sabido, no [habría|hubiera] venido.",
+       "Si lo hubiera sabido, no [habría|hubiera] venido."
+      ]
+     },
+     {
+      "en": "We have a lot to do.",
+      "x": "Tenemos mucho que hacer.",
+      "alts": [
+       "Tenemos mucho que hacer.",
+       "Tenemos muchas cosas que hacer."
+      ]
+     },
+     {
+      "en": "That being so, let's vote.",
+      "x": "Siendo así, votemos.",
+      "alts": [
+       "[Siendo así|Si es así], votemos.",
+       "[Siendo así|Si es así], vamos a votar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Once the meeting was over, the neighbours stayed at the entrance arguing about the lift.",
+      "x": "Terminada la reunión, los vecinos se quedaron en la entrada discutiendo por el ascensor.",
+      "alts": [
+       "[Terminada|Una vez terminada|Acabada] la reunión, los vecinos se quedaron en la entrada discutiendo [por el|sobre el|del] ascensor."
+      ]
+     },
+     {
+      "en": "Paying on time, nobody gets a fine; paying late, the levy goes up ten percent.",
+      "x": "Pagando a tiempo, nadie tiene multa; pagando tarde, la cuota sube un diez por ciento.",
+      "alts": [
+       "Pagando a tiempo, nadie tiene multa; pagando tarde, la cuota sube (un) diez por ciento.",
+       "Si se paga a tiempo, nadie tiene multa; si se paga tarde, la cuota sube (un) diez por ciento."
+      ]
+     },
+     {
+      "en": "Me, apologise to the administrator? Not a chance. He's the one who owes us an explanation. (a woman speaking)",
+      "x": "¿Yo, pedirle disculpas al administrador? Ni loca. Él es el que nos debe una explicación.",
+      "alts": [
+       "¿Yo, pedirle [disculpas|perdón] al administrador? [Ni loca|Ni de riesgos|Jamás]. Él es [el que|quien] nos debe una explicación."
+      ]
+     },
+     {
+      "en": "Had we known about the leak, we would have fixed it before the rainy season.",
+      "x": "De haber sabido lo de la gotera, la habríamos arreglado antes del invierno.",
+      "alts": [
+       "De haber sabido lo de la gotera, la [habríamos|hubiéramos] arreglado antes del invierno.",
+       "Si hubiéramos sabido lo de la gotera, la [habríamos|hubiéramos] arreglado antes del invierno."
+      ]
+     },
+     {
+      "en": "Always complaining about the noise, and then he throws parties himself every Friday!",
+      "x": "¡Siempre quejándose del ruido, y después él mismo hace fiestas todos los viernes!",
+      "alts": [
+       "¡Siempre quejándose del ruido, y [después|luego] él mismo hace fiestas todos los viernes!"
+      ]
+     },
+     {
+      "en": "We have nothing more to discuss; the administrator is sending the minutes on Monday.",
+      "x": "No tenemos nada más que discutir; el administrador manda el acta el lunes.",
+      "alts": [
+       "No tenemos nada más que discutir; el administrador [manda|va a mandar|enviará|envía] el acta el lunes."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two lines of minutes for a meeting you went to, then what you said to a friend about it afterwards.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?:]\\s*)(una vez )?[a-záéíóúñ]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\s+(el|la|los|las)\\s",
+        "label": "start with a participle: Aprobado el presupuesto"
+       },
+       {
+        "type": "regex",
+        "pattern": "¿\\s*(yo|nosotros|nosotras|tú)\\s*,?\\s*[a-záéíóúñ]+(ar|er|ir)(le|la|lo|les|los|las|se|me|te)?\\b",
+        "label": "reject an idea: ¿Yo, pagar eso?"
+       }
+      ],
+      "model": "Aprobada la cuota extraordinaria, se pasó al punto de la portería. Terminada la votación, se levantó la sesión. Después le dije a mi vecina: ¿Yo, pagar otra cuota? ¡Ni loca!"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I have a problem to solve\": which one?",
+      "options": [
+       "Tengo el problema que resolver.",
+       "Tengo un problema que resolver.",
+       "Tengo un problema que resuelvo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Once the investigation was finished, the case was closed\": ___ la investigación, se cerró el caso.",
+      "options": [
+       "Terminada",
+       "Cuando terminada",
+       "Terminando"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Formas no personales en C1: infinitivo, gerundio y participio fuera del verbo",
+  "_test": [
+   [
+    "When did they vote on the painting?|Before the budget|Once the budget was passed|Instead of the budget",
+    {
+     "q": "When did they vote on the painting?",
+     "options": [
+      "Before they discussed the budget",
+      "Once the budget was passed",
+      "Instead of passing the budget"
+     ],
+     "answer": 1,
+     "x": "Aprobado el presupuesto, se votó la pintura.",
+     "why": "Aprobado el presupuesto = once the budget was passed."
+    }
+   ],
+   [
+    "What does de haber sabido mean here?|Had I only known|After finding out|Because I knew",
+    {
+     "q": "Did he know?",
+     "options": [
+      "No, he found out later",
+      "Yes, he knew already",
+      "Yes, but he had forgotten"
+     ],
+     "answer": 0,
+     "x": "De haber sabido, no habría votado a favor.",
+     "why": "De haber sabido = had I known."
+    }
+   ],
+   [
+    "Is don Julio asking a real question?|Yes, he wants to know the amount|Yes, he's offering to pay it all|No, he's rejecting the idea",
+    {
+     "q": "Will don Julio agree to pay?",
+     "options": [
+      "Yes, if it's a small amount",
+      "Yes, he's offering to pay it all",
+      "No, he won't hear of it"
+     ],
+     "answer": 2,
+     "x": "¿Yo, pagar otra cuota extraordinaria? ¡Ni loco!",
+     "why": "¿Yo, pagar…? ¡Ni loco! = Me, pay…? No way!"
+    }
+   ],
+   [
+    "Which sentence is right?|Tenemos el trabajo que hacer.|Tenemos mucho trabajo que hacer.|Tenemos mucho trabajo que hacemos.",
+    {
+     "q": "Which sentence is right?",
+     "options": [
+      "Tenemos el trabajo que hacer.",
+      "Tenemos mucho trabajo que hacer.",
+      "Tenemos mucho trabajo que hacemos."
+     ],
+     "answer": 1,
+     "x": "Hay que terminar antes de diciembre.",
+     "why": "Que + infinitive goes after words like mucho, algo or nada."
+    }
+   ],
+   [
+    "What does siendo así do?|It gives the reason|It describes a person|It sets a firm deadline",
+    {
+     "q": "What does siendo así mean here?",
+     "options": [
+      "Since that's how it is",
+      "Once that is over",
+      "Even though it's true"
+     ],
+     "answer": 0,
+     "x": "Siendo así, lo mejor es pagar en dos partes.",
+     "why": "Siendo así = that being so."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two lines of minutes for a meeting you went to, then what you said to a friend about it afterwards.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?:]\\s*)(una vez )?[a-záéíóúñ]+(ado|ada|ados|adas|ido|ida|idos|idas|cho|cha|to|ta)\\s+(el|la|los|las)\\s",
+       "label": "start with a participle: Aprobado el presupuesto"
+      },
+      {
+       "type": "regex",
+       "pattern": "¿\\s*(yo|nosotros|nosotras|tú)\\s*,?\\s*[a-záéíóúñ]+(ar|er|ir)(le|la|lo|les|los|las|se|me|te)?\\b",
+       "label": "reject an idea: ¿Yo, pagar eso?"
+      }
+     ],
+     "model": "Aprobada la cuota extraordinaria, se pasó al punto de la portería. Terminada la votación, se levantó la sesión. Después le dije a mi vecina: ¿Yo, pagar otra cuota? ¡Ni loca!"
+    }
+   ],
+   [
+    "¿Cuál es correcta?|Tengo el problema que resolver.|Tengo un problema que resolver.|Ambas son igual de correctas.",
+    {
+     "q": "\"I have a problem to solve\": which one?",
+     "options": [
+      "Tengo el problema que resolver.",
+      "Tengo un problema que resolver.",
+      "Tengo un problema que resuelvo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Terminada la investigación, se cerró el caso.\" ¿Qué conector falta?|Ninguno: el valor temporal está implícito en la construcción|Falta \"cuando\" y debería añadirse|Falta \"porque\"",
+    {
+     "q": "\"Once the investigation was finished, the case was closed\": ___ la investigación, se cerró el caso.",
+     "options": [
+      "Terminada",
+      "Cuando terminada",
+      "Terminando"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Choosing tenses and moods, part 1",
+  "goal": "I can use the tenses, the subjunctive and the passive in their less common meanings.",
+  "canDo": [
+   "use the present, past and future tenses in less common ways",
+   "make excuses and polite requests, with the imperfect",
+   "choose between the four subjunctive tenses",
+   "use passives and verb phrases such as romper a",
+   "use infinitives, gerunds and participles in formal writing"
+  ]
+ }
+}

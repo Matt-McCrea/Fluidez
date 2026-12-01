@@ -14,8 +14,8 @@
   {
    "id": "a1-04-l1",
    "title": "I work, you work",
-   "canDo": "I can say what I do, know and read, and where I live.",
-   "intro": "Russian has one present tense, and the ending of the verb tells you who is acting. In this lesson you learn the endings of the biggest verb pattern. With them you can say what you do, what you know, what you read and where you live: Я рабо́таю в саду́. Я живу́ в То́мске. Because the ending already says who, Russians sometimes drop я and ты.",
+   "canDo": "say what you do, know and read, and where you live",
+   "intro": "Russian has one present tense: я рабо́таю is I work and I am working. Take the infinitive (рабо́тать, to work), drop ть and add an ending that says who.",
    "words": [
     {
      "x": "рабо́тать",
@@ -86,11 +86,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One verb, six endings"
-    },
-    {
-     "t": "p",
-     "html": "Russian has one present tense. <b>Я рабо́таю</b> means I work, I am working and I do work. To build it, take the infinitive <b>рабо́тать</b>, drop <b>ть</b> and add an ending that says who is acting. Because the ending says who, the pronoun can be dropped in conversation: <b>Рабо́таю в саду́</b> is a complete sentence."
+     "text": "Form"
     },
     {
      "t": "table",
@@ -137,7 +133,11 @@
     },
     {
      "t": "p",
-     "html": "The same endings work for <b>знать</b>, <b>чита́ть</b>, <b>де́лать</b>, <b>понима́ть</b>, <b>отдыха́ть</b> and <b>гуля́ть</b>. Learn one table and you have seven verbs. The stress stays where it is in the infinitive."
+     "html": "These verbs are the same: <b>знать</b> (to know), <b>чита́ть</b> (to read), <b>де́лать</b> (to do), <b>понима́ть</b> (to understand), <b>отдыха́ть</b> (to rest), <b>гуля́ть</b> (to go for a walk). The stress stays where it is in the infinitive."
+    },
+    {
+     "t": "p",
+     "html": "The ending already says who, so people sometimes leave out the pronoun: <b>Рабо́таю в саду́</b>, I work in the garden."
     },
     {
      "t": "ex",
@@ -176,7 +176,7 @@
     },
     {
      "t": "h",
-     "text": "Жить: the stress moves to the ending"
+     "text": "жить, to live"
     },
     {
      "t": "table",
@@ -216,15 +216,15 @@
     },
     {
      "t": "note",
-     "html": "<b>жить</b> keeps the stress on the ending in every form. In this pattern, after a consonant, the я and они́ endings are spelled <b>у</b> and <b>ут</b>, not ю and ют, and under stress <b>е</b> becomes <b>ё</b>."
+     "html": "The stress is on the ending. After a consonant the endings for я and они́ are <b>у</b> and <b>ут</b>, and a stressed <b>е</b> is <b>ё</b>."
     },
     {
      "t": "h",
-     "text": "Questions and no"
+     "text": "Questions and not"
     },
     {
      "t": "p",
-     "html": "To ask, keep the words as they are and raise your voice on the thing you ask about: <b>Вы рабо́таете?</b> To say no, put <b>не</b> before the verb: <b>Я не рабо́таю.</b> There is no word for am or do. Never say <i>я есть рабо́таю</i>."
+     "html": "A question has the same words, with the voice up on the thing you ask about. For not, put <b>не</b> before the verb."
     },
     {
      "t": "ex",
@@ -248,14 +248,24 @@
     },
     {
      "t": "note",
-     "html": "<b>знать</b> means to know a fact or a person: <b>Я зна́ю э́то.</b> For now the thing you read, know or do is only <b>что</b>, <b>э́то</b> or <b>всё</b>."
+     "html": "<b>знать</b> is to know a fact or a person: <b>Я зна́ю э́то</b>, I know this."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я есть рабо́таю</b> is wrong for I am working. There is no word for am or do: <b>Я рабо́таю</b>."
+     ]
     }
    ],
    "rules": [
-    "Present: drop ть, add ю, ешь, ет, ем, ете, ют (я рабо́таю, ты рабо́таешь, они́ рабо́тают).",
-    "жить: живу́, живёшь, живёт, живём, живёте, живу́т. The stress sits on the ending.",
-    "No word for am or do: Я рабо́таю. Negative: не before the verb.",
-    "A question is the same words said with a rising voice on what you ask about."
+    "Present: drop ть, add ю, ешь, ет, ем, ете, ют",
+    "I work, I am working: Я рабо́таю.",
+    "жить: живу́, живёшь, живёт, живём, живёте, живу́т",
+    "not: не before the verb (Я не рабо́таю.)"
    ],
    "sets": [
     {
@@ -382,7 +392,7 @@
        "tr": "Ya rabótayu f sadú."
       },
       {
-       "en": "Do you (friend) know this?",
+       "en": "Do you know this? (to a friend)",
        "x": "Ты зна́ешь э́то?",
        "alts": [
         "Зна́ешь э́то?",
@@ -424,7 +434,7 @@
        "tr": "Aní gulyáyut f sadú."
       },
       {
-       "en": "What are you (polite) doing now?",
+       "en": "What are you doing now? (polite)",
        "x": "Что вы де́лаете сейча́с?",
        "alts": [
         "Что вы сейча́с де́лаете?",
@@ -513,8 +523,8 @@
   {
    "id": "a1-04-l2",
    "title": "I speak a little Russian",
-   "canDo": "I can say which languages I speak and how well, and what I am talking about.",
-   "intro": "A second group of Russian verbs has its own endings, and говори́ть, to speak, is the one you need first. In this lesson you also learn how to name a language without a word for language, how to say well, badly, slowly and fast, how to say about with о, and how to ask why and answer because.",
+   "canDo": "say which languages you speak and how well, and what you are talking about",
+   "intro": "Some verbs, like говори́ть (to speak), have a second set of endings. This lesson also has the words for speaking a language, about, why and because.",
    "words": [
     {
      "x": "говори́ть",
@@ -590,11 +600,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Second pattern: говори́ть"
+     "text": "говори́ть, to speak"
     },
     {
      "t": "p",
-     "html": "A second group of verbs usually ends in <b>ить</b>, with a few in <b>еть</b>, and its endings use <b>и</b> where the first pattern used <b>е</b>. Compare <b>рабо́таешь</b> and <b>говори́шь</b>. Listen for the vowel: е or и."
+     "html": "The endings have <b>и</b> where <b>рабо́тать</b> has <b>е</b>. Most verbs of this group end in <b>ить</b>, and a few in <b>еть</b>."
     },
     {
      "t": "table",
@@ -633,8 +643,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Two verbs to watch. <b>смотре́ть</b> (to watch) belongs here too: <b>смотрю́, смо́тришь, смо́трят</b>, and the stress jumps back. <b>писа́ть</b> (to write) follows the first pattern, but its stem changes: <b>пишу́, пи́шешь, пи́шут</b>. <b>ду́мать</b> is regular."
+     "t": "list",
+     "items": [
+      "<b>смотре́ть</b> (to watch) has these endings too, but the stress moves: <b>смотрю́, смо́тришь, смо́трят</b>",
+      "<b>писа́ть</b> (to write) has the endings of рабо́тать, but с becomes ш: <b>пишу́, пи́шешь, пи́шут</b>",
+      "<b>ду́мать</b> (to think) is like рабо́тать"
+     ]
     },
     {
      "t": "h",
@@ -642,7 +656,7 @@
     },
     {
      "t": "p",
-     "html": "To say which language you speak, use <b>по-</b> and the language, joined by a hyphen. There is no word for <i>language</i>: say <b>Я говорю́ по-ру́сски</b>, never <i>я говорю́ ру́сский</i>. The same words follow <b>чита́ть</b>, <b>писа́ть</b> and <b>понима́ть</b>."
+     "html": "<b>verb + по- + language</b>: <b>Я говорю́ по-ру́сски</b>, I speak Russian. Use it with to speak, read, write and understand."
     },
     {
      "t": "table",
@@ -716,7 +730,14 @@
     },
     {
      "t": "p",
-     "html": "<b>о</b> means about, and the noun after it takes the ending you learned for where: <b>о рабо́те</b>, <b>о Ве́ре</b>, <b>о ключе́</b>. Before а, э, и, о, у it becomes <b>об</b>: <b>об Э́мме</b>, <b>об Ирла́ндии</b>. The questions are <b>о чём?</b> for things and <b>о ком?</b> for people."
+     "html": "<b>о + prepositional</b> (the form you use for where): <b>о рабо́те</b> (about work), <b>о Ве́ре</b> (about Vera). Before а, э, и, о, у it is <b>об</b>: <b>об Э́мме</b> (about Emma), <b>об Ирла́ндии</b> (about Ireland)."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>О чём?</b>: About what?",
+      "<b>О ком?</b>: About who?"
+     ]
     },
     {
      "t": "ex",
@@ -734,8 +755,8 @@
      ]
     },
     {
-     "t": "p",
-     "html": "To give a reason, ask <b>почему́?</b> and answer <b>потому́ что</b>."
+     "t": "h",
+     "text": "Why and because"
     },
     {
      "t": "ex",
@@ -751,13 +772,23 @@
        "tr": "Patamú shto ya plókha gavaryú pa-rússki."
       }
      ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Я говорю́ ру́сский</b> is wrong. Say <b>Я говорю́ по-ру́сски</b>."
+     ]
     }
    ],
    "rules": [
-    "Second pattern: я говорю́, ты говори́шь, он говори́т, мы говори́м, вы говори́те, они́ говоря́т.",
-    "по-ру́сски, по-англи́йски: written with a hyphen, no word for language.",
-    "о + the where form: о рабо́те, о Ве́ре. Before а э и о у write об: об Э́мме.",
-    "почему́? asks why; потому́ что answers."
+    "говори́ть: говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т",
+    "I speak Russian: Я говорю́ по-ру́сски.",
+    "about: о + prepositional (о рабо́те), об before а э и о у (об Э́мме)",
+    "why?: почему́? / because: потому́ что"
    ],
    "sets": [
     {
@@ -773,8 +804,8 @@
         "говоря́т"
        ],
        "answer": 0,
-       "en": "Do you (friend) speak Russian?",
-       "why": "ты takes ишь in the second pattern."
+       "en": "Do you speak Russian? (to a friend)",
+       "why": "ты takes ишь."
       },
       {
        "q": "Они́ ___ о рабо́те.",
@@ -797,7 +828,7 @@
         "говоря́т"
        ],
        "answer": 2,
-       "en": "Do you (polite) speak English?",
+       "en": "Do you speak English? (polite)",
        "why": "вы takes ите."
       },
       {
@@ -846,7 +877,7 @@
        ],
        "answer": 1,
        "en": "Tima thinks fast.",
-       "why": "ду́мать is first pattern: он, она́ takes ет."
+       "why": "ду́мать is like рабо́тать: он, она́ takes ет."
       },
       {
        "q": "Ты ___ мно́го.",
@@ -889,7 +920,7 @@
        "tr": "Émma gavarít pa-anglíyski i pa-rússki."
       },
       {
-       "en": "Do you (polite) speak English?",
+       "en": "Do you speak English? (polite)",
        "x": "Вы говори́те по-англи́йски?",
        "alts": [
         "Говори́те по-англи́йски?"
@@ -897,7 +928,7 @@
        "tr": "Vy gavaríti pa-anglíyski?"
       },
       {
-       "en": "Why are you (friend) speaking slowly?",
+       "en": "Why are you speaking slowly? (to a friend)",
        "x": "Почему́ ты говори́шь ме́дленно?",
        "alts": [
         "Почему́ ты ме́дленно говори́шь?",
@@ -935,7 +966,7 @@
        "tr": "Aní gavaryát a rabóti."
       },
       {
-       "en": "What are you (friend) thinking about?",
+       "en": "What are you thinking about? (to a friend)",
        "x": "О чём ты ду́маешь?",
        "tr": "A chom ty dúmayishʹ?",
        "alts": [
@@ -988,7 +1019,7 @@
        "q": "Мы ___ (говори́ть) о рабо́те.",
        "x": "говори́м",
        "en": "We are talking about work.",
-       "why": "мы takes им in the second pattern.",
+       "why": "мы takes им.",
        "tr": "gavarím"
       },
       {
@@ -1005,7 +1036,7 @@
         "потому́ что"
        ],
        "en": "Why are you not speaking? Because I am thinking.",
-       "why": "Потому́ что gives the reason.",
+       "why": "потому́ что = because.",
        "tr": "Patamú shto"
       }
      ],
@@ -1063,8 +1094,8 @@
   {
    "id": "a1-04-l3",
    "title": "More than one",
-   "canDo": "I can talk about more than one thing, with plural nouns and my, your, our.",
-   "intro": "To talk about more than one thing, a Russian noun changes its ending. The change is small and follows a few rules, and a handful of everyday words have plurals you simply learn. In this lesson you build plurals of tables, rooms, keys and books, learn the plurals of friends, houses and towns, and say my, your and our for more than one.",
+   "canDo": "talk about more than one thing, with plural nouns and my, your, our",
+   "intro": "To make a plural, change the end of the noun, usually to ы or и. Some common plurals are irregular.",
    "words": [
     {
      "x": "столы́",
@@ -1140,11 +1171,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "How to make more than one"
+     "text": "Form"
     },
     {
-     "t": "p",
-     "html": "Most nouns need one small change at the end. A hard consonant or <b>а</b> takes <b>ы</b>. After <b>г к х ж ш щ ч</b>, and for <b>ь, й, я</b>, the ending is <b>и</b>. It-words change <b>о</b> to <b>а</b> and <b>е</b> to <b>я</b> (<b>мо́ре, моря́</b>)."
+     "t": "list",
+     "items": [
+      "Words ending in a consonant or <b>а</b> take <b>ы</b>.",
+      "After <b>г к х ж ш щ ч</b>, and for words in <b>ь, й, я</b>, the ending is <b>и</b>.",
+      "<b>о</b> becomes <b>а</b>, and <b>е</b> becomes <b>я</b>: <b>мо́ре, моря́</b> (sea, seas)."
+     ]
     },
     {
      "t": "table",
@@ -1196,11 +1231,11 @@
     },
     {
      "t": "p",
-     "html": "The stress often moves, so learn each plural with its stress: <b>стол, столы́</b>; <b>окно́, о́кна</b>; <b>ключ, ключи́</b>."
+     "html": "The stress often moves, so learn each plural with its stress."
     },
     {
      "t": "h",
-     "text": "Plurals to learn whole"
+     "text": "Irregular plurals"
     },
     {
      "t": "table",
@@ -1231,8 +1266,14 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>лю́ди</b> (people) and <b>де́ти</b> (children) are the everyday plurals you will use. <b>часы́</b> (watch, clock) and <b>де́ньги</b> (money) exist only in the plural, and <b>роди́тели</b> (parents) is nearly always plural."
+     "t": "list",
+     "items": [
+      "<b>лю́ди</b>: people",
+      "<b>де́ти</b>: children",
+      "<b>роди́тели</b>: parents (nearly always plural)",
+      "<b>часы́</b>: watch, clock (always plural). <b>Где мои́ часы́?</b>, Where is my watch?",
+      "<b>де́ньги</b>: money (always plural). <b>Где мои́ де́ньги?</b>, Where is my money?"
+     ]
     },
     {
      "t": "h",
@@ -1240,11 +1281,11 @@
     },
     {
      "t": "p",
-     "html": "<b>Э́то</b> stays the same, even when you point at many things: <b>Э́то мои́ кни́ги.</b> The words for my, your and our change: <b>мои́, твои́, на́ши, ва́ши</b>. A plural subject takes the <b>они́</b> form of the verb: <b>Де́ти гуля́ют.</b>"
+     "html": "With a plural, my and your are <b>мои́</b> (я), <b>твои́</b> (ты) and <b>ва́ши</b> (вы), and our is <b>на́ши</b>. The verb takes the они́ form: <b>Де́ти гуля́ют</b>, The children are walking."
     },
     {
-     "t": "note",
-     "html": "<b>часы́</b> is always plural, even for one watch: <b>Где мои́ часы́?</b> means Where is my watch? <b>де́ньги</b> works the same way: <b>Где мои́ де́ньги?</b> means Where is my money?"
+     "t": "p",
+     "html": "<b>Э́то</b> doesn't change. It is both this is and these are: <b>Э́то мои́ кни́ги</b>, These are my books."
     },
     {
      "t": "ex",
@@ -1283,10 +1324,11 @@
     }
    ],
    "rules": [
-    "Plural: hard consonant or а takes ы; after г к х ж ш щ ч and for ь й я take и; о becomes а, е becomes я.",
-    "Learn: дом, дома́; го́род, города́; друг, друзья́; сестра́, сёстры; лю́ди; де́ти.",
-    "Э́то never changes: Э́то мои́ кни́ги. Plural subject takes the они́ form.",
-    "мои́, твои́, на́ши, ва́ши go with more than one thing."
+    "Plural: ы (столы́), or и after г к х ж ш щ ч and for ь, й, я (кни́ги)",
+    "о becomes а (о́кна), е becomes я (моря́)",
+    "Irregular: дома́, города́, друзья́, сёстры, лю́ди, де́ти",
+    "these are: Э́то мои́ кни́ги.",
+    "my, your, our: мои́, твои́, ва́ши, на́ши"
    ],
    "sets": [
     {
@@ -1299,7 +1341,7 @@
        "tr": "Éta maí knígi."
       },
       {
-       "en": "Where are your (friend) keys?",
+       "en": "Where are your keys? (to a friend)",
        "x": "Где твои́ ключи́?",
        "alts": [
         "Где ключи́ твои́?"
@@ -1358,7 +1400,7 @@
      "title": "Choose the plural",
      "items": [
       {
-       "q": "Which is the plural of ключ?",
+       "q": "\"keys\": which one?",
        "options": [
         "ключы́",
         "ключи́",
@@ -1366,10 +1408,10 @@
         "ключа́"
        ],
        "answer": 1,
-       "why": "After ч write и, and the stress stays on the end."
+       "why": "After ч write и."
       },
       {
-       "q": "Which is the plural of окно́?",
+       "q": "\"windows\": which one?",
        "options": [
         "о́кны",
         "окне́",
@@ -1377,10 +1419,10 @@
         "о́кни"
        ],
        "answer": 2,
-       "why": "Neuter о becomes а, and the stress moves to the front."
+       "why": "о becomes а, and the stress moves."
       },
       {
-       "q": "Which is the plural of стол?",
+       "q": "\"tables\": which one?",
        "options": [
         "столы́",
         "столе́",
@@ -1388,10 +1430,10 @@
         "стола́"
        ],
        "answer": 0,
-       "why": "A hard consonant takes ы, and the stress goes to the end."
+       "why": "A consonant takes ы, and the stress moves."
       },
       {
-       "q": "Which is the plural of дом?",
+       "q": "\"houses\": which one?",
        "options": [
         "домы́",
         "до́ме",
@@ -1399,10 +1441,10 @@
         "дома́"
        ],
        "answer": 3,
-       "why": "дом is a plural to learn whole: дома́."
+       "why": "дом is irregular: дома́."
       },
       {
-       "q": "Which is the plural of ко́мната?",
+       "q": "\"rooms\": which one?",
        "options": [
         "ко́мнати",
         "ко́мнаты",
@@ -1410,10 +1452,10 @@
         "ко́мнату"
        ],
        "answer": 1,
-       "why": "а becomes ы, and the stress stays."
+       "why": "а becomes ы."
       },
       {
-       "q": "Which is the plural of дверь?",
+       "q": "\"doors\": which one?",
        "options": [
         "две́ря",
         "две́ры",
@@ -1424,7 +1466,7 @@
        "why": "ь becomes и."
       },
       {
-       "q": "Which is the plural of друг?",
+       "q": "\"friends\": which one?",
        "options": [
         "друзья́",
         "дру́га",
@@ -1432,10 +1474,10 @@
         "дру́гы"
        ],
        "answer": 0,
-       "why": "друг, друзья́ is a plural to learn whole."
+       "why": "друг is irregular: друзья́."
       },
       {
-       "q": "Which is the plural of кни́га?",
+       "q": "\"books\": which one?",
        "options": [
         "кни́гы",
         "кни́гу",
@@ -1484,14 +1526,14 @@
        "q": "Мои́ ___ (друг) в То́мске.",
        "x": "друзья́",
        "en": "My friends are in Tomsk.",
-       "why": "друг, друзья́ is learned whole.",
+       "why": "друг is irregular: друзья́.",
        "tr": "druzyá"
       },
       {
        "q": "Вот ва́ши ___ (окно́).",
        "x": "о́кна",
        "en": "Here are your windows.",
-       "why": "Neuter о becomes а.",
+       "why": "о becomes а.",
        "tr": "ókna"
       },
       {
@@ -2426,7 +2468,7 @@
    ]
   },
   {
-   "q": "Which is the plural of ключ?",
+   "q": "\"keys\": which one?",
    "options": [
     "ключы́",
     "ключи́",

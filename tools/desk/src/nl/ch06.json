@@ -15,7 +15,7 @@
    "id": "a1-06-l1",
    "title": "What time is it?",
    "canDo": "Ask and tell the time, and say on which day and at what time something happens.",
-   "intro": "You will be able to ask the time, tell it, and say when something happens. Dutch tells the time with uur (o'clock), over (past), voor (to), kwart (quarter) and half. One thing catches every English speaker: half vijf is half past four, not half past five. You will also say om for a time and op for a day.",
+   "intro": "How to ask and tell the time, and say when something happens: om + time, op + day.",
    "words": [
     {
      "x": "het uur",
@@ -77,11 +77,16 @@
    "blocks": [
     {
      "t": "h",
-     "text": "What time is it?"
+     "text": "The time"
     },
     {
-     "t": "p",
-     "html": "Ask <b>Hoe laat is het?</b> and answer <b>Het is vier uur.</b> After a number <b>uur</b> stays singular, just as euro did. Past the hour use <b>over</b>, before it use <b>voor</b>, and for fifteen minutes use <b>kwart</b>."
+     "t": "list",
+     "items": [
+      "<b>Hoe laat is het?</b>: What time is it?",
+      "<b>Het is vier uur.</b>: It's four o'clock. <i>Uur</i> stays singular.",
+      "<b>over</b>: past; <b>voor</b>: to; <b>kwart</b>: quarter",
+      "<b>half vijf</b>: half past four, so half an hour before five"
+     ]
     },
     {
      "t": "table",
@@ -145,15 +150,26 @@
     },
     {
      "t": "p",
-     "html": "<b>Half vijf</b> is half an hour on the way to five, so it is 4:30. In Dutch you count towards the next hour. If you hear <em>half vijf</em> and arrive at 5:30, you are an hour late."
+     "html": "Between 4:20 and 4:40 people count from half: <em>tien voor half vijf</em> is ten minutes before half past four."
     },
     {
      "t": "h",
-     "text": "On which day, at what time?"
+     "text": "Days and times"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>om</b> + time: <em>om acht uur</em>, at eight o'clock",
+      "<b>op</b> + day: <em>op maandag</em>, on Monday",
+      "<b>elke maandag</b>: every Monday",
+      "<b>van acht tot vijf</b>: from eight to five",
+      "<b>'s ochtends, 's middags, 's avonds</b>: in the morning, in the afternoon, in the evening",
+      "<b>vanochtend, vanmiddag, vanavond</b>: this morning, this afternoon, this evening"
+     ]
     },
     {
      "t": "p",
-     "html": "Use <b>om</b> with a clock time: <em>om acht uur</em>. Use <b>op</b> with a day: <em>op maandag</em>. Say <b>elke maandag</b> for every Monday and <b>van ... tot</b> for from ... to: <em>van acht tot vijf</em>. The days are maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag and zondag, all in small letters. For the parts of the day say <b>'s ochtends</b> (in the morning), <b>'s middags</b> and <b>'s avonds</b>. <b>Vanochtend</b>, <b>vanmiddag</b> and <b>vanavond</b> mean this morning, this afternoon and this evening."
+     "html": "The days, with small letters: <b>maandag</b> (Monday), <b>dinsdag</b>, <b>woensdag</b>, <b>donderdag</b>, <b>vrijdag</b>, <b>zaterdag</b>, <b>zondag</b> (Sunday)."
     },
     {
      "t": "ex",
@@ -189,16 +205,22 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not say <em>om vier uren</em>: it is <em>om vier uur</em>. Do not say <em>op vier uur</em>: times take <em>om</em>, days take <em>op</em>. And days have no capital: <em>op zondag</em>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Half vijf</em> is 4:30. If you come at 5:30, you're an hour late."
+     ]
     }
    ],
    "rules": [
-    "Hoe laat is het? Het is vier uur.",
-    "Over and voor, kwart over, kwart voor.",
-    "Half vijf is 4:30. Count to the next hour.",
-    "Om for a time, op for a day, elke for every.",
-    "Days in small letters. Uur stays singular."
+    "What time is it?: Hoe laat is het?",
+    "past, to: tien over vier, tien voor vijf",
+    "4:30: half vijf",
+    "at eight, on Monday: om acht uur, op maandag",
+    "in the evening, this evening: 's avonds, vanavond"
    ],
    "sets": [
     {
@@ -213,7 +235,7 @@
         "4:15"
        ],
        "answer": 0,
-       "why": "Half vijf is half an hour on the way to five."
+       "why": "Half vijf = half an hour before five."
       },
       {
        "q": "Het is tien voor vijf. What time is that?",
@@ -223,7 +245,7 @@
         "4:10"
        ],
        "answer": 1,
-       "why": "Voor means to: ten to five."
+       "why": "Voor = to."
       },
       {
        "q": "___ acht uur is Samir in de keuken.",
@@ -233,7 +255,7 @@
         "Om"
        ],
        "answer": 2,
-       "why": "A clock time takes om."
+       "why": "Om + time."
       },
       {
        "q": "___ maandag werkt Clare niet.",
@@ -243,7 +265,7 @@
         "In"
        ],
        "answer": 1,
-       "why": "A day takes op."
+       "why": "Op + day."
       },
       {
        "q": "Het is half negen. What time is that?",
@@ -253,7 +275,7 @@
         "8:30"
        ],
        "answer": 2,
-       "why": "Half negen is half an hour on the way to nine."
+       "why": "Half negen = half an hour before nine."
       },
       {
        "q": "Het is ___ voor vijf. (4:45)",
@@ -263,7 +285,7 @@
         "uur"
        ],
        "answer": 0,
-       "why": "Kwart is a quarter."
+       "why": "Kwart = quarter."
       },
       {
        "q": "___ avond is Samir thuis. (every)",
@@ -273,7 +295,7 @@
         "Alle"
        ],
        "answer": 1,
-       "why": "Avond is a de word, so elke."
+       "why": "De avond, so elke."
       }
      ]
     },
@@ -285,7 +307,7 @@
        "q": "Het is ___ uur.",
        "x": "vier",
        "en": "It is four o'clock.",
-       "why": "Four o'clock."
+       "why": "Vier uur = four o'clock."
       },
       {
        "q": "Het is ___ vijf.",
@@ -297,13 +319,13 @@
        "q": "Het is kwart ___ vier.",
        "x": "voor",
        "en": "It is a quarter to four.",
-       "why": "Voor means to, so 3:45."
+       "why": "Voor = to."
       },
       {
        "q": "Het is tien ___ vier.",
        "x": "over",
        "en": "It is ten past four.",
-       "why": "Over means past, so 4:10."
+       "why": "Over = past."
       },
       {
        "q": "___ acht uur ben ik in de keuken.",
@@ -312,7 +334,7 @@
         "om"
        ],
        "en": "At eight o'clock I am in the kitchen.",
-       "why": "A clock time takes om."
+       "why": "Om + time."
       },
       {
        "q": "Op ___ is de markt.",
@@ -324,13 +346,13 @@
        "q": "Samir werkt 's ___.",
        "x": "avonds",
        "en": "Samir works in the evenings.",
-       "why": "In the evenings."
+       "why": "'s Avonds = in the evening."
       },
       {
        "q": "Clare werkt van acht ___ vijf.",
        "x": "tot",
        "en": "Clare works from eight to five.",
-       "why": "Van ... tot is from ... to."
+       "why": "Van ... tot = from ... to."
       }
      ]
     },
@@ -421,7 +443,7 @@
    "id": "a1-06-l2",
    "title": "Verbs that come apart",
    "canDo": "Use verbs that split in two, such as opstaan, and say what you do and see.",
-   "intro": "You will be able to say what you do during the day, with verbs that come apart. Many Dutch verbs start with a small stressed word, such as op in opstaan. In an ordinary sentence the verb goes second and the small word jumps to the end: Ik sta om zeven uur op. You also meet gaan, doen and zien, and the verb beginnen, which never splits.",
+   "intro": "Many Dutch verbs have two parts, like opstaan (to get up). In a sentence the verb is second and the first part goes last: Ik sta om zeven uur op.",
    "words": [
     {
      "x": "opstaan",
@@ -479,11 +501,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "A verb in two parts"
+     "text": "Verbs in two parts"
     },
     {
      "t": "p",
-     "html": "In the dictionary these verbs are one word, but in a sentence they come apart. The verb part goes <b>second</b>, as always. The small part, the stressed first piece, goes to the <b>very end</b> of the sentence."
+     "html": "<b>subject + verb + rest + op, aan, mee ...</b>, as in English I take the key along:"
     },
     {
      "t": "table",
@@ -530,12 +552,20 @@
      ]
     },
     {
+     "t": "list",
+     "items": [
+      "Questions: <em>Hoe laat sta je op?</em>, What time do you get up?",
+      "Time first: <em>Om acht uur belt zij op</em>, She phones at eight o'clock.",
+      "<b>niet</b> goes before the last part: <em>Ik sta niet op</em>, I'm not getting up. With an adverb it goes before that: <em>Ik sta niet vroeg op</em>, I don't get up early."
+     ]
+    },
+    {
      "t": "p",
-     "html": "Questions and sentences that start with a time work the same way: <em>Hoe laat sta je op?</em> and <em>Om acht uur belt zij op.</em> Put <b>niet</b> in front of the small part: <em>Ik sta niet op.</em> If a word such as vroeg is there, niet stands in front of that: <em>Ik sta niet vroeg op.</em>"
+     "html": "These verbs are stressed on the first part: OPstaan. Verbs stressed later don't split. <b>Beginnen</b> (beGINnen, to begin): <em>Het werk begint om acht uur</em>, The work begins at eight o'clock."
     },
     {
      "t": "h",
-     "text": "Gaan, doen, zien"
+     "text": "gaan (to go), doen (to do), zien (to see)"
     },
     {
      "t": "table",
@@ -572,10 +602,6 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Not every verb splits. <b>Beginnen</b> never does: <em>Het werk begint om acht uur.</em> The stress shows it: a splitting verb is stressed on the first part (OPstaan), a verb that does not split is not (beGINnen)."
-    },
-    {
      "t": "ex",
      "items": [
       {
@@ -609,16 +635,21 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not write <em>ik opsta</em> or <em>ik bel op mijn moeder</em>. The small part belongs at the end: <em>ik bel mijn moeder op</em>. And do not split <em>beginnen</em>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Ik bel op mijn moeder</em> is wrong. Say <em>Ik bel mijn moeder op</em>."
+     ]
     }
    ],
    "rules": [
-    "Verb second, small part last: Ik sta om zeven uur op.",
-    "Questions and time-first sentences work the same.",
-    "Niet stands in front of the small part: Ik sta niet op.",
-    "Gaan: ik ga, jij gaat. Doen: ik doe. Zien: ik zie.",
-    "Beginnen never splits."
+    "opstaan: Ik sta om zeven uur op.",
+    "Not: Ik sta niet op. Ik sta niet vroeg op.",
+    "ik ga, hij gaat; ik doe, hij doet; ik zie, hij ziet",
+    "Beginnen doesn't split: Ik begin om acht uur."
    ],
    "sets": [
     {
@@ -663,7 +694,7 @@
         "staan"
        ],
        "answer": 1,
-       "why": "Je loses the t after the verb."
+       "why": "No t before je."
       },
       {
        "q": "Samir ___ om zeven uur thuis.",
@@ -673,7 +704,7 @@
         "komt"
        ],
        "answer": 2,
-       "why": "Hij takes the t."
+       "why": "Samir is he, so komt."
       },
       {
        "q": "Clare ___ niet vroeg op.",
@@ -683,17 +714,17 @@
         "staan"
        ],
        "answer": 0,
-       "why": "Clare takes the t."
+       "why": "Clare is she, so staat."
       },
       {
-       "q": "Which verb does not split?",
+       "q": "The work begins at eight o'clock.",
        "options": [
-        "opstaan",
-        "beginnen",
-        "thuiskomen"
+        "Het werk gint om acht uur be.",
+        "Het werk begint om acht uur.",
+        "Het werk om acht uur begint."
        ],
        "answer": 1,
-       "why": "Beginnen has no stressed small first part."
+       "why": "Beginnen doesn't split."
       }
      ]
     },
@@ -728,26 +759,26 @@
       {
        "q": "Om vijf uur ga ik ___.",
        "x": "weg",
-       "why": "Weg goes to the end.",
+       "why": "Weggaan = to leave.",
        "en": "At five o'clock I leave."
       },
       {
        "q": "Hoe laat komt u ___?",
        "x": "thuis",
-       "why": "Thuis goes to the end.",
+       "why": "Thuiskomen = to come home.",
        "en": "What time do you come home?"
       },
       {
        "q": "Zij zet de koffie ___.",
        "x": "neer",
-       "why": "Neer goes to the end.",
+       "why": "Neerzetten = to put down.",
        "en": "She puts the coffee down."
       },
       {
        "q": "Ik ___ om acht uur.",
        "x": "begin",
        "en": "I begin at eight o'clock.",
-       "why": "Beginnen does not split."
+       "why": "Beginnen doesn't split."
       }
      ]
     },
@@ -854,7 +885,7 @@
    "id": "a1-06-l3",
    "title": "My day, in order",
    "canDo": "Describe your day in the right order and say how often you do things.",
-   "intro": "You will be able to describe a day from waking up to going to sleep. You will put time, company and place in the Dutch order, say how often you do something, and use the little words me, je and zich for washing and dressing yourself. The short chunk ik ga slapen means I am going to sleep.",
+   "intro": "How to describe your day. After the verb the order is time, then with whom or how, then place.",
    "words": [
     {
      "x": "altijd",
@@ -916,11 +947,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Time, company, place"
+     "text": "Word order"
     },
     {
      "t": "p",
-     "html": "After the verb, the rest of the sentence comes in a fixed order: <b>when</b>, then <b>with whom or how</b>, then <b>where</b>. The word for how often (altijd, vaak, soms, nooit) goes straight after the verb and the subject."
+     "html": "<b>time + with whom or how + place</b>. How often (<i>altijd</i> always, <i>meestal</i> usually, <i>vaak</i> often, <i>soms</i> sometimes, <i>nooit</i> never) goes after the verb and the subject."
     },
     {
      "t": "table",
@@ -963,16 +994,31 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Say <b>naar huis</b> when you are going home and <b>thuis</b> when you are at home: <em>Ik ga naar huis. Dan ben ik thuis.</em> To tell a day in order, start with <b>eerst</b>, <b>daarna</b> or <b>dan</b>. The verb stays second: <em>Eerst was ik me, daarna ontbijt ik.</em> <b>Ontbijten</b> is one verb and does not split."
+     "t": "h",
+     "text": "Home"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>naar huis</b>, home, when you're going there: <em>Ik ga naar huis</em>, I'm going home.",
+      "<b>thuis</b>, at home: <em>Ik ben thuis</em>, I'm at home."
+     ]
     },
     {
      "t": "h",
-     "text": "Washing yourself"
+     "text": "First, then"
     },
     {
      "t": "p",
-     "html": "When you do something to yourself, Dutch adds a small word that points back at the subject. For <b>zich wassen</b> and <b>zich aankleden</b> it changes with the person. Aankleden splits like opstaan."
+     "html": "<b>eerst</b> is first, <b>daarna</b> is after that, <b>dan</b> is then. The verb comes straight after them: <em>Daarna ontbijt ik</em>, After that I have breakfast. <b>Ontbijten</b> doesn't split."
+    },
+    {
+     "t": "h",
+     "text": "Washing and getting dressed"
+    },
+    {
+     "t": "p",
+     "html": "<b>zich wassen</b> is to wash (yourself), <b>zich aankleden</b> is to get dressed. <i>Zich</i> means oneself and changes with the person. <i>Aankleden</i> splits like <i>opstaan</i>."
     },
     {
      "t": "table",
@@ -1052,16 +1098,24 @@
      ]
     },
     {
-     "t": "note",
-     "html": "Do not put the place before the time: not <em>ik ga naar huis morgen</em> but <em>ik ga morgen naar huis</em>. Do not write <em>ik altijd ontbijt</em>: the verb stays second. Do not write <em>ik ga thuis</em> for going home. And after <em>eerst</em> the verb comes next: <em>eerst was ik me</em>, never <em>eerst ik was me</em>."
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<em>Ik ga naar huis morgen</em> is wrong. Time before place: <em>Ik ga morgen naar huis</em>.",
+      "<em>Ik altijd ontbijt</em> is wrong. Say <em>ik ontbijt altijd</em>.",
+      "<em>Ik ga thuis</em> is wrong. Say <em>Ik ga naar huis</em>."
+     ]
     }
    ],
    "rules": [
-    "After the verb: time, then company or manner, then place.",
-    "Altijd, vaak, soms, nooit come after verb and subject.",
-    "Naar huis is going home, thuis is being at home.",
-    "Eerst, daarna, dan: the verb stays second.",
-    "Ik was me, jij wast je, hij wast zich, wij wassen ons."
+    "time, with whom, place: Ik ga morgen met Samir naar de markt.",
+    "How often, after the verb: Ik ontbijt altijd om zeven uur.",
+    "home, at home: naar huis, thuis",
+    "first, after that: Eerst was ik me, daarna ontbijt ik.",
+    "ik was me, jij wast je, hij wast zich, wij wassen ons"
    ],
    "sets": [
     {
@@ -1116,7 +1170,7 @@
         "Ik ben huis."
        ],
        "answer": 0,
-       "why": "Thuis means at home."
+       "why": "Thuis = at home."
       },
       {
        "q": "I go home at five.",
@@ -1126,7 +1180,7 @@
         "Ik ga om vijf uur naar huis."
        ],
        "answer": 2,
-       "why": "Naar huis for going home."
+       "why": "Naar huis = home, when you're going there."
       },
       {
        "q": "Jij ___ je aan.",
@@ -1136,7 +1190,7 @@
         "kleden"
        ],
        "answer": 1,
-       "why": "Jij takes the t: kleedt."
+       "why": "Kleed + t."
       }
      ]
     },
@@ -1147,26 +1201,26 @@
       {
        "q": "Ik ga morgen ___ huis.",
        "x": "naar",
-       "why": "Naar huis is going home.",
+       "why": "Naar huis = home, when you're going there.",
        "en": "I go home tomorrow."
       },
       {
        "q": "Dan ben ik om half zes ___.",
        "x": "thuis",
-       "why": "Thuis is at home.",
+       "why": "Thuis = at home.",
        "en": "Then I am at home at half past five."
       },
       {
        "q": "Ik eet ___ kaas.",
        "x": "vaak",
        "en": "I often eat cheese.",
-       "why": "Vaak is often."
+       "why": "Vaak = often."
       },
       {
        "q": "Mosterd eet ___ groente.",
        "x": "nooit",
        "en": "Mosterd never eats vegetables.",
-       "why": "Nooit is never."
+       "why": "Nooit = never."
       },
       {
        "q": "Eerst ___ ik me.",
@@ -1184,13 +1238,13 @@
        "q": "Daarna ___ ik.",
        "x": "ontbijt",
        "en": "After that I have breakfast.",
-       "why": "Ontbijten does not split."
+       "why": "Ontbijten doesn't split."
       },
       {
        "q": "Dan ga ik ___.",
        "x": "slapen",
        "en": "Then I go to sleep.",
-       "why": "Ik ga slapen is a chunk."
+       "why": "Gaan slapen = to go to sleep."
       }
      ]
     },
@@ -2018,7 +2072,6 @@
  ],
  "test": [
   {
-   "kind": "choose",
    "q": "Het is half vijf. What time is that?",
    "options": [
     "4:30",
@@ -2026,7 +2079,8 @@
     "4:15"
    ],
    "answer": 0,
-   "why": "Half vijf is half an hour on the way to five.",
+   "why": "Half vijf = half an hour before five.",
+   "kind": "choose",
    "lesson": "a1-06-l1"
   },
   {
@@ -2094,11 +2148,11 @@
    "en": "I get up at seven."
   },
   {
-   "kind": "gap",
    "q": "Hoe laat komt u ___?",
    "x": "thuis",
+   "why": "Thuiskomen = to come home.",
    "en": "What time do you come home?",
-   "why": "Thuis goes to the end.",
+   "kind": "gap",
    "lesson": "a1-06-l2"
   },
   {

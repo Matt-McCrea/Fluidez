@@ -54,6 +54,7 @@ function api(req, res, url) {
     var body; try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch (e) { return send(res, 400, 'Not JSON'); }
     if (!body || typeof body !== 'object' || Array.isArray(body) || !Array.isArray(body.marks)) return send(res, 400, 'Not a review file');
     var saved = readSaved(lang);
+    if ((body.round || 1) < (saved.round || 1)) return send(res, 503, 'An older round: reload the page');
     if (body.rev !== (saved.rev || 0) + 1) return send(res, 409, JSON.stringify(saved), MIME.json);
     body.lang = lang;
     try { writeSaved(lang, body); } catch (e) { return send(res, 500, 'Could not write: ' + e.message); }
@@ -71,6 +72,7 @@ function stat(req, res, url) {
   if (f !== ROOT && f.indexOf(ROOT + path.sep) !== 0) return send(res, 403, 'Outside the repo');
   var rel = path.relative(ROOT, f).split(path.sep);
   if (rel[0] === '.git' || rel[0] === 'review' || rel[0] === 'node_modules') return send(res, 403, 'Not served');
+  if (process.env.REVIEW_FIXTURE && /\/desk\/es\/data\/ch\/a1-01\.js$/.test(p)) f = path.join(__dirname, 'fixture/a1-01.js');   // test.mjs: the lesson its phrases come from, as it was
   fs.stat(f, function (e, st) {
     if (!e && st.isDirectory()) {
       if (!/\/$/.test(url.pathname)) { res.writeHead(302, { location: url.pathname + '/' + url.search }); return res.end(); }

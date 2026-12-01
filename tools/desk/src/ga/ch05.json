@@ -15,7 +15,7 @@
    "id": "a1-05-l1",
    "title": "I have: tá X agam",
    "canDo": "say what you have and do not have",
-   "intro": "Irish has no verb to have. Instead, a thing is at you: Tá carr agam is, word for word, a car is at me, and it means I have a car. The small word ag (at) joins with me, you, him and the others to make one word each. By the end you can say what you and other people have, ask about it, and answer yes or no.",
+   "intro": "Irish has no verb for have. Say tá + thing + agam (at me): a car is at me. At me, at you, at him and so on are one word each.",
    "words": [
     {
      "x": "agam",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The thing first, then the person"
-    },
-    {
-     "t": "p",
-     "html": "Say <b>tá</b>, then the thing, then who it is at. The person comes last."
+     "text": "tá + thing + agam"
     },
     {
      "t": "table",
@@ -133,15 +129,19 @@
     },
     {
      "t": "p",
-     "html": "With a name or a noun, use plain <b>ag</b>, which changes nothing: <i>Tá carr ag Eoin</i>, <i>Tá mac ag Máire</i> (mac is son). With the: <i>Tá carr ag an múinteoir</i>, and the urú of chapter 4, <i>Tá carr ag an bhfear</i>."
+     "html": "With a name or a noun, use <b>ag</b>: <i>Tá carr ag Eoin</i> (Eoin has a car), <i>Tá mac ag Máire</i> (Máire has a son). With the: <i>Tá carr ag an múinteoir</i> (the teacher has a car), <i>Tá carr ag an bhfear</i> (the man has a car)."
     },
     {
      "t": "h",
      "text": "No, and questions"
     },
     {
-     "t": "p",
-     "html": "The verb is only tá, so you know the rest: <b>Níl carr agam</b>, I have no car; <b>An bhfuil carr agat?</b>, do you have a car? The answer repeats the verb and nothing else: <b>Tá</b> or <b>Níl</b>."
+     "t": "list",
+     "items": [
+      "<i>Níl carr agam</i>: I don't have a car",
+      "<i>An bhfuil carr agat?</i>: Do you have a car?",
+      "<i>Tá.</i> / <i>Níl.</i>: Yes. / No."
+     ]
     },
     {
      "t": "ex",
@@ -166,27 +166,32 @@
     },
     {
      "t": "p",
-     "html": "<b>amháin</b> goes after the noun and means one, or only: <i>deirfiúr amháin</i>."
+     "html": "<b>amháin</b> goes after the noun and means one or only: <i>deirfiúr amháin</i>, one sister."
     },
     {
      "t": "h",
-     "text": "Knowing things"
+     "text": "Knowing and speaking"
     },
     {
-     "t": "p",
-     "html": "Knowledge is also at you. Learn these whole: <b>Tá a fhios agam</b>, I know, and <b>Níl a fhios agam</b>, I do not know. A language works the same way: <b>Tá Gaeilge agam</b>, I speak Irish; <i>An bhfuil Gaeilge aici?</i>, does she speak Irish?"
+     "t": "list",
+     "items": [
+      "<i>Tá a fhios agam</i>: I know",
+      "<i>Níl a fhios agam</i>: I don't know",
+      "<i>Tá Gaeilge agam</i>: I speak Irish",
+      "<i>An bhfuil Gaeilge aici?</i>: Does she speak Irish?"
+     ]
     },
     {
      "t": "note",
-     "html": "<i>Tá mé carr</i> means nothing: the owner is never right after tá. And to <i>An bhfuil carr agat?</i> the answer is <i>Tá</i>, not <i>Tá mé</i>."
+     "html": "<b>Watch out.</b> <i>Tá mé carr</i> is wrong. The person comes last: <i>Tá carr agam</i>. And yes to <i>An bhfuil carr agat?</i> is <i>Tá</i>, never <i>Tá mé</i>."
     }
    ],
    "rules": [
-    "I have X = Tá X agam",
+    "I have a car: Tá carr agam",
     "agam, agat, aige, aici, againn, agaibh, acu",
-    "With a name: Tá carr ag Eoin",
-    "An bhfuil X agat? Tá. / Níl.",
-    "X amháin = one X"
+    "Eoin has a car: Tá carr ag Eoin",
+    "Do you have...?: An bhfuil ... agat? Tá. / Níl.",
+    "one sister: deirfiúr amháin"
    ],
    "sets": [
     {
@@ -242,17 +247,18 @@
         "Tá Eoin ag cat."
        ],
        "answer": 1,
-       "why": "With a name use plain ag, and the thing comes first."
+       "why": "With a name use ag, and the thing comes first."
       },
       {
-       "q": "An bhfuil deirfiúr agat?",
+       "q": "Someone asks if you have a sister. You have one. What do you answer?",
        "options": [
         "Tá, deirfiúr amháin.",
         "Tá mé, deirfiúr amháin.",
         "Is ea, deirfiúr amháin."
        ],
        "answer": 0,
-       "why": "An bhfuil is answered with Tá or Níl alone."
+       "why": "An bhfuil is answered with Tá or Níl alone.",
+       "x": "An bhfuil deirfiúr agat?"
       },
       {
        "q": "He does not have a book.",
@@ -272,7 +278,7 @@
         "Níl a fhios agam."
        ],
        "answer": 2,
-       "why": "The whole phrase is fixed: knowledge is not at me."
+       "why": "Níl a fhios agam = I don't know."
       }
      ]
     },
@@ -321,7 +327,7 @@
        "q": "Tá cat ___ Máire.",
        "x": "ag",
        "en": "Máire has a cat.",
-       "why": "With a name use plain ag."
+       "why": "With a name use ag."
       },
       {
        "q": "Tá deirfiúr ___ agam.",
@@ -367,7 +373,7 @@
       {
        "en": "Nóra has the key.",
        "x": "Tá an eochair ag Nóra.",
-       "why": "With a name use plain ag."
+       "why": "With a name use ag."
       },
       {
        "en": "They have a boat.",
@@ -377,12 +383,12 @@
       {
        "en": "I know.",
        "x": "Tá a fhios agam.",
-       "why": "Knowledge is at me."
+       "why": "Tá a fhios agam = I know."
       },
       {
        "en": "He speaks Irish.",
        "x": "Tá Gaeilge aige.",
-       "why": "A language is at the person who speaks it.",
+       "why": "To speak a language: tá + language + aige.",
        "alts": [
         "Labhraíonn sé Gaeilge."
        ]
@@ -426,7 +432,7 @@
    "id": "a1-05-l2",
    "title": "My, your, his, her",
    "canDo": "say whose person or thing it is, and who someone is in the family",
-   "intro": "My is mo and your is do, and each takes séimhiú, the added h: máthair is mother, mo mháthair is my mother. His and her are written the same, a, so you tell them apart by the noun: his changes it, her does not. By the end you can talk about your own family and belongings and say who somebody is: Is í Nóra mo mháthair.",
+   "intro": "My is mo, your is do, and both take a séimhiú. His and her are both a: his takes a séimhiú, her doesn't.",
    "words": [
     {
      "x": "máthair (f)",
@@ -484,19 +490,15 @@
    "blocks": [
     {
      "t": "h",
-     "text": "mo and do"
+     "text": "My, your, his, her"
     },
     {
-     "t": "p",
-     "html": "<b>mo</b> (my) and <b>do</b> (your, to one person) take séimhiú. Before a vowel they shrink to <b>m'</b> and <b>d'</b>; before fh and a vowel too, because fh is silent."
-    },
-    {
-     "t": "h",
-     "text": "a: his or her"
-    },
-    {
-     "t": "p",
-     "html": "<b>a</b> with séimhiú is his. <b>a</b> with no change is her, and before a vowel her adds <b>h</b>, with no hyphen. His leaves a vowel alone."
+     "t": "list",
+     "items": [
+      "<b>mo</b> (my) and <b>do</b> (your, one person) + séimhiú. Before a vowel or fh they are <b>m'</b> and <b>d'</b>.",
+      "<b>a</b> + séimhiú: his. A vowel doesn't change.",
+      "<b>a</b> with no change: her. A vowel gets <b>h</b>, with no hyphen."
+     ]
     },
     {
      "t": "table",
@@ -553,15 +555,15 @@
     },
     {
      "t": "p",
-     "html": "l, n and r never show a change, so <i>a leabhar</i> is his book or her book. You never use <b>an</b> together with mo, do or a."
+     "html": "l, n and r never change, so <i>a leabhar</i> is his book or her book. There is no <b>an</b> after mo, do or a."
     },
     {
      "t": "h",
-     "text": "What she is, who she is"
+     "text": "Saying who someone is"
     },
     {
      "t": "p",
-     "html": "What somebody is, with an ordinary noun, you know: <i>Is múinteoir í mo mháthair</i>, my mother is a teacher. To say <b>who</b> somebody is, with a name or with my, his and so on, put <b>é</b> (for a man) or <b>í</b> (for a woman) after <b>is</b>."
+     "html": "With a name or with my, his and so on, use <b>is é</b> for a man and <b>is í</b> for a woman. Yes and no are <b>Is é</b> and <b>Ní hé</b> for a man, <b>Is í</b> and <b>Ní hí</b> for a woman."
     },
     {
      "t": "ex",
@@ -594,19 +596,19 @@
     },
     {
      "t": "p",
-     "html": "The answer uses the same little word: <b>Is é / Ní hé</b> for a man, <b>Is í / Ní hí</b> for a woman."
+     "html": "With an ordinary noun (a job) it is is + noun: <i>Is múinteoir í mo mháthair</i>, My mother is a teacher."
     },
     {
      "t": "note",
-     "html": "<i>Is Nóra mo mháthair</i> has lost its <b>í</b>. And <i>a mháthair</i> is always his mother: for her mother, leave the m alone."
+     "html": "<b>Watch out.</b> <i>Is Nóra mo mháthair</i> is wrong. It needs í: <i>Is í Nóra mo mháthair</i>, Nóra is my mother."
     }
    ],
    "rules": [
     "mo, do + séimhiú: mo mháthair, do theach",
     "m', d' before a vowel or fh: m'athair, d'fhón",
-    "a + séimhiú = his: a mháthair",
-    "a, no change = her; h before a vowel: a máthair, a hathair",
-    "Who: Is í Nóra mo mháthair; An é...? Is é / Ní hé"
+    "his: a + séimhiú, a mháthair",
+    "her: a with no change, h before a vowel: a máthair, a hathair",
+    "Nóra is my mother: Is í Nóra mo mháthair"
    ],
    "sets": [
     {
@@ -685,14 +687,15 @@
        "why": "Who somebody is: is + í + name."
       },
       {
-       "q": "An é Seán d'athair?",
+       "q": "Someone asks if Seán is your father. He isn't. What do you answer?",
        "options": [
         "Ní hé.",
         "Ní hea.",
         "Níl sé."
        ],
        "answer": 0,
-       "why": "An é is answered with Is é or Ní hé."
+       "why": "An é is answered with Is é or Ní hé.",
+       "x": "An é Seán d'athair?"
       }
      ]
     },
@@ -848,7 +851,7 @@
    "id": "a1-05-l3",
    "title": "Our, your, their",
    "canDo": "talk about our, your and their things, and count people",
-   "intro": "Our is ár, your (to several people) is bhur, and their is a. All three take urú: teach becomes ár dteach, our house. That gives the word a three meanings, and only the next word tells you which. You also learn the special words Irish uses for counting people, from one to five, so that you can say how many are in a family.",
+   "intro": "Our is ár, your (to several people) is bhur and their is a. All three take an urú. There are also special numbers for counting people, such as beirt, two people.",
    "words": [
     {
      "x": "ár",
@@ -902,11 +905,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "ár, bhur and a with urú"
+     "text": "Our, your, their"
     },
     {
      "t": "p",
-     "html": "Urú here reaches d and t as well: <b>nd</b> and <b>dt</b>. Before a vowel it is <b>n-</b>, and s, l, m, n and r show nothing."
+     "html": "The urú is on b, c, d, f, g, p and t (<b>nd</b>, <b>dt</b>). A vowel gets <b>n-</b>. s, l, m, n and r don't change."
     },
     {
      "t": "table",
@@ -955,31 +958,45 @@
     },
     {
      "t": "h",
-     "text": "Three meanings of a"
+     "text": "His, her or their"
     },
     {
-     "t": "p",
-     "html": "Listen to the word after it: <i>a theach</i> is his house, <i>a teach</i> is her house, <i>a dteach</i> is their house. With a vowel: <i>a athair</i> his, <i>a hathair</i> her, <i>a n-athair</i> their father."
+     "t": "list",
+     "items": [
+      "<i>a theach</i>: his house. <i>a athair</i>: his father",
+      "<i>a teach</i>: her house. <i>a hathair</i>: her father",
+      "<i>a dteach</i>: their house. <i>a n-athair</i>: their father"
+     ]
     },
     {
      "t": "h",
      "text": "Where we live"
     },
     {
-     "t": "p",
-     "html": "The phrase from chapter 2 has the same words inside it: <i>i mo chónaí, ina chónaí</i> (he), <i>ina cónaí</i> (she). Now the rest: <b>Táimid inár gcónaí</b>, we live; <b>Tá sibh in bhur gcónaí</b>, you live; <b>Tá siad ina gcónaí</b>, they live."
+     "t": "list",
+     "items": [
+      "<i>Táimid inár gcónaí</i>: we live",
+      "<i>Tá sibh in bhur gcónaí</i>: you live (several)",
+      "<i>Tá siad ina gcónaí</i>: they live"
+     ]
     },
     {
      "t": "h",
      "text": "Counting people"
     },
     {
-     "t": "p",
-     "html": "People have their own numbers: <b>duine</b> (one person), <b>beirt, triúr, ceathrar, cúigear</b>. The thing counted is a person word, usually in the plural, and <b>beirt</b> takes séimhiú, though not on d, t or s: <i>beirt pháistí, beirt mhac, beirt deartháireacha</i> (two brothers), <i>beirt iníonacha</i> (two daughters), <i>triúr páistí</i>."
+     "t": "list",
+     "items": [
+      "<b>duine</b>: one person",
+      "<b>beirt</b>: two people",
+      "<b>triúr</b>: three people",
+      "<b>ceathrar</b>: four people",
+      "<b>cúigear</b>: five people"
+     ]
     },
     {
      "t": "p",
-     "html": "The word <i>mac</i> has a form of its own after them, the same as the singular: <i>beirt mhac, triúr mac</i>."
+     "html": "The noun after them is usually plural: <i>triúr páistí</i> (three children). <b>Beirt</b> takes a séimhiú, but not on d, t or s: <i>beirt pháistí</i> (two children), <i>beirt deartháireacha</i> (two brothers), <i>beirt iníonacha</i> (two daughters). <b>Mac</b> (son) stays singular: <i>beirt mhac</i> (two sons), <i>triúr mac</i> (three sons)."
     },
     {
      "t": "ex",
@@ -1008,15 +1025,15 @@
     },
     {
      "t": "note",
-     "html": "Their father is <i>a n-athair</i>, not a athair. And never count children with the numbers for things: it is <i>beirt pháistí</i>."
+     "html": "<b>Watch out.</b> <i>Dhá pháistí</i> is wrong. People have their own numbers: <i>beirt pháistí</i>, two children."
     }
    ],
    "rules": [
-    "ár, bhur, a (their) + urú: ár dteach",
+    "ár (our), bhur (your), a (their) + urú: ár dteach",
     "n- before a vowel: ár n-athair",
     "a theach his, a teach her, a dteach their",
-    "beirt, triúr, ceathrar, cúigear for people",
-    "Táimid inár gcónaí; tá siad ina gcónaí"
+    "People: duine, beirt, triúr, ceathrar, cúigear",
+    "we live: táimid inár gcónaí; they live: tá siad ina gcónaí"
    ],
    "sets": [
     {

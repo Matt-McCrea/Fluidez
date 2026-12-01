@@ -1,0 +1,1398 @@
+{
+ "gr-complementos-adjetival-c1": {
+  "id": "gr-complementos-adjetival-c1",
+  "title": "Adjectives: difícil de creer, de lo más…",
+  "canDo": "",
+  "intro": "Adjectives with their prepositions (propenso a, ansioso por), and ways to say very: de lo más divertido, lo más bien, la mar de.",
+  "words": [
+   {
+    "x": "curioso por saber",
+    "en": "curious to know"
+   },
+   {
+    "x": "de lo más + adjetivo",
+    "en": "exceedingly"
+   },
+   {
+    "x": "difícil de creer",
+    "en": "hard to believe"
+   },
+   {
+    "x": "propenso a",
+    "en": "prone to"
+   },
+   {
+    "x": "ansioso por",
+    "en": "eager to"
+   },
+   {
+    "x": "el examen",
+    "en": "the exam"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Adjective + preposition"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>difícil de creer</i>: hard to believe",
+     "<i>propenso a</i>: prone to",
+     "<i>ansioso por</i>: eager to",
+     "<i>curioso por saber</i>: curious to know"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "A question word can follow: <i>interesado en cómo es tu trabajo</i> (interested in what your job is like)."
+   },
+   {
+    "t": "h",
+    "text": "De lo más + adjective"
+   },
+   {
+    "t": "p",
+    "html": "It means extremely. The adjective can agree or stay masculine, and both are right: <i>una película de lo más divertida</i> or <i>de lo más divertido</i> (an extremely funny film)."
+   },
+   {
+    "t": "h",
+    "text": "Lo más in Latin America"
+   },
+   {
+    "t": "p",
+    "html": "In many countries <i>lo más</i> means very: <i>Estoy lo más bien</i> (I'm very well), <i>una casa lo más linda</i> (a really lovely house). In Colombia people say <i>lo más de bien</i>. It's not used in Spain."
+   },
+   {
+    "t": "h",
+    "text": "La mar de, la tira de"
+   },
+   {
+    "t": "p",
+    "html": "Informal, mostly in Spain: lots of. <i>Había la mar de gente en la fiesta de Luis</i> (There were loads of people at Luis's party)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Preocupado por si llegamos a tiempo.",
+      "en": "Worried about whether we'll arrive on time."
+     },
+     {
+      "x": "Una casa de lo más tranquilo / de lo más tranquila.",
+      "en": "An exceptionally peaceful house."
+     },
+     {
+      "x": "Tenían la mar de ganas de verte.",
+      "en": "They were dying to see you."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "propenso a, ansioso por, difícil de + infinitive",
+   "interested in + question: interesado en cómo es tu trabajo",
+   "extremely: de lo más divertido or divertida",
+   "very (Latin America): Estoy lo más bien.",
+   "lots of (informal, Spain): la mar de gente"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "It's an extremely funny novel: Es una novela ___.",
+      "options": [
+       "lo de más divertida",
+       "de lo más divertida",
+       "de la más divertida"
+      ],
+      "answer": 1,
+      "why": "De lo más + adjective. Divertido is right too."
+     },
+     {
+      "q": "How does she feel?",
+      "options": [
+       "Better than before",
+       "Very well",
+       "More or less well"
+      ],
+      "answer": 1,
+      "x": "Estoy lo más bien.",
+      "why": "In much of Latin America lo más = very."
+     }
+    ]
+   }
+  ],
+  "te": "Complementos del adjetivo en C1: interrogativas, superlativos con \"lo\" y cuantificadores coloquiales",
+  "_test": [
+   [
+    "\"Estoy lo más bien\" en el uso hispanoamericano equivale a...|\"estoy comparativamente mejor\"|\"estoy muy bien\"|\"estoy más o menos bien\"",
+    {
+     "q": "How does she feel?",
+     "options": [
+      "Better than before",
+      "Very well",
+      "More or less well"
+     ],
+     "answer": 1,
+     "x": "Estoy lo más bien.",
+     "why": "In much of Latin America lo más = very."
+    }
+   ],
+   [
+    "\"Una novela de lo más divertido/divertida.\" ¿Qué concordancias son válidas?|Solo la invariable (con \"lo\")|Solo la que concuerda con el sustantivo|Ambas, según la norma que se siga",
+    {
+     "q": "It's an extremely funny novel: Es una novela ___.",
+     "options": [
+      "lo de más divertida",
+      "de lo más divertida",
+      "de la más divertida"
+     ],
+     "answer": 1,
+     "why": "De lo más + adjective. Divertido is right too."
+    }
+   ]
+  ]
+ },
+ "gr-complementos-nominal-c1": {
+  "id": "gr-complementos-nominal-c1",
+  "title": "Nouns with de, a and que",
+  "canDo": "",
+  "intro": "Nouns followed by de can have two meanings: el retrato de Goya is a portrait by Goya or of Goya. Nouns of feeling take an infinitive or de que + subjunctive.",
+  "words": [
+   {
+    "x": "el retrato de Goya",
+    "en": "the portrait of Goya, or by Goya"
+   },
+   {
+    "x": "miedo a equivocarse",
+    "en": "fear of making a mistake"
+   },
+   {
+    "x": "miedo de que se equivoquen",
+    "en": "fear that they will make a mistake"
+   },
+   {
+    "x": "el amor a / de",
+    "en": "love for / of"
+   },
+   {
+    "x": "la ambigüedad",
+    "en": "the ambiguity"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Two meanings of de"
+   },
+   {
+    "t": "p",
+    "html": "<i>El asesino de Juan</i> is the person who killed Juan, or that murderer Juan (like <i>el tonto de Juan</i>, that fool Juan). Only the rest of the sentence tells you."
+   },
+   {
+    "t": "h",
+    "text": "Infinitive or subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "same person, infinitive: <i>el temor a perderte</i>, the fear of losing you",
+     "another person, <i>de que</i> + subjunctive: <i>el temor de que te vayas</i>, the fear that you'll leave"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Two adjectives of type"
+   },
+   {
+    "t": "p",
+    "html": "The one that says what it is goes next to the noun, and the place goes after: <i>producción lanar castellana</i> (Castilian wool production)."
+   },
+   {
+    "t": "h",
+    "text": "Adjectives in -ado, -ido"
+   },
+   {
+    "t": "p",
+    "html": "<i>Una versión reducida</i> is a short version, or a version that someone has shortened."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El temor de que te vas</i> is wrong: <i>el temor de que te vayas</i>.",
+     "<i>Producción castellana lanar</i> is wrong: <i>producción lanar castellana</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La foto de mi hermano me la regalaron.",
+      "en": "They gave me the photo of my brother as a gift."
+     },
+     {
+      "x": "Tiene la esperanza de que todo salga bien.",
+      "en": "She has hope that everything will turn out well."
+     },
+     {
+      "x": "explotación ganadera andaluza",
+      "en": "Andalusian livestock farming"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "el retrato de Goya: of him or by him",
+   "same person: el temor a perderte",
+   "another person, subjunctive: el temor de que te vayas",
+   "type, then place: producción lanar castellana"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You're afraid your friend will leave: Tengo el temor de que te ___.",
+      "options": [
+       "vas",
+       "vayas",
+       "irte"
+      ],
+      "answer": 1,
+      "why": "Another person: de que + subjunctive."
+     },
+     {
+      "q": "\"Castilian wool production\": which one?",
+      "options": [
+       "producción lanar castellana",
+       "producción castellana lanar",
+       "lanar producción castellana"
+      ],
+      "answer": 0,
+      "why": "The type goes next to the noun, then the place."
+     }
+    ]
+   }
+  ],
+  "te": "Complementos del nombre en C1: la ambigüedad como norma",
+  "_test": [
+   [
+    "\"El asesino de Juan\": ¿qué lectura implica que Juan es la víctima?|La lectura objetiva|La lectura subjetiva o atributiva|Ninguna de las dos",
+    {
+     "q": "You're afraid your friend will leave: Tengo el temor de que te ___.",
+     "options": [
+      "vas",
+      "vayas",
+      "irte"
+     ],
+     "answer": 1,
+     "why": "Another person: de que + subjunctive."
+    }
+   ],
+   [
+    "¿Cuál es el orden correcto de adjetivos relacionales?|no argumental + nombre + argumental|nombre + argumental + no argumental|el orden es libre",
+    {
+     "q": "\"Castilian wool production\": which one?",
+     "options": [
+      "producción lanar castellana",
+      "producción castellana lanar",
+      "lanar producción castellana"
+     ],
+     "answer": 0,
+     "why": "The type goes next to the noun, then the place."
+    }
+   ]
+  ]
+ },
+ "gr-complementos-verbales-c1": {
+  "id": "gr-complementos-verbales-c1",
+  "title": "Object pronouns: le, lo and la",
+  "canDo": "",
+  "intro": "When to use le and when lo or la, which uses aren't standard (leísmo, laísmo, loísmo), and why it's me comí un pollo but comí pollo.",
+  "words": [
+   {
+    "x": "Le pegó un bofetón.",
+    "en": "He slapped her."
+   },
+   {
+    "x": "el leísmo",
+    "en": "using le for a direct object"
+   },
+   {
+    "x": "el laísmo",
+    "en": "using la for an indirect object"
+   },
+   {
+    "x": "el loísmo",
+    "en": "using lo for an indirect object"
+   },
+   {
+    "x": "Nombraron a Marta directora.",
+    "en": "They named Marta director."
+   },
+   {
+    "x": "el bofetón",
+    "en": "the slap"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Le, lo and la"
+   },
+   {
+    "t": "p",
+    "html": "<i>Lo</i> and <i>la</i> are for the direct object, <i>le</i> for the indirect object, man or woman. With <i>pegar</i> the person is indirect: <i>su padre le pegó</i> (her father hit her), <i>su padre le pegó una bofetada</i> (her father slapped her)."
+   },
+   {
+    "t": "list",
+    "items": [
+     "leísmo, <i>le</i> for a direct object: <i>el libro que me dejaste le leí en vacaciones</i> isn't standard. Standard: <i>lo leí</i> (I read it on holiday). In Spain <i>le</i> is accepted for one man: <i>le vi</i> (I saw him). In Latin America it's usually <i>lo vi</i>.",
+     "laísmo, <i>la</i> for an indirect object: <i>la dije que viniera</i> isn't standard. Standard: <i>le dije que viniera</i> (I told her to come).",
+     "loísmo, <i>lo</i> for an indirect object: <i>lo dije que viniera</i> isn't standard. Standard: <i>le dije que viniera</i> (I told him to come)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Object + description"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>eligieron a Luis presidente</i>: they elected Luis president",
+     "<i>considero a Luis poco preparado para ese trabajo</i>: I think Luis isn't ready for that job"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Me comí un pollo"
+   },
+   {
+    "t": "p",
+    "html": "With <i>me, te, se</i> you say how much: <i>me comí un pollo</i> (I ate a whole chicken). Without it, both are right: <i>comí un pollo</i>, <i>comí pollo</i> (I ate chicken)."
+   },
+   {
+    "t": "h",
+    "text": "Verb + preposition"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cuidar a Ana</i> or <i>cuidar de Ana</i>: to look after Ana",
+     "<i>acordarse de</i>, but <i>recordar</i> with no preposition: to remember",
+     "<i>atreverse a</i>, but <i>osar</i> (formal) with no preposition: to dare"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "I saw her get off"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la vi bajar del autobús</i>: I saw her get off the bus",
+     "<i>la vi bajando del autobús</i>: I saw her getting off the bus, or I saw her as I was getting off",
+     "<i>el corredor llegó a la meta aclamado por el público</i>: the runner reached the finish, cheered by the crowd"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me comí pollo</i> is wrong: <i>Comí pollo</i> or <i>Me comí un pollo</i>. The same with <i>Me bebí agua</i>: <i>Bebí agua</i> (I drank water)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Le regalaron un reloj por su jubilación.",
+      "en": "They gave him a watch for his retirement."
+     },
+     {
+      "x": "Nombraron a Sara portavoz del grupo.",
+      "en": "They named Sara the group's spokesperson."
+     },
+     {
+      "x": "Me bebí toda la botella de un trago.",
+      "en": "I drank the whole bottle in one gulp."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "pegar + le: Su padre le pegó.",
+   "direct object, lo or la: El libro lo leí.",
+   "indirect object, le: Le dije que viniera.",
+   "me comí un pollo, but comí pollo",
+   "object + noun: Eligieron a Luis presidente."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "The book you lent me, I read it on holiday: El libro que me dejaste ___ leí en vacaciones.",
+      "options": [
+       "le",
+       "lo",
+       "la"
+      ],
+      "answer": 1,
+      "why": "El libro is a direct object: lo."
+     },
+     {
+      "q": "Which one is wrong?",
+      "options": [
+       "Comí pollo.",
+       "Me comí pollo.",
+       "Me comí un pollo entero."
+      ],
+      "answer": 1,
+      "why": "Me comí needs to say how much: un pollo."
+     }
+    ]
+   }
+  ],
+  "te": "Complementos verbales en C1: leísmo, laísmo, loísmo y el predicativo del objeto",
+  "_test": [
+   [
+    "\"El libro que me dejaste ___ leí en vacaciones.\" ¿Qué pronombre es normativo?|le|lo|la",
+    {
+     "q": "The book you lent me, I read it on holiday: El libro que me dejaste ___ leí en vacaciones.",
+     "options": [
+      "le",
+      "lo",
+      "la"
+     ],
+     "answer": 1,
+     "why": "El libro is a direct object: lo."
+    }
+   ],
+   [
+    "¿Cuál es agramatical?|Comí pollo.|Me comí pollo.|Me comí un pollo entero.",
+    {
+     "q": "Which one is wrong?",
+     "options": [
+      "Comí pollo.",
+      "Me comí pollo.",
+      "Me comí un pollo entero."
+     ],
+     "answer": 1,
+     "why": "Me comí needs to say how much: un pollo."
+    }
+   ]
+  ]
+ },
+ "gr-concordancia-oracional-c1": {
+  "id": "gr-concordancia-oracional-c1",
+  "title": "Agreement: la mayoría apoya or apoyan",
+  "canDo": "",
+  "intro": "After la mayoría de (most of), la mitad de (half of) and similar words, the verb can be singular or plural. After gente and familia it stays singular.",
+  "words": [
+   {
+    "x": "La mayoría apoya / apoyan",
+    "en": "Most people support"
+   },
+   {
+    "x": "un grupo de turistas visitó / visitaron",
+    "en": "a group of tourists visited"
+   },
+   {
+    "x": "la concordancia ad sensum",
+    "en": "agreement by meaning"
+   },
+   {
+    "x": "la mitad de",
+    "en": "half of"
+   },
+   {
+    "x": "la mayoría de",
+    "en": "most of"
+   },
+   {
+    "x": "suspender",
+    "en": "to call off"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Singular or plural"
+   },
+   {
+    "t": "p",
+    "html": "Both are right. The plural is common when each person acts separately:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la mayoría de los españoles creen</i> (or <i>cree</i>) <i>que la situación ha mejorado</i>: most Spaniards think the situation has improved",
+     "<i>la mitad votaron</i> (or <i>votó</i>) <i>en contra</i>: half voted against",
+     "<i>el veinte por ciento se abstuvieron</i> (or <i>se abstuvo</i>): twenty per cent abstained",
+     "<i>un montón de botellas se rompieron</i>: a lot of bottles broke",
+     "<i>una docena de personas salieron de la sala</i>: a dozen people left the room"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Always singular"
+   },
+   {
+    "t": "p",
+    "html": "Collective nouns with no <i>de</i> + plural: <i>la gente piensa</i> (people think), <i>la familia se compró una casa</i> (the family bought a house)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La gente piensan</i> is wrong: <i>La gente piensa</i>.",
+     "<i>La familia se compraron una casa</i> is wrong: <i>La familia se compró una casa</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La mitad de los empleados prefiere trabajar desde casa.",
+      "en": "Half the employees prefer working from home."
+     },
+     {
+      "x": "Un puñado de valientes se quedaron hasta el final.",
+      "en": "A handful of brave souls stayed until the end."
+     },
+     {
+      "x": "La familia entera vino a la boda.",
+      "en": "The whole family came to the wedding."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "la mayoría de los españoles cree or creen",
+   "un montón de botellas se rompieron",
+   "el veinte por ciento se abstuvo or se abstuvieron",
+   "gente, familia: singular. La gente piensa."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "In which one are both verbs right?",
+      "options": [
+       "La gente piensa / piensan que sí.",
+       "La mayoría opina / opinan que sí.",
+       "La familia decidió / decidieron mudarse."
+      ],
+      "answer": 1,
+      "why": "La mayoría takes singular or plural."
+     },
+     {
+      "q": "Which one is wrong?",
+      "options": [
+       "La gente piensa que sí.",
+       "La gente piensan que sí.",
+       "La mitad piensan que sí."
+      ],
+      "answer": 1,
+      "why": "Gente takes a singular verb."
+     }
+    ]
+   }
+  ],
+  "te": "Concordancia ad sensum en C1: cuando el sentido gana a la gramática",
+  "_test": [
+   [
+    "¿Cuáles son ambas correctas?|La mayoría opina / opinan que sí.|La gente piensa / piensan que sí.|La familia decidió / decidieron mudarse.",
+    {
+     "q": "In which one are both verbs right?",
+     "options": [
+      "La gente piensa / piensan que sí.",
+      "La mayoría opina / opinan que sí.",
+      "La familia decidió / decidieron mudarse."
+     ],
+     "answer": 1,
+     "why": "La mayoría takes singular or plural."
+    }
+   ],
+   [
+    "¿Cuál es agramatical?|La gente piensa que sí.|La gente piensan que sí.|La mitad piensan que sí.",
+    {
+     "q": "Which one is wrong?",
+     "options": [
+      "La gente piensa que sí.",
+      "La gente piensan que sí.",
+      "La mitad piensan que sí."
+     ],
+     "answer": 1,
+     "why": "Gente takes a singular verb."
+    }
+   ]
+  ]
+ },
+ "gr-pronombre-personal-c1": {
+  "id": "gr-pronombre-personal-c1",
+  "title": "Pronouns: yo mismo, se and consigo",
+  "canDo": "",
+  "intro": "When to say yo or él, when lo or la can be left out, and phrases with se such as se me abre la boca (I can't stop yawning).",
+  "words": [
+   {
+    "x": "toma",
+    "en": "have some"
+   },
+   {
+    "x": "tómala",
+    "en": "take it"
+   },
+   {
+    "x": "se murió",
+    "en": "he died"
+   },
+   {
+    "x": "se lo comió todo",
+    "en": "he ate the whole lot"
+   },
+   {
+    "x": "a él / a ella",
+    "en": "to him / to her"
+   },
+   {
+    "x": "apetecer",
+    "en": "to fancy"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Yo, él, usted"
+   },
+   {
+    "t": "p",
+    "html": "Say the pronoun when the verb is the same for I and he: <i>¡Más quisiera yo!</i> (I wish!), <i>¡Más quisiera él!</i> (He wishes!), <i>¡Más quisiera usted!</i> (You wish!, formal). With <i>mismo</i> it's for emphasis: <i>Luis limpia el carro él mismo</i> (Luis cleans the car himself)."
+   },
+   {
+    "t": "p",
+    "html": "In formal Spanish <i>él</i> and <i>ella</i> can be an idea: <i>La paz lo es todo. Ella debe dirigir nuestra vida.</i> (Peace is everything. It should guide our lives.)"
+   },
+   {
+    "t": "h",
+    "text": "With and without lo, la, los, las"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Si te apetece, toma</i>: If you fancy some, have some. <i>Si te apetece, tómalos</i>: If you feel like it, have them all.",
+     "No difference with a second verb: <i>trae papel si lo tienen</i> or <i>trae papel si tienen</i>, bring paper if they have any",
+     "Object first, to correct someone, with no pronoun: <i>Este carro he elegido, no aquel</i>, It's this car I've chosen, not that one. <i>Este carro lo he elegido</i> is also possible."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ver and oír + infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo he visto hacer</i> or <i>He visto hacerlo</i>: I've seen it done",
+     "<i>Lo he visto robar</i>: I've seen him steal (he's the thief)",
+     "<i>He visto robarlo</i>: I've seen it being stolen"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Se"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>se + singular verb + a + people</b>: <i>Se saludó a los conferenciantes</i>, The lecturers were greeted. <i>Se saludaron los conferenciantes</i> is The lecturers greeted each other.",
+     "<b>a… se les + verb</b>: <i>A los miedosos se les asusta enseguida</i>, It's easy to scare fearful people",
+     "<b>se me + verb</b>, your body does it by itself: <i>Se me abre la boca</i>, I can't stop yawning"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sí and consigo"
+   },
+   {
+    "t": "p",
+    "html": "<i>Lo pensó para sí</i> (She thought it to herself), <i>para sí misma</i> for emphasis. <i>Consigo</i> is with himself, with herself, with them. In speech people often say <i>habla para él</i> instead of <i>habla para sí</i> (he talks to himself)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se saludaron a los conferenciantes</i> is wrong. With <i>a</i> the verb is singular: <i>Se saludó a los conferenciantes</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¡Más quisiera yo tener esa suerte!",
+      "en": "I wish I had that kind of luck!"
+     },
+     {
+      "x": "La libertad lo es todo para él; ella guía cada una de sus decisiones.",
+      "en": "Freedom is everything to him; it guides every one of his decisions."
+     },
+     {
+      "x": "A los tímidos se les nota enseguida en una entrevista.",
+      "en": "With shy people, it shows right away in an interview."
+     },
+     {
+      "x": "Se me cierran los ojos, no puedo seguir despierto.",
+      "en": "My eyes are closing on their own, I can't stay awake any longer."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "¡Más quisiera yo! / ¡Más quisiera él!",
+   "se + singular verb + a: Se saludó a los conferenciantes.",
+   "Lo he visto robar: him. He visto robarlo: it.",
+   "se me + verb: Se me abre la boca.",
+   "to himself, to herself: para sí"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend thinks you're rich. \"I wish!\" What do you say?",
+      "options": [
+       "¡Más quisiera usted!",
+       "¡Más quisiera yo!",
+       "¡Más quisiera él!"
+      ],
+      "answer": 1,
+      "why": "Quisiera is the same for I, he and usted, so you add yo."
+     },
+     {
+      "q": "You saw a man stealing. Which one?",
+      "options": [
+       "He visto robarlo.",
+       "He lo visto robar.",
+       "Lo he visto robar."
+      ],
+      "answer": 2,
+      "why": "Lo = him, the one who steals. It goes before he visto."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Into Spanish",
+    "items": [
+     {
+      "en": "Hernando takes the curves as if he were twenty.",
+      "x": "Hernando toma las curvas como si tuviera veinte años."
+     },
+     {
+      "en": "Decision-making is done by consensus.",
+      "x": "La toma de decisiones se hace por consenso."
+     },
+     {
+      "en": "It seems my aunt died laughing at the video.",
+      "x": "Por lo visto, mi tía se murió de la risa con el video."
+     },
+     {
+      "en": "Tomás died of embarrassment when he got the verb wrong.",
+      "x": "Tomás se murió de la vergüenza cuando se equivocó en el verbo."
+     }
+    ]
+   }
+  ],
+  "te": "El pronombre personal en C1: desambiguar, personificar, la voz media",
+  "_test": [
+   [
+    "¿Por qué se dice \"¡más quisiera yo!\" y no simplemente \"¡más quisiera!\"?|Por énfasis, sin más|Porque \"quisiera\" es idéntico en 1.ª y 3.ª persona, y el pronombre desambigua|Es un error habitual, ambas formas son iguales",
+    {
+     "q": "A friend thinks you're rich. \"I wish!\" What do you say?",
+     "options": [
+      "¡Más quisiera usted!",
+      "¡Más quisiera yo!",
+      "¡Más quisiera él!"
+     ],
+     "answer": 1,
+     "why": "Quisiera is the same for I, he and usted, so you add yo."
+    }
+   ],
+   [
+    "Si \"lo\" es el ladrón, ¿por qué \"lo he visto robar\" NO puede convertirse en \"he visto robarlo\"?|Porque \"lo\" no es objeto del infinitivo, solo del verbo principal|Por una cuestión de estilo, ambas son intercambiables|Porque \"robar\" no admite clíticos nunca",
+    {
+     "q": "You saw a man stealing. Which one?",
+     "options": [
+      "He visto robarlo.",
+      "He lo visto robar.",
+      "Lo he visto robar."
+     ],
+     "answer": 2,
+     "why": "Lo = him, the one who steals. It goes before he visto."
+    }
+   ]
+  ]
+ },
+ "gr-adverbios-conjuntivos-c1": {
+  "id": "gr-adverbios-conjuntivos-c1",
+  "title": "Linking adverbs (asimismo, en cambio)",
+  "canDo": "",
+  "intro": "Words that link two sentences: solo que (except that), ahora bien (now, however), por consiguiente (consequently), and tampoco to say someone is just as good.",
+  "words": [
+   {
+    "x": "consecuentemente",
+    "en": "consequently"
+   },
+   {
+    "x": "solo que",
+    "en": "except that"
+   },
+   {
+    "x": "asimismo",
+    "en": "likewise"
+   },
+   {
+    "x": "por el contrario",
+    "en": "on the contrary"
+   },
+   {
+    "x": "en cambio",
+    "en": "on the other hand"
+   },
+   {
+    "x": "suspenderse",
+    "en": "to be called off"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Linking words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>consecuentemente, por consiguiente</i>: consequently (formal, mostly written)",
+     "<i>asimismo</i>: likewise (formal)",
+     "<i>en cambio</i>: on the other hand",
+     "<i>por el contrario</i>: on the contrary",
+     "<i>solo que, únicamente que</i>: except that. <i>Tenía buena intención, solo que no me expresé bien</i>, I meant well, except that I didn't put it well.",
+     "<i>contrariamente a lo que piensas</i>: contrary to what you think (goes first)",
+     "<i>ahora, ahora bien</i>: now, however. <i>Ahora bien, esto no significa que el problema esté resuelto</i>, Now, this doesn't mean the problem is solved."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tampoco for two equals"
+   },
+   {
+    "t": "p",
+    "html": "<i>Si tú sabes mucho, él tampoco se queda atrás</i> (You may know a lot, but he does too). <i>Quedarse atrás</i> is to be left behind."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No estudió nada; por consiguiente, perdió el examen.",
+      "en": "He didn't study at all; consequently, he failed the exam."
+     },
+     {
+      "x": "Me gusta el plan, únicamente que necesitaríamos más presupuesto.",
+      "en": "I like the plan, except we'd need a bigger budget."
+     },
+     {
+      "x": "Ahora bien, no todos los expertos están de acuerdo con esta teoría.",
+      "en": "Now, not all experts agree with this theory."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "consequently (formal): por consiguiente",
+   "except that: solo que, únicamente que",
+   "now, however: ahora bien",
+   "just as good: Él tampoco se queda atrás."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Does she complain?",
+      "options": [
+       "No, never",
+       "Yes, as much as he does",
+       "Yes, but less than he does"
+      ],
+      "answer": 1,
+      "x": "Si él protesta mucho, ella tampoco se calla.",
+      "why": "Tampoco se calla = she doesn't keep quiet either."
+     },
+     {
+      "q": "You like the plan except for one thing, the price. What do you say?",
+      "options": [
+       "Me gusta el plan, solo que es muy caro.",
+       "Me gusta el plan, asimismo es muy caro.",
+       "Me gusta el plan, por consiguiente es muy caro."
+      ],
+      "answer": 0,
+      "why": "solo que = except that"
+     }
+    ]
+   }
+  ],
+  "te": "Adverbios conjuntivos: matizar una coordinación sin ser una conjunción",
+  "_test": [
+   [
+    "\"Si él protesta mucho, ella tampoco se calla.\" ¿Qué significa \"tampoco\" aquí?|Que ella no protesta en absoluto|Que ella iguala su nivel de protesta|Que ninguno de los dos protesta",
+    {
+     "q": "Does she complain?",
+     "options": [
+      "No, never",
+      "Yes, as much as he does",
+      "Yes, but less than he does"
+     ],
+     "answer": 1,
+     "x": "Si él protesta mucho, ella tampoco se calla.",
+     "why": "Tampoco se calla = she doesn't keep quiet either."
+    }
+   ],
+   [
+    "¿Qué hace \"solo que\" en \"tenía buena intención, solo que no me expresé bien\"?|Niega por completo la buena intención|Introduce una salvedad puntual sin negar lo anterior|No aporta ningún matiz",
+    {
+     "q": "You like the plan except for one thing, the price. What do you say?",
+     "options": [
+      "Me gusta el plan, solo que es muy caro.",
+      "Me gusta el plan, asimismo es muy caro.",
+      "Me gusta el plan, por consiguiente es muy caro."
+     ],
+     "answer": 0,
+     "why": "solo que = except that"
+    }
+   ]
+  ]
+ },
+ "gr-adverbios-externos-c1": {
+  "id": "gr-adverbios-externos-c1",
+  "title": "Sentence adverbs: francamente, técnicamente",
+  "canDo": "",
+  "intro": "Adverbs about the whole sentence, like technically or visibly in English. They usually go first or between commas.",
+  "words": [
+   {
+    "x": "técnicamente",
+    "en": "technically (speaking)"
+   },
+   {
+    "x": "irremediablemente",
+    "en": "inevitably"
+   },
+   {
+    "x": "francamente",
+    "en": "frankly"
+   },
+   {
+    "x": "personalmente",
+    "en": "personally"
+   },
+   {
+    "x": "oficialmente",
+    "en": "officially"
+   },
+   {
+    "x": "extinguido",
+    "en": "extinct"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Point of view"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>técnicamente</i>: technically. <i>Técnicamente, el contrato ya ha expirado</i>, Technically, the contract has already expired.",
+     "<i>geográficamente</i>: geographically",
+     "<i>políticamente</i>: politically",
+     "<i>oficialmente</i>: officially",
+     "<i>francamente</i>: frankly",
+     "<i>personalmente</i>: personally"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "No way round it"
+   },
+   {
+    "t": "p",
+    "html": "<i>Irremediablemente</i> (inevitably) and <i>por fuerza</i> (necessarily), often with <i>tener que, haber que</i> or <i>deber</i>: <i>Tendrá que ceder, irremediablemente</i> (He'll have to give in, there's no way round it)."
+   },
+   {
+    "t": "h",
+    "text": "Easy to see"
+   },
+   {
+    "t": "p",
+    "html": "<i>Visiblemente</i> (visibly), <i>notoriamente</i> (noticeably), <i>manifiestamente</i> (clearly): <i>Estaba, visiblemente, agotado</i> (He was visibly exhausted)."
+   },
+   {
+    "t": "h",
+    "text": "Right or wrong"
+   },
+   {
+    "t": "p",
+    "html": "<i>Correctamente</i> (rightly), <i>erróneamente</i> (wrongly), <i>exageradamente</i> (exaggeratedly): <i>Javier piensa erróneamente que el problema está resuelto</i> (Javier wrongly thinks the problem is solved)."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Geográficamente, las dos ciudades están muy próximas.",
+      "en": "Geographically, the two cities are very close."
+     },
+     {
+      "x": "Con este tráfico, por fuerza llegaremos tarde.",
+      "en": "With this traffic, we're bound to be late."
+     },
+     {
+      "x": "Muchos creen erróneamente que el murciélago es un ave.",
+      "en": "Many people wrongly think the bat is a bird."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "technically: Técnicamente, el contrato ya ha expirado.",
+   "inevitably: Tendrá que ceder, irremediablemente.",
+   "visibly: Estaba, visiblemente, agotado.",
+   "wrongly: Piensa erróneamente que está resuelto."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Is the problem solved?",
+      "options": [
+       "Yes, and Javier knows it",
+       "No, but Javier thinks it is",
+       "Javier isn't sure"
+      ],
+      "answer": 1,
+      "x": "Javier piensa erróneamente que el problema está resuelto.",
+      "why": "erróneamente = wrongly"
+     },
+     {
+      "q": "\"He was visibly exhausted\": which one?",
+      "options": [
+       "Estaba, oficialmente, agotado.",
+       "Estaba, por fuerza, agotado.",
+       "Estaba, visiblemente, agotado."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Adverbios externos al dictum: el punto de vista que envuelve la frase",
+  "_test": [
+   [
+    "\"Javier piensa erróneamente que el problema está resuelto.\" ¿Quién juzga que es erróneo?|Javier mismo|El hablante que cuenta esto|Nadie en particular",
+    {
+     "q": "Is the problem solved?",
+     "options": [
+      "Yes, and Javier knows it",
+      "No, but Javier thinks it is",
+      "Javier isn't sure"
+     ],
+     "answer": 1,
+     "x": "Javier piensa erróneamente que el problema está resuelto.",
+     "why": "erróneamente = wrongly"
+    }
+   ],
+   [
+    "¿Qué hace \"técnicamente\" en \"técnicamente, el contrato ya ha expirado\"?|Describe cómo se firmó el contrato|Encuadra toda la afirmación desde un ángulo concreto|Modifica al verbo \"expirar\"",
+    {
+     "q": "\"He was visibly exhausted\": which one?",
+     "options": [
+      "Estaba, oficialmente, agotado.",
+      "Estaba, por fuerza, agotado.",
+      "Estaba, visiblemente, agotado."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-adverbios-nucleares-c1": {
+  "id": "gr-adverbios-nucleares-c1",
+  "title": "Manner adverbs and where they go",
+  "canDo": "",
+  "intro": "Adverbs in -mente: after the verb for how something is done, between commas for what you think of it, and first for contrast.",
+  "words": [
+   {
+    "x": "bruscamente",
+    "en": "abruptly"
+   },
+   {
+    "x": "groseramente",
+    "en": "rudely"
+   },
+   {
+    "x": "la verdad",
+    "en": "honestly (between commas)"
+   },
+   {
+    "x": "cuidadosamente",
+    "en": "carefully"
+   },
+   {
+    "x": "el adverbio de modo",
+    "en": "the adverb of manner"
+   },
+   {
+    "x": "contestar",
+    "en": "to answer"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "How it's done, or what you think"
+   },
+   {
+    "t": "list",
+    "items": [
+     "after the verb, how: <i>Gritó angustiosamente</i>, He gave an anguished shout",
+     "with a pause, your opinion: <i>Actuó, la verdad, repulsivamente</i>, Honestly, he behaved disgustingly",
+     "Also with verbs that aren't actions: <i>Comprendí rápidamente todo</i>, I quickly understood everything"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "First, or after the subject"
+   },
+   {
+    "t": "list",
+    "items": [
+     "first, stressed, for contrast: <i>Claramente le dijo que no, no confusamente</i>, She told him no clearly, not in a confused way",
+     "after the subject or first, between commas: <i>Él, severamente, le dirigió la mirada</i> or <i>Severamente, él le dirigió la mirada</i>, He looked at her sternly",
+     "first in a question: <i>¿Despectivamente o distraídamente te habló?</i>, Did he speak to you with contempt, or was he just distracted?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Other ways to say it"
+   },
+   {
+    "t": "p",
+    "html": "The adverb is usually more formal than the phrase with a preposition:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>instintivamente, por instinto</i>: instinctively, by instinct",
+     "<i>telefónicamente, por teléfono</i>: by phone",
+     "<i>me saludó militarmente, como un militar</i>: he greeted me like a soldier"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Resolvió el problema, sorprendentemente, en cuestión de minutos.",
+      "en": "He solved the problem, surprisingly, within minutes."
+     },
+     {
+      "x": "Se despidieron efusivamente en el aeropuerto.",
+      "en": "They said goodbye effusively at the airport."
+     },
+     {
+      "x": "¿Groseramente te habló, o simplemente estaba distraído?",
+      "en": "Did he speak rudely to you, or was he simply distracted?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "how: Gritó angustiosamente.",
+   "opinion, with a pause: Actuó, la verdad, repulsivamente.",
+   "contrast, first: Claramente le dijo que no.",
+   "by phone: telefónicamente (formal), por teléfono"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Do you approve of how he behaved?",
+      "options": [
+       "Yes, very much",
+       "It's hard to tell",
+       "No, not at all"
+      ],
+      "answer": 2,
+      "x": "Actuó, la verdad, repulsivamente.",
+      "why": "repulsivamente = disgustingly"
+     },
+     {
+      "q": "How did they tell him?",
+      "options": [
+       "By phone",
+       "By letter",
+       "In person"
+      ],
+      "answer": 0,
+      "x": "Se lo comunicaron telefónicamente.",
+      "why": "telefónicamente = por teléfono"
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "___ es que me encanta el barrio.",
+      "x": "La verdad",
+      "en": "The truth is I love the neighbourhood."
+     },
+     {
+      "q": "La verdad es que Tomás habla ___.",
+      "x": "bien",
+      "en": "The truth is, Tomás speaks well."
+     },
+     {
+      "q": "La verdad es que no ___ clientes.",
+      "x": "hay",
+      "en": "The truth is there are no customers."
+     },
+     {
+      "q": "___, la verdad es que no sé.\nNo importa, pregunto.",
+      "x": "Mira",
+      "en": "Look, the truth is I don't know.\\nNever mind, I'll ask."
+     },
+     {
+      "q": "___ de antes, lo primero es la verdad.",
+      "x": "Volviendo a lo",
+      "en": "Going back to what we were saying, the truth comes first."
+     },
+     {
+      "q": "Dime la verdad.\n___, la verdad es que no sé.",
+      "x": "Pueees",
+      "en": "Tell me the truth.\nWeeell, the truth is that I don't know."
+     },
+     {
+      "q": "Aprecio ___ me hayas dicho la verdad, aunque duela.",
+      "x": "el hecho de que",
+      "en": "I appreciate the fact that you told me the truth, even if it hurts. (to a friend)"
+     },
+     {
+      "q": "Perdón por no contestar, ___ no oí el celular.",
+      "x": "es que",
+      "en": "Sorry for not answering, I just didn't hear the phone."
+     }
+    ]
+   }
+  ],
+  "te": "Adverbios nucleares en C1: dónde va el modo, y por qué",
+  "_test": [
+   [
+    "\"Actuó, la verdad, repulsivamente.\" ¿Qué añade el adverbio en esta posición?|Describe objetivamente cómo actuó|Añade el juicio subjetivo del hablante sobre la acción|No aporta ningún matiz especial",
+    {
+     "q": "Do you approve of how he behaved?",
+     "options": [
+      "Yes, very much",
+      "It's hard to tell",
+      "No, not at all"
+     ],
+     "answer": 2,
+     "x": "Actuó, la verdad, repulsivamente.",
+     "why": "repulsivamente = disgustingly"
+    }
+   ],
+   [
+    "¿A qué equivale \"telefónicamente\"?|A \"con un teléfono roto\"|A \"por teléfono\"|A \"sin teléfono\"",
+    {
+     "q": "How did they tell him?",
+     "options": [
+      "By phone",
+      "By letter",
+      "In person"
+     ],
+     "answer": 0,
+     "x": "Se lo comunicaron telefónicamente.",
+     "why": "telefónicamente = por teléfono"
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Pronouns, agreement and adverbs",
+  "goal": "I can choose between le and lo, make verbs agree and place adverbs.",
+  "canDo": [
+   "choose between le and lo",
+   "use se in its different meanings",
+   "make the verb agree, as in la mayoría apoyan",
+   "use de and que clearly after nouns and adjectives",
+   "place linking and opinion adverbs in a sentence"
+  ]
+ }
+}

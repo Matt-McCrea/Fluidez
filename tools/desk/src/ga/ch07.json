@@ -15,7 +15,7 @@
    "id": "a1-07-l1",
    "title": "Liking: is maith liom",
    "canDo": "say what you like, love, prefer and hate, and say whose something is",
-   "intro": "You will be able to say what you like, what you love and what you prefer, and to ask other people. Irish has no verb for liking. It says that a thing is good with you: \"Is maith liom tae\", word for word is good with me tea. The small word \"liom\" means with me, and it changes for each person. The same word \"le\", with, also tells you who owns a thing.",
+   "intro": "Irish has no verb for like. Say is maith + liom + thing: tea is good with me. Le means with, and with me, with you and so on are one word each. Le also says who something belongs to.",
    "words": [
     {
      "x": "Is maith liom",
@@ -77,11 +77,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Good with me"
-    },
-    {
-     "t": "p",
-     "html": "Start with <i>is</i>, then the feeling word, then <i>liom</i>, and the thing comes last. Change the feeling word and you have four useful sentences."
+     "text": "Like, love, prefer, hate"
     },
     {
      "t": "table",
@@ -118,7 +114,7 @@
     },
     {
      "t": "h",
-     "text": "With each person"
+     "text": "With me, with you, with him"
     },
     {
      "t": "table",
@@ -170,7 +166,7 @@
     },
     {
      "t": "p",
-     "html": "With a name, use <i>le</i> and the name. <i>Le</i> changes no consonant: <i>le Nóra, le Seán, le Máire</i>. In front of a vowel it adds h: <i>le hEoin, le hÁine</i>."
+     "html": "With a name, use <i>le</i>: <i>le Nóra</i>, <i>le Seán</i>. A vowel gets h: <i>le hEoin</i>, <i>le hÁine</i>."
     },
     {
      "t": "h",
@@ -178,7 +174,15 @@
     },
     {
      "t": "p",
-     "html": "Put <i>an</i> in place of <i>is</i> to ask, and <i>ní</i> to say no. The answer repeats the feeling word: <i>An maith leat tae? Is maith.</i> or <i>Ní maith.</i> To ask what somebody likes, say <i>Cad is maith leat?</i>, and for a choice use <i>nó</i> (or): <i>An fearr leat tae nó caife?</i> The answer uses <i>ná</i> (than): <i>Is fearr liom tae ná caife.</i>"
+     "html": "Question: <i>an</i> instead of <i>is</i>. Not: <i>ní</i>. Answer with the same word: <i>An maith leat tae? Is maith. / Ní maith.</i> (Do you like tea? Yes. / No.)"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Cad is maith leat?</i>: What do you like?",
+      "<i>An fearr leat tae nó caife?</i>: Do you prefer tea or coffee? (nó = or)",
+      "<i>Is fearr liom tae ná caife</i>: I prefer tea to coffee (ná = than)"
+     ]
     },
     {
      "t": "h",
@@ -186,7 +190,7 @@
     },
     {
      "t": "p",
-     "html": "<i>Cé leis an leabhar seo?</i> means whose is this book? <i>Cé leis</i> is a fixed question, so the thing after it keeps its ordinary form, with no urú: <i>Cé leis an carr seo?</i> Answer with <i>is</i> and <i>le</i>. For stress on the person, <i>liom</i> becomes <i>liomsa</i> and <i>leat</i> becomes <i>leatsa</i>."
+     "html": "Ask with <i>Cé leis</i>, answer with <i>is</i> + <i>le</i>. There is no urú after <i>Cé leis an</i>: <i>Cé leis an carr seo?</i> (Whose is this car?) To stress the person, say <i>liomsa</i> (mine) and <i>leatsa</i> (yours)."
     },
     {
      "t": "ex",
@@ -215,15 +219,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: there is no <i>tá</i> here and no <i>mé</i>. <i>Is maith mé tae</i> and <i>Tá maith liom tae</i> are both wrong, and nobody answers <i>An maith leat?</i> with <i>Tá</i>."
+     "html": "<b>Watch out.</b> <i>Is maith mé tae</i> and <i>Tá maith liom tae</i> are wrong. Say <i>Is maith liom tae</i>, I like tea. And don't answer <i>An maith leat?</i> with <i>Tá</i>."
     }
    ],
    "rules": [
-    "Is maith + le + person + thing: Is maith liom tae.",
-    "le before a vowel adds h: le hEoin, le hÁine.",
-    "An maith leat? Is maith. / Ní maith.",
+    "I like tea: Is maith liom tae.",
+    "liom, leat, leis, léi, linn, libh, leo; le hEoin, le hÁine",
+    "Do you like...?: An maith leat? Is maith. / Ní maith.",
     "nó = or, ná = than: Is fearr liom tae ná caife.",
-    "Cé leis é? Is liomsa é. Is le Nóra é."
+    "Whose is it?: Cé leis é? It's mine: Is liomsa é. It's Nóra's: Is le Nóra é."
    ],
    "sets": [
     {
@@ -237,7 +241,7 @@
         "Is maith liom ceol.",
         "Is maith mé ceol."
        ],
-       "why": "Liking is said with is and le: is good with me music.",
+       "why": "I like = is maith liom.",
        "answer": 1
       },
       {
@@ -261,14 +265,15 @@
        "answer": 0
       },
       {
-       "q": "A friend asks: An maith leat caife? You do like it.",
+       "q": "A friend asks if you like coffee, and you do. What do you answer?",
        "options": [
         "Tá mé.",
         "Is maith.",
         "Is ea."
        ],
-       "why": "The answer repeats the feeling word of the question.",
-       "answer": 1
+       "why": "The answer uses maith again.",
+       "answer": 1,
+       "x": "An maith leat caife?"
       },
       {
        "q": "I prefer tea to coffee.",
@@ -297,7 +302,7 @@
         "Cé hé an leabhar seo?",
         "Cad é an leabhar seo?"
        ],
-       "why": "Who with is the question about an owner: cé leis.",
+       "why": "Whose = cé leis.",
        "answer": 0
       },
       {
@@ -338,7 +343,7 @@
        "q": "___ maith liom caife.",
        "x": "Ní",
        "en": "I do not like coffee.",
-       "why": "Ní takes the place of is when you say no."
+       "why": "Ní instead of is for not."
       },
       {
        "q": "Is fearr liom tae ___ caife.",
@@ -384,7 +389,7 @@
        "alts": [
         "An maith libh ceol?"
        ],
-       "why": "An takes the place of is in a question."
+       "why": "An instead of is in a question."
       },
       {
        "en": "She prefers coffee.",
@@ -405,7 +410,7 @@
        "alts": [
         "Is aoibhinn linn an fharraige."
        ],
-       "why": "Is breá is for a thing you love."
+       "why": "Is breá = love, for a thing."
       },
       {
        "en": "Nóra likes the beach.",
@@ -475,7 +480,7 @@
    "id": "a1-07-l2",
    "title": "In the café",
    "canDo": "order food and drink, answer an offer and ask the price",
-   "intro": "You will be able to order in a café, accept or refuse politely, ask what a thing costs and pay. The main phrase is \"Ba mhaith liom\", I would like. It is the polite form of \"Is maith liom\": \"is\" turns into \"ba\", and \"maith\" becomes \"mhaith\", which starts with a v or w sound. Prices sit on the thing in Irish, so you ask how much is on it.",
+   "intro": "To order, use Ba mhaith liom (I would like). To ask a price, say Cé mhéad atá air? (How much is it?)",
    "words": [
     {
      "x": "Ba mhaith liom",
@@ -541,7 +546,7 @@
     },
     {
      "t": "p",
-     "html": "<i>Is maith liom</i> says what you like in general. <i>Ba mhaith liom</i> says what you would like now. The question is <i>Ar mhaith leat?</i>, and the waiter asks <i>Cad ba mhaith leat?</i> (what would you like?)."
+     "html": "<i>Is maith liom</i> is I like. <i>Ba mhaith liom</i> is I would like. A waiter asks <i>Cad ba mhaith leat?</i> (What would you like?) Yes and no are <i>Ba mhaith</i> and <i>Níor mhaith</i>. The mh is a v or w sound."
     },
     {
      "t": "table",
@@ -576,16 +581,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Again the answer repeats the verb: <i>Ba mhaith</i> for yes and <i>Níor mhaith</i> for no."
-    },
-    {
      "t": "h",
      "text": "The food"
     },
     {
      "t": "p",
-     "html": "Learn each food with <i>an</i>, the. A masculine word that starts with a vowel takes t-, and the one feminine word here, <i>cáis</i>, takes séimhiú, the added h."
+     "html": "Learn each food with <i>an</i> (the). A masculine word with a vowel takes t-. <i>Cáis</i> is feminine, so it takes a séimhiú."
     },
     {
      "t": "table",
@@ -638,15 +639,31 @@
     },
     {
      "t": "p",
-     "html": "Three chunks are learned whole: <i>cupán tae</i> (a cup of tea), <i>gloine uisce</i> (a glass of water), <i>píosa cáca</i> (a piece of cake). There is no word for of. <i>Cupán caife</i> and <i>gloine bainne</i> work the same way."
+     "html": "There is no word for of:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>cupán tae</i>: a cup of tea",
+      "<i>cupán caife</i>: a cup of coffee",
+      "<i>gloine uisce</i>: a glass of water",
+      "<i>gloine bainne</i>: a glass of milk",
+      "<i>píosa cáca</i>: a piece of cake"
+     ]
     },
     {
      "t": "h",
-     "text": "The price"
+     "text": "Paying"
     },
     {
-     "t": "p",
-     "html": "<i>Cé mhéad atá air?</i> is how much is on it? Put a thing after <i>ar an</i>: <i>Cé mhéad atá ar an gcáca?</i> The answer can be the price alone, <i>trí euro</i>, or <i>Tá trí euro air</i>. Hand something over with <i>Seo duit</i>. <i>Tabhair dom</i> means give me, so add <i>le do thoil</i>."
+     "t": "list",
+     "items": [
+      "<i>Cé mhéad atá air?</i>: How much is it? (literally how much is on it)",
+      "<i>Cé mhéad atá ar an gcáca?</i>: How much is the cake?",
+      "<i>Trí euro.</i> or <i>Tá trí euro air.</i>: It's three euro.",
+      "<i>Seo duit</i>: Here you are",
+      "<i>Tabhair dom an bille, le do thoil</i>: Give me the bill, please"
+     ]
     },
     {
      "t": "ex",
@@ -666,24 +683,20 @@
       {
        "x": "Cúig euro. Seo duit.",
        "en": "Five euro. Here you are."
-      },
-      {
-       "x": "Tabhair dom an bille, le do thoil.",
-       "en": "Give me the bill, please."
       }
      ]
     },
     {
      "t": "note",
-     "html": "The trap: <i>Is mhaith liom</i> mixes the two forms. It is <i>Is maith</i> or <i>Ba mhaith</i>. And do not answer <i>Ar mhaith leat?</i> with <i>Is ea</i>: say <i>Ba mhaith</i>."
+     "html": "<b>Watch out.</b> <i>Is mhaith liom</i> is wrong. It's <i>Is maith liom</i> (I like) or <i>Ba mhaith liom</i> (I would like). And don't answer <i>Ar mhaith leat?</i> with <i>Is ea</i>. Say <i>Ba mhaith</i>."
     }
    ],
    "rules": [
     "Is maith liom = I like. Ba mhaith liom = I would like.",
-    "Ar mhaith leat? Ba mhaith. / Níor mhaith.",
-    "The price sits on the thing: Cé mhéad atá ar an gcáca?",
-    "ar an + urú: ar an mbainne, ar an gcáis; a vowel stays: ar an arán.",
-    "No word for of: cupán tae, gloine uisce, píosa cáca."
+    "Would you like...?: Ar mhaith leat? Ba mhaith. / Níor mhaith.",
+    "How much is the cake?: Cé mhéad atá ar an gcáca?",
+    "ar an + urú: ar an mbainne; no change on a vowel: ar an arán",
+    "a cup of tea: cupán tae; a glass of water: gloine uisce"
    ],
    "sets": [
     {
@@ -691,7 +704,7 @@
      "title": "What do you say?",
      "items": [
       {
-       "q": "You want soup in a café.",
+       "q": "You want soup in a café. What do you say?",
        "options": [
         "Is mhaith liom anraith.",
         "Is maith mé anraith.",
@@ -701,24 +714,26 @@
        "answer": 2
       },
       {
-       "q": "Ar mhaith leat cupán tae? You would.",
+       "q": "Someone offers you tea and you want it. What do you answer?",
        "options": [
         "Is maith, go raibh maith agat.",
         "Is ea, go raibh maith agat.",
         "Ba mhaith, go raibh maith agat."
        ],
        "why": "Answer Ar mhaith with Ba mhaith.",
-       "answer": 2
+       "answer": 2,
+       "x": "Ar mhaith leat cupán tae?"
       },
       {
-       "q": "Ar mhaith leat cáca? You would not.",
+       "q": "Someone offers you cake and you don't want it. What do you answer?",
        "options": [
         "Níor mhaith, go raibh maith agat.",
         "Ní maith, go raibh maith agat.",
         "Ní hea, go raibh maith agat."
        ],
        "why": "The no of Ba mhaith is Níor mhaith.",
-       "answer": 0
+       "answer": 0,
+       "x": "Ar mhaith leat cáca?"
       },
       {
        "q": "How much is the cake?",
@@ -727,17 +742,17 @@
         "Cé mhéad atá ar an gcáca?",
         "Cé mhéad atá leis an gcáca?"
        ],
-       "why": "The price is on the thing: ar.",
+       "why": "The price takes ar.",
        "answer": 1
       },
       {
-       "q": "You put the money on the table for Seán.",
+       "q": "You put the money on the table for Seán. What do you say?",
        "options": [
         "Seo duit.",
         "Seo mise.",
         "Is liomsa."
        ],
-       "why": "Seo duit is said when you hand something over.",
+       "why": "Seo duit = here you are.",
        "answer": 0
       },
       {
@@ -747,17 +762,17 @@
         "Cé mhéad atá ar an mbainne?",
         "Cé mhéad atá ar an bainne?"
        ],
-       "why": "The price is on the thing, ar, and after ar an b becomes mb.",
+       "why": "The price takes ar, and after ar an b becomes mb.",
        "answer": 1
       },
       {
-       "q": "A waiter asks what you want.",
+       "q": "How does a waiter ask what you want?",
        "options": [
         "Cad is ainm duit?",
         "Cé leis an bille?",
         "Cad ba mhaith leat?"
        ],
-       "why": "Cad ba mhaith leat? is what would you like?",
+       "why": "Cad ba mhaith leat? = What would you like?",
        "answer": 2
       },
       {
@@ -840,7 +855,7 @@
         "Ba mhaith liom gloine uisce le do thoil.",
         "Le do thoil, ba mhaith liom gloine uisce."
        ],
-       "why": "Ba mhaith liom, then the chunk."
+       "why": "I would like = ba mhaith liom."
       },
       {
        "en": "Would you like cheese?",
@@ -848,7 +863,7 @@
        "alts": [
         "Ar mhaith libh cáis?"
        ],
-       "why": "Ar mhaith asks would like."
+       "why": "Would you like = ar mhaith leat."
       },
       {
        "en": "What would you like?",
@@ -866,7 +881,7 @@
        "alts": [
         "Cá mhéad atá ar an anraith?"
        ],
-       "why": "The price is on the thing and a vowel does not change."
+       "why": "The price takes ar, and a vowel does not change."
       },
       {
        "en": "The bill, please.",
@@ -883,7 +898,7 @@
        "alts": [
         "Seo daoibh."
        ],
-       "why": "This is for handing something over."
+       "why": "seo = this; duit = to you."
       },
       {
        "en": "We would like bread and butter.",
@@ -948,7 +963,7 @@
    "id": "a1-07-l3",
    "title": "More than one",
    "canDo": "talk about more than one thing and say the with a plural",
-   "intro": "You will be able to talk about books, boxes, eggs and people, not only one of each. English mostly adds s. Irish has several endings, so the plural is learned together with the word, like the gender. The good news is that \"the\" in the plural is always \"na\", for masculine and feminine words, and it changes very little: it only adds h in front of a vowel.",
+   "intro": "Irish plurals have several endings, so learn each plural with its word. The before a plural is always na, for masculine and feminine.",
    "words": [
     {
      "x": "na",
@@ -1013,10 +1028,6 @@
      "text": "The common endings"
     },
     {
-     "t": "p",
-     "html": "Most plurals fall into four groups. Say each pair aloud. In the first group only the end of the word changes: an i comes before the last consonant and makes it slender, the kind that stands beside e or i."
-    },
-    {
      "t": "table",
      "head": [
       "One",
@@ -1027,12 +1038,12 @@
       [
        "leabhar, cupán, bád",
        "leabhair, cupáin, báid",
-       "the end turns slender"
+       "an i before the last consonant"
       ],
       [
        "bosca, siopa, páiste, práta",
        "boscaí, siopaí, páistí, prátaí",
-       "the last vowel gives way to í"
+       "the last vowel becomes í"
       ],
       [
        "cailín, oifig",
@@ -1057,7 +1068,7 @@
     },
     {
      "t": "h",
-     "text": "The odd ones"
+     "text": "Irregular plurals"
     },
     {
      "t": "table",
@@ -1098,12 +1109,17 @@
      "text": "The: na"
     },
     {
-     "t": "p",
-     "html": "<i>An</i> is for one, <i>na</i> is for more than one. After <i>na</i> a consonant never changes, even when <i>an</i> changed it: <i>an bhróg</i> but <i>na bróga</i>, <i>an tsráid</i> but <i>na sráideanna</i>. A vowel takes h: <i>na húlla, na hoifigí, na huibheacha</i>. After a preposition it is the same: <i>ar na boscaí, leis na páistí</i>."
+     "t": "list",
+     "items": [
+      "A consonant doesn't change after <b>na</b>: <i>na bróga</i> (the shoes), <i>na sráideanna</i> (the streets).",
+      "A vowel takes h: <i>na húlla</i> (the apples), <i>na hoifigí</i> (the offices), <i>na huibheacha</i> (the eggs).",
+      "After a preposition it's the same: <i>ar na boscaí</i> (on the boxes), <i>leis na páistí</i> (with the children).",
+      "In the, plural, is <b>sna</b>: <i>sna boscaí</i> (in the boxes)."
+     ]
     },
     {
      "t": "p",
-     "html": "<i>In the</i> with a plural is <i>sna</i>: <i>sna boscaí</i>. To ask what things are, use <i>iad</i>, them: <i>Cad iad seo? Is úlla iad.</i>"
+     "html": "<i>Cad iad seo?</i> is What are these? Answer with <b>iad</b> (they): <i>Is úlla iad</i>, They're apples."
     },
     {
      "t": "h",
@@ -1111,7 +1127,7 @@
     },
     {
      "t": "p",
-     "html": "Numbers and <i>cé mhéad</i> still take the singular: <i>trí úll</i>, three apples, and <i>Cé mhéad leabhar?</i>, how many books?"
+     "html": "Numbers and <i>cé mhéad</i> take the singular: <i>trí úll</i> (three apples), <i>Cé mhéad leabhar?</i> (How many books?)"
     },
     {
      "t": "ex",
@@ -1140,15 +1156,15 @@
     },
     {
      "t": "note",
-     "html": "The trap: no séimhiú after <i>na</i> and no <i>an</i> with a plural. Say <i>na bróga</i>, not <i>na bhróga</i>, and <i>na húlla</i>, not <i>an úlla</i>. After a number say <i>trí úll</i>, not <i>trí úlla</i>."
+     "html": "<b>Watch out.</b> <i>Na bhróga</i> and <i>an úlla</i> are wrong. Say <i>na bróga</i> (the shoes) and <i>na húlla</i> (the apples)."
     }
    ],
    "rules": [
-    "na = the for more than one; consonants do not change after it.",
-    "na adds h to a vowel: na húlla, na hoifigí.",
-    "Learn each plural with its word: leabhar, leabhair; bróg, bróga.",
-    "Numbers and cé mhéad take the singular: trí úll.",
-    "Cad iad seo? Is úlla iad."
+    "the, plural: na; consonants do not change after it",
+    "na + h on a vowel: na húlla, na hoifigí",
+    "Learn each plural with its word: leabhar, leabhair; bróg, bróga",
+    "Numbers and cé mhéad take the singular: trí úll",
+    "What are these?: Cad iad seo? They're apples: Is úlla iad."
    ],
    "sets": [
     {
@@ -1284,7 +1300,7 @@
        "q": "Tá na ___ sa leabharlann. (leabhar)",
        "x": "leabhair",
        "en": "The books are in the library.",
-       "why": "The end of leabhar turns slender."
+       "why": "leabhar, leabhair: an i before the last consonant."
       },
       {
        "q": "Is maith liom na ___ seo. (bróg)",
@@ -1296,7 +1312,7 @@
        "q": "Tá na ___ ar an mbord. (cupán)",
        "x": "cupáin",
        "en": "The cups are on the table.",
-       "why": "The end of cupán turns slender."
+       "why": "cupán, cupáin: an i before the last consonant."
       },
       {
        "q": "Is breá léi ___. (bláth)",
@@ -1314,19 +1330,19 @@
        "q": "Tá na ___ ag caint. (bean)",
        "x": "mná",
        "en": "The women are talking.",
-       "why": "Bean has an odd plural: mná."
+       "why": "Bean has an irregular plural: mná."
       },
       {
        "q": "Is maith leis na ___ an trá. (páiste)",
        "x": "páistí",
        "en": "The children like the beach.",
-       "why": "The last vowel of páiste gives way to í."
+       "why": "The last vowel of páiste becomes í."
       },
       {
        "q": "Tá na ___ in aice leis an bhfarraige. (teach)",
        "x": "tithe",
        "en": "The houses are beside the sea.",
-       "why": "Teach has an odd plural: tithe."
+       "why": "Teach has an irregular plural: tithe."
       }
      ]
     },

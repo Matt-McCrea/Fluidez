@@ -15,7 +15,7 @@
    "id": "a1-05-1",
    "title": "I live, you live",
    "canDo": "Say where you and other people live, work, study and go.",
-   "intro": "You will say where you live and work and where you go. The present tense is made with a short prefix that says who: أَ for I, تَ for you and she, يَ for he. Only you, to a woman, adds an ending too. One form does the work of two English ones: أَعْمَلُ is both I work and I am working. Because the verb already says who, you rarely need أَنَا or هِيَ.",
+   "intro": "Say where you and other people live, work, study and go. In the present tense a prefix shows the person: أَ I, تَ you and she, يَ he. أَعْمَلُ (aʿmalu) is both I work and I am working.",
    "words": [
     {
      "x": "سَكَنَ، يَسْكُنُ",
@@ -86,11 +86,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The front of the word says who"
+     "text": "Form"
     },
     {
      "t": "p",
-     "html": "Take the verb to live somewhere. Its letters are س ك ن, and the prefix changes with the person."
+     "html": "To live (somewhere) has the letters س ك ن. The prefix changes with the person. To a woman there is also an ending, <b>ـِينَ</b> (-īna)."
     },
     {
      "t": "table",
@@ -132,7 +132,7 @@
     },
     {
      "t": "p",
-     "html": "You (to a man) and she have the same form. Add <b>أَنْتَ</b> or <b>هِيَ</b> if it is not clear. Otherwise use a pronoun only for contrast: he works, and <i>I</i> study."
+     "html": "You (to a man) and she have the same form. Add <b>أَنْتَ</b> (anta) or <b>هِيَ</b> (hiya) if it isn't clear. Otherwise leave the pronoun out, unless you contrast two people: he works, and <i>I</i> study."
     },
     {
      "t": "ex",
@@ -166,15 +166,15 @@
     },
     {
      "t": "p",
-     "html": "A name can stand before or after the verb: <b>سَامِي يَعْمَلُ</b> and <b>يَعْمَلُ سَامِي</b> are both right."
+     "html": "A name can go before or after the verb: <b>سَامِي يَعْمَلُ</b> (Sāmī yaʿmal) and <b>يَعْمَلُ سَامِي</b> (yaʿmalu Sāmī) both mean Sami works."
     },
     {
      "t": "h",
-     "text": "The middle vowel comes with the verb"
+     "text": "The vowel in the middle"
     },
     {
      "t": "p",
-     "html": "The prefixes are the same for all these verbs. The vowel inside is a, i or u, and you learn it with each verb."
+     "html": "The prefixes are the same for all these verbs. The vowel in the middle is a, i or u, and you learn it with each verb."
     },
     {
      "t": "table",
@@ -232,15 +232,15 @@
     },
     {
      "t": "p",
-     "html": "The word list gives two forms: <b>سَكَنَ، يَسْكُنُ</b>. The first, he lived, is the dictionary form. You use it yourself in chapter 10. For now use the second, the one with يَ."
+     "html": "The word list gives two forms: <b>سَكَنَ، يَسْكُنُ</b> (sakana, yaskunu). The first is the past, he lived, and it is how you find a verb in a dictionary. The second is the present, he lives. In this lesson you use the present."
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> no word for am in I am working: <b>أَعْمَلُ</b> is enough. To a woman say <b>تَسْكُنِينَ</b>. To is <b>إِلَى</b>, and the work you go to keeps its الْ: <b>إِلَى الْعَمَلِ</b>."
+     "html": "There is no word for am in I am working: <b>أَعْمَلُ</b> (aʿmalu).<br>To work keeps its الْ: <b>إِلَى الْعَمَلِ</b> (ilā l-ʿamal)."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -284,15 +284,14 @@
     },
     {
      "t": "p",
-     "html": "The last two rows use لَا for not, which is the next lesson."
+     "html": "<b>لَا</b> (lā) before a verb is not: see the next lesson."
     }
    ],
    "rules": [
     "أَ I, تَ you and she, يَ he",
-    "To a woman add ـِينَ: تَسْكُنِينَ",
-    "أَعْمَلُ is I work and I am working",
-    "No pronoun unless you contrast two people",
-    "to is إِلَى: إِلَى الْعَمَلِ"
+    "To a woman: تَـ + ـِينَ, تَسْكُنِينَ",
+    "I work, I am working: أَعْمَلُ",
+    "to: إِلَى, إِلَى الْعَمَلِ"
    ],
    "sets": [
     {
@@ -307,7 +306,7 @@
         "تَسْكُنُ فِي عَمَّانَ"
        ],
        "answer": 1,
-       "why": "I is the prefix أَ."
+       "why": "I = أَ."
       },
       {
        "q": "Where do you work? (to a woman)",
@@ -317,7 +316,7 @@
         "أَيْنَ يَعْمَلُ؟"
        ],
        "answer": 0,
-       "why": "To a woman: تَ in front and ـِينَ at the end."
+       "why": "To a woman: تَ and ـِينَ."
       },
       {
        "q": "She understands.",
@@ -327,7 +326,7 @@
         "تَفْهَمُ"
        ],
        "answer": 2,
-       "why": "She is the prefix تَ."
+       "why": "She = تَ."
       },
       {
        "q": "Sami goes to work.",
@@ -347,7 +346,7 @@
         "تَرْجِعُ"
        ],
        "answer": 1,
-       "why": "I is the prefix أَ, and am has no word."
+       "why": "I = أَ. There is no word for am."
       },
       {
        "q": "Do you know Huda? (to a man)",
@@ -357,7 +356,7 @@
         "هَلْ يَعْرِفُ هُدَى؟"
        ],
        "answer": 0,
-       "why": "To a man: تَ and no ـِينَ."
+       "why": "To a man: تَ, without ـِينَ."
       },
       {
        "q": "Dina speaks with Nora.",
@@ -367,7 +366,7 @@
         "تَتَكَلَّمِينَ دِينَا مَعَ نُورَا"
        ],
        "answer": 0,
-       "why": "Dina is she, so تَ and no ـِينَ."
+       "why": "Dina is she, so تَ."
       },
       {
        "q": "He is working, and I am studying.",
@@ -377,7 +376,7 @@
         "هُوَ يَعْمَلُ، وَأَنَا أَدْرُسُ"
        ],
        "answer": 2,
-       "why": "He is يَ and I is أَ."
+       "why": "He = يَ, I = أَ."
       }
      ]
     },
@@ -390,7 +389,7 @@
        "q": "أَنَا ___ فِي الْمُسْتَشْفَى.",
        "x": "أَعْمَلُ",
        "en": "I work in the hospital.",
-       "why": "I is أَ.",
+       "why": "I = أَ.",
        "tr": "aʿmalu",
        "alts": [
         "أَشْتَغِلُ",
@@ -404,7 +403,7 @@
        "q": "نُورَا ___ فِي عَمَّانَ.",
        "x": "تَسْكُنُ",
        "en": "Nora lives in Amman.",
-       "why": "She is تَ.",
+       "why": "She = تَ.",
        "tr": "taskunu",
        "alts": [
         "تَعِيشُ",
@@ -418,7 +417,7 @@
        "q": "هَلْ ___ سَامِي؟",
        "x": "تَعْرِفِينَ",
        "en": "Do you know Sami? (to a woman)",
-       "why": "To a woman add ـِينَ.",
+       "why": "To a woman: تَ and ـِينَ.",
        "tr": "taʿrifīna",
        "alts": [
         "taʿrifīna",
@@ -429,7 +428,7 @@
        "q": "سَلْمَى ___ فِي الْمَدْرَسَةِ.",
        "x": "تَدْرُسُ",
        "en": "Salma studies at the school.",
-       "why": "She is تَ.",
+       "why": "She = تَ.",
        "tr": "tadrusu",
        "alts": [
         "تَتَعَلَّمُ",
@@ -443,7 +442,7 @@
        "q": "هَانِي ___ فِي الْبَقَّالَةِ.",
        "x": "يَعْمَلُ",
        "en": "Hani works in the grocery shop.",
-       "why": "He is يَ.",
+       "why": "He = يَ.",
        "tr": "yaʿmalu",
        "alts": [
         "يَشْتَغِلُ",
@@ -457,7 +456,7 @@
        "q": "أَيْنَ ___؟",
        "x": "تَسْكُنُ",
        "en": "Where do you live? (to a man)",
-       "why": "You, to a man, is تَ.",
+       "why": "You, to a man = تَ.",
        "tr": "taskun",
        "alts": [
         "تَعِيشُ",
@@ -471,7 +470,7 @@
        "q": "أَنَا ___ مِنَ الْعَمَلِ.",
        "x": "أَرْجِعُ",
        "en": "I am coming back from work.",
-       "why": "I is أَ, and am has no word.",
+       "why": "I = أَ. There is no word for am.",
        "tr": "arjiʿu",
        "alts": [
         "أَعُودُ",
@@ -485,7 +484,7 @@
        "q": "هِيَ ___ إِلَى الْمَدِينَةِ.",
        "x": "تَذْهَبُ",
        "en": "She is going to the city.",
-       "why": "She is تَ.",
+       "why": "She = تَ.",
        "tr": "tadhhabu",
        "alts": [
         "tadhhab",
@@ -515,7 +514,7 @@
         "aishu fi ammana",
         "aish fi amman"
        ],
-       "why": "The verb already says I."
+       "why": "I = أَ."
       },
       {
        "en": "She is a nurse and works in the hospital.",
@@ -534,7 +533,7 @@
         "hiya mumarrida tamal fi l-mustashfa",
         "hiya mumarrida tamal fi al-mustashfa"
        ],
-       "why": "She is تَ."
+       "why": "She = تَ."
       },
       {
        "en": "Where do you study? (to a woman)",
@@ -547,7 +546,7 @@
         "ayna anti tadrusīna",
         "ayna anti tadrusin"
        ],
-       "why": "To a woman add ـِينَ."
+       "why": "To a woman: تَ and ـِينَ."
       },
       {
        "en": "My father goes to the grocery shop.",
@@ -574,7 +573,7 @@
         "abi yadhhab ila l-baqqala",
         "abi yadhhab ila al-baqqala"
        ],
-       "why": "He is يَ, and to is إِلَى."
+       "why": "He = يَ, to = إِلَى."
       },
       {
        "en": "I understand, thank you.",
@@ -587,7 +586,7 @@
         "anā afham shukran",
         "ana afhamu shukran"
        ],
-       "why": "The verb already says I."
+       "why": "I = أَ."
       },
       {
        "en": "He is coming back from work.",
@@ -609,7 +608,7 @@
         "yaud mina l-amal",
         "yaud mina al-amal"
        ],
-       "why": "He is يَ, and is has no word."
+       "why": "He = يَ. There is no word for is."
       },
       {
        "en": "Do you speak with Huda? (to a man)",
@@ -632,7 +631,7 @@
         "hal tataḥaddathu maʿa Hudā",
         "hal tatahaddath maa huda"
        ],
-       "why": "You, to a man, is تَ."
+       "why": "You, to a man = تَ."
       },
       {
        "en": "My friend (a man) is a teacher.",
@@ -691,7 +690,7 @@
    "id": "a1-05-2",
    "title": "Not, always, then",
    "canDo": "Say what you do not do, how often you do things, and in what order.",
-   "intro": "You will say what you do not do, how often you do something and what comes next. To say not with a verb, put لَا in front of it: لَا أَعْمَلُ, I do not work. Arabic has no word for do or does, so nothing else changes. For questions you get مَاذَا (what, with a verb) and مَتَى (when). Small time words such as always and sometimes never change.",
+   "intro": "Say what you don't do, how often you do things and in what order. Not with a verb is لَا + verb: لَا أَعْمَلُ (lā aʿmal), I don't work. There is no word for do or does.",
    "words": [
     {
      "x": "لَا",
@@ -767,11 +766,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "لَا in front of the verb"
+     "text": "Not: لَا and لَيْسَ"
     },
     {
      "t": "p",
-     "html": "<b>لَا</b> is no, and before a verb it is not. Compare it with <b>لَيْسَ</b>, which you use when there is no verb."
+     "html": "<b>لَا</b> (lā) goes before a verb. Where there is no verb, use <b>لَيْسَ</b> (laysa)."
     },
     {
      "t": "table",
@@ -812,7 +811,7 @@
     },
     {
      "t": "p",
-     "html": "Use <b>مَا</b> before a noun and <b>مَاذَا</b> before a verb."
+     "html": "What is <b>مَا</b> (mā) before a noun and <b>مَاذَا</b> (mādhā) before a verb. When is <b>مَتَى</b> (matā)."
     },
     {
      "t": "ex",
@@ -841,11 +840,11 @@
     },
     {
      "t": "h",
-     "text": "How often and when in the day"
+     "text": "Time words"
     },
     {
      "t": "p",
-     "html": "These words can stand first, last or after the verb. Their ending is fixed: <b>عَادَةً</b> is always said ʿādatan."
+     "html": "They can go first, last or after the verb, and they never change."
     },
     {
      "t": "table",
@@ -922,15 +921,15 @@
     },
     {
      "t": "p",
-     "html": "After <b>قَبْلَ</b> and <b>بَعْدَ</b> comes a noun in -i, as after any preposition. <b>ثُمَّ</b> (then) joins two actions in order."
+     "html": "After <b>قَبْلَ</b> (qabla) and <b>بَعْدَ</b> (baʿda) the noun ends in -i, as after any preposition. <b>ثُمَّ</b> (thumma) is then."
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> never لَيْسَ before these verbs: <b>لَا أَعْرِفُ</b>. Do not look for do: <b>هَلْ تَعْمَلُ؟</b> is do you work? In the morning is <b>فِي الصَّبَاحِ</b>, always with الْ."
+     "html": "I don't know is <b>لَا أَعْرِفُ</b> (lā aʿrif), never with لَيْسَ.<br>Do you work? is <b>هَلْ تَعْمَلُ؟</b> (hal taʿmal?). There is no word for do.<br>In the morning always has الْ: <b>فِي الصَّبَاحِ</b> (fī ṣ-ṣabāḥ)."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -974,11 +973,11 @@
     }
    ],
    "rules": [
-    "Not with a verb: لَا أَعْمَلُ",
-    "Not without a verb: لَيْسَ هُنَا",
-    "What: مَا before a noun, مَاذَا before a verb",
-    "Fixed words: دَائِمًا, عَادَةً, أَحْيَانًا, كُلَّ يَوْمٍ",
-    "قَبْلَ and بَعْدَ come before a noun with -i"
+    "I don't work: لَا أَعْمَلُ",
+    "He is not here: لَيْسَ هُنَا",
+    "What is this?: مَا هٰذَا؟ What do you study?: مَاذَا تَدْرُسُ؟",
+    "always, usually, sometimes: دَائِمًا, عَادَةً, أَحْيَانًا",
+    "before, after + noun with -i: قَبْلَ, بَعْدَ"
    ],
    "sets": [
     {
@@ -993,7 +992,7 @@
         "لَا أَنَا أَعْمَلُ"
        ],
        "answer": 1,
-       "why": "Not with a verb is لَا, right before the verb."
+       "why": "لَا goes right before the verb."
       },
       {
        "q": "What do you study? (to a man)",
@@ -1013,7 +1012,7 @@
         "فِي الْمَسَاءِ"
        ],
        "answer": 2,
-       "why": "Parts of the day take فِي."
+       "why": "In the evening = فِي الْمَسَاءِ."
       },
       {
        "q": "She always sleeps after work.",
@@ -1023,7 +1022,7 @@
         "تَنَامُ دَائِمًا قَبْلَ الْعَمَلِ"
        ],
        "answer": 0,
-       "why": "Always is دَائِمًا and after is بَعْدَ."
+       "why": "Always = دَائِمًا, after = بَعْدَ."
       },
       {
        "q": "The key is not here.",
@@ -1033,7 +1032,7 @@
         "الْمِفْتَاحُ لَيْسَ هُنَا"
        ],
        "answer": 2,
-       "why": "There is no verb, so لَيْسَ."
+       "why": "No verb, so لَيْسَ."
       },
       {
        "q": "When do you come back? (to a woman)",
@@ -1043,7 +1042,7 @@
         "مَاذَا تَرْجِعِينَ؟"
        ],
        "answer": 0,
-       "why": "When is مَتَى, and to a woman add ـِينَ."
+       "why": "When = مَتَى. To a woman, ـِينَ."
       },
       {
        "q": "He studies, then he sleeps.",
@@ -1053,7 +1052,7 @@
         "يَدْرُسُ، أَوْ يَنَامُ"
        ],
        "answer": 1,
-       "why": "ثُمَّ is then, and the first action comes first."
+       "why": "ثُمَّ = then."
       }
      ]
     },
@@ -1210,7 +1209,7 @@
         "anā lā afham",
         "ana la afhamu"
        ],
-       "why": "Not with a verb is لَا."
+       "why": "لَا goes before the verb."
       },
       {
        "en": "I always study in the evening.",
@@ -1245,7 +1244,7 @@
         "ana daiman adrus fi l-masa",
         "ana daiman adrus fi al-masa"
        ],
-       "why": "دَائِمًا can move, and parts of the day take فِي."
+       "why": "In the evening = فِي الْمَسَاءِ."
       },
       {
        "en": "When does she sleep?",
@@ -1261,7 +1260,7 @@
         "matā hiya tanām",
         "mata hiya tanamu"
        ],
-       "why": "No word for does."
+       "why": "There is no word for does."
       },
       {
        "en": "He does not live here now.",
@@ -1289,7 +1288,7 @@
         "la yaish huna l-an",
         "la yaish huna al-an"
        ],
-       "why": "لَا before the verb."
+       "why": "لَا goes before the verb."
       },
       {
        "en": "What do you study? (to a man)",
@@ -1327,7 +1326,7 @@
         "adhhab bada l-amal ila l-maqha",
         "adhhab bada al-amal ila al-maqha"
        ],
-       "why": "After is بَعْدَ, and the noun keeps its الْ."
+       "why": "After = بَعْدَ."
       },
       {
        "en": "She sometimes speaks with Hani.",
@@ -1352,7 +1351,7 @@
         "hiya tatakallamu maʿa Hānī aḥyānan",
         "hiya tatakallam maa hani ahyanan"
        ],
-       "why": "She is تَ, and أَحْيَانًا can move."
+       "why": "She = تَ, sometimes = أَحْيَانًا."
       }
      ]
     }
@@ -1362,7 +1361,7 @@
    "id": "a1-05-3",
    "title": "Reading a book: the object",
    "canDo": "Say what you read, eat, drink and open, and use it, him, her and me.",
-   "intro": "You will say what you read, eat, write and drink, and use words like him, it and me. The thing the action is done to comes after the verb. With the marks it ends in -a if it has الْ and in -an if it does not. You must type one part of this: -an is usually written on an extra alif, كِتَابًا. Him, her and me are endings joined to the verb.",
+   "intro": "Say what you read, eat, drink and open, and use it, him, her and me. The object (what you read or eat) ends in -a with الْ and in -an without. -an is usually written with an extra alif: كِتَابًا (kitāban).",
    "words": [
     {
      "x": "قَرَأَ، يَقْرَأُ",
@@ -1428,7 +1427,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "The thing you read: -a and -an"
+     "text": "The object: -a and -an"
     },
     {
      "t": "table",
@@ -1466,11 +1465,11 @@
     },
     {
      "t": "p",
-     "html": "The extra alif is part of the spelling even without vowel marks: كتابا. There is no alif after ة, and none after a ء that follows an alif: <b>كَلِمَةً</b>, <b>مَاءً</b>. At the end of a sentence you say <i>kitāban</i> in full, but <i>kalima</i>."
+     "html": "You write the extra alif even without vowel marks: كتابا. There is no alif after ة or after اء: <b>كَلِمَةً</b> (kalimatan), <b>مَاءً</b> (māʾan). Before a pause you still say <i>kitāban</i>, but <i>kalima</i>."
     },
     {
      "t": "p",
-     "html": "An adjective copies the ending: <b>أَقْرَأُ كِتَابًا قَدِيمًا</b>. The same -an comes after <b>لَيْسَ</b> when you describe something."
+     "html": "An adjective has the same ending: <b>أَقْرَأُ كِتَابًا قَدِيمًا</b> (aqraʾu kitāban qadīman), I'm reading an old book. An adjective after <b>لَيْسَ</b> (laysa) also has -an."
     },
     {
      "t": "ex",
@@ -1499,11 +1498,11 @@
     },
     {
      "t": "h",
-     "text": "Three verbs with a hamza"
+     "text": "Three verbs with hamza"
     },
     {
      "t": "p",
-     "html": "The sound ء sits inside read, eat and ask, so look at the I form and the form to a woman. Drink is there to compare."
+     "html": "Read, eat and ask have the letter ء. Its spelling changes, as in the I form of eat and the form to a woman. Drink has no ء."
     },
     {
      "t": "table",
@@ -1551,7 +1550,7 @@
     },
     {
      "t": "p",
-     "html": "Join the ending to the verb. They are the endings you know from my house, with one change: me is <b>ـنِي</b>."
+     "html": "Join the ending to the verb. The endings are the same as for my, your, his and her, except me: <b>ـنِي</b> (-nī)."
     },
     {
      "t": "table",
@@ -1608,11 +1607,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> <i>أَقْرَأُ كِتَاب</i> without its alif is a spelling mistake. No -an on a word with الْ. He knows me is <b>يَعْرِفُنِي</b>, not <i>يَعْرِفِي</i>. It is ـهُ for a masculine thing and ـهَا for a feminine one."
+     "html": "<i>أَقْرَأُ كِتَاب</i> is a spelling mistake: write <b>كِتَابًا</b> (kitāban). No -an on a word with الْ.<br>He knows me is <b>يَعْرِفُنِي</b> (yaʿrifunī), not <i>يَعْرِفِي</i>.<br>It is ـهُ (-hu) for a masculine thing and ـهَا (-hā) for a feminine one."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -1644,11 +1643,11 @@
     }
    ],
    "rules": [
-    "Object with الْ ends in -a, without الْ in -an",
-    "Type the alif of -an: كِتَابًا, شَايًا",
-    "No alif after ة or after اء: كَلِمَةً, مَاءً",
-    "After لَيْسَ a description ends in -an: لَيْسَ كَبِيرًا",
-    "me ـنِي, you ـكَ ـكِ, him ـهُ, her ـهَا on the verb"
+    "Object: -a with الْ, -an without",
+    "Write the alif: كِتَابًا, شَايًا",
+    "No alif after ة or اء: كَلِمَةً, مَاءً",
+    "not big: لَيْسَ كَبِيرًا",
+    "On a verb: me ـنِي, you ـكَ ـكِ, him ـهُ, her ـهَا"
    ],
    "sets": [
     {
@@ -1663,7 +1662,7 @@
         "أَقْرَأُ كِتَابِي"
        ],
        "answer": 0,
-       "why": "A book has no الْ, so -an on an alif."
+       "why": "A book: no الْ, so -an with an alif."
       },
       {
        "q": "He knows me.",
@@ -1673,7 +1672,7 @@
         "يَعْرِفُهُ"
        ],
        "answer": 1,
-       "why": "Me on a verb is ـنِي."
+       "why": "me = ـنِي."
       },
       {
        "q": "I am drinking a coffee. Which spelling is right?",
@@ -1683,7 +1682,7 @@
         "أَشْرَبُ قَهْوَةً"
        ],
        "answer": 2,
-       "why": "There is no alif after ة."
+       "why": "No alif after ة."
       },
       {
        "q": "Here is the box. I open it.",
@@ -1696,14 +1695,14 @@
        "why": "صُنْدُوق is masculine, so ـهُ."
       },
       {
-       "q": "Which ending do you read on the book in أَقْرَأُ الْكِتَابَ?",
+       "q": "I am reading the book.",
        "options": [
-        "-a",
-        "-i",
-        "-u"
+        "أَقْرَأُ كِتَابًا",
+        "أَقْرَأُ الْكِتَابًا",
+        "أَقْرَأُ الْكِتَابَ"
        ],
-       "answer": 0,
-       "why": "It is what I read, and it has الْ, so -a."
+       "answer": 2,
+       "why": "With الْ the object ends in -a, with no alif."
       },
       {
        "q": "The flat is not big.",
@@ -1723,7 +1722,7 @@
         "أَسْأَلُهَا"
        ],
        "answer": 2,
-       "why": "I is أَ and her is ـهَا."
+       "why": "I = أَ, her = ـهَا."
       },
       {
        "q": "What are you eating? (to a woman)",
@@ -1745,7 +1744,7 @@
        "q": "أَشْرَبُ ___ فِي الصَّبَاحِ.",
        "x": "شَايًا",
        "en": "I drink tea in the morning.",
-       "why": "Without الْ the object is -an on an alif.",
+       "why": "No الْ, so -an with an alif.",
        "tr": "shāyan",
        "alts": [
         "الشَّايَ",
@@ -1760,7 +1759,7 @@
        "q": "تَكْتُبُ سَلْمَى ___ جَدِيدَةً.",
        "x": "كَلِمَةً",
        "en": "Salma writes a new word.",
-       "why": "After ة there is no alif.",
+       "why": "No alif after ة.",
        "tr": "kalimatan",
        "alts": [
         "kalima",
@@ -1771,7 +1770,7 @@
        "q": "يَقْرَأُ سَامِي ___ قَدِيمًا.",
        "x": "كِتَابًا",
        "en": "Sami is reading an old book.",
-       "why": "Without الْ the object is -an on an alif.",
+       "why": "No الْ, so -an with an alif.",
        "tr": "kitāban",
        "alts": [
         "kitāban"
@@ -1781,7 +1780,7 @@
        "q": "نَعَمْ، ___.",
        "x": "أَعْرِفُهَا",
        "en": "Yes, I know her.",
-       "why": "Her on a verb is ـهَا.",
+       "why": "her = ـهَا.",
        "tr": "aʿrifuhā",
        "alts": [
         "أَنَا أَعْرِفُهَا",
@@ -1793,7 +1792,7 @@
        "q": "الْبَيْتُ لَيْسَ ___.",
        "x": "كَبِيرًا",
        "en": "The house is not big.",
-       "why": "After لَيْسَ a description ends in -an, on an alif.",
+       "why": "After لَيْسَ the adjective ends in -an.",
        "tr": "kabīran",
        "alts": [
         "kabīran"
@@ -1813,7 +1812,7 @@
        "q": "أَنَا لَا أَعْرِفُ مُوسَى. هَانِي ___.",
        "x": "يَعْرِفُهُ",
        "en": "I do not know Musa. Hani knows him.",
-       "why": "Him on a verb is ـهُ.",
+       "why": "him = ـهُ.",
        "tr": "yaʿrifuhu",
        "alts": [
         "yaʿrifuhu"
@@ -1823,7 +1822,7 @@
        "q": "تَأْكُلُ دِينَا ___ بَعْدَ الْعَمَلِ.",
        "x": "خُبْزًا",
        "en": "Dina eats bread after work.",
-       "why": "Without الْ the object is -an on an alif.",
+       "why": "No الْ, so -an with an alif.",
        "tr": "khubzan",
        "alts": [
         "الْخُبْزَ",
@@ -1888,7 +1887,7 @@
         "hiya tashrab al-qahwa fi s-sabah",
         "hiya tashrab al-qahwa fi as-sabah"
        ],
-       "why": "She is تَ, and there is no alif after ة."
+       "why": "She = تَ. No alif after ة."
       },
       {
        "en": "I know him.",
@@ -1899,7 +1898,7 @@
         "aʿrifuhu",
         "anā aʿrifuhu"
        ],
-       "why": "Him on a verb is ـهُ."
+       "why": "him = ـهُ."
       },
       {
        "en": "He is writing a letter.",
@@ -1914,7 +1913,7 @@
         "huwa yaktubu risalatan",
         "huwa yaktub risala"
        ],
-       "why": "He is يَ, and there is no alif after ة."
+       "why": "He = يَ. No alif after ة."
       },
       {
        "en": "The house is not new.",
@@ -1928,7 +1927,7 @@
         "laysa l-bayt jadidan",
         "laysa al-bayt jadidan"
        ],
-       "why": "After لَيْسَ the description ends in -an, on an alif."
+       "why": "After لَيْسَ the adjective ends in -an."
       },
       {
        "en": "Do you eat bread? (to a woman)",
@@ -1965,7 +1964,7 @@
         "sami yaftahu l-baba",
         "sami yaftah al-bab"
        ],
-       "why": "The door has الْ, so no alif at the end."
+       "why": "With الْ, so no alif at the end."
       },
       {
        "en": "She does not know me.",
@@ -1976,7 +1975,7 @@
         "lā taʿrifunī",
         "hiya lā taʿrifunī"
        ],
-       "why": "لَا before the verb, and me is ـنِي."
+       "why": "لَا before the verb, me = ـنِي."
       }
      ]
     },

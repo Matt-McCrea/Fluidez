@@ -1,0 +1,4941 @@
+{
+ "nt-consistencia-resistencia-b2": {
+  "id": "nt-consistencia-resistencia-b2",
+  "title": "Dense, fragile or tough",
+  "canDo": "describe how dense, fragile or resistant something is",
+  "intro": "Words for how hard, thick, fragile or tough something is. Resistente and resistencia take a: resistente al agua (water resistant).",
+  "words": [
+   {
+    "x": "denso",
+    "en": "dense, thick"
+   },
+   {
+    "x": "frágil",
+    "en": "fragile"
+   },
+   {
+    "x": "resistente a",
+    "en": "resistant to"
+   },
+   {
+    "x": "la dureza",
+    "en": "the hardness"
+   },
+   {
+    "x": "indestructible",
+    "en": "indestructible"
+   },
+   {
+    "x": "derramarse",
+    "en": "to spill"
+   },
+   {
+    "x": "la resistencia",
+    "en": "the resistance"
+   },
+   {
+    "x": "el cristal",
+    "en": "the crystal, fine glass"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Adjective and noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>frágil, la fragilidad</i>: fragile, fragility",
+     "<i>duro, la dureza</i>: hard, hardness",
+     "<i>denso, la densidad</i>: dense, density",
+     "<i>elástico, la elasticidad</i>: stretchy, stretch",
+     "<i>flexible, la flexibilidad</i>: flexible, flexibility",
+     "<i>rígido, la rigidez</i>: rigid, rigidity",
+     "<i>blando</i>: soft"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Resist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>resistente a</i>: resistant to. <i>resistente al agua</i>, water resistant",
+     "<i>la resistencia a</i>: resistance to. <i>la resistencia al calor</i>, heat resistance",
+     "<i>la resistencia de</i> + material: the strength of. <i>la resistencia del acero</i>, the strength of steel",
+     "<i>muy resistente</i>: very tough, hard-wearing",
+     "<i>resistir, aguantar</i> (no preposition): to withstand. <i>Este material resiste temperaturas extremas</i>, This material withstands extreme temperatures.",
+     "<i>a prueba de agua</i>: waterproof"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Liquids and sauces"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>espeso</i>: thick. <i>una salsa espesa</i>, a thick sauce",
+     "<i>denso</i>: dense, thick. <i>un aceite denso</i>, a thick oil",
+     "<i>fluido</i>: runny",
+     "<i>aguado</i>: watery"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La principal característica de este modelo es su resistencia al agua.",
+      "en": "The main feature of this model is its water resistance."
+     },
+     {
+      "x": "La dureza del diamante lo hace casi indestructible.",
+      "en": "The diamond's hardness makes it almost indestructible."
+     },
+     {
+      "x": "Es un aceite denso, casi no se derrama.",
+      "en": "It's a dense oil, it barely spills."
+     },
+     {
+      "x": "El cristal es precioso pero muy frágil.",
+      "en": "Crystal is beautiful but very fragile."
+     },
+     {
+      "x": "La tela tiene buena elasticidad.",
+      "en": "The fabric has good stretch."
+     },
+     {
+      "x": "El puente resistió el terremoto sin daños.",
+      "en": "The bridge withstood the earthquake without damage."
+     },
+     {
+      "x": "La salsa quedó demasiado espesa.",
+      "en": "The sauce turned out too thick."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "hard, hardness: duro, la dureza",
+   "water resistant: resistente al agua",
+   "waterproof: a prueba de agua",
+   "to withstand: resistir, aguantar (no preposition)",
+   "thick, runny: espeso, fluido"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is the backpack's fabric good against?",
+      "options": [
+       "Water and wear",
+       "Heat",
+       "Cold"
+      ],
+      "answer": 0,
+      "x": "Tela resistente al agua y al desgaste.",
+      "why": "Resistente a = resistant to."
+     },
+     {
+      "q": "Which part bends?",
+      "options": [
+       "The base",
+       "The sides",
+       "Neither of them"
+      ],
+      "answer": 1,
+      "x": "La base es rígida, pero los lados son flexibles.",
+      "why": "Flexible = it bends. Rígido = it doesn't."
+     },
+     {
+      "q": "Why be careful with the lid?",
+      "options": [
+       "It's heavy",
+       "It's hot to touch",
+       "It's made of glass"
+      ],
+      "answer": 2,
+      "x": "La tapa es de vidrio, así que es más frágil.",
+      "why": "Es de vidrio = it's made of glass."
+     },
+     {
+      "q": "What does the customer want to know?",
+      "options": [
+       "What it costs",
+       "If it's waterproof",
+       "What colours it comes in"
+      ],
+      "answer": 1,
+      "x": "¿Es a prueba de agua o solo resistente a la lluvia?",
+      "why": "A prueba de agua = waterproof."
+     },
+     {
+      "q": "How did the sauce turn out?",
+      "options": [
+       "Too thick",
+       "Too runny",
+       "Too salty"
+      ],
+      "answer": 0,
+      "x": "La salsa quedó demasiado espesa.",
+      "why": "Espesa = thick."
+     },
+     {
+      "q": "What happened to the bridge?",
+      "options": [
+       "It collapsed in the end",
+       "Nothing, it held",
+       "It had to be closed"
+      ],
+      "answer": 1,
+      "x": "El puente resistió el terremoto sin daños.",
+      "why": "Resistió = it withstood."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's water-resistant.",
+      "x": "Es resistente al agua."
+     },
+     {
+      "en": "This material withstands extreme temperatures.",
+      "x": "Este material resiste temperaturas extremas.",
+      "alts": [
+       "Este material [resiste|aguanta] temperaturas extremas."
+      ]
+     },
+     {
+      "en": "Glass is very fragile.",
+      "x": "El vidrio es muy frágil."
+     },
+     {
+      "en": "The fabric has good stretch.",
+      "x": "La tela tiene buena elasticidad."
+     },
+     {
+      "en": "The sauce turned out too thick.",
+      "x": "La salsa quedó demasiado espesa.",
+      "alts": [
+       "La salsa quedó muy espesa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The main feature of this model is its water resistance.",
+      "x": "La principal característica de este modelo es su resistencia al agua.",
+      "alts": [
+       "La característica principal de este modelo es su resistencia al agua."
+      ]
+     },
+     {
+      "en": "The diamond's hardness makes it almost indestructible.",
+      "x": "La dureza del diamante lo hace casi indestructible."
+     },
+     {
+      "en": "Is it waterproof?",
+      "x": "¿Es a prueba de agua?",
+      "alts": [
+       "¿Es impermeable?"
+      ]
+     },
+     {
+      "en": "It's a dense oil; it hardly spills.",
+      "x": "Es un aceite denso; casi no se derrama.",
+      "alts": [
+       "Es un aceite [denso|espeso][;|,|.] casi no se [derrama|riega]."
+      ]
+     },
+     {
+      "en": "The base is rigid, but the sides are flexible. The fabric is resistant to rain. It's not waterproof, though.",
+      "x": "La base es rígida, pero los lados son flexibles. La tela es resistente a la lluvia. Eso sí, no es a prueba de agua.",
+      "alts": [
+       "La base es rígida, pero los lados son flexibles. La tela es resistente a la lluvia. [Eso sí|Pero], no es a prueba de agua."
+      ]
+     },
+     {
+      "en": "The bridge withstood the earthquake.",
+      "x": "El puente resistió el terremoto.",
+      "alts": [
+       "El puente [resistió|aguantó] el terremoto."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe something tough that you own: a bag, a phone case, a pair of boots. Say what it resists, which part is rigid or flexible, and what it can't take.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "resistentes? a(l)? |resistencia a(l)? |a prueba de",
+        "label": "what it resists: resistente al agua"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "rígido",
+         "rígida",
+         "flexible",
+         "flexibles",
+         "frágil",
+         "duro",
+         "dura",
+         "blando",
+         "blanda",
+         "elástico",
+         "elástica"
+        ],
+        "label": "what it's like: rígido, flexible, frágil"
+       },
+       {
+        "type": "regex",
+        "pattern": "resist(e|en|ió|io)|aguant(a|an|ó|o)",
+        "label": "what it can or can't take: resiste, aguanta"
+       }
+      ],
+      "model": "Mis botas de montaña son resistentes al agua y al barro. La suela es rígida, pero la parte de arriba es flexible. Aguantan muy bien el frío del páramo, aunque no resisten el fuego."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"water resistant\": resistente ___ agua.",
+      "options": [
+       "del",
+       "al",
+       "con el"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "The sauce is like water. Which word?",
+      "options": [
+       "espesa",
+       "aguada",
+       "rígida"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Consistencia y resistencia: denso, frágil, resistente a",
+  "_test": [
+   [
+    "What is the backpack's fabric good against?|Water and wear|Heat and nothing else|Nothing",
+    {
+     "q": "What is the backpack's fabric good against?",
+     "options": [
+      "Water and wear",
+      "Heat",
+      "Cold"
+     ],
+     "answer": 0,
+     "x": "Tela resistente al agua y al desgaste.",
+     "why": "Resistente a = resistant to."
+    }
+   ],
+   [
+    "Which part bends?|The base|The sides, not the base|Neither of them bends",
+    {
+     "q": "Which part bends?",
+     "options": [
+      "The base",
+      "The sides",
+      "Neither of them"
+     ],
+     "answer": 1,
+     "x": "La base es rígida, pero los lados son flexibles.",
+     "why": "Flexible = it bends. Rígido = it doesn't."
+    }
+   ],
+   [
+    "Why be careful with the lid?|It's heavy|It's hot to touch|It breaks quite easily",
+    {
+     "q": "Why be careful with the lid?",
+     "options": [
+      "It's heavy",
+      "It's hot to touch",
+      "It's made of glass"
+     ],
+     "answer": 2,
+     "x": "La tapa es de vidrio, así que es más frágil.",
+     "why": "Es de vidrio = it's made of glass."
+    }
+   ],
+   [
+    "What is the customer asking?|Its price, in pesos|How fully it keeps water out|What colours it comes in, if several",
+    {
+     "q": "What does the customer want to know?",
+     "options": [
+      "What it costs",
+      "If it's waterproof",
+      "What colours it comes in"
+     ],
+     "answer": 1,
+     "x": "¿Es a prueba de agua o solo resistente a la lluvia?",
+     "why": "A prueba de agua = waterproof."
+    }
+   ],
+   [
+    "How did the sauce turn out?|Too thick|Too runny|Too salty",
+    {
+     "q": "How did the sauce turn out?",
+     "options": [
+      "Too thick",
+      "Too runny",
+      "Too salty"
+     ],
+     "answer": 0,
+     "x": "La salsa quedó demasiado espesa.",
+     "why": "Espesa = thick."
+    }
+   ],
+   [
+    "What did the bridge do?|It collapsed in the end|It held up fine, no damage at all|It shook",
+    {
+     "q": "What happened to the bridge?",
+     "options": [
+      "It collapsed in the end",
+      "Nothing, it held",
+      "It had to be closed"
+     ],
+     "answer": 1,
+     "x": "El puente resistió el terremoto sin daños.",
+     "why": "Resistió = it withstood."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe something tough that you own: a bag, a phone case, a pair of boots. Say what it resists, which part is rigid or flexible, and what it can't take.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "resistentes? a(l)? |resistencia a(l)? |a prueba de",
+       "label": "what it resists: resistente al agua"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "rígido",
+        "rígida",
+        "flexible",
+        "flexibles",
+        "frágil",
+        "duro",
+        "dura",
+        "blando",
+        "blanda",
+        "elástico",
+        "elástica"
+       ],
+       "label": "what it's like: rígido, flexible, frágil"
+      },
+      {
+       "type": "regex",
+       "pattern": "resist(e|en|ió|io)|aguant(a|an|ó|o)",
+       "label": "what it can or can't take: resiste, aguanta"
+      }
+     ],
+     "model": "Mis botas de montaña son resistentes al agua y al barro. La suela es rígida, pero la parte de arriba es flexible. Aguantan muy bien el frío del páramo, aunque no resisten el fuego."
+    }
+   ],
+   [
+    "¿Qué preposición introduce lo que se resiste tras \"resistencia/resistente\"?|de|a|con",
+    {
+     "q": "\"water resistant\": resistente ___ agua.",
+     "options": [
+      "del",
+      "al",
+      "con el"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál describe una ESCALA de consistencia de líquidos?|duro/blando|denso/fluido|frágil/resistente",
+    {
+     "q": "The sauce is like water. Which word?",
+     "options": [
+      "espesa",
+      "aguada",
+      "rígida"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-textura-acabado-b2": {
+  "id": "nt-textura-acabado-b2",
+  "title": "Texture and finish: rough, smooth, creased",
+  "canDo": "describe texture and finish: rough, creased, a coat of paint",
+  "intro": "Words for how a surface feels, and for what is put on it: paint, varnish, gold.",
+  "words": [
+   {
+    "x": "áspero",
+    "en": "rough"
+   },
+   {
+    "x": "suave",
+    "en": "smooth, soft"
+   },
+   {
+    "x": "arrugado",
+    "en": "wrinkled, creased"
+   },
+   {
+    "x": "peludo",
+    "en": "furry, hairy"
+   },
+   {
+    "x": "una mano de pintura",
+    "en": "a coat of paint"
+   },
+   {
+    "x": "plastificar",
+    "en": "to laminate"
+   },
+   {
+    "x": "la fachada",
+    "en": "the façade"
+   },
+   {
+    "x": "la tela",
+    "en": "the fabric"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Texture"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>áspero</i>: rough",
+     "<i>liso</i>: smooth",
+     "<i>suave</i>: soft, smooth",
+     "<i>rugoso</i>: rough, uneven",
+     "<i>sedoso</i>: silky",
+     "<i>pegajoso</i>: sticky",
+     "<i>peludo</i>: furry, hairy",
+     "<i>arrugado</i>: creased, wrinkled",
+     "<i>al tacto</i>: to the touch. <i>suave al tacto</i>, soft to the touch",
+     "<i>comprobar la textura</i>: to check the texture"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Finish"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una mano de pintura</i>: a coat of paint. <i>dos manos</i>, two coats",
+     "<i>una capa de barniz</i>: a layer of varnish. <i>Capa</i> is for any layer.",
+     "<i>mate</i>: matt",
+     "<i>brillante</i>: shiny, glossy",
+     "<i>bañado en oro, en plata, en bronce</i>: gold-plated, silver-plated, bronze-plated",
+     "<i>plastificar</i>: to laminate",
+     "<i>impermeabilizar</i>: to waterproof"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Un abrigo de pintura</i> is wrong. <i>Abrigo</i> is a coat you wear: <i>una mano de pintura.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La tela estaba toda arrugada.",
+      "en": "The fabric was all wrinkled."
+     },
+     {
+      "x": "Es un animal muy peludo.",
+      "en": "It's a very furry animal."
+     },
+     {
+      "x": "Le dieron una mano de pintura a la fachada.",
+      "en": "They gave the façade a coat of paint."
+     },
+     {
+      "x": "Plastificaron el carnet para que durara más.",
+      "en": "They laminated the ID card so it would last longer."
+     },
+     {
+      "x": "El anillo está bañado en oro.",
+      "en": "The ring is gold-plated."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tocó la tela para comprobar la textura.",
+      "en": "He touched the fabric to check the texture."
+     },
+     {
+      "x": "Impermeabilizaron el tejado antes del invierno.",
+      "en": "They waterproofed the roof before winter."
+     },
+     {
+      "x": "La medalla está bañada en plata.",
+      "en": "The medal is silver-plated."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "rough, soft, creased: áspero, suave, arrugado",
+   "to the touch: al tacto",
+   "a coat of paint: una mano de pintura",
+   "a layer of varnish: una capa de barniz",
+   "gold-plated: bañado en oro"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How did the wood feel at first?",
+      "options": [
+       "Smooth",
+       "Rough",
+       "Sticky"
+      ],
+      "answer": 1,
+      "x": "La madera estaba áspera y llena de manchas.",
+      "why": "Áspera = rough."
+     },
+     {
+      "q": "How many coats of paint did it get?",
+      "options": [
+       "Two",
+       "One",
+       "Three"
+      ],
+      "answer": 0,
+      "x": "Le dimos dos manos de pintura blanca.",
+      "why": "Una mano de pintura = a coat of paint."
+     },
+     {
+      "q": "How does it feel now?",
+      "options": [
+       "Rough",
+       "Wet",
+       "Smooth and soft"
+      ],
+      "answer": 2,
+      "x": "La dejamos lisa y suave al tacto.",
+      "why": "Lisa y suave = smooth and soft. Al tacto = to the touch."
+     },
+     {
+      "q": "What are the handles like?",
+      "options": [
+       "Solid bronze",
+       "Bronze-plated",
+       "Painted brown"
+      ],
+      "answer": 1,
+      "x": "Las manijas están bañadas en bronce.",
+      "why": "Bañado en = plated with."
+     },
+     {
+      "q": "What finish does the varnish give?",
+      "options": [
+       "Matt",
+       "Glossy",
+       "Transparent"
+      ],
+      "answer": 0,
+      "x": "Una capa de barniz mate.",
+      "why": "Mate = matt. Glossy is brillante."
+     },
+     {
+      "q": "What does the shirt need?",
+      "options": [
+       "Ironing",
+       "Washing",
+       "Mending"
+      ],
+      "answer": 0,
+      "x": "La camisa salió toda arrugada de la maleta.",
+      "why": "Arrugada = creased."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The fabric was all creased.",
+      "x": "La tela estaba toda arrugada."
+     },
+     {
+      "en": "They gave the façade a coat of paint.",
+      "x": "Le dieron una mano de pintura a la fachada.",
+      "alts": [
+       "Le dieron a la fachada una mano de pintura."
+      ]
+     },
+     {
+      "en": "It's soft to the touch.",
+      "x": "Es suave al tacto."
+     },
+     {
+      "en": "The ring is gold-plated.",
+      "x": "El anillo está bañado en oro."
+     },
+     {
+      "en": "They laminated the ID card so it would last longer.",
+      "x": "Plastificaron el carné para que durara más.",
+      "alts": [
+       "[Plastificaron|Laminaron] el carné para que durara más."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The wood is rough to the touch.",
+      "x": "La madera es áspera al tacto."
+     },
+     {
+      "en": "He touched the fabric to check the texture.",
+      "x": "Tocó la tela para comprobar la textura.",
+      "alts": [
+       "Tocó la tela para [comprobar|revisar|sentir] la textura."
+      ]
+     },
+     {
+      "en": "They waterproofed the roof before the rainy season.",
+      "x": "Impermeabilizaron el techo antes de la temporada de lluvias."
+     },
+     {
+      "en": "The medal is silver-plated.",
+      "x": "La medalla está bañada en plata."
+     },
+     {
+      "en": "First we sanded the table until it was smooth. Then we gave it two coats of paint. Finally, a layer of matte varnish.",
+      "x": "Primero lijamos la mesa hasta dejarla lisa. Después le dimos dos manos de pintura. Por último, una capa de barniz mate.",
+      "alts": [
+       "Primero lijamos la mesa hasta dejarla lisa. [Después|Luego] le dimos dos manos de pintura. [Por último|Al final|Finalmente], una capa de barniz mate."
+      ]
+     },
+     {
+      "en": "It's a very furry animal.",
+      "x": "Es un animal muy peludo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a piece of furniture or clothing you've fixed, painted or looked after: how it felt before and after, and what finish it has now.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "áspero",
+         "áspera",
+         "liso",
+         "lisa",
+         "suave",
+         "rugoso",
+         "rugosa",
+         "sedoso",
+         "sedosa",
+         "pegajoso",
+         "pegajosa",
+         "arrugado",
+         "arrugada"
+        ],
+        "label": "how it feels: áspero, liso, suave"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al tacto"
+        ],
+        "label": "al tacto"
+       },
+       {
+        "type": "regex",
+        "pattern": "(una|dos|tres) manos? de|una capa de|capas de|bañad[oa]",
+        "label": "a finish: una mano de pintura, una capa de"
+       }
+      ],
+      "model": "Mi abuela me regaló una silla vieja de madera. Estaba áspera al tacto y tenía la pintura pelada. La lijé un fin de semana entero hasta dejarla lisa. Después le di dos manos de pintura verde y una capa de barniz brillante."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"a coat of paint\": ___ de pintura.",
+      "options": [
+       "un abrigo",
+       "una mano",
+       "una chaqueta"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your roof leaks. What do you need to do?",
+      "options": [
+       "Plastificarlo.",
+       "Impermeabilizarlo.",
+       "Teñirlo."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Textura y acabado: áspero, arrugado, una mano de pintura",
+  "_test": [
+   [
+    "How did the wood feel at first?|Smooth and silky|Rough to the touch, stained|Sticky with old glue",
+    {
+     "q": "How did the wood feel at first?",
+     "options": [
+      "Smooth",
+      "Rough",
+      "Sticky"
+     ],
+     "answer": 1,
+     "x": "La madera estaba áspera y llena de manchas.",
+     "why": "Áspera = rough."
+    }
+   ],
+   [
+    "How many coats of paint did it get?|Two coats of white paint|Two people|Two different colours",
+    {
+     "q": "How many coats of paint did it get?",
+     "options": [
+      "Two",
+      "One",
+      "Three"
+     ],
+     "answer": 0,
+     "x": "Le dimos dos manos de pintura blanca.",
+     "why": "Una mano de pintura = a coat of paint."
+    }
+   ],
+   [
+    "What does suave al tacto tell you?|How it looks from afar|Smell|How it feels to the touch",
+    {
+     "q": "How does it feel now?",
+     "options": [
+      "Rough",
+      "Wet",
+      "Smooth and soft"
+     ],
+     "answer": 2,
+     "x": "La dejamos lisa y suave al tacto.",
+     "why": "Lisa y suave = smooth and soft. Al tacto = to the touch."
+    }
+   ],
+   [
+    "What are the handles?|Solid bronze all through|Coated in a layer of bronze|Painted",
+    {
+     "q": "What are the handles like?",
+     "options": [
+      "Solid bronze",
+      "Bronze-plated",
+      "Painted brown"
+     ],
+     "answer": 1,
+     "x": "Las manijas están bañadas en bronce.",
+     "why": "Bañado en = plated with."
+    }
+   ],
+   [
+    "What finish does the varnish give?|Matte|Glossy and shiny|Wet",
+    {
+     "q": "What finish does the varnish give?",
+     "options": [
+      "Matt",
+      "Glossy",
+      "Transparent"
+     ],
+     "answer": 0,
+     "x": "Una capa de barniz mate.",
+     "why": "Mate = matt. Glossy is brillante."
+    }
+   ],
+   [
+    "What does the shirt need?|An iron|A wash in cold water|Sewing",
+    {
+     "q": "What does the shirt need?",
+     "options": [
+      "Ironing",
+      "Washing",
+      "Mending"
+     ],
+     "answer": 0,
+     "x": "La camisa salió toda arrugada de la maleta.",
+     "why": "Arrugada = creased."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a piece of furniture or clothing you've fixed, painted or looked after: how it felt before and after, and what finish it has now.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "áspero",
+        "áspera",
+        "liso",
+        "lisa",
+        "suave",
+        "rugoso",
+        "rugosa",
+        "sedoso",
+        "sedosa",
+        "pegajoso",
+        "pegajosa",
+        "arrugado",
+        "arrugada"
+       ],
+       "label": "how it feels: áspero, liso, suave"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al tacto"
+       ],
+       "label": "al tacto"
+      },
+      {
+       "type": "regex",
+       "pattern": "(una|dos|tres) manos? de|una capa de|capas de|bañad[oa]",
+       "label": "a finish: una mano de pintura, una capa de"
+      }
+     ],
+     "model": "Mi abuela me regaló una silla vieja de madera. Estaba áspera al tacto y tenía la pintura pelada. La lijé un fin de semana entero hasta dejarla lisa. Después le di dos manos de pintura verde y una capa de barniz brillante."
+    }
+   ],
+   [
+    "¿Qué palabra se usa para \"una capa de pintura\"?|abrigo|mano|chaqueta",
+    {
+     "q": "\"a coat of paint\": ___ de pintura.",
+     "options": [
+      "un abrigo",
+      "una mano",
+      "una chaqueta"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué verbo describe hacer algo resistente al agua?|plastificar|impermeabilizar|teñir",
+    {
+     "q": "Your roof leaks. What do you need to do?",
+     "options": [
+      "Plastificarlo.",
+      "Impermeabilizarlo.",
+      "Teñirlo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-materia-b2": {
+  "id": "nt-materia-b2",
+  "title": "Saying what something is made of",
+  "canDo": "say what something is manufactured with and what it contains",
+  "intro": "Use ser de for what something is made of, estar hecho de or estar fabricado con for materials, and contener for ingredients.",
+  "words": [
+   {
+    "x": "estar fabricado con",
+    "en": "to be made from"
+   },
+   {
+    "x": "contener",
+    "en": "to contain"
+   },
+   {
+    "x": "el ingrediente",
+    "en": "the ingredient"
+   },
+   {
+    "x": "la mezcla",
+    "en": "the blend, the mixture"
+   },
+   {
+    "x": "el algodón",
+    "en": "the cotton"
+   },
+   {
+    "x": "el bronce",
+    "en": "the bronze"
+   },
+   {
+    "x": "la cera",
+    "en": "the wax"
+   },
+   {
+    "x": "la avena",
+    "en": "the oats"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Made of"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser de</b> + material, no article: <i>Los cables son de cobre</i>, The cables are copper.",
+     "<b>estar hecho de</b>: to be made of. <i>La base está hecha de mármol</i>, The base is made of marble.",
+     "<b>estar fabricado con</b>: to be made from, common on labels",
+     "<b>estar relleno de</b>: to be filled with",
+     "<i>¿De qué es?</i>: What is it made of?"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Hecho, fabricado</i> and <i>relleno</i> agree: <i>La ruana está fabricada con lana virgen</i>, The ruana is made from pure new wool."
+   },
+   {
+    "t": "h",
+    "text": "Contains"
+   },
+   {
+    "t": "p",
+    "html": "<b>contener</b>, for ingredients: <i>El jabón contiene glicerina</i>, The soap contains glycerine."
+   },
+   {
+    "t": "h",
+    "text": "Materials"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el bronce, el cobre, el plomo, la plata</i>: bronze, copper, lead, silver (in Colombia <i>plata</i> is also money)",
+     "<i>el mármol, el cemento, el ladrillo</i>: marble, cement, brick",
+     "<i>la cerámica, el barro</i>: ceramic, clay",
+     "<i>el algodón, la lana, la licra</i>: cotton, wool, lycra",
+     "<i>la cera, las plumas</i>: wax, feathers",
+     "<i>la materia prima</i>: raw material"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La estatua es hecha de bronce</i> is wrong: <i>está hecha de bronce</i> or <i>es de bronce.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Está fabricado con una mezcla de algodón y licra.",
+      "en": "It's made from a blend of cotton and lycra."
+     },
+     {
+      "x": "Esta crema contiene manzanilla y avena.",
+      "en": "This cream contains chamomile and oats."
+     },
+     {
+      "x": "La estatua es de bronce.",
+      "en": "The statue is bronze."
+     },
+     {
+      "x": "Una vela de cera pura dura más.",
+      "en": "A pure wax candle lasts longer."
+     },
+     {
+      "x": "El edredón está relleno de plumas.",
+      "en": "The duvet is filled with feathers."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los cables son de cobre.",
+      "en": "The cables are copper."
+     },
+     {
+      "x": "El jabón contiene glicerina.",
+      "en": "The soap contains glycerin."
+     },
+     {
+      "x": "Esta pieza es de cerámica, no de plástico.",
+      "en": "This piece is ceramic, not plastic."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It's bronze: Es de bronce.",
+   "made of: estar hecho de",
+   "made from: estar fabricado con",
+   "contains: contener",
+   "filled with: estar relleno de"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What are the mugs made of?",
+      "options": [
+       "Plastic",
+       "Ceramic",
+       "Glass"
+      ],
+      "answer": 1,
+      "x": "Estas tazas son de cerámica, no de plástico.",
+      "why": "Ser de + material."
+     },
+     {
+      "q": "What is in the soap?",
+      "options": [
+       "Honey and oats",
+       "Wax and glycerine",
+       "Honey and wax"
+      ],
+      "answer": 0,
+      "x": "El jabón artesanal contiene miel y avena.",
+      "why": "Contiene = it contains."
+     },
+     {
+      "q": "What is the ruana made from?",
+      "options": [
+       "Cotton",
+       "Leather",
+       "Wool"
+      ],
+      "answer": 2,
+      "x": "La ruana está fabricada con lana virgen.",
+      "why": "Lana = wool."
+     },
+     {
+      "q": "What is the chain made of?",
+      "options": [
+       "Silver",
+       "Money",
+       "Plastic"
+      ],
+      "answer": 0,
+      "x": "La cadena es de plata.",
+      "why": "Es de plata = it's silver."
+     },
+     {
+      "q": "What is the pot made of?",
+      "options": [
+       "Cast iron",
+       "Clay",
+       "Tin"
+      ],
+      "answer": 1,
+      "x": "Olla de barro hecha a mano en Ráquira.",
+      "why": "Barro = clay."
+     },
+     {
+      "q": "What is the statue's base made of?",
+      "options": [
+       "Bronze",
+       "Tin",
+       "Marble"
+      ],
+      "answer": 2,
+      "x": "La estatua es de bronce, pero la base está hecha de mármol.",
+      "why": "Está hecha de mármol = it's made of marble."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The statue is bronze.",
+      "x": "La estatua es de bronce."
+     },
+     {
+      "en": "This cream contains chamomile and oats.",
+      "x": "Esta crema contiene manzanilla y avena."
+     },
+     {
+      "en": "What's this bag made of?",
+      "x": "¿De qué es este bolso?",
+      "alts": [
+       "¿De qué está hecho este bolso?",
+       "¿De qué material es este bolso?"
+      ]
+     },
+     {
+      "en": "It's made from a blend of cotton and lycra.",
+      "x": "Está fabricado con una mezcla de algodón y licra.",
+      "alts": [
+       "Está [fabricado|hecho] con una mezcla de algodón y licra.",
+       "Está hecho de una mezcla de algodón y licra."
+      ]
+     },
+     {
+      "en": "The duvet is filled with feathers.",
+      "x": "El edredón está relleno de plumas.",
+      "alts": [
+       "El edredón está relleno con plumas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The cables are copper.",
+      "x": "Los cables son de cobre."
+     },
+     {
+      "en": "This piece is ceramic, not plastic.",
+      "x": "Esta pieza es de cerámica, no de plástico."
+     },
+     {
+      "en": "The soap contains glycerine.",
+      "x": "El jabón contiene glicerina."
+     },
+     {
+      "en": "A wool sweater and leather boots.",
+      "x": "Un suéter de lana y unas botas de cuero.",
+      "alts": [
+       "Un saco de lana y unas botas de cuero."
+      ]
+     },
+     {
+      "en": "The pot is made of clay. The mugs are ceramic. And the soap contains honey, not chemicals.",
+      "x": "La olla es de barro. Las tazas son de cerámica. Y el jabón contiene miel, no químicos.",
+      "alts": [
+       "La olla es de barro. Las tazas son de cerámica. Y el jabón contiene miel, no [químicos|productos químicos]."
+      ]
+     },
+     {
+      "en": "Cotton is the raw material for this fabric.",
+      "x": "El algodón es la materia prima de esta tela."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe three things in your home: what each one is made of, and what one of them contains.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(es|son) de [a-záéíóúñ]+",
+        "label": "what it's made of: es de madera"
+       },
+       {
+        "type": "regex",
+        "pattern": "contien(e|en)",
+        "label": "what it contains: contiene"
+       },
+       {
+        "type": "regex",
+        "pattern": "(fabricad|hech)[oa]s? (con|de)|rellen[oa]s? de",
+        "label": "made from or filled with: fabricado con, relleno de"
+       }
+      ],
+      "model": "Mi mesa de comedor es de madera de cedro. El cojín del sofá está relleno de espuma. Mi champú contiene romero, y la etiqueta dice que está fabricado con ingredientes naturales."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The shirt is made of cotton\": which one?",
+      "options": [
+       "La camisa es hecho de algodón.",
+       "La camisa está hecha de algodón.",
+       "La camisa está hecha por algodón."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"This cream contains oats\": Esta crema ___ avena.",
+      "options": [
+       "fabrica",
+       "contiene",
+       "construye"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Materia: estar fabricado con, contener un ingrediente",
+  "_test": [
+   [
+    "What are the mugs made of?|Hard white plastic|Ceramic, not plastic|Glass",
+    {
+     "q": "What are the mugs made of?",
+     "options": [
+      "Plastic",
+      "Ceramic",
+      "Glass"
+     ],
+     "answer": 1,
+     "x": "Estas tazas son de cerámica, no de plástico.",
+     "why": "Ser de + material."
+    }
+   ],
+   [
+    "What is in the soap?|Honey and oats, and more|Chemicals|Wax and nothing else",
+    {
+     "q": "What is in the soap?",
+     "options": [
+      "Honey and oats",
+      "Wax and glycerine",
+      "Honey and wax"
+     ],
+     "answer": 0,
+     "x": "El jabón artesanal contiene miel y avena.",
+     "why": "Contiene = it contains."
+    }
+   ],
+   [
+    "Why fabricada and not fabricado?|It matches lana|It's always that way|It matches ruana here",
+    {
+     "q": "What is the ruana made from?",
+     "options": [
+      "Cotton",
+      "Leather",
+      "Wool"
+     ],
+     "answer": 2,
+     "x": "La ruana está fabricada con lana virgen.",
+     "why": "Lana = wool."
+    }
+   ],
+   [
+    "What could plata mean on this stall?|Silver|Money|Plastic",
+    {
+     "q": "What is the chain made of?",
+     "options": [
+      "Silver",
+      "Money",
+      "Plastic"
+     ],
+     "answer": 0,
+     "x": "La cadena es de plata.",
+     "why": "Es de plata = it's silver."
+    }
+   ],
+   [
+    "What is the pot made of?|Cast iron|Clay|Tin",
+    {
+     "q": "What is the pot made of?",
+     "options": [
+      "Cast iron",
+      "Clay",
+      "Tin"
+     ],
+     "answer": 1,
+     "x": "Olla de barro hecha a mano en Ráquira.",
+     "why": "Barro = clay."
+    }
+   ],
+   [
+    "What is the statue's base made of?|Bronze again, too|Tin|Marble, not bronze",
+    {
+     "q": "What is the statue's base made of?",
+     "options": [
+      "Bronze",
+      "Tin",
+      "Marble"
+     ],
+     "answer": 2,
+     "x": "La estatua es de bronce, pero la base está hecha de mármol.",
+     "why": "Está hecha de mármol = it's made of marble."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe three things in your home: what each one is made of, and what one of them contains.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(es|son) de [a-záéíóúñ]+",
+       "label": "what it's made of: es de madera"
+      },
+      {
+       "type": "regex",
+       "pattern": "contien(e|en)",
+       "label": "what it contains: contiene"
+      },
+      {
+       "type": "regex",
+       "pattern": "(fabricad|hech)[oa]s? (con|de)|rellen[oa]s? de",
+       "label": "made from or filled with: fabricado con, relleno de"
+      }
+     ],
+     "model": "Mi mesa de comedor es de madera de cedro. El cojín del sofá está relleno de espuma. Mi champú contiene romero, y la etiqueta dice que está fabricado con ingredientes naturales."
+    }
+   ],
+   [
+    "¿Cuál es la más natural para decir de qué es una prenda?|La camisa contiene algodón.|La camisa está fabricada con algodón.|Ambas son igual de naturales.",
+    {
+     "q": "\"The shirt is made of cotton\": which one?",
+     "options": [
+      "La camisa es hecho de algodón.",
+      "La camisa está hecha de algodón.",
+      "La camisa está hecha por algodón."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué verbo se usa para un ingrediente dentro de un producto?|fabricar|contener|construir",
+    {
+     "q": "\"This cream contains oats\": Esta crema ___ avena.",
+     "options": [
+      "fabrica",
+      "contiene",
+      "construye"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-formas-figuras-b2": {
+  "id": "nt-formas-figuras-b2",
+  "title": "Everyday shapes and geometry",
+  "canDo": "name everyday shapes and geometry",
+  "intro": "Words for shapes. If a shape has no name, use tener forma de: tiene forma de riñón (it's kidney-shaped).",
+  "words": [
+   {
+    "x": "la forma",
+    "en": "the shape"
+   },
+   {
+    "x": "tener forma de",
+    "en": "to be shaped like"
+   },
+   {
+    "x": "irregular",
+    "en": "irregular"
+   },
+   {
+    "x": "desigual",
+    "en": "uneven"
+   },
+   {
+    "x": "el arco",
+    "en": "the arch"
+   },
+   {
+    "x": "el riñón",
+    "en": "the kidney"
+   },
+   {
+    "x": "recto / curvo",
+    "en": "straight / curved"
+   },
+   {
+    "x": "el dobladillo",
+    "en": "the hem"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Shapes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>redondo, circular</i>: round, circular",
+     "<i>cuadrado, rectangular, triangular</i>: square, rectangular, triangular",
+     "<i>ovalado</i>: oval",
+     "<i>recto, curvo</i>: straight, curved",
+     "<i>irregular</i>: irregular",
+     "<i>desigual</i>: uneven",
+     "<i>¿Qué forma tiene?</i>: What shape is it?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Tener forma de"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener forma de cruz</i>: to be cross-shaped",
+     "<i>de estrella</i>: star-shaped",
+     "<i>de huevo</i>: egg-shaped",
+     "<i>de corazón</i>: heart-shaped",
+     "<i>de media luna</i>: crescent-shaped"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Lines and outlines"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>formar un arco</i>: to form an arch",
+     "<i>formar una curva</i>: to form a curve",
+     "<i>la onda</i>: wave",
+     "<i>el perfil</i>: outline, profile",
+     "<i>la figura</i>: figure",
+     "<i>la esquina</i>: corner",
+     "<i>doblar, doblado</i>: to fold, folded",
+     "<i>el dobladillo, el ruedo</i>: hem (<i>ruedo</i> in Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Una piscina riñón</i> is wrong. Kidney-shaped: <i>una piscina con forma de riñón.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El lago tiene una forma irregular.",
+      "en": "The lake has an irregular shape."
+     },
+     {
+      "x": "La piscina tiene forma de riñón.",
+      "en": "The pool is kidney-shaped."
+     },
+     {
+      "x": "El puente forma un arco perfecto.",
+      "en": "The bridge forms a perfect arch."
+     },
+     {
+      "x": "El dobladillo de la falda es desigual.",
+      "en": "The hem of the skirt is uneven."
+     },
+     {
+      "x": "Dobló la esquina del papel con cuidado.",
+      "en": "He folded the corner of the paper carefully."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La isla tiene forma de media luna.",
+      "en": "The island is crescent-shaped."
+     },
+     {
+      "x": "El techo forma una curva suave.",
+      "en": "The ceiling forms a gentle curve."
+     },
+     {
+      "x": "Copiaron el modelo exactamente.",
+      "en": "They copied the model exactly."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "It's kidney-shaped: Tiene forma de riñón.",
+   "What shape is it?: ¿Qué forma tiene?",
+   "round, square, oval: redondo, cuadrado, ovalado",
+   "to form an arch: formar un arco"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What shape is the plot of land?",
+      "options": [
+       "Square",
+       "Irregular",
+       "Round"
+      ],
+      "answer": 1,
+      "x": "Lote de forma irregular, con un frente de cuarenta metros.",
+      "why": "De forma irregular = irregular in shape."
+     },
+     {
+      "q": "What shape is the pool?",
+      "options": [
+       "Like a kidney",
+       "Like a heart",
+       "Like an egg"
+      ],
+      "answer": 0,
+      "x": "La piscina tiene forma de riñón.",
+      "why": "Riñón = kidney."
+     },
+     {
+      "q": "What is the ceiling like?",
+      "options": [
+       "Flat",
+       "Like a wave",
+       "Like an arch"
+      ],
+      "answer": 2,
+      "x": "El techo de la sala forma un arco de madera.",
+      "why": "Forma un arco = it forms an arch."
+     },
+     {
+      "q": "What shape is the garden?",
+      "options": [
+       "Round",
+       "Rectangular",
+       "Triangular"
+      ],
+      "answer": 1,
+      "x": "El jardín es rectangular."
+     },
+     {
+      "q": "What's wrong with the skirt?",
+      "options": [
+       "The hem is uneven",
+       "The colour has faded",
+       "The waist is too big"
+      ],
+      "answer": 0,
+      "x": "El ruedo de la falda quedó desigual.",
+      "why": "El ruedo = the hem. Desigual = uneven."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The lake has an irregular shape.",
+      "x": "El lago tiene una forma irregular.",
+      "alts": [
+       "El lago tiene forma irregular."
+      ]
+     },
+     {
+      "en": "The pool is kidney-shaped.",
+      "x": "La piscina tiene forma de riñón."
+     },
+     {
+      "en": "What shape is it?",
+      "x": "¿Qué forma tiene?"
+     },
+     {
+      "en": "The bridge forms a perfect arch.",
+      "x": "El puente forma un arco perfecto."
+     },
+     {
+      "en": "The island is crescent-shaped.",
+      "x": "La isla tiene forma de media luna."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's a circular table.",
+      "x": "Es una mesa circular.",
+      "alts": [
+       "Es una mesa redonda."
+      ]
+     },
+     {
+      "en": "The ceiling forms a gentle curve.",
+      "x": "El techo forma una curva suave."
+     },
+     {
+      "en": "The hem of the skirt is uneven.",
+      "x": "El ruedo de la falda es desigual.",
+      "alts": [
+       "El ruedo de la falda [está|quedó] desigual."
+      ]
+     },
+     {
+      "en": "The biscuits are star-shaped.",
+      "x": "Las galletas tienen forma de estrella."
+     },
+     {
+      "en": "The plot has an irregular shape. The pool is kidney-shaped. And from above, the lake looks like a heart.",
+      "x": "El lote tiene una forma irregular. La piscina tiene forma de riñón. Y desde arriba, el lago parece un corazón.",
+      "alts": [
+       "El lote tiene [una forma irregular|forma irregular]. La piscina tiene forma de riñón. Y desde arriba, el lago [parece un corazón|tiene forma de corazón]."
+      ]
+     },
+     {
+      "en": "He folded the corner of the paper carefully.",
+      "x": "Dobló la esquina del papel con cuidado.",
+      "alts": [
+       "Dobló con cuidado la esquina del papel."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe the shapes of three things you can see: one with tiene forma de, one with a word like rectangular, and one curve or arch.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "forma de [a-záéíóúñ]+",
+        "label": "tiene forma de"
+       },
+       {
+        "type": "regex",
+        "pattern": "(forma |es |son )(rectangular|redond[oa]|circular|cuadrad[oa]|irregular|ovalad[oa]|triangular)",
+        "label": "a shape: es rectangular, es redonda"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "curva",
+         "arco",
+         "onda",
+         "ondulad",
+         "curvo"
+        ],
+        "label": "una curva or un arco"
+       }
+      ],
+      "model": "La lámpara de mi cuarto tiene forma de pera. La ventana es rectangular y da a la calle. Encima de la puerta, la pared forma un arco pequeño."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The pool is kidney-shaped\": which one?",
+      "options": [
+       "Es una piscina riñón.",
+       "Tiene forma de riñón.",
+       "Es en forma riñón."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You cut the paper badly and one side is longer. How is it?",
+      "options": [
+       "Circular.",
+       "Desigual.",
+       "Recto."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Formas y figuras: geometría cotidiana",
+  "_test": [
+   [
+    "What shape is the plot of land?|A perfect square|No regular shape at all|Round like a coin",
+    {
+     "q": "What shape is the plot of land?",
+     "options": [
+      "Square",
+      "Irregular",
+      "Round"
+     ],
+     "answer": 1,
+     "x": "Lote de forma irregular, con un frente de cuarenta metros.",
+     "why": "De forma irregular = irregular in shape."
+    }
+   ],
+   [
+    "What does the pool look like?|A kidney|A heart|A rectangle",
+    {
+     "q": "What shape is the pool?",
+     "options": [
+      "Like a kidney",
+      "Like a heart",
+      "Like an egg"
+     ],
+     "answer": 0,
+     "x": "La piscina tiene forma de riñón.",
+     "why": "Riñón = kidney."
+    }
+   ],
+   [
+    "What does the ceiling do?|Lies perfectly flat and level|Waves|Curves up into an arch of wood",
+    {
+     "q": "What is the ceiling like?",
+     "options": [
+      "Flat",
+      "Like a wave",
+      "Like an arch"
+     ],
+     "answer": 2,
+     "x": "El techo de la sala forma un arco de madera.",
+     "why": "Forma un arco = it forms an arch."
+    }
+   ],
+   [
+    "What shape is the garden?|Round, like a big plate|Four straight sides and corners|Heart-shaped",
+    {
+     "q": "What shape is the garden?",
+     "options": [
+      "Round",
+      "Rectangular",
+      "Triangular"
+     ],
+     "answer": 1,
+     "x": "El jardín es rectangular."
+    }
+   ],
+   [
+    "What went wrong with the skirt?|The hem is uneven all around|The colour faded badly|Too long",
+    {
+     "q": "What's wrong with the skirt?",
+     "options": [
+      "The hem is uneven",
+      "The colour has faded",
+      "The waist is too big"
+     ],
+     "answer": 0,
+     "x": "El ruedo de la falda quedó desigual.",
+     "why": "El ruedo = the hem. Desigual = uneven."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe the shapes of three things you can see: one with tiene forma de, one with a word like rectangular, and one curve or arch.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "forma de [a-záéíóúñ]+",
+       "label": "tiene forma de"
+      },
+      {
+       "type": "regex",
+       "pattern": "(forma |es |son )(rectangular|redond[oa]|circular|cuadrad[oa]|irregular|ovalad[oa]|triangular)",
+       "label": "a shape: es rectangular, es redonda"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "curva",
+        "arco",
+        "onda",
+        "ondulad",
+        "curvo"
+       ],
+       "label": "una curva or un arco"
+      }
+     ],
+     "model": "La lámpara de mi cuarto tiene forma de pera. La ventana es rectangular y da a la calle. Encima de la puerta, la pared forma un arco pequeño."
+    }
+   ],
+   [
+    "¿Cómo describes una piscina con forma de riñón?|Es una piscina riñón.|Tiene forma de riñón.|Es riñonada.",
+    {
+     "q": "\"The pool is kidney-shaped\": which one?",
+     "options": [
+      "Es una piscina riñón.",
+      "Tiene forma de riñón.",
+      "Es en forma riñón."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál describe una forma SIN patrón consistente?|circular|irregular|curvo",
+    {
+     "q": "You cut the paper badly and one side is longer. How is it?",
+     "options": [
+      "Circular.",
+      "Desigual.",
+      "Recto."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-peso-b2": {
+  "id": "nt-peso-b2",
+  "title": "Weight, loads and weighing yourself",
+  "canDo": "talk about weight, loads and weighing something",
+  "intro": "Pesar is to weigh something and to weigh an amount; pesarse is to weigh yourself. Cargar and descargar are to load and unload.",
+  "words": [
+   {
+    "x": "el peso",
+    "en": "the weight"
+   },
+   {
+    "x": "pesar",
+    "en": "to weigh"
+   },
+   {
+    "x": "pesarse",
+    "en": "to weigh yourself"
+   },
+   {
+    "x": "la tonelada",
+    "en": "the tonne"
+   },
+   {
+    "x": "la carga",
+    "en": "the load"
+   },
+   {
+    "x": "la báscula",
+    "en": "the scales"
+   },
+   {
+    "x": "ligero / pesado",
+    "en": "light / heavy"
+   },
+   {
+    "x": "el almacén",
+    "en": "the warehouse"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Weighing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>pesar la maleta</i>: to weigh the suitcase",
+     "<i>La maleta pesa veinte kilos</i>: The suitcase weighs twenty kilos.",
+     "<i>¿Cuánto pesa?</i>: How much does it weigh?",
+     "<i>Pesa como ochenta kilos</i>: It weighs about eighty kilos.",
+     "<i>pesarse</i>: to weigh yourself. <i>Me peso cada lunes</i>, I weigh myself every Monday.",
+     "<i>la báscula</i>: the scales"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Weights"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el peso exacto</i>: the exact weight",
+     "<i>el peso aproximado</i>: the approximate weight",
+     "<i>una tonelada</i>: a tonne",
+     "<i>ligero, pesado</i>: light, heavy (also <i>liviano</i>, light, common in Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Loading"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una carga</i>: a load",
+     "<i>cargar el camión</i>: to load the truck",
+     "<i>descargar el camión</i>: to unload the truck",
+     "<i>zona de carga y descarga</i>: loading area",
+     "<i>cargar el celular</i>: to charge the phone",
+     "<i>Se me descargó el celular</i>: My phone died.",
+     "<i>descargar un archivo</i>: to download a file"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To take two hours to do something: <i>tardar</i> or, in Colombia, <i>demorarse</i> <b>dos horas en</b> + infinitive."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El barco transporta miles de toneladas de grano.",
+      "en": "The ship carries thousands of tonnes of grain."
+     },
+     {
+      "x": "Cada camión lleva una carga completa de madera.",
+      "en": "Each truck carries a full load of wood."
+     },
+     {
+      "x": "El peso exacto se confirma en la báscula del almacén.",
+      "en": "The exact weight is confirmed on the warehouse scale."
+     },
+     {
+      "x": "Me peso todos los lunes por la mañana.",
+      "en": "I weigh myself every Monday morning."
+     },
+     {
+      "x": "Tardaron dos horas en descargar el camión.",
+      "en": "It took them two hours to unload the truck."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El camión llevaba una carga de casi diez toneladas.",
+      "en": "The truck was carrying a load of almost ten tonnes."
+     },
+     {
+      "x": "¿Cuál es el peso aproximado del paquete?",
+      "en": "What is the approximate weight of the package?"
+     },
+     {
+      "x": "Descargaron la mercancía en menos de una hora.",
+      "en": "They unloaded the goods in under an hour."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "How much does it weigh?: ¿Cuánto pesa?",
+   "I weigh myself: Me peso.",
+   "to load, to unload: cargar, descargar",
+   "My phone died: Se me descargó el celular.",
+   "a tonne: una tonelada"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How heavy is the fridge?",
+      "options": [
+       "About eighty kilos",
+       "Eight kilos",
+       "Eighty tonnes"
+      ],
+      "answer": 0,
+      "x": "La nevera pesa como ochenta kilos.",
+      "why": "Como ochenta = about eighty."
+     },
+     {
+      "q": "What did the son do with the boxes?",
+      "options": [
+       "He carried them downstairs",
+       "He weighed them",
+       "He packed them"
+      ],
+      "answer": 1,
+      "x": "Ya pesé las cajas de libros.",
+      "why": "Pesar = to weigh."
+     },
+     {
+      "q": "What happened to his phone?",
+      "options": [
+       "He downloaded an app",
+       "He lost it",
+       "The battery died"
+      ],
+      "answer": 2,
+      "x": "Se me descargó el celular.",
+      "why": "Se me descargó = the battery died."
+     },
+     {
+      "q": "What does Mum want first?",
+      "options": [
+       "To load the beds",
+       "To unload the beds",
+       "To sell the beds"
+      ],
+      "answer": 1,
+      "x": "Descarguen primero las camas, por favor.",
+      "why": "Descargar = to unload."
+     },
+     {
+      "q": "When does she weigh herself?",
+      "options": [
+       "Every night",
+       "Every Monday morning",
+       "Once a month"
+      ],
+      "answer": 1,
+      "x": "Me peso todos los lunes por la mañana.",
+      "why": "Me peso = I weigh myself."
+     },
+     {
+      "q": "Is 4.3 kilos a guess?",
+      "options": [
+       "No, it's exact",
+       "Yes, it's approximate",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "El peso exacto del paquete es 4,3 kilos.",
+      "why": "El peso exacto = the exact weight."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "How much does the suitcase weigh?",
+      "x": "¿Cuánto pesa la maleta?"
+     },
+     {
+      "en": "I weigh myself once a week.",
+      "x": "Me peso una vez a la semana.",
+      "alts": [
+       "Me peso una vez por semana."
+      ]
+     },
+     {
+      "en": "My phone died.",
+      "x": "Se me descargó el celular."
+     },
+     {
+      "en": "It took them two hours to unload the truck.",
+      "x": "Se demoraron dos horas en descargar el camión.",
+      "alts": [
+       "Se demoraron dos horas descargando el camión.",
+       "Tardaron dos horas en descargar el camión."
+      ]
+     },
+     {
+      "en": "The box weighs twenty kilos.",
+      "x": "La caja pesa veinte kilos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The ship carries thousands of tonnes of grain.",
+      "x": "El barco transporta miles de toneladas de grano.",
+      "alts": [
+       "El barco [transporta|lleva] miles de toneladas de grano."
+      ]
+     },
+     {
+      "en": "What is the approximate weight of the parcel?",
+      "x": "¿Cuál es el peso aproximado del paquete?"
+     },
+     {
+      "en": "Each truck carries a full load of wood.",
+      "x": "Cada camión lleva una carga completa de madera."
+     },
+     {
+      "en": "I need to charge my phone.",
+      "x": "Necesito cargar el celular.",
+      "alts": [
+       "Tengo que cargar el celular.",
+       "Necesito cargar mi celular."
+      ]
+     },
+     {
+      "en": "The suitcase weighs 26 kilos. The limit is 23. So I took out the shoes and weighed it again.",
+      "x": "La maleta pesa 26 kilos. El límite es de 23. Así que saqué los zapatos y la pesé otra vez.",
+      "alts": [
+       "La maleta pesa 26 kilos. El límite es [de 23|23]. Así que saqué los zapatos y la [pesé otra vez|volví a pesar|pesé de nuevo]."
+      ]
+     },
+     {
+      "en": "Download the app before the trip. (to a friend)",
+      "x": "Descarga la aplicación antes del viaje.",
+      "alts": [
+       "Descárgate la aplicación antes del viaje.",
+       "Descarga la app antes del viaje."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a move, a trip or a delivery: how much something weighed, what you weighed, and what you loaded, unloaded or charged.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "pes(a|an|aba|aban|ó|o) (como |unos |unas |casi |más de |menos de )?[0-9a-záéíóúñ]+ (kilos|gramos|toneladas|libras)",
+        "label": "what it weighs: pesa veinte kilos"
+       },
+       {
+        "type": "regex",
+        "pattern": "(me|te|se|nos) pes(o|as|a|amos|an|é|ó)|pes(é|amos|aron|ó) (el|la|los|las)",
+        "label": "weighing: me peso or pesé la maleta"
+       },
+       {
+        "type": "regex",
+        "pattern": "(des)?carg",
+        "label": "loading, unloading or charging: cargar, descargar"
+       }
+      ],
+      "model": "Cuando me mudé a Cali, el camión llevaba una carga de casi una tonelada. Mi escritorio pesaba unos cuarenta kilos. Pesé las cajas en la báscula del edificio. Al final, se me descargó el celular y no pude llamar a nadie."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I weigh myself every morning\": ___ cada mañana.",
+      "options": [
+       "Peso",
+       "Me peso",
+       "Cargo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Your phone has no battery left. What do you say?",
+      "options": [
+       "Me pesé el celular.",
+       "Se me descargó el celular.",
+       "Se me cargó el celular."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "El peso: tonelada, carga, pesarse",
+  "_test": [
+   [
+    "How heavy is the fridge?|Around eighty kilos, give or take|Exactly eight kilos, no more|Eighty tonnes",
+    {
+     "q": "How heavy is the fridge?",
+     "options": [
+      "About eighty kilos",
+      "Eight kilos",
+      "Eighty tonnes"
+     ],
+     "answer": 0,
+     "x": "La nevera pesa como ochenta kilos.",
+     "why": "Como ochenta = about eighty."
+    }
+   ],
+   [
+    "What did the son do with the boxes?|He carried them downstairs|He weighed the boxes of books|Packed",
+    {
+     "q": "What did the son do with the boxes?",
+     "options": [
+      "He carried them downstairs",
+      "He weighed them",
+      "He packed them"
+     ],
+     "answer": 1,
+     "x": "Ya pesé las cajas de libros.",
+     "why": "Pesar = to weigh."
+    }
+   ],
+   [
+    "What happened to his phone?|He downloaded an app|He lost it|The battery went dead on him",
+    {
+     "q": "What happened to his phone?",
+     "options": [
+      "He downloaded an app",
+      "He lost it",
+      "The battery died"
+     ],
+     "answer": 2,
+     "x": "Se me descargó el celular.",
+     "why": "Se me descargó = the battery died."
+    }
+   ],
+   [
+    "What does Mom want first?|Load the beds on|Unload the beds|Sell",
+    {
+     "q": "What does Mum want first?",
+     "options": [
+      "To load the beds",
+      "To unload the beds",
+      "To sell the beds"
+     ],
+     "answer": 1,
+     "x": "Descarguen primero las camas, por favor.",
+     "why": "Descargar = to unload."
+    }
+   ],
+   [
+    "Who does me peso weigh?|Her baby boy|Herself|Fruit",
+    {
+     "q": "When does she weigh herself?",
+     "options": [
+      "Every night",
+      "Every Monday morning",
+      "Once a month"
+     ],
+     "answer": 1,
+     "x": "Me peso todos los lunes por la mañana.",
+     "why": "Me peso = I weigh myself."
+    }
+   ],
+   [
+    "Which weight goes in a contract?|The exact one|The rough guess|Neither",
+    {
+     "q": "Is 4.3 kilos a guess?",
+     "options": [
+      "No, it's exact",
+      "Yes, it's approximate",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "El peso exacto del paquete es 4,3 kilos.",
+     "why": "El peso exacto = the exact weight."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a move, a trip or a delivery: how much something weighed, what you weighed, and what you loaded, unloaded or charged.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "pes(a|an|aba|aban|ó|o) (como |unos |unas |casi |más de |menos de )?[0-9a-záéíóúñ]+ (kilos|gramos|toneladas|libras)",
+       "label": "what it weighs: pesa veinte kilos"
+      },
+      {
+       "type": "regex",
+       "pattern": "(me|te|se|nos) pes(o|as|a|amos|an|é|ó)|pes(é|amos|aron|ó) (el|la|los|las)",
+       "label": "weighing: me peso or pesé la maleta"
+      },
+      {
+       "type": "regex",
+       "pattern": "(des)?carg",
+       "label": "loading, unloading or charging: cargar, descargar"
+      }
+     ],
+     "model": "Cuando me mudé a Cali, el camión llevaba una carga de casi una tonelada. Mi escritorio pesaba unos cuarenta kilos. Pesé las cajas en la báscula del edificio. Al final, se me descargó el celular y no pude llamar a nadie."
+    }
+   ],
+   [
+    "\"___ cada mañana antes de desayunar.\" (a ti mismo)|Peso|Me peso|Cargo",
+    {
+     "q": "\"I weigh myself every morning\": ___ cada mañana.",
+     "options": [
+      "Peso",
+      "Me peso",
+      "Cargo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Para el peso de un barco de mercancías se usa...|el kilo|la tonelada|el gramo",
+    {
+     "q": "Your phone has no battery left. What do you say?",
+     "options": [
+      "Me pesé el celular.",
+      "Se me descargó el celular.",
+      "Se me cargó el celular."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-humedad-sequedad-b2": {
+  "id": "nt-humedad-sequedad-b2",
+  "title": "Wet and dry",
+  "canDo": "describe wet and dry: soaked, sweating, dry-cleaned",
+  "intro": "Words for wet and dry, from húmedo (damp) to empapado (soaked), and for what water does.",
+  "words": [
+   {
+    "x": "empapado",
+    "en": "soaked"
+   },
+   {
+    "x": "húmedo",
+    "en": "damp"
+   },
+   {
+    "x": "seco",
+    "en": "dry"
+   },
+   {
+    "x": "transpirar",
+    "en": "to perspire"
+   },
+   {
+    "x": "evaporarse",
+    "en": "to evaporate"
+   },
+   {
+    "x": "absorber",
+    "en": "to absorb"
+   },
+   {
+    "x": "secar",
+    "en": "to dry"
+   },
+   {
+    "x": "en seco",
+    "en": "dry (cleaning)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Wet and dry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>seco</i>: dry",
+     "<i>húmedo</i>: damp, humid",
+     "<i>mojado</i>: wet",
+     "<i>empapado</i>: soaked (in Colombia also <i>ensopado</i>)",
+     "<i>inundado</i>: flooded",
+     "<i>la sequía</i>: drought"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Use <i>ser</i> for a climate and <i>estar</i> for how something is now: <i>El clima es húmedo</i>, The climate is humid. <i>Los zapatos están mojados</i>, The shoes are wet."
+   },
+   {
+    "t": "h",
+    "text": "Getting wet, getting dry"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>humedecer</i>: to dampen",
+     "<i>mojar, mojarse</i>: to wet, to get wet",
+     "<i>empapar, empaparse</i>: to soak, to get soaked",
+     "<i>inundar</i>: to flood",
+     "<i>absorber</i>: to absorb",
+     "<i>evaporarse</i>: to evaporate",
+     "<i>secar, secarse</i>: to dry"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The body"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sudar, transpirar</i>: to sweat, to perspire",
+     "<i>hidratarse, deshidratarse</i>: to hydrate, to get dehydrated"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "En seco"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>lavar en seco</i>: to dry-clean",
+     "<i>la limpieza en seco</i>: dry cleaning",
+     "<i>frenar en seco</i>: to brake suddenly"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La ropa estaba completamente empapada.",
+      "en": "The clothes were completely soaked."
+     },
+     {
+      "x": "La piel transpira para regular la temperatura corporal.",
+      "en": "Skin perspires to regulate body temperature."
+     },
+     {
+      "x": "El agua se evaporó rápido con este calor.",
+      "en": "The water evaporated quickly in this heat."
+     },
+     {
+      "x": "Esta toalla absorbe muy bien el agua.",
+      "en": "This towel absorbs water very well."
+     },
+     {
+      "x": "Hay que mandarlo a lavar en seco.",
+      "en": "It needs to be dry-cleaned."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El sudor le empapaba la camisa.",
+      "en": "Sweat soaked his shirt."
+     },
+     {
+      "x": "El río se desbordó e inundó el pueblo.",
+      "en": "The river overflowed and flooded the town."
+     },
+     {
+      "x": "Bebe agua para no deshidratarte con el calor.",
+      "en": "Drink water so you don't get dehydrated in the heat."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "damp, wet, soaked: húmedo, mojado, empapado",
+   "The climate is humid: El clima es húmedo.",
+   "The shoes are wet: Los zapatos están mojados.",
+   "to absorb, to evaporate: absorber, evaporarse",
+   "to dry-clean: lavar en seco"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is Bogotá's climate like?",
+      "options": [
+       "Humid",
+       "Dry",
+       "Freezing"
+      ],
+      "answer": 0,
+      "x": "En Bogotá el clima es húmedo casi todo el año.",
+      "why": "Húmedo = humid."
+     },
+     {
+      "q": "How was she when she got to the office?",
+      "options": [
+       "A little damp",
+       "Soaked",
+       "Dry"
+      ],
+      "answer": 1,
+      "x": "Llegué a la oficina empapada.",
+      "why": "Empapada = soaked."
+     },
+     {
+      "q": "Can she wear the shoes now?",
+      "options": [
+       "Yes, they're dry",
+       "Yes, they're clean",
+       "No, they're still wet"
+      ],
+      "answer": 2,
+      "x": "Los zapatos todavía están mojados.",
+      "why": "Todavía están mojados = they're still wet."
+     },
+     {
+      "q": "What does the jacket need?",
+      "options": [
+       "Dry cleaning",
+       "A wash in hot water",
+       "Drying in the sun"
+      ],
+      "answer": 0,
+      "x": "La chaqueta la tengo que llevar a lavar en seco.",
+      "why": "Lavar en seco = to dry-clean."
+     },
+     {
+      "q": "What's the problem in La Guajira?",
+      "options": [
+       "Floods",
+       "A drought",
+       "Humidity"
+      ],
+      "answer": 1,
+      "x": "En La Guajira hay sequía: no llueve desde hace ocho meses.",
+      "why": "Sequía = drought."
+     },
+     {
+      "q": "What should you do to the fabric?",
+      "options": [
+       "Dampen it a little",
+       "Soak it in water",
+       "Dry it in the sun"
+      ],
+      "answer": 0,
+      "x": "Humedece un poco la tela, pero no la empapes.",
+      "why": "Humedecer = to dampen. Empapar = to soak."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The clothes were completely soaked.",
+      "x": "La ropa estaba completamente empapada."
+     },
+     {
+      "en": "The climate is humid.",
+      "x": "El clima es húmedo."
+     },
+     {
+      "en": "My shoes are wet.",
+      "x": "Tengo los zapatos mojados.",
+      "alts": [
+       "Mis zapatos están mojados."
+      ]
+     },
+     {
+      "en": "This towel absorbs water very well.",
+      "x": "Esta toalla absorbe muy bien el agua.",
+      "alts": [
+       "Esta toalla absorbe el agua muy bien."
+      ]
+     },
+     {
+      "en": "It needs to be dry-cleaned.",
+      "x": "Hay que lavarlo en seco.",
+      "alts": [
+       "Hay que [lavarlo|llevarlo a lavar] en seco."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The water evaporated quickly in this heat.",
+      "x": "El agua se evaporó rápido con este calor.",
+      "alts": [
+       "El agua se evaporó rápidamente con este calor."
+      ]
+     },
+     {
+      "en": "Skin perspires to regulate body temperature.",
+      "x": "La piel transpira para regular la temperatura del cuerpo.",
+      "alts": [
+       "La piel transpira para regular la temperatura corporal."
+      ]
+     },
+     {
+      "en": "Drink water so you don't get dehydrated. (to a friend)",
+      "x": "Toma agua para no deshidratarte.",
+      "alts": [
+       "Bebe agua para no deshidratarte."
+      ]
+     },
+     {
+      "en": "Sweat soaked his shirt.",
+      "x": "El sudor le empapó la camisa.",
+      "alts": [
+       "El sudor le empapaba la camisa."
+      ]
+     },
+     {
+      "en": "Yesterday I went out without an umbrella. I got home soaked. Today my shoes are still wet.",
+      "x": "Ayer salí sin paraguas. Llegué a la casa empapado. Hoy los zapatos todavía están mojados.",
+      "alts": [
+       "Ayer salí sin [paraguas|sombrilla]. Llegué a [la casa|casa] [empapado|empapada]. Hoy [los zapatos|mis zapatos] todavía están mojados."
+      ]
+     },
+     {
+      "en": "The river overflowed and flooded the town.",
+      "x": "El río se desbordó e inundó el pueblo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a day when you got very wet, or when it was very dry: how you ended up, what stayed wet, and what dried.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "empapado",
+         "empapada",
+         "ensopado",
+         "ensopada",
+         "mojado",
+         "mojada",
+         "mojados",
+         "mojadas",
+         "húmedo",
+         "húmeda"
+        ],
+        "label": "how wet: mojado, empapado"
+       },
+       {
+        "type": "regex",
+        "pattern": "(est(oy|aba|á|án|aban)|qued(é|ó|aron|amos)|lleg(ué|ó|amos)( a [a-záéíóúñ ]+)?) (empapad|mojad|ensopad|sec)",
+        "label": "how you ended up: llegué empapada, quedaron mojados"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se evapor",
+         "absorb",
+         "secar",
+         "se secó",
+         "se secaron",
+         "lavar en seco",
+         "sequía",
+         "hidrat"
+        ],
+        "label": "drying or dryness: se secó, sequía"
+       }
+      ],
+      "model": "El sábado fuimos a caminar en el páramo y nos cayó un aguacero. Llegué al carro empapada. Los zapatos quedaron mojados por dos días, aunque los puse a secar al sol."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You walked home in heavy rain with no umbrella. How did you get home?",
+      "options": [
+       "Llegué húmedo.",
+       "Llegué empapado.",
+       "Llegué seco."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What is \"limpieza en seco\"?",
+      "options": [
+       "Dry cleaning",
+       "A wet wipe",
+       "Ironing"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Humedad y sequedad: empapado, transpirar, en seco",
+  "_test": [
+   [
+    "What is Bogotá's climate like?|Humid|Dry|Freezing",
+    {
+     "q": "What is Bogotá's climate like?",
+     "options": [
+      "Humid",
+      "Dry",
+      "Freezing"
+     ],
+     "answer": 0,
+     "x": "En Bogotá el clima es húmedo casi todo el año.",
+     "why": "Húmedo = humid."
+    }
+   ],
+   [
+    "How wet did she get?|Just a little damp|Soaked through to the skin|Dry",
+    {
+     "q": "How was she when she got to the office?",
+     "options": [
+      "A little damp",
+      "Soaked",
+      "Dry"
+     ],
+     "answer": 1,
+     "x": "Llegué a la oficina empapada.",
+     "why": "Empapada = soaked."
+    }
+   ],
+   [
+    "Why están with mojados?|It's what shoes are like|Habit|Wet for now, but they'll dry",
+    {
+     "q": "Can she wear the shoes now?",
+     "options": [
+      "Yes, they're dry",
+      "Yes, they're clean",
+      "No, they're still wet"
+     ],
+     "answer": 2,
+     "x": "Los zapatos todavía están mojados.",
+     "why": "Todavía están mojados = they're still wet."
+    }
+   ],
+   [
+    "What does lavar en seco mean?|Clean it with no water at all|Wash it in very hot water|Dry",
+    {
+     "q": "What does the jacket need?",
+     "options": [
+      "Dry cleaning",
+      "A wash in hot water",
+      "Drying in the sun"
+     ],
+     "answer": 0,
+     "x": "La chaqueta la tengo que llevar a lavar en seco.",
+     "why": "Lavar en seco = to dry-clean."
+    }
+   ],
+   [
+    "What's the problem in La Guajira?|Floods|A long drought of eight months|Too much humidity in the air",
+    {
+     "q": "What's the problem in La Guajira?",
+     "options": [
+      "Floods",
+      "A drought",
+      "Humidity"
+     ],
+     "answer": 1,
+     "x": "En La Guajira hay sequía: no llueve desde hace ocho meses.",
+     "why": "Sequía = drought."
+    }
+   ],
+   [
+    "What should you do to the fabric?|Dampen it lightly|Soak it fully in water|Burn",
+    {
+     "q": "What should you do to the fabric?",
+     "options": [
+      "Dampen it a little",
+      "Soak it in water",
+      "Dry it in the sun"
+     ],
+     "answer": 0,
+     "x": "Humedece un poco la tela, pero no la empapes.",
+     "why": "Humedecer = to dampen. Empapar = to soak."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a day when you got very wet, or when it was very dry: how you ended up, what stayed wet, and what dried.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "empapado",
+        "empapada",
+        "ensopado",
+        "ensopada",
+        "mojado",
+        "mojada",
+        "mojados",
+        "mojadas",
+        "húmedo",
+        "húmeda"
+       ],
+       "label": "how wet: mojado, empapado"
+      },
+      {
+       "type": "regex",
+       "pattern": "(est(oy|aba|á|án|aban)|qued(é|ó|aron|amos)|lleg(ué|ó|amos)( a [a-záéíóúñ ]+)?) (empapad|mojad|ensopad|sec)",
+       "label": "how you ended up: llegué empapada, quedaron mojados"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se evapor",
+        "absorb",
+        "secar",
+        "se secó",
+        "se secaron",
+        "lavar en seco",
+        "sequía",
+        "hidrat"
+       ],
+       "label": "drying or dryness: se secó, sequía"
+      }
+     ],
+     "model": "El sábado fuimos a caminar en el páramo y nos cayó un aguacero. Llegué al carro empapada. Los zapatos quedaron mojados por dos días, aunque los puse a secar al sol."
+    }
+   ],
+   [
+    "¿Qué significa \"limpieza en seco\"?|Limpiar sin agua|Limpiar con mucha agua|No limpiar",
+    {
+     "q": "What is \"limpieza en seco\"?",
+     "options": [
+      "Dry cleaning",
+      "A wet wipe",
+      "Ironing"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál implica MÁS agua?|humedecerse|empaparse|ninguna diferencia",
+    {
+     "q": "You walked home in heavy rain with no umbrella. How did you get home?",
+     "options": [
+      "Llegué húmedo.",
+      "Llegué empapado.",
+      "Llegué seco."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-color-b2": {
+  "id": "nt-color-b2",
+  "title": "Colours and shades",
+  "canDo": "name shades like navy blue and say what colour something is",
+  "intro": "Two-word shades like azul marino (navy blue) don't change: unos zapatos azul marino. To say the colour of something, use ser de color.",
+  "words": [
+   {
+    "x": "ser de color…",
+    "en": "to be … in colour"
+   },
+   {
+    "x": "azul marino",
+    "en": "navy blue"
+   },
+   {
+    "x": "verde oscuro",
+    "en": "dark green"
+   },
+   {
+    "x": "los colores cálidos",
+    "en": "warm colours"
+   },
+   {
+    "x": "los colores fríos",
+    "en": "cool colours"
+   },
+   {
+    "x": "el tono",
+    "en": "the shade"
+   },
+   {
+    "x": "teñir",
+    "en": "to dye"
+   },
+   {
+    "x": "en blanco y negro",
+    "en": "in black and white"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Two-word shades"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>azul marino</i>: navy blue",
+     "<i>azul claro</i>: light blue",
+     "<i>verde oscuro</i>: dark green",
+     "<i>verde limón</i>: lime green",
+     "<i>verde oliva</i>: olive green",
+     "<i>gris perla</i>: pearl grey"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "They stay the same in the feminine and plural: <i>dos camisas azul marino</i>, two navy blue shirts. A colour alone agrees: <i>dos camisas blancas</i>, two white shirts."
+   },
+   {
+    "t": "h",
+    "text": "Ser de color"
+   },
+   {
+    "t": "p",
+    "html": "<i>Es de color naranja</i>: It's orange."
+   },
+   {
+    "t": "h",
+    "text": "Kinds of colour"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>un color alegre, triste</i>: a cheerful, a sad colour",
+     "<i>brillante, mate</i>: shiny, matt",
+     "<i>cálido, frío</i>: warm, cold",
+     "<i>vivo, apagado</i>: bright, dull",
+     "<i>el tono</i>: shade"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Dyeing and photos"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>teñirse el pelo de rubio</i>: to dye your hair blonde (in Colombia also <i>pintarse</i>, and blonde is <i>mono</i>)",
+     "<i>colorear</i>: to colour in",
+     "<i>en blanco y negro</i>: in black and white",
+     "<i>a color</i>: in colour (in Spain <i>en color</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Camisas azules marinas</i> is wrong: <i>camisas azul marino.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Es de color naranja.",
+      "en": "It's orange."
+     },
+     {
+      "x": "Llevaba unos zapatos azul marino.",
+      "en": "She was wearing navy blue shoes."
+     },
+     {
+      "x": "Prefiero los colores cálidos para la sala.",
+      "en": "I prefer warm colors for the living room."
+     },
+     {
+      "x": "Se tiñó el pelo de rubio.",
+      "en": "She dyed her hair blonde."
+     },
+     {
+      "x": "Esa película antigua está en blanco y negro.",
+      "en": "That old film is in black and white."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Pintaron la pared de un tono gris perla.",
+      "en": "They painted the wall a pearl-gray shade."
+     },
+     {
+      "x": "Es un color mate, no brillante.",
+      "en": "It's a matte color, not shiny."
+     },
+     {
+      "x": "Combinan bien estos dos tonos.",
+      "en": "These two shades combine well."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "navy blue shoes: unos zapatos azul marino",
+   "It's orange: Es de color naranja.",
+   "warm, cold colours: colores cálidos, fríos",
+   "to dye your hair: teñirse el pelo",
+   "in black and white: en blanco y negro"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What colour are the shirts?",
+      "options": [
+       "Sky blue",
+       "Navy blue",
+       "Green"
+      ],
+      "answer": 1,
+      "x": "Dos camisas azul marino, talla M.",
+      "why": "Azul marino = navy blue."
+     },
+     {
+      "q": "What went wrong with the order?",
+      "options": [
+       "The shade of blue",
+       "The size",
+       "The number of items"
+      ],
+      "answer": 0,
+      "x": "Son azules, pero de un azul claro, no marino.",
+      "why": "Azul claro = light blue. Marino = navy."
+     },
+     {
+      "q": "What colour are the trousers?",
+      "options": [
+       "Light grey",
+       "Black",
+       "Dark grey"
+      ],
+      "answer": 2,
+      "x": "Unos pantalones gris oscuro.",
+      "why": "Oscuro = dark."
+     },
+     {
+      "q": "What did the grandmother do?",
+      "options": [
+       "She dyed her hair red",
+       "She cut her hair",
+       "She painted a picture"
+      ],
+      "answer": 0,
+      "x": "Mi abuela se tiñó el pelo de rojo a los setenta.",
+      "why": "Teñirse el pelo = to dye your hair."
+     },
+     {
+      "q": "Is the film in colour?",
+      "options": [
+       "Yes, it is",
+       "No, it's black and white",
+       "Only in parts"
+      ],
+      "answer": 1,
+      "x": "Esa película de los años cuarenta está en blanco y negro.",
+      "why": "En blanco y negro = in black and white."
+     },
+     {
+      "q": "How are the frames painted?",
+      "options": [
+       "Matt white",
+       "Glossy white",
+       "Cream"
+      ],
+      "answer": 0,
+      "x": "Pintaron los marcos de blanco mate.",
+      "why": "Mate = matt."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's orange in colour.",
+      "x": "Es de color naranja."
+     },
+     {
+      "en": "She was wearing navy blue shoes.",
+      "x": "Llevaba unos zapatos azul marino.",
+      "alts": [
+       "Tenía puestos unos zapatos azul marino.",
+       "Llevaba puestos unos zapatos azul marino."
+      ]
+     },
+     {
+      "en": "Olive green curtains.",
+      "x": "Unas cortinas verde oliva.",
+      "alts": [
+       "Cortinas verde oliva."
+      ]
+     },
+     {
+      "en": "She dyed her hair blonde.",
+      "x": "Se tiñó el pelo de rubio.",
+      "alts": [
+       "Se pintó el pelo de [rubio|mono]."
+      ]
+     },
+     {
+      "en": "I prefer warm colours for the living room.",
+      "x": "Prefiero los colores cálidos para la sala."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The walls are light green.",
+      "x": "Las paredes son verde claro.",
+      "alts": [
+       "Las paredes son de color verde claro."
+      ]
+     },
+     {
+      "en": "That old film is in black and white.",
+      "x": "Esa película vieja está en blanco y negro.",
+      "alts": [
+       "Esa película [vieja|antigua] [está|es] en blanco y negro."
+      ]
+     },
+     {
+      "en": "It's a matte colour, not a shiny one.",
+      "x": "Es un color mate, no brillante."
+     },
+     {
+      "en": "These two shades go well together.",
+      "x": "Estos dos tonos combinan bien.",
+      "alts": [
+       "Estos dos tonos combinan bien entre sí."
+      ]
+     },
+     {
+      "en": "I ordered two navy blue shirts. The ones that arrived are light blue. I'm sending them back today.",
+      "x": "Pedí dos camisas azul marino. Las que llegaron son azul claro. Hoy las devuelvo.",
+      "alts": [
+       "Pedí dos camisas azul marino. Las que llegaron son [azul claro|de color azul claro]. [Hoy las devuelvo|Las voy a devolver hoy]."
+      ]
+     },
+     {
+      "en": "The children coloured in the drawing.",
+      "x": "Los niños colorearon el dibujo."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe an outfit or a room you like: a two-word shade, a colour with de color, and a colour that is warm, cold, cheerful or sad.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(azul|verde|gris|rojo|rosado|amarillo|morado|café|blanco|negro) (marino|claro|oscuro|oliva|limón|perla|vino|cielo|pastel|hueso|petróleo|militar|turquesa|mate)",
+        "label": "a two-word shade: azul marino, verde oliva"
+       },
+       {
+        "type": "regex",
+        "pattern": "(cálid|frí|alegre|trist|brillante|mate|vivo|apagad)",
+        "label": "what the colour is like: cálido, alegre, mate"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "de color"
+        ],
+        "label": "es de color…"
+       }
+      ],
+      "model": "Mi cuarto tiene las paredes verde claro y una cortina azul marino. La cobija es de color naranja, un color alegre y cálido. El escritorio es blanco mate."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"navy blue shirts\": which one?",
+      "options": [
+       "unas camisas azules marinas",
+       "unas camisas azul marino",
+       "unas camisas azul marinas"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does \"teñirse el pelo\" mean?",
+      "options": [
+       "To cut your hair",
+       "To dye your hair",
+       "To comb your hair"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Color: tonos compuestos, ser de color, en blanco y negro",
+  "_test": [
+   [
+    "Why azul marino and not azules marinas?|It's a mistake|Two-word shades never change|Shirts never agree with colours at all",
+    {
+     "q": "What colour are the shirts?",
+     "options": [
+      "Sky blue",
+      "Navy blue",
+      "Green"
+     ],
+     "answer": 1,
+     "x": "Dos camisas azul marino, talla M.",
+     "why": "Azul marino = navy blue."
+    }
+   ],
+   [
+    "What went wrong with the order?|The wrong shade of blue|The wrong size|They didn't come",
+    {
+     "q": "What went wrong with the order?",
+     "options": [
+      "The shade of blue",
+      "The size",
+      "The number of items"
+     ],
+     "answer": 0,
+     "x": "Son azules, pero de un azul claro, no marino.",
+     "why": "Azul claro = light blue. Marino = navy."
+    }
+   ],
+   [
+    "What colour are the trousers?|Light grey|Black|Dark grey",
+    {
+     "q": "What colour are the trousers?",
+     "options": [
+      "Light grey",
+      "Black",
+      "Dark grey"
+     ],
+     "answer": 2,
+     "x": "Unos pantalones gris oscuro.",
+     "why": "Oscuro = dark."
+    }
+   ],
+   [
+    "What did the grandmother do?|Dyed her hair red at seventy|Cut her hair|Painted a picture red",
+    {
+     "q": "What did the grandmother do?",
+     "options": [
+      "She dyed her hair red",
+      "She cut her hair",
+      "She painted a picture"
+     ],
+     "answer": 0,
+     "x": "Mi abuela se tiñó el pelo de rojo a los setenta.",
+     "why": "Teñirse el pelo = to dye your hair."
+    }
+   ],
+   [
+    "What's the old film like?|In bright colour|Black and white only|Grey",
+    {
+     "q": "Is the film in colour?",
+     "options": [
+      "Yes, it is",
+      "No, it's black and white",
+      "Only in parts"
+     ],
+     "answer": 1,
+     "x": "Esa película de los años cuarenta está en blanco y negro.",
+     "why": "En blanco y negro = in black and white."
+    }
+   ],
+   [
+    "How are the frames painted?|Matte white|Glossy white|White",
+    {
+     "q": "How are the frames painted?",
+     "options": [
+      "Matt white",
+      "Glossy white",
+      "Cream"
+     ],
+     "answer": 0,
+     "x": "Pintaron los marcos de blanco mate.",
+     "why": "Mate = matt."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe an outfit or a room you like: a two-word shade, a colour with de color, and a colour that is warm, cold, cheerful or sad.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(azul|verde|gris|rojo|rosado|amarillo|morado|café|blanco|negro) (marino|claro|oscuro|oliva|limón|perla|vino|cielo|pastel|hueso|petróleo|militar|turquesa|mate)",
+       "label": "a two-word shade: azul marino, verde oliva"
+      },
+      {
+       "type": "regex",
+       "pattern": "(cálid|frí|alegre|trist|brillante|mate|vivo|apagad)",
+       "label": "what the colour is like: cálido, alegre, mate"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "de color"
+       ],
+       "label": "es de color…"
+      }
+     ],
+     "model": "Mi cuarto tiene las paredes verde claro y una cortina azul marino. La cobija es de color naranja, un color alegre y cálido. El escritorio es blanco mate."
+    }
+   ],
+   [
+    "¿Cuál es correcta?|unas camisas azules marinas|unas camisas azul marino|unas camisas azul marinas",
+    {
+     "q": "\"navy blue shirts\": which one?",
+     "options": [
+      "unas camisas azules marinas",
+      "unas camisas azul marino",
+      "unas camisas azul marinas"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué significa \"teñirse el pelo\"?|Cortarse el pelo|Cambiar el color del pelo|Peinarse",
+    {
+     "q": "What does \"teñirse el pelo\" mean?",
+     "options": [
+      "To cut your hair",
+      "To dye your hair",
+      "To comb your hair"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-limpieza-b2": {
+  "id": "nt-limpieza-b2",
+  "title": "Stains, dirt and cleaning",
+  "canDo": "talk about stains, dirt and cleaning",
+  "intro": "Words for dirt, stains and cleaning. When you stain your own clothes, use me, te, se with the article: me manché la camisa (I stained my shirt).",
+  "words": [
+   {
+    "x": "la mancha",
+    "en": "the stain"
+   },
+   {
+    "x": "manchar",
+    "en": "to stain"
+   },
+   {
+    "x": "ensuciar",
+    "en": "to make dirty"
+   },
+   {
+    "x": "limpiar a fondo",
+    "en": "to clean thoroughly"
+   },
+   {
+    "x": "asqueroso",
+    "en": "disgusting"
+   },
+   {
+    "x": "el barro",
+    "en": "the mud"
+   },
+   {
+    "x": "limpio / sucio",
+    "en": "clean / dirty"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Dirt"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>limpio, sucio</i>: clean, dirty",
+     "<i>la suciedad</i>: dirt",
+     "<i>una mancha de café</i>: a coffee stain",
+     "<i>el barro</i>: mud",
+     "<i>asqueroso</i>: disgusting, filthy"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Getting things dirty"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>manchar</i>: to stain. <i>Manché el mantel de vino</i>, I stained the tablecloth with wine.",
+     "<i>ensuciar</i>: to get dirty. <i>Se ensució las manos</i>, He got his hands dirty.",
+     "<i>mancharse, ensuciarse</i>, yourself or your clothes: <i>Me manché la camisa</i>, I stained my shirt."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Cleaning"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>limpiar a fondo, en profundidad</i>: to clean thoroughly",
+     "<i>limpiar por completo</i>: to clean completely",
+     "<i>limpiar en seco, lavar en seco</i>: to dry-clean",
+     "<i>eliminar una mancha, quitar una mancha</i>: to get a stain out",
+     "<i>el personal de limpieza</i>: cleaning staff"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Manché mi camisa</i> is understood, but people say <i>Me manché la camisa.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tiene una mancha de café en la camisa.",
+      "en": "He has a coffee stain on his shirt."
+     },
+     {
+      "x": "El baño de la gasolinera estaba asqueroso.",
+      "en": "The gas station bathroom was disgusting."
+     },
+     {
+      "x": "Se manchó los pantalones jugando en el barro.",
+      "en": "He got his trousers dirty playing in the mud."
+     },
+     {
+      "x": "Hay que limpiar la cocina a fondo este fin de semana.",
+      "en": "We need to give the kitchen a thorough clean this weekend."
+     },
+     {
+      "x": "Este abrigo solo se puede limpiar en seco.",
+      "en": "This coat can only be dry-cleaned."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Eliminar esa mancha de vino tinto no va a ser fácil.",
+      "en": "Getting that red wine stain out won't be easy."
+     },
+     {
+      "x": "El personal de limpieza pasa cada noche.",
+      "en": "The cleaning staff come by every night."
+     },
+     {
+      "x": "Antes de mudarnos, limpiamos el apartamento en profundidad.",
+      "en": "Before moving in, we gave the flat a deep clean."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a coffee stain: una mancha de café",
+   "I stained my shirt: Me manché la camisa.",
+   "disgusting, filthy: asqueroso",
+   "to clean thoroughly: limpiar a fondo",
+   "to dry-clean: lavar en seco, limpiar en seco"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How was the kitchen?",
+      "options": [
+       "A little untidy",
+       "Filthy",
+       "Spotless"
+      ],
+      "answer": 1,
+      "x": "La cocina estaba asquerosa cuando llegué.",
+      "why": "Asquerosa = filthy, disgusting."
+     },
+     {
+      "q": "She says this to Andrés. Whose shirt has sauce on it?",
+      "options": [
+       "Andrés's",
+       "A friend's",
+       "Hers"
+      ],
+      "answer": 0,
+      "x": "Te manchaste la camisa con salsa.",
+      "why": "Te manchaste la camisa = you stained your shirt."
+     },
+     {
+      "q": "What needs to happen in the flat?",
+      "options": [
+       "A quick tidy",
+       "A new coat of paint",
+       "A thorough clean"
+      ],
+      "answer": 2,
+      "x": "Toca limpiar el apartamento a fondo.",
+      "why": "A fondo = thoroughly. Toca = we have to."
+     },
+     {
+      "q": "How should it be cleaned?",
+      "options": [
+       "Dry-cleaned",
+       "In the machine",
+       "By hand"
+      ],
+      "answer": 0,
+      "x": "Solo se puede lavar en seco.",
+      "why": "Lavar en seco = to dry-clean."
+     },
+     {
+      "q": "Where was the coffee stain?",
+      "options": [
+       "On a shirt",
+       "On the kitchen counter",
+       "On the floor"
+      ],
+      "answer": 1,
+      "x": "Había una mancha de café en el mesón.",
+      "why": "El mesón = the kitchen counter in Colombia."
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "He washed his shirt",
+       "He got coffee on his shirt",
+       "He bought a brown shirt"
+      ],
+      "answer": 1,
+      "x": "Me manché la camisa de café.",
+      "why": "Me manché la camisa = I stained my shirt."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I got coffee on my shirt.",
+      "x": "Me manché la camisa de café.",
+      "alts": [
+       "Me manché la camisa con café."
+      ]
+     },
+     {
+      "en": "He has a coffee stain on his shirt.",
+      "x": "Tiene una mancha de café en la camisa."
+     },
+     {
+      "en": "We need to give the kitchen a thorough clean this weekend.",
+      "x": "Hay que limpiar la cocina a fondo este fin de semana.",
+      "alts": [
+       "Hay que limpiar a fondo la cocina este fin de semana.",
+       "Este fin de semana [hay que|toca] limpiar la cocina a fondo."
+      ]
+     },
+     {
+      "en": "The bathroom was disgusting.",
+      "x": "El baño estaba asqueroso."
+     },
+     {
+      "en": "I stained the tablecloth with wine.",
+      "x": "Manché el mantel con vino.",
+      "alts": [
+       "Manché el mantel de vino."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "He got his trousers dirty playing in the mud.",
+      "x": "Se ensució los pantalones jugando en el barro.",
+      "alts": [
+       "Se [ensució|manchó] los pantalones jugando en el barro."
+      ]
+     },
+     {
+      "en": "Getting that red wine stain out won't be easy.",
+      "x": "Quitar esa mancha de vino tinto no va a ser fácil.",
+      "alts": [
+       "[Quitar|Sacar] esa mancha de vino tinto no va a ser fácil."
+      ]
+     },
+     {
+      "en": "This coat can only be dry-cleaned.",
+      "x": "Este abrigo solo se puede lavar en seco."
+     },
+     {
+      "en": "The cleaning staff come by every night.",
+      "x": "El personal de aseo pasa todas las noches.",
+      "alts": [
+       "El personal de [aseo|limpieza] pasa [todas las noches|cada noche]."
+      ]
+     },
+     {
+      "en": "The kitchen was dirty. There was a stain on the counter. So we gave the whole flat a thorough clean.",
+      "x": "La cocina estaba sucia. Había una mancha en el mesón. Así que limpiamos todo el apartamento a fondo.",
+      "alts": [
+       "La cocina estaba sucia. Había una mancha en el mesón. Así que limpiamos [todo el apartamento a fondo|a fondo todo el apartamento]."
+      ]
+     },
+     {
+      "en": "The kids got their hands dirty.",
+      "x": "Los niños se ensuciaron las manos."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a note to someone you live with about a mess: what stain there is, who got dirty, and how it has to be cleaned.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "mancha",
+         "manchas"
+        ],
+        "label": "a stain: una mancha de café"
+       },
+       {
+        "type": "regex",
+        "pattern": "(me|te|se|nos) (manch|ensuci)",
+        "label": "who got dirty: me manché, se ensució"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a fondo",
+         "en profundidad",
+         "por completo",
+         "en seco"
+        ],
+        "label": "how to clean it: a fondo, en seco"
+       }
+      ],
+      "model": "Mateo: el sofá tiene una mancha de chocolate enorme. Ya sé que te manchaste la camiseta también. El sábado toca limpiar la sala a fondo, y el cojín hay que lavarlo en seco."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He got his hands dirty\": which one?",
+      "options": [
+       "Ensució sus manos a él.",
+       "Se ensució las manos.",
+       "Le ensució las manos."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "The bathroom is filthy. What do you say?",
+      "options": [
+       "Está manchado.",
+       "Está asqueroso.",
+       "Está limpio."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Limpieza: mancha, ensuciar, limpiar a fondo",
+  "_test": [
+   [
+    "How bad was the kitchen?|A little untidy, no more|Truly disgusting when she arrived|Spotless",
+    {
+     "q": "How was the kitchen?",
+     "options": [
+      "A little untidy",
+      "Filthy",
+      "Spotless"
+     ],
+     "answer": 1,
+     "x": "La cocina estaba asquerosa cuando llegué.",
+     "why": "Asquerosa = filthy, disgusting."
+    }
+   ],
+   [
+    "Whose shirt is it?|Andrés's own|A friend's|The flatmate's",
+    {
+     "q": "She says this to Andrés. Whose shirt has sauce on it?",
+     "options": [
+      "Andrés's",
+      "A friend's",
+      "Hers"
+     ],
+     "answer": 0,
+     "x": "Te manchaste la camisa con salsa.",
+     "why": "Te manchaste la camisa = you stained your shirt."
+    }
+   ],
+   [
+    "What kind of clean is planned?|A quick tidy|A full repaint of every wall|A thorough one, from top to bottom",
+    {
+     "q": "What needs to happen in the flat?",
+     "options": [
+      "A quick tidy",
+      "A new coat of paint",
+      "A thorough clean"
+     ],
+     "answer": 2,
+     "x": "Toca limpiar el apartamento a fondo.",
+     "why": "A fondo = thoroughly. Toca = we have to."
+    }
+   ],
+   [
+    "How should the jacket be cleaned?|Without water|In the machine|By hand",
+    {
+     "q": "How should it be cleaned?",
+     "options": [
+      "Dry-cleaned",
+      "In the machine",
+      "By hand"
+     ],
+     "answer": 0,
+     "x": "Solo se puede lavar en seco.",
+     "why": "Lavar en seco = to dry-clean."
+    }
+   ],
+   [
+    "Where was the coffee stain?|On his white shirt|On the kitchen counter|Floor",
+    {
+     "q": "Where was the coffee stain?",
+     "options": [
+      "On a shirt",
+      "On the kitchen counter",
+      "On the floor"
+     ],
+     "answer": 1,
+     "x": "Había una mancha de café en el mesón.",
+     "why": "El mesón = the kitchen counter in Colombia."
+    }
+   ],
+   [
+    "Why me manché and not manché mi?|It's simply more polite|It landed on me|Past",
+    {
+     "q": "What happened?",
+     "options": [
+      "He washed his shirt",
+      "He got coffee on his shirt",
+      "He bought a brown shirt"
+     ],
+     "answer": 1,
+     "x": "Me manché la camisa de café.",
+     "why": "Me manché la camisa = I stained my shirt."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a note to someone you live with about a mess: what stain there is, who got dirty, and how it has to be cleaned.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "mancha",
+        "manchas"
+       ],
+       "label": "a stain: una mancha de café"
+      },
+      {
+       "type": "regex",
+       "pattern": "(me|te|se|nos) (manch|ensuci)",
+       "label": "who got dirty: me manché, se ensució"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a fondo",
+        "en profundidad",
+        "por completo",
+        "en seco"
+       ],
+       "label": "how to clean it: a fondo, en seco"
+      }
+     ],
+     "model": "Mateo: el sofá tiene una mancha de chocolate enorme. Ya sé que te manchaste la camiseta también. El sábado toca limpiar la sala a fondo, y el cojín hay que lavarlo en seco."
+    }
+   ],
+   [
+    "\"___ las manos jugando con tierra.\" (a sí mismo)|Manchó|Se manchó|Ensució",
+    {
+     "q": "\"He got his hands dirty\": which one?",
+     "options": [
+      "Ensució sus manos a él.",
+      "Se ensució las manos.",
+      "Le ensució las manos."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál expresa más asco que \"sucio\"?|manchado|asqueroso|limpio",
+    {
+     "q": "The bathroom is filthy. What do you say?",
+     "options": [
+      "Está manchado.",
+      "Está asqueroso.",
+      "Está limpio."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-visibilidad-vision-b2": {
+  "id": "nt-visibilidad-vision-b2",
+  "title": "What you can see, near and far",
+  "canDo": "say what you can see clearly, from far away or close up",
+  "intro": "Words for seeing well and badly: distinguir (to make out, to tell apart), alcanzar a ver (to manage to see) and a simple vista (with the naked eye).",
+  "words": [
+   {
+    "x": "a simple vista",
+    "en": "at first glance, to the naked eye"
+   },
+   {
+    "x": "distinguir",
+    "en": "to make out, to tell apart"
+   },
+   {
+    "x": "de lejos",
+    "en": "from a distance"
+   },
+   {
+    "x": "la vista",
+    "en": "the eyesight"
+   },
+   {
+    "x": "ver borroso",
+    "en": "to see blurrily"
+   },
+   {
+    "x": "ciego",
+    "en": "blind"
+   },
+   {
+    "x": "notarse",
+    "en": "to be noticeable"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Sight"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>tener buena vista</i>: to have good eyesight",
+     "<i>ser ciego</i>: to be blind",
+     "<i>ver borroso</i>: to see blurrily",
+     "<i>no ver bien de cerca</i>: not to see well close up",
+     "<i>no ver bien de lejos</i>: not to see well far away"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Making things out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>distinguir</i>: to make out, to tell apart. <i>No distingo si es él</i>, I can't tell if it's him.",
+     "<i>alcanzar a ver</i>: to manage to see. <i>No alcancé a verle la cara</i>, I didn't manage to see his face.",
+     "<i>fijarse en</i>: to notice",
+     "<i>se nota</i>: you can tell, it shows",
+     "<i>se ve de lejos</i>: it can be seen from far away"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "At first glance"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a primera vista</i>: at first glance",
+     "<i>a simple vista</i>: at first glance, or with the naked eye. <i>Se ve a simple vista</i>, You can see it with the naked eye."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fijarse</i> takes <i>en</i>: <i>Me fijé en el detalle</i>, I noticed the detail."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Afortunadamente tengo buena vista.",
+      "en": "Fortunately I have good eyesight."
+     },
+     {
+      "x": "A simple vista, parece un cuadro auténtico.",
+      "en": "At first glance, it looks like an authentic painting."
+     },
+     {
+      "x": "Desde aquí no distingo si es él o no.",
+      "en": "From here I can't tell if it's him or not."
+     },
+     {
+      "x": "La torre se ve de lejos.",
+      "en": "The tower can be seen from far away."
+     },
+     {
+      "x": "Es completamente ciego de nacimiento.",
+      "en": "He's been completely blind from birth."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La oscuridad no dejaba distinguir nada.",
+      "en": "The darkness made it impossible to make anything out."
+     },
+     {
+      "x": "Se fijó en un pequeño detalle que a los demás se les había escapado.",
+      "en": "He noticed a small detail everyone else had missed."
+     },
+     {
+      "x": "A simple vista no se nota la diferencia.",
+      "en": "At first glance you can't tell the difference."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to make out, to tell apart: distinguir",
+   "I didn't manage to see it: No alcancé a verlo.",
+   "at first glance: a primera vista, a simple vista",
+   "from far away, close up: de lejos, de cerca",
+   "You can tell: Se nota."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Could the witness see the man's face?",
+      "options": [
+       "Yes",
+       "No",
+       "Only in a photo"
+      ],
+      "answer": 1,
+      "x": "No alcancé a ver la cara del hombre.",
+      "why": "No alcancé a ver = I didn't manage to see."
+     },
+     {
+      "q": "What did she think at first?",
+      "options": [
+       "Two neighbours were dancing",
+       "Two thieves were running",
+       "Two neighbours were arguing"
+      ],
+      "answer": 2,
+      "x": "A primera vista, pensé que eran dos vecinos discutiendo.",
+      "why": "A primera vista = at first glance."
+     },
+     {
+      "q": "What does she know about the motorbike?",
+      "options": [
+       "Its colour",
+       "Its number plate",
+       "Nothing"
+      ],
+      "answer": 0,
+      "x": "Sí alcancé a distinguir el color de la moto.",
+      "why": "Alcancé a distinguir = I managed to make out."
+     },
+     {
+      "q": "Could you see the damage with the naked eye?",
+      "options": [
+       "No",
+       "Yes, easily",
+       "Only from far away"
+      ],
+      "answer": 0,
+      "x": "A simple vista no se notaba ningún daño en el carro.",
+      "why": "No se notaba = you couldn't tell."
+     },
+     {
+      "q": "What does his mum find hard?",
+      "options": [
+       "Seeing far away",
+       "Seeing close up",
+       "Seeing at night"
+      ],
+      "answer": 1,
+      "x": "Mi mamá no ve bien de cerca.",
+      "why": "De cerca = close up."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Fortunately I have good eyesight.",
+      "x": "Por suerte tengo buena vista.",
+      "alts": [
+       "Afortunadamente tengo buena vista."
+      ]
+     },
+     {
+      "en": "From here I can't tell if it's him or not.",
+      "x": "Desde aquí no distingo si es él o no.",
+      "alts": [
+       "Desde [aquí|acá] no distingo si es él o no.",
+       "Desde [aquí|acá] no alcanzo a distinguir si es él o no."
+      ]
+     },
+     {
+      "en": "The tower can be seen from far away.",
+      "x": "La torre se ve de lejos.",
+      "alts": [
+       "La torre se ve desde lejos."
+      ]
+     },
+     {
+      "en": "At first sight it looks new.",
+      "x": "A primera vista parece nuevo.",
+      "alts": [
+       "A simple vista parece nuevo."
+      ]
+     },
+     {
+      "en": "I didn't manage to see his face.",
+      "x": "No alcancé a verle la cara.",
+      "alts": [
+       "No alcancé a ver su cara."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The darkness made it impossible to make anything out.",
+      "x": "La oscuridad no dejaba distinguir nada."
+     },
+     {
+      "en": "He noticed a small detail that everyone else had missed.",
+      "x": "Se fijó en un pequeño detalle que a los demás se les había escapado."
+     },
+     {
+      "en": "To the naked eye you can't tell the difference.",
+      "x": "A simple vista no se nota la diferencia."
+     },
+     {
+      "en": "He's been completely blind since birth.",
+      "x": "Es completamente ciego de nacimiento.",
+      "alts": [
+       "Es ciego de nacimiento."
+      ]
+     },
+     {
+      "en": "At first sight it looks like a small flat. But up close, it has three bedrooms. And from the balcony you can see the hills.",
+      "x": "A primera vista parece un apartamento pequeño. Pero de cerca, tiene tres cuartos. Y desde el balcón se ven los cerros.",
+      "alts": [
+       "A primera vista parece un apartamento pequeño. Pero de cerca, tiene tres [cuartos|habitaciones]. Y desde el balcón se ven [los cerros|las montañas]."
+      ]
+     },
+     {
+      "en": "I just managed to read the sign.",
+      "x": "Alcancé a leer el letrero.",
+      "alts": [
+       "Alcancé a leer el aviso."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You saw something happen from a distance: a crash, a lost dog, a delivery. Write what you could and couldn't see, and what you thought at first.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "alcanc(é|e|ó|o|aron) a (ver|distinguir|leer|oír)|alcanz(o|a|an) a (ver|distinguir|leer)",
+        "label": "what you managed to see: alcancé a ver"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a primera vista",
+         "a simple vista"
+        ],
+        "label": "what you thought at first: a primera vista"
+       },
+       {
+        "type": "regex",
+        "pattern": "distingu|se ve|se veía|de lejos|de cerca",
+        "label": "how well you saw it: no distinguí, se veía de lejos"
+       }
+      ],
+      "model": "Desde el bus vi un choque en la Séptima. A primera vista parecía grave, pero después vi que nadie estaba herido. Alcancé a ver un taxi con el vidrio roto. No distinguí la placa, porque estaba muy lejos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I can't tell if it's him\": No ___ si es él.",
+      "options": [
+       "noto",
+       "distingo",
+       "fijo"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"At first glance it looks new\": which one?",
+      "options": [
+       "De cerca vista parece nuevo.",
+       "A primera vista parece nuevo.",
+       "En primera vista parece nuevo."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Visibilidad y visión: a simple vista, distinguir, de lejos",
+  "_test": [
+   [
+    "Could the witness see the man's face?|Yes, clearly|No, not quite|Only in a photo",
+    {
+     "q": "Could the witness see the man's face?",
+     "options": [
+      "Yes",
+      "No",
+      "Only in a photo"
+     ],
+     "answer": 1,
+     "x": "No alcancé a ver la cara del hombre.",
+     "why": "No alcancé a ver = I didn't manage to see."
+    }
+   ],
+   [
+    "How sure was her first impression?|Checked and fully certain|Photo|A quick guess",
+    {
+     "q": "What did she think at first?",
+     "options": [
+      "Two neighbours were dancing",
+      "Two thieves were running",
+      "Two neighbours were arguing"
+     ],
+     "answer": 2,
+     "x": "A primera vista, pensé que eran dos vecinos discutiendo.",
+     "why": "A primera vista = at first glance."
+    }
+   ],
+   [
+    "What does distinguir claim?|She told it apart|A blurry glimpse, no more|Nothing",
+    {
+     "q": "What does she know about the motorbike?",
+     "options": [
+      "Its colour",
+      "Its number plate",
+      "Nothing"
+     ],
+     "answer": 0,
+     "x": "Sí alcancé a distinguir el color de la moto.",
+     "why": "Alcancé a distinguir = I managed to make out."
+    }
+   ],
+   [
+    "Could you see the damage easily?|Not with the naked eye|Yes, straight away|Only from far away, in the dark",
+    {
+     "q": "Could you see the damage with the naked eye?",
+     "options": [
+      "No",
+      "Yes, easily",
+      "Only from far away"
+     ],
+     "answer": 0,
+     "x": "A simple vista no se notaba ningún daño en el carro.",
+     "why": "No se notaba = you couldn't tell."
+    }
+   ],
+   [
+    "What is Mom's problem?|Seeing far off|Seeing close up|Hearing her phone ring",
+    {
+     "q": "What does his mum find hard?",
+     "options": [
+      "Seeing far away",
+      "Seeing close up",
+      "Seeing at night"
+     ],
+     "answer": 1,
+     "x": "Mi mamá no ve bien de cerca.",
+     "why": "De cerca = close up."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You saw something happen from a distance: a crash, a lost dog, a delivery. Write what you could and couldn't see, and what you thought at first.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "alcanc(é|e|ó|o|aron) a (ver|distinguir|leer|oír)|alcanz(o|a|an) a (ver|distinguir|leer)",
+       "label": "what you managed to see: alcancé a ver"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a primera vista",
+        "a simple vista"
+       ],
+       "label": "what you thought at first: a primera vista"
+      },
+      {
+       "type": "regex",
+       "pattern": "distingu|se ve|se veía|de lejos|de cerca",
+       "label": "how well you saw it: no distinguí, se veía de lejos"
+      }
+     ],
+     "model": "Desde el bus vi un choque en la Séptima. A primera vista parecía grave, pero después vi que nadie estaba herido. Alcancé a ver un taxi con el vidrio roto. No distinguí la placa, porque estaba muy lejos."
+    }
+   ],
+   [
+    "¿Qué reclama \"distinguir\" que \"ver\" no reclama?|Nada más|Diferenciar una cosa de otra con éxito|Ver de lejos",
+    {
+     "q": "\"I can't tell if it's him\": No ___ si es él.",
+     "options": [
+      "noto",
+      "distingo",
+      "fijo"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"A simple vista, parece nuevo\" implica...|Una certeza total|Un juicio rápido que podría estar equivocado|Que es viejo",
+    {
+     "q": "\"At first glance it looks new\": which one?",
+     "options": [
+      "De cerca vista parece nuevo.",
+      "A primera vista parece nuevo.",
+      "En primera vista parece nuevo."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-audibilidad-audicion-b2": {
+  "id": "nt-audibilidad-audicion-b2",
+  "title": "Sounds, noise and volume",
+  "canDo": "describe how something sounds and how loud it is",
+  "intro": "Use sonar for what makes the sound: sonó el timbre (the doorbell rang). A todo volumen and a gritos say how loud, and bajarle a la música is to turn the music down.",
+  "words": [
+   {
+    "x": "sonar",
+    "en": "to sound, to ring"
+   },
+   {
+    "x": "a gritos",
+    "en": "at the top of one's lungs"
+   },
+   {
+    "x": "a todo volumen",
+    "en": "at full blast"
+   },
+   {
+    "x": "sordo",
+    "en": "deaf"
+   },
+   {
+    "x": "el ruido",
+    "en": "the noise"
+   },
+   {
+    "x": "el timbre",
+    "en": "the doorbell"
+   },
+   {
+    "x": "oírse",
+    "en": "to be audible"
+   },
+   {
+    "x": "en voz baja",
+    "en": "quietly"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Sounds"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sonó el timbre</i>: The doorbell rang.",
+     "<i>Sonó la alarma</i>: The alarm went off.",
+     "<i>Esa canción me suena</i>: That song sounds familiar.",
+     "<i>No te oigo bien</i>: I can't hear you well.",
+     "<i>Se oye muy mal</i>: The sound is very bad.",
+     "<i>casi no se oye</i>: you can hardly hear it",
+     "<i>grabar</i>: to record",
+     "<i>la banda sonora</i>: soundtrack"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How loud"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a todo volumen</i>: at full volume",
+     "<i>a gritos, a voces</i>: shouting",
+     "<i>en voz baja</i>: quietly, in a low voice",
+     "<i>bajarle a la música</i>: to turn the music down (Colombia)",
+     "<i>subirle a la música</i>: to turn the music up (Colombia)",
+     "<i>grave, agudo</i>: low, high (pitch)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Deaf and mute"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sordo</i>: deaf",
+     "<i>quedarse sordo</i>: to go deaf",
+     "<i>mudo</i>: mute",
+     "<i>el cine mudo</i>: silent film"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "De pronto sonó el timbre.",
+      "en": "Suddenly the doorbell rang."
+     },
+     {
+      "x": "Tengo unos vecinos que hablan a gritos todo el día.",
+      "en": "I have neighbors who talk at the top of their lungs all day."
+     },
+     {
+      "x": "¿Por qué siempre pones la música a todo volumen?",
+      "en": "Why do you always play music at full blast?"
+     },
+     {
+      "x": "Se quedó sordo tras el accidente.",
+      "en": "He went deaf after the accident."
+     },
+     {
+      "x": "Es buenísima la banda sonora de esa película.",
+      "en": "That film's soundtrack is really good."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La alarma sonó a las tres de la madrugada.",
+      "en": "The alarm went off at three in the morning."
+     },
+     {
+      "x": "Grabaron toda la entrevista en video.",
+      "en": "They recorded the whole interview on video."
+     },
+     {
+      "x": "Su voz tiene un tono muy grave.",
+      "en": "His voice has a very low pitch."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The doorbell rang: Sonó el timbre.",
+   "at full volume: a todo volumen",
+   "I can't hear you well: No te oigo bien.",
+   "Can you turn the music down?: ¿Le puedes bajar a la música?",
+   "It sounds familiar: Me suena."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What's wrong with the call?",
+      "options": [
+       "The line is bad",
+       "She's shouting",
+       "It's switched off"
+      ],
+      "answer": 0,
+      "x": "No te oigo bien, se oye muy mal.",
+      "why": "Se oye muy mal = the sound is very bad."
+     },
+     {
+      "q": "What made the noise?",
+      "options": [
+       "The neighbours",
+       "The alarm",
+       "The doorbell"
+      ],
+      "answer": 1,
+      "x": "¿Sonó la alarma del edificio?",
+      "why": "Sonó la alarma = the alarm went off."
+     },
+     {
+      "q": "How loud is the music?",
+      "options": [
+       "Quiet",
+       "Turned off",
+       "At full volume"
+      ],
+      "answer": 2,
+      "x": "Ponen la música a todo volumen.",
+      "why": "A todo volumen = at full volume."
+     },
+     {
+      "q": "What does she say about the song?",
+      "options": [
+       "She hates it",
+       "It sounds familiar",
+       "It's too loud"
+      ],
+      "answer": 1,
+      "x": "Esa canción me suena.",
+      "why": "Me suena = it sounds familiar."
+     },
+     {
+      "q": "What does he want?",
+      "options": [
+       "Less volume",
+       "A new song",
+       "More volume"
+      ],
+      "answer": 0,
+      "x": "¿Le puedes bajar a la música, por favor?",
+      "why": "Bajarle a la música = to turn the music down."
+     },
+     {
+      "q": "What's wrong with the video?",
+      "options": [
+       "It's too loud",
+       "There's no picture",
+       "It's too quiet"
+      ],
+      "answer": 2,
+      "x": "El sonido quedó tan bajo que casi no se oye.",
+      "why": "Casi no se oye = you can hardly hear it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Suddenly the doorbell rang.",
+      "x": "De pronto sonó el timbre.",
+      "alts": [
+       "De repente sonó el timbre."
+      ]
+     },
+     {
+      "en": "I can't hear you well. (on the phone, to a friend)",
+      "x": "No te oigo bien.",
+      "alts": [
+       "No te escucho bien."
+      ]
+     },
+     {
+      "en": "Can you turn the music down? (to a friend)",
+      "x": "¿Le puedes bajar a la música?",
+      "alts": [
+       "¿Puedes bajarle a la música?",
+       "¿Le bajas a la música?"
+      ]
+     },
+     {
+      "en": "My neighbours talk at the top of their voices all day.",
+      "x": "Mis vecinos hablan a gritos todo el día."
+     },
+     {
+      "en": "That name sounds familiar.",
+      "x": "Ese nombre me suena."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The alarm went off at three in the morning.",
+      "x": "La alarma sonó a las tres de la mañana.",
+      "alts": [
+       "La alarma sonó a las tres de la madrugada."
+      ]
+     },
+     {
+      "en": "Why do you always play music at full blast? (to a friend)",
+      "x": "¿Por qué siempre pones la música a todo volumen?"
+     },
+     {
+      "en": "He went deaf after the accident.",
+      "x": "Se quedó sordo después del accidente.",
+      "alts": [
+       "Se quedó sordo tras el accidente."
+      ]
+     },
+     {
+      "en": "His voice is very deep.",
+      "x": "Tiene la voz muy grave.",
+      "alts": [
+       "Su voz es muy grave."
+      ]
+     },
+     {
+      "en": "Hello? I can't hear you. The line is very bad. Speak louder, please.",
+      "x": "¿Aló? No te oigo. Se oye muy mal. Habla más alto, por favor.",
+      "alts": [
+       "¿Aló? No te [oigo|escucho]. Se oye muy mal. Habla más [alto|duro], por favor."
+      ]
+     },
+     {
+      "en": "She let out a scream when she saw the mouse.",
+      "x": "Pegó un grito cuando vio el ratón."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Your neighbour is noisy. Write a quick message to them, then a formal note to the building manager.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a todo volumen",
+         "a gritos",
+         "a voces",
+         "pegó un grito",
+         "pegan gritos"
+        ],
+        "label": "how loud: a todo volumen, a gritos"
+       },
+       {
+        "type": "regex",
+        "pattern": "(bájale|bajarle|bajen|bajar a la|bajar el volumen|le bajas|le baja)",
+        "label": "ask them to turn it down: bajarle a la música"
+       },
+       {
+        "type": "regex",
+        "pattern": "(se oye|se escucha|no oigo|no escucho|son(ó|aron|aba))",
+        "label": "what you can hear: se oye, sonó"
+       }
+      ],
+      "model": "Vecino, ¿le puede bajar a la música? Se oye hasta mi cuarto. Señora administradora: le informo que el apartamento 502 pone música a todo volumen todas las noches, y anoche sonó hasta las tres de la mañana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The alarm went off at three\": La alarma ___ a las tres.",
+      "options": [
+       "oyó",
+       "sonó",
+       "se oía"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A film with no sound: which one?",
+      "options": [
+       "cine sordo",
+       "cine mudo",
+       "cine grave"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Audibilidad: sonar, a gritos, a todo volumen",
+  "_test": [
+   [
+    "What's wrong with the call?|The line is bad|She's shouting|It's switched off",
+    {
+     "q": "What's wrong with the call?",
+     "options": [
+      "The line is bad",
+      "She's shouting",
+      "It's switched off"
+     ],
+     "answer": 0,
+     "x": "No te oigo bien, se oye muy mal.",
+     "why": "Se oye muy mal = the sound is very bad."
+    }
+   ],
+   [
+    "Who or what made the noise?|The neighbours|The alarm|Marta",
+    {
+     "q": "What made the noise?",
+     "options": [
+      "The neighbours",
+      "The alarm",
+      "The doorbell"
+     ],
+     "answer": 1,
+     "x": "¿Sonó la alarma del edificio?",
+     "why": "Sonó la alarma = the alarm went off."
+    }
+   ],
+   [
+    "How loud is the music?|Soft, in the background|Off|At full blast",
+    {
+     "q": "How loud is the music?",
+     "options": [
+      "Quiet",
+      "Turned off",
+      "At full volume"
+     ],
+     "answer": 2,
+     "x": "Ponen la música a todo volumen.",
+     "why": "A todo volumen = at full volume."
+    }
+   ],
+   [
+    "What does me suena mean here?|It rings in her ear|It sounds familiar|It's too loud",
+    {
+     "q": "What does she say about the song?",
+     "options": [
+      "She hates it",
+      "It sounds familiar",
+      "It's too loud"
+     ],
+     "answer": 1,
+     "x": "Esa canción me suena.",
+     "why": "Me suena = it sounds familiar."
+    }
+   ],
+   [
+    "What does the speaker want?|Less volume|A new song|More volume, please",
+    {
+     "q": "What does he want?",
+     "options": [
+      "Less volume",
+      "A new song",
+      "More volume"
+     ],
+     "answer": 0,
+     "x": "¿Le puedes bajar a la música, por favor?",
+     "why": "Bajarle a la música = to turn the music down."
+    }
+   ],
+   [
+    "Is there a problem with the video?|It's too loud|There's no picture|It's too quiet",
+    {
+     "q": "What's wrong with the video?",
+     "options": [
+      "It's too loud",
+      "There's no picture",
+      "It's too quiet"
+     ],
+     "answer": 2,
+     "x": "El sonido quedó tan bajo que casi no se oye.",
+     "why": "Casi no se oye = you can hardly hear it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Your neighbour is noisy. Write a quick message to them, then a formal note to the building manager.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a todo volumen",
+        "a gritos",
+        "a voces",
+        "pegó un grito",
+        "pegan gritos"
+       ],
+       "label": "how loud: a todo volumen, a gritos"
+      },
+      {
+       "type": "regex",
+       "pattern": "(bájale|bajarle|bajen|bajar a la|bajar el volumen|le bajas|le baja)",
+       "label": "ask them to turn it down: bajarle a la música"
+      },
+      {
+       "type": "regex",
+       "pattern": "(se oye|se escucha|no oigo|no escucho|son(ó|aron|aba))",
+       "label": "what you can hear: se oye, sonó"
+      }
+     ],
+     "model": "Vecino, ¿le puede bajar a la música? Se oye hasta mi cuarto. Señora administradora: le informo que el apartamento 502 pone música a todo volumen todas las noches, y anoche sonó hasta las tres de la mañana."
+    }
+   ],
+   [
+    "¿Qué es el SUJETO de \"sonar\"?|La persona que oye|La fuente del sonido|Ninguno",
+    {
+     "q": "\"The alarm went off at three\": La alarma ___ a las tres.",
+     "options": [
+      "oyó",
+      "sonó",
+      "se oía"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿A qué afecta \"mudo\"?|A la capacidad de oír|A la capacidad de hablar|A ambas",
+    {
+     "q": "A film with no sound: which one?",
+     "options": [
+      "cine sordo",
+      "cine mudo",
+      "cine grave"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "How things feel, look and sound",
+  "goal": "I can say what something is made of and how it feels, looks and sounds.",
+  "canDo": [
+   "say something is tough, fragile, rough or smooth",
+   "say what something is made of and what it contains",
+   "describe shapes, colours, weight and stains",
+   "say what you can see",
+   "talk about sounds and noise"
+  ]
+ }
+}

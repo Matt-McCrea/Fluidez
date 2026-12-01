@@ -611,6 +611,7 @@
     if (L.canDo) exp.appendChild(D.el('p', 'muted', 'You will be able to: ' + L.canDo));
     if (L.intro) exp.appendChild(D.el('p', 'intro', L.intro));
     exp.appendChild(D.renderBlocks(L.blocks));
+    if (D.topicLinks) D.topicLinks(exp, L);
     jump('Explanation', 'e');
     if ((L.words || []).length) { var ws = D.el('section'); secs.w = ws; ws.appendChild(D.el('h2', null, 'Words')); ws.appendChild(wordsList(c, L)); host.appendChild(ws); jump('Words', 'w'); }
     var sets = L.sets || [], insts = [], ready = false, sumNode = D.el('div', 'panel');
@@ -637,7 +638,7 @@
     });
     if (sets.length) ps.appendChild(sumNode);
     ready = true; summary();
-    D.dock.rules(L.rules || []); D.dock.ref(c.id + '/lesson/' + L.id);
+    D.dock.rules((L.rules || []).map(function (r) { return String(r).replace(/([?!]): /g, '$1 '); })); D.dock.ref(c.id + '/lesson/' + L.id);
     host.appendChild(D.footer(c, 'lesson', L.id, { check: function () { return { left: tally().left, one: 'exercise is', what: 'exercises are' }; }, summary: function () { return tally().total ? miniSummary() : null; } }));
   });
 

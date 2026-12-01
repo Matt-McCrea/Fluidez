@@ -1,0 +1,3813 @@
+{
+ "nt-orientacion-direccion-b2": {
+  "id": "nt-orientacion-direccion-b2",
+  "title": "Directions, push and pull, deliveries",
+  "canDo": "give directions and talk about deliveries: dirigirse a, al fondo, a domicilio",
+  "intro": "Words for directions, doors and deliveries. Dirigirse a is to head for a place and to address a person.",
+  "words": [
+   {
+    "x": "dirigirse a",
+    "en": "to head for, to address"
+   },
+   {
+    "x": "empujar / halar",
+    "en": "push / pull"
+   },
+   {
+    "x": "a domicilio",
+    "en": "home delivery"
+   },
+   {
+    "x": "el sentido",
+    "en": "the direction"
+   },
+   {
+    "x": "orientarse",
+    "en": "to get your bearings"
+   },
+   {
+    "x": "al fondo",
+    "en": "at the far end"
+   },
+   {
+    "x": "hacia",
+    "en": "towards"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Dirigirse a"
+   },
+   {
+    "t": "list",
+    "items": [
+     "a place, to head for: <i>Se dirigió a la salida</i>, He headed for the exit. <i>Diríjase al ascensor</i>, Go to the lift. (formal)",
+     "a person, to address, to speak or write to: <i>Se dirigió a mí en tono formal</i>, He addressed me in a formal tone."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Doors"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>empujar</i>: to push. On a door: <i>Empuje</i>",
+     "<i>halar, jalar</i>: to pull. On a door in Colombia: <i>Hale</i>",
+     "In Spain pull is <i>tirar</i>, on a door <i>Tire</i>. In Colombia <i>tirar</i> is to throw."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Directions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Siga derecho</i>: Go straight on. (formal)",
+     "<i>al fondo</i>: at the end",
+     "<i>a mano izquierda, a mano derecha</i>: on the left, on the right",
+     "<i>hacia</i>: towards",
+     "<i>en dirección a</i>: in the direction of",
+     "<i>de izquierda a derecha</i>: from left to right",
+     "<i>desviarse</i>: to turn off",
+     "<i>orientarse</i>: to get your bearings"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Deliveries"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>entregar</i>: to deliver, to hand over",
+     "<i>recoger</i>: to pick up, to collect",
+     "<i>a domicilio</i>: to your home. <i>entregas a domicilio</i>, home deliveries",
+     "<i>un domicilio</i>: a delivery (Colombia). <i>el domiciliario</i>, the delivery rider"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Siga derecho</i> is straight on. On the right is <i>a la derecha</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se dirigió a la salida sin decir nada.",
+      "en": "He headed to the exit without saying anything."
+     },
+     {
+      "x": "Se dirigió a mí en tono formal.",
+      "en": "He addressed me in a formal tone."
+     },
+     {
+      "x": "Para abrir la puerta hay que halar.",
+      "en": "To open the door you have to pull."
+     },
+     {
+      "x": "Hacemos entregas a domicilio todos los días.",
+      "en": "We deliver to your door every day."
+     },
+     {
+      "x": "Toma la autopista en dirección a Córdoba.",
+      "en": "Take the motorway towards Córdoba."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El camino se desvía a la derecha más adelante.",
+      "en": "The path turns off to the right further ahead."
+     },
+     {
+      "x": "La flecha señala hacia el norte.",
+      "en": "The arrow points north."
+     },
+     {
+      "x": "Nos guio por todo el museo.",
+      "en": "He guided us through the whole museum."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to head for: dirigirse a + place",
+   "to address: dirigirse a + person",
+   "push, pull: empuje, hale",
+   "at the end, on the left: al fondo, a mano izquierda",
+   "to deliver, to pick up: entregar, recoger"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where should you go?",
+      "options": [
+       "To the second floor",
+       "To the lift at the end",
+       "To the main exit"
+      ],
+      "answer": 1,
+      "x": "Diríjase al ascensor del fondo y suba al piso doce.",
+      "why": "Diríjase a = go to. Del fondo = at the end."
+     },
+     {
+      "q": "The sign on a door in Bogotá says this. What do you do?",
+      "options": [
+       "Push",
+       "Pull",
+       "Knock"
+      ],
+      "answer": 1,
+      "x": "Hale.",
+      "why": "Hale = pull. Push is Empuje."
+     },
+     {
+      "q": "How did the accountant contact you?",
+      "options": [
+       "In person",
+       "In writing",
+       "By phone"
+      ],
+      "answer": 1,
+      "x": "El contador se dirigió a usted por correo, ¿cierto?",
+      "why": "Dirigirse a alguien por correo = to write to someone."
+     },
+     {
+      "q": "What has he brought?",
+      "options": [
+       "A delivery",
+       "His home address",
+       "A bill"
+      ],
+      "answer": 0,
+      "x": "Traigo un domicilio para recepción.",
+      "why": "Un domicilio = a delivery in Colombia."
+     },
+     {
+      "q": "Who picked up the order?",
+      "options": [
+       "The delivery rider",
+       "The doorman",
+       "The brother"
+      ],
+      "answer": 2,
+      "x": "El domiciliario entregó el pedido, y mi hermano bajó a recogerlo.",
+      "why": "Recoger = to pick up."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Head for the exit, please. (formal)",
+      "x": "Diríjase a la salida, por favor."
+     },
+     {
+      "en": "Go straight on and it's at the end, on the left. (formal)",
+      "x": "Siga derecho y queda al fondo, a mano izquierda.",
+      "alts": [
+       "Siga derecho y queda al fondo, a la izquierda."
+      ]
+     },
+     {
+      "en": "I'm going to pick up the parcel at five.",
+      "x": "Voy a recoger el paquete a las cinco."
+     },
+     {
+      "en": "Shall we order a delivery? (to a friend)",
+      "x": "¿Pedimos un domicilio?",
+      "alts": [
+       "¿Pedimos domicilio?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "He addressed me in a formal tone.",
+      "x": "Se dirigió a mí en un tono formal.",
+      "alts": [
+       "Se dirigió a mí en tono formal."
+      ]
+     },
+     {
+      "en": "We deliver to your door every day.",
+      "x": "Hacemos entregas a domicilio todos los días.",
+      "alts": [
+       "Hacemos domicilios todos los días."
+      ]
+     },
+     {
+      "en": "Take the Autopista Norte towards Tunja. (formal)",
+      "x": "Tome la autopista Norte en dirección a Tunja.",
+      "alts": [
+       "Tome la autopista Norte hacia Tunja."
+      ]
+     },
+     {
+      "en": "The arrow points north.",
+      "x": "La flecha señala hacia el norte.",
+      "alts": [
+       "La flecha apunta hacia el norte."
+      ]
+     },
+     {
+      "en": "The delivery rider left the order at the front desk. Half an hour later, I went down to pick it up.",
+      "x": "El domiciliario dejó el pedido en la portería. Media hora después, bajé a recogerlo.",
+      "alts": [
+       "El domiciliario dejó el pedido en la portería. Media hora después, bajé a [recogerlo|buscarlo]."
+      ]
+     },
+     {
+      "en": "I'm writing to you to request an appointment. (formal)",
+      "x": "Me dirijo a usted para solicitar una cita.",
+      "alts": [
+       "Me dirijo a usted para pedir una cita."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write directions for a visitor to your home or office: which way to go, a door to push or pull, what is at the end, and how a delivery gets to you.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "diríjase",
+         "dirígete",
+         "se dirige",
+         "dirigirse",
+         "en dirección a",
+         "hacia"
+        ],
+        "label": "which way: diríjase a, en dirección a"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "empuj",
+         "hale",
+         "halar",
+         "jale"
+        ],
+        "label": "a door: empuje, hale"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al fondo",
+         "a mano izquierda",
+         "a mano derecha",
+         "derecho"
+        ],
+        "label": "where: al fondo, a mano derecha"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "domicilio",
+         "domiciliario",
+         "entreg",
+         "recog"
+        ],
+        "label": "a delivery: domicilio, entregar, recoger"
+       }
+      ],
+      "model": "Cuando llegue al edificio, diríjase a la portería. La puerta de vidrio dice hale, no empuje. Tome el ascensor hasta el quinto piso; mi oficina queda al fondo, a mano derecha. Si pide un domicilio, el domiciliario lo entrega en la portería y yo bajo a recogerlo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He addressed me in a formal tone\": which one?",
+      "options": [
+       "Dirigió a mí en tono formal.",
+       "Se dirigió a mí en tono formal.",
+       "Se dirigió en mí en tono formal."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You want to collect a parcel at five. What do you say?",
+      "options": [
+       "Voy a recoger el paquete a las cinco.",
+       "Voy a entregar el paquete a las cinco.",
+       "Voy a empujar el paquete a las cinco."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Orientación y dirección: dirigirse a, empujar/halar, a domicilio",
+  "_test": [
+   [
+    "What does diríjase al ascensor ask you to do?|Speak to the elevator operator|Go to the elevator|Fix the elevator",
+    {
+     "q": "Where should you go?",
+     "options": [
+      "To the second floor",
+      "To the lift at the end",
+      "To the main exit"
+     ],
+     "answer": 1,
+     "x": "Diríjase al ascensor del fondo y suba al piso doce.",
+     "why": "Diríjase a = go to. Del fondo = at the end."
+    }
+   ],
+   [
+    "The sign says Hale. What do you do?|Push it open with your shoulder|Pull it towards you|Knock and wait",
+    {
+     "q": "The sign on a door in Bogotá says this. What do you do?",
+     "options": [
+      "Push",
+      "Pull",
+      "Knock"
+     ],
+     "answer": 1,
+     "x": "Hale.",
+     "why": "Hale = pull. Push is Empuje."
+    }
+   ],
+   [
+    "What did the accountant do?|Walked to your house|Wrote to you by email|Sent you a parcel",
+    {
+     "q": "How did the accountant contact you?",
+     "options": [
+      "In person",
+      "In writing",
+      "By phone"
+     ],
+     "answer": 1,
+     "x": "El contador se dirigió a usted por correo, ¿cierto?",
+     "why": "Dirigirse a alguien por correo = to write to someone."
+    }
+   ],
+   [
+    "What is a domicilio here?|A delivery order|Somebody's home address|A new tenant",
+    {
+     "q": "What has he brought?",
+     "options": [
+      "A delivery",
+      "His home address",
+      "A bill"
+     ],
+     "answer": 0,
+     "x": "Traigo un domicilio para recepción.",
+     "why": "Un domicilio = a delivery in Colombia."
+    }
+   ],
+   [
+    "Who picked up the order?|The delivery rider|The doorman downstairs|My brother",
+    {
+     "q": "Who picked up the order?",
+     "options": [
+      "The delivery rider",
+      "The doorman",
+      "The brother"
+     ],
+     "answer": 2,
+     "x": "El domiciliario entregó el pedido, y mi hermano bajó a recogerlo.",
+     "why": "Recoger = to pick up."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write directions for a visitor to your home or office: which way to go, a door to push or pull, what is at the end, and how a delivery gets to you.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "diríjase",
+        "dirígete",
+        "se dirige",
+        "dirigirse",
+        "en dirección a",
+        "hacia"
+       ],
+       "label": "which way: diríjase a, en dirección a"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "empuj",
+        "hale",
+        "halar",
+        "jale"
+       ],
+       "label": "a door: empuje, hale"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al fondo",
+        "a mano izquierda",
+        "a mano derecha",
+        "derecho"
+       ],
+       "label": "where: al fondo, a mano derecha"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "domicilio",
+        "domiciliario",
+        "entreg",
+        "recog"
+       ],
+       "label": "a delivery: domicilio, entregar, recoger"
+      }
+     ],
+     "model": "Cuando llegue al edificio, diríjase a la portería. La puerta de vidrio dice hale, no empuje. Tome el ascensor hasta el quinto piso; mi oficina queda al fondo, a mano derecha. Si pide un domicilio, el domiciliario lo entrega en la portería y yo bajo a recogerlo."
+    }
+   ],
+   [
+    "\"Se dirigió a mí\" significa...|Caminó hacia mí|Me habló|Ambas son posibles según contexto",
+    {
+     "q": "\"He addressed me in a formal tone\": which one?",
+     "options": [
+      "Dirigió a mí en tono formal.",
+      "Se dirigió a mí en tono formal.",
+      "Se dirigió en mí en tono formal."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es el opuesto de \"entregar\" en una transacción?|recoger|empujar|guiar",
+    {
+     "q": "You want to collect a parcel at five. What do you say?",
+     "options": [
+      "Voy a recoger el paquete a las cinco.",
+      "Voy a entregar el paquete a las cinco.",
+      "Voy a empujar el paquete a las cinco."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-orden-b2": {
+  "id": "nt-orden-b2",
+  "title": "Putting things in order",
+  "canDo": "say things are in order, out of place, or in sequence",
+  "intro": "Words for order and position: por orden alfabético (in alphabetical order), el primer puesto (first place), fuera de su lugar (out of place).",
+  "words": [
+   {
+    "x": "ordenar",
+    "en": "to put in order, to tidy"
+   },
+   {
+    "x": "el orden",
+    "en": "the order"
+   },
+   {
+    "x": "clasificar",
+    "en": "to classify"
+   },
+   {
+    "x": "por orden alfabético",
+    "en": "in alphabetical order"
+   },
+   {
+    "x": "colocar",
+    "en": "to place"
+   },
+   {
+    "x": "desordenado",
+    "en": "untidy"
+   },
+   {
+    "x": "en primer lugar",
+    "en": "in the first place"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "In order"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>por orden alfabético</i>: in alphabetical order",
+     "<i>por orden de llegada</i>: in order of arrival",
+     "<i>por fecha</i>: by date",
+     "<i>ordenar</i>: to tidy, to sort",
+     "<i>clasificar</i>: to classify"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>El orden</i> is order, tidiness. <i>La orden</i> is an order, a command."
+   },
+   {
+    "t": "h",
+    "text": "Place in a race or a list"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el primer puesto</i>: first place. <i>Puesto</i> can also be a job or a market stall.",
+     "<i>quedar en segundo lugar, en segundo puesto</i>: to come second",
+     "<i>en primera, en última posición</i>: in first, in last position",
+     "<i>en primer lugar</i>: in first place, firstly"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In place, out of place"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>colocar</i>: to put, to place",
+     "<i>bien colocado</i>: in its place, properly arranged",
+     "<i>fuera de su lugar</i>: out of place",
+     "<i>descolocado</i>: out of place (more common in Spain)",
+     "<i>desordenado</i>: untidy"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La orden alfabética</i> is wrong. Order is masculine: <i>el orden alfabético.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El primer puesto fue para él.",
+      "en": "First place went to him."
+     },
+     {
+      "x": "Su nombre aparece en primera posición.",
+      "en": "His name appears in first position."
+     },
+     {
+      "x": "Todo está bien colocado en su sitio.",
+      "en": "Everything is nicely placed in its spot."
+     },
+     {
+      "x": "Los libros están completamente descolocados.",
+      "en": "The books are completely out of place."
+     },
+     {
+      "x": "Los nombres aparecen por orden alfabético.",
+      "en": "The names appear in alphabetical order."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Quedó en segunda posición en la carrera.",
+      "en": "He finished in second place in the race."
+     },
+     {
+      "x": "Ordena los archivos por orden de fecha.",
+      "en": "Sort the files by date order."
+     },
+     {
+      "x": "Alguien ha descolocado todos mis papeles.",
+      "en": "Someone has moved all my papers out of place."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "in alphabetical order: por orden alfabético",
+   "in order of arrival: por orden de llegada",
+   "to come second: quedar en segundo lugar",
+   "out of place: fuera de su lugar",
+   "order, command: el orden, la orden"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How are the books arranged?",
+      "options": [
+       "By date",
+       "By surname",
+       "By colour"
+      ],
+      "answer": 1,
+      "x": "Los libros van por orden alfabético, por el apellido del autor.",
+      "why": "Por el apellido del autor = by the author's surname."
+     },
+     {
+      "q": "What's wrong with the cookbooks?",
+      "options": [
+       "They're in the wrong place",
+       "Their covers are damaged",
+       "Two of them are missing"
+      ],
+      "answer": 0,
+      "x": "Esos libros de cocina están fuera de su lugar.",
+      "why": "Fuera de su lugar = out of place."
+     },
+     {
+      "q": "What did Ana Ríos get?",
+      "options": [
+       "A new job",
+       "First place",
+       "A market stall"
+      ],
+      "answer": 1,
+      "x": "Primer puesto, Ana Ríos.",
+      "why": "Primer puesto = first place."
+     },
+     {
+      "q": "Who goes in first?",
+      "options": [
+       "The youngest",
+       "Those on the list",
+       "Whoever arrives first"
+      ],
+      "answer": 2,
+      "x": "Los niños entran por orden de llegada.",
+      "why": "Por orden de llegada = in order of arrival."
+     },
+     {
+      "q": "Is anyone allowed to touch the computers?",
+      "options": [
+       "No",
+       "Yes",
+       "Only in order"
+      ],
+      "answer": 0,
+      "x": "Y es una orden: nadie toca los computadores.",
+      "why": "Una orden = an order, a command."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The names appear in alphabetical order.",
+      "x": "Los nombres aparecen por orden alfabético.",
+      "alts": [
+       "Los nombres aparecen en orden alfabético."
+      ]
+     },
+     {
+      "en": "People are served in order of arrival.",
+      "x": "Se atiende por orden de llegada."
+     },
+     {
+      "en": "She came second.",
+      "x": "Quedó en segundo lugar.",
+      "alts": [
+       "Quedó en segundo puesto.",
+       "Quedó de segunda."
+      ]
+     },
+     {
+      "en": "The books are out of place.",
+      "x": "Los libros están fuera de su lugar.",
+      "alts": [
+       "Los libros están fuera de lugar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "First place went to Ana.",
+      "x": "El primer puesto fue para Ana.",
+      "alts": [
+       "El primer lugar fue para Ana."
+      ]
+     },
+     {
+      "en": "Sort the invoices by date. (to a friend)",
+      "x": "Organiza las facturas por fecha.",
+      "alts": [
+       "[Organiza|Ordena] las facturas por fecha."
+      ]
+     },
+     {
+      "en": "The topics will be dealt with in order of priority.",
+      "x": "Los temas se tratarán por orden de prioridad."
+     },
+     {
+      "en": "That's an order.",
+      "x": "Es una orden."
+     },
+     {
+      "en": "Someone moved my papers. Nothing is in its place. Now I have to put everything back in order.",
+      "x": "Alguien movió mis papeles. Nada está en su lugar. Ahora tengo que ordenar todo otra vez.",
+      "alts": [
+       "Alguien movió mis papeles. Nada está en su lugar. Ahora tengo que [ordenar|organizar|acomodar] todo otra vez."
+      ]
+     },
+     {
+      "en": "His name appears in first position.",
+      "x": "Su nombre aparece en primera posición.",
+      "alts": [
+       "Su nombre aparece en primer lugar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "How do you keep your books, files or kitchen in order? Say how they are ordered and what is often out of place. Add a place you once got in a race or a contest.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "por orden (de [a-záéíóúñ]+|alfabético|cronológico)|por (fecha|tamaño|color|tema)",
+        "label": "how they're ordered: por orden alfabético, por fecha"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "fuera de su lugar",
+         "fuera de lugar",
+         "desordenad",
+         "descolocad"
+        ],
+        "label": "something out of place: fuera de su lugar"
+       },
+       {
+        "type": "regex",
+        "pattern": "(primer|segundo|tercer|último) (puesto|lugar)|en (primera|segunda|tercera|última) posición",
+        "label": "a place you got: el primer puesto"
+       }
+      ],
+      "model": "En mi casa los libros están por orden alfabético, y las fotos van por fecha. Lo que siempre está fuera de su lugar son las llaves: aparecen en la nevera. En el colegio quedé en segundo puesto en un concurso de ortografía, y todavía me acuerdo."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"First place went to her\": El primer ___ fue para ella.",
+      "options": [
+       "orden",
+       "puesto",
+       "sitio"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Someone has left the cookbooks with the novels. What do you say?",
+      "options": [
+       "Están en primera posición.",
+       "Están fuera de su lugar.",
+       "Están por orden alfabético."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Orden: puesto, colocado/descolocado, por orden",
+  "_test": [
+   [
+    "How are the books arranged?|By the date they came out|From A to Z, by surname|By colour",
+    {
+     "q": "How are the books arranged?",
+     "options": [
+      "By date",
+      "By surname",
+      "By colour"
+     ],
+     "answer": 1,
+     "x": "Los libros van por orden alfabético, por el apellido del autor.",
+     "why": "Por el apellido del autor = by the author's surname."
+    }
+   ],
+   [
+    "What's wrong with the cookbooks?|They're in the wrong section|Their covers are damaged|Two of them are missing",
+    {
+     "q": "What's wrong with the cookbooks?",
+     "options": [
+      "They're in the wrong place",
+      "Their covers are damaged",
+      "Two of them are missing"
+     ],
+     "answer": 0,
+     "x": "Esos libros de cocina están fuera de su lugar.",
+     "why": "Fuera de su lugar = out of place."
+    }
+   ],
+   [
+    "What did Ana Ríos get?|A new job|First place|The first stall",
+    {
+     "q": "What did Ana Ríos get?",
+     "options": [
+      "A new job",
+      "First place",
+      "A market stall"
+     ],
+     "answer": 1,
+     "x": "Primer puesto, Ana Ríos.",
+     "why": "Primer puesto = first place."
+    }
+   ],
+   [
+    "Who goes in first?|The youngest children first|Those on the list|Whoever arrives first",
+    {
+     "q": "Who goes in first?",
+     "options": [
+      "The youngest",
+      "Those on the list",
+      "Whoever arrives first"
+     ],
+     "answer": 2,
+     "x": "Los niños entran por orden de llegada.",
+     "why": "Por orden de llegada = in order of arrival."
+    }
+   ],
+   [
+    "Why una orden and not un orden?|It's a command|It's a sequence|Both mean the same",
+    {
+     "q": "Is anyone allowed to touch the computers?",
+     "options": [
+      "No",
+      "Yes",
+      "Only in order"
+     ],
+     "answer": 0,
+     "x": "Y es una orden: nadie toca los computadores.",
+     "why": "Una orden = an order, a command."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "How do you keep your books, files or kitchen in order? Say how they are ordered and what is often out of place. Add a place you once got in a race or a contest.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "por orden (de [a-záéíóúñ]+|alfabético|cronológico)|por (fecha|tamaño|color|tema)",
+       "label": "how they're ordered: por orden alfabético, por fecha"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "fuera de su lugar",
+        "fuera de lugar",
+        "desordenad",
+        "descolocad"
+       ],
+       "label": "something out of place: fuera de su lugar"
+      },
+      {
+       "type": "regex",
+       "pattern": "(primer|segundo|tercer|último) (puesto|lugar)|en (primera|segunda|tercera|última) posición",
+       "label": "a place you got: el primer puesto"
+      }
+     ],
+     "model": "En mi casa los libros están por orden alfabético, y las fotos van por fecha. Lo que siempre está fuera de su lugar son las llaves: aparecen en la nevera. En el colegio quedé en segundo puesto en un concurso de ortografía, y todavía me acuerdo."
+    }
+   ],
+   [
+    "\"El primer puesto fue para ella\": ¿qué significa \"puesto\" aquí?|Un empleo|Una posición/ranking|Un lugar físico",
+    {
+     "q": "\"First place went to her\": El primer ___ fue para ella.",
+     "options": [
+      "orden",
+      "puesto",
+      "sitio"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué añade \"descolocado\" frente a \"desordenado\"?|Nada|Que algo está fuera de SU sitio específico|Que es peor",
+    {
+     "q": "Someone has left the cookbooks with the novels. What do you say?",
+     "options": [
+      "Están en primera posición.",
+      "Están fuera de su lugar.",
+      "Están por orden alfabético."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-localizacion-b2": {
+  "id": "nt-localizacion-b2",
+  "title": "Saying where things are",
+  "canDo": "say where things are with quedar, estar situado and encontrarse",
+  "intro": "Besides estar, use quedar for where a place is, estar + past participle (guardado, parqueado), and the formal encontrarse and hallarse.",
+  "words": [
+   {
+    "x": "estar situado",
+    "en": "to be located"
+   },
+   {
+    "x": "hallarse",
+    "en": "to be situated"
+   },
+   {
+    "x": "quedar",
+    "en": "to be (located)"
+   },
+   {
+    "x": "encontrarse",
+    "en": "to be (currently)"
+   },
+   {
+    "x": "estar guardado",
+    "en": "to be put away"
+   },
+   {
+    "x": "la chaqueta",
+    "en": "the jacket"
+   },
+   {
+    "x": "a pocos kilómetros de",
+    "en": "a few kilometres from"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Quedar"
+   },
+   {
+    "t": "p",
+    "html": "For buildings, towns and other fixed places. It's the everyday verb in Latin America:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Dónde queda el banco?</i>: Where is the bank?",
+     "<i>Queda a dos cuadras</i>: It's two blocks away.",
+     "<i>Queda a diez minutos caminando</i>: It's ten minutes on foot."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Estar + past participle"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>guardado</i>: put away. <i>Las toallas están guardadas en el clóset</i>, The towels are put away in the wardrobe.",
+     "<i>parqueado, estacionado</i>: parked (in Spain <i>aparcado</i>)",
+     "<i>situado, ubicado</i>: located",
+     "<i>colocado</i>: placed",
+     "<i>instalado</i>: set up, installed",
+     "<i>archivado</i>: filed"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Formal"
+   },
+   {
+    "t": "p",
+    "html": "<i>Encontrarse</i> and <i>hallarse</i> replace <i>estar</i> in notices, news and formal writing:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Los documentos se encuentran en la oficina</i>: The documents are in the office.",
+     "<i>La piscina se halla en la terraza</i>: The pool is on the terrace."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Quedar</i> is not for people or things that move. <i>¿Dónde queda mi chaqueta?</i> is wrong: <i>¿Dónde está mi chaqueta?</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El hotel está situado a pocos kilómetros del pueblo.",
+      "en": "The hotel is located a few kilometers from the village."
+     },
+     {
+      "x": "Tu chaqueta está guardada en el armario.",
+      "en": "Your jacket is put away in the closet."
+     },
+     {
+      "x": "Queda bastante lejos de aquí.",
+      "en": "It's quite far from here."
+     },
+     {
+      "x": "La cantante se encuentra fuera del país.",
+      "en": "The singer is currently out of the country."
+     },
+     {
+      "x": "Se instaló en un barrio de las afueras.",
+      "en": "He settled in a suburb."
+     }
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La fábrica está instalada en la zona industrial.",
+      "en": "The factory is set up in the industrial estate."
+     },
+     {
+      "x": "El museo queda cerca de la estación.",
+      "en": "The museum is near the station."
+     },
+     {
+      "x": "El documento se halla archivado en la biblioteca.",
+      "en": "The document is held in the archive at the library."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Where is the bank?: ¿Dónde queda el banco?",
+   "It's two blocks away: Queda a dos cuadras.",
+   "put away, parked, located: estar guardado, parqueado, situado",
+   "formal estar: encontrarse, hallarse"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is the car?",
+      "options": [
+       "In the basement",
+       "On the street",
+       "At the beach"
+      ],
+      "answer": 0,
+      "x": "El carro quedó parqueado en el sótano, puesto 14.",
+      "why": "Sótano = basement."
+     },
+     {
+      "q": "Where are the towels?",
+      "options": [
+       "On the beach",
+       "Put away in the wardrobe",
+       "In the washing machine"
+      ],
+      "answer": 1,
+      "x": "Las toallas están guardadas en el clóset.",
+      "why": "Están guardadas = they're put away."
+     },
+     {
+      "q": "How far is the supermarket?",
+      "options": [
+       "Ten minutes by car",
+       "Next door",
+       "Ten minutes on foot"
+      ],
+      "answer": 2,
+      "x": "Queda a diez minutos caminando, frente a la iglesia.",
+      "why": "Caminando = on foot."
+     },
+     {
+      "q": "The sign says this. Where is the pool?",
+      "options": [
+       "In the basement",
+       "In the garden",
+       "On the terrace"
+      ],
+      "answer": 2,
+      "x": "La piscina se halla en la terraza.",
+      "why": "Se halla = is, formal."
+     },
+     {
+      "q": "What is in the office?",
+      "options": [
+       "The documents",
+       "The keys",
+       "The staff"
+      ],
+      "answer": 0,
+      "x": "Los documentos se encuentran en la oficina.",
+      "why": "Se encuentran = are, formal."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Excuse me, where's the bathroom?",
+      "x": "Disculpe, ¿dónde queda el baño?",
+      "alts": [
+       "Disculpe, ¿dónde está el baño?",
+       "Perdón, ¿dónde queda el baño?"
+      ]
+     },
+     {
+      "en": "It's two blocks from the beach.",
+      "x": "Queda a dos cuadras de la playa.",
+      "alts": [
+       "Está a dos cuadras de la playa."
+      ]
+     },
+     {
+      "en": "The car is parked in the basement.",
+      "x": "El carro está parqueado en el sótano.",
+      "alts": [
+       "El carro quedó parqueado en el sótano."
+      ]
+     },
+     {
+      "en": "The singer is out of the country.",
+      "x": "La cantante se encuentra fuera del país.",
+      "alts": [
+       "La cantante está fuera del país."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The hotel is located a few kilometres from the town.",
+      "x": "El hotel está ubicado a pocos kilómetros del pueblo.",
+      "alts": [
+       "El hotel está [ubicado|situado] a pocos kilómetros del pueblo.",
+       "El hotel queda a pocos kilómetros del pueblo."
+      ]
+     },
+     {
+      "en": "Your jacket is put away in the wardrobe. (to a friend)",
+      "x": "Tu chaqueta está guardada en el clóset."
+     },
+     {
+      "en": "The museum is near the station.",
+      "x": "El museo queda cerca de la estación.",
+      "alts": [
+       "El museo está cerca de la estación."
+      ]
+     },
+     {
+      "en": "The documents are in the office. (formal)",
+      "x": "Los documentos se encuentran en la oficina."
+     },
+     {
+      "en": "The management office is on the first floor. The pool is on the roof terrace. The car park is in the basement.",
+      "x": "La administración se encuentra en el primer piso. La piscina se encuentra en la terraza. El parqueadero está en el sótano.",
+      "alts": [
+       "La administración se encuentra en el primer piso. La piscina se [encuentra|halla] en la terraza. El parqueadero [está|se encuentra|queda] en el sótano."
+      ]
+     },
+     {
+      "en": "He settled in a neighbourhood on the outskirts.",
+      "x": "Se instaló en un barrio de las afueras."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a guest where things are in your home and neighbourhood: something put away, how far something is, and one line like a formal notice.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(guardad|parquead|instalad|colocad|ubicad|situad)[oa]s?",
+        "label": "something put away or located: está guardado, está ubicado"
+       },
+       {
+        "type": "regex",
+        "pattern": "queda(n)? a [a-záéíóúñ0-9]+ (cuadras|minutos|metros|kilómetros|horas)",
+        "label": "how far: queda a dos cuadras"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se encuentra",
+         "se encuentran",
+         "se halla",
+         "se hallan"
+        ],
+        "label": "formal: se encuentra"
+       }
+      ],
+      "model": "Las cobijas están guardadas en el clóset del pasillo. La panadería queda a tres cuadras, al lado de la droguería. Y como dice el aviso del edificio: la portería se encuentra en el primer piso."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The car is parked in the basement\": El carro está ___ en el sótano.",
+      "options": [
+       "guardado",
+       "parqueado",
+       "situado"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're looking for a bank. What do you ask in the street?",
+      "options": [
+       "¿Dónde se halla el banco?",
+       "¿Dónde queda el banco?",
+       "¿Dónde es el banco?"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Localización: situado, quedar, hallarse",
+  "_test": [
+   [
+    "Where is the car?|In the basement|On the street outside the building|At the beach",
+    {
+     "q": "Where is the car?",
+     "options": [
+      "In the basement",
+      "On the street",
+      "At the beach"
+     ],
+     "answer": 0,
+     "x": "El carro quedó parqueado en el sótano, puesto 14.",
+     "why": "Sótano = basement."
+    }
+   ],
+   [
+    "What does guardadas add to están?|That they're still wet|That they were put away|That someone bought them",
+    {
+     "q": "Where are the towels?",
+     "options": [
+      "On the beach",
+      "Put away in the wardrobe",
+      "In the washing machine"
+     ],
+     "answer": 1,
+     "x": "Las toallas están guardadas en el clóset.",
+     "why": "Están guardadas = they're put away."
+    }
+   ],
+   [
+    "How far is the supermarket?|Ten minutes by car|Next door|Ten minutes on foot",
+    {
+     "q": "How far is the supermarket?",
+     "options": [
+      "Ten minutes by car",
+      "Next door",
+      "Ten minutes on foot"
+     ],
+     "answer": 2,
+     "x": "Queda a diez minutos caminando, frente a la iglesia.",
+     "why": "Caminando = on foot."
+    }
+   ],
+   [
+    "Where would you read se halla?|A text from a friend|A song|A formal notice",
+    {
+     "q": "The sign says this. Where is the pool?",
+     "options": [
+      "In the basement",
+      "In the garden",
+      "On the terrace"
+     ],
+     "answer": 2,
+     "x": "La piscina se halla en la terraza.",
+     "why": "Se halla = is, formal."
+    }
+   ],
+   [
+    "Why se encuentran and not se encuentra?|The documents are plural|Because it's formal|Because they'll be there in the future",
+    {
+     "q": "What is in the office?",
+     "options": [
+      "The documents",
+      "The keys",
+      "The staff"
+     ],
+     "answer": 0,
+     "x": "Los documentos se encuentran en la oficina.",
+     "why": "Se encuentran = are, formal."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a guest where things are in your home and neighbourhood: something put away, how far something is, and one line like a formal notice.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(guardad|parquead|instalad|colocad|ubicad|situad)[oa]s?",
+       "label": "something put away or located: está guardado, está ubicado"
+      },
+      {
+       "type": "regex",
+       "pattern": "queda(n)? a [a-záéíóúñ0-9]+ (cuadras|minutos|metros|kilómetros|horas)",
+       "label": "how far: queda a dos cuadras"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se encuentra",
+        "se encuentran",
+        "se halla",
+        "se hallan"
+       ],
+       "label": "formal: se encuentra"
+      }
+     ],
+     "model": "Las cobijas están guardadas en el clóset del pasillo. La panadería queda a tres cuadras, al lado de la droguería. Y como dice el aviso del edificio: la portería se encuentra en el primer piso."
+    }
+   ],
+   [
+    "¿Qué participio se usa específicamente para vehículos?|guardado|estacionado|situado",
+    {
+     "q": "\"The car is parked in the basement\": El carro está ___ en el sótano.",
+     "options": [
+      "guardado",
+      "parqueado",
+      "situado"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es MÁS formal para \"estar\"?|quedar|hallarse|estar",
+    {
+     "q": "You're looking for a bank. What do you ask in the street?",
+     "options": [
+      "¿Dónde se halla el banco?",
+      "¿Dónde queda el banco?",
+      "¿Dónde es el banco?"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-posicion-relativa-b2": {
+  "id": "nt-posicion-relativa-b2",
+  "title": "Position: front, back, along, across",
+  "canDo": "say exactly where one thing is in relation to another",
+  "intro": "Use these phrases to say where something is in relation to something else, and which way you go past or through it.",
+  "words": [
+   {
+    "x": "delantero / trasero",
+    "en": "front / back (adjectives)"
+   },
+   {
+    "x": "a lo largo de",
+    "en": "along"
+   },
+   {
+    "x": "al otro lado de",
+    "en": "on the other side of"
+   },
+   {
+    "x": "en medio de",
+    "en": "in the middle of"
+   },
+   {
+    "x": "alrededor de",
+    "en": "around"
+   },
+   {
+    "x": "el asiento",
+    "en": "the seat"
+   },
+   {
+    "x": "el campamento",
+    "en": "the campsite"
+   },
+   {
+    "x": "en lo alto de",
+    "en": "at the top of"
+   },
+   {
+    "x": "a través de",
+    "en": "through, across"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Front and back"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>delantero, delantera</i>: front. <i>la parte delantera</i>: the front part",
+     "<i>trasero, trasera</i>: back. <i>el asiento trasero</i>: the back seat",
+     "<i>central</i>: central, middle",
+     "<i>anterior</i>: the one before, previous",
+     "<i>posterior</i>: rear, or later"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Place phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>a lo largo de</i>: along, from one end to the other",
+     "<i>a través de</i>: through, across",
+     "<i>al otro lado de</i>: on the other side of",
+     "<i>en medio de</i>: in the middle of",
+     "<i>en lo alto de</i>: at the top of",
+     "<i>alrededor de</i>: around",
+     "<i>junto a</i>: right next to",
+     "<i>al fondo de</i>: at the far end of"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>De + el</i> becomes <i>del</i>, and <i>a + el</i> becomes <i>al</i>: <i>al otro lado del río</i> (on the other side of the river)."
+   },
+   {
+    "t": "h",
+    "text": "Por or en"
+   },
+   {
+    "t": "p",
+    "html": "Use <i>por</i> for the way you go and <i>en</i> for where something is: <i>Fuimos por el medio del bosque</i> (We went through the middle of the forest), <i>La casa está en medio del bosque</i> (The house is in the middle of the forest). You can also say <i>por el centro</i>, <i>por el principio</i> and <i>por el final</i>."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El asiento trasero es más cómodo.",
+      "en": "The back seat is more comfortable."
+     },
+     {
+      "x": "Caminamos a lo largo de la playa.",
+      "en": "We walked along the beach."
+     },
+     {
+      "x": "El campamento está al otro lado del río.",
+      "en": "The campsite is on the other side of the river."
+     },
+     {
+      "x": "Vive en medio del campo, sin vecinos cerca.",
+      "en": "He lives in the middle of the countryside, with no neighbours nearby."
+     },
+     {
+      "x": "La fila anterior estaba llena.",
+      "en": "The previous row was full."
+     },
+     {
+      "x": "Pasaron a través del túnel.",
+      "en": "They went through the tunnel."
+     },
+     {
+      "x": "La bandera ondea en lo alto del edificio.",
+      "en": "The flag is flying at the top of the building."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "front, back: delantero, trasero",
+   "along: a lo largo de. Through: a través de",
+   "on the other side of: al otro lado de",
+   "in the middle of: en medio de. At the top of: en lo alto de",
+   "por + place, the way you go: por el medio del bosque"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where do they meet?",
+      "options": [
+       "At the front of the bus",
+       "At the back of the bus",
+       "Beside the bus"
+      ],
+      "answer": 1,
+      "x": "Nos vemos en la parte trasera del bus.",
+      "why": "La parte trasera = the back part."
+     },
+     {
+      "q": "How do they walk by the stream?",
+      "options": [
+       "Across it, quickly",
+       "Into it, to cool off",
+       "Along it, for 2 km"
+      ],
+      "answer": 2,
+      "x": "Primero caminamos a lo largo de la quebrada, unos dos kilómetros.",
+      "why": "A lo largo de = along."
+     },
+     {
+      "q": "Where do they go?",
+      "options": [
+       "Through the woods",
+       "Around the woods",
+       "Back to the house"
+      ],
+      "answer": 0,
+      "x": "Después seguimos por el medio del bosque para ganar tiempo.",
+      "why": "Por el medio del bosque = through the middle of the woods."
+     },
+     {
+      "q": "Where is the bridge?",
+      "options": [
+       "In the middle of the field",
+       "Under the field",
+       "Across the field"
+      ],
+      "answer": 2,
+      "x": "El puente está al otro lado del potrero, junto a una casa blanca.",
+      "why": "Al otro lado de = on the other side of."
+     },
+     {
+      "q": "\"There are benches around the viewpoint\": Hay bancas ___.",
+      "options": [
+       "alrededor del mirador",
+       "alrededor el mirador",
+       "alrededor mirador"
+      ],
+      "answer": 0,
+      "why": "Alrededor de + el = alrededor del."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We walked along the beach.",
+      "x": "Caminamos a lo largo de la playa.",
+      "alts": [
+       "Caminamos por la playa."
+      ]
+     },
+     {
+      "en": "The café is on the other side of the street.",
+      "x": "El café está al otro lado de la calle."
+     },
+     {
+      "en": "The sign is at the top of the building.",
+      "x": "El letrero está en lo alto del edificio.",
+      "alts": [
+       "El [aviso|cartel] está en lo alto del edificio."
+      ]
+     },
+     {
+      "en": "There are trees around the house.",
+      "x": "Hay árboles alrededor de la casa."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The back seat is more comfortable.",
+      "x": "El asiento trasero es más cómodo.",
+      "alts": [
+       "El asiento de atrás es más cómodo."
+      ]
+     },
+     {
+      "en": "It rained a lot throughout the year.",
+      "x": "Llovió mucho a lo largo del año.",
+      "alts": [
+       "A lo largo del año llovió mucho."
+      ]
+     },
+     {
+      "en": "There's a park opposite the building.",
+      "x": "Hay un parque frente al edificio.",
+      "alts": [
+       "Hay un parque enfrente del edificio."
+      ]
+     },
+     {
+      "en": "The table is in the middle of the living room.",
+      "x": "La mesa está en medio de la sala."
+     },
+     {
+      "en": "We crossed the river by a bridge. The campsite was on the other side. Then we went through the middle of the woods.",
+      "x": "Cruzamos el río por un puente. El campamento estaba al otro lado. Después fuimos por el medio del bosque.",
+      "alts": [
+       "Cruzamos el río [por|a través de] un puente. El campamento estaba al otro lado. [Después|Luego] fuimos por el medio del bosque."
+      ]
+     },
+     {
+      "en": "Carry on along Seventh Avenue to 72nd Street. (formal)",
+      "x": "Siga por la Séptima hasta la calle 72."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Give directions for a walk you know: what you go along, what you cross, what you go through, and where you end up.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a lo largo de",
+         "a lo largo del"
+        ],
+        "label": "along: a lo largo de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al otro lado",
+         "a través de",
+         "a través del"
+        ],
+        "label": "across or through: al otro lado de"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpor (el|la|los|las) [a-záéíóúñ]+",
+        "label": "a route with por: por el medio del bosque"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "en lo alto de",
+         "en lo alto del",
+         "al fondo de",
+         "al fondo del",
+         "en medio de",
+         "en medio del",
+         "frente a",
+         "frente al",
+         "junto a",
+         "alrededor de"
+        ],
+        "label": "where you end up: en lo alto de or al fondo de"
+       }
+      ],
+      "model": "Salimos del parque y caminamos a lo largo del río unos veinte minutos. Cruzamos al otro lado por un puente de madera. Después seguimos por el camino de piedra que sube entre los eucaliptos. Al final llegamos a una capilla en lo alto de la loma."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"We walked along the beach\": Caminamos ___ la playa.",
+      "options": [
+       "en medio de",
+       "a lo largo de",
+       "al otro lado de"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"We went through the middle of the forest\": Fuimos ___.",
+      "options": [
+       "en medio del bosque",
+       "por el medio del bosque",
+       "al otro lado del bosque"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Posición relativa: delantero/trasero, a lo largo de, al otro lado",
+  "_test": [
+   [
+    "Where do they meet?|At the front of the bus|At the back of the bus|Beside the bus",
+    {
+     "q": "Where do they meet?",
+     "options": [
+      "At the front of the bus",
+      "At the back of the bus",
+      "Beside the bus"
+     ],
+     "answer": 1,
+     "x": "Nos vemos en la parte trasera del bus.",
+     "why": "La parte trasera = the back part."
+    }
+   ],
+   [
+    "How do they follow the stream?|Across it, once, quickly|Into it, to cool off|Along its length, for a stretch",
+    {
+     "q": "How do they walk by the stream?",
+     "options": [
+      "Across it, quickly",
+      "Into it, to cool off",
+      "Along it, for 2 km"
+     ],
+     "answer": 2,
+     "x": "Primero caminamos a lo largo de la quebrada, unos dos kilómetros.",
+     "why": "A lo largo de = along."
+    }
+   ],
+   [
+    "What does por el medio del bosque describe?|A route through the woods|A spot where they stop to rest for an hour|A house",
+    {
+     "q": "Where do they go?",
+     "options": [
+      "Through the woods",
+      "Around the woods",
+      "Back to the house"
+     ],
+     "answer": 0,
+     "x": "Después seguimos por el medio del bosque para ganar tiempo.",
+     "why": "Por el medio del bosque = through the middle of the woods."
+    }
+   ],
+   [
+    "Where is the bridge?|In the middle of the field|Under the field|Across the field",
+    {
+     "q": "Where is the bridge?",
+     "options": [
+      "In the middle of the field",
+      "Under the field",
+      "Across the field"
+     ],
+     "answer": 2,
+     "x": "El puente está al otro lado del potrero, junto a una casa blanca.",
+     "why": "Al otro lado de = on the other side of."
+    }
+   ],
+   [
+    "Which is right?|alrededor del mirador|alrededor el mirador|alrededor mirador",
+    {
+     "q": "\"There are benches around the viewpoint\": Hay bancas ___.",
+     "options": [
+      "alrededor del mirador",
+      "alrededor el mirador",
+      "alrededor mirador"
+     ],
+     "answer": 0,
+     "why": "Alrededor de + el = alrededor del."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Give directions for a walk you know: what you go along, what you cross, what you go through, and where you end up.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a lo largo de",
+        "a lo largo del"
+       ],
+       "label": "along: a lo largo de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al otro lado",
+        "a través de",
+        "a través del"
+       ],
+       "label": "across or through: al otro lado de"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpor (el|la|los|las) [a-záéíóúñ]+",
+       "label": "a route with por: por el medio del bosque"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "en lo alto de",
+        "en lo alto del",
+        "al fondo de",
+        "al fondo del",
+        "en medio de",
+        "en medio del",
+        "frente a",
+        "frente al",
+        "junto a",
+        "alrededor de"
+       ],
+       "label": "where you end up: en lo alto de or al fondo de"
+      }
+     ],
+     "model": "Salimos del parque y caminamos a lo largo del río unos veinte minutos. Cruzamos al otro lado por un puente de madera. Después seguimos por el camino de piedra que sube entre los eucaliptos. Al final llegamos a una capilla en lo alto de la loma."
+    }
+   ],
+   [
+    "¿Cuál traza toda una EXTENSIÓN, no un punto?|en medio de|a lo largo de|al otro lado de",
+    {
+     "q": "\"We walked along the beach\": Caminamos ___ la playa.",
+     "options": [
+      "en medio de",
+      "a lo largo de",
+      "al otro lado de"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál describe una RUTA de movimiento, no una posición fija?|en medio del bosque|por el medio del bosque|al otro lado del bosque",
+    {
+     "q": "\"We went through the middle of the forest\": Fuimos ___.",
+     "options": [
+      "en medio del bosque",
+      "por el medio del bosque",
+      "al otro lado del bosque"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-posicion-absoluta-b2": {
+  "id": "nt-posicion-absoluta-b2",
+  "title": "Posture: standing, kneeling, face down",
+  "canDo": "describe someone's posture and say which way round something is",
+  "intro": "These words say how someone is standing, sitting or lying, and whether something is the right way round or inside out.",
+  "words": [
+   {
+    "x": "tumbado",
+    "en": "lying down (Spain)"
+   },
+   {
+    "x": "de rodillas",
+    "en": "kneeling"
+   },
+   {
+    "x": "boca abajo / boca arriba",
+    "en": "face down / face up"
+   },
+   {
+    "x": "del revés",
+    "en": "inside out, back to front (Spain)"
+   },
+   {
+    "x": "de pie",
+    "en": "standing"
+   },
+   {
+    "x": "sentado",
+    "en": "sitting"
+   },
+   {
+    "x": "la hierba",
+    "en": "the grass"
+   },
+   {
+    "x": "acostado",
+    "en": "lying down"
+   },
+   {
+    "x": "al revés",
+    "en": "inside out, back to front"
+   },
+   {
+    "x": "doblado",
+    "en": "bent"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Posture"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>de pie</i>: standing. In Latin America also <i>parado</i>",
+     "<i>sentado</i>: sitting",
+     "<i>acostado</i>: lying down. In Spain also <i>tumbado</i>",
+     "<i>de rodillas</i>: kneeling",
+     "<i>boca arriba</i>: face up, on your back",
+     "<i>boca abajo</i>: face down",
+     "<i>de lado</i>: on your side"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Sentado, acostado</i> and <i>parado</i> agree with the person: <i>Ella está acostada</i> (She's lying down). The other phrases don't change."
+   },
+   {
+    "t": "p",
+    "html": "Use <i>estar</i> for the position and <i>ponerse</i> for getting into it: <i>Está de rodillas</i> (He's kneeling), <i>Se puso de rodillas</i> (He knelt down)."
+   },
+   {
+    "t": "h",
+    "text": "Straight or bent"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>recto</i>, <i>derecho</i>: straight. <i>con la espalda recta</i>: with your back straight",
+     "<i>doblado</i>: bent. <i>el brazo doblado</i>: a bent arm"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Derecho</i> can also mean right, the side: <i>el brazo derecho</i> (the right arm)."
+   },
+   {
+    "t": "h",
+    "text": "Inside out, horizontal, vertical"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>al revés</i>: inside out, back to front or upside down. In Spain also <i>del revés</i>",
+     "<i>al derecho</i>: the right way round. In Spain also <i>del derecho</i>",
+     "<i>en posición horizontal, vertical, diagonal</i>: horizontally, vertically, diagonally"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El niño se puso de rodillas para buscar el juguete.",
+      "en": "The boy knelt down to look for the toy."
+     },
+     {
+      "x": "Duerme boca abajo, nunca boca arriba.",
+      "en": "He sleeps face down, never face up."
+     },
+     {
+      "x": "Párate derecho, con la espalda recta.",
+      "en": "Stand up straight, with your back straight."
+     },
+     {
+      "x": "Llevas el suéter al revés.",
+      "en": "Your sweater is on inside out."
+     },
+     {
+      "x": "Coloca el cuadro en posición horizontal, no vertical.",
+      "en": "Hang the picture horizontally, not vertically."
+     },
+     {
+      "x": "Estaba tumbada en la hierba, leyendo.",
+      "en": "She was lying on the grass, reading. (Spain)"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "standing, sitting, lying: de pie, sentado, acostado",
+   "kneeling: de rodillas",
+   "face up, face down: boca arriba, boca abajo",
+   "straight, bent: recto or derecho, doblado",
+   "inside out, the right way round: al revés, al derecho"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How should the patient lie?",
+      "options": [
+       "Face down, arms out",
+       "On one side, legs straight",
+       "Face up, knees bent"
+      ],
+      "answer": 2,
+      "x": "Acuéstese boca arriba, con las rodillas dobladas.",
+      "why": "Boca arriba = on your back, face up."
+     },
+     {
+      "q": "How should you stand?",
+      "options": [
+       "On the right",
+       "On one leg",
+       "Straight"
+      ],
+      "answer": 2,
+      "x": "Quédese de pie, derecho, diez segundos.",
+      "why": "Derecho = straight. On the right is a la derecha."
+     },
+     {
+      "q": "What's wrong with the T-shirt?",
+      "options": [
+       "It's too small for him",
+       "It's dirty",
+       "It's inside out"
+      ],
+      "answer": 2,
+      "x": "Se puso la camiseta al revés; la etiqueta está por fuera.",
+      "why": "Al revés = inside out or back to front. La etiqueta = the label."
+     },
+     {
+      "q": "A Colombian says this. What were the workers doing?",
+      "options": [
+       "Striking",
+       "Sitting on the steps",
+       "Standing outside"
+      ],
+      "answer": 2,
+      "x": "Los obreros estaban parados frente al edificio.",
+      "why": "Estar parado = to be standing, in Latin America."
+     },
+     {
+      "q": "Where is the boy?",
+      "options": [
+       "Lying face down",
+       "Kneeling by the sofa",
+       "Standing on the sofa"
+      ],
+      "answer": 1,
+      "x": "Está de rodillas buscando el control debajo del sofá.",
+      "why": "De rodillas = on his knees."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Lie down on your back, please. (formal)",
+      "x": "Acuéstese boca arriba, por favor."
+     },
+     {
+      "en": "He sleeps face down.",
+      "x": "Duerme boca abajo."
+     },
+     {
+      "en": "She knelt down.",
+      "x": "Se puso de rodillas.",
+      "alts": [
+       "Se arrodilló."
+      ]
+     },
+     {
+      "en": "You've got your T-shirt on inside out. (to a friend)",
+      "x": "Tienes la camiseta al revés.",
+      "alts": [
+       "Te pusiste la camiseta al revés.",
+       "Llevas la camiseta al revés."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I was on my feet all day.",
+      "x": "Estuve de pie todo el día.",
+      "alts": [
+       "Estuve [parado|parada] todo el día."
+      ]
+     },
+     {
+      "en": "Turn onto your side and keep your back straight. (formal)",
+      "x": "Póngase de lado y mantenga la espalda recta.",
+      "alts": [
+       "Póngase de lado y mantenga la espalda derecha."
+      ]
+     },
+     {
+      "en": "The patient had to stay lying on his back.",
+      "x": "El paciente tenía que permanecer acostado boca arriba.",
+      "alts": [
+       "El paciente tenía que quedarse acostado boca arriba."
+      ]
+     },
+     {
+      "en": "Put the picture horizontally, not vertically. (to a friend)",
+      "x": "Pon el cuadro en posición horizontal, no vertical.",
+      "alts": [
+       "Coloca el cuadro en posición horizontal, no vertical."
+      ]
+     },
+     {
+      "en": "She was lying on the grass, face up. Suddenly it started to rain. She got up and ran home.",
+      "x": "Estaba acostada en el pasto, boca arriba. De repente empezó a llover. Se puso de pie y corrió a la casa.",
+      "alts": [
+       "Estaba acostada en el pasto, boca arriba. De repente empezó a llover. [Se puso de pie|Se paró|Se levantó] y corrió a la casa."
+      ]
+     },
+     {
+      "en": "He stood up when the teacher came in.",
+      "x": "Se puso de pie cuando entró la profesora.",
+      "alts": [
+       "Se paró cuando entró la profesora.",
+       "Se puso de pie cuando entró el profesor."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe how you usually sleep, one exercise or stretch you do, and a time you wore something inside out or back to front.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "boca arriba",
+         "boca abajo",
+         "de lado"
+        ],
+        "label": "a sleeping position: boca arriba or de lado"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "de rodillas",
+         "de pie",
+         "acostad",
+         "dobladas",
+         "recta",
+         "derecho"
+        ],
+        "label": "a posture: de rodillas, de pie or con las rodillas dobladas"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "al revés",
+         "al derecho"
+        ],
+        "label": "worn the wrong way: al revés"
+       }
+      ],
+      "model": "Casi siempre duermo de lado, con una almohada entre las rodillas. Por las mañanas me acuesto boca arriba y hago estiramientos con las rodillas dobladas. Una vez fui a una entrevista con el saco al revés y nadie me dijo nada."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"She's lying down\": which one?",
+      "options": [
+       "Está de pie.",
+       "Está sentada.",
+       "Está acostada."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Your friend's T-shirt is on inside out. What do you say?",
+      "options": [
+       "Tienes la camiseta boca abajo.",
+       "Tienes la camiseta al revés.",
+       "Tienes la camiseta al derecho."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Posición absoluta: tumbado, de rodillas, del revés",
+  "_test": [
+   [
+    "How should the patient lie?|Face down, arms out|On one side, legs straight|On the back, knees bent",
+    {
+     "q": "How should the patient lie?",
+     "options": [
+      "Face down, arms out",
+      "On one side, legs straight",
+      "Face up, knees bent"
+     ],
+     "answer": 2,
+     "x": "Acuéstese boca arriba, con las rodillas dobladas.",
+     "why": "Boca arriba = on your back, face up."
+    }
+   ],
+   [
+    "What does derecho mean here?|On the right|Seated|Straight",
+    {
+     "q": "How should you stand?",
+     "options": [
+      "On the right",
+      "On one leg",
+      "Straight"
+     ],
+     "answer": 2,
+     "x": "Quédese de pie, derecho, diez segundos.",
+     "why": "Derecho = straight. On the right is a la derecha."
+    }
+   ],
+   [
+    "What's wrong with the T-shirt?|It's too small for him|It's dirty|It's inside out",
+    {
+     "q": "What's wrong with the T-shirt?",
+     "options": [
+      "It's too small for him",
+      "It's dirty",
+      "It's inside out"
+     ],
+     "answer": 2,
+     "x": "Se puso la camiseta al revés; la etiqueta está por fuera.",
+     "why": "Al revés = inside out or back to front. La etiqueta = the label."
+    }
+   ],
+   [
+    "In Colombia, what are the workers doing?|On strike, unemployed|Sitting on the steps|Standing outside",
+    {
+     "q": "A Colombian says this. What were the workers doing?",
+     "options": [
+      "Striking",
+      "Sitting on the steps",
+      "Standing outside"
+     ],
+     "answer": 2,
+     "x": "Los obreros estaban parados frente al edificio.",
+     "why": "Estar parado = to be standing, in Latin America."
+    }
+   ],
+   [
+    "Where is the boy?|Lying face down, asleep|On his knees, looking under it|Standing on the sofa",
+    {
+     "q": "Where is the boy?",
+     "options": [
+      "Lying face down",
+      "Kneeling by the sofa",
+      "Standing on the sofa"
+     ],
+     "answer": 1,
+     "x": "Está de rodillas buscando el control debajo del sofá.",
+     "why": "De rodillas = on his knees."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe how you usually sleep, one exercise or stretch you do, and a time you wore something inside out or back to front.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "boca arriba",
+        "boca abajo",
+        "de lado"
+       ],
+       "label": "a sleeping position: boca arriba or de lado"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "de rodillas",
+        "de pie",
+        "acostad",
+        "dobladas",
+        "recta",
+        "derecho"
+       ],
+       "label": "a posture: de rodillas, de pie or con las rodillas dobladas"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "al revés",
+        "al derecho"
+       ],
+       "label": "worn the wrong way: al revés"
+      }
+     ],
+     "model": "Casi siempre duermo de lado, con una almohada entre las rodillas. Por las mañanas me acuesto boca arriba y hago estiramientos con las rodillas dobladas. Una vez fui a una entrevista con el saco al revés y nadie me dijo nada."
+    }
+   ],
+   [
+    "¿Qué postura describe \"tumbado\"?|de pie|sentado|acostado/echado",
+    {
+     "q": "\"She's lying down\": which one?",
+     "options": [
+      "Está de pie.",
+      "Está sentada.",
+      "Está acostada."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Del revés\" describe...|una postura corporal|la orientación incorrecta de una prenda u objeto|una dirección (izquierda/derecha)",
+    {
+     "q": "Your friend's T-shirt is on inside out. What do you say?",
+     "options": [
+      "Tienes la camiseta boca abajo.",
+      "Tienes la camiseta al revés.",
+      "Tienes la camiseta al derecho."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-distancia-b2": {
+  "id": "nt-distancia-b2",
+  "title": "Getting closer and further away",
+  "canDo": "talk about getting closer, moving away and how far things are",
+  "intro": "Acercar and alejar are for moving something else closer or further away. Acercarse and alejarse are for moving yourself.",
+  "words": [
+   {
+    "x": "a … de distancia",
+    "en": "… away"
+   },
+   {
+    "x": "a poca distancia",
+    "en": "a short way away"
+   },
+   {
+    "x": "alejarse",
+    "en": "to move away"
+   },
+   {
+    "x": "acercarse",
+    "en": "to get closer"
+   },
+   {
+    "x": "lejano",
+    "en": "distant"
+   },
+   {
+    "x": "cercano",
+    "en": "nearby"
+   },
+   {
+    "x": "el trayecto",
+    "en": "the journey, the stretch"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Closer and further away"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>acercar algo a</i>: to move something closer to. <i>Acercó la silla a la chimenea.</i> She moved the chair closer to the fireplace.",
+     "<i>acercarse a</i>: to get closer to. <i>Se acercó a la ventana.</i> He went up to the window.",
+     "<i>aproximarse a</i>: the same, more formal",
+     "<i>alejar algo de</i>: to move something away from. <i>Aleja la mano de la ventana.</i> Move your hand away from the window.",
+     "<i>alejarse de</i>: to move away from"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "People"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>juntarse con</i>: to get together with",
+     "<i>unirse a</i>: to join",
+     "<i>pegarse a</i>: to stick close to",
+     "<i>distanciarse de</i>: to grow apart from. <i>Se distanciaron después de la discusión.</i> They grew apart after the argument."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How far"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿A cuánto queda el banco?</i>: How far is the bank?",
+     "<i>Queda a dos kilómetros de aquí.</i>: It's two kilometres from here.",
+     "<i>a dos horas de distancia</i>: two hours away",
+     "<i>a poca distancia</i>: a short way away",
+     "<i>¿Cuánto falta para llegar?</i>: How much further is it?",
+     "<i>¿Cuántos kilómetros faltan para Medellín?</i>: How many kilometres to Medellín? You can also use <i>quedan</i>.",
+     "<i>cercano</i>: nearby. <i>lejano</i>: distant"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To give a distance, use <i>a</i> before the number: <i>a dos kilómetros</i>."
+   },
+   {
+    "t": "h",
+    "text": "A distancia"
+   },
+   {
+    "t": "p",
+    "html": "<i>A distancia</i> means remote or long distance: <i>estudiar a distancia</i> (to study remotely), <i>una relación a distancia</i> (a long-distance relationship)."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Acercó a la ventana</i> is wrong for \"She went up to the window\". You move yourself, so it needs <i>se</i>: <i>Se acercó a la ventana.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Llevan una relación a distancia desde hace un año.",
+      "en": "They've had a long-distance relationship for a year."
+     },
+     {
+      "x": "¿Cuántos kilómetros quedan para Sevilla?",
+      "en": "How many kilometres are left to Seville?"
+     },
+     {
+      "x": "El tren de cercanías para en todas las estaciones.",
+      "en": "The commuter train stops at every station."
+     },
+     {
+      "x": "Se aproximó lentamente al animal herido.",
+      "en": "He slowly approached the injured animal."
+     },
+     {
+      "x": "Nos juntamos todos los domingos para comer.",
+      "en": "We get together every Sunday to eat."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "move something closer, away: acercar, alejar",
+   "get closer, move away: acercarse a, alejarse de",
+   "How far is it?: ¿A cuánto queda?",
+   "How much further?: ¿Cuánto falta para…?",
+   "remote, long distance: a distancia"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does Dad want to know?",
+      "options": [
+       "How long they'll stay",
+       "How far they've come",
+       "How much further it is"
+      ],
+      "answer": 2,
+      "x": "¿Cuánto falta para llegar a Villa de Leyva?",
+      "why": "¿Cuánto falta para…? = how much further is it to…?"
+     },
+     {
+      "q": "Who moved?",
+      "options": [
+       "The car rolled",
+       "The cow came closer",
+       "The child pushed the cow"
+      ],
+      "answer": 1,
+      "x": "¡Una vaca se acercó al carro!",
+      "why": "Se acercó = it came closer. Acercó alone means it moved something else."
+     },
+     {
+      "q": "What should the child do?",
+      "options": [
+       "Wave at the cow",
+       "Open the window",
+       "Move his hand away"
+      ],
+      "answer": 2,
+      "x": "Aleja la mano de la ventana, mi amor.",
+      "why": "Alejar = to move something away."
+     },
+     {
+      "q": "What kind of relationship is it?",
+      "options": [
+       "Very new, just a month",
+       "Over, it ended",
+       "Long distance"
+      ],
+      "answer": 2,
+      "x": "Llevamos un año en una relación a distancia.",
+      "why": "A distancia = long distance."
+     },
+     {
+      "q": "What does the aunt hope?",
+      "options": [
+       "They won't grow apart",
+       "They'll move to the same city",
+       "They'll get married"
+      ],
+      "answer": 0,
+      "x": "Ay, ojalá no se distancien.",
+      "why": "Distanciarse = to grow apart."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She went up to the window.",
+      "x": "Se acercó a la ventana."
+     },
+     {
+      "en": "He moved the chair closer to the window.",
+      "x": "Acercó la silla a la ventana."
+     },
+     {
+      "en": "How far is the bank?",
+      "x": "¿A cuánto queda el banco?",
+      "alts": [
+       "¿Qué tan lejos queda el banco?"
+      ]
+     },
+     {
+      "en": "How much further to Tunja?",
+      "x": "¿Cuánto falta para llegar a Tunja?",
+      "alts": [
+       "¿Cuánto falta para Tunja?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "She moved away from the door.",
+      "x": "Se alejó de la puerta."
+     },
+     {
+      "en": "The hotel is a short distance from the square.",
+      "x": "El hotel queda a poca distancia de la plaza.",
+      "alts": [
+       "El hotel está a poca distancia de la plaza."
+      ]
+     },
+     {
+      "en": "Will you pass me the salt? (to a friend)",
+      "x": "¿Me acercas la sal?",
+      "alts": [
+       "¿Me pasas la sal?"
+      ]
+     },
+     {
+      "en": "They grew apart after the argument.",
+      "x": "Se distanciaron después de la discusión."
+     },
+     {
+      "en": "Villa de Leyva is three hours from Bogotá. We left at eight. At eleven we were already in the square.",
+      "x": "Villa de Leyva queda a tres horas de Bogotá. Salimos a las ocho. A las once ya estábamos en la plaza.",
+      "alts": [
+       "Villa de Leyva [queda|está] a tres horas de Bogotá. Salimos a las ocho. A las once ya estábamos en la plaza."
+      ]
+     },
+     {
+      "en": "She's studying remotely.",
+      "x": "Estudia a distancia.",
+      "alts": [
+       "Está estudiando a distancia.",
+       "Estudia virtual."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a trip or a person: something that came closer or moved away, how far one place is from another, and something you do or have done at a distance.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\bse (acerc|alej|aproxim)[a-záéíóúñ]+ (a|de)\\b",
+        "label": "moving yourself: se acercó a or se alejó de"
+       },
+       {
+        "type": "regex",
+        "pattern": "(queda|quedaba|está|estaba) a [a-záéíóúñ0-9 ]{1,20}(kilómetros|horas|minutos|cuadras|metros) de",
+        "label": "a distance: queda a tres horas de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "a distancia",
+         "distanci",
+         "falta para"
+        ],
+        "label": "a distancia, distanciarse or ¿cuánto falta?"
+       }
+      ],
+      "model": "Mi pueblo queda a cuatro horas de Medellín. Cuando era niño, un perro siempre se acercaba a la puerta de la casa a pedir comida. Ahora mi hermana vive en Canadá y tenemos una relación a distancia: hablamos todos los domingos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"She moved the chair closer to the table\": which one?",
+      "options": [
+       "Se acercó a la mesa con la silla.",
+       "Acercó la silla a la mesa.",
+       "Alejó la silla de la mesa."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"A long-distance relationship\": which one?",
+      "options": [
+       "una relación lejana",
+       "una relación a distancia",
+       "una relación distanciada"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Distancia: acercar(se), alejar(se), a distancia",
+  "_test": [
+   [
+    "What is Dad asking?|How long they'll stay there|How far they've already come|How much further it is",
+    {
+     "q": "What does Dad want to know?",
+     "options": [
+      "How long they'll stay",
+      "How far they've come",
+      "How much further it is"
+     ],
+     "answer": 2,
+     "x": "¿Cuánto falta para llegar a Villa de Leyva?",
+     "why": "¿Cuánto falta para…? = how much further is it to…?"
+    }
+   ],
+   [
+    "Who moved?|The car rolled|The cow came closer|The child pushed the cow",
+    {
+     "q": "Who moved?",
+     "options": [
+      "The car rolled",
+      "The cow came closer",
+      "The child pushed the cow"
+     ],
+     "answer": 1,
+     "x": "¡Una vaca se acercó al carro!",
+     "why": "Se acercó = it came closer. Acercó alone means it moved something else."
+    }
+   ],
+   [
+    "What is Mum asking for?|To wave at the cow|To open the window|To move his hand away",
+    {
+     "q": "What should the child do?",
+     "options": [
+      "Wave at the cow",
+      "Open the window",
+      "Move his hand away"
+     ],
+     "answer": 2,
+     "x": "Aleja la mano de la ventana, mi amor.",
+     "why": "Alejar = to move something away."
+    }
+   ],
+   [
+    "What kind of relationship is it?|Very new, just a month|Over, it ended|Long-distance, for a year",
+    {
+     "q": "What kind of relationship is it?",
+     "options": [
+      "Very new, just a month",
+      "Over, it ended",
+      "Long distance"
+     ],
+     "answer": 2,
+     "x": "Llevamos un año en una relación a distancia.",
+     "why": "A distancia = long distance."
+    }
+   ],
+   [
+    "What does the aunt hope?|That they don't grow apart|That they move to the same city soon|That they marry",
+    {
+     "q": "What does the aunt hope?",
+     "options": [
+      "They won't grow apart",
+      "They'll move to the same city",
+      "They'll get married"
+     ],
+     "answer": 0,
+     "x": "Ay, ojalá no se distancien.",
+     "why": "Distanciarse = to grow apart."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a trip or a person: something that came closer or moved away, how far one place is from another, and something you do or have done at a distance.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\bse (acerc|alej|aproxim)[a-záéíóúñ]+ (a|de)\\b",
+       "label": "moving yourself: se acercó a or se alejó de"
+      },
+      {
+       "type": "regex",
+       "pattern": "(queda|quedaba|está|estaba) a [a-záéíóúñ0-9 ]{1,20}(kilómetros|horas|minutos|cuadras|metros) de",
+       "label": "a distance: queda a tres horas de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "a distancia",
+        "distanci",
+        "falta para"
+       ],
+       "label": "a distancia, distanciarse or ¿cuánto falta?"
+      }
+     ],
+     "model": "Mi pueblo queda a cuatro horas de Medellín. Cuando era niño, un perro siempre se acercaba a la puerta de la casa a pedir comida. Ahora mi hermana vive en Canadá y tenemos una relación a distancia: hablamos todos los domingos."
+    }
+   ],
+   [
+    "¿Cuál mueve un OBJETO, no al sujeto mismo?|Se acercó a la mesa.|Acercó la silla a la mesa.|Se alejó de la mesa.",
+    {
+     "q": "\"She moved the chair closer to the table\": which one?",
+     "options": [
+      "Se acercó a la mesa con la silla.",
+      "Acercó la silla a la mesa.",
+      "Alejó la silla de la mesa."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué significa \"una relación a distancia\"?|Una relación fría|Una relación de larga distancia|Una relación terminada",
+    {
+     "q": "\"A long-distance relationship\": which one?",
+     "options": [
+      "una relación lejana",
+      "una relación a distancia",
+      "una relación distanciada"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-movimiento-estabilidad-b2": {
+  "id": "nt-movimiento-estabilidad-b2",
+  "title": "Verbs of moving and staying still",
+  "canDo": "describe a journey: setting off, speeding up, overtaking, stopping",
+  "intro": "These verbs are for leaving, driving, crossing places, stopping and staying still.",
+  "words": [
+   {
+    "x": "desplazarse",
+    "en": "to travel, to move about"
+   },
+   {
+    "x": "trasladarse",
+    "en": "to relocate"
+   },
+   {
+    "x": "permanecer",
+    "en": "to remain"
+   },
+   {
+    "x": "quedarse quieto",
+    "en": "to stay still"
+   },
+   {
+    "x": "el movimiento",
+    "en": "the movement"
+   },
+   {
+    "x": "moverse",
+    "en": "to move"
+   },
+   {
+    "x": "estable",
+    "en": "steady"
+   },
+   {
+    "x": "detenerse",
+    "en": "to stop"
+   },
+   {
+    "x": "arrancar",
+    "en": "to pull away, to start"
+   },
+   {
+    "x": "huir",
+    "en": "to flee"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Leaving"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>marcharse</i>: to leave. In Colombia people usually say <i>irse</i>",
+     "<i>partir</i>: to depart (formal)",
+     "<i>huir de</i>: to flee, to run away from danger",
+     "<i>trasladarse a</i>: to move to a new home, office or city",
+     "<i>desplazarse</i>: to travel, to get about (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Driving"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>arrancar</i>: to pull away, to start",
+     "<i>acelerar</i>: to speed up",
+     "<i>frenar</i>: to brake",
+     "<i>adelantar</i>: to overtake",
+     "<i>detenerse</i>: to stop. It's conjugated like <i>tener</i>: <i>se detuvo</i>, it stopped"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Crossing and going round"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>atravesar</i>: to cross, to go through",
+     "<i>recorrer</i>: to travel all over",
+     "<i>circular</i>: to move along, to flow (traffic, blood)",
+     "<i>tropezar con</i>: to trip over"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Staying still"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>quedarse quieto, quieta</i>: to keep still",
+     "<i>permanecer</i>: to remain (formal)",
+     "<i>estar parado, parada</i>: to be stopped. For a person in Latin America, to be standing"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Se detuvo</i> is it stopped. <i>Estaba parado</i> is it was stopped."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se marchó sin despedirse.",
+      "en": "He left without saying goodbye."
+     },
+     {
+      "x": "A finales de ese año me trasladé a Bogotá.",
+      "en": "At the end of that year I moved to Bogotá."
+     },
+     {
+      "x": "El tren arrancó con un fuerte tirón.",
+      "en": "The train pulled away with a strong jolt."
+     },
+     {
+      "x": "La máquina se detuvo de repente.",
+      "en": "The machine stopped suddenly."
+     },
+     {
+      "x": "El carro estaba parado en el semáforo.",
+      "en": "The car was stopped at the traffic light."
+     },
+     {
+      "x": "Recorrimos todo el país en dos semanas.",
+      "en": "We travelled all over the country in two weeks."
+     },
+     {
+      "x": "La sangre circula por las venas.",
+      "en": "Blood flows through the veins."
+     },
+     {
+      "x": "Tropezó con una piedra y se cayó.",
+      "en": "He tripped over a stone and fell."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "pull away, speed up, brake: arrancar, acelerar, frenar",
+   "overtake, stop: adelantar, detenerse",
+   "flee: huir. Relocate: trasladarse",
+   "cross, travel all over: atravesar, recorrer",
+   "keep still: quedarse quieto"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What should the student do after putting it in first gear?",
+      "options": [
+       "Brake hard",
+       "Park",
+       "Pull away slowly"
+      ],
+      "answer": 2,
+      "x": "Ponga primera y arranque despacio.",
+      "why": "Arrancar = to pull away."
+     },
+     {
+      "q": "What happened to the bus?",
+      "options": [
+       "It pulled away",
+       "It stopped",
+       "It sped up"
+      ],
+      "answer": 1,
+      "x": "El bus se detuvo de repente.",
+      "why": "Se detuvo = it stopped."
+     },
+     {
+      "q": "What is forbidden on this stretch?",
+      "options": [
+       "Stopping",
+       "Speeding up",
+       "Overtaking"
+      ],
+      "answer": 2,
+      "x": "En este tramo está prohibido adelantar.",
+      "why": "Adelantar = to overtake."
+     },
+     {
+      "q": "Where were the cars?",
+      "options": [
+       "In a car park",
+       "Out on the motorway",
+       "At the traffic lights"
+      ],
+      "answer": 2,
+      "x": "Los carros estaban parados en el semáforo.",
+      "why": "El semáforo = the traffic lights. Estaban parados = they were stopped."
+     },
+     {
+      "q": "What did people do?",
+      "options": [
+       "Walked out calmly",
+       "Ran from danger",
+       "Moved house"
+      ],
+      "answer": 1,
+      "x": "La gente huyó del edificio en llamas.",
+      "why": "Huyó = fled, from huir."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Pull away slowly. (formal)",
+      "x": "Arranque despacio.",
+      "alts": [
+       "Arranque lento."
+      ]
+     },
+     {
+      "en": "The machine stopped suddenly.",
+      "x": "La máquina se detuvo de repente.",
+      "alts": [
+       "La máquina se paró de repente."
+      ]
+     },
+     {
+      "en": "The car was stopped at the lights.",
+      "x": "El carro estaba parado en el semáforo."
+     },
+     {
+      "en": "Keep still. (to a friend)",
+      "x": "Quédate quieto.",
+      "alts": [
+       "Quédate quieta."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "At the end of that year I moved to Barranquilla.",
+      "x": "A finales de ese año me trasladé a Barranquilla.",
+      "alts": [
+       "A finales de ese año me mudé a Barranquilla."
+      ]
+     },
+     {
+      "en": "Overtaking is forbidden on this stretch.",
+      "x": "En este tramo está prohibido adelantar.",
+      "alts": [
+       "Está prohibido adelantar en este tramo."
+      ]
+     },
+     {
+      "en": "We travelled the whole country in two weeks.",
+      "x": "Recorrimos todo el país en dos semanas."
+     },
+     {
+      "en": "He left without saying goodbye.",
+      "x": "Se fue sin despedirse.",
+      "alts": [
+       "Se marchó sin despedirse."
+      ]
+     },
+     {
+      "en": "The bus stopped suddenly. We were stopped for an hour. Then it pulled away again.",
+      "x": "El bus se detuvo de repente. Estuvimos parados una hora. Después arrancó otra vez.",
+      "alts": [
+       "El bus se [detuvo|paró] de repente. Estuvimos parados una hora. [Después|Luego] arrancó otra vez."
+      ]
+     },
+     {
+      "en": "Blood circulates through the veins.",
+      "x": "La sangre circula por las venas."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a journey that went wrong: when you set off, when you had to stop, how long you were stopped, and when you got going again.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(arranc|salimos|salí|salió|nos fuimos)",
+        "label": "setting off: arrancamos or salimos"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bse (detuvo|paró|detuvieron|pararon)|nos (detuvimos|paramos)",
+        "label": "the moment of stopping: se detuvo"
+       },
+       {
+        "type": "regex",
+        "pattern": "(estuvimos|estuve|estaba|estábamos|estaban|estuvieron|quedamos|nos quedamos) (parad|quiet)[oa]s?",
+        "label": "the state: estuvimos parados"
+       }
+      ],
+      "model": "Salimos de Bogotá a las seis de la mañana. Cerca de Honda, el bus se detuvo por un derrumbe en la vía. Estuvimos parados casi tres horas, sin poder bajarnos. Al mediodía por fin arrancamos otra vez y llegamos a Medellín de noche."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There was a fire and people ran away. \"La gente ___ del edificio.\"",
+      "options": [
+       "recorrió",
+       "huyó",
+       "adelantó"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The bus stopped suddenly\": which one?",
+      "options": [
+       "El bus arrancó de repente.",
+       "El bus se detuvo de repente.",
+       "El bus aceleró de repente."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Movimiento y estabilidad: un verbo por cada fase",
+  "_test": [
+   [
+    "What does the instructor want first?|To brake hard and stop the car|To park|To pull away slowly",
+    {
+     "q": "What should the student do after putting it in first gear?",
+     "options": [
+      "Brake hard",
+      "Park",
+      "Pull away slowly"
+     ],
+     "answer": 2,
+     "x": "Ponga primera y arranque despacio.",
+     "why": "Arrancar = to pull away."
+    }
+   ],
+   [
+    "Which is the event, not the state?|estaba parado|se detuvo|está quieto",
+    {
+     "q": "What happened to the bus?",
+     "options": [
+      "It pulled away",
+      "It stopped",
+      "It sped up"
+     ],
+     "answer": 1,
+     "x": "El bus se detuvo de repente.",
+     "why": "Se detuvo = it stopped."
+    }
+   ],
+   [
+    "What is forbidden on this stretch?|Stopping|Speeding up|Overtaking",
+    {
+     "q": "What is forbidden on this stretch?",
+     "options": [
+      "Stopping",
+      "Speeding up",
+      "Overtaking"
+     ],
+     "answer": 2,
+     "x": "En este tramo está prohibido adelantar.",
+     "why": "Adelantar = to overtake."
+    }
+   ],
+   [
+    "Why parados and not parado?|It's a single event|They were standing up|It agrees with los carros",
+    {
+     "q": "Where were the cars?",
+     "options": [
+      "In a car park",
+      "Out on the motorway",
+      "At the traffic lights"
+     ],
+     "answer": 2,
+     "x": "Los carros estaban parados en el semáforo.",
+     "why": "El semáforo = the traffic lights. Estaban parados = they were stopped."
+    }
+   ],
+   [
+    "What did people do?|Left calmly, one by one|Fled from danger|Relocated",
+    {
+     "q": "What did people do?",
+     "options": [
+      "Walked out calmly",
+      "Ran from danger",
+      "Moved house"
+     ],
+     "answer": 1,
+     "x": "La gente huyó del edificio en llamas.",
+     "why": "Huyó = fled, from huir."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a journey that went wrong: when you set off, when you had to stop, how long you were stopped, and when you got going again.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(arranc|salimos|salí|salió|nos fuimos)",
+       "label": "setting off: arrancamos or salimos"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bse (detuvo|paró|detuvieron|pararon)|nos (detuvimos|paramos)",
+       "label": "the moment of stopping: se detuvo"
+      },
+      {
+       "type": "regex",
+       "pattern": "(estuvimos|estuve|estaba|estábamos|estaban|estuvieron|quedamos|nos quedamos) (parad|quiet)[oa]s?",
+       "label": "the state: estuvimos parados"
+      }
+     ],
+     "model": "Salimos de Bogotá a las seis de la mañana. Cerca de Honda, el bus se detuvo por un derrumbe en la vía. Estuvimos parados casi tres horas, sin poder bajarnos. Al mediodía por fin arrancamos otra vez y llegamos a Medellín de noche."
+    }
+   ],
+   [
+    "¿Qué implica específicamente \"huir\" que \"marcharse\" no implica?|Nada, son iguales|Escapar de un peligro|Hacerlo lentamente",
+    {
+     "q": "There was a fire and people ran away. \"La gente ___ del edificio.\"",
+     "options": [
+      "recorrió",
+      "huyó",
+      "adelantó"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál describe el EVENTO de parar, no el estado resultante?|Estaba parado.|Se detuvo.|Estaba quieto.",
+    {
+     "q": "\"The bus stopped suddenly\": which one?",
+     "options": [
+      "El bus arrancó de repente.",
+      "El bus se detuvo de repente.",
+      "El bus aceleró de repente."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-origen-b2": {
+  "id": "nt-origen-b2",
+  "title": "Origins and where things come from",
+  "canDo": "say where people, things and customs come from",
+  "intro": "These verbs and nouns say where a product, a person, a custom or a problem comes from.",
+  "words": [
+   {
+    "x": "proceder de",
+    "en": "to come from"
+   },
+   {
+    "x": "la procedencia",
+    "en": "the origin"
+   },
+   {
+    "x": "la raíz",
+    "en": "the root"
+   },
+   {
+    "x": "provenir de",
+    "en": "to originate from"
+   },
+   {
+    "x": "originario de",
+    "en": "originating from"
+   },
+   {
+    "x": "remontarse a",
+    "en": "to go back to"
+   },
+   {
+    "x": "el antepasado",
+    "en": "the ancestor"
+   },
+   {
+    "x": "tener su origen en",
+    "en": "to have its origin in"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "To come from"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>venir de</i>: to come from (everyday)",
+     "<i>proceder de</i>, <i>provenir de</i>: to come from (written). <i>Proviene</i> is conjugated like <i>viene</i>",
+     "<i>ser originario de</i>: to be originally from",
+     "<i>ser de procedencia italiana</i>: to be of Italian origin"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Origins"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el origen</i>, <i>la procedencia</i>: the origin. <i>Procedencia</i> is for people and things, more formal",
+     "<i>tener su origen en</i>: to have its origin in. <i>La medicina moderna tiene su origen en la Antigüedad.</i> Modern medicine has its origins in ancient times.",
+     "<i>remontarse a</i>: to date back to",
+     "<i>los antepasados</i>: ancestors",
+     "<i>la raíz del problema</i>: the root of the problem"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Hay que atacar la raíz del problema, no los síntomas.",
+      "en": "You have to attack the root of the problem, not the symptoms."
+     },
+     {
+      "x": "La mayor parte de los ingresos procede de las ventas online.",
+      "en": "Most of the income comes from online sales."
+     },
+     {
+      "x": "Se desconoce la procedencia de estos objetos.",
+      "en": "The origin of these objects is unknown."
+     },
+     {
+      "x": "La costumbre tiene su origen en la Edad Media.",
+      "en": "The custom has its origin in the Middle Ages."
+     },
+     {
+      "x": "Este vino procede de una región muy conocida.",
+      "en": "This wine comes from a well-known region."
+     },
+     {
+      "x": "El conflicto tiene su raíz en una vieja disputa territorial.",
+      "en": "The conflict has its roots in an old territorial dispute."
+     },
+     {
+      "x": "Su familia es de procedencia italiana.",
+      "en": "His family is of Italian origin."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "come from: venir de. Written: proceder de, provenir de",
+   "date back to: remontarse a",
+   "have its origin in: tener su origen en",
+   "the root of the problem: la raíz del problema"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where does the coffee come from?",
+      "options": [
+       "Small farms",
+       "A big factory",
+       "Japan"
+      ],
+      "answer": 0,
+      "x": "Este café procede de pequeñas fincas.",
+      "why": "Procede de = comes from."
+     },
+     {
+      "q": "What brings in most money?",
+      "options": [
+       "Local shops",
+       "Exports to Japan",
+       "Coffee tours"
+      ],
+      "answer": 1,
+      "x": "La mayor parte de nuestros ingresos proviene de la exportación a Japón.",
+      "why": "Proviene de = comes from."
+     },
+     {
+      "q": "How old is the tradition?",
+      "options": [
+       "Two years",
+       "About ten years",
+       "Since the 1800s"
+      ],
+      "answer": 2,
+      "x": "La tradición cafetera se remonta al siglo XIX.",
+      "why": "Se remonta al siglo XIX = it dates back to the 19th century."
+     },
+     {
+      "q": "What causes the problem?",
+      "options": [
+       "The middlemen",
+       "The plants",
+       "The prices in Japan"
+      ],
+      "answer": 0,
+      "x": "La raíz del problema está en los intermediarios.",
+      "why": "La raíz del problema = the root of the problem. Intermediarios = middlemen."
+     },
+     {
+      "q": "Where is the coffee from?",
+      "options": [
+       "It doesn't say",
+       "Huila",
+       "Near Huila"
+      ],
+      "answer": 1,
+      "x": "Este café viene del Huila.",
+      "why": "Viene de = comes from. De + el = del."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You have to attack the root of the problem.",
+      "x": "Hay que atacar la raíz del problema."
+     },
+     {
+      "en": "Most of the income comes from online sales.",
+      "x": "La mayor parte de los ingresos procede de las ventas por internet.",
+      "alts": [
+       "La mayor parte de los ingresos [procede|proviene|viene] de las ventas [por internet|en línea]."
+      ]
+     },
+     {
+      "en": "The origin of these objects is unknown.",
+      "x": "Se desconoce la procedencia de estos objetos.",
+      "alts": [
+       "Se desconoce el origen de estos objetos."
+      ]
+     },
+     {
+      "en": "The custom dates back to the Middle Ages.",
+      "x": "La costumbre se remonta a la Edad Media.",
+      "alts": [
+       "La costumbre tiene su origen en la Edad Media."
+      ]
+     },
+     {
+      "en": "This wine comes from Chile.",
+      "x": "Este vino procede de Chile.",
+      "alts": [
+       "Este vino [proviene|viene] de Chile."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Where does this come from?",
+      "x": "¿De dónde viene esto?",
+      "alts": [
+       "¿De dónde sale esto?"
+      ]
+     },
+     {
+      "en": "His family is of Italian origin.",
+      "x": "Su familia es de procedencia italiana.",
+      "alts": [
+       "Su familia es de origen italiano."
+      ]
+     },
+     {
+      "en": "The conflict has its roots in an old land dispute.",
+      "x": "El conflicto tiene su raíz en una vieja disputa por tierras.",
+      "alts": [
+       "El conflicto tiene sus raíces en una vieja disputa por tierras."
+      ]
+     },
+     {
+      "en": "Many words come from Arabic.",
+      "x": "Muchas palabras provienen del árabe.",
+      "alts": [
+       "Muchas palabras [vienen|proceden] del árabe."
+      ]
+     },
+     {
+      "en": "This coffee comes from Huila. The tradition dates back to the nineteenth century. Today most of the income comes from exports.",
+      "x": "Este café procede del Huila. La tradición se remonta al siglo XIX. Hoy la mayor parte de los ingresos proviene de las exportaciones.",
+      "alts": [
+       "Este café [procede|proviene|viene] del Huila. La tradición se remonta al siglo [XIX|diecinueve]. Hoy la mayor parte de los ingresos [proviene|procede|viene] de las exportaciones."
+      ]
+     },
+     {
+      "en": "Modern medicine has its origin in ancient times.",
+      "x": "La medicina moderna tiene su origen en la Antigüedad."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a food, a word or a tradition from your region: where it comes from, how far back it goes, and the root of a problem with it today.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(proced|provien|proven|viene|vienen|procede)",
+        "label": "where it comes from: procede de or proviene de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se remonta",
+         "tiene su origen",
+         "tienen su origen",
+         "su origen está"
+        ],
+        "label": "how far back: se remonta a or tiene su origen en"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "la raíz",
+         "raíces"
+        ],
+        "label": "the root: la raíz del problema"
+       }
+      ],
+      "model": "La arepa proviene de los pueblos indígenas de lo que hoy es Colombia y Venezuela. Su historia se remonta a antes de la llegada de los españoles. Hoy hay un problema: mucha gente compra harina industrial, y la raíz del problema es el precio del maíz local."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The root of the problem\": which one?",
+      "options": [
+       "la procedencia del problema",
+       "la raíz del problema",
+       "el antepasado del problema"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The tradition dates back to the 19th century\": La tradición ___ siglo XIX.",
+      "options": [
+       "se remonta al",
+       "es originaria del",
+       "se adapta al"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Origen: raíz, procedencia, proceder de",
+  "_test": [
+   [
+    "Where does the coffee come from?|Small farms|A big factory|Japan",
+    {
+     "q": "Where does the coffee come from?",
+     "options": [
+      "Small farms",
+      "A big factory",
+      "Japan"
+     ],
+     "answer": 0,
+     "x": "Este café procede de pequeñas fincas.",
+     "why": "Procede de = comes from."
+    }
+   ],
+   [
+    "What brings in most money?|Local shops|Exports to Japan|Coffee tours on the farm",
+    {
+     "q": "What brings in most money?",
+     "options": [
+      "Local shops",
+      "Exports to Japan",
+      "Coffee tours"
+     ],
+     "answer": 1,
+     "x": "La mayor parte de nuestros ingresos proviene de la exportación a Japón.",
+     "why": "Proviene de = comes from."
+    }
+   ],
+   [
+    "How old is the tradition?|Two years|It started last decade|From the 1800s",
+    {
+     "q": "How old is the tradition?",
+     "options": [
+      "Two years",
+      "About ten years",
+      "Since the 1800s"
+     ],
+     "answer": 2,
+     "x": "La tradición cafetera se remonta al siglo XIX.",
+     "why": "Se remonta al siglo XIX = it dates back to the 19th century."
+    }
+   ],
+   [
+    "What does la raíz del problema mean?|The root cause|How to fix it quickly|A plant",
+    {
+     "q": "What causes the problem?",
+     "options": [
+      "The middlemen",
+      "The plants",
+      "The prices in Japan"
+     ],
+     "answer": 0,
+     "x": "La raíz del problema está en los intermediarios.",
+     "why": "La raíz del problema = the root of the problem. Intermediarios = middlemen."
+    }
+   ],
+   [
+    "Where would you say viene de?|Only in a formal report|Anywhere, chatting|Never",
+    {
+     "q": "Where is the coffee from?",
+     "options": [
+      "It doesn't say",
+      "Huila",
+      "Near Huila"
+     ],
+     "answer": 1,
+     "x": "Este café viene del Huila.",
+     "why": "Viene de = comes from. De + el = del."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a food, a word or a tradition from your region: where it comes from, how far back it goes, and the root of a problem with it today.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(proced|provien|proven|viene|vienen|procede)",
+       "label": "where it comes from: procede de or proviene de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se remonta",
+        "tiene su origen",
+        "tienen su origen",
+        "su origen está"
+       ],
+       "label": "how far back: se remonta a or tiene su origen en"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "la raíz",
+        "raíces"
+       ],
+       "label": "the root: la raíz del problema"
+      }
+     ],
+     "model": "La arepa proviene de los pueblos indígenas de lo que hoy es Colombia y Venezuela. Su historia se remonta a antes de la llegada de los españoles. Hoy hay un problema: mucha gente compra harina industrial, y la raíz del problema es el precio del maíz local."
+    }
+   ],
+   [
+    "¿Qué significa \"la raíz del problema\"?|El final del problema|La causa profunda del problema|Un problema nuevo",
+    {
+     "q": "\"The root of the problem\": which one?",
+     "options": [
+      "la procedencia del problema",
+      "la raíz del problema",
+      "el antepasado del problema"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más FORMAL para \"venir de\"?|proceder de|salir de|ser de",
+    {
+     "q": "\"The tradition dates back to the 19th century\": La tradición ___ siglo XIX.",
+     "options": [
+      "se remonta al",
+      "es originaria del",
+      "se adapta al"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Position and movement",
+  "goal": "I can say exactly where things are and how they move.",
+  "canDo": [
+   "give directions and talk about deliveries",
+   "say where a place or a building is located",
+   "describe someone's posture",
+   "say something comes closer, moves away or stays still",
+   "say where something comes from"
+  ]
+ }
+}

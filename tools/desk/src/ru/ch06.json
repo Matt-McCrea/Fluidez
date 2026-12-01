@@ -14,8 +14,8 @@
   {
    "id": "a1-06-l1",
    "title": "Big, old, blue",
-   "canDo": "I can describe a thing: how big, how old, what colour, and whether it is good.",
-   "intro": "In Russian an adjective agrees with the word it describes: one ending for a he-word, another for a she-word, an it-word and for more than one. This lesson gives you those four endings and fourteen adjectives for new, old, big, small, good, bad, beautiful, interesting, young and four colours. You also learn to ask Како́й?, what kind of?",
+   "canDo": "say what a thing is like: how big, how old, what colour, and whether it is good",
+   "intro": "Adjectives change to match the noun. There is one form for masculine (он), one for feminine (она́), one for neuter (оно́) and one for plural (они́).",
    "words": [
     {
      "x": "но́вый",
@@ -91,11 +91,16 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Four endings"
+     "text": "Form"
     },
     {
-     "t": "p",
-     "html": "An adjective changes its ending to agree with the thing it describes. A he-word takes <b>ый</b> (<b>ий</b> after к and ш: <b>ма́ленький</b>, <b>хоро́ший</b>), a she-word <b>ая</b>, an it-word <b>ое</b>, and more than one thing takes <b>ые</b>. You can put the adjective before the noun (<b>Э́то но́вый дом.</b>) or after it, with no verb (<b>Дом но́вый.</b>)."
+     "t": "list",
+     "items": [
+      "masculine: <b>-ый</b>, or <b>-ий</b> after к and ш (<b>ма́ленький</b>, <b>хоро́ший</b>), or <b>-о́й</b> when it is stressed (<b>большо́й</b>)",
+      "feminine: <b>-ая</b>",
+      "neuter: <b>-ое</b>, or unstressed <b>-ее</b> after ш (<b>хоро́шее</b>)",
+      "plural: <b>-ые</b>, or <b>-ие</b> after г к х ж ш щ ч (<b>ма́ленькие</b>)"
+     ]
     },
     {
      "t": "table",
@@ -166,7 +171,11 @@
     },
     {
      "t": "p",
-     "html": "Stressed <b>ой</b> in <b>большо́й</b>, <b>плохо́й</b> and <b>молодо́й</b> keeps the stress on the ending. After <b>г к х ж ш щ ч</b> write <b>и</b>, never ы: <b>ма́ленькие</b>, <b>хоро́шие</b>. After <b>ш</b> an unstressed it-word ending is <b>ее</b>: <b>хоро́шее</b>, but <b>большо́е</b>. <b>си́ний</b> has soft endings, so learn it as one word. <b>голубо́й</b> is light blue."
+     "html": "<b>Плохо́й</b> (bad) and <b>молодо́й</b> (young) are like <b>большо́й</b>. <b>Си́ний</b> (dark blue) has its own endings. Light blue is <b>голубо́й</b>."
+    },
+    {
+     "t": "p",
+     "html": "The adjective can go before the noun, <b>Э́то но́вый дом</b> (This is a new house), or after it, <b>Дом но́вый</b> (The house is new)."
     },
     {
      "t": "ex",
@@ -205,22 +214,31 @@
     },
     {
      "t": "h",
-     "text": "Which kind? Како́й"
+     "text": "What kind?"
     },
     {
      "t": "p",
-     "html": "To ask what something is like, use <b>како́й</b> and make it agree: <b>како́й</b> for a he-word, <b>кака́я</b> for a she-word, <b>како́е</b> for an it-word and <b>каки́е</b> for more than one. <b>Что э́то?</b> asks what a thing is. <b>Како́й он?</b> asks what it is like."
+     "html": "<b>Како́й</b> (what kind of, which) changes too: <b>како́й</b> with masculine, <b>кака́я</b> with feminine, <b>како́е</b> with neuter, <b>каки́е</b> with plural."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Что э́то?</b>: What is this?",
+      "<b>Како́й э́то чай?</b>: What kind of tea is this?",
+      "<b>Како́й он?</b>: What is he like? What is it like?"
+     ]
     },
     {
      "t": "note",
-     "html": "After a verb the adjective of a thing stays the same for he-words, it-words and plurals (<b>Я ви́жу но́вый дом</b>), but the she-form changes, and that waits for later. For now say <b>Я ви́жу кни́гу</b> and keep the description in a separate sentence: <b>Кни́га но́вая.</b>"
+     "html": "After verbs like see, the feminine changes: <b>Я ви́жу но́вую кни́гу</b>, I see a new book. Masculine things, neuter and plural things stay the same: <b>Я ви́жу но́вый дом</b>, I see a new house."
     }
    ],
    "rules": [
-    "Adjectives agree: но́вый (он), но́вая (она́), но́вое (оно́), но́вые (more than one).",
-    "After г к х ж ш щ ч write и: ма́ленькие, хоро́шие. Never ы.",
-    "Stressed ой: большо́й, больша́я, большо́е, больши́е. Soft: си́ний, си́няя, си́нее, си́ние.",
-    "Како́й? кака́я? како́е? каки́е? asks what kind. Что э́то? asks what it is."
+    "new: но́вый (он), но́вая (она́), но́вое (оно́), но́вые (они́)",
+    "big: большо́й, больша́я, большо́е, больши́е",
+    "dark blue: си́ний, си́няя, си́нее, си́ние",
+    "After г к х ж ш щ ч write и: ма́ленькие",
+    "what kind?: како́й? кака́я? како́е? каки́е?"
    ],
    "sets": [
     {
@@ -236,7 +254,7 @@
         "но́вые"
        ],
        "answer": 0,
-       "why": "дом is a he-word, so ый."
+       "why": "дом is masculine."
       },
       {
        "q": "Э́то ___ кни́га. (old)",
@@ -247,7 +265,7 @@
         "ста́рые"
        ],
        "answer": 1,
-       "why": "кни́га is a she-word, so ая."
+       "why": "кни́га is feminine."
       },
       {
        "q": "Окно́ ___. (big)",
@@ -258,7 +276,7 @@
         "больши́е"
        ],
        "answer": 2,
-       "why": "окно́ is an it-word, so ое."
+       "why": "окно́ is neuter."
       },
       {
        "q": "Цветы́ ___. (beautiful)",
@@ -269,7 +287,7 @@
         "краси́вые"
        ],
        "answer": 3,
-       "why": "цветы́ is more than one, so ые."
+       "why": "цветы́ is plural."
       },
       {
        "q": "Ку́хня ___. (small)",
@@ -280,7 +298,7 @@
         "ма́ленькие"
        ],
        "answer": 1,
-       "why": "ку́хня is a she-word, so ая."
+       "why": "ку́хня is feminine."
       },
       {
        "q": "Я́блоко ___. (red)",
@@ -291,7 +309,7 @@
         "кра́сные"
        ],
        "answer": 2,
-       "why": "я́блоко is an it-word, so ое."
+       "why": "я́блоко is neuter."
       },
       {
        "q": "Э́то ___ чай. (good)",
@@ -302,7 +320,7 @@
         "хоро́шие"
        ],
        "answer": 0,
-       "why": "чай is a he-word, so ий after ш."
+       "why": "чай is masculine."
       },
       {
        "q": "Э́то ___ ключи́. (old)",
@@ -313,7 +331,7 @@
         "ста́рые"
        ],
        "answer": 3,
-       "why": "ключи́ is more than one, so ые."
+       "why": "ключи́ is plural."
       }
      ],
      "help": "Pick the form that agrees with the noun."
@@ -326,56 +344,56 @@
        "q": "Окно́ ___ (большо́й).",
        "x": "большо́е",
        "en": "The window is big.",
-       "why": "окно́ is an it-word.",
+       "why": "окно́ is neuter.",
        "tr": "balʹshóye"
       },
       {
        "q": "Э́то ___ (но́вый) кни́га.",
        "x": "но́вая",
        "en": "This is a new book.",
-       "why": "кни́га is a she-word.",
+       "why": "кни́га is feminine.",
        "tr": "nóvaya"
       },
       {
        "q": "Ключи́ ___ (ста́рый).",
        "x": "ста́рые",
        "en": "The keys are old.",
-       "why": "ключи́ is more than one.",
+       "why": "ключи́ is plural.",
        "tr": "stáryye"
       },
       {
        "q": "Ко́мната ___ (ма́ленький).",
        "x": "ма́ленькая",
        "en": "The room is small.",
-       "why": "ко́мната is a she-word, so ая.",
+       "why": "ко́мната is feminine.",
        "tr": "málinʹkaya"
       },
       {
        "q": "Дверь ___ (си́ний).",
        "x": "си́няя",
        "en": "The door is dark blue.",
-       "why": "дверь is a she-word, so си́няя.",
+       "why": "дверь is feminine.",
        "tr": "síniya"
       },
       {
        "q": "Фо́то ___ (ста́рый).",
        "x": "ста́рое",
        "en": "The photo is old.",
-       "why": "фо́то is an it-word.",
+       "why": "фо́то is neuter.",
        "tr": "stáraye"
       },
       {
        "q": "Э́то ___ (хоро́ший) чай.",
        "x": "хоро́ший",
        "en": "This is good tea.",
-       "why": "чай is a he-word.",
+       "why": "чай is masculine.",
        "tr": "kharóshyy"
       },
       {
        "q": "Кни́ги ___ (интере́сный).",
        "x": "интере́сные",
        "en": "The books are interesting.",
-       "why": "кни́ги is more than one.",
+       "why": "кни́ги is plural.",
        "tr": "intirésnyye"
       }
      ],
@@ -480,8 +498,8 @@
   {
    "id": "a1-06-l2",
    "title": "This one or that one",
-   "canDo": "I can point at one thing and choose between two, and name colours.",
-   "intro": "Russian has two ways to point. Э́то alone means this is: Э́то дом. With a noun you need a word that agrees with it: э́тот дом, э́та кни́га, э́то окно́, э́ти ключи́. To choose between two things, add тот, та, то, те for that one. This lesson also gives you more colours and the little words о́чень and сли́шком, very and too.",
+   "canDo": "point at one thing, choose between two, and name colours",
+   "intro": "This with a noun is э́тот, and that is тот. Both change to match the noun. This lesson also has colours, very and too.",
    "words": [
     {
      "x": "э́тот, э́та, э́то",
@@ -557,11 +575,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "This is, and this one"
-    },
-    {
-     "t": "p",
-     "html": "<b>Э́то</b> never changes and stands alone: <b>Э́то дом.</b> To point at a noun, use <b>э́тот</b> and make it agree: <b>э́тот дом</b>, <b>э́та кни́га</b>, <b>э́то окно́</b>, <b>э́ти ключи́</b>. For the other one, use <b>тот, та, то, те</b>."
+     "text": "This and that"
     },
     {
      "t": "table",
@@ -594,6 +608,10 @@
       3,
       4
      ]
+    },
+    {
+     "t": "p",
+     "html": "<b>Э́то</b> alone means this is and never changes: <b>Э́то дом</b>, This is a house. With a noun, use the form that matches: <b>э́тот дом</b> (this house), <b>э́та кни́га</b> (this book), <b>э́то окно́</b> (this window), <b>э́ти ключи́</b> (these keys)."
     },
     {
      "t": "ex",
@@ -637,11 +655,15 @@
     },
     {
      "t": "p",
-     "html": "After a verb only the she-words change, exactly like <b>кни́гу</b> in the last chapter: <b>э́та</b> becomes <b>э́ту</b> and <b>та</b> becomes <b>ту</b>. All the others stay the same."
+     "html": "After verbs like want and see, <b>э́та</b> becomes <b>э́ту</b> and <b>та</b> becomes <b>ту</b>. With things, the other forms stay the same."
+    },
+    {
+     "t": "p",
+     "html": "<b>Друго́й</b> (another, different) changes like <b>большо́й</b>: <b>друго́й цвет</b> (another colour), <b>друга́я кни́га</b> (another book), <b>друго́е пла́тье</b> (another dress), <b>други́е ключи́</b> (other keys)."
     },
     {
      "t": "h",
-     "text": "Colours, and how much"
+     "text": "Colours"
     },
     {
      "t": "table",
@@ -682,22 +704,37 @@
     },
     {
      "t": "p",
-     "html": "<b>друго́й</b> means another or different and agrees like <b>но́вый</b>: <b>друго́й цвет</b>, <b>друга́я кни́га</b>, <b>друго́е пла́тье</b>, <b>други́е ключи́</b>."
+     "html": "<b>Како́й э́то цвет?</b> is What colour is this?"
     },
     {
-     "t": "p",
-     "html": "Ask <b>Како́й э́то цвет?</b> to find out a colour. <b>о́чень</b> means very and goes before the adjective: <b>о́чень краси́вый</b>. <b>не о́чень</b> means not very, and <b>сли́шком</b> means too: <b>сли́шком большо́й</b>."
+     "t": "h",
+     "text": "Very and too"
     },
     {
-     "t": "note",
-     "html": "<b>цвет</b> means colour (<b>цвета́</b>, colours) and <b>цвето́к</b> means flower (<b>цветы́</b>, flowers). Do not mix them up."
+     "t": "list",
+     "items": [
+      "<b>о́чень краси́вый</b>: very beautiful",
+      "<b>не о́чень краси́вый</b>: not very beautiful",
+      "<b>сли́шком большо́й</b>: too big"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>цвет</b> is colour (<b>цвета́</b>, colours). <b>цвето́к</b> is flower (<b>цветы́</b>, flowers)."
+     ]
     }
    ],
    "rules": [
-    "Э́то alone: Э́то дом. With a noun, agree: э́тот дом, э́та кни́га, э́то окно́, э́ти ключи́.",
-    "тот, та, то, те is that one: Э́та дверь ста́рая, а та но́вая.",
-    "After a verb only she-words change: э́ту кни́гу, ту кни́гу.",
-    "о́чень very, не о́чень not very, сли́шком too. цвет is colour, цвето́к is flower."
+    "this is: Э́то дом.",
+    "this + noun: э́тот дом, э́та кни́га, э́то окно́, э́ти ключи́",
+    "that: тот, та, то, те",
+    "After a verb: э́ту кни́гу, ту кни́гу",
+    "very: о́чень / too: сли́шком"
    ],
    "sets": [
     {
@@ -705,7 +742,7 @@
      "title": "Choose the word",
      "items": [
       {
-       "q": "Which fits? ___ дом ста́рый.",
+       "q": "___ дом ста́рый.",
        "options": [
         "э́та",
         "э́то",
@@ -713,10 +750,10 @@
         "э́ти"
        ],
        "answer": 2,
-       "why": "дом is a he-word, so э́тот."
+       "why": "дом is masculine."
       },
       {
-       "q": "Which fits? ___ кни́га но́вая.",
+       "q": "___ кни́га но́вая.",
        "options": [
         "э́тот",
         "э́та",
@@ -724,10 +761,10 @@
         "э́ти"
        ],
        "answer": 1,
-       "why": "кни́га is a she-word, so э́та."
+       "why": "кни́га is feminine."
       },
       {
-       "q": "Which fits? ___ окно́ большо́е.",
+       "q": "___ окно́ большо́е.",
        "options": [
         "э́ти",
         "э́тот",
@@ -735,10 +772,10 @@
         "э́то"
        ],
        "answer": 3,
-       "why": "окно́ is an it-word, so э́то."
+       "why": "окно́ is neuter."
       },
       {
-       "q": "Which fits? ___ ключи́ ста́рые.",
+       "q": "___ ключи́ ста́рые.",
        "options": [
         "э́ти",
         "э́то",
@@ -746,10 +783,10 @@
         "э́та"
        ],
        "answer": 0,
-       "why": "ключи́ is more than one, so э́ти."
+       "why": "ключи́ is plural."
       },
       {
-       "q": "Which fits? ___ чемода́н си́ний.",
+       "q": "___ чемода́н си́ний.",
        "options": [
         "э́та",
         "э́то",
@@ -757,10 +794,10 @@
         "э́ти"
        ],
        "answer": 2,
-       "why": "чемода́н is a he-word, so э́тот."
+       "why": "чемода́н is masculine."
       },
       {
-       "q": "Which fits? ___ ку́хня ма́ленькая.",
+       "q": "___ ку́хня ма́ленькая.",
        "options": [
         "э́то",
         "э́та",
@@ -768,10 +805,10 @@
         "э́тот"
        ],
        "answer": 1,
-       "why": "ку́хня is a she-word, so э́та."
+       "why": "ку́хня is feminine."
       },
       {
-       "q": "Which fits? ___ пла́тье бе́лое.",
+       "q": "___ пла́тье бе́лое.",
        "options": [
         "э́ти",
         "э́тот",
@@ -779,10 +816,10 @@
         "э́то"
        ],
        "answer": 3,
-       "why": "пла́тье is an it-word, so э́то."
+       "why": "пла́тье is neuter."
       },
       {
-       "q": "Which fits? ___ друзья́ в саду́.",
+       "q": "___ друзья́ в саду́.",
        "options": [
         "э́ти",
         "э́тот",
@@ -790,7 +827,7 @@
         "э́то"
        ],
        "answer": 0,
-       "why": "друзья́ is more than one, so э́ти."
+       "why": "друзья́ is plural."
       }
      ],
      "help": "Pick the form of this that fits the noun."
@@ -803,28 +840,28 @@
        "q": "Э́та дверь ста́рая, а ___ но́вая.",
        "x": "та",
        "en": "This door is old, and that one is new.",
-       "why": "дверь is a she-word, so та.",
+       "why": "дверь is feminine.",
        "tr": "ta"
       },
       {
        "q": "Э́тот чай хоро́ший, а ___ плохо́й.",
        "x": "тот",
        "en": "This tea is good, and that one is bad.",
-       "why": "чай is a he-word, so тот.",
+       "why": "чай is masculine.",
        "tr": "tot"
       },
       {
        "q": "Э́то окно́ большо́е, а ___ ма́ленькое.",
        "x": "то",
        "en": "This window is big, and that one is small.",
-       "why": "окно́ is an it-word, so то.",
+       "why": "окно́ is neuter.",
        "tr": "to"
       },
       {
        "q": "Э́ти ключи́ мои́, а ___ ва́ши.",
        "x": "те",
        "en": "These keys are mine, and those are yours.",
-       "why": "ключи́ is more than one, so те.",
+       "why": "ключи́ is plural.",
        "tr": "te"
       },
       {
@@ -841,7 +878,7 @@
         "э́тот"
        ],
        "en": "Which tea do you want? This one or that one?",
-       "why": "чай is a he-word, so э́тот.",
+       "why": "чай is masculine.",
        "tr": "État"
       },
       {
@@ -852,7 +889,7 @@
        "tr": "tu"
       }
      ],
-     "help": "Write тот, та, то, те, or the form of this."
+     "help": "Write the right form of this or that."
     },
     {
      "kind": "type",
@@ -885,7 +922,7 @@
        "tr": "Ya khachú étu knígu."
       },
       {
-       "en": "Which tea do you (polite) want? This one or that one?",
+       "en": "Which tea do you want? This one or that one? (polite)",
        "x": "Како́й чай вы хоти́те? Э́тот и́ли тот?",
        "tr": "Kakóy chay vy khatíti? État íli tot?",
        "alts": [
@@ -912,7 +949,7 @@
     },
     {
      "kind": "match",
-     "title": "Colours and little words",
+     "title": "Colours",
      "items": [
       {
        "x": "си́ний",
@@ -962,8 +999,8 @@
   {
    "id": "a1-06-l3",
    "title": "Cold today",
-   "canDo": "I can talk about the weather, the seasons and the time of day, and say how something is done.",
-   "intro": "To say what the weather is, Russian uses a single word with no subject: Хо́лодно means it is cold, and you add when or where. This lesson gives you the weather words, the seasons and the parts of the day as ready-made words, and shows the difference between an adjective like хоро́ший and an adverb like хорошо́, which says how something is done.",
+   "canDo": "talk about the weather, the seasons and the time of day, and say how something is done",
+   "intro": "To say what the weather is like, use one word: Хо́лодно is It's cold. There is no word for it or is. You also learn the seasons, times of day and adverbs like well and fast.",
    "words": [
     {
      "x": "пого́да",
@@ -1039,11 +1076,7 @@
    "blocks": [
     {
      "t": "h",
-     "text": "It is cold"
-    },
-    {
-     "t": "p",
-     "html": "Weather words have no subject and never change. Do not add <b>э́то</b>: say <b>Хо́лодно</b>, not <i>Э́то хо́лодно</i>. Add a time or a place if you like: <b>Сего́дня хо́лодно.</b> <b>На у́лице тепло́.</b>"
+     "text": "Weather"
     },
     {
      "t": "table",
@@ -1084,6 +1117,10 @@
      "targetCols": [
       0
      ]
+    },
+    {
+     "t": "p",
+     "html": "Add a time or a place if you like, usually at the start."
     },
     {
      "t": "ex",
@@ -1164,16 +1201,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "Learn <b>зимо́й, весно́й, ле́том, о́сенью</b> and <b>у́тром, днём, ве́чером, но́чью</b> as they are. They never change."
-    },
-    {
      "t": "h",
-     "text": "Adjective or adverb?"
+     "text": "Adjectives and adverbs"
     },
     {
      "t": "p",
-     "html": "An adjective describes a thing and agrees with it: <b>Э́то хоро́ший чай.</b> An adverb says how something is done and never changes: <b>Она́ хорошо́ говори́т.</b> Most adverbs made from adjectives end in <b>о</b>."
+     "html": "An adjective goes with a thing and matches it: <b>хоро́ший чай</b>, good tea. An adverb says how you do something and never changes: <b>Она́ хорошо́ говори́т</b>, She speaks well. Many adverbs end in <b>о</b>."
     },
     {
      "t": "table",
@@ -1206,14 +1239,25 @@
     },
     {
      "t": "note",
-     "html": "Never use an adjective after a verb to say how: <b>Она́ говори́т хорошо́</b>, not <i>говори́т хоро́ший</i>. And the г in <b>сего́дня</b> is said <i>v</i>: <i>sivódnya</i>."
+     "html": "The г in <b>сего́дня</b> (today) is said v: <i>sivódnya</i>."
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Э́то хо́лодно</b> is wrong for It's cold. Say <b>Хо́лодно</b>.",
+      "<b>Она́ говори́т хоро́ший</b> is wrong. After a verb use the adverb: <b>Она́ хорошо́ говори́т</b>."
+     ]
     }
    ],
    "rules": [
-    "Weather has no subject: Хо́лодно. Not Э́то хо́лодно.",
-    "зимо́й, весно́й, ле́том, о́сенью and у́тром, днём, ве́чером, но́чью are ready words that never change.",
-    "Adjective for a thing: хоро́ший чай. Adverb for how: хорошо́ говори́т.",
-    "Start with a time or place if you like: Сего́дня хо́лодно. На у́лице тепло́."
+    "It's cold: Хо́лодно. / It's cold today: Сего́дня хо́лодно.",
+    "in winter, spring, summer, autumn: зимо́й, весно́й, ле́том, о́сенью",
+    "morning, day, evening, night: у́тром, днём, ве́чером, но́чью",
+    "Adjective: хоро́ший чай / adverb: хорошо́ говори́т"
    ],
    "sets": [
     {
@@ -1276,7 +1320,7 @@
         "хоро́шее"
        ],
        "answer": 1,
-       "why": "You say how she speaks, so the adverb хорошо́."
+       "why": "хорошо́ = well."
       },
       {
        "q": "Э́то ___ чай.",
@@ -1287,7 +1331,7 @@
         "хоро́шее"
        ],
        "answer": 2,
-       "why": "чай is a thing and a he-word, so хоро́ший."
+       "why": "хоро́ший = good, with чай."
       },
       {
        "q": "Ти́ма пи́шет ___.",
@@ -1298,7 +1342,7 @@
         "бы́строе"
        ],
        "answer": 0,
-       "why": "You say how he writes, so the adverb бы́стро."
+       "why": "бы́стро = fast, how he writes."
       },
       {
        "q": "Ве́ра ___ говори́т.",
@@ -1309,7 +1353,7 @@
         "плохо́е"
        ],
        "answer": 1,
-       "why": "You say how she speaks, so the adverb пло́хо."
+       "why": "пло́хо = badly."
       },
       {
        "q": "___ жа́рко. (In summer)",
@@ -1320,7 +1364,7 @@
         "Но́чью"
        ],
        "answer": 0,
-       "why": "ле́том means in summer."
+       "why": "ле́том = in summer."
       },
       {
        "q": "___ идёт снег. (In winter)",
@@ -1331,10 +1375,10 @@
         "Ве́чером"
        ],
        "answer": 2,
-       "why": "зимо́й means in winter."
+       "why": "зимо́й = in winter."
       },
       {
-       "q": "Which is right? It is cold today.",
+       "q": "\"It's cold today\": which one?",
        "options": [
         "Сего́дня э́то хо́лодно.",
         "Сего́дня холо́дный.",
@@ -1342,7 +1386,7 @@
         "Сего́дня хо́лодно."
        ],
        "answer": 3,
-       "why": "Weather has no subject and no э́то."
+       "why": "There is no word for it or is."
       },
       {
        "q": "___ темно́. (At night)",
@@ -1353,7 +1397,7 @@
         "Ле́том"
        ],
        "answer": 0,
-       "why": "но́чью means at night."
+       "why": "но́чью = at night."
       }
      ],
      "help": "Pick the word that fits."
@@ -1438,35 +1482,35 @@
        "q": "Сего́дня ___. (it is hot)",
        "x": "жа́рко",
        "en": "It is hot today.",
-       "why": "Weather words end in о and have no subject.",
+       "why": "жа́рко = it's hot.",
        "tr": "zhárka"
       },
       {
        "q": "Ве́чером ___. (it is dark)",
        "x": "темно́",
        "en": "In the evening it is dark.",
-       "why": "темно́ says it is dark.",
+       "why": "темно́ = it's dark.",
        "tr": "timnó"
       },
       {
        "q": "Сейча́с идёт ___. (snow)",
        "x": "снег",
        "en": "It is snowing now.",
-       "why": "идёт снег is it is snowing.",
+       "why": "идёт снег = it's snowing.",
        "tr": "snek"
       },
       {
        "q": "Она́ ___ говори́т по-ру́сски. (well)",
        "x": "хорошо́",
        "en": "She speaks Russian well.",
-       "why": "Say how with the adverb хорошо́.",
+       "why": "хорошо́ = well.",
        "tr": "kharashó"
       },
       {
        "q": "Э́то ___ чай. (good)",
        "x": "хоро́ший",
        "en": "This is good tea.",
-       "why": "чай is a thing, so the adjective хоро́ший.",
+       "why": "хоро́ший goes with a thing.",
        "tr": "kharóshyy"
       },
       {
@@ -1476,21 +1520,21 @@
         "ле́том"
        ],
        "en": "In summer it is hot.",
-       "why": "ле́том means in summer.",
+       "why": "ле́том = in summer.",
        "tr": "Létam"
       },
       {
        "q": "О́сенью ___ и идёт дождь. (it is cold)",
        "x": "хо́лодно",
        "en": "In autumn it is cold and it rains.",
-       "why": "хо́лодно says it is cold.",
+       "why": "хо́лодно = it's cold.",
        "tr": "khóladna"
       },
       {
        "q": "Ти́ма чита́ет ___. (fast)",
        "x": "бы́стро",
        "en": "Tima reads fast.",
-       "why": "Say how with the adverb бы́стро.",
+       "why": "бы́стро = fast, how he reads.",
        "tr": "býstra"
       }
      ],
@@ -2423,10 +2467,10 @@
    "q": "Кни́ги ___ (интере́сный).",
    "x": "интере́сные",
    "en": "The books are interesting.",
-   "why": "кни́ги is more than one, so ые.",
+   "why": "кни́ги is plural.",
+   "tr": "intirésnyye",
    "kind": "gap",
-   "lesson": "a1-06-l1",
-   "tr": "intirésnyye"
+   "lesson": "a1-06-l1"
   },
   {
    "en": "The kitchen is small.",
@@ -2452,10 +2496,10 @@
    "q": "Э́то ___ (хоро́ший) чай.",
    "x": "хоро́ший",
    "en": "This is good tea.",
-   "why": "чай is a he-word.",
+   "why": "чай is masculine.",
+   "tr": "kharóshyy",
    "kind": "gap",
-   "lesson": "a1-06-l1",
-   "tr": "kharóshyy"
+   "lesson": "a1-06-l1"
   },
   {
    "en": "This is a new book.",
@@ -2481,10 +2525,10 @@
    "q": "Э́тот чай хоро́ший, а ___ плохо́й.",
    "x": "тот",
    "en": "This tea is good, and that one is bad.",
-   "why": "чай is a he-word, so тот.",
+   "why": "чай is masculine.",
+   "tr": "tot",
    "kind": "gap",
-   "lesson": "a1-06-l2",
-   "tr": "tot"
+   "lesson": "a1-06-l2"
   },
   {
    "en": "I want this book.",
@@ -2500,10 +2544,10 @@
    "q": "Э́ти ключи́ мои́, а ___ ва́ши.",
    "x": "те",
    "en": "These keys are mine, and those are yours.",
-   "why": "ключи́ is more than one, so те.",
+   "why": "ключи́ is plural.",
+   "tr": "te",
    "kind": "gap",
-   "lesson": "a1-06-l2",
-   "tr": "te"
+   "lesson": "a1-06-l2"
   },
   {
    "q": "What colour is зелёный?",

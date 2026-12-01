@@ -15,7 +15,7 @@
    "id": "a1-06-l1",
    "title": "Counting and phone numbers",
    "canDo": "count and give a phone number",
-   "intro": "When you count, read out a phone number or say a bus number, Irish puts a in front of each number: a haon, a dó, a trí. These are the numbers on their own, with nothing after them. Lesson 3 shows what happens in front of a noun. By the end you can count to a hundred in tens, say your number and understand somebody else's.",
+   "intro": "When you count or read out a phone number, Irish puts a before each number: a haon, a dó, a trí (one, two, three).",
    "words": [
     {
      "x": "a haon",
@@ -81,7 +81,7 @@
     },
     {
      "t": "p",
-     "html": "The little <b>a</b> puts an <b>h</b> in front of a vowel, with no hyphen: <b>a haon</b>, <b>a hocht</b>. Nothing else changes. Zero is <b>náid</b>, without a."
+     "html": "The <b>a</b> puts an <b>h</b> on a vowel, with no hyphen: <b>a haon</b> (one), <b>a hocht</b> (eight). Zero is <b>náid</b>, without a."
     },
     {
      "t": "table",
@@ -142,7 +142,7 @@
     },
     {
      "t": "p",
-     "html": "Say the number and then <b>déag</b>, the teen of English: <i>a trí déag</i>, thirteen. Only twelve is different: <b>a dó dhéag</b>, where dh is said like the y in yes, so it sounds like yayg."
+     "html": "Number + <b>déag</b>: <i>a trí déag</i>, thirteen. Only twelve is different: <b>a dó dhéag</b>, where dhéag sounds like yayg."
     },
     {
      "t": "h",
@@ -150,7 +150,7 @@
     },
     {
      "t": "p",
-     "html": "The tens stand without a. Learn them as words."
+     "html": "The tens have no a."
     },
     {
      "t": "table",
@@ -199,7 +199,7 @@
     },
     {
      "t": "p",
-     "html": "Between the tens, put the small number after the ten, with its a: <i>fiche a haon</i>, 21; <i>caoga a seacht</i>, 57; <i>ochtó a hocht</i>, 88."
+     "html": "For the numbers between, ten + a + number: <i>fiche a haon</i> (21), <i>caoga a seacht</i> (57), <i>ochtó a hocht</i> (88)."
     },
     {
      "t": "h",
@@ -207,7 +207,7 @@
     },
     {
      "t": "p",
-     "html": "The question is <b>Cén uimhir theileafóin atá agat?</b>, what phone number have you? Give the digits one by one, each with its a."
+     "html": "Say the digits one by one, each with its a."
     },
     {
      "t": "ex",
@@ -229,10 +229,6 @@
        "en": "25"
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "Do not drop the a when you count: it is <i>a dó</i>, not dó, and never <i>a ocht</i> without its h."
     }
    ],
    "rules": [
@@ -240,7 +236,7 @@
     "h before a vowel: a haon, a hocht",
     "11 to 19: number + déag; only a dó dhéag",
     "Tens have no a: fiche, tríocha, daichead, caoga",
-    "21 = fiche a haon"
+    "21: fiche a haon"
    ],
    "sets": [
     {
@@ -421,7 +417,7 @@
        "why": "The ten first, then a and the small number."
       },
       {
-       "en": "The digits of a phone number: 0 8 6",
+       "en": "0 8 6 (the start of a phone number)",
        "x": "náid, a hocht, a sé",
        "why": "Each digit has its a; náid does not."
       },
@@ -435,7 +431,7 @@
         "Cad is uimhir theileafóin duit?",
         "Cén uimhir ghutháin atá agat?"
        ],
-       "why": "The question is learned as a whole."
+       "why": "uimhir theileafóin = phone number; agat = at you."
       }
      ]
     },
@@ -484,7 +480,7 @@
    "id": "a1-06-l2",
    "title": "The time and the days",
    "canDo": "ask and tell the time, and say the day",
-   "intro": "The clock uses the counting numbers you have just learned, followed by a chlog, of the clock: Tá sé a trí a chlog, it is three o'clock. Half and quarters go in front of the hour. Days have two forms: an Luan is the name, Monday, and Dé Luain means on Monday. By the end you can tell the time and arrange a day.",
+   "intro": "For the time, use Tá sé + number + a chlog (o'clock). The numbers are the ones for counting, with a. Days have two forms: an Luan is Monday, Dé Luain is on Monday.",
    "words": [
     {
      "x": "Cén t-am é?",
@@ -550,7 +546,7 @@
     },
     {
      "t": "p",
-     "html": "Ask <b>Cén t-am é?</b> and answer <b>Tá sé</b> + number + <b>a chlog</b>. Past is <b>tar éis</b>, to is <b>chun</b>, and <b>a chlog</b> is then left out."
+     "html": "<b>Cén t-am é?</b> is What time is it? Past is <b>tar éis</b>, to is <b>chun</b>. With these there's no <i>a chlog</i>."
     },
     {
      "t": "table",
@@ -590,7 +586,7 @@
     },
     {
      "t": "p",
-     "html": "At a time is <b>ag</b>: <i>ag a hocht a chlog</i>, <i>ag leathuair tar éis a naoi</i>. To ask when something is, say <b>Cén t-am atá...?</b>: <i>Cén t-am atá an bus ag teacht?</i> Use tar éis and chun only for the clock for now."
+     "html": "At a time is <b>ag</b>: <i>ag a hocht a chlog</i> (at eight o'clock), <i>ag leathuair tar éis a naoi</i> (at half past nine). To ask when something is, start with <b>Cén t-am atá</b>: <i>Cén t-am atá an bus ag teacht?</i> (What time is the bus coming?)"
     },
     {
      "t": "h",
@@ -598,7 +594,7 @@
     },
     {
      "t": "p",
-     "html": "The left column names the day; the right column says on that day. <b>Dé</b> puts h before a vowel: <b>Dé hAoine</b>. On Thursday is <b>Déardaoin</b>, one word with no Dé before it."
+     "html": "<b>Dé</b> puts h on a vowel: <b>Dé hAoine</b>, on Friday. On Thursday is <b>Déardaoin</b>, with no Dé."
     },
     {
      "t": "table",
@@ -643,15 +639,24 @@
     },
     {
      "t": "p",
-     "html": "Ask the day with <b>Cén lá atá ann inniu?</b> and answer <i>Inniu an Luan</i>."
+     "html": "<b>Cén lá atá ann inniu?</b> is What day is it today? Answer <i>Inniu an Luan</i>, Today is Monday."
     },
     {
      "t": "h",
-     "text": "Arranging"
+     "text": "Making plans"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>saor</b>: free",
+      "<b>ar maidin</b>: in the morning, this morning",
+      "<b>tráthnóna</b>: in the afternoon or evening",
+      "<b>san oíche</b>: at night"
+     ]
     },
     {
      "t": "p",
-     "html": "<b>saor</b> means free. <b>ar maidin</b>, <b>tráthnóna</b> and <b>san oíche</b> can follow the hour or the day: <i>ag a hocht a chlog ar maidin</i>."
+     "html": "They can follow the hour or the day: <i>ag a hocht a chlog ar maidin</i>, at eight in the morning."
     },
     {
      "t": "ex",
@@ -676,15 +681,15 @@
     },
     {
      "t": "note",
-     "html": "Keep the a and the clock words: <i>Tá sé trí</i> is not a time. And on Monday is <i>Dé Luain</i>; <i>an Luan</i> only names it."
+     "html": "<b>Watch out.</b> On Monday isn't <i>an Luan</i> or <i>ar Luan</i>. Say <i>Dé Luain</i>. And the hour needs its a: <i>Tá sé a trí</i>."
     }
    ],
    "rules": [
-    "Tá sé a trí a chlog",
-    "leathuair tar éis = half past; ceathrú chun = a quarter to",
-    "ag a hocht a chlog = at eight",
-    "Name: an Luan; on it: Dé Luain",
-    "Dé hAoine, Déardaoin"
+    "It's three o'clock: Tá sé a trí a chlog",
+    "half past: leathuair tar éis; a quarter to: ceathrú chun",
+    "at eight o'clock: ag a hocht a chlog",
+    "Monday: an Luan; on Monday: Dé Luain",
+    "on Friday: Dé hAoine; on Thursday: Déardaoin"
    ],
    "sets": [
     {
@@ -846,7 +851,7 @@
         "Cad a chlog é?",
         "Cén t-am atá ann?"
        ],
-       "why": "The question is learned as a whole."
+       "why": "t-am = time, after cén."
       },
       {
        "en": "It is four o'clock.",
@@ -944,7 +949,7 @@
    "id": "a1-06-l3",
    "title": "Counting things and ages",
    "canDo": "count things and say your age",
-   "intro": "In front of a noun the little a goes away, two becomes dhá and four becomes ceithre. The noun stays in the singular, as if you said three book, and its first letter changes: séimhiú after two to six, urú after seven to ten. By the end you can say how many things there are, ask how many, and give ages.",
+   "intro": "Before a noun the number has no a, two is dhá and four is ceithre. The noun stays singular and its first letter changes: séimhiú after two to six, urú after seven to ten.",
    "words": [
     {
      "x": "dhá chupán",
@@ -1002,7 +1007,7 @@
     },
     {
      "t": "p",
-     "html": "<b>dhá, trí, ceithre, cúig, sé</b> and then the noun in the singular with séimhiú: <i>trí bhosca</i>. Here s changes too: <i>trí sheomra</i> (seomra is room). One thing is the noun with <b>amháin</b>: <i>cupán amháin</i>."
+     "html": "<b>dhá, trí, ceithre, cúig, sé</b> + séimhiú: <i>trí bhosca</i> (three boxes). s changes too: <i>trí sheomra</i> (three rooms). For one, use <b>amháin</b>: <i>cupán amháin</i> (one cup)."
     },
     {
      "t": "h",
@@ -1010,7 +1015,7 @@
     },
     {
      "t": "p",
-     "html": "<b>seacht, ocht, naoi, deich</b> take urú: <i>seacht gcupán</i>. Before a vowel it is n-: <i>seacht n-oifig</i>. l, n and r never change, and m and s do not change after seven to ten."
+     "html": "<b>seacht, ocht, naoi, deich</b> + urú: <i>seacht gcupán</i> (seven cups). A vowel gets n-: <i>seacht n-oifig</i> (seven offices). l, n and r never change. m and s don't change after seven to ten."
     },
     {
      "t": "table",
@@ -1078,7 +1083,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Cé mhéad</b> also takes the singular: <i>Cé mhéad leabhar atá agat?</i> People keep their own numbers from chapter 5: <i>Cé mhéad páiste atá agat? Triúr.</i>"
+     "html": "<b>Cé mhéad</b> also takes the singular: <i>Cé mhéad leabhar atá agat?</i> (How many books do you have?) People have their own numbers: <i>Cé mhéad páiste atá agat? Triúr.</i> (How many children do you have? Three.)"
     },
     {
      "t": "h",
@@ -1086,7 +1091,16 @@
     },
     {
      "t": "p",
-     "html": "<b>bliain</b> has a special form after numbers: <b>bliana</b> after three to six, <b>mbliana</b> after seven to ten. After two it is <i>dhá bhliain</i>, and after whole tens plain <b>bliain</b>. An age adds <b>d'aois</b>, of age."
+     "html": "An age is number + year + <b>d'aois</b> (of age). Year changes after a number:"
+    },
+    {
+     "t": "list",
+     "items": [
+      "two: <i>dhá bhliain</i>",
+      "three to six: <i>trí bliana</i>",
+      "seven to ten: <i>naoi mbliana</i>",
+      "twenty, thirty and so on: <i>tríocha bliain</i>"
+     ]
     },
     {
      "t": "ex",
@@ -1111,14 +1125,14 @@
     },
     {
      "t": "note",
-     "html": "Three books is <i>trí leabhar</i>, never the plural. Two cups is <i>dhá chupán</i>, never a dó chupán. And three years is <i>trí bliana</i>."
+     "html": "<b>Watch out.</b> <i>Trí leabhair</i> and <i>a dó chupán</i> are wrong. Say <i>trí leabhar</i> (three books) and <i>dhá chupán</i> (two cups)."
     }
    ],
    "rules": [
     "2 to 6 + séimhiú, 7 to 10 + urú",
-    "The noun stays singular: trí leabhar",
-    "dhá = two, ceithre = four, before a noun",
-    "seacht n-oifig: n- before a vowel",
+    "The noun stays singular: trí leabhar = three books",
+    "Before a noun: dhá = two, ceithre = four",
+    "n- on a vowel after 7 to 10: seacht n-oifig",
     "trí bliana, naoi mbliana, tríocha bliain (d'aois)"
    ],
    "sets": [
@@ -1260,7 +1274,7 @@
        "q": "Tá Máire caoga ___ d'aois. (bliain)",
        "x": "bliain",
        "en": "Máire is fifty years old.",
-       "why": "After whole tens it is plain bliain."
+       "why": "After twenty, thirty and so on it is bliain."
       }
      ]
     },
@@ -1309,7 +1323,7 @@
         "Cén aois tusa?",
         "Cén aois tú?"
        ],
-       "why": "The question is learned as a whole."
+       "why": "aois = age."
       },
       {
        "en": "I am thirty years old.",
@@ -1321,7 +1335,7 @@
         "Táim tríocha bliain.",
         "Táim tríocha."
        ],
-       "why": "After whole tens it is plain bliain."
+       "why": "After twenty, thirty and so on it is bliain."
       },
       {
        "en": "My daughter is ten years old.",

@@ -1,0 +1,1295 @@
+{
+ "gn-generos-escritos-a1": {
+  "id": "gn-generos-escritos-a1",
+  "title": "Reading signs, menus and timetables",
+  "canDo": "read signs, menus and timetables, and write a short note",
+  "intro": "Words you see on signs, menus and timetables, and how to leave a short note.",
+  "words": [
+   {
+    "x": "el horario",
+    "en": "the opening hours, the timetable"
+   },
+   {
+    "x": "abierto / cerrado",
+    "en": "open / closed"
+   },
+   {
+    "x": "PROHIBIDO FUMAR",
+    "en": "NO SMOKING"
+   },
+   {
+    "x": "el menú del día",
+    "en": "the set menu"
+   },
+   {
+    "x": "el primero",
+    "en": "the starter"
+   },
+   {
+    "x": "el segundo",
+    "en": "the main course (Spain; in Colombia: el plato fuerte)"
+   },
+   {
+    "x": "el postre",
+    "en": "the dessert"
+   },
+   {
+    "x": "la bebida",
+    "en": "the drink"
+   },
+   {
+    "x": "L-V (lunes a viernes)",
+    "en": "Mon-Fri (Monday to Friday)"
+   },
+   {
+    "x": "sáb (sábado)",
+    "en": "Sat (Saturday)"
+   },
+   {
+    "x": "la oferta",
+    "en": "the special offer"
+   },
+   {
+    "x": "la entrada",
+    "en": "the entrance, the ticket"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Timetables and opening hours"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el horario</i>: opening hours, timetable",
+     "<i>abierto, cerrado</i>: open, closed",
+     "<i>L-V (lunes a viernes)</i>: Monday to Friday",
+     "<i>sáb (sábado)</i>: Saturday"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Times are often on the 24 hour clock: <i>14:00</i> is two in the afternoon."
+   },
+   {
+    "t": "h",
+    "text": "Signs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>PROHIBIDO FUMAR</i>: no smoking",
+     "<i>SE VENDE</i>: for sale",
+     "<i>OFERTA</i>: special offer",
+     "<i>ENTRADA</i>: entrance"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Menus"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el menú del día</i>: the set menu",
+     "<i>el primero, el segundo</i>: the starter, the main course (Spain)",
+     "<i>la entrada, el plato fuerte</i>: the starter, the main course (Colombia)",
+     "<i>el postre, la bebida</i>: the dessert, the drink"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia <i>$</i> means pesos and the dot marks thousands: <i>$18.000</i> is 18,000 pesos."
+   },
+   {
+    "t": "h",
+    "text": "Notes"
+   },
+   {
+    "t": "model",
+    "title": "Nota en la nevera",
+    "html": "Marta:<br><br>Fui al supermercado. Vuelvo a las 6. Hay pasta en la nevera para el almuerzo. Llama si necesitas algo.<br><br>Un beso, Ana"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fui al supermercado</i>: I went to the supermarket.",
+     "<i>Vuelvo a las seis</i>: I'll be back at six.",
+     "<i>Hay pasta en la nevera para el almuerzo</i>: There's pasta in the fridge for lunch.",
+     "<i>Llama si necesitas algo</i>: Call if you need anything.",
+     "<i>Ya llegué</i>: I'm here, I've arrived (a text message).",
+     "<i>Un beso, Un abrazo</i>: love, with a hug"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Horario: L-V 9:00-14:00 y 16:00-20:00. Sáb 9:00-14:00.",
+      "en": "Schedule: Mon-Fri 9:00-14:00 and 16:00-20:00. Sat 9:00-14:00."
+     },
+     {
+      "x": "PROHIBIDO FUMAR",
+      "en": "NO SMOKING"
+     },
+     {
+      "x": "Menú del día: 12 €. Primero, segundo, postre y bebida.",
+      "en": "Set menu: €12. Starter, main, dessert and a drink."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "opening hours: el horario",
+   "not allowed: prohibido",
+   "for sale: se vende",
+   "I went to… I'll be back at…: Fui a… Vuelvo a las…"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is it open on Sunday?",
+      "options": [
+       "No",
+       "Yes, from eight",
+       "Yes, until six"
+      ],
+      "answer": 0,
+      "x": "Horario: lunes a sábado, de 8 a 6.",
+      "why": "Lunes a sábado = Monday to Saturday."
+     },
+     {
+      "q": "What does this sign mean?",
+      "options": [
+       "No smoking",
+       "Smoking area",
+       "Smoke alarm"
+      ],
+      "answer": 0,
+      "x": "PROHIBIDO FUMAR",
+      "why": "Prohibido = not allowed. Fumar = to smoke."
+     },
+     {
+      "q": "Ana left this note. Where is she?",
+      "options": [
+       "At the chemist",
+       "At the supermarket",
+       "At work"
+      ],
+      "answer": 0,
+      "x": "Fui a la droguería. Vuelvo en diez minutos.",
+      "why": "La droguería = the chemist (Colombia)."
+     },
+     {
+      "q": "What does Diego's message mean?",
+      "options": [
+       "He's here",
+       "He's on his way",
+       "He's late"
+      ],
+      "answer": 0,
+      "x": "Ya llegué.",
+      "why": "Ya llegué = I'm here."
+     },
+     {
+      "q": "What is for sale?",
+      "options": [
+       "A flat",
+       "A used car",
+       "A shop"
+      ],
+      "answer": 0,
+      "x": "SE VENDE APARTAMENTO. Informes: 310 555 0123",
+      "why": "Se vende apartamento = flat for sale."
+     },
+     {
+      "q": "How much is the set menu?",
+      "options": [
+       "18,000 pesos",
+       "18 dollars",
+       "1,800 pesos"
+      ],
+      "answer": 0,
+      "x": "Menú del día: sopa, arroz con pollo y jugo. $18.000",
+      "why": "In Colombia $ is pesos, and the dot marks thousands."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I'm here. (a text: I've arrived)",
+      "x": "Ya llegué."
+     },
+     {
+      "en": "I went to the supermarket.",
+      "x": "Fui al supermercado."
+     },
+     {
+      "en": "I'll be back at six.",
+      "x": "Vuelvo a las seis.",
+      "alts": [
+       "Regreso a las seis."
+      ]
+     },
+     {
+      "en": "There's rice in the fridge.",
+      "x": "Hay arroz en la nevera."
+     },
+     {
+      "en": "A hug, Ana.",
+      "x": "Un abrazo, Ana."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a note to someone at home: their name, where you went, when you'll be back, and a goodbye.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "^\\s*[a-záéíóúñ]+\\s*[:,]",
+        "label": "their name at the top"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "where you went: fui a…"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(vuelvo|regreso|llego)\\b",
+        "label": "when you're back: vuelvo a las…"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "un abrazo",
+         "un beso",
+         "chao",
+         "besos"
+        ],
+        "label": "a goodbye: un abrazo, un beso"
+       }
+      ],
+      "model": "Diego: Fui al gimnasio. Vuelvo a las ocho. Hay sopa en la nevera. Un abrazo, Sam"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to know when a shop opens. What do you look for?",
+      "options": [
+       "LA OFERTA",
+       "EL HORARIO",
+       "LA BEBIDA"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You can't go in. Which sign is on the door?",
+      "options": [
+       "ABIERTO",
+       "CERRADO",
+       "OFERTA"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Textos breves de cada día",
+  "_test": [
+   [
+    "Can you go on Sunday?|No, it's closed|Yes, from eight|Only until six",
+    {
+     "q": "Is it open on Sunday?",
+     "options": [
+      "No",
+      "Yes, from eight",
+      "Yes, until six"
+     ],
+     "answer": 0,
+     "x": "Horario: lunes a sábado, de 8 a 6.",
+     "why": "Lunes a sábado = Monday to Saturday."
+    }
+   ],
+   [
+    "What does this sign tell you?|No smoking here|Smoking area outside|Smoke alarm",
+    {
+     "q": "What does this sign mean?",
+     "options": [
+      "No smoking",
+      "Smoking area",
+      "Smoke alarm"
+     ],
+     "answer": 0,
+     "x": "PROHIBIDO FUMAR",
+     "why": "Prohibido = not allowed. Fumar = to smoke."
+    }
+   ],
+   [
+    "Where is Ana?|At the pharmacy|At home, cooking|At work until ten",
+    {
+     "q": "Ana left this note. Where is she?",
+     "options": [
+      "At the chemist",
+      "At the supermarket",
+      "At work"
+     ],
+     "answer": 0,
+     "x": "Fui a la droguería. Vuelvo en diez minutos.",
+     "why": "La droguería = the chemist (Colombia)."
+    }
+   ],
+   [
+    "What does Diego's message mean?|He has arrived|He's on his way|He's running late",
+    {
+     "q": "What does Diego's message mean?",
+     "options": [
+      "He's here",
+      "He's on his way",
+      "He's late"
+     ],
+     "answer": 0,
+     "x": "Ya llegué.",
+     "why": "Ya llegué = I'm here."
+    }
+   ],
+   [
+    "What is for sale?|An apartment|A used car|A corner shop",
+    {
+     "q": "What is for sale?",
+     "options": [
+      "A flat",
+      "A used car",
+      "A shop"
+     ],
+     "answer": 0,
+     "x": "SE VENDE APARTAMENTO. Informes: 310 555 0123",
+     "why": "Se vende apartamento = flat for sale."
+    }
+   ],
+   [
+    "How much is the set lunch?|18,000 pesos|18 dollars|1,800 pesos",
+    {
+     "q": "How much is the set menu?",
+     "options": [
+      "18,000 pesos",
+      "18 dollars",
+      "1,800 pesos"
+     ],
+     "answer": 0,
+     "x": "Menú del día: sopa, arroz con pollo y jugo. $18.000",
+     "why": "In Colombia $ is pesos, and the dot marks thousands."
+    }
+   ],
+   [
+    "Text a friend: I'm here now.|Ya llegué.",
+    {
+     "en": "I'm here. (a text: I've arrived)",
+     "x": "Ya llegué."
+    }
+   ],
+   [
+    "Leave a note: I went to the supermarket.|Fui al supermercado.",
+    {
+     "en": "I went to the supermarket.",
+     "x": "Fui al supermercado."
+    }
+   ],
+   [
+    "Sign off to a friend: A hug, Ana.|Un abrazo, Ana.",
+    {
+     "en": "A hug, Ana.",
+     "x": "Un abrazo, Ana."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a note to someone at home: their name, where you went, when you'll be back, and a goodbye.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "^\\s*[a-záéíóúñ]+\\s*[:,]",
+       "label": "their name at the top"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "where you went: fui a…"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(vuelvo|regreso|llego)\\b",
+       "label": "when you're back: vuelvo a las…"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "un abrazo",
+        "un beso",
+        "chao",
+        "besos"
+       ],
+       "label": "a goodbye: un abrazo, un beso"
+      }
+     ],
+     "model": "Diego: Fui al gimnasio. Vuelvo a las ocho. Hay sopa en la nevera. Un abrazo, Sam"
+    }
+   ],
+   [
+    "You see a text that is just times and days laid out in a table. What is it?|Una nota|Un horario|Una carta",
+    {
+     "q": "You want to know when a shop opens. What do you look for?",
+     "options": [
+      "LA OFERTA",
+      "EL HORARIO",
+      "LA BEBIDA"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "You only need the price of the menú del día. What do you do?|Read the whole menu top to bottom|Go straight to the number with the € sign|Ask without looking at the menu",
+    {
+     "q": "You can't go in. Which sign is on the door?",
+     "options": [
+      "ABIERTO",
+      "CERRADO",
+      "OFERTA"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-revisar": {
+  "id": "task-revisar",
+  "title": "Practice: correct your own Spanish",
+  "canDo": "find and fix the agreement mistakes in your own writing",
+  "intro": "Articles and adjectives match their noun: una casa pequeña, dos gatos negros. Check this in something you have written.",
+  "words": [
+   {
+    "x": "el / la",
+    "en": "the (check the gender)"
+   },
+   {
+    "x": "un / una",
+    "en": "a, an"
+   },
+   {
+    "x": "muy / mucho",
+    "en": "very / a lot"
+   },
+   {
+    "x": "ser / estar",
+    "en": "to be (what it is / where or how it is)"
+   },
+   {
+    "x": "revisar",
+    "en": "to check over"
+   },
+   {
+    "x": "el error",
+    "en": "the mistake"
+   },
+   {
+    "x": "corregir",
+    "en": "to correct"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Open two or three things you wrote in earlier lessons. Check every article and adjective, and write a corrected version under the original."
+   },
+   {
+    "t": "h",
+    "text": "What to check"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el</i> or <i>la</i>, <i>un</i> or <i>una</i>: <i>una casa</i>, a house",
+     "-o or -a on the adjective: <i>una casa pequeña</i>, a small house",
+     "Plural on all three words: <i>los gatos negros</i>, the black cats",
+     "Nouns in -a that take <i>el</i>: <i>el día</i> (day), <i>el problema</i> (problem)",
+     "Nouns in -o that take <i>la</i>: <i>la mano</i> (hand), <i>la moto</i> (motorbike)",
+     "<i>el agua fría</i>, the cold water: <i>agua</i> is feminine but takes <i>el</i>"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "An example",
+    "html": "<b>Before:</b> Mi hermana es alto y tiene el pelo largos. Vive en un casa pequeño con dos gato.<br><br><b>After:</b> Mi hermana es <b>alta</b> y tiene el pelo <b>largo</b>. Vive en <b>una casa pequeña</b> con dos <b>gatos</b>."
+   },
+   {
+    "t": "p",
+    "html": "After: My sister is tall and has long hair. She lives in a small house with two cats."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "una casa pequeña",
+      "en": "a small house"
+     },
+     {
+      "x": "dos gatos negros",
+      "en": "two black cats"
+     },
+     {
+      "x": "el agua fría",
+      "en": "the cold water"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "article and noun: el gato, la casa",
+   "adjective and noun: una casa pequeña",
+   "plural on every word: los gatos negros",
+   "el día, el problema; la mano, la moto; el agua fría"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "\"I have a small house\": which one is right?",
+      "options": [
+       "Tengo una casa pequeña.",
+       "Tengo un casa pequeño.",
+       "Tengo una casa pequeño."
+      ],
+      "answer": 0,
+      "why": "Casa is feminine: una casa pequeña."
+     },
+     {
+      "q": "\"The chairs are black\": which one is right?",
+      "options": [
+       "Las sillas son negras.",
+       "Las sillas son negros.",
+       "Las sillas son negra."
+      ],
+      "answer": 0,
+      "why": "Las sillas, feminine plural: negras."
+     },
+     {
+      "q": "\"The problem is very serious\": which one is right?",
+      "options": [
+       "El problema es muy grave.",
+       "La problema es muy grave.",
+       "El problema es muy gravo."
+      ],
+      "answer": 0,
+      "why": "El problema is masculine. Grave is the same for both."
+     },
+     {
+      "q": "\"My friends are nice\": which one is right?",
+      "options": [
+       "Mis amigos son simpáticos.",
+       "Mi amigos son simpáticos.",
+       "Mis amigos son simpático."
+      ],
+      "answer": 0,
+      "why": "Plural on every word: mis amigos, simpáticos."
+     },
+     {
+      "q": "\"The water is cold\": which one is right?",
+      "options": [
+       "El agua está fría.",
+       "El agua está frío.",
+       "La agua está fría."
+      ],
+      "answer": 0,
+      "why": "El agua, but feminine: fría."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I have a small house.",
+      "x": "Tengo una casa pequeña."
+     },
+     {
+      "en": "The chairs are black.",
+      "x": "Las sillas son negras."
+     },
+     {
+      "en": "My friends are very nice.",
+      "x": "Mis amigos son muy simpáticos."
+     },
+     {
+      "en": "There are two black cats in the garden.",
+      "x": "Hay dos gatos negros en el jardín."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two sentences about your home with adjectives, one about several things (dos gatos negros). Then check every article and ending.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(un|una|el|la)\\s+[a-záéíóúñ]+\\s+[a-záéíóúñ]+",
+        "label": "un, una, el or la + noun + adjective"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(los|las|dos|tres|unos|unas|mis)\\s+[a-záéíóúñ]+s\\s+[a-záéíóúñ]+s\\b",
+        "label": "a plural, with -s on every word"
+       }
+      ],
+      "model": "Vivo en una casa pequeña con un jardín bonito. Tengo dos gatos negros y unas plantas grandes."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"A small house\": which one is right?",
+      "options": [
+       "una casa pequeña",
+       "un casa pequeña",
+       "una casa pequeño"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Which noun is masculine?",
+      "options": [
+       "el día",
+       "la moto",
+       "la mano"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Corrige tu propio español",
+  "_test": [
+   [
+    "How many slips are in this line?|Two|One|None",
+    {
+     "q": "\"I have a small house\": which one is right?",
+     "options": [
+      "Tengo una casa pequeña.",
+      "Tengo un casa pequeño.",
+      "Tengo una casa pequeño."
+     ],
+     "answer": 0,
+     "why": "Casa is feminine: una casa pequeña."
+    }
+   ],
+   [
+    "What needs fixing?|The last word|The first word|Nothing",
+    {
+     "q": "\"The chairs are black\": which one is right?",
+     "options": [
+      "Las sillas son negras.",
+      "Las sillas son negros.",
+      "Las sillas son negra."
+     ],
+     "answer": 0,
+     "why": "Las sillas, feminine plural: negras."
+    }
+   ],
+   [
+    "Is this line right?|Yes, it's fine|No, the first word|No, the last word",
+    {
+     "q": "\"The problem is very serious\": which one is right?",
+     "options": [
+      "El problema es muy grave.",
+      "La problema es muy grave.",
+      "El problema es muy gravo."
+     ],
+     "answer": 0,
+     "why": "El problema is masculine. Grave is the same for both."
+    }
+   ],
+   [
+    "What needs fixing?|The last word|The first word|Nothing",
+    {
+     "q": "\"My friends are nice\": which one is right?",
+     "options": [
+      "Mis amigos son simpáticos.",
+      "Mi amigos son simpáticos.",
+      "Mis amigos son simpático."
+     ],
+     "answer": 0,
+     "why": "Plural on every word: mis amigos, simpáticos."
+    }
+   ],
+   [
+    "Is this line right?|Yes, it's fine|No, el agua frío|No, la agua fría",
+    {
+     "q": "\"The water is cold\": which one is right?",
+     "options": [
+      "El agua está fría.",
+      "El agua está frío.",
+      "La agua está fría."
+     ],
+     "answer": 0,
+     "why": "El agua, but feminine: fría."
+    }
+   ],
+   [
+    "Fix it: Tengo un casa pequeño.|Tengo una casa pequeña.",
+    {
+     "en": "I have a small house.",
+     "x": "Tengo una casa pequeña."
+    }
+   ],
+   [
+    "Fix it: Las sillas son negro.|Las sillas son negras.",
+    {
+     "en": "The chairs are black.",
+     "x": "Las sillas son negras."
+    }
+   ],
+   [
+    "Fix it: Mis amigos son muy simpático.|Mis amigos son muy simpáticos.",
+    {
+     "en": "My friends are very nice.",
+     "x": "Mis amigos son muy simpáticos."
+    }
+   ],
+   [
+    "Fix it: Hay dos gato negro en el jardín.|Hay dos gatos negros en el jardín.",
+    {
+     "en": "There are two black cats in the garden.",
+     "x": "Hay dos gatos negros en el jardín."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two sentences about your home with adjectives, one about several things (dos gatos negros). Then check every article and ending.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(un|una|el|la)\\s+[a-záéíóúñ]+\\s+[a-záéíóúñ]+",
+       "label": "un, una, el or la + noun + adjective"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(los|las|dos|tres|unos|unas|mis)\\s+[a-záéíóúñ]+s\\s+[a-záéíóúñ]+s\\b",
+       "label": "a plural, with -s on every word"
+      }
+     ],
+     "model": "Vivo en una casa pequeña con un jardín bonito. Tengo dos gatos negros y unas plantas grandes."
+    }
+   ],
+   [
+    "Article, noun and adjective all agree. Which one gets all three right?|una casa pequeña|un casa pequeña|una casa pequeño",
+    {
+     "q": "\"A small house\": which one is right?",
+     "options": [
+      "una casa pequeña",
+      "un casa pequeña",
+      "una casa pequeño"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which noun looks feminine but is masculine?|el día|la moto|la mano",
+    {
+     "q": "Which noun is masculine?",
+     "options": [
+      "el día",
+      "la moto",
+      "la mano"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-escribir": {
+  "id": "task-escribir",
+  "title": "Practice: write four short everyday messages",
+  "canDo": "write short everyday messages, notes and emails",
+  "intro": "How to begin and end a message, a postcard, a note and a short email.",
+  "words": [
+   {
+    "x": "Hola",
+    "en": "Hi"
+   },
+   {
+    "x": "Querido / Querida",
+    "en": "Dear"
+   },
+   {
+    "x": "¿Qué tal?",
+    "en": "How are you?"
+   },
+   {
+    "x": "Un saludo",
+    "en": "Best wishes"
+   },
+   {
+    "x": "Un abrazo",
+    "en": "A hug (to friends and family)"
+   },
+   {
+    "x": "Gracias",
+    "en": "Thank you"
+   },
+   {
+    "x": "escribir",
+    "en": "to write"
+   },
+   {
+    "x": "el mensaje",
+    "en": "the message"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Beginning and ending"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Message to a friend: nothing special. <i>Oye</i> (hey) is enough.",
+     "Postcard: <i>¡Hola!</i> at the top and <i>Un abrazo</i> (a hug) at the end.",
+     "Note: the name of the person it is for first, your name at the end.",
+     "Email to someone you don't know: <i>Buenos días</i> (good morning) at the top, <i>Gracias</i> (thank you) and <i>Un saludo</i> (best wishes) at the end."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write four short texts: a message cancelling a plan, a postcard, a note for someone at home, and an email with one question."
+   },
+   {
+    "t": "model",
+    "title": "Examples",
+    "html": "<b>Message:</b> Oye, al final no puedo el sábado. Lo siento. ¿Lo dejamos para otro día?<br><br><b>Postcard:</b> ¡Hola! Estoy en Cádiz. Hace muchísimo calor y la comida está buenísima. Vuelvo el día 12. Un abrazo, Ana.<br><br><b>Note:</b> Marcos, tu paquete está en casa de la vecina. Nadia.<br><br><b>Email:</b> Buenos días: ¿A qué hora abre la oficina los sábados? Muchas gracias. Un saludo, Tom Kelly."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Lo dejamos para otro día?</i>: Shall we leave it for another day?",
+     "<i>La comida está buenísima</i>: The food is really good.",
+     "<i>Vuelvo el día 12</i>: I'll be back on the 12th.",
+     "<i>Tu paquete está en casa de la vecina</i>: Your parcel is at the neighbour's."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "In Colombia, people also say <i>¡Qué pena!</i> for I'm sorry."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Four texts.",
+     "The note says who it is for and who it is from.",
+     "The email has a greeting and an ending.",
+     "One of the four cancels or changes a plan."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Al final no puedo el sábado.",
+      "en": "In the end I can't do Saturday."
+     },
+     {
+      "x": "Hace muchísimo calor.",
+      "en": "It is extremely hot."
+     },
+     {
+      "x": "¿A qué hora abre la oficina?",
+      "en": "What time does the office open?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "In the end I can't…: Al final no puedo…",
+   "I'm sorry: Lo siento, Qué pena",
+   "I'll be back on…: Vuelvo el…",
+   "Email: Buenos días… Un saludo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is Diego still coming on Saturday?",
+      "options": [
+       "No",
+       "Yes, but he'll be late",
+       "Yes, with a friend"
+      ],
+      "answer": 0,
+      "x": "Al final no puedo el sábado. ¡Qué pena!",
+      "why": "Al final no puedo = in the end I can't. ¡Qué pena! = sorry (Colombia)."
+     },
+     {
+      "q": "Where is Ana writing from?",
+      "options": [
+       "Cartagena",
+       "Her home",
+       "Bogotá"
+      ],
+      "answer": 0,
+      "x": "¡Hola desde Cartagena! Hace mucho calor.",
+      "why": "Desde Cartagena = from Cartagena."
+     },
+     {
+      "q": "What does Sam want to know?",
+      "options": [
+       "When the office opens",
+       "When the office closes",
+       "Where the office is"
+      ],
+      "answer": 0,
+      "x": "Buenos días. ¿A qué hora abre la oficina? Un saludo, Sam Lee.",
+      "why": "¿A qué hora abre? = What time does it open?"
+     },
+     {
+      "q": "Who is the parcel for?",
+      "options": [
+       "Diego",
+       "Ana",
+       "Both of them"
+      ],
+      "answer": 0,
+      "x": "Diego: tu paquete está en la cocina. Ana",
+      "why": "Tu paquete = your parcel, and the note is to Diego."
+     },
+     {
+      "q": "When is Laura back?",
+      "options": [
+       "On the twelfth",
+       "At twelve",
+       "In twelve days"
+      ],
+      "answer": 0,
+      "x": "Vuelvo el doce. Un abrazo, Laura.",
+      "why": "El doce = the twelfth. A las doce = at twelve."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "In the end I can't make Saturday.",
+      "x": "Al final no puedo el sábado."
+     },
+     {
+      "en": "It's very hot and the food is really good.",
+      "x": "Hace mucho calor y la comida es muy buena.",
+      "alts": [
+       "Hace mucho calor y la comida [es|está] [muy buena|buenísima]."
+      ]
+     },
+     {
+      "en": "What time does the office open?",
+      "x": "¿A qué hora abre la oficina?"
+     },
+     {
+      "en": "Best wishes, Sam Lee.",
+      "x": "Un saludo, Sam Lee.",
+      "alts": [
+       "Saludos, Sam Lee.",
+       "Cordialmente, Sam Lee."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a message to a friend: cancel a plan, say sorry and suggest another day.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "no puedo",
+         "no voy a poder"
+        ],
+        "label": "cancel: no puedo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "qué pena",
+         "lo siento",
+         "perdón",
+         "disculpa"
+        ],
+        "label": "sorry: qué pena or lo siento"
+       },
+       {
+        "type": "question",
+        "label": "another day, as a question"
+       }
+      ],
+      "model": "Oye, al final no puedo el viernes. ¡Qué pena! ¿Te parece el sábado a las cuatro?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "How do you end an email to someone you don't know?",
+      "options": [
+       "Un saludo",
+       "Un abrazo",
+       "Te quiero"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You can't go on Saturday after all. What do you write?",
+      "options": [
+       "Al final no puedo el sábado.",
+       "No quiero el sábado.",
+       "Vuelvo el sábado, un saludo."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Escribe cuatro textos breves",
+  "_test": [
+   [
+    "Is Diego still coming on Saturday?|No, he can't|Yes, but late|Yes, on Sunday",
+    {
+     "q": "Is Diego still coming on Saturday?",
+     "options": [
+      "No",
+      "Yes, but he'll be late",
+      "Yes, with a friend"
+     ],
+     "answer": 0,
+     "x": "Al final no puedo el sábado. ¡Qué pena!",
+     "why": "Al final no puedo = in the end I can't. ¡Qué pena! = sorry (Colombia)."
+    }
+   ],
+   [
+    "Where is Ana writing from?|Cartagena|Her home|Bogotá",
+    {
+     "q": "Where is Ana writing from?",
+     "options": [
+      "Cartagena",
+      "Her home",
+      "Bogotá"
+     ],
+     "answer": 0,
+     "x": "¡Hola desde Cartagena! Hace mucho calor.",
+     "why": "Desde Cartagena = from Cartagena."
+    }
+   ],
+   [
+    "Who is this email to?|Someone he doesn't know|A close friend from school|His mum",
+    {
+     "q": "What does Sam want to know?",
+     "options": [
+      "When the office opens",
+      "When the office closes",
+      "Where the office is"
+     ],
+     "answer": 0,
+     "x": "Buenos días. ¿A qué hora abre la oficina? Un saludo, Sam Lee.",
+     "why": "¿A qué hora abre? = What time does it open?"
+    }
+   ],
+   [
+    "Who is the note for?|Diego|Ana|Both of them",
+    {
+     "q": "Who is the parcel for?",
+     "options": [
+      "Diego",
+      "Ana",
+      "Both of them"
+     ],
+     "answer": 0,
+     "x": "Diego: tu paquete está en la cocina. Ana",
+     "why": "Tu paquete = your parcel, and the note is to Diego."
+    }
+   ],
+   [
+    "When is Laura back?|On the twelfth|At twelve|In twelve days",
+    {
+     "q": "When is Laura back?",
+     "options": [
+      "On the twelfth",
+      "At twelve",
+      "In twelve days"
+     ],
+     "answer": 0,
+     "x": "Vuelvo el doce. Un abrazo, Laura.",
+     "why": "El doce = the twelfth. A las doce = at twelve."
+    }
+   ],
+   [
+    "Text a friend: In the end I can't make Saturday.|Al final no puedo el sábado.",
+    {
+     "en": "In the end I can't make Saturday.",
+     "x": "Al final no puedo el sábado."
+    }
+   ],
+   [
+    "On a postcard: It's very hot and the food is really good.|Hace mucho calor y la comida es muy buena.",
+    {
+     "en": "It's very hot and the food is really good.",
+     "x": "Hace mucho calor y la comida es muy buena.",
+     "alts": [
+      "Hace mucho calor y la comida [es|está] [muy buena|buenísima]."
+     ]
+    }
+   ],
+   [
+    "In an email: What time does the office open?|¿A qué hora abre la oficina?",
+    {
+     "en": "What time does the office open?",
+     "x": "¿A qué hora abre la oficina?"
+    }
+   ],
+   [
+    "Close an email to someone you don't know. You are Sam Lee.|Un saludo, Sam Lee.",
+    {
+     "en": "Best wishes, Sam Lee.",
+     "x": "Un saludo, Sam Lee.",
+     "alts": [
+      "Saludos, Sam Lee.",
+      "Cordialmente, Sam Lee."
+     ]
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a message to a friend: cancel a plan, say sorry and suggest another day.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "no puedo",
+        "no voy a poder"
+       ],
+       "label": "cancel: no puedo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "qué pena",
+        "lo siento",
+        "perdón",
+        "disculpa"
+       ],
+       "label": "sorry: qué pena or lo siento"
+      },
+      {
+       "type": "question",
+       "label": "another day, as a question"
+      }
+     ],
+     "model": "Oye, al final no puedo el viernes. ¡Qué pena! ¿Te parece el sábado a las cuatro?"
+    }
+   ],
+   [
+    "Which closing suits a short email to a stranger?|Un saludo|Un abrazo|Te quiero",
+    {
+     "q": "How do you end an email to someone you don't know?",
+     "options": [
+      "Un saludo",
+      "Un abrazo",
+      "Te quiero"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which needs NO formal opening?|a message to a friend|an email to an office|a letter to a company",
+    {
+     "q": "You can't go on Saturday after all. What do you write?",
+     "options": [
+      "Al final no puedo el sábado.",
+      "No quiero el sábado.",
+      "Vuelvo el sábado, un saludo."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Everyday writing",
+  "goal": "I can write short everyday messages and correct my own mistakes.",
+  "canDo": [
+   "read signs, menus and timetables",
+   "write a note, a message or a postcard",
+   "find and correct agreement mistakes in your own writing"
+  ]
+ }
+}

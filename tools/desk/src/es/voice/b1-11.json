@@ -1,0 +1,3053 @@
+{
+ "gr-causales-b1": {
+  "id": "gr-causales-b1",
+  "title": "Giving causes (como, por + infinitive)",
+  "canDo": "give a reason with como, ya que and por + infinitive",
+  "intro": "Three ways to give a reason apart from porque: como or ya que (since) before the rest of the sentence, and por + infinitive (for doing something).",
+  "words": [
+   {
+    "x": "porque + verbo conjugado",
+    "en": "because + a full clause"
+   },
+   {
+    "x": "por + infinitivo",
+    "en": "because of -ing"
+   },
+   {
+    "x": "como",
+    "en": "since, as (goes first)"
+   },
+   {
+    "x": "Por llegar tarde…",
+    "en": "Because of arriving late…"
+   },
+   {
+    "x": "castigar",
+    "en": "to punish"
+   },
+   {
+    "x": "mentir",
+    "en": "to lie"
+   },
+   {
+    "x": "la llave",
+    "en": "the key"
+   },
+   {
+    "x": "la manera",
+    "en": "the way"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Como and ya que: since"
+   },
+   {
+    "t": "p",
+    "html": "<b>Como</b> goes first in the sentence, with a normal verb (indicative). <b>Ya que</b> is for a reason you both know."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Como no venías, empecé a cenar</i>: Since you weren't coming, I started dinner.",
+     "<i>Ya que tienes carro, ¿me llevas al centro?</i>: Since you have a car, can you take me downtown?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Por + infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Perdió el tren por llegar tarde</i>: He missed the train because he arrived late.",
+     "<i>Lo hizo así por no saber otra manera</i>: He did it that way because he didn't know another way.",
+     "<i>Lo castigaron por mentir</i>: He was punished for lying."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Use it when it's clear who did it. If it's someone else, use <i>porque</i>: <i>Perdí el vuelo porque mi hermano llegó tarde</i>, I missed the flight because my brother was late."
+   },
+   {
+    "t": "h",
+    "text": "Not because"
+   },
+   {
+    "t": "p",
+    "html": "<b>no porque + subjunctive</b>: <i>No lo compré, no porque sea caro, sino porque no me gusta</i>, I didn't buy it, not because it's expensive but because I don't like it."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Lo castigaron para mentir</i> is wrong. <i>Para</i> is a goal, <i>por</i> is a reason: <i>Lo castigaron por mentir.</i>",
+     "<i>Esperé afuera, como no tenía llaves</i> is wrong. Put <i>como</i> first: <i>Como no tenía llaves, esperé afuera.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdió el tren por llegar tarde.",
+      "en": "He missed the train because he arrived late."
+     },
+     {
+      "x": "Como no tenía llave, tuve que esperar fuera.",
+      "en": "Since I didn't have a key, I had to wait outside."
+     },
+     {
+      "x": "Lo castigaron por mentir a sus padres.",
+      "en": "He was punished for lying to his parents."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Since (first in the sentence): Como no tenía llave, esperé.",
+   "Since (you both know it): Ya que estás aquí…",
+   "por + infinitive: Lo castigaron por mentir.",
+   "Someone else did it: porque mi hermano llegó tarde"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why did she wait outside?",
+      "options": [
+       "She'd lost her phone",
+       "She was early",
+       "She had no keys"
+      ],
+      "answer": 2,
+      "x": "Como no tenía llaves, esperé afuera.",
+      "why": "Como no tenía llaves = since she had no keys."
+     },
+     {
+      "q": "Why did he get told off?",
+      "options": [
+       "For lying to his parents",
+       "For hiding from his parents",
+       "For arriving late"
+      ],
+      "answer": 0,
+      "x": "Lo regañaron por mentirles a sus papás.",
+      "why": "Por mentirles = for lying to them."
+     },
+     {
+      "q": "Who was late?",
+      "options": [
+       "She was",
+       "The pilot",
+       "Her brother"
+      ],
+      "answer": 2,
+      "x": "Perdí el vuelo porque mi hermano llegó tarde.",
+      "why": "Porque mi hermano llegó tarde = because my brother was late."
+     },
+     {
+      "q": "What does she want?",
+      "options": [
+       "A lift to the centre",
+       "To buy a car",
+       "Directions to the centre"
+      ],
+      "answer": 0,
+      "x": "Ya que tienes carro, ¿me llevas al centro?",
+      "why": "Ya que tienes carro = since you have a car."
+     },
+     {
+      "q": "Why didn't he go to the party?",
+      "options": [
+       "He had to work",
+       "He wasn't invited",
+       "He was ill"
+      ],
+      "answer": 2,
+      "x": "No fui a la fiesta por estar enfermo.",
+      "why": "Por estar enfermo = because he was ill."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Since I didn't have keys, I had to wait outside.",
+      "x": "Como no tenía llaves, tuve que esperar afuera.",
+      "alts": [
+       "Como no tenía las llaves, tuve que esperar afuera.",
+       "Como no tenía llaves, me tocó esperar afuera."
+      ]
+     },
+     {
+      "en": "I missed the flight because I overslept.",
+      "x": "Perdí el vuelo por quedarme dormido.",
+      "alts": [
+       "Perdí el [vuelo|avión] por quedarme [dormido|dormida].",
+       "Perdí el [vuelo|avión] porque me quedé [dormido|dormida]."
+      ]
+     },
+     {
+      "en": "Since you're here, help me with the chairs. (to a friend)",
+      "x": "Ya que estás aquí, ayúdame con las sillas.",
+      "alts": [
+       "[Ya que|Como|Puesto que] estás aquí, ayúdame con las sillas.",
+       "Ya que estás acá, ayúdame con las sillas."
+      ]
+     },
+     {
+      "en": "He got told off for lying to his parents.",
+      "x": "Lo regañaron por mentirles a sus papás.",
+      "alts": [
+       "Lo regañaron por mentir a sus [papás|padres].",
+       "Lo regañaron por mentirles a sus padres.",
+       "Lo regañaron porque les mintió a sus [papás|padres]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "He did it that way because he didn't know any other way.",
+      "x": "Lo hizo así por no saber otra manera.",
+      "alts": [
+       "Lo hizo así por no saber otra forma.",
+       "Lo hizo así porque no sabía otra [manera|forma]."
+      ]
+     },
+     {
+      "en": "I didn't go to the party because I was ill.",
+      "x": "No fui a la fiesta por estar enfermo.",
+      "alts": [
+       "No fui a la fiesta por estar enferma.",
+       "No fui a la fiesta porque estaba [enfermo|enferma]."
+      ]
+     },
+     {
+      "en": "Since there was no money, we cancelled the trip.",
+      "x": "Como no había plata, cancelamos el viaje.",
+      "alts": [
+       "[Como|Ya que|Puesto que] no había [plata|dinero], cancelamos el viaje."
+      ]
+     },
+     {
+      "en": "Since you have a car, will you take me downtown? (to a friend)",
+      "x": "Ya que tienes carro, ¿me llevas al centro?",
+      "alts": [
+       "[Ya que|Como] tienes carro, ¿me llevas al centro?"
+      ]
+     },
+     {
+      "en": "We closed early because nobody came.",
+      "x": "Cerramos temprano porque no vino nadie.",
+      "alts": [
+       "Cerramos temprano porque nadie vino.",
+       "Cerramos temprano ya que [no vino nadie|nadie vino]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Something went wrong for you recently. Say what happened and why. Start one sentence with como and use por + infinitive once.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[.!?]\\s*)como\\b",
+        "label": "a sentence that starts with como"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bpor (no )?[a-záéíóúñ]+(ar|er|ir)(me|te|se|nos)?\\b",
+        "label": "por + infinitive: por llegar tarde"
+       }
+      ],
+      "model": "Como era lunes festivo, no puse la alarma. Me desperté tardísimo y perdí el bus por quedarme en la cama cinco minutos más."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Because he didn't know another way\": Lo hizo así ___ no saber otra manera.",
+      "options": [
+       "para",
+       "por",
+       "a"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Since I didn't have a key, I waited\": which one?",
+      "options": [
+       "Por no tenía llave, esperé.",
+       "Para no tener llave, esperé.",
+       "Como no tenía llave, esperé."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Causales: como, por + infinitivo",
+  "_test": [
+   [
+    "Why did she wait outside?|She'd lost her phone|She was early|She had no keys",
+    {
+     "q": "Why did she wait outside?",
+     "options": [
+      "She'd lost her phone",
+      "She was early",
+      "She had no keys"
+     ],
+     "answer": 2,
+     "x": "Como no tenía llaves, esperé afuera.",
+     "why": "Como no tenía llaves = since she had no keys."
+    }
+   ],
+   [
+    "What did he get told off for?|Lying to his parents|In order to lie|His parents' lies about him",
+    {
+     "q": "Why did he get told off?",
+     "options": [
+      "For lying to his parents",
+      "For hiding from his parents",
+      "For arriving late"
+     ],
+     "answer": 0,
+     "x": "Lo regañaron por mentirles a sus papás.",
+     "why": "Por mentirles = for lying to them."
+    }
+   ],
+   [
+    "Who arrived late?|She did, by bus|The airline's pilot|Her brother, who was late",
+    {
+     "q": "Who was late?",
+     "options": [
+      "She was",
+      "The pilot",
+      "Her brother"
+     ],
+     "answer": 2,
+     "x": "Perdí el vuelo porque mi hermano llegó tarde.",
+     "why": "Porque mi hermano llegó tarde = because my brother was late."
+    }
+   ],
+   [
+    "What is the speaker asking for?|A ride downtown|To buy a car|Directions to the centre",
+    {
+     "q": "What does she want?",
+     "options": [
+      "A lift to the centre",
+      "To buy a car",
+      "Directions to the centre"
+     ],
+     "answer": 0,
+     "x": "Ya que tienes carro, ¿me llevas al centro?",
+     "why": "Ya que tienes carro = since you have a car."
+    }
+   ],
+   [
+    "What does por estar enfermo give?|What he hoped to do next|When he went out|The reason he stayed in",
+    {
+     "q": "Why didn't he go to the party?",
+     "options": [
+      "He had to work",
+      "He wasn't invited",
+      "He was ill"
+     ],
+     "answer": 2,
+     "x": "No fui a la fiesta por estar enfermo.",
+     "why": "Por estar enfermo = because he was ill."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Something went wrong for you recently. Say what happened and why. Start one sentence with como and use por + infinitive once.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[.!?]\\s*)como\\b",
+       "label": "a sentence that starts with como"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bpor (no )?[a-záéíóúñ]+(ar|er|ir)(me|te|se|nos)?\\b",
+       "label": "por + infinitive: por llegar tarde"
+      }
+     ],
+     "model": "Como era lunes festivo, no puse la alarma. Me desperté tardísimo y perdí el bus por quedarme en la cama cinco minutos más."
+    }
+   ],
+   [
+    "\"Lo hizo así ___ no saber otra manera.\" (cause, compact)|para|por|a",
+    {
+     "q": "\"Because he didn't know another way\": Lo hizo así ___ no saber otra manera.",
+     "options": [
+      "para",
+      "por",
+      "a"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Perdió el tren ___ llegar tarde.\" (same subject cause)|porque|por|como",
+    {
+     "q": "\"Since I didn't have a key, I waited\": which one?",
+     "options": [
+      "Por no tenía llave, esperé.",
+      "Para no tener llave, esperé.",
+      "Como no tenía llave, esperé."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "gr-consecutivas-b1": {
+  "id": "gr-consecutivas-b1",
+  "title": "Giving results (así que, o sea que)",
+  "canDo": "say what happened as a result with así que, por eso and o sea que",
+  "intro": "Connectors for so, that's why and therefore. The reason comes first, then the connector and the result, in the indicative (normal verb forms).",
+  "words": [
+   {
+    "x": "así que",
+    "en": "so"
+   },
+   {
+    "x": "por eso",
+    "en": "that's why"
+   },
+   {
+    "x": "o sea que",
+    "en": "so, meaning that"
+   },
+   {
+    "x": "entonces",
+    "en": "so, then"
+   },
+   {
+    "x": "por lo tanto",
+    "en": "therefore"
+   },
+   {
+    "x": "de modo que",
+    "en": "so, in such a way that"
+   },
+   {
+    "x": "perder el tren",
+    "en": "to miss the train"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Connectors"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>así que</b>, so: <i>No había entradas, así que no la vimos</i>, There weren't any tickets, so we didn't see it.",
+     "<b>por eso</b>, that's why: <i>Estaba enfermo, por eso no vino</i>, He was ill, that's why he didn't come.",
+     "<b>o sea que</b>, so, which means: <i>Tengo mucho trabajo, o sea que no podré salir</i>, I have a lot of work, so I won't be able to go out.",
+     "<b>entonces</b>, so, then: <i>Entonces nos vemos mañana, ¿no?</i>, So we're meeting tomorrow, right?",
+     "<b>por lo tanto</b>, therefore (formal, mostly in writing)",
+     "<b>de modo que</b>, so (a little formal)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "A command can follow <i>así que</i>: <i>Así que no te levantes</i>, So don't get up."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdimos el tren, así que tuvimos que esperar dos horas.",
+      "en": "We missed the train, so we had to wait two hours."
+     },
+     {
+      "x": "No conozco la ciudad, o sea que no puedo ayudarte con eso.",
+      "en": "I don't know the city, so I can't help you with that."
+     },
+     {
+      "x": "Entonces, ¿al final vienes o no?",
+      "en": "So, are you coming in the end or not?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "So: así que",
+   "That's why: por eso",
+   "So, which means: o sea que",
+   "So we're meeting tomorrow, right?: Entonces nos vemos mañana, ¿no?",
+   "Therefore (formal): por lo tanto"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did they see the film?",
+      "options": [
+       "Yes, at the late show",
+       "No, there weren't any tickets",
+       "Yes, after waiting in line"
+      ],
+      "answer": 1,
+      "x": "No había boletas, así que no vimos la película.",
+      "why": "Así que no vimos la película = so we didn't see the film."
+     },
+     {
+      "q": "You say you have no money. What does she think?",
+      "options": [
+       "You're going to borrow money",
+       "You're going to pay later",
+       "You aren't coming"
+      ],
+      "answer": 2,
+      "x": "¿No tienes plata? O sea que no vienes.",
+      "why": "O sea que no vienes = so you aren't coming."
+     },
+     {
+      "q": "Where are they meeting?",
+      "options": [
+       "In the park, at eight",
+       "At home, at eight",
+       "In the park, at three"
+      ],
+      "answer": 0,
+      "x": "Entonces nos vemos a las ocho en el parque, ¿no?",
+      "why": "Entonces nos vemos = so we're meeting."
+     },
+     {
+      "q": "Why did she leave early?",
+      "options": [
+       "She had to work",
+       "The music was too loud",
+       "She was very tired"
+      ],
+      "answer": 2,
+      "x": "Estaba muy cansada, por eso se fue temprano.",
+      "why": "Por eso = that's why."
+     },
+     {
+      "q": "Which one says the same?",
+      "options": [
+       "No vino porque estaba enfermo.",
+       "Estaba enfermo porque no vino.",
+       "No vino, así que estaba enfermo."
+      ],
+      "answer": 0,
+      "x": "Estaba enfermo, por eso no vino.",
+      "why": "Porque runs the same link backwards: the effect first, then the cause."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We missed the bus, so we had to wait an hour.",
+      "x": "Perdimos el bus, así que tuvimos que esperar una hora.",
+      "alts": [
+       "Perdimos el bus, [así que|entonces|por eso] tuvimos que esperar una hora.",
+       "Perdimos el bus, así que nos tocó esperar una hora."
+      ]
+     },
+     {
+      "en": "I don't know the city, so I can't help you. (to a friend)",
+      "x": "No conozco la ciudad, o sea que no te puedo ayudar.",
+      "alts": [
+       "No conozco la ciudad, [o sea que|así que|por eso] no [te puedo ayudar|puedo ayudarte]."
+      ]
+     },
+     {
+      "en": "So we're meeting on Saturday, right?",
+      "x": "Entonces quedamos el sábado, ¿no?",
+      "alts": [
+       "Entonces quedamos el sábado, ¿[no|cierto|verdad]?",
+       "Entonces nos vemos el sábado, ¿[no|cierto|verdad]?"
+      ]
+     },
+     {
+      "en": "He was ill, that's why he didn't come.",
+      "x": "Estaba enfermo, por eso no vino.",
+      "alts": [
+       "Estaba enfermo, [por eso|así que] no vino."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "There were no tickets, so we didn't see it.",
+      "x": "No había boletas, así que no la vimos.",
+      "alts": [
+       "No había [boletas|entradas], [así que|por eso] no la vimos."
+      ]
+     },
+     {
+      "en": "I've got a lot of work, so I won't be able to go out.",
+      "x": "Tengo mucho trabajo, o sea que no podré salir.",
+      "alts": [
+       "Tengo mucho trabajo, [o sea que|así que|por eso] no [podré|voy a poder] salir."
+      ]
+     },
+     {
+      "en": "So, are you coming in the end or not? (to a friend)",
+      "x": "Entonces, ¿al final vienes o no?",
+      "alts": [
+       "Entonces, ¿vienes o no al final?",
+       "Entonces, ¿al final vas a venir o no?"
+      ]
+     },
+     {
+      "en": "So you don't have a ticket. (to a friend)",
+      "x": "O sea que no tienes boleta.",
+      "alts": [
+       "O sea que no tienes [boleta|entrada]."
+      ]
+     },
+     {
+      "en": "It rained all day; therefore, the match was cancelled.",
+      "x": "Llovió todo el día; por lo tanto, se canceló el partido.",
+      "alts": [
+       "Llovió todo el día; por lo tanto, el partido se canceló.",
+       "Llovió todo el día, por lo tanto se canceló el partido."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a small problem from your week and what happened because of it. Use así que once and por eso once.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "así que",
+        "label": "a result with así que"
+       },
+       {
+        "type": "containsWord",
+        "word": "por eso",
+        "label": "a result with por eso"
+       }
+      ],
+      "model": "El martes se fue la luz en mi edificio, así que no pude trabajar desde la casa. Me fui a un café cerca del parque, y por eso conocí a la vecina del quinto piso."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"He was ill, that's why he didn't come\": which one?",
+      "options": [
+       "No vino, por eso estaba enfermo.",
+       "Estaba enfermo, por eso no vino.",
+       "Estaba enfermo porque no vino."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There weren't any tickets, so we didn't see it\": No había entradas, así que no la ___.",
+      "options": [
+       "vimos",
+       "veamos",
+       "veríamos"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Consecutivas: entonces, así que, o sea que",
+  "_test": [
+   [
+    "Did they see the film?|Yes, at the late show on Friday|No, there weren't any tickets|Yes, after waiting in line",
+    {
+     "q": "Did they see the film?",
+     "options": [
+      "Yes, at the late show",
+      "No, there weren't any tickets",
+      "Yes, after waiting in line"
+     ],
+     "answer": 1,
+     "x": "No había boletas, así que no vimos la película.",
+     "why": "Así que no vimos la película = so we didn't see the film."
+    }
+   ],
+   [
+    "What is o sea que doing?|Asking her for money|Giving an excuse|Drawing the conclusion",
+    {
+     "q": "You say you have no money. What does she think?",
+     "options": [
+      "You're going to borrow money",
+      "You're going to pay later",
+      "You aren't coming"
+     ],
+     "answer": 2,
+     "x": "¿No tienes plata? O sea que no vienes.",
+     "why": "O sea que no vienes = so you aren't coming."
+    }
+   ],
+   [
+    "What does entonces do here?|Confirms a plan|Says what happened next in a story|Gives the reason for meeting",
+    {
+     "q": "Where are they meeting?",
+     "options": [
+      "In the park, at eight",
+      "At home, at eight",
+      "In the park, at three"
+     ],
+     "answer": 0,
+     "x": "Entonces nos vemos a las ocho en el parque, ¿no?",
+     "why": "Entonces nos vemos = so we're meeting."
+    }
+   ],
+   [
+    "Which is the cause?|Leaving early|The music being too loud|Being very tired",
+    {
+     "q": "Why did she leave early?",
+     "options": [
+      "She had to work",
+      "The music was too loud",
+      "She was very tired"
+     ],
+     "answer": 2,
+     "x": "Estaba muy cansada, por eso se fue temprano.",
+     "why": "Por eso = that's why."
+    }
+   ],
+   [
+    "Which says the same thing?|No vino porque estaba enfermo.|Estaba enfermo porque no vino.|No vino, así que estaba enfermo.",
+    {
+     "q": "Which one says the same?",
+     "options": [
+      "No vino porque estaba enfermo.",
+      "Estaba enfermo porque no vino.",
+      "No vino, así que estaba enfermo."
+     ],
+     "answer": 0,
+     "x": "Estaba enfermo, por eso no vino.",
+     "why": "Porque runs the same link backwards: the effect first, then the cause."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a small problem from your week and what happened because of it. Use así que once and por eso once.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "así que",
+       "label": "a result with así que"
+      },
+      {
+       "type": "containsWord",
+       "word": "por eso",
+       "label": "a result with por eso"
+      }
+     ],
+     "model": "El martes se fue la luz en mi edificio, así que no pude trabajar desde la casa. Me fui a un café cerca del parque, y por eso conocí a la vecina del quinto piso."
+    }
+   ],
+   [
+    "\"No había entradas, así que no la ___.\" (ver)|vimos|veamos|veríamos",
+    {
+     "q": "\"There weren't any tickets, so we didn't see it\": No había entradas, así que no la ___.",
+     "options": [
+      "vimos",
+      "veamos",
+      "veríamos"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Cuál conector marca la CONSECUENCIA, no la causa?|porque|así que|como",
+    {
+     "q": "\"He was ill, that's why he didn't come\": which one?",
+     "options": [
+      "No vino, por eso estaba enfermo.",
+      "Estaba enfermo, por eso no vino.",
+      "Estaba enfermo porque no vino."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-comparativas-b1": {
+  "id": "gr-comparativas-b1",
+  "title": "Comparisons: just as, more than (igual de)",
+  "canDo": "compare two things, and say more than or less than a number",
+  "intro": "More than is más que with a person or thing and más de with a number. For equal things, use igual de… que, tan… como or tanto como.",
+  "words": [
+   {
+    "x": "más que",
+    "en": "more than (comparing two things)"
+   },
+   {
+    "x": "más de",
+    "en": "more than (before a number)"
+   },
+   {
+    "x": "igual de… que",
+    "en": "just as… as"
+   },
+   {
+    "x": "tan… como",
+    "en": "as… as"
+   },
+   {
+    "x": "el mismo que",
+    "en": "the same as"
+   },
+   {
+    "x": "cualquiera",
+    "en": "anyone"
+   },
+   {
+    "x": "el equipo",
+    "en": "the team"
+   },
+   {
+    "x": "la sala",
+    "en": "the room"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "More than and less than"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>más que</b> + person or thing: <i>Trabaja más que yo</i>, She works more than me.",
+     "<b>más de</b> + number: <i>Cuesta más de 20 euros</i>, It costs more than 20 euros.",
+     "<b>menos de</b> + number: <i>Vinieron menos de diez personas</i>, Fewer than ten people came.",
+     "<b>no… más de</b> + number, at most: <i>No cuesta más de 20 euros</i>, It doesn't cost more than 20 euros.",
+     "<b>no… más que</b>, only: <i>No tengo más que 20 euros</i>, I only have 20 euros."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Equal"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>igual de + adjective + que</b>, just as: <i>Es igual de listo que cualquiera</i>, He's just as clever as anyone.",
+     "<b>tan + adjective + como</b>, as: <i>Es tan caro como el otro</i>, It's as expensive as the other one.",
+     "<b>tanto como</b>, as much as: <i>Trabajo tanto como tú</i>, I work as much as you.",
+     "<b>tanto, tanta, tantos, tantas + noun + como</b>, as much, as many: <i>No hay tanta gente como antes</i>, There aren't as many people as before.",
+     "<b>el mismo que</b>, the same as: <i>Es el mismo que el mío</i>, It's the same as mine."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cuesta más que 20 euros</i> is wrong. Before a number: <i>Cuesta más de 20 euros.</i>",
+     "<i>Trabaja más que mí</i> is wrong: <i>Trabaja más que yo.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Hay más de cien personas en la sala.",
+      "en": "There are more than a hundred people in the room."
+     },
+     {
+      "x": "Este apartamento es igual de caro que el otro.",
+      "en": "This flat is just as expensive as the other one."
+     },
+     {
+      "x": "Corre más que cualquiera del equipo.",
+      "en": "He runs more than anyone on the team."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "More than me: más que yo",
+   "More than 20: más de 20",
+   "Only: no tengo más que 20 euros",
+   "Just as expensive as: igual de caro que, tan caro como",
+   "As much as, as many as: tanto como, tantos… como"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How much is it?",
+      "options": [
+       "Over two million",
+       "Exactly two million",
+       "A bit under two million"
+      ],
+      "answer": 0,
+      "x": "Cuesta más de dos millones de pesos.",
+      "why": "Más de = more than, before a number."
+     },
+     {
+      "q": "Who earns more?",
+      "options": [
+       "Her brother",
+       "They earn the same",
+       "Sara"
+      ],
+      "answer": 2,
+      "x": "Sara gana más que su hermano.",
+      "why": "Más que su hermano = more than her brother."
+     },
+     {
+      "q": "How many people came?",
+      "options": [
+       "About ten",
+       "Fewer than ten",
+       "More than ten"
+      ],
+      "answer": 1,
+      "x": "Vinieron menos de diez personas.",
+      "why": "Menos de diez = fewer than ten."
+     },
+     {
+      "q": "Which one is cheaper?",
+      "options": [
+       "This one, by a lot",
+       "The other, by a bit",
+       "Neither, they cost the same"
+      ],
+      "answer": 2,
+      "x": "Este apartamento es igual de caro que el otro.",
+      "why": "Igual de caro que = just as expensive as."
+     },
+     {
+      "q": "What does he mean?",
+      "options": [
+       "I have more than ten thousand.",
+       "I only have ten thousand.",
+       "I don't have ten thousand."
+      ],
+      "answer": 1,
+      "x": "No tengo más que diez mil pesos.",
+      "why": "No... más que = only."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It costs more than a hundred thousand pesos.",
+      "x": "Cuesta más de cien mil pesos."
+     },
+     {
+      "en": "Sara works more than me.",
+      "x": "Sara trabaja más que yo."
+     },
+     {
+      "en": "This flat is just as expensive as the other one.",
+      "x": "Este apartamento es igual de caro que el otro.",
+      "alts": [
+       "Este apartamento es tan caro como el otro."
+      ]
+     },
+     {
+      "en": "There aren't as many people as before.",
+      "x": "No hay tanta gente como antes."
+     },
+     {
+      "en": "I work as much as you. (to a friend)",
+      "x": "Trabajo tanto como tú.",
+      "alts": [
+       "Yo trabajo tanto como tú."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "There were fewer than ten people.",
+      "x": "Había menos de diez personas."
+     },
+     {
+      "en": "My grandfather is over ninety.",
+      "x": "Mi abuelo tiene más de noventa años."
+     },
+     {
+      "en": "He runs more than anyone on the team.",
+      "x": "Corre más que cualquiera del equipo.",
+      "alts": [
+       "Corre más que nadie del equipo.",
+       "Corre más que cualquiera en el equipo."
+      ]
+     },
+     {
+      "en": "Bogotá doesn't get as much sun as Cali.",
+      "x": "Bogotá no tiene tanto sol como Cali.",
+      "alts": [
+       "En Bogotá no hay tanto sol como en Cali."
+      ]
+     },
+     {
+      "en": "The two neighbourhoods are equally quiet.",
+      "x": "Los dos barrios son igual de tranquilos."
+     },
+     {
+      "en": "I only have ten thousand pesos.",
+      "x": "No tengo más que diez mil pesos.",
+      "alts": [
+       "Solo tengo diez mil pesos.",
+       "Tengo solo diez mil pesos.",
+       "Solamente tengo diez mil pesos."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Compare two places you know in two or three sentences. Use más de with a number, igual de or tan… como, and tanto… como.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(más|menos) de (\\d|un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|veinte|treinta|cuarenta|cincuenta|cien|mil|mill)",
+        "label": "a number with más de or menos de"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\bigual de\\b|\\btan\\b[^.]*\\bcomo\\b",
+        "label": "igual de or tan… como"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\btant[oa]s?\\b[^.]*\\bcomo\\b",
+        "label": "tanto… como"
+       }
+      ],
+      "model": "Mi barrio tiene más de cincuenta tiendas. El barrio de mi hermana es igual de ruidoso, pero no tiene tantos parques como el mío."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"It costs more than 20 euros\": Cuesta más ___ 20 euros.",
+      "options": [
+       "que",
+       "de",
+       "como"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"He knows more than me\": Sabe más ___ yo.",
+      "options": [
+       "de",
+       "que",
+       "como"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Comparativas: igual de... que, más de",
+  "_test": [
+   [
+    "Why de and not que?|A number comes next|Money always takes de|It's a comparison",
+    {
+     "q": "How much is it?",
+     "options": [
+      "Over two million",
+      "Exactly two million",
+      "A bit under two million"
+     ],
+     "answer": 0,
+     "x": "Cuesta más de dos millones de pesos.",
+     "why": "Más de = more than, before a number."
+    }
+   ],
+   [
+    "Who earns more?|Her brother|They earn the same|Sara",
+    {
+     "q": "Who earns more?",
+     "options": [
+      "Her brother",
+      "They earn the same",
+      "Sara"
+     ],
+     "answer": 2,
+     "x": "Sara gana más que su hermano.",
+     "why": "Más que su hermano = more than her brother."
+    }
+   ],
+   [
+    "How many people came?|Ten or so, maybe a few more|Fewer than ten|Over a dozen",
+    {
+     "q": "How many people came?",
+     "options": [
+      "About ten",
+      "Fewer than ten",
+      "More than ten"
+     ],
+     "answer": 1,
+     "x": "Vinieron menos de diez personas.",
+     "why": "Menos de diez = fewer than ten."
+    }
+   ],
+   [
+    "Which one is cheaper?|This one, by a lot|The other, just a bit|Neither: same price",
+    {
+     "q": "Which one is cheaper?",
+     "options": [
+      "This one, by a lot",
+      "The other, by a bit",
+      "Neither, they cost the same"
+     ],
+     "answer": 2,
+     "x": "Este apartamento es igual de caro que el otro.",
+     "why": "Igual de caro que = just as expensive as."
+    }
+   ],
+   [
+    "What does he mean?|I have over ten thousand|I only have ten thousand, no more|I don't have ten thousand",
+    {
+     "q": "What does he mean?",
+     "options": [
+      "I have more than ten thousand.",
+      "I only have ten thousand.",
+      "I don't have ten thousand."
+     ],
+     "answer": 1,
+     "x": "No tengo más que diez mil pesos.",
+     "why": "No... más que = only."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Compare two places you know in two or three sentences. Use más de with a number, igual de or tan… como, and tanto… como.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(más|menos) de (\\d|un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|veinte|treinta|cuarenta|cincuenta|cien|mil|mill)",
+       "label": "a number with más de or menos de"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\bigual de\\b|\\btan\\b[^.]*\\bcomo\\b",
+       "label": "igual de or tan… como"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\btant[oa]s?\\b[^.]*\\bcomo\\b",
+       "label": "tanto… como"
+      }
+     ],
+     "model": "Mi barrio tiene más de cincuenta tiendas. El barrio de mi hermana es igual de ruidoso, pero no tiene tantos parques como el mío."
+    }
+   ],
+   [
+    "\"Cuesta más ___ 20 euros.\" (a number)|que|de|como",
+    {
+     "q": "\"It costs more than 20 euros\": Cuesta más ___ 20 euros.",
+     "options": [
+      "que",
+      "de",
+      "como"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Sabe más ___ yo.\" (comparing to another person)|de|que|como",
+    {
+     "q": "\"He knows more than me\": Sabe más ___ yo.",
+     "options": [
+      "de",
+      "que",
+      "como"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gr-formas-no-personales-b1": {
+  "id": "gr-formas-no-personales-b1",
+  "title": "More uses of the infinitive, gerund and participle",
+  "canDo": "",
+  "intro": "The infinitive (hablar), the gerund (hablando) and the past participle (hablado) can be used without another verb, as in No fumar (No smoking).",
+  "words": [
+   {
+    "x": "No sé qué hacer con tanto tiempo libre.",
+    "en": "I don't know what to do with so much free time."
+   },
+   {
+    "x": "Hablé con Laura y estuvo explicándomelo todo.",
+    "en": "I spoke with Laura and she was explaining it all to me."
+   },
+   {
+    "x": "Me miró sorprendida cuando se lo conté.",
+    "en": "She looked at me surprised when I told her."
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Infinitive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "On signs and in instructions: <i>No fumar</i>, No smoking. <i>Introducir 1 euro en la ranura</i>, Insert 1 euro in the slot.",
+     "After <i>no sé</i> + question word or <i>si</i>: <i>No sé qué hacer</i>, I don't know what to do. <i>No sé si ir</i>, I don't know whether to go.",
+     "When the same person wants and does it: <i>Quiero ver una película</i>, I want to see a film."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Gerund"
+   },
+   {
+    "t": "list",
+    "items": [
+     "As an answer: <i>¿Qué haces? Estudiando</i>, What are you doing? Studying.",
+     "How, by doing: <i>Aprende leyendo</i>, She learns by reading.",
+     "While doing: <i>Caminando por la calle, vi a mi primo</i>, Walking down the street, I saw my cousin.",
+     "Directions: <i>La cafetería está saliendo a la derecha</i>, The cafeteria is on the right as you go out."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Past participle"
+   },
+   {
+    "t": "p",
+    "html": "It agrees with the person or thing it describes."
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Encontré la tienda cerrada</i>: I found the shop closed.",
+     "<i>Me miró satisfecho</i>: He looked at me, satisfied. For a woman, <i>satisfecha</i>.",
+     "Once it's done: <i>Terminada la reunión, nos fuimos a almorzar</i>, Once the meeting was over, we went to lunch."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Pronouns"
+   },
+   {
+    "t": "p",
+    "html": "They go on the end of an infinitive or gerund. A gerund with a pronoun has a written accent: <i>haciéndolo</i>, <i>explicándomelo</i>. An infinitive has one only with two pronouns: <i>decirlo</i>, <i>decírselo</i>."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fumando es malo</i> is wrong. As a subject, English -ing is the infinitive: <i>Fumar es malo</i>, Smoking is bad.",
+     "<i>Sin hablando</i> is wrong. After a preposition, use the infinitive: <i>sin hablar</i>, without speaking."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No sé qué hacer con tanto tiempo libre.",
+      "en": "I don't know what to do with so much free time."
+     },
+     {
+      "x": "Hablé con Laura y estuvo explicándomelo todo.",
+      "en": "I spoke with Laura and she was explaining it all to me."
+     },
+     {
+      "x": "Me miró sorprendida cuando se lo conté.",
+      "en": "She looked at me surprised when I told her."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "No smoking: No fumar.",
+   "I don't know what to do: No sé qué hacer.",
+   "By reading: leyendo",
+   "I found the shop closed: Encontré la tienda cerrada.",
+   "Once the meeting was over: terminada la reunión"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "You see this sign. What can't you do here?",
+      "options": [
+       "Eat",
+       "Smoke",
+       "Park"
+      ],
+      "answer": 1,
+      "x": "No fumar.",
+      "why": "No + infinitive on a sign = no doing this."
+     },
+     {
+      "q": "Who was walking down the Séptima?",
+      "options": [
+       "The teacher",
+       "The teacher and a friend",
+       "The person telling you"
+      ],
+      "answer": 2,
+      "x": "Caminando por la Séptima, vi a mi profesor.",
+      "why": "Caminando = while I was walking."
+     },
+     {
+      "q": "When did they go for coffee?",
+      "options": [
+       "Before the walk",
+       "Halfway through the walk",
+       "After the walk"
+      ],
+      "answer": 2,
+      "x": "Terminada la caminata, nos tomamos un tinto.",
+      "why": "Terminada la caminata = once the walk was over."
+     },
+     {
+      "q": "Could she go in?",
+      "options": [
+       "No, it was closed",
+       "Yes, it was open",
+       "No, she couldn't find it"
+      ],
+      "answer": 0,
+      "x": "Encontré la tienda cerrada.",
+      "why": "Cerrada agrees with la tienda."
+     },
+     {
+      "q": "How did she learn to cook?",
+      "options": [
+       "In a class",
+       "By watching videos",
+       "From her mother"
+      ],
+      "answer": 1,
+      "x": "Aprendí a cocinar viendo videos.",
+      "why": "Viendo videos = by watching videos."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You learn by speaking.",
+      "x": "Se aprende hablando.",
+      "alts": [
+       "Se aprende hablando.",
+       "Uno aprende hablando.",
+       "Aprendes hablando."
+      ]
+     },
+     {
+      "en": "Walking down the street, I saw my cousin.",
+      "x": "Caminando por la calle, vi a mi primo.",
+      "alts": [
+       "Caminando por la calle(,) vi a mi [primo|prima].",
+       "Andando por la calle, vi a mi [primo|prima].",
+       "Caminando por la calle, me encontré a mi [primo|prima]."
+      ]
+     },
+     {
+      "en": "Once the meeting was over, we went to lunch.",
+      "x": "Terminada la reunión, nos fuimos a almorzar.",
+      "alts": [
+       "[Terminada|Acabada] la reunión, (nos) fuimos a almorzar.",
+       "Terminada la reunión, salimos a almorzar.",
+       "Después de la reunión, (nos) fuimos a almorzar."
+      ]
+     },
+     {
+      "en": "I found the door open.",
+      "x": "Encontré la puerta abierta.",
+      "alts": [
+       "(Yo) encontré la puerta abierta.",
+       "Me encontré la puerta abierta.",
+       "Encontré abierta la puerta."
+      ]
+     },
+     {
+      "en": "What are you doing? Studying. (to a friend)",
+      "x": "¿Qué haces? Estudiando.",
+      "alts": [
+       "¿Qué haces? Estudiando.",
+       "¿Qué estás haciendo? Estudiando.",
+       "¿Qué haces? Aquí, estudiando."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "No parking.",
+      "x": "Prohibido parquear.",
+      "alts": [
+       "Prohibido parquear.",
+       "No parquear.",
+       "Prohibido estacionar."
+      ]
+     },
+     {
+      "en": "She looked at me surprised.",
+      "x": "Me miró sorprendida.",
+      "alts": [
+       "(Ella) me miró sorprendida.",
+       "Me miró muy sorprendida.",
+       "Me miró toda sorprendida."
+      ]
+     },
+     {
+      "en": "I learned to cook by watching videos.",
+      "x": "Aprendí a cocinar viendo videos.",
+      "alts": [
+       "Aprendí a cocinar [viendo|mirando] videos.",
+       "Aprendí a cocinar viendo videos en internet.",
+       "Yo aprendí a cocinar viendo videos."
+      ]
+     },
+     {
+      "en": "Once classes were over, the students went home.",
+      "x": "Terminadas las clases, los estudiantes se fueron a sus casas.",
+      "alts": [
+       "[Terminadas|Acabadas] las clases, los estudiantes se fueron a sus casas.",
+       "Terminadas las clases, los estudiantes se fueron para la casa.",
+       "Terminadas las clases, los estudiantes se fueron a la casa."
+      ]
+     },
+     {
+      "en": "I don't know what to do.",
+      "x": "No sé qué hacer.",
+      "alts": [
+       "(Yo) no sé qué hacer.",
+       "No sé qué voy a hacer.",
+       "Ya no sé qué hacer."
+      ]
+     },
+     {
+      "en": "Coming out of the metro, I saw the bank closed. Not knowing what to do, I called my brother.",
+      "x": "Saliendo del metro, vi el banco cerrado. Sin saber qué hacer, llamé a mi hermano.",
+      "alts": [
+       "Saliendo del metro(,) vi el banco cerrado. Sin saber qué hacer, llamé a mi hermano.",
+       "Saliendo del metro, vi que el banco estaba cerrado. Sin saber qué hacer, llamé a mi hermano.",
+       "Al salir del metro, vi el banco cerrado. [Sin saber|No sabiendo] qué hacer, llamé a mi hermano."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write two sentences about your week: something you saw while you were walking or travelling, and how you found a place or a person (closed, asleep, tired).",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b[a-záéíóúñ]+(ando|iendo|yendo)\\b",
+        "label": "a gerund: caminando, saliendo"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(encontr[ée]|vi|dej[ée]|encontramos|vimos)(?![a-záéíóúñ])[^.]*\\b[a-záéíóúñ]+(ado|ada|ados|adas|ido|ida|idos|idas|ierto|ierta|echo|echa)\\b",
+        "label": "how you found it: encontré la tienda cerrada"
+       }
+      ],
+      "model": "Saliendo del trabajo, vi a un señor vendiendo mangos en la esquina. Llegué a la casa y encontré a mi hermana dormida."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You need a No smoking sign. What do you write?",
+      "options": [
+       "No fumando",
+       "No fumar",
+       "No fumado"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I found the door open\": Encontré la puerta ___.",
+      "options": [
+       "abierto",
+       "abriendo",
+       "abierta"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Usos independientes del infinitivo, gerundio y participio",
+  "_test": [
+   [
+    "Who is the sign for?|Only the manager|Anyone who reads it|Children, mostly",
+    {
+     "q": "You see this sign. What can't you do here?",
+     "options": [
+      "Eat",
+      "Smoke",
+      "Park"
+     ],
+     "answer": 1,
+     "x": "No fumar.",
+     "why": "No + infinitive on a sign = no doing this."
+    }
+   ],
+   [
+    "Who was walking?|The teacher|Both of them together|The speaker",
+    {
+     "q": "Who was walking down the Séptima?",
+     "options": [
+      "The teacher",
+      "The teacher and a friend",
+      "The person telling you"
+     ],
+     "answer": 2,
+     "x": "Caminando por la Séptima, vi a mi profesor.",
+     "why": "Caminando = while I was walking."
+    }
+   ],
+   [
+    "When did they go for coffee?|Before the walk|Halfway through the walk|Once the walk was over",
+    {
+     "q": "When did they go for coffee?",
+     "options": [
+      "Before the walk",
+      "Halfway through the walk",
+      "After the walk"
+     ],
+     "answer": 2,
+     "x": "Terminada la caminata, nos tomamos un tinto.",
+     "why": "Terminada la caminata = once the walk was over."
+    }
+   ],
+   [
+    "Why cerrada and not cerrado?|It matches la tienda|It matches the speaker|It's a sign on the door",
+    {
+     "q": "Could she go in?",
+     "options": [
+      "No, it was closed",
+      "Yes, it was open",
+      "No, she couldn't find it"
+     ],
+     "answer": 0,
+     "x": "Encontré la tienda cerrada.",
+     "why": "Cerrada agrees with la tienda."
+    }
+   ],
+   [
+    "How did she learn to cook?|Before she saw any videos|By watching videos|While she made dinner",
+    {
+     "q": "How did she learn to cook?",
+     "options": [
+      "In a class",
+      "By watching videos",
+      "From her mother"
+     ],
+     "answer": 1,
+     "x": "Aprendí a cocinar viendo videos.",
+     "why": "Viendo videos = by watching videos."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write two sentences about your week: something you saw while you were walking or travelling, and how you found a place or a person (closed, asleep, tired).",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b[a-záéíóúñ]+(ando|iendo|yendo)\\b",
+       "label": "a gerund: caminando, saliendo"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(encontr[ée]|vi|dej[ée]|encontramos|vimos)(?![a-záéíóúñ])[^.]*\\b[a-záéíóúñ]+(ado|ada|ados|adas|ido|ida|idos|idas|ierto|ierta|echo|echa)\\b",
+       "label": "how you found it: encontré la tienda cerrada"
+      }
+     ],
+     "model": "Saliendo del trabajo, vi a un señor vendiendo mangos en la esquina. Llegué a la casa y encontré a mi hermana dormida."
+    }
+   ],
+   [
+    "¿Qué tipo de instrucción es \"No fumar\" en un cartel?|Una orden dirigida solo a \"tú\"|Una instrucción general, para cualquiera|Una pregunta",
+    {
+     "q": "You need a No smoking sign. What do you write?",
+     "options": [
+      "No fumando",
+      "No fumar",
+      "No fumado"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"¿Qué haces? ___.\" (respuesta completa con gerundio)|Estudio|Estudiando|Para estudiar",
+    {
+     "q": "\"I found the door open\": Encontré la puerta ___.",
+     "options": [
+      "abierto",
+      "abriendo",
+      "abierta"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-cantidad-numerica-relativa-b1": {
+  "id": "nt-cantidad-numerica-relativa-b1",
+  "title": "Totals, percentages and majorities",
+  "canDo": "give a total, a percentage and say most, almost all and almost nobody",
+  "intro": "Words for totals, percentages and parts of a group. La mayoría (most) and la mitad (half) need de before the group.",
+  "words": [
+   {
+    "x": "la mayoría",
+    "en": "most"
+   },
+   {
+    "x": "la mitad",
+    "en": "half"
+   },
+   {
+    "x": "un tercio",
+    "en": "a third"
+   },
+   {
+    "x": "el doble",
+    "en": "double, twice as much"
+   },
+   {
+    "x": "el porcentaje",
+    "en": "the percentage"
+   },
+   {
+    "x": "en total",
+    "en": "altogether"
+   },
+   {
+    "x": "aproximadamente",
+    "en": "approximately"
+   },
+   {
+    "x": "cada vez más",
+    "en": "more and more"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Totals and percentages"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuánto es en total?</i>: How much is it altogether?",
+     "<i>Había 150 personas en total</i>: There were 150 people in total.",
+     "<i>Los precios subieron un 1,6 por ciento</i>: Prices went up by 1.6 percent. (Use <i>un</i> before the number.)",
+     "<i>aproximadamente, más o menos</i>: approximately, more or less"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Parts of a group"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la mayoría de los chilenos</i>: most Chileans",
+     "<i>la mayoría de mis compañeros</i>: most of my colleagues",
+     "<i>la mitad de la clase</i>: half of the class",
+     "<i>un tercio de los estudiantes</i>: a third of the students",
+     "<i>el doble</i>: double, twice as much"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Almost and only"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>casi todo, casi todos</i>: almost everything, almost all of them",
+     "<i>casi nada</i>: almost nothing. <i>No comió casi nada hoy</i>, He's barely eaten anything today.",
+     "<i>casi nadie</i>: almost nobody",
+     "<i>solo, solamente</i>: only",
+     "<i>cada vez más</i>: more and more"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "You may see <i>sólo</i> with an accent in older texts. It's the same word."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La mayoría estudiantes</i> is wrong: <i>la mayoría de los estudiantes</i>.",
+     "<i>Más estudiantes aprobaron</i> means more students passed. Most students is <i>la mayoría de los estudiantes</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Solamente vinieron diez personas a la reunión.",
+      "en": "Only ten people came to the meeting."
+     },
+     {
+      "x": "La mayoría de los estudiantes aprobó el examen.",
+      "en": "Most of the students passed the exam."
+     },
+     {
+      "x": "Casi nadie sabía la respuesta correcta.",
+      "en": "Almost nobody knew the correct answer."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Altogether: en total",
+   "By 6 percent: un 6 por ciento",
+   "Most of my friends: la mayoría de mis amigos",
+   "Almost nobody, almost nothing: casi nadie, casi nada",
+   "Only: solo, solamente"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How many students passed?",
+      "options": [
+       "Most of them",
+       "All of them",
+       "One or two"
+      ],
+      "answer": 0,
+      "x": "La mayoría de los estudiantes pasó el examen.",
+      "why": "La mayoría de = most of."
+     },
+     {
+      "q": "By how much did prices go up?",
+      "options": [
+       "6%",
+       "60%",
+       "16%"
+      ],
+      "answer": 0,
+      "x": "Los precios subieron un 6 % el año pasado.",
+      "why": "Un 6 % = by 6%."
+     },
+     {
+      "q": "How many people knew the answer?",
+      "options": [
+       "Nearly everyone",
+       "Exactly half",
+       "Hardly anyone"
+      ],
+      "answer": 2,
+      "x": "Casi nadie sabía la respuesta.",
+      "why": "Casi nadie = almost nobody."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "How much it all costs",
+       "The price of each one",
+       "If there's a discount"
+      ],
+      "answer": 0,
+      "x": "¿Cuánto es en total?",
+      "why": "En total = altogether."
+     },
+     {
+      "q": "How many people came to the meeting?",
+      "options": [
+       "About twenty",
+       "More than ten",
+       "Only ten"
+      ],
+      "answer": 2,
+      "x": "Solamente vinieron diez personas a la reunión.",
+      "why": "Solamente = only."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Most of my friends live in Bogotá.",
+      "x": "La mayoría de mis amigos vive en Bogotá.",
+      "alts": [
+       "La mayoría de mis amigos viven en Bogotá."
+      ]
+     },
+     {
+      "en": "Prices went up by 6% last year.",
+      "x": "Los precios subieron un 6 % el año pasado.",
+      "alts": [
+       "Los precios subieron un 6% el año pasado.",
+       "Los precios subieron un seis por ciento el año pasado.",
+       "El año pasado los precios subieron un [6 %|6%|seis por ciento]."
+      ]
+     },
+     {
+      "en": "How much is it altogether?",
+      "x": "¿Cuánto es en total?"
+     },
+     {
+      "en": "Almost nobody knew the answer.",
+      "x": "Casi nadie sabía la respuesta."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Most of the customers pay cash.",
+      "x": "La mayoría de los clientes paga en efectivo.",
+      "alts": [
+       "La mayoría de los clientes pagan en efectivo."
+      ]
+     },
+     {
+      "en": "30% of the customers buy online.",
+      "x": "El 30 % de los clientes compra por internet.",
+      "alts": [
+       "El 30% de los clientes compra por internet.",
+       "El treinta por ciento de los clientes compra por internet.",
+       "El [30 %|30%|treinta por ciento] de los clientes compran por internet."
+      ]
+     },
+     {
+      "en": "Only ten people came to the meeting.",
+      "x": "Solo vinieron diez personas a la reunión.",
+      "alts": [
+       "Solamente vinieron diez personas a la reunión.",
+       "Solo diez personas vinieron a la reunión.",
+       "A la reunión solo vinieron diez personas."
+      ]
+     },
+     {
+      "en": "He hardly ate anything at lunch.",
+      "x": "Casi no comió nada en el almuerzo.",
+      "alts": [
+       "No comió casi nada en el almuerzo.",
+       "En el almuerzo casi no comió nada."
+      ]
+     },
+     {
+      "en": "In total, there were 150 people.",
+      "x": "En total, había 150 personas.",
+      "alts": [
+       "Había 150 personas en total.",
+       "En total había ciento cincuenta personas.",
+       "Había ciento cincuenta personas en total."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe your class, your office or your family with numbers. Use la mayoría de, a percentage and en total.",
+      "checks": [
+       {
+        "type": "containsWord",
+        "word": "la mayoría de",
+        "label": "la mayoría de"
+       },
+       {
+        "type": "regex",
+        "pattern": "%|por ciento",
+        "label": "a percentage"
+       },
+       {
+        "type": "containsWord",
+        "word": "en total",
+        "label": "en total"
+       }
+      ],
+      "model": "En mi oficina somos veinte en total. La mayoría de mis compañeros vive en el norte de la ciudad, y más o menos el 80 % llega en bus o en Transmilenio."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Most Chileans\": which one?",
+      "options": [
+       "la mayoría chilenos",
+       "la mayoría de los chilenos",
+       "la mayoría los chilenos"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Prices rose 1.6%\": which one?",
+      "options": [
+       "Los precios subieron un 1,6%.",
+       "Los precios subieron 1,6% total.",
+       "Los precios subieron con 1,6%."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Cantidad: en total, por ciento, la mayoría de",
+  "_test": [
+   [
+    "How many passed?|More than half|Every single one|Only one or two",
+    {
+     "q": "How many students passed?",
+     "options": [
+      "Most of them",
+      "All of them",
+      "One or two"
+     ],
+     "answer": 0,
+     "x": "La mayoría de los estudiantes pasó el examen.",
+     "why": "La mayoría de = most of."
+    }
+   ],
+   [
+    "By how much did prices go up?|Six percent, last year|Sixty percent, this year|Six pesos each",
+    {
+     "q": "By how much did prices go up?",
+     "options": [
+      "6%",
+      "60%",
+      "16%"
+     ],
+     "answer": 0,
+     "x": "Los precios subieron un 6 % el año pasado.",
+     "why": "Un 6 % = by 6%."
+    }
+   ],
+   [
+    "How many knew?|Nearly everyone|Exactly half|Hardly anyone",
+    {
+     "q": "How many people knew the answer?",
+     "options": [
+      "Nearly everyone",
+      "Exactly half",
+      "Hardly anyone"
+     ],
+     "answer": 2,
+     "x": "Casi nadie sabía la respuesta.",
+     "why": "Casi nadie = almost nobody."
+    }
+   ],
+   [
+    "What does she want to know?|The whole amount, all together|The price of each one|If there's a discount",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "How much it all costs",
+      "The price of each one",
+      "If there's a discount"
+     ],
+     "answer": 0,
+     "x": "¿Cuánto es en total?",
+     "why": "En total = altogether."
+    }
+   ],
+   [
+    "How many people came?|About ten|At least ten|Only ten, no more",
+    {
+     "q": "How many people came to the meeting?",
+     "options": [
+      "About twenty",
+      "More than ten",
+      "Only ten"
+     ],
+     "answer": 2,
+     "x": "Solamente vinieron diez personas a la reunión.",
+     "why": "Solamente = only."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe your class, your office or your family with numbers. Use la mayoría de, a percentage and en total.",
+     "checks": [
+      {
+       "type": "containsWord",
+       "word": "la mayoría de",
+       "label": "la mayoría de"
+      },
+      {
+       "type": "regex",
+       "pattern": "%|por ciento",
+       "label": "a percentage"
+      },
+      {
+       "type": "containsWord",
+       "word": "en total",
+       "label": "en total"
+      }
+     ],
+     "model": "En mi oficina somos veinte en total. La mayoría de mis compañeros vive en el norte de la ciudad, y más o menos el 80 % llega en bus o en Transmilenio."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|la mayoría chilenos|la mayoría de los chilenos|la mayoría los chilenos",
+    {
+     "q": "\"Most Chileans\": which one?",
+     "options": [
+      "la mayoría chilenos",
+      "la mayoría de los chilenos",
+      "la mayoría los chilenos"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Prices rose 1.6%\":|Los precios subieron un 1,6%.|Los precios subieron 1,6% total.|Los precios subieron con 1,6%.",
+    {
+     "q": "\"Prices rose 1.6%\": which one?",
+     "options": [
+      "Los precios subieron un 1,6%.",
+      "Los precios subieron 1,6% total.",
+      "Los precios subieron con 1,6%."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-aumento-proporcion-grado-b1": {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "title": "More and more: increases, decreases and fractions",
+  "canDo": "say that something went up or down, and give a fraction",
+  "intro": "Say that something went up or down with a verb (aumentar) or a noun (un aumento), and give fractions with de: la mitad de los adultos (half of adults).",
+  "words": [
+   {
+    "x": "aumentar",
+    "en": "to increase"
+   },
+   {
+    "x": "disminuir",
+    "en": "to decrease"
+   },
+   {
+    "x": "subir / bajar",
+    "en": "to go up / to go down"
+   },
+   {
+    "x": "cada vez más",
+    "en": "more and more"
+   },
+   {
+    "x": "cada vez menos",
+    "en": "less and less"
+   },
+   {
+    "x": "el doble",
+    "en": "twice as much"
+   },
+   {
+    "x": "en proporción",
+    "en": "in proportion"
+   },
+   {
+    "x": "el grado",
+    "en": "the degree"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Up and down"
+   },
+   {
+    "t": "table",
+    "head": [
+     "Meaning",
+     "Verb",
+     "Noun"
+    ],
+    "rows": [
+     [
+      "to go up, a rise",
+      "subir",
+      "una subida"
+     ],
+     [
+      "to go down, a fall",
+      "bajar",
+      "una bajada"
+     ],
+     [
+      "to increase, an increase",
+      "aumentar",
+      "un aumento"
+     ],
+     [
+      "to decrease, a decrease",
+      "disminuir",
+      "una disminución"
+     ]
+    ],
+    "targetCols": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los precios aumentaron.",
+      "en": "Prices went up."
+     },
+     {
+      "x": "Hubo una subida de los precios este mes.",
+      "en": "There was a rise in prices this month."
+     }
+    ]
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>cada vez más, cada vez menos</i>: more and more, less and less",
+     "<i>en proporción</i>: in proportion"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Fractions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>la mitad de los adultos</i>: half of adults",
+     "<i>un tercio de los jóvenes</i>: a third of young people",
+     "<i>un cuarto de los adultos</i>: a quarter of adults",
+     "<i>el doble de gente</i>: twice as many people",
+     "<i>medio kilo de queso</i>: half a kilo of cheese (a measure, so <i>medio</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Especially"
+   },
+   {
+    "t": "p",
+    "html": "<b>sobre todo</b> means especially: <i>Me gustan los deportes de equipo, sobre todo el baloncesto</i>, I like team sports, especially basketball."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>La mitad adultos</i> is wrong: <i>la mitad de los adultos</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El doble de gente vino este año que el año pasado.",
+      "en": "Twice as many people came this year as last year."
+     },
+     {
+      "x": "Los sombreros tienen un 10% de descuento.",
+      "en": "The hats have a 10% discount."
+     },
+     {
+      "x": "¡Qué difícil fue ese examen!",
+      "en": "That exam was so hard!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Prices went up: Los precios aumentaron. Los precios subieron.",
+   "There was a rise in...: Hubo una subida de…, un aumento de…",
+   "Half of, a third of: la mitad de, un tercio de",
+   "Twice as many people: el doble de gente",
+   "Especially: sobre todo"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What went up?",
+      "options": [
+       "The rent",
+       "The building",
+       "Salaries"
+      ],
+      "answer": 0,
+      "x": "Hubo una subida del arriendo.",
+      "why": "Una subida del arriendo = a rise in the rent."
+     },
+     {
+      "q": "How many young people still live at home?",
+      "options": [
+       "Half of them",
+       "A third of them",
+       "Almost all of them"
+      ],
+      "answer": 0,
+      "x": "La mitad de los jóvenes vive todavía con sus papás.",
+      "why": "La mitad de = half of."
+     },
+     {
+      "q": "Which sport does she like most?",
+      "options": [
+       "Basketball",
+       "Volleyball",
+       "Football"
+      ],
+      "answer": 2,
+      "x": "Me gustan los deportes de equipo, sobre todo el fútbol.",
+      "why": "Sobre todo = especially."
+     },
+     {
+      "q": "Which one says the same?",
+      "options": [
+       "Hubo una bajada del 10 % en todos los precios.",
+       "Hubo un aumento del 10 % en los precios.",
+       "Los precios bajaron un 10 %."
+      ],
+      "answer": 1,
+      "x": "Los precios aumentaron un 10 %.",
+      "why": "Aumentar = to increase. Un aumento = an increase."
+     },
+     {
+      "q": "How much cheese did she buy?",
+      "options": [
+       "Half of the cheese",
+       "Half a kilo",
+       "A kilo and a half"
+      ],
+      "answer": 1,
+      "x": "Compré medio kilo de queso.",
+      "why": "Medio kilo = half a kilo."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "There was a rise in the rent.",
+      "x": "Hubo una subida del arriendo.",
+      "alts": [
+       "Hubo un aumento del arriendo."
+      ]
+     },
+     {
+      "en": "Half of the neighbours want to sell.",
+      "x": "La mitad de los vecinos quiere vender.",
+      "alts": [
+       "La mitad de los vecinos quieren vender."
+      ]
+     },
+     {
+      "en": "I like team sports, especially basketball.",
+      "x": "Me gustan los deportes de equipo, sobre todo el baloncesto.",
+      "alts": [
+       "Me gustan los deportes de equipo, sobre todo el [baloncesto|básquetbol|básquet]."
+      ]
+     },
+     {
+      "en": "Prices went down by 3%.",
+      "x": "Los precios bajaron un 3 %.",
+      "alts": [
+       "Los precios bajaron un 3%.",
+       "Los precios bajaron un tres por ciento."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "A third of young people still live with their parents.",
+      "x": "Un tercio de los jóvenes vive todavía con sus papás.",
+      "alts": [
+       "Un tercio de los jóvenes todavía vive con sus [papás|padres].",
+       "Un tercio de los jóvenes vive todavía con sus padres.",
+       "Un tercio de los jóvenes viven todavía con sus [papás|padres]."
+      ]
+     },
+     {
+      "en": "There was a 10% rise in prices.",
+      "x": "Hubo una subida del 10 % en los precios.",
+      "alts": [
+       "Hubo [una subida|un aumento] del [10 %|10%|diez por ciento] en los precios."
+      ]
+     },
+     {
+      "en": "Twice as many people came this year.",
+      "x": "Este año vino el doble de gente.",
+      "alts": [
+       "Este año vino el doble de personas.",
+       "El doble de gente vino este año."
+      ]
+     },
+     {
+      "en": "I bought half a kilo of cheese.",
+      "x": "Compré medio kilo de queso."
+     },
+     {
+      "en": "Customers come a lot, especially on Saturdays.",
+      "x": "Los clientes vienen mucho, sobre todo los sábados."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe a change in your city or your life. Use a verb (subió, bajó), a noun (una subida, un aumento) and a fraction with de.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(subió|bajó|aumentó|subieron|bajaron|aumentaron)(?![a-záéíóúñ])",
+        "label": "a verb: subió, bajó"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(una subida|un aumento|una bajada)\\b",
+        "label": "a noun: una subida, un aumento"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(la mitad|un tercio|un cuarto|dos tercios|el doble) de\\b",
+        "label": "a fraction with de"
+       }
+      ],
+      "model": "Este año subió mucho el precio del transporte. Hubo un aumento del 12 % en el pasaje del bus, y la mitad de mis compañeros ahora va en bicicleta."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Half of adults\": which one?",
+      "options": [
+       "la mitad adultos",
+       "la mitad de los adultos",
+       "la mitad los adultos"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"There was a rise in prices\": Hubo una ___ de los precios.",
+      "options": [
+       "subida",
+       "subir",
+       "subió"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Aumento y proporción: subida, la mitad, sobre todo",
+  "_test": [
+   [
+    "What went up?|The rent|The building|Salaries",
+    {
+     "q": "What went up?",
+     "options": [
+      "The rent",
+      "The building",
+      "Salaries"
+     ],
+     "answer": 0,
+     "x": "Hubo una subida del arriendo.",
+     "why": "Una subida del arriendo = a rise in the rent."
+    }
+   ],
+   [
+    "How many young people still live at home?|Half of them|About a third|Almost all",
+    {
+     "q": "How many young people still live at home?",
+     "options": [
+      "Half of them",
+      "A third of them",
+      "Almost all of them"
+     ],
+     "answer": 0,
+     "x": "La mitad de los jóvenes vive todavía con sus papás.",
+     "why": "La mitad de = half of."
+    }
+   ],
+   [
+    "Which sport does she like most?|Basketball|All of them equally|Football above all",
+    {
+     "q": "Which sport does she like most?",
+     "options": [
+      "Basketball",
+      "Volleyball",
+      "Football"
+     ],
+     "answer": 2,
+     "x": "Me gustan los deportes de equipo, sobre todo el fútbol.",
+     "why": "Sobre todo = especially."
+    }
+   ],
+   [
+    "Which says the same thing?|Hubo una bajada del 10 % en todos los precios.|Hubo un aumento del 10 % en los precios.|Los precios bajaron un 10 %.",
+    {
+     "q": "Which one says the same?",
+     "options": [
+      "Hubo una bajada del 10 % en todos los precios.",
+      "Hubo un aumento del 10 % en los precios.",
+      "Los precios bajaron un 10 %."
+     ],
+     "answer": 1,
+     "x": "Los precios aumentaron un 10 %.",
+     "why": "Aumentar = to increase. Un aumento = an increase."
+    }
+   ],
+   [
+    "What did she buy?|Half of all the cheese in the shop|Half a kilo of cheese|One and a half kilos",
+    {
+     "q": "How much cheese did she buy?",
+     "options": [
+      "Half of the cheese",
+      "Half a kilo",
+      "A kilo and a half"
+     ],
+     "answer": 1,
+     "x": "Compré medio kilo de queso.",
+     "why": "Medio kilo = half a kilo."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe a change in your city or your life. Use a verb (subió, bajó), a noun (una subida, un aumento) and a fraction with de.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(subió|bajó|aumentó|subieron|bajaron|aumentaron)(?![a-záéíóúñ])",
+       "label": "a verb: subió, bajó"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(una subida|un aumento|una bajada)\\b",
+       "label": "a noun: una subida, un aumento"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(la mitad|un tercio|un cuarto|dos tercios|el doble) de\\b",
+       "label": "a fraction with de"
+      }
+     ],
+     "model": "Este año subió mucho el precio del transporte. Hubo un aumento del 12 % en el pasaje del bus, y la mitad de mis compañeros ahora va en bicicleta."
+    }
+   ],
+   [
+    "¿Cuál es correcto?|la mitad adultos|la mitad de los adultos|la mitad los adultos",
+    {
+     "q": "\"Half of adults\": which one?",
+     "options": [
+      "la mitad adultos",
+      "la mitad de los adultos",
+      "la mitad los adultos"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "La forma NOMINAL de \"subir\":|subida|aumentado|aumentoso",
+    {
+     "q": "\"There was a rise in prices\": Hubo una ___ de los precios.",
+     "options": [
+      "subida",
+      "subir",
+      "subió"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "task-b1-unir": {
+  "id": "task-b1-unir",
+  "title": "Practice: link a whole text together",
+  "canDo": "join ideas with because, so, although and whereas",
+  "intro": "Rewrite a short text and join the sentences with connectors: porque (because), así que (so), aunque (although) and others.",
+  "words": [
+   {
+    "x": "porque / como",
+    "en": "because / since"
+   },
+   {
+    "x": "así que",
+    "en": "so"
+   },
+   {
+    "x": "aunque",
+    "en": "although"
+   },
+   {
+    "x": "sin embargo",
+    "en": "however"
+   },
+   {
+    "x": "además",
+    "en": "besides"
+   },
+   {
+    "x": "por eso",
+    "en": "that's why"
+   },
+   {
+    "x": "mientras que",
+    "en": "whereas"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Take something you wrote before and rewrite it. Put at least one cause, one result and one <i>aunque</i> or <i>a pesar de</i> in each paragraph."
+   },
+   {
+    "t": "h",
+    "text": "Connectors"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Cause: <i>porque</i> (because), <i>como</i> (since, goes first), <i>ya que</i> (since)",
+     "Result: <i>así que</i> (so), <i>por eso</i> (that's why), <i>de modo que</i> (so)",
+     "Although: <i>aunque</i> (although), <i>a pesar de</i> (in spite of), <i>sin embargo</i> (however)",
+     "Comparing: <i>mientras que</i> (whereas)",
+     "Adding: <i>además</i> (besides)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Aunque: indicative or subjunctive"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Indicative, although (it's a fact): <i>Aunque llueve, salimos</i>, Although it's raining, we're going out.",
+     "Subjunctive, even if (you don't know): <i>Aunque llueva, salimos</i>, Even if it rains, we're going out.",
+     "Subjunctive, even though (you both know it and it doesn't matter): <i>aunque sea caro</i>, even though it's expensive"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Before and after",
+    "html": "<b>Antes:</b> El proyecto se retrasó. No había presupuesto. Al final lo entregamos. Fue en marzo.<br><br><b>Después:</b> El proyecto se retrasó porque no había presupuesto, así que tuvimos que parar dos meses. Aunque al principio parecía que no saldría adelante, al final lo entregamos en marzo, más tarde de lo previsto, pero mejor de lo que esperábamos."
+   },
+   {
+    "t": "h",
+    "text": "Check your text"
+   },
+   {
+    "t": "list",
+    "items": [
+     "A cause: <i>porque</i>, <i>como</i>, <i>ya que</i>",
+     "A result: <i>así que</i>, <i>por eso</i>, <i>de modo que</i>",
+     "<i>Aunque</i> or <i>a pesar de</i>",
+     "A comparison: <i>más… que</i>, <i>mientras que</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se retrasó porque no había presupuesto.",
+      "en": "It was delayed because there was no budget."
+     },
+     {
+      "x": "Aunque parecía imposible, lo entregamos.",
+      "en": "Although it seemed impossible, we delivered it."
+     },
+     {
+      "x": "No había presupuesto, así que paramos.",
+      "en": "There was no budget, so we stopped."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Because, since: porque, como, ya que",
+   "So, that's why: así que, por eso",
+   "Although it's raining: aunque llueve",
+   "Even if it rains: aunque llueva",
+   "Whereas, besides: mientras que, además"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why was the project late?",
+      "options": [
+       "Bad weather",
+       "A strike",
+       "There was no budget"
+      ],
+      "answer": 2,
+      "x": "El proyecto se atrasó porque no había presupuesto.",
+      "why": "Porque no había presupuesto = because there was no budget."
+     },
+     {
+      "q": "What did they do?",
+      "options": [
+       "They stopped",
+       "They kept going",
+       "They asked the bank"
+      ],
+      "answer": 0,
+      "x": "No había presupuesto, así que paramos.",
+      "why": "Así que paramos = so we stopped."
+     },
+     {
+      "q": "Did they finish it?",
+      "options": [
+       "No, it was impossible",
+       "Yes, and it was easy",
+       "Yes, though it seemed impossible"
+      ],
+      "answer": 2,
+      "x": "Aunque parecía imposible, lo entregamos.",
+      "why": "Aunque parecía imposible = although it seemed impossible."
+     },
+     {
+      "q": "What did the boss want?",
+      "options": [
+       "To wait",
+       "To carry on",
+       "To stop for good"
+      ],
+      "answer": 0,
+      "x": "Mi jefa quería esperar, mientras que yo quería seguir.",
+      "why": "Mientras que = whereas."
+     },
+     {
+      "q": "What is true about the place?",
+      "options": [
+       "Cheap and close to home",
+       "Cheap but far from home",
+       "Close to home but expensive"
+      ],
+      "answer": 0,
+      "x": "El sitio es barato. Además, queda cerca de la casa.",
+      "why": "Además = besides."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It was delayed because there was no budget.",
+      "x": "Se atrasó porque no había presupuesto.",
+      "alts": [
+       "Se retrasó porque no había presupuesto."
+      ]
+     },
+     {
+      "en": "There was no money, so we stopped.",
+      "x": "No había plata, así que paramos.",
+      "alts": [
+       "No había [plata|dinero], [así que|por eso] paramos."
+      ]
+     },
+     {
+      "en": "Although it seemed impossible, we delivered it.",
+      "x": "Aunque parecía imposible, lo entregamos."
+     },
+     {
+      "en": "She wanted to wait, whereas I wanted to carry on.",
+      "x": "Ella quería esperar, mientras que yo quería seguir.",
+      "alts": [
+       "Ella quería esperar, mientras que yo quería continuar."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Since it was raining, we stayed at home.",
+      "x": "Como llovía, nos quedamos en la casa.",
+      "alts": [
+       "Como [llovía|estaba lloviendo], nos quedamos en (la) casa."
+      ]
+     },
+     {
+      "en": "It's cheap. Besides, it's close to home.",
+      "x": "Es barato. Además, queda cerca de la casa.",
+      "alts": [
+       "Es barato. Además, [queda|está] cerca de (la) casa."
+      ]
+     },
+     {
+      "en": "It was late; however, we kept working.",
+      "x": "Era tarde; sin embargo, seguimos trabajando.",
+      "alts": [
+       "Era tarde. Sin embargo, seguimos trabajando."
+      ]
+     },
+     {
+      "en": "We delivered it later than planned, but better than we expected.",
+      "x": "Lo entregamos más tarde de lo previsto, pero mejor de lo que esperábamos."
+     },
+     {
+      "en": "That's why I'm writing to you. (to a friend)",
+      "x": "Por eso te escribo.",
+      "alts": [
+       "Por eso te estoy escribiendo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short paragraph about a plan that went wrong: why it happened, what you did as a result, and one sentence with aunque.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "\\b(porque|como)\\b",
+        "label": "the cause: porque or como"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(así que|por eso|por lo tanto)\\b",
+        "label": "the result: así que or por eso"
+       },
+       {
+        "type": "containsWord",
+        "word": "aunque",
+        "label": "aunque"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "three sentences or more"
+       }
+      ],
+      "model": "El viaje a Salento se complicó porque mi hermana se enfermó el viernes. No podíamos dejarla sola, así que cambiamos los tiquetes para el domingo. Aunque perdimos un día, al final fue un paseo muy bonito."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"Even if it rains, we're going out\": which one?",
+      "options": [
+       "Aunque llueva, salimos.",
+       "Aunque llueve, salimos.",
+       "Porque llueve, salimos."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"There was no budget, so we stopped\": No había presupuesto, ___ paramos.",
+      "options": [
+       "aunque",
+       "así que",
+       "porque"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Une un texto entero",
+  "_test": [
+   [
+    "What held the project up?|Bad weather|A strike|No budget",
+    {
+     "q": "Why was the project late?",
+     "options": [
+      "Bad weather",
+      "A strike",
+      "There was no budget"
+     ],
+     "answer": 2,
+     "x": "El proyecto se atrasó porque no había presupuesto.",
+     "why": "Porque no había presupuesto = because there was no budget."
+    }
+   ],
+   [
+    "What did they do?|Stopped work|Kept going|Asked the bank",
+    {
+     "q": "What did they do?",
+     "options": [
+      "They stopped",
+      "They kept going",
+      "They asked the bank"
+     ],
+     "answer": 0,
+     "x": "No había presupuesto, así que paramos.",
+     "why": "Así que paramos = so we stopped."
+    }
+   ],
+   [
+    "Did it seem easy?|Yes, very easy|They didn't say at all|No, it seemed impossible",
+    {
+     "q": "Did they finish it?",
+     "options": [
+      "No, it was impossible",
+      "Yes, and it was easy",
+      "Yes, though it seemed impossible"
+     ],
+     "answer": 2,
+     "x": "Aunque parecía imposible, lo entregamos.",
+     "why": "Aunque parecía imposible = although it seemed impossible."
+    }
+   ],
+   [
+    "Who wanted to carry on?|The boss|The writer|Both of them",
+    {
+     "q": "What did the boss want?",
+     "options": [
+      "To wait",
+      "To carry on",
+      "To stop for good"
+     ],
+     "answer": 0,
+     "x": "Mi jefa quería esperar, mientras que yo quería seguir.",
+     "why": "Mientras que = whereas."
+    }
+   ],
+   [
+    "What is además doing?|Adding a reason|Showing a contrast|Giving a result",
+    {
+     "q": "What is true about the place?",
+     "options": [
+      "Cheap and close to home",
+      "Cheap but far from home",
+      "Close to home but expensive"
+     ],
+     "answer": 0,
+     "x": "El sitio es barato. Además, queda cerca de la casa.",
+     "why": "Además = besides."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short paragraph about a plan that went wrong: why it happened, what you did as a result, and one sentence with aunque.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "\\b(porque|como)\\b",
+       "label": "the cause: porque or como"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(así que|por eso|por lo tanto)\\b",
+       "label": "the result: así que or por eso"
+      },
+      {
+       "type": "containsWord",
+       "word": "aunque",
+       "label": "aunque"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "three sentences or more"
+      }
+     ],
+     "model": "El viaje a Salento se complicó porque mi hermana se enfermó el viernes. No podíamos dejarla sola, así que cambiamos los tiquetes para el domingo. Aunque perdimos un día, al final fue un paseo muy bonito."
+    }
+   ],
+   [
+    "\"Aunque llueva\" means the rain is:|possible, not certain|definitely happening|in the past",
+    {
+     "q": "\"Even if it rains, we're going out\": which one?",
+     "options": [
+      "Aunque llueva, salimos.",
+      "Aunque llueve, salimos.",
+      "Porque llueve, salimos."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which introduces a RESULT?|así que|porque|aunque",
+    {
+     "q": "\"There was no budget, so we stopped\": No había presupuesto, ___ paramos.",
+     "options": [
+      "aunque",
+      "así que",
+      "porque"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Joining ideas",
+  "goal": "I can give causes and results, make comparisons and talk about amounts.",
+  "canDo": [
+   "give causes and results, with como and así que",
+   "say just as, more than and less than",
+   "say most of, per cent and in total",
+   "say that something is going up or down",
+   "link the sentences of a longer text"
+  ]
+ }
+}

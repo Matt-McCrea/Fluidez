@@ -1,0 +1,3766 @@
+{
+ "nt-localizacion-c1": {
+  "id": "nt-localizacion-c1",
+  "title": "Locating, tracking down and going missing",
+  "canDo": "talk about location idiomatically, including en paradero desconocido",
+  "intro": "Formal and everyday ways to say where something is, and what to say when you are trying to find someone or they are missing.",
+  "words": [
+   {
+    "x": "ubicar",
+    "en": "to locate, to site"
+   },
+   {
+    "x": "estar ubicado en",
+    "en": "to be located in"
+   },
+   {
+    "x": "en paradero desconocido",
+    "en": "whereabouts unknown"
+   },
+   {
+    "x": "situarse",
+    "en": "to be situated"
+   },
+   {
+    "x": "localizar",
+    "en": "to track down"
+   },
+   {
+    "x": "el emplazamiento",
+    "en": "the site"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Where something is"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>quedar</b>: to be (said of places), the everyday verb in Latin America. <i>El banco queda en la esquina.</i> (The bank is on the corner.)",
+     "<b>estar ubicado en</b>: to be located in, formal. <i>Nuestra sede está ubicada en la planta baja.</i> (Our head office is located on the ground floor.)",
+     "<b>situarse</b>: to be situated, formal. <i>La región menos desarrollada se sitúa en la zona norte del país.</i> (The least developed region is in the north of the country.)",
+     "<b>situar</b>: to place, to put somewhere",
+     "<b>el punto</b>: the point, the spot. <i>El mirador se halla en un punto estratégico de la costa.</i> (The viewpoint is at a strategic point on the coast.)",
+     "<b>la ubicación</b>: the location, formal. <i>Ver ubicación en el plano.</i> (See location on the map.)",
+     "<b>el emplazamiento</b>: the site, formal",
+     "<b>allá</b>: over there, far away and not exact"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Looking for someone, and missing people"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>localizar</b>: to find, to get hold of someone or something you are looking for. <i>Estoy tratando de localizar a Carlos.</i> (I'm trying to get hold of Carlos.)",
+     "<b>estar / hallarse / encontrarse en paradero desconocido</b>: to be missing, whereabouts unknown. Formal, used in the news and by the police. In conversation, people say <i>no sé dónde está</i> (I don't know where he is).",
+     "<b>aislarse (de)</b>: to cut yourself off (from), by choice. <i>Se aisló en un mundo de fantasía.</i> (He withdrew into a fantasy world.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>El hotel está localizado en el centro</i> is copied from English. For where a place is, use <i>ubicado</i>: <i>El hotel está ubicado en el centro.</i> (The hotel is located in the centre.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El sospechoso continúa en paradero desconocido.",
+      "en": "The suspect's whereabouts remain unknown."
+     },
+     {
+      "x": "No consigo localizarlo, no contesta al teléfono.",
+      "en": "I can't get hold of him, he's not answering the phone."
+     },
+     {
+      "x": "El museo está ubicado junto a la catedral.",
+      "en": "The museum is located next to the cathedral."
+     },
+     {
+      "x": "Llevan tres días sin localizar el barco perdido.",
+      "en": "They've spent three days unable to locate the missing boat."
+     },
+     {
+      "x": "Se aisló de sus amigos durante meses.",
+      "en": "He isolated himself from his friends for months."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "quedar = to be, for places, everyday",
+   "estar ubicado en, situarse = to be located, formal",
+   "localizar = to find, to get hold of",
+   "en paradero desconocido = whereabouts unknown, formal",
+   "aislarse (de) = to cut yourself off (from)"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What do they know about the man?",
+      "options": [
+       "He was arrested on Friday",
+       "He's been missing since Friday",
+       "He came home on Friday"
+      ],
+      "answer": 1,
+      "x": "El hombre se encuentra en paradero desconocido desde el viernes.",
+      "why": "En paradero desconocido = whereabouts unknown."
+     },
+     {
+      "q": "What is he asking?",
+      "options": [
+       "When the notary's office closes",
+       "Where the notary's office is",
+       "Who is at the notary's"
+      ],
+      "answer": 1,
+      "x": "Disculpe, ¿dónde queda la notaría?",
+      "why": "Quedar = to be, for places."
+     },
+     {
+      "q": "What did the rescuers do?",
+      "options": [
+       "Found out where she was",
+       "Took her to a shelter",
+       "Lost track of her"
+      ],
+      "answer": 0,
+      "x": "Los rescatistas la localizaron en un refugio.",
+      "why": "Localizar = to find someone you are looking for."
+     },
+     {
+      "q": "Why didn't anyone hear from him?",
+      "options": [
+       "He lost his phone",
+       "He cut himself off",
+       "He was abroad for work"
+      ],
+      "answer": 1,
+      "x": "Después del divorcio se aisló de todos durante meses.",
+      "why": "Se aisló = he cut himself off."
+     },
+     {
+      "q": "Where is their head office?",
+      "options": [
+       "In the building next door",
+       "Two blocks from the building",
+       "On one of the upper floors"
+      ],
+      "answer": 2,
+      "x": "Nuestra sede está ubicada en el segundo piso del edificio.",
+      "why": "Está ubicada en el segundo piso = it's located on the second floor."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Excuse me, where is the notary's office?",
+      "x": "Disculpe, ¿dónde queda la notaría?",
+      "alts": [
+       "[Disculpe|Perdón|Perdone], ¿dónde queda la notaría?"
+      ]
+     },
+     {
+      "en": "Her whereabouts are unknown.",
+      "x": "Se encuentra en paradero desconocido.",
+      "alts": [
+       "[Se encuentra|Está|Se halla] en paradero desconocido."
+      ]
+     },
+     {
+      "en": "They located her in a shelter.",
+      "x": "La localizaron en un refugio."
+     },
+     {
+      "en": "Our office is located on the second floor.",
+      "x": "Nuestra oficina está ubicada en el segundo piso.",
+      "alts": [
+       "Nuestra oficina [está ubicada|queda|se encuentra] en el segundo piso."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The man, whose whereabouts had been unknown for a week, was located in Tunja.",
+      "x": "El hombre, que se encontraba en paradero desconocido desde hacía una semana, fue localizado en Tunja.",
+      "alts": [
+       "El hombre, que se encontraba en paradero desconocido desde hacía una semana, fue [localizado|encontrado] en Tunja."
+      ]
+     },
+     {
+      "en": "The farm is an hour from Villa de Leyva, along a road with no name.",
+      "x": "La finca queda a una hora de Villa de Leyva, por un camino sin nombre.",
+      "alts": [
+       "La finca [queda|está|se encuentra] a una hora de Villa de Leyva, por un camino sin nombre."
+      ]
+     },
+     {
+      "en": "I've been trying to track down my old teacher for months. Someone told me she lives in Pasto now.",
+      "x": "Llevo meses tratando de localizar a mi antigua profesora. Alguien me dijo que ahora vive en Pasto.",
+      "alts": [
+       "Llevo meses [tratando de|intentando] localizar a mi antigua profesora. Alguien me dijo que ahora vive en Pasto."
+      ]
+     },
+     {
+      "en": "The poorest region of the country lies in the west, along the Pacific coast.",
+      "x": "La región más pobre del país se sitúa en el occidente, a lo largo de la costa pacífica.",
+      "alts": [
+       "La región más pobre del país se [sitúa|encuentra|ubica] en el occidente, a lo largo de la costa pacífica."
+      ]
+     },
+     {
+      "en": "After the break-up he cut himself off from everyone and didn't answer the phone for weeks.",
+      "x": "Después de la ruptura se aisló de todo el mundo y no contestó el teléfono en semanas.",
+      "alts": [
+       "Después de la ruptura se aisló de [todo el mundo|todos] y no contestó el teléfono [en|durante] semanas."
+      ]
+     },
+     {
+      "en": "Where is your new office? It's on Seventh Avenue, right next to the museum.",
+      "x": "¿Dónde queda tu nueva oficina? Queda en la Séptima, justo al lado del museo.",
+      "alts": [
+       "¿Dónde queda tu nueva oficina? [Queda|Está] en la Séptima, justo al lado del museo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about your town: say where one place is in everyday Spanish, where another is as a website would put it, and what or who you have been trying to find.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "queda",
+         "quedan"
+        ],
+        "label": "everyday: queda a dos cuadras"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "está ubicad",
+         "se ubica",
+         "se encuentra",
+         "se sitúa",
+         "se halla"
+        ],
+        "label": "formal: está ubicado en, se encuentra"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "localizar",
+         "localicé",
+         "localizamos",
+         "paradero"
+        ],
+        "label": "someone or something you're trying to find: localizar"
+       }
+      ],
+      "model": "La panadería de doña Rosa queda a dos cuadras de mi casa. El Museo del Oro, como dice la página, está ubicado en el centro histórico. Y llevo semanas tratando de localizar a un plomero que trabaje los domingos."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Carlos isn't answering his phone and you need him. What do you say?",
+      "options": [
+       "No consigo situarlo.",
+       "No consigo localizarlo.",
+       "No consigo aislarlo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"The company is located in the city centre\": La empresa ___ en el centro de la ciudad.",
+      "options": [
+       "localiza",
+       "se aísla",
+       "está ubicada"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Localización en C1: ubicar, situar y \"en paradero desconocido\"",
+  "_test": [
+   [
+    "Where would you read this?|In a news report|In a text from a friend|On a restaurant menu",
+    {
+     "q": "What do they know about the man?",
+     "options": [
+      "He was arrested on Friday",
+      "He's been missing since Friday",
+      "He came home on Friday"
+     ],
+     "answer": 1,
+     "x": "El hombre se encuentra en paradero desconocido desde el viernes.",
+     "why": "En paradero desconocido = whereabouts unknown."
+    }
+   ],
+   [
+    "What is he asking?|When the notary's office closes|Where the notary's office is|Who is at the notary's",
+    {
+     "q": "What is he asking?",
+     "options": [
+      "When the notary's office closes",
+      "Where the notary's office is",
+      "Who is at the notary's"
+     ],
+     "answer": 1,
+     "x": "Disculpe, ¿dónde queda la notaría?",
+     "why": "Quedar = to be, for places."
+    }
+   ],
+   [
+    "What did the rescuers do?|Found out where she was|Took her to a shelter|Lost track of her",
+    {
+     "q": "What did the rescuers do?",
+     "options": [
+      "Found out where she was",
+      "Took her to a shelter",
+      "Lost track of her"
+     ],
+     "answer": 0,
+     "x": "Los rescatistas la localizaron en un refugio.",
+     "why": "Localizar = to find someone you are looking for."
+    }
+   ],
+   [
+    "Why didn't anyone hear from him?|He lost his phone|He cut himself off|He was abroad for work",
+    {
+     "q": "Why didn't anyone hear from him?",
+     "options": [
+      "He lost his phone",
+      "He cut himself off",
+      "He was abroad for work"
+     ],
+     "answer": 1,
+     "x": "Después del divorcio se aisló de todos durante meses.",
+     "why": "Se aisló = he cut himself off."
+    }
+   ],
+   [
+    "Where would you see this?|A chat between friends|A love letter|A company's own website",
+    {
+     "q": "Where is their head office?",
+     "options": [
+      "In the building next door",
+      "Two blocks from the building",
+      "On one of the upper floors"
+     ],
+     "answer": 2,
+     "x": "Nuestra sede está ubicada en el segundo piso del edificio.",
+     "why": "Está ubicada en el segundo piso = it's located on the second floor."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about your town: say where one place is in everyday Spanish, where another is as a website would put it, and what or who you have been trying to find.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "queda",
+        "quedan"
+       ],
+       "label": "everyday: queda a dos cuadras"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "está ubicad",
+        "se ubica",
+        "se encuentra",
+        "se sitúa",
+        "se halla"
+       ],
+       "label": "formal: está ubicado en, se encuentra"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "localizar",
+        "localicé",
+        "localizamos",
+        "paradero"
+       ],
+       "label": "someone or something you're trying to find: localizar"
+      }
+     ],
+     "model": "La panadería de doña Rosa queda a dos cuadras de mi casa. El Museo del Oro, como dice la página, está ubicado en el centro histórico. Y llevo semanas tratando de localizar a un plomero que trabaje los domingos."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"localizar\" y \"situar\"?|Ninguna|Localizar implica encontrar algo cuyo paradero se buscaba; situar describe una ubicación|Situar es más informal",
+    {
+     "q": "Carlos isn't answering his phone and you need him. What do you say?",
+     "options": [
+      "No consigo situarlo.",
+      "No consigo localizarlo.",
+      "No consigo aislarlo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿A qué registro pertenece \"en paradero desconocido\"?|Coloquial|Formal/periodístico|Vulgar",
+    {
+     "q": "\"The company is located in the city centre\": La empresa ___ en el centro de la ciudad.",
+     "options": [
+      "localiza",
+      "se aísla",
+      "está ubicada"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-posicion-absoluta-c1": {
+  "id": "nt-posicion-absoluta-c1",
+  "title": "Tilted, crooked and steep",
+  "canDo": "say how something is positioned: crooked, leaning, steep, face down",
+  "intro": "Words for how something stands, hangs or lies, and what the ground is like. Most are adjectives used with estar.",
+  "words": [
+   {
+    "x": "inclinado",
+    "en": "leaning, sloping"
+   },
+   {
+    "x": "torcido",
+    "en": "crooked"
+   },
+   {
+    "x": "empinado",
+    "en": "steep"
+   },
+   {
+    "x": "enderezar",
+    "en": "to straighten"
+   },
+   {
+    "x": "la pendiente",
+    "en": "the slope"
+   },
+   {
+    "x": "boca abajo",
+    "en": "face down"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Objects"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>inclinado</b>: leaning, sloping, tilted. <i>Un techo inclinado</i> (a sloping roof)",
+     "<b>torcido</b>: crooked, bent, not straight as it should be. <i>Ese cuadro parece que está torcido.</i> (That picture looks crooked.)",
+     "<b>apoyado (en, contra)</b>: leaning (on, against)",
+     "<b>cruzado, atravesado</b>: lying across. <i>El árbol estaba atravesado en medio de la carretera.</i> (The tree was lying across the middle of the road.)",
+     "<b>boca abajo</b>: face down; <b>boca arriba</b>: face up",
+     "<b>de lado</b>: sideways, on its side; <b>de perfil</b>: in profile"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ground and slopes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>empinado</b>: steep, for streets, slopes and stairs. <i>Una cuesta empinada</i> (a steep hill)",
+     "<b>desnivelado</b>: not level. <i>El terreno está desnivelado.</i> (The ground is uneven.)",
+     "<b>la pendiente</b>: the slope; <b>en pendiente</b>: on a slope, sloping",
+     "<b>la inclinación, el ángulo</b>: the slope, the angle. <i>Las caras de la pirámide tienen una inclinación de 40 grados.</i> (The sides of the pyramid have a slope of 40 degrees.)",
+     "<b>en paralelo, en perpendicular</b>: in parallel, at right angles"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "The body"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>echado</b>: lying down, for people and animals. <i>Diego está echado en la cama.</i> (Diego is lying on the bed.)",
+     "<b>caído</b>: hanging down, drooping. <i>Tenía los brazos caídos.</i> (His arms hung at his sides.)",
+     "<b>estirado, extendido</b>: stretched out, straight. <i>Hay que mantener las piernas juntas y estiradas.</i> (You have to keep your legs together and straight.)",
+     "<b>flexionado</b>: bent"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>inclinar(se)</b>: to tilt, to lean",
+     "<b>torcer(se)</b>: to twist, to bend",
+     "<b>enderezar</b>: to straighten",
+     "<b>nivelar</b>: to level; <b>desnivelar</b>: to make uneven"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Where something is"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>frente a</b>: facing, opposite",
+     "<b>a la altura de</b>: level with, by (along a street or a line)",
+     "<b>a la vuelta de la esquina</b>: just round the corner",
+     "<b>al alcance de la mano</b>: within reach"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El cuadro está torcido, habría que enderezarlo.",
+      "en": "The picture is crooked, it should be straightened."
+     },
+     {
+      "x": "El estante quedó desnivelado tras la mudanza.",
+      "en": "The shelf ended up unlevel after the move."
+     },
+     {
+      "x": "El barco quedó atravesado en el canal.",
+      "en": "The ship ended up blocking the canal."
+     },
+     {
+      "x": "Hizo el ejercicio con las piernas flexionadas.",
+      "en": "He did the exercise with his legs bent."
+     },
+     {
+      "x": "La estantería está apoyada contra la pared.",
+      "en": "The shelf is leaning against the wall."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "inclinado = leaning, sloping; torcido = crooked",
+   "empinado = steep: una cuesta empinada",
+   "desnivelado = not level: El terreno está desnivelado.",
+   "atravesado = lying across",
+   "echado = lying down; boca abajo = face down"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is wrong with the pictures?",
+      "options": [
+       "They are crooked",
+       "They are upside down",
+       "They are broken"
+      ],
+      "answer": 0,
+      "x": "Todos los cuadros de la sala están torcidos.",
+      "why": "Torcido = crooked."
+     },
+     {
+      "q": "How far is the metro?",
+      "options": [
+       "A long bus ride away",
+       "Across town",
+       "Just a short walk"
+      ],
+      "answer": 2,
+      "x": "El metro queda a la vuelta de la esquina.",
+      "why": "A la vuelta de la esquina = just round the corner."
+     },
+     {
+      "q": "Where exactly is the building?",
+      "options": [
+       "Level with the station",
+       "On top of the station",
+       "Far from the station"
+      ],
+      "answer": 0,
+      "x": "El edificio está a la altura de la estación Estadio.",
+      "why": "A la altura de = level with."
+     },
+     {
+      "q": "What is the street like?",
+      "options": [
+       "Flat and wide open",
+       "Full of big potholes",
+       "Hard to climb"
+      ],
+      "answer": 2,
+      "x": "La calle es tan empinada que el taxi no quiso subir.",
+      "why": "Empinada = steep. Even the taxi wouldn't go up."
+     },
+     {
+      "q": "Where does she want the remote?",
+      "options": [
+       "In a high cupboard",
+       "Where she can reach it",
+       "In the other room"
+      ],
+      "answer": 1,
+      "x": "Deja el control al alcance de la mano, que no me quiero parar.",
+      "why": "Al alcance de la mano = within reach."
+     },
+     {
+      "q": "How is the phone lying?",
+      "options": [
+       "Screen up",
+       "Screen down",
+       "On its side"
+      ],
+      "answer": 1,
+      "x": "Dejé el celular boca abajo para no ver las notificaciones.",
+      "why": "Boca abajo = face down."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The metro is just round the corner.",
+      "x": "El metro queda a la vuelta de la esquina.",
+      "alts": [
+       "El metro [queda|está] a la vuelta de la esquina."
+      ]
+     },
+     {
+      "en": "The pictures are crooked.",
+      "x": "Los cuadros están torcidos."
+     },
+     {
+      "en": "The building faces the park.",
+      "x": "El edificio está frente al parque.",
+      "alts": [
+       "El edificio [está|queda] [frente al|enfrente del] parque."
+      ]
+     },
+     {
+      "en": "The floor is uneven.",
+      "x": "El piso está desnivelado."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Getting there is hard work: it's three steep blocks, and the last one has steps.",
+      "x": "Llegar cuesta trabajo: son tres cuadras empinadas, y la última tiene escalas.",
+      "alts": [
+       "Llegar cuesta trabajo: son tres cuadras empinadas, y la última tiene [escalas|escaleras]."
+      ]
+     },
+     {
+      "en": "The building is right opposite the park. The supermarket is a few metres away and the metro, just round the corner.",
+      "x": "El edificio queda justo frente al parque. El supermercado está a escasos metros y el metro, a la vuelta de la esquina.",
+      "alts": [
+       "El edificio [queda|está] justo frente al parque. El supermercado está a escasos metros y el metro, a la vuelta de la esquina."
+      ]
+     },
+     {
+      "en": "The agent straightened the pictures before we arrived, but the floor still slopes towards the window.",
+      "x": "La agente enderezó los cuadros antes de que llegáramos, pero el piso sigue inclinado hacia la ventana."
+     },
+     {
+      "en": "The bakery is on the corner of Seventieth Street, level with the petrol station.",
+      "x": "La panadería hace esquina con la calle setenta, a la altura de la bomba.",
+      "alts": [
+       "La panadería hace esquina con la calle setenta, a la altura de la bomba (de gasolina)."
+      ]
+     },
+     {
+      "en": "The bed is right up against the wall. To open the wardrobe you have to stand sideways.",
+      "x": "La cama está pegada a la pared. Para abrir el clóset hay que ponerse de lado.",
+      "alts": [
+       "La cama está pegada a la pared. Para abrir el [clóset|closet] hay que ponerse de lado."
+      ]
+     },
+     {
+      "en": "Beyond the park there is nothing but mountain, and from the balcony you can see the whole city.",
+      "x": "Más allá del parque no hay más que montaña, y desde el balcón se ve toda la ciudad.",
+      "alts": [
+       "Más allá del parque [no hay más que|solo hay] montaña, y desde el balcón se ve toda la ciudad."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Describe your home for someone visiting for the first time: two places near it, and two things in it that are leaning, crooked, steep and so on.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "a la vuelta de la esquina",
+         "frente a",
+         "al lado de",
+         "a la altura de",
+         "a escasos metros",
+         "pegado a",
+         "pegada a",
+         "en pleno"
+        ],
+        "label": "where it is: frente a, a la altura de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "inclinad",
+         "torcid",
+         "desnivelad",
+         "empinad",
+         "boca abajo",
+         "boca arriba",
+         "de lado",
+         "apoyad"
+        ],
+        "label": "how something is: torcido, inclinado, empinado"
+       },
+       {
+        "type": "minSentences",
+        "n": 2,
+        "label": "two sentences or more"
+       }
+      ],
+      "model": "Mi apartamento queda frente a un colegio, y la tienda está a la vuelta de la esquina. La escalera es tan empinada que mi mamá sube descansando. En la sala hay un espejo que siempre está torcido, por mucho que lo enderece."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A picture on the wall isn't straight. What do you say?",
+      "options": [
+       "Está echado.",
+       "Está empinado.",
+       "Está torcido."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"A steep hill\": which one?",
+      "options": [
+       "una cuesta empinada",
+       "una cuesta flexionada",
+       "una cuesta apoyada"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Posición absoluta en C1: inclinado, torcido, empinado",
+  "_test": [
+   [
+    "What is wrong with the pictures?|They are crooked|They are upside down|They are broken",
+    {
+     "q": "What is wrong with the pictures?",
+     "options": [
+      "They are crooked",
+      "They are upside down",
+      "They are broken"
+     ],
+     "answer": 0,
+     "x": "Todos los cuadros de la sala están torcidos.",
+     "why": "Torcido = crooked."
+    }
+   ],
+   [
+    "How far is the metro?|A long bus ride away|Across town|Just a short walk",
+    {
+     "q": "How far is the metro?",
+     "options": [
+      "A long bus ride away",
+      "Across town",
+      "Just a short walk"
+     ],
+     "answer": 2,
+     "x": "El metro queda a la vuelta de la esquina.",
+     "why": "A la vuelta de la esquina = just round the corner."
+    }
+   ],
+   [
+    "Where exactly is the building?|Level with the station|On top of the station|Far from the station",
+    {
+     "q": "Where exactly is the building?",
+     "options": [
+      "Level with the station",
+      "On top of the station",
+      "Far from the station"
+     ],
+     "answer": 0,
+     "x": "El edificio está a la altura de la estación Estadio.",
+     "why": "A la altura de = level with."
+    }
+   ],
+   [
+    "What is the street like?|Flat and wide open|Full of big potholes|Hard to climb",
+    {
+     "q": "What is the street like?",
+     "options": [
+      "Flat and wide open",
+      "Full of big potholes",
+      "Hard to climb"
+     ],
+     "answer": 2,
+     "x": "La calle es tan empinada que el taxi no quiso subir.",
+     "why": "Empinada = steep. Even the taxi wouldn't go up."
+    }
+   ],
+   [
+    "Where is the remote?|Within easy reach of him|In a high cupboard|In the other room",
+    {
+     "q": "Where does she want the remote?",
+     "options": [
+      "In a high cupboard",
+      "Where she can reach it",
+      "In the other room"
+     ],
+     "answer": 1,
+     "x": "Deja el control al alcance de la mano, que no me quiero parar.",
+     "why": "Al alcance de la mano = within reach."
+    }
+   ],
+   [
+    "How is the phone lying?|Screen up|Screen down|On its side",
+    {
+     "q": "How is the phone lying?",
+     "options": [
+      "Screen up",
+      "Screen down",
+      "On its side"
+     ],
+     "answer": 1,
+     "x": "Dejé el celular boca abajo para no ver las notificaciones.",
+     "why": "Boca abajo = face down."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Describe your home for someone visiting for the first time: two places near it, and two things in it that are leaning, crooked, steep and so on.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "a la vuelta de la esquina",
+        "frente a",
+        "al lado de",
+        "a la altura de",
+        "a escasos metros",
+        "pegado a",
+        "pegada a",
+        "en pleno"
+       ],
+       "label": "where it is: frente a, a la altura de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "inclinad",
+        "torcid",
+        "desnivelad",
+        "empinad",
+        "boca abajo",
+        "boca arriba",
+        "de lado",
+        "apoyad"
+       ],
+       "label": "how something is: torcido, inclinado, empinado"
+      },
+      {
+       "type": "minSentences",
+       "n": 2,
+       "label": "two sentences or more"
+      }
+     ],
+     "model": "Mi apartamento queda frente a un colegio, y la tienda está a la vuelta de la esquina. La escalera es tan empinada que mi mamá sube descansando. En la sala hay un espejo que siempre está torcido, por mucho que lo enderece."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"inclinado\" y \"torcido\"?|Ninguna, son sinónimos exactos|\"torcido\" suele implicar deformación o error; \"inclinado\" no necesariamente|\"inclinado\" es más informal",
+    {
+     "q": "A picture on the wall isn't straight. What do you say?",
+     "options": [
+      "Está echado.",
+      "Está empinado.",
+      "Está torcido."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿A qué se aplica típicamente \"empinado\"?|A pendientes y cuestas|A cualquier objeto pequeño|A personas",
+    {
+     "q": "\"A steep hill\": which one?",
+     "options": [
+      "una cuesta empinada",
+      "una cuesta flexionada",
+      "una cuesta apoyada"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-posicion-relativa-c1": {
+  "id": "nt-posicion-relativa-c1",
+  "title": "Around the corner, within reach",
+  "canDo": "say where one thing is in relation to another: a la vuelta de la esquina, al alcance de la mano",
+  "intro": "Phrases for where one thing is in relation to another. Several also have a figurative use, for time or for people.",
+  "words": [
+   {
+    "x": "a la vuelta de la esquina",
+    "en": "just around the corner"
+   },
+   {
+    "x": "al alcance de la mano",
+    "en": "within arm's reach"
+   },
+   {
+    "x": "en pleno centro",
+    "en": "right in the centre"
+   },
+   {
+    "x": "frente a",
+    "en": "facing"
+   },
+   {
+    "x": "a escasos metros de",
+    "en": "just metres from"
+   },
+   {
+    "x": "en torno a",
+    "en": "around"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Near and far"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>a la vuelta de la esquina</b>: just round the corner, in space or in time. <i>El verano está a la vuelta de la esquina.</i> (Summer is just round the corner.)",
+     "<b>a escasos metros de</b>: just metres from",
+     "<b>pegado a</b>: right next to; <b>apartado de</b>: away from",
+     "<b>fijo a, cosido a</b>: fixed to, stuck tight to",
+     "<b>al alcance (de)</b>: within reach (of). <i>Al alcance de la mano</i> (within arm's reach)",
+     "<b>aparte</b>: apart, separately. <i>Se sentó aparte.</i> (She sat apart from the others.)",
+     "<b>retirarse de</b>: to move away from; <b>aislarse de</b>: to cut yourself off from"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Corners, fronts and backs"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>hacer esquina con</b>: to be on the corner of. <i>El edificio hace esquina con la avenida principal.</i> (The building is on the corner of the main avenue.)",
+     "<b>frente a</b>: facing; <b>frente a frente</b>: face to face, facing each other",
+     "<b>de frente (a)</b>: facing; <b>de espaldas (a)</b>: with your back to",
+     "<b>frontalmente</b>: head on",
+     "<b>al dorso (de)</b>: on the back (of), for paper, cards and so on"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Exact position"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>en pleno centro</b>: right in the centre",
+     "<b>a la altura de</b>: level with, by. <i>A la altura de la rotonda</i> (by the roundabout)",
+     "<b>más allá (de)</b>: beyond. <i>Está más allá del parque.</i> (It's beyond the park.)",
+     "<b>a los pies de</b>: at the foot of. <i>A los pies de la cama</i> (at the foot of the bed)",
+     "<b>en torno a</b>: around; <b>rodear</b>: to surround",
+     "<b>periférico</b>: on the outskirts, outer",
+     "<b>paralelo a</b>: parallel to; <b>perpendicular a</b>: at right angles to",
+     "<b>al margen de</b>: outside, not involved in. <i>Se quedó al margen de la discusión.</i> (He stayed out of the argument.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Prepositions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ante</b>: before, in front of, formal (everyday: <i>delante de</i>). <i>Ante el altar</i> (before the altar). Also faced with: <i>ante tal situación</i> (faced with such a situation).",
+     "<b>bajo</b>: under, more formal (everyday: <i>debajo de</i>). <i>Bajo el árbol</i> (under the tree)",
+     "<b>tras</b>: behind, formal (everyday: <i>detrás de</i>). <i>Tras la puerta</i> (behind the door)",
+     "<b>contra</b>: against. <i>Contra la pared</i> (against the wall)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La solución está al alcance de la mano.",
+      "en": "The solution is within reach."
+     },
+     {
+      "x": "Esa tienda está a la vuelta de la esquina.",
+      "en": "That shop is just around the corner."
+     },
+     {
+      "x": "Ante tal situación, decidió callar.",
+      "en": "Faced with such a situation, he decided to stay silent."
+     },
+     {
+      "x": "Su casa está a la altura del semáforo.",
+      "en": "His house is right by the traffic light."
+     },
+     {
+      "x": "Prefiere quedarse al margen de los chismes.",
+      "en": "He prefers to stay out of the gossip."
+     },
+     {
+      "x": "Los dos equipos se colocaron frente a frente.",
+      "en": "The two teams lined up facing each other."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a la vuelta de la esquina = just round the corner, in space or time",
+   "al alcance de la mano = within reach",
+   "hacer esquina con = to be on the corner of",
+   "de frente = facing; de espaldas = with your back to",
+   "al margen de = outside, not involved in"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "When is summer?",
+      "options": [
+       "It has just ended",
+       "Very soon",
+       "Still a long way off"
+      ],
+      "answer": 1,
+      "x": "El verano está a la vuelta de la esquina.",
+      "why": "A la vuelta de la esquina = just round the corner."
+     },
+     {
+      "q": "Did he join in the argument?",
+      "options": [
+       "Yes, and he won",
+       "Yes, but only at the end",
+       "No, he stayed out of it"
+      ],
+      "answer": 2,
+      "x": "Se quedó al margen de la discusión.",
+      "why": "Al margen de = outside, not involved in."
+     }
+    ]
+   }
+  ],
+  "te": "Posición relativa en C1: \"a la vuelta de la esquina\" y \"al alcance de la mano\"",
+  "_test": [
+   [
+    "\"El verano está a la vuelta de la esquina.\" ¿Qué tipo de uso es este?|Literal, hay una esquina física|Figurado, expresa cercanía en el tiempo|Un error de expresión",
+    {
+     "q": "When is summer?",
+     "options": [
+      "It has just ended",
+      "Very soon",
+      "Still a long way off"
+     ],
+     "answer": 1,
+     "x": "El verano está a la vuelta de la esquina.",
+     "why": "A la vuelta de la esquina = just round the corner."
+    }
+   ],
+   [
+    "\"Se quedó al margen de la discusión.\" ¿Qué significa?|Estuvo muy cerca físicamente|No participó en ella|La ganó",
+    {
+     "q": "Did he join in the argument?",
+     "options": [
+      "Yes, and he won",
+      "Yes, but only at the end",
+      "No, he stayed out of it"
+     ],
+     "answer": 2,
+     "x": "Se quedó al margen de la discusión.",
+     "why": "Al margen de = outside, not involved in."
+    }
+   ]
+  ]
+ },
+ "nt-distancia-c1": {
+  "id": "nt-distancia-c1",
+  "title": "Distance: blocks and closing gaps",
+  "canDo": "talk about how far things and people are: cuadras, acortar distancias",
+  "intro": "Words for how far away something is. Many are also used for people growing closer or drifting apart.",
+  "words": [
+   {
+    "x": "la manzana",
+    "en": "the block (of buildings); as a distance, la cuadra"
+   },
+   {
+    "x": "acortar distancias",
+    "en": "to close the gap"
+   },
+   {
+    "x": "el acercamiento",
+    "en": "the rapprochement"
+   },
+   {
+    "x": "a poca distancia",
+    "en": "a short way off"
+   },
+   {
+    "x": "distar de",
+    "en": "to be … away from"
+   },
+   {
+    "x": "alejarse",
+    "en": "to move away"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "In town"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la cuadra</b>: the block, as a distance, in Latin America. <i>Cuatro cuadras más arriba está la biblioteca pública.</i> (The public library is four blocks up.)",
+     "<b>la manzana</b>: the block of buildings in Latin America. In Spain it's also the distance.",
+     "<b>el tramo</b>: the stretch (of a road). <i>Hay un tramo en obras.</i> (There are roadworks on one stretch.)",
+     "<b>el trecho</b>: a stretch, a bit of the way"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Near"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>próximo</b>: near. <i>Un lugar próximo</i> (a nearby place)",
+     "<b>vecino</b>: neighbouring. <i>Un país vecino</i> (a neighbouring country)",
+     "<b>pegado a</b>: right next to, touching. <i>Su casa está pegada a la mía.</i> (His house is right next to mine.)",
+     "<b>adosado a</b>: built against; <i>casas adosadas</i> (terraced houses)",
+     "<b>a un paso de</b>: a step away from",
+     "<b>a poca distancia, a escasa distancia de</b>: a short way from, more formal with <i>escasa</i>. <i>El refugio se halla a escasa distancia de la costa.</i> (The shelter is a short way from the coast.)",
+     "<b>arrimarse a</b>: to move close up to",
+     "<b>la cercanía</b>: closeness, nearness"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Far"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>distante</b>: distant. <i>Una estrella distante</i> (a distant star)",
+     "<b>remoto</b>: remote. <i>Una aldea remota</i> (a remote village)",
+     "<b>apartado, retirado</b>: out of the way; <b>distanciado</b>: distant, apart",
+     "<b>distar de</b>: to be (a distance) from, formal",
+     "<b>alejarse de</b>: to move away from; <b>el alejamiento</b>: moving away",
+     "<b>la lejanía</b>: distance, being far away",
+     "<b>donde el diablo perdió el poncho</b>: in the middle of nowhere, informal, South America"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Between people"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>distanciarse de</b>: to drift apart from, to distance yourself from (a person, an idea)",
+     "<b>la aproximación, el acercamiento</b>: coming closer. <i>A raíz de aquello se produjo un acercamiento entre las dos partes.</i> (After that, the two sides grew closer.)",
+     "<b>acortar distancias</b>: to close the gap, on a road or between people"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Speed on the road"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>agarrar velocidad</b>: to pick up speed",
+     "<b>a paso de tortuga</b>: at a snail's pace (<i>tortuga</i> is tortoise)",
+     "<b>el exceso de velocidad</b>: speeding; <b>la fotomulta</b>: an automatic traffic fine, Colombia"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "La tienda está a cuatro cuadras de aquí.",
+      "en": "The store is four blocks from here."
+     },
+     {
+      "x": "El acuerdo permitió un acercamiento entre ambos países.",
+      "en": "The agreement allowed for a rapprochement between both countries."
+     },
+     {
+      "x": "Se distanció de su familia tras la discusión.",
+      "en": "He distanced himself from his family after the argument."
+     },
+     {
+      "x": "La videollamada ayuda a acortar distancias.",
+      "en": "Video calls help bridge the distance."
+     },
+     {
+      "x": "Camina un trecho más y llegarás a la plaza.",
+      "en": "Walk a bit further and you'll reach the square."
+     },
+     {
+      "x": "Viven a un paso del centro histórico.",
+      "en": "They live a stone's throw from the historic center."
+     },
+     {
+      "x": "Se arrimó a la chimenea para calentarse.",
+      "en": "He huddled up to the fireplace to warm himself."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "a cuatro cuadras = four blocks away",
+   "próximo, vecino = near, neighbouring; distante, remoto = distant, remote",
+   "pegado a = right next to",
+   "acortar distancias = to close the gap",
+   "distanciarse de = to drift apart from"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How far away does he live?",
+      "options": [
+       "Right next door to her",
+       "Miles from anywhere",
+       "Somewhere quite dangerous"
+      ],
+      "answer": 1,
+      "x": "Mi hermano vive donde el diablo perdió el poncho.",
+      "why": "Donde el diablo perdió el poncho = in the middle of nowhere."
+     },
+     {
+      "q": "What did the car do?",
+      "options": [
+       "It went faster and faster",
+       "It slowed down",
+       "It stopped at the bottom"
+      ],
+      "answer": 0,
+      "x": "En la bajada el carro agarró velocidad.",
+      "why": "Agarrar velocidad = to pick up speed."
+     },
+     {
+      "q": "How are things between him and his brother?",
+      "options": [
+       "They've drifted apart",
+       "They've always been close",
+       "They live together again"
+      ],
+      "answer": 0,
+      "x": "Hace años que mi hermano y yo nos distanciamos.",
+      "why": "Nos distanciamos = we drifted apart."
+     },
+     {
+      "q": "What have they started to do?",
+      "options": [
+       "Walk less every day",
+       "Close the gap between them",
+       "Look for a shorter road to town"
+      ],
+      "answer": 1,
+      "x": "Este fin de semana empezamos a acortar distancias.",
+      "why": "Acortar distancias = to close the gap."
+     },
+     {
+      "q": "How fast were they going?",
+      "options": [
+       "Crawling along",
+       "At full speed",
+       "At a steady eighty"
+      ],
+      "answer": 0,
+      "x": "En la autopista íbamos a paso de tortuga.",
+      "why": "A paso de tortuga = at a snail's pace."
+     },
+     {
+      "q": "Why did she get a fine?",
+      "options": [
+       "She parked badly",
+       "She was going too fast",
+       "She had no licence"
+      ],
+      "answer": 1,
+      "x": "Me pusieron una fotomulta por exceso de velocidad.",
+      "why": "Exceso de velocidad = speeding."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He lives in the middle of nowhere.",
+      "x": "Vive donde el diablo perdió el poncho."
+     },
+     {
+      "en": "The car picked up speed.",
+      "x": "El carro agarró velocidad.",
+      "alts": [
+       "El carro [agarró|tomó] velocidad."
+      ]
+     },
+     {
+      "en": "I got a fine for speeding.",
+      "x": "Me multaron por exceso de velocidad.",
+      "alts": [
+       "Me [multaron|pusieron una multa|pusieron una fotomulta] por exceso de velocidad."
+      ]
+     },
+     {
+      "en": "We're starting to close the distance.",
+      "x": "Estamos empezando a acortar distancias.",
+      "alts": [
+       "[Estamos empezando|Empezamos] a acortar distancias."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The village is two hours from Tunja, but the last stretch is so bad that it feels like four.",
+      "x": "El pueblo queda a dos horas de Tunja, pero el último tramo es tan malo que parecen cuatro."
+     },
+     {
+      "en": "On the way down the car picked up speed. Two weeks later a speed-camera fine arrived for doing ninety.",
+      "x": "En la bajada el carro agarró velocidad. Dos semanas después me llegó una fotomulta por ir a noventa.",
+      "alts": [
+       "En la bajada el carro [agarró|tomó] velocidad. Dos semanas después me llegó una fotomulta por ir a noventa."
+      ]
+     },
+     {
+      "en": "After so many years apart, a simple coffee was the first step towards getting closer.",
+      "x": "Después de tantos años distanciados, un simple tinto fue el primer paso para acercarnos.",
+      "alts": [
+       "Después de tantos años distanciados, un simple [tinto|café] fue el primer paso para acercarnos."
+      ]
+     },
+     {
+      "en": "The bus crawls along as far as Chiquinquirá, and from there on it goes flat out.",
+      "x": "El bus va a paso de tortuga hasta Chiquinquirá, y de ahí en adelante va a toda velocidad.",
+      "alts": [
+       "El bus va a paso de tortuga hasta Chiquinquirá, y de ahí en adelante va a toda [velocidad|mecha]."
+      ]
+     },
+     {
+      "en": "In the city life goes at a dizzying pace. In the village everything is unhurried: lunch lasts two hours.",
+      "x": "En la ciudad la vida va a un ritmo vertiginoso. En el pueblo todo es pausado: el almuerzo dura dos horas."
+     },
+     {
+      "en": "On politics we're light years apart, but we agreed not to talk about it.",
+      "x": "En política estamos a años luz el uno del otro, pero acordamos no hablar del tema.",
+      "alts": [
+       "En política estamos a años luz (el uno del otro), pero acordamos no hablar del tema."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a trip to see someone who lives far away: how far it is, how fast you went, and whether you grew closer or apart.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "queda a",
+         "cuadras",
+         "horas de",
+         "donde el diablo",
+         "años luz",
+         "un paso de",
+         "lejísimos"
+        ],
+        "label": "how far: queda a tres horas de, donde el diablo perdió el poncho"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "velocidad",
+         "a paso de tortuga",
+         "a toda",
+         "fotomulta",
+         "ritmo"
+        ],
+        "label": "how fast: agarrar velocidad, a paso de tortuga"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "acortar distancias",
+         "acercamos",
+         "acercarnos",
+         "acercamiento",
+         "nos distanciamos",
+         "distanciad"
+        ],
+        "label": "closer or apart: acortar distancias, nos distanciamos"
+       }
+      ],
+      "model": "Mi mejor amiga vive en Leticia, a dos horas de avión de Bogotá. El taxi al aeropuerto iba a paso de tortuga y casi pierdo el vuelo. Llevábamos años distanciadas, pero en una semana volvimos a ser las de antes."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone in Bogotá asks how far the shop is. What do you say?",
+      "options": [
+       "Queda a cuatro trechos.",
+       "Queda a cuatro tramos.",
+       "Queda a cuatro cuadras."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"His house is right next to mine\": Su casa está ___ a la mía.",
+      "options": [
+       "pegada",
+       "remota",
+       "distante"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Distancia en C1: de \"cuadras\" a \"acortar distancias\"",
+  "_test": [
+   [
+    "How far away does he live?|Right next door to her|Miles from anywhere|Somewhere quite dangerous",
+    {
+     "q": "How far away does he live?",
+     "options": [
+      "Right next door to her",
+      "Miles from anywhere",
+      "Somewhere quite dangerous"
+     ],
+     "answer": 1,
+     "x": "Mi hermano vive donde el diablo perdió el poncho.",
+     "why": "Donde el diablo perdió el poncho = in the middle of nowhere."
+    }
+   ],
+   [
+    "How did the speed change?|It slowed right down|It stopped dead at the bottom|It went faster and faster",
+    {
+     "q": "What did the car do?",
+     "options": [
+      "It went faster and faster",
+      "It slowed down",
+      "It stopped at the bottom"
+     ],
+     "answer": 0,
+     "x": "En la bajada el carro agarró velocidad.",
+     "why": "Agarrar velocidad = to pick up speed."
+    }
+   ],
+   [
+    "What happened between them?|They grew closer|They lived together|They drifted apart over time",
+    {
+     "q": "How are things between him and his brother?",
+     "options": [
+      "They've drifted apart",
+      "They've always been close",
+      "They live together again"
+     ],
+     "answer": 0,
+     "x": "Hace años que mi hermano y yo nos distanciamos.",
+     "why": "Nos distanciamos = we drifted apart."
+    }
+   ],
+   [
+    "What are they trying to do?|Find a shorter road to the village|Close the gap between them|Walk less every day",
+    {
+     "q": "What have they started to do?",
+     "options": [
+      "Walk less every day",
+      "Close the gap between them",
+      "Look for a shorter road to town"
+     ],
+     "answer": 1,
+     "x": "Este fin de semana empezamos a acortar distancias.",
+     "why": "Acortar distancias = to close the gap."
+    }
+   ],
+   [
+    "How fast is the traffic?|Crawling along|At full speed|At a steady eighty",
+    {
+     "q": "How fast were they going?",
+     "options": [
+      "Crawling along",
+      "At full speed",
+      "At a steady eighty"
+     ],
+     "answer": 0,
+     "x": "En la autopista íbamos a paso de tortuga.",
+     "why": "A paso de tortuga = at a snail's pace."
+    }
+   ],
+   [
+    "Why did she get a fine?|She parked badly|She was going too fast|She had no licence",
+    {
+     "q": "Why did she get a fine?",
+     "options": [
+      "She parked badly",
+      "She was going too fast",
+      "She had no licence"
+     ],
+     "answer": 1,
+     "x": "Me pusieron una fotomulta por exceso de velocidad.",
+     "why": "Exceso de velocidad = speeding."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a trip to see someone who lives far away: how far it is, how fast you went, and whether you grew closer or apart.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "queda a",
+        "cuadras",
+        "horas de",
+        "donde el diablo",
+        "años luz",
+        "un paso de",
+        "lejísimos"
+       ],
+       "label": "how far: queda a tres horas de, donde el diablo perdió el poncho"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "velocidad",
+        "a paso de tortuga",
+        "a toda",
+        "fotomulta",
+        "ritmo"
+       ],
+       "label": "how fast: agarrar velocidad, a paso de tortuga"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "acortar distancias",
+        "acercamos",
+        "acercarnos",
+        "acercamiento",
+        "nos distanciamos",
+        "distanciad"
+       ],
+       "label": "closer or apart: acortar distancias, nos distanciamos"
+      }
+     ],
+     "model": "Mi mejor amiga vive en Leticia, a dos horas de avión de Bogotá. El taxi al aeropuerto iba a paso de tortuga y casi pierdo el vuelo. Llevábamos años distanciadas, pero en una semana volvimos a ser las de antes."
+    }
+   ],
+   [
+    "En España, ¿qué mide \"manzana\" al hablar de distancia urbana?|Un tipo de fruta|Una unidad de distancia urbana (cuadra)|Una unidad de peso",
+    {
+     "q": "Someone in Bogotá asks how far the shop is. What do you say?",
+     "options": [
+      "Queda a cuatro trechos.",
+      "Queda a cuatro tramos.",
+      "Queda a cuatro cuadras."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"La videollamada ayuda a acortar distancias.\" ¿En qué sentido se usa \"distancias\" aquí?|Solo físico|Físico y/o figurado (emocional, social)|Solo temporal",
+    {
+     "q": "\"His house is right next to mine\": Su casa está ___ a la mía.",
+     "options": [
+      "pegada",
+      "remota",
+      "distante"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-distancia-velocidad-c1": {
+  "id": "nt-distancia-velocidad-c1",
+  "title": "Speed, speeding and light years",
+  "canDo": "talk about how far and how fast: año luz, exceso de velocidad",
+  "intro": "Words and phrases for speed, and three units of distance that are not metric.",
+  "words": [
+   {
+    "x": "el año luz",
+    "en": "the light year"
+   },
+   {
+    "x": "el exceso de velocidad",
+    "en": "speeding"
+   },
+   {
+    "x": "a toda velocidad",
+    "en": "at full speed"
+   },
+   {
+    "x": "multar",
+    "en": "to fine"
+   },
+   {
+    "x": "la curva",
+    "en": "the bend"
+   },
+   {
+    "x": "tomar velocidad",
+    "en": "to pick up speed"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Units of distance"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la milla</b>: mile",
+     "<b>la pulgada</b>: inch",
+     "<b>el año luz</b>: light year. People also use it to exaggerate: <i>a años luz de</i> (light years away from)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Speed"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la velocidad media, máxima, constante</b>: average, maximum, constant speed",
+     "<b>el exceso de velocidad</b>: speeding, driving over the limit",
+     "<b>la aceleración</b>: acceleration",
+     "<b>el ritmo</b>: pace. It can be <i>pausado</i> (slow, unhurried), <i>acelerado</i> (fast) or <i>vertiginoso</i> (dizzying).",
+     "<b>veloz</b>: fast; <b>velozmente</b>: fast, swiftly, formal"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Verbs and phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>tomar velocidad, agarrar velocidad</b>: to pick up speed. Spain says <i>coger velocidad</i>.",
+     "<b>ir a toda velocidad</b>: to go at full speed",
+     "<b>a toda prisa</b>: in a great hurry, as fast as you can",
+     "<b>multar por</b>: to fine for",
+     "<b>la curva</b>: the bend"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El carro tomó velocidad al salir de la curva.",
+      "en": "The car picked up speed coming out of the curve."
+     },
+     {
+      "x": "Lo multaron por exceso de velocidad.",
+      "en": "He was fined for speeding."
+     },
+     {
+      "x": "Esa estrella se encuentra a miles de años luz de distancia.",
+      "en": "That star is thousands of light-years away."
+     },
+     {
+      "x": "Salieron corriendo a toda prisa en cuanto sonó la alarma.",
+      "en": "They ran off at full speed as soon as the alarm went off."
+     },
+     {
+      "x": "El ritmo de vida en la ciudad es vertiginoso.",
+      "en": "The pace of life in the city is dizzying."
+     },
+     {
+      "x": "Mantuvieron una velocidad constante durante todo el trayecto.",
+      "en": "They kept a constant speed throughout the trip."
+     },
+     {
+      "x": "Corrió velozmente hacia la salida.",
+      "en": "He ran swiftly toward the exit."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "tomar / agarrar velocidad = to pick up speed",
+   "a toda velocidad = at full speed",
+   "el exceso de velocidad = speeding",
+   "un ritmo pausado, acelerado, vertiginoso = a slow, fast, dizzying pace",
+   "a años luz de = light years away from"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "What did the car do after the bend?",
+      "options": [
+       "It went faster",
+       "It slowed down",
+       "It came off the road"
+      ],
+      "answer": 0,
+      "x": "El carro tomó velocidad al salir de la curva.",
+      "why": "Tomar velocidad = to pick up speed."
+     },
+     {
+      "q": "\"He was fined for speeding\": Lo multaron por ___ de velocidad.",
+      "options": [
+       "ritmo",
+       "exceso",
+       "aceleración"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Distancia y velocidad en C1: del \"año luz\" al \"exceso de velocidad\"",
+  "_test": [
+   [
+    "\"Comar velocidad\" describe...|Un aumento progresivo de velocidad|La velocidad máxima ya alcanzada|Una disminución de velocidad",
+    {
+     "q": "What did the car do after the bend?",
+     "options": [
+      "It went faster",
+      "It slowed down",
+      "It came off the road"
+     ],
+     "answer": 0,
+     "x": "El carro tomó velocidad al salir de la curva.",
+     "why": "Tomar velocidad = to pick up speed."
+    }
+   ],
+   [
+    "\"Exceso de velocidad\" suele tener connotación de...|Elogio|Infracción de tráfico|Ninguna connotación especial",
+    {
+     "q": "\"He was fined for speeding\": Lo multaron por ___ de velocidad.",
+     "options": [
+      "ritmo",
+      "exceso",
+      "aceleración"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-movimiento-estabilidad-sustantivos-c1": {
+  "id": "nt-movimiento-estabilidad-sustantivos-c1",
+  "title": "Movement: wandering, swaying and staggering",
+  "canDo": "say exactly how someone or something moves",
+  "intro": "Nouns, adjectives, verbs and phrases for movement and for keeping still. Some are also used for decisions, plans and companies.",
+  "words": [
+   {
+    "x": "el movimiento pendular",
+    "en": "the back-and-forth motion"
+   },
+   {
+    "x": "la sacudida",
+    "en": "the jolt"
+   },
+   {
+    "x": "el vaivén",
+    "en": "the swaying"
+   },
+   {
+    "x": "agitado",
+    "en": "rough, choppy"
+   },
+   {
+    "x": "la estabilidad",
+    "en": "the stability"
+   },
+   {
+    "x": "el desplazamiento",
+    "en": "the movement, the shift"
+   },
+   {
+    "x": "vagar",
+    "en": "to wander"
+   },
+   {
+    "x": "tambalearse",
+    "en": "to stagger"
+   },
+   {
+    "x": "elevarse",
+    "en": "to rise"
+   },
+   {
+    "x": "deslizarse",
+    "en": "to slide, to glide"
+   },
+   {
+    "x": "precipitarse",
+    "en": "to plunge"
+   },
+   {
+    "x": "sin rumbo fijo",
+    "en": "with no set course"
+   },
+   {
+    "x": "dar marcha atrás",
+    "en": "to backtrack"
+   },
+   {
+    "x": "frenar en seco",
+    "en": "to brake sharply"
+   },
+   {
+    "x": "ir a la deriva",
+    "en": "to drift"
+   },
+   {
+    "x": "atropellar",
+    "en": "to run over"
+   },
+   {
+    "x": "dar un rodeo",
+    "en": "to take a detour"
+   },
+   {
+    "x": "salir pitando",
+    "en": "to dash off"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Nouns"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>el desplazamiento</b>: movement from one place to another, a journey",
+     "<b>el tránsito</b>: transit, traffic; <b>la travesía</b>: a crossing, a long journey",
+     "<b>el avance</b>: advance; <b>el retroceso</b>: going back, a step back",
+     "<b>la agitación</b>: shaking, agitation; <b>la vibración</b>: vibration",
+     "<b>la sacudida</b>: a jolt",
+     "<b>el vaivén</b>: swaying, to and fro",
+     "<b>el movimiento migratorio</b>: migration, of people or animals",
+     "<b>la quietud, el reposo</b>: stillness, rest; <b>la inmovilidad</b>: not moving; <b>la estabilidad</b>: stability",
+     "<b>la inercia</b>: inertia; <b>la inactividad</b>: inactivity"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Adjectives"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>brusco</b>: sudden; <b>pausado</b>: slow, unhurried; <b>incesante</b>: non-stop",
+     "<b>rítmico</b>: rhythmic; <b>intermitente</b>: on and off; <b>irregular</b>: irregular",
+     "<b>lineal</b>: in a straight line; <b>circular</b>: circular; <b>giratorio</b>: rotating; <b>pendular</b>: back and forth",
+     "<b>inmóvil</b>: still, motionless; <b>estático</b>: static, more technical",
+     "<b>agitado</b>: rough, restless; <b>cambiante</b>: changeable",
+     "<b>picado</b>: choppy, for the sea"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Going somewhere"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>desplazarse</b>: to travel, to move, formal",
+     "<b>encaminarse a</b>: to head for; <b>con rumbo a</b>: bound for, heading for",
+     "<b>emprender</b>: to set out on, to start (<i>emprender un viaje, un negocio</i>: a trip, a business)",
+     "<b>impulsar</b>: to push forward, to promote (<i>impulsar una iniciativa</i>: an initiative)",
+     "<b>ascender, descender</b>: to go up, to go down, formal; <b>elevarse</b>: to rise",
+     "<b>desfilar</b>: to parade; <b>marchar</b>: to march",
+     "<b>cabalgar</b>: to ride (a horse)",
+     "<b>adentrarse en</b>: to go deep into; <b>zambullirse en</b>: to dive into",
+     "<b>precipitarse</b>: to plunge; <b>arrojarse a</b>: to throw yourself into",
+     "<b>salir corriendo</b>: to run off; <b>salir pitando</b>: to dash off, informal, Spain",
+     "<b>vagar</b>: to wander, with nowhere to go"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Moving on the spot"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>mecer(se)</b>: to rock; <b>columpiarse</b>: to swing",
+     "<b>agitar(se)</b>: to shake, to wave",
+     "<b>deslizarse</b>: to slide, to glide",
+     "<b>tambalearse</b>: to stagger, to wobble; <b>mantener el equilibrio</b>: to keep your balance"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Starting and stopping"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ponerse en marcha, en movimiento</b>: to set off, to start moving; <b>poner en marcha</b>: to start (something)",
+     "<b>en marcha</b>: running, under way. <i>El carro está en marcha.</i> (The car is running.)",
+     "<b>en movimiento, en reposo</b>: moving, at rest",
+     "<b>echar(se) a andar, a correr</b>: to start walking, to start running",
+     "<b>parar en seco, frenar en seco</b>: to stop dead, to brake sharply",
+     "<b>interrumpir la marcha, el paso</b>: to stop, to block. <i>Interrumpir el paso de los vehículos</i> (to block the traffic)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Changing route"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>desviarse</b>: to change course, to turn off; <b>devolverse</b>: to go back, Colombia",
+     "<b>dar marcha atrás</b>: to reverse, to change your mind",
+     "<b>atajar, tomar un atajo</b>: to take a short cut. Spain says <i>coger un atajo</i>.",
+     "<b>rodear</b>: to go round; <b>dar un rodeo</b>: to take a detour",
+     "<b>hacer una maniobra</b>: to manoeuvre; <b>hacer un adelantamiento</b>: to overtake (in Latin America, usually <i>adelantar</i>)",
+     "<b>atropellar</b>: to run over"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ways of walking and drifting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>de puntillas</b>: on tiptoe",
+     "<b>a (la) pata coja</b>: hopping on one leg, Spain",
+     "<b>al compás de, al ritmo de</b>: in time to (music)",
+     "<b>sin rumbo (fijo)</b>: with nowhere in particular to go, directionless",
+     "<b>ir a la deriva</b>: to drift, for a boat, a life or a project"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se quedó completamente inmóvil al oír el ruido.",
+      "en": "He froze completely still when he heard the noise."
+     },
+     {
+      "x": "El movimiento migratorio hacia las ciudades no ha cesado.",
+      "en": "Migration toward cities has not stopped."
+     },
+     {
+      "x": "El globo se elevó lentamente sobre el valle.",
+      "en": "The balloon slowly rose over the valley."
+     },
+     {
+      "x": "Vagó por la ciudad durante horas sin rumbo fijo.",
+      "en": "He wandered the city for hours with no fixed destination."
+     },
+     {
+      "x": "El edificio se tambaleó durante el terremoto.",
+      "en": "The building swayed unsteadily during the earthquake."
+     },
+     {
+      "x": "Decidieron emprender el viaje sin más demora.",
+      "en": "They decided to set off on the trip without further delay."
+     },
+     {
+      "x": "Los soldados desfilaron por la avenida principal.",
+      "en": "The soldiers marched down the main avenue."
+     },
+     {
+      "x": "El carro frenó en seco para no atropellar al perro.",
+      "en": "The car braked sharply to avoid hitting the dog."
+     },
+     {
+      "x": "Al final tuvo que dar marcha atrás con su decisión.",
+      "en": "In the end he had to backtrack on his decision."
+     },
+     {
+      "x": "Entró de puntillas para no despertar a nadie.",
+      "en": "He tiptoed in so as not to wake anyone."
+     },
+     {
+      "x": "La empresa lleva meses sin rumbo fijo.",
+      "en": "The company has been directionless for months."
+     },
+     {
+      "x": "El tren se puso en marcha con un ligero retraso.",
+      "en": "The train set off with a slight delay."
+     },
+     {
+      "x": "Su estado de ánimo era tan cambiante como el clima.",
+      "en": "His mood was as changeable as the weather."
+     },
+     {
+      "x": "El bebé se durmió mientras lo mecían en la cuna.",
+      "en": "The baby fell asleep while being rocked in the crib."
+     },
+     {
+      "x": "Prefirió atajar por el bosque para llegar antes.",
+      "en": "He chose to take a shortcut through the forest to arrive sooner."
+     },
+     {
+      "x": "La bandera se agitaba con fuerza por el viento.",
+      "en": "The flag was fluttering fiercely in the wind."
+     },
+     {
+      "x": "El barco navegaba a la deriva tras la tormenta.",
+      "en": "The ship drifted after the storm."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "vagar = to wander; desfilar = to parade; mecerse = to rock; tambalearse = to stagger",
+   "ponerse en marcha = to set off; parar en seco = to stop dead",
+   "atajar = to take a short cut; dar un rodeo = to take a detour",
+   "dar marcha atrás = to reverse, to change your mind",
+   "sin rumbo fijo = with nowhere in particular to go"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where is the boat going?",
+      "options": [
+       "Away from Capurganá",
+       "Round Capurganá",
+       "Heading towards Capurganá"
+      ],
+      "answer": 2,
+      "x": "La lancha salió con rumbo a Capurganá.",
+      "why": "Con rumbo a = bound for."
+     },
+     {
+      "q": "What was the sea like?",
+      "options": [
+       "Flat and very calm",
+       "Rough and choppy",
+       "Low, with no waves"
+      ],
+      "answer": 1,
+      "x": "El mar estaba picado y la lancha daba saltos.",
+      "why": "Picado = choppy."
+     },
+     {
+      "q": "What did the captain do?",
+      "options": [
+       "Went back to port",
+       "Changed course",
+       "Stopped dead"
+      ],
+      "answer": 1,
+      "x": "El capitán se desvió para esquivar la tormenta.",
+      "why": "Desviarse = to change course."
+     },
+     {
+      "q": "Where were they walking to?",
+      "options": [
+       "Back to the hotel",
+       "Nowhere in particular",
+       "The far end of the beach"
+      ],
+      "answer": 1,
+      "x": "Caminamos sin rumbo fijo por la playa.",
+      "why": "Sin rumbo fijo = with nowhere in particular to go."
+     },
+     {
+      "q": "Why did she feel sleepy?",
+      "options": [
+       "The hammock was swinging",
+       "The sun was very hot",
+       "She'd slept badly in it"
+      ],
+      "answer": 0,
+      "x": "El vaivén de la hamaca me dio sueño.",
+      "why": "El vaivén = the swaying, to and fro."
+     },
+     {
+      "q": "Did his cousin come?",
+      "options": [
+       "Yes, but he left early",
+       "No, he changed his mind",
+       "Yes, with his whole family"
+      ],
+      "answer": 1,
+      "x": "Al final, mi primo dio marcha atrás y no se vino.",
+      "why": "Dar marcha atrás = to change your mind."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The boat left for Capurganá at eight.",
+      "x": "La lancha salió con rumbo a Capurganá a las ocho.",
+      "alts": [
+       "La lancha salió [con rumbo a|rumbo a|hacia] Capurganá a las ocho."
+      ]
+     },
+     {
+      "en": "The sea was rough.",
+      "x": "El mar estaba picado.",
+      "alts": [
+       "El mar estaba [picado|agitado]."
+      ]
+     },
+     {
+      "en": "The captain changed course.",
+      "x": "El capitán se desvió."
+     },
+     {
+      "en": "We walked with no set course.",
+      "x": "Caminamos sin rumbo fijo."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The plane took off an hour late and headed out to sea in the rain.",
+      "x": "El avión despegó con una hora de retraso y se dirigió hacia el mar bajo la lluvia.",
+      "alts": [
+       "El avión despegó con una hora de [retraso|atraso] y se dirigió hacia el mar bajo la lluvia."
+      ]
+     },
+     {
+      "en": "With every jolt, people screamed. A lady held on to my arm for two hours without letting go.",
+      "x": "Con cada sacudida, la gente gritaba. Una señora se agarró de mi brazo dos horas sin soltarlo.",
+      "alts": [
+       "Con cada sacudida, la gente gritaba. Una señora se agarró de mi brazo (durante) dos horas sin soltarlo."
+      ]
+     },
+     {
+      "en": "The captain changed course to avoid the storm, and we went the long way round behind an island.",
+      "x": "El capitán se desvió para esquivar la tormenta, y dimos un rodeo por detrás de una isla.",
+      "alts": [
+       "El capitán se desvió para [esquivar|evitar] la tormenta, y dimos un rodeo por detrás de una isla."
+      ]
+     },
+     {
+      "en": "When the engine stopped, everything went still; all you could hear was the water against the boat.",
+      "x": "Cuando se apagó el motor, todo quedó en calma; solo se oía el agua contra la lancha."
+     },
+     {
+      "en": "In the village, with no signal, I lost my bearings completely. A boy led me by the arm to the hotel.",
+      "x": "En el pueblo, sin señal, me desorienté por completo. Un niño me llevó del brazo hasta el hotel.",
+      "alts": [
+       "En el pueblo, sin señal, me desorienté [por completo|completamente]. Un niño me llevó del brazo hasta el hotel."
+      ]
+     },
+     {
+      "en": "My cousin was going to come with us, but at the last minute he backed out.",
+      "x": "Mi primo iba a venir con nosotros, pero a última hora dio marcha atrás.",
+      "alts": [
+       "Mi primo iba a venir con nosotros, pero [a última hora|a último momento] dio marcha atrás."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a bumpy journey: where you were going, what the ride was like, and one change of route.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "con rumbo a",
+         "rumbo a",
+         "en dirección a",
+         "hacia",
+         "sin rumbo"
+        ],
+        "label": "where you were going: con rumbo a, sin rumbo fijo"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "sacudida",
+         "vaivén",
+         "picado",
+         "agitad",
+         "saltos",
+         "brincaba",
+         "se movía"
+        ],
+        "label": "the ride: las sacudidas, el vaivén"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "desvi",
+         "dimos un rodeo",
+         "dio un rodeo",
+         "marcha atrás",
+         "nos devolvimos",
+         "se devolvió"
+        ],
+        "label": "a change of route: se desvió, dimos un rodeo"
+       }
+      ],
+      "model": "Salimos en chiva con rumbo a Santa Marta, y la carretera estaba llena de huecos. Con cada sacudida se nos caían las mochilas. Por un derrumbe nos desviamos por Ciénaga y llegamos de noche."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The wheel spins in a circle\": La rueda gira con un movimiento ___.",
+      "options": [
+       "lineal",
+       "pendular",
+       "circular"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"Migration to the cities\": el movimiento ___ hacia las ciudades",
+      "options": [
+       "migratorio",
+       "giratorio",
+       "rítmico"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"She walked around for hours with nowhere to go\": ___ por la ciudad durante horas.",
+      "options": [
+       "Desfiló",
+       "Vagó",
+       "Se zambulló"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You know a shorter way through the park. What do you say?",
+      "options": [
+       "Demos un rodeo por el parque.",
+       "Vamos a la deriva por el parque.",
+       "Atajemos por el parque."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Is the boss sticking to the decision?",
+      "options": [
+       "No, he's changed his mind",
+       "Yes, he's gone ahead with it",
+       "He hasn't decided yet"
+      ],
+      "answer": 0,
+      "x": "El jefe dio marcha atrás con la decisión.",
+      "why": "Dar marcha atrás = to change your mind."
+     },
+     {
+      "q": "The road is closed, so you have to go the long way. What do you say?",
+      "options": [
+       "Tenemos que tomar un atajo.",
+       "Tenemos que dar un rodeo.",
+       "Tenemos que frenar en seco."
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "El mar estaba muy ___ esa tarde, con olas grandes. (movimiento constante, agitación)",
+      "x": "agitado"
+     },
+     {
+      "q": "El edificio se ___ peligrosamente durante el terremoto. (inestabilidad, riesgo de caer)",
+      "x": "tambaleó"
+     },
+     {
+      "q": "El carro ___ en seco para evitar el choque. (detención brusca e inmediata)",
+      "x": "frenó",
+      "alts": [
+       "paró"
+      ]
+     }
+    ]
+   }
+  ],
+  "te": "Movimiento en C1: nombrarlo, decirlo, y las locuciones",
+  "_test": [
+   [
+    "Where is the boat going?|Away from Capurganá|Round Capurganá|Heading towards Capurganá",
+    {
+     "q": "Where is the boat going?",
+     "options": [
+      "Away from Capurganá",
+      "Round Capurganá",
+      "Heading towards Capurganá"
+     ],
+     "answer": 2,
+     "x": "La lancha salió con rumbo a Capurganá.",
+     "why": "Con rumbo a = bound for."
+    }
+   ],
+   [
+    "What was the sea like?|Flat and very calm|Rough and choppy|Low, with no waves",
+    {
+     "q": "What was the sea like?",
+     "options": [
+      "Flat and very calm",
+      "Rough and choppy",
+      "Low, with no waves"
+     ],
+     "answer": 1,
+     "x": "El mar estaba picado y la lancha daba saltos.",
+     "why": "Picado = choppy."
+    }
+   ],
+   [
+    "What did the captain do?|Went back to port|Changed course|Stopped dead",
+    {
+     "q": "What did the captain do?",
+     "options": [
+      "Went back to port",
+      "Changed course",
+      "Stopped dead"
+     ],
+     "answer": 1,
+     "x": "El capitán se desvió para esquivar la tormenta.",
+     "why": "Desviarse = to change course."
+    }
+   ],
+   [
+    "How did they walk?|Straight back to the hotel|As fast as they possibly could|With no particular aim",
+    {
+     "q": "Where were they walking to?",
+     "options": [
+      "Back to the hotel",
+      "Nowhere in particular",
+      "The far end of the beach"
+     ],
+     "answer": 1,
+     "x": "Caminamos sin rumbo fijo por la playa.",
+     "why": "Sin rumbo fijo = with nowhere in particular to go."
+    }
+   ],
+   [
+    "What does vaivén describe?|Rocking to and fro|One sudden jolt|Complete stillness",
+    {
+     "q": "Why did she feel sleepy?",
+     "options": [
+      "The hammock was swinging",
+      "The sun was very hot",
+      "She'd slept badly in it"
+     ],
+     "answer": 0,
+     "x": "El vaivén de la hamaca me dio sueño.",
+     "why": "El vaivén = the swaying, to and fro."
+    }
+   ],
+   [
+    "What did he do with the plan?|Backed out of it|Reversed the car|Went ahead with it",
+    {
+     "q": "Did his cousin come?",
+     "options": [
+      "Yes, but he left early",
+      "No, he changed his mind",
+      "Yes, with his whole family"
+     ],
+     "answer": 1,
+     "x": "Al final, mi primo dio marcha atrás y no se vino.",
+     "why": "Dar marcha atrás = to change your mind."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a bumpy journey: where you were going, what the ride was like, and one change of route.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "con rumbo a",
+        "rumbo a",
+        "en dirección a",
+        "hacia",
+        "sin rumbo"
+       ],
+       "label": "where you were going: con rumbo a, sin rumbo fijo"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "sacudida",
+        "vaivén",
+        "picado",
+        "agitad",
+        "saltos",
+        "brincaba",
+        "se movía"
+       ],
+       "label": "the ride: las sacudidas, el vaivén"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "desvi",
+        "dimos un rodeo",
+        "dio un rodeo",
+        "marcha atrás",
+        "nos devolvimos",
+        "se devolvió"
+       ],
+       "label": "a change of route: se desvió, dimos un rodeo"
+      }
+     ],
+     "model": "Salimos en chiva con rumbo a Santa Marta, y la carretera estaba llena de huecos. Con cada sacudida se nos caían las mochilas. Por un derrumbe nos desviamos por Ciénaga y llegamos de noche."
+    }
+   ],
+   [
+    "¿Qué describe un adjetivo como \"pendular\" o \"circular\"?|La velocidad del movimiento|La forma de la trayectoria|La intensidad del sonido",
+    {
+     "q": "\"The wheel spins in a circle\": La rueda gira con un movimiento ___.",
+     "options": [
+      "lineal",
+      "pendular",
+      "circular"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿A qué se aplica \"movimiento migratorio\"?|A cualquier desplazamiento breve|Al desplazamiento de población entre regiones/países|Solo al movimiento de animales",
+    {
+     "q": "\"Migration to the cities\": el movimiento ___ hacia las ciudades",
+     "options": [
+      "migratorio",
+      "giratorio",
+      "rítmico"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué implica \"vagar\" que no implica \"caminar\"?|Rapidez|Ausencia de rumbo o propósito|Movimiento en grupo",
+    {
+     "q": "\"She walked around for hours with nowhere to go\": ___ por la ciudad durante horas.",
+     "options": [
+      "Desfiló",
+      "Vagó",
+      "Se zambulló"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"rodear\" y \"atajar\"?|Ninguna, son sinónimos|Rodear alarga el camino; atajar lo acorta|Atajar siempre implica peligro",
+    {
+     "q": "You know a shorter way through the park. What do you say?",
+     "options": [
+      "Demos un rodeo por el parque.",
+      "Vamos a la deriva por el parque.",
+      "Atajemos por el parque."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "\"Dar marcha atrás con la decisión\" significa...|Conducir hacia atrás literalmente|Cambiar de decisión, retractarse|Acelerar",
+    {
+     "q": "Is the boss sticking to the decision?",
+     "options": [
+      "No, he's changed his mind",
+      "Yes, he's gone ahead with it",
+      "He hasn't decided yet"
+     ],
+     "answer": 0,
+     "x": "El jefe dio marcha atrás con la decisión.",
+     "why": "Dar marcha atrás = to change your mind."
+    }
+   ],
+   [
+    "¿Qué diferencia hay entre \"coger un atajo\" y \"dar un rodeo\"?|Ninguna|El atajo acorta el camino; el rodeo lo alarga|El rodeo siempre es más rápido",
+    {
+     "q": "The road is closed, so you have to go the long way. What do you say?",
+     "options": [
+      "Tenemos que tomar un atajo.",
+      "Tenemos que dar un rodeo.",
+      "Tenemos que frenar en seco."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-orientacion-direccion-c1": {
+  "id": "nt-orientacion-direccion-c1",
+  "title": "Heading somewhere or drifting aimlessly",
+  "canDo": "say where something is heading or which way it faces: con rumbo a, orientado al sur",
+  "intro": "Words and phrases for routes, for heading somewhere, and for which way a place faces.",
+  "words": [
+   {
+    "x": "con rumbo a",
+    "en": "bound for"
+   },
+   {
+    "x": "sin rumbo fijo",
+    "en": "with no set course"
+   },
+   {
+    "x": "despegar",
+    "en": "to take off"
+   },
+   {
+    "x": "orientarse",
+    "en": "to get your bearings"
+   },
+   {
+    "x": "en dirección a",
+    "en": "heading towards"
+   },
+   {
+    "x": "desviarse",
+    "en": "to veer off"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Routes and lanes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la trayectoria</b>: the path, the trajectory",
+     "<b>la travesía</b>: a crossing, a long journey",
+     "<b>el carril derecho</b>: the right-hand lane; <b>el carril contrario</b>: the oncoming lane",
+     "<b>el carril bici</b>: the cycle lane (in Colombia, <i>la ciclorruta</i>)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Heading somewhere"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>encaminarse a, hacia</b>: to head for",
+     "<b>apuntar a, hacia</b>: to point at, towards",
+     "<b>indicar</b>: to show (the way)",
+     "<b>en dirección a</b>: towards",
+     "<b>con rumbo a</b>: bound for. <i>Con rumbo a Marte</i> (bound for Mars)",
+     "<b>sin rumbo fijo</b>: with nowhere in particular to go. Also for a life or a project: directionless.",
+     "<b>desviarse</b>: to veer off, to turn off",
+     "<b>despegar</b>: to take off",
+     "<b>más allá (de)</b>: beyond"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Which way it faces"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>estar orientado a, hacia</b>: to face. <i>La habitación está orientada al sur.</i> (The room faces south.)",
+     "<b>ponerse mirando al norte, al frente</b>: to turn to face north, to face forward",
+     "<b>orientarse</b>: to get your bearings; <b>desorientarse</b>: to lose your bearings"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sending things"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>remitir, expedir</b>: to send, to dispatch (letters, goods), formal. The everyday verb is <i>enviar</i> or <i>mandar</i>.",
+     "<b>facturar</b>: to check in (luggage), Spain. Latin America says <i>despachar</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El avión despegó con rumbo a Buenos Aires.",
+      "en": "The plane took off bound for Buenos Aires."
+     },
+     {
+      "x": "El proyecto lleva meses sin rumbo fijo.",
+      "en": "The project has been directionless for months."
+     },
+     {
+      "x": "Circulaba por el carril contrario sin darse cuenta.",
+      "en": "He was driving in the oncoming lane without realizing it."
+     },
+     {
+      "x": "Se encaminó hacia la salida sin decir nada.",
+      "en": "He headed toward the exit without saying a word."
+     },
+     {
+      "x": "La trayectoria del cohete se desvió ligeramente.",
+      "en": "The rocket's trajectory deviated slightly."
+     },
+     {
+      "x": "La casa está orientada al este, así que recibe el sol de la mañana.",
+      "en": "The house faces east, so it gets the morning sun."
+     },
+     {
+      "x": "Se desorientó por completo en el laberinto.",
+      "en": "He got completely disoriented in the maze."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "con rumbo a = bound for",
+   "sin rumbo fijo = with nowhere in particular to go, directionless",
+   "encaminarse a = to head for; apuntar a = to point at",
+   "estar orientado a = to face: La habitación está orientada al sur."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "How is the project going?",
+      "options": [
+       "It's finished ahead of time",
+       "It's going in no clear direction",
+       "It has a clear goal at last"
+      ],
+      "answer": 1,
+      "x": "El proyecto lleva meses sin rumbo fijo.",
+      "why": "Sin rumbo fijo = directionless."
+     },
+     {
+      "q": "\"The flat faces south\": which one?",
+      "options": [
+       "El apartamento va con rumbo al sur.",
+       "El apartamento se encamina al sur.",
+       "El apartamento está orientado al sur."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Orientación y dirección en C1: \"con rumbo a\" y \"sin rumbo fijo\"",
+  "_test": [
+   [
+    "\"Sin rumbo fijo\" puede aplicarse a...|Solo a barcos y aviones|Tanto a movimientos físicos como a proyectos o vidas|Solo a personas",
+    {
+     "q": "How is the project going?",
+     "options": [
+      "It's finished ahead of time",
+      "It's going in no clear direction",
+      "It has a clear goal at last"
+     ],
+     "answer": 1,
+     "x": "El proyecto lleva meses sin rumbo fijo.",
+     "why": "Sin rumbo fijo = directionless."
+    }
+   ],
+   [
+    "\"El apartamento está orientado al sur.\" ¿Implica movimiento?|Sí, se mueve hacia el sur|No, describe una posición fija|Solo en sentido figurado",
+    {
+     "q": "\"The flat faces south\": which one?",
+     "options": [
+      "El apartamento va con rumbo al sur.",
+      "El apartamento se encamina al sur.",
+      "El apartamento está orientado al sur."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "nt-orden-c1": {
+  "id": "nt-orden-c1",
+  "title": "Sequences, rankings and orders of priority",
+  "canDo": "say what order things go in: por orden de llegada, de mayor a menor",
+  "intro": "Words and phrases for putting things in order, saying whose turn it is and how things are ranked.",
+  "words": [
+   {
+    "x": "por orden de prioridad",
+    "en": "in order of priority"
+   },
+   {
+    "x": "el penúltimo",
+    "en": "the second to last"
+   },
+   {
+    "x": "la secuencia",
+    "en": "the sequence"
+   },
+   {
+    "x": "sucesivamente",
+    "en": "successively"
+   },
+   {
+    "x": "por orden de lista",
+    "en": "in list order"
+   },
+   {
+    "x": "alfabéticamente",
+    "en": "alphabetically"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Series"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la serie</b>: the series. <i>Una serie de nombres</i> (a series of names)",
+     "<b>la secuencia</b>: the sequence, in an order that makes sense. <i>Una secuencia de imágenes</i> (a sequence of images)",
+     "<b>la sucesión</b>: the succession, one after another. <i>Una sucesión de datos</i> (a succession of facts and figures)",
+     "<b>secuenciar</b>: to put in sequence",
+     "<b>sucesivamente</b>: one after another; <b>y así sucesivamente</b>: and so on"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Your place in the line"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>el penúltimo</b>: the second to last",
+     "<b>el antepenúltimo</b>: the third to last",
+     "<b>estar, ir, venir delante / detrás</b>: to be, go, come in front / behind. <i>Elisa va detrás de mí.</i> (Elisa is behind me.)",
+     "<b>antes / después</b>: before / after. <i>¿Quién está antes?</i> (Who's before me?)",
+     "<b>¿Quién sigue?</b>: Who's next?",
+     "<b>en fila, en línea</b>: in a line; <b>en columna</b>: in a column; <b>en zigzag</b>: in a zigzag; <b>en orden</b>: in order. With <i>estar, poner, colocar</i>: <i>Consiguió que los niños se pusieran en fila.</i> (He got the children to line up.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How it is ordered"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>de mayor a menor</b>: from largest to smallest; <b>de menor a mayor</b>: from smallest to largest",
+     "<b>por orden de llegada</b>: in order of arrival, first come, first served",
+     "<b>por orden de altura, de importancia, de prioridad</b>: by height, in order of importance, of priority",
+     "<b>por orden de lista</b>: in list order",
+     "<b>alfabéticamente</b>: alphabetically",
+     "<b>tener prioridad</b>: to have priority"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Los candidatos se presentaron por orden de lista.",
+      "en": "The candidates presented themselves in list order."
+     },
+     {
+      "x": "Es el penúltimo capítulo del libro.",
+      "en": "It's the second-to-last chapter of the book."
+     },
+     {
+      "x": "Ordenaron los resultados de mayor a menor.",
+      "en": "They sorted the results from highest to lowest."
+     },
+     {
+      "x": "Los premios se anunciaron por orden de importancia.",
+      "en": "The awards were announced in order of importance."
+     },
+     {
+      "x": "Fue la antepenúltima persona en hablar.",
+      "en": "He was the third-to-last person to speak."
+     },
+     {
+      "x": "Los soldados marchaban en columna perfecta.",
+      "en": "The soldiers marched in perfect column."
+     },
+     {
+      "x": "Se presentaron uno tras otro, sucesivamente.",
+      "en": "They came forward one after another, in succession."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "el penúltimo = second to last; el antepenúltimo = third to last",
+   "por orden de + noun: por orden de llegada, por orden de importancia",
+   "de mayor a menor = from largest to smallest",
+   "y así sucesivamente = and so on",
+   "ponerse en fila = to line up"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who is served first?",
+      "options": [
+       "Whoever arrived first",
+       "Whoever needs it most",
+       "Whoever has a ticket"
+      ],
+      "answer": 0,
+      "x": "Atendemos por orden de llegada.",
+      "why": "Por orden de llegada = first come, first served."
+     },
+     {
+      "q": "Where is he on the list?",
+      "options": [
+       "At the very top",
+       "Right in the middle",
+       "One before the last"
+      ],
+      "answer": 2,
+      "x": "Mi nombre es el penúltimo de la lista.",
+      "why": "Penúltimo = second to last."
+     },
+     {
+      "q": "Who goes second?",
+      "options": [
+       "Families with children",
+       "Whoever is left",
+       "Older people"
+      ],
+      "answer": 2,
+      "x": "Primero las familias con niños, después los mayores, y así sucesivamente.",
+      "why": "Los mayores = older people. Y así sucesivamente = and so on."
+     },
+     {
+      "q": "What is she asking?",
+      "options": [
+       "Who is next in the queue",
+       "Who has just left",
+       "Who wants silence"
+      ],
+      "answer": 0,
+      "x": "¿Quién sigue? Pase, señora.",
+      "why": "¿Quién sigue? = Who's next?"
+     },
+     {
+      "q": "How are the donations sorted?",
+      "options": [
+       "Smallest first",
+       "Largest first",
+       "By date"
+      ],
+      "answer": 1,
+      "x": "Ordenamos las donaciones de mayor a menor.",
+      "why": "De mayor a menor = from largest to smallest."
+     },
+     {
+      "q": "What do you do first?",
+      "options": [
+       "Register it",
+       "Hand it over",
+       "It doesn't matter"
+      ],
+      "answer": 0,
+      "x": "La secuencia de pasos es importante: primero se registra, después se entrega.",
+      "why": "Primero se registra = first you register it."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "We serve in order of arrival.",
+      "x": "Atendemos por orden de llegada."
+     },
+     {
+      "en": "I'm second to last.",
+      "x": "Soy el penúltimo.",
+      "alts": [
+       "Soy [el penúltimo|la penúltima]."
+      ]
+     },
+     {
+      "en": "First the children, then the elderly, and so on.",
+      "x": "Primero los niños, después los mayores, y así sucesivamente.",
+      "alts": [
+       "Primero los niños, [después|luego] los mayores, y así sucesivamente."
+      ]
+     },
+     {
+      "en": "Who's next?",
+      "x": "¿Quién sigue?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Families start queueing at six, although we don't open until eight.",
+      "x": "Las familias empiezan a hacer fila desde las seis, aunque no abrimos hasta las ocho."
+     },
+     {
+      "en": "We serve in order of arrival. Even so, older people and pregnant women always have priority.",
+      "x": "Atendemos por orden de llegada. Aun así, las personas mayores y las embarazadas siempre tienen prioridad."
+     },
+     {
+      "en": "The volunteers are on the list in alphabetical order, but we call them in order of experience.",
+      "x": "Los voluntarios están en la lista por orden alfabético, pero los llamamos por orden de experiencia."
+     },
+     {
+      "en": "The second to last in the queue is the gentleman in the wheelchair; let him go first.",
+      "x": "El penúltimo de la fila es el señor de la silla de ruedas; déjenlo pasar primero.",
+      "alts": [
+       "El penúltimo de la fila es el señor de la silla de ruedas; [déjenlo|déjelo] pasar primero."
+      ]
+     },
+     {
+      "en": "We sort the donations from largest to smallest. The rice goes first, then the beans, and so on.",
+      "x": "Ordenamos las donaciones de mayor a menor. Primero va el arroz, después el fríjol, y así sucesivamente.",
+      "alts": [
+       "Ordenamos las donaciones de mayor a menor. Primero va el arroz, [después|luego] el fríjol, y así sucesivamente."
+      ]
+     },
+     {
+      "en": "The sequence of steps matters: first you sign up, and then you receive the parcel.",
+      "x": "La secuencia de pasos importa: primero se inscribe y después recibe el mercado."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "How are things put in order somewhere you know: a queue, a list, the holidays at work? Say how, who goes first, and who is near the end.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "por orden de",
+         "orden alfabético",
+         "de mayor a menor",
+         "de menor a mayor"
+        ],
+        "label": "how: por orden de llegada, de mayor a menor"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "penúltim",
+         "antepenúltim",
+         "y así sucesivamente",
+         "último",
+         "última"
+        ],
+        "label": "near the end: el penúltimo, y así sucesivamente"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "prioridad",
+         "pasan primero",
+         "pasa primero",
+         "excepto",
+         "salvo"
+        ],
+        "label": "who goes first: tienen prioridad"
+       }
+      ],
+      "model": "En mi oficina las vacaciones se reparten por orden de antigüedad. Los que tienen hijos pequeños tienen prioridad en diciembre. Yo, que llegué hace un año, soy la penúltima de la lista."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "There are ten people in the queue and you are the eighth. What are you?",
+      "options": [
+       "el último",
+       "el penúltimo",
+       "el antepenúltimo"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "\"First the youngest, then the next, and so on\": Primero el menor, luego el siguiente, y así ___.",
+      "options": [
+       "sucesivamente",
+       "alfabéticamente",
+       "en fila"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Orden en C1: series, secuencias y \"por orden de prioridad\"",
+  "_test": [
+   [
+    "Who is served first?|Whoever arrived first|Whoever needs it most|Whoever has a ticket",
+    {
+     "q": "Who is served first?",
+     "options": [
+      "Whoever arrived first",
+      "Whoever needs it most",
+      "Whoever has a ticket"
+     ],
+     "answer": 0,
+     "x": "Atendemos por orden de llegada.",
+     "why": "Por orden de llegada = first come, first served."
+    }
+   ],
+   [
+    "Where is he on the list?|At the very top|Right in the middle|One before the last",
+    {
+     "q": "Where is he on the list?",
+     "options": [
+      "At the very top",
+      "Right in the middle",
+      "One before the last"
+     ],
+     "answer": 2,
+     "x": "Mi nombre es el penúltimo de la lista.",
+     "why": "Penúltimo = second to last."
+    }
+   ],
+   [
+    "How are the parcels organised?|Entirely at random, as they come in|By size, the biggest ones first|In a series that goes on",
+    {
+     "q": "Who goes second?",
+     "options": [
+      "Families with children",
+      "Whoever is left",
+      "Older people"
+     ],
+     "answer": 2,
+     "x": "Primero las familias con niños, después los mayores, y así sucesivamente.",
+     "why": "Los mayores = older people. Y así sucesivamente = and so on."
+    }
+   ],
+   [
+    "What is she asking?|Who is next in the queue|Who has just left|Who wants silence",
+    {
+     "q": "What is she asking?",
+     "options": [
+      "Who is next in the queue",
+      "Who has just left",
+      "Who wants silence"
+     ],
+     "answer": 0,
+     "x": "¿Quién sigue? Pase, señora.",
+     "why": "¿Quién sigue? = Who's next?"
+    }
+   ],
+   [
+    "How are the donations ordered?|Smallest first|The largest first|By date",
+    {
+     "q": "How are the donations sorted?",
+     "options": [
+      "Smallest first",
+      "Largest first",
+      "By date"
+     ],
+     "answer": 1,
+     "x": "Ordenamos las donaciones de mayor a menor.",
+     "why": "De mayor a menor = from largest to smallest."
+    }
+   ],
+   [
+    "What does secuencia add?|A random group of things|An order that makes real sense|A list of everyone's names",
+    {
+     "q": "What do you do first?",
+     "options": [
+      "Register it",
+      "Hand it over",
+      "It doesn't matter"
+     ],
+     "answer": 0,
+     "x": "La secuencia de pasos es importante: primero se registra, después se entrega.",
+     "why": "Primero se registra = first you register it."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "How are things put in order somewhere you know: a queue, a list, the holidays at work? Say how, who goes first, and who is near the end.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "por orden de",
+        "orden alfabético",
+        "de mayor a menor",
+        "de menor a mayor"
+       ],
+       "label": "how: por orden de llegada, de mayor a menor"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "penúltim",
+        "antepenúltim",
+        "y así sucesivamente",
+        "último",
+        "última"
+       ],
+       "label": "near the end: el penúltimo, y así sucesivamente"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "prioridad",
+        "pasan primero",
+        "pasa primero",
+        "excepto",
+        "salvo"
+       ],
+       "label": "who goes first: tienen prioridad"
+      }
+     ],
+     "model": "En mi oficina las vacaciones se reparten por orden de antigüedad. Los que tienen hijos pequeños tienen prioridad en diciembre. Yo, que llegué hace un año, soy la penúltima de la lista."
+    }
+   ],
+   [
+    "¿Qué posición ocupa \"antepenúltimo\"?|La última|La segunda por el final|La tercera por el final",
+    {
+     "q": "There are ten people in the queue and you are the eighth. What are you?",
+     "options": [
+      "el último",
+      "el penúltimo",
+      "el antepenúltimo"
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Qué diferencia \"secuencia\" de \"serie\"?|Ninguna|La secuencia implica un orden con lógica interna|La serie es siempre más larga",
+    {
+     "q": "\"First the youngest, then the next, and so on\": Primero el menor, luego el siguiente, y así ___.",
+     "options": [
+      "sucesivamente",
+      "alfabéticamente",
+      "en fila"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-origen-c1": {
+  "id": "nt-origen-c1",
+  "title": "Origins: seeds, roots and causes",
+  "canDo": "say where something comes from and how it started: originario de, remontarse a, la raíz",
+  "intro": "Verbs and phrases for where something comes from, how far back it goes and what caused it.",
+  "words": [
+   {
+    "x": "la semilla",
+    "en": "the seed (figurative origin)"
+   },
+   {
+    "x": "la raíz",
+    "en": "the root"
+   },
+   {
+    "x": "originario de",
+    "en": "originating from"
+   },
+   {
+    "x": "provenir de",
+    "en": "to stem from"
+   },
+   {
+    "x": "remontarse a",
+    "en": "to date back to"
+   },
+   {
+    "x": "la ruptura",
+    "en": "the break-up"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Where and when"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>ser originario de</b>: to come from, for people, plants, animals and customs. <i>Esta especie es originaria de Asia Central.</i> (This species comes from Central Asia.)",
+     "<b>provenir de</b>: to come from, to stem from",
+     "<b>remontarse a</b>: to go back to, to date back to"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Causes and beginnings"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>la semilla de</b>: the seed of. <i>La semilla del odio</i> (the seed of hatred)",
+     "<b>tener su raíz (sus raíces) en</b>: to have its roots in. <i>El alcoholismo puede tener su raíz en conflictos emocionales ocultos.</i> (Alcoholism can have its roots in hidden emotional conflicts.)",
+     "<b>surgir de</b>: to arise from; <b>partir de</b>: to start from. <i>Esta interpretación parte de un prejuicio muy generalizado.</i> (This interpretation starts from a very common prejudice.)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Dealing with the cause"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>de raíz</b>: at the root, completely",
+     "<b>cortar de raíz</b>: to put a complete stop to. <i>Las autoridades deben hacer un esfuerzo para cortar de raíz el problema de la marginación.</i> (The authorities must make an effort to put a complete stop to the problem of exclusion.)",
+     "<b>atajar de raíz</b>: to tackle at the root"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Aquella discusión fue la semilla de su ruptura.",
+      "en": "That argument was the seed of their breakup."
+     },
+     {
+      "x": "Esta costumbre es originaria del norte del país.",
+      "en": "This custom originates from the north of the country."
+     },
+     {
+      "x": "El conflicto tiene su raíz en un viejo reparto de tierras.",
+      "en": "The conflict has its roots in an old land distribution."
+     },
+     {
+      "x": "Hay que atajar el problema de raíz, no solo maquillarlo.",
+      "en": "The problem needs to be tackled at its root, not just papered over."
+     },
+     {
+      "x": "El malestar social tiene su raíz en la desigualdad económica.",
+      "en": "The social unrest has its roots in economic inequality."
+     },
+     {
+      "x": "Esta receta es originaria de la cocina mediterránea.",
+      "en": "This recipe originates from Mediterranean cuisine."
+     },
+     {
+      "x": "Aquel comentario fue la semilla de una larga amistad.",
+      "en": "That comment was the seed of a long friendship."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "ser originario de = to come from (a place)",
+   "remontarse a = to date back to",
+   "tener su raíz en = to have its roots in",
+   "cortar de raíz = to put a complete stop to",
+   "surgir de = to arise from; partir de = to start from"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "How old are the Carnival's roots?",
+      "options": [
+       "Only a few decades old",
+       "Brand new",
+       "Centuries old"
+      ],
+      "answer": 2,
+      "x": "El Carnaval tiene sus raíces en la época colonial.",
+      "why": "Tiene sus raíces en = it has its roots in."
+     },
+     {
+      "q": "Where is cumbia from?",
+      "options": [
+       "The Andean mountains",
+       "Colombia's Caribbean coast",
+       "Southern Spain"
+      ],
+      "answer": 1,
+      "x": "La cumbia es originaria de la costa Caribe.",
+      "why": "Ser originario de = to come from."
+     },
+     {
+      "q": "When did the feud start?",
+      "options": [
+       "Only last Christmas",
+       "Nobody has any idea",
+       "At a 1998 wedding"
+      ],
+      "answer": 2,
+      "x": "La pelea de mis tías se remonta a un matrimonio de 1998.",
+      "why": "Se remonta a = it dates back to. Matrimonio is also wedding in Colombia."
+     },
+     {
+      "q": "What does she want to do about the problem?",
+      "options": [
+       "Put a complete stop to it",
+       "Talk about it later",
+       "Treat only the symptoms"
+      ],
+      "answer": 0,
+      "x": "Hay que cortar el problema de raíz, no solo los síntomas.",
+      "why": "Cortar de raíz = to put a complete stop to."
+     },
+     {
+      "q": "How did the quarrel start?",
+      "options": [
+       "With a wedding",
+       "With a remark",
+       "With an old debt"
+      ],
+      "answer": 1,
+      "x": "Ese comentario fue la semilla de una pelea de veinte años.",
+      "why": "La semilla = the seed. Ese comentario = that remark."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "The Carnival has its roots in colonial times.",
+      "x": "El Carnaval tiene sus raíces en la época colonial."
+     },
+     {
+      "en": "Cumbia comes from the Caribbean coast.",
+      "x": "La cumbia es originaria de la costa Caribe.",
+      "alts": [
+       "La cumbia [es originaria de|proviene de|viene de] la costa Caribe."
+      ]
+     },
+     {
+      "en": "The feud dates back to 1998.",
+      "x": "La pelea se remonta a 1998.",
+      "alts": [
+       "La pelea se remonta a 1998.",
+       "La pelea viene de 1998."
+      ]
+     },
+     {
+      "en": "We have to cut it off at the root.",
+      "x": "Hay que cortarlo de raíz.",
+      "alts": [
+       "[Hay que|Tenemos que] cortarlo de raíz."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The marimonda, one of the Carnival's best-known costumes, arose as a mockery of the powerful.",
+      "x": "La marimonda, uno de los disfraces más conocidos del Carnaval, surgió como una burla a los poderosos."
+     },
+     {
+      "en": "Many of its dances come from African and Indigenous traditions. Others come from Spain, and they all mixed on the coast.",
+      "x": "Muchas de sus danzas provienen de tradiciones africanas e indígenas. Otras vienen de España, y todas se mezclaron en la costa.",
+      "alts": [
+       "Muchas de sus danzas [provienen|vienen] de tradiciones africanas e indígenas. Otras [vienen|provienen] de España, y todas se mezclaron en la costa."
+      ]
+     },
+     {
+      "en": "My grandfather comes from a family of musicians, and that's where my passion for the accordion comes from.",
+      "x": "Mi abuelo viene de una familia de músicos, y de ahí viene mi pasión por el acordeón.",
+      "alts": [
+       "Mi abuelo [viene|proviene] de una familia de músicos, y de ahí viene mi pasión por el acordeón."
+      ]
+     },
+     {
+      "en": "My aunts' feud dates back to a wedding in 1998. Nobody remembers why it started, but nobody forgets it either.",
+      "x": "La pelea de mis tías se remonta a un matrimonio de 1998. Nadie recuerda por qué empezó, pero nadie la olvida.",
+      "alts": [
+       "La pelea de mis tías se remonta a un matrimonio de 1998. Nadie [recuerda|se acuerda de] por qué empezó, pero nadie la olvida."
+      ]
+     },
+     {
+      "en": "That comment was the seed of a twenty-year fight, although at the time it seemed harmless.",
+      "x": "Ese comentario fue la semilla de una pelea de veinte años, aunque en su momento pareció inocente.",
+      "alts": [
+       "Ese comentario fue la semilla de una pelea de veinte años, aunque en su momento [pareció|parecía] inocente."
+      ]
+     },
+     {
+      "en": "The root of the problem isn't the money, it's the pride; if we don't cut it off at the root, it will come back.",
+      "x": "La raíz del problema no es la plata, es el orgullo; si no lo cortamos de raíz, volverá.",
+      "alts": [
+       "La raíz del problema no es la plata, es el orgullo; si no lo cortamos de raíz, [volverá|va a volver]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Where does a tradition, a dish or a family quarrel come from? Say where it is from, how far back it goes, and how it started.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "originari",
+         "proviene de",
+         "provienen de",
+         "procede de",
+         "viene de",
+         "vienen de",
+         "surgió"
+        ],
+        "label": "where it comes from: es originario de, proviene de"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "se remonta",
+         "se remontan"
+        ],
+        "label": "how far back: se remonta a"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "raíz",
+         "raíces",
+         "semilla"
+        ],
+        "label": "how it started: tiene sus raíces en, la semilla de"
+       }
+      ],
+      "model": "El ajiaco es originario de Bogotá, aunque cada familia lo hace a su manera. Según mi abuela, la receta se remonta a la época colonial. Sus raíces están en los guisos indígenas de papa y en las guascas de la sabana."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You want to put a complete stop to a problem. What do you say?",
+      "options": [
+       "Hay que partir de él.",
+       "Hay que cortarlo de raíz.",
+       "Hay que remontarse a él."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Potatoes come from the Andes\": La papa es ___ de los Andes.",
+      "options": [
+       "originaria",
+       "la semilla",
+       "la raíz"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Origen en C1: la \"semilla\" y la \"raíz\" de las cosas",
+  "_test": [
+   [
+    "How old are the Carnival's roots?|Only a few decades old|Brand new|Centuries old",
+    {
+     "q": "How old are the Carnival's roots?",
+     "options": [
+      "Only a few decades old",
+      "Brand new",
+      "Centuries old"
+     ],
+     "answer": 2,
+     "x": "El Carnaval tiene sus raíces en la época colonial.",
+     "why": "Tiene sus raíces en = it has its roots in."
+    }
+   ],
+   [
+    "Where is cumbia from?|The Andean mountains|Colombia's Caribbean coast|Southern Spain",
+    {
+     "q": "Where is cumbia from?",
+     "options": [
+      "The Andean mountains",
+      "Colombia's Caribbean coast",
+      "Southern Spain"
+     ],
+     "answer": 1,
+     "x": "La cumbia es originaria de la costa Caribe.",
+     "why": "Ser originario de = to come from."
+    }
+   ],
+   [
+    "When did the feud start?|Only last Christmas|Nobody has any idea|At a 1998 wedding",
+    {
+     "q": "When did the feud start?",
+     "options": [
+      "Only last Christmas",
+      "Nobody has any idea",
+      "At a 1998 wedding"
+     ],
+     "answer": 2,
+     "x": "La pelea de mis tías se remonta a un matrimonio de 1998.",
+     "why": "Se remonta a = it dates back to. Matrimonio is also wedding in Colombia."
+    }
+   ],
+   [
+    "What does she want to do?|End it at its cause|Talk about it later|Hide it for now",
+    {
+     "q": "What does she want to do about the problem?",
+     "options": [
+      "Put a complete stop to it",
+      "Talk about it later",
+      "Treat only the symptoms"
+     ],
+     "answer": 0,
+     "x": "Hay que cortar el problema de raíz, no solo los síntomas.",
+     "why": "Cortar de raíz = to put a complete stop to."
+    }
+   ],
+   [
+    "What does la semilla mean here?|The small start of it|The final insult of all|The end of the whole thing",
+    {
+     "q": "How did the quarrel start?",
+     "options": [
+      "With a wedding",
+      "With a remark",
+      "With an old debt"
+     ],
+     "answer": 1,
+     "x": "Ese comentario fue la semilla de una pelea de veinte años.",
+     "why": "La semilla = the seed. Ese comentario = that remark."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Where does a tradition, a dish or a family quarrel come from? Say where it is from, how far back it goes, and how it started.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "originari",
+        "proviene de",
+        "provienen de",
+        "procede de",
+        "viene de",
+        "vienen de",
+        "surgió"
+       ],
+       "label": "where it comes from: es originario de, proviene de"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "se remonta",
+        "se remontan"
+       ],
+       "label": "how far back: se remonta a"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "raíz",
+        "raíces",
+        "semilla"
+       ],
+       "label": "how it started: tiene sus raíces en, la semilla de"
+      }
+     ],
+     "model": "El ajiaco es originario de Bogotá, aunque cada familia lo hace a su manera. Según mi abuela, la receta se remonta a la época colonial. Sus raíces están en los guisos indígenas de papa y en las guascas de la sabana."
+    }
+   ],
+   [
+    "\"Cortar el problema de raíz\" implica...|Atacar solo el síntoma|Atacar la causa profunda|Ignorar el problema",
+    {
+     "q": "You want to put a complete stop to a problem. What do you say?",
+     "options": [
+      "Hay que partir de él.",
+      "Hay que cortarlo de raíz.",
+      "Hay que remontarse a él."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Ser originario de\" se aplica a...|Una causa abstracta|El lugar de procedencia|Un síntoma",
+    {
+     "q": "\"Potatoes come from the Andes\": La papa es ___ de los Andes.",
+     "options": [
+      "originaria",
+      "la semilla",
+      "la raíz"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Place and movement",
+  "goal": "I can describe where things are and how they move with precise words and idioms.",
+  "canDo": [
+   "say something is found, missing or within reach",
+   "describe posture and things that are tilted or crooked",
+   "talk about distance and speed",
+   "describe ways of moving",
+   "talk about order, origins and causes"
+  ]
+ }
+}

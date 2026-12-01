@@ -1,0 +1,1246 @@
+{
+ "preterite-imperfect": {
+  "id": "preterite-imperfect",
+  "title": "Preterite or imperfect: choosing the past",
+  "canDo": "choose between the preterite and the imperfect",
+  "intro": "Use the preterite for what happened (Ayer comí paella, Yesterday I ate paella) and the imperfect for what was happening, what used to happen and what things were like.",
+  "words": [
+   {
+    "x": "ayer / anoche / el lunes",
+    "en": "yesterday / last night / on Monday"
+   },
+   {
+    "x": "siempre / todos los días",
+    "en": "always / every day"
+   },
+   {
+    "x": "mientras",
+    "en": "while"
+   },
+   {
+    "x": "cuando",
+    "en": "when"
+   },
+   {
+    "x": "fui / iba",
+    "en": "I went (once) / I used to go"
+   },
+   {
+    "x": "comí / comía",
+    "en": "I ate (once) / I used to eat"
+   },
+   {
+    "x": "Era invierno.",
+    "en": "It was winter. (the background)"
+   },
+   {
+    "x": "Empezó a llover.",
+    "en": "It started to rain. (the event)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Preterite: what happened"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Fui a Cali</i>: I went to Cali. (once)",
+     "<i>Empezó a llover</i>: It started to rain.",
+     "<i>Llovió toda la noche</i>: It rained all night. (with a whole period of time)"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Common with <i>ayer</i> (yesterday), <i>anoche</i> (last night), <i>el lunes</i> (on Monday), <i>de repente</i> (suddenly)."
+   },
+   {
+    "t": "h",
+    "text": "Imperfect: what was happening or used to happen"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Cuando era niño, comía paella los domingos</i>: When I was a child, I used to eat paella on Sundays.",
+     "<i>Iba a Cali los viernes</i>: I used to go to Cali on Fridays.",
+     "<i>Era invierno y hacía frío</i>: It was winter and it was cold.",
+     "<i>Tenía diez años</i>: I was ten.",
+     "<i>Eran las tres</i>: It was three o'clock."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Common with <i>siempre</i> (always), <i>todos los días</i> (every day), <i>mientras</i> (while), and with age, time, weather and feelings."
+   },
+   {
+    "t": "h",
+    "text": "Both together"
+   },
+   {
+    "t": "p",
+    "html": "The imperfect for what was going on, the preterite for what happened then: <i>Llovía cuando salí</i>, It was raining when I left."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>*Fui diez años</i> is wrong for I was ten. Say <i>Tenía diez años</i>.",
+     "\"I went\" can be either. Once: <i>Fui al río</i>. Every Saturday: <i>Los sábados iba al río</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Mientras estudiaba, sonó el teléfono.",
+      "en": "While I was studying, the phone rang."
+     },
+     {
+      "x": "De niña, vivía en Madrid y visitaba a mis abuelos.",
+      "en": "As a girl, I lived in Madrid and visited my grandparents."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Preterite, what happened: Ayer comí paella.",
+   "Imperfect, used to: De niño comía paella los domingos.",
+   "Imperfect, was doing; preterite, then this happened: Llovía cuando salí.",
+   "Imperfect for age, time, weather: Tenía diez años. Eran las tres. Hacía frío."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I used to eat at my grandmother's.",
+       "I ate at my grandmother's once.",
+       "I'm eating at my grandmother's."
+      ],
+      "answer": 0,
+      "x": "Comía en la casa de mi abuela.",
+      "why": "Comía = I used to eat."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I ate at my grandmother's.",
+       "I used to eat at my grandmother's.",
+       "She ate at my grandmother's."
+      ],
+      "answer": 0,
+      "x": "Comí en la casa de mi abuela.",
+      "why": "Comí = I ate, once."
+     },
+     {
+      "q": "Who was in the street?",
+      "options": [
+       "Nobody",
+       "Eleven people",
+       "One person"
+      ],
+      "answer": 0,
+      "x": "Eran las once y no había nadie en la calle.",
+      "why": "No había nadie = there was nobody. Eran las once = it was eleven o'clock."
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "The power went out",
+       "The sun came up",
+       "Someone left"
+      ],
+      "answer": 0,
+      "x": "De repente se fue la luz.",
+      "why": "Se fue la luz = the power went out. De repente = suddenly."
+     },
+     {
+      "q": "What was Ana doing when Diego came in?",
+      "options": [
+       "Talking on the phone",
+       "Coming in with him",
+       "Leaving the house"
+      ],
+      "answer": 0,
+      "x": "Ana hablaba por teléfono cuando entró Diego.",
+      "why": "Hablaba por teléfono = she was talking on the phone."
+     },
+     {
+      "q": "How long did it rain?",
+      "options": [
+       "All night",
+       "Every night",
+       "Until midnight"
+      ],
+      "answer": 0,
+      "x": "Llovió toda la noche.",
+      "why": "Toda la noche = all night."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It was late and it was raining.",
+      "x": "Era tarde y llovía."
+     },
+     {
+      "en": "Suddenly the phone rang.",
+      "x": "De repente sonó el teléfono.",
+      "alts": [
+       "De repente el teléfono sonó."
+      ]
+     },
+     {
+      "en": "I was in the kitchen when Laura arrived.",
+      "x": "Estaba en la cocina cuando llegó Laura.",
+      "alts": [
+       "Estaba en la cocina cuando Laura llegó."
+      ]
+     },
+     {
+      "en": "As a child I played football every day.",
+      "x": "De niño jugaba fútbol todos los días.",
+      "alts": [
+       "De niño jugaba al fútbol todos los días.",
+       "Cuando era niño jugaba fútbol todos los días.",
+       "De niña jugaba fútbol todos los días."
+      ]
+     },
+     {
+      "en": "Yesterday I played football with Diego.",
+      "x": "Ayer jugué fútbol con Diego.",
+      "alts": [
+       "Ayer jugué al fútbol con Diego."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Suddenly the power went out.",
+      "x": "De repente se fue la luz."
+     },
+     {
+      "en": "It rained all night.",
+      "x": "Llovió toda la noche."
+     },
+     {
+      "en": "Ana was talking on the phone when Diego came in.",
+      "x": "Ana hablaba por teléfono cuando entró Diego.",
+      "alts": [
+       "Ana hablaba por teléfono cuando Diego entró."
+      ]
+     },
+     {
+      "en": "It was eleven o'clock and there was nobody in the street.",
+      "x": "Eran las once y no había nadie en la calle."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a night when something surprising happened to you: first what it was like (era, estaba, había, llovía), then what happened, with De repente.",
+      "checks": [
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperfecto",
+        "label": "what it was like: era, estaba, había…"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "what happened: sonó, llegó, vi…"
+       },
+       {
+        "type": "containsWord",
+        "word": "de repente",
+        "label": "de repente"
+       }
+      ],
+      "model": "Era tarde y estaba solo en casa. Llovía mucho. De repente alguien tocó la puerta."
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Ayer ___ paella en un restaurante. (comer: yo, one finished meal)",
+      "x": "comí"
+     },
+     {
+      "q": "De niño ___ mucho chocolate. (comer: yo, a repeated habit)",
+      "x": "comía"
+     }
+    ]
+   }
+  ],
+  "te": "El pretérito y el imperfecto",
+  "_test": [
+   [
+    "A habit, or one time?|A habit|One time|A plan",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I used to eat at my grandmother's.",
+      "I ate at my grandmother's once.",
+      "I'm eating at my grandmother's."
+     ],
+     "answer": 0,
+     "x": "Comía en la casa de mi abuela.",
+     "why": "Comía = I used to eat."
+    }
+   ],
+   [
+    "A habit, or one time?|One time|A habit|A plan",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I ate at my grandmother's.",
+      "I used to eat at my grandmother's.",
+      "She ate at my grandmother's."
+     ],
+     "answer": 0,
+     "x": "Comí en la casa de mi abuela.",
+     "why": "Comí = I ate, once."
+    }
+   ],
+   [
+    "Which part of the story is this?|Setting the scene|What happened next|The end",
+    {
+     "q": "Who was in the street?",
+     "options": [
+      "Nobody",
+      "Eleven people",
+      "One person"
+     ],
+     "answer": 0,
+     "x": "Eran las once y no había nadie en la calle.",
+     "why": "No había nadie = there was nobody. Eran las once = it was eleven o'clock."
+    }
+   ],
+   [
+    "Which part of the story is this?|What happened|The scene around it|How things used to be",
+    {
+     "q": "What happened?",
+     "options": [
+      "The power went out",
+      "The sun came up",
+      "Someone left"
+     ],
+     "answer": 0,
+     "x": "De repente se fue la luz.",
+     "why": "Se fue la luz = the power went out. De repente = suddenly."
+    }
+   ],
+   [
+    "Was Ana still on the phone when Diego came in?|Yes, she was|No, she had hung up|No, she called later",
+    {
+     "q": "What was Ana doing when Diego came in?",
+     "options": [
+      "Talking on the phone",
+      "Coming in with him",
+      "Leaving the house"
+     ],
+     "answer": 0,
+     "x": "Ana hablaba por teléfono cuando entró Diego.",
+     "why": "Hablaba por teléfono = she was talking on the phone."
+    }
+   ],
+   [
+    "Was it still raining in the morning?|No, it had stopped|Yes, it was|It never rained",
+    {
+     "q": "How long did it rain?",
+     "options": [
+      "All night",
+      "Every night",
+      "Until midnight"
+     ],
+     "answer": 0,
+     "x": "Llovió toda la noche.",
+     "why": "Toda la noche = all night."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a night when something surprising happened to you: first what it was like (era, estaba, había, llovía), then what happened, with De repente.",
+     "checks": [
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperfecto",
+       "label": "what it was like: era, estaba, había…"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "what happened: sonó, llegó, vi…"
+      },
+      {
+       "type": "containsWord",
+       "word": "de repente",
+       "label": "de repente"
+      }
+     ],
+     "model": "Era tarde y estaba solo en casa. Llovía mucho. De repente alguien tocó la puerta."
+    }
+   ]
+  ]
+ },
+ "gn-narrar-anecdota-a2": {
+  "id": "gn-narrar-anecdota-a2",
+  "title": "Telling an anecdote",
+  "canDo": "tell a short story about something that happened to you",
+  "intro": "To tell a story about the past, use the imperfect for the scene (what things were like) and the preterite for what happened.",
+  "words": [
+   {
+    "x": "una vez",
+    "en": "once, one time"
+   },
+   {
+    "x": "era",
+    "en": "it was (the background)"
+   },
+   {
+    "x": "había",
+    "en": "there was, there were"
+   },
+   {
+    "x": "de repente",
+    "en": "suddenly"
+   },
+   {
+    "x": "entonces",
+    "en": "then"
+   },
+   {
+    "x": "empezar a",
+    "en": "to start to"
+   },
+   {
+    "x": "al final",
+    "en": "in the end"
+   },
+   {
+    "x": "temprano",
+    "en": "early"
+   },
+   {
+    "x": "el brazo",
+    "en": "the arm"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "The two tenses"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>imperfect</b>, the scene: <i>Era muy temprano</i>, It was very early. <i>Había una mujer</i>, There was a woman. <i>Era rubia y tenía el pelo largo</i>, She was blonde and had long hair.",
+     "<b>preterite</b>, what happened: <i>fui</i> (I went), <i>nadé</i> (I swam), <i>desperté</i> (I woke up), <i>llamamos</i> (we called), <i>sacó</i> (he took out)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Useful phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>una vez</i>: once",
+     "<i>resulta que</i>: so, what happened is that (to start a story)",
+     "<i>de repente</i>: suddenly",
+     "<i>entonces</i>: then, so",
+     "<i>empezar a</i> + infinitive: to start to. <i>Empezó a mover los brazos</i>, He started waving his arms.",
+     "<i>al final</i>: in the end",
+     "<i>total, que</i>: anyway (to say how it ended)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying what people said"
+   },
+   {
+    "t": "p",
+    "html": "Use <i>dijo</i> (he or she said) or <i>preguntó</i> (he or she asked), then the exact words: <i>Me preguntó: ¿Usted es de aquí?</i>, She asked me: \"Are you from here?\""
+   },
+   {
+    "t": "h",
+    "text": "Writing your story"
+   },
+   {
+    "t": "list",
+    "items": [
+     "How things were at the start, in the imperfect: <i>Era domingo y estábamos en el parque</i>, It was Sunday and we were in the park.",
+     "The problem: <i>De repente, una persona empezó a gritar</i>, Suddenly, someone started shouting.",
+     "What you did: <i>Entonces fuimos a ayudar</i>, So we went to help.",
+     "How it ended: <i>Total, que no pasó nada, pero ¡qué susto!</i>, Anyway, nothing happened, but what a fright!"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Un susto en la playa",
+    "html": "Vivo en Barcelona. El lunes pasado fui a la playa, está cerca de mi casa. Era muy temprano, así que nadé, tomé un poco el sol y me dormí. Cuando desperté, había una mujer a mi lado. La señora era muy guapa. Era rubia, tenía el pelo largo y los ojos verdes. Yo me senté en la toalla, ella se sentó en una silla más pequeña que mi bolso. Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa». De repente, una persona empezó a mover los brazos dentro del agua. Entonces, nos levantamos la mujer y yo y fuimos cerca del agua para ayudar. Como estábamos lejos, llamamos al salvavidas, vino y sacó a la persona del agua. Total, que no pasó nada, pero ¡qué susto!"
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "The scene is in the imperfect and the events are in the preterite.",
+     "You describe someone or something, or say what someone said.",
+     "It has a start, a problem, what you did and how it ended."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Era muy temprano, así que nadé y tomé el sol.",
+      "en": "It was very early, so I swam and sunbathed."
+     },
+     {
+      "x": "De repente, alguien empezó a gritar.",
+      "en": "Suddenly, someone started shouting."
+     },
+     {
+      "x": "Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa».",
+      "en": "She said to me: \"Are you Spanish?\" I said: \"No, I'm English.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The scene, imperfect: Era muy temprano. Había una mujer.",
+   "What happened, preterite: Fui, nadé, llamamos.",
+   "Suddenly / then: de repente / entonces",
+   "To start to: empezar a + infinitive",
+   "Anyway: total, que"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where were they?",
+      "options": [
+       "In the park",
+       "At home",
+       "At the beach"
+      ],
+      "answer": 0,
+      "x": "Era domingo y estábamos en el parque.",
+      "why": "Estábamos = we were."
+     },
+     {
+      "q": "What happened?",
+      "options": [
+       "Somebody shouted my name",
+       "Somebody forgot my name",
+       "I shouted somebody's name"
+      ],
+      "answer": 0,
+      "x": "De repente, alguien gritó mi nombre.",
+      "why": "De repente = suddenly. Gritó = shouted."
+     },
+     {
+      "q": "What did they do?",
+      "options": [
+       "They called the police",
+       "They waited for the police",
+       "They saw the police"
+      ],
+      "answer": 0,
+      "x": "Entonces llamamos a la policía.",
+      "why": "Llamamos = we called."
+     },
+     {
+      "q": "Did they go to the party?",
+      "options": [
+       "No",
+       "Yes",
+       "We don't know"
+      ],
+      "answer": 0,
+      "x": "Total, que no fuimos a la fiesta.",
+      "why": "Total, que = anyway, in the end."
+     },
+     {
+      "q": "What did the woman want to know?",
+      "options": [
+       "If I was from here",
+       "Where I was from",
+       "If I lived nearby"
+      ],
+      "answer": 0,
+      "x": "Me preguntó: ¿Usted es de aquí?",
+      "why": "¿Usted es de aquí? = Are you from here?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Suddenly someone started shouting.",
+      "x": "De repente, alguien empezó a gritar."
+     },
+     {
+      "en": "It was Saturday and we were at the beach.",
+      "x": "Era sábado y estábamos en la playa."
+     },
+     {
+      "en": "So we called my dad.",
+      "x": "Entonces llamamos a mi papá.",
+      "alts": [
+       "Entonces llamamos a mi padre."
+      ]
+     },
+     {
+      "en": "In the end we laughed a lot.",
+      "x": "Al final nos reímos mucho."
+     },
+     {
+      "en": "It started to rain.",
+      "x": "Empezó a llover."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Once I missed the last bus.",
+      "x": "Una vez perdí el último bus."
+     },
+     {
+      "en": "It was Sunday and we were in the park.",
+      "x": "Era domingo y estábamos en el parque."
+     },
+     {
+      "en": "Suddenly someone shouted my name.",
+      "x": "De repente, alguien gritó mi nombre."
+     },
+     {
+      "en": "Anyway, we didn't go to the party.",
+      "x": "Total, que no fuimos a la fiesta."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell the start of a true story in two or three sentences: where you were, then de repente and what happened.",
+      "checks": [
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperfecto",
+        "label": "the scene: era, estaba, había…"
+       },
+       {
+        "type": "containsWord",
+        "word": "de repente",
+        "label": "de repente"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "what happened, in the preterite"
+       }
+      ],
+      "model": "Resulta que era lunes y yo estaba en el bus. De repente, el bus paró y todos se bajaron."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"The lady was very pretty\" (describing her): La señora ___ muy guapa.",
+      "options": [
+       "fue",
+       "era",
+       "ha sido"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Suddenly it started to rain\": which one?",
+      "options": [
+       "De repente, empezaba a llover.",
+       "De repente, empezó a llover.",
+       "De repente, empezó llover."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Contar una anécdota",
+  "_test": [
+   [
+    "What does the listener now expect?|Trouble, after a calm start|The end of the story|A description of the place",
+    {
+     "q": "What happened?",
+     "options": [
+      "Somebody shouted my name",
+      "Somebody forgot my name",
+      "I shouted somebody's name"
+     ],
+     "answer": 0,
+     "x": "De repente, alguien gritó mi nombre.",
+     "why": "De repente = suddenly. Gritó = shouted."
+    }
+   ],
+   [
+    "Is the speaker giving an event or the scene?|An event|The scene|A habit",
+    {
+     "q": "What did they do?",
+     "options": [
+      "They called the police",
+      "They waited for the police",
+      "They saw the police"
+     ],
+     "answer": 0,
+     "x": "Entonces llamamos a la policía.",
+     "why": "Llamamos = we called."
+    }
+   ],
+   [
+    "What does total, que do here?|Sums up how it ended|Adds up what it cost|Starts a new story",
+    {
+     "q": "Did they go to the party?",
+     "options": [
+      "No",
+      "Yes",
+      "We don't know"
+     ],
+     "answer": 0,
+     "x": "Total, que no fuimos a la fiesta.",
+     "why": "Total, que = anyway, in the end."
+    }
+   ],
+   [
+    "What did the woman ask?|If I was from here|Where I was from|If I lived nearby",
+    {
+     "q": "What did the woman want to know?",
+     "options": [
+      "If I was from here",
+      "Where I was from",
+      "If I lived nearby"
+     ],
+     "answer": 0,
+     "x": "Me preguntó: ¿Usted es de aquí?",
+     "why": "¿Usted es de aquí? = Are you from here?"
+    }
+   ],
+   [
+    "Where in the story is this line?|The opening|The problem|The ending",
+    {
+     "q": "Where were they?",
+     "options": [
+      "In the park",
+      "At home",
+      "At the beach"
+     ],
+     "answer": 0,
+     "x": "Era domingo y estábamos en el parque.",
+     "why": "Estábamos = we were."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell the start of a true story in two or three sentences: where you were, then de repente and what happened.",
+     "checks": [
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperfecto",
+       "label": "the scene: era, estaba, había…"
+      },
+      {
+       "type": "containsWord",
+       "word": "de repente",
+       "label": "de repente"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "what happened, in the preterite"
+      }
+     ],
+     "model": "Resulta que era lunes y yo estaba en el bus. De repente, el bus paró y todos se bajaron."
+    }
+   ],
+   [
+    "Setting the scene, not moving the story on: \"La señora ___ muy guapa.\"|fue|era|ha sido",
+    {
+     "q": "\"The lady was very pretty\" (describing her): La señora ___ muy guapa.",
+     "options": [
+      "fue",
+      "era",
+      "ha sido"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Something has gone wrong in your story. What comes next?|the scene you set at the start|what you did about it|how it all ended",
+    {
+     "q": "\"Suddenly it started to rain\": which one?",
+     "options": [
+      "De repente, empezaba a llover.",
+      "De repente, empezó a llover.",
+      "De repente, empezó llover."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "task-a2-anecdota": {
+  "id": "task-a2-anecdota",
+  "title": "Practice: tell a short anecdote",
+  "canDo": "tell a true story with a scene, what happened and how it ended",
+  "intro": "Tell something that really happened to you. Start with the scene in the imperfect, tell what happened in the preterite, and finish with how it ended.",
+  "words": [
+   {
+    "x": "una vez",
+    "en": "once"
+   },
+   {
+    "x": "estaba",
+    "en": "I was (in the middle of something)"
+   },
+   {
+    "x": "cuando",
+    "en": "when"
+   },
+   {
+    "x": "de repente",
+    "en": "suddenly"
+   },
+   {
+    "x": "sonar",
+    "en": "to ring"
+   },
+   {
+    "x": "al final",
+    "en": "in the end"
+   },
+   {
+    "x": "la cocina",
+    "en": "the kitchen"
+   },
+   {
+    "x": "el teléfono",
+    "en": "the phone"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write twelve to sixteen sentences. Start with where you were, when it was, the weather, who was there and how you felt."
+   },
+   {
+    "t": "h",
+    "text": "Was doing, when"
+   },
+   {
+    "t": "p",
+    "html": "<b>imperfect + <i>cuando</i> + preterite</b>: <i>Estaba en la cocina cuando sonó el teléfono</i>, I was in the kitchen when the phone rang."
+   },
+   {
+    "t": "model",
+    "title": "one way of doing it",
+    "html": "Era sábado por la mañana y llovía muchísimo. Yo estaba solo en casa y no tenía ningún plan. Estaba haciendo café cuando sonó el timbre. Abrí la puerta y era mi vecina, que estaba empapada y muy nerviosa. Me dijo que había dejado las llaves adentro. Le ofrecí un café y llamamos a un cerrajero. Mientras esperábamos, hablamos casi dos horas. Nunca habíamos hablado antes, aunque vivíamos en el mismo edificio desde hacía tres años. Al final el cerrajero llegó, abrió la puerta en un minuto y le cobró ochenta mil pesos. Ahora tomamos café juntos casi todos los sábados."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Twelve sentences or more.",
+     "It starts with the scene, in the imperfect.",
+     "The events are in the preterite.",
+     "There is at least one sentence with <i>cuando</i> (when).",
+     "The end says how you felt or what changed."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Era sábado y llovía muchísimo.",
+      "en": "It was Saturday and it was pouring."
+     },
+     {
+      "x": "Estaba haciendo café cuando sonó el timbre.",
+      "en": "I was making coffee when the doorbell rang."
+     },
+     {
+      "x": "Mientras esperábamos, hablamos dos horas.",
+      "en": "While we waited, we talked for two hours."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The scene, imperfect: Era sábado y llovía.",
+   "What happened, preterite: Abrí la puerta.",
+   "imperfect + cuando + preterite: Estaba en la cocina cuando sonó el teléfono.",
+   "While: mientras + imperfect"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where was she when the bell rang?",
+      "options": [
+       "In the kitchen",
+       "At the door",
+       "Out in the street"
+      ],
+      "answer": 0,
+      "x": "Estaba en la cocina cuando sonó el timbre.",
+      "why": "Estaba en la cocina = I was in the kitchen. Sonó el timbre = the doorbell rang."
+     },
+     {
+      "q": "What did they do?",
+      "options": [
+       "They went out",
+       "They stayed at home",
+       "They came back"
+      ],
+      "answer": 0,
+      "x": "Era tarde, llovía y salimos.",
+      "why": "Salimos = we went out."
+     },
+     {
+      "q": "When did they talk?",
+      "options": [
+       "While they waited",
+       "Before they waited",
+       "After they waited"
+      ],
+      "answer": 0,
+      "x": "Mientras esperábamos, hablamos dos horas.",
+      "why": "Mientras = while."
+     },
+     {
+      "q": "Was it a good day?",
+      "options": [
+       "Yes",
+       "No",
+       "Only at the start"
+      ],
+      "answer": 0,
+      "x": "Al final, fue un día muy bonito.",
+      "why": "Al final = in the end. Fue un día muy bonito = it was a lovely day."
+     },
+     {
+      "q": "Who was at the door?",
+      "options": [
+       "Nobody",
+       "A friend",
+       "The police"
+      ],
+      "answer": 0,
+      "x": "Abrí la puerta y no había nadie.",
+      "why": "No había nadie = there was nobody."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It was Saturday and it was raining a lot.",
+      "x": "Era sábado y llovía mucho."
+     },
+     {
+      "en": "I was in the kitchen when the doorbell rang.",
+      "x": "Estaba en la cocina cuando sonó el timbre.",
+      "alts": [
+       "Estaba en la cocina cuando el timbre sonó."
+      ]
+     },
+     {
+      "en": "I opened the door and there was nobody there.",
+      "x": "Abrí la puerta y no había nadie."
+     },
+     {
+      "en": "While we waited, we talked for two hours.",
+      "x": "Mientras esperábamos, hablamos dos horas.",
+      "alts": [
+       "Mientras esperábamos, hablamos durante dos horas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "In the end it was a really lovely day.",
+      "x": "Al final fue un día muy bonito.",
+      "alts": [
+       "Al final fue un día muy [bonito|lindo]."
+      ]
+     },
+     {
+      "en": "It was late, it was raining and we went out.",
+      "x": "Era tarde, llovía y salimos."
+     },
+     {
+      "en": "It was Sunday and it was very hot.",
+      "x": "Era domingo y hacía mucho calor."
+     },
+     {
+      "en": "I was in the park with my sister when it started to rain.",
+      "x": "Estaba en el parque con mi hermana cuando empezó a llover."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Start your own story: where you were and what it was like, then what happened, with cuando.",
+      "checks": [
+       {
+        "type": "anyVerbInTense",
+        "tense": "imperfecto",
+        "label": "the scene, in the imperfect"
+       },
+       {
+        "type": "anyVerbInTense",
+        "tense": "preterito",
+        "label": "what happened, in the preterite"
+       },
+       {
+        "type": "containsWord",
+        "word": "cuando",
+        "label": "cuando"
+       }
+      ],
+      "model": "Era domingo y hacía mucho calor. Estaba en el parque con mi hermana cuando empezó a llover."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I was in the kitchen when the phone rang\": Estaba en la cocina cuando ___ el teléfono.",
+      "options": [
+       "sonó",
+       "sonaba",
+       "suena"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "\"It was Saturday and it was raining\": which one?",
+      "options": [
+       "Era sábado y llovía.",
+       "Fue sábado y llovió.",
+       "Es sábado y llueve."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Cuenta una anécdota",
+  "_test": [
+   [
+    "Where was the speaker when the bell rang?|In the kitchen|At the door|Out in the street",
+    {
+     "q": "Where was she when the bell rang?",
+     "options": [
+      "In the kitchen",
+      "At the door",
+      "Out in the street"
+     ],
+     "answer": 0,
+     "x": "Estaba en la cocina cuando sonó el timbre.",
+     "why": "Estaba en la cocina = I was in the kitchen. Sonó el timbre = the doorbell rang."
+    }
+   ],
+   [
+    "Which verb moves the story on?|salimos|llovía|era",
+    {
+     "q": "What did they do?",
+     "options": [
+      "They went out",
+      "They stayed at home",
+      "They came back"
+     ],
+     "answer": 0,
+     "x": "Era tarde, llovía y salimos.",
+     "why": "Salimos = we went out."
+    }
+   ],
+   [
+    "When did the speakers talk?|During the wait|Before the wait|After it ended",
+    {
+     "q": "When did they talk?",
+     "options": [
+      "While they waited",
+      "Before they waited",
+      "After they waited"
+     ],
+     "answer": 0,
+     "x": "Mientras esperábamos, hablamos dos horas.",
+     "why": "Mientras = while."
+    }
+   ],
+   [
+    "Is this the start of the story, or the end?|The ending|The start|The middle part",
+    {
+     "q": "Was it a good day?",
+     "options": [
+      "Yes",
+      "No",
+      "Only at the start"
+     ],
+     "answer": 0,
+     "x": "Al final, fue un día muy bonito.",
+     "why": "Al final = in the end. Fue un día muy bonito = it was a lovely day."
+    }
+   ],
+   [
+    "Was anybody at the door?|No, nobody|Yes, a friend|Yes, the police",
+    {
+     "q": "Who was at the door?",
+     "options": [
+      "Nobody",
+      "A friend",
+      "The police"
+     ],
+     "answer": 0,
+     "x": "Abrí la puerta y no había nadie.",
+     "why": "No había nadie = there was nobody."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Start your own story: where you were and what it was like, then what happened, with cuando.",
+     "checks": [
+      {
+       "type": "anyVerbInTense",
+       "tense": "imperfecto",
+       "label": "the scene, in the imperfect"
+      },
+      {
+       "type": "anyVerbInTense",
+       "tense": "preterito",
+       "label": "what happened, in the preterite"
+      },
+      {
+       "type": "containsWord",
+       "word": "cuando",
+       "label": "cuando"
+      }
+     ],
+     "model": "Era domingo y hacía mucho calor. Estaba en el parque con mi hermana cuando empezó a llover."
+    }
+   ],
+   [
+    "\"Estaba en la cocina cuando ___ el teléfono.\"|sonó|sonaba|suena",
+    {
+     "q": "\"I was in the kitchen when the phone rang\": Estaba en la cocina cuando ___ el teléfono.",
+     "options": [
+      "sonó",
+      "sonaba",
+      "suena"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "Which tense sets the scene at the start of a story?|the imperfect|the preterite|the present perfect",
+    {
+     "q": "\"It was Saturday and it was raining\": which one?",
+     "options": [
+      "Era sábado y llovía.",
+      "Fue sábado y llovió.",
+      "Es sábado y llueve."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Telling a story",
+  "goal": "I can tell a short story about something that happened to me.",
+  "canDo": [
+   "choose between the preterite and the imperfect",
+   "describe the situation and then say what happened",
+   "tell a short anecdote"
+  ]
+ }
+}

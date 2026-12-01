@@ -1,0 +1,3664 @@
+{
+ "fn-seguir-relato-interes-b1": {
+  "id": "fn-seguir-relato-interes-b1",
+  "title": "Showing interest while someone tells a story",
+  "canDo": "react to a story and ask to hear more",
+  "intro": "Short phrases to use while someone is telling you a story.",
+  "words": [
+   {
+    "x": "Sigue, sigue.",
+    "en": "Go on, go on."
+   },
+   {
+    "x": "¿En serio?",
+    "en": "Seriously?"
+   },
+   {
+    "x": "¿De verdad?",
+    "en": "Really?"
+   },
+   {
+    "x": "Vaya.",
+    "en": "Oh no. / Wow."
+   },
+   {
+    "x": "¡Qué horror!",
+    "en": "How awful!"
+   },
+   {
+    "x": "¿Y qué pasó?",
+    "en": "And what happened?"
+   },
+   {
+    "x": "Ya.",
+    "en": "Right. / I see."
+   },
+   {
+    "x": "dañarse",
+    "en": "to break down"
+   },
+   {
+    "x": "¡No me digas!",
+    "en": "You don't say!"
+   },
+   {
+    "x": "¡Qué pesar!",
+    "en": "What a shame! (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Go on"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sí, claro</i>: yes, of course",
+     "<i>Ajá</i>: uh-huh",
+     "<i>Ya</i>, <i>sí, ya</i>: right, I see",
+     "<i>Sigue, sigue</i>: go on, go on",
+     "<i>¿Y entonces?</i>: and then?",
+     "<i>¿Y qué pasó después?</i>: and what happened next?",
+     "<i>¿Y qué hiciste?</i>: and what did you do?",
+     "Formal: <i>Entiendo, continúe, por favor.</i> I understand, please continue."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Surprise"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿En serio?</i>: seriously?",
+     "<i>¿De verdad?</i>: really?",
+     "<i>¡No me digas!</i>: you don't say!",
+     "<i>No me lo esperaba</i>: I wasn't expecting that"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Good news and bad news"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¡Qué bien!</i>: great!",
+     "<i>Vaya</i>: oh no, oh dear; also wow",
+     "<i>¡Uy, no!</i>: oh no!",
+     "<i>¡Qué mal!</i>: how bad!",
+     "<i>¡Qué horror, cuánto lo siento!</i>: how awful, I'm so sorry!",
+     "<i>¡Qué pesar!</i>: what a shame! (Colombia)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sí, ya, sigue contando.",
+      "en": "Yeah, right, keep going."
+     },
+     {
+      "x": "¿De verdad? No me lo esperaba.",
+      "en": "Really? I wasn't expecting that."
+     },
+     {
+      "x": "Y entonces perdí las llaves. Vaya, qué mal.",
+      "en": "\"And then I lost the keys.\" \"Oh no, that's terrible.\""
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Go on: Sigue, sigue",
+   "And what happened next?: ¿Y qué pasó después?",
+   "Seriously?: ¿En serio?",
+   "You don't say!: ¡No me digas!",
+   "How awful, I'm so sorry!: ¡Qué horror, cuánto lo siento!"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A friend is telling you a story and you want to hear the rest. What do you say?",
+      "options": [
+       "Ajá, sí, sigue.",
+       "Bueno, hasta luego.",
+       "Ya, basta, gracias."
+      ],
+      "answer": 0,
+      "why": "Sigue = go on."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "Who told you",
+       "What happened next",
+       "Why you're late"
+      ],
+      "answer": 1,
+      "x": "¿En serio? ¿Y qué pasó después?",
+      "why": "¿Y qué pasó después? = And what happened next?"
+     },
+     {
+      "q": "What does ¡Qué pesar! mean here?",
+      "options": [
+       "What a weight",
+       "How heavy",
+       "What a shame"
+      ],
+      "answer": 2,
+      "x": "¡Qué pesar! ¿Y tu abuela cómo sigue?",
+      "why": "¡Qué pesar! = What a shame! (Colombia)"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Stop, I've heard this one before",
+       "Go on, this is getting good",
+       "Go home, it's getting late"
+      ],
+      "answer": 1,
+      "x": "Sigue, sigue, que esto se pone bueno.",
+      "why": "Se pone bueno = it's getting good."
+     },
+     {
+      "q": "Your friend says this. What do you say?",
+      "options": [
+       "¡Qué bien, me alegro!",
+       "¡Uy, no! ¿Y qué hiciste?",
+       "¡Felicitaciones!"
+      ],
+      "answer": 1,
+      "x": "Y entonces perdí el celular en el bus.",
+      "why": "Perdí el celular = I lost my phone."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Seriously? And what happened next?",
+      "x": "¿En serio? ¿Y qué pasó después?",
+      "alts": [
+       "¿En serio? ¿Y después qué pasó?",
+       "¿De verdad? ¿Y qué pasó después?"
+      ]
+     },
+     {
+      "en": "You don't say!",
+      "x": "¡No me digas!"
+     },
+     {
+      "en": "Go on, go on. (to a friend)",
+      "x": "Sigue, sigue."
+     },
+     {
+      "en": "Oh no! And what did you do? (to a friend)",
+      "x": "¡Uy, no! ¿Y qué hiciste?",
+      "alts": [
+       "¡Ay, no! ¿Y qué hiciste?"
+      ]
+     },
+     {
+      "en": "How awful, I'm so sorry!",
+      "x": "¡Qué horror, cuánto lo siento!",
+      "alts": [
+       "¡Qué horror, lo siento mucho!"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Really? I wasn't expecting that.",
+      "x": "¿De verdad? No me lo esperaba.",
+      "alts": [
+       "¿En serio? No me lo esperaba."
+      ]
+     },
+     {
+      "en": "Uh-huh, yes, go on. (to a friend)",
+      "x": "Ajá, sí, sigue."
+     },
+     {
+      "en": "What a shame! And how is your grandmother doing? (to a friend)",
+      "x": "¡Qué pesar! ¿Y tu abuela cómo sigue?",
+      "alts": [
+       "¡Qué pena! ¿Y tu abuela cómo sigue?",
+       "¡Qué pesar! ¿Y cómo sigue tu abuela?"
+      ]
+     },
+     {
+      "en": "I understand, please go on. (to someone you call usted)",
+      "x": "Entiendo, siga, por favor.",
+      "alts": [
+       "Entiendo, continúe, por favor."
+      ]
+     },
+     {
+      "en": "And then? (to a friend)",
+      "x": "¿Y entonces?",
+      "alts": [
+       "¿Y después?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "A friend tells you they missed their flight. Write four reactions.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "¿en serio",
+         "¿de verdad",
+         "no me digas"
+        ],
+        "label": "surprise: ¿En serio? or ¡No me digas!"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "¿y entonces",
+         "¿y qué pasó",
+         "¿y qué hiciste",
+         "¿y después"
+        ],
+        "label": "ask for more: ¿Y entonces?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "qué horror",
+         "qué pesar",
+         "qué pena",
+         "¡uy",
+         "¡ay"
+        ],
+        "label": "say you're sorry: ¡Uy, no! or ¡Qué pesar!"
+       },
+       {
+        "type": "minSentences",
+        "n": 4,
+        "label": "four reactions"
+       }
+      ],
+      "model": "¿En serio? ¡Uy, no! ¿Y qué hiciste? ¿Y entonces te tocó dormir en el aeropuerto?"
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "A friend's car has broken down. What do you say?",
+      "options": [
+       "¡Qué bien!",
+       "Vaya, qué mal.",
+       "¡Felicitaciones!"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Seriously? And what happened?\": which one?",
+      "options": [
+       "¿En serio? ¿Y qué pasó?",
+       "¿Qué serio? ¿Y qué pasó?",
+       "¿En serio? ¿Y qué pasa?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Indicar que se sigue el relato con interés",
+  "_test": [
+   [
+    "How does she mean ¿En serio? here?|She doesn't believe a word|She wants to hear more|She's bored",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "Who told you",
+      "What happened next",
+      "Why you're late"
+     ],
+     "answer": 1,
+     "x": "¿En serio? ¿Y qué pasó después?",
+     "why": "¿Y qué pasó después? = And what happened next?"
+    }
+   ],
+   [
+    "What is qué pesar?|What a weight|How heavy|What a shame",
+    {
+     "q": "What does ¡Qué pesar! mean here?",
+     "options": [
+      "What a weight",
+      "How heavy",
+      "What a shame"
+     ],
+     "answer": 2,
+     "x": "¡Qué pesar! ¿Y tu abuela cómo sigue?",
+     "why": "¡Qué pesar! = What a shame! (Colombia)"
+    }
+   ],
+   [
+    "Who keeps talking?|The listener|The storyteller|Nobody",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Stop, I've heard this one before",
+      "Go on, this is getting good",
+      "Go home, it's getting late"
+     ],
+     "answer": 1,
+     "x": "Sigue, sigue, que esto se pone bueno.",
+     "why": "Se pone bueno = it's getting good."
+    }
+   ],
+   [
+    "Which reaction fits?|¡Qué bien, me alegro!|¡Uy, no! ¿Y qué hiciste?|¡Felicitaciones!",
+    {
+     "q": "Your friend says this. What do you say?",
+     "options": [
+      "¡Qué bien, me alegro!",
+      "¡Uy, no! ¿Y qué hiciste?",
+      "¡Felicitaciones!"
+     ],
+     "answer": 1,
+     "x": "Y entonces perdí el celular en el bus.",
+     "why": "Perdí el celular = I lost my phone."
+    }
+   ],
+   [
+    "What does ajá add?|Just that you're listening|A strong opinion of her own|A polite correction",
+    {
+     "q": "A friend is telling you a story and you want to hear the rest. What do you say?",
+     "options": [
+      "Ajá, sí, sigue.",
+      "Bueno, hasta luego.",
+      "Ya, basta, gracias."
+     ],
+     "answer": 0,
+     "why": "Sigue = go on."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "A friend tells you they missed their flight. Write four reactions.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "¿en serio",
+        "¿de verdad",
+        "no me digas"
+       ],
+       "label": "surprise: ¿En serio? or ¡No me digas!"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "¿y entonces",
+        "¿y qué pasó",
+        "¿y qué hiciste",
+        "¿y después"
+       ],
+       "label": "ask for more: ¿Y entonces?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "qué horror",
+        "qué pesar",
+        "qué pena",
+        "¡uy",
+        "¡ay"
+       ],
+       "label": "say you're sorry: ¡Uy, no! or ¡Qué pesar!"
+      },
+      {
+       "type": "minSentences",
+       "n": 4,
+       "label": "four reactions"
+      }
+     ],
+     "model": "¿En serio? ¡Uy, no! ¿Y qué hiciste? ¿Y entonces te tocó dormir en el aeropuerto?"
+    }
+   ],
+   [
+    "¿Qué contenido aporta \"Vaya\" como reacción?|una opinión fuerte|casi ninguno: solo muestra atención|una corrección",
+    {
+     "q": "A friend's car has broken down. What do you say?",
+     "options": [
+      "¡Qué bien!",
+      "Vaya, qué mal.",
+      "¡Felicitaciones!"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Con tono de interés genuino, \"¿en serio?\" muestra:|escepticismo|interés por el relato|aburrimiento",
+    {
+     "q": "\"Seriously? And what happened?\": which one?",
+     "options": [
+      "¿En serio? ¿Y qué pasó?",
+      "¿Qué serio? ¿Y qué pasó?",
+      "¿En serio? ¿Y qué pasa?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-interrumpir-b1": {
+  "id": "fn-interrumpir-b1",
+  "title": "Interrupting politely",
+  "canDo": "interrupt politely",
+  "intro": "To interrupt politely, start with sorry: perdona or perdón to a friend, disculpe or perdone to someone you call usted.",
+  "words": [
+   {
+    "x": "Un momento.",
+    "en": "One moment."
+   },
+   {
+    "x": "Perdona, solo una cosa.",
+    "en": "Sorry, just one thing."
+   },
+   {
+    "x": "¿Puedo decir algo?",
+    "en": "Can I say something?"
+   },
+   {
+    "x": "¿Puedo añadir algo?",
+    "en": "May I add something?"
+   },
+   {
+    "x": "Disculpe que lo interrumpa.",
+    "en": "Excuse me for interrupting."
+   },
+   {
+    "x": "antes de que sigas",
+    "en": "before you go on"
+   },
+   {
+    "x": "urgente",
+    "en": "urgent"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Interrupting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Un momento, ¿puedo decir algo?</i>: one moment, can I say something?",
+     "<i>Perdona, solo una cosa</i>: sorry, just one thing",
+     "<i>Solo una cosa, antes de que sigas</i>: just one thing, before you go on",
+     "<i>Lo siento, pero ¿puedo añadir algo?</i>: sorry, but may I add something?",
+     "<i>¿Me dejas añadir algo?</i>: can I add something?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Sorry to interrupt"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>perdona que + subjunctive</b>: <i>Perdona que te interrumpa, pero ya es tarde.</i> Sorry to interrupt you, but it's already late.",
+     "Formal: <i>Disculpe que lo interrumpa, pero es urgente.</i> Excuse me for interrupting, but it's urgent. To a woman: <i>que la interrumpa</i>.",
+     "In Colombia: <i>Qué pena interrumpirte, pero te llaman.</i> Sorry to interrupt you, but there's a call for you."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Go on"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Perdón, sigue</i>, formal <i>siga</i>: sorry, go on"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Perdón, ¿puedo decir algo rápido?",
+      "en": "Sorry, can I say something quick?"
+     },
+     {
+      "x": "Solo una cosa antes de que sigas.",
+      "en": "Just one thing before you continue."
+     },
+     {
+      "x": "Disculpa, ¿me dejas añadir un dato?",
+      "en": "Excuse me, can I add a piece of information?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Can I say something?: ¿Puedo decir algo?",
+   "Just one thing: Solo una cosa",
+   "Sorry to interrupt you: Perdona que te interrumpa",
+   "Formal: Disculpe que lo / la interrumpa",
+   "Sorry, go on: Perdón, sigue"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Why is she interrupting?",
+      "options": [
+       "It's late",
+       "She disagrees",
+       "Someone is calling"
+      ],
+      "answer": 0,
+      "x": "Perdona que te interrumpa, pero ya es tarde.",
+      "why": "Ya es tarde = it's already late."
+     },
+     {
+      "q": "Who is she interrupting?",
+      "options": [
+       "A close friend",
+       "A woman she calls usted",
+       "A group of people"
+      ],
+      "answer": 1,
+      "x": "Disculpe que la interrumpa, pero tiene una llamada.",
+      "why": "Que la interrumpa = that I interrupt you (formal, a woman)."
+     },
+     {
+      "q": "How much does he want to say?",
+      "options": [
+       "Nothing more",
+       "Several things",
+       "Just one thing"
+      ],
+      "answer": 2,
+      "x": "Solo una cosa, antes de que sigas.",
+      "why": "Solo una cosa = just one thing."
+     },
+     {
+      "q": "What does qué pena mean here?",
+      "options": [
+       "How sad",
+       "Sorry",
+       "What a pity"
+      ],
+      "answer": 1,
+      "x": "Qué pena interrumpirte, pero te llaman.",
+      "why": "In Colombia, qué pena is often sorry."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Sorry, go on, I interrupted you",
+       "Sorry, stop, you interrupted me",
+       "Sorry, I have to interrupt you"
+      ],
+      "answer": 0,
+      "x": "Perdón, sigue, te interrumpí.",
+      "why": "Sigue = go on."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Sorry to interrupt you, but it's already late. (to a friend)",
+      "x": "Perdona que te interrumpa, pero ya es tarde.",
+      "alts": [
+       "[Perdón|Disculpa] que te interrumpa, pero ya es tarde."
+      ]
+     },
+     {
+      "en": "Sorry to interrupt you, but it's urgent. (to a man you call usted)",
+      "x": "Disculpe que lo interrumpa, pero es urgente.",
+      "alts": [
+       "[Perdone|Perdón] que lo interrumpa, pero es urgente."
+      ]
+     },
+     {
+      "en": "Just a moment, can I say something?",
+      "x": "Un momento, ¿puedo decir algo?",
+      "alts": [
+       "Un momento, ¿puedo decir una cosa?"
+      ]
+     },
+     {
+      "en": "Sorry, go on. (to a friend)",
+      "x": "Perdón, sigue.",
+      "alts": [
+       "Perdona, sigue."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Just one thing, before you go on. (to a friend)",
+      "x": "Solo una cosa, antes de que sigas.",
+      "alts": [
+       "Una sola cosa, antes de que sigas."
+      ]
+     },
+     {
+      "en": "Sorry to interrupt you all, but the food is here.",
+      "x": "Perdón que los interrumpa, pero ya llegó la comida.",
+      "alts": [
+       "[Disculpen|Perdonen] que los interrumpa, pero ya llegó la comida."
+      ]
+     },
+     {
+      "en": "Can I add something?",
+      "x": "¿Puedo agregar algo?",
+      "alts": [
+       "¿Puedo añadir algo?"
+      ]
+     },
+     {
+      "en": "Sorry to interrupt you, but you have a call. (to a woman you call usted)",
+      "x": "Disculpe que la interrumpa, pero tiene una llamada.",
+      "alts": [
+       "Perdone que la interrumpa, pero tiene una llamada."
+      ]
+     },
+     {
+      "en": "Sorry to cut in, but someone's calling you. (to a friend)",
+      "x": "Qué pena interrumpirte, pero te llaman.",
+      "alts": [
+       "Qué pena interrumpirte, pero te están llamando."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're in a meeting and have to interrupt. Say sorry, say why, and tell the person to go on.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(perdón|perdona|perdone|disculpa|disculpe|perdonen|disculpen) que (te|lo|la|los|las) interrump",
+        "label": "sorry: perdón que te interrumpa"
+       },
+       {
+        "type": "containsWord",
+        "word": "pero",
+        "label": "why, after pero"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "sigue",
+         "siga",
+         "sigan",
+         "continúa",
+         "continúe"
+        ],
+        "label": "go on: sigue or siga"
+       }
+      ],
+      "model": "Disculpe que lo interrumpa, pero tenemos que salir de la sala a las once. Perdón, siga."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Sorry to interrupt you (to a friend): \"Perdona que te ___.\"",
+      "options": [
+       "interrumpo",
+       "interrumpa",
+       "interrumpir"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You have one short question in a meeting. What do you say?",
+      "options": [
+       "Perdón, solo una cosa.",
+       "Perdón, sigue, por favor.",
+       "Perdón, no tengo ni idea."
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Interrumpir",
+  "_test": [
+   [
+    "When does the apology come?|Before breaking in|After the interruption|Never: it's rude",
+    {
+     "q": "Why is she interrupting?",
+     "options": [
+      "It's late",
+      "She disagrees",
+      "Someone is calling"
+     ],
+     "answer": 0,
+     "x": "Perdona que te interrumpa, pero ya es tarde.",
+     "why": "Ya es tarde = it's already late."
+    }
+   ],
+   [
+    "Who is she interrupting?|A close friend of hers|A woman she calls usted|A whole group of people",
+    {
+     "q": "Who is she interrupting?",
+     "options": [
+      "A close friend",
+      "A woman she calls usted",
+      "A group of people"
+     ],
+     "answer": 1,
+     "x": "Disculpe que la interrumpa, pero tiene una llamada.",
+     "why": "Que la interrumpa = that I interrupt you (formal, a woman)."
+    }
+   ],
+   [
+    "How big is the interruption?|A long speech|A change of topic|Very small",
+    {
+     "q": "How much does he want to say?",
+     "options": [
+      "Nothing more",
+      "Several things",
+      "Just one thing"
+     ],
+     "answer": 2,
+     "x": "Solo una cosa, antes de que sigas.",
+     "why": "Solo una cosa = just one thing."
+    }
+   ],
+   [
+    "What does qué pena mean here?|How sad it all is|Sorry to bother you|What a terrible pity",
+    {
+     "q": "What does qué pena mean here?",
+     "options": [
+      "How sad",
+      "Sorry",
+      "What a pity"
+     ],
+     "answer": 1,
+     "x": "Qué pena interrumpirte, pero te llaman.",
+     "why": "In Colombia, qué pena is often sorry."
+    }
+   ],
+   [
+    "What is he doing now?|Handing the floor back|Interrupting again|Leaving",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Sorry, go on, I interrupted you",
+      "Sorry, stop, you interrupted me",
+      "Sorry, I have to interrupt you"
+     ],
+     "answer": 0,
+     "x": "Perdón, sigue, te interrumpí.",
+     "why": "Sigue = go on."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're in a meeting and have to interrupt. Say sorry, say why, and tell the person to go on.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(perdón|perdona|perdone|disculpa|disculpe|perdonen|disculpen) que (te|lo|la|los|las) interrump",
+       "label": "sorry: perdón que te interrumpa"
+      },
+      {
+       "type": "containsWord",
+       "word": "pero",
+       "label": "why, after pero"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "sigue",
+        "siga",
+        "sigan",
+        "continúa",
+        "continúe"
+       ],
+       "label": "go on: sigue or siga"
+      }
+     ],
+     "model": "Disculpe que lo interrumpa, pero tenemos que salir de la sala a las once. Perdón, siga."
+    }
+   ],
+   [
+    "¿Cuándo va la disculpa en una interrupción educada?|después de interrumpir|antes de interrumpir|no hace falta",
+    {
+     "q": "Sorry to interrupt you (to a friend): \"Perdona que te ___.\"",
+     "options": [
+      "interrumpo",
+      "interrumpa",
+      "interrumpir"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál minimiza la interrupción como algo breve?|...solo una cosa...|¿Puedo hablar toda la reunión?|Cállate.",
+    {
+     "q": "You have one short question in a meeting. What do you say?",
+     "options": [
+      "Perdón, solo una cosa.",
+      "Perdón, sigue, por favor.",
+      "Perdón, no tengo ni idea."
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-conocimiento-desconocimiento-b1": {
+  "id": "fn-conocimiento-desconocimiento-b1",
+  "title": "Saying what you've heard or don't know",
+  "canDo": "say what you have heard, and what you have no idea about",
+  "intro": "Ways to say what you know, what you've heard and what you don't know. After he oído que use the indicative, and after no he oído que the subjunctive.",
+  "words": [
+   {
+    "x": "No tengo ni idea.",
+    "en": "I have no idea."
+   },
+   {
+    "x": "Que yo sepa…",
+    "en": "As far as I know…"
+   },
+   {
+    "x": "Ni idea.",
+    "en": "No idea."
+   },
+   {
+    "x": "He oído que…",
+    "en": "I've heard that…"
+   },
+   {
+    "x": "Creo que sí / que no.",
+    "en": "I think so / I don't think so."
+   },
+   {
+    "x": "enterarse de",
+    "en": "to find out about"
+   },
+   {
+    "x": "saber / conocer",
+    "en": "to know (a fact) / to know (a person, place)"
+   },
+   {
+    "x": "Me dijeron que…",
+    "en": "I was told that…"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What you know"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Sé dónde están las llaves</i>: I know where the keys are",
+     "<i>Sé algo de música clásica</i>, <i>sé un poco de</i>: I know a bit about classical music",
+     "<i>Sé perfectamente que Cervantes murió en 1616</i>: I know perfectly well that Cervantes died in 1616",
+     "<i>Que yo sepa, la reunión sigue en pie</i>: as far as I know, the meeting is still on",
+     "<i>Creo que sí</i>, <i>creo que no</i>: I think so, I don't think so"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Saber</i> is for facts. For people and places, use <i>conocer</i>: <i>Conozco Pereira.</i> (I know Pereira, I've been there.)"
+   },
+   {
+    "t": "h",
+    "text": "What you've heard"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>he oído que + indicative</b>: <i>He oído que en algunas universidades te ayudan a buscar trabajo.</i> I've heard that some universities help you find a job. In Colombia people also say <i>oí que</i>.",
+     "<i>Me dijeron que es de Cali</i>: I was told she's from Cali",
+     "<i>Leí que…</i>, <i>me enteré de que…</i>: I read that…, I found out that…",
+     "<b>no he oído que + subjunctive</b>: <i>No he oído que esté enfermo.</i> I haven't heard that he's ill."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "What you don't know"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No tengo ni idea</i>, <i>ni idea</i>: I have no idea, no idea (informal)",
+     "<i>No sabe nada de cine</i>: he knows nothing about film",
+     "<b>no sabía que + indicative</b>: <i>No sabía que vivías aquí.</i> I didn't know you lived here. You may also hear the subjunctive."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No he oído que está enfermo</i> is wrong. After <i>no he oído, leído, visto que</i>, use the subjunctive: <i>que esté</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sé dónde están las llaves.",
+      "en": "I know where the keys are."
+     },
+     {
+      "x": "No sabía que se habían mudado.",
+      "en": "I didn't know they had moved."
+     },
+     {
+      "x": "No hemos oído absolutamente nada de Marta.",
+      "en": "We haven't heard anything at all from Marta."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I know a bit about…: Sé algo de…",
+   "As far as I know: Que yo sepa",
+   "I've heard that…: He oído que + indicative",
+   "I haven't heard that…: No he oído que + subjunctive",
+   "I have no idea: No tengo ni idea"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Is the meeting still on?",
+      "options": [
+       "No, it's been cancelled",
+       "Yes, as far as he knows",
+       "He has no idea"
+      ],
+      "answer": 1,
+      "x": "Que yo sepa, la reunión sigue en pie.",
+      "why": "Que yo sepa = as far as I know."
+     },
+     {
+      "q": "What didn't she know?",
+      "options": [
+       "Who your parents are",
+       "That your parents had left",
+       "Where your parents live"
+      ],
+      "answer": 2,
+      "x": "No sabía que tus papás vivían en Pereira.",
+      "why": "No sabía que vivían = I didn't know they lived."
+     },
+     {
+      "q": "How does she know?",
+      "options": [
+       "Someone told her",
+       "She read it",
+       "She's guessing"
+      ],
+      "answer": 0,
+      "x": "Me dijeron que el jefe nuevo es de Cali.",
+      "why": "Me dijeron que = I was told that."
+     },
+     {
+      "q": "Does she know the wifi password?",
+      "options": [
+       "Yes",
+       "No",
+       "Only part of it"
+      ],
+      "answer": 1,
+      "x": "¿Y la clave del wifi? Ni idea.",
+      "why": "Ni idea = no idea."
+     },
+     {
+      "q": "How much does he know about films?",
+      "options": [
+       "A lot",
+       "A little",
+       "Nothing"
+      ],
+      "answer": 2,
+      "x": "Pedro no sabe nada de cine.",
+      "why": "No sabe nada de = he knows nothing about."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I know a bit about classical music.",
+      "x": "Sé un poco de música clásica.",
+      "alts": [
+       "Sé algo de música clásica."
+      ]
+     },
+     {
+      "en": "I heard she's from Cali.",
+      "x": "Oí que es de Cali.",
+      "alts": [
+       "Me dijeron que es de Cali."
+      ]
+     },
+     {
+      "en": "I didn't know you lived here. (to a friend)",
+      "x": "No sabía que vivías aquí.",
+      "alts": [
+       "No sabía que vivías acá."
+      ]
+     },
+     {
+      "en": "As far as I know, the meeting is still on.",
+      "x": "Que yo sepa, la reunión sigue en pie."
+     },
+     {
+      "en": "I have no idea.",
+      "x": "No tengo ni idea.",
+      "alts": [
+       "Ni idea."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I know perfectly well that he arrives on Monday.",
+      "x": "Sé perfectamente que llega el lunes."
+     },
+     {
+      "en": "Pedro knows nothing about film.",
+      "x": "Pedro no sabe nada de cine."
+     },
+     {
+      "en": "I read that some universities help you find a job.",
+      "x": "Leí que algunas universidades te ayudan a buscar trabajo.",
+      "alts": [
+       "Leí que algunas universidades te ayudan a conseguir trabajo."
+      ]
+     },
+     {
+      "en": "I didn't know they had moved.",
+      "x": "No sabía que se habían mudado.",
+      "alts": [
+       "No sabía que se habían trasteado."
+      ]
+     },
+     {
+      "en": "I don't know anything about that.",
+      "x": "De eso no sé nada.",
+      "alts": [
+       "No sé nada de eso."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone asks you about a change at your work or school. Write one thing you know, one thing you heard and one thing you have no idea about.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[^a-záéíóúñ])sé (que|algo|mucho|un poco)",
+        "label": "what you know: sé que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "oí que",
+         "me dijeron que",
+         "leí que",
+         "me enteré de que"
+        ],
+        "label": "what you heard: oí que or me dijeron que"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "ni idea",
+         "no sé nada"
+        ],
+        "label": "what you don't know: ni idea"
+       }
+      ],
+      "model": "Sé que la oficina nueva queda en Chapinero. Me dijeron que nos trasteamos en marzo. Y del parqueadero, ni idea."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "I haven't heard that he's ill: \"No he oído que ___ enfermo.\"",
+      "options": [
+       "está",
+       "esté",
+       "estará"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "I've heard he's coming tomorrow: \"He oído que ___ mañana.\"",
+      "options": [
+       "viene",
+       "venga",
+       "viniera"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Conocimiento y desconocimiento: oír que + indicativo/subjuntivo",
+  "_test": [
+   [
+    "How sure is he?|Certain: he checked it twice|Fairly sure, not certain|He has no idea at all",
+    {
+     "q": "Is the meeting still on?",
+     "options": [
+      "No, it's been cancelled",
+      "Yes, as far as he knows",
+      "He has no idea"
+     ],
+     "answer": 1,
+     "x": "Que yo sepa, la reunión sigue en pie.",
+     "why": "Que yo sepa = as far as I know."
+    }
+   ],
+   [
+    "What didn't she know?|Who your parents are|That your parents had left|Where your parents live",
+    {
+     "q": "What didn't she know?",
+     "options": [
+      "Who your parents are",
+      "That your parents had left",
+      "Where your parents live"
+     ],
+     "answer": 2,
+     "x": "No sabía que tus papás vivían en Pereira.",
+     "why": "No sabía que vivían = I didn't know they lived."
+    }
+   ],
+   [
+    "Where did the news come from?|Someone told her|She read it somewhere|She's only guessing",
+    {
+     "q": "How does she know?",
+     "options": [
+      "Someone told her",
+      "She read it",
+      "She's guessing"
+     ],
+     "answer": 0,
+     "x": "Me dijeron que el jefe nuevo es de Cali.",
+     "why": "Me dijeron que = I was told that."
+    }
+   ],
+   [
+    "How does ni idea sound?|Formal and polite|Casual and blunt|Very apologetic",
+    {
+     "q": "Does she know the wifi password?",
+     "options": [
+      "Yes",
+      "No",
+      "Only part of it"
+     ],
+     "answer": 1,
+     "x": "¿Y la clave del wifi? Ni idea.",
+     "why": "Ni idea = no idea."
+    }
+   ],
+   [
+    "How much does he know about films?|A lot|A little|Nothing",
+    {
+     "q": "How much does he know about films?",
+     "options": [
+      "A lot",
+      "A little",
+      "Nothing"
+     ],
+     "answer": 2,
+     "x": "Pedro no sabe nada de cine.",
+     "why": "No sabe nada de = he knows nothing about."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone asks you about a change at your work or school. Write one thing you know, one thing you heard and one thing you have no idea about.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[^a-záéíóúñ])sé (que|algo|mucho|un poco)",
+       "label": "what you know: sé que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "oí que",
+        "me dijeron que",
+        "leí que",
+        "me enteré de que"
+       ],
+       "label": "what you heard: oí que or me dijeron que"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "ni idea",
+        "no sé nada"
+       ],
+       "label": "what you don't know: ni idea"
+      }
+     ],
+     "model": "Sé que la oficina nueva queda en Chapinero. Me dijeron que nos trasteamos en marzo. Y del parqueadero, ni idea."
+    }
+   ],
+   [
+    "\"No he oído que ___ (estar) enfermo.\"|está|esté|estará",
+    {
+     "q": "I haven't heard that he's ill: \"No he oído que ___ enfermo.\"",
+     "options": [
+      "está",
+      "esté",
+      "estará"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"He oído que ___ (venir) mañana.\" (afirmado, hecho)|viene|venga|viniera",
+    {
+     "q": "I've heard he's coming tomorrow: \"He oído que ___ mañana.\"",
+     "options": [
+      "viene",
+      "venga",
+      "viniera"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "fn-pedir-informacion-b1": {
+  "id": "fn-pedir-informacion-b1",
+  "title": "Indirect questions: asking for information politely",
+  "canDo": "ask for information with an indirect question",
+  "intro": "An indirect question (could you tell me where the station is?) is more polite than a direct one. In Spanish the question word keeps its accent and the verb comes straight after it.",
+  "words": [
+   {
+    "x": "¿Podría decirme…?",
+    "en": "Could you tell me…?"
+   },
+   {
+    "x": "Quería saber…",
+    "en": "I'd like to know…"
+   },
+   {
+    "x": "¿Sabe si…?",
+    "en": "Do you know whether…?"
+   },
+   {
+    "x": "¿Me puede informar sobre…?",
+    "en": "Can you give me information about…?"
+   },
+   {
+    "x": "el horario",
+    "en": "the opening hours"
+   },
+   {
+    "x": "el precio",
+    "en": "the price"
+   },
+   {
+    "x": "disponible",
+    "en": "available"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Asking politely"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Sabes cómo se hace la sopa de marisco?</i>: do you know how to make seafood soup? (to a friend)",
+     "<i>¿Sabe dónde queda la estación?</i>: do you know where the station is? (usted)",
+     "<i>¿Puede decirme dónde está la estación?</i>: can you tell me where the station is? (usted)",
+     "<i>¿Me podría decir a qué hora sale?</i>, <i>¿podría decirme…?</i>: could you tell me what time it leaves? (usted)",
+     "<i>Quería saber cuánto cuesta el curso</i>: I wanted to know how much the course costs",
+     "<i>¿Me puede informar sobre los precios?</i>: can you give me information about the prices? (usted)",
+     "<i>No sé dónde dejé las llaves</i>: I don't know where I left the keys",
+     "<i>Me preguntó si quería ir</i>: he asked me if I wanted to go"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Si and question words"
+   },
+   {
+    "t": "list",
+    "items": [
+     "For a yes or no question, use <b>si</b> (whether, if), without an accent: <i>¿Sabes si el museo abre los lunes?</i> Do you know if the museum opens on Mondays?",
+     "For the others, use <i>dónde, cuándo, cómo, quién, cuánto, cuál, qué</i>, with the accent.",
+     "A preposition goes before the question word: <i>¿Con quién estabas?</i> Who were you with? <i>No sé con quién estaba.</i> I don't know who she was with. The same with <i>de dónde</i> (where from), <i>a qué hora</i> (what time), <i>desde cuándo</i> (since when) and <i>hasta cuándo</i> (until when)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Sabes dónde la estación está?</i> is wrong. The verb comes before the noun: <i>¿Sabes dónde está la estación?</i> (Do you know where the station is?)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Sabes si el museo abre los lunes?",
+      "en": "Do you know if the museum opens on Mondays?"
+     },
+     {
+      "x": "¿Podría decirme a qué hora sale el próximo tren?",
+      "en": "Could you tell me what time the next train leaves?"
+     },
+     {
+      "x": "¿A qué ciudades fueron en el viaje?",
+      "en": "Which cities did you go to on the trip?"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Do you know if…?: ¿Sabes si…?",
+   "Could you tell me where … is?: ¿Me podría decir dónde está…?",
+   "I wanted to know…: Quería saber…",
+   "Question word, verb, noun: dónde está la estación"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is he looking for?",
+      "options": [
+       "The bank",
+       "The market",
+       "The station"
+      ],
+      "answer": 2,
+      "x": "Disculpe, ¿me podría decir dónde queda la estación?",
+      "why": "¿Dónde queda? = Where is it?"
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "Why the museum is closed on Mondays",
+       "If the museum opens on Mondays",
+       "What time the museum opens"
+      ],
+      "answer": 1,
+      "x": "¿Sabe si el museo abre los lunes?",
+      "why": "Si = if, whether."
+     },
+     {
+      "q": "What doesn't she know?",
+      "options": [
+       "Where she left the keys",
+       "Who she gave the keys to",
+       "If she has any keys"
+      ],
+      "answer": 0,
+      "x": "No sé dónde dejé las llaves.",
+      "why": "No sé dónde dejé = I don't know where I left."
+     },
+     {
+      "q": "What did he ask me?",
+      "options": [
+       "Where I was going",
+       "Why I didn't go",
+       "Whether I wanted to go"
+      ],
+      "answer": 2,
+      "x": "Me preguntó si quería ir con ellos.",
+      "why": "Si quería = whether I wanted."
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "When the last metro leaves",
+       "Where the last metro stops",
+       "How much the metro ticket is"
+      ],
+      "answer": 0,
+      "x": "¿Sabes a qué hora sale el último metro?",
+      "why": "A qué hora = what time."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Do you know if it's open? (to someone you call usted)",
+      "x": "¿Sabe si está abierto?"
+     },
+     {
+      "en": "Could you tell me where the station is? (to someone you call usted)",
+      "x": "¿Me podría decir dónde queda la estación?",
+      "alts": [
+       "¿Me podría decir dónde está la estación?",
+       "¿Podría decirme dónde [queda|está] la estación?",
+       "¿Me puede decir dónde [queda|está] la estación?"
+      ]
+     },
+     {
+      "en": "I don't know where I left the keys.",
+      "x": "No sé dónde dejé las llaves."
+     },
+     {
+      "en": "I wanted to know how much the course costs.",
+      "x": "Quería saber cuánto cuesta el curso.",
+      "alts": [
+       "Quería saber cuánto vale el curso."
+      ]
+     },
+     {
+      "en": "Do you know how to make arepas? (to a friend)",
+      "x": "¿Sabes cómo se hacen las arepas?",
+      "alts": [
+       "¿Sabes hacer arepas?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Could you tell me what time the next train leaves? (to someone you call usted)",
+      "x": "¿Me podría decir a qué hora sale el próximo tren?",
+      "alts": [
+       "¿Podría decirme a qué hora sale el próximo tren?"
+      ]
+     },
+     {
+      "en": "He asked me if I wanted to go with them.",
+      "x": "Me preguntó si quería ir con ellos."
+     },
+     {
+      "en": "I don't know if Valentina is coming.",
+      "x": "No sé si viene Valentina.",
+      "alts": [
+       "No sé si Valentina viene.",
+       "No sé si va a venir Valentina."
+      ]
+     },
+     {
+      "en": "Do you know who that man is? (to a friend)",
+      "x": "¿Sabes quién es ese señor?"
+     },
+     {
+      "en": "Excuse me, do you know if this bus goes downtown? (to someone you call usted)",
+      "x": "Disculpe, ¿sabe si este bus va al centro?"
+     },
+     {
+      "en": "Where is the station? (to someone you call usted)",
+      "x": "¿Dónde queda la estación?",
+      "alts": [
+       "¿Dónde está la estación?"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "You're calling a language school. Write three polite questions: one with ¿Sabe si...?, one with ¿Me podría decir...? and one with Quería saber...",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "¿sabe si",
+         "¿sabes si"
+        ],
+        "label": "¿Sabe si...?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me podría decir",
+         "podría decirme",
+         "me puede decir"
+        ],
+        "label": "¿Me podría decir...?"
+       },
+       {
+        "type": "containsWord",
+        "word": "quería saber",
+        "label": "Quería saber..."
+       }
+      ],
+      "model": "Buenos días, ¿sabe si todavía hay cupo en el curso de los sábados? ¿Me podría decir a qué hora empieza? Y quería saber cuánto cuesta el mes."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You ask an older man in the street (formal). What do you say?",
+      "options": [
+       "¿Sabes dónde está el banco?",
+       "¿Puede decirme dónde está el banco?",
+       "¿Puedes decirme dónde está el banco?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"Do you know where the station is?\": which one?",
+      "options": [
+       "¿Sabes dónde está la estación?",
+       "¿Sabes dónde estar la estación?",
+       "¿Sabes dónde la estación está?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Pedir información con preguntas indirectas",
+  "_test": [
+   [
+    "Who is he asking?|A friend of his|His boss, rudely|A stranger, politely",
+    {
+     "q": "What is he looking for?",
+     "options": [
+      "The bank",
+      "The market",
+      "The station"
+     ],
+     "answer": 2,
+     "x": "Disculpe, ¿me podría decir dónde queda la estación?",
+     "why": "¿Dónde queda? = Where is it?"
+    }
+   ],
+   [
+    "Why si here?|It sets up a condition|A yes or no question|It's another way to say yes",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "Why the museum is closed on Mondays",
+      "If the museum opens on Mondays",
+      "What time the museum opens"
+     ],
+     "answer": 1,
+     "x": "¿Sabe si el museo abre los lunes?",
+     "why": "Si = if, whether."
+    }
+   ],
+   [
+    "What doesn't she know?|Where she left the keys|Whose keys they are|If she has any keys",
+    {
+     "q": "What doesn't she know?",
+     "options": [
+      "Where she left the keys",
+      "Who she gave the keys to",
+      "If she has any keys"
+     ],
+     "answer": 0,
+     "x": "No sé dónde dejé las llaves.",
+     "why": "No sé dónde dejé = I don't know where I left."
+    }
+   ],
+   [
+    "What did he ask me?|Where I was going|Why I didn't go|Whether I wanted to go",
+    {
+     "q": "What did he ask me?",
+     "options": [
+      "Where I was going",
+      "Why I didn't go",
+      "Whether I wanted to go"
+     ],
+     "answer": 2,
+     "x": "Me preguntó si quería ir con ellos.",
+     "why": "Si quería = whether I wanted."
+    }
+   ],
+   [
+    "Why is the word order right?|The verb follows the question word|The subject comes first|Either order is the same",
+    {
+     "q": "What does she want to know?",
+     "options": [
+      "When the last metro leaves",
+      "Where the last metro stops",
+      "How much the metro ticket is"
+     ],
+     "answer": 0,
+     "x": "¿Sabes a qué hora sale el último metro?",
+     "why": "A qué hora = what time."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "You're calling a language school. Write three polite questions: one with ¿Sabe si...?, one with ¿Me podría decir...? and one with Quería saber...",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "¿sabe si",
+        "¿sabes si"
+       ],
+       "label": "¿Sabe si...?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me podría decir",
+        "podría decirme",
+        "me puede decir"
+       ],
+       "label": "¿Me podría decir...?"
+      },
+      {
+       "type": "containsWord",
+       "word": "quería saber",
+       "label": "Quería saber..."
+      }
+     ],
+     "model": "Buenos días, ¿sabe si todavía hay cupo en el curso de los sábados? ¿Me podría decir a qué hora empieza? Y quería saber cuánto cuesta el mes."
+    }
+   ],
+   [
+    "Preguntando a un desconocido en la calle, formal:|¿Sabes dónde está el banco?|¿Puede decirme dónde está el banco?|¿Dónde está el banco, tío?",
+    {
+     "q": "You ask an older man in the street (formal). What do you say?",
+     "options": [
+      "¿Sabes dónde está el banco?",
+      "¿Puede decirme dónde está el banco?",
+      "¿Puedes decirme dónde está el banco?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál tiene el orden correcto de la pregunta incrustada?|¿Sabes dónde está la estación?|¿Sabes dónde es la estación?|¿Sabes dónde la estación está?",
+    {
+     "q": "\"Do you know where the station is?\": which one?",
+     "options": [
+      "¿Sabes dónde está la estación?",
+      "¿Sabes dónde estar la estación?",
+      "¿Sabes dónde la estación está?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "gn-llamada-transaccional-b1": {
+  "id": "gn-llamada-transaccional-b1",
+  "title": "Booking something by phone",
+  "canDo": "book something by phone, ask for advice and end the call politely",
+  "intro": "Phrases for a call to book a room or a table: say why you're calling, ask for information and advice, choose, and say goodbye.",
+  "words": [
+   {
+    "x": "¿Aló?",
+    "en": "Hello? (answering)"
+   },
+   {
+    "x": "Quería…",
+    "en": "I'd like…"
+   },
+   {
+    "x": "Le paso.",
+    "en": "I'll put you through."
+   },
+   {
+    "x": "¿De parte de quién?",
+    "en": "Who's calling?"
+   },
+   {
+    "x": "No cuelgue.",
+    "en": "Hold the line."
+   },
+   {
+    "x": "Se ha equivocado.",
+    "en": "You've got the wrong number."
+   },
+   {
+    "x": "dejar un recado",
+    "en": "to leave a message"
+   },
+   {
+    "x": "la cita",
+    "en": "the appointment"
+   },
+   {
+    "x": "Llamaba para…",
+    "en": "I was calling to…"
+   },
+   {
+    "x": "Me quedo con…",
+    "en": "I'll take…"
+   },
+   {
+    "x": "Eso sería todo.",
+    "en": "That would be all."
+   },
+   {
+    "x": "Con mucho gusto.",
+    "en": "You're welcome. (Colombia)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Answering and connecting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Aló?</i>: hello?",
+     "<i>¿De parte de quién?</i>: who's calling?",
+     "<i>No cuelgue, le paso</i>: hold the line, I'll put you through",
+     "<i>Se ha equivocado</i>: you've got the wrong number",
+     "<i>¿Quiere dejar un recado?</i>: would you like to leave a message?"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Why you're calling"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Buenos días, llamaba para preguntar por una habitación</i>: good morning, I was calling to ask about a room",
+     "<i>Quería reservar una mesa</i>: I'd like to book a table",
+     "<i>¿Tienen habitaciones libres para el fin de semana?</i>: do you have any rooms for the weekend?",
+     "<i>Nos quedan dos tipos</i>: we have two kinds left"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Choosing"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Cuál me recomienda?</i>: which one do you recommend?",
+     "<i>Yo diría que la doble</i>: I'd say the double",
+     "<i>¿Cuál prefiere?</i>: which do you prefer?",
+     "<i>Prefiero la que da al mar</i>: I prefer the one facing the sea",
+     "<i>Me quedo con esa</i>, <i>me la quedo</i>: I'll take that one, I'll take it"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Ending the call"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Eso sería todo, muchas gracias</i>: that would be all, thank you very much",
+     "<i>Pues nada más, lo dicho</i>: well, that's everything then (mostly Spain)",
+     "<i>Con mucho gusto</i>: you're welcome (Colombia). Elsewhere <i>de nada</i>.",
+     "<i>Que tenga un buen día</i>: have a good day",
+     "<i>Igualmente, hasta luego</i>: you too, goodbye"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Booking a room",
+    "html": "Hotel Miramar, buenos días.<br>Hola, buenos días. Llamaba para preguntar si tienen habitaciones libres para el fin de semana.<br>Sí, nos quedan dos tipos: una doble estándar y una doble con vistas al mar.<br>¿Y cuál me recomienda?<br>Yo diría que la de vistas al mar, porque el precio es casi el mismo y la diferencia vale la pena.<br>De acuerdo, entonces prefiero esa. ¿Qué precio tiene?<br>Ochenta euros la noche, desayuno incluido.<br>Perfecto, muchas gracias, me la quedo.<br>Estupendo. ¿Necesita algo más?<br>No, eso sería todo. Muchas gracias.<br>Con mucho gusto. Que tenga un buen día.<br>Igualmente, adiós."
+   },
+   {
+    "t": "h",
+    "text": "Check your call"
+   },
+   {
+    "t": "list",
+    "items": [
+     "You say at the start why you're calling.",
+     "You ask about at least two options.",
+     "You say which one you want.",
+     "You say thank you and goodbye."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Llamaba para preguntar si tienen mesa libre para esta noche.",
+      "en": "I was calling to ask if you have a table free tonight."
+     },
+     {
+      "x": "¿Cuál me recomienda, la básica o la completa?",
+      "en": "Which do you recommend, the basic or the full one?"
+     },
+     {
+      "x": "Pues nada más, lo dicho. Muchas gracias.",
+      "en": "Well, that's it then. Thanks very much."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I was calling to ask about…: Llamaba para preguntar por…",
+   "Which one do you recommend?: ¿Cuál me recomienda?",
+   "I'll take that one: Me quedo con esa",
+   "That would be all: Eso sería todo",
+   "Have a good day: Que tenga un buen día"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is he calling about?",
+      "options": [
+       "A table",
+       "A room",
+       "A bill"
+      ],
+      "answer": 1,
+      "x": "Buenos días, llamaba para preguntar por una habitación.",
+      "why": "Una habitación = a room."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "And which do you recommend?",
+       "And which do you like more?",
+       "And how much does it cost?"
+      ],
+      "answer": 0,
+      "x": "¿Y cuál me recomienda?",
+      "why": "¿Cuál me recomienda? = Which do you recommend?"
+     },
+     {
+      "q": "Which room does she take?",
+      "options": [
+       "The cheaper one",
+       "The one with breakfast",
+       "The one facing the sea"
+      ],
+      "answer": 2,
+      "x": "Me quedo con la que da al mar.",
+      "why": "Me quedo con = I'll take."
+     },
+     {
+      "q": "Does she need anything else?",
+      "options": [
+       "Yes, the price",
+       "Yes, another room",
+       "No, nothing"
+      ],
+      "answer": 2,
+      "x": "Perfecto. Eso sería todo, muchas gracias.",
+      "why": "Eso sería todo = that would be all."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "You're welcome, have a good day",
+       "See you tomorrow at the hotel",
+       "Please call back later today"
+      ],
+      "answer": 0,
+      "x": "Con mucho gusto. Que tenga un buen día.",
+      "why": "Con mucho gusto = you're welcome (Colombia)."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Good morning, I was calling to ask about a room.",
+      "x": "Buenos días, llamaba para preguntar por una habitación."
+     },
+     {
+      "en": "Which one do you recommend? (to someone you call usted)",
+      "x": "¿Cuál me recomienda?"
+     },
+     {
+      "en": "I'll take that one.",
+      "x": "Me quedo con esa.",
+      "alts": [
+       "Me quedo con esa habitación."
+      ]
+     },
+     {
+      "en": "That would be all, thank you very much.",
+      "x": "Eso sería todo, muchas gracias."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Do you have rooms for the weekend?",
+      "x": "¿Tienen habitaciones para el fin de semana?",
+      "alts": [
+       "¿Tienen habitaciones disponibles para el fin de semana?"
+      ]
+     },
+     {
+      "en": "How much is a night, with breakfast included?",
+      "x": "¿Cuánto vale la noche, con desayuno incluido?",
+      "alts": [
+       "¿Cuánto cuesta la noche, con desayuno incluido?"
+      ]
+     },
+     {
+      "en": "I'd rather have the one with a sea view.",
+      "x": "Prefiero la que tiene vista al mar.",
+      "alts": [
+       "Prefiero la que da al mar."
+      ]
+     },
+     {
+      "en": "No, nothing else, thank you.",
+      "x": "No, nada más, gracias."
+     },
+     {
+      "en": "You're welcome. Have a good day.",
+      "x": "Con mucho gusto. Que tenga un buen día.",
+      "alts": [
+       "Con gusto. Que tenga un buen día."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write your side of a call to book a table or a room: say why you're calling, ask what they recommend, choose, and end the call.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "llamaba para",
+         "quería preguntar por"
+        ],
+        "label": "why you're calling: llamaba para..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "¿cuál me recomienda",
+         "¿qué me recomienda",
+         "¿cuál recomienda"
+        ],
+        "label": "ask for advice: ¿Cuál me recomienda?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me quedo con",
+         "prefiero"
+        ],
+        "label": "your choice: me quedo con"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "eso sería todo",
+         "nada más",
+         "que tenga buen día",
+         "que tenga un buen día"
+        ],
+        "label": "end the call: eso sería todo"
+       }
+      ],
+      "model": "Buenos días, llamaba para preguntar por una mesa para el sábado en la noche. Somos cuatro. ¿Cuál me recomienda, adentro o en la terraza? Perfecto, me quedo con la terraza. Eso sería todo, muchas gracias. Que tenga un buen día."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You have everything you need and want to end the call. What do you say?",
+      "options": [
+       "¿De parte de quién?",
+       "No cuelgue, por favor.",
+       "Eso sería todo, gracias."
+      ],
+      "answer": 2
+     },
+     {
+      "q": "You can't decide between two rooms. What do you ask?",
+      "options": [
+       "¿Cuál me recomienda?",
+       "¿Quiere dejar un recado?",
+       "¿Me recomienda?"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "La llamada telefónica transaccional (B1)",
+  "_test": [
+   [
+    "Why llamaba and not llamo?|The call is already over|It softens the request|She called yesterday",
+    {
+     "q": "What is he calling about?",
+     "options": [
+      "A table",
+      "A room",
+      "A bill"
+     ],
+     "answer": 1,
+     "x": "Buenos días, llamaba para preguntar por una habitación.",
+     "why": "Una habitación = a room."
+    }
+   ],
+   [
+    "What is he asking for?|Advice|The price|A room number",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "And which do you recommend?",
+      "And which do you like more?",
+      "And how much does it cost?"
+     ],
+     "answer": 0,
+     "x": "¿Y cuál me recomienda?",
+     "why": "¿Cuál me recomienda? = Which do you recommend?"
+    }
+   ],
+   [
+    "What does she mean?|She'll stay by the sea all week|She wants to see the sea first|She'll take the sea-view one",
+    {
+     "q": "Which room does she take?",
+     "options": [
+      "The cheaper one",
+      "The one with breakfast",
+      "The one facing the sea"
+     ],
+     "answer": 2,
+     "x": "Me quedo con la que da al mar.",
+     "why": "Me quedo con = I'll take."
+    }
+   ],
+   [
+    "What is eso sería todo doing?|Starting the call|Asking for more|Closing the call",
+    {
+     "q": "Does she need anything else?",
+     "options": [
+      "Yes, the price",
+      "Yes, another room",
+      "No, nothing"
+     ],
+     "answer": 2,
+     "x": "Perfecto. Eso sería todo, muchas gracias.",
+     "why": "Eso sería todo = that would be all."
+    }
+   ],
+   [
+    "What does the receptionist say?|You're welcome, have a good day|See you tomorrow at the hotel|Please call back a bit later",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "You're welcome, have a good day",
+      "See you tomorrow at the hotel",
+      "Please call back later today"
+     ],
+     "answer": 0,
+     "x": "Con mucho gusto. Que tenga un buen día.",
+     "why": "Con mucho gusto = you're welcome (Colombia)."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write your side of a call to book a table or a room: say why you're calling, ask what they recommend, choose, and end the call.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "llamaba para",
+        "quería preguntar por"
+       ],
+       "label": "why you're calling: llamaba para..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "¿cuál me recomienda",
+        "¿qué me recomienda",
+        "¿cuál recomienda"
+       ],
+       "label": "ask for advice: ¿Cuál me recomienda?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me quedo con",
+        "prefiero"
+       ],
+       "label": "your choice: me quedo con"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "eso sería todo",
+        "nada más",
+        "que tenga buen día",
+        "que tenga un buen día"
+       ],
+       "label": "end the call: eso sería todo"
+      }
+     ],
+     "model": "Buenos días, llamaba para preguntar por una mesa para el sábado en la noche. Somos cuatro. ¿Cuál me recomienda, adentro o en la terraza? Perfecto, me quedo con la terraza. Eso sería todo, muchas gracias. Que tenga un buen día."
+    }
+   ],
+   [
+    "¿Qué falta si cuelgas justo después de obtener el precio?|nada, ya tienes la información|el ritual de cierre (satisfacción, límite de tema, despedida)|volver a preguntar el precio",
+    {
+     "q": "You have everything you need and want to end the call. What do you say?",
+     "options": [
+      "¿De parte de quién?",
+      "No cuelgue, por favor.",
+      "Eso sería todo, gracias."
+     ],
+     "answer": 2
+    }
+   ],
+   [
+    "¿Cuál pide consejo?|¿Cuál me recomienda?|¿Cuánto cuesta?|Adiós.",
+    {
+     "q": "You can't decide between two rooms. What do you ask?",
+     "options": [
+      "¿Cuál me recomienda?",
+      "¿Quiere dejar un recado?",
+      "¿Me recomienda?"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-reflexion-expresion-b1": {
+  "id": "nt-reflexion-expresion-b1",
+  "title": "Realising, supposing and telling stories",
+  "canDo": "say what you realised or suppose, and talk about telling jokes and stories",
+  "intro": "Darse cuenta de is to realise. Contar is to tell (a joke, a story) and also to count.",
+  "words": [
+   {
+    "x": "darse cuenta de",
+    "en": "to realise"
+   },
+   {
+    "x": "pensar en",
+    "en": "to think about"
+   },
+   {
+    "x": "contar un chiste",
+    "en": "to tell a joke"
+   },
+   {
+    "x": "contar una historia",
+    "en": "to tell a story"
+   },
+   {
+    "x": "reflexionar",
+    "en": "to reflect"
+   },
+   {
+    "x": "opinar",
+    "en": "to hold an opinion"
+   },
+   {
+    "x": "el chiste",
+    "en": "the joke"
+   },
+   {
+    "x": "suponer",
+    "en": "to suppose"
+   },
+   {
+    "x": "quedarse callado",
+    "en": "to stay quiet"
+   },
+   {
+    "x": "adivinar",
+    "en": "to guess (correctly)"
+   },
+   {
+    "x": "dejar un recado",
+    "en": "to leave a message"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Understanding and thinking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>entender</i>, <i>comprender</i>: to understand. <i>No entiendo bien esta explicación.</i> I don't really understand this explanation.",
+     "<i>saber</i>: to know a fact; <i>conocer</i>: to know a person or place",
+     "<b>pensar en</b>, to think about: <i>Pienso en ti.</i> I think about you.",
+     "<b>suponer que + indicative</b>: <i>Supongo que llega a las ocho.</i> I suppose he'll arrive at eight.",
+     "<i>adivinar</i>: to guess (correctly)",
+     "<i>opinar</i>: to hold an opinion",
+     "<i>reflexionar</i>: to reflect"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Realising"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>darse cuenta de + noun</b>: <i>Me di cuenta de mi error demasiado tarde.</i> I realised my mistake too late.",
+     "<b>darse cuenta de que + indicative</b>: <i>¿Te diste cuenta de que ya es tarde?</i> Did you notice it's already late?",
+     "In Colombia also <i>caer en cuenta</i>: <i>Caí en cuenta.</i> I realised."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Telling and talking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>contar</b>, to tell: <i>contar un chiste, un cuento, una historia</i>, to tell a joke, a tale, a story. <i>Cuéntame todo.</i> Tell me everything.",
+     "<b>contar</b>, to count: <i>Contó la plata.</i> She counted the money.",
+     "<i>gritar</i>: to shout",
+     "<i>quedarse callado</i>: to stay quiet",
+     "<i>escribir, mandar, enviar un correo</i>: to write, send an email",
+     "<i>dejar un mensaje</i>, <i>un recado</i>: to leave a message"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Realicé mi error</i> is wrong. <i>Realizar</i> is to carry out. To realise is <i>darse cuenta de</i>: <i>Me di cuenta de mi error.</i>",
+     "<i>Pienso sobre ti</i> is wrong. To think about someone is <i>pensar en</i>: <i>Pienso en ti.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Te has dado cuenta de que ya es tarde?",
+      "en": "Have you realized it's already late?"
+     },
+     {
+      "x": "Supongo que llegará en una hora.",
+      "en": "I suppose he'll arrive in an hour."
+     },
+     {
+      "x": "Le dejé un recado en el contestador.",
+      "en": "I left him a message on the answering machine."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I realised my mistake: Me di cuenta de mi error",
+   "I realised that…: Me di cuenta de que…",
+   "to tell a joke: contar un chiste",
+   "I suppose he'll arrive at eight: Supongo que llega a las ocho",
+   "I think about you: Pienso en ti"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did she count?",
+      "options": [
+       "The customers",
+       "The money",
+       "The receipts"
+      ],
+      "answer": 1,
+      "x": "La cajera contó la plata dos veces.",
+      "why": "Contar la plata = to count the money."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I'll tell you what happened to us",
+       "Count it all, what's missing?",
+       "Tell me everything, what happened?"
+      ],
+      "answer": 2,
+      "x": "Cuéntame todo, ¿qué pasó?",
+      "why": "Cuéntame = tell me."
+     },
+     {
+      "q": "When did she realise?",
+      "options": [
+       "Right away",
+       "Too late",
+       "Never"
+      ],
+      "answer": 1,
+      "x": "Me di cuenta de mi error demasiado tarde.",
+      "why": "Me di cuenta de = I realised."
+     },
+     {
+      "q": "What does supongo que mean?",
+      "options": [
+       "I suppose",
+       "I hope",
+       "I'm sure"
+      ],
+      "answer": 0,
+      "x": "Supongo que llega a las ocho.",
+      "why": "Suponer = to suppose."
+     },
+     {
+      "q": "What did he do in the meeting?",
+      "options": [
+       "He shouted",
+       "He left early",
+       "He said nothing"
+      ],
+      "answer": 2,
+      "x": "Se quedó callado durante toda la reunión.",
+      "why": "Quedarse callado = to stay quiet."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I realised my mistake too late.",
+      "x": "Me di cuenta de mi error demasiado tarde."
+     },
+     {
+      "en": "He always tells really good jokes.",
+      "x": "Siempre cuenta unos chistes buenísimos.",
+      "alts": [
+       "Siempre cuenta chistes buenísimos."
+      ]
+     },
+     {
+      "en": "Will you tell me everything? (to a friend)",
+      "x": "¿Me cuentas todo?",
+      "alts": [
+       "¿Me cuentas todo lo que pasó?"
+      ]
+     },
+     {
+      "en": "I suppose he'll arrive in an hour.",
+      "x": "Supongo que llega en una hora.",
+      "alts": [
+       "Supongo que [llegará|va a llegar] en una hora."
+      ]
+     },
+     {
+      "en": "Did you notice it's already late? (to a friend)",
+      "x": "¿Te diste cuenta de que ya es tarde?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The cashier counted the money twice.",
+      "x": "La cajera contó la plata dos veces.",
+      "alts": [
+       "La cajera contó el dinero dos veces."
+      ]
+     },
+     {
+      "en": "He stayed quiet through the whole meeting.",
+      "x": "Se quedó callado durante toda la reunión.",
+      "alts": [
+       "Se quedó callado toda la reunión."
+      ]
+     },
+     {
+      "en": "I don't understand this explanation well.",
+      "x": "No entiendo bien esta explicación."
+     },
+     {
+      "en": "Count to ten. (to a friend)",
+      "x": "Cuenta hasta diez."
+     },
+     {
+      "en": "I left him a message on WhatsApp.",
+      "x": "Le dejé un mensaje por WhatsApp.",
+      "alts": [
+       "Le mandé un mensaje por WhatsApp."
+      ]
+     },
+     {
+      "en": "Guess who called me. (to a friend)",
+      "x": "Adivina quién me llamó."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write three lines: a story or joke someone you know always tells, something you realised recently, and something you counted.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(^|[^a-záéíóúñ])(cuenta|cuentan|cuento|contó|conté|contaron)(?![a-záéíóúñ])",
+        "label": "contar, to tell or to count"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "me di cuenta de",
+         "nos dimos cuenta de",
+         "me doy cuenta de",
+         "caí en cuenta"
+        ],
+        "label": "what you realised: me di cuenta de que"
+       }
+      ],
+      "model": "Mi abuelo siempre cuenta la historia de cómo conoció a mi abuela. Ayer me di cuenta de que nunca la cuenta igual. Esta mañana conté las monedas del frasco: había más de cien."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I realised my mistake\": which one?",
+      "options": [
+       "Di cuenta mi error.",
+       "Me di cuenta de mi error.",
+       "Me di cuenta mi error."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does \"Cuento una historia\" mean?",
+      "options": [
+       "I count a story",
+       "I tell a story",
+       "I count on a story"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Reflexión y expresión: darse cuenta de, contar un chiste",
+  "_test": [
+   [
+    "What is she doing?|Counting money|Telling a story|Saving money",
+    {
+     "q": "What did she count?",
+     "options": [
+      "The customers",
+      "The money",
+      "The receipts"
+     ],
+     "answer": 1,
+     "x": "La cajera contó la plata dos veces.",
+     "why": "Contar la plata = to count the money."
+    }
+   ],
+   [
+    "What does he want?|A number to call|A joke to laugh at|The whole story",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I'll tell you what happened to us",
+      "Count it all, what's missing?",
+      "Tell me everything, what happened?"
+     ],
+     "answer": 2,
+     "x": "Cuéntame todo, ¿qué pasó?",
+     "why": "Cuéntame = tell me."
+    }
+   ],
+   [
+    "When did she notice?|Right away|Too late|Never",
+    {
+     "q": "When did she realise?",
+     "options": [
+      "Right away",
+      "Too late",
+      "Never"
+     ],
+     "answer": 1,
+     "x": "Me di cuenta de mi error demasiado tarde.",
+     "why": "Me di cuenta de = I realised."
+    }
+   ],
+   [
+    "How sure is he?|It's a guess|He's certain|He knows it's false",
+    {
+     "q": "What does supongo que mean?",
+     "options": [
+      "I suppose",
+      "I hope",
+      "I'm sure"
+     ],
+     "answer": 0,
+     "x": "Supongo que llega a las ocho.",
+     "why": "Suponer = to suppose."
+    }
+   ],
+   [
+    "What did he do in the meeting?|He shouted|He left early|He said nothing",
+    {
+     "q": "What did he do in the meeting?",
+     "options": [
+      "He shouted",
+      "He left early",
+      "He said nothing"
+     ],
+     "answer": 2,
+     "x": "Se quedó callado durante toda la reunión.",
+     "why": "Quedarse callado = to stay quiet."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write three lines: a story or joke someone you know always tells, something you realised recently, and something you counted.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(^|[^a-záéíóúñ])(cuenta|cuentan|cuento|contó|conté|contaron)(?![a-záéíóúñ])",
+       "label": "contar, to tell or to count"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "me di cuenta de",
+        "nos dimos cuenta de",
+        "me doy cuenta de",
+        "caí en cuenta"
+       ],
+       "label": "what you realised: me di cuenta de que"
+      }
+     ],
+     "model": "Mi abuelo siempre cuenta la historia de cómo conoció a mi abuela. Ayer me di cuenta de que nunca la cuenta igual. Esta mañana conté las monedas del frasco: había más de cien."
+    }
+   ],
+   [
+    "\"I realized my mistake\":|Di cuenta mi error.|Me di cuenta de mi error.|Me di cuenta mi error.",
+    {
+     "q": "\"I realised my mistake\": which one?",
+     "options": [
+      "Di cuenta mi error.",
+      "Me di cuenta de mi error.",
+      "Me di cuenta mi error."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Cuento una historia\" significa:|I count a story|I tell a story|I count on a story",
+    {
+     "q": "What does \"Cuento una historia\" mean?",
+     "options": [
+      "I count a story",
+      "I tell a story",
+      "I count on a story"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "gn-generos-orales-b1": {
+  "id": "gn-generos-orales-b1",
+  "title": "Voicemails, announcements and adverts",
+  "canDo": "leave a voicemail and understand announcements, adverts and forecasts",
+  "intro": "Phrases for leaving a message or making a short call, and phrases from announcements, adverts and forecasts.",
+  "words": [
+   {
+    "x": "Buenas tardes, ¿podría confirmarme la reserva para el sábado?",
+    "en": "Good afternoon, could you confirm my booking for Saturday?"
+   },
+   {
+    "x": "A continuación, el tiempo para mañana: cielos despejados en el norte.",
+    "en": "Next, tomorrow's weather: clear skies in the north."
+   },
+   {
+    "x": "Hoy quiero hablarles brevemente de mi experiencia como voluntario.",
+    "en": "Today I want to talk to you briefly about my experience as a volunteer."
+   },
+   {
+    "x": "Le habla…",
+    "en": "This is… (on the phone, formal)"
+   },
+   {
+    "x": "Devuélvame la llamada.",
+    "en": "Call me back. (formal)"
+   },
+   {
+    "x": "el vuelo",
+    "en": "the flight"
+   },
+   {
+    "x": "el abordaje",
+    "en": "the boarding"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Leaving a message"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Hola, Juan, soy yo</i>: hi, Juan, it's me",
+     "<i>Llámame cuando oigas esto</i>: call me when you hear this",
+     "<i>Es por lo del sábado</i>: it's about Saturday",
+     "Formal: <i>Buenos días, le habla Ana Gómez.</i> Good morning, this is Ana Gómez.",
+     "Formal: <i>La llamo por la cita del martes.</i> I'm calling about Tuesday's appointment. (to a man: <i>lo llamo</i>)",
+     "Formal: <i>Por favor, devuélvame la llamada cuando pueda.</i> Please call me back when you can.",
+     "Formal: <i>Gracias, que tenga un buen día.</i> Thank you, have a good day."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Announcements and adverts"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Se informa a los pasajeros que el abordaje será por la puerta 12</i>: passengers are informed that boarding will be at gate 12",
+     "<i>Disculpen que les interrumpa el viaje</i>: excuse me for interrupting your journey (sellers on the bus, Colombia)",
+     "<i>¡Aproveche! Dos por uno. Llame ya</i>: don't miss it! Two for one. Call now."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Weather and talks"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Para mañana se esperan lluvias</i>: rain is expected tomorrow",
+     "<i>cielo despejado</i>: clear skies",
+     "<i>A continuación, el tiempo para mañana</i>: next, tomorrow's weather",
+     "<i>Hoy quiero hablarles de…</i>: today I want to talk to you about…"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "Booking a table",
+    "html": "Buenos días, quería reservar una mesa para dos personas esta noche, por favor.<br>Sí, claro. ¿A qué hora?<br>Sobre las nueve, si es posible.<br>Perfecto, mesa para dos a las nueve. ¿A nombre de quién?<br>A nombre de Marín.<br>Muy bien, señor Marín. Lo esperamos esta noche.<br>Muchas gracias, hasta luego."
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Buenas tardes, ¿podría confirmarme la reserva para el sábado?",
+      "en": "Good afternoon, could you confirm my booking for Saturday?"
+     },
+     {
+      "x": "A continuación, el tiempo para mañana: cielos despejados en el norte.",
+      "en": "Next, tomorrow's weather: clear skies in the north."
+     },
+     {
+      "x": "Hoy quiero hablarles brevemente de mi experiencia como voluntario.",
+      "en": "Today I want to talk to you briefly about my experience as a volunteer."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "This is Ana (formal): Le habla Ana",
+   "I'm calling about…: La llamo por…, lo llamo por…",
+   "Call me back (formal): Devuélvame la llamada",
+   "It's about Saturday: Es por lo del sábado"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is Sandra asking for?",
+      "options": [
+       "A new appointment",
+       "A call back",
+       "Your address"
+      ],
+      "answer": 1,
+      "x": "Le habla Sandra, del consultorio de la doctora Ríos. Por favor, devuélvame la llamada.",
+      "why": "Devuélvame la llamada = call me back."
+     },
+     {
+      "q": "Where do you board flight 245?",
+      "options": [
+       "At gate 2",
+       "At gate 12",
+       "At gate 45"
+      ],
+      "answer": 1,
+      "x": "Se informa a los pasajeros del vuelo 245 que el abordaje será por la puerta 12.",
+      "why": "Por la puerta 12 = at gate 12."
+     },
+     {
+      "q": "You hear this on a bus in Bogotá. Who is it?",
+      "options": [
+       "The driver",
+       "Someone selling things",
+       "A police officer"
+      ],
+      "answer": 1,
+      "x": "Muy buenas tardes, damas y caballeros, disculpen que les interrumpa el viaje.",
+      "why": "Sellers on the bus start like this: excuse me for interrupting your journey."
+     },
+     {
+      "q": "How do you get two pizzas for the price of one?",
+      "options": [
+       "Call now",
+       "Come in on Monday",
+       "Write a review"
+      ],
+      "answer": 0,
+      "x": "¡Aproveche! Dos por uno en todas las pizzas. Llame ya.",
+      "why": "Llame ya = call now."
+     },
+     {
+      "q": "What does the forecast say for Bogotá?",
+      "options": [
+       "Clear skies",
+       "Cold",
+       "Rain"
+      ],
+      "answer": 2,
+      "x": "Para mañana se esperan lluvias en Bogotá y cielo despejado en la costa.",
+      "why": "Se esperan lluvias = rain is expected."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Hi, Juan, it's me. Call me when you hear this. (to a friend)",
+      "x": "Hola, Juan, soy yo. Llámame cuando oigas esto.",
+      "alts": [
+       "Hola(,) Juan, soy yo. [Llámame|Me llamas] cuando [oigas|escuches] esto.",
+       "Hola, Juan, soy yo. [Llámame|Me llamas] cuando [oigas|escuches] este mensaje.",
+       "Quiubo, Juan, soy yo. [Llámame|Me llamas] cuando [oigas|escuches] esto."
+      ]
+     },
+     {
+      "en": "Good morning, this is Ana Gómez. I'm calling about Tuesday's appointment. (to someone you call usted)",
+      "x": "Buenos días, le habla Ana Gómez. La llamo por la cita del martes.",
+      "alts": [
+       "Buenos días, (le) habla Ana Gómez. [La|Lo] llamo por la cita del martes.",
+       "Buenos días, (le) habla Ana Gómez. [La|Lo] llamo [sobre|acerca de] la cita del martes.",
+       "Buenos días, soy Ana Gómez. [La|Lo] llamo por la cita del martes."
+      ]
+     },
+     {
+      "en": "Please call me back when you can. (to someone you call usted)",
+      "x": "Por favor, devuélvame la llamada cuando pueda.",
+      "alts": [
+       "Por favor(,) devuélvame la llamada cuando pueda.",
+       "Por favor, me devuelve la llamada cuando pueda.",
+       "Por favor, llámeme cuando pueda."
+      ]
+     },
+     {
+      "en": "It's about Saturday.",
+      "x": "Es por lo del sábado.",
+      "alts": [
+       "Es [por|sobre] lo del sábado.",
+       "Te llamo por lo del sábado.",
+       "Es para lo del sábado."
+      ]
+     },
+     {
+      "en": "Thank you, have a good day. (to someone you call usted)",
+      "x": "Gracias, que tenga un buen día.",
+      "alts": [
+       "(Muchas) gracias, que tenga (un) buen día.",
+       "Gracias, feliz día.",
+       "Gracias, que esté muy bien."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "Passengers on flight 245 to Cali: boarding will be through gate 12.",
+      "x": "Pasajeros del vuelo 245 con destino a Cali: el abordaje será por la puerta 12.",
+      "alts": [
+       "Pasajeros del vuelo 245 [con destino a|a|para] Cali: el abordaje será por la puerta 12.",
+       "Pasajeros del vuelo 245 [con destino a|a|para] Cali: el abordaje es por la puerta 12.",
+       "Pasajeros del vuelo 245 [con destino a|a|para] Cali: abordan por la puerta 12."
+      ]
+     },
+     {
+      "en": "Rain is expected in Bogotá tomorrow.",
+      "x": "Para mañana se esperan lluvias en Bogotá.",
+      "alts": [
+       "(Para) mañana se esperan lluvias en Bogotá.",
+       "Se esperan lluvias en Bogotá para mañana.",
+       "Mañana se espera lluvia en Bogotá."
+      ]
+     },
+     {
+      "en": "Sorry to bother you, ladies and gentlemen.",
+      "x": "Disculpen la molestia, damas y caballeros.",
+      "alts": [
+       "[Disculpen|Perdonen] la molestia, damas y caballeros.",
+       "Damas y caballeros, [disculpen|perdonen] la molestia.",
+       "[Disculpen|Perdonen] la molestia, señoras y señores."
+      ]
+     },
+     {
+      "en": "Today, for just five thousand pesos, take three.",
+      "x": "Hoy, por solo cinco mil pesos, lleve tres.",
+      "alts": [
+       "Hoy, por (tan) solo cinco mil pesos, [lleve|llévese] tres.",
+       "Hoy, por sólo cinco mil pesos, [lleve|llévese] tres.",
+       "Hoy, por solo cinco mil, [lleve|llévese] tres."
+      ]
+     },
+     {
+      "en": "Customers are reminded that the shop closes at nine.",
+      "x": "Se les recuerda a los clientes que el almacén cierra a las nueve.",
+      "alts": [
+       "Se (les) recuerda a los clientes que el almacén cierra a las nueve.",
+       "Se (les) recuerda a los clientes que la tienda cierra a las nueve.",
+       "Les recordamos a los clientes que el almacén cierra a las nueve."
+      ]
+     },
+     {
+      "en": "Hello, this is Camilo. I'm calling about the apartment. Could you call me back this afternoon? Thanks. (to someone you call usted)",
+      "x": "Buenas, habla Camilo. Lo llamo por lo del apartamento. ¿Me puede devolver la llamada esta tarde? Gracias.",
+      "alts": [
+       "[Hola|Buenas|Buenas tardes], [habla|le habla|soy] Camilo. [Lo|La] llamo por lo del apartamento. ¿Me puede devolver la llamada esta tarde? (Muchas) gracias.",
+       "[Hola|Buenas|Buenas tardes], [habla|le habla|soy] Camilo. [Lo|La] llamo por lo del apartamento. ¿Me podría devolver la llamada esta tarde? (Muchas) gracias.",
+       "[Hola|Buenas|Buenas tardes], [habla|le habla|soy] Camilo. [Lo|La] llamo por el apartamento. ¿Me devuelve la llamada esta tarde? (Muchas) gracias."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a voicemail for a doctor's office or a landlord: who you are, why you're calling and what you want them to do.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "habla",
+         "soy"
+        ],
+        "label": "who you are: le habla..."
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "llamo por",
+         "llamo para",
+         "llamo sobre",
+         "es por",
+         "es sobre",
+         "por lo de"
+        ],
+        "label": "why you're calling: la llamo por..."
+       },
+       {
+        "type": "regex",
+        "pattern": "devuélvame|devuelva|llámeme|me puede (llamar|devolver)|me devuelve|me podría",
+        "label": "what you want: ¿me puede devolver la llamada?"
+       }
+      ],
+      "model": "Buenos días, le habla Laura Restrepo. La llamo por la cita del jueves, porque no puedo ir. ¿Me puede devolver la llamada esta tarde? Muchas gracias."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "You leave a message at an office. How do you give your name?",
+      "options": [
+       "Le habla Ana Gómez.",
+       "Le llama a Ana Gómez.",
+       "Me habla Ana Gómez."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "You want to book a table. What do you say?",
+      "options": [
+       "Quería devolver una mesa.",
+       "Quería una mesa libre ser.",
+       "Quería reservar una mesa."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Reconocer géneros orales: qué exige entender, qué exige producir",
+  "_test": [
+   [
+    "What kind of talk is this?|A radio ad for dentists|A voicemail from an office|A stranger selling things",
+    {
+     "q": "What is Sandra asking for?",
+     "options": [
+      "A new appointment",
+      "A call back",
+      "Your address"
+     ],
+     "answer": 1,
+     "x": "Le habla Sandra, del consultorio de la doctora Ríos. Por favor, devuélvame la llamada.",
+     "why": "Devuélvame la llamada = call me back."
+    }
+   ],
+   [
+    "What do you need to catch?|The name of the person speaking|The gate number|The weather in Cali",
+    {
+     "q": "Where do you board flight 245?",
+     "options": [
+      "At gate 2",
+      "At gate 12",
+      "At gate 45"
+     ],
+     "answer": 1,
+     "x": "Se informa a los pasajeros del vuelo 245 que el abordaje será por la puerta 12.",
+     "why": "Por la puerta 12 = at gate 12."
+    }
+   ],
+   [
+    "Who is talking, and to whom?|A pilot speaking to his passengers|A vendor to people on a bus|A host to a radio audience",
+    {
+     "q": "You hear this on a bus in Bogotá. Who is it?",
+     "options": [
+      "The driver",
+      "Someone selling things",
+      "A police officer"
+     ],
+     "answer": 1,
+     "x": "Muy buenas tardes, damas y caballeros, disculpen que les interrumpa el viaje.",
+     "why": "Sellers on the bus start like this: excuse me for interrupting your journey."
+    }
+   ],
+   [
+    "What does the ad want you to do?|Call right away|Go to the shop on Monday|Write a review online",
+    {
+     "q": "How do you get two pizzas for the price of one?",
+     "options": [
+      "Call now",
+      "Come in on Monday",
+      "Write a review"
+     ],
+     "answer": 0,
+     "x": "¡Aproveche! Dos por uno en todas las pizzas. Llame ya.",
+     "why": "Llame ya = call now."
+    }
+   ],
+   [
+    "What does the forecast say for Bogotá?|Clear skies all day|Cold on the coast|Rain is expected",
+    {
+     "q": "What does the forecast say for Bogotá?",
+     "options": [
+      "Clear skies",
+      "Cold",
+      "Rain"
+     ],
+     "answer": 2,
+     "x": "Para mañana se esperan lluvias en Bogotá y cielo despejado en la costa.",
+     "why": "Se esperan lluvias = rain is expected."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a voicemail for a doctor's office or a landlord: who you are, why you're calling and what you want them to do.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "habla",
+        "soy"
+       ],
+       "label": "who you are: le habla..."
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "llamo por",
+        "llamo para",
+        "llamo sobre",
+        "es por",
+        "es sobre",
+        "por lo de"
+       ],
+       "label": "why you're calling: la llamo por..."
+      },
+      {
+       "type": "regex",
+       "pattern": "devuélvame|devuelva|llámeme|me puede (llamar|devolver)|me devuelve|me podría",
+       "label": "what you want: ¿me puede devolver la llamada?"
+      }
+     ],
+     "model": "Buenos días, le habla Laura Restrepo. La llamo por la cita del jueves, porque no puedo ir. ¿Me puede devolver la llamada esta tarde? Muchas gracias."
+    }
+   ],
+   [
+    "Un informativo radiofónico rápido sobre noticias: ¿qué te exige?|Producirlo tú mismo|Solo entenderlo|Nada, está fuera de nivel",
+    {
+     "q": "You leave a message at an office. How do you give your name?",
+     "options": [
+      "Le habla Ana Gómez.",
+      "Le llama a Ana Gómez.",
+      "Me habla Ana Gómez."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "¿Qué género hay que entender y también producir?|Un discurso formal|Una llamada transaccional breve|Un informativo radiofónico",
+    {
+     "q": "You want to book a table. What do you say?",
+     "options": [
+      "Quería devolver una mesa.",
+      "Quería una mesa libre ser.",
+      "Quería reservar una mesa."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "task-b1-conversar": {
+  "id": "task-b1-conversar",
+  "title": "Practice: keep a long conversation going",
+  "canDo": "keep a conversation going: react, ask for more and interrupt politely",
+  "intro": "Write a long conversation. One person tells a story, and the other reacts and asks questions.",
+  "words": [
+   {
+    "x": "¿En serio?",
+    "en": "Seriously?"
+   },
+   {
+    "x": "Sigue, sigue.",
+    "en": "Go on."
+   },
+   {
+    "x": "Un momento.",
+    "en": "One moment."
+   },
+   {
+    "x": "¿Me entiendes?",
+    "en": "Do you follow?"
+   },
+   {
+    "x": "Pues resulta que…",
+    "en": "So it turns out that…"
+   },
+   {
+    "x": "Total, que…",
+    "en": "So anyway…"
+   },
+   {
+    "x": "¡Qué fuerte!",
+    "en": "Wow, that's something! (Spain)"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write twenty lines or more. The listener reacts every three or four sentences and interrupts politely once."
+   },
+   {
+    "t": "h",
+    "text": "Phrases"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Listening: <i>¿Ah, sí?</i> (oh, really?), <i>no me digas</i> (you don't say), <i>¿en serio?</i> (seriously?), <i>ya, ya</i> (right, right), <i>claro</i> (of course), <i>tampoco me extraña</i> (I'm not surprised, either)",
+     "Asking for more: <i>¿Y qué pasó?</i> (and what happened?), <i>¿y qué tal está?</i> (and how is he?), <i>¿y a qué se dedica ahora?</i> (and what does he do now?)",
+     "Telling: <i>pues resulta que</i> (so it turns out that), <i>espera, que esto es lo mejor</i> (hang on, this is the best bit), <i>total, que</i> (so anyway)",
+     "Interrupting: <i>perdón que te interrumpa</i> (sorry to interrupt you)"
+    ]
+   },
+   {
+    "t": "model",
+    "title": "a long conversation",
+    "html": "¿Sabes lo que me pasó ayer?<br>No, ¿qué?<br>Pues iba al trabajo y me encontré a Luis en el metro.<br>¿Luis? ¿El de la oficina de antes?<br>Ese. Hacía cuatro años que no lo veía.<br>No me digas. ¿Y qué tal está?<br>Pues resulta que lo dejó todo y se fue a Portugal.<br>¿Ah, sí? ¿Y a qué se dedica ahora?<br>Espera, que esto es lo mejor: monta bicicletas.<br>¿Bicicletas? No te creo.<br>Te lo juro. Y dice que gana menos pero que está muchísimo mejor.<br>Ya, ya. Bueno, tampoco me extraña, con el jefe que teníamos.<br>Eso mismo le dije yo."
+   },
+   {
+    "t": "h",
+    "text": "Check your text"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Twenty lines or more.",
+     "At least five reactions from the listener.",
+     "At least three questions from the listener.",
+     "One polite interruption."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No me digas. ¿Y qué tal está?",
+      "en": "You don't say. And how is he?"
+     },
+     {
+      "x": "Espera, que esto es lo mejor.",
+      "en": "Hang on, this is the best bit."
+     },
+     {
+      "x": "Ya, ya. Tampoco me extraña.",
+      "en": "Right, right. I'm not surprised, either."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "You don't say. And how is he?: No me digas. ¿Y qué tal está?",
+   "And what happened?: ¿Y qué pasó?",
+   "So it turns out that…: Pues resulta que…",
+   "Hang on, this is the best bit: Espera, que esto es lo mejor",
+   "I'm not surprised, either: Tampoco me extraña"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "A friend says she ran into Luis yesterday. You want to hear more. What do you say?",
+      "options": [
+       "Bueno, me tengo que ir.",
+       "¿Ah, sí? ¿Y qué pasó?",
+       "Pues a mí me da igual."
+      ],
+      "answer": 1,
+      "why": "¿Y qué pasó? = And what happened?"
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Wait, you're the best at this",
+       "Stop, it's better this way",
+       "Hang on, this is the best bit"
+      ],
+      "answer": 2,
+      "x": "Espera, que esto es lo mejor.",
+      "why": "Lo mejor = the best bit."
+     },
+     {
+      "q": "Where did Luis go?",
+      "options": [
+       "To Portugal",
+       "To his old office",
+       "Nowhere"
+      ],
+      "answer": 0,
+      "x": "Pues resulta que lo dejó todo y se fue a Portugal.",
+      "why": "Resulta que = it turns out that."
+     },
+     {
+      "q": "What happened to her?",
+      "options": [
+       "The same thing",
+       "Something worse",
+       "Nothing at all"
+      ],
+      "answer": 1,
+      "x": "Pues a mí me pasó algo peor.",
+      "why": "Algo peor = something worse."
+     },
+     {
+      "q": "What does tampoco me extraña mean?",
+      "options": [
+       "I'm not surprised, either",
+       "I don't miss him, either",
+       "I don't know him, either"
+      ],
+      "answer": 0,
+      "x": "Ya, ya. Tampoco me extraña.",
+      "why": "Me extraña = it surprises me."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "You don't say. And how is he?",
+      "x": "No me digas. ¿Y qué tal está?",
+      "alts": [
+       "¡No me digas! ¿Y qué tal está?",
+       "No me digas. ¿Y cómo está?"
+      ]
+     },
+     {
+      "en": "Hang on, this is the best bit. (to a friend)",
+      "x": "Espera, que esto es lo mejor."
+     },
+     {
+      "en": "Oh, really? And what does he do now?",
+      "x": "¿Ah, sí? ¿Y a qué se dedica ahora?"
+     },
+     {
+      "en": "Right, right. I'm not surprised, either.",
+      "x": "Ya, ya. Tampoco me extraña."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I ran into Luis on the Transmilenio.",
+      "x": "Me encontré a Luis en el Transmilenio.",
+      "alts": [
+       "Me encontré con Luis en el Transmilenio."
+      ]
+     },
+     {
+      "en": "I hadn't seen him for four years.",
+      "x": "Hacía cuatro años que no lo veía.",
+      "alts": [
+       "No lo veía desde hacía cuatro años."
+      ]
+     },
+     {
+      "en": "It turns out he left everything and went to Portugal.",
+      "x": "Resulta que lo dejó todo y se fue a Portugal.",
+      "alts": [
+       "Resulta que dejó todo y se fue a Portugal."
+      ]
+     },
+     {
+      "en": "He says he earns less, but he's much better off.",
+      "x": "Dice que gana menos, pero que está muchísimo mejor.",
+      "alts": [
+       "Dice que gana menos, pero que está mucho mejor."
+      ]
+     },
+     {
+      "en": "I swear. (to a friend)",
+      "x": "Te lo juro."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a conversation of twenty lines or more. One person tells a long story. The other reacts, asks questions and interrupts politely once.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 20,
+        "label": "twenty lines or more"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "¿ah, sí",
+         "¿en serio",
+         "no me digas",
+         "ya, ya",
+         "¿de verdad"
+        ],
+        "label": "reactions: ¿Ah, sí? or No me digas"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "¿y qué pasó",
+         "¿y entonces",
+         "¿y a qué",
+         "¿y qué tal",
+         "¿y después"
+        ],
+        "label": "a question that asks for more: ¿Y qué pasó?"
+       },
+       {
+        "type": "regex",
+        "pattern": "(perdón|perdona|disculpa) que te interrump",
+        "label": "one interruption: perdón que te interrumpa"
+       }
+      ],
+      "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Ya, ya. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"You don't say. And how is he?\": which one?",
+      "options": [
+       "No me digas. ¿Y qué tal está?",
+       "No me dices. ¿Y qué tal está?",
+       "No me digas. ¿Y qué tal hace?"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "So it turns out that he moved: \"Pues ___ que se fue.\"",
+      "options": [
+       "resuelve",
+       "regresa",
+       "resulta"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Mantén una conversación larga",
+  "_test": [
+   [
+    "Who says this?|A stranger|The listener|The teller",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Wait, you're the best at this",
+      "Stop, it's better this way",
+      "Hang on, this is the best bit"
+     ],
+     "answer": 2,
+     "x": "Espera, que esto es lo mejor.",
+     "why": "Lo mejor = the best bit."
+    }
+   ],
+   [
+    "What is this reply doing?|Showing sympathy|Taking the floor away|Asking for more",
+    {
+     "q": "What happened to her?",
+     "options": [
+      "The same thing",
+      "Something worse",
+      "Nothing at all"
+     ],
+     "answer": 1,
+     "x": "Pues a mí me pasó algo peor.",
+     "why": "Algo peor = something worse."
+    }
+   ],
+   [
+    "What does tampoco me extraña mean?|I'm not surprised either|I miss him too, honestly|I don't know who he is",
+    {
+     "q": "What does tampoco me extraña mean?",
+     "options": [
+      "I'm not surprised, either",
+      "I don't miss him, either",
+      "I don't know him, either"
+     ],
+     "answer": 0,
+     "x": "Ya, ya. Tampoco me extraña.",
+     "why": "Me extraña = it surprises me."
+    }
+   ],
+   [
+    "What does this line do?|It takes over the story|It asks for more|It ends the chat",
+    {
+     "q": "A friend says she ran into Luis yesterday. You want to hear more. What do you say?",
+     "options": [
+      "Bueno, me tengo que ir.",
+      "¿Ah, sí? ¿Y qué pasó?",
+      "Pues a mí me da igual."
+     ],
+     "answer": 1,
+     "why": "¿Y qué pasó? = And what happened?"
+    }
+   ],
+   [
+    "How often does Spanish expect a signal like this?|Every few lines|Once in the whole talk|Only at the end",
+    {
+     "q": "Where did Luis go?",
+     "options": [
+      "To Portugal",
+      "To his old office",
+      "Nowhere"
+     ],
+     "answer": 0,
+     "x": "Pues resulta que lo dejó todo y se fue a Portugal.",
+     "why": "Resulta que = it turns out that."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a conversation of twenty lines or more. One person tells a long story. The other reacts, asks questions and interrupts politely once.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 20,
+       "label": "twenty lines or more"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "¿ah, sí",
+        "¿en serio",
+        "no me digas",
+        "ya, ya",
+        "¿de verdad"
+       ],
+       "label": "reactions: ¿Ah, sí? or No me digas"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "¿y qué pasó",
+        "¿y entonces",
+        "¿y a qué",
+        "¿y qué tal",
+        "¿y después"
+       ],
+       "label": "a question that asks for more: ¿Y qué pasó?"
+      },
+      {
+       "type": "regex",
+       "pattern": "(perdón|perdona|disculpa) que te interrump",
+       "label": "one interruption: perdón que te interrumpa"
+      }
+     ],
+     "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Ya, ya. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
+    }
+   ],
+   [
+    "Which signals you are following without taking over?|¿Ah, sí? ¿Y qué pasó?|Pues a mí me pasó algo peor.|Bueno, me tengo que ir.",
+    {
+     "q": "\"You don't say. And how is he?\": which one?",
+     "options": [
+      "No me digas. ¿Y qué tal está?",
+      "No me dices. ¿Y qué tal está?",
+      "No me digas. ¿Y qué tal hace?"
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "As a rule of thumb, how often should you give a listening signal?|every three or four sentences|once per conversation|only at the end",
+    {
+     "q": "So it turns out that he moved: \"Pues ___ que se fue.\"",
+     "options": [
+      "resuelve",
+      "regresa",
+      "resulta"
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Holding a conversation",
+  "goal": "I can keep a conversation going, interrupt politely and handle a phone call.",
+  "canDo": [
+   "show interest while someone tells a story",
+   "interrupt politely",
+   "say what you have heard and what you don't know",
+   "ask for information politely, with indirect questions",
+   "solve a problem by phone"
+  ]
+ }
+}

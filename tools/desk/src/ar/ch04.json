@@ -15,7 +15,7 @@
    "id": "a1-04-1",
    "title": "My book, your name",
    "canDo": "Say my, your, his, her and our, and name the people in a family.",
-   "intro": "You will say whose something is: my house, your name, her key. In Arabic these little words are not separate words. Each is a short ending joined to the end of the noun, and a noun with such an ending never takes الْ. The owner decides which ending you use: ـُهُ if the owner is a man, ـُهَا if the owner is a woman, whatever the thing is. You also learn the words for the family.",
+   "intro": "Say my, your, his, her and our: noun + a short ending, and no الْ. His or her depends on the owner: ـُهُ for a man, ـُهَا for a woman. You also learn the words for the family.",
    "words": [
     {
      "x": "وَالِد",
@@ -86,11 +86,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "One short ending for each owner"
+     "text": "The endings"
     },
     {
      "t": "p",
-     "html": "Join the ending to the noun and leave out الْ. <b>بَيْت</b> (bayt) is a house, <b>بَيْتِي</b> (baytī) is my house. The last vowel of the noun comes just before the ending, so you say <i>baytuka</i>, not <i>baytka</i>."
+     "html": "Join the ending to the noun and leave out الْ: <b>بَيْت</b> (bayt), a house; <b>بَيْتِي</b> (baytī), my house. There is a vowel before the ending: <i>baytuka</i>, your house."
     },
     {
      "t": "table",
@@ -145,7 +145,7 @@
     },
     {
      "t": "p",
-     "html": "Look at the owner, not at the thing. <b>مِفْتَاحُهَا</b> is her key, though a key is masculine. <b>غُرْفَتُهُ</b> is his room, though a room is feminine."
+     "html": "It doesn't matter if the thing is masculine or feminine: <b>مِفْتَاحُهَا</b> (miftāḥuhā) is her key, <b>غُرْفَتُهُ</b> (ghurfatuhu) is his room."
     },
     {
      "t": "ex",
@@ -174,11 +174,11 @@
     },
     {
      "t": "h",
-     "text": "ة opens into ت"
+     "text": "ة becomes ت"
     },
     {
      "t": "p",
-     "html": "When a noun ends in ة, that letter becomes an ordinary ت before any ending, and you hear a t."
+     "html": "When a noun ends in ة, it becomes ت before the ending, and you say the t."
     },
     {
      "t": "table",
@@ -220,7 +220,7 @@
     },
     {
      "t": "p",
-     "html": "After a word such as فِي the last vowel of the noun is -i, as in chapter 3: <b>فِي بَيْتِكَ</b> (fī baytika). After that -i, his is said ـهِ: <b>فِي بَيْتِهِ</b> (fī baytihi). My swallows the vowel, so <b>بَيْتِي</b> never changes. A wrong vowel here is never marked in your typing."
+     "html": "After a preposition the vowel before the ending is -i: <b>فِي بَيْتِكَ</b> (fī baytika), in your house. After -i, his is ـهِ: <b>فِي بَيْتِهِ</b> (fī baytihi), in his house. <b>بَيْتِي</b> (baytī) never changes. Wrong vowels don't count against you when you type."
     },
     {
      "t": "ex",
@@ -239,11 +239,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> never put الْ and an ending on one word: <b>كِتَابِي</b>, not <i>الْكِتَابِي</i>. Write <b>شَقَّتِي</b>, with ت. Your to a man and your to a woman look the same without marks (كتابك), so it is your voice that shows the difference: -ka or -ki. Say brother only as <b>أَخِي</b>, my brother. With other owners the word changes in a way you meet later."
+     "html": "<i>الْكِتَابِي</i> is wrong: no الْ with an ending. Say <b>كِتَابِي</b> (kitābī), my book.<br>Without marks, your to a man and your to a woman look the same: <b>كتابك</b> is kitābuka or kitābuki.<br>My brother is <b>أَخِي</b> (akhī). With the other endings this word changes: <b>أَخُوكَ</b> (akhūka), your brother."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -281,11 +281,10 @@
     }
    ],
    "rules": [
-    "Owner endings: ـِي my, ـكَ and ـكِ your, ـهُ his, ـهَا her, ـنَا our",
-    "A noun with an ending never takes الْ: كِتَابِي",
-    "ة becomes ت before an ending: شَقَّة, شَقَّتِي",
-    "His and her follow the owner, not the thing owned",
-    "After -i, ـهُ is said ـهِ: فِي بَيْتِهِ"
+    "ـِي my, ـكَ / ـكِ your (to a man / a woman), ـهُ his, ـهَا her, ـنَا our",
+    "noun + ending, without الْ: كِتَابِي",
+    "ة becomes ت: شَقَّة, شَقَّتِي",
+    "After -i, his is ـهِ: فِي بَيْتِهِ"
    ],
    "sets": [
     {
@@ -300,7 +299,7 @@
         "شَقَّتُنَا"
        ],
        "answer": 1,
-       "why": "The owner is a woman, so ـهَا."
+       "why": "her = ـهَا."
       },
       {
        "q": "your name (to a woman)",
@@ -320,7 +319,7 @@
         "جَدَّتِي"
        ],
        "answer": 2,
-       "why": "ة becomes ت before the ending, and my is ـِي."
+       "why": "ة becomes ت, and my = ـِي."
       },
       {
        "q": "our family",
@@ -330,7 +329,7 @@
         "عَائِلَتُنَا"
        ],
        "answer": 2,
-       "why": "Our is ـنَا, and a noun with an ending has no الْ."
+       "why": "our = ـنَا, and no الْ with an ending."
       },
       {
        "q": "his friend (the friend is a woman)",
@@ -340,7 +339,7 @@
         "صَدِيقُهُ"
        ],
        "answer": 1,
-       "why": "صَدِيقَة because the friend is a woman, ـهُ because the owner is a man."
+       "why": "صَدِيقَة because the friend is a woman, ـهُ because it's his."
       },
       {
        "q": "my book",
@@ -350,7 +349,7 @@
         "كِتَابُنَا"
        ],
        "answer": 0,
-       "why": "No الْ on a noun with an ending."
+       "why": "No الْ with an ending."
       },
       {
        "q": "your husband (to a woman)",
@@ -360,7 +359,7 @@
         "زَوْجُهَا"
        ],
        "answer": 0,
-       "why": "You are speaking to a woman, so ـكِ."
+       "why": "To a woman the ending is ـكِ."
       },
       {
        "q": "in his room",
@@ -370,7 +369,7 @@
         "فِي غُرْفَتِهِ"
        ],
        "answer": 2,
-       "why": "His is ـهِ after -i."
+       "why": "After -i, his is ـهِ."
       }
      ]
     },
@@ -383,7 +382,7 @@
        "q": "هٰذِهِ ___.",
        "x": "أُخْتُهُ",
        "en": "This is his sister.",
-       "why": "His is ـهُ.",
+       "why": "his = ـهُ.",
        "tr": "ukhtuhu",
        "alts": [
         "ukhtuhu"
@@ -393,7 +392,7 @@
        "q": "___ نُورَا.",
        "x": "اِسْمُهَا",
        "en": "Her name is Nora.",
-       "why": "Her is ـهَا.",
+       "why": "her = ـهَا.",
        "tr": "ismuhā",
        "alts": [
         "ismuhā"
@@ -403,7 +402,7 @@
        "q": "___ فِي عَمَّانَ.",
        "x": "شَقَّتُنَا",
        "en": "Our flat is in Amman.",
-       "why": "ة becomes ت, and our is ـنَا.",
+       "why": "ة becomes ت, and our = ـنَا.",
        "tr": "shaqqatunā",
        "alts": [
         "shaqqatunā"
@@ -413,7 +412,7 @@
        "q": "أَيْنَ ___؟",
        "x": "مِفْتَاحِي",
        "en": "Where is my key?",
-       "why": "My is ـِي.",
+       "why": "my = ـِي.",
        "tr": "miftāḥī",
        "alts": [
         "miftāḥī"
@@ -423,7 +422,7 @@
        "q": "هَلْ هٰذَا ___؟",
        "x": "ابْنُكِ",
        "en": "Is this your son? (to a woman)",
-       "why": "Your to a woman is ـكِ.",
+       "why": "your, to a woman = ـكِ.",
        "tr": "bnuki",
        "alts": [
         "وَلَدُكِ",
@@ -436,7 +435,7 @@
        "q": "___ طَبِيبَةٌ.",
        "x": "وَالِدَتُهَا",
        "en": "Her mother is a doctor.",
-       "why": "ة becomes ت, and her is ـهَا.",
+       "why": "ة becomes ت, and her = ـهَا.",
        "tr": "wālidatuhā",
        "alts": [
         "أُمُّهَا",
@@ -448,7 +447,7 @@
        "q": "___ قَدِيمٌ.",
        "x": "بَيْتُنَا",
        "en": "Our house is old.",
-       "why": "Our is ـنَا.",
+       "why": "our = ـنَا.",
        "tr": "baytunā",
        "alts": [
         "مَنْزِلُنَا",
@@ -466,7 +465,7 @@
        "en": "My grandfather is from Amman.",
        "x": "جَدِّي مِنْ عَمَّانَ.",
        "tr": "jaddī min ʿAmmān.",
-       "why": "My is ـِي.",
+       "why": "my = ـِي.",
        "alts": [
         "jaddī min ʿAmmān",
         "jaddi min ammana"
@@ -487,7 +486,7 @@
        "en": "Where is your father? (to a man)",
        "x": "أَيْنَ وَالِدُكَ؟",
        "tr": "ayna wāliduka?",
-       "why": "No word for is, and your to a man is ـكَ.",
+       "why": "No word for is. Your, to a man = ـكَ.",
        "alts": [
         "أَيْنَ أَبُوكَ؟",
         "ayna wāliduka",
@@ -505,7 +504,7 @@
         "ibnatuhā ṣaghīra",
         "ibnatuha saghiratun"
        ],
-       "why": "Her is ـهَا, and صَغِيرَة agrees with the daughter."
+       "why": "her = ـهَا, and صَغِيرَة matches the daughter."
       },
       {
        "en": "Our family is big.",
@@ -531,7 +530,7 @@
        "en": "His key is on the table.",
        "x": "مِفْتَاحُهُ عَلَى الطَّاوِلَةِ.",
        "tr": "miftāḥuhu ʿalā ṭ-ṭāwila.",
-       "why": "His is ـهُ.",
+       "why": "his = ـهُ.",
        "alts": [
         "مِفْتَاحُهُ فَوْقَ الطَّاوِلَةِ.",
         "miftāḥuhu ʿalā ṭ-ṭāwila",
@@ -599,7 +598,7 @@
    "id": "a1-04-2",
    "title": "I have",
    "canDo": "Say what you have and do not have, and ask other people.",
-   "intro": "You will say what you have and do not have: a car, a question, time, a sister. Arabic has no verb for to have. It says at me is a car, with the word عِنْدَ (ʿinda) and the endings from the last lesson. The thing you have is what the sentence is about, so with the marks it ends in -un: عِنْدِي سَيَّارَةٌ. To say you do not have it, put لَيْسَ in front.",
+   "intro": "Say what you have and don't have. Arabic has no verb to have: I have is عِنْدَ (ʿinda, at) + an ending, عِنْدِي (ʿindī). For I don't have, put لَيْسَ (laysa) in front.",
    "words": [
     {
      "x": "عِنْدَ",
@@ -665,11 +664,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "At me is a car"
+     "text": "I have"
     },
     {
      "t": "p",
-     "html": "<b>عِنْدَ</b> means at or with someone. Add the ending for the owner. Then name the thing, without الْ, because it is a car and not the car."
+     "html": "<b>عِنْدَ</b> (ʿinda) + an ending + the thing, without الْ."
     },
     {
      "t": "table",
@@ -741,7 +740,7 @@
     },
     {
      "t": "p",
-     "html": "The last example has a name after عِنْدَ. It then means at the home of, or with, that person."
+     "html": "With a name after it, عِنْدَ (ʿinda) means at that person's home, or with them: <b>عِنْدَ هُدَى</b> (ʿinda Hudā), at Huda's."
     },
     {
      "t": "h",
@@ -781,16 +780,21 @@
      ]
     },
     {
-     "t": "p",
-     "html": "<b>مَعَ</b> (with) takes the same endings: مَعَكَ, مَعَكِ, مَعَهُ, مَعَهَا, مَعَنَا. <b>لِ</b> (for, to) joins the next word: <b>لِسَلْمَى</b>, for Salma. <b>لِي</b> also means mine: <b>الْقِطَّةُ لِي</b>. People also say عِنْدِي أُخْتٌ, and that is fine."
+     "t": "list",
+     "items": [
+      "<b>مَعَ</b> (maʿa), with, takes the same endings: مَعَكَ (maʿaka), مَعَكِ (maʿaki), مَعَهُ (maʿahu), مَعَهَا (maʿahā), مَعَنَا (maʿanā)",
+      "<b>لِ</b> (li-), for or to, is joined to the next word: <b>لِسَلْمَى</b> (li-Salmā), for Salma",
+      "<b>لِي</b> (lī) is also mine: <b>الْقِطَّةُ لِي</b> (al-qiṭṭatu lī), the cat is mine",
+      "For family, <b>عِنْدِي أُخْتٌ</b> (ʿindī ukht), I have a sister, is fine too."
+     ]
     },
     {
      "t": "h",
-     "text": "I do not have"
+     "text": "I don't have"
     },
     {
      "t": "p",
-     "html": "Put <b>لَيْسَ</b> in front and change nothing else. It stays the same when the thing is feminine."
+     "html": "Put <b>لَيْسَ</b> (laysa) in front and change nothing else. It stays the same when the thing is feminine."
     },
     {
      "t": "ex",
@@ -814,11 +818,11 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> do not look for a verb, and do not say <i>لَا عِنْدِي</i>: not here is لَيْسَ. Do not put أَنَا in front each time, since عِنْدِي already says I. For the key in your hand say <b>مَعِي</b>. عِنْدِي only says that you own one."
+     "html": "<i>لَا عِنْدِي</i> is wrong. Say <b>لَيْسَ عِنْدِي</b> (laysa ʿindī), I don't have.<br>For the key in your hand say <b>مَعِي</b> (maʿī). عِنْدِي (ʿindī) only says you own one."
     },
     {
      "t": "h",
-     "text": "What the same people say at home"
+     "text": "Shāmī and maṣrī"
     },
     {
      "t": "table",
@@ -856,10 +860,11 @@
     }
    ],
    "rules": [
-    "To have is عِنْدَ plus an owner ending: عِنْدِي, عِنْدَكَ, عِنْدَهَا",
-    "مَعِي is on me now, لِي is for family and friends",
-    "Not to have: لَيْسَ عِنْدِي, never لَا عِنْدِي",
-    "The thing you have comes after, without الْ"
+    "I have: عِنْدِي (things, time, ideas)",
+    "I have on me: مَعِي",
+    "I have (family, friends): لِي",
+    "I don't have: لَيْسَ عِنْدِي",
+    "at Huda's: عِنْدَ هُدَى"
    ],
    "sets": [
     {
@@ -874,7 +879,7 @@
         "عِنْدَكَ مِفْتَاحٌ"
        ],
        "answer": 1,
-       "why": "On me now is مَعِي."
+       "why": "On me = مَعِي."
       },
       {
        "q": "He has a cat.",
@@ -884,7 +889,7 @@
         "عِنْدَكَ قِطَّةٌ"
        ],
        "answer": 1,
-       "why": "He has is عِنْدَهُ."
+       "why": "He has = عِنْدَهُ."
       },
       {
        "q": "I do not have time.",
@@ -894,7 +899,7 @@
         "لَيْسَ عِنْدِي وَقْتٌ"
        ],
        "answer": 2,
-       "why": "Not to have is لَيْسَ plus عِنْدِي."
+       "why": "I don't have = لَيْسَ عِنْدِي."
       },
       {
        "q": "Do you have a question? (to a woman)",
@@ -914,7 +919,7 @@
         "لِي أُخْتٌ"
        ],
        "answer": 2,
-       "why": "For family use لِي, and no الْ on the new thing."
+       "why": "لِي for family, and no الْ on the noun."
       },
       {
        "q": "Nora is at Huda's.",
@@ -924,7 +929,7 @@
         "عِنْدَ نُورَا هُدَى"
        ],
        "answer": 0,
-       "why": "عِنْدَ stands before the person whose home it is."
+       "why": "عِنْدَ + the person whose home it is."
       },
       {
        "q": "We have a big car.",
@@ -934,7 +939,7 @@
         "عِنْدَهَا سَيَّارَةٌ كَبِيرَةٌ"
        ],
        "answer": 1,
-       "why": "We have is عِنْدَنَا, and a car has no الْ."
+       "why": "We have = عِنْدَنَا, and a car has no الْ."
       }
      ]
     },
@@ -946,7 +951,7 @@
        "q": "___ دَفْتَرٌ جَدِيدٌ.",
        "x": "عِنْدَهَا",
        "en": "She has a new notebook.",
-       "why": "She has is عِنْدَهَا.",
+       "why": "She has = عِنْدَهَا.",
        "tr": "ʿindahā",
        "alts": [
         "لَهَا",
@@ -962,7 +967,7 @@
        "q": "لَيْسَ ___ نُقُودٌ.",
        "x": "مَعِي",
        "en": "I have no money on me.",
-       "why": "On me is مَعِي.",
+       "why": "On me = مَعِي.",
        "tr": "maʿī",
        "alts": [
         "عِنْدِي",
@@ -974,7 +979,7 @@
        "q": "هَلْ ___ وَقْتٌ؟",
        "x": "عِنْدَكِ",
        "en": "Do you have time? (to a woman)",
-       "why": "You have, to a woman, is عِنْدَكِ.",
+       "why": "You have, to a woman = عِنْدَكِ.",
        "tr": "ʿindaki",
        "alts": [
         "لَدَيْكِ",
@@ -986,7 +991,7 @@
        "q": "___ عِنْدَنَا قِطَّةٌ.",
        "x": "لَيْسَ",
        "en": "We do not have a cat.",
-       "why": "Not to have starts with لَيْسَ.",
+       "why": "We don't have = لَيْسَ عِنْدَنَا.",
        "tr": "laysa",
        "alts": [
         "لَيْسَتْ",
@@ -998,7 +1003,7 @@
        "q": "هٰذَا الْكِتَابُ ___.",
        "x": "لِسَلْمَى",
        "en": "This book is for Salma.",
-       "why": "For is لِ, joined to the name.",
+       "why": "For = لِ, joined to the name.",
        "tr": "li-Salmā",
        "alts": [
         "li-Salmā"
@@ -1008,7 +1013,7 @@
        "q": "سَامِي ___ هُدَى.",
        "x": "عِنْدَ",
        "en": "Sami is at Huda's.",
-       "why": "At someone's is عِنْدَ.",
+       "why": "At someone's home = عِنْدَ.",
        "tr": "ʿinda",
        "alts": [
         "ʿinda"
@@ -1079,7 +1084,7 @@
         "lī suʾāl",
         "li sualun"
        ],
-       "why": "I have is عِنْدِي."
+       "why": "I have = عِنْدِي."
       },
       {
        "en": "Do you have a car? (to a man)",
@@ -1098,7 +1103,7 @@
         "a-ʿindaka sayyāra",
         "a-indaka sayyaratun"
        ],
-       "why": "You have, to a man, is عِنْدَكَ."
+       "why": "You have, to a man = عِنْدَكَ."
       },
       {
        "en": "I do not have time.",
@@ -1114,7 +1119,7 @@
         "laysa ladayya waqt",
         "laysa ladayya waqtun"
        ],
-       "why": "Not to have is لَيْسَ عِنْدَ."
+       "why": "I don't have = لَيْسَ عِنْدِي."
       },
       {
        "en": "She has a cat.",
@@ -1133,7 +1138,7 @@
         "lahā qiṭṭa",
         "laha qittatun"
        ],
-       "why": "She has is عِنْدَهَا."
+       "why": "She has = عِنْدَهَا."
       },
       {
        "en": "I have a sister.",
@@ -1149,7 +1154,7 @@
         "ladayya ukht",
         "ladayya ukhtun"
        ],
-       "why": "For family use لِي."
+       "why": "لِي for family."
       },
       {
        "en": "We have an idea.",
@@ -1165,7 +1170,7 @@
         "ladaynā fikra",
         "ladayna fikratun"
        ],
-       "why": "We have is عِنْدَنَا."
+       "why": "We have = عِنْدَنَا."
       },
       {
        "en": "He does not have a bag.",
@@ -1187,7 +1192,7 @@
         "huwa laysa ʿindahu ḥaqība",
         "huwa laysa indahu haqibatun"
        ],
-       "why": "لَيْسَ, then he has."
+       "why": "لَيْسَ + عِنْدَهُ."
       }
      ]
     }
@@ -1197,7 +1202,7 @@
    "id": "a1-04-3",
    "title": "The door of the house",
    "canDo": "Say the door of the house and whose something is, with a name or a noun.",
-   "intro": "You will join two nouns to say the door of the house, Sami's book, the name of the street. Arabic puts the two nouns side by side, the thing first and the owner second, with no word between them. One rule matters most: the first noun never takes الْ. The second noun already makes clear which door, which book or which name you mean.",
+   "intro": "Say the door of the house, Sami's book, the name of the street. Thing + owner, with nothing in between, and the first noun never has الْ.",
    "words": [
     {
      "x": "اِسْم",
@@ -1263,11 +1268,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "Thing first, owner second"
+     "text": "Thing + owner"
     },
     {
      "t": "p",
-     "html": "Where English uses of or 's, Arabic only puts the nouns next to each other. <b>بَابُ الْبَيْتِ</b> (bābu l-bayt) is the door of the house: door, the house."
+     "html": "There is no word for of or 's: <b>بَابُ الْبَيْتِ</b> (bābu l-bayt), the door of the house, is word for word door the house."
     },
     {
      "t": "table",
@@ -1309,15 +1314,19 @@
     },
     {
      "t": "p",
-     "html": "With the marks, the first noun has one short vowel, never -un, and the second noun ends in -i, or -in when it has no الْ. Names such as سَامِي and هُدَى show no ending. If the second noun is the door, a name or my sister, the whole pair is <i>the</i>. If it is a plain noun, as in the last row, the pair is <i>a</i>."
-    },
-    {
-     "t": "h",
-     "text": "The t that you hear"
+     "html": "With the marks, the first noun ends in one short vowel, never -un. The second ends in -i with الْ and -in without. Names such as سَامِي (Sāmī) and هُدَى (Hudā) have no ending."
     },
     {
      "t": "p",
-     "html": "When the first noun ends in ة you say the t: <b>غُرْفَةُ سَلْمَى</b> (ghurfatu Salmā). You still write ة, because nothing is joined to it."
+     "html": "If the second noun has الْ or an ending, or is a name, the phrase means <i>the</i>: the door of the house. If not, it means <i>a</i>: a cup of coffee."
+    },
+    {
+     "t": "h",
+     "text": "ة is said t"
+    },
+    {
+     "t": "p",
+     "html": "When the first noun ends in ة you say the t: <b>غُرْفَةُ سَلْمَى</b> (ghurfatu Salmā), Salma's room. You still write ة."
     },
     {
      "t": "ex",
@@ -1346,11 +1355,19 @@
     },
     {
      "t": "h",
-     "text": "After a preposition, and whose"
+     "text": "After a preposition"
     },
     {
      "t": "p",
-     "html": "After a preposition only the first noun changes its vowel to -i: <b>فِي بَيْتِ هُدَى</b> (fī bayti Hudā). To ask whose, put <b>مَنْ</b> (who) in second place: <b>كِتَابُ مَنْ هٰذَا؟</b> is word for word the book of whom is this?"
+     "html": "The first noun ends in -i: <b>فِي بَيْتِ هُدَى</b> (fī bayti Hudā), in Huda's house."
+    },
+    {
+     "t": "h",
+     "text": "Whose"
+    },
+    {
+     "t": "p",
+     "html": "Put <b>مَنْ</b> (man), who, after the noun: <b>كِتَابُ مَنْ هٰذَا؟</b> (kitābu man hādhā?), whose book is this?"
     },
     {
      "t": "ex",
@@ -1374,22 +1391,22 @@
     },
     {
      "t": "note",
-     "html": "<b>Traps:</b> one الْ at most, on the last noun: not <i>الْبَابُ الْبَيْتِ</i>. No word for of: not مِنْ and not لِ. Nothing comes between the two nouns."
+     "html": "<i>الْبَابُ الْبَيْتِ</i> is wrong: الْ only on the last noun, <b>بَابُ الْبَيْتِ</b> (bābu l-bayt).<br>Don't use مِنْ (min) or لِ (li-) for of."
     },
     {
      "t": "h",
-     "text": "A first look at roots"
+     "text": "Roots"
     },
     {
      "t": "p",
-     "html": "<b>سَاكِن</b> (resident) is built on three letters, س ك ن, which carry the idea of living somewhere. In the next chapter you meet أَسْكُنُ (askunu), I live. The same three letters are in both."
+     "html": "Most Arabic words are built on three letters, the root. <b>سَاكِن</b> (sākin), resident, and <b>أَسْكُنُ</b> (askunu), I live, both have س ك ن."
     }
    ],
    "rules": [
-    "Of: thing first, owner second, nothing between: بَابُ الْبَيْتِ",
+    "the door of the house: بَابُ الْبَيْتِ",
     "The first noun never has الْ",
     "ة of the first noun is said t: غُرْفَةُ سَلْمَى",
-    "Whose: كِتَابُ مَنْ هٰذَا؟"
+    "Whose book is this?: كِتَابُ مَنْ هٰذَا؟"
    ],
    "sets": [
     {
@@ -1404,7 +1421,7 @@
         "بَابُ بَيْتٍ"
        ],
        "answer": 0,
-       "why": "No الْ on the first noun, الْ on the second."
+       "why": "الْ only on the second noun."
       },
       {
        "q": "Salma's room",
@@ -1414,7 +1431,7 @@
         "سَلْمَى غُرْفَةٌ"
        ],
        "answer": 1,
-       "why": "The thing first, with no الْ, then the owner."
+       "why": "Thing + owner, with no الْ on the thing."
       },
       {
        "q": "the address of the university",
@@ -1424,7 +1441,7 @@
         "عُنْوَانُ الْجَامِعَةِ"
        ],
        "answer": 2,
-       "why": "The thing first without الْ, then the owner."
+       "why": "Thing + owner, with no الْ on the thing."
       },
       {
        "q": "Whose map is this?",
@@ -1444,7 +1461,7 @@
         "هُدَى فِي الْبَيْتِ"
        ],
        "answer": 0,
-       "why": "The pair stays together after فِي."
+       "why": "فِي + thing + owner."
       },
       {
        "q": "a cup of coffee",
@@ -1454,7 +1471,7 @@
         "فِنْجَانُ قَهْوَةٍ"
        ],
        "answer": 2,
-       "why": "Without الْ on the second noun the pair means a cup."
+       "why": "No الْ on the second noun = a cup."
       },
       {
        "q": "my sister's address",
@@ -1464,7 +1481,7 @@
         "عُنْوَانُ أُخْتِي"
        ],
        "answer": 2,
-       "why": "The address first, then the owner, my sister."
+       "why": "Address + my sister."
       },
       {
        "q": "How do you say the ة in غُرْفَةُ سَلْمَى?",
@@ -1474,7 +1491,7 @@
         "as h, in ghurfah"
        ],
        "answer": 1,
-       "why": "In the first noun of an of phrase ة is said t."
+       "why": "ة of the first noun is said t."
       }
      ]
     },
@@ -1534,7 +1551,7 @@
        "en": "This is Sami's book.",
        "x": "هٰذَا كِتَابُ سَامِي.",
        "tr": "hādhā kitābu Sāmī.",
-       "why": "The thing, then the owner.",
+       "why": "Thing + owner.",
        "alts": [
         "hādhā kitābu Sāmī",
         "hadha kitab sami"
@@ -1562,7 +1579,7 @@
         "ukhtī smuhā Salmā",
         "ukhti ismuha salma"
        ],
-       "why": "The name of my sister, side by side."
+       "why": "اِسْمُ أُخْتِي = my sister's name."
       },
       {
        "en": "Huda is the owner of the building.",
@@ -1600,7 +1617,7 @@
         "hādhihi ḥaqībatu man",
         "hadhihi haqibat man"
        ],
-       "why": "The bag of whom is this?"
+       "why": "Word for word: bag of whom is this?"
       },
       {
        "en": "The name of the street is on the map.",
@@ -1618,7 +1635,7 @@
        "en": "I am in Dina's flat.",
        "x": "أَنَا فِي شَقَّةِ دِينَا.",
        "tr": "anā fī shaqqati Dīnā.",
-       "why": "The flat first, then Dina.",
+       "why": "Flat + Dina.",
        "alts": [
         "anā fī shaqqati Dīnā",
         "ana fi shaqqat dina"

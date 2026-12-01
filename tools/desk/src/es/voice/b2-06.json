@@ -1,0 +1,4133 @@
+{
+ "dc-cita-b2": {
+  "id": "dc-cita-b2",
+  "title": "Reported speech: statements and questions",
+  "canDo": "report what someone said or asked",
+  "intro": "To report what someone said, use decir que. To report a question, use preguntar si, or preguntar + a question word. After dijo, the tense usually moves back.",
+  "words": [
+   {
+    "x": "Dice que…",
+    "en": "He says that…"
+   },
+   {
+    "x": "Dijo que…",
+    "en": "He said that…"
+   },
+   {
+    "x": "Preguntó que si…",
+    "en": "He asked whether…"
+   },
+   {
+    "x": "Dice que si puede…",
+    "en": "She's asking whether she can…"
+   },
+   {
+    "x": "al día siguiente",
+    "en": "the next day"
+   },
+   {
+    "x": "la cita",
+    "en": "the quotation"
+   },
+   {
+    "x": "por lo visto",
+    "en": "apparently"
+   },
+   {
+    "x": "según dicen",
+    "en": "so they say"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Statements"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Iré mañana</i> (I'll go tomorrow) becomes <i>Dijo que iría al día siguiente</i> (He said he would go the next day).",
+     "<i>Dijo que irá</i> (He said he'll go) is for something that is still to come.",
+     "<i>Ya llamé</i> (I've already called) becomes <i>Dijo que ya había llamado</i> (He said he had already called)."
+    ]
+   },
+   {
+    "t": "p",
+    "html": "Other words change too:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>yo</i> (I): <i>él, ella</i> (he, she)",
+     "<i>aquí</i> (here): <i>allí, allá</i> (there)",
+     "<i>este, ese</i> (this, that): <i>aquel</i> (that)",
+     "<i>mañana</i> (tomorrow): <i>al día siguiente</i> (the next day)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Questions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Yes or no, <b>preguntar si</b>: <i>Le preguntó si le había gustado el regalo</i>, He asked her whether she had liked the gift",
+     "Others, <b>preguntar cuándo, dónde, qué</b>: <i>Le preguntó cuándo llegaría su padre</i>, She asked him when his father would arrive",
+     "In speech people often add <i>que</i>: <i>Le preguntó que cuándo llegaría</i>, She asked him when he'd arrive",
+     "<b>decir que si</b>: <i>María dice que si puede ayudarte</i>, María's asking whether she can help you"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Just que"
+   },
+   {
+    "t": "p",
+    "html": "When someone asks what a person said, start your answer with <i>que</i>:"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "¿Qué dijo? Que no.",
+      "en": "\"What did he say?\" \"He said no.\""
+     },
+     {
+      "x": "¿Qué dijo? Que te vayas.",
+      "en": "\"What did he say?\" \"That you should leave.\""
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Second hand news"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>parece que</i>: it seems that",
+     "<i>según dicen</i>: so they say",
+     "<i>por lo visto, al parecer</i>: apparently",
+     "<i>dizque</i>: supposedly (Colombia, informal)"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Parece que ya han terminado el proyecto, según dicen.",
+      "en": "It seems they've already finished the project, so they say."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Dice que puede ayudarte</i> is She says she can help you. <i>Dice que si puede ayudarte</i> is She's asking whether she can help you.",
+     "<i>Dice que sí</i>, with the accent, is She says yes."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Dijo que vendría, aunque todavía no ha llegado.",
+      "en": "He said he'd come, although he still hasn't arrived."
+     },
+     {
+      "x": "Le preguntó que cuándo llegaría su padre.",
+      "en": "She asked him when his father would arrive."
+     },
+     {
+      "x": "Según dicen, el precio va a subir el mes que viene.",
+      "en": "They say the price is going up next month."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "Iré: Dijo que iría.",
+   "Ya llamé: Dijo que ya había llamado.",
+   "He asked whether: preguntó si",
+   "decir que si (she's asking whether), decir que sí (she says yes)",
+   "mañana: al día siguiente"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did the landlord say?",
+      "options": [
+       "The rent stays the same",
+       "The rent goes up in January",
+       "He's selling the building in January"
+      ],
+      "answer": 1,
+      "x": "Que el arriendo sube en enero.",
+      "why": "Que… = he said that…"
+     },
+     {
+      "q": "What does the landlord want?",
+      "options": [
+       "To lend you a drill",
+       "To buy a new drill",
+       "His drill back"
+      ],
+      "answer": 2,
+      "x": "Dice que si le puedes devolver el taladro.",
+      "why": "Dice que si le puedes devolver = he's asking whether you can give him back."
+     },
+     {
+      "q": "When was he going to send the contract?",
+      "options": [
+       "The day after they spoke",
+       "Tomorrow",
+       "The week before they spoke"
+      ],
+      "answer": 0,
+      "x": "Me dijo que al día siguiente me mandaría el contrato.",
+      "why": "Al día siguiente = the next day."
+     },
+     {
+      "q": "Who did Sofía hear this from?",
+      "options": [
+       "The landlord",
+       "The neighbours",
+       "Her lawyer"
+      ],
+      "answer": 1,
+      "x": "Por lo visto, piensa vender el edificio, según dicen los vecinos.",
+      "why": "Según dicen los vecinos = so the neighbours say."
+     },
+     {
+      "q": "What did he ask?",
+      "options": [
+       "If I was staying another year",
+       "Why I was staying another year",
+       "Who was staying another year"
+      ],
+      "answer": 0,
+      "x": "Me preguntó si pensaba quedarme otro año.",
+      "why": "Me preguntó si = he asked me whether."
+     },
+     {
+      "q": "What did she say?",
+      "options": [
+       "Nothing, she's asking",
+       "No",
+       "Yes"
+      ],
+      "answer": 2,
+      "x": "Le pregunté y dice que sí.",
+      "why": "Sí, with the accent, = yes."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He said he would come.",
+      "x": "Dijo que vendría.",
+      "alts": [
+       "Dijo que iba a venir."
+      ]
+     },
+     {
+      "en": "She asked me if I had liked the present.",
+      "x": "Me preguntó si me había gustado el regalo.",
+      "alts": [
+       "Me preguntó si me [había gustado|gustó] el regalo."
+      ]
+     },
+     {
+      "en": "What did he say? That he can't today.",
+      "x": "¿Qué dijo? Que hoy no puede.",
+      "alts": [
+       "¿Qué dijo? Que no puede hoy."
+      ]
+     },
+     {
+      "en": "He told me he had already called three times.",
+      "x": "Me dijo que ya había llamado tres veces."
+     },
+     {
+      "en": "Apparently, the restaurant closed.",
+      "x": "Por lo visto, el restaurante cerró.",
+      "alts": [
+       "[Por lo visto|Al parecer], el restaurante cerró.",
+       "Parece que el restaurante cerró."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "He said that the next day he was going to Medellín.",
+      "x": "Dijo que al día siguiente se iba para Medellín.",
+      "alts": [
+       "Dijo que al día siguiente se iba [a|para] Medellín."
+      ]
+     },
+     {
+      "en": "My mom is asking whether you're coming for lunch.",
+      "x": "Mi mamá dice que si vienes a almorzar.",
+      "alts": [
+       "Mi mamá pregunta si vienes a almorzar."
+      ]
+     },
+     {
+      "en": "She asked him when his father would arrive.",
+      "x": "Le preguntó cuándo llegaría su papá.",
+      "alts": [
+       "Le preguntó cuándo llegaría su [papá|padre].",
+       "Le preguntó que cuándo llegaría su [papá|padre]."
+      ]
+     },
+     {
+      "en": "They say the price is going up next month.",
+      "x": "Según dicen, el precio va a subir el mes que viene.",
+      "alts": [
+       "Según dicen, el precio va a subir el [mes que viene|próximo mes].",
+       "Dicen que el precio va a subir el [mes que viene|próximo mes]."
+      ]
+     },
+     {
+      "en": "He told me he had spoken to the tenants. He also said he would send me the contract the next day. Apparently, he wants to sell.",
+      "x": "Me dijo que había hablado con los inquilinos. También dijo que me mandaría el contrato al día siguiente. Por lo visto, quiere vender.",
+      "alts": [
+       "Me dijo que había hablado con los inquilinos. También dijo que me [mandaría|enviaría|iba a mandar] el contrato al día siguiente. [Por lo visto|Al parecer], quiere vender."
+      ]
+     },
+     {
+      "en": "It seems they've already finished the project.",
+      "x": "Parece que ya terminaron el proyecto.",
+      "alts": [
+       "Parece que ya [terminaron|han terminado|acabaron] el proyecto."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a conversation you had this week: what the other person told you, a question they asked you, and something you've only heard from other people.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "(dijo|contó|comentó|explicó) que",
+        "label": "what they said: me dijo que"
+       },
+       {
+        "type": "regex",
+        "pattern": "pregunt(ó|o) (si|qué|cuándo|dónde|cómo|cuánto|por qué|quién)",
+        "label": "what they asked: me preguntó si"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "por lo visto",
+         "según dicen",
+         "al parecer",
+         "parece que",
+         "dizque"
+        ],
+        "label": "something you've heard: por lo visto or según dicen"
+       }
+      ],
+      "model": "El lunes hablé con mi jefe. Me dijo que el proyecto se había aplazado y que me llamaría al día siguiente. También me preguntó si podía viajar a Cali en diciembre. Por lo visto, la empresa piensa abrir una oficina allá."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your sister asks, \"Can I borrow the car?\" You pass it on to your dad. What do you say?",
+      "options": [
+       "Dice que puede usar el carro.",
+       "Dice que si puede usar el carro.",
+       "Dice que sí, puede usar el carro."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Ana said last week, \"Voy mañana\". How do you report it today?",
+      "options": [
+       "Dijo que va mañana.",
+       "Dijo que iba al día siguiente.",
+       "Dijo que fue el día anterior."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Procedimientos de cita: estilo indirecto y citas encubiertas",
+  "_test": [
+   [
+    "What did the landlord say about January?|The rent stays|The rent goes up then|He's selling the whole building",
+    {
+     "q": "What did the landlord say?",
+     "options": [
+      "The rent stays the same",
+      "The rent goes up in January",
+      "He's selling the building in January"
+     ],
+     "answer": 1,
+     "x": "Que el arriendo sube en enero.",
+     "why": "Que… = he said that…"
+    }
+   ],
+   [
+    "What is the landlord asking Sofía's mom?|She can keep it|He's lending her one more|Whether she'll return the drill",
+    {
+     "q": "What does the landlord want?",
+     "options": [
+      "To lend you a drill",
+      "To buy a new drill",
+      "His drill back"
+     ],
+     "answer": 2,
+     "x": "Dice que si le puedes devolver el taladro.",
+     "why": "Dice que si le puedes devolver = he's asking whether you can give him back."
+    }
+   ],
+   [
+    "When was the contract coming?|The day after he spoke to her|Tomorrow from now|The week before he said it",
+    {
+     "q": "When was he going to send the contract?",
+     "options": [
+      "The day after they spoke",
+      "Tomorrow",
+      "The week before they spoke"
+     ],
+     "answer": 0,
+     "x": "Me dijo que al día siguiente me mandaría el contrato.",
+     "why": "Al día siguiente = the next day."
+    }
+   ],
+   [
+    "How sure is Sofía about the sale?|She read it in the contract|Heard it second hand, from the neighbors|He told her",
+    {
+     "q": "Who did Sofía hear this from?",
+     "options": [
+      "The landlord",
+      "The neighbours",
+      "Her lawyer"
+     ],
+     "answer": 1,
+     "x": "Por lo visto, piensa vender el edificio, según dicen los vecinos.",
+     "why": "Según dicen los vecinos = so the neighbours say."
+    }
+   ],
+   [
+    "What kind of question did he ask?|A yes or no question|One about the date|None at all",
+    {
+     "q": "What did he ask?",
+     "options": [
+      "If I was staying another year",
+      "Why I was staying another year",
+      "Who was staying another year"
+     ],
+     "answer": 0,
+     "x": "Me preguntó si pensaba quedarme otro año.",
+     "why": "Me preguntó si = he asked me whether."
+    }
+   ],
+   [
+    "What does dice que sí, with the accent, mean?|She's asking whether|No|She says yes",
+    {
+     "q": "What did she say?",
+     "options": [
+      "Nothing, she's asking",
+      "No",
+      "Yes"
+     ],
+     "answer": 2,
+     "x": "Le pregunté y dice que sí.",
+     "why": "Sí, with the accent, = yes."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a conversation you had this week: what the other person told you, a question they asked you, and something you've only heard from other people.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "(dijo|contó|comentó|explicó) que",
+       "label": "what they said: me dijo que"
+      },
+      {
+       "type": "regex",
+       "pattern": "pregunt(ó|o) (si|qué|cuándo|dónde|cómo|cuánto|por qué|quién)",
+       "label": "what they asked: me preguntó si"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "por lo visto",
+        "según dicen",
+        "al parecer",
+        "parece que",
+        "dizque"
+       ],
+       "label": "something you've heard: por lo visto or según dicen"
+      }
+     ],
+     "model": "El lunes hablé con mi jefe. Me dijo que el proyecto se había aplazado y que me llamaría al día siguiente. También me preguntó si podía viajar a Cali en diciembre. Por lo visto, la empresa piensa abrir una oficina allá."
+    }
+   ],
+   [
+    "\"María dice que puede ayudarte\" vs \"María dice que si puede ayudarte\": ¿qué cambia?|Nada, son iguales|La segunda transmite una pregunta, no una afirmación|La primera es más formal",
+    {
+     "q": "Your sister asks, \"Can I borrow the car?\" You pass it on to your dad. What do you say?",
+     "options": [
+      "Dice que puede usar el carro.",
+      "Dice que si puede usar el carro.",
+      "Dice que sí, puede usar el carro."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "Al reproducir una cita, ¿cuántos sistemas hay que revisar a la vez?|Uno: solo el verbo|Tres: tiempo verbal, persona y palabras de lugar y tiempo|Ninguno",
+    {
+     "q": "Ana said last week, \"Voy mañana\". How do you report it today?",
+     "options": [
+      "Dijo que va mañana.",
+      "Dijo que iba al día siguiente.",
+      "Dijo que fue el día anterior."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "nt-expresion-verbal-b2": {
+  "id": "nt-expresion-verbal-b2",
+  "title": "Verbs to use instead of decir",
+  "canDo": "report speech with verbs like suggest, insist, deny and confess",
+  "intro": "Instead of decir (to say) you can use a more exact verb, such as sugerir (to suggest) or negar (to deny). Some of them need the subjunctive after que.",
+  "words": [
+   {
+    "x": "sugerir",
+    "en": "to suggest"
+   },
+   {
+    "x": "insistir en",
+    "en": "to insist on"
+   },
+   {
+    "x": "confesar",
+    "en": "to confess"
+   },
+   {
+    "x": "destacar",
+    "en": "to highlight"
+   },
+   {
+    "x": "señalar",
+    "en": "to point out"
+   },
+   {
+    "x": "añadir",
+    "en": "to add"
+   },
+   {
+    "x": "advertir",
+    "en": "to warn"
+   },
+   {
+    "x": "negar",
+    "en": "to deny"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Suggesting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>sugerir</i>: to suggest",
+     "<i>proponer</i>: to propose"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<b>que + subjunctive</b> for what someone else should do."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Sugirió que lo dejáramos para otro día.",
+      "en": "She suggested we leave it for another day."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Insisting"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>insistir en que + subjunctive</b>, when someone wants something done: <i>Insistió en que la acompañáramos</i>, She insisted that we go with her",
+     "<b>insistir en que + indicative</b>, for a fact: <i>Insiste en que no vio a nadie</i>, He insists he didn't see anyone"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Saying yes, no and I did it"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>afirmar</i>: to state",
+     "<i>confirmar</i>: to confirm",
+     "<i>prometer</i>: to promise",
+     "<i>advertir</i>: to warn",
+     "<i>confesar</i>: to confess, <i>admitir, reconocer</i>: to admit",
+     "<b>negar que + subjunctive</b>, to deny: <i>Negó que fuera su culpa</i>, She denied it was her fault",
+     "<b>negar + infinitive</b>, about yourself: <i>Negó haber estado allí</i>, He denied having been there"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Al final confesó que había sido él.",
+      "en": "In the end he confessed it had been him."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In a report or a talk"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>introducir</i>: to introduce",
+     "<i>señalar</i>: to point out",
+     "<i>añadir</i>: to add",
+     "<i>destacar, subrayar</i>: to highlight, to stress",
+     "<i>resumir</i>: to summarise",
+     "<i>concluir</i>: to conclude"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El informe destaca tres problemas principales.",
+      "en": "The report highlights three main problems."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Insistió que</i> is usually a slip in writing. Use <i>insistió <b>en</b> que</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Propuso una solución que a todos convenció.",
+      "en": "She proposed a solution that convinced everyone."
+     },
+     {
+      "x": "El presidente confirmó la noticia esta mañana.",
+      "en": "The president confirmed the news this morning."
+     },
+     {
+      "x": "El texto concluye con una reflexión personal.",
+      "en": "The text concludes with a personal reflection."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "sugerir que, proponer que + subjunctive",
+   "insistir en que + subjunctive (wants it done) or indicative (a fact)",
+   "negar que + subjunctive",
+   "negar + infinitive: Negó haber estado allí."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What did Mr Rojas want first?",
+      "options": [
+       "To pay the costs",
+       "To have the costs checked",
+       "To lower the costs by half"
+      ],
+      "answer": 1,
+      "x": "El señor Rojas insistió en que primero se revisaran los costos.",
+      "why": "Insistió en que se revisaran = he insisted they be checked."
+     },
+     {
+      "q": "Who did it?",
+      "options": [
+       "He did",
+       "Someone else did",
+       "We don't know yet"
+      ],
+      "answer": 2,
+      "x": "Al final confesó que había sido él.",
+      "why": "Confesó que había sido él = he confessed it had been him."
+     },
+     {
+      "q": "What does the guard say?",
+      "options": [
+       "He left the door open",
+       "He didn't leave the door open",
+       "He can't remember the door"
+      ],
+      "answer": 1,
+      "x": "El celador negó haber dejado la puerta abierta.",
+      "why": "Negó haber dejado = he denied having left."
+     },
+     {
+      "q": "Does she say it was her fault?",
+      "options": [
+       "No",
+       "Yes",
+       "She isn't sure"
+      ],
+      "answer": 0,
+      "x": "Negó que fuera su culpa.",
+      "why": "Negó que fuera = she denied that it was."
+     },
+     {
+      "q": "What is the manager's idea?",
+      "options": [
+       "To complain about the guards",
+       "To hire more guards",
+       "To change the security company"
+      ],
+      "answer": 2,
+      "x": "La administradora propuso cambiar la empresa de vigilancia.",
+      "why": "Propuso cambiar = she proposed changing."
+     },
+     {
+      "q": "What does the report say about the three problems?",
+      "options": [
+       "They have been solved",
+       "They are the main ones",
+       "They are small"
+      ],
+      "answer": 1,
+      "x": "El informe destaca tres problemas principales.",
+      "why": "Destaca = it highlights. Principales = main."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She suggested we leave it for another day.",
+      "x": "Sugirió que lo dejáramos para otro día.",
+      "alts": [
+       "Sugirió dejarlo para otro día."
+      ]
+     },
+     {
+      "en": "He insisted that we go with her.",
+      "x": "Insistió en que la acompañáramos."
+     },
+     {
+      "en": "In the end he confessed it had been him.",
+      "x": "Al final confesó que había sido él.",
+      "alts": [
+       "Al final confesó que fue él."
+      ]
+     },
+     {
+      "en": "He flatly denied having been there.",
+      "x": "Negó rotundamente haber estado allí.",
+      "alts": [
+       "Negó rotundamente haber estado [allí|allá|ahí]."
+      ]
+     },
+     {
+      "en": "He promised he would do it.",
+      "x": "Prometió que lo haría.",
+      "alts": [
+       "Prometió hacerlo.",
+       "Prometió que lo iba a hacer."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The president confirmed the news this morning.",
+      "x": "El presidente confirmó la noticia esta mañana.",
+      "alts": [
+       "El presidente confirmó la noticia [esta mañana|hoy en la mañana]."
+      ]
+     },
+     {
+      "en": "She proposed a solution that convinced everyone.",
+      "x": "Propuso una solución que convenció a todos."
+     },
+     {
+      "en": "He denies that it's his fault.",
+      "x": "Niega que sea su culpa."
+     },
+     {
+      "en": "She admitted that she hadn't checked the figures.",
+      "x": "Reconoció que no había revisado las cifras.",
+      "alts": [
+       "[Reconoció|Admitió] que no había revisado las cifras.",
+       "[Reconoció|Admitió] que no revisó las cifras."
+      ]
+     },
+     {
+      "en": "The administrator proposed changing the company. Mr Rojas insisted that we check the costs first. In the end, everyone agreed.",
+      "x": "La administradora propuso cambiar la empresa. El señor Rojas insistió en que primero revisáramos los costos. Al final, todos estuvieron de acuerdo.",
+      "alts": [
+       "La administradora propuso cambiar la empresa. El señor Rojas insistió en que primero [revisáramos|se revisaran] los costos. Al final, todos estuvieron de acuerdo."
+      ]
+     },
+     {
+      "en": "The text concludes with a personal reflection.",
+      "x": "El texto concluye con una reflexión personal.",
+      "alts": [
+       "El texto [concluye|termina] con una reflexión personal."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write about a meeting or a family argument: who proposed something, who insisted on something, and who denied or admitted something.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "propuso",
+         "sugirió",
+         "propusieron",
+         "sugirieron"
+        ],
+        "label": "a proposal: propuso or sugirió"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "insistió en",
+         "insistieron en"
+        ],
+        "label": "insisting: insistió en que"
+       },
+       {
+        "type": "regex",
+        "pattern": "neg(ó|o|aron)|reconoci(ó|o|eron)|admiti(ó|o|eron)|confes(ó|o|aron)",
+        "label": "a denial or an admission: negó or reconoció"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "en que",
+        "label": "the subjunctive after insistió en que"
+       }
+      ],
+      "model": "En la reunión de la familia, mi tía propuso vender la finca. Mi hermano insistió en que primero la arregláramos. Mi abuela negó que la finca valiera tan poco. Al final, mi papá reconoció que nadie tenía tiempo para cuidarla."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Sugirió que lo ___ para otro día.",
+      "options": [
+       "dejamos",
+       "dejáramos",
+       "dejaremos"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "He finally told his parents he broke the window. What did he do?",
+      "options": [
+       "Lo negó.",
+       "Lo confesó.",
+       "Lo propuso."
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Expresión verbal: variar el verbo de habla más allá de \"decir\"",
+  "_test": [
+   [
+    "How did Mr Rojas say it?|Once, just in passing|Firmly, insisting more than once|As a quiet joke to a friend",
+    {
+     "q": "What did Mr Rojas want first?",
+     "options": [
+      "To pay the costs",
+      "To have the costs checked",
+      "To lower the costs by half"
+     ],
+     "answer": 1,
+     "x": "El señor Rojas insistió en que primero se revisaran los costos.",
+     "why": "Insistió en que se revisaran = he insisted they be checked."
+    }
+   ],
+   [
+    "What does confesó add to dijo?|Nothing at all|He was proud of it and said so loudly|He was reluctant",
+    {
+     "q": "Who did it?",
+     "options": [
+      "He did",
+      "Someone else did",
+      "We don't know yet"
+     ],
+     "answer": 2,
+     "x": "Al final confesó que había sido él.",
+     "why": "Confesó que había sido él = he confessed it had been him."
+    }
+   ],
+   [
+    "What did the guard do?|He admitted the whole thing|He denied having left it open|He forgot",
+    {
+     "q": "What does the guard say?",
+     "options": [
+      "He left the door open",
+      "He didn't leave the door open",
+      "He can't remember the door"
+     ],
+     "answer": 1,
+     "x": "El celador negó haber dejado la puerta abierta.",
+     "why": "Negó haber dejado = he denied having left."
+    }
+   ],
+   [
+    "Does she accept the blame?|She denies it was her fault|She says so|She isn't sure either way",
+    {
+     "q": "Does she say it was her fault?",
+     "options": [
+      "No",
+      "Yes",
+      "She isn't sure"
+     ],
+     "answer": 0,
+     "x": "Negó que fuera su culpa.",
+     "why": "Negó que fuera = she denied that it was."
+    }
+   ],
+   [
+    "What does propuso bring?|A complaint|A threat to leave the building|A concrete plan",
+    {
+     "q": "What is the manager's idea?",
+     "options": [
+      "To complain about the guards",
+      "To hire more guards",
+      "To change the security company"
+     ],
+     "answer": 2,
+     "x": "La administradora propuso cambiar la empresa de vigilancia.",
+     "why": "Propuso cambiar = she proposed changing."
+    }
+   ],
+   [
+    "What does the report do with three problems?|Hides them|Highlights them as the main ones|Solves them all at once",
+    {
+     "q": "What does the report say about the three problems?",
+     "options": [
+      "They have been solved",
+      "They are the main ones",
+      "They are small"
+     ],
+     "answer": 1,
+     "x": "El informe destaca tres problemas principales.",
+     "why": "Destaca = it highlights. Principales = main."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write about a meeting or a family argument: who proposed something, who insisted on something, and who denied or admitted something.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "propuso",
+        "sugirió",
+        "propusieron",
+        "sugirieron"
+       ],
+       "label": "a proposal: propuso or sugirió"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "insistió en",
+        "insistieron en"
+       ],
+       "label": "insisting: insistió en que"
+      },
+      {
+       "type": "regex",
+       "pattern": "neg(ó|o|aron)|reconoci(ó|o|eron)|admiti(ó|o|eron)|confes(ó|o|aron)",
+       "label": "a denial or an admission: negó or reconoció"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "en que",
+       "label": "the subjunctive after insistió en que"
+      }
+     ],
+     "model": "En la reunión de la familia, mi tía propuso vender la finca. Mi hermano insistió en que primero la arregláramos. Mi abuela negó que la finca valiera tan poco. Al final, mi papá reconoció que nadie tenía tiempo para cuidarla."
+    }
+   ],
+   [
+    "¿Qué añade \"confesar\" que \"decir\" no añade?|Nada|Una admisión reticente/tardía|Formalidad neutra",
+    {
+     "q": "Sugirió que lo ___ para otro día.",
+     "options": [
+      "dejamos",
+      "dejáramos",
+      "dejaremos"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué implica \"insistir en\"?|Decirlo una sola vez|Repetirlo, a menudo contra resistencia|Negarlo",
+    {
+     "q": "He finally told his parents he broke the window. What did he do?",
+     "options": [
+      "Lo negó.",
+      "Lo confesó.",
+      "Lo propuso."
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-perspectiva-temporal-b2": {
+  "id": "dc-perspectiva-temporal-b2",
+  "title": "Present for past, guesses and dropped plans",
+  "canDo": "tell a story in the present, guess what happened, and say what you were going to do",
+  "intro": "You can tell a past story in the present, use the future to guess about now or the past, and use the imperfect for plans that didn't happen.",
+  "words": [
+   {
+    "x": "Se habrán quedado dormidos.",
+    "en": "They must have overslept."
+   },
+   {
+    "x": "Habrán estado…",
+    "en": "They must have been…"
+   },
+   {
+    "x": "¿Qué te estaba diciendo?",
+    "en": "What was I telling you?"
+   },
+   {
+    "x": "perder el hilo",
+    "en": "to lose your train of thought"
+   },
+   {
+    "x": "ni las gracias",
+    "en": "not even a thank you"
+   },
+   {
+    "x": "¿En qué íbamos?",
+    "en": "Where were we?"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "A past story in the present"
+   },
+   {
+    "t": "p",
+    "html": "English does this too: I go up to him and he says nothing."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Le hago un regalo carísimo y no me da ni las gracias.",
+      "en": "I give him a really expensive gift and he doesn't even thank me."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Guessing with the future"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Now, <b>future</b>: <i>Estará en la reunión</i>, He's probably in the meeting",
+     "Earlier, <b>future of haber + past participle</b>: <i>Se habrán quedado dormidos</i>, They must have overslept",
+     "Back then, <b>conditional</b>: <i>Estaría cansada</i>, She was probably tired"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Esta mañana no vinieron, se habrán quedado dormidos.",
+      "en": "They didn't come this morning, they've probably overslept."
+     },
+     {
+      "x": "Habrán estado bailando toda la noche, mira qué cara de sueño tienen.",
+      "en": "They must have been dancing all night, look how sleepy they look."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Dropped plans and interruptions"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>iba a + infinitive, pero</b>: I was going to …, but",
+     "<b>pensaba + infinitive, pero</b>: I was planning to …, but",
+     "<i>¿Qué te estaba diciendo?</i>: What was I telling you?",
+     "<i>¿En qué íbamos?</i>: Where were we?",
+     "<i>Se me fue el hilo</i>: I've lost my train of thought"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Pensaba ir al cine, pero al final me quedé en casa.",
+      "en": "I was planning to go to the cinema, but in the end I stayed home."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Voy caminando por la calle y de repente me encuentro con mi antiguo profesor.",
+      "en": "I'm walking down the street and suddenly I run into my old teacher."
+     },
+     {
+      "x": "No contesta al teléfono, estará todavía en la reunión.",
+      "en": "He's not answering the phone, he's probably still in the meeting."
+     },
+     {
+      "x": "Iba a llamarte, pero se me olvidó.",
+      "en": "I was going to call you, but I forgot."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "He's probably…: estará…",
+   "They must have…: habrán + past participle",
+   "She was probably…: estaría…",
+   "I was going to…, but: iba a…, pero",
+   "I was planning to…, but: pensaba…, pero"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "When did this happen?",
+      "options": [
+       "It will happen next Saturday",
+       "Last Saturday",
+       "It happens every Saturday of the year"
+      ],
+      "answer": 1,
+      "x": "El sábado le hago un regalo carísimo y no me da ni las gracias.",
+      "why": "The story is in the past, told in the present."
+     },
+     {
+      "q": "Does she know why he didn't come?",
+      "options": [
+       "Yes, he overslept",
+       "Yes, he called her",
+       "No, she's guessing"
+      ],
+      "answer": 2,
+      "x": "Hoy no vino al almuerzo; se habrá quedado dormido.",
+      "why": "Se habrá quedado dormido = he must have overslept."
+     },
+     {
+      "q": "Did she say something to him?",
+      "options": [
+       "No",
+       "Yes, she told him off",
+       "Yes, but later"
+      ],
+      "answer": 0,
+      "x": "Pensaba decirle algo, pero al final me quedé callada.",
+      "why": "Pensaba decirle = I was planning to tell him. Me quedé callada = I kept quiet."
+     },
+     {
+      "q": "What was she talking about before?",
+      "options": [
+       "A trip",
+       "A present",
+       "The way to the house"
+      ],
+      "answer": 1,
+      "x": "Bueno, ¿en qué íbamos? Ah, sí, te estaba contando lo del regalo.",
+      "why": "Te estaba contando lo del regalo = I was telling you about the present."
+     },
+     {
+      "q": "Where is he?",
+      "options": [
+       "On his way home",
+       "In the meeting, for sure",
+       "Probably in the meeting"
+      ],
+      "answer": 2,
+      "x": "No contesta el teléfono; estará todavía en la reunión.",
+      "why": "Estará = he's probably."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "He's not answering; he's probably still in the meeting.",
+      "x": "No contesta; estará todavía en la reunión.",
+      "alts": [
+       "No contesta[;|,|.] [estará|debe estar] todavía en la reunión.",
+       "No contesta[;|,|.] todavía estará en la reunión."
+      ]
+     },
+     {
+      "en": "They must have overslept.",
+      "x": "Se habrán quedado dormidos."
+     },
+     {
+      "en": "I was going to call you, but I forgot.",
+      "x": "Iba a llamarte, pero se me olvidó.",
+      "alts": [
+       "Iba a llamarte, pero [se me olvidó|me olvidé].",
+       "Te iba a llamar, pero [se me olvidó|me olvidé]."
+      ]
+     },
+     {
+      "en": "What was I telling you?",
+      "x": "¿Qué te estaba diciendo?",
+      "alts": [
+       "¿Qué te decía?"
+      ]
+     },
+     {
+      "en": "I was planning to go to the cinema, but in the end I stayed at home.",
+      "x": "Pensaba ir al cine, pero al final me quedé en la casa.",
+      "alts": [
+       "Pensaba ir al cine, pero al final me quedé en casa."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "They didn't come this morning; they must have overslept.",
+      "x": "Esta mañana no vinieron; se habrán quedado dormidos.",
+      "alts": [
+       "Esta mañana no vinieron[;|,|.] se habrán quedado dormidos."
+      ]
+     },
+     {
+      "en": "They must have been dancing all night; look how sleepy they are.",
+      "x": "Habrán estado bailando toda la noche; mira la cara de sueño que tienen.",
+      "alts": [
+       "Habrán estado bailando toda la noche[;|,|.] mira [la cara de sueño que tienen|qué cara de sueño tienen]."
+      ]
+     },
+     {
+      "en": "Where were we?",
+      "x": "¿En qué íbamos?"
+     },
+     {
+      "en": "I'm walking down the street and suddenly I run into my old teacher.",
+      "x": "Voy caminando por la calle y de repente me encuentro con mi antiguo profesor.",
+      "alts": [
+       "Voy caminando por la calle y de repente me encuentro [con|a] mi [antiguo|viejo] profesor."
+      ]
+     },
+     {
+      "en": "On Saturday I give him a present and he doesn't even thank me. I was going to say something, but I kept quiet. He must have been tired.",
+      "x": "El sábado le doy un regalo y no me da ni las gracias. Iba a decirle algo, pero me quedé callada. Habrá estado cansado.",
+      "alts": [
+       "El sábado le [doy|hago] un regalo y no me da ni las gracias. [Iba a decirle|Le iba a decir|Pensaba decirle] algo, pero me quedé [callada|callado]. [Habrá estado|Estaría] cansado."
+      ]
+     },
+     {
+      "en": "I was planning to stay, but I left.",
+      "x": "Pensaba quedarme, pero salí.",
+      "alts": [
+       "Pensaba quedarme, pero [salí|me fui]."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Tell a friend about something that went wrong last week, in the present. Then say what you were going to do but didn't, and guess why someone did what they did.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "el sábado",
+         "el viernes",
+         "el domingo",
+         "el lunes",
+         "ayer",
+         "anoche",
+         "la semana pasada"
+        ],
+        "label": "when it happened: el sábado, ayer"
+       },
+       {
+        "type": "regex",
+        "pattern": "(iba a|pensaba) [a-záéíóúñ]+.*pero",
+        "label": "a plan that didn't happen: iba a llamarte, pero..."
+       },
+       {
+        "type": "regex",
+        "pattern": "habr(á|án) [a-záéíóúñ]+(ado|ido|to|cho)|estar(á|án|ía|ían) [a-záéíóúñ]+",
+        "label": "a guess: se habrá quedado dormido or estaría cansada"
+       }
+      ],
+      "model": "El viernes voy al banco y la cajera me dice que el sistema no funciona. Espero una hora y nada. Iba a quejarme, pero preferí irme. La cajera estaría cansada, o se habrá dañado el sistema otra vez."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your friends look exhausted. You think they've been dancing. What do you say?",
+      "options": [
+       "Estarán bailando toda la noche.",
+       "Habrán estado bailando toda la noche.",
+       "Iban a bailar toda la noche."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I was going to call you, but I forgot\": ___ llamarte, pero se me olvidó.",
+      "options": [
+       "Voy a",
+       "Iba a",
+       "Habré de"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Desplazar el tiempo verbal: presente, futuro de probabilidad, imperfecto",
+  "_test": [
+   [
+    "When did the present happen?|Next Saturday|Last Saturday, told as now|Every single Saturday of the year",
+    {
+     "q": "When did this happen?",
+     "options": [
+      "It will happen next Saturday",
+      "Last Saturday",
+      "It happens every Saturday of the year"
+     ],
+     "answer": 1,
+     "x": "El sábado le hago un regalo carísimo y no me da ni las gracias.",
+     "why": "The story is in the past, told in the present."
+    }
+   ],
+   [
+    "What does se habrá quedado dormido do?|Predicts what happens next|States a fact|Guesses about what happened earlier",
+    {
+     "q": "Does she know why he didn't come?",
+     "options": [
+      "Yes, he overslept",
+      "Yes, he called her",
+      "No, she's guessing"
+     ],
+     "answer": 2,
+     "x": "Hoy no vino al almuerzo; se habrá quedado dormido.",
+     "why": "Se habrá quedado dormido = he must have overslept."
+    }
+   ],
+   [
+    "Did she say something to him?|No, she kept quiet in the end|Yes, she told him off|She wrote to him",
+    {
+     "q": "Did she say something to him?",
+     "options": [
+      "No",
+      "Yes, she told him off",
+      "Yes, but later"
+     ],
+     "answer": 0,
+     "x": "Pensaba decirle algo, pero al final me quedé callada.",
+     "why": "Pensaba decirle = I was planning to tell him. Me quedé callada = I kept quiet."
+    }
+   ],
+   [
+    "What is she doing with ¿en qué íbamos?|Ending the chat now|Picking the story back up|Asking for directions to the house",
+    {
+     "q": "What was she talking about before?",
+     "options": [
+      "A trip",
+      "A present",
+      "The way to the house"
+     ],
+     "answer": 1,
+     "x": "Bueno, ¿en qué íbamos? Ah, sí, te estaba contando lo del regalo.",
+     "why": "Te estaba contando lo del regalo = I was telling you about the present."
+    }
+   ],
+   [
+    "Where is he, probably?|On his way home|At the meeting tomorrow|Probably still in the meeting",
+    {
+     "q": "Where is he?",
+     "options": [
+      "On his way home",
+      "In the meeting, for sure",
+      "Probably in the meeting"
+     ],
+     "answer": 2,
+     "x": "No contesta el teléfono; estará todavía en la reunión.",
+     "why": "Estará = he's probably."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Tell a friend about something that went wrong last week, in the present. Then say what you were going to do but didn't, and guess why someone did what they did.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "el sábado",
+        "el viernes",
+        "el domingo",
+        "el lunes",
+        "ayer",
+        "anoche",
+        "la semana pasada"
+       ],
+       "label": "when it happened: el sábado, ayer"
+      },
+      {
+       "type": "regex",
+       "pattern": "(iba a|pensaba) [a-záéíóúñ]+.*pero",
+       "label": "a plan that didn't happen: iba a llamarte, pero..."
+      },
+      {
+       "type": "regex",
+       "pattern": "habr(á|án) [a-záéíóúñ]+(ado|ido|to|cho)|estar(á|án|ía|ían) [a-záéíóúñ]+",
+       "label": "a guess: se habrá quedado dormido or estaría cansada"
+      }
+     ],
+     "model": "El viernes voy al banco y la cajera me dice que el sistema no funciona. Espero una hora y nada. Iba a quejarme, pero preferí irme. La cajera estaría cansada, o se habrá dañado el sistema otra vez."
+    }
+   ],
+   [
+    "\"Habrán estado bailando toda la noche\": ¿predice el futuro?|Sí|No, especula sobre algo ya pasado|Es ambiguo",
+    {
+     "q": "Your friends look exhausted. You think they've been dancing. What do you say?",
+     "options": [
+      "Estarán bailando toda la noche.",
+      "Habrán estado bailando toda la noche.",
+      "Iban a bailar toda la noche."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Pensaba ir al cine\" con imperfecto: ¿qué implica normalmente?|Que el plan se cumplió|Que el plan NO se cumplió al final|Nada en particular",
+    {
+     "q": "\"I was going to call you, but I forgot\": ___ llamarte, pero se me olvidó.",
+     "options": [
+      "Voy a",
+      "Iba a",
+      "Habré de"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "dc-mantenimiento-referente-b2": {
+  "id": "dc-mantenimiento-referente-b2",
+  "title": "Avoiding repetition",
+  "canDo": "avoid repeating a noun",
+  "intro": "To avoid repeating a noun, you can leave it out (las de la casa, the house ones) or use another word for it (the dog, then the animal).",
+  "words": [
+   {
+    "x": "el animal",
+    "en": "the animal"
+   },
+   {
+    "x": "el premio",
+    "en": "the prize"
+   },
+   {
+    "x": "los ganadores",
+    "en": "the winners"
+   },
+   {
+    "x": "discreto",
+    "en": "discreet"
+   },
+   {
+    "x": "la pata",
+    "en": "the paw, the leg"
+   },
+   {
+    "x": "la medida",
+    "en": "the measure"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Leaving out the noun"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>el de, la de, los de, las de</b>, the … one, the … ones: <i>¿Has visto mis llaves? Las de casa.</i> Have you seen my keys? The house ones.",
+     "<b>uno de, una de</b>, a … one: <i>una clase de español y luego una de francés</i>, a Spanish class and then a French one",
+     "a number: <i>De los cuatro voluntarios, tres llegaron</i>, Of the four volunteers, three arrived",
+     "<b>los de + a group</b>, the people from: <i>los de la Defensa Civil</i>, the Civil Defence people"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Tres de los cuatro firmantes ya han llegado.",
+      "en": "Three of the four signatories have already arrived."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Using another word"
+   },
+   {
+    "t": "p",
+    "html": "Use a synonym or a more general word, with <i>el</i> or <i>la</i>:"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>el perro</i> (the dog): <i>el animal, la mascota</i> (the animal, the pet)",
+     "<i>el carro</i> (the car): <i>el vehículo</i> (the vehicle)",
+     "<i>la copa</i> (the cup): <i>el premio, el trofeo</i> (the prize, the trophy)",
+     "<i>la reforma</i> (the reform): <i>la medida</i> (the measure)"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "El presidente entregó la copa a los ganadores. El premio era de plata.",
+      "en": "The president handed the winners the cup. The prize was silver."
+     },
+     {
+      "x": "Juan llevó su perro al veterinario. El animal tenía una pata rota.",
+      "en": "Juan took his dog to the vet. The animal had a broken leg."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "For a person, <b>un, una + noun + tan + adjective</b> (such a …):"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Isidro nos contó todos los detalles. No lo esperábamos de un hombre tan discreto.",
+      "en": "Isidro told us all the details. We didn't expect that from such a discreet man."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Las unas de casa</i> is wrong. The house ones is <i>las de casa</i>, with no word for ones."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Voy a una clase de español y luego a una de francés.",
+      "en": "I'm going to a Spanish class and then to a French one."
+     },
+     {
+      "x": "El gobierno anunció una reforma fiscal. La medida entrará en vigor en enero.",
+      "en": "The government announced a tax reform. The measure will take effect in January."
+     },
+     {
+      "x": "Algunos de los muchachos ya se habían ido cuando llegamos.",
+      "en": "Some of the boys had already left by the time we arrived."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "The house ones: las de la casa",
+   "A French one: una de francés",
+   "Three of them: tres",
+   "A more general word: el perro, then el animal",
+   "such a discreet man: un hombre tan discreto"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Who found her?",
+      "options": [
+       "A vet",
+       "A dog",
+       "Another girl"
+      ],
+      "answer": 1,
+      "x": "El animal, un labrador de nueve años, la encontró.",
+      "why": "El animal is the dog, a labrador."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Nobody expected to be rescued so soon",
+       "Nobody expected a rescuer to come",
+       "Nobody expected it from such an experienced rescuer"
+      ],
+      "answer": 2,
+      "x": "Nadie lo esperaba de un rescatista tan veterano.",
+      "why": "Un rescatista tan veterano = such an experienced rescuer."
+     },
+     {
+      "q": "Which keys does she mean?",
+      "options": [
+       "The house keys",
+       "The car keys",
+       "Both"
+      ],
+      "answer": 0,
+      "x": "Las de la casa, no las del carro.",
+      "why": "Las de la casa = the house ones."
+     },
+     {
+      "q": "What starts in January?",
+      "options": [
+       "The tax reform",
+       "A new government",
+       "A tax on houses"
+      ],
+      "answer": 0,
+      "x": "El gobierno anunció una reforma tributaria. La medida entrará en vigor en enero.",
+      "why": "La medida = the measure, here the reform."
+     },
+     {
+      "q": "How many volunteers arrived that night?",
+      "options": [
+       "All four",
+       "Three",
+       "Seven"
+      ],
+      "answer": 1,
+      "x": "De los cuatro voluntarios, tres llegaron esa misma noche.",
+      "why": "De los cuatro, tres = of the four, three."
+     },
+     {
+      "q": "What is she going to after Spanish?",
+      "options": [
+       "A French class",
+       "A French film",
+       "Another Spanish class"
+      ],
+      "answer": 0,
+      "x": "Voy a una clase de español y luego a una de francés.",
+      "why": "Una de francés = a French one."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "Which one is your car? The one on the corner.",
+      "x": "¿Cuál es tu carro? El de la esquina."
+     },
+     {
+      "en": "The house keys? No, the car ones.",
+      "x": "¿Las llaves de la casa? No, las del carro."
+     },
+     {
+      "en": "Three of the guests already left.",
+      "x": "Tres de los invitados ya se fueron.",
+      "alts": [
+       "Tres de los invitados ya se [fueron|han ido]."
+      ]
+     },
+     {
+      "en": "Juan took his dog to the vet. The animal had a broken leg.",
+      "x": "Juan llevó a su perro al veterinario. El animal tenía una pata rota.",
+      "alts": [
+       "Juan llevó su perro al veterinario. El animal tenía una pata rota."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'm going to a Spanish class and then to a French one.",
+      "x": "Voy a una clase de español y luego a una de francés.",
+      "alts": [
+       "Voy a una clase de español y [luego|después] a una de francés."
+      ]
+     },
+     {
+      "en": "The government announced a tax reform. The measure will take effect in January.",
+      "x": "El gobierno anunció una reforma tributaria. La medida entrará en vigor en enero.",
+      "alts": [
+       "El gobierno anunció una reforma tributaria. La medida [entrará|va a entrar] en vigor en enero."
+      ]
+     },
+     {
+      "en": "We didn't expect it from such a discreet man.",
+      "x": "No lo esperábamos de un hombre tan discreto."
+     },
+     {
+      "en": "Some of the boys had already left when we arrived.",
+      "x": "Algunos de los muchachos ya se habían ido cuando llegamos.",
+      "alts": [
+       "Algunos de los [muchachos|chicos] ya se habían ido cuando llegamos."
+      ]
+     },
+     {
+      "en": "The president handed the cup to the winners. The trophy was made of silver. The ones from the second team didn't come to the ceremony.",
+      "x": "El presidente les entregó la copa a los ganadores. El trofeo era de plata. Los del segundo equipo no fueron a la ceremonia.",
+      "alts": [
+       "El presidente [les entregó|entregó] la copa a los ganadores. El trofeo era de plata. Los del segundo equipo no [fueron|vinieron] a la ceremonia."
+      ]
+     },
+     {
+      "en": "Who are the ones in the red shirt?",
+      "x": "¿Quiénes son los de la camiseta roja?"
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short news item about an animal, a car or a new rule. Mention it three times with different words, and use el de or los de once.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "el animal",
+         "el vehículo",
+         "la medida",
+         "el aparato",
+         "el trofeo",
+         "el premio",
+         "la norma",
+         "el felino",
+         "la mascota"
+        ],
+        "label": "another word for it: el animal or la medida"
+       },
+       {
+        "type": "regex",
+        "pattern": "\\b(el|la|los|las) (de|del) ",
+        "label": "el de or los de: los de la Defensa Civil"
+       },
+       {
+        "type": "minSentences",
+        "n": 3,
+        "label": "three sentences or more"
+       }
+      ],
+      "model": "Un gato pasó tres días encerrado en una bodega de Chapinero. El animal sobrevivió tomando agua de una gotera. Los del edificio de al lado lo oyeron maullar el domingo. Hoy la mascota está bien y ya volvió a su casa."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Someone asks which car is yours. It's the one on the corner. What do you say?",
+      "options": [
+       "El uno de la esquina.",
+       "El de la esquina.",
+       "Un de la esquina."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Juan llevó su perro al veterinario. ___ tenía una pata rota.",
+      "options": [
+       "Un animal",
+       "El animal",
+       "Animal"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Mantener el referente: elipsis, sinónimos, hiperónimos",
+  "_test": [
+   [
+    "Who does un rescatista tan veterano refer to?|A new person in the story|One|The dog again",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Nobody expected to be rescued so soon",
+      "Nobody expected a rescuer to come",
+      "Nobody expected it from such an experienced rescuer"
+     ],
+     "answer": 2,
+     "x": "Nadie lo esperaba de un rescatista tan veterano.",
+     "why": "Un rescatista tan veterano = such an experienced rescuer."
+    }
+   ],
+   [
+    "Which keys is she looking for?|The keys to the house|The car ones|Every key she owns",
+    {
+     "q": "Which keys does she mean?",
+     "options": [
+      "The house keys",
+      "The car keys",
+      "Both"
+     ],
+     "answer": 0,
+     "x": "Las de la casa, no las del carro.",
+     "why": "Las de la casa = the house ones."
+    }
+   ],
+   [
+    "What is la medida?|The tax reform announced|A ruler|A new law in March",
+    {
+     "q": "What starts in January?",
+     "options": [
+      "The tax reform",
+      "A new government",
+      "A tax on houses"
+     ],
+     "answer": 0,
+     "x": "El gobierno anunció una reforma tributaria. La medida entrará en vigor en enero.",
+     "why": "La medida = the measure, here the reform."
+    }
+   ],
+   [
+    "How many volunteers reached the village?|All four|Three of the four, that same night|Three others who joined later",
+    {
+     "q": "How many volunteers arrived that night?",
+     "options": [
+      "All four",
+      "Three",
+      "Seven"
+     ],
+     "answer": 1,
+     "x": "De los cuatro voluntarios, tres llegaron esa misma noche.",
+     "why": "De los cuatro, tres = of the four, three."
+    }
+   ],
+   [
+    "What does una de francés leave out?|clase|español|voy",
+    {
+     "q": "What is she going to after Spanish?",
+     "options": [
+      "A French class",
+      "A French film",
+      "Another Spanish class"
+     ],
+     "answer": 0,
+     "x": "Voy a una clase de español y luego a una de francés.",
+     "why": "Una de francés = a French one."
+    }
+   ],
+   [
+    "Who is el animal?|The girl|The same dog|A second animal entirely",
+    {
+     "q": "Who found her?",
+     "options": [
+      "A vet",
+      "A dog",
+      "Another girl"
+     ],
+     "answer": 1,
+     "x": "El animal, un labrador de nueve años, la encontró.",
+     "why": "El animal is the dog, a labrador."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short news item about an animal, a car or a new rule. Mention it three times with different words, and use el de or los de once.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "el animal",
+        "el vehículo",
+        "la medida",
+        "el aparato",
+        "el trofeo",
+        "el premio",
+        "la norma",
+        "el felino",
+        "la mascota"
+       ],
+       "label": "another word for it: el animal or la medida"
+      },
+      {
+       "type": "regex",
+       "pattern": "\\b(el|la|los|las) (de|del) ",
+       "label": "el de or los de: los de la Defensa Civil"
+      },
+      {
+       "type": "minSentences",
+       "n": 3,
+       "label": "three sentences or more"
+      }
+     ],
+     "model": "Un gato pasó tres días encerrado en una bodega de Chapinero. El animal sobrevivió tomando agua de una gotera. Los del edificio de al lado lo oyeron maullar el domingo. Hoy la mascota está bien y ya volvió a su casa."
+    }
+   ],
+   [
+    "\"¿Has visto mis llaves? Las de casa.\" ¿Qué se ha omitido?|El complemento|El núcleo nominal \"llaves\"|Nada, está completo",
+    {
+     "q": "Someone asks which car is yours. It's the one on the corner. What do you say?",
+     "options": [
+      "El uno de la esquina.",
+      "El de la esquina.",
+      "Un de la esquina."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Por qué funciona \"un hombre\" para referirse a Isidro, ya nombrado?|Es un error|Por el modificador restrictivo \"tan discreto\"|Porque \"hombre\" es masculino",
+    {
+     "q": "Juan llevó su perro al veterinario. ___ tenía una pata rota.",
+     "options": [
+      "Un animal",
+      "El animal",
+      "Animal"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-dar-informacion-b2": {
+  "id": "fn-dar-informacion-b2",
+  "title": "Correcting information politely (no es que…)",
+  "canDo": "give reasons and politely correct what someone thinks",
+  "intro": "To correct someone politely, use no es que + subjunctive, lo que pasa es que (it's not that …, it's just that …). This lesson also has ways to give reasons and purposes.",
+  "words": [
+   {
+    "x": "No es que… sino que…",
+    "en": "It's not that… but rather…"
+   },
+   {
+    "x": "Lo que pasa es que…",
+    "en": "The thing is that…"
+   },
+   {
+    "x": "No, no es eso exactamente.",
+    "en": "No, that's not quite it."
+   },
+   {
+    "x": "No solo… sino que…",
+    "en": "Not only… but also…"
+   },
+   {
+    "x": "por adelantado",
+    "en": "in advance"
+   },
+   {
+    "x": "ir con retraso",
+    "en": "to be running late"
+   },
+   {
+    "x": "la oficina",
+    "en": "the office"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Correcting someone"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>No es que + subjunctive, lo que pasa es que</b>: It's not that …, it's just that",
+     "<b>No es que + subjunctive, es que</b>, or <b>sino que</b>: It's not that …, it's that",
+     "<i>No, no es eso exactamente</i>: No, that's not quite it",
+     "<i>Creo que te equivocas</i>: I think you're mistaken",
+     "<b>No pudo + infinitive</b>: He can't have, she can't have",
+     "<b>No solo …, sino que</b>: Not only …, but"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No es que no queramos entregarlo, lo que pasa es que vamos con retraso.",
+      "en": "It's not that we don't want to hand it in, it's just that we're running late."
+     },
+     {
+      "x": "No, no es eso exactamente, es que hay que pagar un 15% por adelantado.",
+      "en": "No, that's not quite it, it's just that you have to pay 15% up front."
+     },
+     {
+      "x": "No pudo llegar tarde, porque la vi en su oficina a las ocho.",
+      "en": "She can't have arrived late, because I saw her in her office at eight."
+     },
+     {
+      "x": "No solo no ha llovido, sino que ha hecho un tiempo magnífico.",
+      "en": "Not only has it not rained, but the weather has been wonderful."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "To disagree firmly, people stress the <i>no</i>, sometimes in capitals: <i>¡NO está en París!</i> (He is NOT in Paris!)"
+   },
+   {
+    "t": "h",
+    "text": "Reasons and purposes"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>debido a que, ya que + indicative</b>: because, since",
+     "<b>para que + subjunctive</b>: so that. <i>Te lo cuento para que lo sepas</i>, I'm telling you so that you know",
+     "<b>por si</b>: in case",
+     "<b>como + subjunctive</b>, the way, however: <i>como me diga el jefe</i>, however my boss tells me"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Cambié de colegio debido a que mis padres se trasladaron a Madrid.",
+      "en": "I changed schools because my parents moved to Madrid."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>No es que no quiero</i> is wrong. Use the subjunctive: <i>No es que no quiera.</i>"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Saqué dinero, por si queremos salir por la noche.",
+      "en": "I took out some money, in case we want to go out at night."
+     },
+     {
+      "x": "Creo que te equivocas; es su prima, no su hermana.",
+      "en": "I think you're mistaken; she's his cousin, not his sister."
+     },
+     {
+      "x": "¡Claro que está en Frankfurt!",
+      "en": "Of course it is in Frankfurt!"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "no es que + subjunctive, lo que pasa es que + indicative",
+   "She can't have: no pudo + infinitive",
+   "para que + subjunctive",
+   "debido a que, ya que + indicative",
+   "in case: por si"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Has it been cancelled?",
+      "options": [
+       "Yes",
+       "No, it's now in March",
+       "No, it's on the same day"
+      ],
+      "answer": 1,
+      "x": "No, no es eso exactamente. Lo que pasa es que lo aplazaron para marzo.",
+      "why": "Lo aplazaron = they postponed it."
+     },
+     {
+      "q": "Why isn't Andrés going?",
+      "options": [
+       "He doesn't feel like it",
+       "He's ill",
+       "He can't get off work"
+      ],
+      "answer": 2,
+      "x": "No es que no quiera ir; es que no le dan permiso en el trabajo.",
+      "why": "Es que no le dan permiso = it's that they won't give him time off."
+     },
+     {
+      "q": "Why does she think he didn't cancel it?",
+      "options": [
+       "He was with her",
+       "He told her so",
+       "The hotel called her"
+      ],
+      "answer": 0,
+      "x": "Él no pudo cancelar el hotel, porque estaba conmigo.",
+      "why": "No pudo cancelar = he can't have cancelled."
+     },
+     {
+      "q": "Can he tell other people?",
+      "options": [
+       "Yes, everyone",
+       "No, not yet",
+       "Yes, but only one person"
+      ],
+      "answer": 1,
+      "x": "Te lo cuento para que no le digas nada a nadie todavía.",
+      "why": "Para que no le digas nada a nadie = so that you don't tell anyone."
+     },
+     {
+      "q": "Are they going out tonight?",
+      "options": [
+       "Maybe",
+       "Yes, it's all booked",
+       "No"
+      ],
+      "answer": 0,
+      "x": "Saqué plata del cajero por si queremos salir esta noche.",
+      "why": "Por si = in case."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "It's not that I don't want to; it's that I can't.",
+      "x": "No es que no quiera; es que no puedo.",
+      "alts": [
+       "No es que no quiera[;|,|.] es que no puedo.",
+       "No es que no quiera, sino que no puedo."
+      ]
+     },
+     {
+      "en": "No, that's not quite it. The thing is, I arrived late.",
+      "x": "No, no es eso exactamente. Lo que pasa es que llegué tarde."
+     },
+     {
+      "en": "She can't have arrived late; I saw her at eight.",
+      "x": "No pudo llegar tarde; la vi a las ocho.",
+      "alts": [
+       "No pudo [llegar|haber llegado] tarde[;|,|.] la vi a las ocho."
+      ]
+     },
+     {
+      "en": "I'm telling you so that you know.",
+      "x": "Te lo cuento para que lo sepas.",
+      "alts": [
+       "Te lo digo para que lo sepas."
+      ]
+     },
+     {
+      "en": "I took out some money in case we want to go out tonight.",
+      "x": "Saqué plata por si queremos salir esta noche.",
+      "alts": [
+       "Saqué [plata|dinero] por si queremos salir esta noche."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "It's not that we don't want to hand it in; it's just that we're behind.",
+      "x": "No es que no queramos entregarlo; lo que pasa es que vamos atrasados.",
+      "alts": [
+       "No es que no queramos entregarlo[;|,|.] [lo que pasa es que|es que] vamos atrasados."
+      ]
+     },
+     {
+      "en": "I think you're mistaken; she's his cousin, not his sister.",
+      "x": "Creo que te equivocas; es su prima, no su hermana.",
+      "alts": [
+       "Creo que [te equivocas|estás equivocado|estás equivocada][;|,|.] es su prima, no su hermana."
+      ]
+     },
+     {
+      "en": "Not only did it not rain, but the weather was wonderful.",
+      "x": "No solo no llovió, sino que hizo un tiempo buenísimo.",
+      "alts": [
+       "No solo no llovió, sino que hizo un [tiempo|clima] [buenísimo|magnífico|espectacular]."
+      ]
+     },
+     {
+      "en": "I changed schools because my parents moved to Cali.",
+      "x": "Cambié de colegio debido a que mis papás se mudaron a Cali.",
+      "alts": [
+       "Cambié de colegio [debido a que|porque|ya que] mis [papás|padres] se [mudaron|trasladaron|fueron] a Cali."
+      ]
+     },
+     {
+      "en": "No, it isn't in Lima. It's in Quito. I'm telling you so you don't buy the wrong ticket.",
+      "x": "No, no está en Lima. Está en Quito. Te lo digo para que no compres el tiquete equivocado.",
+      "alts": [
+       "No, no está en Lima. Está en Quito. Te lo [digo|cuento] para que no compres el [tiquete|pasaje] equivocado."
+      ]
+     },
+     {
+      "en": "Since tomorrow is a holiday, the bank will be closed.",
+      "x": "Como mañana es festivo, el banco va a estar cerrado.",
+      "alts": [
+       "[Como|Ya que] mañana es festivo, el banco [va a estar|estará] cerrado."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Someone has the wrong idea about you: a party you missed, a late report. Correct them politely, say why it happened, and say what you'll do so that they forgive you.",
+      "checks": [
+       {
+        "type": "containsAny",
+        "words": [
+         "no es eso exactamente",
+         "lo que pasa es que",
+         "no es que"
+        ],
+        "label": "a polite correction: lo que pasa es que or no es que"
+       },
+       {
+        "type": "subjunctiveAfter",
+        "trigger": "para que",
+        "label": "so that: para que + the subjunctive"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "ya que",
+         "debido a que",
+         "porque",
+         "como "
+        ],
+        "label": "a reason: ya que or debido a que"
+       }
+      ],
+      "model": "No, no es eso exactamente. No es que no quisiera ir a tu fiesta; lo que pasa es que tuve que trabajar, ya que mi compañera se enfermó. Te voy a invitar a almorzar para que me perdones."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "Your boss thinks you don't want to finish the report. You're just running late. What do you say?",
+      "options": [
+       "No quiero, voy con retraso.",
+       "No es que no quiera, es que voy con retraso.",
+       "No es que voy con retraso, es que no quiero."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Se lo cuento para que ___ con él.",
+      "options": [
+       "habla",
+       "hable",
+       "hablará"
+      ],
+      "answer": 1
+     }
+    ]
+   }
+  ],
+  "te": "Dar información: corregir con matiz, modo y finalidad",
+  "_test": [
+   [
+    "What is Paula correcting?|That it was ever planned at all|It's only postponed, not cancelled|Nothing, she agrees",
+    {
+     "q": "Has it been cancelled?",
+     "options": [
+      "Yes",
+      "No, it's now in March",
+      "No, it's on the same day"
+     ],
+     "answer": 1,
+     "x": "No, no es eso exactamente. Lo que pasa es que lo aplazaron para marzo.",
+     "why": "Lo aplazaron = they postponed it."
+    }
+   ],
+   [
+    "Why isn't Andrés going?|He doesn't feel like it|He's ill|Work won't give him permission",
+    {
+     "q": "Why isn't Andrés going?",
+     "options": [
+      "He doesn't feel like it",
+      "He's ill",
+      "He can't get off work"
+     ],
+     "answer": 2,
+     "x": "No es que no quiera ir; es que no le dan permiso en el trabajo.",
+     "why": "Es que no le dan permiso = it's that they won't give him time off."
+    }
+   ],
+   [
+    "How sure is she that he didn't cancel it?|Sure: he was with her then|She thinks he did it|She has no idea at all",
+    {
+     "q": "Why does she think he didn't cancel it?",
+     "options": [
+      "He was with her",
+      "He told her so",
+      "The hotel called her"
+     ],
+     "answer": 0,
+     "x": "Él no pudo cancelar el hotel, porque estaba conmigo.",
+     "why": "No pudo cancelar = he can't have cancelled."
+    }
+   ],
+   [
+    "Why is she telling him?|So he'll spread it|So he keeps quiet|Because he asked",
+    {
+     "q": "Can he tell other people?",
+     "options": [
+      "Yes, everyone",
+      "No, not yet",
+      "Yes, but only one person"
+     ],
+     "answer": 1,
+     "x": "Te lo cuento para que no le digas nada a nadie todavía.",
+     "why": "Para que no le digas nada a nadie = so that you don't tell anyone."
+    }
+   ],
+   [
+    "Why did he take out cash?|In case they go out tonight|Because they're going out|To pay a debt",
+    {
+     "q": "Are they going out tonight?",
+     "options": [
+      "Maybe",
+      "Yes, it's all booked",
+      "No"
+     ],
+     "answer": 0,
+     "x": "Saqué plata del cajero por si queremos salir esta noche.",
+     "why": "Por si = in case."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Someone has the wrong idea about you: a party you missed, a late report. Correct them politely, say why it happened, and say what you'll do so that they forgive you.",
+     "checks": [
+      {
+       "type": "containsAny",
+       "words": [
+        "no es eso exactamente",
+        "lo que pasa es que",
+        "no es que"
+       ],
+       "label": "a polite correction: lo que pasa es que or no es que"
+      },
+      {
+       "type": "subjunctiveAfter",
+       "trigger": "para que",
+       "label": "so that: para que + the subjunctive"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "ya que",
+        "debido a que",
+        "porque",
+        "como "
+       ],
+       "label": "a reason: ya que or debido a que"
+      }
+     ],
+     "model": "No, no es eso exactamente. No es que no quisiera ir a tu fiesta; lo que pasa es que tuve que trabajar, ya que mi compañera se enfermó. Te voy a invitar a almorzar para que me perdones."
+    }
+   ],
+   [
+    "¿Cuál corrige de forma MÁS suave?|¡NO fue así!|No pudo ser así, porque...|Te equivocas completamente.",
+    {
+     "q": "Your boss thinks you don't want to finish the report. You're just running late. What do you say?",
+     "options": [
+      "No quiero, voy con retraso.",
+      "No es que no quiera, es que voy con retraso.",
+      "No es que voy con retraso, es que no quiero."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "\"Se lo cuento para que ___ con él.\" (hablar, finalidad)|habla|hable|hablará",
+    {
+     "q": "Se lo cuento para que ___ con él.",
+     "options": [
+      "habla",
+      "hable",
+      "hablará"
+     ],
+     "answer": 1
+    }
+   ]
+  ]
+ },
+ "fn-conocimiento-b2": {
+  "id": "fn-conocimiento-b2",
+  "title": "Saying what you know, and checking it",
+  "canDo": "say what you know or don't know, and check or confirm something",
+  "intro": "Saber is to know. Enterarse de is to find out, or to hear about something. This lesson also has ways to say you have no idea, to check something and to confirm it.",
+  "words": [
+   {
+    "x": "enterarse de",
+    "en": "to find out about"
+   },
+   {
+    "x": "Me enteré de que…",
+    "en": "I've heard that…"
+   },
+   {
+    "x": "estar informado de",
+    "en": "to be aware of"
+   },
+   {
+    "x": "Que yo sepa",
+    "en": "As far as I know"
+   },
+   {
+    "x": "No tengo ni idea.",
+    "en": "I have no idea."
+   },
+   {
+    "x": "negociar",
+    "en": "to negotiate"
+   },
+   {
+    "x": "la noticia",
+    "en": "the news"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Finding out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>enterarse de + noun</b>, or <b>de que + verb</b>: to find out about, to find out that",
+     "<i>Ya me enteré</i>: I've heard. In Spain, <i>Ya me he enterado</i>",
+     "<i>Ya me había enterado</i>: I'd already heard"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Me enteré de la noticia por un amigo.",
+      "en": "I found out about the news from a friend."
+     },
+     {
+      "x": "Se enteró el sábado de que su hijo tenía novia.",
+      "en": "He found out on Saturday that his son had a girlfriend."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Asking if someone knows"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Te enteraste de que…?</i>: Did you hear that…? In Spain, <i>¿Te has enterado de que…?</i>",
+     "<i>¿Has oído algo de lo de…?</i>: Have you heard anything about…?",
+     "<i>¿Qué sabes de…?</i>: What do you know about…? Any news of…?",
+     "<i>¿Está usted informado de…?</i>: Are you aware of…? (formal)",
+     "<i>Sabes que tenemos una reunión, imagino</i>: You know we have a meeting, I imagine. Also <i>supongo</i> (I suppose)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "How much you know"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Que yo sepa</i>: As far as I know",
+     "<i>Tengo nociones de programación</i>: I know a bit about programming",
+     "<i>Estamos informados de que…</i>: We are aware that… (formal)",
+     "<i>Ni idea</i>: No idea (informal)",
+     "<i>No tengo ni idea de cocina</i>: I know nothing about cooking",
+     "<i>No tengo ni idea de qué hora es</i>: I have no idea what time it is",
+     "<b>No tenía ni idea de que + subjunctive</b>: <i>No tenía ni idea de que estuvieras aquí</i>, I had no idea you were here",
+     "<i>Desconozco los motivos</i>: I am not aware of the reasons (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Checking"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>¿Es verdad que…? ¿Es cierto que…?</i>: Is it true that…?",
+     "<i>¿Es cierto eso de que…?</i>: Is it true what they say, that…?",
+     "<i>Lo has visto, ¿no es cierto?</i>: You've seen it, haven't you? Also <i>¿no es así?</i>",
+     "<i>Llegaste tarde, ¿sí o no?</i>: You were late, yes or no?",
+     "<i>¿Quieres decir que…?</i>: Do you mean that…?",
+     "<i>¿No crees que…?</i>: Don't you think that…?",
+     "<i>¿Podría confirmarme la hora?</i>: Could you confirm the time for me? (formal)",
+     "<i>Necesitaría saber si…</i>: I would need to know whether… (formal)"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Confirming"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Claro que sí, claro que no</i>: Of course, of course not",
+     "<i>Por supuesto que sí, por supuesto que no</i>: Of course, of course not",
+     "<b>Claro que + verb</b>: <i>Pues claro que lo sé</i>, Of course I know",
+     "<i>No hay duda de que…</i>: There's no doubt that…"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>Pues claro que…</i> can sound annoyed, so use it with people you know well."
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Me enteré la noticia</i> is wrong. It needs <i>de</i>: <i>Me enteré de la noticia.</i>",
+     "<i>No tenía ni idea de que estaba tan mal</i> is heard, but careful Spanish uses the subjunctive: <i>de que estuviera tan mal</i> (that he was so ill)."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Todos nos enteramos muy rápido de la noticia.",
+      "en": "We all found out about the news very quickly."
+     },
+     {
+      "x": "Nos enteramos el otro día de que se mudaban.",
+      "en": "We found out the other day that they were moving."
+     },
+     {
+      "x": "Estoy informado de todos los detalles del contrato.",
+      "en": "I'm informed of all the details of the contract."
+     },
+     {
+      "x": "No conoces a Nicolás García, supongo.",
+      "en": "You don't know Nicolás García, I suppose."
+     },
+     {
+      "x": "No tengo ni idea de dónde dejé las llaves.",
+      "en": "I have no idea where I left my keys."
+     },
+     {
+      "x": "No teníamos ni idea de que se hubiera mudado.",
+      "en": "We had no idea he had moved."
+     },
+     {
+      "x": "¿Vendrá mañana? Ni idea.",
+      "en": "\"Is he coming tomorrow?\" \"No idea.\""
+     },
+     {
+      "x": "¿Es cierto eso de que se muda a otra ciudad?",
+      "en": "Is it true that he's moving to another city?"
+     },
+     {
+      "x": "Necesitaría confirmar si el paquete ya salió del almacén.",
+      "en": "I would need to confirm whether the package has left the warehouse."
+     },
+     {
+      "x": "¿Vendrás a la boda? Por supuesto que sí.",
+      "en": "\"Will you come to the wedding?\" \"Of course.\""
+     },
+     {
+      "x": "¿Se lo has contado? Pues claro que se lo he contado.",
+      "en": "\"Have you told her?\" \"Of course I have.\""
+     },
+     {
+      "x": "No hay duda de que este es el mejor camino.",
+      "en": "There is no doubt this is the best way."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to find out about: enterarse de",
+   "I had no idea that: No tenía ni idea de que + subjunctive",
+   "Is it true that…?: ¿Es verdad que…?",
+   "Of course, of course not: Claro que sí, claro que no",
+   "Formal: estar informado de, desconocer, ¿Podría confirmarme…?"
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "What is Diana asking Luis?",
+      "options": [
+       "If he wants to buy the company",
+       "If he's heard the news",
+       "If he sold the company"
+      ],
+      "answer": 1,
+      "x": "¿Te enteraste de que van a vender la empresa?",
+      "why": "¿Te enteraste de que…? = did you hear that…?"
+     },
+     {
+      "q": "When did Luis hear?",
+      "options": [
+       "Just now, from her",
+       "He still hasn't heard",
+       "Before she told him"
+      ],
+      "answer": 2,
+      "x": "Sí, ya me había enterado.",
+      "why": "Ya me había enterado = I'd already heard."
+     },
+     {
+      "q": "Did Luis know they wanted to close it?",
+      "options": [
+       "Yes, he knew everything",
+       "No",
+       "Yes, but only a little"
+      ],
+      "answer": 1,
+      "x": "Ni idea. No tenía ni idea de que la querían cerrar.",
+      "why": "No tenía ni idea = I had no idea."
+     },
+     {
+      "q": "Does she think he knows about the meeting?",
+      "options": [
+       "Yes",
+       "No",
+       "She's sure he doesn't"
+      ],
+      "answer": 0,
+      "x": "Sabes que mañana hay reunión, imagino.",
+      "why": "Sabes que…, imagino = you know that…, I imagine."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "I don't know it",
+       "Of course I know",
+       "I think I know it"
+      ],
+      "answer": 1,
+      "x": "Pues claro que lo sé.",
+      "why": "Pues claro que = of course."
+     },
+     {
+      "q": "Who would you say this to?",
+      "options": [
+       "Your brother, by text",
+       "A friend at a party",
+       "A hotel receptionist"
+      ],
+      "answer": 2,
+      "x": "¿Podría confirmarme si la reserva sigue en pie?",
+      "why": "¿Podría confirmarme…? is formal."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "I found out about the news from a friend.",
+      "x": "Me enteré de la noticia por un amigo."
+     },
+     {
+      "en": "Did you hear that Ana is moving? (to a friend)",
+      "x": "¿Te enteraste de que Ana se muda?",
+      "alts": [
+       "¿Te enteraste de que Ana se va a mudar?",
+       "¿Supiste que Ana se [muda|va a mudar]?"
+      ]
+     },
+     {
+      "en": "I have no idea what time it is.",
+      "x": "No tengo ni idea de qué hora es."
+     },
+     {
+      "en": "Is it true that your sister is getting married? (to a friend)",
+      "x": "¿Es verdad que tu hermana se casa?",
+      "alts": [
+       "¿Es [verdad|cierto] que tu hermana se [casa|va a casar]?"
+      ]
+     },
+     {
+      "en": "Of course not.",
+      "x": "Por supuesto que no.",
+      "alts": [
+       "Claro que no."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "I'd already heard, thanks.",
+      "x": "Ya me había enterado, gracias."
+     },
+     {
+      "en": "We're aware that the purchase is being negotiated.",
+      "x": "Estamos informados de que se está negociando la compra.",
+      "alts": [
+       "Estamos [informados|al tanto] de que se está negociando la compra."
+      ]
+     },
+     {
+      "en": "You saw it, isn't that right? (to a friend)",
+      "x": "Lo viste, ¿no es cierto?",
+      "alts": [
+       "Lo viste, ¿[no es cierto|no es así|verdad|cierto]?"
+      ]
+     },
+     {
+      "en": "Do you mean you'd rather go alone? (to a friend)",
+      "x": "¿Quieres decir que prefieres ir solo?",
+      "alts": [
+       "¿Quieres decir que prefieres ir [solo|sola]?"
+      ]
+     },
+     {
+      "en": "Did you hear about the meeting? Of course I heard. But I had no idea they were going to close the office.",
+      "x": "¿Te enteraste de lo de la reunión? Pues claro que me enteré. Pero no tenía ni idea de que iban a cerrar la oficina.",
+      "alts": [
+       "¿Te enteraste de lo de la reunión? [Pues claro que|Claro que] me enteré. Pero no tenía ni idea de que [iban a cerrar|fueran a cerrar] la oficina."
+      ]
+     },
+     {
+      "en": "I am not aware of the reasons for that decision. (formal)",
+      "x": "Desconozco los motivos de esa decisión.",
+      "alts": [
+       "Desconozco [los motivos|las razones] de esa decisión."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write a short conversation between two colleagues about some news: one asks if the other has heard, one doesn't know something, one asks if it's true, and one says of course.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "enter(é|e|aste|ó|o|amos|aron)|había enterado",
+        "label": "finding out: me enteré or ¿te enteraste?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "ni idea",
+         "no tengo idea",
+         "no tenía idea",
+         "desconozco"
+        ],
+        "label": "not knowing: ni idea or desconozco"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "es verdad que",
+         "es cierto que",
+         "no es cierto",
+         "quieres decir que",
+         "podría confirmarme",
+         "verdad?"
+        ],
+        "label": "is it true: ¿es verdad que...?"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "claro que",
+         "por supuesto",
+         "no hay duda de que"
+        ],
+        "label": "of course: claro que or por supuesto"
+       }
+      ],
+      "model": "¿Te enteraste de que Marta renunció? Sí, me enteré ayer, pero no tengo ni idea de por qué. ¿Es verdad que se va para España? Por supuesto que sí, ya compró el tiquete."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I found out from a friend\": which one?",
+      "options": [
+       "Supe a un amigo.",
+       "Me enteré por un amigo.",
+       "Me conocí por un amigo."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend tells you Ana is pregnant, but you've known since Monday. What do you say?",
+      "options": [
+       "No tenía ni idea.",
+       "Ya me había enterado.",
+       "¿Es cierto eso?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You've just heard that Marta is leaving and want to tell a friend. What do you say?",
+      "options": [
+       "Claro que Marta se va.",
+       "¿Te enteraste de que Marta se va?",
+       "Desconozco si Marta se va."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "You're speaking to a client. \"Are you aware of our services?\": which one?",
+      "options": [
+       "¿Has oído algo de eso?",
+       "¿Está informado de nuestros servicios?",
+       "¿Sabes algo de lo nuestro?"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "A friend asks where the cat is. You don't know. What do you say?",
+      "options": [
+       "No tengo ni idea.",
+       "Estoy informado de eso.",
+       "No hay duda de eso."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "No tenía ni idea de que ___ tan mal.",
+      "options": [
+       "estuvieras",
+       "estuviste",
+       "estás"
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "kind": "gap",
+    "title": "Fill the gap",
+    "items": [
+     {
+      "q": "Me ___ de la noticia por casualidad. (enterar, pretérito)",
+      "x": "enteré"
+     },
+     {
+      "q": "Sabes lo de la reunión, ___. (imagino)",
+      "x": "imagino"
+     },
+     {
+      "q": "No tengo ni ___ de dónde está. (idea)",
+      "x": "idea"
+     },
+     {
+      "q": "¿___ decir que no vas a venir? (paraphrase check)",
+      "x": "Quieres"
+     },
+     {
+      "q": "Sí, sí, no hay ___ de que tiene razón. (doubt)",
+      "x": "duda"
+     }
+    ]
+   }
+  ],
+  "te": "Saber, no saber y confirmar",
+  "_test": [
+   [
+    "What does Diana assume?|Luis already knows|Luis may not know yet|Luis sold it",
+    {
+     "q": "What is Diana asking Luis?",
+     "options": [
+      "If he wants to buy the company",
+      "If he's heard the news",
+      "If he sold the company"
+     ],
+     "answer": 1,
+     "x": "¿Te enteraste de que van a vender la empresa?",
+     "why": "¿Te enteraste de que…? = did you hear that…?"
+    }
+   ],
+   [
+    "When did Luis learn the news?|Just now, from her|He still hasn't heard a thing|Before she told him",
+    {
+     "q": "When did Luis hear?",
+     "options": [
+      "Just now, from her",
+      "He still hasn't heard",
+      "Before she told him"
+     ],
+     "answer": 2,
+     "x": "Sí, ya me había enterado.",
+     "why": "Ya me había enterado = I'd already heard."
+    }
+   ],
+   [
+    "How much does Luis know about Cali?|Everything about it|Nothing at all about it|A little",
+    {
+     "q": "Did Luis know they wanted to close it?",
+     "options": [
+      "Yes, he knew everything",
+      "No",
+      "Yes, but only a little"
+     ],
+     "answer": 1,
+     "x": "Ni idea. No tenía ni idea de que la querían cerrar.",
+     "why": "No tenía ni idea = I had no idea."
+    }
+   ],
+   [
+    "What does imagino at the end do?|Assumes he knows|Asks him|Invents a whole meeting",
+    {
+     "q": "Does she think he knows about the meeting?",
+     "options": [
+      "Yes",
+      "No",
+      "She's sure he doesn't"
+     ],
+     "answer": 0,
+     "x": "Sabes que mañana hay reunión, imagino.",
+     "why": "Sabes que…, imagino = you know that…, I imagine."
+    }
+   ],
+   [
+    "How does Luis sound here?|Unsure of himself|Firm, a bit put out|Formal and very distant",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "I don't know it",
+      "Of course I know",
+      "I think I know it"
+     ],
+     "answer": 1,
+     "x": "Pues claro que lo sé.",
+     "why": "Pues claro que = of course."
+    }
+   ],
+   [
+    "Where would you say this?|Texting your brother at night|To a dog|Calling the hotel",
+    {
+     "q": "Who would you say this to?",
+     "options": [
+      "Your brother, by text",
+      "A friend at a party",
+      "A hotel receptionist"
+     ],
+     "answer": 2,
+     "x": "¿Podría confirmarme si la reserva sigue en pie?",
+     "why": "¿Podría confirmarme…? is formal."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write a short conversation between two colleagues about some news: one asks if the other has heard, one doesn't know something, one asks if it's true, and one says of course.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "enter(é|e|aste|ó|o|amos|aron)|había enterado",
+       "label": "finding out: me enteré or ¿te enteraste?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "ni idea",
+        "no tengo idea",
+        "no tenía idea",
+        "desconozco"
+       ],
+       "label": "not knowing: ni idea or desconozco"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "es verdad que",
+        "es cierto que",
+        "no es cierto",
+        "quieres decir que",
+        "podría confirmarme",
+        "verdad?"
+       ],
+       "label": "is it true: ¿es verdad que...?"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "claro que",
+        "por supuesto",
+        "no hay duda de que"
+       ],
+       "label": "of course: claro que or por supuesto"
+      }
+     ],
+     "model": "¿Te enteraste de que Marta renunció? Sí, me enteré ayer, pero no tengo ni idea de por qué. ¿Es verdad que se va para España? Por supuesto que sí, ya compró el tiquete."
+    }
+   ],
+   [
+    "¿Qué añade \"enterarse\" que \"saber\" no añade?|Nada|El momento/la forma en que se supo algo|Formalidad",
+    {
+     "q": "\"I found out from a friend\": which one?",
+     "options": [
+      "Supe a un amigo.",
+      "Me enteré por un amigo.",
+      "Me conocí por un amigo."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más formal/institucional?|Me enteré ayer.|Estamos informados de que...|Ya lo sabía.",
+    {
+     "q": "A friend tells you Ana is pregnant, but you've known since Monday. What do you say?",
+     "options": [
+      "No tenía ni idea.",
+      "Ya me había enterado.",
+      "¿Es cierto eso?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Qué asume \"¿te has enterado de que...?\"|Que el oyente ya lo sabe|Que el oyente quizás no lo sabe|Nada en particular",
+    {
+     "q": "You've just heard that Marta is leaving and want to tell a friend. What do you say?",
+     "options": [
+      "Claro que Marta se va.",
+      "¿Te enteraste de que Marta se va?",
+      "Desconozco si Marta se va."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál es más FORMAL?|¿Has oído algo de eso?|¿Está informado de nuestros servicios?|¿Sabes algo de eso?",
+    {
+     "q": "You're speaking to a client. \"Are you aware of our services?\": which one?",
+     "options": [
+      "¿Has oído algo de eso?",
+      "¿Está informado de nuestros servicios?",
+      "¿Sabes algo de lo nuestro?"
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿En qué contexto es más natural \"no tengo ni idea\"?|un informe formal|una conversación entre amigos|una carta oficial",
+    {
+     "q": "A friend asks where the cat is. You don't know. What do you say?",
+     "options": [
+      "No tengo ni idea.",
+      "Estoy informado de eso.",
+      "No hay duda de eso."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"No tenía ni idea de que ___ (estar) tan mal.\" (hecho que se ignoraba)|estaba|estuviera|está",
+    {
+     "q": "No tenía ni idea de que ___ tan mal.",
+     "options": [
+      "estuvieras",
+      "estuviste",
+      "estás"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "nt-reflexion-conocimiento-b2": {
+  "id": "nt-reflexion-conocimiento-b2",
+  "title": "Ideas, realising and finding out",
+  "canDo": "say that you had an idea, realised something or found something out",
+  "intro": "These verbs let you say that an idea came to you, that you realised something, or that you found it out from someone.",
+  "words": [
+   {
+    "x": "ocurrírsele a alguien",
+    "en": "to occur to someone"
+   },
+   {
+    "x": "Se me ocurrió…",
+    "en": "It occurred to me…"
+   },
+   {
+    "x": "ser consciente de",
+    "en": "to be aware of"
+   },
+   {
+    "x": "enterarse de",
+    "en": "to find out about"
+   },
+   {
+    "x": "darse cuenta de",
+    "en": "to realise"
+   },
+   {
+    "x": "creerse",
+    "en": "to think (wrongly) that you are"
+   },
+   {
+    "x": "por casualidad",
+    "en": "by chance"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Having an idea"
+   },
+   {
+    "t": "p",
+    "html": "<b>se me, te, le, nos, les + ocurrió</b>: it occurred to me, you and so on. The verb matches the idea: <i>Se me ocurrió una idea</i> (I had an idea), <i>Se nos ocurrieron dos ideas</i> (We came up with two ideas)."
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Se me ocurrió una solución mientras dormía.",
+      "en": "A solution came to me while I was sleeping."
+     }
+    ]
+   },
+   {
+    "t": "p",
+    "html": "<i>¿Cómo se te ocurre salir sin chaqueta?</i> is a telling off: What are you thinking, going out without a jacket?"
+   },
+   {
+    "t": "h",
+    "text": "Knowing and realising"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<b>darse cuenta de</b>, to realise: <i>Me di cuenta de la hora</i>, I realised what time it was",
+     "<b>enterarse de</b>, to find out, usually from someone: <i>Me enteré por una clienta</i>, I found out from a customer",
+     "<b>ser consciente de</b>, to be aware of: <i>Es consciente de que se equivocó</i>, He's aware that he made a mistake",
+     "<b>creerse</b>, to think (wrongly) that you are or know: <i>Se cree que lo sabe todo</i>, He thinks he knows everything"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Thinking it over"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>analizar</i>: to analyse",
+     "<b>reflexionar sobre</b>: to reflect on",
+     "<i>plantear una duda</i>: to raise a question"
+    ]
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Reflexionó sobre su decisión durante días.",
+      "en": "He reflected on his decision for days."
+     }
+    ]
+   },
+   {
+    "t": "h",
+    "text": "Watch out"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>Realicé que era tarde</i> is wrong. <i>Realizar</i> is to carry out. I realised is <i>me di cuenta de</i>."
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "No se le ocurrió preguntar antes.",
+      "en": "It didn't occur to him to ask beforehand."
+     },
+     {
+      "x": "Nos enteramos tarde de la reunión.",
+      "en": "We found out about the meeting too late."
+     },
+     {
+      "x": "Planteó una duda muy interesante en clase.",
+      "en": "She raised a very interesting question in class."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "I had an idea: Se me ocurrió una idea.",
+   "to realise: darse cuenta de",
+   "to find out: enterarse de",
+   "to be aware of: ser consciente de",
+   "He thinks he's an expert: Se cree experto."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Where did she get the idea?",
+      "options": [
+       "A friend gave it to her",
+       "It just came to her",
+       "She read it online"
+      ],
+      "answer": 1,
+      "x": "Mientras lavaba los platos, se me ocurrió una idea.",
+      "why": "Se me ocurrió una idea = I had an idea."
+     },
+     {
+      "q": "How did she find out?",
+      "options": [
+       "She noticed it on her own",
+       "Her partner told her",
+       "A customer told her"
+      ],
+      "answer": 2,
+      "x": "Me enteré por una clienta.",
+      "why": "Me enteré por = I found out from."
+     },
+     {
+      "q": "What happened yesterday?",
+      "options": [
+       "She understood why",
+       "Someone asked her why",
+       "She forgot why"
+      ],
+      "answer": 0,
+      "x": "Solo ayer me di cuenta de por qué.",
+      "why": "Me di cuenta = I realised."
+     },
+     {
+      "q": "Does she think he's an expert?",
+      "options": [
+       "Yes, in everything",
+       "No",
+       "Yes, in some things"
+      ],
+      "answer": 1,
+      "x": "Mi socio se cree experto en todo.",
+      "why": "Se cree experto = he thinks he's an expert."
+     },
+     {
+      "q": "How long has she known sales were low?",
+      "options": [
+       "Since yesterday",
+       "For months",
+       "Not yet"
+      ],
+      "answer": 1,
+      "x": "Hace meses que soy consciente de que vendemos poco.",
+      "why": "Hace meses que soy consciente = I've been aware for months."
+     },
+     {
+      "q": "What does this mean?",
+      "options": [
+       "Have you got any idea how cold it is?",
+       "What are you thinking, going out without a jacket?",
+       "Would you like to go out for a jacket?"
+      ],
+      "answer": 1,
+      "x": "¿Cómo se te ocurre salir sin chaqueta con este frío?",
+      "why": "¿Cómo se te ocurre…? = what are you thinking…?"
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "A solution came to me while I was sleeping.",
+      "x": "Se me ocurrió una solución mientras dormía."
+     },
+     {
+      "en": "It didn't occur to him to ask.",
+      "x": "No se le ocurrió preguntar."
+     },
+     {
+      "en": "I didn't realise what time it was.",
+      "x": "No me di cuenta de la hora.",
+      "alts": [
+       "No me di cuenta de qué hora era."
+      ]
+     },
+     {
+      "en": "He's aware that he made a mistake.",
+      "x": "Es consciente de que se equivocó."
+     },
+     {
+      "en": "We came up with two ideas.",
+      "x": "Se nos ocurrieron dos ideas."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "We found out about the meeting too late.",
+      "x": "Nos enteramos tarde de la reunión.",
+      "alts": [
+       "Nos enteramos de la reunión [demasiado tarde|muy tarde|tarde]."
+      ]
+     },
+     {
+      "en": "She raised a very interesting question in class.",
+      "x": "Planteó una duda muy interesante en clase.",
+      "alts": [
+       "Planteó una [duda|pregunta] muy interesante en [clase|la clase]."
+      ]
+     },
+     {
+      "en": "He reflected on his decision for days.",
+      "x": "Reflexionó sobre su decisión durante días.",
+      "alts": [
+       "Reflexionó [sobre|acerca de] su decisión durante días."
+      ]
+     },
+     {
+      "en": "How can you even think of saying that? (to a friend)",
+      "x": "¿Cómo se te ocurre decir eso?"
+     },
+     {
+      "en": "I didn't notice anything. Then I found out from my sister. Now I'm aware that I have to change.",
+      "x": "No me di cuenta de nada. Después me enteré por mi hermana. Ahora soy consciente de que tengo que cambiar.",
+      "alts": [
+       "No me di cuenta de nada. [Después|Luego] me enteré por mi hermana. Ahora soy consciente de que tengo que cambiar."
+      ]
+     },
+     {
+      "en": "He thinks he's an expert in everything.",
+      "x": "Se cree experto en todo.",
+      "alts": [
+       "Se cree un experto en todo."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Think of a time you understood something at last. Say what you had been aware of for a while, what you realised or found out, and what idea you had.",
+      "checks": [
+       {
+        "type": "regex",
+        "pattern": "se (me|te|le|nos|les) ocurri(ó|o|eron)",
+        "label": "your idea: se me ocurrió"
+       },
+       {
+        "type": "regex",
+        "pattern": "(me|te|se|nos) (di|diste|dio|dimos|dieron) cuenta|enter(é|aste|ó|amos|aron)",
+        "label": "what you realised or found out: me di cuenta or me enteré"
+       },
+       {
+        "type": "regex",
+        "pattern": "(soy|era|es|eres|somos|son|estaba) consciente",
+        "label": "what you were aware of: soy consciente de"
+       }
+      ],
+      "model": "Hace años que soy consciente de que duermo poco. Pero el mes pasado me di cuenta de que el celular era el problema. Entonces se me ocurrió dejarlo en la cocina por la noche."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "\"I had an idea\": which one?",
+      "options": [
+       "Yo ocurrí una idea.",
+       "Se me ocurrió una idea.",
+       "Me ocurrí una idea."
+      ],
+      "answer": 1
+     },
+     {
+      "q": "\"I realised what time it was\": which one?",
+      "options": [
+       "Realicé la hora.",
+       "Me enteré la hora.",
+       "Me di cuenta de la hora."
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "te": "Reflexión y conocimiento: ocurrírsele, ser consciente de, enterarse",
+  "_test": [
+   [
+    "Where did the idea come from?|Someone told it to her|It just came to her|Online",
+    {
+     "q": "Where did she get the idea?",
+     "options": [
+      "A friend gave it to her",
+      "It just came to her",
+      "She read it online"
+     ],
+     "answer": 1,
+     "x": "Mientras lavaba los platos, se me ocurrió una idea.",
+     "why": "Se me ocurrió una idea = I had an idea."
+    }
+   ],
+   [
+    "How did she learn the site was broken?|She noticed it on her own|Her partner|A customer told her",
+    {
+     "q": "How did she find out?",
+     "options": [
+      "She noticed it on her own",
+      "Her partner told her",
+      "A customer told her"
+     ],
+     "answer": 2,
+     "x": "Me enteré por una clienta.",
+     "why": "Me enteré por = I found out from."
+    }
+   ],
+   [
+    "What does me di cuenta say?|It finally clicked|Someone else told her|She forgot",
+    {
+     "q": "What happened yesterday?",
+     "options": [
+      "She understood why",
+      "Someone asked her why",
+      "She forgot why"
+     ],
+     "answer": 0,
+     "x": "Solo ayer me di cuenta de por qué.",
+     "why": "Me di cuenta = I realised."
+    }
+   ],
+   [
+    "What does the writer think of her partner?|He truly is an expert|He thinks he knows it all|He's honest about what he doesn't know",
+    {
+     "q": "Does she think he's an expert?",
+     "options": [
+      "Yes, in everything",
+      "No",
+      "Yes, in some things"
+     ],
+     "answer": 1,
+     "x": "Mi socio se cree experto en todo.",
+     "why": "Se cree experto = he thinks he's an expert."
+    }
+   ],
+   [
+    "How long has she known sales were low?|Since yesterday|For months|Not yet",
+    {
+     "q": "How long has she known sales were low?",
+     "options": [
+      "Since yesterday",
+      "For months",
+      "Not yet"
+     ],
+     "answer": 1,
+     "x": "Hace meses que soy consciente de que vendemos poco.",
+     "why": "Hace meses que soy consciente = I've been aware for months."
+    }
+   ],
+   [
+    "What is the speaker doing?|Asking him for an idea|Telling him off|Weather",
+    {
+     "q": "What does this mean?",
+     "options": [
+      "Have you got any idea how cold it is?",
+      "What are you thinking, going out without a jacket?",
+      "Would you like to go out for a jacket?"
+     ],
+     "answer": 1,
+     "x": "¿Cómo se te ocurre salir sin chaqueta con este frío?",
+     "why": "¿Cómo se te ocurre…? = what are you thinking…?"
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Think of a time you understood something at last. Say what you had been aware of for a while, what you realised or found out, and what idea you had.",
+     "checks": [
+      {
+       "type": "regex",
+       "pattern": "se (me|te|le|nos|les) ocurri(ó|o|eron)",
+       "label": "your idea: se me ocurrió"
+      },
+      {
+       "type": "regex",
+       "pattern": "(me|te|se|nos) (di|diste|dio|dimos|dieron) cuenta|enter(é|aste|ó|amos|aron)",
+       "label": "what you realised or found out: me di cuenta or me enteré"
+      },
+      {
+       "type": "regex",
+       "pattern": "(soy|era|es|eres|somos|son|estaba) consciente",
+       "label": "what you were aware of: soy consciente de"
+      }
+     ],
+     "model": "Hace años que soy consciente de que duermo poco. Pero el mes pasado me di cuenta de que el celular era el problema. Entonces se me ocurrió dejarlo en la cocina por la noche."
+    }
+   ],
+   [
+    "¿Cuál es el sujeto gramatical en \"se me ocurrió una idea\"?|Yo|Una idea|Ninguno",
+    {
+     "q": "\"I had an idea\": which one?",
+     "options": [
+      "Yo ocurrí una idea.",
+      "Se me ocurrió una idea.",
+      "Me ocurrí una idea."
+     ],
+     "answer": 1
+    }
+   ],
+   [
+    "¿Cuál describe el MOMENTO de descubrir algo?|ser consciente de|enterarse de|reflexionar sobre",
+    {
+     "q": "\"I realised what time it was\": which one?",
+     "options": [
+      "Realicé la hora.",
+      "Me enteré la hora.",
+      "Me di cuenta de la hora."
+     ],
+     "answer": 2
+    }
+   ]
+  ]
+ },
+ "task-b2-citar": {
+  "id": "task-b2-citar",
+  "title": "Practice: report a disagreement",
+  "canDo": "report what people said, with exact verbs",
+  "intro": "In this task you report a disagreement between two people. Use decir (to say) at most twice, and choose more exact verbs for the rest.",
+  "words": [
+   {
+    "x": "Dijo que…",
+    "en": "He said that…"
+   },
+   {
+    "x": "Preguntó si…",
+    "en": "He asked whether…"
+   },
+   {
+    "x": "Me pidió que…",
+    "en": "He asked me to… (+ subjunctive)"
+   },
+   {
+    "x": "según él",
+    "en": "according to him"
+   },
+   {
+    "x": "al día siguiente",
+    "en": "the next day"
+   },
+   {
+    "x": "añadir",
+    "en": "to add"
+   },
+   {
+    "x": "insistir en",
+    "en": "to insist on"
+   },
+   {
+    "x": "soltar",
+    "en": "to blurt out"
+   },
+   {
+    "x": "insinuar",
+    "en": "to hint"
+   },
+   {
+    "x": "sostener",
+    "en": "to maintain"
+   },
+   {
+    "x": "limitarse a",
+    "en": "to merely do something"
+   }
+  ],
+  "blocks": [
+   {
+    "t": "h",
+    "text": "What to do"
+   },
+   {
+    "t": "p",
+    "html": "Write about a real disagreement between two people and report what each one said. Write sixteen sentences or more, and use <i>decir</i> at most twice."
+   },
+   {
+    "t": "h",
+    "text": "Verbs to use"
+   },
+   {
+    "t": "list",
+    "items": [
+     "<i>afirmar</i>: to state",
+     "<i>plantear</i>: to raise, to put forward",
+     "<i>argumentar</i>: to argue, to give reasons",
+     "<i>sostener</i>: to maintain, to keep to your opinion",
+     "<i>replicar</i>: to reply, to answer back",
+     "<i>añadir</i>: to add",
+     "<b>insistir en que</b>: to insist that",
+     "<i>insinuar</i>: to hint, to imply",
+     "<i>soltar</i>: to blurt out",
+     "<b>limitarse a + infinitive</b>: to merely do something",
+     "<b>pedir que + subjunctive</b>: to ask someone to do something"
+    ]
+   },
+   {
+    "t": "p",
+    "html": "After a past verb, move the tenses back: <i>es inviable</i> (it's unworkable) becomes <i>que era inviable</i>; <i>enviaré</i> (I'll send) becomes <i>que enviaría</i>."
+   },
+   {
+    "t": "model",
+    "title": "A reported disagreement",
+    "html": "En la reunión del martes, Marta planteó que el calendario era inviable. Argumentó que en seis semanas no cabía ni el desarrollo ni las pruebas, y pidió que se aplazara el lanzamiento. Luis replicó que la fecha ya se había comunicado a los clientes. Marta insistió en que comunicar una fecha no la hace posible. En ese punto Luis soltó que si el equipo no llegaba, quizá el problema fuera el equipo, algo que, según me contaron después, no cayó nada bien. Marta se limitó a responder que revisaría los plazos y que enviaría una propuesta por escrito. No la ha enviado."
+   },
+   {
+    "t": "h",
+    "text": "Checklist"
+   },
+   {
+    "t": "list",
+    "items": [
+     "Sixteen sentences or more",
+     "<i>Decir</i> no more than twice",
+     "At least five different verbs for speaking",
+     "At least one of <i>soltó</i>, <i>insinuó</i> or <i>se limitó a</i>",
+     "The tenses moved back after past verbs"
+    ]
+   },
+   {
+    "t": "h",
+    "text": "In use"
+   },
+   {
+    "t": "ex",
+    "items": [
+     {
+      "x": "Argumentó que el calendario era inviable.",
+      "en": "She argued the schedule was unworkable."
+     },
+     {
+      "x": "Insinuó que el problema era otro.",
+      "en": "He implied the problem was something else."
+     },
+     {
+      "x": "Se limitó a responder que lo revisaría.",
+      "en": "She merely replied that she would look at it."
+     }
+    ]
+   }
+  ],
+  "rules": [
+   "to argue, to maintain: argumentar, sostener",
+   "to hint, to blurt out: insinuar, soltar",
+   "She merely replied: Se limitó a responder.",
+   "pedir que + subjunctive: Pidió que se aplazara.",
+   "Es inviable: Dijo que era inviable."
+  ],
+  "sets": [
+   {
+    "kind": "choose",
+    "title": "Read and pick",
+    "help": "Choose the answer the Spanish supports.",
+    "items": [
+     {
+      "q": "Did Carolina say clearly what the problem was?",
+      "options": [
+       "Yes, very clearly",
+       "No, she only hinted",
+       "She said there was no problem"
+      ],
+      "answer": 1,
+      "x": "Carolina insinuó que el problema era otro.",
+      "why": "Insinuó = she hinted."
+     },
+     {
+      "q": "What does Andrés say?",
+      "options": [
+       "He was asked too many questions",
+       "Someone asked him for help",
+       "Nobody had asked him anything"
+      ],
+      "answer": 2,
+      "x": "Andrés soltó que nadie le había preguntado nada.",
+      "why": "Soltó que nadie = he blurted out that nobody."
+     },
+     {
+      "q": "What did the manager say?",
+      "options": [
+       "She had already looked at it",
+       "She would look at it",
+       "She wouldn't look at it"
+      ],
+      "answer": 1,
+      "x": "Se limitó a responder que lo revisaría.",
+      "why": "Se limitó a responder = she merely replied."
+     },
+     {
+      "q": "What was her opinion?",
+      "options": [
+       "There wasn't time",
+       "There was time for everything",
+       "There had been too much time"
+      ],
+      "answer": 0,
+      "x": "Ella sostuvo que no había tiempo.",
+      "why": "Sostuvo que = she maintained that."
+     },
+     {
+      "q": "What did Andrés think of the schedule?",
+      "options": [
+       "It couldn't be done",
+       "It was a good one",
+       "It was too short for him only"
+      ],
+      "answer": 0,
+      "x": "Andrés argumentó que el calendario era inviable.",
+      "why": "Inviable = unworkable."
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Your turn",
+    "help": "Write it in Spanish.",
+    "items": [
+     {
+      "en": "She argued that the schedule was unworkable.",
+      "x": "Argumentó que el calendario era inviable.",
+      "alts": [
+       "Argumentó que el [calendario|cronograma] era inviable."
+      ]
+     },
+     {
+      "en": "He implied that the problem was something else.",
+      "x": "Insinuó que el problema era otro."
+     },
+     {
+      "en": "She merely replied that she would look at it.",
+      "x": "Se limitó a responder que lo revisaría.",
+      "alts": [
+       "Se limitó a responder que lo iba a revisar."
+      ]
+     },
+     {
+      "en": "He insisted that the dates be reviewed.",
+      "x": "Insistió en que se revisaran las fechas.",
+      "alts": [
+       "Insistió en que [revisaran|revisáramos] las fechas."
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "type",
+    "title": "Translate",
+    "help": "Put the English into Spanish.",
+    "items": [
+     {
+      "en": "The manager stated that the project was going well.",
+      "x": "La gerente afirmó que el proyecto iba bien.",
+      "alts": [
+       "La gerente afirmó que el proyecto [iba|estaba yendo|marchaba] bien."
+      ]
+     },
+     {
+      "en": "He held that there was no time.",
+      "x": "Sostuvo que no había tiempo."
+     },
+     {
+      "en": "She blurted out that nobody had asked her.",
+      "x": "Soltó que nadie le había preguntado.",
+      "alts": [
+       "Soltó que nadie le había preguntado nada."
+      ]
+     },
+     {
+      "en": "He explained that the client was in a hurry.",
+      "x": "Explicó que el cliente tenía prisa.",
+      "alts": [
+       "Explicó que el cliente tenía afán."
+      ]
+     },
+     {
+      "en": "Andrés argued that they needed two more weeks. The manager held that there was no time. In the end she merely replied that she would look at it.",
+      "x": "Andrés argumentó que necesitaban dos semanas más. La gerente sostuvo que no había tiempo. Al final se limitó a responder que lo revisaría.",
+      "alts": [
+       "Andrés argumentó que necesitaban dos semanas más. La gerente sostuvo que no había tiempo. Al final, se limitó a responder que lo [revisaría|iba a revisar]."
+      ]
+     },
+     {
+      "en": "Nobody had asked him anything before signing.",
+      "x": "Nadie le había preguntado nada antes de firmar."
+     }
+    ]
+   },
+   {
+    "kind": "personal",
+    "title": "In your own words",
+    "items": [
+     {
+      "prompt": "Write an account of a real disagreement between two people, reporting what each said: sixteen sentences or more, with decir twice at most.",
+      "checks": [
+       {
+        "type": "minSentences",
+        "n": 16,
+        "label": "sixteen sentences or more"
+       },
+       {
+        "type": "containsAny",
+        "words": [
+         "argumentó",
+         "sostuvo",
+         "insinuó",
+         "soltó",
+         "se limitó a"
+        ],
+        "label": "a verb like sostuvo, insinuó or soltó"
+       },
+       {
+        "type": "regex",
+        "pattern": "(afirm|explic|coment|reconoci|neg|insisti|propus|sugir|admiti)[a-záéíóú]*",
+        "label": "another verb, like afirmó or reconoció"
+       }
+      ],
+      "model": "El domingo, en el almuerzo familiar, mi tío Jorge y mi prima Valentina discutieron por la finca. Mi tío afirmó que había que venderla antes de diciembre. Argumentó que nadie la visitaba y que los impuestos eran muy altos. Valentina sostuvo que la finca era de la abuela y que no se podía vender sin ella. Mi tío insinuó que la abuela ya no entendía bien los papeles. Entonces Valentina soltó que él solo quería la plata. Hubo un silencio largo. Mi mamá explicó que la abuela había firmado un documento hace dos años. Mi tío reconoció que no lo conocía. Valentina insistió en que lo leyeran todos juntos. Mi tío se limitó a responder que lo pensaría. Después, mi abuela dijo que estaba cansada de tanta discusión. Nadie se atrevió a contestarle. Al final, mi papá propuso hablar con un abogado en enero. Todos estuvieron de acuerdo, aunque mi tío no parecía convencido. Yo creo que la discusión va a volver en Navidad."
+     }
+    ]
+   },
+   {
+    "kind": "choose",
+    "title": "Check yourself",
+    "items": [
+     {
+      "q": "He didn't say it was your fault, but he hinted at it. Which one?",
+      "options": [
+       "Insinuó que era mi culpa.",
+       "Afirmó que era mi culpa.",
+       "Explicó que era mi culpa."
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Dijo que el calendario ___ inviable.",
+      "options": [
+       "era",
+       "sea",
+       "fuera"
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ],
+  "te": "Cuenta lo que dijeron",
+  "_test": [
+   [
+    "Which verb says she wouldn't commit?|afirmó|insinuó|se limitó a responder",
+    {
+     "q": "Did Carolina say clearly what the problem was?",
+     "options": [
+      "Yes, very clearly",
+      "No, she only hinted",
+      "She said there was no problem"
+     ],
+     "answer": 1,
+     "x": "Carolina insinuó que el problema era otro.",
+     "why": "Insinuó = she hinted."
+    }
+   ],
+   [
+    "How did Andrés's remark come out?|Calm, and well prepared|As a question|Badly, in a burst",
+    {
+     "q": "What does Andrés say?",
+     "options": [
+      "He was asked too many questions",
+      "Someone asked him for help",
+      "Nobody had asked him anything"
+     ],
+     "answer": 2,
+     "x": "Andrés soltó que nadie le había preguntado nada.",
+     "why": "Soltó que nadie = he blurted out that nobody."
+    }
+   ],
+   [
+    "What did the manager do at the end?|Gave a long, careful answer|Said that and no more|Refused",
+    {
+     "q": "What did the manager say?",
+     "options": [
+      "She had already looked at it",
+      "She would look at it",
+      "She wouldn't look at it"
+     ],
+     "answer": 1,
+     "x": "Se limitó a responder que lo revisaría.",
+     "why": "Se limitó a responder = she merely replied."
+    }
+   ],
+   [
+    "What does sostuvo add?|She held her ground|She changed her mind|She was joking",
+    {
+     "q": "What was her opinion?",
+     "options": [
+      "There wasn't time",
+      "There was time for everything",
+      "There had been too much time"
+     ],
+     "answer": 0,
+     "x": "Ella sostuvo que no había tiempo.",
+     "why": "Sostuvo que = she maintained that."
+    }
+   ],
+   [
+    "What did Andrés do with his view?|Backed it with reasons|Agreed with every point|Left",
+    {
+     "q": "What did Andrés think of the schedule?",
+     "options": [
+      "It couldn't be done",
+      "It was a good one",
+      "It was too short for him only"
+     ],
+     "answer": 0,
+     "x": "Andrés argumentó que el calendario era inviable.",
+     "why": "Inviable = unworkable."
+    }
+   ],
+   [
+    "|",
+    {
+     "prompt": "Write an account of a real disagreement between two people, reporting what each said: sixteen sentences or more, with decir twice at most.",
+     "checks": [
+      {
+       "type": "minSentences",
+       "n": 16,
+       "label": "sixteen sentences or more"
+      },
+      {
+       "type": "containsAny",
+       "words": [
+        "argumentó",
+        "sostuvo",
+        "insinuó",
+        "soltó",
+        "se limitó a"
+       ],
+       "label": "a verb like sostuvo, insinuó or soltó"
+      },
+      {
+       "type": "regex",
+       "pattern": "(afirm|explic|coment|reconoci|neg|insisti|propus|sugir|admiti)[a-záéíóú]*",
+       "label": "another verb, like afirmó or reconoció"
+      }
+     ],
+     "model": "El domingo, en el almuerzo familiar, mi tío Jorge y mi prima Valentina discutieron por la finca. Mi tío afirmó que había que venderla antes de diciembre. Argumentó que nadie la visitaba y que los impuestos eran muy altos. Valentina sostuvo que la finca era de la abuela y que no se podía vender sin ella. Mi tío insinuó que la abuela ya no entendía bien los papeles. Entonces Valentina soltó que él solo quería la plata. Hubo un silencio largo. Mi mamá explicó que la abuela había firmado un documento hace dos años. Mi tío reconoció que no lo conocía. Valentina insistió en que lo leyeran todos juntos. Mi tío se limitó a responder que lo pensaría. Después, mi abuela dijo que estaba cansada de tanta discusión. Nadie se atrevió a contestarle. Al final, mi papá propuso hablar con un abogado en enero. Todos estuvieron de acuerdo, aunque mi tío no parecía convencido. Yo creo que la discusión va a volver en Navidad."
+    }
+   ],
+   [
+    "Which reporting verb implies the speaker would not commit?|insinuó|afirmó|explicó",
+    {
+     "q": "He didn't say it was your fault, but he hinted at it. Which one?",
+     "options": [
+      "Insinuó que era mi culpa.",
+      "Afirmó que era mi culpa.",
+      "Explicó que era mi culpa."
+     ],
+     "answer": 0
+    }
+   ],
+   [
+    "\"Dijo que el calendario ___ inviable.\" (tense shifted back)|era|es|sea",
+    {
+     "q": "Dijo que el calendario ___ inviable.",
+     "options": [
+      "era",
+      "sea",
+      "fuera"
+     ],
+     "answer": 0
+    }
+   ]
+  ]
+ },
+ "_unit": {
+  "title": "Reporting what people said",
+  "goal": "I can report what other people said and correct information politely.",
+  "canDo": [
+   "report statements and questions",
+   "use other verbs instead of decir",
+   "avoid repeating the same word",
+   "correct information politely",
+   "say you have realised or found out something"
+  ]
+ }
+}

@@ -15,7 +15,7 @@
    "id": "a1-02-l1",
    "title": "Sounds 2: broad and slender",
    "canDo": "hear and read broad and slender consonants, and call people by name",
-   "intro": "After this lesson you can read most Irish words aloud and speak to people by name. Every Irish consonant has two sounds. Beside a, o or u it is called broad, and beside e or i it is called slender, with a hint of y in it. You will also meet the letter h, which softens the consonant before it, and the change that names go through when you call someone.",
+   "intro": "Every Irish consonant has two sounds, called broad and slender. An h after a consonant changes its sound too, and so some names change when you speak to the person.",
    "words": [
     {
      "x": "bó",
@@ -73,7 +73,7 @@
     },
     {
      "t": "p",
-     "html": "Look at the vowel next to the consonant. With <b>a, o, u</b> it is broad; with <b>e, i</b> it is slender. Often that vowel is there only to show which sound you need. In <b>báid</b> you hardly hear the i: it makes the d slender, and turns one boat into several."
+     "html": "Beside <b>a, o, u</b> a consonant is broad. Beside <b>e, i</b> it is slender, with a hint of y in it. Often the vowel is there only to show this: in <i>báid</i> (boats) you hardly hear the i, but it makes the d slender."
     },
     {
      "t": "table",
@@ -116,7 +116,7 @@
     },
     {
      "t": "p",
-     "html": "A consonant in the middle has the same kind of vowel on both sides: <b>solas</b> has o and a, <b>maidin</b> has i and i. This is the spelling rule <i>caol le caol agus leathan le leathan</i>, slender with slender and broad with broad."
+     "html": "A consonant in the middle of a word has the same kind of vowel on both sides: <i>solas</i> (light) has o and a, <i>maidin</i> (morning) has i and i. The rule is called <i>caol le caol agus leathan le leathan</i>, slender with slender and broad with broad."
     },
     {
      "t": "h",
@@ -124,7 +124,7 @@
     },
     {
      "t": "p",
-     "html": "An h after a consonant softens it. Read the two letters as one sound. This change is called <b>séimhiú</b>."
+     "html": "An h after a consonant changes its sound. Read the two letters as one. This change is called a <b>séimhiú</b>."
     },
     {
      "t": "table",
@@ -181,11 +181,11 @@
     },
     {
      "t": "h",
-     "text": "Calling someone by name"
+     "text": "Speaking to someone by name"
     },
     {
      "t": "p",
-     "html": "After the calling word <b>a</b> a name gets a séimhiú if its first letter can take one. The letters l, n and r and the vowels do not change. A man's name with a broad ending also becomes slender: <b>Seán</b> gets an i."
+     "html": "After <b>a</b> the name gets a séimhiú. Names that start with l, n, r or a vowel stay the same. A man's name with a broad ending also becomes slender: <i>Seán</i> gets an i. When you talk about the person the name doesn't change: <i>Tá Máire anseo</i>, Máire is here."
     },
     {
      "t": "table",
@@ -232,17 +232,13 @@
        "en": "There are boats here, Eoin."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Watch out.</b> bh is never b plus h. s is never s in <i>siopa</i>. And you talk about <b>Máire</b>, but you talk to <b>a Mháire</b>."
     }
    ],
    "rules": [
-    "With a, o, u: broad. With e, i: slender.",
-    "s beside e or i is sh: siopa.",
-    "bh and mh are v or w, sh and th are h, ph is f, fh is silent.",
-    "Calling: a plus séimhiú: a Mháire, a Sheáin. No change in a Nina, a Eoin, a Liam."
+    "Beside a, o, u: broad. Beside e, i: slender.",
+    "s beside e or i is sh: siopa = shop",
+    "bh and mh are v or w, sh and th are h, ph is f, fh is silent",
+    "Speaking to someone: a + séimhiú, a Mháire, a Sheáin. No change: a Nina, a Eoin, a Liam"
    ],
    "sets": [
     {
@@ -342,14 +338,14 @@
     },
     {
      "kind": "gap",
-     "title": "Call them by name",
+     "title": "Speak to them by name",
      "help": "Write the name as it must be here.",
      "items": [
       {
        "q": "Maidin mhaith, a ___.",
        "x": "Mháire",
        "en": "Good morning, Máire.",
-       "why": "Calling adds a séimhiú: M becomes Mh."
+       "why": "You are speaking to her: M becomes Mh."
       },
       {
        "q": "Dia duit, a ___.",
@@ -373,19 +369,19 @@
        "q": "Tá ___ anseo.",
        "x": "Máire",
        "en": "Máire is here.",
-       "why": "You are talking about her, not to her."
+       "why": "No change: you are talking about her."
       },
       {
        "q": "Níl ___ gnóthach.",
        "x": "Seán",
        "en": "Seán is not busy.",
-       "why": "You are talking about him, not to him."
+       "why": "No change: you are talking about him."
       },
       {
        "q": "Go raibh maith agat, a ___.",
        "x": "chara",
        "en": "Thank you, friend.",
-       "why": "cara becomes chara when you call someone."
+       "why": "cara becomes a chara when you speak to a friend."
       },
       {
        "q": "Conas atá tú, a ___?",
@@ -440,7 +436,7 @@
       {
        "en": "Good morning, Máire.",
        "x": "Maidin mhaith, a Mháire.",
-       "why": "Calling Máire: a Mháire."
+       "why": "Speaking to Máire: a Mháire."
       },
       {
        "en": "How are you, Seán?",
@@ -450,7 +446,7 @@
         "Cad é mar atá tú, a Sheáin?",
         "Cén chaoi a bhfuil tú, a Sheáin?"
        ],
-       "why": "Calling Seán: a Sheáin."
+       "why": "Speaking to Seán: a Sheáin."
       },
       {
        "en": "There are boats here.",
@@ -489,7 +485,7 @@
        "alts": [
         "Go raibh míle maith agat, a Sheáin."
        ],
-       "why": "Calling Seán: a Sheáin."
+       "why": "Speaking to Seán: a Sheáin."
       }
      ]
     }
@@ -499,7 +495,7 @@
    "id": "a1-02-l2",
    "title": "Where you are from",
    "canDo": "say where you and others are from, and ask",
-   "intro": "After this lesson you can say where you come from and ask other people. To say where someone belongs, Irish uses the little word is, which you know from Is mise, and as, which means out of or from. The order is: is, from, place, person. The place name does not change after as, with one exception: Ireland, Éire, becomes Éirinn.",
+   "intro": "To say where someone is from, use is + as + place + person. As means from.",
    "words": [
     {
      "x": "Cárb as duit?",
@@ -553,7 +549,7 @@
     },
     {
      "t": "p",
-     "html": "Begin with <b>Is as</b>, say the place, and put the person last. After <b>is</b> the words for he, she and they are <b>é</b>, <b>í</b> and <b>iad</b>, not sé, sí and siad."
+     "html": "The person comes last. After <b>is</b>, he is <b>é</b>, she is <b>í</b> and they is <b>iad</b>."
     },
     {
      "t": "table",
@@ -589,7 +585,7 @@
     },
     {
      "t": "p",
-     "html": "<b>as</b> sounds like <i>oss</i> and <b>is</b> like <i>iss</i>, with a plain s both times. You will also hear <i>Tá mé as Sasana</i>. It is understood everywhere, but learn <b>Is as</b> first."
+     "html": "<b>as</b> sounds like <i>oss</i> and <b>is</b> like <i>iss</i>, with a plain s both times. People also say <i>Tá mé as Sasana</i> (I'm from England)."
     },
     {
      "t": "h",
@@ -597,7 +593,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Cárb as</b> asks from where. The person is added with the words you know from names: <b>duit</b> you, <b>dó</b> him, <b>di</b> her. To give the question back, <b>Agus tusa?</b> is enough."
+     "html": "<b>Cárb as</b> means where from. Add <b>duit</b> for you, <b>dó</b> for him or <b>di</b> for her."
     },
     {
      "t": "table",
@@ -646,7 +642,15 @@
     },
     {
      "t": "p",
-     "html": "Most places stand alone, with no word for the: <b>Sasana, Meiriceá, Albain, Gaillimh, Corcaigh</b>. <b>Baile Átha Cliath</b>, Dublin, is said as a whole: BAL-ya AW-ha KLEE-a, or just blaw KLEE-a. Say <b>Gaillimh</b> GAL-iv and <b>Corcaigh</b> KUR-kig or KUR-kee. Ireland is <b>Éire</b> on its own, but from Ireland is <b>as Éirinn</b>."
+     "html": "Place names don't change after <i>as</i>. The exception is <b>Éire</b> (Ireland): from Ireland is <b>as Éirinn</b>."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Gaillimh</i> (Galway): GAL-iv",
+      "<i>Corcaigh</i> (Cork): KUR-kig or KUR-kee",
+      "<i>Baile Átha Cliath</i> (Dublin): BAL-ya AW-ha KLEE-a, or just blaw KLEE-a"
+     ]
     },
     {
      "t": "ex",
@@ -664,17 +668,13 @@
        "en": "There is a town here, but there is no city here."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Watch out.</b> Not <i>Is as Sasana sé</i>: after is, he is <b>é</b>. Not <i>as Éire</i>: say <b>as Éirinn</b>. Countries with <i>the</i> in their Irish name wait until chapter 4."
     }
    ],
    "rules": [
-    "From: Is as + place + person. Is as Sasana mé.",
-    "After is: é, í, iad, never sé, sí, siad.",
-    "Cárb as duit? dó for him, di for her.",
-    "Éire becomes Éirinn after as."
+    "is + as + place + person: Is as Sasana mé. = I am from England.",
+    "After is: é (he), í (she), iad (they)",
+    "Where are you from?: Cárb as duit? (dó for him, di for her)",
+    "from Ireland: as Éirinn"
    ],
    "sets": [
     {
@@ -709,7 +709,7 @@
         "Cárb as duit?"
        ],
        "answer": 2,
-       "why": "Cárb as asks from where; duit is you."
+       "why": "Cárb as = where from; duit is you."
       },
       {
        "q": "They are from Ireland.",
@@ -732,15 +732,15 @@
        "why": "dó is for him."
       },
       {
-       "q": "What does the speaker tell you?",
+       "q": "What does this mean?",
        "x": "Is as Gaillimh í.",
        "options": [
-        "where she is from",
-        "what her name is",
-        "how she is"
+        "She is from Galway.",
+        "He is from Galway.",
+        "They are from Galway."
        ],
        "answer": 0,
-       "why": "Is as plus a place says where someone is from."
+       "why": "í = she."
       },
       {
        "q": "I am from Dublin.",
@@ -955,7 +955,7 @@
    "id": "a1-02-l3",
    "title": "Where you live: i and urú",
    "canDo": "say which town you live in and that you are learning Irish",
-   "intro": "After this lesson you can say which town you live in, ask others, and say that you have a little Irish. The word for in is i, and it changes the place after it: a new letter goes in front and takes over the sound. The change is called urú. You write both letters, so the name can still be seen, but you say only the first.",
+   "intro": "To say which town you live in, use Tá mé i mo chónaí i + place. I means in, and it puts a new letter in front of many place names. This change is called an urú.",
    "words": [
     {
      "x": "i",
@@ -1013,11 +1013,11 @@
    "blocks": [
     {
      "t": "h",
-     "text": "i and the new first letter"
+     "text": "i + place"
     },
     {
      "t": "p",
-     "html": "After <b>i</b> these letters get a partner in front. The partner is always a small letter, even before a capital."
+     "html": "Write both letters but say only the first one. The new letter is always small, even before a capital."
     },
     {
      "t": "table",
@@ -1064,8 +1064,12 @@
      ]
     },
     {
-     "t": "p",
-     "html": "A name in l, m, n, r or s does not change: <b>i Luimneach</b> (in Limerick), <b>i Meiriceá</b>, <b>i Sasana</b>. Before a vowel, i becomes <b>in</b>: <b>in Éirinn</b>, <b>in Albain</b>. The letter f takes bhf, as in <b>an bhfuil</b>."
+     "t": "list",
+     "items": [
+      "l, m, n, r and s don't change: <i>i Luimneach</i> (in Limerick), <i>i Meiriceá</i> (in America), <i>i Sasana</i> (in England).",
+      "Before a vowel, <b>i</b> becomes <b>in</b>: <i>in Éirinn</i> (in Ireland), <i>in Albain</i> (in Scotland).",
+      "f becomes bhf, as in <i>an bhfuil</i> (is, are)."
+     ]
     },
     {
      "t": "ex",
@@ -1090,7 +1094,7 @@
     },
     {
      "t": "p",
-     "html": "Irish says I am in my living. Learn the four lines as they are; the words for my, your, his and her come in chapter 5. His gives <b>chónaí</b> a séimhiú and her leaves <b>cónaí</b> alone."
+     "html": "Literally: I am in my living. <i>Ina chónaí</i> (he lives) has a séimhiú, <i>ina cónaí</i> (she lives) doesn't."
     },
     {
      "t": "table",
@@ -1125,8 +1129,12 @@
      "text": "Your Irish"
     },
     {
-     "t": "p",
-     "html": "<b>Tá beagán Gaeilge agam</b> is there is a little Irish at me. Change the language and you can say <b>Tá Béarla agam</b>, I have English, for I speak English. For something you are doing now there is <b>Tá mé ag foghlaim Gaeilge</b>."
+     "t": "list",
+     "items": [
+      "<i>Tá beagán Gaeilge agam</i>: I have a little Irish (literally there is a little Irish at me)",
+      "<i>Tá Béarla agam</i>: I speak English",
+      "<i>Tá mé ag foghlaim Gaeilge</i>: I am learning Irish"
+     ]
     },
     {
      "t": "ex",
@@ -1140,17 +1148,13 @@
        "en": "I have a little Irish now."
       }
      ]
-    },
-    {
-     "t": "note",
-     "html": "<b>Watch out.</b> Not <i>i Gaillimh</i>: i needs the n. Say only one sound in <i>gC</i>: g. Not <i>i Éirinn</i>: before a vowel it is <b>in</b>."
     }
    ],
    "rules": [
-    "i + urú: mB, gC, nD, nG, bP, dT. You hear only the first letter.",
-    "No change on l, m, n, r, s: i Sasana.",
-    "Before a vowel: in Éirinn.",
-    "Tá mé i mo chónaí, tá sé ina chónaí, tá sí ina cónaí."
+    "in + place: i mBaile, i gCorcaigh, i nDoire, i nGaillimh, i bPort, i dTrá Lí",
+    "No change: l, m, n, r, s. i Sasana = in England",
+    "in before a vowel: in Éirinn = in Ireland",
+    "I live: tá mé i mo chónaí; he lives: tá sé ina chónaí; she lives: tá sí ina cónaí"
    ],
    "sets": [
     {
@@ -1235,7 +1239,7 @@
         "Tá sí ina cónaí i mBaile Átha Cliath."
        ],
        "answer": 2,
-       "why": "Her leaves cónaí alone, and B takes m."
+       "why": "She lives is ina cónaí, and B takes m."
       },
       {
        "q": "Where do you live?",
@@ -1245,10 +1249,10 @@
         "Cárb as duit anois?"
        ],
        "answer": 1,
-       "why": "i do is in your; i mo is in my."
+       "why": "i do = in your; i mo = in my."
       },
       {
-       "q": "What sound begins the second word of i bPort Láirge?",
+       "q": "What sound does bPort start with?",
        "x": "i bPort Láirge",
        "options": [
         "p",
@@ -1256,7 +1260,7 @@
         "b"
        ],
        "answer": 2,
-       "why": "You say only the new letter."
+       "why": "You say only the first letter."
       },
       {
        "q": "I have a little Irish.",
@@ -1279,15 +1283,15 @@
        "why": "in before a vowel, and Éire becomes Éirinn."
       },
       {
-       "q": "What is being said about him?",
+       "q": "What does this mean?",
        "x": "Tá sé ina chónaí i Luimneach.",
        "options": [
-        "where he lives",
-        "where he is from",
-        "where he is going"
+        "He lives in Limerick.",
+        "He is from Limerick.",
+        "He is going to Limerick."
        ],
        "answer": 0,
-       "why": "ina chónaí is the phrase for living in a place."
+       "why": "tá sé ina chónaí = he lives."
       },
       {
        "q": "It is hard, but I am learning Irish.",
@@ -1297,7 +1301,7 @@
         "Tá sé deacair, ach mé ag foghlaim Gaeilge."
        ],
        "answer": 1,
-       "why": "Both halves need tá first."
+       "why": "Both sentences start with tá."
       }
      ]
     },
