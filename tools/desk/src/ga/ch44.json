@@ -256,7 +256,7 @@
      {"x": "Tá uisce óil ar fáil ag an ngeata.", "en": "Drinking water is available at the gate."},
      {"x": "Ní raibh an freagra sásúil, agus táim míshásta fós.", "en": "The answer was not satisfactory, and I am still dissatisfied."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Ligfear isteach daoine le ticéad amháin</i> is wrong for only people with a ticket: <i>Ní ligfear isteach ach daoine a bhfuil ticéad acu</i>.<br><i>gearán a dhéanamh ar an torann</i> is wrong: <i>gearán a dhéanamh faoin torann</i>.<br><i>Ná caith tobac</i> is said to one person. A sign has <i>Ná caitear tobac</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ligfear isteach daoine le ticéad amháin</i> is wrong for only people with a ticket: <i>Ní ligfear isteach ach daoine a bhfuil ticéad acu</i>.<br><i>gearán a dhéanamh don torann</i> is wrong: <i>gearán a dhéanamh faoin torann</i>.<br><i>Ná caith tobac</i> is said to one person. A sign has <i>Ná caitear tobac</i>."}
    ],
    "rules": [
     "On a sign: Ná caitear tobac. Ná hóltar an t-uisce.",
@@ -271,9 +271,9 @@
      {"q": "How can you pay here?", "x": "Ní ghlactar le cártaí.", "options": ["in cash", "by card only", "in cash or by card"], "answer": 0, "why": "Cards are not accepted."},
      {"q": "Which sign goes on the new grass?", "options": ["Ná shiúltar ar an bhféar.", "Ná siúlfar ar an bhféar.", "Ná siúltar ar an bhféar."], "answer": 2, "why": "Ná + the present form, with no séimhiú."},
      {"q": "Only people who have a ticket will be let in.", "options": ["Ligfear isteach ach daoine a bhfuil ticéad acu.", "Ní ligfear isteach ach daoine a bhfuil ticéad acu.", "Ní ligfear isteach daoine ach a bhfuil ticéad acu."], "answer": 1, "why": "Only: ní, then ach just before the people."},
-     {"q": "Someone wants to buy your second ticket, but it is all you have. What do you say?", "options": ["Níl agam ach é.", "Níl ach é agam.", "Tá agam ach é."], "answer": 0, "why": "Agam comes before ach."},
+     {"q": "Someone wants to buy your second ticket, but it is all you have. What do you say?", "options": ["Níl agam ach é.", "Níl agam é ach.", "Tá agam ach é."], "answer": 0, "why": "Only is níl agam ach, and é comes last."},
      {"q": "What are visitors advised to do?", "x": "Moltar do chuairteoirí bróga láidre a chaitheamh.", "options": ["leave their shoes outside", "buy shoes in the shop", "wear strong shoes"], "answer": 2, "why": "Moltar do: they are advised."},
-     {"q": "You wish to complain about the smell. What do you write?", "options": ["Is mian liom gearán a dhéanamh ar an mboladh.", "Is mian liom gearán a dhéanamh don bholadh.", "Is mian liom gearán a dhéanamh faoin mboladh."], "answer": 2, "why": "To complain about: gearán a dhéanamh faoi."},
+     {"q": "You wish to complain about the smell. What do you write?", "options": ["Is mian liom gearán a dhéanamh ag an mboladh.", "Is mian liom gearán a dhéanamh don bholadh.", "Is mian liom gearán a dhéanamh faoin mboladh."], "answer": 2, "why": "To complain about: gearán a dhéanamh faoi."},
      {"q": "What is the last day to register?", "x": "Caithfear clárú roimh an Aoine.", "options": ["Thursday", "Friday", "Saturday"], "answer": 0, "why": "Roimh an Aoine: before Friday."}
     ]},
     {"kind": "match", "title": "Match the pairs", "items": [
@@ -405,7 +405,7 @@
      {"x": "Coinníodh san otharlann í, mar gortaíodh matán ina huillinn.", "en": "She was kept in the infirmary, because a muscle in her elbow was injured."},
      {"x": "Bhí ailse ar m'athair, ach tá biseach air anois.", "en": "My father had cancer, but he has recovered now."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá slaghdán agam</i> is wrong: <i>Tá slaghdán orm</i>.<br><i>Fuair sí scaoilte</i> is wrong for she was let go: <i>Scaoileadh í</i>.<br><i>Thug sé suas na toitíní</i> is wrong: <i>D'éirigh sé as na toitíní</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá slaghdán agam</i> is wrong: <i>Tá slaghdán orm</i>.<br><i>Fuair sí scaoilte</i> is wrong for she was let go: <i>Scaoileadh í</i>.<br><i>D'éirigh sé suas na toitíní</i> is wrong: <i>D'éirigh sé as na toitíní</i>."}
    ],
    "rules": [
     "Illness is on you: Tá slaghdán orm. Tá biseach uirthi.",
@@ -417,7 +417,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "She was let home.", "options": ["Fuair sí scaoilte abhaile.", "Scaoileadh abhaile í.", "Scaoileadh abhaile sí."], "answer": 1, "why": "Autonomous, with í as its object."},
      {"q": "You have a cold. What do you say?", "options": ["Tá slaghdán agam.", "Tá mé slaghdán.", "Tá slaghdán orm."], "answer": 2, "why": "Illness is on you: orm."},
-     {"q": "He gave up cigarettes.", "options": ["D'éirigh sé as na toitíní.", "D'éirigh sé suas na toitíní.", "Thug sé suas na toitíní."], "answer": 0, "why": "To give up: éirí as."},
+     {"q": "He gave up cigarettes.", "options": ["D'éirigh sé as na toitíní.", "D'éirigh sé suas na toitíní.", "D'éirigh sé de na toitíní."], "answer": 0, "why": "To give up: éirí as."},
      {"q": "She is afraid of the injection.", "options": ["Tá eagla aici ar an instealladh.", "Tá eagla uirthi roimh an instealladh.", "Tá sí eagla den instealladh."], "answer": 1, "why": "Afraid of: eagla ar ... roimh."},
      {"q": "The doctor was sent for.", "options": ["Cuireadh fios don dochtúir.", "Cuireadh fios leis an dochtúir.", "Cuireadh fios ar an dochtúir."], "answer": 2, "why": "To send for: fios a chur ar."},
      {"q": "What will happen to her?", "x": "Rachaidh sí faoi scian amárach.", "options": ["she will have an operation", "she will be let home", "she will be given an injection"], "answer": 0, "why": "Dul faoi scian: to have an operation."},
@@ -442,7 +442,7 @@
      {"en": "I have a pain in my ankle.", "x": "Tá pian i mo rúitín.", "alts": ["Tá pian orm i mo rúitín.", "Tá mo rúitín tinn.", "Tá mo rúitín nimhneach."], "why": "R doesn't change after mo."},
      {"en": "She was brought to hospital last night.", "x": "Tugadh go dtí an t-ospidéal aréir í.", "alts": ["Tugadh í go dtí an t-ospidéal aréir.", "Tugadh chuig an ospidéal aréir í.", "Tugadh go dtí an t-ospidéal í aréir.", "Tugadh chun an ospidéil aréir í.", "Tugadh aréir go dtí an t-ospidéal í."], "why": "Was brought: tugadh, with í."},
      {"en": "A blood test will be done tomorrow.", "x": "Déanfar scrúdú fola amárach.", "alts": ["Déanfar tástáil fola amárach."], "why": "Fuil becomes fola."},
-     {"en": "He gave up cigarettes a year ago.", "x": "D'éirigh sé as na toitíní bliain ó shin.", "alts": ["D'éirigh sé as toitíní bliain ó shin.", "Bliain ó shin d'éirigh sé as na toitíní."], "why": "To give up: éirí as."},
+     {"en": "He gave up cigarettes a year ago.", "x": "D'éirigh sé as na toitíní bliain ó shin.", "alts": ["D'éirigh sé as toitíní bliain ó shin.", "Bliain ó shin d'éirigh sé as na toitíní.", "Thug sé suas na toitíní bliain ó shin."], "why": "To give up: éirí as."},
      {"en": "You should rest.", "x": "Ba cheart duit scíth a ligean.", "alts": ["Ba cheart duit do scíth a ligean.", "Ba chóir duit scíth a ligean.", "Ba chóir duit do scíth a ligean.", "Ba cheart duit sos a ghlacadh.", "Ba chóir duit sos a ghlacadh."], "why": "To rest: scíth a ligean."},
      {"en": "We were told that she was out of danger.", "x": "Dúradh linn go raibh sí as baol.", "alts": ["Dúradh linn go raibh sí as contúirt.", "Dúradh linn go raibh sí ó bhaol."], "why": "Out of danger: as baol."},
      {"en": "I'm afraid of the operation.", "x": "Tá eagla orm roimh an obráid.", "alts": ["Tá faitíos orm roimh an obráid.", "Bíonn eagla orm roimh an obráid."], "why": "Afraid of: eagla ar ... roimh."},
@@ -451,8 +451,8 @@
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
      {"bad": "Dhúnfar an halla amárach.", "x": "Dúnfar an halla amárach.", "alts": ["Beidh an halla dúnta amárach."], "en": "The hall will be closed tomorrow.", "why": "The future has no séimhiú."},
      {"bad": "Dúirt sé go ndúnfar an scoil.", "x": "Dúirt sé go ndúnfaí an scoil.", "en": "He said that the school would be closed.", "why": "After dúirt, will be becomes would be."},
-     {"bad": "Níl ach é agam.", "x": "Níl agam ach é.", "en": "It's all I have.", "why": "Agam comes before ach."},
-     {"bad": "Rinne mé gearán ar an mboladh.", "x": "Rinne mé gearán faoin mboladh.", "alts": ["Rinne mé gearán faoin bholadh.", "Rinne mé gearán mar gheall ar an mboladh.", "Rinne mé gearán i dtaobh an bholaidh."], "en": "I complained about the smell.", "why": "To complain about: gearán a dhéanamh faoi."},
+     {"bad": "Tá agam ach é.", "x": "Níl agam ach é.", "alts": ["Níl ach é agam."], "en": "It's all I have.", "why": "Only is níl ... ach: níl agam ach é."},
+     {"bad": "Rinne mé gearán don bholadh.", "x": "Rinne mé gearán faoin mboladh.", "alts": ["Rinne mé gearán faoin bholadh.", "Rinne mé gearán mar gheall ar an mboladh.", "Rinne mé gearán i dtaobh an bholaidh.", "Rinne mé gearán ar an mboladh."], "en": "I complained about the smell.", "why": "To complain about: gearán a dhéanamh faoi."},
      {"bad": "Tá eagla aici roimh an madra.", "x": "Tá eagla uirthi roimh an madra.", "en": "She's afraid of the dog.", "why": "Fear is on you: uirthi."},
      {"bad": "Sin í an bhean atá an eochair aici.", "x": "Sin í an bhean a bhfuil an eochair aici.", "alts": ["Sin í an bhean ag a bhfuil an eochair."], "en": "That's the woman who has the key.", "why": "Aici points back to the woman, so the clause is a bhfuil."},
      {"bad": "Níl a fhios agam má tá sí san ospidéal.", "x": "Níl a fhios agam an bhfuil sí san ospidéal.", "en": "I don't know if she's in hospital.", "why": "If in a question is an, not má."},
@@ -867,9 +867,9 @@
   {"kind": "choose", "q": "They said that the gate would be opened.", "options": ["Dúirt siad go n-osclófar an geata.", "Dúirt siad go n-osclófaí an geata.", "Dúirt siad go d'osclófaí an geata."], "answer": 1, "why": "After a past verb, would be. After go a vowel takes n.", "lesson": "b1-16-l1"},
   {"kind": "choose", "q": "What does this sign mean?", "x": "Ní ligfear páistí isteach ach le duine fásta.", "options": ["children can't come in", "children need an adult with them", "only adults can come in"], "answer": 1, "why": "Ní ... ach le: only with.", "lesson": "b1-16-l2"},
   {"kind": "choose", "q": "Which one is on a sign?", "options": ["Ná hólfar an t-uisce.", "Ná óltar an t-uisce.", "Ná hóltar an t-uisce."], "answer": 2, "why": "Ná puts h before a vowel: hóltar.", "lesson": "b1-16-l2"},
-  {"kind": "choose", "q": "You have one pen and no other, and someone asks for it. What do you say?", "options": ["Níl agam ach é.", "Níl ach é agam.", "Níl agam é ach."], "answer": 0, "why": "Agam comes before ach.", "lesson": "b1-16-l2"},
+  {"kind": "choose", "q": "You have one pen and no other, and someone asks for it. What do you say?", "options": ["Níl agam ach é.", "Tá agam ach é.", "Níl agam é ach."], "answer": 0, "why": "Only is níl agam ach, and é comes last.", "lesson": "b1-16-l2"},
   {"kind": "choose", "q": "She is afraid of the operation.", "options": ["Tá eagla uirthi den obráid.", "Tá eagla uirthi roimh an obráid.", "Tá eagla aici roimh an obráid."], "answer": 1, "why": "Afraid of: eagla ar ... roimh.", "lesson": "b1-16-l3"},
-  {"kind": "choose", "q": "He gave up alcohol.", "options": ["D'éirigh sé as an alcól.", "Thug sé suas an alcól.", "D'éirigh sé den alcól."], "answer": 0, "why": "To give up: éirí as.", "lesson": "b1-16-l3"},
+  {"kind": "choose", "q": "He gave up alcohol.", "options": ["D'éirigh sé as an alcól.", "D'éirigh sé suas an alcól.", "D'éirigh sé den alcól."], "answer": 0, "why": "To give up: éirí as.", "lesson": "b1-16-l3"},
   {"kind": "gap", "q": "___ an t-airgead ar ais duit. (tabhair)", "x": "Tabharfar", "en": "The money will be given back to you.", "why": "Will be given: tabharfar.", "lesson": "b1-16-l1"},
   {"kind": "gap", "q": "Dá ___ an siopa, bheadh brón orm. (dún)", "x": "ndúnfaí", "en": "If the shop were closed, I would be sad.", "why": "Dá puts urú on the conditional.", "lesson": "b1-16-l1"},
   {"kind": "gap", "q": "Ní ___ aon rud gan chabhair. (faigh, future)", "x": "bhfaighfear", "en": "Nothing will be got without help.", "why": "After ní, gheofar becomes bhfaighfear.", "lesson": "b1-16-l1"},

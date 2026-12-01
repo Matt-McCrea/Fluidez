@@ -68,8 +68,8 @@
      ["anso, ansan", "anseo, ansin", "here, there"],
      ["fé", "faoi", "under, about"],
      ["leis", "freisin", "also"],
-     ["in aon chor", "ar chor ar bith", "at all"],
-     ["sinn", "muid", "we, us"],
+     ["in aon chor", "ar chor ar bith", "at all (both are standard)"],
+     ["sinn", "muid", "we, us (both are standard)"],
      ["éinne", "aon duine", "anyone"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Words"},
@@ -113,7 +113,7 @@
      {"x": "Níl aon teorannú ar úsáid na bhfoirmeacha sin sa chaint.", "en": "There's no restriction on the use of those forms in speech."},
      {"x": "Tá a logainmneacha féin ag dúchasaigh an oileáin.", "en": "The natives of the island have their own place names."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Bhíos</i> in a standard text is wrong: write <i>bhí mé</i>.<br><i>Tá sé ann leis</i> can mean he is there too, not only he is there with him."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bhíos</i> is Munster. In a standard text write <i>bhí mé</i>.<br><i>Tá sé ann leis</i> can mean he is there too, not only he is there with him."}
    ],
    "rules": [
     "bhíos = bhí mé, bhíomair = bhíomar, bhíodar = bhí siad",
@@ -165,7 +165,7 @@
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "I didn't hear the last syllable.", "x": "Níor chuala mé an siolla deireanach.", "alts": ["Níor chuala mé an siolla deiridh."], "why": "Siolla is masculine: an siolla deireanach."},
-     {"en": "The stress is on the second vowel.", "x": "Tá an bhéim ar an dara guta.", "alts": ["Bíonn an bhéim ar an dara guta."], "why": "Nothing changes after an dara."},
+     {"en": "The stress is on the second vowel.", "x": "Tá an bhéim ar an dara guta.", "alts": ["Bíonn an bhéim ar an dara guta."], "why": "An dara changes nothing before a consonant."},
      {"en": "The place name is a blend of Irish and English.", "x": "Is cumasc den Ghaeilge agus den Bhéarla an logainm.", "alts": ["Is cumasc de Ghaeilge agus de Bhéarla an logainm.", "Is cumasc de Ghaeilge agus Béarla an logainm.", "Is cumasc Gaeilge agus Béarla an logainm.", "Cumasc den Ghaeilge agus den Bhéarla is ea an logainm."], "why": "What it is takes is: Is cumasc."},
      {"en": "I forgot the place name.", "x": "Rinne mé dearmad ar an logainm.", "alts": ["Rinne mé dearmad den logainm.", "Dhearmad mé an logainm."], "why": "To forget: dearmad a dhéanamh ar."},
      {"en": "The Gaeltacht is getting smaller, little by little.", "x": "Tá an Ghaeltacht ag éirí níos lú de réir a chéile.", "alts": ["Tá an Ghaeltacht ag éirí níos lú, de réir a chéile.", "Tá an Ghaeltacht ag dul i laghad de réir a chéile.", "Tá an Ghaeltacht ag laghdú de réir a chéile."], "why": "To get smaller: ag éirí níos lú."},
@@ -199,8 +199,8 @@
     {"t": "h", "text": "Questions"},
     {"t": "table", "head": ["Connacht", "Standard", "English"], "rows": [
      ["cén chaoi a bhfuil tú?", "conas atá tú?", "how are you?"],
-     ["céard", "cad", "what"],
-     ["cén uair", "cathain", "when"],
+     ["céard", "cad", "what (both are standard)"],
+     ["cén uair", "cathain", "when (both are standard)"],
      ["cé as thú?", "cárb as thú?", "where are you from?"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Verbs"},
@@ -210,7 +210,7 @@
      ["mholfadh siad", "mholfaidís", "they would praise"],
      ["a bheas", "a bheidh", "that will be"],
      ["a dhéananns", "a dhéanann", "that does"],
-     ["breathnaigh", "féach", "look"],
+     ["breathnaigh", "féach", "look (both are standard)"],
      ["in ann", "ábalta", "able (both are standard)"],
      ["inseacht", "insint", "telling"],
      ["aithneachtáil", "aithint", "recognising"],
@@ -266,7 +266,7 @@
      {"x": "Tá dhá leagan den amhrán ann, ceann ar an sean-nós agus ceann nua.", "en": "There are two versions of the song, one in the old style and a new one."},
      {"x": "Níl samhail ná meafar sa dán, ach téann sé i bhfeidhm ort.", "en": "There's no simile or metaphor in the poem, but it makes an impression on you."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Bheas</i> is not a new verb: <i>a bheas</i> is <i>a bheidh</i>.<br><i>Sa mbaile</i> is wrong in a standard text: <i>sa bhaile</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bheas</i> is not a new verb: <i>a bheas</i> is <i>a bheidh</i>.<br><i>Sa mbaile</i> is Connacht. The standard is <i>sa bhaile</i>."}
    ],
    "rules": [
     "céard = cad, cén uair = cathain, cén chaoi a bhfuil = conas atá",
@@ -288,7 +288,7 @@
      {"q": "Which standard sentence is the same?", "x": "Tá caoi mhaith ar an mbád.", "options": ["Tá bail mhaith ar an mbád.", "Tá luach maith ar an mbád.", "Tá eolas maith ar an mbád."], "answer": 0, "why": "Caoi = bail: the state that something is in."}
     ]},
     {"kind": "fix", "title": "Into the standard", "help": "Change every Connacht form to the standard form.", "items": [
-     {"bad": "Céard a bheas ann amárach?", "x": "Cad a bheidh ann amárach?", "en": "What will be there tomorrow?", "why": "Céard = cad, a bheas = a bheidh."},
+     {"bad": "Céard a bheas ann amárach?", "x": "Cad a bheidh ann amárach?", "alts": ["Céard a bheidh ann amárach?"], "en": "What will be there tomorrow?", "why": "Céard = cad, a bheas = a bheidh."},
      {"bad": "Molann siad an fheilm seo.", "x": "Molann siad an fheirm seo.", "en": "They praise this farm.", "why": "Feilm = feirm."},
      {"bad": "Bhí an leabhar sa mbosca.", "x": "Bhí an leabhar sa bhosca.", "en": "The book was in the box.", "why": "Sa puts séimhiú in the standard."},
      {"bad": "Tá hata deas ortha.", "x": "Tá hata deas uirthi.", "en": "She has a nice hat on.", "why": "Ortha = uirthi."},
@@ -404,7 +404,7 @@
     {"t": "h", "text": "Sound"},
     {"t": "list", "items": [
      "A long vowel away from the stress is short: <i>cailín, scadán</i>.",
-     "Broad bh and mh sound like w: <i>bhí an bhean sa bhaile mhór</i>.",
+     "Broad bh and mh sound like w: <i>bhuail, an-mhór</i>.",
      "ao sounds nearly like ee: <i>saol, aon</i>."
     ]},
     {"t": "h", "text": "Whole sentences"},
@@ -426,7 +426,7 @@
     {"t": "ex", "items": [
      {"x": "Fuair an reacaire na finscéalta ó bhéal.", "en": "The narrator got the legends by word of mouth."},
      {"x": "Sheinn an cruitire fonn mall, agus d'athraigh an t-atmaisféar.", "en": "The harper played a slow air, and the atmosphere changed."},
-     {"x": "Scríobh sé dán ar aithris na sean-amhrán.", "en": "He wrote a poem in imitation of the old songs."},
+     {"x": "Scríobh sé dán ar aithris na seanamhrán.", "en": "He wrote a poem in imitation of the old songs."},
      {"x": "Is é an tírghrá téama na litríochta sin.", "en": "Patriotism is the theme of that literature."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>Iontach</i> before an adjective is not wonderful: <i>iontach fuar</i> is very cold.<br><i>Fosta</i> has nothing to do with a job (<i>fostaithe</i>): it means also."}
@@ -478,7 +478,7 @@
      {"q": "Múineann sí ___ na hÉireann san ollscoil. (literature)", "x": "litríocht", "en": "She teaches the literature of Ireland in the university.", "why": "The noun before a genitive has no an."},
      {"q": "Sheinn siad ___, agus thosaigh daoine ag damhsa. (jig)", "x": "port", "en": "They played a jig, and people started to dance.", "why": "Tune or jig is port."},
      {"q": "Rugadh ar an oileán í, agus mar sin is ___ í. (islander)", "x": "oileánach", "en": "She was born on the island, and so she's an islander.", "why": "Islander is oileánach."},
-     {"q": "Bhí blas ___ ar a chuid cainte. (foreign)", "x": "coimhthíoch", "en": "He had a foreign accent.", "why": "Blas is masculine: blas coimhthíoch."},
+     {"q": "Bhí blas ___ ar a chuid cainte. (foreign)", "x": "coimhthíoch", "alts": ["iasachta", "eachtrannach"], "en": "He had a foreign accent.", "why": "Blas is masculine: blas coimhthíoch."},
       {"q": "Fuair sé na hamhráin ó ___. (by word of mouth)", "x": "bhéal", "en": "He got the songs by word of mouth.", "why": "Ó puts séimhiú on béal."},
      {"q": "Bhí an scéal go maith, ach bhí an ___ lag. (telling)", "x": "insint", "en": "The story was good, but the telling was weak.", "why": "Feminine, but a vowel doesn't change after an."}
     ]},
@@ -489,7 +489,7 @@
      {"en": "I can't do it.", "x": "Ní féidir liom é a dhéanamh.", "alts": ["Níl mé in ann é a dhéanamh.", "Nílim in ann é a dhéanamh.", "Níl mé ábalta é a dhéanamh.", "Nílim ábalta é a dhéanamh.", "Ní thig liom é a dhéanamh."], "why": "Can: is féidir le."},
      {"en": "Why did they go home?", "x": "Cén fáth a ndeachaigh siad abhaile?", "alts": ["Cad chuige a ndeachaigh siad abhaile?", "Cén fáth a ndeachadar abhaile?", "Cén fáth go ndeachaigh siad abhaile?", "Cén fáth ar imigh siad abhaile?"], "why": "Cén fáth a, then the dependent form."},
      {"en": "The island has its own legends.", "x": "Tá a fhinscéalta féin ag an oileán.", "alts": ["Tá a chuid finscéalta féin ag an oileán."], "why": "A (its, masculine) puts séimhiú on f."},
-     {"en": "He said that everyone came.", "x": "Dúirt sé gur tháinig gach duine.", "alts": ["Dúirt sé gur tháinig gach aon duine.", "Dúirt sé gur tháinig cách."], "why": "Gur before a regular past form."},
+     {"en": "He said that everyone came.", "x": "Dúirt sé gur tháinig gach duine.", "alts": ["Dúirt sé gur tháinig gach aon duine.", "Dúirt sé gur tháinig cách."], "why": "Go + tháinig = gur tháinig."},
      {"en": "Until now I hadn't read the literature.", "x": "Go dtí seo níor léigh mé an litríocht.", "alts": ["Níor léigh mé an litríocht go dtí seo.", "Go dtí seo ní raibh an litríocht léite agam.", "Ní raibh an litríocht léite agam go dtí seo."], "why": "Until now: go dtí seo."}
     ]}
    ]
@@ -540,7 +540,7 @@
      "Noun first: <i>Is ceirín ... an fhoighne</i> (patience is a plaster)."
     ]},
     {"t": "h", "text": "Old spelling"},
-    {"t": "p", "html": "Before 1945 silent dh and gh were written inside words, and séimhiú was often a dot over the letter."},
+    {"t": "p", "html": "Before 1945 many words had a silent dh or gh that is left out now, and séimhiú was often a dot over the letter."},
     {"t": "table", "head": ["Printed in 1919", "Now", "English"], "rows": [
      ["saoghal", "saol", "life, world"],
      ["claidhe", "claí", "wall, fence"],
@@ -623,7 +623,7 @@
     {"kind": "fix", "title": "Róisín's account", "help": "Róisín wrote about the evening in the library. Put each line into correct standard Irish: one dialect form or one mistake in each.", "items": [
      {"bad": "Bhí mé ag an doras, agus bhíos ag bailiú an airgid.", "x": "Bhí mé ag an doras, agus bhí mé ag bailiú an airgid.", "en": "I was at the door, and I was collecting the money.", "why": "Bhíos is Munster: bhí mé."},
      {"bad": "Bhí trí múinteoirí as mo scoil sa slua.", "x": "Bhí triúr múinteoirí as mo scoil sa slua.", "alts": ["Bhí triúr múinteoirí ó mo scoil sa slua."], "en": "There were three teachers from my school in the crowd.", "why": "Three people: triúr."},
-     {"bad": "Dúirt Eibhlín go bhfuil an bóthar rófhada di.", "x": "Dúirt Eibhlín go raibh an bóthar rófhada di.", "en": "Eibhlín said that the road was too long for her.", "why": "After dúirt, tá becomes raibh."},
+     {"bad": "Dúirt Eibhlín go bhí an bóthar rófhada di.", "x": "Dúirt Eibhlín go raibh an bóthar rófhada di.", "en": "Eibhlín said that the road was too long for her.", "why": "After go, the past of tá is raibh."},
      {"bad": "Tháinig Gráinne fosta, agus veidhlín aici.", "x": "Tháinig Gráinne freisin, agus veidhlín aici.", "en": "Gráinne came too, with a fiddle.", "why": "Fosta is Ulster: freisin."},
      {"bad": "D'inis gach duine acu scéal faoi an ché.", "x": "D'inis gach duine acu scéal faoin gcé.", "alts": ["D'inis gach duine acu scéal faoin ché."], "en": "Each of them told a story about the pier.", "why": "Faoi + an is faoin."},
      {"bad": "Is é an scéal Choilm is fearr a thaitin liom.", "x": "Is é scéal Choilm is fearr a thaitin liom.", "en": "It was Colm's story that I liked best.", "why": "No an before a noun with a name in the genitive."},
@@ -809,6 +809,7 @@
     {"x": "tig linn", "en": "we can (standard: is féidir linn)"},
     {"x": "tchím", "en": "I see (standard: feicim)"},
     {"x": "bomaite", "en": "minute (standard: nóiméad)"},
+    {"x": "i gcluais amháin", "en": "in one ear (Munster; standard: i gcluas amháin)"},
     {"x": "bodhar", "en": "deaf"}
    ],
    "questions": [
@@ -827,7 +828,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "Seo tús agus deireadh an scéil M'asal beag dubh, le Pádraic Ó Conaire, as An Crann Géagach (1919).", "en": "Here are the beginning and the end of the story M'asal beag dubh, by Pádraic Ó Conaire, from An Crann Géagach (1919)."},
+     {"x": "Seo tús an scéil M'asal beag dubh agus cuid dá dheireadh, le Pádraic Ó Conaire, as An Crann Géagach (1919).", "en": "Here are the beginning of the story M'asal beag dubh and part of its end, by Pádraic Ó Conaire, from An Crann Géagach (1919)."},
      {"x": "Tá litriú an lae inniu ar dtús, agus an litriú a bhí i gcló ina dhiaidh.", "en": "Today's spelling is first, and the spelling that was in print after it."}
     ],
     [
@@ -839,7 +840,7 @@
     ],
     [
      {"x": "I gCinn Mhara bhíos nuair chuireas aithne ar m'asal beag dubh i dtosach.", "en": "The same, as printed in 1919: It was in Kinvara that I was when I first got to know my little black donkey."},
-     {"x": "Lá aonaigh bhí ann, agus bhí sé n-a sheasamh annsin cois claidhe agus a thóin le gaoth, gan áird aige ar an saoghal ná ag an saoghal air.", "en": "It was a fair day, and he was standing there beside a wall with his backside to the wind, with no heed of the world nor the world of him."},
+     {"x": "Lá aonaigh bhí ann, agus bhí sé n-a sheasamh annsin cois claidhe agus a thóin le gaoith, gan áird aige ar an saoghal ná ag an saoghal air.", "en": "It was a fair day, and he was standing there beside a wall with his backside to the wind, with no heed of the world nor the world of him."},
      {"x": "Acht chuir mé féin suim ann ó tús.", "en": "But I myself took an interest in him from the start."},
      {"x": "Bhí asal uaim, bhíos tuirseach de'n tsiubhlóid: nach n-iomchróchadh seisean mé féin, agus mo mhála agus mo chóta mór, agus gach aon tsórt?", "en": "I wanted a donkey, I was tired of walking: wouldn't he carry myself, and my bag and my overcoat, and everything?"}
     ],
@@ -868,7 +869,7 @@
     {"x": "sioc", "en": "frost"},
     {"x": "leis an aimsir", "en": "with time"},
     {"x": "rud nár éirigh liomsa a dhéanamh", "en": "a thing that I did not manage to do"},
-    {"x": "droch-nósaibh, báistigh", "en": "old forms after a preposition: drochnósanna, báisteach"}
+    {"x": "gaoith, báistigh, droch-nósaibh", "en": "old forms after a preposition: gaoth, báisteach, drochnósanna"}
    ],
    "questions": [
     {"q": "When did he first see the donkey?", "options": ["on a fair day", "on a wet night", "on his way home"], "answer": 0},
@@ -1011,7 +1012,7 @@
     {"npc": "Is ionann. Agus cár fhoghlaim tusa do chuid Gaeilge?", "npcEn": "Yes. And where did you learn your Irish?", "intent": "Say where you learned Irish, and say where you are from.", "accept": ["D'fhoghlaim mé sa bhaile í, ar an ríomhaire. Is as Sasana mé.", "D'fhoghlaim mé mo chuid Gaeilge i rang oíche i Londain. Is as Albain mé.", "I mBaile Átha Cliath a d'fhoghlaim mé í, ach is as Meiriceá dom."], "require": [{"label": "Say where you learned it: d'fhoghlaim mé", "type": "regex", "pattern": "fhoghlaim|bhfoghlaim|ag foghlaim"}, {"label": "Say where you are from: is as", "type": "regex", "pattern": "\\bas\\b|rugadh|ó dhúchas"}]},
     {"npc": "Maith thú. An dtuigeann tú achan rud a deirim?", "npcEn": "Good for you. Do you understand everything I say?", "intent": "Say that you understand most of it if she speaks slowly.", "accept": ["Tuigim an chuid is mó de má labhraíonn tú go mall.", "Tuigim an chuid is mó de, má labhraíonn tú go mall, le do thoil.", "Ní thuigim gach rud, ach tuigim a lán má labhraíonn tú go mall."], "require": [{"label": "Say how much you understand", "type": "regex", "pattern": "tuigim|thuigim"}, {"label": "If: má and the present", "type": "regex", "pattern": "má labhraíonn|má bhíonn tú|má labhrann|má deir"}]},
     {"npc": "Ceart go leor, labhróidh mé go mall. An bhfuil amhrán agat féin?", "npcEn": "All right, I'll speak slowly. Have you a song yourself?", "intent": "Say that you haven't a song, but that you have a proverb, and say it.", "accept": ["Níl amhrán agam, ach tá seanfhocal agam: Ní bhíonn saoi gan locht.", "Níl, ach tá seanfhocal agam: Is treise dúchas ná oiliúint.", "Níl aon amhrán agam, ach tá seanfhocal agam: Bíonn an fhírinne searbh."], "require": [{"label": "Say no: níl", "type": "regex", "pattern": "níl"}, {"label": "Say a proverb", "type": "regex", "pattern": "giorra|treise|béasa|fhírinne|bonn sa sparán|cluasa|ciall|dá fhad|saoi|leathfhocal|leisce|bhreab|ceirín|foighne|ní neart|is fearr|bíonn|ní bhíonn"}]},
-    {"npc": "Ó, tá an ceann sin againne fosta. Tá Colm le canadh anois. Suigh liom.", "npcEn": "Oh, we have that one too. Colm is going to sing now. Sit with me.", "intent": "Thank her and say that you love sean-nós singing.", "accept": ["Go raibh maith agat. Is breá liom an sean-nós.", "Go raibh míle maith agat, a Shorcha. Is breá liom amhráin ar an sean-nós.", "Go raibh maith agat. Is aoibhinn liom a bheith ag éisteacht leis an sean-nós."], "require": [{"label": "Thank her", "type": "regex", "pattern": "go raibh (míle )?maith agat"}, {"label": "Mention sean-nós", "type": "regex", "pattern": "sean-nós|sean-amhrá"}]}
+    {"npc": "Ó, tá an ceann sin againne fosta. Tá Colm le canadh anois. Suigh liom.", "npcEn": "Oh, we have that one too. Colm is going to sing now. Sit with me.", "intent": "Thank her and say that you love sean-nós singing.", "accept": ["Go raibh maith agat. Is breá liom an sean-nós.", "Go raibh míle maith agat, a Shorcha. Is breá liom amhráin ar an sean-nós.", "Go raibh maith agat. Is aoibhinn liom a bheith ag éisteacht leis an sean-nós."], "require": [{"label": "Thank her", "type": "regex", "pattern": "go raibh (míle )?maith agat"}, {"label": "Mention sean-nós", "type": "regex", "pattern": "sean-nós|sean-?amhrá"}]}
    ]
   }
  ],
@@ -1023,7 +1024,7 @@
    "prompts": [
     {"x": "Conas a athraíonn an chaint ó áit go háit i do thír féin?", "en": "How does speech change from place to place in your own country?", "s": "Nina", "hints": ["ó áit go háit", "athraíonn", "tá focal eile acu ar"], "model": [{"x": "Athraíonn an chaint ó áit go háit, cé nach bhfuil an tír mór.", "en": "Speech changes from place to place, although the country isn't big."}, {"x": "I mo cheantar féin labhraíonn daoine go tapa, agus ní chloistear deireadh na bhfocal.", "en": "In my own district people speak fast, and the ends of the words aren't heard."}, {"x": "Tá focail againn nach bhfuil in aon fhoclóir.", "en": "We have words that aren't in any dictionary."}]},
     {"x": "Cén chanúint Ghaeilge is fusa duit, agus cén fáth?", "en": "Which Irish dialect is easiest for you, and why?", "s": "Fionnuala", "hints": ["is fusa dom", "toisc go", "tá taithí agam ar"], "model": [{"x": "Is í Gaeilge Chonnacht is fusa dom, toisc go n-éistim le Raidió na Gaeltachta gach lá.", "en": "Connacht Irish is easiest for me, because I listen to Raidió na Gaeltachta every day."}, {"x": "Tá Gaeilge Uladh níos deacra, mar tá a lán focal inti nach bhfuil agam.", "en": "Ulster Irish is harder, because it has many words that I don't have."}, {"x": "Ach tagann feabhas orm de réir a chéile.", "en": "But I'm improving little by little."}]},
-    {"x": "Inis scéal beag a thaispeánann go bhfuil seanfhocal fíor.", "en": "Tell a little story that shows that a proverb is true.", "s": "Máire", "hints": ["lá amháin", "faoi dheireadh", "mar a deir an seanfhocal"], "model": [{"x": "Bhí comharsa agam a bhí ag iarraidh post sa chomhairle.", "en": "I had a neighbour who wanted a job in the council."}, {"x": "Chuir sé isteach ar an bpost trí huaire, agus theip air gach uair.", "en": "He applied for the job three times, and he failed each time."}, {"x": "Ansin phós a dheirfiúr fear a bhí ag obair ann, agus fuair sé an post.", "en": "Then his sister married a man who worked there, and he got the job."}, {"x": "Is fearr focal sa chúirt ná bonn sa sparán.", "en": "A word in court is better than a coin in the purse."}]},
+    {"x": "Inis scéal beag a thaispeánann go bhfuil seanfhocal fíor.", "en": "Tell a little story that shows that a proverb is true.", "s": "Máire", "hints": ["lá amháin", "faoi dheireadh", "mar a deir an seanfhocal"], "model": [{"x": "Bhí comharsa agam a bhí ag iarraidh poist sa chomhairle.", "en": "I had a neighbour who wanted a job in the council."}, {"x": "Chuir sé isteach ar an bpost trí huaire, agus theip air gach uair.", "en": "He applied for the job three times, and he failed each time."}, {"x": "Ansin phós a dheirfiúr fear a bhí ag obair ann, agus fuair sé an post.", "en": "Then his sister married a man who worked there, and he got the job."}, {"x": "Is fearr focal sa chúirt ná bonn sa sparán.", "en": "A word in court is better than a coin in the purse."}]},
     {"x": "Ar cheart d'fhoghlaimeoir canúint amháin a roghnú?", "en": "Should a learner choose one dialect?", "s": "Fionnuala", "hints": ["ba cheart do", "ar thaobh amháin", "dar liomsa"], "model": [{"x": "Dar liomsa, ba cheart dó éisteacht leis na canúintí go léir.", "en": "In my opinion, he should listen to all the dialects."}, {"x": "Ach nuair a bhíonn sé ag caint, is fearr ceann amháin a bheith aige.", "en": "But when he's speaking, it's better that he has one."}, {"x": "Ar an taobh eile den scéal, tuigfear é, cibé ceann a labhraíonn sé.", "en": "On the other hand, he will be understood, whichever one he speaks."}]},
     {"x": "Inis dom faoi amhrán a bhfuil bá agat leis.", "en": "Tell me about a song that you are fond of.", "s": "Nóra", "hints": ["is é an rud is fearr liom", "chuala mé den chéad uair", "chuaigh sé i bhfeidhm orm"], "model": [{"x": "Tá amhrán ann a chanadh mo sheanathair nuair a bhíodh sé ag obair sa ghairdín.", "en": "There's a song that my grandfather used to sing when he was working in the garden."}, {"x": "Níor fhoghlaim mé riamh é, ach tá an fonn i mo cheann go fóill.", "en": "I never learned it, but the tune is still in my head."}, {"x": "Nuair a chloisim é, is cuimhin liom boladh na cré.", "en": "When I hear it, I remember the smell of the earth."}]},
     {"role": "ask", "en": "You and a friend have just heard a speaker from Tír Chonaill. Ask your friend what he heard, and ask how that is said in the standard.", "hints": ["Cad a chuala tú?", "Conas a deirtear"], "model": [{"x": "Cad a chuala tú?", "en": "What did you hear?"}, {"x": "Conas a deirtear é sin sa chaighdeán?", "en": "How is that said in the standard?"}]}
@@ -1073,7 +1074,7 @@
   {"kind": "type", "en": "The stress is on the first syllable.", "x": "Tá an bhéim ar an gcéad siolla.", "alts": ["Bíonn an bhéim ar an gcéad siolla.", "Tá an bhéim ar an chéad siolla.", "Is ar an gcéad siolla atá an bhéim."], "why": "No séimhiú on s after céad.", "lesson": "b2-21-l1"},
   {"kind": "choose", "q": "Which standard sentence is the same?", "x": "Cén chaoi a bhfuil do mhuintir?", "options": ["Cá bhfuil do mhuintir?", "Cé hiad do mhuintir?", "Conas atá do mhuintir?"], "answer": 2, "why": "Cén chaoi a bhfuil = conas atá.", "lesson": "b2-21-l2"},
   {"kind": "choose", "q": "Which standard sentence is the same?", "x": "Breathnaigh ar chuile leathanach.", "options": ["Féach ar gach leathanach.", "Féach ar an leathanach céanna.", "Scríobh ar gach leathanach."], "answer": 0, "why": "Breathnaigh = féach, chuile = gach.", "lesson": "b2-21-l2"},
-  {"kind": "fix", "bad": "Céard a bheas sa bpota?", "x": "Cad a bheidh sa phota?", "en": "What will be in the pot?", "why": "Put it in the standard: céard = cad, a bheas = a bheidh, sa bpota = sa phota.", "lesson": "b2-21-l2"},
+  {"kind": "fix", "bad": "Céard a bheas sa bpota?", "x": "Cad a bheidh sa phota?", "alts": ["Céard a bheidh sa phota?"], "en": "What will be in the pot?", "why": "Put it in the standard: céard = cad, a bheas = a bheidh, sa bpota = sa phota.", "lesson": "b2-21-l2"},
   {"kind": "gap", "q": "Cuardaigh an focal san ___. (dictionary)", "x": "fhoclóir", "en": "Look the word up in the dictionary.", "why": "San puts séimhiú on f.", "lesson": "b2-21-l2"},
   {"kind": "type", "en": "There's a rhyme in every verse of the poem.", "x": "Tá rím i ngach rann den dán.", "alts": ["Tá rím i ngach véarsa den dán."], "why": "I puts urú on gach.", "lesson": "b2-21-l2"},
   {"kind": "choose", "q": "Which standard sentence is the same?", "x": "Tchím achan lá í.", "options": ["Chonaic mé lá amháin í.", "Feicfidh mé lá éigin í.", "Feicim gach lá í."], "answer": 2, "why": "Tchím = feicim, achan = gach aon.", "lesson": "b2-21-l3"},

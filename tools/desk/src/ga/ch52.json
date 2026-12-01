@@ -141,7 +141,7 @@
      {"q": "Ba í an cheist dheireanach an ceann ___. (is fusa)", "x": "ab fhusa", "en": "The last question was the easiest one.", "why": "Before f + vowel: ab."},
      {"q": "Bhí an dara cluiche ___ ná an chéad cheann. (níos giorra; use ní)", "x": "ní ba ghiorra", "en": "The second match was shorter than the first.", "why": "Ní ba + séimhiú."},
      {"q": "Bheadh an áit ___ gan an carrchlós. (níos áille; use ní)", "x": "ní b'áille", "en": "The place would be more beautiful without the car park.", "why": "Before a vowel: ní b'."},
-     {"q": "Ba é an ceann ___ a fuair mise. (is lú)", "x": "ba lú", "en": "It was the smallest one that I got.", "why": "L doesn't change."},
+     {"q": "Ba mise a fuair an ceann ___. (is lú)", "x": "ba lú", "en": "I was the one who got the smallest one.", "why": "L doesn't change."},
      {"q": "Bhí an tráchtaireacht ___ ná an rás. (níos fearr; use ní)", "x": "ní b'fhearr", "en": "The commentary was better than the race.", "why": "Before f + vowel: ní b'."}
     ]},
     {"kind": "match", "title": "Match the pairs", "items": [
@@ -253,7 +253,7 @@
      {"x": "Bhí tús áite ag an mbád dubh go dtí an deireadh.", "en": "The black boat had first place until the end."},
      {"x": "B'éacht é, a fheabhas a d'iomair siad.", "en": "It was a feat, how well they rowed."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Níos mó a léim, níos mó a thuigim</i> is wrong: <i>Dá mhéad a léim is ea is mó a thuigim</i>.<br><i>Dá mhaith é</i> is wrong: <i>Dá fheabhas é</i>.<br><i>ag fáil níos measa</i> is wrong: <i>ag dul in olcas</i>. <i>Cé chomh deas!</i> is wrong: <i>Nach deas é!</i>"}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Níos mó a léim, níos mó a thuigim</i> is wrong: <i>Dá mhéad a léim is ea is mó a thuigim</i>.<br><i>Dá mhaith é</i> is wrong: <i>Dá fheabhas é</i>.<br><i>ag dul i olcas</i> is wrong: <i>ag dul in olcas</i>. <i>Cé chomh deas!</i> is wrong: <i>Nach deas é!</i>"}
    ],
    "rules": [
     "dá + abstract noun + clause + is ea is + comparative",
@@ -267,12 +267,12 @@
      {"q": "The more I read, the more I understand.", "options": ["Níos mó a léim, níos mó a thuigim.", "Dá mhó a léim is ea níos mó a thuigim.", "Dá mhéad a léim is ea is mó a thuigim."], "answer": 2, "why": "Dá mhéad, then is ea is mó."},
      {"q": "However good it is, it isn't perfect.", "options": ["Dá mhaith é, níl sé foirfe.", "Dá fheabhas é, níl sé foirfe.", "Cé maith é, níl sé foirfe."], "answer": 1, "why": "Maith has feabhas."},
      {"q": "It's a fine day, and you're happy. What do you say?", "options": ["Nach breá an lá é!", "Cé chomh breá an lá!", "Cad lá breá é!"], "answer": 0, "why": "Nach + adjective + noun + é."},
-     {"q": "The weather is getting worse.", "options": ["Tá an aimsir ag fáil níos measa.", "Tá an aimsir ag dul níos measa.", "Tá an aimsir ag dul in olcas."], "answer": 2, "why": "Getting worse: ag dul in olcas."},
+     {"q": "The weather is getting worse.", "options": ["Tá an aimsir ag dul le holcas.", "Tá an aimsir ag dul ar olcas.", "Tá an aimsir ag dul in olcas."], "answer": 2, "why": "Getting worse: ag dul in olcas."},
      {"q": "You wouldn't believe how hard it is.", "options": ["Ní chreidfeá a dheacra atá sé.", "Ní chreidfeá conas deacair atá sé.", "Ní chreidfeá cé deacra é."], "answer": 0, "why": "A + abstract noun + atá."},
-     {"q": "The town is growing.", "options": ["Tá an baile ag dul mór.", "Tá an baile ag dul i méid.", "Tá an baile ag fáil níos mó."], "answer": 1, "why": "Growing: ag dul i méid."},
+     {"q": "The town is growing.", "options": ["Tá an baile ag dul ar méid.", "Tá an baile ag dul i méid.", "Tá an baile ag dul le méid."], "answer": 1, "why": "Growing: ag dul i méid."},
      {"q": "The sooner we leave, the better.", "options": ["Dá luaithe a imeoimid is ea is fearr é.", "Dá luath a imeoimid is ea is fearr é.", "Níos luaithe a imeoimid, is fearr é."], "answer": 0, "why": "Luath has luaithe."},
      {"q": "A friend says something you don't agree with. What do you say?", "options": ["Ní aontaím an méid sin.", "Nílim aontaithe sin.", "Ní aontaím leis an méid sin."], "answer": 2, "why": "To agree with: aontaigh le."},
-     {"q": "However bad the weather, he goes out.", "options": ["Dá mheasa an aimsir é, téann sé amach.", "Dá olcas an aimsir, téann sé amach.", "Dá dhona atá an aimsir, téann sé amach."], "answer": 1, "why": "Olc and dona have olcas."}
+     {"q": "However bad the weather, he goes out.", "options": ["Dá dona an aimsir, téann sé amach.", "Dá olcas an aimsir, téann sé amach.", "Dá dhona atá an aimsir, téann sé amach."], "answer": 1, "why": "Olc and dona have olcas."}
     ]},
     {"kind": "gap", "title": "The abstract noun", "help": "Put in the abstract noun of the adjective in brackets, with séimhiú if it takes it.", "items": [
      {"q": "Dá ___ a fhanfaidh tú is ea is deacra é. (fada)", "x": "fhad", "en": "The longer you wait, the harder it is.", "why": "Fada has fad, with séimhiú after dá."},
@@ -359,7 +359,7 @@
      "<i>Maidir leis an gcéad phlean</i>: as for the first plan",
      "<i>i gcomparáid leis an dara ceann</i>: compared with the second one",
      "<i>ar thaobh amháin, ar an taobh eile</i>: on one hand, on the other hand",
-     "<i>Is í an difríocht is mó ná go bhfuil ceann acu níos saoire.</i>: The biggest difference is that one of them is cheaper.",
+     "<i>Is é an difríocht is mó ná go bhfuil ceann acu níos saoire.</i>: The biggest difference is that one of them is cheaper.",
      "<i>Tá buntáistí agus míbhuntáistí ag baint leis an dá cheann.</i>: Both have advantages and disadvantages.",
      "<i>Tá sé níos saoire, ach níl sé chomh slán.</i>: It's cheaper, but it isn't as safe.",
      "<i>Ar an iomlán, b'fhearr liomsa an chéad cheann, mar go bhfuil sé cothrom.</i>: On the whole, I'd prefer the first one, because it's fair."
@@ -383,7 +383,7 @@
      {"x": "Chaill siad maide rámha, agus b'éigean dóibh an t-ancaire a chur síos.", "en": "They lost an oar, and they had to drop the anchor."},
      {"x": "Chuir an lucht leanúna geall ar an gcurach is lú.", "en": "The fans put a bet on the smallest currach."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>dhá uair níos mó daoine</i> is wrong: <i>dhá oiread daoine</i>.<br><i>chomh mór mar an ceann eile</i> is wrong: <i>chomh mór leis an gceann eile</i>.<br><i>Bhuaigh siad an fhoireann eile</i> is wrong. You win a match, but you beat a team with ar: <i>Bhuaigh siad ar an bhfoireann eile</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>dhá oiread na daoine</i> is wrong: <i>dhá oiread daoine</i>.<br><i>chomh mór mar an ceann eile</i> is wrong: <i>chomh mór leis an gceann eile</i>.<br><i>Bhuaigh siad an fhoireann eile</i> is wrong. You win a match, but you beat a team with ar: <i>Bhuaigh siad ar an bhfoireann eile</i>."}
    ],
    "rules": [
     "chomh mór le X; chomh maith céanna; chomh maith agus a bhí",
@@ -395,11 +395,11 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "It's as big as the other one.", "options": ["Tá sé chomh mór leis an gceann eile.", "Tá sé chomh mór mar an ceann eile.", "Tá sé chomh mór ná an ceann eile."], "answer": 0, "why": "As ... as: chomh ... le."},
-     {"q": "twice as many people", "options": ["dhá uair níos mó daoine", "dhá mhéad daoine", "dhá oiread daoine"], "answer": 2, "why": "An amount takes oiread."},
+     {"q": "twice as many people", "options": ["dhá oiread na daoine", "dhá mhéad daoine", "dhá oiread daoine"], "answer": 2, "why": "An amount takes oiread, and the noun has no article."},
      {"q": "They beat the other team.", "options": ["Bhuaigh siad an fhoireann eile.", "Bhuaigh siad ar an bhfoireann eile.", "Bhuaigh siad leis an bhfoireann eile."], "answer": 1, "why": "To beat someone: buaigh ar."},
      {"q": "They finished level.", "options": ["Chríochnaigh siad ar comhscór.", "Chríochnaigh siad le comhscór.", "Chríochnaigh siad cothrom scór."], "answer": 0, "why": "Level: ar comhscór."},
      {"q": "It isn't half as dear.", "options": ["Níl sé leath níos daoire.", "Níl sé leath an daor.", "Níl sé leath chomh daor."], "answer": 2, "why": "Half as: leath chomh."},
-     {"q": "On the other hand, it isn't as safe.", "options": ["Ar an lámh eile, níl sé chomh slán.", "Ar an taobh eile, níl sé chomh slán.", "Ar an láimh eile, níl sé níos slán."], "answer": 1, "why": "On the other hand: ar an taobh eile."},
+     {"q": "On the other hand, it isn't as safe.", "options": ["Ar taobh eile, níl sé chomh slán.", "Ar an taobh eile, níl sé chomh slán.", "Ar an taobh eile, níl sé níos slán."], "answer": 1, "why": "On the other hand: ar an taobh eile."},
      {"q": "compared with last year", "options": ["i gcomparáid le hanuraidh", "i gcomparáid ar anuraidh", "comparáid ná anuraidh"], "answer": 0, "why": "I gcomparáid le."},
      {"q": "They're much the same.", "options": ["Tá siad mór an céanna.", "Tá siad mórán céanna.", "Tá siad mórán mar a chéile."], "answer": 2, "why": "Much the same: mórán mar a chéile."},
      {"q": "You won a medal, and you're looking back on your life. What do you say?", "options": ["Is é sin an rud is fearr a tharla riamh dom.", "Ba é sin an rud ab fhearr a tharla riamh dom.", "Ba é sin an rud is fearr tharla riamh dom."], "answer": 1, "why": "Past: ba é and ab fhearr."}
@@ -848,12 +848,12 @@
   {"kind": "choose", "q": "It will be better tomorrow.", "options": ["Beidh sé níos fearr amárach.", "Beidh sé ní b'fhearr amárach.", "Beidh sé ab fhearr amárach."], "answer": 0, "why": "With a future verb: níos.", "lesson": "b2-06-l1"},
   {"kind": "choose", "q": "She is one of the best athletes in the country.", "options": ["Is í ceann de na lúthchleasaithe is fearr sa tír.", "Tá sí duine de na lúthchleasaithe is fearr sa tír.", "Tá sí ar dhuine de na lúthchleasaithe is fearr sa tír."], "answer": 2, "why": "Ar dhuine de na for people, with tá.", "lesson": "b2-06-l1"},
   {"kind": "choose", "q": "The less I say, the better.", "options": ["Dá laghad a déarfaidh mé is ea is fearr é.", "Dá lú a déarfaidh mé is ea níos fearr é.", "Níos lú a déarfaidh mé, níos fearr é."], "answer": 0, "why": "Beag has laghad, then is ea is fearr.", "lesson": "b2-06-l2"},
-  {"kind": "choose", "q": "The number of players is getting smaller.", "options": ["Tá líon na n-imreoirí ag fáil níos lú.", "Tá líon na n-imreoirí ag dul i laghad.", "Tá líon na n-imreoirí ag dul beag."], "answer": 1, "why": "Getting smaller: ag dul i laghad.", "lesson": "b2-06-l2"},
+  {"kind": "choose", "q": "The number of players is getting smaller.", "options": ["Tá líon na n-imreoirí ag dul ar laghad.", "Tá líon na n-imreoirí ag dul i laghad.", "Tá líon na n-imreoirí ag dul le laghad."], "answer": 1, "why": "Getting smaller: ag dul i laghad.", "lesson": "b2-06-l2"},
   {"kind": "choose", "q": "Your friend has won a gold medal. What do you say?", "options": ["Cé chomh iontach!", "Cad éacht é!", "Nach iontach an t-éacht é!"], "answer": 2, "why": "Nach + adjective + noun + é.", "lesson": "b2-06-l2"},
   {"kind": "choose", "q": "three times as much effort", "options": ["trí oiread dua", "trí uair dua", "trí mhéad dua"], "answer": 0, "why": "An amount takes oiread.", "lesson": "b2-06-l3"},
   {"kind": "choose", "q": "We beat Cork.", "options": ["Bhuamar Corcaigh.", "Bhuamar ar Chorcaigh.", "Bhuamar le Corcaigh."], "answer": 1, "why": "To beat someone: buaigh ar.", "lesson": "b2-06-l3"},
   {"kind": "gap", "q": "Ba é an cluiche ___ den séasúr é. (is géire)", "x": "ba ghéire", "en": "It was the keenest match of the season.", "why": "Ba + séimhiú.", "lesson": "b2-06-l1"},
-  {"kind": "gap", "q": "Ba í an bhratach ___ a fuair sí. (is áille)", "x": "ab áille", "en": "It was the most beautiful flag that she got.", "why": "Before a vowel: ab.", "lesson": "b2-06-l1"},
+  {"kind": "gap", "q": "Ba ise a fuair an bhratach ___. (is áille)", "x": "ab áille", "en": "She was the one who got the most beautiful flag.", "why": "Before a vowel: ab.", "lesson": "b2-06-l1"},
   {"kind": "gap", "q": "Chaith sé an ___ is mó den am ag iomramh.", "x": "chuid", "en": "He spent most of the time rowing.", "why": "Most of: an chuid is mó de.", "lesson": "b2-06-l1"},
   {"kind": "gap", "q": "Dá ___ an t-iomaitheoir, bhí an rás róchrua di. (maith)", "x": "fheabhas", "en": "However good the competitor, the race was too hard for her.", "why": "Maith has feabhas, with séimhiú after dá.", "lesson": "b2-06-l2"},
   {"kind": "gap", "q": "Tá a cuid iomraimh ag dul i ___. (better)", "x": "bhfeabhas", "en": "Her rowing is getting better.", "why": "Getting better: ag dul i bhfeabhas.", "lesson": "b2-06-l2"},

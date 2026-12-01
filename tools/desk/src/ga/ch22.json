@@ -203,7 +203,7 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "I'm going to France.", "options": ["Tá mé ag dul go dtí an bhFrainc.", "Tá mé ag dul go dtí an Fhrainc.", "Tá mé ag dul go an Fhrainc."], "answer": 1, "why": "No urú after go dtí an."},
-     {"q": "They came to Ireland.", "options": ["Tháinig siad go hÉirinn.", "Tháinig siad go Éirinn.", "Tháinig siad go dtí Éire."], "answer": 0, "why": "Go puts h before a vowel."},
+     {"q": "They came to Ireland.", "options": ["Tháinig siad go hÉirinn.", "Tháinig siad go Éirinn.", "Tháinig siad go hÉire."], "answer": 0, "why": "Go puts h before a vowel."},
      {"q": "She works in Spain.", "options": ["Tá sí ag obair i Spáinn.", "Tá sí ag obair i an Spáinn.", "Tá sí ag obair sa Spáinn."], "answer": 2, "why": "I + an is sa."},
      {"q": "He lives in America.", "options": ["Tá sé ina chónaí sa Mheiriceá.", "Tá sé ina chónaí i Meiriceá.", "Tá sé ina chónaí in Meiriceá."], "answer": 1, "why": "Meiriceá has no the."},
      {"q": "Where's Nóra? She's at the door.", "options": ["Tá sí ag an doras.", "Tá sí ag an ndoras.", "Tá sí ag an dhoras."], "answer": 0, "why": "No change on d."},
@@ -680,7 +680,7 @@
   {"kind": "choose", "q": "The car is outside.", "options": ["Tá an carr amach.", "Tá an carr isteach.", "Tá an carr amuigh."], "answer": 2, "why": "Being outside is amuigh.", "lesson": "a2-10-l1"},
   {"kind": "choose", "q": "He took the key out of the box.", "options": ["Bhain sé an eochair amach as an mbosca.", "Bhain sé an eochair amuigh as an mbosca.", "Bhain sé an eochair amach den bosca."], "answer": 0, "why": "Out of: amach as.", "lesson": "a2-10-l1"},
   {"kind": "choose", "q": "We'll go to Germany by plane.", "options": ["Rachaimid ar eitleán go dtí an nGearmáin.", "Rachaimid ar eitleán go dtí an Ghearmáin.", "Rachaimid ar eitleán go an Ghearmáin."], "answer": 1, "why": "No urú after go dtí an.", "lesson": "a2-10-l2"},
-  {"kind": "choose", "q": "The horse is in the wood.", "options": ["Tá an capall sa choill.", "Tá an capall sa gcoill.", "Tá an capall i an choill."], "answer": 0, "why": "Sa puts séimhiú on c.", "lesson": "a2-10-l2"},
+  {"kind": "choose", "q": "The horse is in the wood.", "options": ["Tá an capall sa choill.", "Tá an capall sa coill.", "Tá an capall i an choill."], "answer": 0, "why": "Sa puts séimhiú on c.", "lesson": "a2-10-l2"},
   {"kind": "choose", "q": "She lives in Italy.", "options": ["Tá sí ina cónaí in Iodáil.", "Tá sí ina cónaí sa Iodáil.", "Tá sí ina cónaí san Iodáil."], "answer": 2, "why": "San before a vowel.", "lesson": "a2-10-l2"},
   {"kind": "choose", "q": "The school is between the river and the road.", "options": ["Tá an scoil idir an abhainn agus an mbóthar.", "Tá an scoil idir an abhainn agus an bóthar.", "Tá an scoil idir an n-abhainn agus an bóthar."], "answer": 1, "why": "No change after idir.", "lesson": "a2-10-l3"},
   {"kind": "choose", "q": "You want a group of walkers to carry on. What do you say?", "options": ["Leanaigí ar aghaidh.", "Leanann ar aghaidh.", "Lean sibh ar aghaidh."], "answer": 0, "why": "A command to several: leanaigí.", "lesson": "a2-10-l3"},

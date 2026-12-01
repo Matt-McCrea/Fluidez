@@ -256,7 +256,7 @@
      {"x": "Ná béic, agus ná cóipeáil an obair bhaile.", "en": "Don't shout, and don't copy the homework."},
      {"x": "Chuardaigh mé mo mhála, ach bhí m'éide scoile sa bhaile.", "en": "I searched my bag, but my school uniform was at home."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Theip mé an scrúdú</i> is wrong: <i>Theip orm sa scrúdú</i>.<br><i>D'éirigh sí sa scrúdú</i> is wrong: <i>D'éirigh léi sa scrúdú</i>.<br><i>staidéar ar Ghaeilge</i> is wrong: <i>staidéar ar an nGaeilge</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Theip mé an scrúdú</i> is wrong: <i>Theip orm sa scrúdú</i>.<br><i>D'éirigh sí sa scrúdú</i> is wrong: <i>D'éirigh léi sa scrúdú</i>.<br><i>staidéar an Ghaeilge</i> is wrong: <i>staidéar ar an nGaeilge</i>."}
    ],
    "rules": [
     "Feminine: óg, eog, lann, acht, íocht, most countries and languages",
@@ -270,12 +270,12 @@
      {"q": "the yard of the school", "options": ["clós an scoile", "clós na scoile", "clós na scoil"], "answer": 1, "why": "Scoil is feminine: na scoile."},
      {"q": "I failed the exam.", "options": ["Theip orm sa scrúdú.", "Theip mé an scrúdú.", "Theip liom sa scrúdú."], "answer": 0, "why": "To fail is teip ar the person."},
      {"q": "She passed the exam.", "options": ["D'éirigh sí sa scrúdú.", "D'éirigh uirthi sa scrúdú.", "D'éirigh léi sa scrúdú."], "answer": 2, "why": "To succeed is éirigh le."},
-     {"q": "They were making fun of me.", "options": ["Bhí siad ag magadh orm.", "Bhí siad ag magadh fúm.", "Bhí siad ag magadh liom."], "answer": 1, "why": "Magadh goes with faoi: fúm."},
+     {"q": "They were making fun of me.", "options": ["Bhí siad ag magadh dom.", "Bhí siad ag magadh fúm.", "Bhí siad ag magadh liom."], "answer": 1, "why": "Magadh goes with faoi: fúm."},
      {"q": "the man in the restaurant", "options": ["fear an bhialann", "fear na bialann", "fear na bialainne"], "answer": 2, "why": "Lann is feminine and becomes lainne."},
      {"q": "the teacher's work", "options": ["obair an mhúinteora", "obair an mhúinteoir", "obair na múinteora"], "answer": 0, "why": "Múinteoir is masculine: an mhúinteora."},
      {"q": "Someone asks who the principal is. What do you say?", "options": ["Tá Donncha príomhoide na scoile.", "Is é Donncha an príomhoide na scoile.", "Is é Donncha príomhoide na scoile."], "answer": 2, "why": "Is é, and only one article."},
      {"q": "Maths is the hardest.", "options": ["Is í an mhatamaitic is deacra.", "Tá an mhatamaitic is deacra.", "Is í an mhatamaitic níos deacra."], "answer": 0, "why": "The hardest is is deacra, after is í."},
-     {"q": "I studied Irish.", "options": ["Rinne mé staidéar ar Ghaeilge.", "Rinne mé staidéar ar an nGaeilge.", "Rinne mé staidéar an Ghaeilge."], "answer": 1, "why": "Staidéar ar, and the language has an."}
+     {"q": "I studied Irish.", "options": ["Rinne mé staidéar leis an nGaeilge.", "Rinne mé staidéar ar an nGaeilge.", "Rinne mé staidéar an Ghaeilge."], "answer": 1, "why": "Study goes with ar: ar an nGaeilge."}
     ]},
     {"kind": "gap", "title": "Masculine or feminine", "help": "Put the noun in brackets in its right form.", "items": [
      {"q": "Tá clár na ___ ar an mballa. (pictiúrlann)", "x": "pictiúrlainne", "en": "The cinema programme is on the wall.", "why": "Lann becomes lainne."},
@@ -465,7 +465,7 @@
      {"bad": "Bhí ceist deacair sa scrúdú.", "x": "Bhí ceist dheacair sa scrúdú.", "en": "There was a difficult question in the exam.", "why": "Ceist is feminine, so séimhiú on the adjective."},
      {"bad": "Tá an leabharlann ag bun an bóthair.", "x": "Tá an leabharlann ag bun an bhóthair.", "en": "The library is at the end of the road.", "why": "An puts séimhiú on a masculine genitive."},
      {"bad": "Tá sí ina cónaí sa Mheiriceá.", "x": "Tá sí ina cónaí i Meiriceá.", "en": "She lives in America.", "why": "Meiriceá has no article."},
-     {"bad": "Bhí siad ag magadh ar Róisín.", "x": "Bhí siad ag magadh faoi Róisín.", "en": "They were making fun of Róisín.", "why": "To make fun of is magadh faoi."},
+     {"bad": "Bhí siad ag magadh do Róisín.", "x": "Bhí siad ag magadh faoi Róisín.", "en": "They were making fun of Róisín.", "why": "To make fun of is magadh faoi."},
      {"bad": "Is í an aiste seo an ceann níos fearr.", "x": "Is í an aiste seo an ceann is fearr.", "en": "This essay is the best one.", "why": "The best is is fearr."},
      {"bad": "Ar rinne sí an obair bhaile?", "x": "An ndearna sí an obair bhaile?", "en": "Did she do the homework?", "why": "The question form of rinne is an ndearna."}
     ]},
@@ -888,6 +888,6 @@
   {"kind": "type", "en": "Rome is the capital of Italy.", "x": "Is í an Róimh príomhchathair na hIodáile.", "why": "Is í, and na puts h on Iodáile.", "lesson": "b1-02-l3"},
   {"kind": "order", "en": "The people of the place were talking about the school.", "x": "Bhí muintir na háite ag caint i dtaobh na scoile.", "why": "About, with the genitive: i dtaobh.", "lesson": "b1-02-l3"},
   {"kind": "fix", "bad": "Tá solas na ghealaí ar an uisce.", "x": "Tá solas na gealaí ar an uisce.", "en": "The light of the moon is on the water.", "why": "Na puts no séimhiú on a consonant.", "lesson": "b1-02-l1"},
-  {"kind": "fix", "bad": "Rinne sí staidéar ar Ghaeilge i nGaillimh.", "x": "Rinne sí staidéar ar an nGaeilge i nGaillimh.", "alts": ["Rinne sí staidéar ar an Ghaeilge i nGaillimh."], "en": "She studied Irish in Galway.", "why": "The language has an: ar an nGaeilge.", "lesson": "b1-02-l2"}
+  {"kind": "fix", "bad": "Rinne sí staidéar leis an nGaeilge i nGaillimh.", "x": "Rinne sí staidéar ar an nGaeilge i nGaillimh.", "alts": ["Rinne sí staidéar ar an Ghaeilge i nGaillimh.", "Rinne sí staidéar ar Ghaeilge i nGaillimh."], "en": "She studied Irish in Galway.", "why": "Study goes with ar: ar an nGaeilge.", "lesson": "b1-02-l2"}
  ]
 }

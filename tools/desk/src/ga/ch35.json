@@ -322,7 +322,7 @@
     {"x": "seachtar (m)", "en": "seven people"},
     {"x": "ochtar (m)", "en": "eight people"},
     {"x": "deichniúr (m)", "en": "ten people"},
-    {"x": "dáréag (m)", "en": "twelve people"},
+    {"x": "dháréag (m)", "en": "twelve people"},
     {"x": "céatadán (m)", "en": "percentage"},
     {"x": "táirge (m)", "en": "product"},
     {"x": "olann (f)", "en": "wool"},
@@ -370,7 +370,7 @@
      ["9", "naonúr", "naonúr páistí", "nine children"],
      ["10", "deichniúr", "deichniúr ban", "ten women"],
      ["11", "aon duine dhéag", "aon duine dhéag sa rang", "eleven people in the class"],
-     ["12", "dáréag", "dáréag páistí", "twelve children"]
+     ["12", "dháréag", "dháréag páistí", "twelve children"]
     ], "targetCols": [1, 2]},
     {"t": "p", "html": "<i>Beirt</i> puts séimhiú on the noun, but not on d, t or s: <i>beirt deartháireacha</i>. After a hundred or a thousand use <i>duine</i>: <i>trí mhíle duine</i>."},
     {"t": "h", "text": "Answering how many"},
@@ -845,7 +845,7 @@
    "plan": ["Where, when and how many people", "What was found and how much", "Money: what was spent or collected", "What is to be done next"],
    "checks": [
     {"label": "At least 100 words", "type": "minWords", "n": 100},
-    {"label": "How many people", "type": "regex", "pattern": "duine|beirt|triúr|ceathrar|cúigear|seisear|seachtar|ochtar|naonúr|deichniúr|dáréag|daoine"},
+    {"label": "How many people", "type": "regex", "pattern": "duine|beirt|triúr|ceathrar|cúigear|seisear|seachtar|ochtar|naonúr|deichniúr|dh?áréag|daoine"},
     {"label": "Three words of quantity", "type": "regex", "pattern": "((a lán|go leor|iomarca|mórán|beagán|roinnt|neart|easpa|ganntanas|níos mó|níos lú|tuilleadh|breis|leath|trian|ceathrú|c(h)?uid|dóthain|ndóthain|dhóthain)[\\s\\S]*){3}"},
     {"label": "A sum of money", "type": "regex", "pattern": "euro|€|punt|cent"},
     {"label": "What will happen next", "type": "regex", "pattern": "f(a)?idh|fimid|óidh|óimid|eoidh|beidh|beimid|caithf|rachaimid|ba chóir|tá súil"}

@@ -87,7 +87,7 @@
     ]},
     {"t": "h", "text": "Where the object goes"},
     {"t": "list", "items": [
-     "A pronoun object goes to the end: <i>Chuir sé in iúl dom é. Cuireadh ar ceal é.</i>",
+     "A pronoun object usually goes to the end: <i>Chuir sé in iúl dom é. Cuireadh ar ceal é.</i>",
      "A noun can go before or after a phrase with no person in it: <i>Cuireadh an cruinniú ar ceal. Cuireadh ar ceal an cruinniú a bhí le bheith ann Dé Luain.</i>"
     ]},
     {"t": "ex", "items": [
@@ -103,7 +103,7 @@
     "cuir i leith + genitive + go: Cuireadh i leith Sheáin gur ghoid sé é.",
     "cuir ... ar ceal, siar, ar bun, i gcrích, in áirithe",
     "bain taitneamh, úsáid, triail, leas, geit as; bain ... amach; bain le",
-    "A pronoun object goes last: Chuir sé in iúl dom é."
+    "A pronoun object usually goes last: Chuir sé in iúl dom é."
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
@@ -143,8 +143,8 @@
      {"x": "cuir i láthair", "en": "present"}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "The concert was cancelled.", "x": "Cuireadh an cheolchoirm ar ceal.", "alts": ["Cuireadh ar ceal an cheolchoirm."], "why": "To cancel: cuir ar ceal."},
-     {"en": "Did you try the new browser?", "x": "Ar bhain tú triail as an mbrabhsálaí nua?", "alts": ["Ar bhain sibh triail as an mbrabhsálaí nua?", "Ar bhain tú triail as an bhrabhsálaí nua?", "Ar bhain sibh triail as an bhrabhsálaí nua?"], "why": "To try: bain triail as."},
+     {"en": "The concert was cancelled.", "x": "Cuireadh an cheolchoirm ar ceal.", "alts": ["Cuireadh ar ceal an cheolchoirm.", "Cuireadh an choirm cheoil ar ceal."], "why": "To cancel: cuir ar ceal."},
+     {"en": "Did you try the new browser?", "x": "Ar bhain tú triail as an mbrabhsálaí nua?", "alts": ["Ar bhain sibh triail as an mbrabhsálaí nua?", "Ar thriail tú an brabhsálaí nua?", "Ar thriail sibh an brabhsálaí nua?", "Ar bhain tú triail as an bhrabhsálaí nua?", "Ar bhain sibh triail as an bhrabhsálaí nua?"], "why": "To try: bain triail as."},
      {"en": "She described the problem to the programmer.", "x": "Chuir sí síos ar an bhfadhb don ríomhchláraitheoir.", "alts": ["Rinne sí cur síos ar an bhfadhb don ríomhchláraitheoir.", "Chuir sí síos don ríomhchláraitheoir ar an bhfadhb.", "Thug sí cur síos ar an bhfadhb don ríomhchláraitheoir.", "Chuir sí síos ar an fhadhb don ríomhchláraitheoir.", "Rinne sí cur síos ar an fhadhb don ríomhchláraitheoir.", "Chuir sí síos don ríomhchláraitheoir ar an fhadhb.", "Thug sí cur síos ar an fhadhb don ríomhchláraitheoir."], "why": "To describe: cuir síos ar."},
      {"en": "I booked a room for two nights.", "x": "Chuir mé seomra in áirithe do dhá oíche.", "alts": ["Chuir mé seomra in áirithe ar feadh dhá oíche.", "Chuir mé in áirithe seomra do dhá oíche.", "Chuir mé seomra in áirithe go ceann dhá oíche."], "why": "To book: cuir in áirithe."},
      {"en": "They set up a site to promote the town.", "x": "Chuir siad láithreán ar bun chun an baile a chur chun cinn.", "alts": ["Chuir siad suíomh ar bun chun an baile a chur chun cinn.", "Chuir siad ar bun láithreán chun an baile a chur chun cinn.", "Chuir siad láithreán ar bun leis an mbaile a chur chun cinn.", "Bhunaigh siad láithreán chun an baile a chur chun cinn.", "Bhunaigh siad suíomh chun an baile a chur chun cinn.", "Chuir siad láithreán ar bun leis an bhaile a chur chun cinn."], "why": "Cuir ar bun, and a chur chun cinn."},
@@ -235,7 +235,7 @@
      "<i>buail le</i>: meet; <i>buail isteach</i>: drop in; <i>buail faoi</i>: knock against",
      "<i>Buaileadh tinn é.</i>: He fell ill."
     ]},
-    {"t": "p", "html": "In Ulster and Munster <i>gabh</i> is also used for singing a song or taking up a job."},
+    {"t": "p", "html": "<i>Gabh</i> is also used for singing: <i>ag gabháil cheoil</i>."},
     {"t": "h", "text": "The machine doesn't work"},
     {"t": "list", "items": [
      "<i>Cuir isteach do phasfhocal.</i>: Put in your password.",
@@ -252,7 +252,7 @@
      {"x": "Lig sé air go raibh an printéir briste.", "en": "He pretended that the printer was broken."},
      {"x": "Ghabh an rialtas buíochas leis na heolaithe a thug faoin obair.", "en": "The government thanked the scientists who undertook the work."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Thug mé suas an obair</i> is wrong: <i>D'éirigh mé as an obair.</i><br><i>Lig sé go raibh sé tinn</i> is wrong: <i>Lig sé air go raibh sé tinn.</i><br><i>Ghabh mé leithscéal do Sheán</i> is wrong: <i>Ghabh mé leithscéal le Seán.</i>"}
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé den obair</i> is wrong: <i>D'éirigh mé as an obair</i> (or <i>Thug mé suas an obair</i>).<br><i>Lig sé go raibh sé tinn</i> is wrong: <i>Lig sé air go raibh sé tinn.</i><br><i>Ghabh mé leithscéal do Sheán</i> is wrong: <i>Ghabh mé leithscéal le Seán.</i>"}
    ],
    "rules": [
     "tabhair faoi deara, aird ar, aire do, cuairt ar, dúshlán + genitive",
@@ -266,7 +266,7 @@
      {"q": "I noticed that he was gone.", "options": ["Thug mé faoi deara go raibh sé imithe.", "Thug mé ar deara go raibh sé imithe.", "Thug mé deara go raibh sé imithe."], "answer": 0, "why": "To notice: tabhair faoi deara."},
      {"q": "She apologised to Seán.", "options": ["Ghabh sí leithscéal do Sheán.", "Ghabh sí leithscéal ar Sheán.", "Ghabh sí leithscéal le Seán."], "answer": 2, "why": "To apologise to: gabh leithscéal le."},
      {"q": "He pretended to be sick.", "options": ["Lig sé go raibh sé tinn.", "Lig sé air go raibh sé tinn.", "Lig sé dó go raibh sé tinn."], "answer": 1, "why": "To pretend: lig ar, with the person again."},
-     {"q": "I gave up the job.", "options": ["D'éirigh mé as an bpost.", "Thug mé suas an post.", "Thug mé as an bpost."], "answer": 0, "why": "To give up: éirigh as."},
+     {"q": "I gave up the job.", "options": ["D'éirigh mé as an bpost.", "D'éirigh mé den phost.", "Thug mé as an bpost."], "answer": 0, "why": "To give up: éirigh as."},
      {"q": "They made me leave.", "options": ["Thug siad dom imeacht.", "Thug siad liom imeacht.", "Thug siad orm imeacht."], "answer": 2, "why": "To make someone do: tabhair ar."},
      {"q": "Nobody paid attention to her.", "options": ["Níor thug aon duine aird léi.", "Níor thug aon duine aird uirthi.", "Níor thug aon duine aird di."], "answer": 1, "why": "To pay attention to: tabhair aird ar."},
      {"q": "He was arrested.", "options": ["Gabhadh sé.", "Ghabhadh é.", "Gabhadh é."], "answer": 2, "why": "Past autonomous with no séimhiú, and the object é."},
@@ -289,7 +289,7 @@
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "The weather made us stay at home.", "x": "Thug an aimsir orainn fanacht sa bhaile.", "why": "To make someone do: tabhair ar."},
      {"en": "What is this machine called in Irish?", "x": "Cad a thugtar ar an ngléas seo i nGaeilge?", "alts": ["Cad a thugtar ar an ghléas seo i nGaeilge?"], "why": "To call: tabhair ar."},
-     {"en": "The council let the promise be forgotten.", "x": "Lig an chomhairle an gealltanas i ndearmad.", "why": "The object comes before i ndearmad."},
+     {"en": "The council let the promise be forgotten.", "x": "Lig an chomhairle an gealltanas i ndearmad.", "alts": ["Lig an chomhairle i ndearmad an gealltanas."], "why": "To let something be forgotten: lig i ndearmad."},
      {"en": "She set out for the city before dawn.", "x": "Thug sí aghaidh ar an gcathair roimh bhreacadh an lae.", "alts": ["Thug sí aghaidh ar an chathair roimh bhreacadh an lae."], "why": "To set out for: tabhair aghaidh ar."},
      {"en": "It was implied that robots would do the work.", "x": "Tugadh le tuiscint go ndéanfadh róbait an obair.", "why": "Tabhair le tuiscint, then go."},
      {"en": "The company took possession of the house on the pier.", "x": "Ghabh an comhlacht seilbh ar an teach ar an gcé.", "alts": ["Ghabh an comhlacht seilbh ar an teach ar an ché."], "why": "To take possession of: gabh seilbh ar."}
@@ -306,14 +306,14 @@
      {"en": "The charger is broken and the battery is dead.", "x": "Tá an luchtaire briste agus tá an cadhnra caite.", "alts": ["Tá an luchtaire briste agus tá an cadhnra marbh.", "Tá an luchtaire briste agus an cadhnra caite.", "Tá an luchtaire briste agus tá an cadhnra ídithe."], "why": "Used up: caite."}
     ]},
     {"kind": "fix", "title": "Find the mistake", "help": "One mistake in each line.", "items": [
-     {"bad": "Thug mé suas na toitíní anuraidh.", "x": "D'éirigh mé as na toitíní anuraidh.", "en": "I gave up cigarettes last year.", "why": "To give up: éirigh as."},
+     {"bad": "D'éirigh mé de na toitíní anuraidh.", "x": "D'éirigh mé as na toitíní anuraidh.", "alts": ["Thug mé suas na toitíní anuraidh."], "en": "I gave up cigarettes last year.", "why": "To give up: éirigh as."},
      {"bad": "Níor thug sé aird leis an rabhadh.", "x": "Níor thug sé aird ar an rabhadh.", "en": "He paid no attention to the warning.", "why": "To pay attention to: tabhair aird ar."},
      {"bad": "Lig sí go raibh an printéir briste.", "x": "Lig sí uirthi go raibh an printéir briste.", "alts": ["Lig sí uirthi féin go raibh an printéir briste."], "en": "She pretended that the printer was broken.", "why": "To pretend: lig ar, with the person again."},
      {"bad": "Ghabh sé leithscéal do Nina.", "x": "Ghabh sé leithscéal le Nina.", "en": "He apologised to Nina.", "why": "To apologise to: gabh leithscéal le."},
      {"bad": "Ghabhadh beirt fhear aréir.", "x": "Gabhadh beirt fhear aréir.", "en": "Two men were arrested last night.", "why": "No séimhiú on the past autonomous."},
      {"bad": "Thug mé faoi deara bhí an luchóg imithe.", "x": "Thug mé faoi deara go raibh an luchóg imithe.", "en": "I noticed that the mouse was gone.", "why": "Irish never leaves out go."},
      {"bad": "Tugtar uathoibriú don rud sin.", "x": "Tugtar uathoibriú ar an rud sin.", "en": "That is called automation.", "why": "To call: tabhair ar."},
-     {"bad": "Thug siad cuairt chuig Nóra.", "x": "Thug siad cuairt ar Nóra.", "en": "They visited Nóra.", "why": "To visit: tabhair cuairt ar."},
+     {"bad": "Thug siad cuairt do Nóra.", "x": "Thug siad cuairt ar Nóra.", "en": "They visited Nóra.", "why": "To visit: tabhair cuairt ar."},
      {"bad": "Ba mhaith liom mo scíth a lig.", "x": "Ba mhaith liom mo scíth a ligean.", "en": "I would like to rest.", "why": "The verbal noun of lig is ligean."},
      {"bad": "Ghabh sí buíochas dóibh.", "x": "Ghabh sí buíochas leo.", "en": "She thanked them.", "why": "To thank: gabh buíochas le."}
     ]}
@@ -400,12 +400,12 @@
      "<i>téigh faoi scrúdú</i>: be examined"
     ]},
     {"t": "ex", "items": [
-     {"x": "Chuaigh an phostáil ó smacht, agus tháinig na mílte leantóir ar an gcuntas.", "en": "The post got out of control, and thousands of followers came to the account."},
+     {"x": "Chuaigh an phostáil ó smacht, agus fuair an cuntas na mílte leantóir.", "en": "The post got out of control, and the account got thousands of followers."},
      {"x": "D'éirigh eatarthu faoin teach, ach tháinig siad ar réiteach sa deireadh.", "en": "They quarrelled about the house, but they came to a solution in the end."},
      {"x": "Rinneadh faillí sa bhonneagar ar feadh blianta.", "en": "The infrastructure was neglected for years."},
      {"x": "Níl mé i dtaithí ar na socruithe nua fós.", "en": "I'm not used to the new settings yet."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé an scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú.</i><br><i>Tháinig mé trasna ar litir</i> is wrong: <i>Tháinig mé ar litir.</i><br><i>Cad atá ag dul ar aghaidh?</i> is wrong for what's going on: <i>Cad atá ar siúl?</i>"}
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé an scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú.</i><br><i>Tháinig mé litir</i> is wrong: <i>Tháinig mé ar litir</i> (or <i>trasna ar litir</i>).<br><i>Cad atá ag siúl?</i> is wrong for what's going on: <i>Cad atá ar siúl?</i>"}
    ],
    "rules": [
     "tar ar: find; tar le: agree with; tar chuige féin: recover",
@@ -417,8 +417,8 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "I passed the exam.", "options": ["D'éirigh liom sa scrúdú.", "D'éirigh mé sa scrúdú.", "D'éirigh mé leis an scrúdú."], "answer": 0, "why": "To succeed: éirigh le, with the person after le."},
-     {"q": "I came across an old letter.", "options": ["Tháinig mé trasna ar sheanlitir.", "Tháinig mé thar sheanlitir.", "Tháinig mé ar sheanlitir."], "answer": 2, "why": "To come across: tar ar."},
-     {"q": "There's a crowd at the pier and you don't know why. What do you ask?", "options": ["Cad atá ag dul ar aghaidh?", "Cad atá ar siúl?", "Cad atá ag dul ar siúl?"], "answer": 1, "why": "What's going on: cad atá ar siúl?"},
+     {"q": "I came across an old letter.", "options": ["Tháinig mé seanlitir.", "Tháinig mé thar sheanlitir.", "Tháinig mé ar sheanlitir."], "answer": 2, "why": "To come across: tar ar."},
+     {"q": "There's a crowd at the pier and you don't know why. What do you ask?", "options": ["Cad atá ag siúl?", "Cad atá ar siúl?", "Cad atá ag dul ar siúl?"], "answer": 1, "why": "What's going on: cad atá ar siúl?"},
      {"q": "They treated us well.", "options": ["Chaith siad go maith linn.", "Chaith siad go maith orainn.", "Chaith siad go maith dúinn."], "answer": 0, "why": "To treat: caith le."},
      {"q": "The kitchen was turned into an office.", "options": ["Rinneadh oifig ar an gcistin.", "Rinneadh oifig den chistin.", "Rinneadh oifig leis an gcistin."], "answer": 1, "why": "To turn into: déan de."},
      {"q": "The two sisters fell out.", "options": ["Thit an bheirt deirfiúracha as le chéile.", "Thit an bheirt deirfiúracha ar a chéile.", "Thit an bheirt deirfiúracha amach le chéile."], "answer": 2, "why": "To fall out: tit amach le chéile."},
@@ -452,12 +452,12 @@
     ]},
     {"kind": "fix", "title": "Find the mistake", "help": "One mistake in each line.", "items": [
      {"bad": "D'éirigh mé an scrúdú.", "x": "D'éirigh liom sa scrúdú.", "en": "I passed the exam.", "why": "To succeed: éirigh le, then sa."},
-     {"bad": "Tháinig mé trasna ar ghrianghraf i mbosca.", "x": "Tháinig mé ar ghrianghraf i mbosca.", "en": "I came across a photograph in a box.", "why": "To come across: tar ar."},
-     {"bad": "Cad atá ag dul ar aghaidh ar an gcé?", "x": "Cad atá ar siúl ar an gcé?", "alts": ["Cad atá ag tarlú ar an gcé?", "Céard atá ar siúl ar an gcé?", "Cad atá ar siúl ar an ché?", "Cad atá ag tarlú ar an ché?", "Céard atá ar siúl ar an ché?"], "en": "What's going on at the pier?", "why": "Going on: ar siúl."},
+     {"bad": "Tháinig mé ar grianghraf i mbosca.", "x": "Tháinig mé ar ghrianghraf i mbosca.", "alts": ["Tháinig mé trasna ar ghrianghraf i mbosca."], "en": "I came across a photograph in a box.", "why": "To come across: tar ar, with séimhiú."},
+     {"bad": "Cad atá ag siúl ar an gcé?", "x": "Cad atá ar siúl ar an gcé?", "alts": ["Cad atá ag dul ar aghaidh ar an gcé?", "Cad atá ag tarlú ar an gcé?", "Céard atá ar siúl ar an gcé?", "Cad atá ar siúl ar an ché?", "Cad atá ag tarlú ar an ché?", "Céard atá ar siúl ar an ché?"], "en": "What's going on at the pier?", "why": "Going on: ar siúl."},
      {"bad": "Chaith an comhlacht go dona dúinn.", "x": "Chaith an comhlacht go dona linn.", "en": "The company treated us badly.", "why": "To treat: caith le."},
      {"bad": "Ní thagann sí ar an tuairim sin.", "x": "Ní thagann sí leis an tuairim sin.", "en": "She doesn't agree with that opinion.", "why": "To agree with: tar le."},
      {"bad": "Rinne mé dearmad leis an gcruinniú.", "x": "Rinne mé dearmad ar an gcruinniú.", "alts": ["Rinne mé dearmad den chruinniú.", "Rinne mé dearmad ar an chruinniú."], "en": "I forgot the meeting.", "why": "To forget: déan dearmad ar."},
-     {"bad": "Tá an scéal ag fáil níos measa.", "x": "Tá an scéal ag dul in olcas.", "alts": ["Tá an scéal ag éirí níos measa."], "en": "The matter is getting worse.", "why": "To get worse: téigh in olcas."},
+     {"bad": "Tá an scéal ag dul le holcas.", "x": "Tá an scéal ag dul in olcas.", "alts": ["Tá an scéal ag fáil níos measa.", "Tá an scéal ag éirí níos measa."], "en": "The matter is getting worse.", "why": "To get worse: téigh in olcas."},
      {"bad": "Tháinig fearg ar sí.", "x": "Tháinig fearg uirthi.", "en": "She got angry.", "why": "Ar + her is uirthi."},
      {"bad": "D'éirigh sí as a phost féin.", "x": "D'éirigh sí as a post féin.", "en": "She gave up her own job.", "why": "Her puts no séimhiú on post."},
      {"bad": "Caithfidh sé a dhéanamh machnamh air.", "x": "Caithfidh sé machnamh a dhéanamh air.", "en": "He must think about it.", "why": "The noun comes first: machnamh a dhéanamh."}
@@ -539,7 +539,7 @@
      ["put off", "cuir siar"],
      ["put up with", "cuir suas le"],
      ["turn down", "diúltaigh do"],
-     ["turn out (that)", "tharla go"],
+     ["as it turned out", "mar a tharla"],
      ["bring up (a child)", "tóg"],
      ["bring up (a subject)", "tarraing anuas"],
      ["run out", "Tá an bainne caite."],
@@ -551,7 +551,7 @@
      {"x": "Ní le mailís a dúradh é, ach ba mhasla é mar sin féin.", "en": "It wasn't said out of malice, but it was an insult even so."},
      {"x": "Fuair an seiceálaí fíricí amach nach raibh aon bhunús leis.", "en": "The fact checker found out that there was no basis to it."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Chuir siad an cruinniú as</i> is wrong for they put the meeting off: <i>Chuir siad an cruinniú siar.</i><br><i>Rith an bainne amach</i> is wrong for the milk ran out: <i>Tá an bainne caite.</i><br><i>D'fhéach mé suas an focal</i> is wrong: <i>Chuardaigh mé an focal.</i>"}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Chuir siad an cruinniú as</i> is wrong for they put the meeting off: <i>Chuir siad an cruinniú siar.</i><br><i>Tá an bainne ag caitheamh</i> is wrong for the milk is all gone: <i>Tá an bainne caite.</i><br><i>D'fhéach mé suas an focal</i> is wrong: <i>Chuardaigh mé an focal.</i>"}
    ],
    "rules": [
     "Bhí dul amú orm. Tarraingím siar an méid a dúirt mé.",
@@ -562,10 +562,10 @@
    ],
    "sets": [
     {"kind": "choose", "title": "What do you say?", "items": [
-     {"q": "You said something false on the air and you want to withdraw it.", "options": ["Tarraingím siar an méid a dúirt mé.", "Tógaim ar ais an méid a dúirt mé.", "Cuirim siar an méid a dúirt mé."], "answer": 0, "why": "To withdraw: tarraing siar."},
+     {"q": "You said something false on the air and you want to withdraw it.", "options": ["Tarraingím siar an méid a dúirt mé.", "Tarraingím thart an méid a dúirt mé.", "Cuirim siar an méid a dúirt mé."], "answer": 0, "why": "To withdraw: tarraing siar."},
      {"q": "You thought the meeting was on Monday, but it's on Tuesday.", "options": ["Bhí dul amú agam.", "Bhí dul amach orm.", "Bhí dul amú orm."], "answer": 2, "why": "To be mistaken: dul amú ar."},
      {"q": "Someone tells you a story that isn't true.", "options": ["Níl aon bhunús ar an scéal sin.", "Níl aon bhunús leis an scéal sin.", "Níl aon bhunús ag an scéal sin."], "answer": 1, "why": "No basis to: bunús le."},
-     {"q": "There's no milk left.", "options": ["Tá an bainne caite.", "Rith an bainne amach.", "Tá an bainne rite."], "answer": 0, "why": "Used up: caite."},
+     {"q": "There's no milk left.", "options": ["Tá an bainne caite.", "Tá an bainne ag caitheamh.", "Chuaigh an bainne amach."], "answer": 0, "why": "Used up: caite."},
      {"q": "You're late because of your car.", "options": ["Bhris an carr síos.", "Thit an carr síos.", "Theip ar an gcarr."], "answer": 2, "why": "To break down: theip ar."},
      {"q": "He knew all along and said nothing.", "options": ["Níor lig sé tada leis.", "Níor lig sé tada air.", "Níor lig sé tada dó."], "answer": 1, "why": "To let on: lig ar, with the person again."},
      {"q": "The bank said no to your application.", "options": ["Dhiúltaigh an banc do m'iarratas.", "Dhiúltaigh an banc ar m'iarratas.", "Chas an banc síos m'iarratas."], "answer": 0, "why": "To turn down: diúltaigh do."},
@@ -599,7 +599,7 @@
      {"en": "He denied that he had anything to do with it.", "x": "Shéan sé go raibh baint aige leis.", "alts": ["Shéan sé go raibh aon bhaint aige leis.", "Shéan sé go raibh baint ar bith aige leis."], "why": "Séan, then go."},
      {"en": "I withdraw what I said.", "x": "Tarraingím siar an méid a dúirt mé.", "alts": ["Tarraingím siar a ndúirt mé.", "Tarraingím siar an rud a dúirt mé.", "Tarraingím siar gach a ndúirt mé."], "why": "To withdraw: tarraing siar."},
      {"en": "They are accusing me of hiding the letter.", "x": "Tá siad ag cur i mo leith gur chuir mé an litir i bhfolach.", "alts": ["Tá siad ag cur i mo leith gur cheil mé an litir.", "Tá siad ag cur i mo leith gur fholaigh mé an litir."], "why": "Cuir i leith, then gur."},
-     {"en": "The bread has run out.", "x": "Tá an t-arán caite.", "alts": ["Tá an t-arán ídithe."], "why": "Used up: caite."},
+     {"en": "The bread has run out.", "x": "Tá an t-arán caite.", "alts": ["Tá an t-arán ídithe.", "Tá an t-arán rite.", "Níl aon arán fágtha."], "why": "Used up: caite."},
      {"en": "We can not put up with this noise.", "x": "Ní féidir linn cur suas leis an torann seo.", "alts": ["Nílimid in ann cur suas leis an torann seo.", "Níl muid in ann cur suas leis an torann seo.", "Ní thig linn cur suas leis an torann seo.", "Nílimid ábalta cur suas leis an torann seo."], "why": "To put up with: cuir suas le."},
      {"en": "When did you find out about it?", "x": "Cathain a fuair tú amach faoi?", "alts": ["Cén uair a fuair tú amach faoi?", "Cá huair a fuair tú amach faoi?", "Cathain a fuair sibh amach faoi?", "Cén uair a fuair sibh amach faoi?", "Cathain a fuair tú amach é?"], "why": "To find out: faigh amach."},
      {"en": "Do not mind it, it is over.", "x": "Ná bac leis, tá sé thart.", "alts": ["Ná bacaigí leis, tá sé thart.", "Ná bac leis, tá sé críochnaithe."], "why": "Ná bac leis."},
@@ -628,13 +628,13 @@
    "paras": [
     [
      {"x": "Déardaoin a bhí ann, agus bhí Nina ina suí óna cúig a chlog ar maidin.", "en": "It was a Thursday, and Nina had been up since five in the morning."},
-     {"x": "Bhí Fionnuala i nGaillimh, agus bhí an clár le dul amach ar a deich.", "en": "Fionnuala was in Galway, and the programme was to go out at ten."},
+     {"x": "Bhí Fionnuala i nGaillimh, agus bhí an clár le dul amach ag a deich.", "en": "Fionnuala was in Galway, and the programme was to go out at ten."},
      {"x": "Níor léigh aon duine eile an script.", "en": "Nobody else had read the script."},
      {"x": "Labhair Nina faoin dá cholún, faoin naonúr a bogadh, agus faoin gciste a dúnadh an lá i ndiaidh an chruinnithe.", "en": "Nina spoke about the two columns, about the nine people who were moved, and about the fund that was closed the day after the meeting."},
      {"x": "Bhí tuirse uirthi, ach bhí sí cinnte.", "en": "She was tired, but she was certain."},
      {"x": "Ball den choiste a raibh leas pearsanta aige sa phlean, ba é a bhí freagrach as an athrú sna miontuairiscí.", "en": "A member of the committee who had a personal interest in the plan, it was he who was responsible for the change in the minutes.", "s": "Nina"},
      {"x": "Sula raibh an abairt críochnaithe aici, bhí ainm Sheáin curtha léi ag gach duine ar an mbaile.", "en": "Before she had finished the sentence, everyone in the town had put Seán's name to it."},
-     {"x": "Bhí a fhios acu faoin gcafé, agus faoin airgead a ghlac sé.", "en": "They knew about the café, and about the money he took."},
+     {"x": "Bhí a fhios acu faoin gcaife, agus faoin airgead a ghlac sé.", "en": "They knew about the café, and about the money he took."},
      {"x": "Ní raibh sé fíor.", "en": "It wasn't true."}
     ],
     [
@@ -668,7 +668,7 @@
      {"x": "Bhí Nina ina seasamh taobh amuigh den doras, agus a droim leis an mballa.", "en": "Nina was standing outside the door, with her back to the wall."}
     ],
     [
-     {"x": "Chuaigh sí go dtí an café ar a ceathair.", "en": "She went to the café at four."},
+     {"x": "Chuaigh sí go dtí an caife ag a ceathair.", "en": "She went to the café at four."},
      {"x": "Ní raibh an doras faoi ghlas, ach níor thóg duine ar bith a cheann nuair a shiúil sí isteach.", "en": "The door wasn't locked, but nobody lifted their head when she walked in."},
      {"x": "Bhí Seán ag triomú cupáin, agus lean sé air á thriomú.", "en": "Seán was drying a cup, and he went on drying it."},
      {"x": "Lig sé air nach bhfaca sé í.", "en": "He pretended that he didn't see her."},
@@ -736,7 +736,7 @@
     ],
     [
      {"x": "Tá an leithscéal go breá, ach ní leor é.", "en": "The apology is fine, but it isn't enough.", "s": "Bean"},
-     {"x": "Craoladh an bhréag ar a deich, nuair a bhíonn raidió ar siúl i ngach cistin.", "en": "The lie was broadcast at ten, when there's a radio on in every kitchen.", "s": "Bean"},
+     {"x": "Craoladh an bhréag ag a deich, nuair a bhíonn raidió ar siúl i ngach cistin.", "en": "The lie was broadcast at ten, when there's a radio on in every kitchen.", "s": "Bean"},
      {"x": "Craoladh an fhírinne ag meán lae, nuair a bhíonn gach duine ag an sorn.", "en": "The truth was broadcast at noon, when everyone is at the cooker.", "s": "Bean"},
      {"x": "Mura ndéarfar arís é ar an gclár céanna, ní chloisfidh a leath é.", "en": "If it isn't said again on the same programme, half of them won't hear it.", "s": "Bean"}
     ],
@@ -749,7 +749,7 @@
      {"x": "Glacaim leis nárbh é a rinne é.", "en": "I accept that it wasn't he who did it.", "s": "Bean"},
      {"x": "Ach cé a rinne é, mar sin?", "en": "But who did it, then?", "s": "Bean"},
      {"x": "Bhí mé sa halla, chuir mé mo lámh suas ar son an choinníll, agus níl aon choinníoll sna miontuairiscí.", "en": "I was in the hall, I put my hand up for the condition, and there is no condition in the minutes.", "s": "Bean"},
-     {"x": "Go ndéana Dia trócaire orainn má ligtear an cheist sin i ndearmad mar gheall ar abairt amháin.", "en": "God have mercy on us if that question is let be forgotten because of one sentence.", "s": "Bean"}
+     {"x": "Go ndéana Dia trócaire orainn má ligtear an cheist sin i ndearmad mar gheall ar abairt amháin.", "en": "God have mercy on us if that question is allowed to be forgotten because of one sentence.", "s": "Bean"}
     ],
     [
      {"x": "D'éirigh idir mé féin agus Seán faoin bplean seo, agus níor labhair mé leis ó mhí Iúil go dtí aréir.", "en": "Seán and I quarrelled about this plan, and I didn't speak to him from July until last night.", "s": "Micheál"},
@@ -857,7 +857,7 @@
     [
      {"x": "A Nina, Máire atá ag caint.", "en": "Nina, it's Máire speaking.", "s": "Máire"},
      {"x": "D'éist mé leis an gclár, agus d'éist mé leis an leithscéal.", "en": "I listened to the programme, and I listened to the apology.", "s": "Máire"},
-     {"x": "Tá an leabharlann le hoscailt ar a naoi maidin amárach, agus d'fhág mé m'eochair ar do dheasc.", "en": "The library is to be opened at nine tomorrow morning, and I left my key on your desk.", "s": "Máire"},
+     {"x": "Tá an leabharlann le hoscailt ag a naoi maidin amárach, agus d'fhág mé m'eochair ar do dheasc.", "en": "The library is to be opened at nine tomorrow morning, and I left my key on your desk.", "s": "Máire"},
      {"x": "Bíodh an citeal ar siúl agat nuair a thiocfaidh mé.", "en": "Have the kettle on when I come.", "s": "Máire"},
      {"x": "Ní gá duit rud ar bith a rá.", "en": "You don't need to say anything.", "s": "Máire"}
     ],
@@ -865,7 +865,7 @@
      {"x": "Dia duit, a Nina. Seo Pádraig, ón siopa crua-earraí.", "en": "Hello, Nina. This is Pádraig, from the hardware shop.", "s": "Fear"},
      {"x": "Maidir leis an bhfógra a bhíonn againn roimh an aimsir, tá socrú eile déanta againn don bhliain seo chugainn.", "en": "As for the advertisement that we have before the weather, we've made another arrangement for next year.", "s": "Fear"},
      {"x": "Ní cúrsaí airgid is cúis leis, ar ndóigh.", "en": "Money isn't the reason, of course.", "s": "Fear"},
-     {"x": "Bíonn Seán istigh anseo gach Satharn le fiche bliain, ag ceannach péinte don chafé sin.", "en": "Seán has been in here every Saturday for twenty years, buying paint for that café.", "s": "Fear"},
+     {"x": "Bíonn Seán istigh anseo gach Satharn le fiche bliain, ag ceannach péinte don chaife sin.", "en": "Seán has been in here every Saturday for twenty years, buying paint for that café.", "s": "Fear"},
      {"x": "Fear an-deas. Bhuel, ní choinneoidh mé thú.", "en": "A very nice man. Well, I won't keep you.", "s": "Fear"}
     ],
     [
@@ -945,7 +945,7 @@
     {"en": "I withdrew it at once.", "x": "Tharraing mé siar é láithreach.", "alts": ["Tharraing mé siar láithreach é.", "Tharraing mé siar é ar an bpointe.", "Tharraing mé siar ar an bpointe é.", "Tharraing mé siar é láithreach bonn.", "Tharraing mé siar é ar an toirt.", "Tharraing mé siar é ar an phointe.", "Tharraing mé siar ar an phointe é."]},
     {"en": "I apologised to him and to the whole team.", "x": "Ghabh mé leithscéal leis agus leis an bhfoireann ar fad.", "alts": ["Ghabh mé leithscéal leis agus leis an bhfoireann uile.", "Ghabh mé leithscéal leis agus leis an bhfoireann go léir.", "Ghabh mé leithscéal leis féin agus leis an bhfoireann ar fad.", "Ghabh mé mo leithscéal leis agus leis an bhfoireann ar fad.", "Ghabh mé leithscéal leis agus leis an fhoireann ar fad.", "Ghabh mé leithscéal leis agus leis an fhoireann uile.", "Ghabh mé leithscéal leis agus leis an fhoireann go léir.", "Ghabh mé leithscéal leis féin agus leis an fhoireann ar fad.", "Ghabh mé mo leithscéal leis agus leis an fhoireann ar fad."]},
     {"en": "He thanked me and told me not to mind it.", "x": "Ghabh sé buíochas liom agus dúirt sé liom gan bacadh leis.", "alts": ["Ghabh sé buíochas liom, agus dúirt sé liom gan a bheith ag bacadh leis.", "Ghabh sé buíochas liom agus dúirt sé liom gan bac leis.", "Ghabh sé buíochas liom agus dúirt gan bacadh leis."]},
-    {"en": "I hope that the whole story will be let be forgotten.", "x": "Tá súil agam go ligfear an scéal ar fad i ndearmad.", "alts": ["Tá súil agam go ligfear an scéal uile i ndearmad.", "Tá súil agam go ligfear i ndearmad an scéal ar fad.", "Tá súil agam go ligfear an scéal go léir i ndearmad.", "Tá súil agam go ndéanfar dearmad ar an scéal ar fad."]}
+    {"en": "I hope that the whole story will be allowed to be forgotten.", "x": "Tá súil agam go ligfear an scéal ar fad i ndearmad.", "alts": ["Tá súil agam go ligfear an scéal uile i ndearmad.", "Tá súil agam go ligfear i ndearmad an scéal ar fad.", "Tá súil agam go ligfear an scéal go léir i ndearmad.", "Tá súil agam go ndéanfar dearmad ar an scéal ar fad."]}
    ]
   }
  ],
@@ -989,7 +989,7 @@
    "brief": "Talk about mistakes, phones and computers. Say three or four sentences each time.",
    "prompts": [
     {"x": "Inis dom faoi bhotún a rinne tú os comhair daoine.", "en": "Tell me about a mistake you made in public.", "s": "Nina", "hints": ["bhí dul amú orm", "thug mé faoi deara", "ghabh mé leithscéal le"], "model": [{"x": "Thug mé óráid ag bainis mo dhearthár, agus thug mé ainm mícheart ar a bhean.", "en": "I gave a speech at my brother's wedding, and I called his wife by the wrong name."}, {"x": "Níor thug mé faoi deara é go dtí gur thosaigh gach duine ag gáire.", "en": "I didn't notice it until everyone began to laugh."}, {"x": "Ghabh mé leithscéal léi, agus dúirt sí liom gan bacadh leis.", "en": "I apologised to her, and she told me not to mind it."}]},
-    {"x": "Cad a dhéanann tú leis an bhfón, agus cad ba cheart duit a stopadh?", "en": "What do you do with the phone, and what should you stop?", "s": "Seán", "hints": ["bainim úsáid as", "éirigh as", "cuireann sé isteach ar"], "model": [{"x": "Bainim úsáid as chun glaoch ar mo mhuintir agus chun an nuacht a léamh.", "en": "I use it to ring my family and to read the news."}, {"x": "Ba cheart dom éirí as a bheith ag féachaint air sa leaba, mar cuireann sé isteach ar mo chodladh.", "en": "I should give up looking at it in bed, because it disturbs my sleep."}, {"x": "Bhain mé triail as é a fhágáil sa chistin, agus d'éirigh liom ar feadh dhá oíche.", "en": "I tried leaving it in the kitchen, and I succeeded for two nights."}]},
+    {"x": "Cad a dhéanann tú leis an bhfón, agus cad ba cheart duit a stopadh?", "en": "What do you do with the phone, and what should you stop?", "s": "Seán", "hints": ["bainim úsáid as", "éirigh as", "cuireann sé isteach ar"], "model": [{"x": "Bainim úsáid as chun glaoch ar mo mhuintir agus chun an nuacht a léamh.", "en": "I use it to ring my family and to read the news."}, {"x": "Ba cheart dom éirí as bheith ag féachaint air sa leaba, mar cuireann sé isteach ar mo chodladh.", "en": "I should give up looking at it in bed, because it disturbs my sleep."}, {"x": "Bhain mé triail as é a fhágáil sa chistin, agus d'éirigh liom ar feadh dhá oíche.", "en": "I tried leaving it in the kitchen, and I succeeded for two nights."}]},
     {"x": "Cé acu is fearr leat, leabhar páipéir nó scáileán, agus cén fáth?", "en": "Which do you prefer, a paper book or a screen, and why?", "s": "Máire", "hints": ["bainim taitneamh as", "i gcomparáid le", "mar sin féin"], "model": [{"x": "Is fearr liom leabhar páipéir, mar ní chuireann sé isteach orm le fógraí.", "en": "I prefer a paper book, because it doesn't disturb me with alerts."}, {"x": "Bainim taitneamh as boladh an pháipéir freisin, caithfidh mé a rá.", "en": "I enjoy the smell of the paper too, I must say."}, {"x": "Mar sin féin, is éadroime táibléad ná deich leabhar nuair a bhím ag taisteal.", "en": "Even so, a tablet is lighter than ten books when I'm travelling."}]},
     {"x": "Ar cheart iallach a chur ar dhaoine an méid a phostálann siad a cheartú?", "en": "Should people be made to correct what they post?", "s": "Fionnuala", "hints": ["tarraing siar", "cuir i leith", "gan bhunús"], "model": [{"x": "Ba cheart, i mo thuairim, má chuireann siad rud i leith duine gan chruthúnas.", "en": "They should, in my opinion, if they accuse someone of something without proof."}, {"x": "Ní leor an phostáil a bhaint anuas, mar léigh na mílte cheana í.", "en": "It isn't enough to take the post down, because thousands have read it already."}, {"x": "Ba cheart dóibh í a tharraingt siar san áit chéanna agus leithscéal a ghabháil.", "en": "They should withdraw it in the same place and apologise."}]},
     {"x": "Níl cuntas agam ar an ngléas seo. Mínigh dom conas ceann a chur ar bun.", "en": "I haven't got an account on this device. Explain to me how to set one up.", "s": "Nóra", "hints": ["ar dtús", "cuir isteach", "pasfhocal"], "model": [{"x": "Ar dtús, cuir isteach d'ainm agus do sheoladh ríomhphoist.", "en": "First, put in your name and your e-mail address."}, {"x": "Ansin roghnaigh pasfhocal fada nach bhfuil furasta a dhéanamh amach.", "en": "Then choose a long password that isn't easy to work out."}, {"x": "Cuirfear uimhir chugat, agus caithfidh tú í a scríobh sa bhosca seo.", "en": "A number will be sent to you, and you must write it in this box."}, {"x": "Agus ná déan dearmad an pasfhocal a scríobh síos in áit shábháilte.", "en": "And don't forget to write the password down in a safe place."}]},
@@ -1052,7 +1052,7 @@
  "test": [
   {"kind": "choose", "q": "The festival was cancelled because of the rain.", "options": ["Cuireadh an fhéile as ceal de bharr na báistí.", "Cuireadh an fhéile ar ceal de bharr na báistí.", "Cuireadh an fhéile siar as de bharr na báistí."], "answer": 1, "why": "To cancel: cuir ar ceal.", "lesson": "b2-14-l1"},
   {"kind": "choose", "q": "We used the new application.", "options": ["Bhaineamar úsáid as an bhfeidhmchlár nua.", "Bhaineamar úsáid den fheidhmchlár nua.", "Bhaineamar úsáid leis an bhfeidhmchlár nua."], "answer": 0, "why": "To use: bain úsáid as.", "lesson": "b2-14-l1"},
-  {"kind": "choose", "q": "Her friend has something on her mind. What does she ask?", "options": ["Cad atá ag cur ort?", "Cad atá ag cur leat?", "Cad atá ag cur as duit?"], "answer": 2, "why": "To bother: cuir as do.", "lesson": "b2-14-l1"},
+  {"kind": "choose", "q": "Your friend has something on her mind. What do you ask?", "options": ["Cad atá ag cur ort?", "Cad atá ag cur leat?", "Cad atá ag cur as duit?"], "answer": 2, "why": "To bother: cuir as do.", "lesson": "b2-14-l1"},
   {"kind": "choose", "q": "They made him apologise.", "options": ["Thug siad dó leithscéal a ghabháil.", "Thug siad air leithscéal a ghabháil.", "Thug siad leis leithscéal a ghabháil."], "answer": 1, "why": "To make someone do: tabhair ar.", "lesson": "b2-14-l2"},
   {"kind": "choose", "q": "She pretended that she was working.", "options": ["Lig sí uirthi go raibh sí ag obair.", "Lig sí di go raibh sí ag obair.", "Lig sí go raibh sí ag obair."], "answer": 0, "why": "To pretend: lig ar, with the person again.", "lesson": "b2-14-l2"},
   {"kind": "choose", "q": "The old school was turned into a library.", "options": ["Rinneadh leabharlann leis an tseanscoil.", "Rinneadh leabharlann ar an tseanscoil.", "Rinneadh leabharlann den tseanscoil."], "answer": 2, "why": "To turn into: déan de.", "lesson": "b2-14-l3"},
@@ -1070,9 +1070,9 @@
   {"kind": "type", "en": "I came across his name in an old book.", "x": "Tháinig mé ar a ainm i seanleabhar.", "why": "To come across: tar ar.", "lesson": "b2-14-l3"},
   {"kind": "type", "en": "There is no basis to that story, and I withdraw it.", "x": "Níl aon bhunús leis an scéal sin, agus tarraingím siar é.", "alts": ["Níl bunús ar bith leis an scéal sin, agus tarraingím siar é.", "Níl bunús leis an scéal sin, agus tarraingím siar é."], "why": "Bunús le, and tarraing siar.", "lesson": "b2-14-l4"},
   {"kind": "type", "en": "They are getting used to the noise.", "x": "Tá siad ag dul i dtaithí ar an torann.", "alts": ["Táid ag dul i dtaithí ar an torann."], "why": "To get used to: téigh i dtaithí ar.", "lesson": "b2-14-l3"},
-  {"kind": "order", "en": "The council put the new rules into force.", "x": "Chuir an chomhairle na rialacha nua i bhfeidhm.", "why": "The object comes before i bhfeidhm.", "lesson": "b2-14-l1"},
+  {"kind": "order", "en": "The council put the new rules into force.", "x": "Chuir an chomhairle na rialacha nua i bhfeidhm.", "alts": ["Chuir an chomhairle i bhfeidhm na rialacha nua."], "why": "To put into force: cuir i bhfeidhm.", "lesson": "b2-14-l1"},
   {"kind": "fix", "bad": "D'fhéach mé suas an uimhir ar an láithreán.", "x": "Chuardaigh mé an uimhir ar an láithreán.", "en": "I looked up the number on the site.", "why": "To look up: cuardaigh.", "lesson": "b2-14-l4"},
   {"kind": "fix", "bad": "Ba mhaith liom leithscéal a ghabháil do do mháthair.", "x": "Ba mhaith liom leithscéal a ghabháil le do mháthair.", "en": "I would like to apologise to your mother.", "why": "To apologise to: gabh leithscéal le.", "lesson": "b2-14-l4"},
-  {"kind": "fix", "bad": "Thug sé suas an t-ól anuraidh.", "x": "D'éirigh sé as an ól anuraidh.", "en": "He gave up drink last year.", "why": "To give up: éirigh as.", "lesson": "b2-14-l2"}
+  {"kind": "fix", "bad": "D'éirigh sé den ól anuraidh.", "x": "D'éirigh sé as an ól anuraidh.", "alts": ["Thug sé suas an t-ól anuraidh.", "D'éirigh sé as ól anuraidh."], "en": "He gave up drink last year.", "why": "To give up: éirigh as.", "lesson": "b2-14-l2"}
  ]
 }

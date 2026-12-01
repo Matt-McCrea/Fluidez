@@ -64,7 +64,7 @@
      ["Question", "Ar mhúinteoir í?", "Arbh aisteoir é?", "Arbh é Peadar a hathair?"],
      ["Answer", "Ba ea. Níorbh ea.", "Ba ea. Níorbh ea.", "Ba é. Níorbh é."]
     ], "targetCols": [1, 2, 3]},
-    {"t": "p", "html": "<i>Ba</i> is never short before <i>é, í, iad</i> or <i>ea</i>. With as it is: <i>B'as Doire é</i> (he was from Derry). Where and how someone was still take bhí: <i>Bhí sí tinn</i>."},
+    {"t": "p", "html": "<i>Ba</i> is never short before <i>é, í, iad</i> or <i>ea</i>, or before a word like as: <i>Ba as Doire é</i> (he was from Derry). Where and how someone was still take bhí: <i>Bhí sí tinn</i>."},
     {"t": "h", "text": "After dúirt: gur, gurbh"},
     {"t": "list", "items": [
      "<i>Dúirt sí gur mhaith léi teacht.</i>: She said she would like to come.",
@@ -101,8 +101,8 @@
      {"q": "Would you prefer coffee?", "options": ["Ar fhearr leat caife?", "An fearr leat caife?", "Arbh fhearr leat caife?"], "answer": 2, "why": "Arbh before f + vowel. An fearr leat is do you prefer."},
      {"q": "She was a teacher.", "options": ["Ba mhúinteoir í.", "Bhí sí múinteoir.", "Is múinteoir í."], "answer": 0, "why": "What she was takes ba."},
      {"q": "Peadar was her father.", "options": ["B'é Peadar a hathair.", "Bhí Peadar a hathair.", "Ba é Peadar a hathair."], "answer": 2, "why": "Ba stays whole before é."},
-     {"q": "I feel like going home.", "options": ["Tá mé fonn dul abhaile.", "Tá fonn orm dul abhaile.", "Is fonn liom dul abhaile."], "answer": 1, "why": "Fonn is on you: tá fonn orm."},
-     {"q": "We would love to visit the island.", "options": ["Ba bhreá linn cuairt a thabhairt ar an oileán.", "Ba bhreá linn cuairt a thabhairt don oileán.", "Ba bhreá linn cuairt a thabhairt chuig an oileán."], "answer": 0, "why": "To visit is cuairt a thabhairt ar."}
+     {"q": "I feel like going home.", "options": ["Tá mé fonn dul abhaile.", "Tá fonn orm dul abhaile.", "Is fonn mé dul abhaile."], "answer": 1, "why": "Fonn is on you: tá fonn orm."},
+     {"q": "We would love to visit the island.", "options": ["Ba bhreá linn cuairt a thabhairt ar an oileán.", "Ba bhreá linn cuairt a thabhairt don oileán.", "Ba bhreá linn cuairt a thabhairt leis an oileán."], "answer": 0, "why": "To visit is cuairt a thabhairt ar."}
     ]},
     {"kind": "gap", "title": "Two words", "help": "Use a form of ba and the word in brackets.", "items": [
      {"q": "___ liom imeacht anois. (maith)", "x": "Ba mhaith", "en": "I would like to leave now.", "why": "Ba + séimhiú."},
@@ -130,7 +130,7 @@
      {"en": "I would love to see the garden.", "x": "Ba bhreá liom an gairdín a fheiceáil.", "why": "The thing, then a and the verb."},
      {"en": "I would not like to lose this chance.", "x": "Níor mhaith liom an deis seo a chailleadh.", "why": "The thing, then a and the verb."},
      {"en": "Their grandfather was a captain.", "x": "Ba chaptaen é a seanathair.", "why": "Ba, what he was, é, then who."},
-     {"en": "He was from Derry, but he lived here.", "x": "B'as Doire é, ach bhí sé ina chónaí anseo.", "why": "From where is b'as. Where he lived is bhí."},
+     {"en": "He was from Derry, but he lived here.", "x": "Ba as Doire é, ach bhí sé ina chónaí anseo.", "why": "From where is ba as. Where he lived is bhí."},
      {"en": "The visitors are pleased with the rooms.", "x": "Tá na cuairteoirí sásta leis na seomraí.", "why": "Pleased with: sásta le."},
      {"en": "Dogs are not allowed in the library.", "x": "Níl madraí ceadaithe sa leabharlann.", "why": "Ceadaithe comes after the thing."},
      {"en": "It was a good friendship, but there were difficulties.", "x": "Ba chairdeas maith é, ach bhí deacrachtaí ann.", "why": "What it was takes ba. There were takes bhí and ann."}
@@ -240,7 +240,7 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "You should go home.", "options": ["Ba chóir tú dul abhaile.", "Ba chóir duit dul abhaile.", "Ba chóir leat dul abhaile."], "answer": 1, "why": "Should goes with do: duit."},
-     {"q": "I had to stay at home.", "options": ["Bhí mé caithfidh fanacht sa bhaile.", "Bhí agam fanacht sa bhaile.", "Bhí orm fanacht sa bhaile."], "answer": 2, "why": "I had to is bhí orm."},
+     {"q": "I had to stay at home.", "options": ["Bhí mé caithfidh fanacht sa bhaile.", "Bhí dom fanacht sa bhaile.", "Bhí orm fanacht sa bhaile."], "answer": 2, "why": "I had to is bhí orm."},
      {"q": "Could you open the window?", "options": ["An bhféadfá an fhuinneog a oscailt?", "An bhféadfá oscail an fhuinneog?", "An bhféadfá ag oscailt an fhuinneog?"], "answer": 0, "why": "The thing, then a and the verb."},
      {"q": "She couldn't come.", "options": ["Níor féidir léi teacht.", "Níorbh fhéidir léi teacht.", "Ní féidir léi teacht."], "answer": 1, "why": "Níorbh before f + vowel. Ní féidir is she can't."},
      {"q": "I can't swim.", "options": ["Níl mé in ann ag snámh.", "Níl mé in ann a snámh.", "Níl mé in ann snámh."], "answer": 2, "why": "In ann, then the verb with nothing before it."},
@@ -424,7 +424,7 @@
      {"bad": "Tá mé déanta an obair.", "x": "Tá an obair déanta agam.", "alts": ["Rinne mé an obair."], "en": "I have done the work.", "why": "Tá, the thing, déanta, then agam."},
      {"bad": "Tá sí tar éis an litir léamh.", "x": "Tá sí tar éis an litir a léamh.", "en": "She has just read the letter.", "why": "A between the thing and the verb."},
      {"bad": "Tá Cathal anseo fós. Tá sé anseo ar feadh trí lá.", "x": "Tá Cathal anseo fós. Tá sé anseo le trí lá.", "alts": ["Tá Cathal anseo fós. Tá sé anseo le trí lá anuas."], "en": "Cathal is still here. He has been here for three days.", "why": "Still going on: tá and le."},
-     {"bad": "Beidh mé ar ais i seachtain.", "x": "Beidh mé ar ais i gceann seachtaine.", "en": "I'll be back in a week.", "why": "In, from now, is i gceann."},
+     {"bad": "Beidh mé ar ais i gceann seachtain.", "x": "Beidh mé ar ais i gceann seachtaine.", "en": "I'll be back in a week.", "why": "Seachtain becomes seachtaine after i gceann."},
      {"bad": "Sheol mé ríomhphost do Bhríd.", "x": "Sheol mé ríomhphost chuig Bríd.", "en": "I sent an e-mail to Bríd.", "why": "Send goes with chuig."},
      {"bad": "Bhí siad ag caint faoi mé.", "x": "Bhí siad ag caint fúm.", "alts": ["Bhí siad ag caint fúmsa."], "en": "They were talking about me.", "why": "Faoi + me is fúm."},
      {"bad": "Ghlaoigh sé orm trí uair inniu.", "x": "Ghlaoigh sé orm trí huaire inniu.", "en": "He rang me three times today.", "why": "Three times is trí huaire."},
@@ -627,7 +627,7 @@
      {"x": "Tá mo chuisneoir briste, agus beidh fiche duine anseo anocht.", "en": "My fridge is broken, and there will be twenty people here tonight.", "s": "Seán"},
      {"x": "An bhféadfainn do cheannsa a fháil ar iasacht?", "en": "Could I borrow yours?", "s": "Seán"},
      {"x": "Ar ndóigh. Ach níl carr agam. Beidh ort teacht anseo.", "en": "Of course. But I have no car. You will have to come here.", "s": "Liam"},
-     {"x": "Ní féidir liom an café a fhágáil.", "en": "I can't leave the café.", "s": "Seán"},
+     {"x": "Ní féidir liom an caife a fhágáil.", "en": "I can't leave the café.", "s": "Seán"},
      {"x": "Cuirfidh mé chugat é ar an mbus. Tá gach rud ceadaithe ar bhus Eoin.", "en": "I'll send it to you on the bus. Everything is allowed on Eoin's bus.", "s": "Liam"}
     ],
     [
@@ -676,7 +676,7 @@
     {"x": "Arbh fhearr leat teacht amárach?", "en": "Would you prefer to come tomorrow?"},
     {"x": "Níor mhaith léi an deis seo a chailleadh.", "en": "She would not like to lose this chance."},
     {"x": "Ba dhochtúir í mo sheanmháthair.", "en": "My grandmother was a doctor."},
-    {"x": "B'as Corcaigh é, ach ba bhreá leis an áit seo.", "en": "He was from Cork, but he loved this place."},
+    {"x": "Ba as Corcaigh é, ach ba bhreá leis an áit seo.", "en": "He was from Cork, but he loved this place."},
     {"x": "An bhféadfá an geata sin a dhúnadh?", "en": "Could you close that gate?"},
     {"x": "An bhféadfainn do pheann a fháil ar iasacht?", "en": "Could I borrow your pen?"},
     {"x": "Ba cheart duit labhairt leis an mbainisteoir.", "en": "You should speak to the manager."},
@@ -801,6 +801,6 @@
   {"kind": "type", "en": "Could you leave a message?", "x": "An bhféadfá teachtaireacht a fhágáil?", "alts": ["An bhféadfadh sibh teachtaireacht a fhágáil?"], "why": "The thing, then a and the verb.", "lesson": "a2-13-l3"},
   {"kind": "order", "en": "We had to cancel the meeting.", "x": "Bhí orainn an cruinniú a chur ar ceal.", "why": "The thing, then a chur ar ceal.", "lesson": "a2-13-l3"},
   {"kind": "fix", "bad": "An bhféadfá oscail an doras?", "x": "An bhféadfá an doras a oscailt?", "en": "Could you open the door?", "why": "The thing, then a and the verb.", "lesson": "a2-13-l2"},
-  {"kind": "fix", "bad": "Thug sí cuairt chuig a haintín.", "x": "Thug sí cuairt ar a haintín.", "en": "She visited her aunt.", "why": "Visit goes with ar.", "lesson": "a2-13-l1"}
+  {"kind": "fix", "bad": "Thug sí cuairt lena haintín.", "x": "Thug sí cuairt ar a haintín.", "en": "She visited her aunt.", "why": "Visit goes with ar.", "lesson": "a2-13-l1"}
  ]
 }

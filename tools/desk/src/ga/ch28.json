@@ -99,7 +99,7 @@
      {"x": "Cheannaigh sí pionta beorach dom.", "en": "She bought me a pint of beer."},
      {"x": "Tá fear an tí ag barr an staighre.", "en": "The man of the house is at the top of the stairs."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an bhean an tí</i> is wrong: <i>bean an tí</i>.<br><i>cupán de thae</i> is wrong: <i>cupán tae</i>.<br><i>tar éis an dinnéar</i> is wrong: <i>tar éis an dinnéir</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>an bhean an tí</i> is wrong: <i>bean an tí</i>.<br><i>cupán an tae</i> is wrong for a cup of tea: <i>cupán tae</i>.<br><i>tar éis an dinnéar</i> is wrong: <i>tar éis an dinnéir</i>."}
    ],
    "rules": [
     "No word for of: cupán tae, deireadh an lae",
@@ -110,7 +110,7 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "a cup of tea", "options": ["cupán de thae", "cupán tae", "cupán an tae"], "answer": 1, "why": "No word for of, and no an."},
+     {"q": "a cup of tea", "options": ["cupán thae", "cupán tae", "cupán an tae"], "answer": 1, "why": "No an, and no séimhiú after cupán."},
      {"q": "the end of the day", "options": ["deireadh an lae", "deireadh den lá", "an deireadh an lae"], "answer": 0, "why": "One an, and lá becomes lae."},
      {"q": "in the city centre", "options": ["i lár an cathair", "i lár an chathrach", "i lár na cathrach"], "answer": 2, "why": "Cathair is feminine: na cathrach."},
      {"q": "after dinner", "options": ["tar éis an dinnéar", "tar éis an dinnéir", "tar éis den dinnéar"], "answer": 1, "why": "Dinnéar becomes dinnéir."},
@@ -383,7 +383,7 @@
      {"x": "Tá an eitilt ag a sé, agus tá mo phas caillte agam.", "en": "The flight is at six, and I have lost my passport."},
      {"x": "Bíonn an baile lán de thurasóirí, mar tá go leor le feiceáil ann.", "en": "The town is full of tourists, because there is a lot to see there."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>bord do dhá dhuine</i> is wrong. People take beirt, triúr: <i>bord do bheirt</i>.<br><i>an uibheagán</i> is wrong: <i>an t-uibheagán</i>.<br><i>Tá an fheoil go blasta</i> is wrong. No go before blasta: <i>Tá an fheoil blasta</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>bord do beirt</i> is wrong. Do puts séimhiú on beirt: <i>bord do bheirt</i>.<br><i>an uibheagán</i> is wrong: <i>an t-uibheagán</i>.<br><i>Tá an fheoil go blasta</i> is wrong. No go before blasta: <i>Tá an fheoil blasta</i>."}
    ],
    "rules": [
     "bord do bheirt, bord do thriúr",
@@ -394,7 +394,7 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Meals and holidays", "items": [
-     {"q": "You want to book a table for two. What do you say?", "options": ["Ba mhaith liom bord do dhá dhuine a chur in áirithe.", "Ba mhaith liom bord do bheirt a chur in áirithe.", "Ba mhaith liom cur in áirithe bord do bheirt."], "answer": 1, "why": "Two people are beirt, and the object comes before a chur."},
+     {"q": "You want to book a table for two. What do you say?", "options": ["Ba mhaith liom bord do beirt a chur in áirithe.", "Ba mhaith liom bord do bheirt a chur in áirithe.", "Ba mhaith liom cur in áirithe bord do bheirt."], "answer": 1, "why": "Do puts séimhiú on beirt, and the object comes before a chur."},
      {"q": "for dessert", "options": ["mar milseog", "mar an milseog", "mar mhilseog"], "answer": 2, "why": "Mar + séimhiú."},
      {"q": "The omelette is cold.", "options": ["Tá an t-uibheagán fuar.", "Tá an uibheagán fuar.", "Tá an t-uibheagán go fuar."], "answer": 0, "why": "A masculine noun with a vowel takes t after an."},
      {"q": "An nglacann tú siúcra? You don't. What do you say?", "options": ["Níl.", "Ní ghlacaim.", "Ní hea."], "answer": 1, "why": "Answer with the same verb."},

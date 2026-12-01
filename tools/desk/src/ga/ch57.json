@@ -84,7 +84,7 @@
     {"t": "table", "head": ["", "Irish", "English"], "rows": [
      ["state", "Tá an doras dúnta.", "The door is closed."],
      ["state", "Bhí an doras dúnta nuair a tháinig mé.", "The door was closed when I came."],
-     ["event", "Dúnadh an doras ar a sé.", "The door was closed at six."],
+     ["event", "Dúnadh an doras ag a sé.", "The door was closed at six."],
      ["event", "Rinneadh an obair i rith an tsamhraidh.", "The work was done during the summer."]
     ], "targetCols": [1]},
     {"t": "h", "text": "By the time, before, when"},
@@ -101,15 +101,15 @@
      {"x": "Beidh an scrios feicthe acu faoi mhaidin.", "en": "They will have seen the destruction by morning."},
      {"x": "Tá an garda cósta tar éis glaoch: tá iarsmaí an longbhriste ar an trá.", "en": "The coastguard has just called: the remains of the shipwreck are on the beach."},
      {"x": "Dhún an mhaidhm thalún an bóthar, agus tá sé dúnta fós.", "en": "The landslide closed the road, and it is still closed."},
-     {"x": "Bhí taom croí faighte aige an bhliain roimhe sin.", "en": "He had had a heart attack the year before that."}
+     {"x": "Bhí taom croí faighte aige uair amháin cheana.", "en": "He had had a heart attack once before."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé déanta an obair</i> is wrong: <i>Tá an obair déanta agam</i>.<br><i>Bhí an teach tógtha sa bhliain 1900</i> is wrong for the event: <i>Tógadh an teach sa bhliain 1900</i>.<br><i>Tá sí tar éis imithe</i> is wrong: tar éis takes the verbal noun, <i>Tá sí tar éis imeacht</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé déanta an obair</i> is wrong: <i>Tá an obair déanta agam</i>.<br><i>Thógadh an teach sa bhliain 1900</i> is wrong for was built: <i>Tógadh an teach sa bhliain 1900</i>.<br><i>Tá sí tar éis imithe</i> is wrong: tar éis takes the verbal noun, <i>Tá sí tar éis imeacht</i>."}
    ],
    "rules": [
     "bí (any tense) + thing + verbal adjective + ag + person: Bhí an obair déanta agam.",
     "imithe, tagtha, tite, éirithe: no ag. Bhí sí imithe.",
     "Just: tar éis + verbal noun. Tá mé tar éis é a fheiceáil.",
-    "Event with a time: Dúnadh an doras ar a sé. State: Tá an doras dúnta.",
+    "Event with a time: Dúnadh an doras ag a sé. State: Tá an doras dúnta.",
     "faoin am ar tháinig mé; sular tháinig mé"
    ],
    "sets": [
@@ -117,7 +117,7 @@
      {"q": "I have written the letter.", "options": ["Tá mé scríofa an litir.", "Tá an litir scríofa agam.", "Tá an litir scríofa orm."], "answer": 1, "why": "The thing first, then the verbal adjective, then agam."},
      {"q": "She has gone home.", "options": ["Tá sí imithe abhaile.", "Tá imithe abhaile aici.", "Tá sí tar éis imithe abhaile."], "answer": 0, "why": "Imithe has no ag: she is the subject."},
      {"q": "They had just come in.", "options": ["Bhí siad tar éis tagtha isteach.", "Bhí siad tar éis teacht isteach.", "Bhí siad tar éis tháinig isteach."], "answer": 1, "why": "Tar éis takes the verbal noun, teacht."},
-     {"q": "The house was built in 1900.", "options": ["Bhí an teach tógtha sa bhliain 1900.", "Tá an teach tógtha sa bhliain 1900.", "Tógadh an teach sa bhliain 1900."], "answer": 2, "why": "An event with a date takes the autonomous."},
+     {"q": "The house was built in 1900.", "options": ["Thógadh an teach sa bhliain 1900.", "Tá an teach tógtha sa bhliain 1900.", "Tógadh an teach sa bhliain 1900."], "answer": 2, "why": "An event with a date: the past autonomous, with no séimhiú."},
      {"q": "We will have eaten our dinner by then.", "options": ["Beidh ár ndinnéar ite againn faoin am sin.", "Beimid ite ár ndinnéar faoin am sin.", "Íosfar ár ndinnéar againn faoin am sin."], "answer": 0, "why": "Will have: beidh, and the people come after ag."},
      {"q": "The shop is closed at the moment.", "options": ["Dúnadh an siopa faoi láthair.", "Dúnfar an siopa faoi láthair.", "Tá an siopa dúnta faoi láthair."], "answer": 2, "why": "A state takes tá + verbal adjective."},
      {"q": "By the time I came, the lifeboat had gone.", "options": ["Faoin am ar tháinig mé, bhí an bád tarrthála imithe.", "Faoin am tháinig mé, tá an bád tarrthála imithe.", "Faoin am ar tháinig mé, bhí an bád tarrthála imigh."], "answer": 0, "why": "Faoin am ar + past, and had gone is bhí ... imithe."},
@@ -130,7 +130,7 @@
      {"q": "An bhfuil an tuairisc ___ agat? (scríobh)", "x": "scríofa", "en": "Have you written the report?", "why": "Verbs in bh: fa."},
      {"q": "Ní raibh a leithéid ___ againn riamh. (feic)", "x": "feicthe", "en": "We had never seen the like of it.", "why": "The verbal adjective of feic is feicthe."},
      {"q": "Tá mé tar ___ é a fheiceáil.", "x": "éis", "en": "I have just seen him.", "why": "Just: tar éis + verbal noun."},
-     {"q": "___ an doras ar a sé aréir. (dún)", "x": "Dúnadh", "en": "The door was closed at six last night.", "why": "An event with a time: the past autonomous."},
+     {"q": "___ an doras ag a sé aréir. (dún)", "x": "Dúnadh", "en": "The door was closed at six last night.", "why": "An event with a time: the past autonomous."},
      {"q": "Dúirt sí go raibh na málaí ___ aici. (faigh)", "x": "faighte", "en": "She said that she had got the bags.", "why": "The verbal adjective of faigh is faighte."},
      {"q": "Beidh an obair déanta ___ roimh an Aoine. (we)", "x": "againn", "en": "We will have done the work before Friday.", "why": "The people who have done it come after ag."},
      {"q": "Faoin am ___ shroich siad an ché, bhí an lampa tite.", "x": "ar", "alts": ["a"], "en": "By the time they reached the pier, the lamp had fallen.", "why": "Faoin am ar + past. Faoin am a is said too."},
@@ -161,7 +161,7 @@
     {"kind": "fix", "title": "Put it right", "help": "One mistake in each line.", "items": [
      {"bad": "Tá mé déanta an obair.", "x": "Tá an obair déanta agam.", "alts": ["Rinne mé an obair."], "en": "I have done the work.", "why": "The thing is the subject, and I is agam."},
      {"bad": "Tá sí tar éis imithe.", "x": "Tá sí tar éis imeacht.", "alts": ["Tá sí díreach imithe."], "en": "She has just gone.", "why": "Tar éis takes the verbal noun."},
-     {"bad": "Bhí an droichead tógtha sa bhliain 1950.", "x": "Tógadh an droichead sa bhliain 1950.", "en": "The bridge was built in 1950.", "why": "An event with a date takes the autonomous."},
+     {"bad": "Thógadh an droichead sa bhliain 1950.", "x": "Tógadh an droichead sa bhliain 1950.", "en": "The bridge was built in 1950.", "why": "No séimhiú on the past autonomous."},
      {"bad": "Tá an dinnéar ithe againn.", "x": "Tá an dinnéar ite againn.", "alts": ["D'itheamar an dinnéar.", "D'ith muid an dinnéar."], "en": "We have eaten the dinner.", "why": "The verbal adjective of ith is ite."},
      {"bad": "Tá mé feicthe an scannán sin.", "x": "Tá an scannán sin feicthe agam.", "alts": ["Chonaic mé an scannán sin."], "en": "I have seen that film.", "why": "The film first, then feicthe agam."},
      {"bad": "Bhí siad tagtha acu roimh a hocht.", "x": "Bhí siad tagtha roimh a hocht.", "alts": ["Tháinig siad roimh a hocht."], "en": "They had come before eight.", "why": "Tagtha has no ag."},
@@ -238,7 +238,7 @@
      ["is beag nár + past", "Is beag nár thit mé.", "I nearly fell."],
      ["ba bheag nár + past", "Ba bheag nár bádh é.", "He was nearly drowned."],
      ["is beag nach + present", "Is beag nach bhfuil sé críochnaithe.", "It is nearly finished."],
-     ["ní luaithe a ... ná", "Ní luaithe a tháinig sé ná bhí sé imithe arís.", "No sooner had he come than he was gone again."]
+     ["ní luaithe a ... ná", "Ní luaithe a tháinig sé ná bhí sé imithe arís.", "No sooner had he come than he was gone again. (Níor luaithe a ... ná is said too.)"]
     ], "targetCols": [1]},
     {"t": "p", "html": "The verbs with a special form after ní (raibh, ndeachaigh, bhfaca, ndearna, bhfuair, ndúirt) take <b>nach</b> in the past too: <i>Is beag nach ndearna mé botún</i> (I nearly made a mistake)."},
     {"t": "h", "text": "In the middle, keeping on, stopping"},
@@ -380,7 +380,7 @@
      "<i>faoi dheireadh thiar</i>: at long last"
     ]},
     {"t": "h", "text": "Direct speech"},
-    {"t": "p", "html": "After the words that were said, <b>arsa</b> goes before a name or a noun and <b>ar</b> before sise, seisean, siadsan."},
+    {"t": "p", "html": "After the words that were said, <b>arsa</b> goes before a name, a noun or mise and <b>ar</b> before sise, seisean, siadsan."},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["“Tá sé anseo,” arsa Nóra.", "“He is here,” said Nóra."],
      ["“Fan,” arsa an fear.", "“Wait,” said the man."],
@@ -399,7 +399,7 @@
      "<i>Gortaíodh beirt. Níor gortaíodh aon duine eile.</i>: Two people were hurt. Nobody else was hurt.",
      "<i>Cuireadh fios ar an mbád tarrthála.</i>: The lifeboat was sent for. (cuir fios ar)",
      "<i>Tháinig na seirbhísí éigeandála ar an láthair.</i>: The emergency services came to the scene.",
-     "<i>Cuireadh na bóithre faoi uisce.</i>: The roads were flooded.",
+     "<i>Tá na bóithre faoi uisce.</i>: The roads are flooded.",
      "<i>Rinneadh damáiste mór.</i>: Great damage was done.",
      "<i>Rinneadh luach milliún euro de dhamáiste.</i>: A million euro's worth of damage was done.",
      "<i>Meastar go bhfuil bád amháin ar iarraidh.</i>: It is thought that one boat is missing.",
@@ -415,9 +415,9 @@
      {"x": "Idir an dá linn, bhí tochaltóir agus dhá tharracóir ag obair ar an gcé.", "en": "In the meantime, a digger and two tractors were working on the pier."},
      {"x": "Tháinig marthanóir amháin i dtír, agus cábla thart ar a lámh.", "en": "One survivor came ashore, with a cable around his arm."},
      {"x": "Faoi dheireadh thiar fuarthas conablach an bháid.", "en": "At long last the wreck of the boat was found."},
-     {"x": "Tiocfaidh na sonraí eile i gcló amárach.", "en": "The other details will appear in print tomorrow."}
+     {"x": "Beidh na sonraí eile i gcló amárach.", "en": "The other details will be in print tomorrow."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Gortaíodh sé</i> is wrong: <i>Gortaíodh é</i>.<br><i>Níor cuireadh é fios</i> is wrong: <i>Níor cuireadh fios air</i>.<br><i>an lá tar éis sin</i> is wrong for the next day: <i>an lá dár gcionn</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Gortaíodh sé</i> is wrong: <i>Gortaíodh é</i>.<br><i>Níor cuireadh é fios</i> is wrong: <i>Níor cuireadh fios air</i>.<br><i>an lá dár cionn</i> is wrong for the next day: <i>an lá dár gcionn</i>."}
    ],
    "rules": [
     "Scene: bhí ... ag. Events: simple past. Earlier: bhí ... déanta.",
@@ -541,7 +541,7 @@
      {"x": "Rug Áine ar a lámh, d'éist sí lena chroí, agus chuir sí fios ar an otharcharr ar an bpointe.", "en": "Áine took hold of his hand, listened to his heart, and sent for the ambulance at once."}
     ],
     [
-     {"x": "Ar a sé ar maidin stad an ghaoth.", "en": "At six in the morning the wind stopped."},
+     {"x": "Ag a sé ar maidin stad an ghaoth.", "en": "At six in the morning the wind stopped."},
      {"x": "Bhí bearna daichead méadar ar leithead i mballa na cé.", "en": "There was a gap forty metres wide in the pier wall."},
      {"x": "Bhí feamainn ar an gcearnóg, smionagar gloine os comhair an chaifé, agus bád iomlán i ngairdín an tsagairt.", "en": "There was seaweed on the square, broken glass in front of the café, and a whole boat in the priest's garden."},
      {"x": "Bhí oifig choiste an chuain oscailte don tsráid: an doras imithe, agus na páipéir go léir sa lathach.", "en": "The harbour committee's office was open to the street: the door gone, and all the papers in the mud."},
@@ -608,7 +608,7 @@
      {"x": "Meastar gur shéid an ghaoth os cionn céad ciliméadar san uair ag meán oíche.", "en": "It is thought that the wind blew at over a hundred kilometres an hour at midnight."},
      {"x": "Is é an rabharta a rinne an díobháil, áfach, de réir an gharda cósta.", "en": "It was the spring tide that did the harm, however, according to the coastguard."},
      {"x": "Idir a haon agus a dó bhí an fharraige dhá mhéadar níos airde ná mar a bhíonn de ghnáth.", "en": "Between one and two the sea was two metres higher than it usually is."},
-     {"x": "Thart ar fiche chun a dó thit an balla, agus taobh istigh de chúig nóiméad bhí bearna daichead méadar ann.", "en": "Around twenty to two the wall fell, and within five minutes there was a gap of forty metres."},
+     {"x": "Thart ar fhiche chun a dó thit an balla, agus taobh istigh de chúig nóiméad bhí bearna daichead méadar ann.", "en": "Around twenty to two the wall fell, and within five minutes there was a gap of forty metres."},
      {"x": "Faoin am ar tháinig na seirbhísí éigeandála ar an láthair, bhí dhá bhád agus bothán na n-inneall imithe.", "en": "By the time the emergency services came to the scene, two boats and the engine shed had gone."}
     ],
     [
@@ -624,7 +624,7 @@
      {"x": "Beidh an scoil dúnta go dtí an Luan, ach tá an halla ar oscailt do dhaoine ar tháinig an t-uisce isteach ina dtithe.", "en": "The school will be closed until Monday, but the hall is open for people whose houses the water came into."},
      {"x": "Níl leictreachas ag ochtó teach fós.", "en": "Eighty houses still have no electricity."},
      {"x": "Iarrtar ar dhaoine gan dul ar an gcé, mar tá cuid den bhalla ar tí titim.", "en": "People are asked not to go on the pier, because part of the wall is about to fall."},
-     {"x": "Iarrtar ar aon duine a bhfuil bád ar iarraidh uaidh fios a chur ar an ngarda cósta.", "en": "Anyone who is missing a boat is asked to send for the coastguard."}
+     {"x": "Iarrtar ar aon duine a bhfuil bád ar iarraidh uaidh glaoch ar an ngarda cósta.", "en": "Anyone who is missing a boat is asked to call the coastguard."}
     ],
     [
      {"x": "Dúirt oifigeach ón gcomhairle contae go ndearnadh luach trí mhilliún euro de dhamáiste, ar a laghad.", "en": "An officer from the county council said that three million euro's worth of damage had been done, at least."},
@@ -678,10 +678,10 @@
     ],
     [
      {"x": "Idir an dá linn bhí an t-inneall ag teacht níos gaire.", "en": "In the meantime the engine was coming nearer."},
-     {"x": "Sheas Colmán ar an gcloch dheireanach, áit a mbíodh sé ag iascach nuair a bhí sé óg, agus chroith sé an lampa os a chionn.", "en": "Colmán stood on the last stone, where he used to fish when he was young, and he shook the lamp above his head."},
+     {"x": "Sheas Colmán ar an gcloch dheireanach, áit a mbíodh sé ag iascach nuair a bhí sé óg, agus chroith sé an lampa os a chionn.", "en": "Colmán stood on the last stone, where he used to fish when he was young, and he waved the lamp above his head."},
      {"x": "Scairt sé amach uair, agus uair eile.", "en": "He shouted out once, and once more."},
      {"x": "Ansin stad an t-inneall, agus chuala sé guth sa cheo.", "en": "Then the engine stopped, and he heard a voice in the fog."},
-     {"x": "Bhí an bád chomh gar dó go bhfaca sé an dath a bhí uirthi.", "en": "The boat was so near him that he saw what colour it was."},
+     {"x": "Bhí an bád chomh gar sin dó go bhfaca sé an dath a bhí uirthi.", "en": "The boat was so near him that he saw what colour it was."},
      {"x": "Is beag nach raibh sé rómhall.", "en": "He was nearly too late."},
      {"x": "Chas an bád go mall, agus d'imigh sí amach arís, slán.", "en": "The boat turned slowly, and went out again, safe."}
     ],
@@ -703,7 +703,7 @@
     {"x": "ceo", "en": "fog"},
     {"x": "ar strae", "en": "astray"},
     {"x": "áit nach mbíonn", "en": "where there is never"},
-    {"x": "chroith", "en": "shook"},
+    {"x": "chroith", "en": "shook, waved"},
     {"x": "báite go craiceann", "en": "soaked to the skin"},
     {"x": "curtha ar siúl", "en": "set going, turned on"}
    ],
@@ -732,16 +732,16 @@
      {"x": "D'fhéach mé siar thar mo ghualainn, agus ní raibh bothán na n-inneall ann a thuilleadh.", "en": "I looked back over my shoulder, and the engine shed wasn't there any more.", "s": "Dara"},
      {"x": "Agus cúig nóiméad roimhe sin?", "en": "And five minutes before that?", "s": "Nina"},
      {"x": "Cúig nóiméad roimhe sin bhí mé istigh ann.", "en": "Five minutes before that I was inside it.", "s": "Dara"},
-     {"x": "Bhí mé ag iarraidh inneall mo sheanathar a thabhairt amach, agus bhí sé leath ceangailte den tarracóir agam nuair a chuala mé Micheál ag scairteadh.", "en": "I was trying to get my grandfather's engine out, and I had it half tied to the tractor when I heard Micheál shouting.", "s": "Dara"},
+     {"x": "Bhí mé ag iarraidh inneall mo sheanathar a thabhairt amach, agus bhí sé beagnach ceangailte den tarracóir agam nuair a chuala mé Micheál ag scairteadh.", "en": "I was trying to get my grandfather's engine out, and I had it nearly tied to the tractor when I heard Micheál shouting.", "s": "Dara"},
      {"x": "Cheap mé gur ormsa a bhí sé ag glaoch, agus d'fhág mé an t-inneall mar a raibh sé.", "en": "I thought that it was me he was calling, and I left the engine where it was.", "s": "Dara"}
     ],
     [
-     {"x": "Ar Dhara a bhí tú ag scairteadh, a Mhichíl?", "en": "Was it Dara you were shouting at, Micheál?", "s": "Nina"},
+     {"x": "An ar Dhara a bhí tú ag scairteadh, a Mhichíl?", "en": "Was it Dara you were shouting at, Micheál?", "s": "Nina"},
      {"x": "Ní hea, muise.", "en": "It was not indeed.", "s": "Micheál"},
      {"x": "Ní raibh a fhios agam go raibh aon duine sa bhothán.", "en": "I didn't know there was anybody in the shed.", "s": "Micheál"},
      {"x": "Ar Chiarán a bhí mé ag scairteadh.", "en": "It was Ciarán I was shouting at.", "s": "Micheál"},
      {"x": "Bhí trí bhád ceangailte againn, agus bhí an ceathrú ceann ar an téad nuair a rith sé uaim.", "en": "We had tied three boats, and the fourth was on the rope when he ran from me.", "s": "Micheál"},
-     {"x": "Níorbh fhéidir liom í a choinneáil liom féin, agus d'imigh sí.", "en": "I couldn't hold her on my own, and she went.", "s": "Micheál"},
+     {"x": "Níorbh fhéidir liom í a choinneáil i m'aonar, agus d'imigh sí.", "en": "I couldn't hold her on my own, and she went.", "s": "Micheál"},
      {"x": "Cé leis an bád sin?", "en": "Whose boat was that?", "s": "Nina"},
      {"x": "Liomsa.", "en": "Mine.", "s": "Micheál"},
      {"x": "Is dócha go raibh fearg ort.", "en": "I suppose you were angry.", "s": "Nina"},
@@ -752,7 +752,7 @@
      {"x": "Ar chuala tú an balla ag titim?", "en": "Did you hear the wall falling?", "s": "Nina"},
      {"x": "Níor chuala mé é, ach chuala mé na cupáin ag stad.", "en": "I didn't hear it, but I heard the cups stopping.", "s": "Bríd"},
      {"x": "Na cupáin?", "en": "The cups?", "s": "Nina"},
-     {"x": "Bhí siad ag bualadh ar a chéile ar an tseilf ó mheán oíche, agus ní raibh mé in ann codladh.", "en": "They had been knocking against one another on the shelf since midnight, and I couldn't sleep.", "s": "Bríd"},
+     {"x": "Bhí siad ag bualadh in aghaidh a chéile ar an tseilf ó mheán oíche, agus ní raibh mé in ann codladh.", "en": "They had been knocking against one another on the shelf since midnight, and I couldn't sleep.", "s": "Bríd"},
      {"x": "Go tobann bhí siad ina dtost, agus d'fhéach mé ar an gclog: fiche chun a dó.", "en": "Suddenly they were silent, and I looked at the clock: twenty to two.", "s": "Bríd"},
      {"x": "Cad a rinne tú?", "en": "What did you do?", "s": "Nina"},
      {"x": "D'éirigh mé agus chuir mé an citeal síos, ar ndóigh.", "en": "I got up and put the kettle on, of course.", "s": "Bríd"},
@@ -814,7 +814,7 @@
     {"en": "The sea was over the wall, and men were tying the boats.", "x": "Bhí an fharraige thar an mballa, agus bhí fir ag ceangal na mbád.", "alts": ["Bhí an fharraige thar an bhalla, agus bhí fir ag ceangal na mbád.", "Bhí an fharraige thar an mballa agus fir ag ceangal na mbád."]},
     {"en": "I was about to go home when I heard a shout.", "x": "Bhí mé ar tí dul abhaile nuair a chuala mé liú.", "alts": ["Bhí mé chun dul abhaile nuair a chuala mé liú.", "Bhí mé ar tí dul abhaile nuair a chuala mé scairt.", "Bhí mé ar tí dul abhaile nuair a chuala mé béic.", "Bhí mé chun dul abhaile nuair a chuala mé scairt."]},
     {"en": "A man nearly fell into the water, but he was still holding the rope.", "x": "Is beag nár thit fear isteach san uisce, ach bhí an téad ina lámh aige fós.", "alts": ["Is beag nár thit fear san uisce, ach bhí greim aige ar an téad fós.", "Is beag nár thit fear isteach san uisce, ach bhí greim aige ar an téad fós.", "Ba bheag nár thit fear isteach san uisce, ach bhí greim aige ar an téad fós.", "Ba bheag nár thit fear isteach san uisce, ach bhí an téad ina lámh aige fós.", "Is beag nár thit fear isteach san uisce, ach bhí sé ag coinneáil na téide fós."]},
-    {"en": "No sooner had we got him out than the wall opened.", "x": "Ní luaithe a thugamar amach é ná d'oscail an balla.", "alts": ["Ní luaithe a thug muid amach é ná d'oscail an balla.", "Ní luaithe a bhí sé amuigh againn ná d'oscail an balla.", "Ní luaithe a fuaireamar amach é ná d'oscail an balla.", "Ní luaithe a bhí sé tugtha amach againn ná d'oscail an balla.", "Ní luaithe a thógamar amach é ná d'oscail an balla."]},
+    {"en": "No sooner had we got him out than the wall opened.", "x": "Ní luaithe a thugamar amach é ná d'oscail an balla.", "alts": ["Ní luaithe a thug muid amach é ná d'oscail an balla.", "Ní luaithe a bhí sé amuigh againn ná d'oscail an balla.", "Ní luaithe a fuaireamar amach é ná d'oscail an balla.", "Ní luaithe a bhí sé tugtha amach againn ná d'oscail an balla.", "Ní luaithe a thógamar amach é ná d'oscail an balla.", "Níor luaithe a thugamar amach é ná d'oscail an balla.", "Níor luaithe a thug muid amach é ná d'oscail an balla."]},
     {"en": "The emergency services were sent for at once.", "x": "Cuireadh fios ar na seirbhísí éigeandála ar an bpointe.", "alts": ["Cuireadh fios ar na seirbhísí éigeandála láithreach.", "Cuireadh fios láithreach ar na seirbhísí éigeandála.", "Ar an bpointe cuireadh fios ar na seirbhísí éigeandála.", "Cuireadh fios ar na seirbhísí éigeandála láithreach bonn."]},
     {"en": "The next morning half of the road was gone, but nobody was hurt.", "x": "An mhaidin dár gcionn bhí leath an bhóthair imithe, ach níor gortaíodh aon duine.", "alts": ["An mhaidin dár gcionn bhí leath den bhóthar imithe, ach níor gortaíodh aon duine.", "An mhaidin dár gcionn bhí leath an bhóthair imithe, ach níor gortaíodh duine ar bith.", "An mhaidin dár gcionn bhí leath den bhóthar imithe, ach níor gortaíodh duine ar bith.", "An mhaidin dár gcionn bhí leath den bhóthar imithe, ach ní raibh aon duine gortaithe.", "An mhaidin dár gcionn bhí leath an bhóthair imithe, ach ní raibh aon duine gortaithe."]}
    ]
@@ -864,7 +864,7 @@
     {"x": "Cad a bhí déanta agat faoin am a raibh tú fiche bliain d'aois?", "en": "What had you done by the time you were twenty?", "s": "Fionnuala", "hints": ["bhí ... déanta agam", "bhí mé tar éis", "ní raibh ... fós"], "model": [{"x": "Faoin am a raibh mé fiche bliain d'aois, bhí an scoil fágtha agam agus bhí post faighte agam i siopa.", "en": "By the time I was twenty, I had left school and I had got a job in a shop."}, {"x": "Bhí mé tar éis bliain a chaitheamh i Sasana.", "en": "I had just spent a year in England."}, {"x": "Ní raibh aon rud foghlamtha agam faoi airgead fós, áfach.", "en": "I had learned nothing about money yet, however."}]},
     {"x": "Cad a bheidh athraithe i do cheantar i gceann deich mbliana?", "en": "What will have changed in your area in ten years?", "s": "Nina", "hints": ["beidh ... tógtha", "beidh ... imithe", "is gearr go mbeidh"], "model": [{"x": "Is dóigh liom go mbeidh go leor tithe nua tógtha ar imeall an bhaile.", "en": "I think that a lot of new houses will have been built on the edge of the town."}, {"x": "Beidh an seansiopa imithe, agus beidh an t-úinéir éirithe as.", "en": "The old shop will be gone, and the owner will have retired."}, {"x": "Ach má chuirtear crainn inniu, beidh coill bheag againn faoin am sin.", "en": "But if trees are planted today, we will have a little wood by then."}]},
     {"x": "Samhlaigh dhá phictiúr den tsráid chéanna, ceann roimh an tuile agus ceann ina diaidh. Cad atá difriúil?", "en": "Imagine two pictures of the same street, one before the flood and one after it. What is different?", "s": "Fionnuala", "hints": ["sa chéad phictiúr", "sa dara pictiúr", "faoi uisce"], "model": [{"x": "Sa chéad phictiúr tá an tsráid glan, agus tá daoine ag siopadóireacht.", "en": "In the first picture the street is clean, and people are shopping."}, {"x": "Sa dara pictiúr tá gach rud faoi uisce, agus níl duine ar bith le feiceáil.", "en": "In the second picture everything is under water, and there is nobody to be seen."}, {"x": "Tá doras an bhácúis briste, agus tá lathach agus feamainn ar fud na háite.", "en": "The bakery door is broken, and there is mud and seaweed all over the place."}, {"x": "Tá an crann mór fós ina sheasamh, áfach.", "en": "The big tree is still standing, however."}]},
-    {"role": "ask", "en": "Ask your partner about a day when everything went wrong: what had already happened, and what they did.", "hints": ["inis dom faoi", "cad a bhí", "cad a rinne tú"], "model": [{"x": "Inis dom faoi lá a ndeachaigh gach rud in olcas.", "en": "Tell me about a day when everything went from bad to worse."}, {"x": "Cad a bhí tar éis tarlú sular fhág tú an teach, agus cad a rinne tú ansin?", "en": "What had happened before you left the house, and what did you do then?"}]}
+    {"role": "ask", "en": "Ask your partner about a day when everything went wrong: what had already happened, and what they did.", "hints": ["inis dom faoi", "cad a bhí", "cad a rinne tú"], "model": [{"x": "Inis dom faoi lá a ndeachaigh gach rud in olcas.", "en": "Tell me about a day when everything went from bad to worse."}, {"x": "Cad a bhí tarlaithe sular fhág tú an teach, agus cad a rinne tú ansin?", "en": "What had happened before you left the house, and what did you do then?"}]}
    ]
   }
  ],
@@ -900,13 +900,13 @@
     {"label": "Direct speech with arsa or ar", "type": "regex", "pattern": "arsa |ar (sise|seisean|siadsan)"},
     {"label": "Joining words", "type": "regex", "pattern": "go tobann|leis sin|idir an dá linn|ar an bpointe|faoi dheireadh|dár gcionn|ina dhiaidh sin|i dtosach|faoin am sin|ansin"}
    ],
-   "model": "Ní luaithe a dhún mé an doras ná chuala mé an fhuaim. Bhí duine éigin ag bualadh ar an bhfuinneog ar chúl an tí, go mall, trí huaire. Bhí sé tar éis meán oíche, agus bhí an leictreachas imithe ó thosaigh an stoirm. Sheas mé sa halla agus ní raibh mé in ann corraí. “Cé atá ansin?” arsa mise, ach níor tháinig aon fhreagra. Leis sin bualadh an fhuinneog arís. Thóg mé an seanlampa agus chuaigh mé amach an cúldoras. Bhí an gairdín lán de lathach, agus bhí crann úll mo sheanmháthar tite. Ar dtús ní fhaca mé duine ar bith. Ansin chonaic mé an t-asal beag ó theach na gcomharsan, agus é ina sheasamh i bhfothain an bhalla, báite go craiceann. Bhí téad fós thart ar a mhuineál, agus bhí an geata a raibh sé ceangailte de ar a chúl. Gach uair a chroith sé a cheann, bhuaileadh an geata an fhuinneog. “Fáilte romhat,” arsa mise leis, agus lig mé isteach é. An mhaidin dár gcionn bhí mo bhricfeasta ite aige."
+   "model": "Ní luaithe a dhún mé an doras ná chuala mé an fhuaim. Bhí duine éigin ag bualadh ar an bhfuinneog ar chúl an tí, go mall, trí huaire. Bhí sé tar éis meán oíche, agus bhí an leictreachas imithe ó thosaigh an stoirm. Sheas mé sa halla agus ní raibh mé in ann corraí. “Cé atá ansin?” arsa mise, ach níor tháinig aon fhreagra. Leis sin buaileadh an fhuinneog arís. Thóg mé an seanlampa agus chuaigh mé amach an cúldoras. Bhí an gairdín lán de lathach, agus bhí crann úll mo sheanmháthar tite. Ar dtús ní fhaca mé duine ar bith. Ansin chonaic mé an t-asal beag ó theach na gcomharsan, agus é ina sheasamh i bhfothain an bhalla, báite go craiceann. Bhí téad fós thart ar a mhuineál, agus bhí an geata a raibh sé ceangailte de á tharraingt aige ina dhiaidh. Gach uair a chroitheadh sé a cheann, bhuaileadh an geata an fhuinneog. “Fáilte romhat,” arsa mise leis, agus lig mé isteach é. An mhaidin dár gcionn bhí mo bhricfeasta ite aige."
   }
  ],
  "test": [
   {"kind": "choose", "q": "I had done the work.", "options": ["Bhí an obair déanta agam.", "Bhí mé déanta an obair.", "Tá an obair déanta agam."], "answer": 0, "why": "Had done: bhí ... déanta agam.", "lesson": "b2-11-l1"},
   {"kind": "choose", "q": "We have just eaten.", "options": ["Táimid tar éis ite.", "Táimid ite againn.", "Táimid tar éis ithe."], "answer": 2, "why": "Tar éis + verbal noun.", "lesson": "b2-11-l1"},
-  {"kind": "choose", "q": "The bridge was closed at ten.", "options": ["Dúnadh an droichead ar a deich.", "Bhí an droichead dúnta ar a deich.", "Tá an droichead dúnta ar a deich."], "answer": 0, "why": "An event with a time: the autonomous.", "lesson": "b2-11-l1"},
+  {"kind": "choose", "q": "The bridge was closed at ten.", "options": ["Dúnadh an droichead ag a deich.", "Dhúnadh an droichead ag a deich.", "Tá an droichead dúnta ag a deich."], "answer": 0, "why": "An event with a time: the past autonomous, with no séimhiú.", "lesson": "b2-11-l1"},
   {"kind": "choose", "q": "The ship nearly sank.", "options": ["Is beag go ndeachaigh an long go tóin poill.", "Is beag nach ndeachaigh an long go tóin poill.", "Is beag chuaigh an long go tóin poill."], "answer": 1, "why": "Ndeachaigh takes nach after is beag.", "lesson": "b2-11-l2"},
   {"kind": "choose", "q": "He used to fish here.", "options": ["Tá sé ag iascach anseo.", "Bhíodh sé ag iascach anseo.", "Beidh sé ag iascach anseo."], "answer": 1, "why": "Used to: bhíodh.", "lesson": "b2-11-l2"},
   {"kind": "choose", "q": "She was about to speak.", "options": ["Bhí sí ar tí labhartha.", "Bhí sí ar tí labhair.", "Bhí sí ar tí labhairt."], "answer": 2, "why": "Ar tí + verbal noun.", "lesson": "b2-11-l2"},
@@ -926,6 +926,6 @@
   {"kind": "order", "en": "No sooner had the boat come in than the rope broke.", "x": "Ní luaithe a tháinig an bád isteach ná bhris an téad.", "why": "Ní luaithe a ... ná.", "lesson": "b2-11-l2"},
   {"kind": "fix", "bad": "Tá mé tar éis léite an scéal.", "x": "Tá mé tar éis an scéal a léamh.", "alts": ["Tá an scéal léite agam."], "en": "I have just read the story.", "why": "Tar éis + object + a + verbal noun.", "lesson": "b2-11-l1"},
   {"kind": "fix", "bad": "Áfach, bhí an bóthar dúnta.", "x": "Bhí an bóthar dúnta, áfach.", "en": "The road was closed, however.", "why": "Áfach never comes first.", "lesson": "b2-11-l3"},
-  {"kind": "fix", "bad": "Tháinig na gardaí ar ais an lá tar éis sin.", "x": "Tháinig na gardaí ar ais an lá dár gcionn.", "alts": ["Tháinig na gardaí ar ais an lá ina dhiaidh sin."], "en": "The guards came back the next day.", "why": "The next day: an lá dár gcionn.", "lesson": "b2-11-l3"}
+  {"kind": "fix", "bad": "Tháinig na gardaí ar ais an lá dár cionn.", "x": "Tháinig na gardaí ar ais an lá dár gcionn.", "alts": ["Tháinig na gardaí ar ais an lá tar éis sin.", "Tháinig na gardaí ar ais an lá ina dhiaidh sin."], "en": "The guards came back the next day.", "why": "Dár puts urú on cionn: an lá dár gcionn.", "lesson": "b2-11-l3"}
  ]
 }

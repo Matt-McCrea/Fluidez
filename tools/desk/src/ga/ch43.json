@@ -106,7 +106,7 @@
      {"q": "The shop was closed yesterday.", "options": ["Dhúnadh an siopa inné.", "Dúnadh an siopa inné.", "Bhí dúnadh an siopa inné."], "answer": 1, "why": "The past has no séimhiú."},
      {"q": "It wasn't put in the post.", "options": ["Níor cuireadh sa phost é.", "Níor chuireadh sa phost é.", "Ní cuireadh sa phost é."], "answer": 0, "why": "Níor, with no séimhiú after it."},
      {"q": "It was built.", "options": ["Tógadh sé.", "Thógadh é.", "Tógadh é."], "answer": 2, "why": "No séimhiú, and é, not sé."},
-     {"q": "The house was built by Liam.", "options": ["Tógadh an teach ag Liam.", "Thóg Liam an teach.", "Tógadh an teach le Liam."], "answer": 1, "why": "When you say who did it, use the ordinary verb."},
+     {"q": "The house was built by Liam.", "options": ["Tógadh an teach ag Liam.", "Thóg Liam an teach.", "Tógadh Liam an teach."], "answer": 1, "why": "When you say who did it, use the ordinary verb."},
      {"q": "The milk was drunk.", "options": ["Óladh an bainne.", "D'óladh an bainne.", "Dh'óladh an bainne."], "answer": 0, "why": "The past autonomous has no d'."},
      {"q": "The shop is closed at six every day.", "options": ["Dúnadh an siopa ag a sé gach lá.", "Dúnta an siopa ag a sé gach lá.", "Dúntar an siopa ag a sé gach lá."], "answer": 2, "why": "Every day takes the present: dúntar."},
      {"q": "You come into a shop and want to speak Irish. What do you ask?", "options": ["Ar labhraítear Gaeilge anseo?", "An labhraítear Gaeilge anseo?", "An labhraíodh Gaeilge anseo?"], "answer": 1, "why": "The present takes an."},
@@ -376,7 +376,7 @@
      {"x": "Bailíodh an béaloideas seo ó sheanchaí i dTír Chonaill.", "en": "This folklore was collected from a storyteller in Tír Chonaill."},
      {"x": "Ceaptar gur chualathas an bhean sí an oíche sin.", "en": "It is supposed that the banshee was heard that night."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Déantar sé as olann</i> is wrong: <i>Déantar as olann é</i>.<br><i>nightear</i> is wrong: <i>nitear</i>.<br><i>Úsáidtear chun níochán é</i> is wrong: <i>chun</i> takes the genitive, <i>chun níocháin</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Déantar sé as olann</i> is wrong: <i>Déantar as olann é</i>.<br><i>nightear</i> is wrong: <i>nitear</i>.<br><i>Úsáidtear sé chun níocháin</i> is wrong: <i>Úsáidtear chun níocháin é</i>."}
    ],
    "rules": [
     "nitear, fitear, léitear, dóitear; past níodh, fíodh, léadh, dódh",
@@ -389,7 +389,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "It's made of wool.", "options": ["Déantar sé as olann.", "Déantar as olann é.", "Déantar le olann é."], "answer": 1, "why": "Made of: as. And é, not sé."},
      {"q": "The wool is washed.", "options": ["Nightear an olann.", "Níotar an olann.", "Nitear an olann."], "answer": 2, "why": "Nigh: nitear."},
-     {"q": "It's used for washing.", "options": ["Úsáidtear chun níocháin é.", "Úsáidtear sé chun níocháin.", "Úsáidtear chun níochán é."], "answer": 0, "why": "Chun takes the genitive, and é comes last."},
+     {"q": "It's used for washing.", "options": ["Úsáidtear chun níocháin é.", "Úsáidtear sé chun níocháin.", "Úsáidtear chun nigh é."], "answer": 0, "why": "Chun takes the genitive, and é comes last."},
      {"q": "The song wasn't printed.", "options": ["Níor chuireadh an t-amhrán i gcló.", "Níor cuireadh an t-amhrán i gcló.", "Níor cuireadh an t-amhrán ar chló."], "answer": 1, "why": "No séimhiú after níor, and in print is i gcló."},
      {"q": "You know that Sorcha wrote the song. What do you say?", "options": ["Scríobh Sorcha an t-amhrán.", "Scríobhadh an t-amhrán ag Sorcha.", "Scríobhadh Sorcha an t-amhrán."], "answer": 0, "why": "When you say who, use the ordinary verb."},
      {"q": "The letter isn't finished. Someone is at it now. What do you say?", "options": ["Tá an litir scríofa anois.", "Tá an litir ag scríobh anois.", "Tá an litir á scríobh anois."], "answer": 2, "why": "Going on now: tá + á + verbal noun."},

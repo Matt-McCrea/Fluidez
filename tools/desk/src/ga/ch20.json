@@ -75,7 +75,7 @@
      "<i>leathuair, leathuair an chloig</i>: half an hour",
      "<i>uair an chloig</i>: an hour",
      "<i>dhá uair an chloig</i>: two hours",
-     "<i>trí huaire an chloig</i>: three hours",
+     "<i>trí uair an chloig</i>: three hours. In <i>uair an chloig</i> uair has no plural after a number.",
      "<i>dhá nóiméad, cúig nóiméad déag, fiche soicind</i>: two minutes, fifteen minutes, twenty seconds",
      "<i>dhá lá, trí lá, seacht lá</i>: two days, three days, seven days",
      "<i>dhá mhí, trí mhí, seacht mí</i>: two months, three months, seven months",
@@ -85,7 +85,7 @@
      {"x": "Chaith sé ocht mbliana i Londain agus trí bliana déag i Meiriceá.", "en": "He spent eight years in London and thirteen years in America."},
      {"x": "Léigh mé an leabhar sin ceithre huaire.", "en": "I read that book four times."},
      {"x": "Glaonn sí ar a máthair go rialta, uair nó dhó sa tseachtain.", "en": "She calls her mother regularly, once or twice a week."},
-     {"x": "D'fhan mé trí huaire an chloig agus cúig nóiméad déag san ospidéal.", "en": "I waited three hours and fifteen minutes in the hospital."},
+     {"x": "D'fhan mé trí uair an chloig agus cúig nóiméad déag san ospidéal.", "en": "I waited three hours and fifteen minutes in the hospital."},
      {"x": "Tá an droichead céad bliain d'aois.", "en": "The bridge is a hundred years old."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>trí bhliain</i> and <i>fiche bliana</i> are wrong: <i>trí bliana, fiche bliain</i>.<br><i>trí uaire</i> is wrong: <i>trí huaire</i>.<br><i>seacht bliana</i> is wrong: <i>seacht mbliana</i>."}
@@ -95,7 +95,7 @@
     "7 to 10, urú: seacht mbliana, seacht n-uaire, but seacht seachtaine",
     "13: trí bliana déag. 23: trí bliana is fiche",
     "After a ten the singular: fiche bliain, céad uair",
-    "uair sa tseachtain, dhá uair sa mhí; trí huaire an chloig"
+    "uair sa tseachtain, dhá uair sa mhí; three hours: trí uair an chloig"
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
@@ -118,7 +118,7 @@
      {"q": "Chaith Liam ___ ag obair ar an teach. (8 seachtain)", "x": "ocht seachtaine", "en": "Liam spent eight weeks working on the house.", "why": "S takes no urú after ocht."},
      {"q": "Tá m'iníon ___ d'aois. (17 bliain)", "x": "seacht mbliana déag", "en": "My daughter is seventeen years old.", "why": "Urú after seacht, and déag stays the same."},
      {"q": "Bhuail mé le hÁine ___. (2 uair)", "x": "dhá uair", "alts": ["faoi dhó"], "en": "I met Áine twice.", "why": "Twice: dhá uair."},
-     {"q": "D'fhan sí ___ ag an stad bus. (3 uair an chloig)", "x": "trí huaire an chloig", "en": "She waited three hours at the bus stop.", "why": "Hours are uair an chloig, and uaire gets h after trí."},
+     {"q": "D'fhan sí ___ ag an stad bus. (3 uair an chloig)", "x": "trí uair an chloig", "alts": ["trí huaire an chloig"], "en": "She waited three hours at the bus stop.", "why": "Hours are uair an chloig, with uair after trí. Three times is trí huaire."},
      {"q": "Tá an scoil seo ___ d'aois. (100 bliain)", "x": "céad bliain", "en": "This school is a hundred years old.", "why": "After céad, the singular with no change."}
     ]},
     {"kind": "order", "title": "Put the words in order", "items": [
@@ -136,7 +136,7 @@
      {"en": "How many times did you read it?", "x": "Cé mhéad uair a léigh tú é?", "alts": ["Cá mhéad uair a léigh tú é?", "Cé mhéad uair a léigh sibh é?", "Cé mhéad uair a léigh tú í?"], "why": "How many times: cé mhéad uair a."},
      {"en": "I waited two hours.", "x": "D'fhan mé dhá uair an chloig.", "alts": ["D'fhan mé ar feadh dhá uair an chloig."], "why": "Hours are uair an chloig."},
      {"en": "My grandmother is eighty five years old.", "x": "Tá mo sheanmháthair cúig bliana is ochtó d'aois.", "alts": ["Tá mo sheanmháthair cúig bliana is ochtó.", "Tá mo sheanmháthair ochtó a cúig bliain d'aois.", "Tá mo sheanmháthair cúig bliana agus ochtó d'aois."], "why": "Number + bliana + is + ten."},
-     {"en": "Seán opened the café seven years ago.", "x": "D'oscail Seán an café seacht mbliana ó shin.", "alts": ["D'oscail Seán an caifé seacht mbliana ó shin."], "why": "Urú after seacht."},
+     {"en": "Seán opened the café seven years ago.", "x": "D'oscail Seán an caife seacht mbliana ó shin.", "alts": ["D'oscail Seán an caifé seacht mbliana ó shin.", "D'oscail Seán an café seacht mbliana ó shin."], "why": "Urú after seacht."},
      {"en": "What age is she?", "x": "Cén aois í?", "alts": ["Cad is aois di?", "Cén aois atá sí?", "Cén aois atá aici?"], "why": "What age: cén aois."}
     ]}
    ]
@@ -363,7 +363,7 @@
      {"x": "Tháinig na haíonna in am, ach bhí an dinnéar déanach.", "en": "The guests came in time, but the dinner was late."},
      {"x": "Beidh ceolchoirm ar siúl ar Lá Fhéile Pádraig.", "en": "There'll be a concert on St Patrick's Day."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Agus tusa</i> is wrong as the answer to a wish: <i>Go mba é duit</i>.<br><i>Tá mé brón</i> is wrong: <i>Tá brón orm</i>.<br><i>Nollaig sona</i> is wrong. Nollaig is feminine: <i>Nollaig shona</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé brón</i> is wrong: <i>Tá brón orm</i>.<br><i>Nollaig sona</i> is wrong. Nollaig is feminine: <i>Nollaig shona</i>."}
    ],
    "rules": [
     "Lá breithe sona duit; Nollaig shona daoibh. Answer: Go mba é duit",
@@ -374,10 +374,10 @@
    ],
    "sets": [
     {"kind": "choose", "title": "What do you say?", "items": [
-     {"q": "Someone says Nollaig shona duit. What do you answer?", "options": ["Agus tusa!", "Go mba é duit!", "Tá fáilte romhat!"], "answer": 1, "why": "The same to you: go mba é duit."},
+     {"q": "Someone says Nollaig shona duit. What do you answer?", "options": ["Slán leat!", "Go mba é duit!", "Tá fáilte romhat!"], "answer": 1, "why": "The same to you: go mba é duit."},
      {"q": "You arrive late.", "options": ["Tá brón orm go bhfuil mé déanach.", "Tá mé brón go bhfuil mé déanach.", "Tá brón orm tá mé déanach."], "answer": 0, "why": "Tá brón orm, then go bhfuil."},
      {"q": "Two friends tell you that they are going to marry.", "options": ["Slán abhaile!", "Codladh sámh!", "Go n-éirí libh!"], "answer": 2, "why": "Good luck to you both: go n-éirí libh."},
-     {"q": "It's getting late.", "options": ["Tá sé ag fáil déanach.", "Tá sé ag éirí déanach.", "Tá sé ag dul déanach."], "answer": 1, "why": "Getting, with an adjective: ag éirí."},
+     {"q": "It's getting late.", "options": ["Tá sé ag éirigh déanach.", "Tá sé ag éirí déanach.", "Tá sé éirí déanach."], "answer": 1, "why": "Getting, with an adjective: ag éirí."},
      {"q": "You wish two people a happy Christmas.", "options": ["Nollaig shona daoibh!", "Nollaig shona duit!", "Nollaig sona daoibh!"], "answer": 0, "why": "Daoibh to several people, and Nollaig is feminine."},
      {"q": "Have you met Áine before?", "options": ["Ar bhuail tú Áine cheana?", "Ar bhuail tú ar Áine cheana?", "Ar bhuail tú le hÁine cheana?"], "answer": 2, "why": "Meet is bualadh le."},
      {"q": "A friend is leaving the party and walking home.", "options": ["Slán abhaile!", "Comhghairdeas!", "Sláinte mhaith!"], "answer": 0, "why": "Safe home: slán abhaile."},
@@ -625,7 +625,7 @@
      {"x": "Ar mhaith leat teacht liom? Glaoigh orm.", "en": "Would you like to come with me? Call me.", "s": "Máire"}
     ],
     [
-     {"x": "Heileo, a Nina, seo Seán ón gcafé.", "en": "Hello, Nina, this is Seán from the café.", "s": "Seán"},
+     {"x": "Heileo, a Nina, seo Seán ón gcaife.", "en": "Hello, Nina, this is Seán from the café.", "s": "Seán"},
      {"x": "Tá mé ag déanamh cáca do chóisir Róisín, agus tá ceist agam.", "en": "I'm making a cake for Róisín's party, and I have a question.", "s": "Seán"},
      {"x": "Dúirt Eoin go mbíonn fiche duine ann, ach dúirt sé sin anuraidh freisin, agus tháinig tríocha.", "en": "Eoin said that there are usually twenty people, but he said that last year too, and thirty came.", "s": "Seán"},
      {"x": "Mar sin déanfaidh mé dhá cheann.", "en": "So I'll make two.", "s": "Seán"},
@@ -753,7 +753,7 @@
     {"label": "Where it is", "type": "regex", "pattern": "\\b(sa|san|i|in|ag)\\b"},
     {"label": "Ask for an answer", "type": "regex", "pattern": "freagair|freagra|glaoigh|abair|scríobh|cuir|an dtiocfaidh|an mbeidh|ar mhaith"}
    ],
-   "model": "A chairde, beidh mo mháthair seasca bliain d'aois ar an gcúigiú lá déag de Shamhain. Ba mhaith liom cuireadh a thabhairt daoibh. Beidh an chóisir sa chafé in aice leis an droichead, Dé Domhnaigh, ag a ceathair a chlog. Beidh cáca agus ceol ann. Glaoigh orm, le do thoil. Ná bígí déanach! Nina"
+   "model": "A chairde, beidh mo mháthair seasca bliain d'aois ar an gcúigiú lá déag de Shamhain. Ba mhaith liom cuireadh a thabhairt daoibh. Beidh an chóisir sa chaife in aice leis an droichead, Dé Domhnaigh, ag a ceathair a chlog. Beidh cáca agus ceol ann. Glaoigh orm, le do thoil. Ná bígí déanach! Nina"
   },
   {
    "id": "a2-08-w2",

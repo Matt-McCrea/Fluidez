@@ -91,7 +91,7 @@
      {"x": "Ba mhaith linn go labhródh an lucht bainistíochta leis na stailceoirí.", "en": "We would like the management to speak to the strikers."},
      {"x": "Tá sé in am dúinn deireadh a chur leis an achrann seo.", "en": "It's time for us to put an end to this strife."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>tar éis bhí mé ann</i> is wrong: <i>tar éis dom a bheith ann</i>.<br><i>tar éis gur imigh sé</i> doesn't mean after he left: <i>tar éis dó imeacht</i>.<br><i>ar an teacht abhaile</i> is wrong: <i>ar theacht abhaile dom</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>tar éis bhí mé ann</i> is wrong: <i>tar éis dom a bheith ann</i>.<br><i>tar éis gur imigh sé</i> is not standard for after he left: <i>tar éis dó imeacht</i>.<br><i>ar an teacht abhaile</i> is wrong: <i>ar theacht abhaile dom</i>."}
    ],
    "rules": [
     "tar éis, le linn + do + person + infinitive: tar éis dom é a léamh",
@@ -102,10 +102,10 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "after I had read the letter", "options": ["tar éis gur léigh mé an litir", "tar éis dom an litir a léamh", "tar éis mé an litir a léamh"], "answer": 1, "why": "Tar éis do, then the infinitive."},
+     {"q": "after I had read the letter", "options": ["tar éis léigh mé an litir", "tar éis dom an litir a léamh", "tar éis dom an litir léamh"], "answer": 1, "why": "Tar éis do, then the infinitive."},
      {"q": "after Seán left", "options": ["tar éis do Sheán imeacht", "tar éis d'imigh Seán", "tar éis Seán ag imeacht"], "answer": 0, "why": "Tar éis do Sheán, then the verbal noun."},
-     {"q": "while the children were at school", "options": ["le linn bhí na páistí ar scoil", "le linn na páistí a bheith ar scoil", "le linn do na páistí a bheith ar scoil"], "answer": 2, "why": "Le linn do, then a bheith."},
-     {"q": "I'd like you to come with me.", "options": ["Ba mhaith liom duit teacht liom.", "Ba mhaith liom go dtiocfá liom.", "Ba mhaith liom tú ag teacht liom."], "answer": 1, "why": "Go with the conditional."},
+     {"q": "while the children were at school", "options": ["le linn bhí na páistí ar scoil", "le linn na páistí ar scoil", "le linn do na páistí a bheith ar scoil"], "answer": 2, "why": "Le linn do, then a bheith."},
+     {"q": "I'd like you to come with me.", "options": ["Ba mhaith liom go dtagann tú liom.", "Ba mhaith liom go dtiocfá liom.", "Ba mhaith liom tú ag teacht liom."], "answer": 1, "why": "Go with the conditional."},
      {"q": "I'd rather you stayed.", "options": ["B'fhearr liom go fhanann tú.", "B'fhearr liom má fhanann tú.", "B'fhearr liom dá bhfanfá."], "answer": 2, "why": "Dá with the conditional."},
      {"q": "We had to leave.", "options": ["B'éigean dúinn imeacht.", "B'éigean linn imeacht.", "B'éigean muid a imeacht."], "answer": 0, "why": "B'éigean goes with do."},
      {"q": "I saw her when I was walking home.", "options": ["Chonaic mé í agus ag siúl abhaile mé.", "Chonaic mé í agus mé ag siúl abhaile.", "Chonaic mé í agus bhí ag siúl abhaile."], "answer": 1, "why": "Agus mé ag siúl, with no verb."},
@@ -254,10 +254,10 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "She asked me to close the door.", "options": ["D'iarr sí mé an doras a dhúnadh.", "D'iarr sí orm an doras a dhúnadh.", "D'iarr sí dom an doras a dhúnadh."], "answer": 1, "why": "To ask someone to: iarr ar."},
-     {"q": "I told her not to do it.", "options": ["Dúirt mé léi gan é a dhéanamh.", "Dúirt mé léi ná déan é.", "Dúirt mé léi é gan a dhéanamh."], "answer": 0, "why": "Gan comes before the whole group."},
+     {"q": "I told her not to do it.", "options": ["Dúirt mé léi gan é a dhéanamh.", "Dúirt mé léi ná déan é.", "Dúirt mé léi gan déan é."], "answer": 0, "why": "Gan comes before the whole group."},
      {"q": "He advised Máire to stop.", "options": ["Mhol sé Máire stad.", "Mhol sé ar Mháire stad.", "Mhol sé do Mháire stad."], "answer": 2, "why": "To advise: mol do."},
      {"q": "They were forced to sell.", "options": ["Cuireadh iallach leo díol.", "Cuireadh iallach orthu díol.", "Cuireadh iallach iad a dhíol."], "answer": 1, "why": "To force: cuir iallach ar."},
-     {"q": "He gave up cigarettes.", "options": ["Thug sé suas na toitíní.", "D'éirigh sé suas na toitíní.", "D'éirigh sé as na toitíní."], "answer": 2, "why": "To give up: éirigh as."},
+     {"q": "He gave up cigarettes.", "options": ["D'éirigh sé de na toitíní.", "D'éirigh sé suas na toitíní.", "D'éirigh sé as na toitíní."], "answer": 2, "why": "To give up: éirigh as."},
      {"q": "I forgot to ring.", "options": ["Rinne mé dearmad glaoch.", "Rinne mé dearmad chun glaoch.", "Rinne mé dearmad ag glaoch."], "answer": 0, "why": "Déan dearmad and the infinitive, with no chun."},
      {"q": "Let me speak.", "options": ["Lig mé labhairt.", "Lig dom labhairt.", "Lig dom ag labhairt."], "answer": 1, "why": "To let: lig do."},
      {"q": "Your friend is about to sign. You think that's a mistake. What do you say?", "options": ["Iarraim thú gan síniú.", "Iarraim ort ná sínigh.", "Iarraim ort gan síniú."], "answer": 2, "why": "Iarr ar, then gan."},
@@ -424,7 +424,7 @@
     {"kind": "fix", "title": "A union notice to correct", "help": "One mistake in each line.", "items": [
      {"bad": "Tar éis labhraíomar leis an lucht bainistíochta inné, bhí cruinniú againn.", "x": "Tar éis dúinn labhairt leis an lucht bainistíochta inné, bhí cruinniú againn.", "alts": ["Tar éis labhairt leis an lucht bainistíochta inné, bhí cruinniú againn."], "en": "After we had spoken to the management yesterday, we had a meeting.", "why": "No verb form after tar éis: do and the verbal noun."},
      {"bad": "D'iarramar na baill teacht le chéile go luath.", "x": "D'iarramar ar na baill teacht le chéile go luath.", "alts": ["D'iarr muid ar na baill teacht le chéile go luath."], "en": "We asked the members to come together soon.", "why": "Iarr ar."},
-     {"bad": "Dúramar leo aon fhoirm gan a shíniú.", "x": "Dúramar leo gan aon fhoirm a shíniú.", "alts": ["Dúirt muid leo gan aon fhoirm a shíniú."], "en": "We told them not to sign any form.", "why": "Gan comes before the object."},
+     {"bad": "Dúramar leo gan aon fhoirm shíniú.", "x": "Dúramar leo gan aon fhoirm a shíniú.", "alts": ["Dúirt muid leo gan aon fhoirm a shíniú."], "en": "We told them not to sign any form.", "why": "Gan, the object, then a and the verbal noun."},
      {"bad": "Is gá do gach ball aighneacht scríobh roimh an Aoine.", "x": "Is gá do gach ball aighneacht a scríobh roimh an Aoine.", "en": "Every member has to write a submission before Friday.", "why": "After an object, a comes before the verbal noun."},
      {"bad": "Beidh an cruinniú i halla na scoile an bhaile.", "x": "Beidh an cruinniú i halla scoil an bhaile.", "en": "The meeting will be in the hall of the town's school.", "why": "Only the last noun of a chain has an and the genitive."},
      {"bad": "Tiocfaidh an t-idirghabhálaí chun an scéil a phlé linn.", "x": "Tiocfaidh an t-idirghabhálaí chun an scéal a phlé linn.", "en": "The mediator will come to discuss the matter with us.", "why": "No genitive before a + verbal noun."},
@@ -439,7 +439,7 @@
      {"bad": "Tháinig sí chun an leabhair a fháil ar ais.", "x": "Tháinig sí chun an leabhar a fháil ar ais.", "en": "She came to get the book back.", "why": "No genitive before a + verbal noun."},
      {"bad": "A pháistí, suigh síos!", "x": "A pháistí, suígí síos!", "en": "Children, sit down!", "why": "More than one person: suígí."},
      {"bad": "Tá trí litir a scríobh agam.", "x": "Tá trí litir le scríobh agam.", "en": "I have three letters to write.", "why": "To be done: le + verbal noun."},
-     {"bad": "Dúirt an múinteoir linn ná bígí ag caint.", "x": "Dúirt an múinteoir linn gan a bheith ag caint.", "alts": ["Dúirt an múinteoir linn gan bheith ag caint."], "en": "The teacher told us not to be talking.", "why": "A reported ná is gan."},
+     {"bad": "Dúirt an múinteoir linn ná bígí ag caint.", "x": "Dúirt an múinteoir linn gan bheith ag caint.", "alts": ["Dúirt an múinteoir linn gan a bheith ag caint."], "en": "The teacher told us not to be talking.", "why": "A reported ná is gan."},
      {"bad": "Dá thiocfadh sé, bheimis sásta.", "x": "Dá dtiocfadh sé, bheimis sásta.", "alts": ["Dá dtiocfadh sé, bheadh muid sásta."], "en": "If he came, we would be happy.", "why": "Dá puts urú on the verb."},
      {"bad": "Rachaidh mé ann ar choinníoll tiocfaidh tusa freisin.", "x": "Rachaidh mé ann ar choinníoll go dtiocfaidh tusa freisin.", "en": "I'll go on condition that you come too.", "why": "Ar choinníoll takes go."},
      {"bad": "Is maith liom ag éisteacht leis an raidió.", "x": "Is maith liom éisteacht leis an raidió.", "alts": ["Is maith liom a bheith ag éisteacht leis an raidió.", "Is maith liom bheith ag éisteacht leis an raidió."], "en": "I like listening to the radio.", "why": "No ag right after is maith liom."},
@@ -453,7 +453,7 @@
       {"label": "Not to do something: gan", "type": "regex", "pattern": "\\sgan\\s"},
       {"label": "After or while: tar éis, le linn", "type": "regex", "pattern": "tar éis|le linn|i ndiaidh"},
       {"label": "How it ended", "type": "regex", "pattern": "comhréiteach|chomhréiteach|réiteach|sa deireadh|faoi dheireadh|glacadh|ghlac|d'aontaigh|d'aontaíomar|d'éirigh|theip|socra"}
-     ], "model": "Anuraidh bhí aighneas sa chlub peile againn. D'iarr na cailíní ar an gcoiste an pháirc mhór a thabhairt dóibh gach Máirt. Dúradh leo gan a bheith ag gearán. Tar éis dóibh litir a scríobh chuig an bpáipéar, d'athraigh an coiste a dhearcadh. Mhol an cathaoirleach do na buachaillí imirt Dé Céadaoin. Sa deireadh tháinig gach duine ar chomhréiteach."}
+     ], "model": "Anuraidh bhí aighneas sa chlub peile againn. D'iarr na cailíní ar an gcoiste an pháirc mhór a thabhairt dóibh gach Máirt. Dúradh leo gan bheith ag gearán. Tar éis dóibh litir a scríobh chuig an bpáipéar, d'athraigh an coiste a dhearcadh. Mhol an cathaoirleach do na buachaillí imirt Dé Céadaoin. Sa deireadh tháinig gach duine ar chomhréiteach."}
     ]}
    ]
   }
@@ -549,7 +549,7 @@
      {"x": "Nuair a dúnadh an mhonarcha éisc i nGaillimh anuraidh, sheas na hoibrithe le chéile, agus fuair siad cúig seachtaine.", "en": "When the fish factory in Galway was closed last year, the workers stood together, and they got five weeks."},
      {"x": "Deir an chuideachta go bhfuil obair le fáil i Ros an Mhíl.", "en": "The company says that there is work to be had in Ros an Mhíl."},
      {"x": "Ní deir siad go bhfuil an áit sin ochtó ciliméadar uainn, agus nach bhfuil bus ann in am don chéad seal.", "en": "They don't say that that place is eighty kilometres from us, and that there is no bus in time for the first shift."},
-     {"x": "Ná géillimis. Beidh cruinniú i halla an phobail ar a seacht amárach.", "en": "Let's not give in. There will be a meeting in the community hall at seven tomorrow."}
+     {"x": "Ná géillimis. Beidh cruinniú i halla an phobail ag a seacht amárach.", "en": "Let's not give in. There will be a meeting in the community hall at seven tomorrow."}
     ],
     [
      {"x": "Fuair gach oibrí an litir seo sa phost an lá céanna.", "en": "Every worker got this letter in the post the same day."},
@@ -807,9 +807,9 @@
   }
  ],
  "test": [
-  {"kind": "choose", "q": "after she had finished the work", "options": ["tar éis di an obair a chríochnú", "tar éis gur chríochnaigh sí an obair", "tar éis sí an obair a chríochnú"], "answer": 0, "why": "Tar éis do, then the infinitive.", "lesson": "b2-10-l1"},
-  {"kind": "choose", "q": "while I was in Galway", "options": ["le linn bhí mé i nGaillimh", "le linn mé a bheith i nGaillimh", "le linn dom a bheith i nGaillimh"], "answer": 2, "why": "Le linn dom a bheith.", "lesson": "b2-10-l1"},
-  {"kind": "choose", "q": "I'd like them to stay.", "options": ["Ba mhaith liom iad ag fanacht.", "Ba mhaith liom go bhfanfaidís.", "Ba mhaith liom dóibh fanacht."], "answer": 1, "why": "Go with the conditional.", "lesson": "b2-10-l1"},
+  {"kind": "choose", "q": "after she had finished the work", "options": ["tar éis di an obair a chríochnú", "tar éis chríochnaigh sí an obair", "tar éis di an obair chríochnú"], "answer": 0, "why": "Tar éis do, then the infinitive.", "lesson": "b2-10-l1"},
+  {"kind": "choose", "q": "while I was in Galway", "options": ["le linn bhí mé i nGaillimh", "le linn mé i nGaillimh", "le linn dom a bheith i nGaillimh"], "answer": 2, "why": "Le linn dom a bheith.", "lesson": "b2-10-l1"},
+  {"kind": "choose", "q": "I'd like them to stay.", "options": ["Ba mhaith liom iad ag fanacht.", "Ba mhaith liom go bhfanfaidís.", "Ba mhaith liom go bhfanann siad."], "answer": 1, "why": "Go with the conditional.", "lesson": "b2-10-l1"},
   {"kind": "choose", "q": "You want Seán to wait for you. What do you say to Máire?", "options": ["Iarr ar Sheán fanacht liom.", "Iarr Seán chun fanacht liom.", "Iarr do Sheán fanacht liom."], "answer": 0, "why": "Iarr ar.", "lesson": "b2-10-l2"},
   {"kind": "choose", "q": "They told us not to come in.", "options": ["Dúirt siad linn ná teacht isteach.", "Dúirt siad linn gan teacht isteach.", "Dúirt siad linn teacht gan isteach."], "answer": 1, "why": "A reported ná is gan.", "lesson": "b2-10-l2"},
   {"kind": "choose", "q": "He was made to resign.", "options": ["Tugadh é éirí as.", "Tugadh dó éirí as.", "Tugadh air éirí as."], "answer": 2, "why": "To make someone do: tabhair ar.", "lesson": "b2-10-l2"},

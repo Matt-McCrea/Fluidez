@@ -256,7 +256,7 @@
      {"x": "Dúirt siad paidir i gcuimhne ar an bPápa.", "en": "They said a prayer in memory of the Pope."},
      {"x": "Tá pictiúr d'aingeal ar chlúdach an Bhíobla.", "en": "There is a picture of an angel on the cover of the Bible."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Is é Seán mo ainm</i> is wrong: <i>Seán is ainm dom</i>.<br><i>Tá Eoin an duine is óige</i> is wrong. Which one it is takes is: <i>Is é Eoin is óige</i>.<br><i>Labhair mé le Uasal Ó Dúill</i> is wrong: <i>Labhair mé leis an Uasal Ó Dúill</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>mo ainm</i> is wrong: <i>m'ainm</i>. Say <i>Seán is ainm dom</i>.<br><i>Tá Eoin an duine is óige</i> is wrong. Which one it is takes is: <i>Is é Eoin is óige</i>.<br><i>Labhair mé le Uasal Ó Dúill</i> is wrong: <i>Labhair mé leis an Uasal Ó Dúill</i>."}
    ],
    "rules": [
     "Calling: a + séimhiú; men's broad ends become slender: a Sheáin, a Mháire",
@@ -273,7 +273,7 @@
      {"q": "You begin a speech to a hall full of people.", "options": ["A dhaoine uaisle,", "A daoine uaisle,", "A dhaoine uasal,"], "answer": 0, "why": "Séimhiú on daoine, and uasal in the plural: uaisle."},
      {"q": "I spoke to Mr Ó Dúill.", "options": ["Labhair mé le Uasal Ó Dúill.", "Labhair mé leis an tUasal Ó Dúill.", "Labhair mé leis an Uasal Ó Dúill."], "answer": 2, "why": "After a preposition + an a vowel doesn't change."},
      {"q": "Dr Ní Bhriain is in the office.", "options": ["Tá Dochtúir Ní Bhriain san oifig.", "Tá an Dochtúir Ní Bhriain san oifig.", "Tá an Dochtúir Uí Bhriain san oifig."], "answer": 1, "why": "A title needs an, and Ní is a woman's own surname."},
-     {"q": "Eoin is the youngest.", "options": ["Tá Eoin an duine is óige.", "Is Eoin is óige.", "Is é Eoin is óige."], "answer": 2, "why": "Is, then é for a man, then the name."},
+     {"q": "Eoin is the youngest.", "options": ["Tá Eoin an duine is óige.", "Is í Eoin is óige.", "Is é Eoin is óige."], "answer": 2, "why": "Is, then é for a man, then the name."},
      {"q": "Someone asks: An í Bríd is sine? She is. What do you answer?", "options": ["Tá.", "Is í.", "Is ea."], "answer": 1, "why": "The answer to an í is is í."},
      {"q": "Someone asks your name. It's Seán.", "options": ["Seán is ainm dom.", "Is é Seán mo ainm.", "Tá mo ainm Seán."], "answer": 0, "why": "The name, then is ainm dom."}
     ]},
@@ -464,7 +464,7 @@
      {"bad": "A Tomás, a chara, conas atá tú?", "x": "A Thomáis, a chara, conas atá tú?", "en": "Dear Tomás, how are you?", "why": "Séimhiú, and the end becomes slender."},
      {"bad": "Bhí mé ag caint le Dochtúir Ó Sé.", "x": "Bhí mé ag caint leis an Dochtúir Ó Sé.", "en": "I was talking to Dr Ó Sé.", "why": "A title needs an."},
      {"bad": "Is mé as Baile Átha Cliath.", "x": "Is as Baile Átha Cliath mé.", "alts": ["Is as Baile Átha Cliath mise.", "As Baile Átha Cliath mé."], "en": "I am from Dublin.", "why": "Is as, the place, then mé."},
-     {"bad": "Scríobh mé ríomhphost do Mháire inné.", "x": "Scríobh mé ríomhphost chuig Máire inné.", "en": "I wrote an e-mail to Máire yesterday.", "why": "To write to: scríobh chuig."},
+     {"bad": "Scríobh mé ríomhphost chuig Mháire inné.", "x": "Scríobh mé ríomhphost chuig Máire inné.", "en": "I wrote an e-mail to Máire yesterday.", "why": "To write to: scríobh chuig, with no séimhiú."},
      {"bad": "Tá Síle dochtúir in ospidéal mór.", "x": "Tá Síle ina dochtúir in ospidéal mór.", "alts": ["Is dochtúir í Síle in ospidéal mór.", "Is dochtúir Síle in ospidéal mór."], "en": "Síle is a doctor in a big hospital.", "why": "With tá a job needs ina."},
      {"bad": "Rugadh Eoin ar an ceathair de Mhárta.", "x": "Rugadh Eoin ar an gceathrú lá de Mhárta.", "alts": ["Rugadh Eoin ar an gceathrú de Mhárta.", "Rugadh Eoin ar an cheathrú lá de Mhárta.", "Rugadh Eoin ar an cheathrú de Mhárta."], "en": "Eoin was born on the fourth of March.", "why": "Dates take ceathrú, not ceathair."},
      {"bad": "Tá an oifig i lár an cathrach.", "x": "Tá an oifig i lár na cathrach.", "en": "The office is in the middle of the city.", "why": "Cathair is feminine: na cathrach."},
@@ -582,7 +582,7 @@
      {"x": "Pádraig Ó hEidhin an t-ainm a bhí ar mo sheanathair.", "en": "Pádraig Ó hEidhin was my grandfather's name."},
      {"x": "Rugadh i bparóiste Bhaile an Chuain é ar an dara lá d'Aibreán, sa bhliain 1901.", "en": "He was born in the parish of Baile an Chuain on the second of April, in the year 1901."},
      {"x": "Ba shiúinéir é a athair, Séamas Ó hEidhin, agus bhí siopa beag ag a mháthair ar bhruach na habhann.", "en": "His father, Séamas Ó hEidhin, was a carpenter, and his mother had a small shop on the river bank."},
-     {"x": "Síle Ní Bhriain an t-ainm a bhí uirthi, agus b'as Contae an Chláir í.", "en": "Her name was Síle Ní Bhriain, and she was from County Clare."},
+     {"x": "Síle Ní Bhriain an t-ainm a bhí uirthi, agus ba as Contae an Chláir í.", "en": "Her name was Síle Ní Bhriain, and she was from County Clare."},
      {"x": "D'fhág mo sheanathair an baile nuair a bhí sé naoi mbliana déag d'aois, agus níor fhill sé riamh.", "en": "My grandfather left home when he was nineteen, and he never came back."},
      {"x": "Phós sé bean as Contae Chiarraí anseo i mBostún, agus bhí seisear mac acu.", "en": "He married a woman from County Kerry here in Boston, and they had six sons."}
     ],
@@ -612,7 +612,7 @@
     {"x": "Bostún", "en": "Boston"},
     {"x": "paróiste", "en": "parish"},
     {"x": "siúinéir", "en": "carpenter, joiner"},
-    {"x": "b'as ... í", "en": "she was from ..."},
+    {"x": "ba as ... í", "en": "she was from ..."},
     {"x": "an dreoilín", "en": "the wren"},
     {"x": "grianghraf", "en": "photograph"},
     {"x": "beo", "en": "alive"}

@@ -414,7 +414,7 @@
      {"q": "as soon as possible", "options": ["chomh luath agus is féidir", "chomh luath le féidir", "chomh luath go féidir"], "answer": 0, "why": "Agus is féidir."},
      {"q": "She asked who that was.", "options": ["D'fhiafraigh sí cé bhí sé sin.", "D'fhiafraigh sí gur cé hé sin.", "D'fhiafraigh sí cérbh é sin."], "answer": 2, "why": "Who was: cérbh é."},
      {"q": "I don't know if she's a Hindu.", "options": ["Níl a fhios agam an Hiondúch í.", "Níl a fhios agam más Hiondúch í.", "Níl a fhios agam gur Hiondúch í."], "answer": 0, "why": "If after know is the question word: an."},
-     {"q": "I hope you don't mind.", "options": ["Tá súil agam ní miste leat.", "Tá súil agam nach miste leat.", "Tá súil agam nár mhiste leat é."], "answer": 1, "why": "That not, present: nach."},
+     {"q": "I hope you don't mind.", "options": ["Tá súil agam ní miste leat.", "Tá súil agam nach miste leat.", "Tá súil agam nach mhiste leat."], "answer": 1, "why": "That not, present: nach."},
      {"q": "Since it's late, we'll go home.", "options": ["Ós rud é go bhfuil sé déanach, rachaimid abhaile.", "Ós tá sé déanach, rachaimid abhaile.", "Ós go bhfuil sé déanach, rachaimid abhaile."], "answer": 0, "why": "Before tá: ós rud é go bhfuil."},
      {"q": "Although it was a poor place, they stayed.", "options": ["Cé gur bocht an áit í, d'fhan siad.", "Cé go bhocht an áit í, d'fhan siad.", "Cé gur bhocht an áit í, d'fhan siad."], "answer": 2, "why": "Past gur puts séimhiú."},
      {"q": "I thought they didn't care.", "options": ["Shíl mé gur cuma leo é a bhí.", "Shíl mé gur chuma leo.", "Shíl mé go raibh chuma leo."], "answer": 1, "why": "Is cuma leo, past: gur chuma leo."}
@@ -713,7 +713,7 @@
      {"x": "Nuair a bhí sé ina naíonán, d'aistrigh an teaghlach go teach nua dhá shráid ón gcé.", "en": "When he was an infant, the family moved to a new house two streets from the pier."}
     ],
     [
-     {"x": "Cailleadh Séamas Mac Aodha oíche gála, agus gan a mhac óg ach deich mbliana d'aois.", "en": "Séamas Mac Aodha was lost on the night of a gale, when his young son was only ten."},
+     {"x": "Cailleadh Séamas Mac Aodha oíche ghála, agus gan a mhac óg ach deich mbliana d'aois.", "en": "Séamas Mac Aodha was lost on the night of a gale, when his young son was only ten."},
      {"x": "Chaith Ciarán an dá bhliain ina dhiaidh sin lena uncail.", "en": "Ciarán spent the next two years with his uncle."},
      {"x": "Théadh sé amach sa bhád go luath ar maidin, agus ritheadh sé ar scoil ina dhiaidh sin agus boladh an éisc air.", "en": "He used to go out in the boat early in the morning, and afterwards he used to run to school smelling of fish."},
      {"x": "Níorbh é an scoláire ab fhearr é, ach ba é an t-aon duine a d'fhiafraíodh díom cén fáth.", "en": "He wasn't the best pupil, but he was the only one who used to ask me why.", "s": "Tadhg"},
@@ -742,7 +742,7 @@
    ],
    "gloss": [
     {"x": "aithníonn", "en": "recognises"},
-    {"x": "oíche gála", "en": "the night of a gale"},
+    {"x": "oíche ghála", "en": "the night of a gale"},
     {"x": "á ndearadh", "en": "designing them"},
     {"x": "Glaschú", "en": "Glasgow"},
     {"x": "lá comórtha", "en": "anniversary (of a death)"},

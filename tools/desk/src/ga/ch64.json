@@ -162,7 +162,7 @@
      {"en": "The doctor was sent for.", "x": "Cuireadh fios ar an dochtúir.", "why": "To send for: cuir fios ar."},
      {"en": "The evidence was listened to.", "x": "Éisteadh leis an bhfianaise.", "why": "Éist goes with le."},
      {"en": "A long sentence is expected.", "x": "Táthar ag súil le pianbhreith fhada.", "why": "Táthar is the autonomous of tá."},
-     {"en": "She was set free on parole.", "x": "Ligeadh saor ar parúl í.", "why": "The pronoun goes to the end: í."},
+     {"en": "She was set free on parole.", "x": "Ligeadh saor ar parúl í.", "alts": ["Ligeadh saor í ar parúl."], "why": "She is the object: í, usually at the end."},
      {"en": "The prosecutor was not believed.", "x": "Níor creideadh an t-ionchúisitheoir.", "why": "No séimhiú after níor in the autonomous."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
@@ -238,7 +238,7 @@
      ["goid ó", "Goideadh mo sparán uaim.", "My purse was stolen from me."],
      ["ionsaí ar", "Rinneadh ionsaí ar an ngarda.", "The guard was attacked."],
      ["cúisigh i", "Cúisíodh í i mbrionnú.", "She was charged with forgery."],
-     ["cuir i leith", "Cuireadh breab ina leith.", "He was accused of a bribe."],
+     ["cuir i leith", "Cuireadh breabaireacht ina leith.", "He was accused of bribery."],
      ["gearr ar", "Gearradh fíneáil ar Dhara.", "Dara was fined."],
      ["éalaigh ó", "D'éalaigh sé ó na gardaí.", "He escaped from the guards."],
      ["finné ar", "Bhí sí ina finné ar an ionsaí.", "She was a witness to the attack."],
@@ -248,7 +248,7 @@
     {"t": "h", "text": "The people"},
     {"t": "list", "items": [
      "<i>an té a maraíodh</i>: the person who was killed",
-     "<i>fear a bhfuil amhras air</i>: a man who is under suspicion",
+     "<i>fear a bhfuil amhras faoi</i>: a man who is under suspicion",
      "<i>an té ar goideadh a charr</i>: the person whose car was stolen",
      "<i>an cúisí</i>: the accused"
     ]},
@@ -301,7 +301,7 @@
      {"q": "It is alleged that he took a bribe.", "options": ["Líomhnaítear gur ghlac sé breab.", "Líomhnaítear a ghlac sé breab.", "Líomhnaítear go ghlac sé breab."], "answer": 0, "why": "Reported past: gur, with séimhiú on the ordinary verb."},
      {"q": "<i>Ní fios cé a rinne an t-ionsaí.</i> What do the guards know?", "options": ["who did it", "that nobody did it", "not who did it"], "answer": 2, "why": "Ní fios: it is not known."},
      {"q": "He was asked whether he was there.", "options": ["Fiafraíodh de an raibh sé ann.", "Fiafraíodh dó má bhí sé ann.", "Fiafraíodh air go raibh sé ann."], "answer": 0, "why": "Fiafraigh de, and whether is an."},
-     {"q": "a man who is under suspicion", "options": ["fear atá amhras air", "fear a bhfuil amhras air", "fear a amhras air"], "answer": 1, "why": "On him: the indirect relative, a bhfuil."}
+     {"q": "a man who is under suspicion", "options": ["fear atá amhras faoi", "fear a bhfuil amhras faoi", "fear a amhras faoi"], "answer": 1, "why": "About him: the indirect relative, a bhfuil."}
     ]},
     {"kind": "gap", "title": "The small word", "help": "One word in each gap.", "items": [
      {"q": "Goideadh an t-airgead ___ sheanbhean.", "x": "ó", "en": "The money was stolen from an old woman.", "why": "Goid goes with ó."},
@@ -367,7 +367,7 @@
     {"t": "list", "items": [
      "<i>fadhb na ndrugaí</i>: the drug problem",
      "<i>fadhb an óil</i>: the drink problem",
-     "<i>an ghéarchéim tithíochta</i>: the housing crisis",
+     "<i>an ghéarchéim thithíochta</i>: the housing crisis",
      "<i>easpa dídine</i>: homelessness",
      "<i>tiomáint ar meisce</i>: drunk driving",
      "<i>sábháilteacht ar bhóithre</i>: road safety",
@@ -426,7 +426,7 @@
      {"x": "Ní déirc atá uathu, ach obair agus dídean.", "en": "It isn't charity they want, but work and shelter."},
      {"x": "Dá mbeadh níos lú bochtanais ann, bheadh níos lú foréigin ann.", "en": "If there were less poverty, there would be less violence."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>fadhb de dhrugaí</i> is wrong: <i>fadhb na ndrugaí</i>.<br><i>Tá daoine gan dídean ceathrar</i> is wrong: <i>Tá ceathrar gan dídean</i>.<br><i>ag tiomáint meisce</i> is wrong: <i>ag tiomáint ar meisce</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>fadhb de dhrugaí</i> is wrong: <i>fadhb na ndrugaí</i>.<br><i>ag tiomáint meisce</i> is wrong: <i>ag tiomáint ar meisce</i>."}
    ],
    "rules": [
     "fadhb na ndrugaí, easpa dídine: name a problem with the genitive",
@@ -440,7 +440,7 @@
      {"q": "drunk driving", "options": ["tiomáint ar meisce", "tiomáint meisce", "tiomáint faoi mheisce"], "answer": 0, "why": "Drunk is ar meisce."},
      {"q": "Four people are homeless.", "options": ["Tá ceithre daoine gan dídean.", "Tá daoine gan dídean ceathrar.", "Tá ceathrar gan dídean."], "answer": 2, "why": "Counting people: ceathrar."},
      {"q": "Poverty is the cause of it.", "options": ["Tá an bochtanas cúis leis.", "Is é an bochtanas is cúis leis.", "Is é an bochtanas atá cúis leis."], "answer": 1, "why": "Cúis is a noun, so the copula: is cúis leis."},
-     {"q": "She says: <i>Is orthu féin atá an milleán.</i> Whom does she blame?", "options": ["the same people it happened to", "nobody", "herself"], "answer": 0, "why": "Orthu féin: on themselves."},
+     {"q": "She says: <i>Is orthu féin atá an milleán.</i> Who does she blame?", "options": ["the same people it happened to", "nobody", "herself"], "answer": 0, "why": "Orthu féin: on themselves."},
      {"q": "If they were trained, they would get work.", "options": ["Má chuirfí oiliúint orthu, gheobhaidís obair.", "Dá chuirfí oiliúint orthu, gheobhaidís obair.", "Dá gcuirfí oiliúint orthu, gheobhaidís obair."], "answer": 2, "why": "Dá, with urú and the conditional."},
      {"q": "You think prison alone won't solve it. What do you say?", "options": ["Is leor príosún.", "Ní leor príosún.", "Ní mór príosún."], "answer": 1, "why": "Ní leor: is not enough. Ní mór is must."},
      {"q": "crime among the young", "options": ["coiriúlacht i measc na hóige", "coiriúlacht i measc an óige", "coiriúlacht idir na hóige"], "answer": 0, "why": "I measc takes the genitive: na hóige."},
@@ -467,14 +467,14 @@
      {"en": "Prevention is better than punishment.", "x": "Is fearr cosc ná pionós.", "why": "Better than: is fearr ... ná."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "The housing crisis isn't one person's fault.", "x": "Níl an locht ar dhuine amháin faoin ngéarchéim tithíochta.", "alts": ["Níl an milleán ar dhuine amháin faoin ngéarchéim tithíochta.", "Ní ar dhuine amháin atá an locht faoin ngéarchéim tithíochta.", "Níl an locht ar dhuine amháin faoin ghéarchéim tithíochta.", "Níl an locht faoin ngéarchéim tithíochta ar dhuine amháin."], "why": "Fault is on a person: ar dhuine amháin."},
+     {"en": "The housing crisis isn't one person's fault.", "x": "Níl an locht ar dhuine amháin faoin ngéarchéim thithíochta.", "alts": ["Níl an milleán ar dhuine amháin faoin ngéarchéim thithíochta.", "Ní ar dhuine amháin atá an locht faoin ngéarchéim thithíochta.", "Níl an locht ar dhuine amháin faoin ghéarchéim tithíochta.", "Níl an locht faoin ngéarchéim thithíochta ar dhuine amháin.", "Níl an locht ar dhuine amháin faoin ngéarchéim tithíochta."], "why": "Fault is on a person: ar dhuine amháin."},
      {"en": "I feel sorry for homeless people.", "x": "Tá trua agam do dhaoine gan dídean.", "alts": ["Tá trua agam do dhaoine atá gan dídean.", "Is trua liom daoine gan dídean."], "why": "Trua goes with do, and homeless is gan dídean."},
      {"en": "He was driving drunk, and he wasn't wearing a seat belt.", "x": "Bhí sé ag tiomáint ar meisce, agus ní raibh crios sábhála air.", "alts": ["Bhí sé ag tiomáint ar meisce agus ní raibh crios sábhála air.", "Bhí sé ag tiomáint agus é ar meisce, agus ní raibh crios sábhála air.", "Bhí sé ag tiomáint ar meisce, agus ní raibh a chrios sábhála air."], "why": "Drunk is ar meisce, and what you wear is on you."},
      {"en": "More people should be trained.", "x": "Ba cheart oiliúint a chur ar níos mó daoine.", "alts": ["Ba chóir oiliúint a chur ar níos mó daoine.", "Ba cheart níos mó daoine a oiliúint.", "Ba chóir níos mó daoine a oiliúint."], "why": "To train: oiliúint a chur ar."},
      {"en": "If there were less drink, there would be less violence.", "x": "Dá mbeadh níos lú óil ann, bheadh níos lú foréigin ann.", "alts": ["Bheadh níos lú foréigin ann dá mbeadh níos lú óil ann."], "why": "Dá and the conditional, and the genitive after níos lú."},
      {"en": "Bribery is the cause of the problem.", "x": "Is í an bhreabaireacht is cúis leis an bhfadhb.", "alts": ["Is í an bhreabaireacht is cúis leis an fhadhb.", "Is í an bhreabaireacht cúis na faidhbe.", "Is í an bhreabaireacht is cúis don fhadhb."], "why": "Acht is feminine: is í, and cúis goes with le."},
      {"en": "The addicts were left without shelter.", "x": "Fágadh na handúiligh gan dídean.", "alts": ["Fágadh gan dídean na handúiligh."], "why": "Past autonomous: fágadh. Na puts h on a vowel."},
-     {"en": "It's the same story in every town.", "x": "Tá an scéal céanna i ngach baile.", "alts": ["Is é an scéal céanna é i ngach baile.", "Is é an scéal céanna i ngach baile é.", "Is amhlaidh an scéal i ngach baile."], "why": "The same: céanna after the noun."}
+     {"en": "It's the same story in every town.", "x": "Tá an scéal céanna i ngach baile.", "alts": ["Is é an scéal céanna é i ngach baile.", "Is é an scéal céanna i ngach baile é.", "Is amhlaidh atá an scéal i ngach baile."], "why": "The same: céanna after the noun."}
     ]},
     {"kind": "fix", "title": "Edit the court report", "help": "One mistake in each line.", "items": [
      {"bad": "Thugadh fear fiche bliain d'aois os comhair na cúirte i nGaillimh inné.", "x": "Tugadh fear fiche bliain d'aois os comhair na cúirte i nGaillimh inné.", "en": "A man of twenty was brought before the court in Galway yesterday.", "why": "No séimhiú on the past autonomous."},
@@ -483,7 +483,7 @@
      {"bad": "Dúirt garda gur chuireadh fios ar dhochtúir.", "x": "Dúirt garda gur cuireadh fios ar dhochtúir.", "en": "A guard said that a doctor was sent for.", "why": "No séimhiú on the past autonomous after gur."},
      {"bad": "Cheistíodh triúr finnéithe sa chúirt.", "x": "Ceistíodh triúr finnéithe sa chúirt.", "en": "Three witnesses were questioned in court.", "why": "No séimhiú on the past autonomous."},
      {"bad": "Bhí cailín ar rothar in aice leis, ach níor gortaíodh sí.", "x": "Bhí cailín ar rothar in aice leis, ach níor gortaíodh í.", "en": "There was a girl on a bicycle beside him, but she was not hurt.", "why": "She is the object: í."},
-     {"bad": "Phléadáil an cuisí ciontach.", "x": "Phléadáil an cúisí ciontach.", "en": "The accused pleaded guilty.", "why": "Cúisí has a fada on u and i."},
+     {"bad": "Phléadáil an cuisí ciontach.", "x": "Phléadáil an cúisí ciontach.", "en": "The accused pleaded guilty.", "why": "Cúisí has a fada on the u too."},
      {"bad": "Dúradh nach raibh sé i príosún riamh.", "x": "Dúradh nach raibh sé i bpríosún riamh.", "en": "It was said that he had never been in prison.", "why": "I puts urú on príosún."},
      {"bad": "Labhair an breitheamh faoi fhadhb an ól.", "x": "Labhair an breitheamh faoi fhadhb an óil.", "en": "The judge spoke about the drink problem.", "why": "Genitive: an óil."},
      {"bad": "Gearradh fíneáil míle euro dó.", "x": "Gearradh fíneáil míle euro air.", "en": "He was fined a thousand euro.", "why": "Gearr goes with ar: air."},
@@ -502,7 +502,7 @@
     [
      {"x": "Oíche Luain péinteáladh focal amháin ar fhuinneog na cuideachta, i litreacha dearga a bhí chomh hard le fear: DÍOLTA.", "en": "On Monday night one word was painted on the company's window, in red letters as tall as a man: SOLD."},
      {"x": "An oíche ina dhiaidh sin briseadh an fhuinneog, agus lasadh tine taobh thiar di.", "en": "The night after that the window was broken, and a fire was lit behind it."},
-     {"x": "Chonacthas an deatach ón gcafé, cuireadh fios ar an mbriogáid dóiteáin, agus bhí an tine múchta roimh a ceathair.", "en": "The smoke was seen from the café, the fire brigade was sent for, and the fire was out before four."},
+     {"x": "Chonacthas an deatach ón gcaife, cuireadh fios ar an mbriogáid dóiteáin, agus bhí an tine múchta roimh a ceathair.", "en": "The smoke was seen from the café, the fire brigade was sent for, and the fire was out before four."},
      {"x": "Níor gortaíodh aon duine.", "en": "Nobody was hurt."},
      {"x": "Fuarthas canna péinte sa chuan ar lag trá.", "en": "A can of paint was found in the harbour at low tide."}
     ],
@@ -516,7 +516,7 @@
      {"x": "Gabhadh fear óg. Tá sé á cheistiú. Ní dúradh fós cén fáth a ndearnadh é. Tabharfar os comhair na cúirte ar an Luan é.", "en": "A young man was arrested. He is being questioned. It was not yet said why it was done. He will be brought before the court on Monday.", "s": "Nina"}
     ],
     [
-     {"x": "Bhí Micheál agus triúr iascairí ina seasamh taobh amuigh den chafé nuair a tháinig sí amach.", "en": "Micheál and three fishermen were standing outside the café when she came out."},
+     {"x": "Bhí Micheál agus triúr iascairí ina seasamh taobh amuigh den chaife nuair a tháinig sí amach.", "en": "Micheál and three fishermen were standing outside the café when she came out."},
      {"x": "Fear óg, an ea? Mise a mhúin dó conas eangach a dheisiú, agus níl ainm air anois.", "en": "A young man, is it? It was I who taught him how to mend a net, and now he has no name.", "s": "Micheál"},
      {"x": "Níl cead agam é a ainmniú go fóill, a Mhichíl.", "en": "I'm not allowed to name him yet, Micheál.", "s": "Nina"},
      {"x": "Cheapamar go raibh tú ar ár dtaobh.", "en": "We thought you were on our side.", "s": "Micheál"},
@@ -717,7 +717,7 @@
    "paras": [
     [
      {"x": "Seo í an nuacht ar Raidió an Chuain.", "en": "This is the news on Raidió an Chuain.", "s": "Fionnuala"},
-     {"x": "Gabhadh beirt fhear tar éis robála in oifig an phoist sa Chlochán ar maidin inné.", "en": "Two men were arrested after a robbery in the post office in Clifden yesterday morning.", "s": "Fionnuala"},
+     {"x": "Gabhadh beirt fhear tar éis robáil in oifig an phoist sa Chlochán ar maidin inné.", "en": "Two men were arrested after a robbery in the post office in Clifden yesterday morning.", "s": "Fionnuala"},
      {"x": "Goideadh naoi míle euro, ach fuarthas an t-airgead ar fad i mbád in aice na cé.", "en": "Nine thousand euro was stolen, but all the money was found in a boat near the pier.", "s": "Fionnuala"},
      {"x": "Ceistíodh an bheirt ar feadh na hoíche.", "en": "The two were questioned all night.", "s": "Fionnuala"},
      {"x": "Scaoileadh saor duine acu ar maidin inniu gan aon rud a chur ina leith: is é úinéir an bháid é, ach níorbh é a chuir an t-airgead ann.", "en": "One of them was released this morning without being charged with anything: he is the owner of the boat, but it wasn't he who put the money in it.", "s": "Fionnuala"},
@@ -818,14 +818,14 @@
   {
    "id": "b2-18-sc1",
    "title": "In the garda station",
-   "brief": "Your bag was stolen in the café and you are in the garda station. Be formal. Say what was taken, when and where, whom you saw and what you did not notice, and ask what happens next.",
+   "brief": "Your bag was stolen in the café and you are in the garda station. Be formal. Say what was taken, when and where, who you saw and what you did not notice, and ask what happens next.",
    "turns": [
     {"npc": "Dia duit. Conas is féidir liom cabhrú leat?", "npcEn": "Hello. How can I help you?", "intent": "Say that your bag was stolen and that you would like to report it.", "accept": ["Dia is Muire duit. Goideadh mo mhála, agus ba mhaith liom é a thuairisciú.", "Goideadh mo mhála uaim, agus ba mhaith liom tuairisc a thabhairt faoi.", "Dia duit. Goideadh mo mhála, agus ba mhaith liom é a chur in iúl daoibh."], "require": [{"label": "It was stolen: goideadh", "type": "regex", "pattern": "goideadh|ghoid"}, {"label": "Your bag", "type": "regex", "pattern": "mála|mhála"}, {"label": "You'd like to report it", "type": "regex", "pattern": "ba mhaith liom|teastaíonn|tuairisc|thuairisc|in iúl|insint"}]},
-    {"npc": "Cá raibh tú, agus cén t-am a bhí sé?", "npcEn": "Where were you, and what time was it?", "intent": "Say you were in the café beside the harbour, at about ten past eleven this morning.", "accept": ["Bhí mé sa chafé in aice leis an gcuan, thart ar dheich tar éis a haon déag ar maidin.", "Sa chafé in aice an chuain a bhí mé, ar maidin inniu, thart ar dheich tar éis a haon déag."], "require": [{"label": "Where: the café", "type": "regex", "pattern": "caf|chaf"}, {"label": "When: ten past eleven", "type": "regex", "pattern": "deich|dheich|aon déag"}]},
+    {"npc": "Cá raibh tú, agus cén t-am a bhí sé?", "npcEn": "Where were you, and what time was it?", "intent": "Say you were in the café beside the harbour, at about ten past eleven this morning.", "accept": ["Bhí mé sa chaife in aice leis an gcuan, thart ar dheich tar éis a haon déag ar maidin.", "Sa chaife in aice an chuain a bhí mé, ar maidin inniu, thart ar dheich tar éis a haon déag."], "require": [{"label": "Where: the café", "type": "regex", "pattern": "caf|chaf"}, {"label": "When: ten past eleven", "type": "regex", "pattern": "deich|dheich|aon déag"}]},
     {"npc": "Cad a bhí sa mhála?", "npcEn": "What was in the bag?", "intent": "Say that your purse, your phone and the keys of the house were in it.", "accept": ["Bhí mo sparán, m'fhón agus eochracha an tí ann.", "Bhí mo sparán ann, m'fhón póca, agus eochracha mo thí."], "require": [{"label": "Purse", "type": "regex", "pattern": "sparán|sparáin|airgead"}, {"label": "Phone", "type": "regex", "pattern": "fón|fhón|guthán"}, {"label": "Keys", "type": "regex", "pattern": "eochair|eochracha"}]},
     {"npc": "An bhfacthas an té a ghoid é?", "npcEn": "Was the person who stole it seen?", "intent": "Say you saw a man running east, and that he had a dark coat on.", "accept": ["Chonaic mé fear ag rith soir, agus bhí cóta dorcha air.", "Chonacthas. Bhí fear ag rith soir, agus cóta dorcha air."], "require": [{"label": "You saw: chonaic mé", "type": "regex", "pattern": "chonaic|chonacthas"}, {"label": "East: soir", "type": "regex", "pattern": "soir"}, {"label": "A coat on him", "type": "regex", "pattern": "cóta[^.]*(air|uirthi)"}]},
     {"npc": "Ar thug tú aon rud eile faoi deara? A aghaidh, mar shampla?", "npcEn": "Did you notice anything else? His face, for example?", "intent": "Say you didn't see his face, but you heard the name Pól.", "accept": ["Ní fhaca mé a aghaidh, ach chuala mé an t-ainm Pól.", "Níor thug. Ní fhaca mé a aghaidh, ach chuala mé duine ag rá an ainm Pól.", "Ní fhaca mé a aghaidh, ach chualathas an t-ainm Pól."], "require": [{"label": "You did not see: ní fhaca", "type": "regex", "pattern": "ní fhaca|ní fhacthas|níor thug"}, {"label": "You heard: chuala", "type": "regex", "pattern": "chuala"}]},
-    {"npc": "An raibh aon duine eile sa chafé a chonaic é?", "npcEn": "Was there anyone else in the café who saw it?", "intent": "Say that there were two witnesses and that they will be in the café until five.", "accept": ["Bhí beirt fhinnéithe ann, agus beidh siad sa chafé go dtí a cúig.", "Bhí. Chonaic beirt eile é, agus beidh siad sa chafé go dtí a cúig a chlog."], "require": [{"label": "Two people: beirt", "type": "regex", "pattern": "beirt|bheirt"}, {"label": "Until five", "type": "regex", "pattern": "a cúig"}]},
+    {"npc": "An raibh aon duine eile sa chaife a chonaic é?", "npcEn": "Was there anyone else in the café who saw it?", "intent": "Say that there were two witnesses and that they will be in the café until five.", "accept": ["Bhí beirt fhinnéithe ann, agus beidh siad sa chaife go dtí a cúig.", "Bhí. Chonaic beirt eile é, agus beidh siad sa chaife go dtí a cúig a chlog."], "require": [{"label": "Two people: beirt", "type": "regex", "pattern": "beirt|bheirt"}, {"label": "Until five", "type": "regex", "pattern": "a cúig"}]},
     {"npc": "Go maith. Rachaidh mé chun cainte leo ar an toirt. An bhfuil aon cheist agat?", "npcEn": "Good. I'll go and talk to them immediately. Have you any question?", "intent": "Ask what will be done now, and whether you will be rung if it's found.", "accept": ["Cad a dhéanfar anois, agus an nglaofar orm má fhaightear é?", "Cad a dhéanfar anois? Agus an gcuirfear glaoch orm má fhaightear an mála?", "Cad a tharlóidh anois? An gcuirfear scéala chugam má fhaightear é?"], "require": [{"label": "What will be done now", "type": "regex", "pattern": "cad a|céard a"}, {"label": "Whether you will be rung", "type": "regex", "pattern": "an nglao|an gcuir|an ndéarf|an inseo|an mbeidh|an labhr|scéala|glaoch"}]},
     {"npc": "Glaofar, cinnte. Agus tabharfar cóip den ráiteas seo duit. Sínigh anseo, le do thoil.", "npcEn": "Yes, certainly. And you'll be given a copy of this statement. Sign here, please.", "intent": "Thank the guard, and say that you'll get the lock on the door changed today.", "accept": ["Go raibh maith agat, a gharda. Athrófar an glas ar an doras inniu.", "Go raibh míle maith agat. Cuirfidh mé glas nua ar an doras inniu.", "Go raibh maith agat. Iarrfaidh mé ar dhuine an glas a athrú inniu."], "require": [{"label": "Thank the guard", "type": "regex", "pattern": "maith agat|buíoch"}, {"label": "The lock", "type": "regex", "pattern": "glas|ghlas"}]}
    ]
@@ -837,7 +837,7 @@
    "title": "Crime and what to do about it",
    "brief": "Talk about crime and its causes. Say three to five sentences each time.",
    "prompts": [
-    {"x": "Inis dom faoi choir nó goid ar chuala tú fúithi.", "en": "Tell me about a crime or a theft you heard about.", "s": "Fionnuala", "hints": ["briseadh isteach i", "goideadh", "níor gabhadh aon duine"], "model": [{"x": "Briseadh isteach sa siopa faoi m'árasán anuraidh.", "en": "The shop under my flat was broken into last year."}, {"x": "Goideadh an t-airgead ar fad, agus buidéal bainne.", "en": "All the money was stolen, and a bottle of milk."}, {"x": "Níor gabhadh aon duine, ach ní dhearnadh dearmad ar an mbainne sin.", "en": "Nobody was arrested, but that milk wasn't forgotten."}, {"x": "Deirtear gur duine a raibh ocras air a rinne é.", "en": "It's said that it was a hungry person who did it."}]},
+    {"x": "Inis dom faoi choir nó faoi ghoid ar chuala tú fúithi.", "en": "Tell me about a crime or a theft you heard about.", "s": "Fionnuala", "hints": ["briseadh isteach i", "goideadh", "níor gabhadh aon duine"], "model": [{"x": "Briseadh isteach sa siopa faoi m'árasán anuraidh.", "en": "The shop under my flat was broken into last year."}, {"x": "Goideadh an t-airgead ar fad, agus buidéal bainne.", "en": "All the money was stolen, and a bottle of milk."}, {"x": "Níor gabhadh aon duine, ach ní dhearnadh dearmad ar an mbainne sin.", "en": "Nobody was arrested, but that milk wasn't forgotten."}, {"x": "Deirtear gur duine a raibh ocras air a rinne é.", "en": "It's said that it was a hungry person who did it."}]},
     {"x": "Cad iad na cúiseanna is mó atá leis an gcoiriúlacht i do thír?", "en": "What are the main causes of crime in your country?", "s": "Fionnuala", "hints": ["is cúis le", "de bharr", "níl an locht ar"], "model": [{"x": "Is é an bochtanas an chúis is mó, dar liom, agus fadhb na ndrugaí ina dhiaidh sin.", "en": "Poverty is the biggest cause, in my opinion, and the drug problem after that."}, {"x": "De bharr easpa oibre, fágtar daoine óga gan aon rud le déanamh.", "en": "Because of lack of work, young people are left with nothing to do."}, {"x": "Níl an locht ar dhuine amháin, ach is fusa an milleán a chur ar dhuine ná réiteach a fháil.", "en": "It isn't one person's fault, but it's easier to put the blame on a person than to find a solution."}]},
     {"x": "An oibríonn an príosún? Cén fáth a ndeir tú é sin?", "en": "Does prison work? Why do you say that?", "s": "Cathal", "hints": ["ní leor", "caithfear", "athshlánú"], "model": [{"x": "Oibríonn sé ar bhealach amháin: ní féidir leis an té atá istigh aon dochar a dhéanamh amuigh.", "en": "It works in one way: the person who's inside can't do any harm outside."}, {"x": "Ní leor é, áfach, mar ligtear amach formhór na bpríosúnach lá éigin.", "en": "It isn't enough, however, because most of the prisoners are let out some day."}, {"x": "Dá gcaithfí níos mó ar athshlánú, bheadh níos lú daoine ag filleadh.", "en": "If more were spent on rehabilitation, fewer people would be coming back."}]},
     {"x": "Conas ba cheart stop a chur le tiomáint ar meisce?", "en": "How should drunk driving be stopped?", "s": "Eoin", "hints": ["ba cheart", "pointí pionóis", "dá mbeadh busanna ann"], "model": [{"x": "Ar an gcéad dul síos, caithfear níos mó patról a chur ar na bóithre san oíche.", "en": "In the first place, more patrols must be put on the roads at night."}, {"x": "Ba cheart an ceadúnas a bhaint den té a ghabhtar, ní hamháin pointí pionóis a chur air.", "en": "The licence should be taken from the person who's caught, not just penalty points put on it."}, {"x": "Ach tá taobh eile air: dá mbeadh bus ann ag meán oíche, d'fhágfadh daoine an carr sa bhaile.", "en": "But there's another side to it: if there were a bus at midnight, people would leave the car at home."}]},
@@ -880,7 +880,7 @@
     {"label": "One sentence with dá", "type": "regex", "pattern": "\\bdá (m|g|n|d|bh|mb)"},
     {"label": "Admit something: cé go, mar sin féin, áfach, ach", "type": "regex", "pattern": "cé (go|gur|nach|nár)|mar sin féin|áfach|\\bach\\b|in ainneoin"}
    ],
-   "model": "Tá ceathrar gan dídean sa bhaile seo i mbliana, agus codlaíonn duine acu ar chúl na heaglaise. Ní scéal mór é, i gcomparáid leis na cathracha, ach tá an scéal céanna anois i ngach baile beag. Is í an ghéarchéim tithíochta is cúis leis, gan amhras. Ligtear tithe ar cíos do chuairteoirí, agus fágtar muintir na háite gan áit. Ach tá cúiseanna eile ann freisin: an t-ól, tinneas, pósadh a theip. Cad is féidir le baile a dhéanamh? Ar an gcéad dul síos, ba cheart na tithe folmha a chomhaireamh. Tá tríocha a dó acu ann. Dá gcuirfí caoi ar dheich gcinn acu, bheadh dídean ag gach duine. Ina theannta sin, caithfear duine a fhostú a labhróidh leo, mar ní leor doras agus eochair. Déarfar go bhfuil sé sin róchostasach. Tá sé costasach, cinnte, ach cosnaíonn oíche in ospidéal i bhfad níos mó. Níl aon réiteach simplí ann. Mar sin féin, tosaíonn gach réiteach leis an gceist chéanna: cad is ainm dó, agus cad atá uaidh?"
+   "model": "Tá ceathrar gan dídean sa bhaile seo i mbliana, agus codlaíonn duine acu ar chúl na heaglaise. Ní scéal mór é, i gcomparáid leis na cathracha, ach tá an scéal céanna anois i ngach baile beag. Is í an ghéarchéim thithíochta is cúis leis, gan amhras. Ligtear tithe ar cíos do chuairteoirí, agus fágtar muintir na háite gan áit. Ach tá cúiseanna eile ann freisin: an t-ól, tinneas, pósadh a theip. Cad is féidir le baile a dhéanamh? Ar an gcéad dul síos, ba cheart na tithe folmha a chomhaireamh. Tá tríocha a dó acu ann. Dá gcuirfí caoi ar dheich gcinn acu, bheadh dídean ag gach duine. Ina theannta sin, caithfear duine a fhostú a labhróidh leo, mar ní leor doras agus eochair. Déarfar go bhfuil sé sin róchostasach. Tá sé costasach, cinnte, ach cosnaíonn oíche in ospidéal i bhfad níos mó. Níl aon réiteach simplí ann. Mar sin féin, tosaíonn gach réiteach leis an gceist chéanna: cad is ainm dó, agus cad atá uaidh?"
   }
  ],
  "test": [
@@ -903,7 +903,7 @@
   {"kind": "type", "en": "The prisoner will be released tomorrow.", "x": "Scaoilfear saor an príosúnach amárach.", "alts": ["Scaoilfear an príosúnach saor amárach.", "Ligfear saor an príosúnach amárach.", "Ligfear an príosúnach saor amárach.", "Ligfear amach an príosúnach amárach.", "Ligfear an príosúnach amach amárach.", "Scaoilfear amach an príosúnach amárach.", "Scaoilfear an príosúnach amach amárach."], "why": "Future autonomous: fear.", "lesson": "b2-18-l1"},
   {"kind": "type", "en": "The guards arrested two men.", "x": "Ghabh na gardaí beirt fhear.", "why": "You say who did it, so the ordinary verb.", "lesson": "b2-18-l1"},
   {"kind": "type", "en": "He was accused of robbery.", "x": "Cuireadh robáil ina leith.", "alts": ["Cúisíodh é i robáil.", "Cúisíodh i robáil é."], "why": "To accuse of: cuir i leith.", "lesson": "b2-18-l2"},
-  {"kind": "type", "en": "She denied that she took the money.", "x": "Shéan sí gur thóg sí an t-airgead.", "alts": ["Shéan sí gur ghlac sí an t-airgead.", "Shéan sí gur ghoid sí an t-airgead."], "why": "Denied that: shéan gur.", "lesson": "b2-18-l2"},
+  {"kind": "type", "en": "She denied that she took the money.", "x": "Shéan sí gur thóg sí an t-airgead.", "alts": ["Shéan sí gur ghlac sí an t-airgead.", "Shéan sí gur ghoid sí an t-airgead.", "Shéan sí an t-airgead a thógáil."], "why": "Denied that: shéan gur.", "lesson": "b2-18-l2"},
   {"kind": "type", "en": "More money must be spent on rehabilitation.", "x": "Caithfear níos mó airgid a chaitheamh ar athshlánú.", "alts": ["Caithfear tuilleadh airgid a chaitheamh ar athshlánú.", "Caithfear breis airgid a chaitheamh ar athshlánú.", "Ní mór níos mó airgid a chaitheamh ar athshlánú.", "Ní foláir níos mó airgid a chaitheamh ar athshlánú."], "why": "Must be: caithfear.", "lesson": "b2-18-l3"},
   {"kind": "type", "en": "Three people are homeless.", "x": "Tá triúr gan dídean.", "alts": ["Tá triúr daoine gan dídean."], "why": "Counting people: triúr. Homeless is gan dídean.", "lesson": "b2-18-l3"},
   {"kind": "fix", "bad": "Níor fhreagraíodh an litir.", "x": "Níor freagraíodh an litir.", "en": "The letter was not answered.", "why": "No séimhiú after níor in the autonomous.", "lesson": "b2-18-l1"},

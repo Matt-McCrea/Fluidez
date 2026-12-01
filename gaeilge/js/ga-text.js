@@ -184,7 +184,7 @@
     var vowelN = part === 'go' || part === 'nach';   // go n-ólann, but an ólann
 
     if (v === 'bí' && t === 'lait') {
-      if (neg) return p === 'muid' ? 'nílimid' : 'níl';   // ní + fuil
+      if (neg) return p === 'muid' ? 'nílimid' : p === 'saor' ? 'níltear' : 'níl';   // ní + fuil
       return eclipse(dep);                          // bhfuil, bhfuilimid
     }
 

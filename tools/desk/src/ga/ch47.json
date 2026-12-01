@@ -416,7 +416,7 @@
      {"q": "The audience is happy.", "options": ["Tá an lucht féachana sásta.", "Tá na lucht féachana sásta.", "Tá lucht an fhéachana sásta."], "answer": 0, "why": "Lucht is singular and takes an."},
      {"q": "the greater part of the people", "options": ["an chuid is mó daoine", "an chuid is mó de na daoine", "an chuid níos mó de dhaoine"], "answer": 1, "why": "Cuid takes de na."},
      {"q": "the problems of the young", "options": ["fadhbanna na n-aos óg", "fadhbanna an aois óig", "fadhbanna an aosa óig"], "answer": 2, "why": "Aos óg is singular: an aosa óig."},
-     {"q": "The number of children is going down.", "options": ["Tá uimhir na bpáistí ag laghdú.", "Tá líon na bpáistí ag laghdú.", "Tá líon na bpáiste ag laghdú."], "answer": 1, "why": "How many there are is líon. Uimhir is a number you write."},
+     {"q": "The number of children is going down.", "options": ["Tá líon na páistí ag laghdú.", "Tá líon na bpáistí ag laghdú.", "Tá líon na bpáiste ag laghdú."], "answer": 1, "why": "Líon takes the genitive plural: na bpáistí."},
      {"q": "the people of the Gaeltacht", "options": ["lucht na Gaeltachta", "lucht an Ghaeltacht", "lucht na nGaeltacht"], "answer": 0, "why": "Lucht + genitive."},
      {"q": "You think the plan is right. What do you say?", "options": ["Táim den tuairim tá sé ceart.", "Táim den tuairim go tá sé ceart.", "Táim den tuairim go bhfuil sé ceart."], "answer": 2, "why": "Go and the dependent form: go bhfuil."},
      {"q": "Most people are happy.", "options": ["Tá formhór na ndaoine sásta.", "Tá formhór na ndaoine sástaí.", "Táid formhór na ndaoine sásta."], "answer": 0, "why": "The adjective after tá doesn't change."}
@@ -662,7 +662,7 @@
     [
      {"x": "A Larissa, cén fáth ar tháinig tú anseo?", "en": "Larissa, why did you come here?"},
      {"x": "Tháinig mé naoi mbliana ó shin, mar bhí post ag m'fhear céile i monarcha éisc.", "en": "I came nine years ago, because my husband had a job in a fish factory.", "s": "Larissa"},
-     {"x": "B'as an mBrasaíl formhór na n-oibrithe, agus ní labhraínn le haon duine taobh amuigh den mhonarcha.", "en": "Most of the workers were from Brazil, and I used to speak to nobody outside the factory.", "s": "Larissa"},
+     {"x": "Ba as an mBrasaíl formhór na n-oibrithe, agus ní labhraínn le haon duine taobh amuigh den mhonarcha.", "en": "Most of the workers were from Brazil, and I used to speak to nobody outside the factory.", "s": "Larissa"},
      {"x": "Lá amháin sa siopa d'fhiafraigh bean díom an raibh a fhios agam conas damhsa a mhúineadh.", "en": "One day in the shop a woman asked me if I knew how to teach dancing.", "s": "Larissa"},
      {"x": "Dúirt mé go raibh, cé nár mhúin mé aon rud riamh i mo shaol.", "en": "I said I did, although I had never taught anything in my life.", "s": "Larissa"},
      {"x": "Anois bíonn rang na mban agam gach Céadaoin, agus bíonn an halla lán.", "en": "Now I have the women's class every Wednesday, and the hall is full.", "s": "Larissa"}

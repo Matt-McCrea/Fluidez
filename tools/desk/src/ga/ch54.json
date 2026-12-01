@@ -27,13 +27,13 @@
     {"x": "rialachán (m)", "en": "regulation"},
     {"x": "cosaint (f, gen. cosanta)", "en": "protection, defence"},
     {"x": "príobháideachas (m, gen. príobháideachais)", "en": "privacy"},
-    {"x": "cearta daonna (m, pl)", "en": "human rights"},
+    {"x": "cearta daonna (m pl)", "en": "human rights"},
     {"x": "saoirse cainte (f)", "en": "freedom of speech"},
     {"x": "ceart vótála (m)", "en": "the right to vote"},
     {"x": "dínit (f)", "en": "dignity"},
     {"x": "sárú (m, gen. sáraithe)", "en": "violation, breach"},
     {"x": "aturnae (m)", "en": "solicitor"},
-    {"x": "bannaí (m, pl)", "en": "bail, bonds"},
+    {"x": "bannaí (m pl)", "en": "bail, bonds"},
     {"x": "mionn (m, gen. mionna)", "en": "oath"},
     {"x": "éileamh (m, gen. éilimh)", "en": "demand, claim"}
    ],
@@ -63,7 +63,7 @@
      "<i>Is leor sin.</i>: That's enough."
     ]},
     {"t": "h", "text": "gach a, a: all that"},
-    {"t": "p", "html": "<b>(gach) a</b> + urú, as in the indirect relative. In the past of regular verbs: <b>(gach) ar</b> + séimhiú."},
+    {"t": "p", "html": "<b>(gach) a</b> + urú, as in the indirect relative. In the past: <b>(gach) ar</b> + séimhiú, but <i>a raibh, a ndúirt, a ndearna, a bhfaca, a bhfuair, a ndeachaigh</i>."},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["gach a bhfuil agam", "all that I have"],
      ["gach a raibh ann", "everything, or everyone, that was there"],
@@ -76,7 +76,7 @@
     ], "targetCols": [0]},
     {"t": "p", "html": "With a noun after <i>gach</i> the relative is direct: <i>gach rud a rinne sí, gach duine a tháinig, gach uair a fheicim é</i>."},
     {"t": "h", "text": "dá, dár: of all that"},
-    {"t": "p", "html": "<b>dá</b> (de + a) + urú, after a superlative, <i>gach</i>, <i>aon</i> or <i>ar bith</i>. In the past of regular verbs: <b>dár</b> + séimhiú."},
+    {"t": "p", "html": "<b>dá</b> (de + a) + urú, after a superlative, <i>gach</i>, <i>aon</i> or <i>ar bith</i>. In the past: <b>dár</b> + séimhiú, but <i>dá raibh, dá ndúirt, dá bhfaca</i> and so on."},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["an fear is fearr dá bhfaca mé riamh", "the best man I ever saw"],
      ["an leabhar is fearr dár léigh mé", "the best book of all that I read"],
@@ -126,7 +126,7 @@
      {"q": "Léigh sí gach ___ scríobh tú faoin dlí.", "x": "ar", "en": "She read all that you wrote about the law.", "why": "Past of a regular verb: ar."},
      {"q": "Níl aon fhocal dá ___ sé fíor. (abair)", "x": "ndúirt", "en": "Not one word that he said is true.", "why": "Dá + urú."},
      {"q": "Sin é an t-acht is faide ___ léigh mé riamh.", "x": "dár", "en": "That's the longest act I ever read.", "why": "Of all that, past of a regular verb: dár."},
-     {"q": "Is leor an ___ atá ráite.", "x": "méid", "en": "What has been said is enough.", "why": "All that: an méid."},
+     {"q": "Is leor an ___ atá ráite.", "x": "méid", "alts": ["rud"], "en": "What has been said is enough.", "why": "All that: an méid."},
      {"q": "Is é Pól an t-___ aturnae sa bhaile.", "x": "aon", "en": "Pól is the only solicitor in the town.", "why": "The only: an t-aon."},
      {"q": "An té ar ___ an bád, tá sé san óstán.", "x": "leis", "en": "The person who owns the boat is in the hotel.", "why": "Who owns it: ar leis é."}
     ]},
@@ -138,14 +138,14 @@
      {"en": "It is the best book I ever read.", "x": "Is é an leabhar is fearr dár léigh mé riamh é.", "alts": ["Is é an leabhar is fearr a léigh mé riamh é.", "Sin é an leabhar is fearr dár léigh mé riamh.", "Sin é an leabhar is fearr a léigh mé riamh.", "Is é seo an leabhar is fearr dár léigh mé riamh."], "why": "Of all that I read: dár léigh mé."},
      {"en": "The solicitor was the only person who spoke.", "x": "Ba é an t-aturnae an t-aon duine a labhair.", "alts": ["Is é an t-aturnae an t-aon duine a labhair.", "Ba í an t-aturnae an t-aon duine a labhair.", "Ba é an t-aon duine a labhair ná an t-aturnae."], "why": "The only person who: an t-aon duine a."},
      {"en": "Do what you like. (to one person)", "x": "Déan an rud is maith leat.", "alts": ["Déan cibé rud is maith leat.", "Déan pé rud is maith leat.", "Déan do rogha rud."], "why": "What you like: an rud is maith leat."},
-     {"en": "Those who signed the letter have a right to an answer.", "x": "Tá ceart chun freagra acu siúd a shínigh an litir.", "alts": ["Tá ceart chun freagra ag na daoine a shínigh an litir.", "Tá ceart chun freagra ag iad siúd a shínigh an litir.", "Tá sé de cheart acu siúd a shínigh an litir freagra a fháil.", "Tá sé de cheart ag na daoine a shínigh an litir freagra a fháil."], "why": "Those who have: acu siúd a."}
+     {"en": "Those who signed the letter have a right to an answer.", "x": "Tá ceart chun freagra acu siúd a shínigh an litir.", "alts": ["Tá ceart chun freagra ag na daoine a shínigh an litir.", "Tá sé de cheart acu siúd a shínigh an litir freagra a fháil.", "Tá sé de cheart ag na daoine a shínigh an litir freagra a fháil."], "why": "Those who have: acu siúd a."}
     ]},
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
      {"bad": "Sin í an bhean a bhfuil ag obair in oifig an aturnae.", "x": "Sin í an bhean atá ag obair in oifig an aturnae.", "en": "That's the woman who is working in the solicitor's office.", "why": "She is working: direct relative, atá."},
-     {"bad": "Is é an t-aturnae a bhí mé ag caint leis.", "x": "Is é an t-aturnae a raibh mé ag caint leis.", "alts": ["Is é an t-aturnae lena raibh mé ag caint."], "en": "He's the solicitor I was talking to.", "why": "To whom: indirect relative, a raibh."},
+     {"bad": "Sin é an t-aturnae a bhí mé ag caint leis.", "x": "Sin é an t-aturnae a raibh mé ag caint leis.", "alts": ["Sin é an t-aturnae lena raibh mé ag caint."], "en": "That's the solicitor I was talking to.", "why": "To whom: indirect relative, a raibh."},
      {"bad": "Cosnaíonn an bunreacht cearta na daoine.", "x": "Cosnaíonn an bunreacht cearta na ndaoine.", "en": "The constitution protects the people's rights.", "why": "Genitive plural: na + urú."},
      {"bad": "Tá an litir léite agam, agus ba mhaith liom freagairt í.", "x": "Tá an litir léite agam, agus ba mhaith liom í a fhreagairt.", "en": "I've read the letter, and I'd like to answer it.", "why": "The pronoun comes first: í a fhreagairt."},
-     {"bad": "Ritheadh an t-acht seo leis an rialtas anuraidh.", "x": "Rith an rialtas an t-acht seo anuraidh.", "alts": ["Ritheadh an t-acht seo anuraidh.", "Is é an rialtas a rith an t-acht seo anuraidh.", "Ba é an rialtas a rith an t-acht seo anuraidh."], "en": "The government passed this act last year.", "why": "No agent after the autonomous."},
+     {"bad": "Ritheadh an t-acht seo ag an rialtas anuraidh.", "x": "Rith an rialtas an t-acht seo anuraidh.", "alts": ["Ritheadh an t-acht seo anuraidh.", "Is é an rialtas a rith an t-acht seo anuraidh.", "Ba é an rialtas a rith an t-acht seo anuraidh."], "en": "The government passed this act last year.", "why": "No agent after the autonomous."},
      {"bad": "Bhriseadh an dlí sa chás sin.", "x": "Briseadh an dlí sa chás sin.", "en": "The law was broken in that case.", "why": "The past autonomous has no séimhiú."},
      {"bad": "Sin é an seomra a síníodh an conradh ann.", "x": "Sin é an seomra ar síníodh an conradh ann.", "alts": ["Sin é an seomra inar síníodh an conradh."], "en": "That's the room where the contract was signed.", "why": "Indirect relative in the past: ar."},
      {"bad": "Beidh cruinniú na saoránaigh ar siúl amárach.", "x": "Beidh cruinniú na saoránach ar siúl amárach.", "en": "The citizens' meeting will be on tomorrow.", "why": "Genitive plural of a weak plural: na saoránach."}
@@ -241,7 +241,7 @@
      {"x": "Níl a leithéid d'fhoráil san acht seo.", "en": "There is no such provision in this act."},
      {"x": "Pé scéal é, chuir an coimisinéir cosc ar an gcruinniú.", "en": "Anyway, the commissioner banned the meeting."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Is cuma má tá sé beag nó mór</i> is wrong: <i>Is cuma beag nó mór é</i>.<br><i>cibé cé a rinne é</i> is wrong: <i>cibé a rinne é</i>. And <i>cibé áit atá sé</i> is wrong: <i>cibé áit a bhfuil sé</i>.<br><i>Níl ceachtar acu níl anseo</i> is wrong. One negative is enough: <i>Níl ceachtar acu anseo</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Is cuma má tá sé beag nó mór</i> is wrong: <i>Is cuma beag nó mór é</i>.<br><i>cibé rinne é</i> is wrong: <i>cibé a rinne é</i>. And <i>cibé áit atá sé</i> is wrong: <i>cibé áit a bhfuil sé</i>.<br><i>Tá ceachtar acu anseo</i> is wrong for neither of them is here: <i>Níl ceachtar acu anseo</i>."}
    ],
    "rules": [
     "cibé (duine, rud, am) + direct: cibé rud a dhéanann tú",
@@ -252,14 +252,14 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "whoever did it", "options": ["cibé cé a rinne é", "cibé a rinne é", "cibé rinne sé é"], "answer": 1, "why": "Cibé already holds who."},
-     {"q": "wherever it is", "options": ["cibé áit atá sé", "cibé cá bhfuil sé", "cibé áit a bhfuil sé"], "answer": 2, "why": "Áit takes the indirect relative."},
+     {"q": "whoever did it", "options": ["cibé rinne é", "cibé a rinne é", "cibé rinne sé é"], "answer": 1, "why": "Cibé + a: whoever."},
+     {"q": "wherever it is", "options": ["cibé áit atá sé", "cibé áit bhfuil sé", "cibé áit a bhfuil sé"], "answer": 2, "why": "Áit takes the indirect relative."},
      {"q": "It doesn't matter whether it's big or small.", "options": ["Is cuma beag nó mór é.", "Is cuma má tá sé beag nó mór.", "Is cuma dá mbeadh beag nó mór."], "answer": 0, "why": "No má after is cuma."},
      {"q": "Neither of them is here.", "options": ["Níl ceachtar acu níl anseo.", "Níl ceachtar acu anseo.", "Tá ceachtar acu anseo."], "answer": 1, "why": "One negative verb with ceachtar."},
      {"q": "There are two coats. You ask a friend which she prefers.", "options": ["Cad is fearr leat acu?", "Cibé acu is fearr leat?", "Cé acu is fearr leat?"], "answer": 2, "why": "Which of them: cé acu."},
      {"q": "It doesn't matter who wrote it.", "options": ["Is cuma cé a scríobh é.", "Is cuma an té scríobh é.", "Is cuma cibé é scríobh."], "answer": 0, "why": "Is cuma + question word."},
      {"q": "I never saw such a thing.", "options": ["Ní fhaca mé leithéid de riamh.", "Ní fhaca mé a leithéid riamh.", "Ní fhaca mé rud leithéid riamh."], "answer": 1, "why": "Such a thing: a leithéid."},
-     {"q": "whatever you do", "options": ["cibé rud a ndéanann tú", "cibé cad a dhéanann tú", "cibé rud a dhéanann tú"], "answer": 2, "why": "Rud takes the direct relative."},
+     {"q": "whatever you do", "options": ["cibé rud a ndéanann tú", "cibé rud dhéanann tú", "cibé rud a dhéanann tú"], "answer": 2, "why": "Rud takes the direct relative."},
      {"q": "You have told a long story. Now you want to say anyway.", "options": ["Pé scéal é ...", "Cé acu ...", "Is cuma cé ..."], "answer": 0, "why": "Pé scéal é: anyway."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
@@ -328,7 +328,7 @@
      ["Níl cead ag aon duine é sin a dhéanamh.", "Nobody is allowed to do that."],
      ["Ní ceadmhach é.", "It isn't permitted. (formal)"],
      ["Tá cosc ar thobac anseo.", "Tobacco is banned here."],
-     ["Is mídhleathach é. Tá sé in aghaidh an dlí.", "It's illegal. It's against the law."]
+     ["Tá sé mídhleathach. Tá sé in aghaidh an dlí.", "It's illegal. It's against the law."]
     ], "targetCols": [0]},
     {"t": "h", "text": "Rules"},
     {"t": "list", "items": [
@@ -376,7 +376,7 @@
      {"x": "Baineann an chuid seo den acht le húinéireacht agus le tionóntacht.", "en": "This part of the act deals with ownership and tenancy."},
      {"x": "Tá teorainn leis an méid atá ceadaithe.", "en": "There is a limit to what is permitted."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Cuireadh an litir le Treasa</i> is wrong for the letter was sent by Treasa: <i>Chuir Treasa an litir</i>.<br><i>Tá an ceart agat</i> means you're right. You have the right: <i>Tá sé de cheart agat</i>.<br><i>daoine le ceadúnas</i> is wrong: <i>daoine a bhfuil ceadúnas acu</i>. And <i>ar mo thaobh</i> is wrong for on my behalf: <i>thar mo cheann</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Cuireadh an litir ag Treasa</i> is wrong for the letter was sent by Treasa: <i>Chuir Treasa an litir</i>.<br><i>Tá an ceart agat</i> means you're right. You have the right: <i>Tá sé de cheart agat</i>.<br><i>daoine le ceadúnas</i> is wrong: <i>daoine a bhfuil ceadúnas acu</i>. And on my behalf is <i>thar mo cheann</i>, never <i>ar mo cheann</i>."}
    ],
    "rules": [
     "Tá sé de cheart agat ... a fháil. Tá tú i dteideal cúnaimh.",
@@ -387,11 +387,11 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "You have the right to get a copy.", "options": ["Tá an ceart agat cóip a fháil.", "Tá sé de cheart agat cóip a fháil.", "Is ceart duitse cóip a fháil."], "answer": 1, "why": "The right to do it: tá sé de cheart agat."},
+     {"q": "You have the right to get a copy.", "options": ["Tá sé de cheart ort cóip a fháil.", "Tá sé de cheart agat cóip a fháil.", "Is ceart duitse cóip a fháil."], "answer": 1, "why": "The right to do it: tá sé de cheart agat."},
      {"q": "It's against the law.", "options": ["Tá sé in aghaidh dlí.", "Tá sé in aghaidh leis an dlí.", "Tá sé in aghaidh an dlí."], "answer": 2, "why": "In aghaidh + an dlí."},
-     {"q": "The letter was sent by Treasa.", "options": ["Chuir Treasa an litir.", "Cuireadh an litir le Treasa.", "Cuireadh an litir ag Treasa."], "answer": 0, "why": "The autonomous takes no agent."},
+     {"q": "The letter was sent by Treasa.", "options": ["Chuir Treasa an litir.", "Chuir an litir Treasa.", "Cuireadh an litir ag Treasa."], "answer": 0, "why": "The autonomous takes no agent."},
      {"q": "people with a licence", "options": ["daoine atá ceadúnas acu", "daoine a bhfuil ceadúnas acu", "daoine le ceadúnas acu"], "answer": 1, "why": "Who have: a bhfuil ... acu."},
-     {"q": "The solicitor spoke on my behalf.", "options": ["Labhair an t-aturnae ar mo thaobh.", "Labhair an t-aturnae i mo cheann.", "Labhair an t-aturnae thar mo cheann."], "answer": 2, "why": "On behalf of: thar ceann."},
+     {"q": "The solicitor spoke on my behalf.", "options": ["Labhair an t-aturnae ar mo cheann.", "Labhair an t-aturnae i mo cheann.", "Labhair an t-aturnae thar mo cheann."], "answer": 2, "why": "On behalf of: thar ceann."},
      {"q": "I was refused.", "options": ["Diúltaíodh dom.", "Diúltaíodh mé.", "Bhí mé diúltú."], "answer": 0, "why": "To refuse someone: diúltaigh do."},
      {"q": "Dogs are not allowed.", "options": ["Ní cheadaíonn madraí.", "Ní cheadaítear madraí.", "Níl ceadú madraí."], "answer": 1, "why": "Autonomous: ní cheadaítear."},
      {"q": "You aren't sure, so you report it carefully.", "options": ["Dhíol sé é, tá mé cinnte.", "Deirtear gur dhíol sé é.", "Dhíol sé é, mar is eol duit."], "answer": 1, "why": "It is said that: deirtear gur."},
@@ -415,7 +415,7 @@
      {"en": "I was refused access.", "x": "Diúltaíodh rochtain dom.", "alts": ["Diúltaíodh rochtain a thabhairt dom.", "Diúltaíodh cead rochtana dom."], "why": "The person comes after do: dom."},
      {"en": "My rights were broken.", "x": "Sáraíodh mo chearta.", "alts": ["Briseadh mo chearta."], "why": "Past autonomous of sáraigh."},
      {"en": "It is not known who wrote it.", "x": "Ní fios cé a scríobh é.", "alts": ["Níl a fhios cé a scríobh é.", "Níl a fhios ag aon duine cé a scríobh é.", "Níl a fhios ag duine ar bith cé a scríobh é."], "why": "Ní fios cé a."},
-     {"en": "The spokesperson spoke on behalf of the owner.", "x": "Labhair an t-urlabhraí thar ceann an úinéara.", "why": "Thar ceann + genitive."},
+     {"en": "The spokesperson spoke on behalf of the owner.", "x": "Labhair an t-urlabhraí thar ceann an úinéara.", "alts": ["Labhair an t-urlabhraí ar son an úinéara."], "why": "Thar ceann + genitive."},
      {"en": "Anyone who has a licence can come in.", "x": "Is féidir le haon duine a bhfuil ceadúnas aige teacht isteach.", "alts": ["Is féidir le duine ar bith a bhfuil ceadúnas aige teacht isteach.", "Tá cead ag aon duine a bhfuil ceadúnas aige teacht isteach.", "Tá cead ag duine ar bith a bhfuil ceadúnas aige teacht isteach.", "Is féidir le haon duine a bhfuil ceadúnas aici teacht isteach.", "Is féidir leis an té a bhfuil ceadúnas aige teacht isteach."], "why": "Who has: a bhfuil ... aige."},
      {"en": "They were accused of breaking the law.", "x": "Cuireadh ina leith gur bhris siad an dlí.", "alts": ["Cuireadh ina leith gur sháraigh siad an dlí.", "Cuireadh ina leith go raibh an dlí briste acu."], "why": "Cuir i leith; their: ina leith."}
     ]},
@@ -427,7 +427,7 @@
      {"bad": "Má tá cóip uait, is féidir leat iarraidh í ar líne.", "x": "Má tá cóip uait, is féidir leat í a iarraidh ar líne.", "en": "If you want a copy, you can ask for it online.", "why": "The pronoun comes first: í a iarraidh."},
      {"bad": "Tabharfaidh an rúnaí duit cad atá uait.", "x": "Tabharfaidh an rúnaí duit an rud atá uait.", "alts": ["Tabharfaidh an rúnaí duit cibé rud atá uait.", "Tabharfaidh an rúnaí duit pé rud atá uait.", "Tabharfaidh an rúnaí duit gach a bhfuil uait.", "Tabharfaidh an rúnaí duit a bhfuil uait.", "Tabharfaidh an rúnaí duit an méid atá uait."], "en": "The secretary will give you what you want.", "why": "What in a statement: an rud."},
      {"bad": "Is í Áine an rúnaí, agus tá a oifig ar an dara hurlár.", "x": "Is í Áine an rúnaí, agus tá a hoifig ar an dara hurlár.", "en": "Áine is the secretary, and her office is on the second floor.", "why": "Her puts h before a vowel: a hoifig."},
-     {"bad": "Scríobhadh na rialacha leis an gcoiste anuraidh.", "x": "Scríobh an coiste na rialacha anuraidh.", "alts": ["Is é an coiste a scríobh na rialacha anuraidh.", "Ba é an coiste a scríobh na rialacha anuraidh.", "Scríobhadh na rialacha anuraidh."], "en": "The committee wrote the rules last year.", "why": "No agent after the autonomous."},
+     {"bad": "Scríobhadh na rialacha ag an gcoiste anuraidh.", "x": "Scríobh an coiste na rialacha anuraidh.", "alts": ["Is é an coiste a scríobh na rialacha anuraidh.", "Ba é an coiste a scríobh na rialacha anuraidh.", "Scríobhadh na rialacha anuraidh."], "en": "The committee wrote the rules last year.", "why": "No agent after the autonomous."},
      {"bad": "Tá cúig seachtain agat chun achomharc a dhéanamh.", "x": "Tá cúig seachtaine agat chun achomharc a dhéanamh.", "en": "You have five weeks to make an appeal.", "why": "After three to six: seachtaine."},
      {"bad": "Cuir an fhoirm sa bosca ag an doras.", "x": "Cuir an fhoirm sa bhosca ag an doras.", "en": "Put the form in the box at the door.", "why": "Sa puts séimhiú on b."}
     ]}
@@ -479,7 +479,7 @@
      {"x": "Ach tá a fhios agam cé a scríobh é.", "en": "But I know who wrote it.", "s": "Nina"},
      {"x": "Níl. Ceapann tú go bhfuil. Pé rud a cheapann tú, ná habair ar an raidió é.", "en": "You don't. You think you do. Whatever you think, don't say it on the radio.", "s": "Deirdre"},
      {"x": "Cé acu is measa, rud a rá nach féidir a chruthú, nó fanacht i do thost faoin bhfírinne?", "en": "Which is worse, to say something that can't be proved, or to stay silent about the truth?", "s": "Nina"},
-     {"x": "Baineann an dlí leis an gcéad cheann. Is leatsa an ceann eile.", "en": "The law deals with the first one. The other one is yours.", "s": "Deirdre"}
+     {"x": "Baineann an dlí leis an gcéad cheann. Fútsa atá an ceann eile.", "en": "The law deals with the first one. The other one is up to you.", "s": "Deirdre"}
     ],
     [
      {"x": "Nuair a tháinig Nina ar ais, bhí Máire ag cur leabhar ar na seilfeanna.", "en": "When Nina came back, Máire was putting books on the shelves."},
@@ -518,7 +518,7 @@
     {"q": "What makes Nina and Róisín think they know the writer?", "options": ["the signature", "the blue ink", "the way a number is written"], "answer": 2},
     {"q": "How does Nina handle the recipe afterwards, and why?", "options": ["quickly, because it is old", "gently, for what it shows", "badly, because she is angry"], "answer": 1},
     {"q": "What does Deirdre tell Nina she may do?", "options": ["ask for everything about the meeting", "say who she thinks wrote it", "print the page"], "answer": 0},
-    {"q": "What does Deirdre mean by The other one is yours?", "options": ["that Nina should keep the page", "that the law will protect Nina", "that silence is up to Nina"], "answer": 2},
+    {"q": "What does Deirdre say about staying silent?", "options": ["it is against the law", "the law will protect Nina", "Nina has to decide that herself"], "answer": 2},
     {"q": "What does Máire let Nina understand about the visitor?", "options": ["that it was a stranger", "that the person is troubled", "that the person will be back"], "answer": 1},
     {"q": "In English: what number is on the page?", "accept": ["three", "3", "number three", "page three", "the number three"]}
    ]
@@ -552,12 +552,12 @@
      {"x": "Ní mór an t-iarratas a dhéanamh i scríbhinn, faoin Acht um Shaoráil Faisnéise.", "en": "The application must be made in writing, under the Freedom of Information Act."},
      {"x": "Déan cur síos chomh cruinn agus is féidir ar an méid atá uait.", "en": "Describe as exactly as possible what you want."},
      {"x": "Tabharfar freagra ort laistigh de cheithre seachtaine.", "en": "You will be given an answer within four weeks."},
-     {"x": "Níl aon táille ar an iarratas féin, ach gearrtar táille má thógann an cuardach níos mó ná cúig huaire an chloig.", "en": "There is no fee for the application itself, but a fee is charged if the search takes more than five hours."}
+     {"x": "Níl aon táille ar an iarratas féin, ach gearrtar táille má thógann an cuardach níos mó ná cúig uair an chloig.", "en": "There is no fee for the application itself, but a fee is charged if the search takes more than five hours."}
     ],
     [
      {"x": "Cad is féidir a dhiúltú?", "en": "What can be refused?"},
      {"x": "Ní cheadaítear eolas a thabhairt amach a bhaineann le saol príobháideach duine eile.", "en": "It is not permitted to give out information about another person's private life."},
-     {"x": "Is féidir diúltú freisin má tá cás cúirte ar siúl, nó má chuirfeadh an t-eolas duine i mbaol.", "en": "It may also be refused if a court case is going on, or if the information would put someone in danger."},
+     {"x": "Is féidir diúltú freisin má tá cás cúirte ar siúl, nó má chuireann an t-eolas duine i mbaol.", "en": "It may also be refused if a court case is going on, or if the information puts someone in danger."},
      {"x": "Cibé cúis atá leis an diúltú, caithfear í a mhíniú i scríbhinn.", "en": "Whatever reason there is for the refusal, it must be explained in writing."},
      {"x": "Ní leor a rá nach bhfuil an doiciméad le fáil: ní mór a rá cár cuardaíodh é.", "en": "It is not enough to say that the document cannot be found: it must be stated where it was searched for."}
     ],
@@ -749,7 +749,7 @@
     {"en": "We kept all that was in it.", "x": "Choinníomar gach a raibh ann.", "alts": ["Choimeádamar gach a raibh ann.", "Choinnigh muid gach a raibh ann.", "Choimeád muid gach a raibh ann.", "Choinníomar a raibh ann.", "Choinníomar gach rud a bhí ann.", "Choimeádamar gach rud a bhí ann."]},
     {"en": "It is the heaviest bag I ever saw.", "x": "Is é an mála is troime dá bhfaca mé riamh é.", "alts": ["Is é an mála is troime a chonaic mé riamh é.", "Sin é an mála is troime dá bhfaca mé riamh.", "Sin é an mála is troime a chonaic mé riamh."]},
     {"en": "It doesn't matter who left it.", "x": "Is cuma cé a d'fhág é.", "alts": ["Is cuma cé a d'fhág ann é.", "Is cuma cé a d'fhág anseo é."]},
-    {"en": "Two women came in, and I don't know which of them it was.", "x": "Tháinig beirt bhan isteach, agus níl a fhios agam cé acu a bhí ann.", "alts": ["Tháinig beirt bhan isteach, agus níl a fhios agam cé acu ba chiontach.", "Tháinig beirt bhan isteach, agus níl a fhios agam cé acu duine a bhí ann."]},
+    {"en": "Two women came in, and I don't know which of them it was.", "x": "Tháinig beirt bhan isteach, agus níl a fhios agam cé acu a bhí ann.", "alts": ["Tháinig beirt bhan isteach, agus níl a fhios agam cé acu duine a bhí ann."]},
     {"en": "Neither of them came back.", "x": "Níor tháinig ceachtar acu ar ais."},
     {"en": "Whatever is in the bag, there is a smell of fish from it.", "x": "Cibé rud atá sa mhála, tá boladh éisc as.", "alts": ["Pé rud atá sa mhála, tá boladh éisc as.", "Cibé rud atá sa mhála, tá boladh éisc uaidh.", "Pé rud atá sa mhála, tá boladh éisc uaidh.", "Cibé rud atá sa mhála, tá boladh éisc air.", "Pé rud atá sa mhála, tá boladh éisc air."]}
    ]
@@ -781,7 +781,7 @@
     {"npc": "Cé a d'fhág an doiciméad sa leabhar?", "npcEn": "Who left the document in the book?", "intent": "Say that it isn't known who left it, and that there is no name on it.", "accept": ["Ní fios cé a d'fhág ann é. Níl ainm ar bith air.", "Níl a fhios ag aon duine cé a d'fhág ann é, agus níl aon ainm air.", "Níl a fhios agam. Níl ainm ná síniú air."], "require": [{"label": "It isn't known", "type": "regex", "pattern": "ní fios|níl a fhios"}, {"label": "No name", "type": "regex", "pattern": "ainm|síniú"}]},
     {"npc": "Agus cad atá scríofa ann?", "npcEn": "And what is written in it?", "intent": "Say that it's a page of minutes, and that what is in it isn't in the official record.", "accept": ["Leathanach de mhiontuairiscí is ea é, agus níl an rud atá ann sa taifead oifigiúil.", "Is leathanach as miontuairiscí é. Níl an méid atá ann sna miontuairiscí oifigiúla.", "Miontuairiscí cruinnithe atá ann, ach níl a bhfuil ann sa taifead oifigiúil."], "require": [{"label": "What it is: minutes or notes of a meeting", "type": "regex", "pattern": "miontuairisc|mhiontuairisc|nótaí|cruinni"}, {"label": "It isn't in the official record", "type": "regex", "pattern": "oifigiúil|oifigiúla|taifead"}]},
     {"npc": "Tuigim. Ar thaispeáin tú d'aon duine é?", "npcEn": "I see. Have you shown it to anyone?", "intent": "Say that you haven't, and ask whether you are allowed to publish it.", "accept": ["Níor thaispeáin. An bhfuil cead agam é a fhoilsiú?", "Níor thaispeáin fós. An bhfuil sé de cheart agam é a fhoilsiú?", "Níor thaispeáin. An bhfuil sé ceadaithe é a chur i gcló?"], "require": [{"label": "Say that you haven't", "type": "regex", "pattern": "níor thaispeáin"}, {"label": "Ask about publishing", "type": "regex", "pattern": "fhoilsiú|i gcló|craoladh|chraoladh"}]},
-    {"npc": "Níl. Tá ainmneacha ann, agus tá ceart chun príobháideachais ag gach duine.", "npcEn": "No. There are names in it, and everyone has a right to privacy.", "intent": "Say that you understand, and ask what you are entitled to do.", "accept": ["Tuigim. Cad atá ceadaithe, mar sin?", "Tuigim. Cad is féidir liom a dhéanamh, mar sin?", "Ceart go leor, tuigim. Cad tá cead agam a dhéanamh?"], "require": [{"label": "Say that you understand", "type": "regex", "pattern": "tuigim|ceart go leor"}, {"label": "Ask what you may do", "type": "regex", "pattern": "(cad|céard)[^?]*(dhéanamh|ceadaithe|cheart|chead|cead)"}]},
+    {"npc": "Níl. Tá ainmneacha ann, agus tá ceart chun príobháideachais ag gach duine.", "npcEn": "No. There are names in it, and everyone has a right to privacy.", "intent": "Say that you understand, and ask what you are entitled to do.", "accept": ["Tuigim. Cad atá ceadaithe, mar sin?", "Tuigim. Cad is féidir liom a dhéanamh, mar sin?", "Ceart go leor, tuigim. Cad atá ceadaithe dom?"], "require": [{"label": "Say that you understand", "type": "regex", "pattern": "tuigim|ceart go leor"}, {"label": "Ask what you may do", "type": "regex", "pattern": "(cad|céard)[^?]*(dhéanamh|ceadaithe|cheart|chead|cead)"}]},
     {"npc": "Tá sé de cheart agat scríobh chuig an gcoiste agus gach a bhfuil acu a iarraidh.", "npcEn": "You have the right to write to the committee and ask for all that they have.", "intent": "Ask what will happen if you are refused.", "accept": ["Cad a tharlóidh má dhiúltaítear dom?", "Agus má dhiúltaíonn siad dom, cad a tharlóidh?", "Cad is féidir liom a dhéanamh má dhiúltaítear dom?"], "require": [{"label": "If you are refused", "type": "regex", "pattern": "diúlta|dhiúlta"}, {"label": "Ask what then", "type": "regex", "pattern": "cad|céard|conas"}]},
     {"npc": "Is féidir leat achomharc a dhéanamh laistigh de cheithre seachtaine.", "npcEn": "You can make an appeal within four weeks.", "intent": "Ask what you should do first, and thank the solicitor.", "accept": ["Cad ba chóir dom a dhéanamh ar dtús? Go raibh míle maith agat.", "Cad é an chéad rud ba cheart dom a dhéanamh? Táim an-bhuíoch díot.", "Go raibh maith agat as do chomhairle. Cad a dhéanfaidh mé ar dtús?"], "require": [{"label": "What to do first", "type": "regex", "pattern": "ar dtús|chéad rud|an chéad"}, {"label": "Thank the solicitor", "type": "regex", "pattern": "maith agat|b(h)?uíoch"}]}
    ]
@@ -794,7 +794,7 @@
    "brief": "Talk about rights, rules and fair play. Say three or four sentences each time.",
    "prompts": [
     {"x": "Cén ceart is tábhachtaí duit, agus cén fáth?", "en": "Which right matters most to you, and why?", "s": "Deirdre", "hints": ["saoirse cainte", "is é an ceart is tábhachtaí dá bhfuil ann ná", "an té nach"], "model": [{"x": "Is í saoirse cainte an ceart is tábhachtaí dá bhfuil ann, dar liom.", "en": "Freedom of speech is the most important right there is, in my opinion."}, {"x": "An té nach bhfuil cead cainte aige, ní féidir leis aon cheart eile a chosaint.", "en": "A person who isn't allowed to speak can't defend any other right."}, {"x": "Bíodh sin mar atá, ní hionann saoirse cainte agus cead bréag a insint.", "en": "Be that as it may, freedom of speech and permission to tell lies are not the same thing."}]},
-    {"x": "Inis dom faoi uair a rinneadh éagóir ort.", "en": "Tell me about a time when you were wronged.", "s": "Nina", "hints": ["cuireadh i mo leith", "ní mise a rinne é", "is cuma"], "model": [{"x": "Nuair a bhí mé ar scoil, cuireadh i mo leith gur bhris mé fuinneog.", "en": "When I was at school, I was accused of breaking a window."}, {"x": "Ní mise a rinne é, ach níor chreid an múinteoir aon fhocal dá ndúirt mé.", "en": "I hadn't done it, but the teacher didn't believe a word I said."}, {"x": "Is cuma liom anois, ach tá a fhios agam i gcónaí cé acu againn a chaith an liathróid.", "en": "I don't care now, but I still know which of us threw the ball."}]},
+    {"x": "Inis dom faoi uair a rinneadh éagóir ort.", "en": "Tell me about a time when you were wronged.", "s": "Nina", "hints": ["cuireadh i mo leith", "ní mise a rinne é", "is cuma"], "model": [{"x": "Nuair a bhí mé ar scoil, cuireadh i mo leith gur bhris mé fuinneog.", "en": "When I was at school, I was accused of breaking a window."}, {"x": "Ní mise a rinne é, ach níor chreid an múinteoir aon fhocal dá ndúirt mé.", "en": "I hadn't done it, but the teacher didn't believe a word I said."}, {"x": "Is cuma liom anois, ach tá a fhios agam i gcónaí cé againn a chaith an liathróid.", "en": "I don't care now, but I still know which of us threw the ball."}]},
     {"x": "An bhfuil riail ar bith i do bhaile a d'athrófá?", "en": "Is there any rule in your town that you would change?", "s": "Eoin", "hints": ["ní cheadaítear", "tá cosc ar", "an t-aon áit"], "model": [{"x": "Tá. Ní cheadaítear rothair sa pháirc, agus is í an t-aon áit shábháilte do pháistí í.", "en": "Yes. Bicycles aren't allowed in the park, and it's the only safe place for children."}, {"x": "Gearrtar fíneáil ar an té a théann isteach ar rothar.", "en": "A person who goes in on a bicycle is fined."}, {"x": "Ba mhaith liom dá mbeadh cosc ar na carranna in áit na rothar.", "en": "I'd like it if cars were banned instead of bicycles."}]},
     {"x": "Ar cheart cead cainte a thabhairt do dhaoine gan a n-ainm a lua?", "en": "Should people be allowed to speak without giving their names?", "s": "Deirdre", "hints": ["ar thaobh amháin", "an té a bhfuil eagla air", "os a choinne sin"], "model": [{"x": "Ar thaobh amháin, an té a bhfuil eagla air, ní labhróidh sé mura bhfuil sé de cheart aige a ainm a cheilt.", "en": "On the one hand, a person who is afraid won't speak unless they have the right to hide their name."}, {"x": "Os a choinne sin, is furasta bréag a insint gan ainm.", "en": "On the other hand, it's easy to tell a lie without a name."}, {"x": "Ar an iomlán, ba cheart éisteacht leo, ach gan gach a ndeir siad a chreidiúint.", "en": "On the whole, they should be listened to, but not all that they say should be believed."}]},
     {"x": "Cad a dhéanfá le doiciméad rúnda?", "en": "What would you do with a secret document?", "s": "Nina", "hints": ["thaispeánfainn", "cibé duine", "in aghaidh an dlí"], "model": [{"x": "Thaispeánfainn d'aturnae é, agus d'fhiafróinn de cad atá ceadaithe.", "en": "I'd show it to a solicitor, and I'd ask him what is permitted."}, {"x": "Ní chuirfinn ar líne é, mar b'fhéidir go mbeadh sé in aghaidh an dlí.", "en": "I wouldn't put it online, because it might be against the law."}, {"x": "Cibé duine a thug dom é, ní luafainn a ainm.", "en": "Whoever gave it to me, I wouldn't mention their name."}]},
@@ -817,7 +817,7 @@
     {"label": "Say what right you have", "type": "regex", "pattern": "de cheart|ceart|i dteideal|saoráil faisnéise|de réir an dlí"},
     {"label": "Say what you will do if you are refused", "type": "regex", "pattern": "(diúlta|dhiúlta|mura )[\\s\\S]*|achomharc"}
    ],
-   "model": "A chara, Scríobhaim chugat faoi chruinniú poiblí an choiste a bhí ar siúl i halla an pharóiste ar an gceathrú lá déag de Mhárta. Faoin Acht um Shaoráil Faisnéise, iarraim ort cóip a thabhairt dom de gach a bhfuil i seilbh an choiste a bhaineann leis an gcruinniú sin: na nótaí a scríobhadh ar an oíche, cibé dréacht a rinneadh ina ndiaidh, agus na litreacha a cuireadh chuig an gcomhairle. Tá na miontuairiscí oifigiúla léite agam. Is cosúil, áfach, nach bhfuil gach a ndúradh ar an oíche iontu. Is éard atá uaim ná na nótaí féin, mar a scríobhadh iad. Is cuma liom cóipeanna clóite nó cóipeanna ar líne a fháil. De réir an dlí, tá sé de cheart agam freagra a fháil laistigh de cheithre seachtaine. Má dhiúltaítear dom, iarraim ort an chúis a mhíniú i scríbhinn agus a rá cár cuardaíodh na nótaí. Sa chás sin, déanfaidh mé achomharc. Tá súil agam nach mbeidh gá leis sin. Is mise, le meas, Síle Ní Chonaill"
+   "model": "A chara, Scríobhaim chugat faoi chruinniú poiblí an choiste a bhí ar siúl i halla an pharóiste ar an gceathrú lá déag de Mhárta. Faoin Acht um Shaoráil Faisnéise, iarraim ort cóip a thabhairt dom de gach a bhfuil i seilbh an choiste a bhaineann leis an gcruinniú sin: na nótaí a scríobhadh an oíche sin, cibé dréacht a rinneadh ina ndiaidh, agus na litreacha a cuireadh chuig an gcomhairle. Tá na miontuairiscí oifigiúla léite agam. Is cosúil, áfach, nach bhfuil gach a ndúradh an oíche sin iontu. Is éard atá uaim ná na nótaí féin, mar a scríobhadh iad. Is cuma liom cóipeanna clóite nó cóipeanna ar líne a fháil. De réir an dlí, tá sé de cheart agam freagra a fháil laistigh de cheithre seachtaine. Má dhiúltaítear dom, iarraim ort an chúis a mhíniú i scríbhinn agus a rá cár cuardaíodh na nótaí. Sa chás sin, déanfaidh mé achomharc. Tá súil agam nach mbeidh gá leis sin. Is mise, le meas, Síle Ní Chonaill"
   },
   {
    "id": "b2-08-w2",
@@ -844,7 +844,7 @@
   {"kind": "choose", "q": "wherever she went", "options": ["cibé áit a chuaigh sí", "cibé áit a ndeachaigh sí", "cibé áit cá ndeachaigh sí"], "answer": 1, "why": "Áit takes the indirect relative.", "lesson": "b2-08-l2"},
   {"kind": "choose", "q": "It doesn't matter whether it's legal or illegal.", "options": ["Is cuma má tá sé dlíthiúil nó mídhleathach.", "Is cuma dá mbeadh dlíthiúil nó mídhleathach.", "Is cuma dlíthiúil nó mídhleathach é."], "answer": 2, "why": "No má after is cuma.", "lesson": "b2-08-l2"},
   {"kind": "choose", "q": "There are two plans. You like neither. What do you say?", "options": ["Ní thaitníonn ceachtar acu liom.", "Ní thaitníonn cé acu liom.", "Taitníonn ceachtar acu liom."], "answer": 0, "why": "Ceachtar with a negative verb: neither.", "lesson": "b2-08-l2"},
-  {"kind": "choose", "q": "You have the right to see the will.", "options": ["Tá an ceart agat an uacht a fheiceáil.", "Tá sé de cheart agat an uacht a fheiceáil.", "Tá tú ceart an uacht a fheiceáil."], "answer": 1, "why": "Tá sé de cheart agat. Tá an ceart agat means you're right.", "lesson": "b2-08-l3"},
+  {"kind": "choose", "q": "You have the right to see the will.", "options": ["Tá sé de cheart ort an uacht a fheiceáil.", "Tá sé de cheart agat an uacht a fheiceáil.", "Tá tú ceart an uacht a fheiceáil."], "answer": 1, "why": "The right to do it: tá sé de cheart ag.", "lesson": "b2-08-l3"},
   {"kind": "choose", "q": "They were accused of taking the money.", "options": ["Cuireadh iad i leith gur thóg siad an t-airgead.", "Cuireadh ina leith gur thóg siad an t-airgead.", "Cuireadh orthu go thóg siad an t-airgead."], "answer": 1, "why": "Cuir i leith: ina leith gur.", "lesson": "b2-08-l3"},
   {"kind": "gap", "q": "An té ___ bhfuil an eochair aige, níl sé anseo.", "x": "a", "en": "The person who has the key isn't here.", "why": "Who has: a bhfuil ... aige.", "lesson": "b2-08-l1"},
   {"kind": "gap", "q": "Thaispeáin sí dom gach ___ cheannaigh sí.", "x": "ar", "en": "She showed me all that she bought.", "why": "Past of a regular verb: ar.", "lesson": "b2-08-l1"},
@@ -858,6 +858,6 @@
   {"kind": "type", "en": "Eat all that is on the table. (to one person)", "x": "Ith a bhfuil ar an mbord.", "alts": ["Ith gach a bhfuil ar an mbord.", "Ith gach rud atá ar an mbord.", "Ith a bhfuil ar an bhord.", "Ith gach a bhfuil ar an bhord.", "Ith gach rud dá bhfuil ar an mbord."], "why": "All that is: a bhfuil.", "lesson": "b2-08-l1"},
   {"kind": "type", "en": "The witness was refused access.", "x": "Diúltaíodh rochtain don fhinné.", "alts": ["Diúltaíodh rochtain a thabhairt don fhinné."], "why": "The person comes after do: don fhinné.", "lesson": "b2-08-l3"},
   {"kind": "fix", "bad": "Cibé áit atá an t-aturnae, tá an uacht aige.", "x": "Cibé áit a bhfuil an t-aturnae, tá an uacht aige.", "alts": ["Cibé áit ina bhfuil an t-aturnae, tá an uacht aige."], "en": "Wherever the solicitor is, he has the will.", "why": "Áit takes the indirect relative.", "lesson": "b2-08-l2"},
-  {"kind": "fix", "bad": "Síníodh an ceadúnas leis an gcoimisinéir.", "x": "Shínigh an coimisinéir an ceadúnas.", "alts": ["Is é an coimisinéir a shínigh an ceadúnas.", "Ba é an coimisinéir a shínigh an ceadúnas.", "Síníodh an ceadúnas."], "en": "The commissioner signed the licence.", "why": "No agent after the autonomous.", "lesson": "b2-08-l3"}
+  {"kind": "fix", "bad": "Síníodh an ceadúnas ag an gcoimisinéir.", "x": "Shínigh an coimisinéir an ceadúnas.", "alts": ["Is é an coimisinéir a shínigh an ceadúnas.", "Ba é an coimisinéir a shínigh an ceadúnas.", "Síníodh an ceadúnas."], "en": "The commissioner signed the licence.", "why": "No agent after the autonomous.", "lesson": "b2-08-l3"}
  ]
 }

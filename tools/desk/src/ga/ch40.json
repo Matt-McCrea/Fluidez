@@ -118,7 +118,7 @@
      {"q": "the house we were in", "options": ["an teach a bhíomar ann", "an teach a rabhamar ann", "an teach cá rabhamar"], "answer": 1, "why": "The indirect form of bhí is raibh, and teach needs ann."},
      {"q": "when I was young", "options": ["nuair a raibh mé óg", "nuair go raibh mé óg", "nuair a bhí mé óg"], "answer": 2, "why": "Nuair takes the direct a."},
      {"q": "the shop where I buy bread", "options": ["an siopa a gceannaím arán ann", "an siopa a cheannaím arán ann", "an siopa cá gceannaím arán"], "answer": 0, "why": "A + urú, with ann after siopa."},
-     {"q": "the day he came", "options": ["an lá cathain a tháinig sé", "an lá a tháinig sé", "an lá nuair a tháinig sé"], "answer": 1, "why": "Time nouns take the direct a. Cathain only asks."},
+     {"q": "the day he came", "options": ["an lá cathain a tháinig sé", "an lá a tháinig sé", "an lá cén uair a tháinig sé"], "answer": 1, "why": "Time nouns take the direct a. Cathain only asks."},
      {"q": "the place where she saw it", "options": ["an áit ar chonaic sí é", "an áit a chonaic sí é", "an áit a bhfaca sí é"], "answer": 2, "why": "The indirect form of chonaic is bhfaca."},
      {"q": "You're showing a friend the hotel where you stayed. What do you say?", "options": ["Seo an t-óstán cár fhan mé.", "Seo an t-óstán ar fhan mé ann.", "Seo an t-óstán a d'fhan mé ann."], "answer": 1, "why": "Ar + séimhiú, with ann after óstán."}
     ]},
@@ -852,7 +852,7 @@
  "test": [
   {"kind": "choose", "q": "the place where we live", "options": ["an áit a bhfuilimid inár gcónaí", "an áit atáimid inár gcónaí", "an áit cá bhfuilimid inár gcónaí"], "answer": 0, "why": "Place takes the indirect a.", "lesson": "b1-12-l1"},
   {"kind": "choose", "q": "the house where she died", "options": ["an teach a fuair sí bás ann", "an teach a bhfuair sí bás ann", "an teach ar fhuair sí bás ann"], "answer": 1, "why": "The indirect form of fuair is bhfuair.", "lesson": "b1-12-l1"},
-  {"kind": "choose", "q": "the night the storm came", "options": ["an oíche cathain a tháinig an stoirm", "an oíche nuair a tháinig an stoirm", "an oíche a tháinig an stoirm"], "answer": 2, "why": "Time nouns take a on its own.", "lesson": "b1-12-l1"},
+  {"kind": "choose", "q": "the night the storm came", "options": ["an oíche cathain a tháinig an stoirm", "an oíche cén uair a tháinig an stoirm", "an oíche a tháinig an stoirm"], "answer": 2, "why": "Time nouns take a on its own.", "lesson": "b1-12-l1"},
   {"kind": "choose", "q": "Why is the door open?", "options": ["Cén fáth tá an doras oscailte?", "Cén fáth atá an doras oscailte?", "Cén fáth a bhfuil an doras oscailte?"], "answer": 2, "why": "Cén fáth a + urú.", "lesson": "b1-12-l2"},
   {"kind": "choose", "q": "How did they hear the news?", "options": ["Conas ar chuala siad an scéal?", "Conas a chuala siad an scéal?", "Conas a gcuala siad an scéal?"], "answer": 1, "why": "Conas takes the direct a.", "lesson": "b1-12-l2"},
   {"kind": "choose", "q": "He's late again. You want to say: That's why I'm cross. What do you say?", "options": ["Sin an fáth a bhfuil mé crosta.", "Sin cén fáth a bhfuil mé crosta.", "Sin an fáth atá mé crosta."], "answer": 0, "why": "An fáth a bhfuil. Cén fáth only asks.", "lesson": "b1-12-l2"},

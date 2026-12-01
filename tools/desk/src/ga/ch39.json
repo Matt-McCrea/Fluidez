@@ -384,7 +384,7 @@
      {"x": "Rinne sí cur síos ar an bhfear, ach ní dhearna sí tagairt don charr.", "en": "She described the man, but she didn't refer to the car."},
      {"x": "Mhoilligh an trácht an bus, agus bhí an madra ceangailte den gheata ar feadh uaire.", "en": "The traffic delayed the bus, and the dog was tied to the gate for an hour."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>D'inis mé leo</i> is wrong: <i>D'inis mé dóibh</i>. <i>D'iarr mé di</i> is wrong: <i>D'iarr mé uirthi</i>.<br><i>D'iarr mé an raibh sé ann</i> is wrong: <i>D'fhiafraigh mé an raibh sé ann</i>.<br><i>Dúirt sé liom ná déan é</i> is wrong: <i>Dúirt sé liom gan é a dhéanamh</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'inis mé leo</i> is wrong: <i>D'inis mé dóibh</i>. <i>D'iarr mé di</i> is wrong: <i>D'iarr mé uirthi</i>.<br><i>D'iarr mé an raibh sé ann</i> is wrong: <i>D'fhiafraigh mé an raibh sé ann</i>.<br><i>Dúirt sé liom gan déan é</i> is wrong: <i>Dúirt sé liom gan é a dhéanamh</i>."}
    ],
    "rules": [
     "Dúirt sí liom an doras a dhúnadh, gan an doras a dhúnadh.",
@@ -397,7 +397,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "I told them.", "options": ["D'inis mé leo.", "D'inis mé dóibh.", "D'inis mé orthu."], "answer": 1, "why": "Inis goes with do."},
      {"q": "I asked her to stay.", "options": ["D'iarr mé di fanacht.", "D'fhiafraigh mé di fanacht.", "D'iarr mé uirthi fanacht."], "answer": 2, "why": "Asking somebody to do something: iarr ar."},
-     {"q": "He told me not to do it.", "options": ["Dúirt sé liom gan é a dhéanamh.", "Dúirt sé liom ná déan é.", "Dúirt sé liom ní é a dhéanamh."], "answer": 0, "why": "Not to is gan."},
+     {"q": "He told me not to do it.", "options": ["Dúirt sé liom gan é a dhéanamh.", "Dúirt sé liom gan déan é.", "Dúirt sé liom ní é a dhéanamh."], "answer": 0, "why": "Not to is gan."},
      {"q": "I asked if he was there.", "options": ["D'iarr mé an raibh sé ann.", "D'fhiafraigh mé má bhí sé ann.", "D'fhiafraigh mé an raibh sé ann."], "answer": 2, "why": "Asking a question is fiafraigh, and if here is an."},
      {"q": "The line is bad on the phone. What do you say?", "options": ["Ní chloisim thú i gceart.", "Ní chloiseann tú mé i gceart.", "Níor chuala sé mé i gceart."], "answer": 0, "why": "I can't hear you properly."},
      {"q": "You answer the phone and you want to know who is ringing. What do you say?", "options": ["Cad atá ag labhairt?", "Cé leis atá tú?", "Cé atá ag labhairt?"], "answer": 2, "why": "Who is cé."},
@@ -445,7 +445,7 @@
      {"bad": "Dúirt sé go ba mhaith leis fanacht.", "x": "Dúirt sé gur mhaith leis fanacht.", "en": "He said that he would like to stay.", "why": "Ba mhaith becomes gur mhaith."},
      {"bad": "D'inis mé leo an scéal.", "x": "D'inis mé dóibh an scéal.", "alts": ["D'inis mé an scéal dóibh."], "en": "I told them the story.", "why": "Inis goes with do."},
      {"bad": "D'iarr mé di fanacht.", "x": "D'iarr mé uirthi fanacht.", "en": "I asked her to wait.", "why": "Iarr goes with ar."},
-     {"bad": "Dúirt sé liom ná déan é.", "x": "Dúirt sé liom gan é a dhéanamh.", "en": "He told me not to do it.", "why": "Not to is gan, with the infinitive."},
+     {"bad": "Dúirt sé liom gan déan é.", "x": "Dúirt sé liom gan é a dhéanamh.", "en": "He told me not to do it.", "why": "Not to is gan, with the infinitive."},
      {"bad": "Nuair a bhí sí óg, thiocfadh sí anseo gach samhradh.", "x": "Nuair a bhí sí óg, thagadh sí anseo gach samhradh.", "alts": ["Nuair a bhí sí óg, tháinig sí anseo gach samhradh."], "en": "When she was young, she used to come here every summer.", "why": "Used to come is thagadh."},
      {"bad": "Rinne mé dearmad faoin gcoinne.", "x": "Rinne mé dearmad ar an gcoinne.", "alts": ["Rinne mé dearmad ar an choinne."], "en": "I forgot the appointment.", "why": "Dearmad goes with ar."},
      {"bad": "Beidh an cruinniú i lár an baile.", "x": "Beidh an cruinniú i lár an bhaile.", "en": "The meeting will be in the middle of the town.", "why": "Séimhiú after an in the genitive."},
@@ -826,13 +826,13 @@
  "test": [
   {"kind": "choose", "q": "Tá mé gnóthach, a dúirt sí. How do you report it?", "options": ["Dúirt sí tá sí gnóthach.", "Dúirt sí go raibh sí gnóthach.", "Dúirt sí go raibh mé gnóthach."], "answer": 1, "why": "Tá becomes go raibh, and mé becomes sí.", "lesson": "b1-11-l1"},
   {"kind": "choose", "q": "We heard that he got the job.", "options": ["Chualamar go bhfuair sé an post.", "Chualamar gur fuair sé an post.", "Chualamar fuair sé an post."], "answer": 0, "why": "Fuair becomes go bhfuair.", "lesson": "b1-11-l1"},
-  {"kind": "choose", "q": "They promised us that they wouldn't be late.", "options": ["Gheall siad linn nach mbeidís déanach.", "Gheall siad dúinn nár bheidís déanach.", "Gheall siad dúinn nach mbeidís déanach."], "answer": 2, "why": "Gealladh do, and nach + urú.", "lesson": "b1-11-l1"},
-  {"kind": "choose", "q": "He accused her of telling a lie.", "options": ["Chuir sé ina leith gur inis sí bréag.", "Chuir sé uirthi gur inis sí bréag.", "Chuir sé ina leith go inis sí bréag."], "answer": 0, "why": "To accuse: cur i leith, and a regular past takes gur.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "They promised us that they wouldn't be late.", "options": ["Gheall siad dúinn go ní bheidís déanach.", "Gheall siad dúinn nár bheidís déanach.", "Gheall siad dúinn nach mbeidís déanach."], "answer": 2, "why": "Gealladh do, and nach + urú.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "He accused her of telling a lie.", "options": ["Chuir sé ina leith gur inis sí bréag.", "Chuir sé léi gur inis sí bréag.", "Chuir sé ina leith go inis sí bréag."], "answer": 0, "why": "To accuse: cur i leith, and a regular past takes gur.", "lesson": "b1-11-l1"},
   {"kind": "choose", "q": "I think that she's a liar.", "options": ["Ceapaim go bhfuil sí bréagadóir.", "Ceapaim go bréagadóir í.", "Ceapaim gur bréagadóir í."], "answer": 2, "why": "Is becomes gur.", "lesson": "b1-11-l2"},
   {"kind": "choose", "q": "He said that he would prefer to wait.", "options": ["Dúirt sé go b'fhearr leis fanacht.", "Dúirt sé gurbh fhearr leis fanacht.", "Dúirt sé go mbeadh fearr leis fanacht."], "answer": 1, "why": "B'fhearr becomes gurbh fhearr.", "lesson": "b1-11-l2"},
   {"kind": "choose", "q": "She says that it isn't Eoin.", "options": ["Deir sí nach é Eoin é.", "Deir sí nach bhfuil sé Eoin.", "Deir sí gur ní hé Eoin é."], "answer": 0, "why": "Ní hé becomes nach é.", "lesson": "b1-11-l2"},
   {"kind": "choose", "q": "I asked them to be punctual.", "options": ["D'iarr mé dóibh a bheith poncúil.", "D'fhiafraigh mé díobh a bheith poncúil.", "D'iarr mé orthu a bheith poncúil."], "answer": 2, "why": "Asking somebody to do something: iarr ar.", "lesson": "b1-11-l3"},
-  {"kind": "choose", "q": "You ring a friend and somebody else answers. You want your friend to know that you rang. What do you say?", "options": ["Abair liom gur ghlaoigh sí.", "Abair léi gur ghlaoigh mé.", "Abair di gur ghlaoigh mé."], "answer": 1, "why": "Abair goes with le: léi.", "lesson": "b1-11-l3"},
+  {"kind": "choose", "q": "You ring a friend and somebody else answers. You want your friend to know that you rang. What do you say?", "options": ["Abair liom gur ghlaoigh sí.", "Abair léi gur ghlaoigh mé.", "Abair í gur ghlaoigh mé."], "answer": 1, "why": "Abair goes with le: léi.", "lesson": "b1-11-l3"},
   {"kind": "gap", "q": "Fanfaidh mé sa bhaile. Dúirt sé go ___ sé sa bhaile.", "x": "bhfanfadh", "en": "He said that he would stay at home.", "why": "Fanfaidh becomes bhfanfadh.", "lesson": "b1-11-l1"},
   {"kind": "gap", "q": "Chonaic mé an scáileán. Dúirt sí go ___ sí an scáileán.", "x": "bhfaca", "en": "She said that she saw the screen.", "why": "Chonaic becomes go bhfaca.", "lesson": "b1-11-l1"},
   {"kind": "gap", "q": "Is dóigh liom ___ í Áine an dochtúir is fearr.", "x": "gurb", "en": "I think that Áine is the best doctor.", "why": "Is í becomes gurb í.", "lesson": "b1-11-l2"},

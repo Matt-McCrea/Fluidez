@@ -106,7 +106,7 @@
      {"q": "twenty two bags", "options": ["fiche dhá mhála", "dhá mhála is fiche", "dhá mhálaí is fiche"], "answer": 1, "why": "Number + noun + is + ten."},
      {"q": "It costs thirty three euro.", "options": ["Cosnaíonn sé tríocha a trí euro.", "Cosnaíonn sé trí tríocha euro.", "Cosnaíonn sé trí euro déag."], "answer": 0, "why": "A price is ten + a + number + euro."},
      {"q": "You want to know the price of the bread. What do you say?", "options": ["Cé mhéad a íocann an t-arán?", "Cé mhéad arán a chosnaíonn?", "Cé mhéad a chosnaíonn an t-arán?"], "answer": 2, "why": "How much does it cost: Cé mhéad a chosnaíonn."},
-     {"q": "I paid for the wine.", "options": ["D'íoc mé as an bhfíon.", "D'íoc mé don fhíon.", "D'íoc mé an fíon."], "answer": 0, "why": "Pay for is íoc as."}
+     {"q": "I paid for the wine.", "options": ["D'íoc mé as an bhfíon.", "D'íoc mé don fhíon.", "D'íoc mé leis an bhfíon."], "answer": 0, "why": "Pay for is íoc as."}
     ]},
     {"kind": "gap", "title": "Number and noun", "help": "Write the number and the noun in words.", "items": [
      {"q": "Tá ___ sa mhála. (13 cairéad)", "x": "trí chairéad déag", "en": "There are thirteen carrots in the bag.", "why": "Séimhiú after trí, and cairéad ends in a consonant."},
@@ -343,7 +343,7 @@
      {"x": "Tá plúr, dosaen uibheacha agus lítear bainne ar an liosta.", "en": "Flour, a dozen eggs and a litre of milk are on the list."},
      {"x": "Tá na leabhair ar leathphraghas, agus tá cuid acu saor in aisce.", "en": "The books are half price, and some of them are free."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mo Ghaeilge go maith</i> and <i>mo airgead</i> are wrong: <i>Tá mo chuid Gaeilge go maith, mo chuid airgid</i>.<br><i>mo chuid lámha</i> is wrong: <i>mo lámha</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>mo chuid airgead</i> is wrong: <i>mo chuid airgid</i>.<br><i>a cuid éadaí</i> is her clothes. His clothes are <i>a chuid éadaí</i>.<br><i>Mo Ghaeilge</i> and <i>m'airgead</i> are heard too."}
    ],
    "rules": [
     "mo chuid airgid, mo chuid ama, mo chuid éadaí, mo chuid Gaeilge",
@@ -356,7 +356,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "my money", "options": ["mo airgead", "mo chuid airgid", "mo chuid airgead"], "answer": 1, "why": "Money is mo chuid airgid."},
      {"q": "Her hair is long.", "options": ["Tá a cuid gruaige fada.", "Tá a chuid gruaige fada.", "Tá a gcuid gruaige fada."], "answer": 0, "why": "Her: a with no change."},
-     {"q": "my hands", "options": ["mo chuid lámha", "mo chuid lámh", "mo lámha"], "answer": 2, "why": "No cuid with parts you can count."},
+     {"q": "my hands", "options": ["mo lámh", "mo lámhanna", "mo lámha"], "answer": 2, "why": "Hands: lámha. No cuid with parts you can count."},
      {"q": "You want a kilo of potatoes. What do you say?", "options": ["Cileagram ag prátaí, le do thoil.", "Cileagram prátaí, le do thoil.", "Cileagram na prátaí, le do thoil."], "answer": 1, "why": "No word for of."},
      {"q": "Some of them are cheap.", "options": ["Tá cuid acu saor.", "Tá cuid orthu saor.", "Tá cuid iad saor."], "answer": 0, "why": "Some of them: cuid acu."},
      {"q": "You want to pay by card. What do you ask?", "options": ["An féidir liom íoc an cárta?", "An féidir liom íoc as cárta?", "An féidir liom íoc le cárta?"], "answer": 2, "why": "Pay with: íoc le."},
@@ -377,8 +377,8 @@
      {"q": "Caithim mo ___ ama le mo pháistí.", "x": "chuid", "en": "I spend my time with my children.", "why": "Mo puts séimhiú on cuid."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "Where is my money?", "x": "Cá bhfuil mo chuid airgid?", "why": "Money is mo chuid airgid."},
-     {"en": "His clothes are on the chair.", "x": "Tá a chuid éadaí ar an gcathaoir.", "alts": ["Tá a chuid éadaí ar an chathaoir."], "why": "His: a + séimhiú."},
+     {"en": "Where is my money?", "x": "Cá bhfuil mo chuid airgid?", "alts": ["Cá bhfuil m'airgead?"], "why": "Money is mo chuid airgid."},
+     {"en": "His clothes are on the chair.", "x": "Tá a chuid éadaí ar an gcathaoir.", "alts": ["Tá a chuid éadaí ar an chathaoir.", "Tá a éadaí ar an gcathaoir."], "why": "His: a + séimhiú."},
      {"en": "A litre of milk and a dozen eggs, please.", "x": "Lítear bainne agus dosaen uibheacha, le do thoil.", "why": "No word for of."},
      {"en": "Can I pay by card?", "x": "An féidir liom íoc le cárta?", "alts": ["An bhfuil mé in ann íoc le cárta?"], "why": "Pay with: íoc le."},
      {"en": "I paid forty euro for the jumper.", "x": "D'íoc mé daichead euro as an ngeansaí.", "alts": ["D'íoc mé daichead euro as an gheansaí."], "why": "Íoc as, and as an puts urú on g."},

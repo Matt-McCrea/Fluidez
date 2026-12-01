@@ -245,7 +245,7 @@
      {"x": "Ní thagadh an sagart ach go hannamh.", "en": "The priest only came seldom."},
      {"x": "De réir a chéile d'fhoghlaim mé a chuid cleas.", "en": "Gradually I learned his tricks."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Bhíodh mé i mo chónaí ann</i> is wrong. Living there is a state: <i>Bhí mé i mo chónaí ann</i>.<br><i>D'fhanfainn le mo sheanmháthair gach samhradh</i> is wrong for I would stay with my grandmother every summer: <i>D'fhanainn le mo sheanmháthair gach samhradh</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> Living there was a state, so <i>bhí</i> is enough: <i>Bhí mé i mo chónaí ann</i>.<br><i>D'fhanfainn le mo sheanmháthair gach samhradh</i> is wrong for I would stay with my grandmother every summer: <i>D'fhanainn le mo sheanmháthair gach samhradh</i>."}
    ],
    "rules": [
     "Once: Chuaigh mé. Again and again: Théinn. If: Rachainn.",
@@ -258,7 +258,7 @@
     {"kind": "choose", "title": "Once, again and again, or would?", "items": [
      {"q": "We would go to the beach every Sunday when I was young.", "options": ["Rachaimis go dtí an trá gach Domhnach.", "Théimis go dtí an trá gach Domhnach.", "Bheimis ag dul go dtí an trá gach Domhnach."], "answer": 1, "why": "Would for an old habit is the past habitual."},
      {"q": "I would go there if I had time.", "options": ["Théinn ann dá mbeadh am agam.", "Chuaigh mé ann dá mbeadh am agam.", "Rachainn ann dá mbeadh am agam."], "answer": 2, "why": "With if, would is the conditional."},
-     {"q": "I lived in Cork then.", "options": ["Bhí mé i mo chónaí i gCorcaigh an uair sin.", "Bhíodh mé i mo chónaí i gCorcaigh an uair sin.", "Bheinn i mo chónaí i gCorcaigh an uair sin."], "answer": 0, "why": "Living somewhere is a state: bhí."},
+     {"q": "I lived in Cork then.", "options": ["Bhí mé i mo chónaí i gCorcaigh an uair sin.", "Bhí mé mo chónaí i gCorcaigh an uair sin.", "Bheinn i mo chónaí i gCorcaigh an uair sin."], "answer": 0, "why": "Living somewhere is a state: bhí."},
      {"q": "The fox came last night.", "options": ["Thagadh an sionnach aréir.", "Thiocfadh an sionnach aréir.", "Tháinig an sionnach aréir."], "answer": 2, "why": "Once: the simple past."},
      {"q": "Every time she came, she had sweets.", "options": ["Gach uair a thagadh sí, bhíodh milseáin aici.", "Gach uair a thiocfadh sí, bheadh milseáin aici.", "Gach uair a thagann sí, bhí milseáin aici."], "answer": 0, "why": "Again and again in both halves."},
      {"q": "D'fhanadh sí i gCorcaigh. What does it mean?", "options": ["She would like to stay in Cork.", "She used to stay in Cork.", "She stayed in Cork once."], "answer": 1, "why": "Adh, with no f: used to."},
@@ -846,7 +846,7 @@
   {"kind": "choose", "q": "When my father was young, they had a goat.", "options": ["Nuair a bhí m'athair óg, bhí gabhar acu.", "Nuair a bhíodh m'athair óg, bhí gabhar acu.", "Nuair a bheadh m'athair óg, bhí gabhar acu."], "answer": 0, "why": "Being young is a state: bhí.", "lesson": "b1-10-l1"},
   {"kind": "choose", "q": "My aunt would come every Easter when I was small.", "options": ["Thiocfadh m'aintín gach Cáisc.", "Thagann m'aintín gach Cáisc.", "Thagadh m'aintín gach Cáisc."], "answer": 2, "why": "Would for an old habit: thagadh.", "lesson": "b1-10-l2"},
   {"kind": "choose", "q": "Chuirfeadh sí an citeal ar an tine. What does it mean?", "options": ["She used to put the kettle on the fire.", "She would put the kettle on the fire.", "She put the kettle on the fire."], "answer": 1, "why": "Feadh is would. Used to is chuireadh.", "lesson": "b1-10-l2"},
-  {"kind": "choose", "q": "They lived beside the lake.", "options": ["Bhí siad ina gcónaí cois an locha.", "Bhídís ina gcónaí cois an locha.", "Bheidís ina gcónaí cois an locha."], "answer": 0, "why": "Living somewhere is a state: bhí.", "lesson": "b1-10-l2"},
+  {"kind": "choose", "q": "They lived beside the lake.", "options": ["Bhí siad ina gcónaí cois an locha.", "Bhí siad a gcónaí cois an locha.", "Bheidís ina gcónaí cois an locha."], "answer": 0, "why": "Living somewhere is a state: bhí.", "lesson": "b1-10-l2"},
   {"kind": "choose", "q": "My uncle was a farmer.", "options": ["Bhí m'uncail feirmeoir.", "B'fheirmeoir é m'uncail.", "Ba feirmeoir é m'uncail."], "answer": 1, "why": "B' and séimhiú before f + vowel.", "lesson": "b1-10-l3"},
   {"kind": "choose", "q": "He used to sing in the kitchen.", "options": ["Ba ghnách leis ag canadh sa chistin.", "Ba ghnách é canadh sa chistin.", "Ba ghnách leis canadh sa chistin."], "answer": 2, "why": "Ba ghnách leis, then the infinitive.", "lesson": "b1-10-l3"},
   {"kind": "gap", "q": "___ sé an garraí gach earrach. (glan)", "x": "Ghlanadh", "en": "He used to clean the garden every spring.", "why": "Broad ending adh, with séimhiú.", "lesson": "b1-10-l1"},

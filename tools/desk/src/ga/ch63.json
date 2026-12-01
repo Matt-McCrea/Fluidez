@@ -51,6 +51,8 @@
      "always after dea: <i>dea-scéal, dea-mhéin</i>",
      "between two vowels: <i>ró-óg, mí-ádh, so-ite, nua-aimseartha</i>",
      "between two consonants that are the same: <i>sean-nós, mór-roinn, droch-chríoch</i>",
+     "between two prefixes: <i>mór-cheoldráma</i> (grand opera)",
+     "after do, fo, so, when bha, bhla, bhra, dha, gha, ghla, ghra or mha comes next: <i>fo-bhaile, do-ghlanta</i> (suburb, impossible to clean)",
      "before a capital: <i>an-Ghaelach</i>",
      "everywhere else one word: <i>rómhór, drochlá, seanfhear, neamhspleách</i>"
     ]},
@@ -64,7 +66,7 @@
      ["lán", "fully", "lánsásta", "fully satisfied"],
      ["leath", "half", "leathuair, leathlá", "half an hour, half a day"]
     ], "targetCols": [0, 2]},
-    {"t": "p", "html": "<i>an-</i> goes before adjectives and some nouns: <i>an-spórt</i> (great fun). Its séimhiú or lack of it stays after any noun: <i>fear an-deas, bean an-deas</i>. <i>an-</i> and <i>ró</i> never go together. The <i>leathan</i> of <i>leathanbhanda</i> (broadband) is the adjective wide."},
+    {"t": "p", "html": "<i>an-</i> goes before adjectives and some nouns: <i>an-spórt</i> (great fun). It is the same after any noun: <i>fear an-mhór, bean an-mhór</i>. The first part of <i>leathanbhanda</i> (broadband) isn't <i>leath</i> but <i>leathan</i> (wide)."},
     {"t": "h", "text": "Good, bad and not"},
     {"t": "table", "head": ["Prefix", "Meaning", "Examples", "English"], "rows": [
      ["dea-", "good", "dea-scéal, dea-mhéin", "good news, good will"],
@@ -427,7 +429,7 @@
      {"x": "Fuarthas amach go raibh baint ag an diaibéiteas leis an aiste bia.", "en": "It was found that diabetes had to do with diet."},
      {"x": "Is éard atá i mbaictéar ná rud beo nach bhfuil ann ach cill amháin.", "en": "A bacterium is a living thing that consists of only one cell."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>tugtha leis an ól</i> is wrong: <i>tugtha don ól</i>.<br><i>Dúirt sí liom ná caith tobac</i> is wrong: <i>Dúirt sí liom gan tobac a chaitheamh</i>.<br><i>cúig sa chéad</i> is wrong: <i>cúig faoin gcéad</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>tugtha leis an ól</i> is wrong: <i>tugtha don ól</i>.<br><i>Dúirt sí liom ná caith tobac</i> is wrong: <i>Dúirt sí liom gan tobac a chaitheamh</i>."}
    ],
    "rules": [
     "tugtha do, andúil i, éirigh as, stad de, cosc ar",
@@ -441,7 +443,7 @@
      {"q": "The doctor told me not to smoke.", "options": ["Dúirt an dochtúir liom gan tobac a chaitheamh.", "Dúirt an dochtúir liom ná caith tobac.", "Dúirt an dochtúir liom nach tobac a chaitheamh."], "answer": 0, "why": "Told not to: gan, then the infinitive."},
      {"q": "<i>Bhí sí faoi scian Dé Luain, agus tá sí ag teacht chuici féin.</i> How is she now?", "options": ["She's waiting for an operation.", "She's recovering.", "She's getting worse."], "answer": 1, "why": "Faoi scian: in surgery. Ag teacht chuici féin: recovering."},
      {"q": "Tobacco is forbidden here.", "options": ["Tá cosc do thobac anseo.", "Tá cosc faoi thobac anseo.", "Tá cosc ar thobac anseo."], "answer": 2, "why": "Cosc goes with ar."},
-     {"q": "five percent", "options": ["cúig faoin gcéad", "cúig sa chéad", "cúig as céad"], "answer": 0, "why": "Percent: faoin gcéad."},
+     {"q": "five percent", "options": ["cúig faoin gcéad", "cúig faoi chéad", "cúig ar chéad"], "answer": 0, "why": "Percent: faoin gcéad."},
      {"q": "<i>Níl sé cruthaithe go n-oibríonn an leigheas.</i> Does the cure work?", "options": ["Yes.", "No.", "It isn't known for certain."], "answer": 2, "why": "Níl sé cruthaithe: it isn't proved."},
      {"q": "I have a cold.", "options": ["Tá slaghdán agam.", "Tá slaghdán orm.", "Tá mé slaghdán."], "answer": 1, "why": "An illness is on you."},
      {"q": "A hundred people were studied.", "options": ["Rinneadh staidéar ar chéad duine.", "Rinneadh staidéar ar chéad daoine.", "Rinneadh staidéar faoi céad duine."], "answer": 0, "why": "Staidéar ar, and the singular after céad."},
@@ -455,7 +457,7 @@
      {"q": "Táthar in amhras ___ mhodheolaíocht an turgnaimh.", "x": "faoi", "en": "People are doubtful about the methodology of the experiment.", "why": "Doubtful about: in amhras faoi."},
      {"q": "Tá baint ag an sláinteachas ___ an scéal.", "x": "leis", "en": "Hygiene has to do with the matter.", "why": "Baint ag rud le rud eile, and le becomes leis before an."},
      {"q": "De ___ taighde, laghdaíonn siúl an strus.", "x": "réir", "en": "According to research, walking reduces stress.", "why": "According to: de réir."},
-     {"q": "Tháinig leigheas chun cinn trí ___ an taighde.", "x": "mheán", "en": "A cure was developed by means of the research.", "why": "By means of: trí mheán."},
+     {"q": "Fuarthas leigheas trí ___ an taighde.", "x": "mheán", "en": "A cure was found by means of the research.", "why": "By means of: trí mheán."},
      {"q": "Is éard atá i bpróitéin ___ móilín mór.", "x": "ná", "en": "A protein is a large molecule.", "why": "Is éard atá i ... ná."},
      {"q": "Chuaigh fiche faoin ___ de na hothair i bhfeabhas.", "x": "gcéad", "alts": ["chéad"], "en": "Twenty percent of the patients got better.", "why": "Percent: faoin gcéad."}
     ]},
@@ -470,12 +472,12 @@
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "The doctor told me not to eat salt.", "x": "Dúirt an dochtúir liom gan salann a ithe.", "why": "Gan, then the infinitive."},
      {"en": "She is recovering after the surgery.", "x": "Tá sí ag teacht chuici féin tar éis na máinliachta.", "alts": ["Tá sí ag teacht chuici féin i ndiaidh na máinliachta.", "Tá sí ag teacht chuici féin tar éis dul faoi scian.", "Tá sí ag teacht chuici féin tar éis na hobráide.", "Tá biseach ag teacht uirthi tar éis na máinliachta.", "Tá sí ag dul i bhfeabhas tar éis na máinliachta."], "why": "Chuici is to her, and tar éis takes the genitive."},
-     {"en": "He has been addicted to tobacco for years.", "x": "Tá andúil sa tobac aige le blianta.", "alts": ["Tá andúil sa tobac aige le blianta anuas.", "Tá sé tugtha don tobac le blianta.", "Tá sé tugtha don tobac le blianta anuas.", "Tá andúil aige sa tobac le blianta.", "Tá andúil aige sa tobac le blianta anuas."], "why": "Still going on: tá and le."},
+     {"en": "He has been addicted to tobacco for years.", "x": "Tá andúil sa tobac aige le blianta.", "alts": ["Tá andúil sa tobac aige le blianta anuas.", "Tá sé tugtha don tobac le blianta.", "Tá sé tugtha don tobac le blianta anuas.", "Tá andúil aige sa tobac le blianta.", "Tá andúil aige sa tobac le blianta anuas.", "Tá andúil i dtobac aige le blianta.", "Tá sé gafa le tobac le blianta."], "why": "Still going on: tá and le."},
      {"en": "It isn't proved that the treatment works.", "x": "Níl sé cruthaithe go n-oibríonn an chóireáil.", "alts": ["Níor cruthaíodh go n-oibríonn an chóireáil.", "Níl sé cruthaithe go bhfuil an chóireáil ag obair."], "why": "Cóireáil is feminine, and go puts n- on oibríonn."},
-     {"en": "People are advised to drink more water.", "x": "Moltar do dhaoine níos mó uisce a ól.", "alts": ["Moltar do dhaoine tuilleadh uisce a ól.", "Moltar do dhaoine breis uisce a ól."], "why": "Mol goes with do: moltar do dhaoine."},
+     {"en": "People are advised to drink more water.", "x": "Moltar do dhaoine níos mó uisce a ól.", "alts": ["Moltar do dhaoine tuilleadh uisce a ól.", "Moltar do dhaoine breis uisce a ól.", "Comhairlítear do dhaoine níos mó uisce a ól."], "why": "Mol goes with do: moltar do dhaoine."},
      {"en": "According to the research, sleep strengthens the cells.", "x": "De réir an taighde, neartaíonn an codladh na cealla.", "alts": ["De réir an taighde neartaíonn an codladh na cealla.", "De réir an taighde, neartaíonn codladh na cealla.", "De réir an taighde neartaíonn codladh na cealla."], "why": "Taighde is masculine and doesn't change in the genitive."},
      {"en": "What are the symptoms of the disease?", "x": "Cad iad siomptóim an ghalair?", "alts": ["Céard iad siomptóim an ghalair?", "Cad iad na siomptóim a bhaineann leis an ngalar?"], "why": "Galar becomes galair, and only the second noun has an."},
-     {"en": "Forty percent of the patients got better.", "x": "Chuaigh daichead faoin gcéad de na hothair i bhfeabhas.", "alts": ["Chuaigh daichead faoin chéad de na hothair i bhfeabhas.", "Tháinig biseach ar dhaichead faoin gcéad de na hothair.", "Tháinig feabhas ar dhaichead faoin gcéad de na hothair.", "Chuaigh dhá scór faoin gcéad de na hothair i bhfeabhas."], "why": "Percent is faoin gcéad, and to get better is dul i bhfeabhas."}
+     {"en": "Forty percent of the patients got better.", "x": "Chuaigh daichead faoin gcéad de na hothair i bhfeabhas.", "alts": ["Chuaigh daichead faoin chéad de na hothair i bhfeabhas.", "Chuaigh daichead sa chéad de na hothair i bhfeabhas.", "Tháinig biseach ar dhaichead faoin gcéad de na hothair.", "Tháinig feabhas ar dhaichead faoin gcéad de na hothair.", "Chuaigh dhá scór faoin gcéad de na hothair i bhfeabhas."], "why": "Percent is faoin gcéad, and to get better is dul i bhfeabhas."}
     ]},
     {"kind": "fix", "title": "Edit the article: sleep", "help": "A health article. One mistake in each line.", "items": [
      {"bad": "Tá an codladh an tábhachtach don tsláinte.", "x": "Tá an codladh an-tábhachtach don tsláinte.", "alts": ["Tá an codladh ríthábhachtach don tsláinte."], "en": "Sleep is very important for health.", "why": "Very is an- with a hyphen."},
@@ -487,7 +489,7 @@
      {"bad": "Coinníonn scáileáin geal daoine ina ndúiseacht.", "x": "Coinníonn scáileáin gheala daoine ina ndúiseacht.", "en": "Bright screens keep people awake.", "why": "Plural adjective, with séimhiú after a slender plural."},
      {"bad": "Dúirt dochtúir amháin linn ná ól tae tar éis a ceathair.", "x": "Dúirt dochtúir amháin linn gan tae a ól tar éis a ceathair.", "alts": ["Dúirt dochtúir amháin linn gan aon tae a ól tar éis a ceathair."], "en": "One doctor told us not to drink tea after four.", "why": "Told not to: gan, then the infinitive."},
      {"bad": "Ceapaim tá sé sin ródheacair do mhuintir na hÉireann.", "x": "Ceapaim go bhfuil sé sin ródheacair do mhuintir na hÉireann.", "en": "I think that's too hard for the people of Ireland.", "why": "Think that: go, and tá becomes bhfuil."},
-     {"bad": "Codlaíonn daichead sa chéad den phobal go dona.", "x": "Codlaíonn daichead faoin gcéad den phobal go dona.", "alts": ["Codlaíonn daichead faoin chéad den phobal go dona."], "en": "Forty percent of the public sleep badly.", "why": "Percent: faoin gcéad."},
+     {"bad": "Codlaíonn daichead faoi chéad den phobal go dona.", "x": "Codlaíonn daichead faoin gcéad den phobal go dona.", "alts": ["Codlaíonn daichead faoin chéad den phobal go dona.", "Codlaíonn daichead sa chéad den phobal go dona."], "en": "Forty percent of the public sleep badly.", "why": "Percent has the article: faoin gcéad."},
      {"bad": "Tá an codladh níos tábhachtach fós do dhéagóirí.", "x": "Tá an codladh níos tábhachtaí fós do dhéagóirí.", "en": "Sleep is more important again for teenagers.", "why": "Níos takes the comparative: tábhachtaí."},
      {"bad": "Tagann galair éagsúla as easpa codladh.", "x": "Tagann galair éagsúla as easpa codlata.", "en": "Various diseases come from lack of sleep.", "why": "Genitive after easpa: codlata."}
     ]}
@@ -512,7 +514,7 @@
      {"x": "Bhí an tsaotharlann ar an tríú hurlár, agus bhí gach rud inti bán agus glan ach amháin muinchille an eolaí, a raibh caife uirthi.", "en": "The laboratory was on the third floor, and everything in it was white and clean except the scientist's sleeve, which had coffee on it."},
      {"x": "Oisín ab ainm dó.", "en": "His name was Oisín."},
      {"x": "Leag sé an leathanach cóipeáilte, an leabhar nótaí agus liosta Dhiarmada taobh le taobh ar bhord fada, agus ghlan sé a spéaclaí.", "en": "He laid the copied page, the notebook and Diarmaid's list side by side on a long table, and he cleaned his glasses."},
-     {"x": "D'fhéach sé ar an bpáipéar faoin micreascóp, thóg sé dhá phointe dúigh nach bhfeicfeadh aon duine, agus rinne sé triail orthu.", "en": "He looked at the paper under the microscope, took two specks of ink that nobody would miss, and did a test on them."},
+     {"x": "D'fhéach sé ar an bpáipéar faoin micreascóp, thóg sé dhá phointe dúigh nach bhfeicfeadh aon duine, agus rinne sé triail orthu.", "en": "He looked at the paper under the microscope, took two specks of ink that nobody would notice, and did a test on them."},
      {"x": "Bhí sé a trí a chlog sular labhair sé.", "en": "It was three o'clock before he spoke."},
      {"x": "Is cóip den leathanach seo í, líne ar líne. Agus scríobhadh an dá leabhar laistigh den tseachtain chéanna.", "en": "It's a copy of this page, line for line. And the two books were written within the same week.", "s": "Oisín"},
      {"x": "An bhfuil tú cinnte?", "en": "Are you sure?", "s": "Nina"},
@@ -611,7 +613,7 @@
     [
      {"x": "Cén fáth a bhfuil sé chomh tábhachtach sin?", "en": "Why is it so important?"},
      {"x": "Ar an gcéad dul síos, tugann an móinéar dídean d'éisc óga, do phortáin agus do chapaill mhara.", "en": "In the first place, the meadow gives shelter to young fish, to crabs and to sea horses."},
-     {"x": "Fuarthas amach i mbá amháin go raibh trí oiread iasc sa mhóinéar is a bhí ar an ngaineamh lom lena thaobh.", "en": "It was found in one bay that there were three times as many fish in the meadow as on the bare sand beside it."},
+     {"x": "Fuarthas amach go mbíonn i bhfad níos mó iasc sa mhóinéar ná ar an ngaineamh lom lena thaobh.", "en": "It has been found that there are usually far more fish in the meadow than on the bare sand beside it."},
      {"x": "Ina theannta sin, moillíonn na duilleoga na tonnta, agus coinníonn na fréamhacha an gaineamh le chéile, sa chaoi nach ndéanann na stoirmeacha an oiread sin dochair don chósta.", "en": "Besides that, the leaves slow the waves, and the roots hold the sand together, so that the storms don't do so much harm to the coast."},
      {"x": "Glanann siad an t-uisce freisin, mar titeann an salachar go dtí an grinneall nuair a mhoillítear an sruth.", "en": "They clean the water too, because the dirt falls to the bottom when the current is slowed."}
     ],
@@ -626,7 +628,7 @@
      {"x": "Truaillíonn uisce salach é, gearrann ancairí bád bealach tríd, agus tógtar ballaí agus calafoirt ar a bharr.", "en": "Dirty water pollutes it, the anchors of boats cut a way through it, and walls and ports are built on top of it."},
      {"x": "Is é an rud is measa faoi ná go bhfuil sé dofheicthe: ní dhéanann aon duine agóid ar son áite nach bhfaca sé riamh.", "en": "The worst thing about it is that it's invisible: nobody protests for a place he has never seen."},
      {"x": "Fásann sé go han-mhall, agus tá sé an-deacair é a athphlandáil.", "en": "It grows very slowly, and it is very hard to replant."},
-     {"x": "I dturgnamh amháin cuireadh míle planda, agus bhí níos lú ná céad acu beo tar éis bliana.", "en": "In one experiment a thousand plants were planted, and fewer than a hundred of them were alive after a year."}
+     {"x": "Nuair a cuireadh plandaí óga le triail, ba bheag díobh a bhí beo tar éis bliana.", "en": "When young plants were planted as a trial, few of them were alive after a year."}
     ],
     [
      {"x": "Níl sé cruthaithe fós cén aois é an móinéar i mBaile an Chuain.", "en": "It isn't proved yet what age the meadow in Baile an Chuain is."},
@@ -652,7 +654,7 @@
     {"q": "How does it help the coast?", "options": ["it slows the waves and holds the sand", "it keeps boats away from the shore", "it makes the water deeper"], "answer": 0},
     {"q": "What happens to the carbon if the meadow is destroyed?", "options": ["it stays under the roots", "it turns into fuel", "it gets out again"], "answer": 2},
     {"q": "According to the writer, why does nobody protest about it?", "options": ["it isn't valuable", "nobody can see it", "there's too much of it"], "answer": 1},
-    {"q": "What did the experiment with a thousand plants show?", "options": ["the meadow grows fast", "the plants need dirty water", "it's hard to replace a meadow"], "answer": 2},
+    {"q": "What did the trial with the young plants show?", "options": ["the meadow grows fast", "the plants need dirty water", "it's hard to replace a meadow"], "answer": 2},
     {"q": "How sure are they of the age of the meadow in Baile an Chuain?", "options": ["it's an opinion, not proved", "it has been proved by a test", "they have no idea at all"], "answer": 0},
     {"q": "In English: what did the researchers measure last year?", "accept": ["the roots", "roots", "the roots of the grass", "the roots of the sea grass", "the plant's roots"]}
    ]
@@ -698,7 +700,7 @@
      {"x": "Naoi euro is tríocha a bhí ar an mbéile, gan deoch, rud atá dochreidte.", "en": "The meal was thirty nine euro, without a drink, which is unbelievable."},
      {"x": "An molfainn an áit?", "en": "Would I recommend the place?"},
      {"x": "Mholfainn, do dhaoine nach bhfuil ocras orthu.", "en": "Yes, to people who aren't hungry."},
-     {"x": "I ndáiríre, is é an rud is folláine faoi ná an tsiúlóid go dtí siopa na sceallóg ina dhiaidh sin.", "en": "In fact, the healthiest thing about it is the walk to the chip shop afterwards."}
+     {"x": "I ndáiríre, is é an rud is folláine fúithi ná an tsiúlóid go dtí siopa na sceallóg ina dhiaidh sin.", "en": "In fact, the healthiest thing about it is the walk to the chip shop afterwards."}
     ]
    ],
    "gloss": [
@@ -820,7 +822,7 @@
     {"en": "It is not proved yet that the treatment is safe.", "x": "Níl sé cruthaithe fós go bhfuil an chóireáil sábháilte.", "alts": ["Níl sé cruthaithe go fóill go bhfuil an chóireáil sábháilte.", "Níor cruthaíodh fós go bhfuil an chóireáil sábháilte.", "Níor cruthaíodh go fóill go bhfuil an chóireáil sábháilte."]},
     {"en": "The first results were not acceptable.", "x": "Ní raibh na chéad torthaí inghlactha.", "alts": ["Ní raibh na céad torthaí inghlactha."]},
     {"en": "The doctors advised the patients not to smoke.", "x": "Mhol na dochtúirí do na hothair gan tobac a chaitheamh.", "alts": ["Mhol na dochtúirí do na hothair gan toitíní a chaitheamh."]},
-    {"en": "Twenty percent of them gave up tobacco.", "x": "D'éirigh fiche faoin gcéad acu as an tobac.", "alts": ["D'éirigh fiche faoin chéad acu as an tobac.", "D'éirigh fiche faoin gcéad díobh as an tobac.", "D'éirigh fiche faoin gcéad acu as tobac.", "Stad fiche faoin gcéad acu den tobac."]}
+    {"en": "Twenty percent of them gave up tobacco.", "x": "D'éirigh fiche faoin gcéad acu as an tobac.", "alts": ["D'éirigh fiche faoin chéad acu as an tobac.", "D'éirigh fiche sa chéad acu as an tobac.", "D'éirigh fiche faoin gcéad díobh as an tobac.", "D'éirigh fiche faoin gcéad acu as tobac.", "Stad fiche faoin gcéad acu den tobac."]}
    ]
   }
  ],
@@ -833,7 +835,7 @@
     {"x": "Ní raibh ann ach fiche leaba, agus lia amháin a thagadh ó Ghaillimh gach Máirt.", "en": "There were only twenty beds, and one physician who used to come from Galway every Tuesday."},
     {"x": "An chéad oíche bhí an oiread sin eagla orm gur scríobh mé gach rud i leabhrán.", "en": "The first night I was so afraid that I wrote everything in a booklet."},
     {"x": "Bhí seanfhear ann, alcólach a bhí ag teacht chuige féin tar éis stróc.", "en": "There was an old man there, an alcoholic who was recovering after a stroke."},
-    {"x": "Dúirt sé liom gan a bheith ag rith, mar go gcuirfinn eagla ar na hothair eile.", "en": "He told me not to be running, because I would frighten the other patients."},
+    {"x": "Dúirt sé liom gan bheith ag rith, mar go gcuirfinn eagla ar na hothair eile.", "en": "He told me not to be running, because I would frighten the other patients."},
     {"x": "Bhí an ceart aige: tá an ciúnas chomh tábhachtach leis an gcóireáil.", "en": "He was right: quiet is as important as the treatment."},
     {"x": "Faoi Nollaig bhí mé in ann na siomptóim a aithint sular labhair an t-othar.", "en": "By Christmas I was able to recognise the symptoms before the patient spoke."},
     {"x": "Cailleadh an seanfhear san earrach, agus d'fhág sé a raidió agam.", "en": "The old man died in the spring, and he left me his radio."},
@@ -922,12 +924,12 @@
   {"kind": "gap", "q": "Cuireadh ___ air san ospidéal. (cóireáil)", "x": "cóireáil", "en": "He was treated in the hospital.", "why": "The object of cuireadh: no change.", "lesson": "b2-17-l3"},
   {"kind": "gap", "q": "Tá cosc ___ an tobac sna bialanna.", "x": "ar", "en": "Tobacco is forbidden in the restaurants.", "why": "Cosc goes with ar.", "lesson": "b2-17-l3"},
   {"kind": "order", "en": "It was found that the cure was dangerous.", "x": "Fuarthas amach go raibh an leigheas contúirteach.", "why": "It was found that: fuarthas amach go.", "lesson": "b2-17-l3"},
-  {"kind": "type", "en": "The hypothesis is wrong.", "x": "Tá an hipitéis mícheart.", "alts": ["Níl an hipitéis ceart."], "why": "Mí + ceart: mícheart.", "lesson": "b2-17-l1"},
+  {"kind": "type", "en": "The hypothesis is wrong.", "x": "Tá an hipitéis mícheart.", "alts": ["Níl an hipitéis ceart.", "Tá an hipitéis contráilte."], "why": "Mí + ceart: mícheart.", "lesson": "b2-17-l1"},
   {"kind": "type", "en": "The discovery was made for the first time in Ireland.", "x": "Rinneadh an fhionnachtain den chéad uair in Éirinn.", "alts": ["In Éirinn a rinneadh an fhionnachtain den chéad uair.", "Rinneadh an fhionnachtain in Éirinn den chéad uair."], "why": "Fionnachtain is feminine, and for the first time is den chéad uair.", "lesson": "b2-17-l1"},
   {"kind": "type", "en": "The big library is under siege.", "x": "Tá an leabharlann mhór faoi léigear.", "why": "Lann is feminine, so mór takes séimhiú.", "lesson": "b2-17-l2"},
   {"kind": "type", "en": "The doctor told him not to smoke.", "x": "Dúirt an dochtúir leis gan tobac a chaitheamh.", "alts": ["Dúirt an dochtúir leis gan toitíní a chaitheamh."], "why": "Told not to: gan, then the infinitive.", "lesson": "b2-17-l3"},
   {"kind": "type", "en": "He is recovering.", "x": "Tá sé ag teacht chuige féin.", "alts": ["Tá biseach ag teacht air.", "Tá sé ag dul i bhfeabhas."], "why": "Chuige is to him.", "lesson": "b2-17-l3"},
   {"kind": "fix", "bad": "Tá an comhlacht mhór ag déanamh taighde.", "x": "Tá an comhlacht mór ag déanamh taighde.", "en": "The big company is doing research.", "why": "Comhlacht is masculine.", "lesson": "b2-17-l2"},
-  {"kind": "fix", "bad": "Tá an galar ar deich sa chéad den phobal.", "x": "Tá an galar ar dheich faoin gcéad den phobal.", "alts": ["Tá an galar ar dheich faoin chéad den phobal."], "en": "Ten percent of the population have the disease.", "why": "Percent is faoin gcéad.", "lesson": "b2-17-l3"}
+  {"kind": "fix", "bad": "Tá an galar ar dheich faoi chéad den phobal.", "x": "Tá an galar ar dheich faoin gcéad den phobal.", "alts": ["Tá an galar ar dheich faoin chéad den phobal.", "Tá an galar ar dheich sa chéad den phobal."], "en": "Ten percent of the population have the disease.", "why": "Percent has the article: faoin gcéad.", "lesson": "b2-17-l3"}
  ]
 }

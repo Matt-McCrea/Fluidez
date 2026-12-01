@@ -225,7 +225,7 @@
      {"x": "Deir Seán gur rogha mhaith í, ach ceapaim go bhfuil sí mícheart.", "en": "Seán says that it's a good choice, but I think it's wrong."},
      {"x": "Tá an banna sin difriúil, dar liom.", "en": "That band is different, in my opinion."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Ceapaim is scannán maith é</i> and <i>Ceapaim go bhfuil sé scannán maith</i> are wrong: <i>Ceapaim gur scannán maith é</i>.<br><i>gur é Liam</i> is wrong: <i>gurb é Liam</i>.<br><i>Tá mé ceart</i> is wrong for I'm right: <i>Tá an ceart agam</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ceapaim is scannán maith é</i> and <i>Ceapaim go bhfuil sé scannán maith</i> are wrong: <i>Ceapaim gur scannán maith é</i>.<br><i>gur é Liam</i> is wrong: <i>gurb é Liam</i>.<br><i>Tá an ceart orm</i> is wrong for I'm right: <i>Tá an ceart agam</i>."}
    ],
    "rules": [
     "is becomes gur: Ceapaim gur scannán maith é.",
@@ -241,7 +241,7 @@
      {"q": "I'm sure it's Liam.", "options": ["Tá mé cinnte gur é Liam atá ann.", "Tá mé cinnte gurb é Liam atá ann.", "Tá mé cinnte go bhfuil é Liam ann."], "answer": 1, "why": "Before é it's gurb."},
      {"q": "I think the song is lovely.", "options": ["Ceapaim go bhfuil an t-amhrán go hálainn.", "Ceapaim gur an t-amhrán go hálainn.", "Ceapaim gur bhfuil an t-amhrán go hálainn."], "answer": 0, "why": "An adjective alone goes with tá: go bhfuil."},
      {"q": "Seán says that he likes the band.", "options": ["Deir Seán go bhfuil maith leis an banna.", "Deir Seán is maith leis an banna.", "Deir Seán gur maith leis an banna."], "answer": 2, "why": "Is maith leis becomes gur maith leis."},
-     {"q": "Your friend says the novel is too long, and you think so too. What do you say?", "options": ["Tá tú ceart.", "Tá an ceart agat.", "Is ceart tú."], "answer": 1, "why": "You're right: you have the right."},
+     {"q": "Your friend says the novel is too long, and you think so too. What do you say?", "options": ["Tá an ceart ort.", "Tá an ceart agat.", "Is ceart tú."], "answer": 1, "why": "You're right: you have the right."},
      {"q": "What is the novel about?", "x": "Tá an t-úrscéal faoi amhránaí óg.", "options": ["a young singer", "a beautiful song", "a new band"], "answer": 0, "why": "Amhránaí: singer."},
      {"q": "I know that you can't stay.", "options": ["Tá a fhios agam go ní féidir leat fanacht.", "Tá a fhios agam nach bhfuil féidir leat fanacht.", "Tá a fhios agam nach féidir leat fanacht."], "answer": 2, "why": "Ní féidir becomes nach féidir."},
      {"q": "They say that she's a star.", "options": ["Deir siad gur í réalta.", "Deir siad gur réalta í.", "Deir siad go bhfuil sí réalta."], "answer": 1, "why": "Gur, then the noun, then í."}
@@ -274,7 +274,7 @@
      {"en": "She says that she's an actor.", "x": "Deir sí gur aisteoir í.", "alts": ["Deir sí gur aisteoir í féin.", "Deir sí go bhfuil sí ina haisteoir.", "Deir sise gur aisteoir í."], "why": "Is aisteoir í becomes gur aisteoir í."},
      {"en": "The novel is about a young woman.", "x": "Tá an t-úrscéal faoi bhean óg.", "why": "Faoi puts séimhiú on bean."},
      {"en": "I think the question is easy.", "x": "Ceapaim go bhfuil an cheist éasca.", "why": "An adjective alone: go bhfuil."},
-     {"en": "You're right. That's true.", "x": "Tá an ceart agat. Is fíor sin.", "alts": ["Tá an ceart agat. Is fíor é sin.", "Tá an ceart agat. Tá sin fíor.", "Tá an ceart agat. Tá sé sin fíor.", "Tá an ceart agaibh. Is fíor sin."], "why": "You're right: tá an ceart agat."},
+     {"en": "You're right. That's true.", "x": "Tá an ceart agat. Is fíor sin.", "alts": ["Tá an ceart agat. Is fíor é sin.", "Tá an ceart agat. Tá sin fíor.", "Tá an ceart agat. Tá sé sin fíor.", "Tá an ceart agaibh. Is fíor sin.", "Tá tú ceart. Is fíor sin."], "why": "You're right: tá an ceart agat."},
      {"en": "I agree with Nina.", "x": "Aontaím le Nina.", "alts": ["Tá mé ar aon intinn le Nina.", "Tá mé ag aontú le Nina."], "why": "To agree goes with le."},
      {"en": "I know that he likes the song.", "x": "Tá a fhios agam gur maith leis an t-amhrán.", "alts": ["Tá a fhios agam go dtaitníonn an t-amhrán leis."], "why": "Is maith leis becomes gur maith leis."},
      {"en": "I hope that we can help.", "x": "Tá súil agam gur féidir linn cabhrú.", "alts": ["Tá súil agam gur féidir linn cuidiú.", "Tá súil agam go bhfuil muid ábalta cabhrú.", "Tá súil agam go bhfuilimid ábalta cabhrú.", "Tá súil agam go bhfuilimid in ann cabhrú.", "Tá súil agam go bhfuil muid in ann cabhrú."], "why": "Is féidir linn becomes gur féidir linn."}
@@ -786,7 +786,7 @@
   {"kind": "choose", "q": "He says that they will get a car.", "options": ["Deir sé go gheobhaidh siad carr.", "Deir sé go bhfaighidh siad carr.", "Deir sé gheobhaidh siad carr."], "answer": 1, "why": "Gheobhaidh becomes go bhfaighidh.", "lesson": "a2-01-l1"},
   {"kind": "choose", "q": "I believe it's a good novel.", "options": ["Creidim gur úrscéal maith é.", "Creidim go bhfuil sé úrscéal maith.", "Creidim is úrscéal maith é."], "answer": 0, "why": "A noun: gur.", "lesson": "a2-01-l2"},
   {"kind": "choose", "q": "I know that it's Nina.", "options": ["Tá a fhios agam gur í Nina atá ann.", "Tá a fhios agam go bhfuil í Nina ann.", "Tá a fhios agam gurb í Nina atá ann."], "answer": 2, "why": "Before í it's gurb.", "lesson": "a2-01-l2"},
-  {"kind": "choose", "q": "You have the right answer, and your friend hasn't. What do you say?", "options": ["Tá mé ceart.", "Tá an ceart agam.", "Is ceart mé."], "answer": 1, "why": "I'm right: tá an ceart agam.", "lesson": "a2-01-l2"},
+  {"kind": "choose", "q": "You have the right answer, and your friend hasn't. What do you say?", "options": ["Tá an ceart orm.", "Tá an ceart agam.", "Is ceart mé."], "answer": 1, "why": "I'm right: tá an ceart agam.", "lesson": "a2-01-l2"},
   {"kind": "choose", "q": "his house (not hers)", "options": ["a theachsan", "a teachsa", "a theachsa"], "answer": 0, "why": "His: séimhiú, and san.", "lesson": "a2-01-l3"},
   {"kind": "choose", "q": "Who has the meat?", "x": "Tá iasc agamsa, ach tá feoil aicise.", "options": ["the person speaking", "a man", "a woman"], "answer": 2, "why": "Aicise: she has.", "lesson": "a2-01-l3"},
   {"kind": "gap", "q": "Sílim nach ___ an leabharlann inniu. (osclaíonn)", "x": "n-osclaíonn", "en": "I think the library doesn't open today.", "why": "Nach puts n- before a vowel.", "lesson": "a2-01-l1"},

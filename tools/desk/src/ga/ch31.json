@@ -93,7 +93,7 @@
      "<i>Tá mé ag cur isteach ar phost.</i>: I'm applying for a job.",
      "<i>D'éirigh sé as a phost.</i>: He resigned from his job.",
      "<i>Tá mé ar scor.</i>: I'm retired.",
-     "<i>Oibrím ocht n-uaire an chloig sa lá.</i>: I work eight hours a day.",
+     "<i>Oibrím ocht n-uair an chloig sa lá.</i>: I work eight hours a day.",
      "<i>Beidh saoire agam i lár na bliana.</i>: I'll have holidays in the middle of the year.",
      "<i>Tá an oifig i bhfad ó mo theach.</i>: The office is far from my house."
     ]},
@@ -144,7 +144,7 @@
      {"q": "D'éirigh sé ___ a phost anuraidh.", "x": "as", "en": "He resigned from his job last year.", "why": "To resign: éirí as."},
      {"q": "Tá mo sheanathair ___ scor anois.", "x": "ar", "en": "My grandfather is retired now.", "why": "Retired: ar scor."},
      {"q": "Tá an fheirm i bhfad ___ mbaile.", "x": "ón", "en": "The farm is far from the town.", "why": "Far from: i bhfad ó, and ó + an is ón."},
-     {"q": "Oibrím ocht n-uaire an ___ sa lá.", "x": "chloig", "en": "I work eight hours a day.", "why": "An hour: uair an chloig."},
+     {"q": "Oibrím ocht n-uair an ___ sa lá.", "x": "chloig", "en": "I work eight hours a day.", "why": "An hour: uair an chloig."},
      {"q": "Tá mo dheartháir ag obair ___ feirmeoir áitiúil.", "x": "le", "en": "My brother works with a local farmer.", "why": "Working with: ag obair le."},
      {"q": "Bhí sé ag obair mar ___ leoraí. (tiománaí)", "x": "thiománaí", "en": "He was working as a lorry driver.", "why": "Mar puts séimhiú on t."}
     ]},
@@ -162,7 +162,7 @@
      {"en": "The engineer's office is closed.", "x": "Tá oifig an innealtóra dúnta.", "why": "Óir becomes óra. A vowel doesn't change after an."},
      {"en": "I'm a science teacher.", "x": "Is múinteoir eolaíochta mé.", "alts": ["Is múinteoir eolaíochta mise.", "Tá mé i mo mhúinteoir eolaíochta.", "Táim i mo mhúinteoir eolaíochta."], "why": "A kind of teacher: eolaíochta, with no an."},
      {"en": "My grandfather is retired.", "x": "Tá mo sheanathair ar scor.", "alts": ["Tá mo dhaideo ar scor.", "Tá mo sheanathair éirithe as."], "why": "Retired: ar scor."},
-     {"en": "He works eight hours a day.", "x": "Oibríonn sé ocht n-uaire an chloig sa lá.", "alts": ["Oibríonn sé ocht n-uaire an chloig gach lá.", "Bíonn sé ag obair ocht n-uaire an chloig sa lá.", "Bíonn sé ag obair ocht n-uaire an chloig gach lá.", "Oibríonn sé ocht n-uaire sa lá."], "why": "Ocht puts n on uaire."},
+     {"en": "He works eight hours a day.", "x": "Oibríonn sé ocht n-uair an chloig sa lá.", "alts": ["Oibríonn sé ocht n-uair an chloig gach lá.", "Bíonn sé ag obair ocht n-uair an chloig sa lá.", "Bíonn sé ag obair ocht n-uair an chloig gach lá.", "Oibríonn sé ocht n-uaire sa lá.", "Oibríonn sé ocht n-uaire an chloig sa lá."], "why": "Ocht puts n on uair, and an hour is uair an chloig."},
      {"en": "The employer's car is at the gate.", "x": "Tá carr an fhostóra ag an ngeata.", "alts": ["Tá carr an fhostóra ag an gheata."], "why": "Óir becomes óra, with séimhiú on f."},
      {"en": "I bought a bottle of wine and a piece of meat.", "x": "Cheannaigh mé buidéal fíona agus píosa feola.", "why": "Of wine, of meat: fíona, feola."}
     ]}
@@ -619,7 +619,7 @@
      {"x": "Lá amháin, i lár an gheimhridh, ghlaoigh deartháir m'athar orm.", "en": "One day, in the middle of the winter, my father's brother rang me."},
      {"x": "Tá bád iascaigh aige in iarthar na tíre, agus d'éirigh an cúntóir as.", "en": "He has a fishing boat in the west of the country, and the assistant had resigned."},
      {"x": "Bhí duine ag teastáil uaidh go ceann míosa.", "en": "He needed someone for a month."},
-     {"x": "D'iarr mé mí saoire ar mo bhainisteoir.", "en": "I asked my manager for a month's leave."},
+     {"x": "D'iarr mé mí shaoire ar mo bhainisteoir.", "en": "I asked my manager for a month's leave."},
      {"x": "Cén sórt saoire? arsa an bainisteoir.", "en": "What kind of holiday? said the manager."},
      {"x": "Saoire fhliuch, a dúirt mé.", "en": "A wet holiday, I said."}
     ],
@@ -647,7 +647,7 @@
    ],
    "gloss": [
     {"x": "bád iascaigh", "en": "fishing boat"},
-    {"x": "mí saoire", "en": "a month's leave"},
+    {"x": "mí shaoire", "en": "a month's leave"},
     {"x": "arsa", "en": "said"},
     {"x": "boladh", "en": "smell"},
     {"x": "fiú", "en": "even"},
@@ -798,7 +798,7 @@
    "brief": "Talk about your work, or work you did before. Say two or three sentences each time.",
    "prompts": [
     {"x": "Cén post atá agat, agus cá bhfuil an áit oibre?", "en": "What job do you have, and where is the workplace?", "s": "Máire", "hints": ["Tá mé ag obair mar", "i lár na cathrach", "i bhfad ó"], "model": [{"x": "Tá mé ag obair mar chuntasóir in oifig i lár na cathrach.", "en": "I work as an accountant in an office in the city centre."}, {"x": "Tá sí i bhfad ó mo theach, mar sin téim ann ar an traein.", "en": "It's far from my house, so I go there on the train."}]},
-    {"x": "Conas atá na huaireanta agus an pá?", "en": "How are the hours and the pay?", "s": "Seán", "hints": ["uair an chloig sa lá", "Íocann siad", "ag deireadh na míosa"], "model": [{"x": "Oibrím ocht n-uaire an chloig sa lá, agus bím tuirseach ag deireadh na seachtaine.", "en": "I work eight hours a day, and I'm tired at the end of the week."}, {"x": "Níl an pá go dona, agus íocann siad mé ag deireadh na míosa.", "en": "The pay isn't bad, and they pay me at the end of the month."}]},
+    {"x": "Conas atá na huaireanta agus an pá?", "en": "How are the hours and the pay?", "s": "Seán", "hints": ["uair an chloig sa lá", "Íocann siad", "ag deireadh na míosa"], "model": [{"x": "Oibrím ocht n-uair an chloig sa lá, agus bím tuirseach ag deireadh na seachtaine.", "en": "I work eight hours a day, and I'm tired at the end of the week."}, {"x": "Níl an pá go dona, agus íocann siad mé ag deireadh na míosa.", "en": "The pay isn't bad, and they pay me at the end of the month."}]},
     {"x": "Cad iad na rudaí atá le déanamh agat gach lá?", "en": "What are the things you have to do every day?", "s": "Máire", "hints": ["freagrach as", "ag plé le", "i gceannas ar"], "model": [{"x": "Bím ag plé le custaiméirí ar an bhfón.", "en": "I deal with customers on the phone."}, {"x": "Tá mé freagrach as na litreacha, agus bím i gceannas ar an oifig nuair a bhíonn an bainisteoir ar saoire.", "en": "I'm responsible for the letters, and I'm in charge of the office when the manager is on holidays."}]},
     {"x": "Tá cúntóir nua ag tosú amárach. Cad ba chóir dó a fhoghlaim ar dtús?", "en": "A new assistant is starting tomorrow. What should he learn first?", "s": "Seán", "hints": ["Ba chóir dó", "Caithfidh sé", "an trealamh"], "model": [{"x": "Ba chóir dó ainm gach oibrí a fhoghlaim ar dtús.", "en": "He should learn every worker's name first."}, {"x": "Ansin caithfidh sé an trealamh a sheiceáil, agus a bheith foighneach leis an meaisín caife.", "en": "Then he must check the equipment, and be patient with the coffee machine."}]},
     {"x": "Inis dom faoin gcéad phost a bhí agat.", "en": "Tell me about the first job you had.", "s": "Máire", "hints": ["Bhí mé ag obair le", "D'éirigh mé as", "ar feadh"], "model": [{"x": "Bhí mé ag obair le feirmeoir nuair a bhí mé sé bliana déag d'aois.", "en": "I worked with a farmer when I was sixteen."}, {"x": "Thosaigh mé ag éirí na gréine, agus bhí an obair dian.", "en": "I started at sunrise, and the work was hard."}, {"x": "D'éirigh mé as ag deireadh an tsamhraidh, ach thaitin na ba go mór liom.", "en": "I gave it up at the end of the summer, but I liked the cows very much."}]},

@@ -231,7 +231,7 @@
      {"x": "Ceapaim go bhfuil an tsláinte níos tábhachtaí ná airgead.", "en": "I think that health is more important than money."},
      {"x": "Tá an bóthar seo níos giorra, ach tá sé níos crua.", "en": "This road is shorter, but it is harder."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an teach níos mó</i> is wrong for the biggest house: <i>an teach is mó</i>.<br><i>mo leabhar is fearr</i> is wrong for my favourite book: <i>an leabhar is fearr liom</i>.<br><i>chomh ard mar Sheán</i> is wrong: <i>chomh hard le Seán</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>an teach níos mó</i> is wrong for the biggest house: <i>an teach is mó</i>.<br><i>an leabhar is fearr mé</i> is wrong for my favourite book: <i>an leabhar is fearr liom</i>.<br><i>chomh ard mar Sheán</i> is wrong: <i>chomh hard le Seán</i>."}
    ],
    "rules": [
     "fearr, measa, mó, lú, faide, giorra, teo, fusa",
@@ -244,7 +244,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "This is the biggest house.", "options": ["Seo é an teach níos mó.", "Seo é an teach is mó.", "Seo é an teach is mór."], "answer": 1, "why": "The biggest: is mó, after the noun."},
      {"q": "The tea is better than the coffee.", "options": ["Tá an tae níos fearr ná an caife.", "Tá an tae níos maith ná an caife.", "Tá an tae is fearr ná an caife."], "answer": 0, "why": "Comparing two things: níos fearr."},
-     {"q": "my favourite book", "options": ["mo leabhar is fearr", "an leabhar níos fearr liom", "an leabhar is fearr liom"], "answer": 2, "why": "The book that is best with me: is fearr liom."},
+     {"q": "my favourite book", "options": ["an leabhar is fearr mé", "an leabhar níos fearr liom", "an leabhar is fearr liom"], "answer": 2, "why": "The book that is best with me: is fearr liom."},
      {"q": "Eoin is as tall as Seán.", "options": ["Tá Eoin chomh ard le Seán.", "Tá Eoin chomh hard le Seán.", "Tá Eoin chomh hard mar Sheán."], "answer": 1, "why": "Chomh puts h before a vowel, and as is le."},
      {"q": "Nóra is the oldest.", "options": ["Is í Nóra is sine.", "Tá Nóra is sine.", "Is í Nóra níos sine."], "answer": 0, "why": "Who it is takes is, and the oldest is is sine."},
      {"q": "The weather is worse today.", "options": ["Tá an aimsir níos olc inniu.", "Tá an aimsir is measa inniu.", "Tá an aimsir níos measa inniu."], "answer": 2, "why": "Olc becomes measa, and níos compares."},
@@ -790,10 +790,10 @@
  "test": [
   {"kind": "choose", "q": "The cap is cheaper than the scarf.", "options": ["Tá an caipín níos saor ná an scaif.", "Tá an caipín níos saoire ná an scaif.", "Tá an caipín is saoire ná an scaif."], "answer": 1, "why": "Saor becomes saoire, and níos compares.", "lesson": "a2-05-l1"},
   {"kind": "choose", "q": "Your brother is stronger than you. What do you say?", "options": ["Tá sé níos láidre ná mise.", "Tá sé níos láidir ná mise.", "Tá sé níos mó láidir ná mé."], "answer": 0, "why": "Láidir becomes láidre.", "lesson": "a2-05-l1"},
-  {"kind": "choose", "q": "The story is getting stranger.", "options": ["Tá an scéal ag fáil níos aistí.", "Tá an scéal ag éirí níos aisteach.", "Tá an scéal ag éirí níos aistí."], "answer": 2, "why": "Getting is ag éirí, and each becomes í.", "lesson": "a2-05-l1"},
+  {"kind": "choose", "q": "The story is getting stranger.", "options": ["Tá an scéal ag éirigh níos aistí.", "Tá an scéal ag éirí níos aisteach.", "Tá an scéal ag éirí níos aistí."], "answer": 2, "why": "Getting is ag éirí, and each becomes í.", "lesson": "a2-05-l1"},
   {"kind": "choose", "q": "the worst film", "options": ["an scannán níos measa", "an scannán is olc", "an scannán is measa"], "answer": 2, "why": "The worst: is measa, after the noun.", "lesson": "a2-05-l2"},
   {"kind": "choose", "q": "Nina isn't as old as Máire.", "options": ["Níl Nina chomh sean le Máire.", "Níl Nina chomh sine le Máire.", "Níl Nina chomh sean mar Mháire."], "answer": 0, "why": "The ordinary adjective after chomh, then le.", "lesson": "a2-05-l2"},
-  {"kind": "choose", "q": "her favourite song", "options": ["a hamhrán is fearr", "an t-amhrán is fearr léi", "an t-amhrán níos fearr léi"], "answer": 1, "why": "Favourite: is fearr + le.", "lesson": "a2-05-l2"},
+  {"kind": "choose", "q": "her favourite song", "options": ["an t-amhrán is fearr í", "an t-amhrán is fearr léi", "an t-amhrán níos fearr léi"], "answer": 1, "why": "Favourite: is fearr + le.", "lesson": "a2-05-l2"},
   {"kind": "choose", "q": "You like the jumper, but not in green. What do you ask?", "options": ["An bhfuil sé agaibh i dath eile?", "An bhfuil sé agaibh ar dhath eile?", "An bhfuil sé agaibh i ndath eile?"], "answer": 2, "why": "I puts urú on dath.", "lesson": "a2-05-l3"},
   {"kind": "choose", "q": "It's cold, and your friend is going out. What do you tell him?", "options": ["Bain díot do chóta.", "Cuir ort do chóta.", "Cuir air do chóta."], "answer": 1, "why": "Put on: cuir ort.", "lesson": "a2-05-l3"},
   {"kind": "gap", "q": "Tá an seomra seo níos ___ ná an ceann eile. (glan)", "x": "glaine", "en": "This room is cleaner than the other one.", "why": "Glan becomes glaine.", "lesson": "a2-05-l1"},

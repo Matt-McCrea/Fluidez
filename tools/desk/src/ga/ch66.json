@@ -102,7 +102,7 @@
     {"t": "p", "html": "Repeat <b>go</b> in each clause: <i>Dúirt sí go raibh sí tuirseach agus go raibh sí ag dul abhaile.</i>"},
     {"t": "ex", "items": [
      {"x": "Thug an preasoifigeach le fios go mbeadh preasagallamh ann an lá dár gcionn.", "en": "The press officer made it known that there would be a press conference the next day."},
-     {"x": "Shéan sí gurbh í an sceithire.", "en": "She denied that she was the whistleblower."},
+     {"x": "Shéan sí gurbh ise an sceithire.", "en": "She denied that she was the whistleblower."},
      {"x": "Líomhnaítear gur goideadh an t-airgead, ach níl aon dearbhú ann fós.", "en": "It is alleged that the money was stolen, but there is no confirmation yet."},
      {"x": "D'fhiafraigh iriseoir den Aire an raibh fiosrúchán ar siúl faoi láthair.", "en": "A journalist asked the minister whether an inquiry was under way at present."},
      {"x": "Dúirt m'fhoinse liom gan aon mhionsonra a scríobh síos.", "en": "My source told me not to write down any detail."}
@@ -147,7 +147,7 @@
      {"en": "It is alleged that the money was stolen.", "x": "Líomhnaítear gur goideadh an t-airgead.", "why": "Gur + past autonomous without séimhiú."},
      {"en": "A journalist asked him whether he had a source.", "x": "D'fhiafraigh iriseoir de an raibh foinse aige.", "why": "Ask a person a question: fiafraigh de."},
      {"en": "She asked Liam not to leave.", "x": "D'iarr sí ar Liam gan imeacht.", "why": "Ask someone to do: iarr ar."},
-     {"en": "Reports say that he admitted it.", "x": "De réir tuairiscí, d'admhaigh sé é.", "alts": ["D'admhaigh sé é, de réir tuairiscí."], "why": "According to reports: de réir tuairiscí."}
+     {"en": "According to reports, he admitted it.", "x": "De réir tuairiscí, d'admhaigh sé é.", "alts": ["D'admhaigh sé é, de réir tuairiscí."], "why": "According to reports: de réir tuairiscí."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
      {"en": "She said that he would be late.", "x": "Dúirt sí go mbeadh sé déanach.", "alts": ["Dúirt sí go mbeadh sé mall.", "Dúirt sí go mbeadh sé deireanach."], "why": "Would be after go: mbeadh."},
@@ -214,7 +214,7 @@
     ]},
     {"t": "h", "text": "The first sentence"},
     {"t": "list", "items": [
-     "<i>Tá triúr san ospidéal tar éis timpiste bóthair i gContae na Gaillimhe aréir.</i>: Three people are in hospital after a road accident in County Galway last night.",
+     "<i>Tá triúr san ospidéal tar éis timpiste bhóthair i gContae na Gaillimhe aréir.</i>: Three people are in hospital after a road accident in County Galway last night.",
      "<i>Cailleadh seisear nuair a thit aerárthach beag sna sléibhte inné.</i>: Six people died when a small aircraft fell in the mountains yesterday.",
      "<i>dar leis na gardaí</i>: according to the gardaí",
      "<i>de réir an rialtais, de réir tuairiscí</i>: according to the government, according to reports",
@@ -262,12 +262,12 @@
     ]},
     {"t": "ex", "items": [
      {"x": "Tá an aerlíne faoi bhrú tar éis na tuairte.", "en": "The airline is under pressure after the crash."},
-     {"x": "Chuala muintir an oileáin pléascadh, agus ansin chonaic siad an bolcán faoi thine.", "en": "The people of the island heard an explosion, and then they saw the volcano on fire."},
+     {"x": "Chuala muintir an oileáin pléascadh, agus ansin chonaic siad tine os cionn an bholcáin.", "en": "The people of the island heard an explosion, and then they saw fire above the volcano."},
      {"x": "Tá obair fóirithinte idir lámha sa champa i láthair na huaire.", "en": "Relief work is in hand in the camp at the moment."},
      {"x": "Níor thug an tAire ach nod beag faoin sceideal nua.", "en": "The minister gave only a small hint about the new schedule."},
      {"x": "Thug an t-alt léargas dúinn ar an tragóid, agus bhí a thon cothrom.", "en": "The article gave us an insight into the tragedy, and its tone was fair."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá triúr marbh aréir</i> is wrong: <i>Cailleadh triúr aréir</i>.<br><i>ag an am seo</i> is wrong for at present: <i>faoi láthair</i>.<br><i>fiú má na páistí</i> is wrong for even the children: <i>fiú na páistí</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá triúr marbh aréir</i> is wrong: <i>Cailleadh triúr aréir</i>.<br><i>faoin láthair</i> is wrong for at present: <i>faoi láthair</i>.<br><i>fiú má na páistí</i> is wrong for even the children: <i>fiú na páistí</i>."}
    ],
    "rules": [
     "gafa: done; le cruthú: to come; ag ardú: going on",
@@ -290,7 +290,7 @@
      {"q": "Which headline says that prices are still rising?", "options": ["Praghsanna ardaithe", "Praghsanna ag ardú", "Praghsanna le hardú"], "answer": 1, "why": "Ag + verbal noun is for what is going on."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap. Change the word in brackets if you need to.", "items": [
-     {"q": "Triúr ___ tar éis timpiste bóthair (gortaigh)", "x": "gortaithe", "en": "Three injured after road accident", "why": "The verbal adjective of gortaigh is gortaithe."},
+     {"q": "Triúr ___ tar éis timpiste bhóthair (gortaigh)", "x": "gortaithe", "en": "Three injured after road accident", "why": "The verbal adjective of gortaigh is gortaithe."},
      {"q": "Fiche teach ___ tógáil i mBéal an Átha", "x": "le", "en": "Twenty houses to be built in Ballina", "why": "What is to come: le + verbal noun."},
      {"q": "___ ceathrar sa tuairt inné. (caill, autonomous)", "x": "Cailleadh", "en": "Four people died in the crash yesterday.", "why": "To die in an accident: cailleadh."},
      {"q": "Tá an stoirm ag druidim ___ an gcósta.", "x": "leis", "en": "The storm is approaching the coast.", "why": "Approaching: ag druidim le, and leis before an."},
@@ -322,7 +322,7 @@
      {"en": "The airline is under pressure at present.", "x": "Tá an aerlíne faoi bhrú faoi láthair.", "alts": ["Tá an aerlíne faoi bhrú i láthair na huaire.", "Faoi láthair, tá an aerlíne faoi bhrú.", "Tá an aerlíne faoi bhrú anois."], "why": "At present: faoi láthair."}
     ]},
     {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "Three people are in hospital after a road accident.", "x": "Tá triúr san ospidéal tar éis timpiste bóthair.", "why": "The result first, then after what."},
+     {"en": "Three people are in hospital after a road accident.", "x": "Tá triúr san ospidéal tar éis timpiste bhóthair.", "why": "The result first, then after what."},
      {"en": "A camp was set up for the refugees.", "x": "Cuireadh campa ar bun do na teifigh.", "why": "To set up: cuir ar bun."},
      {"en": "Famine is threatening the north of the country.", "x": "Tá gorta ag bagairt ar thuaisceart na tíre.", "why": "To threaten: ag bagairt ar."},
      {"en": "Everyone came except the minister.", "x": "Tháinig gach duine ach amháin an tAire.", "why": "Except: ach amháin."},
@@ -406,12 +406,12 @@
     ], "targetCols": [0, 1]},
     {"t": "ex", "items": [
      {"x": "Bhí dordán sa taifeadadh, agus níor chuala mé an feasachán i gceart.", "en": "There was a hum in the recording, and I didn't hear the bulletin properly."},
-     {"x": "D'aithin mé a tuin chainte: b'as Tír Chonaill í.", "en": "I recognised her accent: she was from Donegal."},
+     {"x": "D'aithin mé a tuin chainte: ba as Tír Chonaill í.", "en": "I recognised her accent: she was from Donegal."},
      {"x": "Is aoir é an t-alt, agus tá dáiríreacht taobh thiar den choiméide.", "en": "The article is a satire, and there is seriousness behind the comedy."},
      {"x": "De réir na gníomhaireachta nuachta, bhí iomrá ar an scannal tuairim is bliain ó shin.", "en": "According to the news agency, there was a rumour of the scandal about a year ago."},
      {"x": "Thit an scéal as a chéile nuair a tháinig na figiúirí amach.", "en": "The story fell to pieces when the figures came out."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Cuireann sé béim le</i> is wrong: <i>Cuireann sé béim ar</i>.<br><i>Níor chuala mé ceart thú</i> is wrong: <i>Níor chuala mé i gceart thú</i>.<br><i>Cad a chiallaíonn tú?</i> is wrong for what do you mean: <i>Cad atá i gceist agat?</i>"}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Cuireann sé béim le</i> is wrong: <i>Cuireann sé béim ar</i>.<br><i>Níor chuala mé an ceart thú</i> is wrong: <i>Níor chuala mé i gceart thú</i>.<br><i>Cad a chiallaíonn tú?</i> is wrong for what do you mean: <i>Cad atá i gceist agat?</i>"}
    ],
    "rules": [
     "Níor chuala mé i gceart thú. Cad atá i gceist agat?",
@@ -422,7 +422,7 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "You didn't catch what someone said. What do you say?", "options": ["Níor chuala mé ceart thú.", "Níor chuala mé i gceart thú.", "Ní chuala mé leis an gceart thú."], "answer": 1, "why": "Properly: i gceart."},
+     {"q": "You didn't catch what someone said. What do you say?", "options": ["Níor chuala mé an ceart thú.", "Níor chuala mé i gceart thú.", "Ní chuala mé leis an gceart thú."], "answer": 1, "why": "Properly: i gceart."},
      {"q": "You want to know what someone means. What do you ask?", "options": ["Cad a chiallaíonn tú?", "Cad é do chiall?", "Cad atá i gceist agat?"], "answer": 2, "why": "What do you mean: cad atá i gceist agat."},
      {"q": "The author emphasises the cost.", "options": ["Cuireann an t-údar béim ar an gcostas.", "Cuireann an t-údar béim leis an gcostas.", "Cuireann an t-údar béim don chostas."], "answer": 0, "why": "To emphasise: béim a chur ar."},
      {"q": "The main point of the article is that the law is unfair.", "options": ["Tá príomhphointe an ailt ná go bhfuil an dlí éagórach.", "Is é príomhphointe an ailt ná tá an dlí éagórach.", "Is é príomhphointe an ailt ná go bhfuil an dlí éagórach."], "answer": 2, "why": "Is é ... ná go."},
@@ -440,14 +440,14 @@
      {"bad": "Bhí trí busanna lán ar maidin.", "x": "Bhí trí bhus lán ar maidin.", "en": "Three buses were full this morning.", "why": "Singular with séimhiú after trí."},
      {"bad": "D'fhiafraigh iriseoir den Aire má bhí an t-airgead caite.", "x": "D'fhiafraigh iriseoir den Aire an raibh an t-airgead caite.", "en": "A journalist asked the minister whether the money was spent.", "why": "Whether is an raibh, not má bhí."},
      {"bad": "Dúirt sé nach bhí, agus nach mbeadh.", "x": "Dúirt sé nach raibh, agus nach mbeadh.", "en": "He said that it wasn't, and that it wouldn't be.", "why": "Bhí is raibh after nach."},
-     {"bad": "Ag an am seo, níl ach lána amháin ar oscailt.", "x": "Faoi láthair, níl ach lána amháin ar oscailt.", "alts": ["I láthair na huaire, níl ach lána amháin ar oscailt.", "Anois, níl ach lána amháin ar oscailt.", "Níl ach lána amháin ar oscailt faoi láthair."], "en": "At present, only one lane is open.", "why": "At present: faoi láthair."},
-     {"bad": "Tá an costas deich sa chéad níos airde anois.", "x": "Tá an costas deich faoin gcéad níos airde anois.", "alts": ["Tá an costas níos airde anois, deich faoin gcéad."], "en": "The cost is ten per cent higher now.", "why": "Per cent: faoin gcéad."},
+     {"bad": "Faoin láthair, níl ach lána amháin ar oscailt.", "x": "Faoi láthair, níl ach lána amháin ar oscailt.", "alts": ["Ag an am seo, níl ach lána amháin ar oscailt.", "I láthair na huaire, níl ach lána amháin ar oscailt.", "Anois, níl ach lána amháin ar oscailt.", "Níl ach lána amháin ar oscailt faoi láthair."], "en": "At present, only one lane is open.", "why": "At present: faoi láthair, with no article."},
+     {"bad": "Tá an costas deich faoin céad níos airde anois.", "x": "Tá an costas deich faoin gcéad níos airde anois.", "alts": ["Tá an costas deich sa chéad níos airde anois.", "Tá an costas níos airde anois, deich faoin gcéad."], "en": "The cost is ten per cent higher now.", "why": "Faoin puts urú on céad: faoin gcéad."},
      {"bad": "Chuir an tAire béim le sábháilteacht.", "x": "Chuir an tAire béim ar shábháilteacht.", "alts": ["Chuir an tAire béim ar an tsábháilteacht."], "en": "The minister emphasised safety.", "why": "To emphasise: béim a chur ar."},
      {"bad": "Dúradh go raibh seo an dara taisme i mbliana.", "x": "Dúradh gurbh í seo an dara taisme i mbliana.", "alts": ["Dúradh gurb í seo an dara taisme i mbliana.", "Dúradh gurbh í sin an dara taisme i mbliana.", "Dúradh gurb í sin an dara taisme i mbliana.", "Dúradh gurbh é seo an dara taisme i mbliana."], "en": "It was said that this was the second accident this year.", "why": "What it is takes the copula: gurbh í."}
     ]},
     {"kind": "gap", "title": "Back again: reports, time words, figures, genitive", "help": "One word in each gap. Change the word in brackets if you need to.", "items": [
      {"q": "Dúirt sí go ___ sí an cheist a phlé an lá dár gcionn. (pléigh)", "x": "bpléifeadh", "en": "She said that she would discuss the question the next day.", "why": "The future becomes the conditional, with urú after go."},
-     {"q": "Dúirt an feasachán nach ___ aon duine. (gortaigh, autonomous)", "x": "ngortófaí", "en": "The bulletin said that nobody would be injured.", "why": "The conditional autonomous, with urú after nach."},
+     {"q": "Dúirt an t-ospidéal nach ___ aon duine as a phost. (bris, autonomous)", "x": "mbrisfí", "en": "The hospital said that nobody would be sacked.", "why": "The conditional autonomous, with urú after nach."},
      {"q": "Tháinig sé amach an lá ___ gcionn.", "x": "dár", "en": "He came out the next day.", "why": "The next day: an lá dár gcionn."},
      {"q": "Fuair siad tuairim ___ míle freagra.", "x": "is", "en": "They got about a thousand answers.", "why": "About: tuairim is."},
      {"q": "Is é príomhphointe an ___ ná go bhfuil an uimhir bréagach. (alt)", "x": "ailt", "en": "The main point of the article is that the number is false.", "why": "Alt becomes ailt."},
@@ -463,7 +463,7 @@
      {"en": "She gives three reasons.", "x": "Tugann sí trí chúis.", "alts": ["Tugann sí trí fháth."], "why": "Singular with séimhiú after trí."},
      {"en": "About half of the listeners agreed with him.", "x": "D'aontaigh tuairim is leath na n-éisteoirí leis.", "alts": ["D'aontaigh timpeall is leath na n-éisteoirí leis.", "D'aontaigh thart ar leath na n-éisteoirí leis.", "D'aontaigh tuairim is leath den lucht éisteachta leis.", "D'aontaigh tuairim is leath an lucht éisteachta leis.", "D'aontaigh thart ar leath den lucht éisteachta leis.", "Bhí tuairim is leath na n-éisteoirí ar aon intinn leis.", "D'aontaigh timpeall leath na n-éisteoirí leis."], "why": "Half of the listeners: leath + genitive plural."},
      {"en": "Finally, he advises people to wait.", "x": "Ar deireadh, molann sé do dhaoine fanacht.", "alts": ["Faoi dheireadh, molann sé do dhaoine fanacht.", "Ar deireadh, molann sé do na daoine fanacht.", "Mar fhocal scoir, molann sé do dhaoine fanacht."], "why": "To advise: mol do."},
-     {"en": "Nobody knew that she was the whistleblower.", "x": "Ní raibh a fhios ag aon duine gurbh í an sceithire.", "alts": ["Ní raibh a fhios ag aon duine gurbh ise an sceithire.", "Ní raibh a fhios ag duine ar bith gurbh í an sceithire.", "Ní raibh a fhios ag duine ar bith gurbh ise an sceithire.", "Ní raibh a fhios ag aon duine gurb í an sceithire.", "Ní raibh a fhios ag aon duine gurb ise an sceithire."], "why": "That she was, with the copula: gurbh í."}
+     {"en": "Nobody knew that she was the whistleblower.", "x": "Ní raibh a fhios ag aon duine gurbh ise an sceithire.", "alts": ["Ní raibh a fhios ag aon duine gurbh í an sceithire í.", "Ní raibh a fhios ag aon duine gurbh í an sceithire.", "Ní raibh a fhios ag aon duine gurbh í a bhí ina sceithire.", "Ní raibh a fhios ag duine ar bith gurbh í an sceithire.", "Ní raibh a fhios ag duine ar bith gurbh ise an sceithire.", "Ní raibh a fhios ag aon duine gurb í an sceithire.", "Ní raibh a fhios ag aon duine gurb ise an sceithire."], "why": "That she was, with the copula: gurbh ise."}
     ]},
     {"kind": "personal", "title": "An item of news", "items": [
      {"prompt": "Write four or five sentences about a news item you read or heard this week: what happened, who said what, and what is still not known.", "checks": [
@@ -482,7 +482,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "An mhaidin tar éis an vóta bhí trí veain os comhair an chaifé, agus mias mhór ar bharr gach cinn acu.", "en": "The morning after the vote there were three vans in front of the café, with a big dish on top of each of them."},
+     {"x": "An mhaidin tar éis an vóta bhí trí veain os comhair an chaife, agus mias mhór ar bharr gach cinn acu.", "en": "The morning after the vote there were three vans in front of the café, with a big dish on top of each of them."},
      {"x": "Toghadh Máire ag meán oíche, ach ní mar gheall uirthise a tháinig siad.", "en": "Máire was elected at midnight, but it wasn't on her account that they came."},
      {"x": "Bhí fear ina sheasamh ar an gcé agus ceamara ar a ghualainn, agus é ag fiafraí de na faoileáin cá raibh an scannal.", "en": "A man was standing on the pier with a camera on his shoulder, asking the gulls where the scandal was."},
      {"x": "Den chéad uair le bliain ní raibh Seán in ann ceapairí a dhéanamh tapa go leor.", "en": "For the first time in a year Seán couldn't make sandwiches fast enough."},
@@ -495,7 +495,7 @@
     ],
     [
      {"x": "Bhí Nina tar éis an oíche a chaitheamh ag scríobh.", "en": "Nina had spent the night writing."},
-     {"x": "Ag a seacht ar maidin bhí sí ina seasamh ag doras an chaifé le leathanach ina lámh.", "en": "At seven in the morning she was standing at the door of the café with a page in her hand."},
+     {"x": "Ag a seacht ar maidin bhí sí ina seasamh ag doras an chaife le leathanach ina lámh.", "en": "At seven in the morning she was standing at the door of the café with a page in her hand."},
      {"x": "Tá abairt amháin ann fútsa, a Sheáin. Ní léifidh mé í gan do chead.", "en": "There's one sentence in it about you, Seán. I won't read it without your permission.", "s": "Nina"},
      {"x": "Léigh domsa í.", "en": "Read it to me.", "s": "Seán"},
      {"x": "“Thacaigh Seán leis an gcoinníoll an oíche sin, agus bhí an fhírinne aige ó thús.”", "en": "“Seán seconded the condition that night, and he had the truth from the beginning.”", "s": "Nina"},
@@ -513,7 +513,7 @@
      {"x": "Níor ainmnigh sí aon duine nár labhair.", "en": "She named nobody who had not spoken."},
      {"x": "Bhí an liosta sin níos faide ná an scéal féin.", "en": "That list was longer than the story itself.", "s": "Fionnuala"},
      {"x": "An raibh sé rófhada?", "en": "Was it too long?", "s": "Nina"},
-     {"x": "Ní raibh. Ba é an chuid ab fhearr de é.", "en": "No. It was the best part of it.", "s": "Fionnuala"}
+     {"x": "Ní raibh. Ba í an chuid ab fhearr de é.", "en": "No. It was the best part of it.", "s": "Fionnuala"}
     ],
     [
      {"x": "Ag a trí a chlog tháinig Ciarán amach as oifig an chomhlachta agus sheas sé ar na céimeanna.", "en": "At three o'clock Ciarán came out of the company's office and stood on the steps."},
@@ -581,7 +581,7 @@
      {"x": "Os comhair slua feargach, d'admhaigh urlabhraí an chomhlachta inné nár chuir aon duine cos san uisce riamh.", "en": "In front of an angry crowd, the company's spokesperson admitted yesterday that nobody ever set foot in the water."},
      {"x": "Más fíor, tá na milliúin euro i gceist.", "en": "If it is true, millions of euro are involved."},
      {"x": "Tá fiú an t-iarmháistir scoile páirteach sa scéal.", "en": "Even the former schoolmaster is involved in the story."},
-     {"x": "Labhair an páipéar seo le húinéir caifé a bhí i lár an scéil ón tús.", "en": "This paper spoke to a café owner who was at the centre of the story from the beginning."},
+     {"x": "Labhair an páipéar seo le húinéir caife a bhí i lár an scéil ón tús.", "en": "This paper spoke to a café owner who was at the centre of the story from the beginning."},
      {"x": "Dúirt sé linn go raibh liamhás agus cáis aige.", "en": "He told us that he had ham and cheese."}
     ],
     [
@@ -616,7 +616,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "Trí lá tar éis an chreatha talún i Neipeal thuirling eitleán beag in Kathmandu, agus Sinéad Ní Dhálaigh, altra as Contae an Chláir, ar bord.", "en": "Three days after the earthquake in Nepal a small plane landed in Kathmandu, with Sinéad Ní Dhálaigh, a nurse from County Clare, on board."},
+     {"x": "Trí lá tar éis an chreatha talún i Neipeal thuirling eitleán beag ag aerfort Kathmandu, agus Sinéad Ní Dhálaigh, altra as Contae an Chláir, ar bord.", "en": "Three days after the earthquake in Nepal a small plane landed at Kathmandu airport, with Sinéad Ní Dhálaigh, a nurse from County Clare, on board."},
      {"x": "Bhí seisear altraí agus beirt dochtúirí sa ghrúpa, agus ní raibh ach duine amháin acu sa tír riamh cheana.", "en": "There were six nurses and two doctors in the group, and only one of them had ever been in the country before."},
      {"x": "Maraíodh breis agus ocht míle duine sa tír an t-earrach sin, sa bhliain 2015, agus scriosadh na céadta míle teach.", "en": "More than eight thousand people were killed in the country that spring, in 2015, and hundreds of thousands of houses were destroyed."}
     ],
@@ -629,14 +629,14 @@
     ],
     [
      {"x": "Ar an dara lá déag de Bhealtaine bhuail crith eile an tír.", "en": "On the twelfth of May another quake struck the country."},
-     {"x": "Bhí bean óg i mbun breithe sa phuball an nóiméad sin, agus lampa á choinneáil ag Sinéad os a cionn.", "en": "A young woman was giving birth in the tent at that moment, and Sinéad was holding a lamp over her."},
+     {"x": "Bhí bean óg i luí seoil sa phuball an nóiméad sin, agus lampa á choinneáil ag Sinéad os a cionn.", "en": "A young woman was in labour in the tent at that moment, and Sinéad was holding a lamp over her."},
      {"x": "Dúirt an dochtúir linn gan corraí.", "en": "The doctor told us not to move.", "s": "Sinéad"},
      {"x": "Stad an talamh, agus thosaigh an leanbh ag caoineadh, agus gháir gach duine sa champa den chéad uair.", "en": "The ground stopped, and the baby began to cry, and everyone in the camp laughed for the first time.", "s": "Sinéad"}
     ],
     [
      {"x": "Tuairiscíodh ag an am go raibh cabhair ag teacht as gach cearn den domhan, agus b'fhíor sin.", "en": "It was reported at the time that help was coming from every corner of the world, and that was true."},
      {"x": "Ach bhí na bóithre dúnta, agus thóg sé naoi lá ar na pluideanna tríocha ciliméadar a chur díobh.", "en": "But the roads were closed, and it took the blankets nine days to cover thirty kilometres."},
-     {"x": "Is iad muintir an ghleanna a d'iompair ar a ndroim iad ar deireadh.", "en": "It was the people of the valley who carried them on their backs in the end."},
+     {"x": "Is í muintir an ghleanna a d'iompair ar a ndroim iad ar deireadh.", "en": "It was the people of the valley who carried them on their backs in the end."},
      {"x": "Lá amháin tháinig grianghrafadóir, agus d'fhiafraigh sé díom cá raibh na daoine a bhí ag caoineadh.", "en": "One day a photographer came, and he asked me where the people who were crying were.", "s": "Sinéad"},
      {"x": "Dúirt mé leis go raibh siad ag déanamh dinnéir.", "en": "I told him that they were making dinner.", "s": "Sinéad"}
     ],
@@ -649,7 +649,7 @@
    ],
    "gloss": [
     {"x": "thuirling", "en": "landed"},
-    {"x": "i mbun breithe", "en": "giving birth"},
+    {"x": "i luí seoil", "en": "in labour"},
     {"x": "corraí", "en": "to move"},
     {"x": "as gach cearn", "en": "from every corner"},
     {"x": "a chur díobh", "en": "to cover (a distance)"},
@@ -743,7 +743,7 @@
     {"x": "Dúradh gurbh é an t-innealtóir an fhoinse.", "en": "It was said that the engineer was the source."},
     {"x": "Dhearbhaigh an garda gur gabhadh beirt aréir.", "en": "The garda confirmed that two people were arrested last night."},
     {"x": "Thug siad le fios nach ndéanfaí aon rud roimh an Nollaig.", "en": "They made it known that nothing would be done before Christmas."},
-    {"x": "D'fhiafraigh iriseoir di arbh í an sceithire.", "en": "A journalist asked her whether she was the whistleblower."},
+    {"x": "D'fhiafraigh iriseoir di arbh ise an sceithire.", "en": "A journalist asked her whether she was the whistleblower."},
     {"x": "Dúirt sé leo gan aon mhionsonra a thabhairt.", "en": "He told them not to give any detail."},
     {"x": "Cailleadh triúr, agus tá seisear fós ar iarraidh.", "en": "Three people died, and six are still missing."},
     {"x": "Shéan sí go ndearnadh botún sa tuarascáil.", "en": "She denied that a mistake had been made in the report."},
@@ -757,7 +757,7 @@
    "title": "A press conference",
    "intro": "A reporter writes up a press conference about a closed pier.",
    "lines": [
-    {"en": "The spokesperson said that the pier would be closed for a month.", "x": "Dúirt an t-urlabhraí go mbeadh an ché dúnta go ceann míosa.", "alts": ["Dúirt an t-urlabhraí go mbeadh an ché dúnta ar feadh míosa.", "Dúirt an urlabhraí go mbeadh an ché dúnta go ceann míosa."]},
+    {"en": "The spokesperson said that the pier would be closed for a month.", "x": "Dúirt an t-urlabhraí go mbeadh an ché dúnta go ceann míosa.", "alts": ["Dúirt an t-urlabhraí go mbeadh an ché dúnta ar feadh míosa."]},
     {"en": "She announced that an inquiry had been set up.", "x": "D'fhógair sí gur cuireadh fiosrúchán ar bun.", "alts": ["D'fhógair sí go raibh fiosrúchán curtha ar bun.", "D'fhógair sí gur bunaíodh fiosrúchán.", "D'fhógair sí go raibh fiosrúchán bunaithe."]},
     {"en": "A journalist asked her if the minister knew about it.", "x": "D'fhiafraigh iriseoir di an raibh a fhios ag an Aire faoi.", "alts": ["D'fhiafraigh iriseoir di an raibh an tAire ar an eolas faoi.", "D'fhiafraigh iriseoir di an raibh eolas ag an Aire faoi.", "Chuir iriseoir ceist uirthi an raibh a fhios ag an Aire faoi."]},
     {"en": "She answered that he didn't, and that he was in hospital at the time.", "x": "D'fhreagair sí nach raibh, agus go raibh sé san ospidéal ag an am.", "alts": ["D'fhreagair sí nach raibh, agus go raibh sé san ospidéal an uair sin.", "D'fhreagair sí nach raibh agus go raibh sé san ospidéal ag an am.", "D'fhreagair sí nach raibh, agus go raibh sé san ospidéal ag an am sin."]},
@@ -846,7 +846,7 @@
     {"label": "Would: the conditional in a report", "type": "regex", "pattern": "\\b(go|nach) (mb|gc|nd|dt|bhf|bp|ng|n-)?[a-záéíóú]+(fadh|feadh|ódh|eodh|fí|faí|ófaí|eofaí|eadh|fá)\\b|mbeadh"},
     {"label": "What is not known: ní fios, ní dúradh, fós", "type": "regex", "pattern": "ní fios|níl a fhios|n(í|íor) dúradh|níor thug|fós|go fóill|dhiúltaigh"}
    ],
-   "model": "Ospidéal le coinneáil ar oscailt. Coinneofar ospidéal Bhaile an Droichid ar oscailt go ceann bliana eile, de réir an Aire Sláinte. D'fhógair an tAire an scéal ag preasagallamh sa bhaile inné, agus bhí breis agus céad duine i láthair. Dúirt sí go gcaithfí dhá mhilliún euro ar an bhfoirgneamh, agus go bhfostófaí deichniúr altraí roimh an Nollaig. D'fhiafraigh tuairisceoir áitiúil di cén fáth a ndúradh i mí an Mhárta go ndúnfaí an t-ospidéal. D'admhaigh sí go ndearnadh botún, agus dúirt sí gurbh iad na figiúirí ba chúis leis. Fiafraíodh di ansin an raibh baint ag an toghchán leis an scéal. Shéan sí go raibh, agus dúirt sí gur tháinig an t-athrú mar gheall ar an míle litir a fuair a hoifig. Gheall sí freisin go mbeadh athbhreithniú ann gach sé mhí. Bhí urlabhraí na n-altraí sásta leis an scéal, ach dúirt sé go raibh fiche altra ag teastáil, ní deichniúr. Ní fios fós cad a tharlóidh nuair a bheidh an bhliain thart."
+   "model": "Ospidéal le coinneáil ar oscailt. Coinneofar ospidéal Bhaile an Droichid ar oscailt go ceann bliain eile, de réir an Aire Sláinte. D'fhógair an tAire an scéal ag preasagallamh sa bhaile inné, agus bhí breis agus céad duine i láthair. Dúirt sí go gcaithfí dhá mhilliún euro ar an bhfoirgneamh, agus go bhfostófaí deichniúr altraí roimh an Nollaig. D'fhiafraigh tuairisceoir áitiúil di cén fáth a ndúradh i mí an Mhárta go ndúnfaí an t-ospidéal. D'admhaigh sí go ndearnadh botún, agus dúirt sí gurbh iad na figiúirí ba chúis leis. Fiafraíodh di ansin an raibh baint ag an toghchán leis an scéal. Shéan sí go raibh, agus dúirt sí gur tháinig an t-athrú mar gheall ar an míle litir a fuair a hoifig. Gheall sí freisin go mbeadh athbhreithniú ann gach sé mhí. Bhí urlabhraí na n-altraí sásta leis an scéal, ach dúirt sé go raibh fiche altra ag teastáil, ní deichniúr. Ní fios fós cad a tharlóidh nuair a bheidh an bhliain thart."
   }
  ],
  "test": [
@@ -864,7 +864,7 @@
   {"kind": "gap", "q": "Tá an t-aerárthach fós ar ___.", "x": "iarraidh", "en": "The aircraft is still missing.", "why": "Missing: ar iarraidh.", "lesson": "b2-20-l2"},
   {"kind": "gap", "q": "Tá geimhreadh crua ag druidim ___ an oileán.", "x": "leis", "en": "A hard winter is approaching the island.", "why": "Ag druidim le, and leis before an.", "lesson": "b2-20-l2"},
   {"kind": "gap", "q": "Leag an t-alt béim ___ chostas na fóirithinte.", "x": "ar", "en": "The article emphasised the cost of the relief.", "why": "Emphasis on: béim ar.", "lesson": "b2-20-l3"},
-  {"kind": "type", "en": "She denied that she was the source.", "x": "Shéan sí gurbh í an fhoinse.", "alts": ["Shéan sí gurbh ise an fhoinse.", "Shéan sí gurb í an fhoinse.", "Shéan sí gurb ise an fhoinse."], "why": "That she was, with the copula: gurbh í.", "lesson": "b2-20-l1"},
+  {"kind": "type", "en": "She denied that she was the source.", "x": "Shéan sí gurbh ise an fhoinse.", "alts": ["Shéan sí gurbh í an fhoinse í.", "Shéan sí gurbh í an fhoinse.", "Shéan sí gurb í an fhoinse.", "Shéan sí gurb ise an fhoinse."], "why": "That she was, with the copula: gurbh ise.", "lesson": "b2-20-l1"},
   {"kind": "type", "en": "He told us not to wait.", "x": "Dúirt sé linn gan fanacht.", "alts": ["D'iarr sé orainn gan fanacht."], "why": "Not to do something: gan + verbal noun.", "lesson": "b2-20-l1"},
   {"kind": "type", "en": "It was confirmed that the bridge would be closed.", "x": "Dearbhaíodh go ndúnfaí an droichead.", "alts": ["Dearbhaíodh go mbeadh an droichead dúnta."], "why": "The conditional autonomous after a past verb.", "lesson": "b2-20-l1"},
   {"kind": "type", "en": "Even the minister was there.", "x": "Bhí fiú an tAire ann.", "alts": ["Bhí an tAire féin ann.", "Bhí fiú amháin an tAire ann.", "Bhí an tAire ann, fiú amháin.", "Bhí an tAire ann, fiú."], "why": "Even: fiú, straight before the noun.", "lesson": "b2-20-l2"},

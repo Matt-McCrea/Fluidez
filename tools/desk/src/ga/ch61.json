@@ -52,7 +52,7 @@
     {"t": "list", "items": [
      "<i>Tá áthas orm. Tá brón orm. Tá uaigneas orm. Tá iontas orm.</i>: I'm happy. I'm sad, sorry. I'm lonely. I'm surprised.",
      "<i>Tháinig fearg air.</i>: He got angry.",
-     "<i>Tháinig taghd feirge uirthi.</i>: A fit of anger came over her.",
+     "<i>Rinne sí as taghd é.</i>: She did it in a fit of temper.",
      "<i>Cuireann sé náire orm.</i>: It makes me ashamed."
     ]},
     {"t": "h", "text": "Duty, debt, blame, name, price: ar"},
@@ -101,7 +101,7 @@
      {"x": "Níl aon umhlaíocht ag baint leis, ach tá meas ag gach duine air.", "en": "There is nothing humble about him, but everyone respects him."},
      {"x": "Bhí tnúthán ina glór nuair a labhair sí faoin mbaile.", "en": "There was longing in her voice when she spoke of home."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé brón</i> is wrong: <i>Tá brón orm</i>.<br><i>aithne agam ar Ghaillimh</i> is wrong. Places take <i>eolas</i>: <i>eolas agam ar Ghaillimh</i>.<br><i>suim ar cheol</i> is wrong: <i>suim i gceol</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé brón</i> is wrong: <i>Tá brón orm</i>.<br><i>eolas mhaith ar Ghaillimh</i> is wrong. Eolas is masculine: <i>eolas maith ar Ghaillimh</i>.<br><i>suim ar cheol</i> is wrong: <i>suim i gceol</i>."}
    ],
    "rules": [
     "Tá eagla orm roimh; tá bród orm as; tá fearg orm le; tá náire orm faoi",
@@ -113,7 +113,7 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "I'm sad.", "options": ["Tá mé brón.", "Tá brón orm.", "Tá brón agam."], "answer": 1, "why": "A feeling is on you: ar."},
-     {"q": "I know Galway well.", "options": ["Tá aithne mhaith agam ar Ghaillimh.", "Tá mé ar an eolas le Gaillimh.", "Tá eolas maith agam ar Ghaillimh."], "answer": 2, "why": "Aithne is for people, eolas for places."},
+     {"q": "I know Galway well.", "options": ["Tá eolas mhaith agam ar Ghaillimh.", "Tá mé ar an eolas le Gaillimh.", "Tá eolas maith agam ar Ghaillimh."], "answer": 2, "why": "To know a place: eolas ag ... ar. Eolas is masculine."},
      {"q": "She is afraid of the sea.", "options": ["Tá eagla uirthi roimh an bhfarraige.", "Tá eagla uirthi as an bhfarraige.", "Tá eagla aici ar an bhfarraige."], "answer": 0, "why": "Afraid of: eagla ar ... roimh."},
      {"q": "I'm interested in music.", "options": ["Tá suim agam ar cheol.", "Tá suim agam i gceol.", "Tá suim orm i gceol."], "answer": 1, "why": "Suim ag someone i something."},
      {"q": "You owe me twenty euro.", "options": ["Tá fiche euro agam ort.", "Tá fiche euro agat orm.", "Tá fiche euro agam duit."], "answer": 0, "why": "I have it (agam), and it is on you (ort)."},
@@ -148,7 +148,7 @@
      {"q": "Ní ghabhfaidh sé leithscéal, mar tá ___ air.", "x": "uabhar", "en": "He won't apologise, because he's proud.", "why": "Uabhar is pride of the bad kind."},
      {"q": "Ba mhór an ___ dom é nuair a ghlaoigh sí.", "x": "faoiseamh", "en": "It was a great relief to me when she rang.", "why": "Faoiseamh: relief."},
      {"q": "Bíonn ___ ar Dhara ar maidin, go dtí go n-ólann sé a chuid caife.", "x": "cantal", "en": "Dara is in bad humour in the morning until he drinks his coffee.", "why": "Cantal: ill humour."},
-     {"q": "Tháinig ___ air agus chaith sé an páipéar sa tine.", "x": "taghd", "en": "A fit of temper came over him and he threw the paper in the fire.", "why": "Taghd: a sudden fit of temper."},
+     {"q": "Níor smaoinigh sé ar dtús, ach chaith sé an páipéar sa tine as ___.", "x": "taghd", "en": "He didn't think first, but threw the paper in the fire in a fit of temper.", "why": "As taghd: in a fit of temper, on an impulse."},
      {"q": "Ghoid siad a bhád, agus d'imir sé ___ orthu.", "x": "díoltas", "en": "They stole his boat, and he took revenge on them.", "why": "To take revenge on: díoltas a imirt ar."},
      {"q": "Tháinig ___ orm nuair nár fhreagair sí an fón.", "x": "míshuaimhneas", "en": "I grew uneasy when she didn't answer the phone.", "why": "Míshuaimhneas: unease."},
      {"q": "Níl amhras ar bith ar an mbreitheamh faoina ___.", "x": "chiontacht", "en": "The judge has no doubt at all about his guilt.", "why": "Ciontacht, with séimhiú after a (his)."},
@@ -161,7 +161,7 @@
      {"en": "He is jealous of his sister.", "x": "Tá éad air lena dheirfiúr.", "alts": ["Tá sé in éad lena dheirfiúr.", "Bíonn éad air lena dheirfiúr."], "why": "Éad ar ... le, and le + a is lena."},
      {"en": "It was a great relief to us.", "x": "Ba mhór an faoiseamh dúinn é.", "alts": ["Ba mhór an faoiseamh é dúinn.", "Ba fhaoiseamh mór dúinn é.", "Ba fhaoiseamh mór é dúinn."], "why": "To us is dúinn."},
      {"en": "Do you know the town well?", "x": "An bhfuil eolas maith agat ar an mbaile?", "alts": ["An bhfuil eolas maith agat ar an bhaile?", "An bhfuil cur amach maith agat ar an mbaile?", "An bhfuil cur amach maith agat ar an bhaile?", "An bhfuil eolas maith agaibh ar an mbaile?"], "why": "Places take eolas or cur amach."},
-     {"en": "A fit of anger came over him and he left.", "x": "Tháinig taghd feirge air agus d'imigh sé.", "alts": ["Tháinig taghd feirge air, agus d'imigh sé."], "why": "A feeling comes on you: tháinig ... air."},
+     {"en": "He got angry and he left.", "x": "Tháinig fearg air agus d'imigh sé.", "alts": ["Tháinig fearg air, agus d'imigh sé.", "Tháinig fearg air agus d'imigh sé leis.", "D'éirigh sé feargach agus d'imigh sé."], "why": "A feeling comes on you: tháinig ... air."},
      {"en": "We had to stay at home.", "x": "Bhí orainn fanacht sa bhaile.", "alts": ["B'éigean dúinn fanacht sa bhaile.", "Bhí orainn fanacht ag baile."], "why": "Bhí ar, and orainn is on us."},
      {"en": "I am fond of him, but I don't trust him.", "x": "Tá cion agam air, ach níl muinín agam as.", "alts": ["Tá gean agam air, ach níl muinín agam as.", "Tá cion agam air, ach níl iontaoibh agam as.", "Tá gean agam air, ach níl iontaoibh agam as.", "Tá cion agam air ach níl aon mhuinín agam as.", "Tá gean agam air ach níl aon mhuinín agam as."], "why": "Cion takes ar, muinín takes as."}
     ]}
@@ -220,7 +220,7 @@
      "<i>Fútsa atá sé. Fág fúmsa é.</i>: It's up to you. Leave it to me.",
      "<i>Tá mé faoi chomaoin agat.</i>: I'm indebted to you.",
      "<i>faoi bhrú; faoi smacht; faoi bhláth</i>: under pressure; under control; in bloom",
-     "<i>faoi léigear; faoi chúram</i> + genitive: besieged; in the care of",
+     "<i>faoi léigear</i>: besieged; <i>faoi chúram</i> + genitive: in the care of",
      "<i>faoi Nollaig</i>: by Christmas",
      "<i>tabhairt faoi rud</i>: to set about something"
     ]},
@@ -251,7 +251,7 @@
     {"t": "ex", "items": [
      {"x": "Cé atá freagrach as na miontuairiscí?", "en": "Who is responsible for the minutes?"},
      {"x": "Tá an cúram sin róthrom do dhuine amháin.", "en": "That responsibility is too heavy for one person."},
-     {"x": "Is í mian mo chroí filleadh abhaile.", "en": "It is my heart's desire to go home."},
+     {"x": "Is é mian mo chroí filleadh abhaile.", "en": "It is my heart's desire to go home."},
      {"x": "Thug mé taitneamh don áit ón gcéad lá.", "en": "I took a liking to the place from the first day."},
      {"x": "Bhí mé tógtha lena cneastacht agus lena muintearas.", "en": "I was impressed by her decency and her friendliness."}
     ]},
@@ -374,7 +374,7 @@
     {"t": "h", "text": "idir"},
     {"t": "table", "head": ["Meaning", "Change", "Example", "English"], "rows": [
      ["between", "none", "idir Gaillimh agus Corcaigh, idir fear agus bean", "between Galway and Cork, between a man and a woman"],
-     ["both", "séimhiú on both", "idir bhuachaillí agus chailíní, idir mhór agus bheag", "both boys and girls, big and small"]
+     ["both", "séimhiú on both, but the second is unchanged if it starts with d, t, s", "idir bhuachaillí agus chailíní, idir mhór agus bheag, idir fhir agus daoine óga", "both boys and girls, big and small, men and young people"]
     ], "targetCols": [2]},
     {"t": "list", "items": [
      "<i>D'éirigh eatarthu.</i>: They quarrelled.",
@@ -384,8 +384,9 @@
     {"t": "h", "text": "gan"},
     {"t": "table", "head": ["After gan", "Change", "Example", "English"], "rows": [
      ["b, c, g, m, p", "séimhiú", "gan mhaith, gan bhrí, gan chúis", "useless, meaningless, without cause"],
-     ["d, t, s, f", "none", "gan deoch, gan tae, gan salann, gan fáth", "without a drink, tea, salt, a reason"],
-     ["a noun with more about it", "none", "gan pingin rua", "without a red cent"],
+     ["d, t, s, f", "none (except gan fhios)", "gan deoch, gan tae, gan salann, gan fáth", "without a drink, tea, salt, a reason"],
+     ["a noun with more about it", "none", "gan pingin rua, gan focal a rá", "without a red cent, without saying a word"],
+     ["a verbal noun or a name", "none", "Mhol sí dom gan corraí. D'imigh siad gan Cáit.", "She advised me not to move. They left without Cáit."],
      ["an", "no new form", "gan an t-airgead", "without the money"],
      ["a pronoun", "none", "gan é, gan mé", "without him, without me"]
     ], "targetCols": [2]},
@@ -416,11 +417,11 @@
      {"x": "Is amhrán maoithneach é, ach tá an ceol mealltach.", "en": "It's a sentimental song, but the music is attractive."},
      {"x": "Tá sé deisbhéalach, ach ní bhíonn a chuid cainte goilliúnach riamh.", "en": "He is witty, but what he says is never hurtful."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>idir bhuachaillí agus cailíní</i> is wrong for both: <i>idir bhuachaillí agus chailíní</i>.<br><i>Réitímid amach</i> is wrong for we get on: <i>Réitímid le chéile</i>.<br><i>Gan aon mhaith é</i> is wrong as a sentence: <i>Níl aon mhaith ann</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>idir bhuachaillí agus cailíní</i> is wrong for both: <i>idir bhuachaillí agus chailíní</i>.<br><i>Réitímid amach</i> is wrong for we get on: <i>Réitímid le chéile</i>."}
    ],
    "rules": [
-    "idir between: no change. idir both: séimhiú on both words",
-    "gan: séimhiú on b, c, g, m, p only: gan mhaith, gan salann",
+    "idir between: no change. idir both: séimhiú on both words, but not on d, t, s in the second",
+    "gan: séimhiú on b, c, g, m, p: gan mhaith; none on d, t, s, f, a verbal noun or a name: gan salann, gan corraí",
     "um: séimhiú, but not on b, m, p: um Cháisc, um meán lae",
     "thar a bheith sásta; thar barr; thar fóir",
     "eadrainn, eadraibh, eatarthu"
@@ -549,7 +550,7 @@
     {"t": "list", "items": [
      "<i>Is mór agam do chairdeas.</i>: I value your friendship.",
      "<i>Ba mhór agam dá nglaofá orm.</i>: I'd be grateful if you rang me.",
-     "<i>Is mór liom an praghas sin.</i>: I think that price is too much."
+     "<i>Is mór liom an praghas sin.</i>: I think that price is high. <i>Ní mór liom duit é.</i>: I don't begrudge it to you."
     ]},
     {"t": "h", "text": "Under stress"},
     {"t": "list", "items": [
@@ -571,13 +572,13 @@
      {"x": "A shearc mo chroí, a deir an t-amhrán.", "en": "Love of my heart, the song says."},
      {"x": "Tá an eochair ag coimeádaí an mhúsaeim.", "en": "The keeper of the museum has the key."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Ní mór dom dul</i> is I must go. I needn't go is <i>Ní gá dom dul</i>.<br><i>Tá sé mo dhualgas</i> is wrong: <i>Tá sé de dhualgas orm</i>.<br><i>muinín ionat</i> is wrong: <i>muinín asat</i>.<br><i>Tá brón orm le do bhris</i> is wrong: <i>Is oth liom do bhris</i> (I'm sorry for your loss)."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ní mór dom dul</i> is I must go. I needn't go is <i>Ní gá dom dul</i>.<br><i>Tá sé mo dhualgas</i> is wrong: <i>Tá sé de dhualgas orm</i>.<br><i>Tá muinín agam ort</i> is wrong: <i>Tá muinín agam asat</i>. <i>Ionat</i> is said too, and always in <i>Chuir mé muinín ionat</i> (I put my trust in you).<br><i>Tá brón orm le do bhris</i> is wrong: <i>Is oth liom do bhris</i> (I'm sorry for your loss)."}
    ],
    "rules": [
     "Ní mór dom, ní foláir dom: I must. Ní gá dom: I needn't",
     "Tá sé de dhualgas orm: it is my duty",
     "Maith dom é. Mhaith sí dó é.",
-    "Is mór agam: I value. Is mór liom: I think it too much",
+    "Is mór agam: I value. Is mór liom: I think it big or a lot",
     "muinín as; milleán ar; locht ar"
    ],
    "sets": [
@@ -586,7 +587,7 @@
      {"q": "You needn't come.", "options": ["Ní mór duit teacht.", "Ní foláir duit teacht.", "Ní gá duit teacht."], "answer": 2, "why": "Needn't: ní gá do."},
      {"q": "It was her duty to tell it.", "options": ["Bhí sé de dhualgas uirthi é a insint.", "Bhí sé a dualgas é a insint.", "Bhí sé mar dhualgas di é a insint."], "answer": 0, "why": "Tá sé de dhualgas ar."},
      {"q": "Forgive me for it.", "options": ["Maith mé é.", "Maith dom é.", "Maith liom é."], "answer": 1, "why": "Forgive someone: maith do."},
-     {"q": "I value your friendship.", "options": ["Is mór agam do chairdeas.", "Is mór liom do chairdeas.", "Is mór orm do chairdeas."], "answer": 0, "why": "Is mór agam: I value. Is mór liom: I think it too much."},
+     {"q": "I value your friendship.", "options": ["Is mór agam do chairdeas.", "Is mór dom do chairdeas.", "Is mór orm do chairdeas."], "answer": 0, "why": "Is mór agam: I value. Is mór liom: I think it big or a lot."},
      {"q": "She put the blame on us.", "options": ["Chuir sí an milleán dúinn.", "Chuir sí an milleán linn.", "Chuir sí an milleán orainn."], "answer": 2, "why": "Blame is put ar."},
      {"q": "I had to stay.", "options": ["B'éigean dom fanacht.", "Ba chóir dom fanacht.", "Is éigean dom fanacht."], "answer": 0, "why": "Had to: b'éigean. Ba chóir is should."},
      {"q": "A friend isn't sleeping and has too much work. What do you say?", "options": ["Is mór liom duit é.", "Tabhair aire duit féin.", "Chuir mé an milleán ort."], "answer": 1, "why": "Look after yourself."},
@@ -604,7 +605,7 @@
      {"q": "Is ar ___ a chéile a mhaireann na daoine.", "x": "scáth", "en": "People live by each other's help.", "why": "The proverb: ar scáth a chéile."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "I trusted you and you let me down.", "x": "Bhí muinín agam asat agus lig tú síos mé.", "alts": ["Bhí muinín agam asat, agus lig tú síos mé.", "Bhí iontaoibh agam asat agus lig tú síos mé.", "Bhí muinín agam asaibh agus lig sibh síos mé."], "why": "Muinín takes as."},
+     {"en": "I trusted you and you let me down.", "x": "Bhí muinín agam asat agus lig tú síos mé.", "alts": ["Bhí muinín agam ionat agus lig tú síos mé.", "Bhí muinín agam asat, agus lig tú síos mé.", "Bhí iontaoibh agam asat agus lig tú síos mé.", "Bhí muinín agam asaibh agus lig sibh síos mé."], "why": "Muinín takes as."},
      {"en": "You needn't apologise to me.", "x": "Ní gá duit leithscéal a ghabháil liom.", "alts": ["Níl gá duit leithscéal a ghabháil liom.", "Níl ort leithscéal a ghabháil liom.", "Ní gá daoibh leithscéal a ghabháil liom."], "why": "Needn't is ní gá do. Apologise to: le."},
      {"en": "It is my duty to tell the truth.", "x": "Tá sé de dhualgas orm an fhírinne a insint.", "alts": ["Tá sé de dhualgas orm an fhírinne a rá."], "why": "Tá sé de dhualgas ar."},
      {"en": "It's a long time since we spoke.", "x": "Is fada ó labhraíomar le chéile.", "alts": ["Is fada ó labhair muid le chéile.", "Is fada an lá ó labhraíomar le chéile.", "Is fada ó labhraíomar."], "why": "Is fada ó + past."},
@@ -615,9 +616,9 @@
     ]},
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
      {"bad": "Cuir glaoch ar mé amárach.", "x": "Cuir glaoch orm amárach.", "en": "Ring me tomorrow.", "why": "Ar + me is orm."},
-     {"bad": "Tá an obair críochnaithe le Nina.", "x": "Tá an obair críochnaithe ag Nina.", "en": "Nina has finished the work.", "why": "The person who has done it comes after ag."},
+     {"bad": "Tá Nina críochnaithe an obair.", "x": "Tá an obair críochnaithe ag Nina.", "en": "Nina has finished the work.", "why": "The work first, then the person after ag."},
      {"bad": "An maith leat é? Tá.", "x": "An maith leat é? Is maith.", "alts": ["An maith leat é? Is maith liom é.", "An maith leat é? Is maith liom."], "en": "Do you like it? Yes.", "why": "The answer repeats the copula and the adjective."},
-     {"bad": "Sheol mé an ríomhphost do Dhara.", "x": "Sheol mé an ríomhphost chuig Dara.", "alts": ["Sheol mé an ríomhphost go dtí Dara."], "en": "I sent the e-mail to Dara.", "why": "Send to: chuig."},
+     {"bad": "Sheol mé an ríomhphost chuig Dhara.", "x": "Sheol mé an ríomhphost chuig Dara.", "alts": ["Sheol mé an ríomhphost do Dhara.", "Sheol mé an ríomhphost go dtí Dara."], "en": "I sent the e-mail to Dara.", "why": "Chuig puts no séimhiú on the name."},
      {"bad": "Má bheidh am agam, glaofaidh mé ort.", "x": "Má bhíonn am agam, glaofaidh mé ort.", "alts": ["Má tá am agam, glaofaidh mé ort."], "en": "If I have time, I'll ring you.", "why": "No future after má."},
      {"bad": "Ó thaobh an airgead de, tá fadhb ann.", "x": "Ó thaobh an airgid de, tá fadhb ann.", "alts": ["Ó thaobh airgid de, tá fadhb ann."], "en": "As regards the money, there's a problem.", "why": "Ó thaobh takes the genitive."},
      {"bad": "Go raibh maith agat as ucht do chabhair.", "x": "Go raibh maith agat as ucht do chabhrach.", "alts": ["Go raibh maith agat as do chabhair."], "en": "Thank you for your help.", "why": "As ucht takes the genitive."},
@@ -644,7 +645,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "D'osclaíodh Seán an café ag a hocht, ach an mhaidin sin bhí Nina ag an doras ag leathuair tar éis a seacht.", "en": "Seán used to open the café at eight, but that morning Nina was at the door at half past seven."},
+     {"x": "D'osclaíodh Seán an caife ag a hocht, ach an mhaidin sin bhí Nina ag an doras ag leathuair tar éis a seacht.", "en": "Seán used to open the café at eight, but that morning Nina was at the door at half past seven."},
      {"x": "Bhí solas ar lasadh istigh, agus bhí boladh péinte san aer.", "en": "There was a light on inside, and there was a smell of paint in the air."},
      {"x": "Bhí balla amháin gorm go dtí an lár agus bán os a chionn sin.", "en": "One wall was blue up to the middle and white above that."},
      {"x": "Bhí Bríd ina suí in aice leis an sorn agus a mála ar a glúine, amhail is dá mbeadh sí ag fanacht le bus.", "en": "Bríd was sitting beside the stove with her bag on her knees, as if she were waiting for a bus."},
@@ -677,7 +678,7 @@
      {"x": "Ní leor é a dhéanamh uair amháin, ach an oiread leis an arán.", "en": "It's not enough to do it once, any more than bread.", "s": "Nóra"},
      {"x": "Agus má thriomaíonn an t-arán?", "en": "And if the bread goes dry?", "s": "Nina"},
      {"x": "Déan builín eile.", "en": "Make another loaf.", "s": "Nóra"},
-     {"x": "As sin amach d'fhágadh Nina builín i gciseán ag doras cúil an chafé gach maidin, sula n-éiríodh aon duine.", "en": "From then on Nina used to leave a loaf in a basket at the back door of the café every morning, before anyone got up."},
+     {"x": "As sin amach d'fhágadh Nina builín i gciseán ag doras cúil an chaife gach maidin, sula n-éiríodh aon duine.", "en": "From then on Nina used to leave a loaf in a basket at the back door of the café every morning, before anyone got up."},
      {"x": "Níor labhair aon duine léi faoi, ach um thráthnóna bhíodh an ciseán ar ais ag an doras céanna, agus é folamh.", "en": "Nobody spoke to her about it, but in the evening the basket would be back at the same door, and it was empty."}
     ],
     [
@@ -696,7 +697,7 @@
      {"x": "An tráthnóna sin bhí na cuirtíní dúnta i dteach Threasa, agus ní raibh a fhios ag na comharsana cá raibh sí imithe.", "en": "That evening the curtains were closed in Treasa's house, and the neighbours didn't know where she had gone."}
     ],
     [
-     {"x": "Oíche Nollag bhí an café lán de dhaoine a bhí ag fanacht leis an mbus deireanach.", "en": "On Christmas Eve the café was full of people who were waiting for the last bus."},
+     {"x": "Oíche Nollag bhí an caife lán de dhaoine a bhí ag fanacht leis an mbus deireanach.", "en": "On Christmas Eve the café was full of people who were waiting for the last bus."},
      {"x": "Shuigh Nina ag an mbord in aice leis an doras, áit nár shuigh sí riamh roimhe sin, agus níor iarr sí rud ar bith.", "en": "Nina sat at the table beside the door, a place where she had never sat before, and she didn't ask for anything."},
      {"x": "Tháinig Seán trasna an urláir, chuir sé cupán tae os a comhair agus d'imigh sé gan focal.", "en": "Seán came across the floor, put a cup of tea in front of her and went away without a word."},
      {"x": "Ba é an cupán gorm é a raibh scoilt ina chluas, an ceann a bhíodh aici ón gcéad lá.", "en": "It was the blue cup with a crack in its handle, the one she had always had since the first day."},
@@ -1078,7 +1079,7 @@
   {"kind": "choose", "q": "They respect the old woman.", "options": ["Tá meas acu ar an tseanbhean.", "Tá meas orthu don tseanbhean.", "Tá meas acu leis an tseanbhean."], "answer": 0, "why": "Meas ag ... ar.", "lesson": "b2-15-l1"},
   {"kind": "choose", "q": "He owes us a hundred euro.", "options": ["Tá céad euro aige orainn.", "Tá céad euro air dúinn.", "Tá céad euro againn air."], "answer": 2, "why": "We have it, and it is on him.", "lesson": "b2-15-l1"},
   {"kind": "choose", "q": "Who will pay for the damage?", "options": ["Cé a íocfaidh as an damáiste?", "Cé a íocfaidh don damáiste?", "Cé a íocfaidh leis an damáiste?"], "answer": 0, "why": "Pay for: íoc as.", "lesson": "b2-15-l2"},
-  {"kind": "choose", "q": "Leave it to me.", "options": ["Fág domsa é.", "Fág liomsa é.", "Fág fúmsa é."], "answer": 2, "why": "Leave to: fág faoi.", "lesson": "b2-15-l2"},
+  {"kind": "choose", "q": "Leave it to me.", "options": ["Fág domsa é.", "Fág díomsa é.", "Fág fúmsa é."], "answer": 2, "why": "Leave to: fág faoi.", "lesson": "b2-15-l2"},
   {"kind": "choose", "q": "both young and old", "options": ["idir óg agus aosta", "idir an óg is aosta", "araon óg agus aosta"], "answer": 0, "why": "Both: idir ... agus.", "lesson": "b2-15-l3"},
   {"kind": "choose", "q": "without a reason", "options": ["gan cúis", "gan chúis", "gan gcúis"], "answer": 1, "why": "Gan puts séimhiú on c.", "lesson": "b2-15-l3"},
   {"kind": "choose", "q": "You needn't pay.", "options": ["Ní mór duit íoc.", "Ní ceart duit íoc.", "Ní gá duit íoc."], "answer": 2, "why": "Needn't: ní gá do.", "lesson": "b2-15-l4"},
@@ -1094,7 +1095,7 @@
   {"kind": "type", "en": "Do you get on well together?", "x": "An réitíonn sibh go maith le chéile?", "alts": ["An réitíonn sibh le chéile go maith?", "An bhfuil sibh ag réiteach go maith le chéile?"], "why": "Get on: réitigh le chéile.", "lesson": "b2-15-l3"},
   {"kind": "type", "en": "She forgave me for it.", "x": "Mhaith sí dom é.", "alts": ["Mhaith sí domsa é."], "why": "Forgive someone: maith do.", "lesson": "b2-15-l4"},
   {"kind": "order", "en": "I value your kindness.", "x": "Is mór agam do chineáltas.", "why": "Is mór agam: I value.", "lesson": "b2-15-l4"},
-  {"kind": "fix", "bad": "Tá aithne mhaith agam ar Chorcaigh.", "x": "Tá eolas maith agam ar Chorcaigh.", "alts": ["Tá cur amach maith agam ar Chorcaigh."], "en": "I know Cork well.", "why": "Aithne is for people only.", "lesson": "b2-15-l1"},
+  {"kind": "fix", "bad": "Tá eolas mhaith agam ar Chorcaigh.", "x": "Tá eolas maith agam ar Chorcaigh.", "alts": ["Tá aithne mhaith agam ar Chorcaigh.", "Tá cur amach maith agam ar Chorcaigh."], "en": "I know Cork well.", "why": "Eolas is masculine: eolas maith.", "lesson": "b2-15-l1"},
   {"kind": "fix", "bad": "Tá mé thar sásta leis an obair.", "x": "Tá mé thar a bheith sásta leis an obair.", "en": "I'm exceedingly pleased with the work.", "why": "Thar a bheith + adjective.", "lesson": "b2-15-l3"}
  ]
 }

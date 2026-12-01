@@ -372,7 +372,7 @@
      {"x": "Is dochtúir í mo neacht, agus is cócaire é a fear céile.", "en": "My niece is a doctor, and her husband is a cook."},
      {"x": "Tá gariníon amháin ag mo sheanmháthair: mise.", "en": "My grandmother has one granddaughter: me."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>sé páistí</i> and <i>dhá chairde</i> are wrong: <i>seisear páistí, beirt chairde</i>.<br><i>Rugadh sí</i> is wrong for she was born: <i>Rugadh í</i>.<br><i>Fuair siad pósta</i> is wrong: <i>Phós siad</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>sé páistí</i> and <i>dhá chairde</i> are wrong: <i>seisear páistí, beirt chairde</i>.<br><i>Rugadh sí</i> is wrong for she was born: <i>Rugadh í</i>.<br><i>Phósaigh siad</i> is wrong: <i>Phós siad</i>."}
    ],
    "rules": [
     "beirt, triúr, ceathrar, cúigear, seisear, seachtar, ochtar, naonúr, deichniúr",
@@ -383,12 +383,12 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "six children", "options": ["sé páistí", "seisear páistí", "sé pháiste"], "answer": 1, "why": "People have their own numbers: seisear."},
+     {"q": "six children", "options": ["sé páistí", "seisear páistí", "seisear páiste"], "answer": 1, "why": "People have their own numbers: seisear."},
      {"q": "two friends", "options": ["dhá chairde", "beirt cairde", "beirt chairde"], "answer": 2, "why": "Beirt puts séimhiú on cairde."},
      {"q": "How many children do you have?", "options": ["Cé mhéad páiste atá agat?", "Cé mhéad páistí atá agat?", "Cé mhéad páiste tá agat?"], "answer": 0, "why": "Cé mhéad takes the singular, then atá."},
      {"q": "Where are this person's children?", "x": "Tá mo mhuintir i gCorcaigh, ach tá mo chlann i Londain.", "options": ["in Cork", "in London", "in Cork and in London"], "answer": 1, "why": "Mo chlann: my children."},
      {"q": "She was born in Galway.", "options": ["Rugadh sí i nGaillimh.", "Bhí sí rugadh i nGaillimh.", "Rugadh i nGaillimh í."], "answer": 2, "why": "Rugadh goes with mé, thú, é, í, iad."},
-     {"q": "They got married last year.", "options": ["Phós siad anuraidh.", "Fuair siad pósta anuraidh.", "Bhí siad phós anuraidh."], "answer": 0, "why": "They got married: phós siad."},
+     {"q": "They got married last year.", "options": ["Phós siad anuraidh.", "Phósaigh siad anuraidh.", "Bhí siad phós anuraidh."], "answer": 0, "why": "They got married: phós siad."},
      {"q": "Her uncle is sick.", "options": ["Tá a uncail tinn.", "Tá a huncail tinn.", "Tá a n-uncail tinn."], "answer": 1, "why": "Her puts h before a vowel."},
      {"q": "A friend tells you that she had a son last night. What do you say?", "options": ["Is trua sin.", "Nach mór an trua é!", "Comhghairdeas!"], "answer": 2, "why": "Congratulations: comhghairdeas."}
     ]},
@@ -795,6 +795,6 @@
   {"kind": "type", "en": "She says that they went home.", "x": "Deir sí go ndeachaigh siad abhaile.", "why": "Chuaigh becomes go ndeachaigh.", "lesson": "a2-02-l2"},
   {"kind": "type", "en": "My uncle has seven children.", "x": "Tá seachtar páistí ag m'uncail.", "alts": ["Tá seachtar clainne ag m'uncail."], "why": "Seven people: seachtar.", "lesson": "a2-02-l3"},
   {"kind": "fix", "bad": "Chuala mé gur bhí timpiste ann.", "x": "Chuala mé go raibh timpiste ann.", "en": "I heard that there was an accident.", "why": "Bhí becomes go raibh.", "lesson": "a2-02-l2"},
-  {"kind": "fix", "bad": "Fuair mo neacht pósta Dé Sathairn.", "x": "Phós mo neacht Dé Sathairn.", "en": "My niece got married on Saturday.", "why": "To get married: phós.", "lesson": "a2-02-l3"}
+  {"kind": "fix", "bad": "Phós mo neacht ar Dé Sathairn.", "x": "Phós mo neacht Dé Sathairn.", "en": "My niece got married on Saturday.", "why": "On Saturday is Dé Sathairn, with no ar.", "lesson": "a2-02-l3"}
  ]
 }

@@ -64,11 +64,11 @@
     {"t": "h", "text": "Time and condition"},
     {"t": "table", "head": ["Wrong", "Right", "Why"], "rows": [
      ["nuair a raibh mé óg", "nuair a bhí mé óg", "Nuair a takes the direct form."],
-     ["Beidh áthas air nuair a thagann sé.", "Beidh áthas air nuair a thiocfaidh sé.", "Future after nuair for the future."],
+     ["Beidh áthas air nuair tiocfaidh sé.", "Beidh áthas air nuair a thiocfaidh sé.", "Nuair always has a, with séimhiú."],
      ["má bheidh am agam", "má bhíonn am agam", "No future after má."],
      ["Dá mbeifeá ag aistriú, glaoigh orainn.", "Má tá tú ag aistriú, glaoigh orainn.", "Má for what is possible."],
      ["Gach maidin, shiúlfadh sé.", "Gach maidin, shiúladh sé.", "Used to: the past habitual."],
-     ["tar éis gur phléasc an buama", "tar éis don bhuama pléascadh", "Tar éis do + verbal noun."]
+     ["tar éis phléasc an buama", "tar éis don bhuama pléascadh", "Tar éis do + verbal noun."]
     ], "targetCols": [1]},
     {"t": "h", "text": "Answers"},
     {"t": "table", "head": ["Question", "Wrong", "Right"], "rows": [
@@ -87,7 +87,7 @@
      ["Tá a lán oibre a dhéanamh agam.", "Tá a lán oibre le déanamh agam.", "To be done: le."],
      ["Bhí mé ag suí in aice leis.", "Bhí mé i mo shuí in aice leis.", "A position: i mo shuí."]
     ], "targetCols": [1]},
-    {"t": "p", "html": "These are not errors: <i>tá mé den tuairim go</i>, <i>breathnaíonn sé go maith</i>, and loanwords."},
+    {"t": "p", "html": "These are not errors: <i>tá mé den tuairim go</i>, <i>breathnaíonn sé go maith</i>, <i>mo Ghaeilge</i> (or <i>mo chuid Gaeilge</i>), <i>an bhliain seo</i> (or <i>i mbliana</i>), <i>ag fáil fuar</i> (or <i>ag éirí fuar</i>), <i>thug sé suas a phost</i> (or <i>d'éirigh sé as a phost</i>), and loanwords."},
     {"t": "h", "text": "Phrases"},
     {"t": "list", "items": [
      "<i>ar an gcéad dul síos</i>: in the first place",
@@ -103,7 +103,7 @@
     ]}
    ],
    "rules": [
-    "A noun after tá is wrong: Is múinteoir mé.",
+    "What someone is takes is: Is múinteoir mé.",
     "Ceapaim go bhfuil, gur rud maith é, go ndearna siad",
     "an áit a raibh, an fáth a bhfuil, nuair a bhí",
     "má + present, nuair + future, dá + conditional",
@@ -129,7 +129,7 @@
      {"bad": "Ceapaim is plean maith é.", "x": "Ceapaim gur plean maith é.", "en": "I think it's a good plan.", "why": "Go + is = gur."},
      {"bad": "Tá súil agam gur fhuair sí an litir.", "x": "Tá súil agam go bhfuair sí an litir.", "en": "I hope she got the letter.", "why": "Go bhfuair is irregular."},
      {"bad": "Sin an fáth níor tháinig siad.", "x": "Sin an fáth nár tháinig siad.", "alts": ["Sin é an fáth nár tháinig siad."], "en": "That's why they didn't come.", "why": "After fáth, not in the past is nár."},
-     {"bad": "Is í Máire an bhean cé a bhíonn sa leabharlann.", "x": "Is í Máire an bhean a bhíonn sa leabharlann.", "en": "Máire is the woman who's in the library.", "why": "Cé only asks."},
+     {"bad": "Is í Máire an bhean cé a bhíonn sa leabharlann.", "x": "Is í Máire an bhean a bhíonn sa leabharlann.", "en": "Máire is the woman who's usually in the library.", "why": "Cé only asks."},
      {"bad": "Sin an áit a rugadh mé.", "x": "Sin an áit ar rugadh mé.", "alts": ["Sin í an áit ar rugadh mé.", "Sin an áit inar rugadh mé.", "Sin í an áit inar rugadh mé."], "en": "That's the place where I was born.", "why": "Where, in the past: ar."},
      {"bad": "Seo iad na daoine le bád.", "x": "Seo iad na daoine a bhfuil bád acu.", "en": "These are the people who have a boat.", "why": "Who have: a bhfuil ... acu."},
      {"bad": "Cad é an t-am nuair a thosaíonn sé?", "x": "Cad é an t-am a thosaíonn sé?", "alts": ["Cén t-am a thosaíonn sé?"], "en": "What time does it start at?", "why": "The time that: an t-am a."},
@@ -137,11 +137,11 @@
     ]},
     {"kind": "fix", "title": "Time and verbs", "help": "One mistake in each line.", "items": [
      {"bad": "Bhí mé cúthail nuair a raibh mé beag.", "x": "Bhí mé cúthail nuair a bhí mé beag.", "en": "I was shy when I was small.", "why": "Nuair a takes the direct form."},
-     {"bad": "Glaofaidh mé ort nuair a thagann an bus.", "x": "Glaofaidh mé ort nuair a thiocfaidh an bus.", "en": "I'll call you when the bus comes.", "why": "Future after nuair for the future."},
+     {"bad": "Glaofaidh mé ort nuair tiocfaidh an bus.", "x": "Glaofaidh mé ort nuair a thiocfaidh an bus.", "alts": ["Glaofaidh mé ort nuair a thagann an bus."], "en": "I'll call you when the bus comes.", "why": "Nuair always has a, with séimhiú."},
      {"bad": "Rachaidh mé ann má bheidh an lá go breá.", "x": "Rachaidh mé ann má bhíonn an lá go breá.", "alts": ["Rachaidh mé ann má tá an lá go breá."], "en": "I'll go there if the day is fine.", "why": "No future after má."},
      {"bad": "Dá mbeifeá ag dul amach, dún an doras.", "x": "Má tá tú ag dul amach, dún an doras.", "alts": ["Má bhíonn tú ag dul amach, dún an doras."], "en": "If you're going out, close the door.", "why": "Má for what is possible."},
      {"bad": "Nuair a bhí mé óg, shnámhfainn gach lá.", "x": "Nuair a bhí mé óg, shnámhainn gach lá.", "alts": ["Nuair a bhí mé óg, ba ghnách liom snámh gach lá."], "en": "When I was young, I used to swim every day.", "why": "Used to: the past habitual."},
-     {"bad": "Chuaigh siad abhaile tar éis gur chríochnaigh an ceol.", "x": "Chuaigh siad abhaile tar éis don cheol críochnú.", "alts": ["Chuaigh siad abhaile nuair a chríochnaigh an ceol."], "en": "They went home after the music finished.", "why": "Tar éis do + verbal noun."},
+     {"bad": "Chuaigh siad abhaile tar éis chríochnaigh an ceol.", "x": "Chuaigh siad abhaile tar éis don cheol críochnú.", "alts": ["Chuaigh siad abhaile nuair a chríochnaigh an ceol."], "en": "They went home after the music finished.", "why": "Tar éis do + verbal noun."},
      {"bad": "Rugadh sí ar an oileán.", "x": "Rugadh í ar an oileán.", "alts": ["Rugadh ar an oileán í."], "en": "She was born on the island.", "why": "The autonomous has an object: í."},
      {"bad": "Briseadh ag an ngaoth an fhuinneog.", "x": "Bhris an ghaoth an fhuinneog.", "en": "The window was broken by the wind.", "why": "No by after the autonomous: use the ordinary verb."},
      {"bad": "Tá bord agam, agus tá mé ag péinteáil é.", "x": "Tá bord agam, agus tá mé á phéinteáil.", "en": "I have a table, and I'm painting it.", "why": "Painting it: á phéinteáil."},
@@ -164,7 +164,7 @@
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "They aren't friends.", "x": "Ní cairde iad.", "alts": ["Níl siad ina gcairde."], "why": "A noun needs is: ní cairde iad."},
-     {"en": "I hope that they did it properly.", "x": "Tá súil agam go ndearna siad i gceart é.", "alts": ["Tá súil agam go ndearna siad é i gceart.", "Tá súil agam go ndearnadar i gceart é.", "Tá súil agam go ndearna siad go maith é."], "why": "Go ndearna, and properly is i gceart."},
+     {"en": "I hope that they did it properly.", "x": "Tá súil agam go ndearna siad i gceart é.", "alts": ["Tá súil agam go ndearna siad é i gceart.", "Tá súil agam go ndearna siad mar is ceart é.", "Tá súil agam go ndearnadar i gceart é.", "Tá súil agam go ndearna siad go maith é."], "why": "Go ndearna, and properly is i gceart."},
      {"en": "I'll be happy when you come.", "x": "Beidh áthas orm nuair a thiocfaidh tú.", "alts": ["Beidh mé sásta nuair a thiocfaidh tú.", "Beidh áthas orm nuair a thiocfaidh sibh.", "Beidh mé sásta nuair a thiocfaidh sibh."], "why": "Future after nuair for the future."},
      {"en": "That's the reason why people want a bus.", "x": "Sin é an fáth a bhfuil daoine ag iarraidh bus.", "alts": ["Sin an fáth a bhfuil daoine ag iarraidh bus.", "Sin é an fáth a dteastaíonn bus ó dhaoine.", "Sin an fáth a dteastaíonn bus ó dhaoine.", "Sin é an fáth a bhfuil bus ag teastáil ó dhaoine.", "Sin an fáth a bhfuil bus ag teastáil ó dhaoine.", "Sin é an fáth a bhfuil bus ó dhaoine.", "Sin an fáth a bhfuil bus ó dhaoine."], "why": "The reason why: an fáth a bhfuil."},
      {"en": "There's a lot of work to be done, but I haven't the time.", "x": "Tá a lán oibre le déanamh, ach níl an t-am agam.", "alts": ["Tá a lán oibre le déanamh, ach níl am agam.", "Tá go leor oibre le déanamh, ach níl an t-am agam.", "Tá go leor oibre le déanamh, ach níl am agam."], "why": "To be done: le déanamh."},
@@ -206,41 +206,37 @@
      ["D'éirigh sí sa scrúdú.", "D'éirigh léi sa scrúdú.", "She passed the exam."],
      ["Thaitin mé an cúrsa.", "Thaitin an cúrsa liom.", "I enjoyed the course."],
      ["D'íoc mé don ghúna.", "D'íoc mé as an ngúna.", "I paid for the dress."],
-     ["ríomhphost do Chlíona", "ríomhphost chuig Clíona", "an e-mail to Clíona"],
+     ["ríomhphost chuig Chlíona", "ríomhphost chuig Clíona", "an e-mail to Clíona"],
      ["suim ar spórt", "suim i spórt", "interest in sport"],
      ["cur isteach leis an bpost", "cur isteach ar an bpost", "to apply for the job"],
-     ["cuairt a thabhairt chuig", "cuairt a thabhairt ar", "to visit"],
+     ["cuairt a thabhairt do", "cuairt a thabhairt ar", "to visit"],
      ["slaghdán agam", "slaghdán orm", "I have a cold"],
      ["ag caint le mise", "ag caint liomsa", "talking to me"],
      ["ar Dé Máirt", "Dé Máirt; ar an Máirt", "on Tuesday"],
-     ["aithne mhaith ar Chorcaigh", "eolas maith ar Chorcaigh", "to know Cork well"],
-     ["don chéad uair", "den chéad uair", "for the first time"],
-     ["ag caint Gaeilge", "ag labhairt Gaeilge", "speaking Irish"]
+     ["eolas maith do Chorcaigh", "eolas maith ar Chorcaigh", "to know Cork well"],
+     ["don chéad uair", "den chéad uair", "for the first time"]
     ], "targetCols": [1]},
-    {"t": "p", "html": "May (it is possible): <i>Tá seans ann go mbeadh páistí i mbaol</i> (children may be in danger). <i>Is féidir le</i> is only for what someone is able to do."},
+    {"t": "p", "html": "May (it is possible): <i>Tá seans ann go mbeadh páistí i mbaol</i> (children may be in danger). <i>Is féidir le</i> is for what someone can do."},
     {"t": "h", "text": "Time"},
     {"t": "table", "head": ["Wrong", "Right", "English"], "rows": [
      ["Tá post agam ar feadh trí bliana.", "Tá post agam le trí bliana anuas.", "I have had a job for three years."],
      ["le haghaidh trí bliana", "ar feadh trí bliana", "for three years (over)"],
-     ["le haghaidh trí bliana", "go ceann trí bliana", "for three years (from now)"],
-     ["An bhliain seo", "i mbliana", "this year"],
-     ["an chéad seachtain eile", "an tseachtain dár gcionn", "the next week (in the past)"]
+     ["le haghaidh trí bliana", "go ceann trí bliana", "for three years (from now)"]
     ], "targetCols": [1]},
     {"t": "h", "text": "Quantity and family"},
     {"t": "table", "head": ["Wrong", "Right", "English"], "rows": [
-     ["mo Ghaeilge", "mo chuid Gaeilge", "my Irish"],
+     ["cé mhéad ranganna", "cé mhéad rang", "how many classes"],
      ["cúpla de na hamhráin", "cúpla ceann de na hamhráin", "a few of the songs"],
      ["mo chlann (parents)", "mo mhuintir", "my family"],
      ["mála ag gach", "mála ag gach duine acu", "each of them has a bag"],
-     ["Ligfear isteach sealbhóirí ticéid amháin.", "Ní ligfear isteach ach sealbhóirí ticéid.", "Only ticket holders will be let in."],
-     ["Ní raibh ach a guthán aici.", "Ní raibh aici ach a guthán.", "She had only her phone."]
+     ["ceithre daoine", "ceathrar", "four people"],
+     ["gach daoine", "gach duine", "everyone"]
     ], "targetCols": [1]},
     {"t": "h", "text": "Genitive, article, adjective"},
     {"t": "table", "head": ["Wrong", "Right", "English"], "rows": [
      ["an bhean an tí", "bean an tí", "the woman of the house"],
      ["riarthóir den Roinn", "riarthóir na Roinne", "the administrator of the Department"],
      ["praghas de bhreosla", "praghas breosla", "the price of fuel"],
-     ["lá fuar agus fliuch", "lá fuar fliuch", "a cold and wet day"],
      ["na daoine óige", "na daoine óga", "the young people"],
      ["go dtí Spáinn", "go dtí an Spáinn", "to Spain"]
     ], "targetCols": [1]},
@@ -248,15 +244,11 @@
     {"t": "table", "head": ["Wrong", "Right", "English"], "rows": [
      ["Tá sé suas duit.", "Fútsa atá sé.", "It's up to you."],
      ["Fuair siad pósta.", "Phós siad.", "They got married."],
-     ["ag fáil déanach", "ag éirí déanach", "getting late"],
+     ["cairde nua a bhualadh", "bualadh le cairde nua", "to meet new friends"],
      ["D'fhéach mé suas é.", "Chuardaigh mé é.", "I looked it up."],
-     ["Ní hé sin an cás.", "Ní hamhlaidh atá.", "That's not the case."],
-     ["Thug mé suas na toitíní.", "D'éirigh mé as na toitíní.", "I gave up cigarettes."],
      ["Cé chomh náireach!", "Nach mór an náire é!", "What a disgrace!"],
      ["moilligh síos", "moilligh", "slow down"],
-     ["Rinne mé mo leaba.", "Chóirigh mé mo leaba.", "I made my bed."],
      ["Mar a tharlaíonn sé", "Tharla go", "as it happens, it happened that"],
-     ["Bhí deacracht agam an cló a léamh.", "Ba dheacair dom an cló a léamh.", "I had difficulty reading the print."],
      ["Níl aon smaoineamh agam filleadh.", "Níl rún agam filleadh.", "I have no intention of returning."]
     ], "targetCols": [1]},
     {"t": "h", "text": "Phrases"},
@@ -279,19 +271,19 @@
    "rules": [
     "theip orm, d'éirigh liom, thaitin sé liom, íoc as",
     "suim i, cuairt ar, cur isteach ar, ríomhphost chuig",
-    "le trí bliana anuas (still), i mbliana, dár gcionn",
-    "mo chuid Gaeilge, cúpla ceann de na, gach duine acu",
-    "Fútsa atá sé. Chuardaigh mé é. Ní hamhlaidh atá."
+    "le trí bliana anuas (still), go ceann trí bliana (from now)",
+    "cúpla ceann de na, cé mhéad rang, gach duine acu",
+    "Fútsa atá sé. Phós siad. Chuardaigh mé é. Bhuail mé le cairde."
    ],
    "sets": [
     {"kind": "choose", "title": "Whole phrases", "items": [
      {"q": "It's up to you.", "options": ["Tá sé suas duit.", "Fútsa atá sé.", "Is leat suas é."], "answer": 1, "why": "Up to someone: faoi."},
      {"q": "They got married.", "options": ["Phós siad.", "Fuair siad pósta.", "D'éirigh siad pósta."], "answer": 0, "why": "To get married: pós."},
-     {"q": "It's getting late.", "options": ["Tá sé ag fáil déanach.", "Tá sé ag teacht déanach.", "Tá sé ag éirí déanach."], "answer": 2, "why": "Getting, with an adjective: ag éirí."},
+     {"q": "It's getting late.", "options": ["Tá sé ag déanamh déanach.", "Tá sé ag teacht déanach.", "Tá sé ag éirí déanach."], "answer": 2, "why": "Getting, with an adjective: ag éirí."},
      {"q": "I looked it up.", "options": ["Chuardaigh mé é.", "D'fhéach mé suas é.", "D'fhéach mé thuas é."], "answer": 0, "why": "To look up: cuardaigh."},
-     {"q": "She gave up cigarettes.", "options": ["Thug sí suas na toitíní.", "D'éirigh sí as na toitíní.", "D'éirigh sí suas na toitíní."], "answer": 1, "why": "To give up: éirigh as."},
-     {"q": "That's not the case.", "options": ["Ní hé sin an cás.", "Níl an cás sin.", "Ní hamhlaidh atá."], "answer": 2, "why": "Not so: ní hamhlaidh."},
-     {"q": "I made my bed.", "options": ["Rinne mé mo leaba.", "Chóirigh mé mo leaba.", "Dheisigh mé mo leaba."], "answer": 1, "why": "To make a bed: leaba a chóiriú."},
+     {"q": "She gave up cigarettes.", "options": ["Chuir sí suas na toitíní.", "D'éirigh sí as na toitíní.", "D'éirigh sí suas na toitíní."], "answer": 1, "why": "To give up: éirigh as."},
+     {"q": "That's not the case.", "options": ["Níl sé an cás.", "Níl an cás sin.", "Ní hamhlaidh atá."], "answer": 2, "why": "Not so: ní hamhlaidh."},
+     {"q": "I met new friends.", "options": ["Bhuail mé cairde nua.", "Bhuail mé le cairde nua.", "Tháinig mé cairde nua."], "answer": 1, "why": "To meet: buail le."},
      {"q": "I have no intention of returning.", "options": ["Níl rún agam filleadh.", "Níl smaoineamh agam filleadh.", "Níl mé i gceist filleadh."], "answer": 0, "why": "Intention is rún."},
      {"q": "What a disgrace!", "options": ["Cé chomh náireach!", "Cad an náire!", "Nach mór an náire é!"], "answer": 2, "why": "Exclaiming: nach mór an ... é."}
     ]},
@@ -300,26 +292,26 @@
      {"bad": "D'éirigh sí sa chomórtas.", "x": "D'éirigh léi sa chomórtas.", "en": "She succeeded in the competition.", "why": "To succeed: éirigh le."},
      {"bad": "Thaitin mé an cheolchoirm.", "x": "Thaitin an cheolchoirm liom.", "en": "I enjoyed the concert.", "why": "The concert is the subject: thaitin an cheolchoirm liom."},
      {"bad": "D'íoc mé don bhéile.", "x": "D'íoc mé as an mbéile.", "alts": ["D'íoc mé as an bhéile."], "en": "I paid for the meal.", "why": "To pay for: íoc as."},
-     {"bad": "Seol an ríomhphost do Mháire.", "x": "Seol an ríomhphost chuig Máire.", "en": "Send the e-mail to Máire.", "why": "Send to a person: chuig."},
+     {"bad": "Seol an ríomhphost chuig Mháire.", "x": "Seol an ríomhphost chuig Máire.", "alts": ["Seol an ríomhphost do Mháire."], "en": "Send the e-mail to Máire.", "why": "Chuig puts no séimhiú on the name."},
      {"bad": "Tá suim agam ar an stair.", "x": "Tá suim agam sa stair.", "en": "I'm interested in history.", "why": "Interest in: suim i."},
      {"bad": "Tá slaghdán ag Róisín.", "x": "Tá slaghdán ar Róisín.", "en": "Róisín has a cold.", "why": "An illness is on you."},
      {"bad": "Beidh cruinniú ann ar Dé Luain.", "x": "Beidh cruinniú ann Dé Luain.", "alts": ["Beidh cruinniú ann ar an Luan."], "en": "There will be a meeting on Monday.", "why": "No ar before Dé Luain."},
-     {"bad": "Tá aithne mhaith agam ar Chorcaigh.", "x": "Tá eolas maith agam ar Chorcaigh.", "alts": ["Tá cur amach maith agam ar Chorcaigh."], "en": "I know Cork well.", "why": "Aithne is for people."},
+     {"bad": "Tá eolas maith agam do Chorcaigh.", "x": "Tá eolas maith agam ar Chorcaigh.", "alts": ["Tá aithne mhaith agam ar Chorcaigh.", "Tá cur amach maith agam ar Chorcaigh."], "en": "I know Cork well.", "why": "To know a place: eolas ag ... ar."},
      {"bad": "Chonaic mé í don chéad uair inné.", "x": "Chonaic mé í den chéad uair inné.", "alts": ["Chonaic mé den chéad uair í inné.", "Chonaic mé den chéad uair inné í."], "en": "I saw her for the first time yesterday.", "why": "For the first time: den chéad uair."},
      {"bad": "Chuir sí isteach leis an bpost.", "x": "Chuir sí isteach ar an bpost.", "alts": ["Chuir sí isteach ar an phost."], "en": "She applied for the job.", "why": "To apply for: cur isteach ar."},
-     {"bad": "Tabharfaimid cuairt chuig Nóra amárach.", "x": "Tabharfaimid cuairt ar Nóra amárach.", "alts": ["Tabharfaidh muid cuairt ar Nóra amárach."], "en": "We'll visit Nóra tomorrow.", "why": "To visit: cuairt a thabhairt ar."}
+     {"bad": "Tabharfaimid cuairt do Nóra amárach.", "x": "Tabharfaimid cuairt ar Nóra amárach.", "alts": ["Tabharfaidh muid cuairt ar Nóra amárach."], "en": "We'll visit Nóra tomorrow.", "why": "To visit: cuairt a thabhairt ar."}
     ]},
     {"kind": "fix", "title": "Time, quantity, genitive", "help": "One mistake in each line.", "items": [
      {"bad": "Tá mé ag obair anseo ar feadh trí bliana anuas.", "x": "Tá mé ag obair anseo le trí bliana anuas.", "alts": ["Tá mé ag obair anseo le trí bliana."], "en": "I've been working here for three years.", "why": "Still going on: le."},
-     {"bad": "An bhliain seo tá an leabharlann gnóthach.", "x": "I mbliana tá an leabharlann gnóthach.", "alts": ["Tá an leabharlann gnóthach i mbliana."], "en": "This year the library is busy.", "why": "This year: i mbliana."},
-     {"bad": "Tháinig siad i mí Iúil, agus d'imigh siad an chéad mhí eile.", "x": "Tháinig siad i mí Iúil, agus d'imigh siad an mhí dár gcionn.", "alts": ["Tháinig siad i mí Iúil, agus d'imigh siad an mhí ina dhiaidh sin."], "en": "They came in July, and left the next month.", "why": "The next, in the past: dár gcionn."},
-     {"bad": "Ba mhaith liom mo Ghaeilge a fheabhsú.", "x": "Ba mhaith liom mo chuid Gaeilge a fheabhsú.", "en": "I'd like to improve my Irish.", "why": "Mo chuid with a language."},
+     {"bad": "Beidh mé i Londain go ceann coicís.", "x": "Beidh mé i Londain go ceann coicíse.", "alts": ["Beidh mé i Londain ar feadh coicíse."], "en": "I'll be in London for a fortnight.", "why": "Go ceann takes the genitive: coicíse."},
+     {"bad": "Tá cúpla rudaí le rá agam.", "x": "Tá cúpla rud le rá agam.", "alts": ["Tá cúpla rud agam le rá."], "en": "I have a few things to say.", "why": "The singular after cúpla."},
+     {"bad": "Cé mhéad ranganna atá sa scoil?", "x": "Cé mhéad rang atá sa scoil?", "alts": ["Cá mhéad rang atá sa scoil?"], "en": "How many classes are there in the school?", "why": "The singular after cé mhéad."},
      {"bad": "D'fhoghlaim sí cúpla de na hamhráin.", "x": "D'fhoghlaim sí cúpla ceann de na hamhráin.", "en": "She learned a few of the songs.", "why": "Cúpla needs a noun: cúpla ceann."},
      {"bad": "Bhí ceathrar ann, agus bhí mála ag gach.", "x": "Bhí ceathrar ann, agus bhí mála ag gach duine.", "alts": ["Bhí ceathrar ann, agus bhí mála ag gach duine acu."], "en": "There were four people, and each had a bag.", "why": "Gach needs a noun."},
-     {"bad": "Ní raibh ach uimhir amháin agam.", "x": "Ní raibh agam ach uimhir amháin.", "en": "I had only one number.", "why": "Agam goes before ach."},
+     {"bad": "Tá mo chlann i Sligeach: m'athair, mo mháthair agus mo dheirfiúr.", "x": "Tá mo mhuintir i Sligeach: m'athair, mo mháthair agus mo dheirfiúr.", "alts": ["Tá mo theaghlach i Sligeach: m'athair, mo mháthair agus mo dheirfiúr."], "en": "My family is in Sligo: my father, my mother and my sister.", "why": "Clann is a person's own children."},
      {"bad": "Labhair mé leis an bhean an tí.", "x": "Labhair mé le bean an tí.", "en": "I spoke to the woman of the house.", "why": "Only the last noun has an."},
      {"bad": "Labhair mé le príomhoide den scoil.", "x": "Labhair mé le príomhoide na scoile.", "en": "I spoke to the principal of the school.", "why": "Of the school is the genitive: na scoile."},
-     {"bad": "Lá fuar agus fliuch a bhí ann.", "x": "Lá fuar fliuch a bhí ann.", "en": "It was a cold, wet day.", "why": "No agus between adjectives after a noun."},
+     {"bad": "Tá an praghas de bhreosla ag ardú.", "x": "Tá praghas an bhreosla ag ardú.", "alts": ["Tá praghas breosla ag ardú."], "en": "The price of fuel is going up.", "why": "Of fuel is the genitive: praghas an bhreosla."},
      {"bad": "Tá na daoine óige ag imeacht.", "x": "Tá na daoine óga ag imeacht.", "en": "The young people are leaving.", "why": "The plural of óg is óga."},
      {"bad": "Chuamar go dtí Spáinn anuraidh.", "x": "Chuamar go dtí an Spáinn anuraidh.", "alts": ["Chuaigh muid go dtí an Spáinn anuraidh."], "en": "We went to Spain last year.", "why": "Spain has the article: an Spáinn."}
     ]},
@@ -339,9 +331,9 @@
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "I looked the word up in the dictionary.", "x": "Chuardaigh mé an focal san fhoclóir.", "why": "To look up: cuardaigh."},
      {"en": "There's a chance that children would be in danger.", "x": "Tá seans ann go mbeadh páistí i mbaol.", "alts": ["Tá seans ann go mbeadh leanaí i mbaol.", "Tá seans ann go mbeadh páistí i gcontúirt."], "why": "Possible: tá seans ann go, with the conditional."},
-     {"en": "She had only her phone.", "x": "Ní raibh aici ach a guthán.", "alts": ["Ní raibh aici ach a fón."], "why": "Aici goes before ach."},
+     {"en": "She had only her phone.", "x": "Ní raibh aici ach a guthán.", "alts": ["Ní raibh aici ach a fón.", "Ní raibh ach a guthán aici.", "Ní raibh ach a fón aici."], "why": "Only: ní raibh ... ach."},
      {"en": "It happened that the door was open.", "x": "Tharla go raibh an doras ar oscailt.", "alts": ["Tharla go raibh an doras oscailte.", "Tharla sé go raibh an doras ar oscailt.", "Tharla sé go raibh an doras oscailte."], "why": "It happened that: tharla go."},
-     {"en": "I had difficulty reading the letter.", "x": "Ba dheacair dom an litir a léamh.", "alts": ["Bhí sé deacair dom an litir a léamh.", "Bhí sé deacair agam an litir a léamh.", "Bhí deacracht agam leis an litir a léamh."], "why": "Ba dheacair dom, then object + a + verbal noun."},
+     {"en": "I had difficulty reading the letter.", "x": "Ba dheacair dom an litir a léamh.", "alts": ["Bhí deacracht agam an litir a léamh.", "Bhí sé deacair dom an litir a léamh.", "Bhí sé deacair agam an litir a léamh.", "Bhí deacracht agam leis an litir a léamh."], "why": "Ba dheacair dom, then object + a + verbal noun."},
      {"en": "My parents are from Galway, but my family lives in Cork now.", "x": "Is as Gaillimh mo thuismitheoirí, ach tá mo mhuintir ina gcónaí i gCorcaigh anois.", "alts": ["Is as Gaillimh do mo thuismitheoirí, ach tá mo mhuintir ina gcónaí i gCorcaigh anois.", "Is as Gaillimh mo thuismitheoirí, ach tá cónaí ar mo mhuintir i gCorcaigh anois.", "Is as Gaillimh mo thuismitheoirí, ach cónaíonn mo mhuintir i gCorcaigh anois.", "Is as Gaillimh iad mo thuismitheoirí, ach tá mo mhuintir ina gcónaí i gCorcaigh anois.", "Is ó Ghaillimh mo thuismitheoirí, ach tá mo mhuintir ina gcónaí i gCorcaigh anois."], "why": "Parents and brothers and sisters: muintir."},
      {"en": "For the most part the rules are clear.", "x": "Tá na rialacha soiléir den chuid is mó.", "alts": ["Den chuid is mó tá na rialacha soiléir.", "Den chuid is mó, tá na rialacha soiléir."], "why": "For the most part: den chuid is mó."},
      {"en": "She has had the post for five years.", "x": "Tá an post aici le cúig bliana.", "alts": ["Tá an post aici le cúig bliana anuas."], "why": "Still going on: the present, and le."}
@@ -487,12 +479,12 @@
      {"bad": "Bhí muintir an teach ag fanacht liom, ach ní raibh deifir orm.", "x": "Bhí muintir an tí ag fanacht liom, ach ní raibh deifir orm.", "en": "The people of the house were waiting for me, but I was in no hurry.", "why": "Teach becomes tí in the genitive."},
      {"bad": "Sin í an áit a thuig mé Gaeilge den chéad uair.", "x": "Sin í an áit ar thuig mé Gaeilge den chéad uair.", "alts": ["Sin é an áit ar thuig mé Gaeilge den chéad uair.", "Sin an áit ar thuig mé Gaeilge den chéad uair.", "Sin í an áit inar thuig mé Gaeilge den chéad uair.", "Sin an áit inar thuig mé Gaeilge den chéad uair.", "Sin é an áit inar thuig mé Gaeilge den chéad uair."], "en": "That's the place where I understood Irish for the first time.", "why": "Where, in the past: ar thuig."},
      {"bad": "Anois bím ag caint le cara ar feadh uair gach lá.", "x": "Anois bím ag caint le cara ar feadh uaire gach lá.", "alts": ["Anois bím ag caint le cara ar feadh uair an chloig gach lá.", "Anois bím ag caint le cara ar feadh uaire an chloig gach lá."], "en": "Now I talk to a friend for an hour every day.", "why": "Ar feadh takes the genitive: uaire."},
-     {"bad": "Tá mo chuid Gaeilge ag fáil níos fearr de réir a chéile.", "x": "Tá mo chuid Gaeilge ag éirí níos fearr de réir a chéile.", "alts": ["Tá mo chuid Gaeilge ag dul i bhfeabhas de réir a chéile.", "Tá mo chuid Gaeilge ag feabhsú de réir a chéile."], "en": "My Irish is getting better little by little.", "why": "Getting better: ag éirí níos fearr."},
+     {"bad": "Tá mo chuid Gaeilge ag éirí níos maith de réir a chéile.", "x": "Tá mo chuid Gaeilge ag éirí níos fearr de réir a chéile.", "alts": ["Tá mo chuid Gaeilge ag dul i bhfeabhas de réir a chéile.", "Tá mo chuid Gaeilge ag feabhsú de réir a chéile."], "en": "My Irish is getting better little by little.", "why": "The comparative of maith is níos fearr."},
      {"bad": "Ná bíodh eagla ort roimh meancóg: níor mharaigh ceann duine ar bith fós.", "x": "Ná bíodh eagla ort roimh mheancóg: níor mharaigh ceann duine ar bith fós.", "en": "Don't be afraid of a mistake: one has never killed anybody yet.", "why": "Roimh puts séimhiú on m."}
     ]},
     {"kind": "type", "title": "Six translations", "items": [
      {"en": "I was told that the research was done last year.", "x": "Dúradh liom go ndearnadh an taighde anuraidh.", "alts": ["Insíodh dom go ndearnadh an taighde anuraidh.", "Dúradh liom go ndearnadh an taighde an bhliain seo caite.", "Insíodh dom go ndearnadh an taighde an bhliain seo caite.", "Dúradh liom go raibh an taighde déanta anuraidh."], "why": "Dúradh liom, and go ndearnadh for rinneadh."},
-     {"en": "Would she go abroad if she didn't get a job?", "x": "An rachadh sí thar lear mura bhfaigheadh sí post?", "alts": ["An rachadh sí thar sáile mura bhfaigheadh sí post?", "An rachadh sí thar lear murach go bhfaigheadh sí post?", "An mbeadh sí ag dul thar lear mura bhfaigheadh sí post?"], "why": "If not: mura, with the conditional."},
+     {"en": "Would she go abroad if she didn't get a job?", "x": "An rachadh sí thar lear mura bhfaigheadh sí post?", "alts": ["An rachadh sí thar sáile mura bhfaigheadh sí post?", "An mbeadh sí ag dul thar lear mura bhfaigheadh sí post?"], "why": "If not: mura, with the conditional."},
      {"en": "The lights went out before he returned home.", "x": "Chuaigh na soilse as sular fhill sé abhaile.", "alts": ["D'imigh na soilse sular fhill sé abhaile.", "Múchadh na soilse sular fhill sé abhaile.", "Chuaigh na soilse as sular tháinig sé abhaile.", "Chuaigh na soilse as sula ndeachaigh sé abhaile."], "why": "Before, in the past: sular."},
      {"en": "Although the exams were harder, everyone passed.", "x": "Cé go raibh na scrúduithe níos deacra, d'éirigh le gach duine.", "alts": ["Cé go raibh na scrúduithe níos deacra, d'éirigh le gach duine iontu.", "Bíodh go raibh na scrúduithe níos deacra, d'éirigh le gach duine.", "Cé go raibh na scrúduithe níos deacra, d'éirigh leis an uile dhuine."], "why": "Although: cé go. To pass: éirigh le."},
      {"en": "It was Máire who asked him to read.", "x": "Is í Máire a d'iarr air léamh.", "alts": ["Ba í Máire a d'iarr air léamh.", "Máire a d'iarr air léamh.", "Is í Máire a d'iarr air rud a léamh."], "why": "Is í Máire a, and ask someone: iarr ar."},
@@ -508,7 +500,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "Mhair an dara cruinniú ceithre huaire an chloig, agus taifeadadh gach focal de ar thrí ghléas.", "en": "The second meeting lasted four hours, and every word of it was recorded on three machines."},
+     {"x": "Mhair an dara cruinniú ceithre uair an chloig, agus taifeadadh gach focal de ar thrí ghléas.", "en": "The second meeting lasted four hours, and every word of it was recorded on three machines."},
      {"x": "Ba le Róisín ceann acu.", "en": "One of them was Róisín's."},
      {"x": "Labhair Micheál ar dtús, agus níor chaill sé a fhoighne ach uair amháin.", "en": "Micheál spoke first, and he lost his patience only once."},
      {"x": "Ansin d'éirigh Ciarán.", "en": "Then Ciarán stood up."},
@@ -531,7 +523,7 @@
     [
      {"x": "Is lú é ná mar a gealladh.", "en": "It is less than was promised."},
      {"x": "Ní osclófar an mhonarcha arís, tá teaghlach amháin i bPerth cheana, agus caillfidh an scoil múinteoir amháin, in ionad beirte.", "en": "The factory won't be opened again, one family is in Perth already, and the school will lose one teacher, instead of two."},
-     {"x": "Coinneoidh Seán a chaifé, agus leath dá chuid fiacha.", "en": "Seán will keep his café, and half of his debts."},
+     {"x": "Coinneoidh Seán a chaife, agus leath dá chuid fiacha.", "en": "Seán will keep his café, and half of his debts."},
      {"x": "An bhfuil tú sásta?", "en": "Are you happy?", "s": "Nina"},
      {"x": "Tá an leath díom nach bhfuil i bhfiacha sásta.", "en": "The half of me that isn't in debt is happy.", "s": "Seán"},
      {"x": "Iarradh ar Chiarán an obair a stiúradh.", "en": "Ciarán was asked to manage the work."},
@@ -605,7 +597,7 @@
     [
      {"x": "Ghlac muintir Bhaile an Chuain aréir le plean nua don chuan.", "en": "Last night the people of Baile an Chuain accepted a new plan for the harbour."},
      {"x": "Vótáil seachtó a haon ar a shon, agus vótáil tríocha ina choinne.", "en": "Seventy one voted for it, and thirty voted against it."},
-     {"x": "Mhair an cruinniú ceithre huaire an chloig, agus taifeadadh gach focal de.", "en": "The meeting lasted four hours, and every word of it was recorded."}
+     {"x": "Mhair an cruinniú ceithre uair an chloig, agus taifeadadh gach focal de.", "en": "The meeting lasted four hours, and every word of it was recorded."}
     ],
     [
      {"x": "Faoin bplean seo tógfar balla níos faide, agus beidh spás taobh istigh de do dhaichead bád.", "en": "Under this plan a longer wall will be built, and there will be room inside it for forty boats."},
@@ -794,7 +786,7 @@
     ],
     [
      {"x": "D'ardaigh líon na gcuairteoirí sa leabharlann ó dhá mhíle go trí mhíle i mbliain amháin.", "en": "The number of visitors to the library rose from two thousand to three thousand in one year.", "s": "Fionnuala"},
-     {"x": "Deir an leabharlannaí go dtagann a leath acu chun leabhar amháin a léamh, agus nach leabhar filíochta é, ach leabhar a scríobh rúnaí coiste.", "en": "The librarian says that half of them come to read one book, and that it isn't a book of poetry, but a book that a committee's secretary wrote.", "s": "Fionnuala"}
+     {"x": "Deir an leabharlannaí go dtagann leath acu chun leabhar amháin a léamh, agus nach leabhar filíochta é, ach leabhar a scríobh rúnaí coiste.", "en": "The librarian says that half of them come to read one book, and that it isn't a book of poetry, but a book that a committee's secretary wrote.", "s": "Fionnuala"}
     ],
     [
      {"x": "Haigh, a Áine. Ní ag a naoi a fhágfaidh an bus, ach ag a deich.", "en": "Hi, Áine. It's not at nine that the bus will leave, but at ten.", "s": "Eoin"},
@@ -880,7 +872,7 @@
    "intro": "Six sentences in the style of the B2 paper, each with one trap from this unit.",
    "lines": [
     {"en": "It's up to you, but I think it's a good thing.", "x": "Fútsa atá sé, ach ceapaim gur rud maith é.", "alts": ["Fúibhse atá sé, ach ceapaim gur rud maith é.", "Is fútsa atá sé, ach ceapaim gur rud maith é.", "Fútsa atá sé, ach is dóigh liom gur rud maith é.", "Fútsa atá sé, ach sílim gur rud maith é.", "Fútsa atá sé, ach creidim gur rud maith é.", "Fút féin atá sé, ach ceapaim gur rud maith é."]},
-    {"en": "It was a cold and wet day, and only two people were there.", "x": "Lá fuar fliuch a bhí ann, agus ní raibh ann ach beirt.", "alts": ["Lá fuar fliuch a bhí ann, agus ní raibh ann ach beirt daoine.", "Lá fuar fliuch a bhí ann, agus ní raibh ach beirt ann.", "Lá fuar fliuch ab ea é, agus ní raibh ann ach beirt.", "Lá fuar fliuch ab ea é, agus ní raibh ach beirt ann.", "Ba lá fuar fliuch é, agus ní raibh ann ach beirt.", "Ba lá fuar fliuch é, agus ní raibh ach beirt ann."]},
+    {"en": "It was a cold and wet day, and only two people were there.", "x": "Lá fuar fliuch a bhí ann, agus ní raibh ann ach beirt.", "alts": ["Lá fuar fliuch a bhí ann, agus ní raibh ann ach beirt daoine.", "Lá fuar agus fliuch a bhí ann, agus ní raibh ann ach beirt.", "Lá fuar agus fliuch a bhí ann, agus ní raibh ach beirt ann.", "Lá fuar fliuch a bhí ann, agus ní raibh ach beirt ann.", "Lá fuar fliuch ab ea é, agus ní raibh ann ach beirt.", "Lá fuar fliuch ab ea é, agus ní raibh ach beirt ann.", "Ba lá fuar fliuch é, agus ní raibh ann ach beirt.", "Ba lá fuar fliuch é, agus ní raibh ach beirt ann."]},
     {"en": "When you finish the book, leave it on the desk.", "x": "Nuair a chríochnóidh tú an leabhar, fág ar an deasc é.", "alts": ["Nuair a bheidh an leabhar críochnaithe agat, fág ar an deasc é.", "Nuair a chríochnóidh tú an leabhar, fág é ar an deasc.", "Nuair a bheidh an leabhar críochnaithe agat, fág é ar an deasc.", "Nuair a chríochnóidh sibh an leabhar, fágaigí ar an deasc é."]},
     {"en": "I've been learning Irish for three years, and I want to improve it.", "x": "Tá mé ag foghlaim Gaeilge le trí bliana, agus ba mhaith liom í a fheabhsú.", "alts": ["Tá mé ag foghlaim Gaeilge le trí bliana anuas, agus ba mhaith liom í a fheabhsú.", "Tá mé ag foghlaim Gaeilge le trí bliana, agus ba mhaith liom mo chuid Gaeilge a fheabhsú.", "Táim ag foghlaim Gaeilge le trí bliana, agus ba mhaith liom í a fheabhsú.", "Táim ag foghlaim Gaeilge le trí bliana anuas, agus ba mhaith liom í a fheabhsú.", "Tá mé ag foghlaim Gaeilge le trí bliana, agus tá mé ag iarraidh í a fheabhsú.", "Tá mé ag foghlaim na Gaeilge le trí bliana, agus ba mhaith liom í a fheabhsú.", "Tá Gaeilge á foghlaim agam le trí bliana, agus ba mhaith liom í a fheabhsú."]},
     {"en": "He asked me if I had paid for the tickets.", "x": "D'fhiafraigh sé díom an raibh íoctha agam as na ticéid.", "alts": ["D'fhiafraigh sé díom ar íoc mé as na ticéid.", "D'fhiafraigh sé díom an raibh na ticéid íoctha agam.", "Chuir sé ceist orm ar íoc mé as na ticéid.", "Chuir sé ceist orm an raibh íoctha agam as na ticéid."]},
@@ -916,7 +908,7 @@
     {"npc": "Go maith. An bhfuil aon cheist agat ormsa?", "npcEn": "Good. Have you any question for me?", "intent": "Ask politely when you will get an answer.", "accept": ["Tá. Cathain a gheobhaidh mé freagra, más é do thoil é?", "Ba mhaith liom a fháil amach cathain a chuirfear freagra chugam.", "Bheinn buíoch díot dá ndéarfá liom cathain a bheidh freagra agam."], "require": [{"label": "Ask when", "type": "regex", "pattern": "cathain|cén uair|cén lá|cá huair"}, {"label": "Mention the answer", "type": "regex", "pattern": "freagra|scéala|cinneadh|a fhios|cloisfidh|gcloisfidh|chloisfidh"}]},
     {"npc": "Haigh! Bhuel, conas a chuaigh sé?", "npcEn": "Hi! Well, how did it go?", "intent": "To your friend: say that you think it went well.", "accept": ["Haigh! Ceapaim gur éirigh go maith liom.", "Is dóigh liom go ndeachaigh sé go maith.", "Haigh! Sílim go raibh sé go maith."], "require": [{"label": "I think that: go or gur", "type": "regex", "pattern": "(ceapaim|is dóigh liom|sílim|creidim|dar liom)[^.]*\\b(go|gur|gurb)\\b|dar liom"}]},
     {"npc": "An dtabharfaidh siad an post duit?", "npcEn": "Will they give you the job?", "intent": "Say that it's up to them, and that you'll have an answer on Friday.", "accept": ["Fúthu féin atá sé. Beidh freagra agam Dé hAoine.", "Fúthusan atá sé anois. Gheobhaidh mé freagra Dé hAoine.", "Níl a fhios agam. Fúthu atá sé, ach cloisfidh mé uathu Dé hAoine."], "require": [{"label": "It's up to them: fúthu", "type": "regex", "pattern": "fúthu"}, {"label": "On Friday", "type": "regex", "pattern": "dé haoine|ar an aoine"}]},
-    {"npc": "Cogar, an bhfuil tú saor anocht?", "npcEn": "Listen, are you free tonight?", "intent": "Say that you are, and suggest something to do.", "accept": ["Tá. An dtiocfaidh tú amach i gcomhair dinnéir?", "Tá cinnte. Buailimis le chéile sa chaifé ag a hocht.", "Tá. Cad faoi dhul go dtí an phictiúrlann? Feicfidh mé ag a seacht thú."], "require": [{"label": "Answer: tá", "type": "regex", "pattern": "\\btá(im)?\\b"}, {"label": "Suggest something", "type": "regex", "pattern": "imis|cad faoi|an dtiocfaidh|an rachaidh|ar mhaith|feicfidh|an mbeidh|buail|tar |cén fáth nach"}]}
+    {"npc": "Cogar, an bhfuil tú saor anocht?", "npcEn": "Listen, are you free tonight?", "intent": "Say that you are, and suggest something to do.", "accept": ["Tá. An dtiocfaidh tú amach i gcomhair dinnéir?", "Tá cinnte. Buailimis le chéile sa chaife ag a hocht.", "Tá. Cad faoi dhul go dtí an phictiúrlann? Feicfidh mé ag a seacht thú."], "require": [{"label": "Answer: tá", "type": "regex", "pattern": "\\btá(im)?\\b"}, {"label": "Suggest something", "type": "regex", "pattern": "imis|cad faoi|an dtiocfaidh|an rachaidh|ar mhaith|feicfidh|an mbeidh|buail|tar |cén fáth nach"}]}
    ]
   }
  ],
@@ -931,7 +923,7 @@
     {"x": "Cén taobh a thógfá féin i scéal an chuain?", "en": "Which side would you take yourself in the story of the harbour?", "s": "Máire", "hints": ["dá mbeinn i mo chónaí ann", "thuigfinn", "bheinn ar son"], "model": [{"x": "Dá mbeinn i mo chónaí ann, bheinn ar son an tríú plean, is dóigh liom.", "en": "If I lived there, I would be for the third plan, I think."}, {"x": "Thuigfinn do mhuintir na scoile, mar tá áit gan pháistí i mbaol.", "en": "I would sympathise with the school people, because a place without children is in danger."}, {"x": "Ach ní ghlacfainn le plean a raibh bréag ina bhun.", "en": "But I wouldn't accept a plan that had a lie behind it."}]},
     {"x": "Cad a bheidh athraithe i do shaol i gceann cúig bliana?", "en": "What will have changed in your life in five years?", "s": "Nóra", "hints": ["i gceann cúig bliana", "beidh ... déanta agam", "seans go"], "model": [{"x": "I gceann cúig bliana beidh mé éirithe as an bpost atá agam anois.", "en": "In five years I'll have given up the job that I have now."}, {"x": "Beidh mo chlann imithe ón mbaile, agus beidh níos mó ama agam.", "en": "My children will have left home, and I'll have more time."}, {"x": "Seans go mbeidh teach beag ceannaithe agam in aice na farraige.", "en": "Maybe I'll have bought a little house near the sea."}]},
     {"x": "Mol leabhar, scannán nó clár dom, agus abair cén fáth.", "en": "Recommend me a book, a film or a programme, and say why.", "s": "Seán", "hints": ["mholfainn duit", "pléann sé le", "chuaigh sé i bhfeidhm orm"], "model": [{"x": "Mholfainn duit leabhar gearr faoi mhná a d'oibrigh i monarcha éisc.", "en": "I'd recommend to you a short book about women who worked in a fish factory."}, {"x": "Pléann sé le cairdeas agus le hairgead, agus tá sé an-ghreannmhar.", "en": "It deals with friendship and money, and it's very funny."}, {"x": "Is é an rud is mó a chuaigh i bhfeidhm orm ná an chaint: cloiseann tú gach guth.", "en": "What impressed me most was the talk: you hear every voice."}]},
-    {"x": "Ar cheart don rialtas níos mó airgid a chaitheamh ar an nGaeltacht? Pléigh an dá thaobh.", "en": "Should the government spend more money on the Gaeltacht? Discuss both sides.", "s": "Fionnuala", "hints": ["ar lámh amháin", "ar an lámh eile", "ar an iomlán"], "model": [{"x": "Ar lámh amháin, ní fhanfaidh daoine óga sa Ghaeltacht mura bhfuil tithe agus post acu ann.", "en": "On the one hand, young people won't stay in the Gaeltacht if they don't have houses and a job there."}, {"x": "Ar an lámh eile, tá easpa tithe i ngach áit, agus níl airgead gan teorainn ag aon rialtas.", "en": "On the other hand, there is a lack of houses everywhere, and no government has money without limit."}, {"x": "Ar an iomlán, ceapaim gur fiú é, mar ní féidir teanga a cheannach ar ais.", "en": "On the whole, I think it's worth it, because a language can't be bought back."}]}
+    {"x": "Ar cheart don rialtas níos mó airgid a chaitheamh ar an nGaeltacht? Pléigh an dá thaobh.", "en": "Should the government spend more money on the Gaeltacht? Discuss both sides.", "s": "Fionnuala", "hints": ["ar thaobh amháin", "ar an taobh eile", "ar an iomlán"], "model": [{"x": "Ar thaobh amháin, ní fhanfaidh daoine óga sa Ghaeltacht mura bhfuil tithe agus post acu ann.", "en": "On the one hand, young people won't stay in the Gaeltacht if they don't have houses and a job there."}, {"x": "Ar an taobh eile, tá easpa tithe i ngach áit, agus níl airgead gan teorainn ag aon rialtas.", "en": "On the other hand, there is a lack of houses everywhere, and no government has money without limit."}, {"x": "Ar an iomlán, ceapaim gur fiú é, mar ní féidir teanga a cheannach ar ais.", "en": "On the whole, I think it's worth it, because a language can't be bought back."}]}
    ]
   }
  ],
@@ -963,7 +955,7 @@
    "plan": ["What it is", "What it's about, without the end", "One good thing and one weak thing, with examples", "Whom it would suit"],
    "checks": [
     {"label": "At least 160 words", "type": "minWords", "n": 160},
-    {"label": "Say what it is", "type": "regex", "pattern": "leabhar|scannán|úrscéal|bialann|dráma|clár|caifé|gearrscéal"},
+    {"label": "Say what it is", "type": "regex", "pattern": "leabhar|scannán|úrscéal|bialann|dráma|clár|caif[eé]|gearrscéal"},
     {"label": "What you liked or what impressed you", "type": "regex", "pattern": "thaitin|thaitn|taitn|i bhfeidhm|ar fheabhas|go hiontach|is fearr|ab fhearr|blasta|is breá"},
     {"label": "A weakness", "type": "regex", "pattern": "díomá|locht|leadránach|ró[a-záéíóú-]|fadhb|lag|ach |áfach"},
     {"label": "Say whom it would suit: mholfainn ... do", "type": "regex", "pattern": "mhol|oirfeadh|d'oirfeadh|feilfeadh"},
@@ -999,14 +991,14 @@
   {"kind": "fix", "bad": "Bhí an madra ag luí ar an urlár.", "x": "Bhí an madra ina luí ar an urlár.", "en": "The dog was lying on the floor.", "why": "A position: ina luí.", "lesson": "b2-22-l1"},
   {"kind": "type", "en": "I think it's a good idea.", "x": "Ceapaim gur smaoineamh maith é.", "alts": ["Is dóigh liom gur smaoineamh maith é.", "Sílim gur smaoineamh maith é.", "Creidim gur smaoineamh maith é.", "Dar liom gur smaoineamh maith é.", "Dar liom, is smaoineamh maith é.", "Ceapaim gur maith an smaoineamh é."], "why": "Go + is = gur.", "lesson": "b2-22-l1"},
   {"kind": "type", "en": "They were born in Cork.", "x": "Rugadh i gCorcaigh iad.", "alts": ["Rugadh iad i gCorcaigh."], "why": "The autonomous has an object: iad.", "lesson": "b2-22-l1"},
-  {"kind": "choose", "q": "He gave up the job.", "options": ["D'éirigh sé as an bpost.", "Thug sé suas an post.", "Chuir sé suas an post."], "answer": 0, "why": "To give up: éirigh as.", "lesson": "b2-22-l2"},
-  {"kind": "choose", "q": "It's getting cold.", "options": ["Tá sé ag fáil fuar.", "Tá sé ag éirí fuar.", "Tá sé ag teacht fuar."], "answer": 1, "why": "Getting, with an adjective: ag éirí.", "lesson": "b2-22-l2"},
+  {"kind": "choose", "q": "He gave up the job.", "options": ["D'éirigh sé as an bpost.", "D'éirigh sé suas an post.", "Chuir sé suas an post."], "answer": 0, "why": "To give up: éirigh as.", "lesson": "b2-22-l2"},
+  {"kind": "choose", "q": "It's getting cold.", "options": ["Tá sé ag déanamh fuar.", "Tá sé ag éirí fuar.", "Tá sé ag teacht fuar."], "answer": 1, "why": "Getting, with an adjective: ag éirí.", "lesson": "b2-22-l2"},
   {"kind": "gap", "q": "Bhí díomá orm nuair a theip ___ sa scrúdú. (me)", "x": "orm", "en": "I was disappointed when I failed the exam.", "why": "To fail: teip ar.", "lesson": "b2-22-l2"},
   {"kind": "gap", "q": "Ní fheiceann an litreoir gach ___. (hyphen)", "x": "fleiscín", "en": "The spellchecker doesn't see every hyphen.", "why": "Hyphen is fleiscín.", "lesson": "b2-22-l2"},
   {"kind": "fix", "bad": "Tá tinneas cinn ag Seán inniu.", "x": "Tá tinneas cinn ar Sheán inniu.", "en": "Seán has a headache today.", "why": "An illness is on you.", "lesson": "b2-22-l2"},
   {"kind": "fix", "bad": "Léigh mé cúpla de na leabhair.", "x": "Léigh mé cúpla ceann de na leabhair.", "en": "I read a few of the books.", "why": "Cúpla needs a noun: cúpla ceann.", "lesson": "b2-22-l2"},
   {"kind": "type", "en": "They have been living here for ten years.", "x": "Tá siad ina gcónaí anseo le deich mbliana.", "alts": ["Tá siad ina gcónaí anseo le deich mbliana anuas.", "Tá cónaí orthu anseo le deich mbliana.", "Tá cónaí orthu anseo le deich mbliana anuas."], "why": "Still going on: the present, and le.", "lesson": "b2-22-l2"},
-  {"kind": "type", "en": "I have only two euro.", "x": "Níl agam ach dhá euro.", "why": "Only: níl ... ach.", "lesson": "b2-22-l2"},
+  {"kind": "type", "en": "I have only two euro.", "x": "Níl agam ach dhá euro.", "alts": ["Níl ach dhá euro agam."], "why": "Only: níl ... ach.", "lesson": "b2-22-l2"},
   {"kind": "choose", "q": "You're writing to a TD you have never met. How do you begin?", "options": ["Dia duit, a Theachta,", "Haigh, a Theachta,", "A chara,"], "answer": 2, "why": "A formal letter begins A chara.", "lesson": "b2-22-l3"},
   {"kind": "choose", "q": "The story is set on an island. (review)", "options": ["Tá an scéal suite ar oileán.", "Tá an scéal curtha oileán.", "Is é an scéal ar oileán."], "answer": 0, "why": "Set: suite.", "lesson": "b2-22-l3"},
   {"kind": "gap", "q": "Mholfainn an leabhar ___ gach duine.", "x": "do", "en": "I'd recommend the book to everyone.", "why": "Recommend to: mol do.", "lesson": "b2-22-l3"},

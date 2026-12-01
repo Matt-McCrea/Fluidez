@@ -92,7 +92,7 @@
      {"x": "Is maith liom gach rud a dhíolann an siopadóir sin.", "en": "I like everything that shopkeeper sells."},
      {"x": "Is tusa an t-aon duine a thuigeann.", "en": "You're the only person who understands."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an fear cé atá anseo</i> is wrong: <i>an fear atá anseo</i>. <i>Cé</i> only asks.<br><i>Sin cad a deir sí</i> is wrong for that's what she says: <i>Sin an rud a deir sí</i>.<br><i>an fear a bhfuil anseo</i> is wrong: <i>an fear atá anseo</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>an fear cé atá anseo</i> is wrong: <i>an fear atá anseo</i>. <i>Cé</i> only asks.<br><i>Sin an rud a dheir sí</i> is wrong: <i>Sin an rud a deir sí</i>.<br><i>an fear a bhfuil anseo</i> is wrong: <i>an fear atá anseo</i>."}
    ],
    "rules": [
     "who, which, that: a + séimhiú, an bhean a cheannaíonn arán",
@@ -106,7 +106,7 @@
      {"q": "the man who is at the door", "options": ["an fear cé atá ag an doras", "an fear a bhfuil ag an doras", "an fear atá ag an doras"], "answer": 2, "why": "Who is: atá, one word."},
      {"q": "the woman who works in the bank", "options": ["an bhean a oibríonn sa bhanc", "an bhean oibríonn sa bhanc", "an bhean cé oibríonn sa bhanc"], "answer": 0, "why": "Who is a, and a vowel doesn't change."},
      {"q": "people who don't eat meat", "options": ["daoine a ní itheann feoil", "daoine nach n-itheann feoil", "daoine nach itheann feoil"], "answer": 1, "why": "Nach puts n- on a vowel."},
-     {"q": "That's what she says.", "options": ["Sin cad a deir sí.", "Sin an rud a dheir sí.", "Sin an rud a deir sí."], "answer": 2, "why": "What is an rud a here, and deir doesn't change."},
+     {"q": "That's what she says.", "options": ["Sin an rud deir sí.", "Sin an rud a dheir sí.", "Sin an rud a deir sí."], "answer": 2, "why": "What is an rud a here, and deir doesn't change."},
      {"q": "the waiter who isn't here", "options": ["an freastalaí a níl anseo", "an freastalaí nach bhfuil anseo", "an freastalaí nach tá anseo"], "answer": 1, "why": "Who isn't: nach bhfuil."},
      {"q": "the cake that Seán makes", "options": ["an cáca a dhéanann Seán", "an cáca déanann Seán", "an cáca a ndéanann Seán"], "answer": 0, "why": "A puts séimhiú on déanann."},
      {"q": "everyone who speaks Irish", "options": ["gach duine labhraíonn Gaeilge", "gach duine cé a labhraíonn Gaeilge", "gach duine a labhraíonn Gaeilge"], "answer": 2, "why": "Gach duine a, with no cé."},
@@ -243,7 +243,7 @@
      {"q": "the man who didn't come", "options": ["an fear níor tháinig", "an fear a níor tháinig", "an fear nár tháinig"], "answer": 2, "why": "Who didn't: nár."},
      {"q": "the person who got the letter", "options": ["an duine a fuair an litir", "an duine a fhuair an litir", "an duine a d'fuair an litir"], "answer": 0, "why": "Fuair doesn't change."},
      {"q": "the people who weren't there", "options": ["na daoine a ní raibh ann", "na daoine nár bhí ann", "na daoine nach raibh ann"], "answer": 2, "why": "Who weren't: nach raibh."},
-     {"q": "what he said", "options": ["cad a dúirt sé", "an rud a dúirt sé", "an rud a dhúirt sé"], "answer": 1, "why": "An rud a, and dúirt doesn't change."},
+     {"q": "what he said", "options": ["an rud dúirt sé", "an rud a dúirt sé", "an rud a dhúirt sé"], "answer": 1, "why": "An rud a, and dúirt doesn't change."},
      {"q": "You were born in England. What do you say?", "options": ["Bhí mé rugadh i Sasana.", "Rug mé i Sasana.", "Rugadh i Sasana mé."], "answer": 2, "why": "I was born: rugadh mé."},
      {"q": "the letter he didn't read", "options": ["an litir nár léigh sé", "an litir nach léigh sé", "an litir níor léigh sé"], "answer": 0, "why": "Regular verb in the past: nár."},
      {"q": "the man who saw her", "options": ["an fear a chonaic sí", "an fear a chonaic í", "an fear chonaic í"], "answer": 1, "why": "Her is í. A chonaic sí is whom she saw."}
@@ -362,7 +362,7 @@
      {"x": "Ní maith liom an post mar tá an tuarastal an-bheag.", "en": "I don't like the job because the salary is very small."},
      {"x": "Tá taithí agam mar is feirmeoir mé.", "en": "I have experience because I'm a farmer."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>mar go bhfuil an pá go maith</i>: no go is needed, <i>mar tá an pá go maith</i>.<br><i>Tá mé scortha</i> is wrong for I'm retired: <i>Tá mé ar scor</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>mar go tá an pá go maith</i> is wrong: <i>mar tá an pá go maith</i>, or <i>mar go bhfuil an pá go maith</i>.<br><i>Is mé ar scor</i> is wrong for I'm retired: <i>Tá mé ar scor</i>."}
    ],
    "rules": [
     "as: mar + séimhiú, ag obair mar fhreastalaí",
@@ -377,10 +377,10 @@
      {"q": "I'm a nurse.", "options": ["Is altra mé.", "Tá mé altra.", "Is mé mar altra."], "answer": 0, "why": "What you are takes is."},
      {"q": "I like the job because the pay is good.", "options": ["Is maith liom an post mar is an pá go maith.", "Is maith liom an post mar an pá tá go maith.", "Is maith liom an post mar tá an pá go maith."], "answer": 2, "why": "Because: mar and an ordinary sentence."},
      {"q": "He works on a farm.", "options": ["Oibríonn sé ar fheirm.", "Oibríonn sé ar feirm.", "Oibríonn sé ar bhfeirm."], "answer": 0, "why": "Ar puts séimhiú on f."},
-     {"q": "My father is retired.", "options": ["Tá m'athair scortha.", "Is m'athair ar scor.", "Tá m'athair ar scor."], "answer": 2, "why": "Retired: ar scor, with tá."},
+     {"q": "My father is retired.", "options": ["Tá m'athair ar scoir.", "Is m'athair ar scor.", "Tá m'athair ar scor."], "answer": 2, "why": "Retired: ar scor, with tá."},
      {"q": "You meet someone and want to know what kind of work they do. What do you say?", "options": ["Cén sórt obair atá tú?", "Cén sórt oibre a dhéanann tú?", "Cad sórt oibre déanann tú?"], "answer": 1, "why": "Cén sórt oibre, then a and the verb."},
      {"q": "We need someone who speaks Irish.", "options": ["Tá duine againn cé labhraíonn Gaeilge.", "Tá duine uainn a labhraíonn Gaeilge.", "Tá duine uainn go labhraíonn Gaeilge."], "answer": 1, "why": "We need: tá ... uainn. Who: a."},
-     {"q": "Have you experience?", "options": ["An bhfuil taithí agat?", "An bhfuil tú taithí?", "An bhfuil taithí ort?"], "answer": 0, "why": "You have experience: tá taithí agat."},
+     {"q": "Have you experience?", "options": ["An bhfuil taithí agat?", "An bhfuil tú taithí?", "An bhfuil agat taithí?"], "answer": 0, "why": "You have experience: tá taithí agat."},
      {"q": "She's out of work.", "options": ["Tá sí amach obair.", "Níl sí obair.", "Tá sí as obair."], "answer": 2, "why": "Out of work: as obair."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
@@ -422,7 +422,7 @@
       {"label": "At least four sentences", "type": "minSentences", "n": 4},
       {"label": "What you work as: mar, or is", "type": "regex", "pattern": "mar [a-záéíóú]+|\\bis [a-záéíóú]+ mé|post|obair"},
       {"label": "The hours", "type": "regex", "pattern": "tosaí|thosaigh|críochna|chríochna|ag a|ar a|lánaimseartha|páirtaimseartha|lá|oíche|maidin|huaireanta"},
-      {"label": "A reason with mar (because)", "type": "regex", "pattern": "mar (tá|níl|bhí|ní|bíonn|is|b'|nach)|toisc"}
+      {"label": "A reason with mar (because)", "type": "regex", "pattern": "mar (tá|táim|níl|bhí|ní|bíonn|bím|is|ba|b'|nach|d'|thug|rinne|[a-záéíóú]+(ann|eann|aim|im)\\b)|toisc"}
      ], "model": "Tá mé ag obair mar thiománaí do chomhlacht beag. Oibrím go páirtaimseartha, agus tosaím ag a seacht. Bíonn sos agam ag a deich. Is maith liom an post mar bím ag caint le daoine gach lá."}
     ]}
    ]
@@ -793,12 +793,12 @@
  "test": [
   {"kind": "choose", "q": "the musician who isn't here", "options": ["an ceoltóir nach bhfuil anseo", "an ceoltóir a níl anseo", "an ceoltóir nach tá anseo"], "answer": 0, "why": "Who isn't: nach bhfuil.", "lesson": "a2-03-l1"},
   {"kind": "choose", "q": "the people who are in the park", "options": ["na daoine cé atá sa pháirc", "na daoine a bhfuil sa pháirc", "na daoine atá sa pháirc"], "answer": 2, "why": "Who are: atá.", "lesson": "a2-03-l1"},
-  {"kind": "choose", "q": "That's what I say.", "options": ["Sin cad a deirim.", "Sin an rud a deirim.", "Sin an rud a dheirim."], "answer": 1, "why": "What is an rud a here, and deirim doesn't change.", "lesson": "a2-03-l1"},
+  {"kind": "choose", "q": "That's what I say.", "options": ["Sin an rud deirim.", "Sin an rud a deirim.", "Sin an rud a dheirim."], "answer": 1, "why": "What is an rud a here, and deirim doesn't change.", "lesson": "a2-03-l1"},
   {"kind": "choose", "q": "the lawyer who didn't come back", "options": ["an dlíodóir níor fhill", "an dlíodóir nár d'fhill", "an dlíodóir nár fhill"], "answer": 2, "why": "Nár + séimhiú, with no d'.", "lesson": "a2-03-l2"},
   {"kind": "choose", "q": "She was raised in Cork.", "options": ["Tógadh i gCorcaigh í.", "Thóg sí i gCorcaigh.", "Bhí sí tógadh i gCorcaigh."], "answer": 0, "why": "She was raised: tógadh í.", "lesson": "a2-03-l2"},
   {"kind": "choose", "q": "the woman who got the job", "options": ["an bhean a fhuair an post", "an bhean a fuair an post", "an bhean a bhfuair an post"], "answer": 1, "why": "Fuair doesn't change after a.", "lesson": "a2-03-l2"},
   {"kind": "choose", "q": "He's working as a builder.", "options": ["Tá sé ag obair mar thógálaí.", "Tá sé ag obair mar tógálaí.", "Tá sé ag obair mar dtógálaí."], "answer": 0, "why": "Mar puts séimhiú on t.", "lesson": "a2-03-l3"},
-  {"kind": "choose", "q": "You have no job. What do you say?", "options": ["Tá mé amach as post.", "Tá mé ar scor.", "Tá mé as obair."], "answer": 2, "why": "Out of work: as obair. Ar scor is retired.", "lesson": "a2-03-l3"},
+  {"kind": "choose", "q": "You have no job. What do you say?", "options": ["Tá mé ag obair.", "Tá mé ar scor.", "Tá mé as obair."], "answer": 2, "why": "Out of work: as obair. Ar scor is retired.", "lesson": "a2-03-l3"},
   {"kind": "gap", "q": "Is gruagaire í a ___ i nGaillimh. (oibrigh)", "x": "oibríonn", "en": "She's a hairdresser who works in Galway.", "why": "A vowel doesn't change after a.", "lesson": "a2-03-l1"},
   {"kind": "gap", "q": "Ní maith liom daoine nach ___ . (éist)", "x": "n-éisteann", "en": "I don't like people who don't listen.", "why": "Nach puts n- on a vowel.", "lesson": "a2-03-l1"},
   {"kind": "gap", "q": "Is é Seán an fear a ___ an t-anraith seo. (déan, past)", "x": "rinne", "en": "Seán is the man who made this soup.", "why": "The past of déan is rinne.", "lesson": "a2-03-l2"},

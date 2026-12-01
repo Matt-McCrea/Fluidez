@@ -4731,7 +4731,7 @@ w.GA_CARDS = {
     "en": "They stayed there for two weeks."
    },
    {
-    "ga": "Thóg sé trí huaire an chloig.",
+    "ga": "Thóg sé trí uair an chloig.",
     "en": "It took three hours."
    }
   ],
@@ -6425,7 +6425,7 @@ w.GA_CARDS = {
      "níos áille"
     ],
     [
-     "ag fáil déanach",
+     "ag faigh déanach",
      "ag éirí déanach"
     ]
    ]

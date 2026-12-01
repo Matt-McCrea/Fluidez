@@ -65,6 +65,9 @@
     ]},
     {"t": "h", "text": "Who is who"},
     {"t": "table", "head": ["Irish", "English", "Plural or genitive"], "rows": [
+     ["an tUachtarán", "the President", "oifig an Uachtaráin"],
+     ["an Dáil", "the lower house of the Irish parliament", "suíocháin na Dála"],
+     ["an Seanad", "the upper house of the Irish parliament", "baill an tSeanaid"],
      ["Teachta Dála", "TD, member of the Dáil", "Teachtaí Dála"],
      ["seanadóir", "senator", "seanadóirí"],
      ["an Taoiseach", "the Prime Minister of Ireland", "oifig an Taoisigh"],
@@ -134,8 +137,8 @@
      {"q": "The government is in power.", "options": ["Tá an rialtas i gcumhacht.", "Tá an rialtas ar chumhacht.", "Tá an rialtas sa chumhacht."], "answer": 0, "why": "In power: i gcumhacht."},
      {"q": "He lost his seat.", "options": ["Chaill sé a suíochán.", "Chaill sé a shuíochán.", "Chailleadh a shuíochán."], "answer": 1, "why": "His seat: a shuíochán. Her seat: a suíochán."},
      {"q": "I'm sick and tired of politics.", "options": ["Tá mé tinn tuirseach leis an bpolaitíocht.", "Tá mé tinn tuirseach ar an bpolaitíocht.", "Tá mé tinn tuirseach den pholaitíocht."], "answer": 2, "why": "Tired of: tuirseach de."},
-     {"q": "You have no interest in who wins. What do you say?", "options": ["Is cuma liom cé a bhuafaidh.", "Is cuma dom cé a bhuafaidh.", "Tá mé cuma cé a bhuafaidh."], "answer": 0, "why": "I don't care: is cuma liom."},
-     {"q": "fifty one per cent of the vote", "options": ["caoga haon sa chéad den vóta", "caoga a haon faoin gcéad den vóta", "caoga a haon faoin gcéad an vóta"], "answer": 1, "why": "Per cent is faoin gcéad, and part of an amount takes de."},
+     {"q": "You have no interest in who wins. What do you say?", "options": ["Is cuma liom cé a bhuafaidh.", "Is cuma agam cé a bhuafaidh.", "Tá mé cuma cé a bhuafaidh."], "answer": 0, "why": "I don't care: is cuma liom."},
+     {"q": "fifty one per cent of the vote", "options": ["caoga haon faoin gcéad den vóta", "caoga a haon faoin gcéad den vóta", "caoga a haon faoin gcéad an vóta"], "answer": 1, "why": "Per cent is faoin gcéad, and part of an amount takes de."},
      {"q": "Deputy Nic Dhiarmada spoke.", "options": ["Labhair an Teachta Nic Dhiarmada.", "Labhair Teachta Nic Dhiarmada.", "Labhair an Theachta Nic Dhiarmada."], "answer": 0, "why": "A title before a surname has an."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap. Change the word in brackets if you need to.", "items": [
@@ -177,7 +180,7 @@
      {"bad": "Tá ceithre iarrthóirí sa toghchán.", "x": "Tá ceathrar iarrthóirí sa toghchán.", "alts": ["Tá ceithre iarrthóir sa toghchán."], "en": "There are four candidates in the election.", "why": "Four people: ceathrar."},
      {"bad": "Dá bhuafadh sí, bheadh áthas orm.", "x": "Dá mbuafadh sí, bheadh áthas orm.", "en": "If she won, I would be delighted.", "why": "Dá puts urú on buafadh."},
      {"bad": "Tá rialtas an Fhrainc in aghaidh an chonartha.", "x": "Tá rialtas na Fraince in aghaidh an chonartha.", "en": "The government of France is against the treaty.", "why": "The genitive of an Fhrainc is na Fraince."},
-     {"bad": "Is Máire an t-iarrthóir is fearr.", "x": "Is í Máire an t-iarrthóir is fearr.", "alts": ["Is Máire an t-iarrthóir is fearr í."], "en": "Máire is the best candidate.", "why": "Is needs í before a definite noun."},
+     {"bad": "Is Máire an t-iarrthóir is fearr.", "x": "Is í Máire an t-iarrthóir is fearr.", "en": "Máire is the best candidate.", "why": "Is needs í before a definite noun."},
      {"bad": "Sin an bhean cé a bhuaigh an suíochán.", "x": "Sin an bhean a bhuaigh an suíochán.", "alts": ["Sin í an bhean a bhuaigh an suíochán."], "en": "That is the woman who won the seat.", "why": "Who in a relative clause is a, without cé."},
      {"bad": "Bhí seacht daoine ag an gcruinniú.", "x": "Bhí seachtar ag an gcruinniú.", "alts": ["Bhí seachtar daoine ag an gcruinniú.", "Bhí seacht nduine ag an gcruinniú.", "Bhí seachtar ag an chruinniú."], "en": "There were seven people at the meeting.", "why": "Seven people: seachtar."}
     ]}
@@ -291,7 +294,7 @@
      {"q": "If she were elected, she would change the law.", "options": ["Dá dtoghfaí í, d'athródh sí an dlí.", "Dá toghfaí í, athródh sí an dlí.", "Má thoghfaí í, d'athródh sí an dlí."], "answer": 0, "why": "Dá puts urú on toghfaí."},
      {"q": "We support the protesters.", "options": ["Táimid ag tacú ar na hagóideoirí.", "Táimid ag tacú na hagóideoirí.", "Táimid ag tacú leis na hagóideoirí."], "answer": 2, "why": "To support: tacú le."},
      {"q": "The minister said that the count would be done again.", "options": ["Dúirt an tAire gur dhéanfaí an t-áireamh arís.", "Dúirt an tAire go ndéanfaí an t-áireamh arís.", "Dúirt an tAire go dhéanfaí an t-áireamh arís."], "answer": 1, "why": "Go puts urú on the conditional."},
-     {"q": "Someone asks which side you are on, and you can't decide. What do you say?", "options": ["Tá mé idir dhá chomhairle.", "Tá mé idir an dá thaobh.", "Tá mé i gcoinne an dá rud."], "answer": 0, "why": "In two minds: idir dhá chomhairle."}
+     {"q": "Someone asks which side you are on, and you can't decide. What do you say?", "options": ["Tá mé idir dhá chomhairle.", "Tá mé in dhá chomhairle.", "Tá mé i gcoinne an dá rud."], "answer": 0, "why": "In two minds: idir dhá chomhairle."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap. Change the word in brackets if you need to.", "items": [
      {"q": "Bhí siad ag éileamh go ___ an ché. (oscail, autonomous)", "x": "n-osclófaí", "en": "They were demanding that the pier be opened.", "why": "The conditional autonomous after a past verb, with n- after go."},
@@ -329,7 +332,7 @@
      {"en": "It was she who wrote the speech.", "x": "Is í a scríobh an óráid.", "alts": ["Is ise a scríobh an óráid.", "Ise a scríobh an óráid.", "Ba í a scríobh an óráid.", "Ba ise a scríobh an óráid."], "why": "Is, then who it was, then a."},
      {"en": "If I had time, I would go to the meeting.", "x": "Dá mbeadh am agam, rachainn go dtí an cruinniú.", "alts": ["Dá mbeadh am agam, rachainn chuig an gcruinniú.", "Dá mbeadh an t-am agam, rachainn go dtí an cruinniú.", "Dá mbeadh an t-am agam, rachainn chuig an gcruinniú.", "Rachainn go dtí an cruinniú dá mbeadh am agam.", "Rachainn chuig an gcruinniú dá mbeadh am agam.", "Dá mbeadh am agam rachainn chun an chruinnithe."], "why": "Dá + conditional, twice."},
      {"en": "Seven people were against it.", "x": "Bhí seachtar ina aghaidh.", "alts": ["Bhí seachtar ina choinne.", "Bhí seachtar daoine ina aghaidh.", "Bhí seachtar daoine ina choinne."], "why": "Seven people: seachtar."},
-     {"en": "I hope that the treaty will be signed.", "x": "Tá súil agam go síneofar an conradh.", "alts": ["Tá súil agam go síneofar an conradh sin."], "why": "Hope takes go, and the future autonomous of sínigh is síneofar."},
+     {"en": "I hope that the treaty will be signed.", "x": "Tá súil agam go síneofar an conradh.", "why": "Hope takes go, and the future autonomous of sínigh is síneofar."},
      {"en": "That's the woman whose son was arrested.", "x": "Sin í an bhean ar gabhadh a mac.", "alts": ["Sin an bhean ar gabhadh a mac.", "Is í sin an bhean ar gabhadh a mac."], "why": "Whose takes ar in the past, and the past autonomous has no séimhiú after it."},
      {"en": "Everyone in the constituency knows him.", "x": "Tá aithne ag gach duine sa dáilcheantar air.", "alts": ["Tá aithne air ag gach duine sa dáilcheantar.", "Tá aithne ag gach aon duine sa dáilcheantar air.", "Tá aithne ag cách sa dáilcheantar air.", "Tá aithne ag gach duine air sa dáilcheantar."], "why": "To know a person: aithne ar."},
      {"en": "Who do you think is the best candidate?", "x": "Cé hé an t-iarrthóir is fearr, dar leat?", "alts": ["Cé hé an t-iarrthóir is fearr, i do thuairim?", "Cé hé an t-iarrthóir is fearr, meas tú?", "Cé an t-iarrthóir is fearr, dar leat?", "Cé hí an t-iarrthóir is fearr, dar leat?", "Cé hé, dar leat, an t-iarrthóir is fearr?"], "why": "Dar leat is the easiest way to say do you think here."}
@@ -365,7 +368,7 @@
     {"t": "h", "text": "First lines"},
     {"t": "list", "items": [
      "<i>Cuirimis ceist shimplí.</i>: Let's ask a simple question.",
-     "<i>Tá rud éigin as alt sa bhaile seo.</i>: Something is out of joint in this town.",
+     "<i>Tá rud éigin cearr sa bhaile seo.</i>: Something is wrong in this town.",
      "<i>Nach aisteach an rud é go bhfuil siad ina dtost?</i>: Isn't it strange that they are silent?",
      "<i>Seo scéal beag.</i>: Here is a little story."
     ]},
@@ -400,13 +403,13 @@
     ]},
     {"t": "h", "text": "Speaking to people, and last lines"},
     {"t": "list", "items": [
-     "<i>A phobal an Chuain, ...</i>: People of the Cuan, ...",
+     "<i>A phobal an Chuain, ...</i>: People of the Harbour, ...",
      "<i>A chairde, ...</i>: Friends, ...",
      "<i>Is mithid dúinn labhairt.</i>: It is high time for us to speak.",
      "<i>Ba mhaith liom an cheist a fhágáil agaibh.</i>: I'd like to leave the question with you.",
      "<i>Is fúinne atá sé anois.</i>: It is up to us now."
     ]},
-    {"t": "model", "title": "Cé leis an tsráid?", "html": "<b>The question.</b> Cuirimis ceist shimplí: cé leis an tsráid? Le lucht na gcarranna, a déarfadh strainséir. Dé Sathairn seo caite chonaic mé bean agus pram ag fanacht cúig nóiméad le dul trasna.<br><br><b>A reason and an example.</b> Ní airgead atá ag teastáil uainn ach spás. Dúnadh an tsráid lá amháin anuraidh, lá an aonaigh, agus tháinig dhá oiread daoine isteach sna siopaí. De réir fhear an bhácúis, ba é an lá ab fhearr riamh aige é.<br><br><b>The other side.</b> Tuigim cén fáth a bhfuil daoine buartha. Tuigim gur deacair siúl i bhfad agus tú ochtó bliain d'aois. Admhaím freisin nach bhfuil aon bhus ann Dé Sathairn. Mar sin féin, ní hé an carr an t-aon réiteach: dá mbeadh bus beag ann, bheadh gach duine sásta.<br><br><b>Back to the first line.</b> Ba cheart don chomhairle triail a bhaint as ar feadh míosa. Má theipeann air, osclófar an tsráid arís, agus ní bheidh dada caillte. Ach ar feadh ceithre Shatharn bheadh freagra agam ar an gceist: is linne go léir í."},
+    {"t": "model", "title": "Cé leis an tsráid?", "html": "<b>The question.</b> Cuirimis ceist shimplí: cé leis an tsráid? Le lucht na gcarranna, a déarfadh strainséir. Dé Sathairn seo caite chonaic mé bean agus pram ag fanacht cúig nóiméad le dul trasna.<br><br><b>A reason and an example.</b> Ní airgead atá ag teastáil uainn ach spás. Dúnadh an tsráid lá amháin anuraidh, lá an aonaigh, agus tháinig a dhá oiread daoine isteach sna siopaí. De réir fhear an bhácúis, ba é an lá ab fhearr riamh aige é. Dúirt bean na bialainne an rud céanna liom.<br><br><b>The other side.</b> Tuigim cén fáth a bhfuil daoine buartha. Tuigim gur deacair siúl i bhfad agus tú ochtó bliain d'aois. Admhaím freisin nach bhfuil aon bhus ann Dé Sathairn. Mar sin féin, ní hé an carr an t-aon réiteach: dá mbeadh bus beag ann, bheadh gach duine sásta.<br><br><b>Back to the first line.</b> Ba cheart don chomhairle triail a bhaint as ar feadh míosa. Má theipeann air, osclófar an tsráid arís, agus ní bheidh dada caillte. Ach ar feadh ceithre Shatharn bheadh freagra agam ar an gceist: is linne go léir í."},
     {"t": "ex", "items": [
      {"x": "Cé leis an talamh, leis an ríocht nó leis an bpoblacht?", "en": "Whose is the land, the kingdom's or the republic's?"},
      {"x": "Ní magadh atá ar siúl agam, cé go bhfuil an scéal íorónta.", "en": "I'm not mocking, although the story is ironic."},
@@ -414,7 +417,7 @@
      {"x": "Is mithid dúinn buíochas a ghabháil leo as a bhflaithiúlacht.", "en": "It is high time we thanked them for their generosity."},
      {"x": "Is sa bhosca ballóide atá an freagra.", "en": "The answer is in the ballot box."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Cé a bhfuil an ché aige?</i> is wrong for whose is the pier: <i>Cé leis an ché?</i><br><i>Is é an t-am chun é a dhéanamh</i> is wrong for it's time to do it: <i>Is mithid dúinn é a dhéanamh</i>.<br><i>Tá sé suas dúinne</i> is wrong: <i>Is fúinne atá sé</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Cé a bhfuil an ché aige?</i> is wrong for whose is the pier: <i>Cé leis an ché?</i><br><i>Is mithid linn é a dhéanamh</i> is wrong for it's time for us to do it: <i>Is mithid dúinn é a dhéanamh</i>.<br><i>Tá sé suas dúinne</i> is wrong: <i>Is fúinne atá sé</i>."}
    ],
    "rules": [
     "Cé leis é? Is linne é. Nach linne é?",
@@ -471,7 +474,7 @@
       {"label": "At least 40 words", "type": "minWords", "n": 40},
       {"label": "A question", "type": "question"},
       {"label": "Say what you think", "type": "regex", "pattern": "dar liom|ceapaim|sílim|is dóigh liom|creidim|i mo thuairim|ba cheart|ba chóir|is mithid|is fúinn|tá mé den tuairim"}
-     ], "model": "Cuirimis ceist shimplí: cé leis an fhaiche sa bhaile seo? Anuraidh cuireadh fógra in airde, agus ó shin i leith níl cead ag aon pháiste liathróid a imirt uirthi. De réir na comhairle, bhí an féar á scriosadh. Dar liomsa, is fearr páistí folláine ná féar glas, agus is mithid dúinn an fógra sin a bhaint anuas."}
+     ], "model": "Cuirimis ceist shimplí: cé leis an fhaiche sa bhaile seo? Anuraidh cuireadh fógra in airde, agus ó shin i leith níl cead ag aon pháiste peil a imirt uirthi. De réir na comhairle, bhí an féar á scriosadh. Dar liomsa, is fearr páistí folláine ná féar glas, agus is mithid dúinn an fógra sin a bhaint anuas."}
     ]}
    ]
   }
@@ -509,7 +512,7 @@
      {"x": "Bhí rang Róisín chun tosaigh, agus “Is linne an cuan” scríofa ar a bpóstaer.", "en": "Róisín's class was in front, with “The harbour is ours” written on their poster."},
      {"x": "Ag an am céanna tháinig mórshiúl níos lú anuas ó gheata na monarchan, na daoine a chaill a gcuid post agus a gcuid páistí leo.", "en": "At the same time a smaller march came down from the gate of the factory, the people who had lost their jobs and their children with them."},
      {"x": "“Tá páistí againne freisin” a bhí scríofa ar a bpóstaer siúd.", "en": "“We have children too” was what was written on theirs."},
-     {"x": "Tháinig an dá mhórshiúl le chéile ag bun na sráide, os comhair an chaifé, agus ní raibh slí ag ceachtar acu dul thart.", "en": "The two marches met at the bottom of the street, in front of the café, and neither of them had room to get past."},
+     {"x": "Tháinig an dá mhórshiúl le chéile ag bun na sráide, os comhair an chaife, agus ní raibh slí ag ceachtar acu dul thart.", "en": "The two marches met at the bottom of the street, in front of the café, and neither of them had room to get past."},
      {"x": "Bhí an dá thaobh ag canadh, agus tar éis tamaill thuig Nina gurbh é an t-amhrán céanna a bhí acu.", "en": "Both sides were singing, and after a while Nina realised that it was the same song they had."},
      {"x": "Tháinig Seán amach le tae, agus d'fhreastail sé ar an dá thaobh.", "en": "Seán came out with tea, and he served both sides."}
     ],
@@ -536,7 +539,7 @@
      {"x": "Is í Treasa a scríobh iad, ach is mise a d'iarr uirthi é.", "en": "It was Treasa who wrote them, but it was I that asked her.", "s": "Tadhg"},
      {"x": "Ar mhaithe leis an scoil a rinne sí é, agus lig mé di é a iompar ina haonar.", "en": "She did it for the good of the school, and I let her carry it alone.", "s": "Tadhg"},
      {"x": "Shiúil sé síos tríd an slua go dtí an doras, agus shín sé amach a lámh.", "en": "He walked down through the crowd to the door, and he held out his hand."},
-     {"x": "Tabhair dom an mála, a Threasa. Tá sé agat rófhada.", "en": "Give me the bag, Treasa. You've had it too long.", "s": "Tadhg"},
+     {"x": "Tabhair dom an mála, a Threasa. Is rófhada atá sé agat.", "en": "Give me the bag, Treasa. You've had it too long.", "s": "Tadhg"},
      {"x": "Ar an mbord bhí na trí mhicreafón fós beo, agus bhí an baile ar fad ag éisteacht.", "en": "On the table the three microphones were still live, and the whole town was listening."}
     ]
    ],
@@ -628,28 +631,28 @@
     [
      {"x": "Stát beag san Aigéan Ciúin is ea Oileáin Sholomón, agus is é Guadalcanal an t-oileán is mó ann.", "en": "Solomon Islands is a small state in the Pacific Ocean, and Guadalcanal is its biggest island."},
      {"x": "Sa bhliain 1998 thosaigh coinbhleacht ar an oileán sin nár thuig an domhan mór i gceart.", "en": "In 1998 a conflict began on that island which the wider world did not properly understand."},
-     {"x": "Talamh agus poist ba chúis léi.", "en": "Land and jobs were its cause."},
+     {"x": "Talamh agus poist na cúiseanna ba mhó a bhí léi.", "en": "Land and jobs were its main causes."},
      {"x": "Bhí na mílte duine tar éis teacht ó oileán eile, Malaita, ag lorg oibre sa phríomhchathair.", "en": "Thousands of people had come from another island, Malaita, looking for work in the capital."},
      {"x": "Dar le cuid de mhuintir na háite, bhí a gcuid talún á goid uathu.", "en": "In the opinion of some of the local people, their land was being stolen from them."}
     ],
     [
      {"x": "Ba ghearr go raibh dhá arm bheaga ann, agus gan aon arm ag an stát.", "en": "Soon there were two small armies, and the state had no army."},
-     {"x": "Dódh sráidbhailte, dúnadh an mianach óir, agus cuireadh breis agus fiche míle duine as a dtithe.", "en": "Villages were burned, the gold mine was closed, and more than twenty thousand people were put out of their homes."},
+     {"x": "Dódh sráidbhailte, dúnadh an mianach óir, agus cuireadh na mílte duine as a dtithe.", "en": "Villages were burned, the gold mine was closed, and thousands of people were put out of their homes."},
      {"x": "I mí an Mheithimh 2000 gabhadh an Príomh-Aire féin, agus b'éigean dó éirí as.", "en": "In June 2000 the Prime Minister himself was seized, and he had to resign."},
-     {"x": "Meastar gur maraíodh thart ar dhá chéad duine ar fad.", "en": "It is estimated that about two hundred people were killed altogether."}
+     {"x": "Níl sé cinnte fós cé mhéad duine a maraíodh.", "en": "It is still not certain how many people were killed."}
     ],
     [
      {"x": "Timpeall na príomhchathrach bhí dhá líne, agus gunnaí ar an dá thaobh.", "en": "Around the capital there were two lines, with guns on both sides."},
      {"x": "Is beag duine a théadh trasna, ach théadh na mná.", "en": "Few people used to cross, but the women did."},
-     {"x": "Thagadh mná ón dá oileán le chéile ar maidin, agus shiúlaidís amach chuig na fir óga a raibh na gunnaí acu.", "en": "Women from the two islands would come together in the morning, and they would walk out to the young men who had the guns."},
-     {"x": "Thugaidís bia dóibh, shuídís síos leo, agus d'fhiafraídís díobh cathain a bheidís ag dul abhaile.", "en": "They would give them food, sit down with them, and ask them when they would be going home."},
-     {"x": "Níor thacaigh siad le taobh ar bith.", "en": "They didn't support any side."},
+     {"x": "Bhunaigh mná na cathrach grúpa síochána, agus shiúlaidís amach chuig na fir óga a raibh na gunnaí acu.", "en": "The women of the city set up a peace group, and they would walk out to the young men who had the guns."},
+     {"x": "D'iarraidís orthu na gunnaí a leagan síos, agus labhraídís leis an dá thaobh.", "en": "They would ask them to lay down the guns, and they would speak to both sides."},
+     {"x": "Níor thacaigh an grúpa le taobh ar bith.", "en": "The group didn't support any side."},
      {"x": "Síocháin a bhí uathu, agus na páistí ar ais ar scoil.", "en": "Peace was what they wanted, and the children back at school."}
     ],
     [
      {"x": "Fógraíodh sos cogaidh, agus i mí Dheireadh Fómhair síníodh conradh síochána idir an dá thaobh.", "en": "A ceasefire was announced, and in October a peace treaty was signed between the two sides."},
      {"x": "Níor leor é.", "en": "It wasn't enough."},
-     {"x": "Coinníodh na gunnaí, agus ní raibh airgead ag an rialtas chun na póilíní a íoc.", "en": "The guns were kept, and the government had no money to pay the police."},
+     {"x": "Coinníodh a lán de na gunnaí, agus ní raibh airgead ag an rialtas chun na póilíní a íoc.", "en": "Many of the guns were kept, and the government had no money to pay the police."},
      {"x": "Faoi dheireadh d'iarr an rialtas cabhair ar na comharsana, agus i mí Iúil 2003 tháinig póilíní agus saighdiúirí ón Astráil, ón Nua-Shéalainn agus ó oileáin eile an Aigéin Chiúin.", "en": "In the end the government asked the neighbours for help, and in July 2003 police and soldiers came from Australia, from New Zealand and from other islands of the Pacific."},
      {"x": "Níorbh ionradh é, mar iarradh orthu teacht.", "en": "It was not an invasion, because they were asked to come."},
      {"x": "Bailíodh na mílte gunna, agus scriosadh cuid acu os comhair na ndaoine.", "en": "Thousands of guns were collected, and some of them were destroyed in front of the people."}
@@ -666,15 +669,14 @@
     {"x": "an tAigéan Ciúin", "en": "the Pacific Ocean"},
     {"x": "dar le", "en": "in the opinion of"},
     {"x": "ba ghearr go", "en": "it wasn't long until"},
-    {"x": "mianach óir", "en": "gold mine"},
-    {"x": "ón iasacht", "en": "from abroad"},
+    {"x": "mianach óir", "en": "gold mine"}, {"x": "ón iasacht", "en": "from abroad"},
     {"x": "dódh", "en": "were burned"}
    ],
    "questions": [
     {"q": "Why had people come from Malaita?", "options": ["to find work", "to escape a war", "to buy gold"], "answer": 0},
     {"q": "What did some of the local people believe?", "options": ["that the jobs were badly paid", "that the state had too big an army", "that their land was being taken"], "answer": 2},
-    {"q": "What did the women ask the young men?", "options": ["to join the other side", "when they were going home", "to give them the guns"], "answer": 1},
-    {"q": "Why was the treaty not enough?", "options": ["it was signed by women only", "nobody gave up the guns", "the mine was still closed"], "answer": 1},
+    {"q": "What did the women ask the young men?", "options": ["to join the other side", "to lay down the guns", "to bring them food"], "answer": 1},
+    {"q": "Why was the treaty not enough?", "options": ["it was signed by women only", "many of the guns were kept", "the mine was still closed"], "answer": 1},
     {"q": "Why does the writer say that 2003 was not an invasion?", "options": ["the soldiers had been invited", "there were no soldiers, only police", "nobody was hurt"], "answer": 0},
     {"q": "Is the question of the land solved?", "options": ["yes, since 2017", "yes, by the commission", "no"], "answer": 2},
     {"q": "What does the writer think about the books?", "options": ["they say too much about the war", "they leave out the women", "they were written by foreigners"], "answer": 1}
@@ -716,7 +718,7 @@
      {"x": "Níor freagraíodh mo cheist féin ach oiread.", "en": "My own question hasn't been answered either.", "s": "Máire"}
     ],
     [
-     {"x": "Seo ceist ó éisteoir: ar cheart na vótaí a caitheadh i mí an Mhárta seo caite a áireamh arís?", "en": "Here's a question from a listener: should the votes cast last March be counted again?", "s": "Fionnuala"},
+     {"x": "Seo ceist ó éisteoir: ar cheart na vótaí a caitheadh i mí an Mhárta anuraidh a áireamh arís?", "en": "Here's a question from a listener: should the votes cast in March last year be counted again?", "s": "Fionnuala"},
      {"x": "Táimid den tuairim go bhfuil an scéal sin thart.", "en": "We are of the opinion that that story is over.", "s": "Tadhg"},
      {"x": "Ní raibh mise ann. Bhí pósadh san óstán an oíche sin.", "en": "I wasn't there. There was a wedding in the hotel that night.", "s": "Donncha"},
      {"x": "Bhí mise sa dara líne, agus chuir mé mo lámh in airde faoi dhó.", "en": "I was in the second row, and I put my hand up twice.", "s": "Máire"},
@@ -747,7 +749,7 @@
     {"q": "What worries Máire most?", "options": ["that the picture is not honest", "who will own the pier if the company fails", "that the school will close in January"], "answer": 1},
     {"q": "Why can't Donncha say anything about the vote in March?", "options": ["he was not in the hall", "he has forgotten it", "he has sold his hotel"], "answer": 0},
     {"q": "What does Máire make the listeners understand about that night?", "options": ["nobody counted the hands", "she was against the school", "the minutes leave something out"], "answer": 2},
-    {"q": "Máire says that she is against the plan.", "options": ["True", "False", "Not said"], "answer": 1}
+    {"q": "Máire says clearly whether she is against the plan.", "options": ["True", "False", "Not said"], "answer": 1}
    ]
   }
  ],
@@ -792,7 +794,7 @@
    "title": "What I learned at the doors",
    "sents": [
     {"x": "Nuair a sheas mé sa toghchán, shíl mé go mbeinn ag caint ar feadh míosa.", "en": "When I stood in the election, I thought I would be talking for a month."},
-    {"x": "Is ag éisteacht a bhí mé.", "en": "I was listening."},
+    {"x": "Is ag éisteacht a bhí mé.", "en": "What I did was listen."},
     {"x": "Bhí mé chomh neirbhíseach sin an chéad oíche go ndearna mé dearmad ar m'ainm féin.", "en": "I was so nervous the first night that I forgot my own name."},
     {"x": "Dúirt bean amháin liom go raibh sí tinn tuirseach de pholaiteoirí.", "en": "One woman told me that she was sick and tired of politicians."},
     {"x": "D'fhiafraigh mé di cad a bhí uaithi, agus bhí an freagra réidh aici.", "en": "I asked her what she wanted, and she had the answer ready."},
@@ -810,7 +812,7 @@
    "title": "A candidate at the door",
    "brief": "A candidate, Donncha, is at your door before the election. Be polite. Ask him three questions, object to one answer, and neither promise nor refuse your vote.",
    "turns": [
-    {"npc": "Dia duit. Is mise Donncha, tá mé ag seasamh sa toghchán. An bhfuil ceist agat dom?", "npcEn": "Hello. I'm Donncha, I'm standing in the election. Have you a question for me?", "intent": "Greet him, and ask what he would do for the school if he were elected.", "accept": ["Dia is Muire duit. Cad a dhéanfá ar son na scoile dá dtoghfaí thú?", "Dia duit, a Dhonncha. Dá dtoghfaí thú, cad a dhéanfá don scoil?", "Fáilte romhat. Cad a dhéanfadh tú ar son na scoile dá mbeadh suíochán agat?"], "require": [{"label": "Greet him", "type": "regex", "pattern": "dia |fáilte|haigh|heileo|conas|a dhonncha"}, {"label": "Ask what he would do: conditional", "type": "regex", "pattern": "dhéanfá|dhéanfadh|dtoghfaí|thabharfá|chuirfeá|mbeadh|mbeifeá"}, {"label": "The school", "type": "regex", "pattern": "scoil"}]},
+    {"npc": "Dia duit. Is mise Donncha, tá mé ag seasamh sa toghchán. An bhfuil ceist agat dom?", "npcEn": "Hello. I'm Donncha, I'm standing in the election. Have you a question for me?", "intent": "Greet him, and ask what he would do for the school if he were elected.", "accept": ["Dia is Muire duit. Cad a dhéanfá ar son na scoile dá dtoghfaí thú?", "Dia duit, a Dhonncha. Dá dtoghfaí thú, cad a dhéanfá don scoil?", "Fáilte romhat. Cad a dhéanfá ar son na scoile dá mbeadh suíochán agat?"], "require": [{"label": "Greet him", "type": "regex", "pattern": "dia |fáilte|haigh|heileo|conas|a dhonncha"}, {"label": "Ask what he would do: conditional", "type": "regex", "pattern": "dhéanfá|dhéanfadh|dtoghfaí|thabharfá|chuirfeá|mbeadh|mbeifeá"}, {"label": "The school", "type": "regex", "pattern": "scoil"}]},
     {"npc": "Dhéanfainn mo dhícheall. Dá mbeadh níos mó post sa bhaile, bheadh níos mó páistí sa scoil.", "npcEn": "I'd do my best. If there were more jobs in the town, there would be more children in the school.", "intent": "Ask if he is in favour of the plan for the pier.", "accept": ["An bhfuil tú i bhfabhar an phlean don ché?", "Agus an bhfuil tú ar son an phlean?", "An bhfuil tú ag tacú leis an bplean don ché?"], "require": [{"label": "Ask if he is in favour", "type": "regex", "pattern": "(an bhfuil|bhfuil|cá seasann|an mbeifeá)[^?]*(fabhar|ar son|tacú|i gcoinne|in aghaidh|plean|phlean|bplean)"}]},
     {"npc": "Tá, cinnte. Bheadh caoga post ann sa samhradh.", "npcEn": "I am, certainly. There would be fifty jobs in summer.", "intent": "Say you understand that, but that most of them wouldn't be there in winter.", "accept": ["Tuigim sin, ach ní bheadh formhór na bpost ann sa gheimhreadh.", "Tuigim é sin, ach ní bheidh an chuid is mó acu ann sa gheimhreadh.", "Tuigim an méid atá á rá agat, ach ní bheadh a bhformhór ann sa gheimhreadh."], "require": [{"label": "Say you understand", "type": "regex", "pattern": "tuigim|aontaím|admhaím|is fíor|tá an ceart"}, {"label": "Not in winter", "type": "regex", "pattern": "(ní bhe|nach mbe|ní bhíonn|ach amháin|imeoidh|imithe)[\\s\\S]*(geimhre|gheimhre)|(geimhre|gheimhre)[\\s\\S]*(ní bhe|nach mbe)"}]},
     {"npc": "Is fearr post samhraidh ná gan aon phost.", "npcEn": "A summer job is better than no job.", "intent": "Say you don't agree: a family can't live on a summer job.", "accept": ["Ní aontaím leat. Ní féidir le teaghlach maireachtáil ar phost samhraidh.", "Tá brón orm, ach ní aontaím leis sin. Ní féidir le clann maireachtáil ar phost samhraidh.", "Ní thagaim leis an tuairim sin. Ní mhairfeadh teaghlach ar phost samhraidh."], "require": [{"label": "Say you don't agree", "type": "regex", "pattern": "ní aontaím|ní thagaim|níl mé ar aon|ní dóigh liom|níl an ceart|ní chreidim"}, {"label": "A family can't live on it", "type": "regex", "pattern": "teaghla|clann|muintir|daoine|maireachtáil|mhair|beo "}]},
@@ -868,7 +870,7 @@
     {"label": "What you would do: conditional or future", "type": "regex", "pattern": "[a-záéíóú]+(faidh|fidh|óidh|eoidh|fainn|finn|óinn|eoinn|fear|far|ófar|eofar|fadh|feadh)\\b|beidh|bheadh|ba mhaith liom|\\bdá \\S+"},
     {"label": "Ask for votes", "type": "regex", "pattern": "vót"}
    ],
-   "model": "A phobal an Chuain, is mise Áine, agus tá mé ag seasamh sa toghchán seo mar iarrthóir neamhspleách. Rugadh agus tógadh anseo mé, agus tá triúr páistí agam sa scoil. Ní gheallfaidh mé gach rud daoibh. Trí rud atá uaim. Ar an gcéad dul síos, ba cheart go mbeadh bus ann gach lá, mar tá daoine sa pharóiste seo nach bhfuil carr acu. Ina theannta sin, ba mhaith liom go n-osclófaí an leabharlann Dé Sathairn. Thar aon rud eile, éileoidh mé go n-éistfear libh sula ndíolfar talamh an phobail. Deir daoine liom nach fiú vótáil, mar nach n-athraíonn aon rud. Tuigim dóibh. Ach dá mbeadh vóta caite ag gach duine a dúirt é sin, bheadh comhairle eile againn. Tabhair bhur vótaí dom Dé hAoine. Má thoghtar mé, beidh mo dhoras ar oscailt. Go raibh maith agaibh."
+   "model": "A phobal an Chuain, is mise Áine, agus tá mé ag seasamh sa toghchán seo mar iarrthóir neamhspleách. Rugadh agus tógadh anseo mé, agus tá triúr páistí agam sa scoil. Ní gheallfaidh mé gach rud daoibh. Trí rud atá uaim. Ar an gcéad dul síos, ba cheart go mbeadh bus ann gach lá, mar tá daoine sa pharóiste seo nach bhfuil carr acu. Ina theannta sin, ba mhaith liom go n-osclófaí an leabharlann Dé Sathairn. Thar aon rud eile, éileoidh mé go n-éistfear libh sula ndíolfar talamh an phobail. Deir daoine liom nach fiú vótáil, mar nach n-athraíonn aon rud. Tuigim dóibh. Ach dá mbeadh vóta caite ag gach duine a dúirt é sin, bheadh comhairle eile againn. Tugaigí bhur vótaí dom Dé hAoine. Má thoghtar mé, beidh mo dhoras ar oscailt. Go raibh maith agaibh."
   },
   {
    "id": "b2-19-w3",
@@ -893,7 +895,7 @@
   {"kind": "choose", "q": "the people of Britain", "options": ["muintir an Bhreatain", "muintir na Breataine", "muintir na Breatain"], "answer": 1, "why": "The genitive of an Bhreatain is na Breataine.", "lesson": "b2-19-l1"},
   {"kind": "choose", "q": "The peace talks failed.", "options": ["Theip na cainteanna síochána.", "Theip ar na cainteanna síochána.", "Theip na cainteanna síocháin."], "answer": 1, "why": "Theip ar, and síocháin becomes síochána.", "lesson": "b2-19-l2"},
   {"kind": "choose", "q": "It is high time for you to speak.", "options": ["Is mithid duit labhairt.", "Is mithid leat labhairt.", "Sé am duit labhairt."], "answer": 0, "why": "It is high time: is mithid do.", "lesson": "b2-19-l2"},
-  {"kind": "choose", "q": "the treaty between Ireland and Britain", "options": ["an conradh idir Éirinn agus na Breataine", "an conradh idir Éire agus an mBreatain", "an conradh idir Éire agus an Bhreatain"], "answer": 2, "why": "The nouns after idir keep their ordinary form.", "lesson": "b2-19-l2"},
+  {"kind": "choose", "q": "the treaty between Spain and Britain", "options": ["an conradh idir na Spáinne agus na Breataine", "an conradh idir an Spáinn agus an mBreatain", "an conradh idir an Spáinn agus an Bhreatain"], "answer": 2, "why": "The nouns after idir keep their ordinary form.", "lesson": "b2-19-l2"},
   {"kind": "choose", "q": "Whose is that flag?", "options": ["Cé aige an bhratach sin?", "Cé leis an bhratach sin?", "Cé a bhfuil an bhratach sin leis?"], "answer": 1, "why": "Whose is: cé leis.", "lesson": "b2-19-l3"},
   {"kind": "choose", "q": "You want to give your own opinion. What do you say?", "options": ["Dar liomsa, tá an dlí cothrom.", "De réir mise, tá an dlí cothrom.", "Dar liomsa tá go cothrom an dlí."], "answer": 0, "why": "In my opinion: dar liomsa.", "lesson": "b2-19-l3"},
   {"kind": "gap", "q": "Tá triúr ___ Dála sa dáilcheantar seo. (Teachta)", "x": "Teachtaí", "en": "There are three TDs in this constituency.", "why": "Triúr takes the genitive plural: Teachtaí.", "lesson": "b2-19-l1"},
@@ -903,7 +905,7 @@
   {"kind": "gap", "q": "Ar ___ leis an bpobal a rinneadh é.", "x": "mhaithe", "en": "It was done for the good of the community.", "why": "For the good of: ar mhaithe le.", "lesson": "b2-19-l3"},
   {"kind": "gap", "q": "De réir na ___, tháinig míle duine amach. (tuairisc, plural)", "x": "dtuairiscí", "en": "According to the reports, a thousand people came out.", "why": "De réir takes the genitive plural: na + urú.", "lesson": "b2-19-l3"},
   {"kind": "type", "en": "The party is in opposition now.", "x": "Tá an páirtí sa fhreasúra anois.", "alts": ["Tá an páirtí san fhreasúra anois.", "Tá an páirtí anois sa fhreasúra."], "why": "Freasúra is masculine, and sa puts séimhiú on it.", "lesson": "b2-19-l1"},
-  {"kind": "type", "en": "I don't think that she will be elected.", "x": "Ní dóigh liom go dtoghfar í.", "alts": ["Ní cheapaim go dtoghfar í.", "Ní shílim go dtoghfar í.", "Ní chreidim go dtoghfar í."], "why": "Go puts urú on toghfar, and she is the object.", "lesson": "b2-19-l1"},
+  {"kind": "type", "en": "I don't think that she will be elected.", "x": "Ní dóigh liom go dtoghfar í.", "alts": ["Ní cheapaim go dtoghfar í.", "Ní shílim go dtoghfar í.", "Is dóigh liom nach dtoghfar í.", "Ceapaim nach dtoghfar í.", "Sílim nach dtoghfar í.", "Ní chreidim go dtoghfar í."], "why": "Go puts urú on toghfar, and she is the object.", "lesson": "b2-19-l1"},
   {"kind": "type", "en": "A peace treaty was signed.", "x": "Síníodh conradh síochána.", "why": "The past autonomous of sínigh, then the genitive of síocháin.", "lesson": "b2-19-l2"},
   {"kind": "type", "en": "We support the demonstrators.", "x": "Táimid ag tacú leis na léirsitheoirí.", "alts": ["Tá muid ag tacú leis na léirsitheoirí.", "Tacaímid leis na léirsitheoirí.", "Tacaíonn muid leis na léirsitheoirí."], "why": "To support: tacaigh le.", "lesson": "b2-19-l2"},
   {"kind": "type", "en": "Isn't the harbour ours?", "x": "Nach linne an cuan?", "alts": ["Nach linn an cuan?"], "why": "To be ours: is linne.", "lesson": "b2-19-l3"},

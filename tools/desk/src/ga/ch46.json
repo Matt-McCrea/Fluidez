@@ -92,7 +92,7 @@
      {"x": "Is teaghlach ceolmhar iad, agus tá siad go léir toilteanach seinm.", "en": "They are a musical family, and they are all willing to play."},
      {"x": "Níor eisíodh aon ticéad, de bhrí nach raibh an halla oscailte.", "en": "No ticket was issued, because the hall wasn't open."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>toisc tá sé tinn</i> is wrong: <i>toisc go bhfuil sé tinn</i>.<br><i>Cé go raibh sé fuar, ach chuamar amach</i> is wrong. Leave out <i>ach</i>.<br><i>tar éis gur tháinig sí</i> is wrong for after she came: <i>nuair a tháinig sí</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>toisc tá sé tinn</i> is wrong: <i>toisc go bhfuil sé tinn</i>.<br><i>Cé go raibh sé fuar, ach chuamar amach</i> is wrong. Leave out <i>ach</i>.<br><i>tar éis gur tháinig sí</i> is not standard for after she came: <i>nuair a tháinig sí</i>."}
    ],
    "rules": [
     "mar + main clause: mar bhí sé fuar",
@@ -105,7 +105,7 @@
      {"q": "because he's sick", "options": ["toisc tá sé tinn", "toisc go bhfuil sé tinn", "toisc go tá sé tinn"], "answer": 1, "why": "Toisc needs go, and tá becomes bhfuil."},
      {"q": "Although it was cold, we went out.", "options": ["Cé go raibh sé fuar, ach chuamar amach.", "Cé bhí sé fuar, chuamar amach.", "Cé go raibh sé fuar, chuamar amach."], "answer": 2, "why": "Cé go raibh, with no ach after it."},
      {"q": "She didn't come, because she was working.", "options": ["Níor tháinig sí, mar bhí sí ag obair.", "Níor tháinig sí, toisc bhí sí ag obair.", "Níor tháinig sí, mar gheall bhí sí ag obair."], "answer": 0, "why": "Mar takes an ordinary main clause."},
-     {"q": "After she came home, she rang me.", "options": ["Tar éis gur tháinig sí abhaile, ghlaoigh sí orm.", "Nuair a tháinig sí abhaile, ghlaoigh sí orm.", "Ina dhiaidh tháinig sí abhaile, ghlaoigh sí orm."], "answer": 1, "why": "After with a verb: nuair a."},
+     {"q": "After she came home, she rang me.", "options": ["Tar éis tháinig sí abhaile, ghlaoigh sí orm.", "Nuair a tháinig sí abhaile, ghlaoigh sí orm.", "Ina dhiaidh tháinig sí abhaile, ghlaoigh sí orm."], "answer": 1, "why": "After with a verb: nuair a."},
      {"q": "although she's a good singer", "options": ["cé gur amhránaí maith í", "cé go amhránaí maith í", "cé go bhfuil amhránaí maith í"], "answer": 0, "why": "What she is takes is, and after cé go it is gur."},
      {"q": "in spite of the rain", "options": ["cé go an bháisteach", "in ainneoin an bháisteach", "in ainneoin na báistí"], "answer": 2, "why": "In ainneoin + genitive."},
      {"q": "What is true?", "x": "Cé nár thaitin an féasta leis, d'fhan sé go dtí an deireadh.", "options": ["he enjoyed the feast to the end", "he stayed but he didn't enjoy it", "he left before the end"], "answer": 1, "why": "Cé nár thaitin: although he didn't enjoy it."},

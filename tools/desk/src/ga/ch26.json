@@ -221,7 +221,7 @@
      {"x": "Bhí sí neirbhíseach ar dtús, ach d'éirigh sí níos suaimhní.", "en": "She was nervous at first, but she got calmer."},
      {"x": "Bhí ionadh orm nach raibh éad air.", "en": "I was surprised that he wasn't jealous."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé sa scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú</i>.<br><i>Tá sé ag fáil fuar</i> is wrong: <i>Tá sé ag éirí fuar</i>.<br><i>Tá mé náire</i> is wrong: <i>Tá náire orm</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé sa scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú</i>.<br><i>Tá sé ag éirigh fuar</i> is wrong: <i>Tá sé ag éirí fuar</i>.<br><i>Tá mé náire</i> is wrong: <i>Tá náire orm</i>."}
    ],
    "rules": [
     "ag éirí + adjective: Tá sé ag éirí dorcha.",
@@ -232,9 +232,9 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "It's getting dark.", "options": ["Tá sé ag fáil dorcha.", "Tá sé ag éirí dorcha.", "Tá sé ag dul dorcha."], "answer": 1, "why": "Getting with an adjective is ag éirí."},
+     {"q": "It's getting dark.", "options": ["Tá sé ag éirigh dorcha.", "Tá sé ag éirí dorcha.", "Tá sé éirí dorcha."], "answer": 1, "why": "Getting with an adjective is ag éirí."},
      {"q": "I passed the exam.", "options": ["D'éirigh mé sa scrúdú.", "D'éirigh orm sa scrúdú.", "D'éirigh liom sa scrúdú."], "answer": 2, "why": "Succeed is éirigh le: liom."},
-     {"q": "My Irish is getting better.", "options": ["Tá mo chuid Gaeilge ag dul i bhfeabhas.", "Tá mo chuid Gaeilge ag éirí níos maith.", "Tá mo chuid Gaeilge ag fáil níos fearr."], "answer": 0, "why": "Getting better is ag dul i bhfeabhas."},
+     {"q": "My Irish is getting better.", "options": ["Tá mo chuid Gaeilge ag dul i bhfeabhas.", "Tá mo chuid Gaeilge ag éirí níos maith.", "Tá mo chuid Gaeilge ag dul níos feabhas."], "answer": 0, "why": "Getting better is ag dul i bhfeabhas."},
      {"q": "He is ashamed.", "options": ["Tá sé náire.", "Tá náire air.", "Tá náire aige."], "answer": 1, "why": "Shame is on you: náire air."},
      {"q": "I did it myself.", "options": ["Rinne mé é mise.", "Rinne féin mé é.", "Rinne mé féin é."], "answer": 2, "why": "Féin comes right after mé."},
      {"q": "Your friend is going to do an exam. What do you say?", "options": ["Go n-éirí leat!", "D'éirigh leat!", "Éirigh as!"], "answer": 0, "why": "Good luck is go n-éirí leat."},
@@ -363,7 +363,7 @@
      {"x": "Tá coinne agam leis an bhfiaclóir, mar tá m'fhiacail tinn.", "en": "I have an appointment with the dentist, because my tooth is sore."},
      {"x": "Tá an tsláinte níos tábhachtaí ná an t-airgead.", "en": "Health is more important than money."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá pian agam i mo dhroim</i> is wrong: <i>Tá pian i mo dhroim</i>.<br><i>Ghlac mé scrúdú</i> is wrong for I took an exam: <i>Rinne mé scrúdú</i>.<br><i>ag freastal chúrsa</i> is wrong: <i>ag freastal ar chúrsa</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé pian i mo dhroim</i> is wrong: <i>Tá pian i mo dhroim</i>.<br><i>Dhearna mé scrúdú</i> is wrong for I did an exam: <i>Rinne mé scrúdú</i>.<br><i>ag freastal chúrsa</i> is wrong: <i>ag freastal ar chúrsa</i>."}
    ],
    "rules": [
     "Tá fiabhras, casacht, slaghdán orm. Tá pian i mo dhroim.",
@@ -376,13 +376,13 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "I have a fever.", "options": ["Tá fiabhras agam.", "Tá mé fiabhras.", "Tá fiabhras orm."], "answer": 2, "why": "An illness is on you."},
      {"q": "She hurt her knee.", "options": ["Ghortaigh sí a glúin.", "Ghortaigh sí a ghlúin.", "Ghortaigh sí a nglúin."], "answer": 0, "why": "After her there is no séimhiú."},
-     {"q": "I have a pain in my back.", "options": ["Tá pian agam i mo dhroim.", "Tá pian i mo dhroim.", "Tá mo dhroim pian."], "answer": 1, "why": "Tá pian i, with no agam."},
-     {"q": "I did an exam yesterday.", "options": ["Ghlac mé scrúdú inné.", "Thóg mé scrúdú inné.", "Rinne mé scrúdú inné."], "answer": 2, "why": "You do an exam: rinne mé."},
+     {"q": "I have a pain in my back.", "options": ["Tá mé pian i mo dhroim.", "Tá pian i mo dhroim.", "Tá mo dhroim pian."], "answer": 1, "why": "Tá pian, then where it is: i mo dhroim."},
+     {"q": "I did an exam yesterday.", "options": ["Dhearna mé scrúdú inné.", "Déan mé scrúdú inné.", "Rinne mé scrúdú inné."], "answer": 2, "why": "You do an exam. The past of déan is rinne."},
      {"q": "I'm attending a course.", "options": ["Tá mé ag freastal ar chúrsa.", "Tá mé ag freastal chúrsa.", "Tá mé ag freastal i gcúrsa."], "answer": 0, "why": "Attend is freastal ar."},
      {"q": "A friend has a prescription in her hand. What do you say?", "options": ["Téigh go dtí an giomnáisiam.", "Téigh go dtí an chógaslann.", "Téigh chuig an bhfiaclóir."], "answer": 1, "why": "You bring a prescription to the pharmacy."},
      {"q": "The doctor asks how long you have had the cough. What do you answer?", "x": "Cé chomh fada atá an chasacht sin ort?", "options": ["Trí lá ó shin.", "I gceann trí lá.", "Le trí lá anuas."], "answer": 2, "why": "It is still going on: le."},
      {"q": "Take care of yourself.", "options": ["Tabhair aire duit féin.", "Tabhair aire ort féin.", "Tabhair aire tú féin."], "answer": 0, "why": "Take care of is tabhair aire do."},
-     {"q": "I'm good at swimming.", "options": ["Tá mé maith i snámh.", "Tá mé go maith ag snámh.", "Tá mé go maith le snámh."], "answer": 1, "why": "Good at is go maith ag."}
+     {"q": "I'm good at swimming.", "options": ["Tá mé maith i snámh.", "Tá mé go maith ag snámh.", "Tá mé go maith snámh."], "answer": 1, "why": "Good at is go maith ag."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
      {"q": "Bhris sé a ___. (cos)", "x": "chos", "en": "He broke his leg.", "why": "His: séimhiú."},
@@ -415,7 +415,7 @@
      {"bad": "Chaill sí a eochair.", "x": "Chaill sí a heochair.", "en": "She lost her key.", "why": "Her: h before a vowel."},
      {"bad": "Tá ár athair ar scor.", "x": "Tá ár n-athair ar scor.", "en": "Our father is retired.", "why": "Our: n- before a vowel."},
      {"bad": "Tá mo deirfiúr ag obair mar altra.", "x": "Tá mo dheirfiúr ag obair mar altra.", "en": "My sister is working as a nurse.", "why": "Mo + séimhiú."},
-     {"bad": "Thit an cupán as an mbord.", "x": "Thit an cupán den bhord.", "en": "The cup fell off the table.", "why": "Off is de. As is out of."},
+     {"bad": "Thit an cupán den bord.", "x": "Thit an cupán den bhord.", "en": "The cup fell off the table.", "why": "Den puts séimhiú on b."},
      {"bad": "D'íoc mé do na bróga.", "x": "D'íoc mé as na bróga.", "en": "I paid for the shoes.", "why": "Pay for is íoc as."},
      {"bad": "Bain as do chóta.", "x": "Bain díot do chóta.", "alts": ["Bain do chóta díot."], "en": "Take off your coat.", "why": "Off you is díot."}
     ]},
@@ -770,7 +770,7 @@
   {"kind": "choose", "q": "They were standing at the bridge.", "options": ["Bhí siad ag seasamh ag an droichead.", "Bhí siad ina sheasamh ag an droichead.", "Bhí siad ina seasamh ag an droichead."], "answer": 2, "why": "They: ina, and s doesn't take urú.", "lesson": "a2-14-l1"},
   {"kind": "choose", "q": "Her brother was a priest.", "options": ["Bhí a deartháir ina shagart.", "Bhí a deartháir ina sagart.", "Bhí a deartháir sagart."], "answer": 0, "why": "He: ina + séimhiú.", "lesson": "a2-14-l1"},
   {"kind": "choose", "q": "I'm not alone.", "options": ["Níl mé i mo aonar.", "Níl mé i m'aonar.", "Níl mé ina haonar."], "answer": 1, "why": "Mo is m' before a vowel.", "lesson": "a2-14-l1"},
-  {"kind": "choose", "q": "The water is getting cold.", "options": ["Tá an t-uisce ag fáil fuar.", "Tá an t-uisce ag dul i bhfuar.", "Tá an t-uisce ag éirí fuar."], "answer": 2, "why": "Getting with an adjective is ag éirí.", "lesson": "a2-14-l2"},
+  {"kind": "choose", "q": "The water is getting cold.", "options": ["Tá an t-uisce ag éirigh fuar.", "Tá an t-uisce ag dul i bhfuar.", "Tá an t-uisce ag éirí fuar."], "answer": 2, "why": "Getting with an adjective is ag éirí.", "lesson": "a2-14-l2"},
   {"kind": "choose", "q": "He didn't succeed.", "options": ["Níor éirigh leis.", "Níor éirigh sé.", "Níor éirigh air."], "answer": 0, "why": "Succeed is éirigh le: leis.", "lesson": "a2-14-l2"},
   {"kind": "choose", "q": "You want to rest after a long day. What do you say?", "options": ["Tá orm mo scíth a thabhairt.", "Ba mhaith liom mo scíth a ligean.", "Ba mhaith liom aire a ligean."], "answer": 1, "why": "To rest: do scíth a ligean.", "lesson": "a2-14-l3"},
   {"kind": "choose", "q": "He hurt his back.", "options": ["Ghortaigh sé a droim.", "Ghortaigh sé é droim.", "Ghortaigh sé a dhroim."], "answer": 2, "why": "His: séimhiú.", "lesson": "a2-14-l3"},

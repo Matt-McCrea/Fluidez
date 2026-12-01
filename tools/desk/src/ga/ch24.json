@@ -110,7 +110,7 @@
 {"q": "a broken window", "options": ["fuinneog bhriste", "fuinneog briste", "fuinneog bhristhe"], "answer": 0, "why": "Séimhiú after a feminine noun."},
 {"q": "What is written on the door?", "options": ["Cad atá scríobhta ar an doras?", "Cad atá scríobhaithe ar an doras?", "Cad atá scríofa ar an doras?"], "answer": 2, "why": "Scríobh becomes scríofa."},
 {"q": "The bus is gone.", "options": ["Tá an bus imithe.", "Tá an bus imeacht.", "Is imithe an bus."], "answer": 0, "why": "Imigh becomes imithe."},
-{"q": "The table is made of wood.", "options": ["Tá an bord déanta ó adhmad.", "Tá an bord déanta le hadhmad.", "Tá an bord déanta as adhmad."], "answer": 2, "why": "Made of is déanta as."},
+{"q": "The table is made of wood.", "options": ["Tá an bord déanta adhmad.", "Tá an bord déanta as hadhmad.", "Tá an bord déanta as adhmad."], "answer": 2, "why": "Made of is déanta as."},
 {"q": "You can't find the key. What do you say?", "options": ["Tá an eochair chaillte.", "Tá an eochair caillte.", "Tá an eochair caillithe."], "answer": 1, "why": "Caill becomes caillte, with no séimhiú after tá."},
 {"q": "The bag is full of letters.", "options": ["Tá an mála líonta as litreacha.", "Tá an mála lán ar litreacha.", "Tá an mála lán de litreacha."], "answer": 2, "why": "Full of is lán de."},
 {"q": "I'm ready to go out.", "options": ["Tá mé réidh le dul amach.", "Tá mé réidh ag dul amach.", "Tá mé réidh dul amach."], "answer": 0, "why": "Ready to is réidh le."},
@@ -231,7 +231,7 @@
 {"x": "Nuair a tháinig mé abhaile, bhí an leaba cóirithe aige.", "en": "When I came home, he had made the bed."},
 {"x": "Beidh an níochán déanta agam roimh an dinnéar.", "en": "I will have done the washing before dinner."}
 ]},
-{"t": "note", "html": "<b>Watch out.</b> <i>Tá mé déanta an obair</i> and <i>Tá déanta agam an obair</i> are wrong: <i>Tá an obair déanta agam</i>.<br><i>Rinne mé mo leaba</i> is wrong for I made my bed: <i>Chóirigh mé mo leaba</i>.<br><i>Tá mé imithe go Sasana</i> is wrong for I have been to England: <i>Bhí mé i Sasana</i>."}
+{"t": "note", "html": "<b>Watch out.</b> <i>Tá mé déanta an obair</i> and <i>Tá déanta agam an obair</i> are wrong: <i>Tá an obair déanta agam</i>.<br><i>Níl mé críochnaithe é</i> is wrong: <i>Níl sé críochnaithe agam</i>.<br><i>Tá mé imithe go Sasana</i> is wrong for I have been to England: <i>Bhí mé i Sasana</i>."}
 ],
 "rules": [
 "tá + thing + participle + ag: Tá an obair déanta agam.",
@@ -246,7 +246,7 @@
 {"q": "Have you washed the dishes?", "options": ["An bhfuil na soithí nite agat?", "An bhfuil tú nite na soithí?", "An bhfuil nite agat na soithí?"], "answer": 0, "why": "The thing comes after an bhfuil."},
 {"q": "I haven't finished it yet.", "options": ["Níl mé críochnaithe é fós.", "Níor críochnaithe mé é fós.", "Níl sé críochnaithe agam fós."], "answer": 2, "why": "It is the subject: níl sé."},
 {"q": "Nóra has come.", "options": ["Tá tagtha ag Nóra.", "Tá Nóra tagtha aici.", "Tá Nóra tagtha."], "answer": 2, "why": "No ag with tagtha."},
-{"q": "I made my bed.", "options": ["Chóirigh mé mo leaba.", "Rinne mé mo leaba.", "Tá mé cóirithe mo leaba."], "answer": 0, "why": "Make a bed is cóirigh."},
+{"q": "I made my bed.", "options": ["Chóirigh mé mo leaba.", "Chóirigh mo leaba mé.", "Tá mé cóirithe mo leaba."], "answer": 0, "why": "Make a bed is cóirigh: verb, mé, then the bed."},
 {"q": "Someone asks if you have ever been to Spain. You were there once. What do you say?", "options": ["Tá mé imithe go dtí an Spáinn.", "Bhí mé sa Spáinn uair amháin.", "Tá an Spáinn déanta agam."], "answer": 1, "why": "Been to a place is bhí."},
 {"q": "Tá an t-airgead caite ag Liam. What is true?", "options": ["Liam has lost the money", "Liam will spend the money", "Liam has spent the money"], "answer": 2, "why": "Caite is spent."},
 {"q": "Beidh an seomra glanta agam roimh a sé. Is the room clean now?", "options": ["yes, since six o'clock", "not yet, but before six", "not yet, but after six"], "answer": 1, "why": "Beidh sé glanta agam: I will have cleaned it."},
@@ -279,7 +279,7 @@
 {"en": "I haven't finished it yet.", "x": "Níl sé críochnaithe agam fós.", "alts": ["Níl sé críochnaithe agam go fóill.", "Níor chríochnaigh mé fós é.", "Níor chríochnaigh mé é fós.", "Níor chríochnaigh mé go fóill é."], "why": "Not yet: níl ... fós."},
 {"en": "We have sold the house.", "x": "Tá an teach díolta againn.", "alts": ["Dhíolamar an teach.", "Dhíol muid an teach."], "why": "Díol becomes díolta."},
 {"en": "Eoin has put out the rubbish.", "x": "Tá an bruscar curtha amach ag Eoin.", "alts": ["Chuir Eoin amach an bruscar.", "Chuir Eoin an bruscar amach."], "why": "Cuir becomes curtha."},
-{"en": "I made the bed this morning.", "x": "Chóirigh mé an leaba ar maidin.", "alts": ["Chóirigh mé an leaba maidin inniu."], "why": "Make a bed is cóirigh, and a time needs the plain past."},
+{"en": "I made the bed this morning.", "x": "Chóirigh mé an leaba ar maidin.", "alts": ["Chóirigh mé an leaba maidin inniu.", "Rinne mé an leaba ar maidin."], "why": "Make a bed is cóirigh, and a time needs the plain past."},
 {"en": "They have gone home.", "x": "Tá siad imithe abhaile.", "alts": ["Chuaigh siad abhaile."], "why": "No ag with imithe."},
 {"en": "Have you ever been to Cork?", "x": "An raibh tú riamh i gCorcaigh?", "alts": ["An raibh tú i gCorcaigh riamh?", "An raibh sibh riamh i gCorcaigh?", "An raibh sibh i gCorcaigh riamh?"], "why": "Been to a place: an raibh tú i."}
 ]},
@@ -373,7 +373,7 @@
 {"x": "Bruith na prátaí sa sáspan mór.", "en": "Boil the potatoes in the big saucepan."},
 {"x": "Bhí an bus tar éis imeacht nuair a shroich mé an stáisiún.", "en": "The bus had just left when I reached the station."}
 ]},
-{"t": "note", "html": "<b>Watch out.</b> <i>tar éis an obair déanamh</i> is wrong: <i>tar éis an obair a dhéanamh</i>.<br><i>tar éis a léamh an leabhar</i> is wrong: <i>tar éis an leabhar a léamh</i>.<br><i>Tar éis gur ith mé</i> doesn't mean after I ate. <i>Tar éis go</i> means although."}
+{"t": "note", "html": "<b>Watch out.</b> <i>tar éis an obair déanamh</i> is wrong: <i>tar éis an obair a dhéanamh</i>.<br><i>tar éis a léamh an leabhar</i> is wrong: <i>tar éis an leabhar a léamh</i>.<br><i>tar éis ag ithe</i> is wrong: <i>tar éis ithe</i>."}
 ],
 "rules": [
 "Just done: Tá mé tar éis ithe.",
@@ -387,7 +387,7 @@
 {"q": "I have just eaten.", "options": ["Tá mé tar éis ithe.", "Tá mé tar éis a ithe.", "Tá tar éis mé ithe."], "answer": 0, "why": "No object: tar éis + ithe."},
 {"q": "She has just read the letter.", "options": ["Tá sí tar éis a léamh an litir.", "Tá sí tar éis an litir a léamh.", "Tá sí tar éis an litir léamh."], "answer": 1, "why": "Object, a, then the verb."},
 {"q": "We have just done it.", "options": ["Táimid tar éis a dhéanamh é.", "Táimid tar éis déanamh é.", "Táimid tar éis é a dhéanamh."], "answer": 2, "why": "É comes before a dhéanamh."},
-{"q": "After doing the work, I went home.", "options": ["Tar éis gur rinne mé an obair, chuaigh mé abhaile.", "Tar éis an obair a dhéanamh, chuaigh mé abhaile.", "Tar éis a dhéanamh an obair, chuaigh mé abhaile."], "answer": 1, "why": "Tar éis + object + a + verb."},
+{"q": "After doing the work, I went home.", "options": ["Tar éis déanamh an obair, chuaigh mé abhaile.", "Tar éis an obair a dhéanamh, chuaigh mé abhaile.", "Tar éis a dhéanamh an obair, chuaigh mé abhaile."], "answer": 1, "why": "Tar éis + object + a + verb."},
 {"q": "A friend offers you dinner, but you had yours a moment ago. What do you say?", "options": ["Beidh mé ag ithe mo dhinnéar.", "Tá mé ag dul a ithe.", "Tá mé tar éis an dinnéar a ithe."], "answer": 2, "why": "A moment ago: tá mé tar éis."},
 {"q": "Cad a bhíonn agat don bhricfeasta? What do you answer?", "options": ["Bíonn tósta agam.", "Bíonn tósta orm.", "Bím tósta."], "answer": 0, "why": "I have: bíonn ... agam."},
 {"q": "You don't want any more food. What do you say?", "options": ["Is maith, tá mé líonta as.", "Níor mhaith, tá mé lán.", "Níl, tá mé tuilleadh."], "answer": 1, "why": "Níor mhaith answers ar mhaith leat."},
@@ -548,8 +548,8 @@
 {"x": "Fág ar an mbord é ar feadh uair an chloig.", "en": "Leave it on the table for an hour."}
 ],
 [
-{"x": "Tá sé níos fearr an dara lá, ach ní bhíonn aon chuid de fágtha sa chafé an dara lá.", "en": "It is better on the second day, but there is never any left in the café on the second day."},
-{"x": "Ith le huachtar é, agus tar go dtí an café má bhíonn tuilleadh uait.", "en": "Eat it with cream, and come to the café if you want more."}
+{"x": "Tá sé níos fearr an dara lá, ach ní bhíonn aon chuid de fágtha sa chaife an dara lá.", "en": "It is better on the second day, but there is never any left in the café on the second day."},
+{"x": "Ith le huachtar é, agus tar go dtí an caife má bhíonn tuilleadh uait.", "en": "Eat it with cream, and come to the café if you want more."}
 ]
 ],
 "gloss": [
@@ -578,7 +578,7 @@
 [
 {"x": "Dé Domhnaigh, a naoi a chlog ar maidin.", "en": "Sunday, nine o'clock in the morning."},
 {"x": "D'éirigh mé ag a cúig, mar níor chodail mé go maith.", "en": "I got up at five, because I didn't sleep well."},
-{"x": "Beidh Cáit anseo i gceann sé huaire an chloig.", "en": "Cáit will be here in six hours."},
+{"x": "Beidh Cáit anseo i gceann sé uair an chloig.", "en": "Cáit will be here in six hours."},
 {"x": "Tá an chistin glanta, tá na soithí nite agam faoi dhó, agus tá an bord leagtha ag Nina.", "en": "The kitchen is cleaned, I have washed the dishes twice, and Nina has laid the table."},
 {"x": "Tá na cuirtíní nua crochta.", "en": "The new curtains are hung."}
 ],
@@ -815,7 +815,7 @@
 "test": [
 {"kind": "choose", "q": "The shop is closed.", "options": ["Tá an siopa dhúnta.", "Tá an siopa dúnta.", "Tá an siopa dúnaithe."], "answer": 1, "why": "Dún becomes dúnta, with no séimhiú after tá.", "lesson": "a2-12-l1"},
 {"kind": "choose", "q": "a lost key", "options": ["eochair chaillte", "eochair caillte", "eochair chailltha"], "answer": 0, "why": "Séimhiú after a feminine noun.", "lesson": "a2-12-l1"},
-{"kind": "choose", "q": "The house is made of wood.", "options": ["Tá an teach déanta le hadhmad.", "Tá an teach déanta ó adhmad.", "Tá an teach déanta as adhmad."], "answer": 2, "why": "Made of is déanta as.", "lesson": "a2-12-l1"},
+{"kind": "choose", "q": "The house is made of wood.", "options": ["Tá an teach déanta as hadhmad.", "Tá an teach déanta adhmad.", "Tá an teach déanta as adhmad."], "answer": 2, "why": "Made of is déanta as.", "lesson": "a2-12-l1"},
 {"kind": "choose", "q": "He has read the book.", "options": ["Tá sé léite an leabhar.", "Tá an leabhar léite aige.", "Tá léite aige an leabhar."], "answer": 1, "why": "Tá, the thing, the participle, then ag.", "lesson": "a2-12-l2"},
 {"kind": "choose", "q": "Someone asks if Eoin is at home. He left a while ago. What do you say?", "options": ["Tá imithe ag Eoin.", "Tá Eoin imithe aige.", "Tá Eoin imithe."], "answer": 2, "why": "No ag with imithe.", "lesson": "a2-12-l2"},
 {"kind": "choose", "q": "I have just opened the window.", "options": ["Tá mé tar éis an fhuinneog a oscailt.", "Tá mé tar éis a oscailt an fhuinneog.", "Tá mé tar éis an fhuinneog oscailt."], "answer": 0, "why": "Object, a, then the verb.", "lesson": "a2-12-l3"},
@@ -832,7 +832,7 @@
 {"kind": "type", "en": "Has she cleaned the fridge?", "x": "An bhfuil an cuisneoir glanta aici?", "alts": ["Ar ghlan sí an cuisneoir?"], "why": "An bhfuil, the thing, the participle, aici.", "lesson": "a2-12-l2"},
 {"kind": "type", "en": "I have just prepared a salad.", "x": "Tá mé tar éis sailéad a ullmhú.", "alts": ["Táim tar éis sailéad a ullmhú.", "Tá mé díreach tar éis sailéad a ullmhú.", "Tá mé i ndiaidh sailéad a ullmhú.", "Tá mé tar éis sailéad a dhéanamh."], "why": "Object, a, then the verb.", "lesson": "a2-12-l3"},
 {"kind": "order", "en": "After laying the table, he called the children.", "x": "Tar éis an bord a leagan, ghlaoigh sé ar na páistí.", "why": "Tar éis + object + a + verb.", "lesson": "a2-12-l3"},
-{"kind": "fix", "bad": "Rinne mé mo leaba ar maidin.", "x": "Chóirigh mé mo leaba ar maidin.", "en": "I made my bed this morning.", "why": "Make a bed is cóirigh.", "lesson": "a2-12-l2"},
+{"kind": "fix", "bad": "Cóirigh mé mo leaba ar maidin.", "x": "Chóirigh mé mo leaba ar maidin.", "alts": ["Rinne mé mo leaba ar maidin."], "en": "I made my bed this morning.", "why": "The past of cóirigh: chóirigh mé.", "lesson": "a2-12-l2"},
 {"kind": "fix", "bad": "Tá sé tar éis an bruscar cur amach.", "x": "Tá sé tar éis an bruscar a chur amach.", "en": "He has just put out the rubbish.", "why": "Object, a + séimhiú, then the verb.", "lesson": "a2-12-l3"}
 ]
 }

@@ -109,7 +109,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "the man I was talking to", "options": ["an fear a bhí mé ag caint leis", "an fear a raibh mé ag caint leis", "an fear a raibh mé ag caint le"], "answer": 1, "why": "A raibh, and the preposition keeps its pronoun."},
      {"q": "people who have Irish", "options": ["daoine a bhfuil Gaeilge acu", "daoine atá Gaeilge acu", "daoine le Gaeilge acu"], "answer": 0, "why": "Who have: a bhfuil ... acu."},
-     {"q": "the woman I was waiting for", "options": ["an bhean a raibh mé ag fanacht leis", "an bhean a raibh mé ag fanacht uirthi", "an bhean a raibh mé ag fanacht léi"], "answer": 2, "why": "Fan le, and bean is feminine: léi."},
+     {"q": "the woman I was waiting for", "options": ["an bhean a raibh mé ag fanacht leis", "an bhean a raibh mé ag fanacht di", "an bhean a raibh mé ag fanacht léi"], "answer": 2, "why": "Fan le, and bean is feminine: léi."},
      {"q": "a person who can help us", "options": ["duine is féidir leis cabhrú linn", "duine ar féidir leis cabhrú linn", "duine gur féidir leis cabhrú linn"], "answer": 1, "why": "Who can: ar féidir leis."},
      {"q": "the job I applied for", "options": ["an post a chuir mé isteach air", "an post a chuir mé isteach ar", "an post ar chuir mé isteach air"], "answer": 2, "why": "Regular past: ar, with air at the end."},
      {"q": "the girl I gave the key to", "options": ["an cailín ar thug mé an eochair di", "an cailín a thug mé an eochair di", "an cailín ar thug mé an eochair léi"], "answer": 0, "why": "Tabhair do, with ar in the past."},
@@ -155,7 +155,7 @@
      {"en": "There are children here who are hungry.", "x": "Tá páistí anseo a bhfuil ocras orthu.", "alts": ["Tá páistí anseo ar a bhfuil ocras."], "why": "Hunger is on them: orthu."},
      {"en": "That's the dog I'm afraid of.", "x": "Sin an madra a bhfuil eagla orm roimhe.", "alts": ["Sin é an madra a bhfuil eagla orm roimhe.", "Sin an madra a bhfuil faitíos orm roimhe.", "Sin an gadhar a bhfuil eagla orm roimhe."], "why": "Eagla roimh: roimhe."},
      {"en": "I need a person who can swim.", "x": "Tá duine uaim ar féidir leis snámh.", "alts": ["Teastaíonn duine uaim ar féidir leis snámh.", "Tá duine ag teastáil uaim ar féidir leis snámh.", "Tá duine uaim ar féidir léi snámh.", "Teastaíonn duine uaim ar féidir léi snámh.", "Tá duine uaim atá in ann snámh.", "Teastaíonn duine uaim atá in ann snámh.", "Tá duine ag teastáil uaim atá in ann snámh.", "Tá duine uaim a bhfuil snámh aige.", "Tá duine uaim atá ábalta snámh."], "why": "Who can: ar féidir leis."},
-     {"en": "She's the only person I told the story to.", "x": "Is í an t-aon duine ar inis mé an scéal di.", "alts": ["Is í an t-aon duine ar inis mé an scéal dó.", "Is í an t-aon duine amháin ar inis mé an scéal di.", "Is í an t-aon duine dár inis mé an scéal."], "why": "Inis do, with ar in the past."}
+     {"en": "She's the only person I told the story to.", "x": "Is ise an t-aon duine ar inis mé an scéal di.", "alts": ["Is í an t-aon duine ar inis mé an scéal dó.", "Is í an t-aon duine amháin ar inis mé an scéal di.", "Is í an t-aon duine dár inis mé an scéal.", "Is í an t-aon duine ar inis mé an scéal di.", "Is ise an t-aon duine amháin ar inis mé an scéal di.", "Is ise an t-aon duine ar inis mé an scéal dó.", "Is ise an t-aon duine dár inis mé an scéal."], "why": "Inis do, with ar in the past."}
     ]}
    ]
   },
@@ -452,7 +452,7 @@
       {"label": "At least four sentences", "type": "minSentences", "n": 4},
       {"label": "An indirect clause: a bhfuil, a raibh, lena, ina, ar ...", "type": "regex", "pattern": "a bhfuil|a raibh|a mb|nach bhfuil|nach raibh|lena|lenar|ina |inar|dár|óna|a n-| ar (féidir|thug|chuir|inis|labhair)"},
       {"label": "What the person is like", "type": "regex", "pattern": "is (duine|bean|fear|cailín|buachaill)|tá (sé|sí)|bhí (sé|sí)"}
-     ], "model": "Tá comharsa agam a bhfuil a teach lán de leabhair. Is bean éirimiúil í, agus tá sí an-tuisceanach. Tá mac aici lenar imir mé peil ar scoil, agus beirt gharpháistí a bhfuil an-chion aici orthu. Uaireanta bíonn sí cantalach ar maidin, ach is í an duine a nglaoim uirthi nuair a bhíonn fadhb agam."}
+     ], "model": "Tá comharsa agam a bhfuil a teach lán de leabhair. Is bean éirimiúil í, agus tá sí an-tuisceanach. Tá mac aici lenar imir mé peil ar scoil, agus beirt gharpháistí a bhfuil an-chion aici orthu. Uaireanta bíonn sí cantalach ar maidin, ach is ise an duine a nglaoim uirthi nuair a bhíonn fadhb agam."}
     ]}
    ]
   }

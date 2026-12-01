@@ -81,7 +81,7 @@
      {"x": "Chuir mé glaoch ar Nóra, ach níor fhreagair sí.", "en": "I phoned Nóra, but she didn't answer."},
      {"x": "D'éirigh sé as an bpost anuraidh.", "en": "He resigned from the job last year."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Scríobh sí dom</i> is wrong for she wrote to me: <i>Scríobh sí chugam</i>.<br><i>Ghlaoigh mé Eoin</i> is wrong: <i>Ghlaoigh mé ar Eoin</i>.<br><i>D'íoc mé an ticéad</i> is wrong: <i>D'íoc mé as an ticéad</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Scríobh sí dom</i> is wrong for she wrote to me: <i>Scríobh sí chugam</i>.<br><i>Ghlaoigh mé Eoin</i> is wrong for I phoned Eoin: <i>Ghlaoigh mé ar Eoin</i>.<br><i>D'íoc mé don ticéad</i> is wrong: <i>D'íoc mé as an ticéad</i>."}
    ],
    "rules": [
     "chugam, chugat, chuige, chuici, chugainn, chugaibh, chucu",
@@ -95,12 +95,12 @@
      {"q": "She wrote to me.", "options": ["Scríobh sí chugam.", "Scríobh sí dom.", "Scríobh sí chuig mé."], "answer": 0, "why": "Write to: scríobh chuig, and chuig + me is chugam."},
      {"q": "I sent an e-mail to Máire.", "options": ["Sheol mé ríomhphost do Mháire.", "Sheol mé ríomhphost chuig Máire.", "Sheol mé ríomhphost chuig Mháire."], "answer": 1, "why": "Send to: seol chuig. Chuig doesn't change the noun."},
      {"q": "He gave me a stamp.", "options": ["Thug sé stampa chugam.", "Thug sé stampa liom.", "Thug sé stampa dom."], "answer": 2, "why": "Give to: tabhair do."},
-     {"q": "I paid for the stamps.", "options": ["D'íoc mé do na stampaí.", "D'íoc mé as na stampaí.", "D'íoc mé ar na stampaí."], "answer": 1, "why": "Pay for: íoc as."},
+     {"q": "I paid for the stamps.", "options": ["D'íoc mé do na stampaí.", "D'íoc mé as na stampaí.", "D'íoc mé leis na stampaí."], "answer": 1, "why": "Pay for: íoc as."},
      {"q": "I phoned Eoin.", "options": ["Ghlaoigh mé ar Eoin.", "Ghlaoigh mé Eoin.", "Ghlaoigh mé d'Eoin."], "answer": 0, "why": "Phone a person: glaoigh ar."},
      {"q": "She took a letter out of the envelope.", "options": ["Bhain sí litir as an clúdach.", "Bhain sí litir as chlúdach.", "Bhain sí litir as an gclúdach."], "answer": 2, "why": "As an puts urú on c."},
      {"q": "You're sick. Where do you have to go?", "options": ["Caithfidh mé dul go an dochtúir.", "Caithfidh mé dul chuig an dochtúir.", "Caithfidh mé dul chuig an ndochtúir."], "answer": 1, "why": "Chuig for a person. D doesn't change."},
      {"q": "I got a parcel from my mother.", "options": ["Fuair mé beart ó mo mháthair.", "Fuair mé beart as mo mháthair.", "Fuair mé beart chuig mo mháthair."], "answer": 0, "why": "Get from a person: faigh ó."},
-     {"q": "He resigned from the job.", "options": ["D'éirigh sé ón bpost.", "Thug sé suas an post.", "D'éirigh sé as an bpost."], "answer": 2, "why": "Give up or resign from: éirigh as."}
+     {"q": "He resigned from the job.", "options": ["D'éirigh sé ón bpost.", "D'éirigh sé an post.", "D'éirigh sé as an bpost."], "answer": 2, "why": "Give up or resign from: éirigh as."}
     ]},
     {"kind": "gap", "title": "With a person", "help": "Join the preposition and the person in brackets.", "items": [
      {"q": "Tháinig litir ___ inné. (chuig, me)", "x": "chugam", "en": "A letter came to me yesterday.", "why": "Chuig + me: chugam."},
@@ -350,7 +350,7 @@
      {"x": "Níl ceadúnas tiomána agam, mar sin faighim tacsaí go dtí an t-aerfort.", "en": "I don't have a driving licence, so I get a taxi to the airport."},
      {"x": "Bíonn moill ar an mótarbhealach gach maidin.", "en": "There is a delay on the motorway every morning."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>suim ar spórt</i> is wrong: <i>suim i spórt</i>.<br><i>trí an pháirc</i> is wrong: <i>tríd an bpáirc</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá suim agam ar spórt</i> is wrong: <i>Tá suim agam i spórt</i>.<br><i>trí an pháirc</i> is wrong: <i>tríd an bpáirc</i>."}
    ],
    "rules": [
     "ionam, ionat, ann, inti, ionainn, ionaibh, iontu",

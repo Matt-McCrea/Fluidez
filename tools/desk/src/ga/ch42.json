@@ -396,18 +396,18 @@
      {"x": "Tá aip agam, ach níl sí chomh maith leis an gcleachtadh.", "en": "I have an app, but it isn't as good as practice."},
      {"x": "Fuaimníonn sé gach focal go beacht.", "en": "He pronounces every word exactly."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>ag caint Gaeilge</i> is wrong: <i>ag labhairt Gaeilge</i> or <i>ag caint as Gaeilge</i>.<br><i>Is í Gaeilge teanga deacair</i> is wrong: <i>Is teanga dheacair í an Ghaeilge</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>ag labhairt an Ghaeilge</i> is wrong: <i>ag labhairt Gaeilge</i>, <i>ag labhairt na Gaeilge</i>.<br><i>Is í Gaeilge teanga deacair</i> is wrong: <i>Is teanga dheacair í an Ghaeilge</i>."}
    ],
    "rules": [
     "an Ghaeilge, an Fhraincis; but Tá Fraincis aige, as Gaeilge",
-    "Is teanga dheacair í an Ghaeilge. Is í an teanga is deacra.",
+    "Is teanga dheacair í an Ghaeilge. Is í an Ghaeilge an teanga is deacra.",
     "ag labhairt Gaeilge, ag caint as Gaeilge",
     "Cén taithí atá agat? An mbeifeá sásta bogadh?",
     "Ulster: fosta = freisin, doiligh = deacair, tig liom = is féidir liom"
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "They're speaking Irish.", "options": ["Tá siad ag caint Gaeilge.", "Tá siad ag labhairt Gaeilge.", "Tá siad ag labhairt an Ghaeilge."], "answer": 1, "why": "Ag labhairt Gaeilge, or ag caint as Gaeilge."},
+     {"q": "They're speaking Irish.", "options": ["Tá siad ag rá Gaeilge.", "Tá siad ag labhairt Gaeilge.", "Tá siad ag labhairt an Ghaeilge."], "answer": 1, "why": "Ag labhairt Gaeilge, or ag caint as Gaeilge."},
      {"q": "Irish is a difficult language.", "options": ["Is í an Ghaeilge teanga dheacair.", "Tá an Ghaeilge teanga dheacair.", "Is teanga dheacair í an Ghaeilge."], "answer": 2, "why": "What kind of thing it is comes right after is."},
      {"q": "difficult languages", "options": ["teangacha deacra", "teangacha deacair", "teangacha dheacra"], "answer": 0, "why": "The plural of deacair is deacra."},
      {"q": "He's studying Irish.", "options": ["Tá sé ag déanamh staidéir den Ghaeilge.", "Tá sé ag déanamh staidéir ar an nGaeilge.", "Tá sé ag déanamh staidéir an Ghaeilge."], "answer": 1, "why": "Staidéar ar, and the language has an."},
@@ -882,6 +882,6 @@
   {"kind": "type", "en": "Irish is harder than French.", "x": "Tá an Ghaeilge níos deacra ná an Fhraincis.", "alts": ["Is deacra an Ghaeilge ná an Fhraincis."], "why": "Both languages have an.", "lesson": "b1-14-l3"},
   {"kind": "order", "en": "I'd like to find out how much it costs.", "x": "Ba mhaith liom a fháil amach cé mhéad a chosnaíonn sé.", "why": "To find out: a fháil amach.", "lesson": "b1-14-l2"},
   {"kind": "fix", "bad": "Níl a fhios agam cá tá an léachtóir.", "x": "Níl a fhios agam cá bhfuil an léachtóir.", "alts": ["Níl a fhios agam cén áit a bhfuil an léachtóir."], "en": "I don't know where the lecturer is.", "why": "Cá takes bhfuil.", "lesson": "b1-14-l2"},
-  {"kind": "fix", "bad": "Bhí na mic léinn ag caint Gaeilge.", "x": "Bhí na mic léinn ag caint as Gaeilge.", "alts": ["Bhí na mic léinn ag labhairt Gaeilge.", "Bhí na mic léinn ag labhairt na Gaeilge.", "Bhí na mic léinn ag caint i nGaeilge."], "en": "The students were talking in Irish.", "why": "Ag caint as Gaeilge, or ag labhairt Gaeilge.", "lesson": "b1-14-l3"}
+  {"kind": "fix", "bad": "Bhí na mic léinn ag caint in Gaeilge.", "x": "Bhí na mic léinn ag caint as Gaeilge.", "alts": ["Bhí na mic léinn ag labhairt Gaeilge.", "Bhí na mic léinn ag labhairt na Gaeilge.", "Bhí na mic léinn ag caint i nGaeilge.", "Bhí na mic léinn ag caint Gaeilge."], "en": "The students were talking in Irish.", "why": "Ag caint as Gaeilge, or i nGaeilge with urú.", "lesson": "b1-14-l3"}
  ]
 }

@@ -113,7 +113,7 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "He went west.", "options": ["Chuaigh sé thiar.", "Chuaigh sé siar.", "Chuaigh sé aniar."], "answer": 1, "why": "Going west: siar."},
-     {"q": "She lives in the north.", "options": ["Tá sí ina cónaí ó thuaidh.", "Tá sí ina cónaí aduaidh.", "Tá sí ina cónaí thuaidh."], "answer": 2, "why": "Being in the north: thuaidh."},
+     {"q": "She lives in the north.", "options": ["Tá sí ina cónaí tuaisceart.", "Tá sí ina cónaí aduaidh.", "Tá sí ina cónaí thuaidh."], "answer": 2, "why": "Being in the north: thuaidh."},
      {"q": "They came from the south.", "options": ["Tháinig siad aneas.", "Tháinig siad theas.", "Tháinig siad ó dheas."], "answer": 0, "why": "Coming from the south: aneas."},
      {"q": "in the north of Ireland", "options": ["sa tuaisceart de Éirinn", "i dtuaisceart na hÉireann", "sa tuaisceart na hÉireann"], "answer": 1, "why": "Two nouns, and only the second has an article."},
      {"q": "north westwards", "options": ["ó thuaidh siar", "thiar thuaidh", "siar ó thuaidh"], "answer": 2, "why": "East or west comes first, and going is siar."},
@@ -185,7 +185,7 @@
     {"x": "réaltbhuíon (f, gen. réaltbhuíne)", "en": "constellation"},
     {"x": "mallmhuir (f, gen. mallmhara)", "en": "neap tide"},
     {"x": "suaill (f)", "en": "swell (sea)"},
-    {"x": "sáile", "en": "salt water"},
+    {"x": "sáile (m)", "en": "salt water"},
     {"x": "reophointe (m)", "en": "freezing point"},
     {"x": "brat sneachta", "en": "blanket of snow"},
     {"x": "fionnuar", "en": "cool"},
@@ -266,7 +266,7 @@
      {"q": "The weather is bad.", "options": ["Tá drochaimsir.", "Tá drochaimsir ann.", "Is drochaimsir í."], "answer": 1, "why": "There is bad weather: ann."},
      {"q": "ten degrees", "options": ["deich céimeanna", "deich chéim", "deich gcéim"], "answer": 2, "why": "Deich puts urú on a singular noun."},
      {"q": "Gaoth aduaidh. Which way is the wind going?", "options": ["to the south", "to the north", "to the east"], "answer": 0, "why": "It comes from the north, so it blows to the south."},
-     {"q": "It will rain in the evening.", "options": ["Beidh sé báisteach tráthnóna.", "Beidh báisteach tráthnóna.", "Beidh sé ag cur báistí tráthnóna."], "answer": 2, "why": "To rain: ag cur báistí."},
+     {"q": "It will rain in the evening.", "options": ["Beidh sé báisteach tráthnóna.", "Beidh báisteach é tráthnóna.", "Beidh sé ag cur báistí tráthnóna."], "answer": 2, "why": "To rain: ag cur báistí."},
      {"q": "A storm is forecast.", "options": ["Táthar ag tuar stoirm.", "Táthar ag tuar stoirme.", "Táthar ag tuar an stoirm."], "answer": 1, "why": "The genitive after ag tuar: stoirme."},
      {"q": "against the wind", "options": ["in aghaidh na gaoithe", "in aghaidh an gaoth", "in aghaidh na gaoth"], "answer": 0, "why": "In aghaidh + genitive."},
      {"q": "The sea has gone out as far as it goes. What do you say?", "options": ["Tá lán mara ann.", "Tá rabharta ann.", "Tá lag trá ann."], "answer": 2, "why": "Low tide: lag trá."},
@@ -399,7 +399,7 @@
      {"x": "Is mór an chúis imní é creimeadh an chósta.", "en": "The erosion of the coast is a great cause of worry."},
      {"x": "Caithfear bithéagsúlacht na mara a chosaint.", "en": "The biodiversity of the sea has to be protected."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá an cósta ag creimeadh</i> is wrong for is being eroded: <i>Tá an cósta á chreimeadh</i>.<br><i>de bharr an téamh domhanda</i> is wrong: <i>de bharr an téimh dhomhanda</i>.<br><i>a lán éin</i> is wrong: <i>a lán éan</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá an cósta á creimeadh</i> is wrong. Cósta is masculine: <i>Tá an cósta á chreimeadh</i>.<br><i>de bharr an téamh domhanda</i> is wrong: <i>de bharr an téimh dhomhanda</i>.<br><i>a lán éin</i> is wrong: <i>a lán éan</i>."}
    ],
    "rules": [
     "The kind in the singular: Neadaíonn an chánóg ar an oileán.",
@@ -410,7 +410,7 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "The coast is being eroded.", "options": ["Tá an cósta ag creimeadh.", "Tá an cósta á chreimeadh.", "Tá an cósta á creimeadh."], "answer": 1, "why": "Cósta is masculine, so á puts séimhiú on the verbal noun."},
+     {"q": "The coast is being eroded.", "options": ["Tá an cósta le chreimeadh.", "Tá an cósta á chreimeadh.", "Tá an cósta á creimeadh."], "answer": 1, "why": "Cósta is masculine, so á puts séimhiú on the verbal noun."},
      {"q": "The habitat is being destroyed.", "options": ["Tá an ghnáthóg á scriosadh.", "Tá an ghnáthóg ag scriosadh.", "Tá an ghnáthóg le scriosadh."], "answer": 0, "why": "Is being done: á + verbal noun."},
      {"q": "fishing for lobsters", "options": ["ag iascach gliomaigh", "ag iascach na gliomaigh", "ag iascach gliomach"], "answer": 2, "why": "The genitive plural: gliomach."},
      {"q": "because of global warming", "options": ["de bharr an téamh domhanda", "de bharr an téimh dhomhanda", "de bharr téamh an domhanda"], "answer": 1, "why": "De bharr + genitive, adjective too."},
@@ -424,7 +424,7 @@
      {"q": "Tá na gnáthóga ___ scriosadh.", "x": "á", "en": "The habitats are being destroyed.", "why": "Is being done: á + verbal noun."},
      {"q": "Bíonn scata ___ ar an trá gach maidin. (éan)", "x": "éan", "en": "There is a flock of birds on the beach every morning.", "why": "The genitive plural of éan is éan."},
      {"q": "Bhí an t-iascaire ag díol ___. (scadán, plural)", "x": "scadán", "en": "The fisherman was selling herrings.", "why": "The genitive plural: scadán."},
-     {"q": "Dúnadh an trá de ___ an truaillithe.", "x": "bharr", "alts": ["dheasca", "bhrí"], "en": "The beach was closed because of the pollution.", "why": "Because of: de bharr + genitive."},
+     {"q": "Dúnadh an trá de ___ an truaillithe.", "x": "bharr", "alts": ["dheasca"], "en": "The beach was closed because of the pollution.", "why": "Because of: de bharr + genitive."},
      {"q": "Truaillíodh an abhainn, agus dá ___ sin tá an t-iasc marbh.", "x": "bharr", "alts": ["bhrí", "dheasca"], "en": "The river was polluted, and as a result the fish are dead.", "why": "As a result: dá bharr sin."},
      {"q": "Má ___ sé ina ghála, fanfaidh an trálaer sa chuan. (bí)", "x": "bhíonn", "alts": ["tá"], "en": "If it's blowing a gale, the trawler will stay in the harbour.", "why": "No future after má: má bhíonn."},
      {"q": "Tá míol mór amuigh ansin, agus tá grianghraf ___ thógáil ag na turasóirí.", "x": "á", "en": "There's a whale out there, and a photograph is being taken by the tourists.", "why": "Is being done: á + verbal noun."},
@@ -500,7 +500,7 @@
      {"x": "Dúirt sé go bhféadfaí an coinníoll a chur ann arís le litir, agus go mbeadh páistí sa scoil arís.", "en": "He said that the condition could be put in again with a letter, and that there would be children in the school again.", "s": "Treasa"},
      {"x": "Agus cad a dúirt tusa?", "en": "And what did you say?", "s": "Nina"},
      {"x": "Dúirt mé go raibh mé tuirseach.", "en": "I said that I was tired.", "s": "Treasa"},
-     {"x": "Ar a haon a chlog ar maidin shuigh mé síos leis an bhfoirm, agus nuair a tháinig mé go dtí an líne sin, d'fhág mé amach í.", "en": "At one o'clock in the morning I sat down with the form, and when I came to that line, I left it out.", "s": "Treasa"},
+     {"x": "Ag a haon a chlog ar maidin shuigh mé síos leis an bhfoirm, agus nuair a tháinig mé go dtí an líne sin, d'fhág mé amach í.", "en": "At one o'clock in the morning I sat down with the form, and when I came to that line, I left it out.", "s": "Treasa"},
      {"x": "Ar iarr sé ort bréag a insint?", "en": "Did he ask you to tell a lie?", "s": "Nina"},
      {"x": "Níor iarr riamh. Níor iarr sé orm ach a bheith tapa.", "en": "He never did. He only asked me to be quick.", "s": "Treasa"},
      {"x": "Agus smaoinigh mé ar m'fhear céile.", "en": "And I thought of my husband.", "s": "Treasa"},
@@ -602,7 +602,7 @@
      {"x": "Ar muir", "en": "At sea"},
      {"x": "Idir Gaillimh agus Sligeach beidh suaill throm ann Dé Céadaoin, suas le sé mhéadar taobh thiar de na hoileáin.", "en": "Between Galway and Sligo there will be a heavy swell on Wednesday, up to six metres on the west of the islands."},
      {"x": "Moltar do bháid bheaga gan an cuan a fhágáil ó thráthnóna Dé Máirt go maidin Déardaoin.", "en": "Small boats are advised not to leave harbour from Tuesday evening until Thursday morning."},
-     {"x": "Beidh rabharta ann Dé Céadaoin, agus lán mara ar a sé ar maidin, nuair is láidre an ghaoth.", "en": "There will be a spring tide on Wednesday, and high tide at six in the morning, when the wind is strongest."},
+     {"x": "Beidh rabharta ann Dé Céadaoin, agus lán mara ag a sé ar maidin, nuair is láidre an ghaoth.", "en": "There will be a spring tide on Wednesday, and high tide at six in the morning, when the wind is strongest."},
      {"x": "Ní bheidh sé sábháilte siúl ar an gcé ar maidin Dé Céadaoin.", "en": "It will not be safe to walk on the pier on Wednesday morning."},
      {"x": "Beidh an fharraige ciúin arís faoi Dhomhnach, agus an ghaoth anoir arís.", "en": "The sea will be calm again by Sunday, and the wind from the east again."}
     ]
@@ -662,7 +662,7 @@
      {"x": "Níor chuir sé sin as dom ar chor ar bith.", "en": "That didn't bother me at all."}
     ],
     [
-     {"x": "Fágann an bád Cé an Rois ar a deich gach maidin, má bhíonn an fharraige ciúin.", "en": "The boat leaves Ros Pier at ten every morning, if the sea is calm."}
+     {"x": "Fágann an bád Cé an Rois ag a deich gach maidin, má bhíonn an fharraige ciúin.", "en": "The boat leaves Ros Pier at ten every morning, if the sea is calm."}
     ]
    ],
    "gloss": [
@@ -696,12 +696,12 @@
    "speakersNote": "a man reading the sea forecast, then Nina talking to a lighthouse volunteer",
    "paras": [
     [
-     {"x": "Seo agaibh réamhaisnéis na farraige ó Raidió an Chuain, ar a sé a chlog ar maidin.", "en": "Here is the sea forecast from Raidió an Chuain, at six o'clock in the morning.", "s": "Fear"},
+     {"x": "Seo agaibh réamhaisnéis na farraige ó Raidió an Chuain, ag a sé a chlog ar maidin.", "en": "Here is the sea forecast from Raidió an Chuain, at six o'clock in the morning.", "s": "Fear"},
      {"x": "Tá rabhadh i bhfeidhm do bháid bheaga ar fud chósta an iarthair.", "en": "A warning is in force for small boats all along the west coast.", "s": "Fear"},
      {"x": "Faoi láthair tá an ghaoth ag séideadh aneas, agus níl sí láidir.", "en": "At present the wind is blowing from the south, and it isn't strong.", "s": "Fear"},
      {"x": "I rith na maidine rachaidh sí thart aniar aneas, agus ardóidh sí.", "en": "During the morning it will go round to the south west, and it will rise.", "s": "Fear"},
      {"x": "Faoi thráthnóna beidh sé ina ghála aniar aduaidh.", "en": "By evening it will be blowing a gale from the north west.", "s": "Fear"},
-     {"x": "Beidh lán mara sa chuan ar a ceathair tráthnóna, díreach nuair is láidre an ghaoth.", "en": "It will be high tide in the harbour at four in the afternoon, just when the wind is strongest.", "s": "Fear"},
+     {"x": "Beidh lán mara sa chuan ag a ceathair tráthnóna, díreach nuair is láidre an ghaoth.", "en": "It will be high tide in the harbour at four in the afternoon, just when the wind is strongest.", "s": "Fear"},
      {"x": "Beidh an tsuaill suas le cúig mhéadar taobh thiar den oileán, ach faoi bhun dhá mhéadar taobh thoir de.", "en": "The swell will be up to five metres on the west of the island, but under two metres on the east of it.", "s": "Fear"},
      {"x": "Titfidh an ghaoth i lár na hoíche, agus maidin amárach ní bheidh ann ach gaoth éadrom aduaidh.", "en": "The wind will drop in the middle of the night, and tomorrow morning there will be only a light north wind.", "s": "Fear"}
     ],
@@ -759,7 +759,7 @@
     {"x": "Tháinig an bháisteach aduaidh i lár na hoíche.", "en": "The rain came from the north in the middle of the night."},
     {"x": "Tá an trá taobh thiar den teach solais.", "en": "The beach is behind the lighthouse."},
     {"x": "Beidh an teocht idir trí chéim agus ocht gcéim.", "en": "The temperature will be between three and eight degrees."},
-    {"x": "Bhí lán mara ann ar a seacht a chlog.", "en": "It was high tide at seven o'clock."},
+    {"x": "Bhí lán mara ann ag a seacht a chlog.", "en": "It was high tide at seven o'clock."},
     {"x": "Tá an cósta á chreimeadh de bharr an téimh dhomhanda.", "en": "The coast is being eroded because of global warming."},
     {"x": "Tháinig a mac anall as Meiriceá faoi dheireadh thiar.", "en": "Her son came over from America at long last."},
     {"x": "Bíonn na gainéid ag iascach i dtuaisceart an chuain.", "en": "The gannets fish in the north of the bay."}
@@ -809,7 +809,7 @@
     {"npc": "Suigh síos ansin. Táimid réidh.", "npcEn": "Sit down there. We're ready.", "intent": "Ask which way you're going.", "accept": ["Cén treo a rachaimid?", "Cá bhfuilimid ag dul?", "An siar nó ó dheas a rachaimid?"], "require": [{"label": "Ask which way", "type": "regex", "pattern": "(cén treo|cá |cén bealach|siar|soir|ó dheas|ó thuaidh)[^?]*\\?"}]},
     {"npc": "Siar ó dheas, go dtí an t-oileán.", "npcEn": "South westwards, to the island.", "intent": "Ask where the wind is coming from.", "accept": ["Cad as a bhfuil an ghaoth ag teacht?", "An bhfuil an ghaoth aniar?", "Cén ghaoth atá ann inniu?"], "require": [{"label": "Ask about the wind", "type": "regex", "pattern": "(gaoth|ghaoth|ngaoth)[^?]*\\?"}]},
     {"npc": "Aniar aneas, agus beidh sí inár n-aghaidh ar feadh tamaill.", "npcEn": "From the south west, and it will be against us for a while.", "intent": "Ask when the tide turns.", "accept": ["Cathain a chasfaidh an taoide?", "Cén t-am a chasann an taoide?", "Cathain a bheidh lag trá ann?"], "require": [{"label": "Ask when", "type": "regex", "pattern": "cathain|cén uair|cén t-am"}, {"label": "The tide", "type": "regex", "pattern": "taoide|lag trá|lán mara|trá"}]},
-    {"npc": "Ar a dó. Beidh lag trá ann ansin.", "npcEn": "At two. It will be low tide then.", "intent": "Ask what that big white bird over there is.", "accept": ["Cén t-éan é sin thall, an ceann mór bán?", "Cad é an t-éan mór bán sin thall?", "Cén cineál éin é an t-éan mór bán sin?"], "require": [{"label": "The bird", "type": "regex", "pattern": "éan|éin"}, {"label": "Big and white, or over there", "type": "regex", "pattern": "bán|thall|ansin"}]},
+    {"npc": "Ag a dó. Beidh lag trá ann ansin.", "npcEn": "At two. It will be low tide then.", "intent": "Ask what that big white bird over there is.", "accept": ["Cén t-éan é sin thall, an ceann mór bán?", "Cad é an t-éan mór bán sin thall?", "Cén cineál éin é an t-éan mór bán sin?"], "require": [{"label": "The bird", "type": "regex", "pattern": "éan|éin"}, {"label": "Big and white, or over there", "type": "regex", "pattern": "bán|thall|ansin"}]},
     {"npc": "Gainéad. Fan ort, agus feicfidh tú ag tumadh é.", "npcEn": "A gannet. Wait, and you'll see it diving.", "intent": "Say you've never seen one before, and ask where they nest.", "accept": ["Ní fhaca mé gainéad riamh roimhe seo. Cá neadaíonn siad?", "Ní fhaca mé ceann riamh. Cá mbíonn siad ag neadú?"], "require": [{"label": "Never seen one", "type": "regex", "pattern": "ní fhaca|níl gainéad feicthe|den chéad uair"}, {"label": "Ask where they nest", "type": "regex", "pattern": "(cá |cén áit)[^?]*nead"}]},
     {"npc": "Ar na haillte, taobh thiar den oileán.", "npcEn": "On the cliffs, on the west of the island.", "intent": "Say you don't like that cloud in the west, and ask if it's safe.", "accept": ["Ní maith liom an scamall sin thiar. An bhfuil sé sábháilte?", "Tá scamall dubh thiar agus ní maith liom é. An bhfuilimid sábháilte?"], "require": [{"label": "The cloud in the west", "type": "regex", "pattern": "scamall|spéir"}, {"label": "Ask if it's safe", "type": "regex", "pattern": "(sábháilte|baol|contúirt|dainséar)[^?]*\\?"}]},
     {"npc": "Tá go fóill. Rachaimid abhaile roimh an mbáisteach.", "npcEn": "It is for now. We'll go home before the rain.", "intent": "Say you're glad, and ask what time you'll be back.", "accept": ["Tá áthas orm. Cén t-am a bheimid ar ais?", "Is maith sin. Cathain a bheimid ar ais?", "Go maith. Cén t-am a shroichfimid an ché?"], "require": [{"label": "Say you're glad", "type": "regex", "pattern": "áthas|maith|sásta|faoiseamh"}, {"label": "Ask what time", "type": "regex", "pattern": "(cén t-am|cathain|cén uair)[^?]*\\?"}]}
@@ -870,7 +870,7 @@
  "test": [
   {"kind": "choose", "q": "They are going south.", "options": ["Tá siad ag dul theas.", "Tá siad ag dul ó dheas.", "Tá siad ag dul aneas."], "answer": 1, "why": "Going south: ó dheas.", "lesson": "b2-16-l1"},
   {"kind": "choose", "q": "in the east of the country", "options": ["in oirthear na tíre", "san oirthear na tíre", "in oirthir na tíre"], "answer": 0, "why": "In the east of: in oirthear + genitive.", "lesson": "b2-16-l1"},
-  {"kind": "choose", "q": "You are in the house. Your friend is at the top of the stairs. What do you say to call him?", "options": ["Tar suas!", "Tar thuas!", "Tar anuas!"], "answer": 2, "why": "Down from above: anuas.", "lesson": "b2-16-l1"},
+  {"kind": "choose", "q": "You are at the bottom of the stairs and your friend is at the top. What do you say to call him down to you?", "options": ["Tar suas!", "Tar thuas!", "Tar anuas!"], "answer": 2, "why": "Down from above: anuas.", "lesson": "b2-16-l1"},
   {"kind": "choose", "q": "a north west wind", "options": ["gaoth thiar thuaidh", "gaoth aniar aduaidh", "gaoth siar ó thuaidh"], "answer": 1, "why": "A wind is named by where it comes from.", "lesson": "b2-16-l2"},
   {"kind": "choose", "q": "There will be snow.", "options": ["Beidh sneachta ann.", "Beidh sé sneachta.", "Beidh sneachta."], "answer": 0, "why": "There will be: beidh ... ann.", "lesson": "b2-16-l2"},
   {"kind": "choose", "q": "seven degrees", "options": ["seacht céimeanna", "seacht chéim", "seacht gcéim"], "answer": 2, "why": "Seacht puts urú on a singular noun.", "lesson": "b2-16-l2"},

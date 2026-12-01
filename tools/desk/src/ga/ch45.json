@@ -95,7 +95,7 @@
      {"x": "An tusa a chuir críoch leis an gcáca? Is mé.", "en": "Was it you who finished the cake? It was."},
      {"x": "Baineann an sraithscéal le coir, agus is í an mháthair an banlaoch.", "en": "The serial is about a crime, and the mother is the heroine."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Is Seán a rinne é</i> is wrong: <i>Is é Seán a rinne é</i>.<br><i>An tusa a bhí ann? Bhí.</i> is wrong: <i>Is mé.</i><br><i>Is é Seán a rinne sé é</i> is wrong. <i>Seán</i> has already been said: <i>a rinne é</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bhí sé Seán a rinne é</i> is wrong: <i>Is é Seán a rinne é</i>.<br><i>An tusa a bhí ann? Bhí.</i> is wrong: <i>Is mé.</i><br><i>Is é Seán a rinne sé é</i> is wrong. <i>Seán</i> has already been said: <i>a rinne é</i>."}
    ],
    "rules": [
     "Is é Seán a rinne é. Is í Máire a dúirt é. Is iad na páistí a bhí ann.",
@@ -106,10 +106,10 @@
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "It was Seán who did it.", "options": ["Is Seán a rinne é.", "Is é Seán a rinne é.", "Is é Seán a rinne sé é."], "answer": 1, "why": "Is é before a name, and no sé after the verb."},
+     {"q": "It was Seán who did it.", "options": ["Bhí sé Seán a rinne é.", "Is é Seán a rinne é.", "Is é Seán a rinne sé é."], "answer": 1, "why": "Is é before a name, and no sé after the verb."},
      {"q": "An tusa a chuir an teachtaireacht? You did. What do you answer?", "options": ["Chuir.", "Is ea.", "Is mé."], "answer": 2, "why": "The answer to an tusa is is mé."},
-     {"q": "It wasn't Máire who said it.", "options": ["Ní hí Máire a dúirt é.", "Ní Máire a dúirt é.", "Níor Máire a dúirt é."], "answer": 0, "why": "Is í becomes ní hí."},
-     {"q": "Was it the children who broke it?", "options": ["An na páistí a bhris é?", "An iad na páistí a bhris é?", "Ar iad na páistí a bhris é?"], "answer": 1, "why": "Is iad becomes an iad."},
+     {"q": "It wasn't Máire who said it.", "options": ["Ní hí Máire a dúirt é.", "Ní hé Máire a dúirt é.", "Níor Máire a dúirt é."], "answer": 0, "why": "Is í becomes ní hí."},
+     {"q": "Was it the children who broke it?", "options": ["An é na páistí a bhris é?", "An iad na páistí a bhris é?", "Ar iad na páistí a bhris é?"], "answer": 1, "why": "Is iad becomes an iad."},
      {"q": "An leabhar a cheannaigh tú? You did. What do you answer?", "options": ["Cheannaigh.", "Is é.", "Is ea."], "answer": 2, "why": "Leabhar has no an, so the answer is is ea."},
      {"q": "It was we who wrote it.", "options": ["Is sinne a scríobh é.", "Is sinne a scríobhamar é.", "Is sinne a scríobh muid é."], "answer": 0, "why": "No ending and no pronoun on the verb after a."},
      {"q": "He said that it was Nina who found it.", "options": ["Dúirt sé gur í Nina a fuair é.", "Dúirt sé go í Nina a fuair é.", "Dúirt sé gurb í Nina a fuair é."], "answer": 2, "why": "That it is, before é, í, iad: gurb."},
@@ -226,10 +226,10 @@
     {"t": "p", "html": "Here the answer is always <i>Is ea</i> or <i>Ní hea</i>."},
     {"t": "table", "head": ["Negative", "Question", "Answer"], "rows": [
      ["Ní do Sheán a thug mé é.", "An do Sheán a thug tú é?", "Is ea."],
-     ["Ní hanseo a bhí sé.", "Nach anseo a bhí sé?", "Ní hea, ansin."],
+     ["Ní anseo a bhí sé.", "Nach anseo a bhí sé?", "Ní hea, ansin."],
      ["Ní ar an mbus a chaill sí é.", "An ar an mbus a chaill sí é?", "Ní hea, ar an traein."]
     ], "targetCols": [0, 1, 2]},
-    {"t": "p", "html": "Reported: <i>Dúirt sí gur do Sheán a thug sí é, gur ar an mbus a chaill sí é, gur inné a tháinig sí</i>. With <i>anseo</i>, <i>gurb</i>: <i>gurb anseo a fuair sí é</i>. <i>Gur anseo</i> is heard too."},
+    {"t": "p", "html": "Reported: <i>Dúirt sí gur do Sheán a thug sí é, gur ar an mbus a chaill sí é, gur inné a tháinig sí</i>. <i>Gur</i> stays before a vowel, <i>gur anseo a fuair sí é</i>, and <i>ní</i> puts no h there: <i>ní anseo, ní inné</i>."},
     {"t": "h", "text": "The place where, and it is here that"},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["an áit a bhfuair mé é", "the place where I found it"],
@@ -257,7 +257,7 @@
     "Is anseo a fuair mé é. Is inné a tháinig sí. Is do Sheán a thug mé é.",
     "Always the direct clause: Is i nGaillimh a rugadh mé.",
     "Answer: Is ea. Ní hea, inniu.",
-    "gurb anseo, gur do Sheán, gur inné; ní hanseo, ní do Sheán",
+    "gur anseo, gur do Sheán, gur inné; ní anseo, ní do Sheán",
     "Is minic a, is annamh a, is beag nár"
    ],
    "sets": [
@@ -281,7 +281,7 @@
      {"q": "Is ___ atá mé ag caint. (with you, emphatic)", "x": "leatsa", "en": "It's you I'm talking to.", "why": "Le + tusa: leatsa."},
      {"q": "Is minic a ___ sí an t-amhrán sin fadó. (can)", "x": "chanadh", "en": "She often used to sing that song long ago.", "why": "Used to: chanadh."},
      {"q": "Is beag ___ chrom sé síos chun é a phógadh.", "x": "nár", "en": "He almost bent down to kiss him.", "why": "Almost, in the past: is beag nár."},
-     {"q": "Dúirt sí ___ anseo a bhí an taisce.", "x": "gurb", "alts": ["gur"], "en": "She said that it was here that the treasure was.", "why": "That it is, before anseo: gurb."}
+     {"q": "Dúirt sí ___ anseo a bhí an taisce.", "x": "gur", "alts": ["gurb"], "en": "She said that it was here that the treasure was.", "why": "That it is, before a place: gur."}
     ]},
     {"kind": "match", "title": "Match the pairs", "items": [
      {"x": "toil", "en": "will"},
@@ -296,7 +296,7 @@
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "It was by train that he came.", "x": "Is leis an traein a tháinig sé.", "why": "Leis an traein first, then a and the verb."},
      {"en": "It was slowly that she spoke.", "x": "Is go mall a labhair sí.", "why": "Go mall first, then a and the verb."},
-     {"en": "It wasn't here that the clue was found.", "x": "Ní hanseo a fuarthas an leid.", "why": "Ní hanseo, then a and the verb."},
+     {"en": "It wasn't here that the clue was found.", "x": "Ní anseo a fuarthas an leid.", "alts": ["Ní hanseo a fuarthas an leid."], "why": "Ní anseo, with no h, then a and the verb."},
      {"en": "It was from her mother that she got the song.", "x": "Is óna máthair a fuair sí an t-amhrán.", "why": "From her: óna."},
      {"en": "I was often there when I was young.", "x": "Is minic a bhínn ann nuair a bhí mé óg.", "why": "Is minic a + used to."},
      {"en": "The house is Nóra's.", "x": "Is le Nóra an teach.", "why": "To belong to: is le."}
@@ -399,7 +399,7 @@
      {"x": "Is greannán rómánsach é, agus tá an príomhcharachtar mealltach.", "en": "It's a romantic comic, and the main character is enticing."},
      {"x": "Samhlaigh saol gan leabhair, agus smaoinigh ar na páistí.", "en": "Imagine a life without books, and think of the children."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Is é mo leabhar is fearr</i> is wrong for it's my favourite book: <i>Is é an leabhar is fearr liom é</i>.<br><i>Tá mé ag aontú le tú</i> is wrong: <i>Aontaím leat</i>.<br><i>Ní hé sin an cás</i> is wrong for that isn't the case: <i>Ní hamhlaidh atá</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Is é mo leabhar is fearr</i> is wrong for it's my favourite book: <i>Is é an leabhar is fearr liom é</i>.<br><i>Tá mé ag aontú le tú</i> is wrong: <i>Aontaím leat</i>."}
    ],
    "rules": [
     "The fact is: Is amhlaidh a bhí tuirse uirthi.",
@@ -411,9 +411,9 @@
    "sets": [
     {"kind": "choose", "title": "Read and choose", "items": [
      {"q": "The ending is what I like best.", "options": ["Is í an chríoch is fearr liom.", "Is é mo chríoch is fearr.", "Tá an chríoch is fearr liom."], "answer": 0, "why": "What I like best: is fearr liom."},
-     {"q": "That isn't the case.", "options": ["Ní hé sin an cás.", "Ní hamhlaidh atá.", "Níl sin an cás."], "answer": 1, "why": "Set phrase: ní hamhlaidh atá."},
+     {"q": "That isn't the case.", "options": ["Níl sé an cás.", "Ní hamhlaidh atá.", "Níl sin an cás."], "answer": 1, "why": "Set phrase: ní hamhlaidh atá."},
      {"q": "I agree with you.", "options": ["Tá mé ag aontú le tú.", "Aontaím tú.", "Aontaím leat."], "answer": 2, "why": "To agree with: aontú le, and le + you is leat."},
-     {"q": "It's worth reading.", "options": ["Is fiú ag léamh é.", "Is fiú é a léamh.", "Tá sé fiú a léamh."], "answer": 1, "why": "Is fiú é, then a + verbal noun."},
+     {"q": "It's worth reading.", "options": ["Is fiú ag léamh é.", "Is fiú é a léamh.", "Is fiú léigh é."], "answer": 1, "why": "Is fiú é, then a + verbal noun."},
      {"q": "The story is set in Cork.", "options": ["Tá an scéal suite i gCorcaigh.", "Is é an scéal suite i gCorcaigh.", "Tá an scéal ina shuí i gCorcaigh."], "answer": 0, "why": "Set in: suite i, with tá."},
      {"q": "What is the book about?", "x": "Baineann an leabhar le dúnmharú ar oileán.", "options": ["a wedding", "a robbery", "a murder"], "answer": 2, "why": "Dúnmharú: murder."},
      {"q": "What will the reviewer not do?", "x": "Ní sceithfidh mé an chríoch.", "options": ["tell you the ending", "read the ending again", "say if she liked the ending"], "answer": 0, "why": "Sceith: give away."},
@@ -442,7 +442,7 @@
      {"en": "It was then that I saw the light.", "x": "Is ansin a chonaic mé an solas.", "alts": ["Ansin a chonaic mé an solas."], "why": "It was then: is ansin a."}
     ]},
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Is Seán a rinne é.", "x": "Is é Seán a rinne é.", "alts": ["Seán a rinne é.", "Ba é Seán a rinne é."], "en": "It was Seán who did it.", "why": "Is é before a name."},
+     {"bad": "Bhí sé Seán a rinne é.", "x": "Is é Seán a rinne é.", "alts": ["Seán a rinne é.", "Ba é Seán a rinne é.", "Is Seán a rinne é."], "en": "It was Seán who did it.", "why": "Putting a person first: is é, with a name."},
      {"bad": "An tusa a bhí ann? Bhí.", "x": "An tusa a bhí ann? Is mé.", "alts": ["An tusa a bhí ann? Is mise."], "en": "Was it you who were there? Yes.", "why": "The answer to an tusa is is mé."},
      {"bad": "Is i Luimneach ar rugadh mé.", "x": "Is i Luimneach a rugadh mé.", "alts": ["I Luimneach a rugadh mé."], "en": "It was in Limerick that I was born.", "why": "The direct clause: a."},
      {"bad": "Sin an áit a fuair mé an leid.", "x": "Sin an áit a bhfuair mé an leid.", "en": "That's the place where I found the clue.", "why": "The place where takes the indirect clause."},
@@ -825,9 +825,9 @@
   }
  ],
  "test": [
-  {"kind": "choose", "q": "It was Róisín who sang.", "options": ["Is Róisín a chan.", "Is í Róisín a chan sí.", "Is í Róisín a chan."], "answer": 2, "why": "Is í before a woman's name, and no sí after the verb.", "lesson": "b1-17-l1"},
+  {"kind": "choose", "q": "It was Róisín who sang.", "options": ["Is é Róisín a chan.", "Is í Róisín a chan sí.", "Is í Róisín a chan."], "answer": 2, "why": "Is í before a woman's name, and no sí after the verb.", "lesson": "b1-17-l1"},
   {"kind": "choose", "q": "An é Colm a thóg an bád? Yes. What do you answer?", "options": ["Is é.", "Thóg.", "Is ea."], "answer": 0, "why": "The answer repeats é.", "lesson": "b1-17-l1"},
-  {"kind": "choose", "q": "It wasn't the editors who were wrong.", "options": ["Ní na heagarthóirí a bhí mícheart.", "Ní hiad na heagarthóirí a bhí mícheart.", "Ní hé na heagarthóirí a bhí mícheart."], "answer": 1, "why": "Plural: ní hiad.", "lesson": "b1-17-l1"},
+  {"kind": "choose", "q": "It wasn't the editors who were wrong.", "options": ["Níl na heagarthóirí a bhí mícheart.", "Ní hiad na heagarthóirí a bhí mícheart.", "Ní hé na heagarthóirí a bhí mícheart."], "answer": 1, "why": "Plural: ní hiad.", "lesson": "b1-17-l1"},
   {"kind": "choose", "q": "It's from Cork that the train comes.", "options": ["Is as Corcaigh ar tháinig an traein.", "Is as Corcaigh a dtagann an traein.", "Is as Corcaigh a thagann an traein."], "answer": 2, "why": "The direct clause: a thagann.", "lesson": "b1-17-l2"},
   {"kind": "choose", "q": "An ag an deireadh seachtaine a thagann siad? No. What do you answer?", "options": ["Ní hea, gach Luan.", "Ní hiad, gach Luan.", "Ní thagann, gach Luan."], "answer": 0, "why": "A time comes first, so the answer is ní hea.", "lesson": "b1-17-l2"},
   {"kind": "choose", "q": "What happened to the cup?", "x": "Is beag nár bhris mé an cupán.", "options": ["I broke it", "I nearly broke it", "I broke a little of it"], "answer": 1, "why": "Is beag nár: almost.", "lesson": "b1-17-l2"},

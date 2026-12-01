@@ -50,15 +50,15 @@
      ["An colúnaí é? Deir sí gurb ea.", "Is he a columnist? She says he is."]
     ], "targetCols": [0]},
     {"t": "p", "html": "A definite noun (a name, or a noun with <i>an</i> or <i>mo</i>) never takes <i>is ea</i>: <i>Is í Treasa an rúnaí</i> (Treasa is the secretary)."},
-    {"t": "h", "text": "is é, is í, is iad ... ná: the main point"},
-    {"t": "p", "html": "<b>Is é / is í / is iad</b> + noun with <i>an</i> or <i>na</i> + <b>ná</b> + your point. Use <i>é</i> before a masculine noun, <i>í</i> before a feminine noun and <i>iad</i> before a plural. After <i>ná</i> comes a noun, a verbal noun phrase, or a clause with <i>go</i> or <i>nach</i>."},
+    {"t": "h", "text": "is é, is iad ... ná: the main point"},
+    {"t": "p", "html": "<b>Is é / is iad</b> + noun with <i>an</i> or <i>na</i> + <b>ná</b> + your point. Use <i>é</i> before any singular noun, masculine or feminine, because <i>é</i> points forward to your point: <i>is é an fhadhb ná</i>. You will hear <i>í</i> with a feminine noun too. Use <i>iad</i> before a plural. When the noun itself is being named, <i>í</i> stays: <i>Is í an fhírinne an rud is tábhachtaí</i>. After <i>ná</i> comes a noun, a verbal noun phrase, a question, or a clause with <i>go</i> or <i>nach</i>."},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["Is é an rud is tábhachtaí ná an fhírinne.", "The most important thing is the truth."],
      ["Is é an plean atá acu ná an ché a leathnú.", "Their plan is to widen the pier."],
-     ["Is í an fhadhb atá ann ná nach bhfuil aon airgead againn.", "The problem is that we have no money."],
+     ["Is é an fhadhb atá ann ná nach bhfuil aon airgead againn.", "The problem is that we have no money."],
      ["Is iad na ceisteanna is mó ná postanna agus tithíocht.", "The biggest questions are jobs and housing."],
      ["Ba é an rud ab fhearr ná an ceol.", "The best thing was the music."],
-     ["Ba í an fhadhb ná go raibh an cheannlíne mícheart.", "The problem was that the headline was wrong."]
+     ["Ba é an fhadhb ná go raibh an cheannlíne mícheart.", "The problem was that the headline was wrong."]
     ], "targetCols": [0]},
     {"t": "p", "html": "Without <i>ná</i> it's right too: <i>Is é an rud is fearr dúinn fanacht</i> (the best thing for us is to wait); <i>Is é fírinne an scéil go bhfuil sé déanach</i> (the fact is that he's late)."},
     {"t": "h", "text": "is éard: what"},
@@ -94,15 +94,15 @@
      {"x": "Léirmheastóir ab ea mé ar feadh tamaill, ach comhfhreagraí is ea mé anois.", "en": "I was a reviewer for a while, but I'm a correspondent now."},
      {"x": "Is é an rud is measa faoin bhfoilseachán seo ná an eagarthóireacht.", "en": "The worst thing about this publication is the editing."},
      {"x": "Is éard atá sa tréimhseachán ná gné-ailt agus filíocht.", "en": "What the periodical contains is feature articles and poetry."},
-     {"x": "Ba í an cheist a chuir an preas air ná cé a d'íoc as na paimfléid.", "en": "The question the press asked him was who paid for the pamphlets."},
+     {"x": "Ba é an cheist a chuir an preas air ná cé a d'íoc as na paimfléid.", "en": "The question the press asked him was who paid for the pamphlets."},
      {"x": "Tá scaipeadh an pháipéir ag titim, agus sin é an fáth ar ardaíodh an síntiús.", "en": "The circulation of the paper is falling, and that's why the subscription was raised."},
      {"x": "Cuireadh an t-eagarfhocal i gcló ar an gcéad leathanach.", "en": "The editorial was printed on the first page."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Is é an fhadhb ná</i> is wrong: fadhb is feminine, so <i>Is í an fhadhb ná</i>.<br><i>Sin cad a dúirt mé</i> is wrong. Cad only asks: <i>Sin a dúirt mé</i>.<br><i>Is é ceann de na nuachtáin is sine</i> is wrong: <i>Tá sé ar cheann de na nuachtáin is sine</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá an fhadhb ná</i> is wrong: <i>Is é an fhadhb ná</i>.<br><i>Sin cad a dúirt mé</i> is wrong. Cad only asks: <i>Sin a dúirt mé</i>.<br><i>Is é ceann de na nuachtáin is sine</i> is wrong: <i>Tá sé ar cheann de na nuachtáin is sine</i>."}
    ],
    "rules": [
     "Kind of thing, no an: Iriseoir is ea í. Iriseoir ab ea í.",
-    "Main point: Is é / Is í / Is iad an ... ná ...; the pronoun goes with the noun after it",
+    "Main point: Is é an ... ná ..., with é for a feminine noun too; Is iad na ... ná ...",
     "What he said was: Is éard a dúirt sé ná go ...",
     "Definition: Is éard is X ann ná ...; Is ionann X agus Y.",
     "Sin a dúirt mé. Sin é an fáth a ndeachaigh sí."
@@ -111,7 +111,7 @@
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "She is a journalist.", "options": ["Iriseoir is ea í.", "Iriseoir is ea sí.", "Iriseoir atá sí."], "answer": 0, "why": "After is ea: í, not sí."},
      {"q": "Treasa is the secretary.", "options": ["Treasa is ea an rúnaí.", "Is í Treasa an rúnaí.", "Tá Treasa an rúnaí."], "answer": 1, "why": "A name is definite: is í."},
-     {"q": "The problem is that the headline is wrong.", "options": ["Is é an fhadhb ná go bhfuil an cheannlíne mícheart.", "Tá an fhadhb ná go bhfuil an cheannlíne mícheart.", "Is í an fhadhb ná go bhfuil an cheannlíne mícheart."], "answer": 2, "why": "Fadhb is feminine: is í."},
+     {"q": "The problem is that the headline is wrong.", "options": ["Is iad an fhadhb ná go bhfuil an cheannlíne mícheart.", "Tá an fhadhb ná go bhfuil an cheannlíne mícheart.", "Is é an fhadhb ná go bhfuil an cheannlíne mícheart."], "answer": 2, "why": "Is é points forward, before a feminine noun too."},
      {"q": "What he said was that there was a delay.", "options": ["Cad a dúirt sé ná go raibh moill ann.", "Is éard a dúirt sé ná go raibh moill ann.", "Is éard dúirt sé go raibh ná moill ann."], "answer": 1, "why": "Is éard, then a and the verb."},
      {"q": "An colúnaí í? She isn't. What do you say?", "options": ["Ní hí.", "Níl.", "Ní hea."], "answer": 2, "why": "An + a noun without an is answered with is ea or ní hea."},
      {"q": "An é an t-airgead an fhadhb? It is. What do you say?", "options": ["Is é.", "Is ea.", "Tá."], "answer": 0, "why": "An é is answered with is é or ní hé."},
@@ -120,21 +120,21 @@
      {"q": "It is one of the best magazines.", "options": ["Is í ceann de na hirisí is fearr.", "Tá sí ceann as na hirisí is fearr.", "Tá sí ar cheann de na hirisí is fearr."], "answer": 2, "why": "One of the: ar cheann de na."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Is ___ an rud is tábhachtaí ná an fhírinne.", "x": "é", "en": "The most important thing is the truth.", "why": "Rud is masculine."},
-     {"q": "Is ___ an cheist is mó ná tithíocht.", "x": "í", "en": "The biggest question is housing.", "why": "Ceist is feminine."},
+     {"q": "Is ___ an rud is tábhachtaí ná an fhírinne.", "x": "é", "en": "The most important thing is the truth.", "why": "Is é points forward to the truth."},
+     {"q": "Is ___ an cheist is mó ná tithíocht.", "x": "é", "alts": ["í"], "en": "The biggest question is housing.", "why": "Is é points forward, before a feminine noun too."},
      {"q": "Is ___ na ceannlínte a léann daoine ar dtús.", "x": "iad", "en": "It's the headlines that people read first.", "why": "Ceannlínte is plural."},
      {"q": "Colúnaí is ___ í.", "x": "ea", "en": "She's a columnist.", "why": "Noun without an + is ea."},
      {"q": "Foilsitheoir ___ ea a mháthair.", "x": "ab", "en": "His mother was a publisher.", "why": "The past of is ea is ab ea."},
      {"q": "Is ___ a dúirt an t-eagarthóir ná go mbeadh eagrán nua ann.", "x": "éard", "alts": ["é"], "en": "What the editor said was that there would be a new edition.", "why": "What she said: is éard a dúirt sí."},
      {"q": "Is é an plean atá acu ___ an paimfléad a chur i gcló.", "x": "ná", "en": "Their plan is to print the pamphlet.", "why": "Ná comes before the point itself."},
      {"q": "Is éard is forlíonadh ___ ná iris bheag a thagann leis an bpáipéar.", "x": "ann", "en": "A supplement is a small magazine that comes with the paper.", "why": "Definition: is éard is X ann ná."},
-     {"q": "Ba ___ an fhadhb ná nach raibh an síntiús íoctha.", "x": "í", "en": "The problem was that the subscription hadn't been paid.", "why": "Fadhb is feminine."},
+     {"q": "Ba ___ an fhadhb ná nach raibh an síntiús íoctha.", "x": "é", "alts": ["í"], "en": "The problem was that the subscription hadn't been paid.", "why": "Ba é points forward, before a feminine noun too."},
      {"q": "Is ionann tost ___ bréag.", "x": "agus", "alts": ["is"], "en": "Silence is the same as a lie.", "why": "Is ionann X agus Y."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
      {"en": "She is a freelance journalist.", "x": "Saoririseoir is ea í.", "alts": ["Is saoririseoir í.", "Saoririseoir atá inti."], "why": "Noun first, then is ea."},
-     {"en": "The most important thing is the truth.", "x": "Is é an rud is tábhachtaí ná an fhírinne.", "alts": ["Is í an fhírinne an rud is tábhachtaí.", "Is é an rud is tábhachtaí an fhírinne."], "why": "Is é, because rud is masculine."},
-     {"en": "The problem is that we have no money.", "x": "Is í an fhadhb ná nach bhfuil aon airgead againn.", "alts": ["Is í an fhadhb ná nach bhfuil airgead againn.", "Is í an fhadhb ná nach bhfuil airgead ar bith againn.", "Is í an fhadhb atá ann ná nach bhfuil aon airgead againn.", "Is í an fhadhb atá ann ná nach bhfuil airgead againn.", "Is í an fhadhb atá againn ná nach bhfuil aon airgead againn.", "Is í an fhadhb atá againn ná nach bhfuil airgead againn.", "Is í an fhadhb nach bhfuil aon airgead againn.", "Is í an fhadhb nach bhfuil airgead againn."], "why": "Is í, because fadhb is feminine."},
+     {"en": "The most important thing is the truth.", "x": "Is é an rud is tábhachtaí ná an fhírinne.", "alts": ["Is í an fhírinne an rud is tábhachtaí.", "Is é an rud is tábhachtaí an fhírinne."], "why": "Is é, then ná and the point."},
+     {"en": "The problem is that we have no money.", "x": "Is é an fhadhb ná nach bhfuil aon airgead againn.", "alts": ["Is é an fhadhb ná nach bhfuil airgead againn.", "Is é an fhadhb ná nach bhfuil airgead ar bith againn.", "Is é an fhadhb atá ann ná nach bhfuil aon airgead againn.", "Is é an fhadhb atá ann ná nach bhfuil airgead againn.", "Is é an fhadhb atá againn ná nach bhfuil aon airgead againn.", "Is é an fhadhb atá againn ná nach bhfuil airgead againn.", "Is é an fhadhb nach bhfuil aon airgead againn.", "Is é an fhadhb nach bhfuil airgead againn.", "Is í an fhadhb ná nach bhfuil aon airgead againn.", "Is í an fhadhb ná nach bhfuil airgead againn.", "Is í an fhadhb ná nach bhfuil airgead ar bith againn.", "Is í an fhadhb atá ann ná nach bhfuil aon airgead againn.", "Is í an fhadhb atá ann ná nach bhfuil airgead againn.", "Is í an fhadhb atá againn ná nach bhfuil aon airgead againn.", "Is í an fhadhb atá againn ná nach bhfuil airgead againn.", "Is í an fhadhb nach bhfuil aon airgead againn.", "Is í an fhadhb nach bhfuil airgead againn."], "why": "Is é, pointing forward to the point."},
      {"en": "What we want is an answer.", "x": "Is éard atá uainn ná freagra.", "alts": ["Is éard a theastaíonn uainn ná freagra.", "Is éard atá ag teastáil uainn ná freagra.", "Is é atá uainn ná freagra.", "Is é an rud atá uainn ná freagra.", "Is é an rud a theastaíonn uainn ná freagra.", "Is é an rud atá ag teastáil uainn ná freagra.", "Freagra atá uainn.", "Is freagra atá uainn."], "why": "What we want: is éard atá uainn."},
      {"en": "That is why she wrote the article.", "x": "Sin é an fáth ar scríobh sí an t-alt.", "alts": ["Sin an fáth ar scríobh sí an t-alt.", "Sin é an chúis ar scríobh sí an t-alt.", "Sin é an fáth gur scríobh sí an t-alt."], "why": "Fáth takes the indirect relative: ar scríobh."},
      {"en": "Their plan was to print a new edition.", "x": "Ba é an plean a bhí acu ná eagrán nua a chur i gcló.", "alts": ["Is é an plean a bhí acu ná eagrán nua a chur i gcló.", "Ba é an plean a bhí acu eagrán nua a chur i gcló.", "Ba é a bplean ná eagrán nua a chur i gcló.", "Ba é a bplean eagrán nua a chur i gcló.", "Is é a bplean ná eagrán nua a chur i gcló."], "why": "Ba é, then ná and the verbal noun phrase."},
@@ -251,7 +251,7 @@
      {"x": "Níl aon dealramh leis an scéal sin.", "en": "That story makes no sense."},
      {"x": "Iarradh soiléiriú ar an gcuideachta, ach níor tugadh aon fhíric nua dúinn.", "en": "The company was asked for a clarification, but we were given no new fact."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Ní hé sin an cás</i> is wrong for that's not the case: <i>Ní hamhlaidh atá</i>.<br><i>Féachann sé cosúil le go mbeidh moill ann</i> is wrong: <i>Tá an chuma ar an scéal go mbeidh moill ann</i>.<br><i>Is cosúil tá sé tinn</i> is wrong: <i>Is cosúil go bhfuil sé tinn</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ní amhlaidh atá</i> is wrong. Ní puts h on amhlaidh: <i>Ní hamhlaidh atá</i>.<br><i>Féachann sé cosúil le go mbeidh moill ann</i> is wrong: <i>Tá an chuma ar an scéal go mbeidh moill ann</i>.<br><i>Is cosúil tá sé tinn</i> is wrong: <i>Is cosúil go bhfuil sé tinn</i>."}
    ],
    "rules": [
     "Is amhlaidh a chaill sé an eochair. Ní hamhlaidh atá.",
@@ -262,7 +262,7 @@
    ],
    "sets": [
     {"kind": "choose", "title": "What do you say?", "items": [
-     {"q": "That's not the case.", "options": ["Ní hé sin an cás.", "Ní hamhlaidh atá.", "Níl an cás mar sin."], "answer": 1, "why": "Ní hamhlaidh atá: it isn't so."},
+     {"q": "That's not the case.", "options": ["Ní amhlaidh atá.", "Ní hamhlaidh atá.", "Níl amhlaidh atá."], "answer": 1, "why": "Ní puts h on amhlaidh: ní hamhlaidh."},
      {"q": "It looks as if there will be a delay.", "options": ["Féachann sé cosúil le go mbeidh moill ann.", "Tá cuma an scéil ar go mbeidh moill ann.", "Tá an chuma ar an scéal go mbeidh moill ann."], "answer": 2, "why": "Tá an chuma ar an scéal go."},
      {"q": "It seems that she is sick.", "options": ["Is cosúil go bhfuil sí tinn.", "Is cosúil tá sí tinn.", "Is cosúil le sí a bheith tinn."], "answer": 0, "why": "Is cosúil takes go."},
      {"q": "However, it is not true.", "options": ["Áfach, níl sé fíor.", "Níl sé fíor, áfach.", "Níl, áfach sé fíor."], "answer": 1, "why": "Áfach is never first."},
@@ -273,7 +273,7 @@
      {"q": "It is clear that it was him.", "options": ["Is léir go raibh sé a bhí ann.", "Is léir gurbh é a bhí ann.", "Is léir gur sé a bhí ann."], "answer": 1, "why": "Past copula before é: gurbh é."}
     ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Is ___ a chaill siad an taifead.", "x": "amhlaidh", "en": "What happened is that they lost the recording.", "why": "Is amhlaidh + a."},
+     {"q": "Is ___ a chaill siad an taifead.", "x": "amhlaidh", "en": "What happened is that they lost the record.", "why": "Is amhlaidh + a."},
      {"q": "Is cosúil ___ bhfuil míthuiscint ann.", "x": "go", "en": "It seems that there is a misunderstanding.", "why": "Is cosúil takes go."},
      {"q": "Is léir ___ é an t-airgead an fhadhb.", "x": "nach", "en": "It's clear that money isn't the problem.", "why": "Negative copula after that: nach."},
      {"q": "Dealraíonn sé ___ sainmhíniú maith é.", "x": "gur", "en": "It appears that it's a good definition.", "why": "Copula after that: gur."},
@@ -439,23 +439,23 @@
      {"q": "Dúradh ___ nuacht go mbeidh stoirm ann.", "x": "sa", "alts": ["ar an"], "en": "It was said on the news that there will be a storm.", "why": "On the news: sa nuacht."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "There were three of us in the studio.", "x": "Bhí triúr againn sa stiúideo.", "why": "Three people: triúr, then againn."},
+     {"en": "There were three of us in the studio.", "x": "Bhí triúr againn sa stiúideo.", "alts": ["Bhí triúr againn ann sa stiúideo.", "Triúr againn a bhí sa stiúideo."], "why": "Three people: triúr, then againn."},
      {"en": "I prefer the radio to the television.", "x": "Is fearr liom an raidió ná an teilifís.", "alts": ["Is fearr liomsa an raidió ná an teilifís."], "why": "Is fearr liom X ná Y."},
      {"en": "That programme had a great effect on me.", "x": "Chuaigh an clár sin i bhfeidhm go mór orm.", "alts": ["Chuaigh an clár sin go mór i bhfeidhm orm."], "why": "Dul i bhfeidhm ar."},
      {"en": "It is a pity that there are no subtitles.", "x": "Is trua nach bhfuil fotheidil ann.", "alts": ["Is trua nach bhfuil aon fhotheidil ann.", "Is mór an trua nach bhfuil fotheidil ann.", "Is mór an trua nach bhfuil aon fhotheidil ann.", "Is trua nach bhfuil fotheidil ar bith ann.", "Is trua é nach bhfuil fotheidil ann."], "why": "There are none: nach bhfuil ... ann."},
      {"en": "I heard on the radio that the station would be closed.", "x": "Chuala mé ar an raidió go ndúnfaí an stáisiún.", "alts": ["Chuala mé ar an raidió go mbeadh an stáisiún dúnta.", "Chuala mé ar an raidió go mbeadh an stáisiún á dhúnadh."], "why": "Would be closed: go ndúnfaí."},
      {"en": "I don't agree with that opinion.", "x": "Ní thagaim leis an tuairim sin.", "alts": ["Ní aontaím leis an tuairim sin.", "Ní thagann mé leis an tuairim sin.", "Ní aontaíonn mé leis an tuairim sin.", "Nílim ar aon intinn leis an tuairim sin."], "why": "Teacht le tuairim or aontú le tuairim."},
-     {"en": "The interview is being broadcast live.", "x": "Tá an t-agallamh á chraoladh beo.", "why": "Being broadcast, masculine: á chraoladh."},
+     {"en": "The interview is being broadcast live.", "x": "Tá an t-agallamh á chraoladh beo.", "alts": ["Tá an t-agallamh á chraoladh go beo."], "why": "Being broadcast, masculine: á chraoladh."},
      {"en": "The listeners know the producer well.", "x": "Tá aithne mhaith ag an lucht éisteachta ar an léiritheoir.", "alts": ["Tá aithne mhaith ag na héisteoirí ar an léiritheoir.", "Aithníonn an lucht éisteachta an léiritheoir go maith."], "why": "To know a person: aithne ag ... ar."}
     ]},
     {"kind": "fix", "title": "A letter to the editor", "help": "One mistake in each line of the letter.", "items": [
-     {"bad": "Is é an fhadhb is mó atá agam leis an eagrán deireanach ná an cheannlíne.", "x": "Is í an fhadhb is mó atá agam leis an eagrán deireanach ná an cheannlíne.", "en": "The biggest problem I have with the last edition was the headline.", "why": "Fadhb is feminine: is í."},
+     {"bad": "Tá an fhadhb is mó atá agam leis an eagrán deireanach ná an cheannlíne.", "x": "Is é an fhadhb is mó atá agam leis an eagrán deireanach ná an cheannlíne.", "alts": ["Is í an fhadhb is mó atá agam leis an eagrán deireanach ná an cheannlíne.", "Is é an cheannlíne an fhadhb is mó atá agam leis an eagrán deireanach.", "Is í an cheannlíne an fhadhb is mó atá agam leis an eagrán deireanach."], "en": "The biggest problem I have with the last edition is the headline.", "why": "What something is takes is é ... ná, not tá."},
      {"bad": "Níl aon lucht éisteachta ag an raidió áitiúil: sin cad a dúirt bhur gcolúnaí.", "x": "Níl aon lucht éisteachta ag an raidió áitiúil: sin a dúirt bhur gcolúnaí.", "alts": ["Níl aon lucht éisteachta ag an raidió áitiúil: sin é a dúirt bhur gcolúnaí.", "Níl aon lucht éisteachta ag an raidió áitiúil: sin é an rud a dúirt bhur gcolúnaí.", "Níl aon lucht éisteachta ag an raidió áitiúil: sin an rud a dúirt bhur gcolúnaí."], "en": "The local radio has no listeners: that's what your columnist said.", "why": "Cad only asks: sin a dúirt."},
      {"bad": "Is cosúil tá sé ina chónaí sa chathair.", "x": "Is cosúil go bhfuil sé ina chónaí sa chathair.", "en": "It seems that he lives in the city.", "why": "Is cosúil takes go."},
      {"bad": "Anseo bíonn an raidió ar siúl in oifig an scoil gach maidin.", "x": "Anseo bíonn an raidió ar siúl in oifig na scoile gach maidin.", "en": "Here the radio is on in the school office every morning.", "why": "Scoil is feminine: na scoile."},
      {"bad": "Cloiseann na seandaoine guthanna cairdiúil ina gcistin féin.", "x": "Cloiseann na seandaoine guthanna cairdiúla ina gcistin féin.", "en": "The old people hear friendly voices in their own kitchen.", "why": "A plural noun takes a plural adjective: cairdiúla."},
      {"bad": "Éisteann mo mháthair na fógraí báis gach tráthnóna.", "x": "Éisteann mo mháthair leis na fógraí báis gach tráthnóna.", "alts": ["Bíonn mo mháthair ag éisteacht leis na fógraí báis gach tráthnóna."], "en": "My mother listens to the death notices every evening.", "why": "To listen to: éist le."},
-     {"bad": "D'fhoghlaim mé féin mo Ghaeilge ón gclár maidine.", "x": "D'fhoghlaim mé féin mo chuid Gaeilge ón gclár maidine.", "alts": ["D'fhoghlaim mé féin mo chuid Gaeilge ón chlár maidine."], "en": "I myself learned my Irish from the morning programme.", "why": "My Irish: mo chuid Gaeilge."},
+     {"bad": "D'fhoghlaim mé féin mo chuid Ghaeilge ón gclár maidine.", "x": "D'fhoghlaim mé féin mo chuid Gaeilge ón gclár maidine.", "alts": ["D'fhoghlaim mé féin mo chuid Gaeilge ón chlár maidine."], "en": "I myself learned my Irish from the morning programme.", "why": "Mo chuid takes the genitive, with no séimhiú: Gaeilge."},
      {"bad": "Bhí mé ag obair mar múinteoir nuair a bunaíodh an stáisiún.", "x": "Bhí mé ag obair mar mhúinteoir nuair a bunaíodh an stáisiún.", "en": "I was working as a teacher when the station was founded.", "why": "Mar puts séimhiú on the noun."},
      {"bad": "Ní raibh ach dhá dhuine ag obair ann an chéad bhliain.", "x": "Ní raibh ach beirt ag obair ann an chéad bhliain.", "alts": ["Ní raibh ach beirt ag obair ann sa chéad bhliain."], "en": "There were only two people working there the first year.", "why": "Two people: beirt."},
      {"bad": "Áfach, níl ach triúr ag obair ann inniu.", "x": "Níl ach triúr ag obair ann inniu, áfach.", "alts": ["Níl ach triúr, áfach, ag obair ann inniu.", "Níl, áfach, ach triúr ag obair ann inniu."], "en": "However, only three people work there today.", "why": "Áfach is never first."},
@@ -465,10 +465,10 @@
     {"kind": "personal", "title": "What you listen to", "items": [
      {"prompt": "Write five or six sentences about a programme, a podcast or a paper you know: what it is, how often you listen to it or read it, what is good about it, what is bad about it and what you would like.", "checks": [
       {"label": "At least five sentences", "type": "minSentences", "n": 5},
-      {"label": "Frame a point: is é ... ná, is í ... ná, is éard or is ea", "type": "regex", "pattern": "\\b(is|ba) (é|í|iad|éard)\\b|is ea|ab ea"},
+      {"label": "Frame a point: is é ... ná, is iad ... ná, is éard or is ea", "type": "regex", "pattern": "\\b(is|ba) (é|í|iad|éard)\\b|is ea|ab ea"},
       {"label": "How often", "type": "regex", "pattern": "gach |is minic|is annamh|uaireanta|i gcónaí|ó am go ham|go minic"},
       {"label": "Something you would like", "type": "regex", "pattern": "ba (mhaith|bhreá) l|b'fhearr l|is (mór an )?trua|dá mb"}
-     ], "model": "Clár cainte is ea é a bhíonn ar siúl gach maidin ar an raidió áitiúil. Éistim leis agus mé ag ullmhú an bhricfeasta. Is é an rud is fearr faoin gclár ná na glaonna ón lucht éisteachta. Is í an fhadhb atá ann ná go bhfuil an iomarca fógraí ann. Os a choinne sin, is annamh a bhíonn claonadh sna scéalta. Ba bhreá liom dá mbeadh níos mó ceoil ann."}
+     ], "model": "Clár cainte is ea é a bhíonn ar siúl gach maidin ar an raidió áitiúil. Éistim leis agus mé ag ullmhú an bhricfeasta. Is é an rud is fearr faoin gclár ná na glaonna ón lucht éisteachta. Is é an fhadhb atá ann ná go bhfuil an iomarca fógraí ann. Os a choinne sin, is annamh a bhíonn claonadh sna scéalta. Ba bhreá liom dá mbeadh níos mó ceoil ann."}
     ]}
    ]
   }
@@ -608,7 +608,7 @@
     ],
     [
      {"x": "Mar fhocal scoir, ba mhaith liom ceist amháin a chur ar phainéal na cathrach.", "en": "As a last word, I would like to ask the city panel one question."},
-     {"x": "Cathain a chuala sibh rud éigin nach raibh sibh ag súil leis, ó dhuine nach raibh sibh ag aontú leis?", "en": "When did you hear something that you weren't expecting, from someone you didn't agree with?"},
+     {"x": "Cathain a chuala sibh rud éigin nach raibh sibh ag súil leis, ó dhuine nach n-aontaíonn sibh leis?", "en": "When did you hear something that you weren't expecting, from someone you don't agree with?"},
      {"x": "Má tá an raidió áitiúil ag fáil bháis, ní hé an fón atá á mharú.", "en": "If local radio is dying, it isn't the phone that is killing it."},
      {"x": "Is sinne atá ag éirí as an éisteacht.", "en": "It is we who are giving up listening."}
     ]
@@ -641,7 +641,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "Tá Muireann Ní Chonghaile i láthair ar chlár maidine Raidió an Chuain le tríocha bliain anuas.", "en": "Muireann Ní Chonghaile has been presenting Raidió an Chuain's morning programme for thirty years."},
+     {"x": "Tá Muireann Ní Chonghaile ina láithreoir ar chlár maidine Raidió an Chuain le tríocha bliain anuas.", "en": "Muireann Ní Chonghaile has been the presenter of Raidió an Chuain's morning programme for thirty years."},
      {"x": "Labhair sí le Nuacht an Chuain faoi na laethanta ab fhearr agus faoi na laethanta ba mheasa.", "en": "She spoke to Nuacht an Chuain about the best days and the worst days."}
     ],
     [
@@ -651,12 +651,12 @@
      {"x": "Dúirt an léiritheoir liom suí síos agus réamhaisnéis na haimsire a léamh.", "en": "The producer told me to sit down and read the weather forecast.", "s": "Muireann"},
      {"x": "Bhí an oiread sin eagla orm gur léigh mé réamhaisnéis an lae roimhe sin.", "en": "I was so afraid that I read the forecast of the day before.", "s": "Muireann"},
      {"x": "Agus ar thug aon duine faoi deara é?", "en": "And did anyone notice?", "s": "Nina"},
-     {"x": "Thug. Ghlaoigh dáréag iascairí orainn. Bhí siad an-mhúinte, ach bhí siad an-fhliuch.", "en": "They did. Twelve fishermen rang us. They were very polite, but they were very wet.", "s": "Muireann"}
+     {"x": "Thug. Ghlaoigh dháréag iascairí orainn. Bhí siad an-mhúinte, ach bhí siad an-fhliuch.", "en": "They did. Twelve fishermen rang us. They were very polite, but they were very wet.", "s": "Muireann"}
     ],
     [
      {"x": "Cérbh é an lá ab fhearr a bhí agat riamh ar an aer?", "en": "What was the best day you ever had on the air?", "s": "Nina"},
      {"x": "Oíche ab ea í, le fírinne: oíche an tsneachta.", "en": "It was a night, to be honest: the night of the snow.", "s": "Muireann"},
-     {"x": "Ar a trí a chlog ar maidin ghlaoigh fear a bhí ina chónaí leis féin ag bun an tsléibhe.", "en": "At three in the morning a man rang who lived by himself at the foot of the mountain.", "s": "Muireann"},
+     {"x": "Ag a trí a chlog ar maidin ghlaoigh fear a bhí ina chónaí leis féin ag bun an tsléibhe.", "en": "At three in the morning a man rang who lived by himself at the foot of the mountain.", "s": "Muireann"},
      {"x": "Cheap mé go raibh sé tinn, ach ní raibh aon rud uaidh.", "en": "I thought he was sick, but he didn't want anything.", "s": "Muireann"},
      {"x": "Is éard a dúirt sé ná gur mhaith leis a chloisteáil go raibh duine éigin eile ina dhúiseacht.", "en": "What he said was that he would like to hear that someone else was awake.", "s": "Muireann"},
      {"x": "D'fhanamar ag caint go breacadh an lae, agus cheap mé nach raibh aon duine eile ag éisteacht.", "en": "We went on talking till daybreak, and I thought that nobody else was listening.", "s": "Muireann"},
@@ -675,7 +675,7 @@
      {"x": "Bhíodh fógróirí ag glaoch orm. Deiridís nach n-íocfaidís mura mbeinn níos deise leo ar an aer.", "en": "Advertisers used to ring me. They used to say that they wouldn't pay unless I was nicer to them on the air.", "s": "Muireann"},
      {"x": "Is é an freagra a thugainn orthu ná go raibh mé deas leo cheana.", "en": "The answer I used to give them was that I had already been nice to them.", "s": "Muireann"},
      {"x": "Ar chaill an stáisiún airgead dá bharr sin?", "en": "Did the station lose money because of that?", "s": "Nina"},
-     {"x": "Chaill, ar feadh bliana. Ansin tháinig siad ar ais, mar is ar an gclár sin is mó a bhí an lucht éisteachta.", "en": "It did, for a year. Then they came back, because it was on that programme that most of the listeners were.", "s": "Muireann"}
+     {"x": "Chaill, ar feadh bliana. Ansin tháinig siad ar ais, mar bhí an chuid is mó den lucht éisteachta ag an gclár sin.", "en": "It did, for a year. Then they came back, because that programme had most of the listeners.", "s": "Muireann"}
     ],
     [
      {"x": "Cad a déarfá le duine óg atá ag tosú anois?", "en": "What would you say to a young person who is starting now?", "s": "Nina"},
@@ -689,7 +689,7 @@
     {"x": "réamhaisnéis", "en": "forecast"},
     {"x": "an oiread sin eagla orm gur", "en": "so afraid that"},
     {"x": "thug ... faoi deara", "en": "noticed"},
-    {"x": "dáréag", "en": "twelve people"},
+    {"x": "dháréag", "en": "twelve people"},
     {"x": "múinte", "en": "polite"},
     {"x": "ina dhúiseacht", "en": "awake"},
     {"x": "breacadh an lae", "en": "daybreak"},
@@ -718,7 +718,7 @@
    "speakersNote": "Nina and a panel of three: Áine, Eoin and Micheál",
    "paras": [
     [
-     {"x": "Fáilte romhaibh ar ais. Tá triúr againn anseo sa stiúideo, agus is í an cheist atá le plé ná an bhfuil gá ag baile beag le páipéar áitiúil.", "en": "Welcome back. I have three people here in the studio, and the question to be discussed is whether a small town needs a local paper.", "s": "Nina"},
+     {"x": "Fáilte romhaibh ar ais. Tá triúr againn anseo sa stiúideo, agus is é an cheist atá le plé ná an bhfuil gá ag baile beag le páipéar áitiúil.", "en": "Welcome back. I have three people here in the studio, and the question to be discussed is whether a small town needs a local paper.", "s": "Nina"},
      {"x": "A Áine, is dochtúir thú. Cuirfidh mé an chéad cheist ortsa.", "en": "Áine, you're a doctor. I'll put the first question to you.", "s": "Nina"},
      {"x": "Tá gá leis, gan amhras. Is é an chéad rud a léann mo chuid othar ná na fógraí báis.", "en": "There's a need for it, without doubt. The first thing my patients read is the death notices.", "s": "Áine"},
      {"x": "Ní mar gheall ar bhrón é, ach chun a fháil amach cé leis a gcaithfidh siad cabhrú.", "en": "It isn't because of grief, but to find out who they have to help.", "s": "Áine"},
@@ -728,7 +728,7 @@
      {"x": "A Eoin, cad é do bharúil?", "en": "Eoin, what's your opinion?", "s": "Nina"},
      {"x": "Bhuel, ní thagaim léi, cé go bhfuil an-mheas agam uirthi.", "en": "Well, I don't agree with her, although I have great respect for her.", "s": "Eoin"},
      {"x": "Téann beart páipéar ar mo bhus gach Déardaoin. Cúig bliana ó shin bhí céad ann.", "en": "A bundle of papers goes on my bus every Thursday. Five years ago there were a hundred in it.", "s": "Eoin"},
-     {"x": "Inniu níl ach a leath ann, agus tugaim a leath sin ar ais liom Dé Luain.", "en": "Today there is only half of that, and I bring half of those back with me on Monday.", "s": "Eoin"},
+     {"x": "Inniu níl ach a leath ann, agus tugaim leath díobh sin ar ais liom Dé Luain.", "en": "Today there is only half of that, and I bring half of those back with me on Monday.", "s": "Eoin"},
      {"x": "Is éard atá á rá agam ná go bhfuil an nuacht ag gach duine sula dtagann an páipéar.", "en": "What I'm saying is that everyone has the news before the paper comes.", "s": "Eoin"}
     ],
     [
@@ -745,7 +745,7 @@
      {"x": "Fiú mura léann ach deichniúr é, beidh a fhios ag an gcomhairle go bhfuil duine éigin ag faire orthu.", "en": "Even if only ten people read it, the council will know that someone is watching them.", "s": "Áine"},
      {"x": "Fan nóiméad, a Áine, tá Eoin ag iarraidh rud éigin a rá.", "en": "Wait a minute, Áine, Eoin wants to say something.", "s": "Nina"},
      {"x": "Is fíor di é sin. Scríobh mise trí litir faoin droichead, agus níor freagraíodh ceann ar bith acu.", "en": "She's right about that. I wrote three letters about the bridge, and not one of them was answered.", "s": "Eoin"},
-     {"x": "Ansin cuireadh an scéal sa pháipéar, agus bhí siad amuigh an lá dár gcionn le casúir agus le drochghiúmar.", "en": "Then the story was put in the paper, and they were out the next day with hammers and a bad temper.", "s": "Eoin"}
+     {"x": "Ansin cuireadh an scéal sa pháipéar, agus bhí siad amuigh an lá dár gcionn, casúir ina lámha acu agus drochghiúmar orthu.", "en": "Then the story was put in the paper, and they were out the next day, with hammers in their hands and in a bad temper.", "s": "Eoin"}
     ],
     [
      {"x": "Caithfimid é a fhágáil ansin. Mar fhocal scoir, abairt amháin ó gach duine agaibh.", "en": "We'll have to leave it there. As a last word, one sentence from each of you.", "s": "Nina"},
@@ -785,7 +785,7 @@
    "lines": [
     {"x": "Is éard a dúirt sé ná go raibh moill ar an eagrán nua.", "en": "What he said was that the new edition was delayed."},
     {"x": "Ní hamhlaidh atá, agus tá a fhios agat é.", "en": "That's not the case, and you know it."},
-    {"x": "Is í an fhadhb atá ann ná nach bhfuil aon airgead againn.", "en": "The problem is that we have no money."},
+    {"x": "Is é an fhadhb atá ann ná nach bhfuil aon airgead againn.", "en": "The problem is that we have no money."},
     {"x": "Os a choinne sin, tá an lucht éisteachta sásta.", "en": "On the other hand, the listeners are happy."},
     {"x": "Colúnaí ab ea í, ach is léiritheoir anois í.", "en": "She was a columnist, but she's a producer now."},
     {"x": "Is é an rud is tábhachtaí ná an fhírinne.", "en": "The most important thing is the truth."},
@@ -804,7 +804,7 @@
    "intro": "A presenter opens a discussion on the radio.",
    "lines": [
     {"en": "Welcome, and thank you for listening to us.", "x": "Fáilte romhaibh isteach, agus go raibh maith agaibh as éisteacht linn.", "alts": ["Fáilte romhaibh, agus go raibh maith agaibh as éisteacht linn.", "Fáilte romhaibh isteach, agus go raibh maith agaibh as a bheith ag éisteacht linn.", "Fáilte romhaibh, agus go raibh maith agaibh as a bheith ag éisteacht linn.", "Fáilte romhaibh isteach agus míle buíochas as éisteacht linn.", "Fáilte romhaibh agus míle buíochas as éisteacht linn."]},
-    {"en": "The question we have tonight is what will happen to the paper.", "x": "Is í an cheist atá againn anocht ná cad a tharlóidh don pháipéar.", "alts": ["Is í an cheist anocht ná cad a tharlóidh don pháipéar.", "Is í an cheist atá againn anocht cad a tharlóidh don pháipéar.", "Is í an cheist atá againn anocht ná céard a tharlóidh don pháipéar."]},
+    {"en": "The question we have tonight is what will happen to the paper.", "x": "Is é an cheist atá againn anocht ná cad a tharlóidh don pháipéar.", "alts": ["Is é an cheist anocht ná cad a tharlóidh don pháipéar.", "Is é an cheist atá againn anocht cad a tharlóidh don pháipéar.", "Is é an cheist atá againn anocht ná céard a tharlóidh don pháipéar.", "Is í an cheist atá againn anocht ná cad a tharlóidh don pháipéar.", "Is í an cheist anocht ná cad a tharlóidh don pháipéar.", "Is í an cheist atá againn anocht cad a tharlóidh don pháipéar.", "Is í an cheist atá againn anocht ná céard a tharlóidh don pháipéar."]},
     {"en": "There are three of us in the studio: the editor of the paper, a columnist and myself.", "x": "Tá triúr againn sa stiúideo: eagarthóir an pháipéir, colúnaí agus mé féin.", "alts": ["Tá triúr againn anseo sa stiúideo: eagarthóir an pháipéir, colúnaí agus mé féin.", "Tá triúr againn sa stiúideo: eagarthóir an pháipéir, colúnaí agus mise.", "Tá triúr againn sa stiúideo: eagarthóir an nuachtáin, colúnaí agus mé féin."]},
     {"en": "It seems that the circulation has been falling for the last five years.", "x": "Is cosúil go bhfuil an scaipeadh ag titim le cúig bliana anuas.", "alts": ["Dealraíonn sé go bhfuil an scaipeadh ag titim le cúig bliana anuas.", "De réir cosúlachta, tá an scaipeadh ag titim le cúig bliana anuas.", "Tá an chuma ar an scéal go bhfuil an scaipeadh ag titim le cúig bliana anuas."]},
     {"en": "What the publisher said is that a weekly newspaper is too expensive.", "x": "Is éard a dúirt an foilsitheoir ná go bhfuil nuachtán seachtainiúil ródhaor.", "alts": ["Is é a dúirt an foilsitheoir ná go bhfuil nuachtán seachtainiúil ródhaor.", "Is é an rud a dúirt an foilsitheoir ná go bhfuil nuachtán seachtainiúil ródhaor.", "Is éard a dúirt an foilsitheoir go bhfuil nuachtán seachtainiúil ródhaor."]},
@@ -835,10 +835,10 @@
    "title": "Live from the studio",
    "brief": "You are chairing a live discussion on local radio with two guests, Micheál and Áine. Be polite but firm. Introduce the subject, give each guest a turn, stop an interruption and sum up.",
    "turns": [
-    {"npc": "Tá tú ar an aer anois. Abair leat.", "npcEn": "You're on the air now. Go ahead.", "intent": "Welcome the listeners and say that the question is whether local radio is needed.", "accept": ["Fáilte romhaibh isteach. Is í an cheist atá againn inniu ná an bhfuil gá le raidió áitiúil.", "Fáilte romhaibh. Inniu beimid ag caint faoi raidió áitiúil: an bhfuil gá leis?", "Fáilte romhaibh, a chairde. Is é atá le plé againn ná an bhfuil raidió áitiúil ag teastáil uainn."], "require": [{"label": "Welcome the listeners", "type": "regex", "pattern": "fáilte"}, {"label": "Say what it is about", "type": "regex", "pattern": "raidió|stáisiún"}]},
+    {"npc": "Tá tú ar an aer anois. Abair leat.", "npcEn": "You're on the air now. Go ahead.", "intent": "Welcome the listeners and say that the question is whether local radio is needed.", "accept": ["Fáilte romhaibh isteach. Is é an cheist atá againn inniu ná an bhfuil gá le raidió áitiúil.", "Fáilte romhaibh. Inniu beimid ag caint faoi raidió áitiúil: an bhfuil gá leis?", "Fáilte romhaibh, a chairde. Is é atá le plé againn ná an bhfuil raidió áitiúil ag teastáil uainn."], "require": [{"label": "Welcome the listeners", "type": "regex", "pattern": "fáilte"}, {"label": "Say what it is about", "type": "regex", "pattern": "raidió|stáisiún"}]},
     {"npc": "Go raibh maith agat as an gcuireadh.", "npcEn": "Thank you for the invitation.", "intent": "Put the first question to Micheál: does he listen to the station?", "accept": ["A Mhichíl, cuirfidh mé an chéad cheist ortsa. An éisteann tú leis an stáisiún?", "Cuirfidh mé an chéad cheist ortsa, a Mhichíl: an éisteann tú leis an raidió áitiúil?", "A Mhichíl, an mbíonn tú ag éisteacht leis an stáisiún?"], "require": [{"label": "Ask about listening: éist le", "type": "regex", "pattern": "(éisteann|éisteacht) [^.?]*(le|leis|linn)"}, {"label": "Put it to Micheál", "type": "regex", "pattern": "mhichíl|ortsa"}]},
     {"npc": "Éistim, gach maidin sa bhád. Is é an rud is fearr ná an aimsir.", "npcEn": "I do, every morning in the boat. The best thing is the weather.", "intent": "Thank him, and ask Áine for her opinion.", "accept": ["Go raibh maith agat, a Mhichíl. A Áine, cad é do bharúil?", "Go raibh maith agat. Cad fútsa, a Áine?", "Míle buíochas. A Áine, cad a cheapann tusa?"], "require": [{"label": "Thank him", "type": "regex", "pattern": "maith agat|b(h)?uíoch"}, {"label": "Ask for her opinion", "type": "regex", "pattern": "bharúil|tuairim|fútsa|cheapann|shíleann|do mheas"}]},
-    {"npc": "Is iad na glaonna ón lucht éisteachta ... Micheál: Ní hiad, is í an aimsir!", "npcEn": "It's the calls from the listeners ... Micheál: No, it's the weather!", "intent": "Stop Micheál and tell him to let her finish.", "accept": ["Fan nóiméad, a Mhichíl, lig di críochnú.", "Gabh mo leithscéal, a Mhichíl, ach lig di críochnú, le do thoil.", "A Mhichíl, fan nóiméad, le do thoil. Lig d'Áine críochnú."], "require": [{"label": "Stop him", "type": "regex", "pattern": "fan|nóiméad|leithscéal|mhichíl"}, {"label": "Let her finish", "type": "regex", "pattern": "lig d|críochn"}]},
+    {"npc": "Fan, a Áine! Ní hiad na glaonna an rud is fearr, ach an aimsir!", "npcEn": "Wait, Áine! It isn't the calls that are the best thing, it's the weather!", "intent": "Micheál has broken in on Áine. Stop him and tell him to let her finish.", "accept": ["Fan nóiméad, a Mhichíl, lig di críochnú.", "Gabh mo leithscéal, a Mhichíl, ach lig di críochnú, le do thoil.", "A Mhichíl, fan nóiméad, le do thoil. Lig d'Áine críochnú."], "require": [{"label": "Stop him", "type": "regex", "pattern": "fan|nóiméad|leithscéal|mhichíl"}, {"label": "Let her finish", "type": "regex", "pattern": "lig d|críochn"}]},
     {"npc": "Is éard a bhí mé ag iarraidh a rá ná go bhfuil an iomarca fógraí ann.", "npcEn": "What I was trying to say is that there are too many advertisements.", "intent": "Ask whether the advertisements are the biggest problem.", "accept": ["An iad na fógraí an fhadhb is mó, mar sin?", "Mar sin, an iad na fógraí an fhadhb is mó atá ann?", "An é atá á rá agat ná gurb iad na fógraí an fhadhb is mó?"], "require": [{"label": "Mention the advertisements", "type": "regex", "pattern": "fógraí|fhógraí"}, {"label": "The biggest problem", "type": "regex", "pattern": "is mó|is measa|fhadhb"}]},
     {"npc": "Is iad. Agus is cosúil go bhfuil siad ag éirí níos faide.", "npcEn": "They are. And it seems that they're getting longer.", "intent": "Say that, on the other hand, the station needs money.", "accept": ["Os a choinne sin, tá airgead ag teastáil ón stáisiún.", "Ar an taobh eile, teastaíonn airgead ón stáisiún.", "Tá gá ag an stáisiún le hairgead, áfach."], "require": [{"label": "On the other hand", "type": "regex", "pattern": "os a choinne|ar an taobh eile|áfach|\\bach\\b"}, {"label": "The station needs money", "type": "regex", "pattern": "airgead|airgid"}]},
     {"npc": "Is fíor duit. Níl aon rud saor in aisce.", "npcEn": "You're right. Nothing is free.", "intent": "Sum up in a sentence, say that you have to leave it there and thank the panel.", "accept": ["Mar fhocal scoir, is léir go bhfuil gá leis an raidió ach go bhfuil an iomarca fógraí ann. Caithfimid é a fhágáil ansin. Míle buíochas leis an bpainéal.", "Is cosúil go n-aontaíonn sibh go bhfuil gá leis an stáisiún. Caithfimid é a fhágáil ansin. Go raibh míle maith agaibh.", "Is é atá á rá agaibh ná go bhfuil an raidió tábhachtach. Fágfaimid ansin é. Míle buíochas leis an mbeirt agaibh."], "require": [{"label": "Sum up", "type": "regex", "pattern": "mar fhocal scoir|is léir|is cosúil|is é |is éard|aontaí"}, {"label": "Leave it there", "type": "regex", "pattern": "fhágáil|fágfaimid|thart|críoch"}, {"label": "Thank them", "type": "regex", "pattern": "b(h)?uíoch|maith agaibh"}]}
@@ -854,9 +854,9 @@
     {"x": "Cá bhfaigheann tú an nuacht, agus cén fáth ansin?", "en": "Where do you get the news, and why there?", "s": "Fionnuala", "hints": ["is ar ... is mó a fhaighim", "is é an buntáiste ná", "os a choinne sin"], "model": [{"x": "Is ar an raidió is mó a fhaighim an nuacht.", "en": "It's mostly on the radio that I get the news."}, {"x": "Is é an buntáiste ná gur féidir liom éisteacht leis agus mé ag cócaireacht.", "en": "The advantage is that I can listen to it while I'm cooking."}, {"x": "Lena chois sin, tá muinín agam as an láithreoir.", "en": "Besides, I trust the presenter."}, {"x": "Os a choinne sin, is annamh a léim páipéar anois.", "en": "On the other hand, I rarely read a paper now."}]},
     {"x": "Inis dom faoi chlár a chuaigh i bhfeidhm ort.", "en": "Tell me about a programme that had an effect on you.", "s": "Eoin", "hints": ["clár faisnéise ab ea é", "chuaigh sé i bhfeidhm go mór orm", "is éard a"], "model": [{"x": "Clár faisnéise ab ea é faoi bhean a d'fhoghlaim léamh nuair a bhí sí seasca bliain d'aois.", "en": "It was a documentary about a woman who learned to read when she was sixty."}, {"x": "Chuaigh sé i bhfeidhm go mór orm, mar bhí sí chomh ciúin cneasta sin.", "en": "It had a great effect on me, because she was so quiet and honest."}, {"x": "Is éard a dúirt sí ná go raibh náire uirthi ar feadh daichead bliain.", "en": "What she said was that she was ashamed for forty years."}]},
     {"x": "Cad iad na buntáistí agus na míbhuntáistí a bhaineann leis na meáin shóisialta?", "en": "What are the advantages and disadvantages of social media?", "s": "Fionnuala", "hints": ["ar an gcéad dul síos", "ina theannta sin", "os a choinne sin"], "model": [{"x": "Ar an gcéad dul síos, is féidir leat caint le do ghaolta atá i bhfad uait.", "en": "In the first place, you can talk to your relations who are far away."}, {"x": "Ina theannta sin, scaiptear scéalta go tapa.", "en": "Besides, stories are spread quickly."}, {"x": "Os a choinne sin, ní bhíonn a fhios agat an bhfuil siad fíor.", "en": "On the other hand, you don't know whether they're true."}, {"x": "Is é an míbhuntáiste is mó, dar liom, ná go gcuireann siad as do dhaoine óga.", "en": "The biggest disadvantage, in my opinion, is that they upset young people."}]},
-    {"x": "Ar cheart do pháipéar rud a chur i gcló mura féidir leis é a chruthú?", "en": "Should a paper print something it can't prove?", "s": "Nina", "hints": ["tá mé den tuairim", "ní hionann", "is í an fhadhb ná"], "model": [{"x": "Níor cheart. Tá mé den tuairim gur mór an éagóir é.", "en": "No. I'm of the opinion that it's a great wrong."}, {"x": "Ní hionann ráfla agus fíric.", "en": "A rumour and a fact are not the same thing."}, {"x": "Is í an fhadhb ná nach léann aon duine an bréagnú ina dhiaidh sin.", "en": "The problem is that nobody reads the denial afterwards."}]},
+    {"x": "Ar cheart do pháipéar rud a chur i gcló mura féidir leis é a chruthú?", "en": "Should a paper print something it can't prove?", "s": "Nina", "hints": ["tá mé den tuairim", "ní hionann", "is é an fhadhb ná"], "model": [{"x": "Níor cheart. Tá mé den tuairim gur mór an éagóir é.", "en": "No. I'm of the opinion that it's a great wrong."}, {"x": "Ní hionann ráfla agus fíric.", "en": "A rumour and a fact are not the same thing."}, {"x": "Is é an fhadhb ná nach léann aon duine an bréagnú ina dhiaidh sin.", "en": "The problem is that nobody reads the denial afterwards."}]},
     {"x": "Cad a d'athrófá i meáin do thíre?", "en": "What would you change in the media of your country?", "s": "Eoin", "hints": ["ba bhreá liom dá", "is mór an trua", "tá an iomarca"], "model": [{"x": "Tá an iomarca clár faoi dhaoine cáiliúla ann.", "en": "There are too many programmes about famous people."}, {"x": "Is mór an trua nach gcloisimid níos mó ó ghnáthdhaoine.", "en": "It's a great pity that we don't hear more from ordinary people."}, {"x": "Ba bhreá liom dá mbeadh níos mó clár faisnéise ann, agus dá mbeadh fotheidil orthu go léir.", "en": "I'd love it if there were more documentaries, and if they all had subtitles."}]},
-    {"role": "ask", "en": "Open a discussion on local radio: welcome the listeners, name the question, and put the first question to Máire.", "model": [{"x": "Fáilte romhaibh isteach.", "en": "Welcome."}, {"x": "Is í an cheist atá le plé againn ná cad a dhéanfadh an baile seo gan raidió áitiúil.", "en": "The question we have to discuss is what this town would do without local radio."}, {"x": "A Mháire, cuirfidh mé an chéad cheist ortsa: an éisteann tú leis?", "en": "Máire, I'll put the first question to you: do you listen to it?"}], "hints": ["Fáilte romhaibh isteach", "Is í an cheist", "Cuirfidh mé an chéad cheist ortsa"]}
+    {"role": "ask", "en": "Open a discussion on local radio: welcome the listeners, name the question, and put the first question to Máire.", "model": [{"x": "Fáilte romhaibh isteach.", "en": "Welcome."}, {"x": "Is é an cheist atá le plé againn ná cad a dhéanfadh an baile seo gan raidió áitiúil.", "en": "The question we have to discuss is what this town would do without local radio."}, {"x": "A Mháire, cuirfidh mé an chéad cheist ortsa: an éisteann tú leis?", "en": "Máire, I'll put the first question to you: do you listen to it?"}], "hints": ["Fáilte romhaibh isteach", "Is é an cheist", "Cuirfidh mé an chéad cheist ortsa"]}
    ]
   }
  ],
@@ -872,10 +872,10 @@
     {"label": "At least 150 words", "type": "minWords", "n": 150},
     {"label": "Open and close a formal letter", "type": "regex", "pattern": "a chara[\\s\\S]*(is mise|le meas)"},
     {"label": "Two phrases that put points in order", "type": "regex", "pattern": "((ar an gcéad dul síos|sa dara háit|ina theannta sin|thairis sin|anuas air sin|lena chois sin|os a choinne sin|ar an taobh eile|mar fhocal scoir|ar deireadh)[\\s\\S]*){2}"},
-    {"label": "Frame a point: is é, is í or is éard ... ná", "type": "regex", "pattern": "\\b(is|ba) (é|í|iad|éard)\\b[\\s\\S]* (ná|nach|go|gur)"},
+    {"label": "Frame a point: is é, is iad or is éard ... ná", "type": "regex", "pattern": "\\b(is|ba) (é|í|iad|éard)\\b[\\s\\S]* (ná|nach|go|gur)"},
     {"label": "Admit something that is true", "type": "regex", "pattern": "is fíor|admhaím|tá an ceart|aontaím|is léir|áfach"}
    ],
-   "model": "A chara, Léigh mé san eagrán deireanach nach bhfuil gá le páipéir áitiúla a thuilleadh. Ba mhaith liom an t-alt sin a fhreagairt. Ar an gcéad dul síos, is é an rud is measa faoin alt ná nár labhair an colúnaí le haon léitheoir. Is fíor go bhfuil an scaipeadh ag titim, ach ní hionann scaipeadh agus luach. Sa dara háit, is éard is páipéar áitiúil ann ná cuimhne an bhaile. Is ann a fhaighimid na fógraí báis, torthaí na gcluichí agus scéala faoi chruinnithe na comhairle. Nuair a dúnadh ár mbóthar anuraidh, ba é an páipéar amháin a chuir ceist faoi. Níor chuir na meáin mhóra suim ar bith ann. Os a choinne sin, admhaím go bhfuil an iomarca fógraí ann. Is í an fhadhb ná nach bhfuil dóthain airgid ag na páipéir chun iriseoirí óga a fhostú. Mar fhocal scoir, ba bhreá liom dá dtabharfadh bhur gcolúnaí cuairt ar an mbaile seo agus dá labhródh sé linn. Beidh cupán tae ag fanacht leis, agus páipéar. Is mise, le meas, Nóra Ní Cheallaigh"
+   "model": "A chara, Léigh mé san eagrán deireanach nach bhfuil gá le páipéir áitiúla a thuilleadh. Ba mhaith liom an t-alt sin a fhreagairt. Ar an gcéad dul síos, is é an rud is measa faoin alt ná nár labhair an colúnaí le haon léitheoir. Is fíor go bhfuil an scaipeadh ag titim, ach ní hionann scaipeadh agus luach. Sa dara háit, is éard is páipéar áitiúil ann ná cuimhne an bhaile. Is ann a fhaighimid na fógraí báis, torthaí na gcluichí agus scéala faoi chruinnithe na comhairle. Nuair a dúnadh ár mbóthar anuraidh, ba é an páipéar amháin a chuir ceist faoi. Níor chuir na meáin mhóra suim ar bith ann. Os a choinne sin, admhaím go bhfuil an iomarca fógraí ann. Is é an fhadhb ná nach bhfuil dóthain airgid ag na páipéir chun iriseoirí óga a fhostú. Mar fhocal scoir, ba bhreá liom dá dtabharfadh bhur gcolúnaí cuairt ar an mbaile seo agus dá labhródh sé linn. Beidh cupán tae ag fanacht leis, agus páipéar. Is mise, le meas, Nóra Ní Cheallaigh"
   },
   {
    "id": "b2-07-w2",
@@ -891,7 +891,7 @@
     {"label": "Report what the writer says", "type": "regex", "pattern": "deir|dar le|admhaíonn|creideann|ceapann|tugann|is dóigh|is cosúil"},
     {"label": "Two reasons in order", "type": "regex", "pattern": "ar an gcéad dul síos|ina theannta sin|sa dara háit|lena chois sin|thairis sin|anuas air sin|dhá (chúis|fháth)"}
    ],
-   "model": "Is é príomhphointe an cholúin ná go bhfuil gá leis an raidió áitiúil fós. Admhaíonn an colúnaí go bhfuil líon na n-éisteoirí agus líon na bhfógraí ag titim, agus go bhfuil gach eolas le fáil ar an bhfón. Os a choinne sin, tugann sé dhá chúis gur fiú an raidió a choinneáil. Ar an gcéad dul síos, chuir an raidió daoine ag cabhrú lena chéile sa sneachta. Ina theannta sin, cloisimid daoine air nach n-aontaíonn linn, agus is annamh a tharlaíonn sé sin ar an bhfón. Is léir gur beag an meas atá aige ar phainéal na cathrach. Deir sé ar deireadh gur orainn féin atá an locht."
+   "model": "Is é príomhphointe an cholúin ná go bhfuil gá leis an raidió áitiúil fós. Admhaíonn an colúnaí go bhfuil líon na n-éisteoirí agus líon na bhfógraí ag titim, agus go bhfuil gach eolas le fáil ar an bhfón. Os a choinne sin, tugann sé dhá chúis leis an raidió a choinneáil. Ar an gcéad dul síos, chuir an raidió daoine ag cabhrú lena chéile sa sneachta. Ina theannta sin, cloisimid daoine air nach n-aontaíonn linn, agus is annamh a tharlaíonn sé sin ar an bhfón. Is léir gur beag an meas atá aige ar phainéal na cathrach. Deir sé ar deireadh gur orainn féin atá an locht."
   },
   {
    "id": "b2-07-w3",
@@ -907,12 +907,12 @@
     {"label": "Say what is wrong", "type": "regex", "pattern": "fhadhb|fadhb|an iomarca|míbhuntáiste|is measa|ba mheasa|trua|lag|leamh|ró"},
     {"label": "Two phrases that put points in order", "type": "regex", "pattern": "((ar an gcéad dul síos|sa dara háit|ina theannta sin|thairis sin|anuas air sin|lena chois sin|os a choinne sin|ar an taobh eile|áfach|mar fhocal scoir|ar deireadh)[\\s\\S]*){2}"}
    ],
-   "model": "Clár faisnéise is ea Muintir na Mara a craoladh an mhí seo caite. Is éard atá ann ná scéal triúr iascairí as trí oileán éagsúla. Is í an láithreoir féin, Muireann Ní Chonghaile, a scríobh é. Ar an gcéad dul síos, is é an rud is fearr faoin gclár ná na guthanna. Ní chuireann an láithreoir isteach orthu, agus tugann sí am dóibh. Ina theannta sin, tá an fhuaim thar barr: shílfeá go raibh tú féin sa bhád. Is í an fhadhb is mó atá ann ná an ceol. Is cosúil nach bhfuil muinín ag an léiritheoir as an gciúnas, agus cuirtear veidhlín faoi gach osna. Is mór an trua é sin. Bíodh sin mar atá, chuaigh an clár i bhfeidhm go mór orm. Mar fhocal scoir, éist leis, ach lig don veidhlín dul thar do chluas."
+   "model": "Clár faisnéise is ea Muintir na Mara a craoladh an mhí seo caite. Is éard atá ann ná scéal triúr iascairí as trí oileán éagsúla. Is í an láithreoir féin, Muireann Ní Chonghaile, a scríobh é. Ar an gcéad dul síos, is é an rud is fearr faoin gclár ná na guthanna. Ní chuireann an láithreoir isteach orthu, agus tugann sí am dóibh. Ina theannta sin, tá an fhuaim thar barr: shílfeá go raibh tú féin sa bhád. Is é an fhadhb is mó atá ann ná an ceol. Is cosúil nach bhfuil muinín ag an léiritheoir as an gciúnas, agus cuirtear veidhlín faoi gach osna. Is mór an trua é sin. Bíodh sin mar atá, chuaigh an clár i bhfeidhm go mór orm. Mar fhocal scoir, éist leis, ach ná bac leis an veidhlín."
   }
  ],
  "test": [
   {"kind": "choose", "q": "Sinéad is a columnist.", "options": ["Colúnaí is ea Sinéad.", "Tá Sinéad colúnaí.", "Sinéad is ea colúnaí."], "answer": 0, "why": "The noun without an comes first: Colúnaí is ea.", "lesson": "b2-07-l1"},
-  {"kind": "choose", "q": "The biggest question is money.", "options": ["Is é an cheist is mó ná an t-airgead.", "Is í an cheist is mó ná an t-airgead.", "Is ea an cheist is mó ná an t-airgead."], "answer": 1, "why": "Ceist is feminine: is í.", "lesson": "b2-07-l1"},
+  {"kind": "choose", "q": "The biggest question is money.", "options": ["Is iad an cheist is mó ná an t-airgead.", "Is é an cheist is mó ná an t-airgead.", "Is ea an cheist is mó ná an t-airgead."], "answer": 1, "why": "Is é points forward, before a feminine noun too.", "lesson": "b2-07-l1"},
   {"kind": "choose", "q": "Arbh fhoilsitheoir é? He was. What do you say?", "options": ["Ba é.", "Bhí.", "Ba ea."], "answer": 2, "why": "The past of is ea as an answer is ba ea.", "lesson": "b2-07-l1"},
   {"kind": "choose", "q": "That's what she wrote.", "options": ["Sin a scríobh sí.", "Sin cad a scríobh sí.", "Sin céard scríobh sí."], "answer": 0, "why": "Cad and céard only ask.", "lesson": "b2-07-l1"},
   {"kind": "choose", "q": "The thing is, she didn't hear me.", "options": ["Is amhlaidh ní chuala sí mé.", "Is amhlaidh a níor chuala sí mé.", "Is amhlaidh nár chuala sí mé."], "answer": 2, "why": "The negative relative in the past is nár.", "lesson": "b2-07-l2"},
@@ -926,7 +926,7 @@
   {"kind": "gap", "q": "De réir ___, tá an t-eagrán nua imithe.", "x": "cosúlachta", "alts": ["dealraimh"], "en": "Apparently, the new edition is gone.", "why": "De réir takes the genitive: cosúlachta.", "lesson": "b2-07-l2"},
   {"kind": "gap", "q": "Éisteann siad ___ an bpodchraoladh gach maidin.", "x": "leis", "en": "They listen to the podcast every morning.", "why": "To listen to: éist le.", "lesson": "b2-07-l3"},
   {"kind": "gap", "q": "Cé hé eagarthóir na ___? (iris)", "x": "hirise", "en": "Who is the editor of the magazine?", "why": "Iris becomes irise, and na puts h before a vowel.", "lesson": "b2-07-l3"},
-  {"kind": "type", "en": "The problem is that the statement is unclear.", "x": "Is í an fhadhb ná go bhfuil an ráiteas doiléir.", "alts": ["Is í an fhadhb atá ann ná go bhfuil an ráiteas doiléir.", "Is í an fhadhb ná nach bhfuil an ráiteas soiléir.", "Is í an fhadhb go bhfuil an ráiteas doiléir.", "Is í an fhadhb atá ann go bhfuil an ráiteas doiléir."], "why": "Is í, because fadhb is feminine.", "lesson": "b2-07-l1"},
+  {"kind": "type", "en": "The problem is that the statement is unclear.", "x": "Is é an fhadhb ná go bhfuil an ráiteas doiléir.", "alts": ["Is é an fhadhb atá ann ná go bhfuil an ráiteas doiléir.", "Is é an fhadhb ná nach bhfuil an ráiteas soiléir.", "Is é an fhadhb go bhfuil an ráiteas doiléir.", "Is é an fhadhb atá ann go bhfuil an ráiteas doiléir.", "Is í an fhadhb ná go bhfuil an ráiteas doiléir.", "Is í an fhadhb atá ann ná go bhfuil an ráiteas doiléir.", "Is í an fhadhb ná nach bhfuil an ráiteas soiléir.", "Is í an fhadhb go bhfuil an ráiteas doiléir.", "Is í an fhadhb atá ann go bhfuil an ráiteas doiléir."], "why": "Is é, pointing forward to the point.", "lesson": "b2-07-l1"},
   {"kind": "type", "en": "What she wants is a summary.", "x": "Is éard atá uaithi ná achoimre.", "alts": ["Is éard a theastaíonn uaithi ná achoimre.", "Is éard atá ag teastáil uaithi ná achoimre.", "Is é atá uaithi ná achoimre.", "Is é an rud atá uaithi ná achoimre.", "Is é an rud a theastaíonn uaithi ná achoimre.", "Achoimre atá uaithi.", "Is achoimre atá uaithi."], "why": "Is éard atá uaithi ná.", "lesson": "b2-07-l1"},
   {"kind": "type", "en": "It looks as if they are not happy.", "x": "Tá an chuma ar an scéal nach bhfuil siad sásta.", "alts": ["Is cosúil nach bhfuil siad sásta.", "Dealraíonn sé nach bhfuil siad sásta.", "Tá an chuma orthu nach bhfuil siad sásta.", "De réir cosúlachta, níl siad sásta."], "why": "Tá an chuma ar an scéal, then nach.", "lesson": "b2-07-l2"},
   {"kind": "type", "en": "Wait a minute, let her finish.", "x": "Fan nóiméad, lig di críochnú.", "alts": ["Fan nóiméad, lig di chríochnú.", "Fan nóiméad agus lig di críochnú."], "why": "To let someone: lig do; do + her is di.", "lesson": "b2-07-l3"},

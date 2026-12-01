@@ -47,7 +47,7 @@
      ["éirigh, bailigh", "slender + í", "éirí, bailí", "Go n-éirí leat!", "Good luck to you!"],
      ["lig", "slender + e", "lige", "Nár lige Dia é!", "God forbid!"]
     ], "targetCols": [2, 3]},
-    {"t": "p", "html": "<i>Gurab</i> is used before a vowel. We: <i>go gcuirimid</i>. Autonomous: <i>go ndéantar</i>, <i>go gcuirtear</i>."},
+    {"t": "p", "html": "<i>Gura</i> and <i>nára</i> (from <i>is</i>) become <i>gurab</i> and <i>nárab</i> before a vowel. We: <i>go gcuirimid</i>. Autonomous: <i>go ndéantar</i>, <i>go gcuirtear</i>."},
     {"t": "h", "text": "Irregular verbs"},
     {"t": "table", "head": ["Verb", "Subjunctive", "Verb", "Subjunctive"], "rows": [
      ["bí", "go raibh, ná raibh", "abair", "go ndeire"],
@@ -55,7 +55,7 @@
      ["tar", "go dtaga", "clois", "go gcloise"],
      ["déan", "go ndéana", "ith", "go n-ithe"],
      ["faigh", "go bhfaighe", "beir", "go mbeire"],
-     ["tabhair", "go dtuga", "is", "gura, gurab; nára"]
+     ["tabhair", "go dtuga", "is", "gura, gurab; nára, nárab"]
     ], "targetCols": [1, 3]},
     {"t": "h", "text": "Wishes with a verb"},
     {"t": "table", "head": ["When", "Wish", "English"], "rows": [
@@ -121,7 +121,7 @@
      {"q": "May you be safe.", "options": ["Go mbeidh tú slán.", "Go raibh tú slán.", "Go bhfuil tú slán."], "answer": 1, "why": "The subjunctive of bí is raibh."},
      {"q": "May he not be late.", "options": ["Nár raibh sé déanach.", "Ná raibh sé déanach.", "Ná beidh sé déanach."], "answer": 1, "why": "Bí has ná raibh."},
      {"q": "Wait until I come back.", "options": ["Fan go dtiocfaidh mé ar ais.", "Fan go dtáinig mé ar ais.", "Fan go tiocfaidh mé ar ais."], "answer": 0, "why": "Until in the future: go + urú + future, or go dtaga."},
-     {"q": "He swore. (He said a curse.)", "options": ["Dúirt sé tairngreacht.", "Dúirt sé guí.", "Dúirt sé eascaine."], "answer": 2, "why": "Eascaine is a curse, guí is a prayer, tairngreacht is a prophecy."},
+     {"q": "He swore at me. (He put a curse on me.)", "options": ["Chuir sé tairngreacht orm.", "Chuir sé guí orm.", "Chuir sé eascaine orm."], "answer": 2, "why": "Eascaine is a curse, guí is a prayer, tairngreacht is a prophecy."},
      {"q": "It was a miracle.", "options": ["Míorúilt a bhí ann.", "Geis a bhí ann.", "Donas a bhí ann."], "answer": 0, "why": "Míorúilt is a miracle, geis is a taboo, donas is misfortune."},
      {"q": "They believe in heaven and hell.", "options": ["Creideann siad sa spiorad agus sa rath.", "Creideann siad sna flaithis agus in ifreann.", "Creideann siad sa diabhal agus sa phúca."], "answer": 1, "why": "Heaven is usually plural here: na flaithis. Hell is ifreann."}
     ]},
@@ -189,7 +189,7 @@
     {"t": "list", "items": [
      "<i>Ní maith liom do thrioblóid.</i>: I am sorry for your trouble.",
      "<i>Is mór an trua é.</i>: It's a great pity.",
-     "<i>Is oth liom do bhris.</i>: I'm sorry for your loss.",
+     "<i>Ní maith liom do bhris.</i>: I'm sorry for your loss.",
      "<i>Go raibh maith agat. Tá a fhios agam.</i>: Thank you. I know. (the answer)",
      "<i>Bhí saol fada aige.</i>: He had a long life.",
      "<i>Ba mhór an fear é.</i>: He was a great man.",
@@ -246,12 +246,12 @@
     ]},
     {"t": "ex", "items": [
      {"x": "Bhí gol agus gáire i dteach an tórraimh.", "en": "There was weeping and laughter in the wake house."},
-     {"x": "Shiúil an t-adhlacóir roimh an gcónra, agus an lucht caointe ina dhiaidh.", "en": "The undertaker walked before the coffin, and the mourners after."},
+     {"x": "Shiúil an t-adhlacóir roimh an gcónra, agus an lucht caointe ina diaidh.", "en": "The undertaker walked before the coffin, and the mourners after it."},
      {"x": "Chum sí marbhna ar a hathair.", "en": "She composed an elegy for her father."},
      {"x": "Tá cumha orm i ndiaidh mo dheirféar.", "en": "I am grieving for my sister."},
      {"x": "Níl ar an leac uaighe ach a ainm agus bliain a éaga.", "en": "There is nothing on the gravestone but his name and the year of his death."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá brón orm do do bhás</i> is wrong for I am sorry for your loss: <i>Ní maith liom do thrioblóid</i>.<br><i>Ar dheis Dé go mbeidh a anam</i> is wrong: <i>go raibh</i>.<br><i>Cailleadh sé</i> is wrong: <i>Cailleadh é</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Tá brón orm do do bhás</i> is wrong for I am sorry for your loss: <i>Ní maith liom do bhris</i>.<br><i>Ar dheis Dé go mbeidh a anam</i> is wrong: <i>go raibh</i>.<br><i>Cailleadh sé</i> is wrong: <i>Cailleadh é</i>."}
    ],
    "rules": [
     "Ní maith liom do thrioblóid. Go raibh maith agat.",
@@ -297,7 +297,7 @@
      {"x": "corpán", "en": "corpse"}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "I am sorry for your trouble.", "x": "Ní maith liom do thrioblóid.", "alts": ["Ní maith liom bhur dtrioblóid."], "why": "The set phrase."},
+     {"en": "I am sorry for your trouble.", "x": "Ní maith liom do thrioblóid.", "alts": ["Ní maith liom bhur dtrioblóid.", "Is oth liom do chás."], "why": "The set phrase."},
      {"en": "May his soul be at God's right hand.", "x": "Ar dheis Dé go raibh a anam.", "why": "His soul: a anam."},
      {"en": "I was sad to hear that your father had died. (to a friend)", "x": "Bhí brón orm a chloisteáil go bhfuair d'athair bás.", "alts": ["Bhí brón orm a chloisteáil gur cailleadh d'athair.", "Bhí brón orm a chloisteáil gur bhásaigh d'athair.", "Bhí brón orm nuair a chuala mé go bhfuair d'athair bás.", "Bhí brón orm nuair a chuala mé gur cailleadh d'athair.", "Bhí brón orm a chloisteáil gur éag d'athair."], "why": "Go bhfuair ... bás, or gur cailleadh."},
      {"en": "She was buried in the old graveyard.", "x": "Cuireadh sa tseanreilig í.", "alts": ["Cuireadh í sa tseanreilig.", "Adhlacadh í sa tseanreilig.", "Adhlacadh sa tseanreilig í."], "why": "The autonomous takes í, and sa puts t on a feminine noun in s."},
@@ -374,7 +374,7 @@
      "<i>Creidtear go. Chreidtí go.</i>: It is believed that. It used to be believed that.",
      "<i>Deirtear go. Deirtí go.</i>: It is said that. It used to be said that.",
      "<i>Leantar den nós sin fós.</i>: That custom is still kept up.",
-     "<i>Tá an nós sin imithe as.</i>: That custom has died out."
+     "<i>Tá an nós sin imithe i léig.</i>: That custom has died out."
     ]},
     {"t": "h", "text": "Describing a custom"},
     {"t": "table", "head": ["Say", "Irish", "English"], "rows": [
@@ -412,7 +412,7 @@
      {"x": "Is seanghnás é beannú na mbád, le haghaidh fhómhar na farraige.", "en": "The blessing of the boats is an old custom, for the harvest of the sea."},
      {"x": "Ní íobairt dhiaga atá ann, ach deasghnáth beag deas.", "en": "It isn't a divine sacrifice, but a nice little ritual."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Bhí nós acu go théadh siad</i> is wrong: <i>Bhí sé de nós acu dul</i>.<br><i>Lá Fhéile Phádraig</i> is wrong: the fixed spelling is <i>Lá Fhéile Pádraig</i>.<br><i>Creidim go tá Dia ann</i> is wrong: <i>Creidim go bhfuil Dia ann</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bhí nós acu go théadh siad</i> is wrong: <i>Bhí sé de nós acu dul</i>.<br>The fixed spelling is <i>Lá Fhéile Pádraig</i>. <i>Fhéile Phádraig</i> is heard, but it is not standard.<br><i>Creidim go tá Dia ann</i> is wrong: <i>Creidim go bhfuil Dia ann</i>."}
    ],
    "rules": [
     "um + séimhiú, but not on b, m, p: um Cháisc, um Nollaig",
@@ -424,12 +424,12 @@
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
      {"q": "at Easter", "options": ["um Cáisc", "um gCáisc", "um Cháisc"], "answer": 2, "why": "Um puts séimhiú on c."},
-     {"q": "Saint Patrick's Day", "options": ["Lá Fhéile Pádraig", "Lá Fhéile Phádraig", "Lá Féile Pádraig"], "answer": 0, "why": "The fixed spelling."},
-     {"q": "It is our custom to go there.", "options": ["Tá nós againn go dtéimid ann.", "Tá sé nós againn ag dul ann.", "Tá sé de nós againn dul ann."], "answer": 2, "why": "Tá sé de nós ag + verbal noun."},
+     {"q": "Saint Patrick's Day", "options": ["Lá Fhéile Pádraig", "Lá an Fhéile Pádraig", "Lá na Fhéile Pádraig"], "answer": 0, "why": "The fixed spelling."},
+     {"q": "It is our custom to go there.", "options": ["Tá sé de nós dúinn dul ann.", "Tá sé nós againn ag dul ann.", "Tá sé de nós againn dul ann."], "answer": 2, "why": "Tá sé de nós ag + verbal noun."},
      {"q": "A bonfire used to be lit here.", "options": ["Lasadh tine chnámh anseo.", "Lastaí tine chnámh anseo.", "Lastar tine chnámh anseo."], "answer": 1, "why": "Used to be lit: lastaí, the past habitual autonomous."},
      {"q": "I believe that God exists.", "options": ["Creidim go tá Dia ann.", "Creidim go bhfuil Dia ann.", "Creidim tá Dia ann."], "answer": 1, "why": "Go bhfuil."},
      {"q": "Whoever breaks a mirror has bad luck.", "options": ["Bíonn mí-ádh ar an té a bhriseann scáthán.", "Bíonn mí-ádh ar an té bhriseann scáthán.", "Bíonn mí-ádh ag an té a bhriseann scáthán."], "answer": 0, "why": "An té a, and luck is ar a person."},
-     {"q": "That custom has died out.", "options": ["Tá an nós sin imithe as.", "Tá an nós sin imithe amach.", "Tá an nós sin imithe ó."], "answer": 0, "why": "Died out: imithe as."},
+     {"q": "That custom has died out.", "options": ["Tá an nós sin imithe i léig.", "Tá an nós sin imithe amach.", "Tá an nós sin imithe thart."], "answer": 0, "why": "Died out: imithe i léig."},
      {"q": "Nothing is eaten until the sun sets. (every day)", "options": ["Ní itear tada go dtí go rachaidh an ghrian faoi.", "Ní itear tada go dtí go ndeachaigh an ghrian faoi.", "Ní itear tada go dtí go dtéann an ghrian faoi."], "answer": 2, "why": "A habit takes the present after go dtí go."},
      {"q": "The parish priest gave a sermon.", "options": ["Thug an sagart paróiste seanmóir.", "Thug an sagart paróiste cantaireacht.", "Thug an sagart paróiste íobairt."], "answer": 0, "why": "Seanmóir is a sermon, cantaireacht is chanting, íobairt is a sacrifice."},
      {"q": "There is fasting in Lent.", "options": ["Bíonn túis ann sa Charghas.", "Bíonn mainséar ann sa Charghas.", "Bíonn troscadh ann sa Charghas."], "answer": 2, "why": "Troscadh is fasting, túis is incense, mainséar is a crib."}
@@ -474,7 +474,7 @@
       {"label": "At least five sentences", "type": "minSentences", "n": 5},
       {"label": "When it is", "type": "regex", "pattern": "gach|lá |oíche|um |mí |samhradh|gheimhreadh|earrach|fhómhar|nollaig|cáisc|domhnach|satharn"},
       {"label": "What is done now", "type": "regex", "pattern": "tar\\b|tear\\b|bíonn|íonn|ann\\b|imid|ímid|de nós"},
-      {"label": "What it used to be like", "type": "regex", "pattern": "taí|tí\\b|adh\\b|eadh\\b|íodh|bhíodh|théadh|ba nós|ba ghnách|de nós|fadó"},
+      {"label": "What it used to be like", "type": "regex", "pattern": "taí|tí(?![a-záéíóú])|adh\\b|eadh\\b|íodh|bhíodh|théadh|ba nós|ba ghnách|de nós|fadó"},
       {"label": "Whether it is still kept up", "type": "regex", "pattern": "fós|imithe|a thuilleadh|anois|inniu|go fóill"}
      ], "model": "Oíche Chinn Bhliana tagann muintir na sráide go léir le chéile. Tá sé de nós againn na doirse go léir a oscailt ag meán oíche, chun an tseanbhliain a ligean amach. Fadó bhuailtí pota leis an doras, agus chreidtí go n-imíodh an t-ocras as an teach. Ansin deir gach duine: “Go mbeirimid beo ar an am seo arís.” Leantar den nós fós, cé go bhfuil na potaí imithe."}
     ]}
@@ -635,7 +635,7 @@
    "band": "B2",
    "paras": [
     [
-     {"x": "Deirtear go minic go bhfuil na seannósanna imithe as.", "en": "It is often said that the old customs have died out."},
+     {"x": "Deirtear go minic go bhfuil na seannósanna imithe i léig.", "en": "It is often said that the old customs have died out."},
      {"x": "Ní fíor é sin ar an gcósta seo, cé go bhfuil cuma eile ar chuid acu anois.", "en": "That isn't true on this coast, although some of them look different now."}
     ],
     [
@@ -657,7 +657,7 @@
     ],
     [
      {"x": "Oíche Shamhna, d'fhágtaí an doras gan ghlas agus tine mhaith ar an teallach, mar deirtí go dtagadh na mairbh abhaile an oíche sin.", "en": "On Halloween the door used to be left unlocked and a good fire on the hearth, because it used to be said that the dead came home that night."},
-     {"x": "Tá an nós sin imithe as, ach lastar coinneal i bhfuinneog na cistine fós i dtithe áirithe, Lá na Marbh.", "en": "That custom has died out, but a candle is still lit in the kitchen window in certain houses on All Souls' Day."}
+     {"x": "Tá an nós sin imithe i léig, ach lastar coinneal i bhfuinneog na cistine fós i dtithe áirithe, Lá na Marbh.", "en": "That custom has died out, but a candle is still lit in the kitchen window in certain houses on All Souls' Day."}
     ],
     [
      {"x": "Is iad nósanna na Nollag is láidre.", "en": "The customs of Christmas are the strongest."},
@@ -680,6 +680,7 @@
     {"x": "téitear", "en": "people go"},
     {"x": "oilithrigh", "en": "pilgrims"},
     {"x": "gan ghlas", "en": "unlocked"},
+     {"x": "imithe i léig", "en": "died out"},
     {"x": "lucht an dreoilín", "en": "the wren boys"},
     {"x": "curtha in áirithe", "en": "booked"}
    ],
@@ -713,7 +714,7 @@
     ],
     [
      {"x": "Uair amháin, áfach, ní raibh cluiche ar bith ann.", "en": "Once, however, there were no games at all.", "s": "Bríd"},
-     {"x": "Tórramh mo mháthar a bhí ann, agus ní raibh mé ach dhá bhliain déag.", "en": "It was my mother's wake, and I was only twelve.", "s": "Bríd"},
+     {"x": "Tórramh mo mháthar a bhí ann, agus ní raibh mé ach dhá bhliain déag d'aois.", "en": "It was my mother's wake, and I was only twelve.", "s": "Bríd"},
      {"x": "D'iarr m'athair ar na daoine óga dul abhaile, agus chuaigh siad abhaile ag a deich.", "en": "My father asked the young people to go home, and they went home at ten.", "s": "Bríd"},
      {"x": "Níor chuala mé gol an oíche sin ná gáire, ach an tine ag titim as a chéile.", "en": "I heard neither weeping nor laughter that night, only the fire falling apart.", "s": "Bríd"},
      {"x": "Bhí an ciúnas sin níos measa ná caoineadh ar bith.", "en": "That silence was worse than any lament.", "s": "Bríd"},
@@ -723,7 +724,7 @@
      {"x": "Anois, na tinte cnámh.", "en": "Now, the bonfires.", "s": "Bríd"},
      {"x": "Lastaí tine Oíche Fhéile Eoin, thuas ar an gcnoc, agus thugadh gach teach rud éigin di: móin, seandoras, cathaoir bhriste.", "en": "A fire used to be lit on Saint John's Eve, up on the hill, and every house would give something to it: turf, an old door, a broken chair.", "s": "Bríd"},
      {"x": "An duine ba shine a lasadh í, agus deirtí go mbíodh an mí-ádh ar aon duine eile a dhéanfadh é.", "en": "It was the oldest person who used to light it, and it used to be said that anyone else who did it would have bad luck.", "s": "Bríd"},
-     {"x": "Ach an bhliain a raibh mé ocht mbliana déag, bhí an seanfhear tar éis bás a fháil an tseachtain roimhe sin.", "en": "But the year I was eighteen, the old man had just died the week before.", "s": "Bríd"},
+     {"x": "Ach an bhliain a raibh mé ocht mbliana déag d'aois, fuair an seanfhear bás an tseachtain roimh an tine.", "en": "But the year I was eighteen, the old man died the week before the fire.", "s": "Bríd"},
      {"x": "Dúirt a bhean gur fúmsa a bhí sé í a lasadh, mar is mise a thugadh bainne dó gach maidin.", "en": "His wife said that it was up to me to light it, because it was I who used to bring him milk every morning.", "s": "Bríd"},
      {"x": "Bhí mo lámh ag crith, agus is beag nár thit an lasán uaim.", "en": "My hand was shaking, and the match nearly fell from me.", "s": "Bríd"},
      {"x": "Ansin rug fear óg ón oileán ar an lasán in éineacht liom.", "en": "Then a young man from the island took hold of the match along with me.", "s": "Bríd"},
@@ -813,7 +814,7 @@
    "turns": [
     {"npc": "Tar isteach. Go raibh maith agat as teacht.", "npcEn": "Come in. Thank you for coming.", "intent": "Say you're sorry for her trouble, and wish that his soul may be at God's right hand.", "accept": ["Ní maith liom do thrioblóid. Ar dheis Dé go raibh a anam.", "A Shiobhán, ní maith liom do thrioblóid. Ar dheis Dé go raibh a anam dílis.", "Ní maith liom bhur dtrioblóid, a Shiobhán. Ar dheis Dé go raibh a anam."], "require": [{"label": "Sorry for your trouble: ní maith liom do thrioblóid", "type": "regex", "pattern": "ní maith liom (do thrioblóid|bhur dtrioblóid)"}, {"label": "Ar dheis Dé go raibh a anam", "type": "regex", "pattern": "go raibh a anam"}]},
     {"npc": "Go raibh maith agat. Fuair sé bás go ciúin, ina chodladh.", "npcEn": "Thank you. He died quietly, in his sleep.", "intent": "Say he had a long life, and that he was a great man.", "accept": ["Bhí saol fada aige. Ba mhór an fear é.", "Bhí saol fada aige, buíochas le Dia, agus ba mhór an fear é.", "Is mór an sólás é sin. Bhí saol fada aige, agus ba mhór an fear é."], "require": [{"label": "A long life: saol fada aige", "type": "regex", "pattern": "saol (fada|breá|maith)|fad saoil"}, {"label": "A great man", "type": "regex", "pattern": "fear (é|mór|breá|maith|uasal)|ba (mhór|bhreá|mhaith)"}]},
-    {"npc": "An raibh aithne agat air le fada?", "npcEn": "Had you known him for long?", "intent": "Say you remember him well, and say one thing he always used to do.", "accept": ["Bhí. Is cuimhin liom go maith é. Bhíodh sé i gcónaí ag obair sa ghairdín.", "Bhí, ó bhí mé óg. Is cuimhin liom é go maith. Thugadh sé úlla dúinn gach fómhar.", "Bhí le fiche bliain. Is cuimhin liom é ag an ngeata. Bhíodh focal aige do gach duine."], "require": [{"label": "You remember him: is cuimhin liom", "type": "regex", "pattern": "cuimhin liom|cuimhne agam|chuimhin liom"}, {"label": "What he used to do: bhíodh, thugadh ...", "type": "regex", "pattern": "bhíodh|\\S+(adh|eadh|íodh)\\b|ba ghnách|ba nós|de nós"}]},
+    {"npc": "An raibh aithne agat air le fada?", "npcEn": "Had you known him for long?", "intent": "Say you remember him well, and say one thing he always used to do.", "accept": ["Bhí. Is cuimhin liom go maith é. Bhíodh sé i gcónaí ag obair sa ghairdín.", "Bhí, ó bhí mé óg. Is cuimhin liom é go maith. Thugadh sé úlla dúinn gach fómhar.", "Bhí, le fiche bliain. Is cuimhin liom é ag an ngeata. Bhíodh focal aige do gach duine."], "require": [{"label": "You remember him: is cuimhin liom", "type": "regex", "pattern": "cuimhin liom|cuimhne agam|chuimhin liom"}, {"label": "What he used to do: bhíodh, thugadh ...", "type": "regex", "pattern": "bhíodh|\\S+(adh|eadh|íodh)\\b|ba ghnách|ba nós|de nós"}]},
     {"npc": "Is fíor duit. Ní dhéanfaimid dearmad air.", "npcEn": "That's true. We won't forget him.", "intent": "Say there will never be the like of him again, and ask how her mother is.", "accept": ["Ní bheidh a leithéid arís ann. Conas atá do mháthair?", "Ní dhéanfaidh. Ní bheidh a leithéid ann arís. Conas atá do mháthair anois?", "Ní bheidh a leithéid arís ann go deo. Cén chaoi a bhfuil do mháthair?"], "require": [{"label": "The like of him: a leithéid", "type": "contains", "any": ["leithéid"]}, {"label": "Ask about her mother", "type": "regex", "pattern": "(conas|cén chaoi|cad é mar|an bhfuil)[^?]*mháthair"}]},
     {"npc": "Tá sí tuirseach, ach tá na comharsana go maith dúinn.", "npcEn": "She's tired, but the neighbours are good to us.", "intent": "Say that if there is anything you can do, she should call you.", "accept": ["Má tá aon rud is féidir liom a dhéanamh, glaoigh orm.", "Má tá rud ar bith is féidir liom a dhéanamh daoibh, cuir glaoch orm.", "Má tá cabhair uaibh, glaoigh orm am ar bith."], "require": [{"label": "If there is anything: má tá, má theastaíonn", "type": "regex", "pattern": "má (tá|theastaíonn|bhíonn)"}, {"label": "Offer help", "type": "regex", "pattern": "glaoigh|glaoch|dhéanamh|cabhr|abair"}]},
     {"npc": "Go raibh míle maith agat. Is leor gur tháinig tú.", "npcEn": "Thank you very much. It's enough that you came.", "intent": "Leave with a wish: may God have mercy on him, or may he give them all consolation.", "accept": ["Go ndéana Dia trócaire air. Slán agat, a Shiobhán.", "Go dtuga Dia sólás daoibh go léir. Slán go fóill.", "Solas na bhFlaitheas dó. Go dtuga Dia sólás daoibh."], "require": [{"label": "A wish: go ndéana, go dtuga, suaimhneas, solas", "type": "regex", "pattern": "go (ndéana|dtuga|raibh|gcuire)|suaimhneas|solas|beannacht"}]}
@@ -827,11 +828,11 @@
    "brief": "Talk about your own life and opinions. Say three to five sentences each time.",
    "prompts": [
     {"x": "Cad í an fhéile is tábhachtaí i do theaghlach? Déan cur síos uirthi.", "en": "What is the most important feast in your family? Describe it.", "s": "Nina", "hints": ["tá sé de nós againn", "tagann gach duine", "go dtí go"], "model": [{"x": "Is í an Nollaig an fhéile is tábhachtaí i mo theaghlach.", "en": "Christmas is the most important feast in my family."}, {"x": "Tá sé de nós againn siúl ar an trá maidin Lá Nollag, is cuma cén aimsir a bhíonn ann.", "en": "It's our custom to walk on the beach on Christmas morning, whatever the weather."}, {"x": "Ní osclaítear aon bhronntanas go dtí go mbíonn gach duine ar ais.", "en": "No present is opened until everyone is back."}, {"x": "Bíonn an dinnéar ag a trí, agus bíonn gach duine ina chodladh ag a cúig.", "en": "Dinner is at three, and everyone is asleep by five."}]},
-    {"x": "Cén nós ba mhaith leat a choinneáil, agus cén ceann nár mhaith leat?", "en": "Which custom would you like to keep, and which one wouldn't you?", "s": "Fionnuala", "hints": ["ba mhaith liom", "ba chóir", "imithe as"], "model": [{"x": "Ba mhaith liom tine chnámh Oíche Fhéile Eoin a choinneáil, mar tugann sí na comharsana le chéile.", "en": "I would like to keep the bonfire on Saint John's Eve, because it brings the neighbours together."}, {"x": "Níor mhaith liom na tinte ealaíne a choinneáil, áfach.", "en": "I wouldn't like to keep the fireworks, however."}, {"x": "Cuireann siad eagla ar na hainmhithe, agus is mór an cur amú airgid iad.", "en": "They frighten the animals, and they are a great waste of money."}]},
+    {"x": "Cén nós ba mhaith leat a choinneáil, agus cén ceann nár mhaith leat?", "en": "Which custom would you like to keep, and which one wouldn't you?", "s": "Fionnuala", "hints": ["ba mhaith liom", "ba chóir", "imithe i léig"], "model": [{"x": "Ba mhaith liom tine chnámh Oíche Fhéile Eoin a choinneáil, mar tugann sí na comharsana le chéile.", "en": "I would like to keep the bonfire on Saint John's Eve, because it brings the neighbours together."}, {"x": "Níor mhaith liom na tinte ealaíne a choinneáil, áfach.", "en": "I wouldn't like to keep the fireworks, however."}, {"x": "Cuireann siad eagla ar na hainmhithe, agus is mór an cur amú airgid iad.", "en": "They frighten the animals, and they are a great waste of money."}]},
     {"x": "Conas a chuimhnítear ar na mairbh san áit as a dtagann tú?", "en": "How are the dead remembered in the place you come from?", "s": "Nina", "hints": ["téitear", "cuirtear", "nach maireann"], "model": [{"x": "San áit as a dtagaim, téitear chun na reilige uair sa bhliain agus glantar na huaigheanna.", "en": "Where I come from, people go to the graveyard once a year and the graves are cleaned."}, {"x": "Léann an sagart ainm gach duine a fuair bás an bhliain sin.", "en": "The priest reads the name of everyone who died that year."}, {"x": "I mo theach féin lasaimid coinneal do mo sheanathair, nach maireann, ar lá a bhreithe.", "en": "In my own house we light a candle for my late grandfather on his birthday."}]},
     {"x": "An gcreideann tú san ádh? Tabhair sampla.", "en": "Do you believe in luck? Give an example.", "s": "Fionnuala", "hints": ["creidim i", "ní chreidim", "bíonn mí-ádh ar"], "model": [{"x": "Deirim nach gcreidim san ádh, ach ní fíor é sin ar fad.", "en": "I say that I don't believe in luck, but that isn't completely true."}, {"x": "Bhíodh mo sheanmháthair ag rá go mbíonn mí-ádh ar an té a chuireann bróga ar an mbord.", "en": "My grandmother used to say that whoever puts shoes on the table has bad luck."}, {"x": "Cheannaigh mé bróga nua anuraidh agus chuir mé ar an mbord iad gan smaoineamh.", "en": "I bought new shoes last year and I put them on the table without thinking."}, {"x": "Briseadh mo chos an tráthnóna céanna, agus ní dhearna mé ó shin é.", "en": "I broke my leg the same evening, and I haven't done it since."}]},
     {"x": "Tá cara leat ag imeacht thar lear. Cad iad na guíonna a chuirfeá chuige?", "en": "A friend of yours is going abroad. What wishes would you send him?", "s": "Nina", "hints": ["go dté tú slán", "go n-éirí", "go dtaga"], "model": [{"x": "Go dté tú slán, a chara, agus go n-éirí an bóthar leat.", "en": "May you go safely, my friend, and may the journey go well for you."}, {"x": "Go gcuire Dia an t-ádh ort sa phost nua.", "en": "May God send you luck in the new job."}, {"x": "Ná déan dearmad orainn, agus go dtaga tú slán abhaile chugainn um Nollaig.", "en": "Don't forget us, and may you come home safe to us at Christmas."}]},
-    {"role": "ask", "en": "Ask your partner about a wedding custom or a funeral custom: what is done, what it means, and whether it is still kept up.", "hints": ["an bhfuil sé de nós", "cad a dhéantar", "fós"], "model": [{"x": "Cad a dhéantar ag bainis i do cheantar, agus cad is brí leis?", "en": "What is done at a wedding in your area, and what does it mean?"}, {"x": "An leantar den nós sin fós, nó an bhfuil sé imithe as?", "en": "Is that custom still kept up, or has it died out?"}]}
+    {"role": "ask", "en": "Ask your partner about a wedding custom or a funeral custom: what is done, what it means, and whether it is still kept up.", "hints": ["an bhfuil sé de nós", "cad a dhéantar", "fós"], "model": [{"x": "Cad a dhéantar ag bainis i do cheantar, agus cad is brí leis?", "en": "What is done at a wedding in your area, and what does it mean?"}, {"x": "An leantar den nós sin fós, nó an bhfuil sé imithe i léig?", "en": "Is that custom still kept up, or has it died out?"}]}
    ]
   }
  ],
@@ -863,13 +864,13 @@
    "plan": ["The feast, and when it is", "What used to be done", "What people believed", "What is done now", "Whether it will last"],
    "checks": [
     {"label": "At least 150 words", "type": "minWords", "n": 150},
-    {"label": "What used to be done: the past habitual", "type": "regex", "pattern": "bhíodh|théadh|\\S+(taí|tí|adh|eadh|íodh)\\b|ba nós|ba ghnách|de nós"},
+    {"label": "What used to be done: the past habitual", "type": "regex", "pattern": "bhíodh|théadh|\\S+(taí|tí|adh|eadh|íodh)(?![a-záéíóú])|ba nós|ba ghnách|de nós"},
     {"label": "What people believed or said", "type": "regex", "pattern": "c(h)?reid|deirtí|deirtear"},
     {"label": "What is done now", "type": "regex", "pattern": "anois|inniu|fós|na laethanta seo|sa lá atá inniu ann"},
-    {"label": "The autonomous", "type": "regex", "pattern": "\\S+(tar|tear|taí|tí)\\b"},
-    {"label": "Whether it will last", "type": "regex", "pattern": "mairfidh|leanfar|beidh|imithe as|go deo|todhchaí|leantar"}
+    {"label": "The autonomous", "type": "regex", "pattern": "\\S+(tar|tear|taí|tí)(?![a-záéíóú])"},
+    {"label": "Whether it will last", "type": "regex", "pattern": "mairfidh|leanfar|beidh|imithe|i léig|go deo|todhchaí|leantar"}
    ],
-   "model": "Gach bliain, ar an gcéad Domhnach de mhí na Bealtaine, siúlann muintir ár mbaile go barr an chnoic. Is nós an-sean é. Fadó, théadh na daoine suas i lár na hoíche agus d'fhanaidís ann go dtí go n-éiríodh an ghrian. Chreidtí go mbeadh rath ar an té a d'fheicfeadh an ghrian ar dtús, agus go mbeadh an donas ar an té a d'fhanfadh sa bhaile. Lastaí tine bheag, agus thugadh gach teach píosa móna leis. Bhíodh sé de nós ag na cailíní bláthanna buí a thabhairt abhaile agus iad a chur ar an doras. Is beag nár imigh an nós as sna seachtóidí, mar dúirt an sagart paróiste go raibh sé págánach. Ní mar sin atá an scéal inniu. Siúltar suas ag a deich ar maidin, agus bíonn an sagart nua ar dhuine den chéad dream ag an mbarr. Tugtar tae agus arán do gach duine, agus seinntear ceol. An mairfidh an nós? Mairfidh, dar liom, a bhuíochas sin do na páistí. Is iadsan a dhúisíonn na tuismitheoirí anois."
+   "model": "Gach bliain, ar an gcéad Domhnach de mhí na Bealtaine, siúlann muintir ár mbaile go barr an chnoic. Is nós an-sean é. Fadó, théadh na daoine suas i lár na hoíche agus d'fhanaidís ann go dtí go n-éiríodh an ghrian. Chreidtí go mbeadh rath ar an té ba thúisce a d'fheicfeadh an ghrian, agus go mbeadh an donas ar an té a d'fhanfadh sa bhaile. Lastaí tine bheag, agus thugadh gach teach píosa móna leis. Bhíodh sé de nós ag na cailíní bláthanna buí a thabhairt abhaile agus iad a chur ar an doras. Is beag nach ndeachaigh an nós i léig sna seachtóidí, mar dúirt an sagart paróiste go raibh sé págánach. Ní mar sin atá an scéal inniu. Siúltar suas ag a deich ar maidin, agus bíonn an sagart nua ar dhuine den chéad dream ag an mbarr. Tugtar tae agus arán do gach duine, agus seinntear ceol. An mairfidh an nós? Mairfidh, dar liom, a bhuíochas sin do na páistí. Is iadsan a dhúisíonn na tuismitheoirí anois."
   },
   {
    "id": "b2-12-w3",
@@ -882,7 +883,7 @@
     {"label": "At least 55 words", "type": "minWords", "n": 55},
     {"label": "Wedding: go maire sibh", "type": "regex", "pattern": "go maire sibh|bhur saol nua|saol fada agaibh|comhghairdeas"},
     {"label": "Exam: go n-éirí", "type": "regex", "pattern": "go n-éirí|ádh mór|an t-ádh"},
-    {"label": "New house", "type": "regex", "pattern": "teach|dteach|tí\\b|bhaile nua"},
+    {"label": "New house", "type": "regex", "pattern": "teach|dteach|tí(?![a-záéíóú])|bhaile nua"},
     {"label": "New Year", "type": "regex", "pattern": "beo ar an am seo|bliain|bhliain"},
     {"label": "Three wishes with go or nár", "type": "regex", "pattern": "((^|[^a-záéíóú])(go|nár) (raibh|maire|n-éirí|dtuga|gcuire|ndéana|mbeirimid|dté|dtaga|gcaithe|bhfana|mbeannaí|lige|bhfaighe)[\\s\\S]*){3}"}
    ],

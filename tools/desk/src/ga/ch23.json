@@ -103,7 +103,7 @@
 {"x": "Tá siad scartha le tamall.", "en": "They have been separated for a while now."},
 {"x": "Bhí siad geallta ar feadh i bhfad.", "en": "They were engaged for a long time."}
 ]},
-{"t": "note", "html": "<b>Watch out.</b> <i>Tá mé anseo ar feadh trí bliana</i> is wrong when you are still here: <i>Tá mé anseo le trí bliana</i>.<br><i>Bhí mé ag obair anseo le trí bliana</i> is wrong for I have been working here: <i>Tá mé ag obair anseo le trí bliana</i>.<br><i>le haghaidh trí bliana</i> and <i>do trí bliana</i> are wrong for a length of time."}
+{"t": "note", "html": "<b>Watch out.</b> <i>Tá mé anseo ar feadh trí bliana</i> is wrong when you are still here: <i>Tá mé anseo le trí bliana</i>.<br><i>Bhí mé ag obair anseo le trí bliana</i> is wrong for I have been working here: <i>Tá mé ag obair anseo le trí bliana</i>.<br><i>do trí bliana</i> is wrong for a length of time: <i>ar feadh trí bliana</i>."}
 ],
 "rules": [
 "Still going on: tá + le: Tá mé anseo le trí seachtaine.",
@@ -241,7 +241,7 @@
 {"x": "Go dtí seo, níor athraigh mórán.", "en": "Up to now, not much has changed."},
 {"x": "Níl a fhios ag aon duine cad atá sa todhchaí.", "en": "Nobody knows what is in the future."}
 ]},
-{"t": "note", "html": "<b>Watch out.</b> <i>i seachtain</i> and <i>tar éis seachtain</i> are wrong for in a week: <i>i gceann seachtaine</i>.<br><i>an bhliain seo</i> is wrong for this year: <i>i mbliana</i>.<br><i>trí bliana roimhe</i> is wrong for three years ago: <i>trí bliana ó shin</i>."}
+{"t": "note", "html": "<b>Watch out.</b> <i>i gceann seachtain</i> is wrong for in a week: <i>i gceann seachtaine</i>.<br><i>i bliana</i> is wrong for this year: <i>i mbliana</i>. <i>An bhliain seo</i> is heard too.<br><i>trí bliana roimhe</i> is wrong for three years ago: <i>trí bliana ó shin</i>."}
 ],
 "rules": [
 "Ago: trí lá ó shin, i bhfad ó shin",
@@ -253,13 +253,13 @@
 "sets": [
 {"kind": "choose", "title": "Which one is right?", "items": [
 {"q": "They moved three years ago.", "options": ["Bhog siad trí bliana roimhe.", "Bhog siad trí bliana ó shin.", "Bhog siad i gceann trí bliana."], "answer": 1, "why": "Ago is ó shin."},
-{"q": "She will be here in a week.", "options": ["Beidh sí anseo i seachtain.", "Beidh sí anseo tar éis seachtain.", "Beidh sí anseo i gceann seachtaine."], "answer": 2, "why": "In, from now, is i gceann."},
+{"q": "She will be here in a week.", "options": ["Beidh sí anseo i gceann seachtain.", "Beidh sí anseo tar éis seachtain.", "Beidh sí anseo i gceann seachtaine."], "answer": 2, "why": "In, from now, is i gceann, and seachtain becomes seachtaine."},
 {"q": "You have a room in Galway for all of the coming month. What do you say?", "options": ["Beidh mé i nGaillimh go ceann míosa.", "Beidh mé i nGaillimh i gceann míosa.", "Bhí mé i nGaillimh mí ó shin."], "answer": 0, "why": "All through the time from now: go ceann."},
-{"q": "I am in Ireland this year.", "options": ["Tá mé in Éirinn an bhliain seo.", "Tá mé in Éirinn i mbliana.", "Tá mé in Éirinn anuraidh."], "answer": 1, "why": "This year is i mbliana."},
+{"q": "I am in Ireland this year.", "options": ["Tá mé in Éirinn i bliana.", "Tá mé in Éirinn i mbliana.", "Tá mé in Éirinn anuraidh."], "answer": 1, "why": "This year is i mbliana."},
 {"q": "Níor tháinig an litir fós. What is true?", "options": ["it came already", "it will never come", "it hasn't come yet"], "answer": 2, "why": "Fós with a negative is yet."},
 {"q": "I will do it by Monday.", "options": ["Déanfaidh mé é faoin Luan.", "Déanfaidh mé é go dtí an Luan.", "Déanfaidh mé é ón Luan."], "answer": 0, "why": "By is faoi, and faoi + an is faoin."},
 {"q": "Tá sí san ospidéal go fóill. Where is she?", "options": ["at home again", "on the way to hospital", "still in hospital"], "answer": 2, "why": "Go fóill is still."},
-{"q": "The bus will leave in two hours.", "options": ["Fágfaidh an bus go ceann dhá uair an chloig.", "Fágfaidh an bus i gceann dhá uair an chloig.", "Fágfaidh an bus i dhá uair an chloig."], "answer": 1, "why": "After that time is over: i gceann."}
+{"q": "The bus will leave in two hours.", "options": ["Fágfaidh an bus go ceann dhá uair an chloig.", "Fágfaidh an bus i gceann dhá uair an chloig.", "Fágfaidh an bus i gceann dhá huaire an chloig."], "answer": 1, "why": "After that time is over: i gceann."}
 ]},
 {"kind": "gap", "title": "One word in each gap", "items": [
 {"q": "Thosaigh mé sa phost seo deich mbliana ó ___.", "x": "shin", "en": "I started in this job ten years ago.", "why": "Ago is ó shin."},
@@ -288,7 +288,7 @@
 {"en": "The shop will open in a month.", "x": "Osclóidh an siopa i gceann míosa.", "alts": ["Osclóidh an siopa faoi cheann míosa."], "why": "Mí becomes míosa after i gceann."},
 {"en": "He will stay in Galway for the next year.", "x": "Fanfaidh sé i nGaillimh go ceann bliana.", "alts": ["Beidh sé ag fanacht i nGaillimh go ceann bliana.", "Fanfaidh sé go ceann bliana i nGaillimh."], "why": "For the next year is go ceann bliana."},
 {"en": "The bus hasn't come yet.", "x": "Níor tháinig an bus fós.", "alts": ["Níor tháinig an bus go fóill.", "Níl an bus tagtha fós.", "Níl an bus tagtha go fóill."], "why": "Yet is fós or go fóill."},
-{"en": "They are going to Scotland this year.", "x": "Tá siad ag dul go hAlbain i mbliana.", "alts": ["Táid ag dul go hAlbain i mbliana."], "why": "This year is i mbliana."},
+{"en": "They are going to Scotland this year.", "x": "Tá siad ag dul go hAlbain i mbliana.", "alts": ["Táid ag dul go hAlbain i mbliana.", "Tá siad ag dul go hAlbain an bhliain seo."], "why": "This year is i mbliana."},
 {"en": "I will be at home by Friday.", "x": "Beidh mé sa bhaile faoin Aoine.", "alts": ["Beidh mé sa bhaile faoi Aoine."], "why": "By + the is faoin."},
 {"en": "She will be back in a few days.", "x": "Beidh sí ar ais i gceann cúpla lá.", "alts": ["Beidh sí ar ais faoi cheann cúpla lá."], "why": "In, from now, is i gceann."},
 {"en": "The town changed long ago.", "x": "D'athraigh an baile i bhfad ó shin.", "alts": ["D'athraigh an baile fadó.", "D'athraigh an baile mór i bhfad ó shin."], "why": "Long ago is i bhfad ó shin."},
@@ -380,7 +380,7 @@
 {"x": "Phós sí meicneoir, agus trí bliana ina dhiaidh sin d'aistrigh siad go hAlbain.", "en": "She married a mechanic, and three years later they moved to Scotland."},
 {"x": "Is cuimhin liom an chéad lá ar scoil go maith.", "en": "I remember the first day at school well."}
 ]},
-{"t": "note", "html": "<b>Watch out.</b> <i>Rugadh sí</i> is wrong: <i>Rugadh í</i>.<br><i>Is cuimhin mé</i> is wrong: <i>Is cuimhin liom</i>.<br><i>in aois deich</i> is wrong for at the age of ten: <i>nuair a bhí mé deich mbliana d'aois</i>."}
+{"t": "note", "html": "<b>Watch out.</b> <i>Rugadh sí</i> is wrong: <i>Rugadh í</i>.<br><i>Is cuimhin mé</i> is wrong: <i>Is cuimhin liom</i>.<br><i>nuair a raibh mé deich mbliana</i> is wrong for when I was ten: <i>nuair a bhí mé deich mbliana d'aois</i>."}
 ],
 "rules": [
 "Rugadh i nGaillimh í. Tógadh faoin tuath é.",
@@ -394,9 +394,9 @@
 {"q": "She was born in Cork.", "options": ["Rugadh sí i gCorcaigh.", "Rugadh i gCorcaigh í.", "Bhí sí rugadh i gCorcaigh."], "answer": 1, "why": "Rugadh takes é, í, iad."},
 {"q": "I spent a year in London.", "options": ["Chaith mé bliain i Londain.", "Chaith mé bliain ag Londain.", "Bhain mé bliain i Londain."], "answer": 0, "why": "Spend time in: caith + time + i."},
 {"q": "I remember the war.", "options": ["Is cuimhin mé an cogadh.", "Tá cuimhin liom an cogadh.", "Is cuimhin liom an cogadh."], "answer": 2, "why": "Is cuimhin le + person."},
-{"q": "He gave up his job.", "options": ["Thug sé suas a phost.", "D'éirigh sé as a phost.", "D'éirigh sé óna phost."], "answer": 1, "why": "Give up is éirigh as."},
+{"q": "He gave up his job.", "options": ["D'éirigh sé a phost.", "D'éirigh sé as a phost.", "D'éirigh sé óna phost."], "answer": 1, "why": "Give up is éirigh as."},
 {"q": "Your aunt's husband died last year. What do you say about her?", "options": ["Is baintreach í.", "Tá sí colscartha.", "Tá sí geallta."], "answer": 0, "why": "Baintreach is a widow."},
-{"q": "when I was ten", "options": ["nuair a raibh mé deich mbliana", "nuair a bhí mé in aois deich", "nuair a bhí mé deich mbliana d'aois"], "answer": 2, "why": "Nuair a bhí, and an age is deich mbliana d'aois."},
+{"q": "when I was ten", "options": ["nuair a raibh mé deich mbliana", "nuair a bhí mé deich bliana d'aois", "nuair a bhí mé deich mbliana d'aois"], "answer": 2, "why": "Nuair a bhí, and an age is deich mbliana d'aois."},
 {"q": "Phós siad sa bhliain 1980, agus trí bliana ina dhiaidh sin d'aistrigh siad go hAlbain. When did they move to Scotland?", "options": ["1977", "1983", "1980"], "answer": 1, "why": "Trí bliana ina dhiaidh sin is three years later."},
 {"q": "My uncle emigrated.", "options": ["Rinne m'uncail imirce.", "D'imigh m'uncail imirce.", "Chuaigh m'uncail ar imirce."], "answer": 2, "why": "Emigrate is dul ar imirce."}
 ]},
@@ -431,7 +431,7 @@
 {"bad": "Bhí mé ar an oileán don chéad uair.", "x": "Bhí mé ar an oileán den chéad uair.", "en": "I was on the island for the first time.", "why": "For the first time: den chéad uair."},
 {"bad": "Tá siad pósta le hocht bliana.", "x": "Tá siad pósta le hocht mbliana.", "en": "They have been married for eight years.", "why": "Ocht puts urú on bliana."},
 {"bad": "Beidh mé ar saoire ar feadh trí seachtain.", "x": "Beidh mé ar saoire ar feadh trí seachtaine.", "en": "I will be on holiday for three weeks.", "why": "After 3 to 10 the plural is seachtaine."},
-{"bad": "Sin an bhean cé a dhíol an teach.", "x": "Sin an bhean a dhíol an teach.", "alts": ["Sin í an bhean a dhíol an teach."], "en": "That's the woman who sold the house.", "why": "Who in the middle of a sentence is a."},
+{"bad": "Sin í an bhean cé a dhíol an teach.", "x": "Sin í an bhean a dhíol an teach.", "alts": ["Sin an bhean a dhíol an teach."], "en": "That's the woman who sold the house.", "why": "Who in the middle of a sentence is a."},
 {"bad": "Is é Liam an t-aon duine níor fhreagair.", "x": "Is é Liam an t-aon duine nár fhreagair.", "en": "Liam is the only person who didn't answer.", "why": "Who didn't is nár."}
 ]},
 {"kind": "personal", "title": "A real life", "items": [
@@ -830,7 +830,7 @@
 {"kind": "type", "en": "He will be here in a week.", "x": "Beidh sé anseo i gceann seachtaine.", "alts": ["Beidh sé anseo faoi cheann seachtaine."], "why": "In, from now, is i gceann.", "lesson": "a2-11-l2"},
 {"kind": "type", "en": "She spent three years in Cork.", "x": "Chaith sí trí bliana i gCorcaigh.", "alts": ["Bhí sí i gCorcaigh ar feadh trí bliana."], "why": "Spend time in: caith + time + i.", "lesson": "a2-11-l3"},
 {"kind": "order", "en": "They married in 1970 and they separated ten years later.", "x": "Phós siad sa bhliain 1970 agus scar siad deich mbliana ina dhiaidh sin.", "why": "Later is ina dhiaidh sin.", "lesson": "a2-11-l3"},
-{"kind": "fix", "bad": "Tá Cathal anseo ar feadh trí huaire an chloig.", "x": "Tá Cathal anseo le trí huaire an chloig.", "en": "Cathal has been here for three hours.", "why": "Still here: tá + le.", "lesson": "a2-11-l1"},
+{"kind": "fix", "bad": "Tá Cathal anseo ar feadh trí uair an chloig.", "x": "Tá Cathal anseo le trí uair an chloig.", "alts": ["Tá Cathal anseo le trí huaire an chloig."], "en": "Cathal has been here for three hours.", "why": "Still here: tá + le.", "lesson": "a2-11-l1"},
 {"kind": "fix", "bad": "Bhí mé i bPáras trí bliana roimhe.", "x": "Bhí mé i bPáras trí bliana ó shin.", "en": "I was in Paris three years ago.", "why": "Ago is ó shin.", "lesson": "a2-11-l2"}
 ]
 }
