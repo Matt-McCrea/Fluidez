@@ -70,6 +70,7 @@ if (lang === 'es') {
    * A replaced card loses its own page: its id becomes an alias, its keywords and lessons are added to the new page.
    * {t:'card',id,part:'irr'|'table'} inside blocks pulls the irregular verb tabs or the table from a phone card, so forms are never typed twice. */
   let own = { groups: [] }; if (fs.existsSync(src + 'grammar.json')) try { own = readJson(src + 'grammar.json'); } catch (e) { errs.push('grammar.json: invalid JSON: ' + e.message); }
+  fs.readdirSync(src).filter(f => /^grammar-part.*\.json$/.test(f)).sort().forEach(f => { try { (readJson(src + f).groups || []).forEach(g => { const t = own.groups.find(x => x.title === g.title); if (t) t.pages.push(...g.pages); else own.groups.push(g); }); } catch (e) { errs.push(f + ': invalid JSON: ' + e.message); } });
   const pull = bs => [].concat(...(bs || []).map(b => {
     if (b.t === 'tabs') return [Object.assign({}, b, { tabs: (b.tabs || []).map(t => Object.assign({}, t, { blocks: pull(t.blocks) })) })];
     if (b.t !== 'card') return [b];
