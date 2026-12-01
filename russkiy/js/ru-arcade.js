@@ -121,6 +121,7 @@
 
   /* ---- navigation: every back goes to the board, and the phone's back counts ------- */
   var VIEW = 'board';
+  var ABC_HIST = 0;                         // the letters games' entries in the history: 0, 1 the hub, 2 a letter's page
   var UPDATE_READY = false;                 // a new version has taken over; reload at the next board
   function pushView(v) {
     VIEW = v;
@@ -134,8 +135,10 @@
     window.addEventListener('popstate', function () {
       if (VIEW === 'round') {
         var x = document.querySelector && document.querySelector('.g-exit');
+        if (ABC_HIST) ABC_HIST--;
         if (x) { x.click(); return; }
       }
+      if (VIEW === 'abc2' && window.RUAbc) { ABC_HIST = 1; window.RUAbc.hub(); return; }
       board();
     });
   }
@@ -155,6 +158,7 @@
   function board() {
     if (UPDATE_READY) { location.reload(); return; }
     VIEW = 'board';
+    ABC_HIST = 0;
     var h = host();
     if (!h) return;
     var H = window.RUBukvy, SK = window.RUSpeak;
@@ -226,7 +230,7 @@
     tile.type = 'button';
     tile.style.setProperty('--g', g.hue);
     tileLabel(g, tile);
-    tile.addEventListener('click', function () { pushView('bukvy'); window.RUBukvy.path(); });
+    tile.addEventListener('click', function () { if (window.RUAbc) window.RUAbc.open(); else { pushView('bukvy'); window.RUBukvy.path(); } });
     return tile;
   }
 
@@ -362,7 +366,7 @@
   }
 
   function sheet(g, noPush) {
-    if (g.key === 'bukvy') { pushView('bukvy'); window.RUBukvy.path(); return; }
+    if (g.key === 'bukvy') { if (window.RUAbc) window.RUAbc.open(); else { pushView('bukvy'); window.RUBukvy.path(); } return; }
     if (noPush) VIEW = 'sheet'; else pushView('sheet');
     var h = host();
     clear(h);
@@ -1221,6 +1225,18 @@
       window.RUBukvy.init({
         board: board, push: pushView, back: goBack,
         round: function () { VIEW = 'round'; }
+      });
+      if (window.RUAbc) window.RUAbc.init({
+        push: function (v) { pushView(v); ABC_HIST = 1; },
+        at: function (v) { if (!ABC_HIST) { pushView(v); ABC_HIST = 1; } VIEW = ABC_HIST === 2 ? 'abc' : v; },
+        sub: function () { if (ABC_HIST !== 2) { pushView('abc2'); ABC_HIST = 2; } VIEW = 'abc2'; },
+        back: goBack, leave: goBack,
+        round: function () { VIEW = 'round'; },
+        games: function () { if (window.RUSpeak) window.RUSpeak.setMode('script'); board(); },
+        course: function () {
+          if (!window.RUBukvy.unlocked()) { if (window.RUSpeak) window.RUSpeak.setMode('script'); board(); return; }
+          pushView('bukvy'); window.RUBukvy.path();
+        }
       });
       board();
     } catch (e) {

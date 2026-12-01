@@ -25,4 +25,11 @@ global.window = global.window || {};
   window.RU_BANK = []; delete require.cache[f]; require(f);
   window.RU_BANK.forEach(g => add(g.q.replace(/___+/, g.a), 'sentence'));
 });
+// the letters games' own words, the look-alike pairs and the syllables (last, so that nothing above moves)
+const AB = load('abc.js');
+if (AB) {
+  AB.words.forEach(w => add(w.ru, 'abc', true));
+  AB.twins.forEach(p => p.forEach(w => add(w.ru, 'abc', true)));
+  AB.syll.forEach(s => add(s.t, 'abc', true));
+}
 for (const x of out.values()) process.stdout.write(JSON.stringify(x) + '\n');

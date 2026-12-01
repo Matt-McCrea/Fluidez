@@ -117,6 +117,7 @@
 
   /* ---- navigation: every back goes to the board, and the phone's back counts ------- */
   var VIEW = 'board';
+  var ABC_HIST = 0;                         // the letters games' entries in the history: 0, 1 the hub, 2 a letter's page
   var UPDATE_READY = false;                 // a new version has taken over; reload at the next board
   function pushView(v) {
     VIEW = v;
@@ -130,8 +131,10 @@
     window.addEventListener('popstate', function () {
       if (VIEW === 'round') {
         var x = document.querySelector && document.querySelector('.g-exit');
+        if (ABC_HIST) ABC_HIST--;
         if (x) { x.click(); return; }
       }
+      if (VIEW === 'abc2' && window.ARAbc) { ABC_HIST = 1; window.ARAbc.hub(); return; }
       board();
     });
   }
@@ -151,6 +154,7 @@
   function board() {
     if (UPDATE_READY) { location.reload(); return; }
     VIEW = 'board';
+    ABC_HIST = 0;
     var h = host();
     if (!h) return;
     var H = window.ARHuruf, SK = window.ARSpeak;
@@ -222,7 +226,7 @@
     tile.type = 'button';
     tile.style.setProperty('--g', g.hue);
     tileLabel(g, tile);
-    tile.addEventListener('click', function () { pushView('huruf'); window.ARHuruf.path(); });
+    tile.addEventListener('click', function () { if (window.ARAbc) window.ARAbc.open(); else { pushView('huruf'); window.ARHuruf.path(); } });
     return tile;
   }
 
@@ -370,7 +374,7 @@
   }
 
   function sheet(g, noPush) {
-    if (g.key === 'huruf') { pushView('huruf'); window.ARHuruf.path(); return; }
+    if (g.key === 'huruf') { if (window.ARAbc) window.ARAbc.open(); else { pushView('huruf'); window.ARHuruf.path(); } return; }
     if (noPush) VIEW = 'sheet'; else pushView('sheet');
     var h = host();
     clear(h);
@@ -1228,6 +1232,18 @@
       window.ARHuruf.init({
         board: board, push: pushView, back: goBack,
         round: function () { VIEW = 'round'; }
+      });
+      if (window.ARAbc) window.ARAbc.init({
+        push: function (v) { pushView(v); ABC_HIST = 1; },
+        at: function (v) { if (!ABC_HIST) { pushView(v); ABC_HIST = 1; } VIEW = ABC_HIST === 2 ? 'abc' : v; },
+        sub: function () { if (ABC_HIST !== 2) { pushView('abc2'); ABC_HIST = 2; } VIEW = 'abc2'; },
+        back: goBack, leave: goBack,
+        round: function () { VIEW = 'round'; },
+        games: function () { if (window.ARSpeak) window.ARSpeak.setMode('script'); board(); },
+        course: function () {
+          if (!window.ARHuruf.unlocked()) { if (window.ARSpeak) window.ARSpeak.setMode('script'); board(); return; }
+          pushView('huruf'); window.ARHuruf.path();
+        }
       });
       board();
     } catch (e) {

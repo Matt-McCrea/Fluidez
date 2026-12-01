@@ -60,6 +60,16 @@ window.ARHuruf = (function () {
   function started() { var s = load(); return !!(s.started || s.exam.passed || (window.Profile && window.Profile.placed())); }
   function _reset() { mem = null; }
   function markStarted() { load().started = true; save(); }
+  /* Every letter known in the letters games: the games open exactly as after the test. */
+  function openAll() {
+    var s = load();
+    s.started = true; s.exam.passed = true;
+    lessons().forEach(function (l) { s.passed[l.n] = true; });
+    if (!window.Profile.placed()) window.Profile.set('A1');
+    window.Profile.markPlaced();
+    save();
+  }
+  function gamesCard(w) { if (window.ARAbc) w.appendChild(window.ARAbc.entryCard()); }
 
   // ---- item building ----------------------------------------------------------------
   /* Letters that look alike, so the wrong options are the ones worth thinking about. */
@@ -289,6 +299,7 @@ window.ARHuruf = (function () {
     b2.appendChild(el('span', null, 'Take the exit test: 40 questions, 32 to open the games'));
     var row = el('div', 'arc-modes');
     row.appendChild(b1); row.appendChild(b2);
+    gamesCard(w);
     w.appendChild(row);
     show(w);
   }
@@ -301,6 +312,7 @@ window.ARHuruf = (function () {
     w.appendChild(el('p', 'arc-sub', open
       ? 'The script course. Lessons stay open for review.'
       : 'Twelve lessons. Pass each round with 8 of 10 to open the next. Pass the exit test to open the games.'));
+    gamesCard(w);
     var list = el('div', 'arc-picks');
     lessons().forEach(function (l) {
       var ok = lessonOpen(l.n), done = lessonDone(l.n);
@@ -493,7 +505,7 @@ window.ARHuruf = (function () {
   }
 
   return {
-    init: init, state: state, unlocked: unlocked, started: started, lessonOpen: lessonOpen, lessonDone: lessonDone,
+    init: init, state: state, unlocked: unlocked, started: started, openAll: openAll, lessonOpen: lessonOpen, lessonDone: lessonDone,
     firstOpen: firstOpen, path: path, markStarted: markStarted, lessonCard: lessonCard, startLessonRound: startLessonRound,
     reviewRound: reviewRound, examIntro: examIntro, startExam: startExam,
     lessonDealer: lessonDealer, examItems: examItems, make: make, PASS: PASS, EXAM: EXAM, EXAM_PASS: EXAM_PASS,

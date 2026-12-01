@@ -308,6 +308,7 @@ window.RUSpeak = (function () {
     w.appendChild(el('p', 'arc-sub', H && H.unlocked()
       ? 'Talk: packs, conversations and phrases, led by the sound. Switch to Script for the games and the letters.'
       : 'You can start speaking Russian now, and learn the letters alongside. Switch to Script for the letters. The games open when you pass the letters test.'));
+    if (window.RUAbc) w.appendChild(window.RUAbc.entryCard());
     section(w, false);
     if (window.RUConvo) window.RUConvo.section(w, focus(), function () { nav.board(); });
     var books = window.RU_PHRASES || [];

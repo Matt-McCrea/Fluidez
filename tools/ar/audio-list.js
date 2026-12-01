@@ -39,4 +39,12 @@ global.window = global.window || {};
   window.AR_BANK = []; delete require.cache[f]; require(f);
   window.AR_BANK.forEach(g => { if (/\S\s+\S/.test(g.q)) add(g.q.replace(/___+/, g.a), 'msa', 'sentence'); });
 });
+// the letters games' own words, the word pairs and the syllables (last, so that nothing above moves)
+const AB = load('abc.js');
+if (AB) {
+  AB.words.forEach(w => add(w.ar, 'msa', 'abc', true));
+  [AB.twins, AB.long, AB.dbl].forEach(l => l.forEach(p => p.forEach(w => add(w.ar, 'msa', 'abc', true))));
+  AB.art.forEach(w => add(w.ar, 'msa', 'abc', true));
+  AB.syll.forEach(s => add(s.t, 'msa', 'abc', true));
+}
 for (const x of out.values()) process.stdout.write(JSON.stringify(x) + '\n');

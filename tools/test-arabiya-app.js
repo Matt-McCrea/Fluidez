@@ -165,6 +165,24 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   ok(byCls('arc-pick').filter(b => !b.disabled).length === 1, 'only lesson 1 is open');
 }
 
+// ---- the letters games: open from the first minute (tools/test-abc.js has the rest)
+{
+  const keep = store['talaqa.mode'];
+  W.ARSpeak.setMode('script'); W.ARArcade.board();
+  ok(byCls('abc-entry').length === 1, 'the Script path offers the letters games');
+  byCls('abc-entry')[0].click();
+  ok(byCls('abc-game').length === 12 && byCls('abc-mix').length === 1 && byCls('abc-game').every(b => !b.disabled), 'the hub: twelve games and the mix, none locked');
+  byCls('arc-seg-b').filter(b => /Chart/.test(b.textContent))[0].click();
+  ok(byCls('abc-cc').length === 31, 'the chart has 31 letters');
+  W.ARAbc.letterPage('ayn');
+  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
+  W.ARSpeak.setMode('talk'); W.ARArcade.board();
+  ok(byCls('abc-entry').length === 1, 'Talk home offers the letters games');
+  if (keep) store['talaqa.mode'] = keep; else delete store['talaqa.mode'];
+  W.ARArcade.board();
+  delete store['talaqa.abc']; W.ARAbc._reset();
+}
+
 // ---- the board with empty banks, once the script test is passed ----------------------------------------------
 store['talaqa.huruf'] = JSON.stringify({ started: true, passed: {}, exam: { passed: true } });
 W.ARHuruf._reset();

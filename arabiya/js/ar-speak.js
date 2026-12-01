@@ -329,6 +329,7 @@ window.ARSpeak = (function () {
     w.appendChild(el('p', 'arc-sub', H && H.unlocked()
       ? 'Talk: packs, conversations and phrases, led by the sound. Switch to Script for the games and the letters.'
       : 'You can start speaking Arabic now, and learn the letters alongside. Switch to Script for the letters. The games open when you pass the letters test.'));
+    if (window.ARAbc) w.appendChild(window.ARAbc.entryCard());
     section(w, false);
     if (window.ARConvo) window.ARConvo.section(w, focus(), function () { nav.board(); });
     var books = window.AR_PHRASES || [];

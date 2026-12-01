@@ -193,6 +193,22 @@ const strip = s => W.RU.strip(s);
   ok(/Stress/i.test(allText()) && byCls('arc-fail').length === 0, 'the stress card opens from Letters');
 }
 
+// ---- the letters games: open from the first minute, from the Script path and the Talk home (tools/test-abc.js has the rest)
+{
+  W.RUArcade.board();
+  ok(byCls('abc-entry').length === 1, 'the Script path offers the letters games');
+  byCls('abc-entry')[0].click();
+  ok(byCls('abc-game').length === 11 && byCls('abc-mix').length === 1 && byCls('abc-game').every(b => !b.disabled), 'the hub: eleven games and the mix, none locked');
+  byCls('arc-seg-b').filter(b => /Chart/.test(b.textContent))[0].click();
+  ok(byCls('abc-cc').length === 33, 'the chart has 33 letters');
+  W.RUAbc.letterPage('zh');
+  ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
+  W.RUSpeak.setMode('talk'); W.RUArcade.board();
+  ok(byCls('abc-entry').length === 1, 'Talk home offers the letters games');
+  W.RUSpeak.setMode('script'); W.RUArcade.board();
+  delete store['svobodno.abc']; W.RUAbc._reset();
+}
+
 // ---- the board with empty banks, once the letters test is passed ----------------------------------------------
 store['svobodno.bukvy'] = JSON.stringify({ started: true, passed: {}, exam: { passed: true } });
 W.RUBukvy._reset();

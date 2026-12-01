@@ -154,7 +154,7 @@
       var red = known && polysyll && !x.s;          // reduced: unstressed in a word whose stress is known
       var v = null;
       switch (ch) {
-        case 'а': v = red && hush ? 'i' : 'a'; break;
+        case 'а': v = red && hush && !last ? 'i' : 'a'; break;      // часы́ chisý, but да́ча dácha
         case 'о': v = red ? 'a' : 'o'; break;
         case 'у': v = 'u'; break;
         case 'ы': v = 'y'; break;

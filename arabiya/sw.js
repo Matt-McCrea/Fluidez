@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'te3e1ec3a';
+var CACHE_VERSION = 't465ad917';
 var CACHE_NAME = 'talaqa-' + CACHE_VERSION;
 /* Audio bundles are named by their content hash, so they never go stale: they live
  * in their own cache that a new version keeps, and nothing is downloaded twice. */
@@ -39,6 +39,7 @@ var ASSETS = [
   './js/ar-audio.js',
 
   './data/letters.js',
+  './data/abc.js',
   './data/audio.js',
   './data/verbs.js',
   './data/irregular.js',
@@ -62,6 +63,8 @@ var ASSETS = [
   './js/ar-check.js',
   '../shared/backup.js',
   '../shared/hoy.js',
+  '../shared/abc.js',
+  './js/ar-abc.js',
   './js/ar-arcade.js'
 ];
 
