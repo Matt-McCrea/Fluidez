@@ -1,0 +1,880 @@
+{
+ "id": "b1-07",
+ "band": "B1",
+ "n": 7,
+ "title": "How much of it?",
+ "goal": "Talk about quantity, money and shopping, and about looking after a place.",
+ "canDo": [
+  "say a lot of, too much, enough, a lack of",
+  "say part, half and my share of something",
+  "use hundreds, thousands and prices, and count people",
+  "discuss costs, shopping and looking after the environment"
+ ],
+ "lessons": [
+  {
+   "id": "b1-07-l1",
+   "title": "A lot of work, too much money",
+   "canDo": "say how much of something there is, and talk about the environment",
+   "intro": "After a word of quantity, a noun without an article is in the genitive: a lán oibre (a lot of work). There is no word for of.",
+   "words": [
+    {"x": "an iomarca", "en": "too much, too many"},
+    {"x": "dóthain (f)", "en": "enough"},
+    {"x": "mórán", "en": "much, many"},
+    {"x": "plaisteach (m)", "en": "plastic"},
+    {"x": "timpeallacht (f)", "en": "environment"},
+    {"x": "leictreachas (m)", "en": "electricity"},
+    {"x": "gual (m)", "en": "coal"},
+    {"x": "móin (f)", "en": "turf"},
+    {"x": "ola (f)", "en": "oil"},
+    {"x": "fuinneamh (m)", "en": "energy"},
+    {"x": "nádúr (m)", "en": "nature"},
+    {"x": "aeráid (f)", "en": "climate"},
+    {"x": "fásach (m)", "en": "desert, wilderness"},
+    {"x": "sruthán (m)", "en": "stream"},
+    {"x": "planda (m)", "en": "plant"},
+    {"x": "luibh (f)", "en": "herb"},
+    {"x": "fiáin", "en": "wild"},
+    {"x": "sábháil", "en": "save (verb)"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Things you don't count: quantity + genitive"},
+    {"t": "table", "head": ["Quantity", "With a noun", "English"], "rows": [
+     ["a lán", "a lán oibre", "a lot of work"],
+     ["go leor", "go leor airgid", "enough money, plenty of money"],
+     ["an iomarca", "an iomarca plaistigh", "too much plastic"],
+     ["mórán", "Níl mórán ama agam.", "I haven't much time."],
+     ["beagán", "beagán bainne", "a little milk"],
+     ["roinnt", "roinnt airgid", "some money"],
+     ["neart", "neart aráin", "plenty of bread"],
+     ["easpa", "easpa airgid", "a lack of money"],
+     ["ganntanas", "ganntanas uisce", "a shortage of water"],
+     ["níos mó", "níos mó airgid", "more money"],
+     ["níos lú", "níos lú ama", "less time"],
+     ["tuilleadh", "tuilleadh eolais", "more information"],
+     ["breis", "breis ama", "extra time"],
+     ["an méid", "an méid airgid", "the amount of money"],
+     ["dóthain", "dóthain ama", "enough time"]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "<i>Mórán</i> is used mostly with a negative or in a question. <i>Dóthain</i> often takes a possessive: <i>D'ith sé a dhóthain bia</i> (he ate enough food), <i>Tá ár ndóthain ama againn</i> (we have enough time)."},
+    {"t": "h", "text": "Things you count"},
+    {"t": "list", "items": [
+     "<i>a lán daoine</i>: a lot of people",
+     "<i>go leor boscaí</i>: plenty of boxes",
+     "<i>a lán áiteanna</i>: a lot of places",
+     "<i>roinnt daoine</i>: some people",
+     "<i>cúpla leabhar</i>: a few books (cúpla takes the singular)"
+    ]},
+    {"t": "h", "text": "Part of a known amount: de"},
+    {"t": "list", "items": [
+     "<i>a lán den obair</i>: a lot of the work",
+     "<i>beagán den bhainne</i>: a little of the milk",
+     "<i>cuid de na daoine</i>: some of the people"
+    ]},
+    {"t": "h", "text": "Too and too much"},
+    {"t": "list", "items": [
+     "an iomarca + noun: <i>an iomarca oibre</i> (too much work)",
+     "ró + adjective: <i>róthrom</i> (too heavy)"
+    ]},
+    {"t": "h", "text": "How much? How many?"},
+    {"t": "list", "items": [
+     "<i>Cé mhéad airgid atá uait?</i>: How much money do you want? (genitive)",
+     "<i>Cé mhéad cupán atá uait?</i>: How many cups do you want? (singular)"
+    ]},
+    {"t": "h", "text": "The environment"},
+    {"t": "list", "items": [
+     "<i>truailliú na farraige</i>: pollution of the sea",
+     "<i>Tá an abhainn i mbaol.</i>: The river is in danger.",
+     "<i>Ná cuir fuinneamh amú.</i>: Don't waste energy.",
+     "<i>Cuireann an teas leis an bhfadhb.</i>: The heat adds to the problem.",
+     "<i>Tá easpa uisce san fhásach.</i>: There's a lack of water in the desert."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Tá a lán bruscair sa sruthán.", "en": "There is a lot of rubbish in the stream."},
+     {"x": "Úsáideann an seanchuisneoir an iomarca leictreachais.", "en": "The old fridge uses too much electricity."},
+     {"x": "Tá neart móna againn, ach níl mórán guail fágtha.", "en": "We have plenty of turf, but there isn't much coal left."},
+     {"x": "Tá luibheanna fiáine ag fás cois na habhann.", "en": "There are wild herbs growing beside the river."},
+     {"x": "Tá cuid de na plandaí i mbaol mar tá an aeráid ag athrú.", "en": "Some of the plants are in danger because the climate is changing."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>go leor obair</i> is wrong: <i>go leor oibre</i>.<br><i>a lán de airgead</i> is wrong: <i>a lán airgid</i>.<br><i>an iomarca trom</i> is wrong. Before an adjective use ró: <i>róthrom</i>."}
+   ],
+   "rules": [
+    "Quantity + genitive: a lán oibre, go leor airgid, an iomarca ama",
+    "The work, the milk: de. a lán den obair, beagán den bhainne",
+    "cúpla + singular: cúpla leabhar; roinnt daoine",
+    "an iomarca + noun, ró + adjective",
+    "Cé mhéad airgid? Cé mhéad cupán?"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "a lot of work", "options": ["a lán obair", "a lán oibre", "a lán de obair"], "answer": 1, "why": "After a lán, obair is in the genitive: oibre."},
+     {"q": "too much money", "options": ["an iomarca airgid", "an iomarca airgead", "an iomarca den airgid"], "answer": 0, "why": "Airgead becomes airgid, with no word for of."},
+     {"q": "some of the people", "options": ["cuid na daoine", "cuid daoine", "cuid de na daoine"], "answer": 2, "why": "Part of known people: cuid de na."},
+     {"q": "a few books", "options": ["cúpla leabhair", "cúpla leabhar", "cúpla de leabhair"], "answer": 1, "why": "Cúpla takes the singular."},
+     {"q": "We haven't much time.", "options": ["Níl mórán ama againn.", "Níl mórán am againn.", "Níl mórán den ama againn."], "answer": 0, "why": "Am becomes ama."},
+     {"q": "The bag is too heavy.", "options": ["Tá an mála an iomarca trom.", "Tá an mála ró-iomarca trom.", "Tá an mála róthrom."], "answer": 2, "why": "Too + adjective: ró, joined to it."},
+     {"q": "You work at a petrol station. What do you ask the customer?", "options": ["Cé mhéad peitreal atá uait?", "Cé mhéad peitril atá uait?", "Cé mhéad de pheitril atá uait?"], "answer": 1, "why": "How much of it: cé mhéad + genitive."},
+     {"q": "a lot of the work", "options": ["a lán oibre", "a lán na hoibre", "a lán den obair"], "answer": 2, "why": "Part of a known amount: den."},
+     {"q": "Don't waste the water.", "options": ["Ná cuir an t-uisce amú.", "Ná cuir an t-uisce i mbaol.", "Ná cuir leis an uisce."], "answer": 0, "why": "To waste: cur amú."}
+    ]},
+    {"kind": "gap", "title": "How much of what?", "help": "Put the noun in brackets in its right form.", "items": [
+     {"q": "Níl go leor ___ againn don gheimhreadh. (móin)", "x": "móna", "en": "We haven't enough turf for the winter.", "why": "Móin becomes móna."},
+     {"q": "Bhí an iomarca ___ ar an trá. (plaisteach)", "x": "plaistigh", "en": "There was too much plastic on the beach.", "why": "Plaisteach becomes plaistigh."},
+     {"q": "Tá easpa ___ ar an gclub. (airgead)", "x": "airgid", "en": "The club is short of money.", "why": "Airgead becomes airgid."},
+     {"q": "Sábhálann na soilse nua a lán ___. (leictreachas)", "x": "leictreachais", "en": "The new lights save a lot of electricity.", "why": "Leictreachas becomes leictreachais."},
+     {"q": "Tá níos mó ___ ag teastáil uaim. (am)", "x": "ama", "en": "I need more time.", "why": "Am becomes ama."},
+     {"q": "Tá tuilleadh ___ le fáil san oifig. (eolas)", "x": "eolais", "en": "More information is available in the office.", "why": "Eolas becomes eolais."},
+     {"q": "Tá neart ___ ar an mbord. (arán)", "x": "aráin", "en": "There is plenty of bread on the table.", "why": "Arán becomes aráin."},
+     {"q": "Ceannaímid níos lú ___ anois. (feoil)", "x": "feola", "en": "We buy less meat now.", "why": "Feoil becomes feola."},
+     {"q": "Níl mórán ___ ag fás ansin. (planda)", "x": "plandaí", "en": "There aren't many plants growing there.", "why": "Things you count are in the plural: plandaí."},
+     {"q": "Cheannaigh sí cúpla ___. (planda)", "x": "planda", "en": "She bought a few plants.", "why": "Cúpla takes the singular."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
+     {"q": "Tá cuid ___ na plandaí tinn.", "x": "de", "en": "Some of the plants are sick.", "why": "Some of the: cuid de na."},
+     {"q": "Tá an sruthán i ___.", "x": "mbaol", "en": "The stream is in danger.", "why": "In danger: i mbaol."},
+     {"q": "Ná cuir an bia ___.", "x": "amú", "en": "Don't waste the food.", "why": "To waste: cur amú."},
+     {"q": "D'ól mé beagán ___ bhainne.", "x": "den", "en": "I drank a little of the milk.", "why": "De + an is den."},
+     {"q": "Chuir sí dhá ainm ___ an liosta.", "x": "leis", "en": "She added two names to the list.", "why": "To add to: cur le."},
+     {"q": "Tá ___ iomarca bruscair anseo.", "x": "an", "en": "There is too much rubbish here.", "why": "Too much: an iomarca."},
+     {"q": "Ar ith tú do ___?", "x": "dhóthain", "en": "Did you eat enough?", "why": "Do puts séimhiú on dóthain."},
+     {"q": "Níl ___ eolais agam faoin nádúr.", "x": "mórán", "en": "I don't have much knowledge of nature.", "why": "Not much: níl mórán."},
+     {"q": "Tá ___ lán luibheanna sa ghairdín.", "x": "a", "en": "There are a lot of herbs in the garden.", "why": "A lot of: a lán."},
+     {"q": "Cé ___ ola atá fágtha?", "x": "mhéad", "alts": ["mhéid"], "en": "How much oil is left?", "why": "How much: cé mhéad."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "There isn't much coal left in the bucket.", "x": "Níl mórán guail fágtha sa bhuicéad.", "why": "Gual becomes guail after mórán."},
+     {"en": "A lot of people are worried about the climate.", "x": "Tá imní ar a lán daoine faoin aeráid.", "why": "Worry is on people: imní ar."},
+     {"en": "We have to save more energy.", "x": "Caithfimid níos mó fuinnimh a shábháil.", "why": "Fuinneamh becomes fuinnimh."},
+     {"en": "Some of the wild plants are in danger.", "x": "Tá cuid de na plandaí fiáine i mbaol.", "why": "Some of the: cuid de na."},
+     {"en": "Plastic adds to the problem.", "x": "Cuireann plaisteach leis an bhfadhb.", "why": "To add to: cur le."},
+     {"en": "How much turf did you buy?", "x": "Cé mhéad móna a cheannaigh tú?", "why": "Cé mhéad + genitive, then a."}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "I have a lot of work today.", "x": "Tá a lán oibre agam inniu.", "alts": ["Tá go leor oibre agam inniu.", "Tá neart oibre agam inniu.", "Tá a lán oibre le déanamh agam inniu."], "why": "Obair becomes oibre."},
+     {"en": "There is too much plastic in the sea.", "x": "Tá an iomarca plaistigh san fharraige.", "alts": ["Tá an iomarca plaistigh sa mhuir."], "why": "Plaisteach becomes plaistigh."},
+     {"en": "I need more money.", "x": "Tá níos mó airgid ag teastáil uaim.", "alts": ["Teastaíonn níos mó airgid uaim.", "Tá níos mó airgid uaim.", "Tá tuilleadh airgid ag teastáil uaim.", "Teastaíonn tuilleadh airgid uaim.", "Tá tuilleadh airgid uaim.", "Tá gá agam le níos mó airgid.", "Tá níos mó airgid de dhíth orm.", "Tá breis airgid ag teastáil uaim.", "Teastaíonn breis airgid uaim."], "why": "Airgead becomes airgid."},
+     {"en": "Some of the people were angry.", "x": "Bhí fearg ar chuid de na daoine.", "alts": ["Bhí cuid de na daoine feargach.", "Bhí cuid de na daoine crosta."], "why": "Anger is on people, and some of the is cuid de na."},
+     {"en": "Don't waste electricity.", "x": "Ná cuir leictreachas amú.", "alts": ["Ná cuirigí leictreachas amú.", "Ná cuir an leictreachas amú.", "Ná cuirigí an leictreachas amú."], "why": "To waste: cur amú."},
+     {"en": "Is there enough bread in the house?", "x": "An bhfuil go leor aráin sa teach?", "alts": ["An bhfuil dóthain aráin sa teach?", "An bhfuil a dhóthain aráin sa teach?", "An bhfuil ár ndóthain aráin sa teach?"], "why": "Arán becomes aráin."},
+     {"en": "The environment is in danger.", "x": "Tá an timpeallacht i mbaol.", "alts": ["Tá an timpeallacht i gcontúirt."], "why": "In danger: i mbaol."},
+     {"en": "There was a lack of water in the town last summer.", "x": "Bhí easpa uisce sa bhaile an samhradh seo caite.", "alts": ["Bhí ganntanas uisce sa bhaile an samhradh seo caite.", "Bhí easpa uisce ar an mbaile an samhradh seo caite.", "An samhradh seo caite bhí easpa uisce sa bhaile.", "An samhradh seo caite bhí ganntanas uisce sa bhaile.", "Bhí easpa uisce sa bhaile samhradh na bliana seo caite."], "why": "A lack of: easpa + genitive."},
+     {"en": "We bought a few plants and some herbs.", "x": "Cheannaíomar cúpla planda agus roinnt luibheanna.", "alts": ["Cheannaigh muid cúpla planda agus roinnt luibheanna."], "why": "Cúpla takes the singular, roinnt the plural."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-07-l2",
+   "title": "My share and half of it",
+   "canDo": "say my, part of, one of and half of, and shop",
+   "intro": "Cuid (share, part) is used for what is yours and for part of something. Leath (half) takes the genitive: leath an airgid (half the money).",
+   "words": [
+    {"x": "leath (f)", "en": "half"},
+    {"x": "trian (m)", "en": "third (part)"},
+    {"x": "giota (m)", "en": "piece, bit"},
+    {"x": "slis (f)", "en": "slice"},
+    {"x": "méadar (m)", "en": "metre"},
+    {"x": "breis (f)", "en": "extra"},
+    {"x": "admháil (f)", "en": "receipt"},
+    {"x": "póca (m)", "en": "pocket"},
+    {"x": "pingin (f)", "en": "penny"},
+    {"x": "fiach (m)", "en": "debt"},
+    {"x": "saibhreas (m)", "en": "wealth"},
+    {"x": "luach (m)", "en": "value"},
+    {"x": "luachmhar", "en": "valuable"},
+    {"x": "néata", "en": "neat"},
+    {"x": "ór (m)", "en": "gold"},
+    {"x": "ábhar (m)", "en": "material"},
+    {"x": "earra (m)", "en": "article, goods"},
+    {"x": "sladmhargadh (m)", "en": "bargain"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "mo chuid + genitive"},
+    {"t": "p", "html": "Use it for things you don't count and for groups of things."},
+    {"t": "table", "head": ["Irish", "English"], "rows": [
+     ["mo chuid airgid", "my money"],
+     ["mo chuid ama", "my time"],
+     ["do chuid oibre", "your work"],
+     ["a chuid éadaigh", "his clothes"],
+     ["a cuid gruaige", "her hair"],
+     ["ár gcuid bia", "our food"],
+     ["mo chuid Gaeilge", "my Irish"]
+    ], "targetCols": [0]},
+    {"t": "p", "html": "Not with one thing, with parts of the body that come in pairs, or with family: <i>mo charr, mo lámha, mo pháistí</i>."},
+    {"t": "h", "text": "Part of it, one of them"},
+    {"t": "table", "head": ["Irish", "English"], "rows": [
+     ["cuid den airgead", "some of the money"],
+     ["cuid mhór den obair", "a large part of the work"],
+     ["an chuid is mó den lá", "most of the day"],
+     ["ceann de na siopaí", "one of the shops"],
+     ["cúpla ceann acu", "a few of them (things)"],
+     ["duine de na ceoltóirí", "one of the musicians"],
+     ["beirt de na páistí", "two of the children"],
+     ["gach duine acu", "each of them (people)"]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Fractions and all of it"},
+    {"t": "table", "head": ["Irish", "English"], "rows": [
+     ["leath an airgid, leath na hoibre", "half the money, half the work"],
+     ["trian den talamh", "a third of the land"],
+     ["ceathrú den am", "a quarter of the time"],
+     ["trí cheathrú uaire", "three quarters of an hour"],
+     ["an t-am ar fad", "all the time"],
+     ["an teach go léir", "the whole house"],
+     ["an bhliain ar fad", "the whole year"]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Comparing amounts"},
+    {"t": "list", "items": [
+     "<i>níos mó ná leath</i>: more than half",
+     "<i>níos lú ná trian</i>: less than a third",
+     "<i>chomh mór le teach</i>: as big as a house",
+     "<i>ar a laghad</i>: at least",
+     "<i>ar a mhéad</i>: at most"
+    ]},
+    {"t": "h", "text": "In the shop"},
+    {"t": "list", "items": [
+     "<i>Tá bróga nua ag teastáil uaim.</i>: I need new shoes.",
+     "<i>uait, uaidh, uaithi, uainn, uaibh, uathu</i>: you, he, she, we, you (more than one), they need",
+     "<i>An bhfuil ceann níos mó agat?</i>: Have you a bigger one?",
+     "<i>Tá an ceann seo róbheag.</i>: This one is too small.",
+     "<i>Níl mé cinnte faoi.</i>: I'm not sure about it.",
+     "<i>D'íoc mé as an ngeansaí.</i>: I paid for the jumper.",
+     "<i>Fuair mé ar leathphraghas é.</i>: I got it at half price.",
+     "<i>An bhfuil sé ar díol?</i>: Is it for sale?",
+     "<i>Tá siad i bhfiacha.</i>: They are in debt."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Chaith mé leath mo chuid airgid ar an gcóta sin.", "en": "I spent half my money on that coat."},
+     {"x": "Tá an admháil i bpóca mo chóta.", "en": "The receipt is in the pocket of my coat."},
+     {"x": "Teastaíonn trí mhéadar den ábhar seo uaim.", "en": "I need three metres of this material."},
+     {"x": "Tá an chuid is mó de na hearraí seo ar leathphraghas.", "en": "Most of these goods are at half price."},
+     {"x": "Is fáinne óir é, ach níl a fhios agam cén luach atá air.", "en": "It's a gold ring, but I don't know its value."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'íoc mé don ghúna</i> is wrong: <i>D'íoc mé as an ngúna</i>.<br><i>cúpla de na hamhráin</i> is wrong: <i>cúpla ceann de na hamhráin</i>.<br><i>ceann de na daoine</i> is wrong. People take duine: <i>duine de na daoine</i>."}
+   ],
+   "rules": [
+    "mo chuid + genitive: mo chuid airgid, a cuid gruaige",
+    "Part of it: cuid den airgead, an chuid is mó den lá",
+    "Things: ceann de na siopaí. People: duine de na ceoltóirí",
+    "leath + genitive: leath an airgid; trian den, ceathrú den",
+    "íoc as, ag teastáil ó, ar díol, ar a laghad"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "her hair", "options": ["a cuid gruaige", "a cuid gruaig", "a chuid gruaige"], "answer": 0, "why": "A for her doesn't change cuid, and gruaig becomes gruaige."},
+     {"q": "half the money", "options": ["leath den airgid", "leath an airgead", "leath an airgid"], "answer": 2, "why": "Leath takes the genitive: an airgid."},
+     {"q": "one of the musicians", "options": ["ceann de na ceoltóirí", "duine de na ceoltóirí", "duine na ceoltóirí"], "answer": 1, "why": "One of a group of people: duine de na."},
+     {"q": "a few of the songs", "options": ["cúpla ceann de na hamhráin", "cúpla de na hamhráin", "cúpla na hamhráin"], "answer": 0, "why": "Cúpla needs ceann here."},
+     {"q": "I paid for the dress.", "options": ["D'íoc mé don ghúna.", "D'íoc mé an ghúna.", "D'íoc mé as an ngúna."], "answer": 2, "why": "To pay for: íoc as."},
+     {"q": "The jumper doesn't fit. What do you ask for?", "options": ["An bhfuil ceann is mó agat?", "An bhfuil ceann níos mó agat?", "An bhfuil duine níos mó agat?"], "answer": 1, "why": "A bigger one: ceann níos mó."},
+     {"q": "most of the day", "options": ["an chuid is mó den lá", "an chuid níos mó den lá", "an chuid is mó an lae"], "answer": 0, "why": "Most of: an chuid is mó de."},
+     {"q": "She needs a new coat.", "options": ["Tá sí ag teastáil cóta nua.", "Tá cóta nua ag teastáil aici.", "Tá cóta nua ag teastáil uaithi."], "answer": 2, "why": "Needed by her: ag teastáil uaithi."},
+     {"q": "at least", "options": ["ar a mhéad", "ar a laghad", "ar fad"], "answer": 1, "why": "Ar a mhéad is at most."}
+    ]},
+    {"kind": "gap", "title": "cuid and leath", "help": "Put the noun in brackets in its right form.", "items": [
+     {"q": "Tá mo chuid ___ sa mhála. (airgead)", "x": "airgid", "en": "My money is in the bag.", "why": "Airgead becomes airgid after cuid."},
+     {"q": "Tá a cuid ___ fada anois. (gruaig)", "x": "gruaige", "en": "Her hair is long now.", "why": "Gruaig becomes gruaige."},
+     {"q": "Ith do chuid ___. (bia)", "x": "bia", "en": "Eat your food.", "why": "Bia doesn't change."},
+     {"q": "Tá leath na ___ déanta againn. (obair)", "x": "hoibre", "en": "We have done half the work.", "why": "Obair becomes oibre, and na puts h before a vowel."},
+     {"q": "Chodail sé ar feadh leath an ___. (lá)", "x": "lae", "en": "He slept for half the day.", "why": "Lá becomes lae."},
+     {"q": "D'ól na páistí leath an ___. (bainne)", "x": "bhainne", "en": "The children drank half the milk.", "why": "Bainne has no new ending, only séimhiú."},
+     {"q": "Tá mo chuid ___ ag dul i bhfeabhas. (Fraincis)", "x": "Fraincise", "en": "My French is improving.", "why": "Fraincis becomes Fraincise."},
+     {"q": "Tá ceann de na ___ dúnta. (siopa)", "x": "siopaí", "en": "One of the shops is closed.", "why": "De na + plural."},
+     {"q": "Tá cuid den ___ caillte agam. (airgead)", "x": "airgead", "en": "I have lost some of the money.", "why": "Den doesn't take the genitive."}
+    ]},
+    {"kind": "gap", "title": "Shopping", "help": "One word in each gap.", "items": [
+     {"q": "D'íoc mé tríocha euro ___ an léine.", "x": "as", "alts": ["ar"], "en": "I paid thirty euro for the shirt.", "why": "To pay for: íoc as."},
+     {"q": "Tá bróga nua ag teastáil ___. (us)", "x": "uainn", "en": "We need new shoes.", "why": "Ó + us is uainn."},
+     {"q": "Cad atá ag teastáil ___? (you, more than one)", "x": "uaibh", "en": "What do you need?", "why": "Ó + sibh is uaibh."},
+     {"q": "An bhfuil an lampa sin ar ___?", "x": "díol", "en": "Is that lamp for sale?", "why": "For sale: ar díol."},
+     {"q": "Fuair mé an gúna ar ___.", "x": "leathphraghas", "en": "I got the dress at half price.", "why": "Half price is one word: leathphraghas."},
+     {"q": "Cosnóidh sé céad euro ar a ___.", "x": "laghad", "en": "It will cost a hundred euro at least.", "why": "At least: ar a laghad."},
+     {"q": "Tá siad i ___ ó cheannaigh siad an teach.", "x": "bhfiacha", "en": "They are in debt since they bought the house.", "why": "In debt: i bhfiacha."},
+     {"q": "Níl mé cinnte ___ dhath an chóta.", "x": "faoi", "en": "I'm not sure about the colour of the coat.", "why": "Sure about: cinnte faoi."},
+     {"q": "Bhí an margadh lán an t-am ar ___.", "x": "fad", "en": "The market was full all the time.", "why": "All the time: an t-am ar fad."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "ar a laghad", "en": "at least"},
+     {"x": "ar a mhéad", "en": "at most"},
+     {"x": "ar díol", "en": "for sale"},
+     {"x": "i bhfiacha", "en": "in debt"},
+     {"x": "an teach go léir", "en": "the whole house"},
+     {"x": "an chuid is mó den lá", "en": "most of the day"},
+     {"x": "trian den talamh", "en": "a third of the land"},
+     {"x": "slis aráin", "en": "a slice of bread"}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "Where is my money?", "x": "Cá bhfuil mo chuid airgid?", "why": "My money: mo chuid airgid."},
+     {"en": "I have lost the receipt.", "x": "Tá an admháil caillte agam.", "alts": ["Chaill mé an admháil."], "why": "Lost: caillte, with agam."},
+     {"en": "Half the furniture is at half price.", "x": "Tá leath an troscáin ar leathphraghas.", "alts": ["Tá leath den troscán ar leathphraghas."], "why": "Leath takes the genitive: an troscáin."},
+     {"en": "Two of the children need coats.", "x": "Tá cótaí ag teastáil ó bheirt de na páistí.", "alts": ["Teastaíonn cótaí ó bheirt de na páistí.", "Tá cótaí ó bheirt de na páistí.", "Tá cótaí de dhíth ar bheirt de na páistí."], "why": "Needed by: ag teastáil ó, and ó puts séimhiú on beirt."},
+     {"en": "I paid sixty euro for the shoes.", "x": "D'íoc mé seasca euro as na bróga.", "alts": ["D'íoc mé seasca euro ar na bróga."], "why": "To pay for: íoc as."},
+     {"en": "My Irish is getting better.", "x": "Tá mo chuid Gaeilge ag dul i bhfeabhas.", "alts": ["Tá mo chuid Gaeilge ag éirí níos fearr.", "Tá feabhas ag teacht ar mo chuid Gaeilge.", "Tá mo Ghaeilge ag dul i bhfeabhas.", "Tá mo Ghaeilge ag éirí níos fearr."], "why": "My Irish: mo chuid Gaeilge."},
+     {"en": "This one is too small. Have you a bigger one?", "x": "Tá an ceann seo róbheag. An bhfuil ceann níos mó agat?", "alts": ["Tá an ceann seo róbheag. An bhfuil ceann níos mó agaibh?", "Tá sé seo róbheag. An bhfuil ceann níos mó agat?", "Tá sé seo róbheag. An bhfuil ceann níos mó agaibh?", "Tá an ceann seo róbheag dom. An bhfuil ceann níos mó agat?"], "why": "Too small: róbheag. A bigger one: ceann níos mó."},
+     {"en": "She spends most of the day in the garden.", "x": "Caitheann sí an chuid is mó den lá sa ghairdín.", "alts": ["Caitheann sí formhór an lae sa ghairdín."], "why": "Most of the day: an chuid is mó den lá."},
+     {"en": "There is a piece of gold in his pocket.", "x": "Tá giota óir ina phóca.", "alts": ["Tá píosa óir ina phóca.", "Tá giota óir ina phóca aige."], "why": "Ór becomes óir."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-07-l3",
+   "title": "Hundreds, thousands and people",
+   "canDo": "use large numbers, count people and talk about money",
+   "intro": "A noun after a hundred, a thousand or a million is in the singular. People from two to ten, and twelve, have their own numbers, such as seisear (six people).",
+   "words": [
+    {"x": "seachtar (m)", "en": "seven people"},
+    {"x": "ochtar (m)", "en": "eight people"},
+    {"x": "deichniúr (m)", "en": "ten people"},
+    {"x": "dáréag (m)", "en": "twelve people"},
+    {"x": "céatadán (m)", "en": "percentage"},
+    {"x": "táirge (m)", "en": "product"},
+    {"x": "olann (f)", "en": "wool"},
+    {"x": "leathar (m)", "en": "leather"},
+    {"x": "cadás (m)", "en": "cotton"},
+    {"x": "iarann (m)", "en": "iron"},
+    {"x": "órga", "en": "golden"},
+    {"x": "den scoth", "en": "excellent"},
+    {"x": "laghdaigh", "en": "reduce (verb)"},
+    {"x": "tomhais", "en": "measure (verb)"},
+    {"x": "goid", "en": "steal (verb)"},
+    {"x": "gadaí (m)", "en": "thief"},
+    {"x": "lascaine (f)", "en": "discount"},
+    {"x": "ioncam (m)", "en": "income"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Hundreds and thousands"},
+    {"t": "table", "head": ["Number", "Irish", "With a noun", "English"], "rows": [
+     ["100", "céad", "céad euro", "a hundred euro"],
+     ["200", "dhá chéad", "dhá chéad bliain", "two hundred years"],
+     ["300", "trí chéad", "trí chéad duine", "three hundred people"],
+     ["700", "seacht gcéad", "seacht gcéad ticéad", "seven hundred tickets"],
+     ["1,000", "míle", "míle punt", "a thousand pounds"],
+     ["2,000", "dhá mhíle", "dhá mhíle bliain", "two thousand years"],
+     ["5,000", "cúig mhíle", "cúig mhíle euro", "five thousand euro"],
+     ["1,000,000", "milliún", "milliún euro", "a million euro"]
+    ], "targetCols": [1, 2]},
+    {"t": "h", "text": "Prices, years, per cent"},
+    {"t": "list", "items": [
+     "<i>dhá chéad caoga a sé euro</i>: 256 euro",
+     "<i>míle naoi gcéad euro</i>: 1,900 euro",
+     "<i>sa bhliain 2026</i>: in 2026 (in figures)",
+     "<i>deich faoin gcéad</i>: ten per cent",
+     "<i>lascaine fiche faoin gcéad</i>: a twenty per cent discount"
+    ]},
+    {"t": "h", "text": "Counting people"},
+    {"t": "table", "head": ["Number", "Alone", "With a noun", "English"], "rows": [
+     ["2", "beirt", "beirt fhear, beirt bhan", "two men, two women"],
+     ["3", "triúr", "triúr fear", "three men"],
+     ["4", "ceathrar", "ceathrar mac", "four sons"],
+     ["5", "cúigear", "cúigear páistí", "five children"],
+     ["6", "seisear", "seisear iníonacha", "six daughters"],
+     ["7", "seachtar", "seachtar fear", "seven men"],
+     ["8", "ochtar", "ochtar ban", "eight women"],
+     ["9", "naonúr", "naonúr páistí", "nine children"],
+     ["10", "deichniúr", "deichniúr ban", "ten women"],
+     ["11", "aon duine dhéag", "aon duine dhéag sa rang", "eleven people in the class"],
+     ["12", "dáréag", "dáréag páistí", "twelve children"]
+    ], "targetCols": [1, 2]},
+    {"t": "p", "html": "<i>Beirt</i> puts séimhiú on the noun, but not on d, t or s: <i>beirt deartháireacha</i>. After a hundred or a thousand use <i>duine</i>: <i>trí mhíle duine</i>."},
+    {"t": "h", "text": "Answering how many"},
+    {"t": "list", "items": [
+     "<i>Cé mhéad ceann? Trí cinn.</i>: How many (things)? Three.",
+     "<i>Cé mhéad duine? Triúr.</i>: How many people? Three."
+    ]},
+    {"t": "h", "text": "Money"},
+    {"t": "list", "items": [
+     "<i>Cosnaíonn sé céad euro.</i>: It costs a hundred euro.",
+     "<i>Tá an costas ró-ard.</i>: The cost is too high.",
+     "<i>Tá praghas ard ar ola.</i>: Oil has a high price.",
+     "<i>Chaith mé céad euro ar bhróga.</i>: I spent a hundred euro on shoes.",
+     "<i>Tá tríocha euro agam ort.</i>: You owe me thirty euro.",
+     "<i>mar sin féin</i>: even so",
+     "<i>in áit an chóta</i>: in place of the coat"
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Bhí dhá mhíle duine ag an gceolchoirm.", "en": "There were two thousand people at the concert."},
+     {"x": "Ghoid gadaí seacht gcéad euro as an siopa.", "en": "A thief stole seven hundred euro from the shop."},
+     {"x": "Tá an mála seo déanta as leathar den scoth.", "en": "This bag is made of excellent leather."},
+     {"x": "Laghdaigh siad praghas an táirge.", "en": "They reduced the price of the product."},
+     {"x": "Cheannaigh mé cadás in áit olla, mar tá sé níos saoire.", "en": "I bought cotton in place of wool, because it's cheaper."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>trí mhíle daoine</i> is wrong: <i>trí mhíle duine</i>.<br><i>sé fear</i> is wrong for six men: <i>seisear fear</i>.<br><i>beirt dheartháireacha</i> is wrong: <i>beirt deartháireacha</i>."}
+   ],
+   "rules": [
+    "céad, míle, milliún + singular: trí chéad duine, cúig mhíle euro",
+    "seisear fear, ochtar ban, beirt bhan, beirt deartháireacha",
+    "Trí cinn for things, triúr for people",
+    "faoin gcéad: per cent; caitheamh ar: to spend on",
+    "Tá deich euro agam ort: you owe me ten euro"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "three thousand people", "options": ["trí mhíle duine", "trí mhíle daoine", "trí mhíle dhuine"], "answer": 0, "why": "After míle the noun is singular and doesn't change."},
+     {"q": "six men", "options": ["sé fhear", "seisear fear", "seisear fhear"], "answer": 1, "why": "Six people: seisear. Only beirt puts séimhiú on the noun."},
+     {"q": "two brothers", "options": ["dhá dheartháir", "beirt dheartháireacha", "beirt deartháireacha"], "answer": 2, "why": "Two people: beirt, with no séimhiú on d."},
+     {"q": "Cé mhéad bosca atá uait? You want three. What do you say?", "options": ["A trí.", "Triúr.", "Trí cinn."], "answer": 2, "why": "Three things: trí cinn."},
+     {"q": "You gave Eoin ten euro last week and he hasn't paid you back. What do you say?", "options": ["Tá deich euro agam ort.", "Tá deich euro agat orm.", "Tá deich euro ort dom."], "answer": 0, "why": "You owe me: agam ort."},
+     {"q": "seven hundred euro", "options": ["seacht céad euro", "seacht gcéad euro", "seacht chéad euro"], "answer": 1, "why": "Seacht puts urú on céad."},
+     {"q": "twenty per cent", "options": ["fiche faoin gcéad", "fiche don chéad", "fiche leis an gcéad"], "answer": 0, "why": "Per cent: faoin gcéad."},
+     {"q": "I spent a hundred euro on shoes.", "options": ["Chaith mé céad euro as bróga.", "Chaith mé céad euro do bhróga.", "Chaith mé céad euro ar bhróga."], "answer": 2, "why": "To spend on: caitheamh ar."},
+     {"q": "eight women", "options": ["ocht mbean", "ochtar ban", "ochtar mná"], "answer": 1, "why": "Eight people: ochtar, and of women is ban."}
+    ]},
+    {"kind": "gap", "title": "Numbers and money", "help": "One word in each gap.", "items": [
+     {"q": "Bhí ___ gcéad duine ag an gceolchoirm. (7)", "x": "seacht", "en": "There were seven hundred people at the concert.", "why": "Seven hundred: seacht gcéad."},
+     {"q": "Tá an balla sin dhá ___ bliain d'aois. (1,000)", "x": "mhíle", "en": "That wall is two thousand years old.", "why": "Dhá puts séimhiú on míle."},
+     {"q": "Tá ___ deirfiúracha ag Áine. (2)", "x": "beirt", "en": "Áine has two sisters.", "why": "Two people: beirt."},
+     {"q": "Bhí ___ ag an mbord. (10)", "x": "deichniúr", "en": "There were ten people at the table.", "why": "Ten people: deichniúr."},
+     {"q": "Tá ___ ban sa chór. (8)", "x": "ochtar", "en": "There are eight women in the choir.", "why": "Eight people: ochtar."},
+     {"q": "Bhí aon duine ___ sa rang. (11)", "x": "dhéag", "en": "There were eleven people in the class.", "why": "Eleven people: aon duine dhéag."},
+     {"q": "Chaith sí trí chéad euro ___ chóta olla.", "x": "ar", "en": "She spent three hundred euro on a wool coat.", "why": "To spend on: caitheamh ar."},
+     {"q": "Tá fiche euro agam ___. (you)", "x": "ort", "alts": ["oraibh"], "en": "You owe me twenty euro.", "why": "You owe me: agam ort."},
+     {"q": "Cé mhéad cathaoir atá sa halla? Céad ___.", "x": "ceann", "en": "How many chairs are in the hall? A hundred.", "why": "A hundred of them: céad ceann."},
+     {"q": "D'ól mé uisce in ___ caife.", "x": "áit", "en": "I drank water in place of coffee.", "why": "In place of: in áit."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "You owe me fifty euro, but it doesn't matter.", "x": "Tá caoga euro agam ort, ach is cuma.", "alts": ["Tá caoga euro agam ort, ach is cuma faoi.", "Tá caoga euro agam ort ach is cuma liom.", "Tá caoga euro agam ort, ach is cuma faoi sin.", "Tá caoga euro agam oraibh, ach is cuma."], "why": "You owe me: agam ort."},
+     {"en": "Six women and four men work in the factory.", "x": "Tá seisear ban agus ceathrar fear ag obair sa mhonarcha.", "alts": ["Oibríonn seisear ban agus ceathrar fear sa mhonarcha.", "Bíonn seisear ban agus ceathrar fear ag obair sa mhonarcha."], "why": "Six people: seisear. Four: ceathrar."},
+     {"en": "I got a ten per cent discount on the lamp.", "x": "Fuair mé lascaine deich faoin gcéad ar an lampa.", "alts": ["Fuair mé lascaine de dheich faoin gcéad ar an lampa.", "Fuair mé deich faoin gcéad de lascaine ar an lampa.", "Fuair mé deich faoin gcéad lascaine ar an lampa."], "why": "Ten per cent: deich faoin gcéad."},
+     {"en": "How many towels do you want? Three.", "x": "Cé mhéad tuáille atá uait? Trí cinn.", "alts": ["Cé mhéad tuáille atá uaibh? Trí cinn.", "Cé mhéad tuáille atá ag teastáil uait? Trí cinn.", "Cé mhéad tuáille a theastaíonn uait? Trí cinn.", "Cé mhéad tuáille atá ag teastáil uaibh? Trí cinn.", "Cé mhéad tuáille atá uait? Trí thuáille."], "why": "Three things: trí cinn."},
+     {"en": "She spends half her income on clothes.", "x": "Caitheann sí leath a hioncaim ar éadaí.", "alts": ["Caitheann sí leath a cuid ioncaim ar éadaí.", "Caitheann sí leath a hioncaim ar a cuid éadaí.", "Caitheann sí leath a hioncaim ar éadach."], "why": "Leath takes the genitive, and a for her puts h before a vowel."},
+     {"en": "Someone stole three hundred euro from the shop.", "x": "Ghoid duine éigin trí chéad euro ón siopa.", "alts": ["Ghoid duine éigin trí chéad euro as an siopa.", "Ghoid duine éigin trí chéad euro sa siopa.", "Ghoid duine trí chéad euro ón siopa."], "why": "Three hundred euro: trí chéad euro."},
+     {"en": "The product is excellent, but even so the price is too high.", "x": "Tá an táirge den scoth, ach mar sin féin tá an praghas ró-ard.", "alts": ["Tá an táirge den scoth, ach tá an praghas ró-ard mar sin féin.", "Is táirge den scoth é, ach mar sin féin tá an praghas ró-ard.", "Is táirge den scoth é, ach tá an praghas ró-ard mar sin féin.", "Tá an táirge ar fheabhas, ach mar sin féin tá an praghas ró-ard.", "Tá an táirge thar barr, ach mar sin féin tá an praghas ró-ard."], "why": "Excellent: den scoth. Even so: mar sin féin."},
+     {"en": "There were five thousand people on the beach, and too much rubbish after them.", "x": "Bhí cúig mhíle duine ar an trá, agus an iomarca bruscair ina ndiaidh.", "alts": ["Bhí cúig mhíle duine ar an trá, agus bhí an iomarca bruscair ina ndiaidh.", "Bhí cúig mhíle duine ar an trá agus an iomarca bruscair fágtha ina ndiaidh."], "why": "After míle: duine. After an iomarca: the genitive."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
+     {"bad": "Bhí dhá mhíle daoine ag an gcluiche.", "x": "Bhí dhá mhíle duine ag an gcluiche.", "en": "There were two thousand people at the match.", "why": "After míle the noun is singular."},
+     {"bad": "Tá ceithre páistí acu.", "x": "Tá ceathrar páistí acu.", "alts": ["Tá ceathrar clainne acu."], "en": "They have four children.", "why": "Four people: ceathrar."},
+     {"bad": "Tá go leor obair le déanamh sa ghairdín.", "x": "Tá go leor oibre le déanamh sa ghairdín.", "en": "There is a lot of work to be done in the garden.", "why": "Obair becomes oibre after go leor."},
+     {"bad": "Tá an lampa seo an iomarca daor.", "x": "Tá an lampa seo ródhaor.", "en": "This lamp is too dear.", "why": "Too + adjective: ró."},
+     {"bad": "D'íoc mé caoga euro don gheansaí.", "x": "D'íoc mé caoga euro as an ngeansaí.", "alts": ["D'íoc mé caoga euro ar an ngeansaí.", "D'íoc mé caoga euro as an gheansaí."], "en": "I paid fifty euro for the jumper.", "why": "To pay for: íoc as."},
+     {"bad": "D'fhoghlaim sí cúpla de na hamhráin.", "x": "D'fhoghlaim sí cúpla ceann de na hamhráin.", "en": "She learned a few of the songs.", "why": "Cúpla needs ceann before de."},
+     {"bad": "Bhuail mé le ceann de na ceoltóirí ar an mbus.", "x": "Bhuail mé le duine de na ceoltóirí ar an mbus.", "alts": ["Bhuail mé le duine de na ceoltóirí ar an bhus."], "en": "I met one of the musicians on the bus.", "why": "One of a group of people: duine."},
+     {"bad": "Cheannaigh sé cúpla leabhair sa mhargadh.", "x": "Cheannaigh sé cúpla leabhar sa mhargadh.", "en": "He bought a few books in the market.", "why": "Cúpla takes the singular."},
+     {"bad": "Tá an cóta seo níos daor ná an ceann sin.", "x": "Tá an cóta seo níos daoire ná an ceann sin.", "en": "This coat is dearer than that one.", "why": "Daor becomes daoire after níos."},
+     {"bad": "Bíonn margadh os comhair an leabharlann.", "x": "Bíonn margadh os comhair na leabharlainne.", "en": "There is a market in front of the library.", "why": "Os comhair takes the genitive: na leabharlainne."},
+     {"bad": "Tá dhá cupán déag ar an tseilf.", "x": "Tá dhá chupán déag ar an tseilf.", "en": "There are twelve cups on the shelf.", "why": "Dhá puts séimhiú on cupán."},
+     {"bad": "Cé mhéad úll atá uait? A cúig.", "x": "Cé mhéad úll atá uait? Cúig cinn.", "alts": ["Cé mhéad úll atá uait? Cúig úll."], "en": "How many apples do you want? Five.", "why": "Five things: cúig cinn."}
+    ]},
+    {"kind": "personal", "title": "Your money", "items": [
+     {"prompt": "Write four or five sentences about how you spend your money: what takes a lot of it, what you spend too much on, what you save, and what you need.", "checks": [
+      {"label": "At least four sentences", "type": "minSentences", "n": 4},
+      {"label": "Spend on: caith ... ar", "type": "regex", "pattern": "c(h)?ai(th|teann)[\\s\\S]* (ar|air|orthu|uirthi)\\b"},
+      {"label": "A word of quantity", "type": "regex", "pattern": "a lán|go leor|an iomarca|mórán|beagán|roinnt|neart|níos (mó|lú)|leath|trian|ceathrú|cuid|faoin gcéad"},
+      {"label": "What you need: uaim or ag teastáil", "type": "regex", "pattern": "uaim|uainn|teastáil|teastaíonn|gá "}
+     ], "model": "Caithim leath mo chuid airgid ar an gcíos. Téann a lán airgid ar bhia freisin, agus caithim an iomarca ar leabhair. Sábhálaim caoga euro ar a laghad gach mí. Tá rothar nua ag teastáil uaim, ach tá an ceann atá uaim ródhaor."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-07-s1",
+   "title": "An iomarca airgid",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "I dtús an Mhárta bhí airgead an deontais beagnach caite.", "en": "At the beginning of March the grant money was almost spent."},
+     {"x": "Chuaigh a leath ar dheisiú an taifeadáin, agus chuaigh cuid mhór den chuid eile ar pheitreal.", "en": "Half of it went on repairing the recorder, and a large part of the rest went on petrol."},
+     {"x": "Tá céad caoga euro fágtha, agus tá bóthar fada go Corca Dhuibhne.", "en": "There is a hundred and fifty euro left, and it's a long road to Corca Dhuibhne.", "s": "Máire"},
+     {"x": "Tá dhá phlean agam.", "en": "I have two plans.", "s": "Róisín"},
+     {"x": "Glanfaimid an trá ar maidin Dé Sathairn, agus beidh margadh sa leabharlann tráthnóna.", "en": "We'll clean the beach on Saturday morning, and there will be a market in the library in the afternoon.", "s": "Róisín"},
+     {"x": "Agus beidh mise i bhfeighil an airgid.", "en": "And I'll be in charge of the money.", "s": "Róisín"},
+     {"x": "Ní raibh aon duine i gcoinne an phlean.", "en": "Nobody was against the plan."}
+    ],
+    [
+     {"x": "Tháinig daichead duine go dtí an trá in ainneoin na gaoithe.", "en": "Forty people came to the beach in spite of the wind."},
+     {"x": "Bhí an iomarca plaistigh ar an ngaineamh, agus neart rópaí idir na carraigeacha.", "en": "There was too much plastic on the sand, and plenty of ropes between the rocks."},
+     {"x": "Faoi am lóin bhí céad mála bruscair bailithe acu, agus bhí gach ceann acu i leabhar nótaí Róisín.", "en": "By lunch time they had collected a hundred bags of rubbish, and every one of them was in Róisín's notebook."},
+     {"x": "Tráthnóna tháinig Colm ón gCeathrú Rua, le veain lán de sheanrudaí.", "en": "In the afternoon Colm came from An Cheathrú Rua, with a van full of old things."},
+     {"x": "Níor dhíol sé mórán: trí cinn acu ar a mhéad.", "en": "He didn't sell much: three of them at most."},
+     {"x": "Chaith sé an chuid is mó den lá ag caint le Máire faoi phraghas lampa.", "en": "He spent most of the day talking to Máire about the price of a lamp."},
+     {"x": "Cé mhéad atá air?", "en": "How much is it?", "s": "Máire"},
+     {"x": "Fiche euro.", "en": "Twenty euro.", "s": "Colm"},
+     {"x": "Ach tá sé briste.", "en": "But it's broken.", "s": "Máire"},
+     {"x": "Tríocha, mar sin. Beidh orm é a dheisiú.", "en": "Thirty, then. I'll have to mend it.", "s": "Colm"},
+     {"x": "Tabharfaidh mé deich duit, agus níl deoir ola ann.", "en": "I'll give you ten, and there isn't a drop of oil in it.", "s": "Máire"},
+     {"x": "Tá neart ama agam, a bhean chóir.", "en": "I have plenty of time, good woman.", "s": "Colm"},
+     {"x": "Ag a ceathair a chlog bhí siad ann fós.", "en": "At four o'clock they were still there."},
+     {"x": "An bhfuil siad ag caint faoin lampa i rith an ama?", "en": "Are they talking about the lamp all the time?", "s": "Róisín"},
+     {"x": "Níl mé cinnte.", "en": "I'm not sure.", "s": "Nina"}
+    ],
+    [
+     {"x": "Ansin tháinig Fiachra isteach, agus litir ina lámh.", "en": "Then Fiachra came in with a letter in his hand."},
+     {"x": "Cúig mhíle euro, a Nina, thar ceann an chomhlachta.", "en": "Five thousand euro, Nina, on behalf of the company.", "s": "Fiachra"},
+     {"x": "Agus beidh cead againn gach amhrán atá agat a thaifeadadh.", "en": "And we'll have the right to record every song that you have.", "s": "Fiachra"},
+     {"x": "Ní chaillfidh aon duine sa bhaile pingin.", "en": "Nobody in the town will lose a penny.", "s": "Fiachra"},
+     {"x": "Ní liomsa na hamhráin, a Fhiachra. Níl siad ar díol.", "en": "The songs aren't mine, Fiachra. They're not for sale.", "s": "Nina"},
+     {"x": "Stop an chaint sa seomra.", "en": "The talk in the room stopped."},
+     {"x": "Bhí gach duine ag smaoineamh ar an halla, mar bhí buicéad faoin díon ann le dhá bhliain.", "en": "Everyone was thinking of the hall, because there had been a bucket under the roof there for two years."},
+     {"x": "Cúig mhíle euro! Sin leath an dín.", "en": "Five thousand euro! That's half the roof.", "s": "Seán"},
+     {"x": "Agus cé leis na hamhráin, mura linne iad?", "en": "And whose are the songs, if they aren't ours?", "s": "Fear"},
+     {"x": "Níl freagra agam ar an gceist sin.", "en": "I have no answer to that question.", "s": "Nina"},
+     {"x": "Ach ní bheidh ainm mo mháthar ar bhille.", "en": "But my mother's name won't be on a bill.", "s": "Nóra"},
+     {"x": "Ba í sin an chéad uair a labhair Nóra an lá sin.", "en": "That was the first time that Nóra spoke that day."},
+     {"x": "Níor fhreagair Fiachra í.", "en": "Fiachra didn't answer her."},
+     {"x": "Chuir sé an litir ar an tseilf, le hais an taifeadáin, agus d'imigh sé.", "en": "He put the letter on the shelf, beside the recorder, and he left."},
+     {"x": "Ina dhiaidh sin bhí tinneas cinn ar Nina, agus chuaigh sí go café Sheáin chun cupán tae a ól.", "en": "After that Nina had a headache, and she went to Seán's café to drink a cup of tea."}
+    ],
+    [
+     {"x": "Ag a seacht bhí Nina ar ais, agus thosaigh Róisín ag comhaireamh an airgid.", "en": "At seven Nina was back, and Róisín began counting the money."},
+     {"x": "Chomhair sí uair amháin é, agus ansin chomhair sí arís é.", "en": "She counted it once, and then she counted it again."},
+     {"x": "Tá an iomarca airgid anseo.", "en": "There's too much money here.", "s": "Róisín"},
+     {"x": "Níl a leithéid ann.", "en": "There's no such thing.", "s": "Seán"},
+     {"x": "Dhíolamar earraí ar dhá chéad ochtó euro.", "en": "We sold goods for two hundred and eighty euro.", "s": "Róisín"},
+     {"x": "Ach tá míle dhá chéad ochtó sa bhosca.", "en": "But there's one thousand two hundred and eighty in the box.", "s": "Róisín"},
+     {"x": "Faoi na boinn bhí clúdach litreach, agus míle euro ann.", "en": "Under the coins there was an envelope with a thousand euro in it."},
+     {"x": "Ní raibh ainm ar bith air.", "en": "There was no name on it."},
+     {"x": "Cé a chuir ann é?", "en": "Who put it there?", "s": "Róisín"},
+     {"x": "D'fhéach siad ar a chéile, agus d'fhéach Seán amach an fhuinneog.", "en": "They looked at each other, and Seán looked out of the window."},
+     {"x": "Nuair a d'imigh siad, chuir Nina an clúdach ina póca agus mhúch sí na soilse.", "en": "When they left, Nina put the envelope in her pocket and turned off the lights."},
+     {"x": "Ansin stop sí ag an tseilf.", "en": "Then she stopped at the shelf."},
+     {"x": "Ní raibh an taifeadán ann.", "en": "The recorder wasn't there."}
+    ]
+   ],
+   "gloss": [
+    {"x": "deontas", "en": "grant"},
+    {"x": "beagnach", "en": "almost"},
+    {"x": "taifeadán", "en": "recorder"},
+    {"x": "bailithe", "en": "collected"},
+    {"x": "deoir", "en": "drop"},
+    {"x": "a bhean chóir", "en": "good woman, my dear woman"},
+    {"x": "Ba í sin an chéad uair", "en": "that was the first time"},
+    {"x": "comhair, ag comhaireamh", "en": "count, counting"},
+    {"x": "Níl a leithéid ann.", "en": "There's no such thing."},
+    {"x": "bonn, boinn", "en": "coin, coins"},
+    {"x": "ar a chéile", "en": "at each other"},
+    {"x": "múch", "en": "turn off"}
+   ],
+   "questions": [
+    {"q": "What did half of the grant go on?", "options": ["petrol", "mending the recorder", "the market"], "answer": 1},
+    {"q": "What did they do on Saturday morning?", "options": ["cleaned the beach", "sold old things", "mended the roof"], "answer": 0},
+    {"q": "What happened to the price of the lamp when Máire said it was broken?", "options": ["it went down to ten", "it stayed the same", "it went up to thirty"], "answer": 2},
+    {"q": "What does Fiachra want for five thousand euro?", "options": ["leave to record Nina's songs", "the only recording of Nóra", "a concert in the hall"], "answer": 0},
+    {"q": "Why do people think that Nina is wrong?", "options": ["Fiachra needs the songs", "the hall needs a new roof", "the songs belong to her"], "answer": 1},
+    {"q": "How much did the market really make?", "options": ["two hundred and eighty euro", "a thousand euro", "one thousand two hundred and eighty"], "answer": 0},
+    {"q": "Who may know something about the envelope?", "options": ["Fiachra", "Colm", "Seán"], "answer": 2},
+    {"q": "In English: what is missing at the end?", "accept": ["the recorder", "recorder", "the tape recorder", "Nina's recorder", "the old recorder"]}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-07-t1",
+   "title": "Ar díol Dé Sathairn",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Margadh na leabharlainne, Dé Sathairn, óna dó a chlog.", "en": "The library market, Saturday, from two o'clock."},
+     {"x": "Rachaidh fiche faoin gcéad de gach praghas chun díon an halla a dheisiú.", "en": "Twenty per cent of every price will go to repair the roof of the hall."}
+    ],
+    [
+     {"x": "Cóta olla", "en": "A wool coat"},
+     {"x": "Cóta fada dubh, déanta i nDún na nGall, agus an t-ábhar den scoth.", "en": "A long black coat, made in Donegal, and the material excellent."},
+     {"x": "Níl sé caite agam ach dhá uair, mar tá sé róbheag dom.", "en": "I have only worn it twice, because it is too small for me."},
+     {"x": "Bhí dhá chéad euro air sa siopa; tá ochtó uaim, agus tá an admháil sa phóca fós.", "en": "It was two hundred euro in the shop; I want eighty, and the receipt is still in the pocket."}
+    ],
+    [
+     {"x": "Rothar", "en": "A bicycle"},
+     {"x": "Rothar dearg le haghaidh páiste idir sé bliana agus naoi mbliana d'aois.", "en": "A red bicycle for a child between six and nine years of age."},
+     {"x": "Tá an roth tosaigh á dheisiú faoi láthair, ach beidh sé réidh roimh an Satharn.", "en": "The front wheel is being mended at the moment, but it will be ready before Saturday."},
+     {"x": "Tá mo mhac chomh hard liomsa anois, agus tá an rothar i lár an gharáiste i rith an ama.", "en": "My son is as tall as I am now, and the bicycle is in the middle of the garage all the time."},
+     {"x": "Caoga euro ar a laghad.", "en": "Fifty euro at least."}
+    ],
+    [
+     {"x": "Bord adhmaid", "en": "A wooden table"},
+     {"x": "Bord mór néata, le spás do sheachtar, agus cúig chathaoir.", "en": "A big neat table, with space for seven, and five chairs."},
+     {"x": "Níl mórán spáis san árasán nua.", "en": "There isn't much space in the new flat."},
+     {"x": "Céad caoga euro ar an mbord, nó dhá chéad ar gach rud.", "en": "A hundred and fifty euro for the table, or two hundred for everything."}
+    ],
+    [
+     {"x": "Fáinne óir", "en": "A gold ring"},
+     {"x": "D'íoc duine éigin míle dhá chéad euro as, bliain ó shin.", "en": "Somebody paid one thousand two hundred euro for it a year ago."},
+     {"x": "Tógfaidh mé ceathrú den mhéid sin.", "en": "I will take a quarter of that amount."},
+     {"x": "Níl sé ag teastáil uaim, mar níl an fear ag teastáil uaim.", "en": "I don't need it, because I don't need the man."},
+     {"x": "Tá an bosca saor in aisce.", "en": "The box is free."}
+    ],
+    [
+     {"x": "Cuisneoir", "en": "A fridge"},
+     {"x": "Cuisneoir bán, ocht mbliana d'aois, agus é ag obair.", "en": "A white fridge, eight years old, and working."},
+     {"x": "Úsáideann sé an iomarca leictreachais, agus cuireann sé leis an mbille gach mí.", "en": "It uses too much electricity, and it adds to the bill every month."},
+     {"x": "Saor in aisce, ach caithfidh tú féin é a thabhairt leat: tá sé thuas staighre.", "en": "Free, but you have to take it away yourself: it is upstairs."}
+    ],
+    [
+     {"x": "Leabhair", "en": "Books"},
+     {"x": "Trí chéad leabhar, agus an chuid is mó acu i nGaeilge.", "en": "Three hundred books, most of them in Irish."},
+     {"x": "Is le m'uncail Séamas iad, ach tá sé beagnach dall anois.", "en": "They belong to my uncle Séamas, but he is almost blind now."},
+     {"x": "Euro an ceann, nó céad euro ar an iomlán.", "en": "A euro each, or a hundred euro for the lot."},
+     {"x": "Ba bhreá leis iad a dhíol le duine a léifidh iad.", "en": "He would love to sell them to someone who will read them."}
+    ]
+   ],
+   "gloss": [
+    {"x": "óna dó a chlog", "en": "from two o'clock"},
+    {"x": "Dún na nGall", "en": "Donegal"},
+    {"x": "tosaigh", "en": "front"},
+    {"x": "beagnach dall", "en": "almost blind"}
+   ],
+   "questions": [
+    {"q": "Why is the coat for sale?", "options": ["it is too small for the owner", "the material is poor", "the owner bought another"], "answer": 0},
+    {"q": "What is true about the bicycle today?", "options": ["it is ready to use", "one wheel is being mended", "it has no front wheel"], "answer": 1},
+    {"q": "How much do the table and chairs cost together?", "options": ["a hundred and fifty euro", "a hundred euro", "two hundred euro"], "answer": 2},
+    {"q": "How much does the owner want for the ring?", "options": ["three hundred euro", "four hundred euro", "six hundred euro"], "answer": 0},
+    {"q": "What is wrong with the fridge?", "options": ["it isn't working", "it costs a lot to run", "it is too small"], "answer": 1},
+    {"q": "You want fifty of the books. How much will you pay?", "options": ["a hundred euro", "fifty cent each", "fifty euro"], "answer": 2},
+    {"q": "In English: where does some of the money go?", "accept": ["the roof of the hall", "the hall roof", "repairing the roof", "to repair the roof of the hall", "the roof", "repairing the hall roof", "the hall", "to the roof of the hall", "repairing the roof of the hall"]}
+   ]
+  },
+  {
+   "id": "b1-07-t2",
+   "title": "Bliain gan phlaisteach",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Tá cúigear i dteach mhuintir Uí Shé i gCorcaigh, agus naonúr, má chuireann tú na cait leo.", "en": "There are five in the Ó Sé family's house in Cork, and nine if you add the cats."},
+     {"x": "Thosaigh an scéal le Ciara, an duine is óige acu.", "en": "The story began with Ciara, the youngest of them."},
+     {"x": "Chuaigh sí go dtí an trá leis an scoil, agus bhailigh an rang fiche mála bruscair i rith na maidine.", "en": "She went to the beach with the school, and the class collected twenty bags of rubbish during the morning."},
+     {"x": "Nuair a tháinig sí abhaile, chuir sí bosca bruscair an tí ar an urlár agus chomhair sí gach rud a bhí ann.", "en": "When she came home, she put the rubbish bin of the house on the floor and counted everything in it."},
+     {"x": "Céad tríocha píosa plaistigh, i ndiaidh seachtaine amháin.", "en": "A hundred and thirty pieces of plastic, after one week."}
+    ],
+    [
+     {"x": "Bliain gan phlaisteach, a dúirt Ciara ag am dinnéir.", "en": "A year without plastic, said Ciara at dinner time."},
+     {"x": "Bhí mise ina choinne.", "en": "I was against it.", "s": "Síle"},
+     {"x": "Níl mórán ama agam, agus bhí a fhios agam go raibh breis oibre ann domsa.", "en": "I haven't much time, and I knew that there was extra work in it for me.", "s": "Síle"},
+     {"x": "Sin é a dúirt a máthair linn, agus í ag ól tae as cupán gloine.", "en": "That is what her mother told us, as she drank tea from a glass cup."},
+     {"x": "Bhí an chéad mhí an-deacair, mar bhí plaisteach timpeall ar leath an bhia san ollmhargadh, agus ar na húlla freisin.", "en": "The first month was very hard, because there was plastic around half the food in the supermarket, and on the apples too."},
+     {"x": "Dá bharr sin thosaigh siad ag siopadóireacht sa mhargadh.", "en": "Because of that they started shopping in the market."},
+     {"x": "Tugann gach duine acu mála cadáis leis, agus ceannaíonn siad bainne i mbuidéil ghloine ó fheirmeoir taobh amuigh den chathair.", "en": "Each of them brings a cotton bag, and they buy milk in glass bottles from a farmer outside the city."},
+     {"x": "Tá an t-arán á bhácáil ag Pól, an t-athair, agus tá sé ag éirí níos fearr.", "en": "The bread is being baked by Pól, the father, and it is getting better."}
+    ],
+    [
+     {"x": "Bhí Ciara i bhfeighil an airgid, agus scríobh sí gach pingin i gcóipleabhar.", "en": "Ciara was in charge of the money, and she wrote down every penny in a copybook."},
+     {"x": "Tá cuid de na rudaí níos daoire: cosnaíonn an bainne tríocha faoin gcéad níos mó.", "en": "Some of the things are dearer: the milk costs thirty per cent more."},
+     {"x": "Ach ní chuireann siad mórán bia amú anois, agus ní cheannaíonn siad uisce i mbuidéil.", "en": "But they don't waste much food now, and they don't buy water in bottles."},
+     {"x": "Ag deireadh na bliana bhí naoi gcéad euro sábháilte acu, agus bhí níos lú ná leath an bhruscair acu.", "en": "At the end of the year they had saved nine hundred euro, and they had less than half the rubbish."},
+     {"x": "Rachaidh trian den airgead ar rothar do Chiara, agus rachaidh an chuid eile ar sheachtain cois farraige.", "en": "A third of the money will go on a bicycle for Ciara, and the rest will go on a week by the sea."}
+    ],
+    [
+     {"x": "Ní raibh gach rud go maith.", "en": "Not everything was good."},
+     {"x": "I mí na Nollag tháinig Ciara ar dhá phaicéad brioscaí ar chúl an gharáiste, agus bhí a hathair i dtrioblóid.", "en": "In December Ciara found two packets of biscuits behind the garage, and her father was in trouble."},
+     {"x": "An rachaidh siad ar ais?", "en": "Will they go back?"},
+     {"x": "Ní rachaimid. Tá breis airgid agam, agus tá níos lú le tabhairt suas an staighre.", "en": "No. I have extra money, and there is less to bring up the stairs.", "s": "Síle"},
+     {"x": "Tá plean nua ag Ciara cheana féin: leath an leictreachais.", "en": "Ciara has a new plan already: half the electricity."},
+     {"x": "Agus tá Síle i gcoinne an phlean sin freisin, ar feadh míosa nó mar sin.", "en": "And Síle is against that plan too, for a month or so."}
+    ]
+   ],
+   "gloss": [
+    {"x": "comhair", "en": "count"},
+    {"x": "gach rud a bhí ann", "en": "everything that was in it"},
+    {"x": "i dtrioblóid", "en": "in trouble"},
+    {"x": "nó mar sin", "en": "or so"}
+   ],
+   "questions": [
+    {"q": "Where did Ciara get the idea?", "options": ["at the supermarket", "from her mother", "on a school trip"], "answer": 2},
+    {"q": "Why was Síle against the plan?", "options": ["it meant more work for her", "she likes the supermarket", "glass bottles are heavy"], "answer": 0},
+    {"q": "Why did they begin to use the market?", "options": ["it was nearer", "there was so much plastic in the shop", "the food was cheaper there"], "answer": 1},
+    {"q": "What costs more now?", "options": ["the water", "the bread", "the milk"], "answer": 2},
+    {"q": "How much money will go on the bicycle?", "options": ["nine hundred euro", "three hundred euro", "six hundred euro"], "answer": 1},
+    {"q": "Why was Pól in trouble in December?", "options": ["he had hidden biscuits", "he had bought water", "he had burned the bread"], "answer": 0},
+    {"q": "In English: what does Ciara want to cut by half next?", "accept": ["electricity", "the electricity", "their electricity", "the use of electricity", "electricity use"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-07-h1",
+   "title": "Pluid agus lampa",
+   "band": "B1",
+   "kind": "interview",
+   "speakersNote": "A woman and a seller at a market",
+   "paras": [
+    [
+     {"x": "Tá fáilte romhat féachaint. Tá an fhéachaint saor in aisce.", "en": "You're welcome to look. Looking is free.", "s": "Fear"},
+     {"x": "Cé mhéad atá ar an bpluid ghorm seo?", "en": "How much is this blue blanket?", "s": "Bean"},
+     {"x": "Caoga euro. Is olann den scoth í, ó Chontae Mhaigh Eo.", "en": "Fifty euro. It's excellent wool, from County Mayo.", "s": "Fear"},
+     {"x": "Caoga! Ach tá poll inti. Féach, anseo sa chúinne.", "en": "Fifty! But there's a hole in it. Look, here in the corner.", "s": "Bean"},
+     {"x": "Poll? Níl ann ach poll beag.", "en": "A hole? It's only a small hole.", "s": "Fear"},
+     {"x": "Tá sé chomh mór le mo mhéar.", "en": "It's as big as my finger.", "s": "Bean"},
+     {"x": "Ceart go leor. Daichead euro, mar gheall ar an bpoll.", "en": "All right. Forty euro, because of the hole.", "s": "Fear"}
+    ],
+    [
+     {"x": "Agus an lampa sin ar do chúl?", "en": "And that lamp behind you?", "s": "Bean"},
+     {"x": "An lampa iarainn? Bhí sé sin i dteach solais ar feadh céad bliain.", "en": "The iron lamp? That was in a lighthouse for a hundred years.", "s": "Fear"},
+     {"x": "An bhfuil sé ag obair?", "en": "Is it working?", "s": "Bean"},
+     {"x": "Bhí sé ag obair sa teach solais. Tríocha euro.", "en": "It was working in the lighthouse. Thirty euro.", "s": "Fear"},
+     {"x": "Sin seachtó euro ar an dá rud. Tabharfaidh mé caoga duit.", "en": "That's seventy euro for the two things. I'll give you fifty.", "s": "Bean"},
+     {"x": "Caoga, agus triúr páistí agam sa bhaile! Seasca.", "en": "Fifty, and me with three children at home! Sixty.", "s": "Fear"},
+     {"x": "Tá ceathrar agamsa, agus níl mé ag díol lampaí.", "en": "I have four, and I'm not selling lamps.", "s": "Bean"}
+    ],
+    [
+     {"x": "Fan nóiméad. An bhfuil níos mó pluideanna agat?", "en": "Wait a minute. Have you more blankets?", "s": "Bean"},
+     {"x": "Tá mo theach an-fhuar, agus tá trí cinn ag teastáil uaim, ar a laghad.", "en": "My house is very cold, and I need three, at least.", "s": "Bean"},
+     {"x": "Tá ceann dearg agus ceann glas anseo, agus níl poll ar bith iontu.", "en": "There's a red one and a green one here, and there's no hole at all in them.", "s": "Fear"},
+     {"x": "Trí phluid agus an lampa: céad fiche euro.", "en": "Three blankets and the lamp: a hundred and twenty euro.", "s": "Fear"},
+     {"x": "Tá an iomarca airgid ansin ar lampa briste. Coinnigh an lampa.", "en": "That's too much money for a broken lamp. Keep the lamp.", "s": "Bean"},
+     {"x": "Trí phluid gan an lampa, mar sin. Nócha euro, agus sin mo phraghas deireanach.", "en": "Three blankets without the lamp, then. Ninety euro, and that's my last price.", "s": "Fear"},
+     {"x": "Ceart go leor. Seo duit céad euro.", "en": "All right. Here's a hundred euro.", "s": "Bean"},
+     {"x": "Go raibh míle maith agat. Anois, do shóinseáil.", "en": "Thank you very much. Now, your change.", "s": "Fear"},
+     {"x": "Ó, níl nóta deich euro agam. Níl agam ach nótaí móra.", "en": "Oh, I haven't got a ten euro note. I've only got big notes.", "s": "Fear"},
+     {"x": "Agus an lampa?", "en": "And the lamp?", "s": "Bean"},
+     {"x": "Cad faoi?", "en": "What about it?", "s": "Fear"},
+     {"x": "Tógfaidh mé an lampa in áit na sóinseála.", "en": "I'll take the lamp in place of the change.", "s": "Bean"},
+     {"x": "Maith thú. Tú féin an gadaí is fearr ar an margadh seo.", "en": "Well done. You're the best thief at this market.", "s": "Fear"}
+    ]
+   ],
+   "gloss": [
+    {"x": "féachaint", "en": "looking"},
+    {"x": "mar sin", "en": "then, so"},
+    {"x": "coinnigh", "en": "keep"},
+    {"x": "deireanach", "en": "last"},
+    {"x": "Níl ann ach, níl agam ach", "en": "it's only, I have only"},
+    {"x": "Maith thú.", "en": "Well done."},
+    {"x": "Tú féin an gadaí is fearr", "en": "you're the best thief"}
+   ],
+   "questions": [
+    {"q": "What is the first price of the blue blanket?", "options": ["thirty euro", "forty euro", "fifty euro"], "answer": 2},
+    {"q": "Why does the price come down?", "options": ["there is a hole in it", "it isn't wool", "it is too small"], "answer": 0},
+    {"q": "What is the lamp made of?", "options": ["gold", "iron", "leather"], "answer": 1},
+    {"q": "Is the lamp working now, do you think?", "options": ["yes", "probably not", "only at night"], "answer": 1},
+    {"q": "How many children has the woman?", "options": ["four", "three", "none"], "answer": 0},
+    {"q": "Why does she want more blankets?", "options": ["they are a bargain", "she has sold hers", "her house is cold"], "answer": 2},
+    {"q": "How much did she pay in the end?", "options": ["sixty euro", "ninety euro", "a hundred euro"], "answer": 2},
+    {"q": "What did she bring home?", "options": ["three blankets and the lamp", "three blankets", "one blanket and the lamp"], "answer": 0},
+    {"q": "In English: what did she get in place of her change?", "accept": ["the lamp", "lamp", "a lamp", "the iron lamp", "the broken lamp"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-07-d1",
+   "title": "A lot of work, half the money",
+   "lines": [
+    {"x": "Tá a lán oibre le déanamh againn.", "en": "We have a lot of work to do."},
+    {"x": "Chaith sí leath a cuid airgid ar éadaí.", "en": "She spent half her money on clothes."},
+    {"x": "Bhí ochtar ban agus beirt fhear sa chór.", "en": "There were eight women and two men in the choir."},
+    {"x": "Tá an iomarca plaistigh san abhainn.", "en": "There is too much plastic in the river."},
+    {"x": "Cosnaíonn an fáinne sin seacht gcéad euro.", "en": "That ring costs seven hundred euro."},
+    {"x": "Níl mórán ama fágtha againn.", "en": "We haven't much time left."},
+    {"x": "Tháinig trí mhíle duine go dtí an fhleá.", "en": "Three thousand people came to the music festival."},
+    {"x": "Tá beirt deartháireacha aige, agus triúr deirfiúracha.", "en": "He has two brothers, and three sisters."},
+    {"x": "Tá cuid de na hearraí ar leathphraghas.", "en": "Some of the goods are at half price."},
+    {"x": "D'íoc mé caoga a cúig euro as an ngeansaí olla.", "en": "I paid fifty five euro for the wool jumper."},
+    {"x": "Tá mo chuid gruaige rófhada.", "en": "My hair is too long."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-07-tr1",
+   "title": "Róisín's report",
+   "intro": "Róisín writes a report on the beach day.",
+   "lines": [
+    {"en": "Forty people came to the beach.", "x": "Tháinig daichead duine go dtí an trá.", "alts": ["Tháinig daichead duine chun na trá.", "Tháinig daichead duine chuig an trá."]},
+    {"en": "There was a lot of plastic among the rubbish, and not much glass.", "x": "Bhí a lán plaistigh i measc an bhruscair, agus ní raibh mórán gloine ann.", "alts": ["Bhí go leor plaistigh i measc an bhruscair, agus ní raibh mórán gloine ann.", "Bhí a lán plaistigh i measc an bhruscair, agus gan mórán gloine ann.", "Bhí a lán plaistigh i measc an bhruscair, ach ní raibh mórán gloine ann.", "Bhí a lán plaistigh i measc an bhruscair, agus ní raibh mórán gloine."]},
+    {"en": "We filled a hundred bags, and half the bags were too heavy for me.", "x": "Líonamar céad mála, agus bhí leath na málaí róthrom dom.", "alts": ["Líon muid céad mála, agus bhí leath na málaí róthrom dom.", "Líonamar céad mála, agus bhí leath de na málaí róthrom dom.", "Líonamar céad mála, agus bhí a leath róthrom dom.", "Líon muid céad mála, agus bhí leath de na málaí róthrom dom."]},
+    {"en": "After that we sold old things for two hundred and eighty euro.", "x": "Ina dhiaidh sin dhíolamar seanrudaí ar dhá chéad ochtó euro.", "alts": ["Ina dhiaidh sin dhíol muid seanrudaí ar dhá chéad ochtó euro.", "Dhíolamar seanrudaí ar dhá chéad ochtó euro ina dhiaidh sin.", "Dhíol muid seanrudaí ar dhá chéad ochtó euro ina dhiaidh sin.", "Ina dhiaidh sin dhíolamar seanearraí ar dhá chéad ochtó euro."]},
+    {"en": "Most of the things were cheap, but the lamp was too dear.", "x": "Bhí an chuid is mó de na rudaí saor, ach bhí an lampa ródhaor.", "alts": ["Bhí formhór na rudaí saor, ach bhí an lampa ródhaor.", "Bhí an chuid ba mhó de na rudaí saor, ach bhí an lampa ródhaor."]},
+    {"en": "One of the musicians bought three blankets.", "x": "Cheannaigh duine de na ceoltóirí trí phluid.", "alts": ["Cheannaigh ceoltóir amháin trí phluid."]},
+    {"en": "We need more money, but I know that nobody has much.", "x": "Tá níos mó airgid ag teastáil uainn, ach tá a fhios agam nach bhfuil mórán ag aon duine.", "alts": ["Teastaíonn níos mó airgid uainn, ach tá a fhios agam nach bhfuil mórán ag aon duine.", "Tá níos mó airgid uainn, ach tá a fhios agam nach bhfuil mórán ag aon duine.", "Tá tuilleadh airgid ag teastáil uainn, ach tá a fhios agam nach bhfuil mórán ag aon duine.", "Teastaíonn tuilleadh airgid uainn, ach tá a fhios agam nach bhfuil mórán ag aon duine.", "Tá níos mó airgid ag teastáil uainn, ach tá a fhios agam nach bhfuil mórán ag duine ar bith.", "Teastaíonn níos mó airgid uainn, ach tá a fhios agam nach bhfuil mórán ag duine ar bith.", "Tá níos mó airgid ag teastáil uainn, ach tá a fhios agam nach bhfuil mórán airgid ag aon duine."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-07-b1",
+   "title": "Where the money goes",
+   "sents": [
+    {"x": "Tá cúigear againn sa teach, agus ní bhíonn mórán airgid fágtha ag deireadh na míosa.", "en": "There are five of us in the house, and there isn't much money left at the end of the month."},
+    {"x": "Téann leath ár gcuid airgid ar an gcíos.", "en": "Half our money goes on the rent."},
+    {"x": "Caithimid a lán ar bhia freisin, dhá chéad euro sa tseachtain ar a laghad.", "en": "We spend a lot on food too, two hundred euro a week at least."},
+    {"x": "Úsáideann na páistí an iomarca leictreachais, agus cuireann sé sin leis an mbille.", "en": "The children use too much electricity, and that adds to the bill."},
+    {"x": "Ach tá gairdín againn, agus dá bharr sin ní cheannaímid glasraí i rith an tsamhraidh.", "en": "But we have a garden, and because of that we don't buy vegetables during the summer."},
+    {"x": "Íocaim féin as mo chuid éadaigh, agus faighim an chuid is mó de ar leathphraghas.", "en": "I pay for my clothes myself, and I get most of them at half price."},
+    {"x": "Anuraidh shábhálamar míle euro, agus chaitheamar cuid de ar rothar nua.", "en": "Last year we saved a thousand euro, and we spent some of it on a new bicycle."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-07-sc1",
+   "title": "Returning a coat",
+   "brief": "You bought a coat for a hundred euro last week, and there is something wrong with it. Bring it back to the shop, politely, and get another one.",
+   "turns": [
+    {"npc": "Dia duit. An féidir liom cabhrú leat?", "npcEn": "Hello. Can I help you?", "intent": "Say you bought this coat last week, and what's wrong with it.", "accept": ["Dia is Muire duit. Cheannaigh mé an cóta seo an tseachtain seo caite, ach tá poll ann.", "Cheannaigh mé an cóta seo anseo an tseachtain seo caite, ach tá sé róbheag dom.", "Dia is Muire duit. Fuair mé an cóta seo anseo an tseachtain seo caite, ach tá sé rófhada dom."], "require": [{"label": "Say you bought the coat", "type": "regex", "pattern": "(cheannaigh|fuair|d'íoc)[\\s\\S]*c(h)?óta"}, {"label": "Say what's wrong", "type": "regex", "pattern": "poll|briste|ró|salach|caillte|stróic|fadhb|níl|locht"}]},
+    {"npc": "Tá brón orm faoi sin. An bhfuil an admháil agat?", "npcEn": "I'm sorry about that. Have you the receipt?", "intent": "Say you have, and that it's in the pocket.", "accept": ["Tá. Tá sí sa phóca.", "Tá, sa phóca.", "Tá sí agam. Tá sí i bpóca an chóta."], "require": [{"label": "Say yes: tá", "type": "regex", "pattern": "tá"}, {"label": "Say it's in the pocket", "type": "regex", "pattern": "p(h)?óca"}]},
+    {"npc": "Go maith. Ar mhaith leat ceann eile?", "npcEn": "Good. Would you like another one?", "intent": "Say you'd like a bigger one.", "accept": ["Ba mhaith liom ceann níos mó, le do thoil.", "Ba mhaith. Tá ceann níos mó ag teastáil uaim.", "Ba mhaith. An bhfuil ceann níos mó agat?"], "require": [{"label": "A bigger one: ceann níos mó", "type": "regex", "pattern": "níos mó"}]},
+    {"npc": "Níl ceann níos mó den chóta sin againn, ach tá an cóta olla seo againn.", "npcEn": "We haven't got a bigger one of that coat, but we have this wool coat.", "intent": "Say it's lovely, and ask how much it is.", "accept": ["Tá sé go hálainn. Cé mhéad atá air?", "Tá sé go deas. Cé mhéad a chosnaíonn sé?", "Is cóta álainn é. Cén praghas atá air?"], "require": [{"label": "Say it's lovely", "type": "regex", "pattern": "álainn|deas|breá|iontach"}, {"label": "Ask the price", "type": "regex", "pattern": "mhéad|mhéid|praghas|chosnaíonn"}]},
+    {"npc": "Céad fiche euro.", "npcEn": "A hundred and twenty euro.", "intent": "Say you paid a hundred for the other one, and ask how much you have to pay.", "accept": ["D'íoc mé céad euro as an gceann eile. Cé mhéad atá orm a íoc?", "D'íoc mé céad as an gceann eile. Cé mhéad a chaithfidh mé a íoc?", "D'íoc mé céad euro as an gcóta sin. Mar sin, an gcaithfidh mé fiche euro a íoc?"], "require": [{"label": "Say you paid a hundred: d'íoc mé", "type": "regex", "pattern": "d'íoc mé[\\s\\S]*(céad|100)"}, {"label": "Ask what you have to pay", "type": "regex", "pattern": "mhéad|mhéid|gcaithfidh|an bhfuil orm"}]},
+    {"npc": "Fiche euro, ach ní bheidh ort ach deich euro a íoc, mar gheall ar an bhfadhb.", "npcEn": "Twenty euro, but you'll only have to pay ten, because of the problem.", "intent": "Say you'll take it, and that you have a ten euro note.", "accept": ["Go hiontach. Tógfaidh mé é. Tá nóta deich euro agam.", "Tógfaidh mé é, mar sin. Seo deich euro.", "Go maith, tógfaidh mé an cóta. Seo duit nóta deich euro."], "require": [{"label": "Say you'll take it: tógfaidh mé", "type": "regex", "pattern": "tógfaidh|glacfaidh|ceannóidh"}, {"label": "Ten euro", "type": "regex", "pattern": "deich|10"}]},
+    {"npc": "Seo an admháil nua. Bain taitneamh as an gcóta.", "npcEn": "Here's the new receipt. Enjoy the coat.", "intent": "Say thank you very much for the help, and goodbye.", "accept": ["Go raibh míle maith agat as do chabhair. Slán.", "Go raibh míle maith agat as an gcabhair. Slán leat.", "Go raibh míle maith agat, bhí tú an-chineálta. Slán go fóill."], "require": [{"label": "Say thank you very much", "type": "regex", "pattern": "go raibh (míle )?maith ag"}, {"label": "Say goodbye", "type": "regex", "pattern": "slán|lá maith|beannacht"}]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-07-k1",
+   "title": "Money and things",
+   "brief": "Talk about what you buy, what you spend and how you look after your area. Say two or three sentences each time.",
+   "prompts": [
+    {"x": "An gcaitheann tú an iomarca airgid ar aon rud?", "en": "Do you spend too much money on anything?", "s": "Máire", "hints": ["an iomarca airgid", "caithim ... ar", "gach mí"], "model": [{"x": "Caithim an iomarca airgid ar leabhair agus ar chaife.", "en": "I spend too much money on books and on coffee."}, {"x": "Ceannaím caife gach maidin ar an mbealach chun na hoibre, agus cosnaíonn sé céad euro sa mhí ar a laghad.", "en": "I buy coffee every morning on the way to work, and it costs at least a hundred euro a month."}]},
+    {"x": "An féidir leat maireachtáil ar leath do chuid airgid? Conas?", "en": "Can you live on half your money? How?", "s": "Seán", "hints": ["leath mo chuid airgid", "níos lú", "ní gá dom"], "model": [{"x": "Is féidir, ach níl sé éasca, mar téann leath mo chuid airgid ar an gcíos.", "en": "I can, but it isn't easy, because half my money goes on the rent."}, {"x": "Ní gá dom éadaí nua a cheannach, agus is féidir liom níos lú a chaitheamh ar bhia.", "en": "I don't need to buy new clothes, and I can spend less on food."}]},
+    {"x": "Inis dom faoi rud a cheannaigh tú agus nach raibh go maith.", "en": "Tell me about something you bought that was no good.", "s": "Máire", "hints": ["d'íoc mé as", "an admháil", "ar ais"], "model": [{"x": "Cheannaigh mé bróga leathair ar leathphraghas anuraidh.", "en": "I bought leather shoes at half price last year."}, {"x": "D'íoc mé seasca euro astu, ach bhris ceann acu tar éis seachtaine.", "en": "I paid sixty euro for them, but one of them broke after a week."}, {"x": "Bhí an admháil caillte agam, agus dá bharr sin ní bhfuair mé mo chuid airgid ar ais.", "en": "I had lost the receipt, and because of that I didn't get my money back."}]},
+    {"x": "Cad a dhéanann tú ar son na timpeallachta?", "en": "What do you do for the environment?", "s": "Seán", "hints": ["níos lú plaistigh", "cur amú", "sábháil"], "model": [{"x": "Ceannaím níos lú plaistigh, agus tugaim mo mhála cadáis féin go dtí an siopa.", "en": "I buy less plastic, and I bring my own cotton bag to the shop."}, {"x": "Ní chuirim bia amú, agus téim ag obair ar rothar chun fuinneamh a shábháil.", "en": "I don't waste food, and I go to work by bicycle to save energy."}]},
+    {"x": "An bhfuil an iomarca tráchta nó easpa spáis i do cheantar?", "en": "Is there too much traffic or a lack of space in your area?", "s": "Máire", "hints": ["go háirithe", "níos mó", "níl mórán ... ann"], "model": [{"x": "Tá an iomarca tráchta anseo, go háirithe i rith an tsamhraidh.", "en": "There's too much traffic here, especially during the summer."}, {"x": "Tá easpa spáis ann do na páistí, agus níl mórán siopaí i lár an bhaile.", "en": "There's a lack of space for the children, and there aren't many shops in the middle of the town."}]},
+    {"x": "Cé acu is fearr, rudaí nua nó seanrudaí a cheannach?", "en": "Is it better to buy new things or old things?", "s": "Seán", "hints": ["is fearr", "níos saoire", "luachmhar"], "model": [{"x": "Is fearr liom seanrudaí, mar tá siad níos saoire agus tá an t-ábhar níos láidre.", "en": "I prefer old things, because they're cheaper and the material is stronger."}, {"x": "Ach ceannaím bróga nua i gcónaí, mar ní maith liom bróga duine eile.", "en": "But I always buy new shoes, because I don't like another person's shoes."}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-07-w1",
+   "title": "An e-mail to a shop",
+   "prompt": "Write an e-mail to a shop about something you bought: say what it was, what the problem is and what you want. 45 to 55 words.",
+   "minWords": 45,
+   "maxWords": 60,
+   "plan": ["What you bought and when", "What the problem is", "What you want the shop to do"],
+   "checks": [
+    {"label": "At least 45 words", "type": "minWords", "n": 45},
+    {"label": "Say what you bought", "type": "regex", "pattern": "cheannaigh|d'íoc|fuair"},
+    {"label": "Say what the problem is", "type": "regex", "pattern": "ach|briste|poll|ró|fadhb|níl|caillte"},
+    {"label": "Say what you want", "type": "regex", "pattern": "ba mhaith l|uaim|teastaíonn|teastáil|ar ais|an bhféadf"}
+   ],
+   "model": "A chara, cheannaigh mé lampa iarainn i do shiopa Dé Sathairn, agus d'íoc mé daichead euro as. Tá sé an-deas, ach níl sé ag obair, agus tá giota beag den ghloine briste. Tá an admháil agam fós. Ba mhaith liom lampa eile, nó mo chuid airgid ar ais. Is mise, le meas, Seán Ó Sé"
+  },
+  {
+   "id": "b1-07-w2",
+   "title": "An article about a clean up day",
+   "prompt": "Write a short article for a local paper about a clean up day: who came, what they found, what it cost or made, and what will happen next. Use figures. About 120 words.",
+   "minWords": 100,
+   "maxWords": 170,
+   "plan": ["Where, when and how many people", "What was found and how much", "Money: what was spent or collected", "What is to be done next"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "How many people", "type": "regex", "pattern": "duine|beirt|triúr|ceathrar|cúigear|seisear|seachtar|ochtar|naonúr|deichniúr|dáréag|daoine"},
+    {"label": "Three words of quantity", "type": "regex", "pattern": "((a lán|go leor|iomarca|mórán|beagán|roinnt|neart|easpa|ganntanas|níos mó|níos lú|tuilleadh|breis|leath|trian|ceathrú|c(h)?uid|dóthain|ndóthain|dhóthain)[\\s\\S]*){3}"},
+    {"label": "A sum of money", "type": "regex", "pattern": "euro|€|punt|cent"},
+    {"label": "What will happen next", "type": "regex", "pattern": "f(a)?idh|fimid|óidh|óimid|eoidh|beidh|beimid|caithf|rachaimid|ba chóir|tá súil"}
+   ],
+   "model": "Bhí lá mór ar thrá Bhaile an Chuain Dé Sathairn. Tháinig daichead duine le chéile in ainneoin na gaoithe chun an áit a ghlanadh. Bhí ochtar ón scoil ina measc, agus beirt ón gcomhairle. Bhí a lán plaistigh ar an ngaineamh, agus neart rópaí idir na carraigeacha. Líon siad céad mála bruscair i rith na maidine. Níor chosain an lá mórán: chaith an leabharlann fiche euro ar mhálaí agus caoga euro ar lón. I ndiaidh na hoibre bhí margadh sa leabharlann, agus fuair siad dhá chéad ochtó euro ar sheanrudaí. Rachaidh leath an airgid ar dhíon an halla. Beidh lá eile ann ag tús an tsamhraidh. Tá níos mó daoine ag teastáil, mar sin tar linn."
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "plenty of bread", "options": ["neart arán", "neart de arán", "neart aráin"], "answer": 2, "why": "Arán becomes aráin after neart.", "lesson": "b1-07-l1"},
+  {"kind": "choose", "q": "The tea is too hot.", "options": ["Tá an tae róthe.", "Tá an tae an iomarca te.", "Tá an iomarca tae te."], "answer": 0, "why": "Too + adjective: ró.", "lesson": "b1-07-l1"},
+  {"kind": "choose", "q": "some of the turf", "options": ["cuid na móna", "cuid den mhóin", "cuid de móin"], "answer": 1, "why": "Part of a known amount: den.", "lesson": "b1-07-l1"},
+  {"kind": "choose", "q": "his money", "options": ["a chuid airgid", "a chuid airgead", "a cuid airgid"], "answer": 0, "why": "A for him puts séimhiú on cuid, and airgead becomes airgid.", "lesson": "b1-07-l2"},
+  {"kind": "choose", "q": "half the year", "options": ["leath den bhliana", "leath an bhliain", "leath na bliana"], "answer": 2, "why": "Leath takes the genitive: na bliana.", "lesson": "b1-07-l2"},
+  {"kind": "choose", "q": "two of the women", "options": ["dhá cheann de na mná", "beirt de na mná", "beirt na mná"], "answer": 1, "why": "Two people: beirt, then de na.", "lesson": "b1-07-l2"},
+  {"kind": "choose", "q": "You want to know if the table can be bought. What do you ask?", "options": ["An bhfuil an bord ar díol?", "An bhfuil an bord ag díol?", "An ndíolann an bord?"], "answer": 0, "why": "For sale: ar díol.", "lesson": "b1-07-l2"},
+  {"kind": "choose", "q": "four hundred people", "options": ["ceithre chéad daoine", "ceathrar céad duine", "ceithre chéad duine"], "answer": 2, "why": "After céad the noun is singular: duine.", "lesson": "b1-07-l3"},
+  {"kind": "choose", "q": "Cé mhéad duine atá sa veain? There are three. What do you say?", "options": ["Trí cinn.", "Triúr.", "A trí."], "answer": 1, "why": "Three people: triúr.", "lesson": "b1-07-l3"},
+  {"kind": "gap", "q": "Níl mórán ___ fágtha sa charr. (peitreal)", "x": "peitril", "en": "There isn't much petrol left in the car.", "why": "Peitreal becomes peitril.", "lesson": "b1-07-l1"},
+  {"kind": "gap", "q": "Bhí easpa ___ orainn i rith na hoibre. (am)", "x": "ama", "en": "We were short of time during the work.", "why": "Am becomes ama after easpa.", "lesson": "b1-07-l1"},
+  {"kind": "gap", "q": "Cé mhéad ___ atá uait? (arán)", "x": "aráin", "en": "How much bread do you want?", "why": "How much of it: cé mhéad + genitive.", "lesson": "b1-07-l1"},
+  {"kind": "gap", "q": "Tá cuid mhór ___ obair déanta.", "x": "den", "en": "A large part of the work is done.", "why": "Part of the: cuid den.", "lesson": "b1-07-l2"},
+  {"kind": "gap", "q": "Tá tuáillí glana ag teastáil ___. (them)", "x": "uathu", "en": "They need clean towels.", "why": "Ó + them is uathu.", "lesson": "b1-07-l2"},
+  {"kind": "gap", "q": "Tá ___ mac ag Pól. (6)", "x": "seisear", "en": "Pól has six sons.", "why": "Six people: seisear.", "lesson": "b1-07-l3"},
+  {"kind": "type", "en": "There is a lot of rubbish on the path.", "x": "Tá a lán bruscair ar an gcosán.", "alts": ["Tá go leor bruscair ar an gcosán.", "Tá neart bruscair ar an gcosán.", "Tá a lán bruscair ar an chosán.", "Tá go leor bruscair ar an chosán."], "why": "Bruscar becomes bruscair.", "lesson": "b1-07-l1"},
+  {"kind": "type", "en": "Half the food was cold.", "x": "Bhí leath an bhia fuar.", "alts": ["Bhí leath den bhia fuar."], "why": "Leath takes the genitive: an bhia.", "lesson": "b1-07-l2"},
+  {"kind": "type", "en": "We paid ninety euro for the blankets.", "x": "D'íocamar nócha euro as na pluideanna.", "alts": ["D'íoc muid nócha euro as na pluideanna.", "D'íocamar nócha euro ar na pluideanna.", "D'íoc muid nócha euro ar na pluideanna."], "why": "To pay for: íoc as.", "lesson": "b1-07-l2"},
+  {"kind": "type", "en": "You owe me a hundred euro.", "x": "Tá céad euro agam ort.", "alts": ["Tá céad euro agam oraibh."], "why": "You owe me: agam ort.", "lesson": "b1-07-l3"},
+  {"kind": "order", "en": "She spent most of the money on books.", "x": "Chaith sí an chuid is mó den airgead ar leabhair.", "why": "Most of the money: an chuid is mó den airgead.", "lesson": "b1-07-l2"},
+  {"kind": "fix", "bad": "Tá ocht mná ag obair san oifig.", "x": "Tá ochtar ban ag obair san oifig.", "en": "Eight women work in the office.", "why": "Eight people: ochtar, and of women is ban.", "lesson": "b1-07-l3"},
+  {"kind": "fix", "bad": "Chuir siad an iomarca plaisteach sa veain.", "x": "Chuir siad an iomarca plaistigh sa veain.", "en": "They put too much plastic in the van.", "why": "Plaisteach becomes plaistigh.", "lesson": "b1-07-l1"}
+ ]
+}

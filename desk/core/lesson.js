@@ -638,6 +638,7 @@
       a.appendChild(D.target(w.x)); say(a, w.x); li.appendChild(a);
       if (w.tr) li.appendChild(D.el('span', 'tr', ' ' + w.tr));
       li.appendChild(D.el('span', 'muted', ' ' + w.en));
+      if (w.info) li.appendChild(D.el('span', 'small muted winfo', ' ' + w.info));
       var btn = D.btn(saved[w.x] ? 'Saved' : 'Save', 'btn small ghost', function () {
         D.update('words', [], function (list) { if (!list.some(function (e) { return e.x === w.x; })) list.unshift({ x: w.x, en: w.en, ts: D.now(), ref: ref }); });
         btn.textContent = 'Saved'; btn.disabled = true;

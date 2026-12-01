@@ -1,0 +1,850 @@
+{
+ "id": "b1-11",
+ "band": "B1",
+ "n": 11,
+ "title": "He said he would",
+ "goal": "Report what people say, said, promised and asked, in every tense, and pass on messages.",
+ "canDo": [
+  "report the present, the past, the future and would",
+  "report who or what somebody is",
+  "pass on requests and orders",
+  "leave, take and correct phone messages and change appointments"
+ ],
+ "lessons": [
+  {
+   "id": "b1-11-l1",
+   "title": "He says, he said",
+   "canDo": "report what people say and said, with tá and other verbs",
+   "intro": "After a verb in the present or future, the reported words keep their tense. After a past verb such as dúirt, is becomes was and will becomes would, as in English.",
+   "words": [
+    {"x": "glao (m)", "en": "call"},
+    {"x": "scáileán (m)", "en": "screen"},
+    {"x": "cogar (m)", "en": "whisper"},
+    {"x": "rabhadh (m)", "en": "warning"},
+    {"x": "argóint (f)", "en": "argument"},
+    {"x": "díospóireacht (f)", "en": "debate"},
+    {"x": "barúil (f, gen. barúla)", "en": "opinion"},
+    {"x": "cód (m)", "en": "code"},
+    {"x": "an lá dár gcionn (m)", "en": "the next day"},
+    {"x": "gealltanas (m)", "en": "promise (noun)"},
+    {"x": "is dócha", "en": "it is likely"},
+    {"x": "is cosúil", "en": "it seems"},
+    {"x": "rúnda", "en": "secret"},
+    {"x": "diúltú (m)", "en": "refusal"},
+    {"x": "cuardach (m)", "en": "search"},
+    {"x": "cúlchaint (f)", "en": "backbiting, gossip"},
+    {"x": "luaigh", "en": "mention"},
+    {"x": "séan", "en": "deny"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "After deir: no change of tense"},
+    {"t": "table", "head": ["Irish", "English"], "rows": [
+     ["Deir sé go bhfuil sé tinn.", "He says that he is ill."],
+     ["Deir sé go raibh sé tinn.", "He says that he was ill."],
+     ["Deir sé go mbeidh sé ann.", "He says that he will be there."],
+     ["Deir sé nach dtiocfaidh sé.", "He says that he won't come."],
+     ["Deir sí gur fhan sí, nár fhan sí.", "She says that she stayed, that she didn't stay."]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "After dúirt"},
+    {"t": "table", "head": ["The words", "Reported", "English"], "rows": [
+     ["Tá mé tinn.", "Dúirt sé go raibh sé tinn.", "He said that he was ill."],
+     ["Níl am agam.", "Dúirt sé nach raibh am aige.", "He said that he had no time."],
+     ["Bím ann gach lá.", "Dúirt sé go mbíodh sé ann gach lá.", "He said that he was there every day."],
+     ["Beidh mé ann.", "Dúirt sé go mbeadh sé ann.", "He said that he would be there."],
+     ["Ní bheidh mé déanach.", "Dúirt sé nach mbeadh sé déanach.", "He said that he wouldn't be late."],
+     ["Caithfidh mé imeacht.", "Dúirt Seán go gcaithfeadh sé imeacht.", "Seán said that he would have to go."],
+     ["Rachaidh mé abhaile.", "Dúirt sí go rachadh sí abhaile.", "She said that she would go home."],
+     ["Gheobhaidh mé é.", "Dúirt sí go bhfaigheadh sí é.", "She said that she would get it."],
+     ["Cheannaigh mé é.", "Dúirt sé gur cheannaigh sé é.", "He said that he bought it, had bought it."]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "A past tense stays as it is. The word for that is never left out."},
+    {"t": "h", "text": "go or gur with the irregular past"},
+    {"t": "table", "head": ["go, nach + urú", "gur, nár"], "rows": [
+     ["go raibh, nach raibh", "gur tháinig, nár tháinig"],
+     ["go bhfaca, nach bhfaca", "gur thug, nár thug"],
+     ["go ndeachaigh, nach ndeachaigh", "gur chuala, nár chuala"],
+     ["go ndearna, nach ndearna", "gur ith, nár ith"],
+     ["go bhfuair, nach bhfuair", "gur rug, nár rug"],
+     ["go ndúirt, nach ndúirt", "and every regular verb"]
+    ], "targetCols": [0, 1]},
+    {"t": "h", "text": "Other verbs"},
+    {"t": "list", "items": [
+     "<i>Gheall sé dom go nglaofadh sé.</i>: He promised me that he would ring.",
+     "<i>Mhínigh sí nach raibh an cód aici.</i>: She explained that she didn't have the code.",
+     "<i>D'fhreagair sé go dtiocfadh sé.</i>: He answered that he would come.",
+     "<i>Luaigh sí go raibh argóint ann.</i>: She mentioned that there was an argument.",
+     "<i>Shéan sé gur inis sé an scéal.</i>: He denied that he told the story.",
+     "<i>Shíl mé, chreid mé, chuala mé go raibh sé fíor.</i>: I thought, believed, heard that it was true.",
+     "<i>Bhí a fhios agam nach mbeadh sí ann.</i>: I knew that she wouldn't be there.",
+     "<i>Is dócha go mbeidh sé fuar.</i>: It's likely that it will be cold.",
+     "<i>Is cosúil go bhfuil siad ann.</i>: It seems that they are there."
+    ]},
+    {"t": "h", "text": "Time and place"},
+    {"t": "table", "head": ["The words", "Reported", "English"], "rows": [
+     ["inniu, anocht", "an lá sin, an oíche sin", "that day, that night"],
+     ["amárach", "an lá dár gcionn", "the next day"],
+     ["inné", "an lá roimhe sin", "the day before"],
+     ["anseo", "ansin", "there"]
+    ], "targetCols": [0, 1]},
+    {"t": "h", "text": "Phrases"},
+    {"t": "list", "items": [
+     "<i>gealladh do dhuine</i>: to promise a person",
+     "<i>de réir dealraimh</i>: apparently",
+     "<i>Chuir sí i mo leith gur inis mé an scéal.</i>: She accused me of telling the story.",
+     "<i>Rachaidh mé i dteagmháil leat.</i>: I'll contact you."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Dúirt sí i gcogar go raibh an cód rúnda.", "en": "She said in a whisper that the code was secret."},
+     {"x": "Cad é do bharúil? Is dócha go bhfuil an ceart aige.", "en": "What is your opinion? It's likely that he's right."},
+     {"x": "Dúirt na gardaí go mbeadh cuardach eile ann an lá dár gcionn.", "en": "The guards said that there would be another search the next day."},
+     {"x": "Níor luaigh sé go bhfuair sé rabhadh.", "en": "He didn't mention that he got a warning."},
+     {"x": "De réir dealraimh níl ann ach cúlchaint.", "en": "Apparently it's only gossip."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Cheap mé bhí sé ann</i> is wrong: <i>Cheap mé go raibh sé ann</i>.<br><i>Dúirt sé go beidh sé ann</i> is wrong: <i>Dúirt sé go mbeadh sé ann</i>.<br><i>Dúirt sé gur rinne sé é</i> is wrong: <i>Dúirt sé go ndearna sé é</i>."}
+   ],
+   "rules": [
+    "Deir sé go bhfuil, go raibh, go mbeidh, gur fhan",
+    "Tá mé tinn: Dúirt sé go raibh sé tinn.",
+    "Beidh mé ann: Dúirt sé go mbeadh sé ann.",
+    "go raibh, go bhfaca, go ndeachaigh, go ndearna, go bhfuair, go ndúirt; the rest gur",
+    "amárach: an lá dár gcionn; inné: an lá roimhe sin"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "He said that he would be there.", "options": ["Dúirt sé go mbeadh sé ann.", "Dúirt sé gur bheadh sé ann.", "Dúirt sé bheadh sé ann."], "answer": 0, "why": "Go is never left out, and it puts urú on beadh."},
+     {"q": "I thought she was ill.", "options": ["Cheap mé bhí sí tinn.", "Cheap mé gur bhí sí tinn.", "Cheap mé go raibh sí tinn."], "answer": 2, "why": "That she was: go raibh."},
+     {"q": "She said that she did it.", "options": ["Dúirt sí gur rinne sí é.", "Dúirt sí go ndearna sí é.", "Dúirt sí go rinne sí é."], "answer": 1, "why": "Rinne becomes go ndearna."},
+     {"q": "Eoin was ill, and he told me so.", "options": ["Dúirt Eoin liom go raibh sé tinn.", "Dúirt Eoin liom go raibh mé tinn.", "Dúirt Eoin liom tá sé tinn."], "answer": 0, "why": "Eoin's mé becomes sé."},
+     {"q": "They said that they wouldn't come.", "options": ["Dúirt siad nach thiocfaidís.", "Dúirt siad nár thiocfaidís.", "Dúirt siad nach dtiocfaidís."], "answer": 2, "why": "Nach + urú with would."},
+     {"q": "He says that he will ring.", "options": ["Deir sé go nglaofadh sé.", "Deir sé go nglaofaidh sé.", "Deir sé gur ghlaoigh sé."], "answer": 1, "why": "After deir, the future stays."},
+     {"q": "I heard that Liam came home.", "options": ["Chuala mé gur tháinig Liam abhaile.", "Chuala mé go tháinig Liam abhaile.", "Chuala mé tháinig Liam abhaile."], "answer": 0, "why": "Tháinig takes gur."},
+     {"q": "Rachaidh mé abhaile, a dúirt sí. How do you report it?", "options": ["Dúirt sí go ndeachaigh sí abhaile.", "Dúirt sí go rachadh sí abhaile.", "Dúirt sí gur rachaidh sí abhaile."], "answer": 1, "why": "Will becomes would: go rachadh."},
+     {"q": "Dúirt sé go mbíodh sé ann. What were his words?", "options": ["Bhí mé ann.", "Beidh mé ann.", "Bím ann."], "answer": 2, "why": "Bím becomes go mbíodh."}
+    ]},
+    {"kind": "gap", "title": "Report the words", "help": "Fill the gap so that the words in the first sentence are reported.", "items": [
+     {"q": "Tá mé tinn. Dúirt sé go ___ sé tinn.", "x": "raibh", "en": "He said that he was ill.", "why": "Tá becomes raibh."},
+     {"q": "Beidh mé déanach. Dúirt sí go ___ sí déanach.", "x": "mbeadh", "en": "She said that she would be late.", "why": "Beidh becomes mbeadh."},
+     {"q": "Caithfidh mé imeacht. Dúirt sé go ___ sé imeacht.", "x": "gcaithfeadh", "en": "He said that he would have to go.", "why": "Caithfidh becomes gcaithfeadh."},
+     {"q": "Bím gnóthach ar an Luan. Dúirt sí go ___ sí gnóthach ar an Luan.", "x": "mbíodh", "en": "She said that she was busy on Mondays.", "why": "Bím becomes mbíodh."},
+     {"q": "Rachaidh mé ann. Dúirt sé go ___ sé ann.", "x": "rachadh", "en": "He said that he would go there.", "why": "Rachaidh becomes rachadh."},
+     {"q": "Ní fhaca mé an rabhadh. Dúirt sí nach ___ sí an rabhadh.", "x": "bhfaca", "en": "She said that she didn't see the warning.", "why": "The past stays: nach bhfaca."},
+     {"q": "Gheobhaidh mé an cód. Dúirt sí go ___ sí an cód.", "x": "bhfaigheadh", "en": "She said that she would get the code.", "why": "Gheobhaidh becomes go bhfaigheadh."},
+     {"q": "Thug mé gealltanas dó. Dúirt sí ___ thug sí gealltanas dó.", "x": "gur", "en": "She said that she gave him a promise.", "why": "Thug takes gur."},
+     {"q": "Níor luaigh mé é. Dúirt sé ___ luaigh sé é.", "x": "nár", "en": "He said that he didn't mention it.", "why": "That not, with a regular past: nár."},
+     {"q": "Ní inseoidh mé d'aon duine é. Gheall sé nach ___ sé d'aon duine é.", "x": "n-inseodh", "en": "He promised that he wouldn't tell it to anyone.", "why": "Inseoidh becomes inseodh, with n- after nach."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
+     {"q": "Gheall sé ___ Nina go nglaofadh sé.", "x": "do", "en": "He promised Nina that he would ring.", "why": "To promise a person: gealladh do."},
+     {"q": "Chuir sí i mo ___ gur inis mé an scéal.", "x": "leith", "en": "She accused me of telling the story.", "why": "To accuse me: cur i mo leith."},
+     {"q": "Rachaidh mé i dteagmháil ___ an bpríomhoide.", "x": "leis", "en": "I will contact the principal.", "why": "To contact: dul i dteagmháil le, and leis before an."},
+     {"q": "Dúirt sé go dtiocfadh sé an lá dár ___.", "x": "gcionn", "en": "He said that he would come the next day.", "why": "The next day: an lá dár gcionn."},
+     {"q": "Dúirt sí go raibh sí ann an lá ___ sin.", "x": "roimhe", "en": "She said that she was there the day before.", "why": "The day before: an lá roimhe sin."},
+     {"q": "De ___ dealraimh, bhí argóint ann.", "x": "réir", "en": "Apparently there was an argument.", "why": "Apparently: de réir dealraimh."},
+     {"q": "Is ___ go mbeidh díospóireacht ann anocht.", "x": "dócha", "alts": ["dóigh"], "en": "It's likely that there will be a debate tonight.", "why": "It's likely: is dócha."},
+     {"q": "Is ___ nach raibh an glao fíor.", "x": "cosúil", "en": "It seems that the call wasn't true.", "why": "It seems: is cosúil."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "He told her in a whisper that the code was secret.", "x": "Dúirt sé léi i gcogar go raibh an cód rúnda.", "why": "In a whisper: i gcogar."},
+     {"en": "I knew that he would refuse.", "x": "Bhí a fhios agam go ndiúltódh sé.", "why": "Go puts urú on diúltódh."},
+     {"en": "She didn't mention that she got a refusal.", "x": "Níor luaigh sí go bhfuair sí diúltú.", "why": "Fuair becomes go bhfuair."},
+     {"en": "He accused me of breaking the screen.", "x": "Chuir sé i mo leith gur bhris mé an scáileán.", "why": "To accuse me: cur i mo leith."},
+     {"en": "Apparently there was a big argument.", "x": "De réir dealraimh bhí argóint mhór ann.", "why": "There was, with no place after it, needs ann."},
+     {"en": "The guards said that there would be a search.", "x": "Dúirt na gardaí go mbeadh cuardach ann.", "why": "There would be needs ann."}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "She said that she was tired.", "x": "Dúirt sí go raibh sí tuirseach.", "alts": ["Dúirt sí go raibh tuirse uirthi."], "why": "Tá becomes go raibh."},
+     {"en": "They said that they would be late.", "x": "Dúirt siad go mbeidís déanach.", "alts": ["Dúirt siad go mbeadh siad déanach.", "Dúirt siad go mbeidís mall.", "Dúirt siad go mbeadh siad mall.", "Dúradar go mbeidís déanach."], "why": "They would be: go mbeidís."},
+     {"en": "I thought that you were at home.", "x": "Cheap mé go raibh tú sa bhaile.", "alts": ["Shíl mé go raibh tú sa bhaile.", "Cheap mé go raibh sibh sa bhaile.", "Shíl mé go raibh sibh sa bhaile.", "Bhí mé ag ceapadh go raibh tú sa bhaile."], "why": "The word for that stays: go raibh."},
+     {"en": "She promised me that she would ring the next day.", "x": "Gheall sí dom go nglaofadh sí an lá dár gcionn.", "alts": ["Gheall sí dom go nglaofadh sí orm an lá dár gcionn.", "Gheall sí dom go gcuirfeadh sí glao orm an lá dár gcionn.", "Gheall sí dom go nglaofadh sí an lá ina dhiaidh sin."], "why": "Gealladh do, and would is go nglaofadh."},
+     {"en": "He denied that he took the money.", "x": "Shéan sé gur thóg sé an t-airgead.", "alts": ["Shéan sé gur ghlac sé an t-airgead.", "Shéan sé gur thóg sé an t-airgead leis."], "why": "Thóg is regular, so gur."},
+     {"en": "I heard that they went to the debate.", "x": "Chuala mé go ndeachaigh siad chuig an díospóireacht.", "alts": ["Chuala mé go ndeachaigh siad go dtí an díospóireacht.", "Chuala mé go ndeachadar chuig an díospóireacht."], "why": "Chuaigh becomes go ndeachaigh."},
+     {"en": "It seems that she got a warning.", "x": "Is cosúil go bhfuair sí rabhadh.", "alts": ["De réir dealraimh fuair sí rabhadh.", "Dealraíonn sé go bhfuair sí rabhadh.", "Is cosúil gur tugadh rabhadh di."], "why": "Fuair becomes go bhfuair."},
+     {"en": "He says that he didn't see the screen.", "x": "Deir sé nach bhfaca sé an scáileán.", "why": "Ní fhaca becomes nach bhfaca."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-11-l2",
+   "title": "That he is a teacher",
+   "canDo": "report who and what people are, what they like and would like, and say how likely something is",
+   "intro": "In reported speech is becomes gur or gurb, and ba becomes gur or gurbh. Not is nach, nár or nárbh.",
+   "words": [
+    {"x": "gurb", "en": "that (it) is"},
+    {"x": "gurbh", "en": "that (it) was, would be"},
+    {"x": "nárbh", "en": "that (it) was not, would not be"},
+    {"x": "oiriúnach", "en": "suitable"},
+    {"x": "éiginnte", "en": "uncertain"},
+    {"x": "iontaofa", "en": "reliable"},
+    {"x": "freastal (m)", "en": "attendance"},
+    {"x": "amhrasach", "en": "doubtful"},
+    {"x": "bréagadóir (m)", "en": "liar"},
+    {"x": "léirigh", "en": "show (verb)"},
+    {"x": "dóchúil", "en": "likely"},
+    {"x": "neamhdhóchúil", "en": "unlikely"},
+    {"x": "contúirt (f)", "en": "danger"},
+    {"x": "suim (f)", "en": "interest"},
+    {"x": "áirithe", "en": "certain, particular"},
+    {"x": "dáiríre", "en": "serious"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Is: gur, gurb, nach"},
+    {"t": "p", "html": "No séimhiú. <b>Gurb</b> before é, í, iad and before an adjective in a vowel."},
+    {"t": "table", "head": ["The words", "Reported", "English"], "rows": [
+     ["Is múinteoir mé.", "Deir sí gur múinteoir í.", "She says that she is a teacher."],
+     ["Is maith liom ceol.", "Deir sí gur maith léi ceol.", "She says that she likes music."],
+     ["Is fearr liom tae.", "Deir sé gur fearr leis tae.", "He says that he prefers tea."],
+     ["Is Éireannach mé.", "Deir sé gur Éireannach é.", "He says that he is Irish."],
+     ["Is é Seán mo chara.", "Deir sé gurb é Seán a chara.", "He says that Seán is his friend."],
+     ["Is í Nóra an t-úinéir.", "Deir sé gurb í Nóra an t-úinéir.", "He says that Nóra is the owner."],
+     ["Is álainn an áit í.", "Deir sé gurb álainn an áit í.", "He says that it is a lovely place."],
+     ["Ní múinteoir mé.", "Deir sí nach múinteoir í.", "She says that she isn't a teacher."],
+     ["Ní maith liom é.", "Deir sí nach maith léi é.", "She says that she doesn't like it."],
+     ["Ní hé Seán é.", "Deir sé nach é Seán é.", "He says that it isn't Seán."]
+    ], "targetCols": [0, 1]},
+    {"t": "h", "text": "Ba: gur, gurbh, nár, nárbh"},
+    {"t": "p", "html": "<b>Gur</b> and <b>nár</b> + séimhiú. <b>Gurbh</b> and <b>nárbh</b> before a vowel or f + vowel."},
+    {"t": "table", "head": ["The words", "Reported", "English"], "rows": [
+     ["Ba mhúinteoir í.", "Dúirt sé gur mhúinteoir í.", "He said that she was a teacher."],
+     ["Ba mhaith liom dul ann.", "Dúirt sí gur mhaith léi dul ann.", "She said that she would like to go."],
+     ["Ba cheart duit fanacht.", "Dúirt sí gur cheart dom fanacht.", "She said that I should stay."],
+     ["B'iascaire é.", "Dúirt sí gurbh iascaire é.", "She said that he was a fisherman."],
+     ["B'fhearr liom tae.", "Dúirt sí gurbh fhearr léi tae.", "She said that she would prefer tea."],
+     ["Ba é Colm an fear.", "Dúirt sí gurbh é Colm an fear.", "She said that Colm was the man."],
+     ["Níor mhaith liom é.", "Dúirt sé nár mhaith leis é.", "He said that he wouldn't like it."],
+     ["Níorbh fhéidir liom.", "Dúirt sé nárbh fhéidir leis.", "He said that he couldn't."]
+    ], "targetCols": [0, 1]},
+    {"t": "h", "text": "Is becomes ba after dúirt"},
+    {"t": "list", "items": [
+     "<i>Is féidir liom. Deir sé gur féidir leis. Dúirt sé gurbh fhéidir leis.</i>: He says that he can. He said that he could.",
+     "<i>Is maith liom tae. Dúirt sé gur mhaith leis tae.</i>: He said that he liked tea.",
+     "<i>Dúirt sí gur múinteoir í.</i>: She said that she is a teacher. (still true, so gur can stay)"
+    ]},
+    {"t": "h", "text": "Opinions"},
+    {"t": "list", "items": [
+     "<i>Ceapaim gurb é an scéal is fearr é.</i>: I think that it is the best story.",
+     "<i>Is dóigh liom gur rud maith é.</i>: I think that it is a good thing.",
+     "<i>Ní dóigh liom gur fíor é.</i>: I don't think that it is true."
+    ]},
+    {"t": "h", "text": "How likely"},
+    {"t": "list", "items": [
+     "<i>Seans maith go dtiocfaidh sí.</i>: There's a good chance that she'll come.",
+     "<i>B'fhéidir go mbeidh moill ann.</i>: Maybe there will be a delay.",
+     "<i>Tá sin dóchúil. Tá sin neamhdhóchúil.</i>: That is likely. That is unlikely.",
+     "<i>Táim cinnte nach dtiocfaidh sé.</i>: I'm sure that he won't come.",
+     "<i>Táim cinnte de.</i>: I'm sure of it.",
+     "<i>Táim ag brath ort.</i>: I'm depending on you.",
+     "<i>chun an fhírinne a rá</i>: to tell the truth",
+     "<i>Ná déan dearmad air.</i>: Don't forget it."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Deir Máire gur duine iontaofa é, ach táim amhrasach.", "en": "Máire says that he is a reliable person, but I'm doubtful."},
+     {"x": "Dúirt sí gurbh fhearr léi lá áirithe, an Luan.", "en": "She said that she would prefer a particular day, Monday."},
+     {"x": "Léirigh an scéal gurbh é an bréagadóir é.", "en": "The story showed that he was the liar."},
+     {"x": "Ceapaim gurb é an seomra is oiriúnaí é, ach tá an dáta éiginnte.", "en": "I think that it's the most suitable room, but the date is uncertain."},
+     {"x": "Bhí an dochtúir dáiríre: dúirt sí go raibh contúirt ann.", "en": "The doctor was serious: she said that there was danger."},
+     {"x": "Bhí freastal maith ar an gcruinniú, ach dúirt Liam nach raibh suim aige ann.", "en": "There was a good attendance at the meeting, but Liam said that he had no interest in it."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Deir sí go múinteoir í</i> and <i>go bhfuil sí múinteoir</i> are wrong: <i>Deir sí gur múinteoir í</i>.<br><i>Ceapaim go bhfuil sé an rud is fearr</i> is wrong: <i>Ceapaim gurb é an rud is fearr é</i>.<br><i>Dúirt sé go ba mhaith leis</i> is wrong: <i>Dúirt sé gur mhaith leis</i>."}
+   ],
+   "rules": [
+    "Is: gur múinteoir í, gur maith léi, gurb é Seán é, nach maith léi",
+    "Ba: gur mhúinteoir í, gur mhaith léi, nár mhaith léi",
+    "Before a vowel or f + vowel: gurbh iascaire é, nárbh fhéidir leis",
+    "Ceapaim gurb é an scéal is fearr é.",
+    "Seans maith go, B'fhéidir go, Táim cinnte nach"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "She says that she is a teacher.", "options": ["Deir sí gur múinteoir í.", "Deir sí go múinteoir í.", "Deir sí go bhfuil sí múinteoir."], "answer": 0, "why": "Is becomes gur, with no séimhiú."},
+     {"q": "I think that it's a good thing.", "options": ["Ceapaim is rud maith é.", "Ceapaim go rud maith é.", "Ceapaim gur rud maith é."], "answer": 2, "why": "Is becomes gur."},
+     {"q": "I think that it's the best story.", "options": ["Ceapaim go bhfuil sé an scéal is fearr.", "Ceapaim gurb é an scéal is fearr é.", "Ceapaim gur é an scéal is fearr é."], "answer": 1, "why": "Is é becomes gurb é."},
+     {"q": "He said that he would like to go.", "options": ["Dúirt sé go ba mhaith leis dul.", "Dúirt sé gur mhaith leis dul.", "Dúirt sé go mhaith leis dul."], "answer": 1, "why": "Ba mhaith becomes gur mhaith."},
+     {"q": "He says that it isn't Seán.", "options": ["Deir sé nach é Seán é.", "Deir sé nach bhfuil sé Seán.", "Deir sé nár é Seán é."], "answer": 0, "why": "Ní hé becomes nach é."},
+     {"q": "She said that she would prefer tea.", "options": ["Dúirt sí go b'fhearr léi tae.", "Dúirt sí gur b'fhearr léi tae.", "Dúirt sí gurbh fhearr léi tae."], "answer": 2, "why": "B'fhearr becomes gurbh fhearr."},
+     {"q": "He said that he couldn't.", "options": ["Dúirt sé nárbh fhéidir leis.", "Dúirt sé nach raibh féidir leis.", "Dúirt sé gur níorbh fhéidir leis."], "answer": 0, "why": "Níorbh fhéidir becomes nárbh fhéidir."},
+     {"q": "They say that he was a fisherman.", "options": ["Deir siad go raibh sé iascaire.", "Deir siad gurbh iascaire é.", "Deir siad go b'iascaire é."], "answer": 1, "why": "B' becomes gurbh before a vowel."},
+     {"q": "I'm sure that she won't come.", "options": ["Táim cinnte nár thiocfaidh sí.", "Táim cinnte go ní thiocfaidh sí.", "Táim cinnte nach dtiocfaidh sí."], "answer": 2, "why": "That not, with the future: nach + urú."}
+    ]},
+    {"kind": "gap", "title": "gur, gurb, gurbh, nach, nár, nárbh", "help": "One word in each gap. (not) means that the sentence is negative.", "items": [
+     {"q": "Deir sí ___ í Nóra an t-úinéir.", "x": "gurb", "en": "She says that Nóra is the owner.", "why": "Is í becomes gurb í."},
+     {"q": "Dúirt sé ___ fhearr leis fanacht.", "x": "gurbh", "en": "He said that he would prefer to stay.", "why": "B'fhearr becomes gurbh fhearr."},
+     {"q": "Ceapaim ___ duine iontaofa é.", "x": "gur", "en": "I think that he is a reliable person.", "why": "Is duine becomes gur duine."},
+     {"q": "Deir siad ___ maith leo an scannán. (not)", "x": "nach", "en": "They say that they don't like the film.", "why": "Ní maith becomes nach maith."},
+     {"q": "Dúirt sí ___ mhaith léi a bheith ann. (not)", "x": "nár", "en": "She said that she wouldn't like to be there.", "why": "Níor mhaith becomes nár mhaith."},
+     {"q": "Dúirt sé ___ fhéidir leis teacht. (not)", "x": "nárbh", "en": "He said that he couldn't come.", "why": "Níorbh fhéidir becomes nárbh fhéidir."},
+     {"q": "Chuala mé ___ é Colm an fear ceart.", "x": "gurbh", "alts": ["gurb"], "en": "I heard that Colm was the right man.", "why": "Ba é becomes gurbh é."},
+     {"q": "Is dóigh liom ___ fíor an scéal. (not)", "x": "nach", "en": "I think that the story isn't true.", "why": "Ní fíor becomes nach fíor."},
+     {"q": "Dúirt sí ___ cheart dom fanacht.", "x": "gur", "en": "She said that I should stay.", "why": "Ba cheart becomes gur cheart."},
+     {"q": "Deir Máire ___ álainn an áit í.", "x": "gurb", "alts": ["gur"], "en": "Máire says that it is a lovely place.", "why": "Gurb before an adjective in a vowel."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "I think that she is a liar.", "x": "Is dóigh liom gur bréagadóir í.", "why": "Is becomes gur, and í comes last."},
+     {"en": "He says that he has no interest in it.", "x": "Deir sé nach bhfuil suim aige ann.", "why": "Interest in: suim i, so ann."},
+     {"en": "To tell the truth, I'm doubtful.", "x": "Chun an fhírinne a rá, táim amhrasach.", "why": "To tell the truth: chun an fhírinne a rá."},
+     {"en": "There's a good chance that she forgot it.", "x": "Seans maith go ndearna sí dearmad air.", "why": "To forget: dearmad a dhéanamh ar."},
+     {"en": "She said that there was a certain danger.", "x": "Dúirt sí go raibh contúirt áirithe ann.", "why": "There was needs ann."},
+     {"en": "We are all depending on you.", "x": "Táimid go léir ag brath ort.", "why": "To depend on: brath ar."},
+     {"en": "He showed me that he was serious.", "x": "Léirigh sé dom go raibh sé dáiríre.", "why": "What he was like takes tá, so go raibh."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "He says that he is a guide.", "x": "Deir sé gur treoraí é.", "alts": ["Deir sé go bhfuil sé ina threoraí."], "why": "Is becomes gur, with no séimhiú."},
+     {"en": "She said that she would like to come.", "x": "Dúirt sí gur mhaith léi teacht.", "why": "Ba mhaith becomes gur mhaith."},
+     {"en": "I think that it is the best day.", "x": "Ceapaim gurb é an lá is fearr é.", "alts": ["Is dóigh liom gurb é an lá is fearr é.", "Sílim gurb é an lá is fearr é.", "Creidim gurb é an lá is fearr é.", "Ceapaim gurb é seo an lá is fearr."], "why": "Is é becomes gurb é."},
+     {"en": "They said that he wasn't a fisherman.", "x": "Dúirt siad nárbh iascaire é.", "alts": ["Dúirt siad nach raibh sé ina iascaire.", "Dúirt siad nach iascaire é.", "Dúradar nárbh iascaire é."], "why": "Níorbh becomes nárbh."},
+     {"en": "He said that he could help us.", "x": "Dúirt sé gurbh fhéidir leis cabhrú linn.", "alts": ["Dúirt sé go raibh sé in ann cabhrú linn.", "Dúirt sé go bhféadfadh sé cabhrú linn.", "Dúirt sé gur féidir leis cabhrú linn.", "Dúirt sé gurbh fhéidir leis cabhair a thabhairt dúinn.", "Dúirt sé gurbh fhéidir leis cuidiú linn."], "why": "B'fhéidir leis becomes gurbh fhéidir leis."},
+     {"en": "There is a good chance that she will be late.", "x": "Seans maith go mbeidh sí déanach.", "alts": ["Tá seans maith ann go mbeidh sí déanach.", "Tá seans maith go mbeidh sí déanach.", "Seans maith go mbeidh sí mall."], "why": "Seans maith go, then the future."},
+     {"en": "I'm sure that it isn't true.", "x": "Táim cinnte nach bhfuil sé fíor.", "alts": ["Tá mé cinnte nach bhfuil sé fíor.", "Táim cinnte nach fíor é.", "Tá mé cinnte nach fíor é.", "Is cinnte nach fíor é.", "Táim cinnte nach bhfuil sin fíor."], "why": "That not: nach."},
+     {"en": "She says that Eoin is the most reliable person.", "x": "Deir sí gurb é Eoin an duine is iontaofa.", "alts": ["Deir sí gurb é Eoin an duine is iontaofa ann."], "why": "Who it is: gurb é."}
+    ]},
+    {"kind": "personal", "title": "What you think and what others say", "items": [
+     {"prompt": "Write four or five sentences about a film, a book or a place: what you think of it, what a friend says about it, and what your friend said that he or she would like to do.", "checks": [
+      {"label": "At least four sentences", "type": "minSentences", "n": 4},
+      {"label": "Your opinion with go, gur or gurb", "type": "regex", "pattern": "(ceapaim|is dóigh liom|sílim|creidim|táim cinnte|tá mé cinnte|measaim)[^.]* (go|gur|gurb|nach|nár) "},
+      {"label": "What a friend says or said", "type": "regex", "pattern": "(deir|dúirt)[^.]* (go|gur|gurb|gurbh|nach|nár|nárbh) "},
+      {"label": "What your friend would like: gur mhaith or gurbh fhearr", "type": "regex", "pattern": "gur mhaith|gur bhreá|gurbh fhearr|nár mhaith|nárbh fhearr"}
+     ], "model": "Ceapaim gurb é an t-úrscéal sin an leabhar is fearr sa leabharlann. Deir mo chara Síle gur scéal maith é, ach go bhfuil sé rófhada. Dúirt sí gurbh fhearr léi scannán. Dúirt sí freisin gur mhaith léi bualadh leis an scríbhneoir."}
+    ]}
+   ]
+  },
+  {
+   "id": "b1-11-l3",
+   "title": "Telling, asking and changing plans",
+   "canDo": "pass on requests, leave and take messages, and change an appointment",
+   "intro": "Report a request or an order with the infinitive: she told me to wait. Not to is gan. Each verb has its own preposition.",
+   "words": [
+    {"x": "teachtaireacht ghutha (f)", "en": "voice message"},
+    {"x": "moilligh", "en": "delay (verb)"},
+    {"x": "deimhnigh", "en": "confirm"},
+    {"x": "ceadaigh", "en": "permit"},
+    {"x": "fógair", "en": "announce"},
+    {"x": "cur síos (m)", "en": "description"},
+    {"x": "ceangailte", "en": "tied"},
+    {"x": "caint (f)", "en": "talk"},
+    {"x": "béadán (m)", "en": "gossip"},
+    {"x": "poncúil", "en": "punctual"},
+    {"x": "tagairt (f)", "en": "reference, mention"},
+    {"x": "ordaigh", "en": "order (verb)"},
+    {"x": "cúnamh (m)", "en": "help"},
+    {"x": "téacs (m)", "en": "text"},
+    {"x": "comhrá (m)", "en": "conversation"},
+    {"x": "cruinnigh", "en": "gather"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Telling and asking somebody to do something"},
+    {"t": "table", "head": ["The words", "Reported", "English"], "rows": [
+     ["Fan.", "Dúirt sí liom fanacht.", "She told me to wait."],
+     ["Dún an doras.", "Dúirt sí liom an doras a dhúnadh.", "She told me to close the door."],
+     ["Ná dún an doras.", "Dúirt sí liom gan an doras a dhúnadh.", "She told me not to close the door."],
+     ["Glaoigh orm.", "D'iarr sé orm glaoch air.", "He asked me to ring him."],
+     ["Ná déan é.", "D'iarr sé orm gan é a dhéanamh.", "He asked me not to do it."],
+     ["Téigh ann.", "Mhol sí dom dul ann.", "She advised me to go there."],
+     ["Fan anseo.", "D'ordaigh sé dúinn fanacht ansin.", "He ordered us to stay there."],
+     ["Tá cead agaibh imeacht.", "Cheadaigh sé dúinn imeacht.", "He allowed us to go."]
+    ], "targetCols": [0, 1]},
+    {"t": "h", "text": "The preposition"},
+    {"t": "table", "head": ["Verb", "Example", "English"], "rows": [
+     ["abair le", "Dúirt mé leis é.", "I said it to him."],
+     ["inis do", "D'inis mé dóibh é.", "I told them it."],
+     ["iarr ar", "D'iarr mé uirthi fanacht.", "I asked her to stay."],
+     ["fiafraigh de", "D'fhiafraigh mé di an raibh sé ann.", "I asked her if he was there."],
+     ["mol do", "Mhol mé dó fanacht.", "I advised him to stay."]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "<b>Iarr</b> is for asking somebody to do or give something, <b>fiafraigh</b> for asking a question."},
+    {"t": "h", "text": "Messages"},
+    {"t": "list", "items": [
+     "<i>Níl sé istigh faoi láthair.</i>: He isn't in at the moment.",
+     "<i>Cé atá ag labhairt?</i>: Who is speaking?",
+     "<i>Ní chloisim thú i gceart.</i>: I can't hear you properly.",
+     "<i>An dtabharfá teachtaireacht di?</i>: Would you give her a message?",
+     "<i>Abair léi gur ghlaoigh mé.</i>: Tell her that I rang.",
+     "<i>Glaofaidh sé ar ais ort.</i>: He'll ring you back.",
+     "<i>D'fhág sé teachtaireacht ghutha.</i>: He left a voice message."
+    ]},
+    {"t": "h", "text": "Appointments"},
+    {"t": "list", "items": [
+     "<i>Ba mhaith liom coinne a dhéanamh.</i>: I'd like to make an appointment.",
+     "<i>An oirfeadh an Mháirt duit?</i>: Would Tuesday suit you?",
+     "<i>B'éigean dom é a chur ar ceal.</i>: I had to cancel it.",
+     "<i>cur siar go dtí an Aoine, cur ar athlá</i>: to put back to Friday, to put off",
+     "<i>Gabh mo leithscéal. Tá brón orm go mbeidh mé déanach.</i>: Excuse me. I'm sorry that I'll be late.",
+     "<i>Ní bheidh mé in ann teacht.</i>: I won't be able to come.",
+     "<i>an t-ochtú lá is fiche de Mhárta, an dara lá déag d'Fheabhra</i>: the 28th of March, the 12th of February",
+     "<i>Tá mé ag casadh le Seán amárach.</i>: I'm meeting Seán tomorrow."
+    ]},
+    {"t": "h", "text": "Gossip"},
+    {"t": "list", "items": [
+     "<i>Dúirt bean liom go ndúirt bean léi.</i>: A woman told me that a woman told her.",
+     "<i>an scéal atá ag dul thart</i>: the story that is going around",
+     "<i>Níl ann ach béadán.</i>: It's only gossip."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Chruinnigh daoine ag an doras, agus d'fhógair Máire go mbeadh moill ann.", "en": "People gathered at the door, and Máire announced that there would be a delay."},
+     {"x": "Sheol sé téacs chugam agus d'iarr sé cúnamh orm.", "en": "He sent me a text and asked me for help."},
+     {"x": "Deimhnigh an t-am, agus bí poncúil.", "en": "Confirm the time, and be punctual."},
+     {"x": "Rinne sí cur síos ar an bhfear, ach ní dhearna sí tagairt don charr.", "en": "She described the man, but she didn't refer to the car."},
+     {"x": "Mhoilligh an trácht an bus, agus bhí an madra ceangailte den gheata ar feadh uaire.", "en": "The traffic delayed the bus, and the dog was tied to the gate for an hour."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>D'inis mé leo</i> is wrong: <i>D'inis mé dóibh</i>. <i>D'iarr mé di</i> is wrong: <i>D'iarr mé uirthi</i>.<br><i>D'iarr mé an raibh sé ann</i> is wrong: <i>D'fhiafraigh mé an raibh sé ann</i>.<br><i>Dúirt sé liom ná déan é</i> is wrong: <i>Dúirt sé liom gan é a dhéanamh</i>."}
+   ],
+   "rules": [
+    "Dúirt sí liom an doras a dhúnadh, gan an doras a dhúnadh.",
+    "abair le, inis do, iarr ar, fiafraigh de, mol do",
+    "D'iarr mé uirthi fanacht. D'fhiafraigh mé di an raibh sé ann.",
+    "B'éigean dom é a chur ar ceal, a chur siar, a chur ar athlá.",
+    "Abair léi gur ghlaoigh mé. Glaofaidh sé ar ais ort."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "I told them.", "options": ["D'inis mé leo.", "D'inis mé dóibh.", "D'inis mé orthu."], "answer": 1, "why": "Inis goes with do."},
+     {"q": "I asked her to stay.", "options": ["D'iarr mé di fanacht.", "D'fhiafraigh mé di fanacht.", "D'iarr mé uirthi fanacht."], "answer": 2, "why": "Asking somebody to do something: iarr ar."},
+     {"q": "He told me not to do it.", "options": ["Dúirt sé liom gan é a dhéanamh.", "Dúirt sé liom ná déan é.", "Dúirt sé liom ní é a dhéanamh."], "answer": 0, "why": "Not to is gan."},
+     {"q": "I asked if he was there.", "options": ["D'iarr mé an raibh sé ann.", "D'fhiafraigh mé má bhí sé ann.", "D'fhiafraigh mé an raibh sé ann."], "answer": 2, "why": "Asking a question is fiafraigh, and if here is an."},
+     {"q": "The line is bad on the phone. What do you say?", "options": ["Ní chloisim thú i gceart.", "Ní chloiseann tú mé i gceart.", "Níor chuala sé mé i gceart."], "answer": 0, "why": "I can't hear you properly."},
+     {"q": "You answer the phone and you want to know who is ringing. What do you say?", "options": ["Cad atá ag labhairt?", "Cé leis atá tú?", "Cé atá ag labhairt?"], "answer": 2, "why": "Who is cé."},
+     {"q": "I had to cancel it.", "options": ["Bhí éigean dom é a chur ar ceal.", "B'éigean dom é a chur ar ceal.", "B'éigean mé é a chur ar ceal."], "answer": 1, "why": "I had to: b'éigean dom."},
+     {"q": "Would Tuesday suit you?", "options": ["An oirfeadh an Mháirt duit?", "An oirfeá an Mháirt?", "An oirfeadh tú an Mháirt?"], "answer": 0, "why": "The day suits you: oir do."},
+     {"q": "She advised us to wait.", "options": ["Mhol sí muid fanacht.", "Mhol sí dúinn fanacht.", "Mhol sí linn fanacht."], "answer": 1, "why": "Mol goes with do."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "One word in each gap. Use the word in brackets if there is one.", "items": [
+     {"q": "Dúirt sí ___ Liam fanacht.", "x": "le", "en": "She told Liam to wait.", "why": "Dúirt goes with le."},
+     {"q": "D'iarr sé ___ glaoch ar ais. (me)", "x": "orm", "en": "He asked me to ring back.", "why": "Iarr goes with ar: orm."},
+     {"q": "D'inis mé ___ faoin moill. (they)", "x": "dóibh", "en": "I told them about the delay.", "why": "Inis goes with do: dóibh."},
+     {"q": "D'fhiafraigh sé ___ an raibh mé saor. (me)", "x": "díom", "en": "He asked me if I was free.", "why": "Fiafraigh goes with de: díom."},
+     {"q": "Dúirt sí liom ___ an solas a mhúchadh. (not)", "x": "gan", "en": "She told me not to put out the light.", "why": "Not to is gan."},
+     {"q": "Dúirt Máire liom an choinne a ___. (deimhnigh)", "x": "dheimhniú", "en": "Máire told me to confirm the appointment.", "why": "A puts séimhiú on deimhniú."},
+     {"q": "B'___ dom an cruinniú a chur siar.", "x": "éigean", "en": "I had to postpone the meeting.", "why": "I had to: b'éigean dom."},
+     {"q": "Chuir siad an cluiche ar ___ go dtí an Domhnach.", "x": "athlá", "en": "They put off the match until Sunday.", "why": "To put off: cur ar athlá."},
+     {"q": "Ní ___ mé in ann teacht. (bí)", "x": "bheidh", "en": "I won't be able to come.", "why": "Will not be: ní bheidh."},
+     {"q": "An dtabharfá teachtaireacht ___? (her)", "x": "di", "en": "Would you give her a message?", "why": "Give to: do, and do + her is di."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "Níl sé istigh faoi láthair.", "en": "He isn't in at the moment."},
+     {"x": "Glaofaidh sé ar ais ort.", "en": "He'll ring you back."},
+     {"x": "Abair leis gur ghlaoigh mé.", "en": "Tell him that I rang."},
+     {"x": "An oirfeadh an Luan duit?", "en": "Would Monday suit you?"},
+     {"x": "Beidh mé beagán déanach.", "en": "I'll be a little late."},
+     {"x": "Cuir siar go dtí an Aoine é.", "en": "Put it back to Friday."},
+     {"x": "Níl ann ach béadán.", "en": "It's only gossip."},
+     {"x": "Gabh mo leithscéal.", "en": "Excuse me."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "She told me to close the door.", "x": "Dúirt sí liom an doras a dhúnadh.", "alts": ["D'iarr sí orm an doras a dhúnadh."], "why": "Dúirt le, then the infinitive."},
+     {"en": "He asked me not to say anything.", "x": "D'iarr sé orm gan aon rud a rá.", "alts": ["D'iarr sé orm gan rud ar bith a rá.", "D'iarr sé orm gan faic a rá.", "D'iarr sé orm gan dada a rá."], "why": "Iarr ar, and not to is gan."},
+     {"en": "I told them that the meeting was cancelled.", "x": "D'inis mé dóibh go raibh an cruinniú ar ceal.", "alts": ["Dúirt mé leo go raibh an cruinniú ar ceal.", "D'inis mé dóibh go raibh an cruinniú curtha ar ceal.", "Dúirt mé leo go raibh an cruinniú curtha ar ceal."], "why": "Inis do, abair le."},
+     {"en": "I'm sorry that I'll be late on Friday.", "x": "Tá brón orm go mbeidh mé déanach Dé hAoine.", "alts": ["Tá brón orm go mbeidh mé déanach ar an Aoine.", "Tá brón orm go mbeidh mé mall Dé hAoine.", "Is oth liom go mbeidh mé déanach Dé hAoine.", "Tá brón orm, ach beidh mé déanach Dé hAoine."], "why": "Brón orm, then go."},
+     {"en": "We had to postpone the meeting until the twelfth of February.", "x": "B'éigean dúinn an cruinniú a chur siar go dtí an dara lá déag d'Fheabhra.", "alts": ["B'éigean dúinn an cruinniú a chur siar go dtí an dóú lá déag d'Fheabhra.", "B'éigean dúinn an cruinniú a chur ar athlá go dtí an dara lá déag d'Fheabhra.", "B'éigean dúinn an cruinniú a chur ar athlá go dtí an dóú lá déag d'Fheabhra.", "Bhí orainn an cruinniú a chur siar go dtí an dara lá déag d'Fheabhra.", "Bhí orainn an cruinniú a chur siar go dtí an dóú lá déag d'Fheabhra.", "Bhí orainn an cruinniú a chur ar athlá go dtí an dara lá déag d'Fheabhra."], "why": "B'éigean dúinn, then the infinitive."},
+     {"en": "Tell her that I rang.", "x": "Abair léi gur ghlaoigh mé.", "alts": ["Inis di gur ghlaoigh mé.", "Abair léi gur ghlaoigh mé uirthi.", "Abair léi gur chuir mé glao uirthi."], "why": "Abair le, and a regular past takes gur."},
+     {"en": "I asked him to ring back.", "x": "D'iarr mé air glaoch ar ais.", "alts": ["D'iarr mé air glaoch ar ais orm.", "D'iarr mé air glao a chur ar ais orm."], "why": "Iarr ar: air."},
+     {"en": "I'm meeting Seán tomorrow, but I haven't confirmed the time.", "x": "Tá mé ag casadh le Seán amárach, ach níl an t-am deimhnithe agam.", "alts": ["Táim ag casadh le Seán amárach, ach níl an t-am deimhnithe agam.", "Tá mé ag bualadh le Seán amárach, ach níl an t-am deimhnithe agam.", "Táim ag bualadh le Seán amárach, ach níl an t-am deimhnithe agam.", "Tá mé ag casadh le Seán amárach, ach níor dheimhnigh mé an t-am.", "Tá mé ag bualadh le Seán amárach, ach níor dheimhnigh mé an t-am.", "Tá mé ag casadh le Seán amárach, ach níl an t-am deimhnithe agam fós.", "Beidh mé ag casadh le Seán amárach, ach níl an t-am deimhnithe agam.", "Beidh mé ag bualadh le Seán amárach, ach níl an t-am deimhnithe agam."], "why": "To meet is casadh le or bualadh le."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
+     {"bad": "Cheap mé bhí sé ann.", "x": "Cheap mé go raibh sé ann.", "en": "I thought he was there.", "why": "Irish never leaves out go."},
+     {"bad": "Dúirt sé go beidh sé déanach.", "x": "Dúirt sé go mbeadh sé déanach.", "alts": ["Dúirt sé go mbeidh sé déanach."], "en": "He said that he would be late.", "why": "Will becomes would, with urú after go."},
+     {"bad": "Dúirt sí gur rinne sí an obair.", "x": "Dúirt sí go ndearna sí an obair.", "en": "She said that she did the work.", "why": "Rinne becomes go ndearna."},
+     {"bad": "Deir sí go múinteoir í.", "x": "Deir sí gur múinteoir í.", "alts": ["Deir sí go bhfuil sí ina múinteoir."], "en": "She says that she is a teacher.", "why": "Is becomes gur."},
+     {"bad": "Dúirt sé go ba mhaith leis fanacht.", "x": "Dúirt sé gur mhaith leis fanacht.", "en": "He said that he would like to stay.", "why": "Ba mhaith becomes gur mhaith."},
+     {"bad": "D'inis mé leo an scéal.", "x": "D'inis mé dóibh an scéal.", "alts": ["D'inis mé an scéal dóibh."], "en": "I told them the story.", "why": "Inis goes with do."},
+     {"bad": "D'iarr mé di fanacht.", "x": "D'iarr mé uirthi fanacht.", "en": "I asked her to wait.", "why": "Iarr goes with ar."},
+     {"bad": "Dúirt sé liom ná déan é.", "x": "Dúirt sé liom gan é a dhéanamh.", "en": "He told me not to do it.", "why": "Not to is gan, with the infinitive."},
+     {"bad": "Nuair a bhí sí óg, thiocfadh sí anseo gach samhradh.", "x": "Nuair a bhí sí óg, thagadh sí anseo gach samhradh.", "alts": ["Nuair a bhí sí óg, tháinig sí anseo gach samhradh."], "en": "When she was young, she used to come here every summer.", "why": "Used to come is thagadh."},
+     {"bad": "Rinne mé dearmad faoin gcoinne.", "x": "Rinne mé dearmad ar an gcoinne.", "alts": ["Rinne mé dearmad ar an choinne."], "en": "I forgot the appointment.", "why": "Dearmad goes with ar."},
+     {"bad": "Beidh an cruinniú i lár an baile.", "x": "Beidh an cruinniú i lár an bhaile.", "en": "The meeting will be in the middle of the town.", "why": "Séimhiú after an in the genitive."},
+     {"bad": "Dá beadh an uimhir agam, ghlaofainn air.", "x": "Dá mbeadh an uimhir agam, ghlaofainn air.", "en": "If I had the number, I would ring him.", "why": "Dá puts urú on beadh."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b1-11-s1",
+   "title": "Dúirt bean liom",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Faoin Satharn bhí scéal nua ar fud an bhaile.", "en": "By Saturday there was a new story all over the town."},
+     {"x": "Bhí Seán ag fanacht le Nina ag doras an chafé.", "en": "Seán was waiting for Nina at the door of the café."},
+     {"x": "Dúirt bean liom go ndúirt Máire léi gur dhíol tú an t-amhrán.", "en": "A woman told me that Máire told her that you sold the song.", "s": "Seán"},
+     {"x": "Níor dhíol mé aon rud!", "en": "I sold nothing!", "s": "Nina"},
+     {"x": "Chuaigh an bheirt acu isteach sa leabharlann.", "en": "The two of them went into the library."},
+     {"x": "Dúirt mé nach ndíolfadh Nina an t-amhrán go deo.", "en": "I said that Nina would never sell the song.", "s": "Máire"},
+     {"x": "Is cosúil gur chaill an scéal focal ar an mbealach.", "en": "It seems that the story lost a word on the way.", "s": "Seán"},
+     {"x": "Abair leis an mbean sin teacht isteach chugam.", "en": "Tell that woman to come in to me.", "s": "Máire"},
+     {"x": "B'fhearr liom gan é sin a dhéanamh, a Mháire. Ceannaíonn sí dhá cháca gach lá.", "en": "I'd rather not do that, Máire. She buys two cakes every day.", "s": "Seán"},
+     {"x": "Dúirt an báicéir go raibh céad míle euro faoi leaba Nóra, agus dúirt an búistéir go raibh Nina ag dul ar ais go Sasana.", "en": "The baker said that there was a hundred thousand euro under Nóra's bed, and the butcher said that Nina was going back to England."},
+     {"x": "Ní dúirt Nóra ach go raibh Nina ina cónaí léi fós, agus go mbíodh dhá chupán ar an mbord gach maidin.", "en": "Nóra only said that Nina was still living with her, and that there were two cups on the table every morning."}
+    ],
+    [
+     {"x": "An tráthnóna sin ghlaoigh Fiachra.", "en": "That evening Fiachra rang."},
+     {"x": "Tá an físeán imithe, agus tá brón orm.", "en": "The video is gone, and I'm sorry.", "s": "Fiachra"},
+     {"x": "Dúirt tú liom go mbeifeá sásta fanacht.", "en": "You told me that you would be happy to wait.", "s": "Nina"},
+     {"x": "Dúirt, agus ní raibh sé fíor.", "en": "I did, and it wasn't true.", "s": "Fiachra"},
+     {"x": "Dúirt tú go n-íocfá na daoine, agus go n-iarrfá cead.", "en": "You said that you would pay the people, and that you would ask permission.", "s": "Nina"},
+     {"x": "Tá a fhios agam. Ba mhaith liom cabhrú leat anois, saor in aisce.", "en": "I know. I'd like to help you now, for nothing.", "s": "Fiachra"},
+     {"x": "Níl a fhios agam an bhfuil tú ag insint na fírinne.", "en": "I don't know if you're telling the truth.", "s": "Nina"},
+     {"x": "Níl mise cinnte uaireanta ach oiread.", "en": "I'm not sure sometimes either.", "s": "Fiachra"},
+     {"x": "Ba é sin an chéad rud macánta a dúirt sé riamh léi, agus chuir sí an fón síos gan freagra a thabhairt.", "en": "That was the first honest thing he ever said to her, and she put the phone down without giving an answer."}
+    ],
+    [
+     {"x": "Dé Luain, nuair a tháinig Nina ar ais ón siopa, bhí Róisín ina suí ar an staighre leis an leabhar nótaí.", "en": "On Monday, when Nina came back from the shop, Róisín was sitting on the stairs with the notebook."},
+     {"x": "Ghlaoigh Eibhlín, agus thóg mise an teachtaireacht.", "en": "Eibhlín rang, and I took the message.", "s": "Róisín"},
+     {"x": "Dúirt sí go raibh an líne go dona, agus d'iarr sí orm labhairt amach.", "en": "She said that the line was bad, and she asked me to speak up.", "s": "Róisín"},
+     {"x": "Dúirt sí gur cheart daoibh teacht Déardaoin, agus go mbeadh sí san áit a mbíodh sí ag obair.", "en": "She said that you should come on Thursday, and that she would be in the place where she used to work.", "s": "Róisín"},
+     {"x": "Agus dúirt sí libh gan bláthanna a thabhairt libh.", "en": "And she told you not to bring flowers.", "s": "Róisín"},
+     {"x": "Dúirt sí gurbh fhearr léi brioscaí.", "en": "She said that she would prefer biscuits.", "s": "Róisín"},
+     {"x": "An bhfuil tú cinnte faoin lá? Dúirt sí liomsa teacht roimh an gCéadaoin.", "en": "Are you sure about the day? She told me to come before Wednesday.", "s": "Nina"},
+     {"x": "B'fhéidir go bhfuil plean nua aici.", "en": "Maybe she has a new plan.", "s": "Róisín"},
+     {"x": "D'fhéach Róisín ar an leathanach.", "en": "Róisín looked at the page."},
+     {"x": "Bhí dhá litir ann, D agus É, agus ansin líne fhada.", "en": "There were two letters on it, D and É, and then a long line."},
+     {"x": "Bhí sí ag caint go tapa, ach táim cinnte gurbh é Déardaoin é.", "en": "She was talking fast, but I'm sure that it was Thursday.", "s": "Róisín"}
+    ],
+    [
+     {"x": "Déardaoin thiomáin Eoin agus Nina an lá ar fad, trí Luimneach agus trí Thrá Lí, agus bosca brioscaí ar an suíochán cúil.", "en": "On Thursday Eoin and Nina drove all day, through Limerick and through Tralee, with a box of biscuits on the back seat."},
+     {"x": "Shíl Eoin go mbeadh sí sa bhaile, mar bhí sí ar scor le fada.", "en": "Eoin thought that she would be at home, because she had been retired for a long time."},
+     {"x": "Bhí teach Eibhlín ag bun an bhóthair i nDún Chaoin, os cionn na farraige.", "en": "Eibhlín's house was at the end of the road in Dún Chaoin, above the sea."},
+     {"x": "Bhí an doras faoi ghlas, agus ní raibh aon solas ann.", "en": "The door was locked, and there was no light."},
+     {"x": "Tháinig fear amach as an teach thall, agus cat dubh ina dhiaidh.", "en": "A man came out of the house opposite, with a black cat after him."},
+     {"x": "An sibhse na daoine ón leabharlann?", "en": "Are you the people from the library?", "s": "Fear"},
+     {"x": "Is sinn.", "en": "We are.", "s": "Eoin"},
+     {"x": "Dúirt Eibhlín liom go mbeadh sibh anseo Dé Máirt.", "en": "Eibhlín told me that you would be here on Tuesday.", "s": "Fear"},
+     {"x": "D'fhéach Nina ar Eoin, agus chonaic sí an dá litir arís: D agus É.", "en": "Nina looked at Eoin, and she saw the two letters again: D and É."},
+     {"x": "Bhí cáca déanta aici, agus d'fhan sí ag an bhfuinneog go dtí meán oíche.", "en": "She had made a cake, and she stayed at the window until midnight.", "s": "Fear"},
+     {"x": "Agus cá bhfuil sí anois?", "en": "And where is she now?", "s": "Nina"},
+     {"x": "D'imigh sí maidin inné le mála beag, agus thug sí an cat dom.", "en": "She went off yesterday morning with a small bag, and she gave me the cat.", "s": "Fear"},
+     {"x": "Cathain a bheidh sí ar ais?", "en": "When will she be back?", "s": "Eoin"},
+     {"x": "Dúirt sí nach mbeadh.", "en": "She said that she wouldn't.", "s": "Fear"}
+    ]
+   ],
+   "gloss": [
+    {"x": "go deo", "en": "ever, for ever"},
+    {"x": "focal", "en": "word"},
+    {"x": "an bhfuil tú ag insint na fírinne", "en": "if you're telling the truth"},
+    {"x": "ach oiread", "en": "either (with a negative)"},
+    {"x": "san áit a mbíodh sí ag obair", "en": "in the place where she used to work"},
+    {"x": "leathanach", "en": "page"},
+    {"x": "go tapa", "en": "fast"},
+    {"x": "an lá ar fad", "en": "the whole day"},
+    {"x": "Luimneach, Trá Lí", "en": "Limerick, Tralee"},
+    {"x": "suíochán cúil", "en": "back seat"},
+    {"x": "os cionn na farraige", "en": "above the sea"},
+    {"x": "faoi ghlas", "en": "locked"}
+   ],
+   "questions": [
+    {"q": "What did Máire really say?", "options": ["that Nina sold the song", "that Nina would never sell the song", "that the song had never been for sale"], "answer": 1},
+    {"q": "Why does Seán not want to send the woman to Máire?", "options": ["she is a good customer", "she is an old friend of Máire's", "he doesn't know who she is"], "answer": 0},
+    {"q": "What does Nóra do about the gossip?", "options": ["she tells people that the money isn't hers", "she tells people that Nina is still with her", "she stops talking to the baker"], "answer": 1},
+    {"q": "Why did Nina put the phone down?", "options": ["he asked her for money again", "the line was bad", "she had no answer for him"], "answer": 2},
+    {"q": "What did Eibhlín say they should bring?", "options": ["biscuits", "flowers", "a cake"], "answer": 0},
+    {"q": "Why did they go on the wrong day?", "options": ["Eibhlín changed the day after she rang", "Eoin couldn't drive so far on Tuesday", "Róisín wrote only the start of the word"], "answer": 2},
+    {"q": "Why does it seem that Eibhlín won't be home soon?", "options": ["she took her biggest bag", "she gave away her cat", "she sold the house"], "answer": 1},
+    {"q": "In English: what did Eibhlín do on Tuesday night?", "accept": ["she waited at the window", "waited at the window", "she waited", "waited", "she stayed at the window", "she waited until midnight", "stayed at the window until midnight", "she waited for them", "waited at the window until midnight"]}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b1-11-t1",
+   "title": "Cúig theachtaireacht",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "A phríomhoide, bhí tú as láthair inniu, an séú lá de Bhealtaine.", "en": "Dear principal, you were absent today, the sixth of May."},
+     {"x": "Seo na teachtaireachtaí faoin turas go dtí an caisleán ar an Aoine.", "en": "Here are the messages about the trip to the castle on Friday."}
+    ],
+    [
+     {"x": "Ghlaoigh fear an bhus ag a naoi.", "en": "The bus man rang at nine."},
+     {"x": "Dúirt sé nach mbeadh an bus mór aige ar an Aoine, ach go bhféadfadh sé dhá bhus bheaga a chur chugainn.", "en": "He said that he wouldn't have the big bus on Friday, but that he could send us two small buses."},
+     {"x": "Gheall sé go nglaofadh sé arís amárach leis an bpraghas.", "en": "He promised that he would ring again tomorrow with the price."}
+    ],
+    [
+     {"x": "Ghlaoigh bean an chaisleáin ag a deich.", "en": "The woman from the castle rang at ten."},
+     {"x": "Dúirt sí gur mhaith leo fáilte a chur romhainn, ach go raibh an treoraí tinn.", "en": "She said that they would like to welcome us, but that the guide was sick."},
+     {"x": "Mhol sí dúinn teacht Déardaoin, nuair a bheidh a deirfiúr ann, nó an turas a chur siar go dtí an tseachtain seo chugainn.", "en": "She advised us to come on Thursday, when her sister will be there, or to put the trip back to next week."},
+     {"x": "Dúirt sí go mbeadh an treoraí ar ais faoin am sin.", "en": "She said that the guide would be back by then."}
+    ],
+    [
+     {"x": "Ghlaoigh máthair Chiaráin dhá uair.", "en": "Ciarán's mother rang twice."},
+     {"x": "Ar maidin dúirt sí go raibh slaghdán air, agus gurbh fhearr léi é a choinneáil sa bhaile ar an Aoine.", "en": "In the morning she said that he had a cold, and that she would prefer to keep him at home on Friday."},
+     {"x": "Ag a trí dúirt sí gur inis sí an scéal dó, agus go raibh sé go breá arís go tobann.", "en": "At three she said that she told him the news, and that he was suddenly fine again."}
+    ],
+    [
+     {"x": "Ghlaoigh an báicéir.", "en": "The baker rang."},
+     {"x": "Dúirt sé go raibh a oigheann briste, agus nach mbeadh aon arán aige Déardaoin.", "en": "He said that his oven was broken, and that he would have no bread on Thursday."},
+     {"x": "Bheadh seasca ceapaire réidh ar an Aoine, a dúirt sé, nó lá ar bith ina dhiaidh sin.", "en": "Sixty sandwiches would be ready on Friday, he said, or any day after that."}
+    ],
+    [
+     {"x": "Ghlaoigh Cathal ón gcomhairle ag deireadh an lae.", "en": "Cathal from the council rang at the end of the day."},
+     {"x": "Luaigh sé go mbeadh an bóthar chun an chaisleáin dúnta ar an Aoine.", "en": "He mentioned that the road to the castle would be closed on Friday."},
+     {"x": "D'iarr sé orainn gan páirceáil os comhair an gheata.", "en": "He asked us not to park in front of the gate."}
+    ],
+    [
+     {"x": "Dúirt mé leo go léir go rachfá i dteagmháil leo amárach.", "en": "I told them all that you would contact them tomorrow."},
+     {"x": "Tá seachtain amháin ann a d'oirfeadh do gach duine, is dóigh liom, ach ní hí an tseachtain seo í.", "en": "There is one week that would suit everyone, I think, but it isn't this week."},
+     {"x": "Tá caife ar an deasc.", "en": "There is coffee on the desk."}
+    ]
+   ],
+   "gloss": [
+    {"x": "é a choinneáil", "en": "to keep him"},
+    {"x": "lá ar bith", "en": "any day"}
+   ],
+   "questions": [
+    {"q": "What will the bus man do tomorrow?", "options": ["send the big bus", "ring with a price", "come to the school"], "answer": 1},
+    {"q": "Why can't the castle take them on Friday?", "options": ["the guide is sick", "the castle is closed", "there are too many children"], "answer": 0},
+    {"q": "What cured Ciarán?", "options": ["a day in bed", "the doctor", "hearing that he would miss the trip"], "answer": 2},
+    {"q": "Why doesn't Thursday suit?", "options": ["the road is closed", "there will be no sandwiches", "the guide's sister is away"], "answer": 1},
+    {"q": "What did Cathal ask them not to do?", "options": ["park in front of the gate", "use the road", "come by bus"], "answer": 0},
+    {"q": "When could the trip happen without any of these problems?", "options": ["on Thursday", "on Friday", "next week"], "answer": 2},
+    {"q": "In English: how many sandwiches will the baker make?", "accept": ["sixty", "60", "sixty sandwiches"]}
+   ]
+  },
+  {
+   "id": "b1-11-t2",
+   "title": "Saol ráfla",
+   "band": "B1",
+   "paras": [
+    [
+     {"x": "Maidin Dé Luain dhún Páidí a shiopa ar feadh uaire.", "en": "On Monday morning Páidí closed his shop for an hour."},
+     {"x": "Bhí fiacail thinn aige, agus chuaigh sé go dtí an fiaclóir, in aice leis an mbanc.", "en": "He had a sore tooth, and he went to the dentist, beside the bank."},
+     {"x": "Chuir sé nóta ar an doras, agus ní raibh ach focal amháin air: Dúnta.", "en": "He put a note on the door, and there was only one word on it: Closed."}
+    ],
+    [
+     {"x": "Ag a deich dúirt baintreach le fear an phoist nach bhfaca sí an siopa dúnta riamh roimhe sin.", "en": "At ten a widow told the postman that she had never seen the shop closed before."},
+     {"x": "Dúirt fear an phoist leis an altra gur dócha go raibh Páidí tinn.", "en": "The postman told the nurse that it was likely that Páidí was ill."},
+     {"x": "Dúirt an altra nach raibh, mar chonaic sí é in aice leis an mbanc, agus cuma bhrónach air.", "en": "The nurse said that he wasn't, because she saw him beside the bank, and he looked sad."},
+     {"x": "Ag am lóin d'inis an gruagaire do gach duine go raibh Páidí i bhfiacha.", "en": "At lunchtime the hairdresser told everyone that Páidí was in debt."},
+     {"x": "Níor chreid aon duine é, ach d'inis gach duine do dhuine eile é.", "en": "Nobody believed it, but everybody told it to somebody else."}
+    ],
+    [
+     {"x": "Dé Máirt bhí scéal eile ag dul thart.", "en": "On Tuesday another story was going around."},
+     {"x": "Chuala an búistéir go raibh an siopa díolta, agus gur Mheiriceánach é an t-úinéir nua.", "en": "The butcher heard that the shop was sold, and that the new owner was an American."},
+     {"x": "Luaigh duine éigin an focal óstán.", "en": "Somebody mentioned the word hotel."},
+     {"x": "Dúirt bean liom go ndúirt bean léi go mbeadh céad seomra ann, agus linn snámha ar an díon.", "en": "A woman told me that a woman told her that there would be a hundred rooms, and a swimming pool on the roof."}
+    ],
+    [
+     {"x": "Dé Céadaoin chruinnigh daoine sa halla, agus bhí freastal an-mhór ann.", "en": "On Wednesday people gathered in the hall, and there was a very big attendance."},
+     {"x": "Dúirt cuid acu gur rud uafásach é, agus dúirt cuid eile go mbeadh postanna ann.", "en": "Some of them said that it was an awful thing, and others said that there would be jobs."},
+     {"x": "D'iarr an cathaoirleach orthu litir a scríobh chuig an gcomhairle.", "en": "The chairperson asked them to write a letter to the council."},
+     {"x": "Níor iarr aon duine ar Pháidí teacht.", "en": "Nobody asked Páidí to come."}
+    ],
+    [
+     {"x": "Déardaoin bhí Páidí ag an bhfiaclóir arís, agus bhuail an báicéir leis ar an tsráid.", "en": "On Thursday Páidí was at the dentist again, and the baker met him on the street."},
+     {"x": "D'fhiafraigh sé de faoin óstán.", "en": "He asked him about the hotel."},
+     {"x": "Ní raibh Páidí in ann labhairt, mar bhí a bhéal lán de chadás, ach chroith sé a cheann go mall.", "en": "Páidí couldn't speak, because his mouth was full of cotton, but he shook his head slowly."},
+     {"x": "Níor shéan sé é, a dúirt an báicéir le gach duine.", "en": "He didn't deny it, the baker told everyone."}
+    ],
+    [
+     {"x": "Maidin Dé hAoine bhí nóta nua ar dhoras an tsiopa.", "en": "On Friday morning there was a new note on the door of the shop."},
+     {"x": "Tá an siopa ar oscailt, níl Meiriceánach ar bith ann, agus tá fiacail amháin ar díol.", "en": "The shop is open, there is no American, and one tooth is for sale."}
+    ]
+   ],
+   "gloss": [
+    {"x": "focal", "en": "word"},
+    {"x": "Meiriceánach", "en": "American"},
+    {"x": "cadás", "en": "cotton"},
+    {"x": "chroith sé a cheann", "en": "he shook his head"},
+    {"x": "ar bith", "en": "any, at all"}
+   ],
+   "questions": [
+    {"q": "Why did Páidí close the shop?", "options": ["he had business in the bank", "he had a sore tooth", "he was selling it"], "answer": 1},
+    {"q": "Why did the nurse think that he wasn't ill?", "options": ["she saw him near the bank", "he hadn't come to her that day", "the postman told her"], "answer": 0},
+    {"q": "Who first said that he was in debt?", "options": ["the widow at the door", "the postman", "the hairdresser"], "answer": 2},
+    {"q": "What did the people at the meeting disagree about?", "options": ["who the owner was", "if the hotel would be good or bad", "if the story was true"], "answer": 1},
+    {"q": "Why did Páidí not answer the baker?", "options": ["he couldn't speak", "he was angry", "he wanted to keep the secret"], "answer": 0},
+    {"q": "How could the rumour have been stopped on Monday?", "options": ["with a meeting", "with a letter to the council", "with a longer note on the door"], "answer": 2},
+    {"q": "In English: what would be on the roof of the hotel?", "accept": ["a swimming pool", "swimming pool", "a pool", "the swimming pool", "pool"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b1-11-h1",
+   "title": "Trí theachtaireacht do Nina",
+   "band": "B1",
+   "kind": "message",
+   "speakersNote": "three voice messages for Nina: from Cathal in the council, from Máire and from Eoin",
+   "paras": [
+    [
+     {"x": "A Nina, Cathal anseo, ón gcomhairle.", "en": "Nina, Cathal here, from the council.", "s": "Cathal"},
+     {"x": "Ba mhaith liom bualadh leat faoin deontas.", "en": "I'd like to meet you about the grant.", "s": "Cathal"},
+     {"x": "Tá mé saor Dé Céadaoin ag a deich, i m'oifig i nGaillimh.", "en": "I'm free on Wednesday at ten, in my office in Galway.", "s": "Cathal"},
+     {"x": "Tabhair leat an liosta, le do thoil, agus na billí.", "en": "Bring the list with you, please, and the bills.", "s": "Cathal"},
+     {"x": "Má oireann sé sin duit, ní gá duit glaoch ar ais.", "en": "If that suits you, you needn't ring back.", "s": "Cathal"}
+    ],
+    [
+     {"x": "Nina, seo Máire.", "en": "Nina, this is Máire.", "s": "Máire"},
+     {"x": "Ghlaoigh Cathal orm, mar ní raibh freagra uait.", "en": "Cathal rang me, because there was no answer from you.", "s": "Máire"},
+     {"x": "Dúirt sé gurbh éigean dó Dé Céadaoin a chur ar ceal, agus go mbeadh sé saor an lá dár gcionn.", "en": "He said that he had to cancel Wednesday, and that he would be free the next day.", "s": "Máire"},
+     {"x": "Cheap mé ar dtús go ndúirt sé ag a dó, ach sheiceáil mé leis é: an t-am céanna, a dúirt sé.", "en": "I thought at first that he said at two, but I checked it with him: the same time, he said.", "s": "Máire"},
+     {"x": "Dúirt mé leis go raibh aistear fada romhat, agus mhol mé dó teacht anseo.", "en": "I told him that you had a long journey before you, and I advised him to come here.", "s": "Máire"},
+     {"x": "Gheall sé go smaoineodh sé air.", "en": "He promised that he would think about it.", "s": "Máire"}
+    ],
+    [
+     {"x": "A Nina, is mise Eoin, agus ná bí buartha, níl an bus briste.", "en": "Nina, it's Eoin, and don't worry, the bus isn't broken.", "s": "Eoin"},
+     {"x": "Bhí Cathal ar an mbus agam ar maidin, agus bhí comhrá fada againn.", "en": "I had Cathal on the bus this morning, and we had a long conversation.", "s": "Eoin"},
+     {"x": "D'iarr sé orm a rá leat go raibh an ceart ag Máire faoin áit.", "en": "He asked me to tell you that Máire was right about the place.", "s": "Eoin"},
+     {"x": "Ach ní bheidh sé ann ag a deich, mar ní bhíonn mo bhus ansin ach ag a haon déag.", "en": "But he won't be there at ten, because my bus is only there at eleven.", "s": "Eoin"},
+     {"x": "Dúirt sé go mbeadh sé leat leathuair ina dhiaidh sin, mar gur mhaith leis cupán tae a ól i gcafé Sheáin ar dtús.", "en": "He said that he would be with you half an hour after that, because he would like to drink a cup of tea in Seán's café first.", "s": "Eoin"},
+     {"x": "Níl an lá athraithe arís.", "en": "The day hasn't changed again.", "s": "Eoin"},
+     {"x": "Agus ní gá duit an liosta a thabhairt leat: fuair sé ó Mháire é.", "en": "And you needn't bring the list: he got it from Máire.", "s": "Eoin"},
+     {"x": "Ach níor luaigh sé na billí.", "en": "But he didn't mention the bills.", "s": "Eoin"}
+    ]
+   ],
+   "gloss": [
+    {"x": "deontas", "en": "grant"},
+    {"x": "céanna", "en": "same"},
+    {"x": "go smaoineodh sé air", "en": "that he would think about it"},
+    {"x": "mar gur mhaith leis", "en": "because he would like"}
+   ],
+   "questions": [
+    {"q": "On what day is the meeting in the end?", "options": ["Wednesday", "Thursday", "Friday"], "answer": 1},
+    {"q": "At what time is it in the end?", "options": ["ten", "eleven", "half past eleven"], "answer": 2},
+    {"q": "Where is it in the end?", "options": ["in the library", "in the café", "in Galway"], "answer": 0},
+    {"q": "Why was two o'clock mentioned?", "options": ["Cathal changed the time", "Máire heard it wrong", "Eoin's bus comes at two"], "answer": 1},
+    {"q": "Who first had the idea that Cathal should come to Nina?", "options": ["Eoin", "Cathal", "Máire"], "answer": 2},
+    {"q": "What should Nina have ready?", "options": ["the bills", "the list", "the list and the bills"], "answer": 0},
+    {"q": "What will Cathal do first?", "options": ["talk to Máire", "have tea in the café", "look at the list"], "answer": 1}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b1-11-d1",
+   "title": "What they said",
+   "lines": [
+    {"x": "Dúirt sé go raibh sé tinn.", "en": "He said that he was ill."},
+    {"x": "Dúirt sí nach mbeadh sí déanach.", "en": "She said that she wouldn't be late."},
+    {"x": "Deir Máire gur maith léi an scéal.", "en": "Máire says that she likes the story."},
+    {"x": "Dúirt Seán gur mhaith leis fanacht.", "en": "Seán said that he would like to stay."},
+    {"x": "Chuala mé go ndeachaigh siad abhaile an lá roimhe sin.", "en": "I heard that they went home the day before."},
+    {"x": "Gheall sé dom go nglaofadh sé an lá dár gcionn.", "en": "He promised me that he would ring the next day."},
+    {"x": "Dúirt sí gurbh fhearr léi an Aoine.", "en": "She said that she would prefer Friday."},
+    {"x": "Deir siad gurb é Eoin an tiománaí.", "en": "They say that Eoin is the driver."},
+    {"x": "Dúirt sé nárbh fhéidir leis teacht.", "en": "He said that he couldn't come."},
+    {"x": "D'iarr sí orm gan an doras a dhúnadh.", "en": "She asked me not to close the door."},
+    {"x": "Bhí a fhios agam go mbíodh sé ann gach lá.", "en": "I knew that he was there every day."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b1-11-tr1",
+   "title": "Róisín takes a call",
+   "intro": "Róisín tells Nina and Eoin about the phone call.",
+   "lines": [
+    {"en": "Eibhlín rang, and she asked me to speak up.", "x": "Ghlaoigh Eibhlín, agus d'iarr sí orm labhairt amach.", "alts": ["Ghlaoigh Eibhlín, agus d'iarr sí orm labhairt níos airde.", "Ghlaoigh Eibhlín, agus dúirt sí liom labhairt amach.", "Chuir Eibhlín glao orm, agus d'iarr sí orm labhairt amach."]},
+    {"en": "She said that the line was bad.", "x": "Dúirt sí go raibh an líne go dona.", "alts": ["Dúirt sí go raibh an líne go holc.", "Dúirt sí nach raibh an líne go maith."]},
+    {"en": "She thought that I was the librarian.", "x": "Cheap sí gur mise an leabharlannaí.", "alts": ["Shíl sí gur mise an leabharlannaí.", "Cheap sí gur mé an leabharlannaí.", "Shíl sí gur mé an leabharlannaí.", "Cheap sí gurbh mise an leabharlannaí."]},
+    {"en": "I told her that I was ten years old.", "x": "Dúirt mé léi go raibh mé deich mbliana d'aois.", "alts": ["D'inis mé di go raibh mé deich mbliana d'aois.", "Dúirt mé léi go raibh mé deich mbliana."]},
+    {"en": "She said that you should come on Thursday.", "x": "Dúirt sí gur cheart daoibh teacht Déardaoin.", "alts": ["Dúirt sí gur chóir daoibh teacht Déardaoin.", "Dúirt sí gur cheart duit teacht Déardaoin.", "Dúirt sí gur chóir duit teacht Déardaoin.", "Dúirt sí gur cheart daoibh teacht ar an Déardaoin."]},
+    {"en": "She told me not to forget the biscuits.", "x": "Dúirt sí liom gan dearmad a dhéanamh ar na brioscaí.", "alts": ["D'iarr sí orm gan dearmad a dhéanamh ar na brioscaí.", "Dúirt sí liom gan na brioscaí a dhearmad."]},
+    {"en": "I promised her that we would be punctual.", "x": "Gheall mé di go mbeimis poncúil.", "alts": ["Gheall mé di go mbeadh muid poncúil.", "Gheall mé di go mbeimis in am."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b1-11-b1",
+   "title": "While you were asleep",
+   "sents": [
+    {"x": "Ghlaoigh do mháthair ar maidin, agus dúirt sí go mbeadh sí beagán déanach.", "en": "Your mother rang this morning, and she said that she would be a little late."},
+    {"x": "D'iarr sí orm an dinnéar a chur san oigheann.", "en": "She asked me to put the dinner in the oven."},
+    {"x": "Dúirt sí liom freisin gan dearmad a dhéanamh ar an gcat.", "en": "She also told me not to forget the cat."},
+    {"x": "Ansin tháinig téacs ó Shíle.", "en": "Then a text came from Síle."},
+    {"x": "Dúirt sí gurbh fhearr léi teacht Dé Sathairn, agus gur mhaith léi fanacht thar oíche.", "en": "She said that she would prefer to come on Saturday, and that she would like to stay overnight."},
+    {"x": "Gheall mé di go mbeadh leaba réidh.", "en": "I promised her that there would be a bed ready."},
+    {"x": "D'fhág fear an gharáiste teachtaireacht ghutha: deir sé gurb é an t-inneall an fhadhb, agus nach mbeidh an carr réidh inniu.", "en": "The man from the garage left a voice message: he says that the engine is the problem, and that the car won't be ready today."},
+    {"x": "Cheap mé go raibh lá ciúin uait.", "en": "I thought that you wanted a quiet day."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b1-11-sc1",
+   "title": "A message for Máire",
+   "brief": "You are in the library and Máire is out. The phone rings. Be polite, take the message, find out the new day, and get the name and the number.",
+   "turns": [
+    {"npc": "Heileo. An bhféadfainn labhairt le Máire, le do thoil?", "npcEn": "Hello. Could I speak to Máire, please?", "intent": "Say that she isn't in at the moment, and ask who is speaking.", "accept": ["Tá brón orm, níl sí istigh faoi láthair. Cé atá ag labhairt?", "Níl sí anseo faoi láthair. Cé atá ag caint, le do thoil?", "Níl Máire istigh. Cé atá ag labhairt?"], "require": [{"label": "Say that she isn't in", "type": "regex", "pattern": "níl (sí|máire)|amuigh|as láthair|imithe"}, {"label": "Ask who is speaking", "type": "regex", "pattern": "cé atá|cé hé|cé thusa|cad is ainm|cén t-ainm"}]},
+    {"npc": "Seo Cathal Ó Cróinín, ón gcomhairle. Bhí coinne agam léi Dé Luain.", "npcEn": "This is Cathal Ó Cróinín, from the council. I had an appointment with her on Monday.", "intent": "Ask if he would like to leave a message.", "accept": ["Ar mhaith leat teachtaireacht a fhágáil?", "Ar mhaith leat teachtaireacht a fhágáil di?", "An dtabharfaidh mé teachtaireacht di?"], "require": [{"label": "Offer to take a message", "type": "contains", "any": ["teachtaireacht", "theachtaireacht"]}]},
+    {"npc": "Ba mhaith. Abair léi go bhfuil brón orm, ach nach mbeidh mé in ann teacht Dé Luain.", "npcEn": "I would. Tell her that I'm sorry, but that I won't be able to come on Monday.", "intent": "Ask what day would suit him.", "accept": ["Cén lá a d'oirfeadh duit?", "Cathain a d'oirfeadh sé duit?", "Cén lá eile a d'oirfeadh duit?"], "require": [{"label": "Ask about a day", "type": "regex", "pattern": "cén lá|cathain|cén uair|an oirfeadh"}]},
+    {"npc": "B'fhearr liom an Chéadaoin, ag a haon déag.", "npcEn": "I would prefer Wednesday, at eleven.", "intent": "Say that's all right, and that you'll tell her that he'll be there on Wednesday at eleven.", "accept": ["Tá sin ceart go leor. Déarfaidh mé léi go mbeidh tú anseo Dé Céadaoin ag a haon déag.", "Ceart go leor. Inseoidh mé di go mbeidh tú anseo Dé Céadaoin ag a haon déag.", "Go breá. Déarfaidh mé léi go dtiocfaidh tú Dé Céadaoin ag a haon déag."], "require": [{"label": "Say you'll tell her: déarfaidh mé léi or inseoidh mé di", "type": "regex", "pattern": "déarfaidh mé|inseoidh mé|tabharfaidh mé"}, {"label": "That he will be there: go mbeidh or go dtiocfaidh", "type": "regex", "pattern": "go mbeidh|go dtiocfaidh|gurb|gur fearr|gurbh fhearr"}, {"label": "Wednesday at eleven", "type": "regex", "pattern": "céadaoin"}]},
+    {"npc": "Go hiontach. Scríobh síos mo shloinne, le do thoil. Tá dhá shíneadh fada ann.", "npcEn": "Great. Write down my surname, please. There are two long accents in it.", "intent": "Say that you can't hear him properly, and ask him to spell his surname.", "accept": ["Ní chloisim thú i gceart. An bhféadfá do shloinne a litriú, le do thoil?", "Tá brón orm, ní chloisim thú i gceart. Litrigh do shloinne, le do thoil.", "Gabh mo leithscéal, ní chloisim thú i gceart. An bhféadfá é a litriú?"], "require": [{"label": "Say that you can't hear him properly", "type": "regex", "pattern": "ní chloisim|níor chuala"}, {"label": "Ask him to spell it", "type": "regex", "pattern": "litri"}]},
+    {"npc": "C, R, O fada, I, N, I fada, N.", "npcEn": "C, R, O with a long accent, I, N, I with a long accent, N.", "intent": "Thank him, and ask for his phone number.", "accept": ["Go raibh maith agat. Cén uimhir fóin atá agat?", "Go raibh maith agat. Agus cad í d'uimhir fóin?", "Go raibh maith agat. An bhféadfá d'uimhir fóin a thabhairt dom?"], "require": [{"label": "Say thank you", "type": "regex", "pattern": "maith agat"}, {"label": "Ask for the number", "type": "regex", "pattern": "uimhir"}]},
+    {"npc": "A náid, a hocht, a seacht, a dó, a ceathair, a trí, a cúig.", "npcEn": "Zero, eight, seven, two, four, three, five.", "intent": "Say that you have it, and that she will ring him back.", "accept": ["Tá sí agam. Glaofaidh sí ar ais ort.", "Tá sé sin agam. Glaofaidh Máire ar ais ort amárach.", "Tá an uimhir agam anois. Glaofaidh sí ort."], "require": [{"label": "Say that she will ring", "type": "regex", "pattern": "glaofaidh|cuirfidh sí glao|rachaidh sí i dteagmháil"}]},
+    {"npc": "Go raibh míle maith agat. Agus abair léi gan dearmad a dhéanamh ar na billí.", "npcEn": "Thank you very much. And tell her not to forget the bills.", "intent": "Say that you'll tell her, and say goodbye.", "accept": ["Déarfaidh mé léi. Slán.", "Inseoidh mé di. Slán go fóill.", "Déarfaidh mé léi gan dearmad a dhéanamh orthu. Slán leat."], "require": [{"label": "Say you'll tell her", "type": "regex", "pattern": "déarfaidh mé|inseoidh mé|tabharfaidh mé"}, {"label": "Say goodbye", "type": "regex", "pattern": "slán"}]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b1-11-k1",
+   "title": "Messages and promises",
+   "brief": "Report what people said, asked and promised. Say two to four sentences each time.",
+   "prompts": [
+    {"x": "Cad a dúirt do chara leat an uair dheireanach a bhí sibh ag caint?", "en": "What did your friend say to you the last time you were talking?", "s": "Máire", "hints": ["dúirt sí go", "dúirt sé nach", "d'iarr sí orm"], "model": [{"x": "Dúirt mo chara Síle go raibh sí gnóthach, agus nach mbeadh sí saor an deireadh seachtaine seo.", "en": "My friend Síle said that she was busy, and that she wouldn't be free this weekend."}, {"x": "D'iarr sí orm glaoch uirthi Dé Luain.", "en": "She asked me to ring her on Monday."}]},
+    {"x": "Inis dom faoi ghealltanas a bhris duine éigin.", "en": "Tell me about a promise that somebody broke.", "s": "Seán", "hints": ["gheall sé dom go", "dúirt sé go mbeadh", "faoi dheireadh"], "model": [{"x": "Gheall an péintéir dom go mbeadh an teach críochnaithe aige roimh an Nollaig.", "en": "The painter promised me that he would have the house finished before Christmas."}, {"x": "Dúirt sé gach seachtain go dtiocfadh sé an lá dár gcionn.", "en": "He said every week that he would come the next day."}, {"x": "Faoi dheireadh phéinteáil mé féin é.", "en": "In the end I painted it myself."}]},
+    {"x": "Cad a deir daoine faoi do bhaile?", "en": "What do people say about your town?", "s": "Máire", "hints": ["deir daoine gur", "deir cuid acu go", "ceapaim féin"], "model": [{"x": "Deir daoine gur baile cairdiúil é, ach nach bhfuil go leor oibre ann.", "en": "People say that it's a friendly town, but that there isn't enough work."}, {"x": "Ceapaim féin gurb é an margadh an rud is fearr faoin áit.", "en": "I think myself that the market is the best thing about the place."}]},
+    {"x": "Ar chuala tú ráfla fút féin riamh?", "en": "Have you ever heard a rumour about yourself?", "s": "Seán", "hints": ["chuala mé go", "dúirt bean liom", "ní raibh sé fíor"], "model": [{"x": "Chuala, nuair a bhí mé ar scoil.", "en": "I have, when I was at school."}, {"x": "Dúirt cailín le gach duine go raibh mé ag bogadh go Meiriceá.", "en": "A girl told everyone that I was moving to America."}, {"x": "Ní raibh mé ach ag dul ar saoire, ach fuair mé trí bhronntanas.", "en": "I was only going on holiday, but I got three presents."}]},
+    {"x": "Conas a chuirfeá cuireadh ar ceal go béasach?", "en": "How would you politely cancel an invitation that you had accepted?", "s": "Máire", "hints": ["tá brón orm, ach", "ní bheidh mé in ann", "an oirfeadh"], "model": [{"x": "Déarfainn go raibh brón orm, ach nach mbeinn in ann teacht.", "en": "I'd say that I was sorry, but that I wouldn't be able to come."}, {"x": "Mhíneoinn go raibh orm aire a thabhairt do mo mháthair.", "en": "I would explain that I had to take care of my mother."}, {"x": "Ansin déarfainn gur mhaith liom bualadh leo lá eile.", "en": "Then I'd say that I would like to meet them another day."}]},
+    {"x": "Cad a deireadh do thuismitheoirí leat i gcónaí?", "en": "What did your parents always tell you to do?", "s": "Seán", "hints": ["deireadh mo mháthair liom", "gan", "a bheith"], "model": [{"x": "Deireadh mo mháthair liom cóta a chur orm, fiú sa samhradh.", "en": "My mother used to tell me to put on a coat, even in summer."}, {"x": "Deireadh m'athair liom gan airgead a chur amú.", "en": "My father used to tell me not to waste money."}, {"x": "Bhí an ceart acu, is dócha.", "en": "They were right, I suppose."}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b1-11-w1",
+   "title": "Changing an appointment",
+   "prompt": "Write an e-mail: cancel an appointment, say why, apologise and offer another day. 45 to 55 words.",
+   "minWords": 45,
+   "maxWords": 60,
+   "plan": ["Cancel and apologise", "Why: what somebody told you", "Another day and time"],
+   "checks": [
+    {"label": "At least 45 words", "type": "minWords", "n": 45},
+    {"label": "Apologise", "type": "regex", "pattern": "brón orm|leithscéal|is oth liom|aiféala"},
+    {"label": "Say that you can't come or that it has to change", "type": "regex", "pattern": "ní bheidh mé|in ann|ar ceal|siar|athlá|ní féidir|nach mbeidh"},
+    {"label": "Report what somebody said or asked", "type": "regex", "pattern": "dúirt|d'iarr|mhol|d'inis|deir"},
+    {"label": "Offer another day", "type": "regex", "pattern": "oir|luan|mháirt|máirt|céadaoin|chéadaoin|déardaoin|aoine|satharn|sathairn|domhnach|seachtain|amárach"}
+   ],
+   "model": "A Dheirdre, a chara, tá brón orm, ach ní bheidh mé in ann bualadh leat Dé Máirt. Tá slaghdán orm, agus dúirt an dochtúir liom fanacht sa leaba go dtí an Aoine. An oirfeadh an Luan seo chugainn duit, ag a trí? Gabh mo leithscéal arís. Glaofaidh mé ort amárach. Le meas, Eoin"
+  },
+  {
+   "id": "b1-11-w2",
+   "title": "A letter with the news",
+   "prompt": "Write a letter to a friend with the news: who said what, what somebody said they would do, what you were asked to do, and what you think. About 120 words.",
+   "minWords": 100,
+   "maxWords": 170,
+   "plan": ["Greeting", "What people are saying", "What somebody said they would do", "What you were asked to do", "What you think"],
+   "checks": [
+    {"label": "At least 100 words", "type": "minWords", "n": 100},
+    {"label": "Begin with a greeting", "type": "regex", "pattern": "a chara|a chairde|^\\s*a [A-ZÁÉÍÓÚa-záéíóú]+|dia duit"},
+    {"label": "Report at least three things with go, gur, gurb, gurbh, nach, nár or nárbh", "type": "regex", "pattern": "((dúirt|deir|gheall|d'inis|chuala|cheap|shíl|luaigh|mhínigh|d'fhreagair|shéan|cosúil|dócha)[^.]* (go|gur|gurb|gurbh|nach|nár|nárbh) [\\s\\S]*){3}"},
+    {"label": "What somebody would do: would in a report", "type": "regex", "pattern": "(go|nach) (m|n|g|d|bh)?\\S*(adh|eadh|ódh|eodh|fainn|finn|óinn|eoinn|faimis|fimis|faidís|fidís|beinn|beimis|beidís|rachainn)(?=[\\s,.!?]|$)|gur mhaith|gurbh fhearr|gur bhreá"},
+    {"label": "A request: dúirt ... liom, d'iarr ... orm or mhol ... dom", "type": "regex", "pattern": "d'iarr|mhol|dúirt [^.]* (liom|linn|leis|léi|leo) (?!go |gur|nach|nár)"},
+    {"label": "What you think", "type": "regex", "pattern": "ceapaim|is dóigh liom|sílim|creidim|táim cinnte|tá mé cinnte|tá súil agam|dar liom"}
+   ],
+   "model": "A Thomáis, a chara, tá súil agam go bhfuil tú go maith. Bíonn scéal nua i mBaile an Chuain gach lá. Dúirt bean le Seán gur dhíol Nina an t-amhrán, ach dúirt Máire nach ndíolfadh sí go deo é. Ghlaoigh Fiachra an tráthnóna sin. Dúirt sé go raibh brón air, agus gur mhaith leis cabhrú linn. Tá Nina amhrasach, ach ceapaim gur duine macánta é. Tá mo dheirfiúr ag bogadh abhaile as Londain. Dúirt sí go bhfuair sí post i nGaillimh, agus gurbh fhearr léi a bheith cois farraige. D'iarr sí orm teach a chuardach di, agus gheall mé di go rachainn ann Dé Sathairn. Cathain a bheidh tú anseo? Dúirt tú liom go dtiocfá i mí Iúil. Le gach dea-ghuí, Eoin"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "Tá mé gnóthach, a dúirt sí. How do you report it?", "options": ["Dúirt sí tá sí gnóthach.", "Dúirt sí go raibh sí gnóthach.", "Dúirt sí go raibh mé gnóthach."], "answer": 1, "why": "Tá becomes go raibh, and mé becomes sí.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "We heard that he got the job.", "options": ["Chualamar go bhfuair sé an post.", "Chualamar gur fuair sé an post.", "Chualamar fuair sé an post."], "answer": 0, "why": "Fuair becomes go bhfuair.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "They promised us that they wouldn't be late.", "options": ["Gheall siad linn nach mbeidís déanach.", "Gheall siad dúinn nár bheidís déanach.", "Gheall siad dúinn nach mbeidís déanach."], "answer": 2, "why": "Gealladh do, and nach + urú.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "He accused her of telling a lie.", "options": ["Chuir sé ina leith gur inis sí bréag.", "Chuir sé uirthi gur inis sí bréag.", "Chuir sé ina leith go inis sí bréag."], "answer": 0, "why": "To accuse: cur i leith, and a regular past takes gur.", "lesson": "b1-11-l1"},
+  {"kind": "choose", "q": "I think that she's a liar.", "options": ["Ceapaim go bhfuil sí bréagadóir.", "Ceapaim go bréagadóir í.", "Ceapaim gur bréagadóir í."], "answer": 2, "why": "Is becomes gur.", "lesson": "b1-11-l2"},
+  {"kind": "choose", "q": "He said that he would prefer to wait.", "options": ["Dúirt sé go b'fhearr leis fanacht.", "Dúirt sé gurbh fhearr leis fanacht.", "Dúirt sé go mbeadh fearr leis fanacht."], "answer": 1, "why": "B'fhearr becomes gurbh fhearr.", "lesson": "b1-11-l2"},
+  {"kind": "choose", "q": "She says that it isn't Eoin.", "options": ["Deir sí nach é Eoin é.", "Deir sí nach bhfuil sé Eoin.", "Deir sí gur ní hé Eoin é."], "answer": 0, "why": "Ní hé becomes nach é.", "lesson": "b1-11-l2"},
+  {"kind": "choose", "q": "I asked them to be punctual.", "options": ["D'iarr mé dóibh a bheith poncúil.", "D'fhiafraigh mé díobh a bheith poncúil.", "D'iarr mé orthu a bheith poncúil."], "answer": 2, "why": "Asking somebody to do something: iarr ar.", "lesson": "b1-11-l3"},
+  {"kind": "choose", "q": "You ring a friend and somebody else answers. You want your friend to know that you rang. What do you say?", "options": ["Abair liom gur ghlaoigh sí.", "Abair léi gur ghlaoigh mé.", "Abair di gur ghlaoigh mé."], "answer": 1, "why": "Abair goes with le: léi.", "lesson": "b1-11-l3"},
+  {"kind": "gap", "q": "Fanfaidh mé sa bhaile. Dúirt sé go ___ sé sa bhaile.", "x": "bhfanfadh", "en": "He said that he would stay at home.", "why": "Fanfaidh becomes bhfanfadh.", "lesson": "b1-11-l1"},
+  {"kind": "gap", "q": "Chonaic mé an scáileán. Dúirt sí go ___ sí an scáileán.", "x": "bhfaca", "en": "She said that she saw the screen.", "why": "Chonaic becomes go bhfaca.", "lesson": "b1-11-l1"},
+  {"kind": "gap", "q": "Is dóigh liom ___ í Áine an dochtúir is fearr.", "x": "gurb", "en": "I think that Áine is the best doctor.", "why": "Is í becomes gurb í.", "lesson": "b1-11-l2"},
+  {"kind": "gap", "q": "Dúirt siad ___ mhaith leo an óráid. (not)", "x": "nár", "en": "They said that they didn't like the speech.", "why": "Níor mhaith becomes nár mhaith.", "lesson": "b1-11-l2"},
+  {"kind": "gap", "q": "Mhol an dochtúir ___ scíth a ligean. (me)", "x": "dom", "en": "The doctor advised me to take a rest.", "why": "Mol goes with do: dom.", "lesson": "b1-11-l3"},
+  {"kind": "gap", "q": "D'iarr sí orm an t-am a ___. (deimhnigh)", "x": "dheimhniú", "en": "She asked me to confirm the time.", "why": "A puts séimhiú on deimhniú.", "lesson": "b1-11-l3"},
+  {"kind": "type", "en": "He said that he would have to go home.", "x": "Dúirt sé go gcaithfeadh sé dul abhaile.", "alts": ["Dúirt sé go mbeadh air dul abhaile.", "Dúirt sé go gcaithfeadh sé imeacht abhaile."], "why": "Caithfidh becomes go gcaithfeadh.", "lesson": "b1-11-l1"},
+  {"kind": "type", "en": "I believed that they were in danger.", "x": "Chreid mé go raibh siad i gcontúirt.", "alts": ["Chreid mé go raibh siad i mbaol.", "Chreid mé go rabhadar i gcontúirt."], "why": "That they were: go raibh siad.", "lesson": "b1-11-l2"},
+  {"kind": "type", "en": "She said that she would like to leave a message.", "x": "Dúirt sí gur mhaith léi teachtaireacht a fhágáil.", "why": "Ba mhaith becomes gur mhaith.", "lesson": "b1-11-l2"},
+  {"kind": "type", "en": "They asked us not to tell the story.", "x": "D'iarr siad orainn gan an scéal a insint.", "alts": ["D'iarradar orainn gan an scéal a insint.", "Dúirt siad linn gan an scéal a insint."], "why": "Iarr ar, and not to is gan.", "lesson": "b1-11-l3"},
+  {"kind": "order", "en": "I had to put off the match until Saturday.", "x": "B'éigean dom an cluiche a chur ar athlá go dtí an Satharn.", "why": "B'éigean dom, then the infinitive.", "lesson": "b1-11-l3"},
+  {"kind": "fix", "bad": "Ceapaim go bhfuil sé an rud is fearr.", "x": "Ceapaim gurb é an rud is fearr é.", "alts": ["Ceapaim gurb é sin an rud is fearr.", "Ceapaim gurb é seo an rud is fearr."], "en": "I think that it's the best thing.", "why": "Is é becomes gurb é.", "lesson": "b1-11-l2"},
+  {"kind": "fix", "bad": "D'iarr mé de an raibh sé sásta.", "x": "D'fhiafraigh mé de an raibh sé sásta.", "en": "I asked him if he was happy.", "why": "Asking a question is fiafraigh de.", "lesson": "b1-11-l3"}
+ ]
+}

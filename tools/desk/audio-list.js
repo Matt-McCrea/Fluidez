@@ -31,4 +31,4 @@ for (const c of course.chapters) {
   out.push({ id: c.id, lines });
 }
 const esv = lang === 'es' ? (() => { const m = fs.readFileSync(path.join(root, 'desk/es/lang.js'), 'utf8'); const w = {}; try { const F = /var F = ([\s\S]*?);/.exec(m)[1], M = /var M = ([\s\S]*?);/.exec(m)[1]; vm.runInNewContext('F=' + F + ';M=' + M, w); (w.F || []).forEach(n => w['f'] = w['f']); } catch (e) {} const r = {}; (w.F || []).forEach(n => r[n.replace(/_/g, ' ')] = 'f'); (w.M || []).forEach(n => r[n.replace(/_/g, ' ')] = 'm'); return r; })() : {};
-process.stdout.write(JSON.stringify({ speakers: Object.assign({}, esv, meta.speakers || {}), chapters: out }));
+process.stdout.write(JSON.stringify({ speakers: Object.assign({}, esv, course.speakers || {}, meta.speakers || {}), chapters: out }));

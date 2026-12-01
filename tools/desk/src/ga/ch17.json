@@ -1,0 +1,814 @@
+{
+ "id": "a2-05",
+ "band": "A2",
+ "n": 5,
+ "title": "Bigger and better",
+ "goal": "Compare people and things, and buy clothes.",
+ "canDo": [
+  "say that one thing is bigger, dearer or better than another",
+  "say which is the best or the oldest",
+  "say that two things are as good as each other",
+  "ask for clothes, sizes and colours and say how they suit"
+ ],
+ "lessons": [
+  {
+   "id": "a2-05-l1",
+   "title": "Dearer, older: níos",
+   "canDo": "compare two people or two things",
+   "intro": "More is níos + the comparative (breischéim), and than is ná. The comparative has one form for he, she and they.",
+   "words": [
+    {"x": "léine (f), léinte", "en": "shirt"},
+    {"x": "bríste (m)", "en": "trousers"},
+    {"x": "gúna (m)", "en": "dress"},
+    {"x": "sciorta (m)", "en": "skirt"},
+    {"x": "geansaí (m), geansaithe", "en": "jumper"},
+    {"x": "seaicéad (m)", "en": "jacket"},
+    {"x": "stoca (m)", "en": "sock"},
+    {"x": "culaith (f), cultacha", "en": "suit"},
+    {"x": "scaif (f), scaifeanna", "en": "scarf"},
+    {"x": "caipín (m)", "en": "cap"},
+    {"x": "éadaí (m pl)", "en": "clothes"},
+    {"x": "daor", "en": "dear, expensive"},
+    {"x": "saor", "en": "cheap, free"},
+    {"x": "trom", "en": "heavy"},
+    {"x": "compordach", "en": "comfortable"},
+    {"x": "faiseanta", "en": "fashionable"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "níos + comparative + ná"},
+    {"t": "ex", "items": [
+     {"x": "Tá an cóta seo níos daoire ná an ceann sin.", "en": "This coat is dearer than that one."},
+     {"x": "Tá Nóra níos sine ná Liam.", "en": "Nóra is older than Liam."},
+     {"x": "Tá na bróga dubha níos compordaí.", "en": "The black shoes are more comfortable."},
+     {"x": "Bhí an tsráid níos ciúine inné.", "en": "The street was quieter yesterday."}
+    ]},
+    {"t": "h", "text": "Making the comparative"},
+    {"t": "table", "head": ["Ending", "Adjective", "Comparative", "English"], "rows": [
+     ["broad: slender + e", "daor", "daoire", "dear, dearer"],
+     ["", "saor", "saoire", "cheap, cheaper"],
+     ["", "óg", "óige", "young, younger"],
+     ["", "ard", "airde", "tall, taller; high, higher"],
+     ["", "trom", "troime", "heavy, heavier"],
+     ["", "bocht", "boichte", "poor, poorer"],
+     ["", "deas", "deise", "nice, nicer"],
+     ["", "glan", "glaine", "clean, cleaner"],
+     ["", "fuar", "fuaire", "cold, colder"],
+     ["", "dubh", "duibhe", "black, blacker"],
+     ["slender: + e", "ciúin", "ciúine", "quiet, quieter"],
+     ["", "glic", "glice", "sly, slyer"],
+     ["", "fairsing", "fairsinge", "roomy, roomier"],
+     ["ach: aí", "compordach", "compordaí", "more comfortable"],
+     ["", "salach", "salaí", "dirty, dirtier"],
+     ["each: í", "aisteach", "aistí", "strange, stranger"],
+     ["", "uaigneach", "uaigní", "lonely, lonelier"],
+     ["úil: úla", "leisciúil", "leisciúla", "lazy, lazier"],
+     ["", "suimiúil", "suimiúla", "more interesting"],
+     ["", "cairdiúil", "cairdiúla", "friendly, friendlier"],
+     ["a vowel goes", "láidir", "láidre", "strong, stronger"],
+     ["", "saibhir", "saibhre", "rich, richer"],
+     ["", "milis", "milse", "sweet, sweeter"],
+     ["", "álainn", "áille", "more beautiful"],
+     ["", "ramhar", "raimhre", "fat, fatter"],
+     ["the vowel changes", "sean", "sine", "old, older"],
+     ["", "geal", "gile", "bright, brighter"],
+     ["a vowel: no change", "tanaí", "tanaí", "thin, thinner"],
+     ["", "cliste", "cliste", "clever, cleverer"],
+     ["", "éasca", "éasca", "easy, easier"]
+    ], "targetCols": [1, 2]},
+    {"t": "p", "html": "More with no change: <i>buí, blasta, dorcha, crua, faiseanta</i>."},
+    {"t": "h", "text": "People after ná"},
+    {"t": "p", "html": "A name doesn't change. The pronouns are <i>mise, tusa, é, í, muidne, sibhse, iad</i>."},
+    {"t": "list", "items": [
+     "<i>Tá sé níos airde ná mise.</i>: He is taller than me.",
+     "<i>Tá mé níos óige ná í.</i>: I am younger than her.",
+     "<i>Níl siad níos saibhre ná muidne.</i>: They aren't richer than us."
+    ]},
+    {"t": "h", "text": "How much"},
+    {"t": "list", "items": [
+     "<i>i bhfad níos daoire</i>: much dearer",
+     "<i>beagán níos fuaire</i>: a little colder",
+     "<i>ag éirí níos fuaire</i>: getting colder"
+    ]},
+    {"t": "p", "html": "For less, use the opposite: <i>níos saoire</i> (cheaper, less dear), <i>níos éasca</i> (easier, less hard)."},
+    {"t": "note", "html": "<b>Watch out.</b> <i>níos mó daor</i> and <i>níos daor</i> are wrong: <i>níos daoire</i>.<br><i>Tá na bróga níos deasa</i> is wrong. The comparative has no plural: <i>níos deise</i>.<br><i>ná sé</i> is wrong: <i>ná é</i>."}
+   ],
+   "rules": [
+    "níos + comparative + ná: níos daoire ná",
+    "Broad end becomes slender + e: daor, daoire; óg, óige; sean, sine",
+    "ach to aí, each to í, úil to úla: compordaí, aistí, cairdiúla",
+    "A vowel does not change: níos faiseanta, níos éasca",
+    "níos airde ná mise, ná é, ná í"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "The jacket is dearer than the shirt.", "options": ["Tá an seaicéad níos mó daor ná an léine.", "Tá an seaicéad níos daor ná an léine.", "Tá an seaicéad níos daoire ná an léine."], "answer": 2, "why": "Daor becomes daoire after níos."},
+     {"q": "He is older than me.", "options": ["Tá sé níos sine ná mise.", "Tá sé níos seana ná mise.", "Tá sé níos sean ná mise."], "answer": 0, "why": "Sean becomes sine."},
+     {"q": "The skirt is cheaper.", "options": ["Tá an sciorta níos saor.", "Tá an sciorta níos saoire.", "Tá an sciorta níos saora."], "answer": 1, "why": "Saor becomes saoire."},
+     {"q": "This jumper is more comfortable.", "options": ["Tá an geansaí seo níos compordach.", "Tá an geansaí seo níos mó compordach.", "Tá an geansaí seo níos compordaí."], "answer": 2, "why": "Ach becomes aí."},
+     {"q": "She is friendlier than him.", "options": ["Tá sí níos cairdiúil ná é.", "Tá sí níos cairdiúla ná é.", "Tá sí níos cairdiúla ná sé."], "answer": 1, "why": "Úil becomes úla, and after ná him is é."},
+     {"q": "The shoes are nicer.", "options": ["Tá na bróga níos deise.", "Tá na bróga níos deasa.", "Tá na bróga níos deas."], "answer": 0, "why": "The comparative has no plural."},
+     {"q": "It's much colder today.", "options": ["Tá sé níos mó fuar inniu.", "Tá sé i bhfad fuaire inniu.", "Tá sé i bhfad níos fuaire inniu."], "answer": 2, "why": "Much colder: i bhfad, then níos."},
+     {"q": "The coat costs too much. What do you ask the shopkeeper?", "options": ["An bhfuil ceann níos saor agaibh?", "An bhfuil ceann níos saoire agaibh?", "An bhfuil ceann ná saoire agaibh?"], "answer": 1, "why": "A cheaper one: ceann níos saoire."}
+    ]},
+    {"kind": "match", "title": "Clothes", "items": [
+     {"x": "léine", "en": "a shirt"},
+     {"x": "bríste", "en": "trousers"},
+     {"x": "sciorta", "en": "a skirt"},
+     {"x": "geansaí", "en": "a jumper"},
+     {"x": "seaicéad", "en": "a jacket"},
+     {"x": "culaith", "en": "a suit"},
+     {"x": "stoca", "en": "a sock"},
+     {"x": "caipín", "en": "a cap"}
+    ]},
+    {"kind": "gap", "title": "The comparative", "help": "Put the adjective in brackets in its form after níos.", "items": [
+     {"q": "Tá an geansaí níos ___ ná an léine. (daor)", "x": "daoire", "en": "The jumper is dearer than the shirt.", "why": "Broad becomes slender, and e is added."},
+     {"q": "Tá Róisín níos ___ ná Nina. (óg)", "x": "óige", "en": "Róisín is younger than Nina.", "why": "Óg becomes óige."},
+     {"q": "Tá an chulaith níos ___ ná an seaicéad. (trom)", "x": "troime", "en": "The suit is heavier than the jacket.", "why": "Trom becomes troime."},
+     {"q": "Bíonn an trá níos ___ ar maidin. (ciúin)", "x": "ciúine", "en": "The beach is quieter in the morning.", "why": "The end is slender already: add e."},
+     {"q": "Tá an bríste seo níos ___ ná an ceann eile. (salach)", "x": "salaí", "en": "These trousers are dirtier than the other ones.", "why": "Ach becomes aí."},
+     {"q": "Tá an scéal seo níos ___ ná an scannán. (aisteach)", "x": "aistí", "en": "This story is stranger than the film.", "why": "Each becomes í."},
+     {"q": "Tá Liam níos ___ ná Eoin. (láidir)", "x": "láidre", "en": "Liam is stronger than Eoin.", "why": "A vowel goes: láidir, láidre."},
+     {"q": "Bhí an leabhar níos ___ ná an scannán. (suimiúil)", "x": "suimiúla", "en": "The book was more interesting than the film.", "why": "Úil becomes úla."},
+     {"q": "Tá an scaif dhearg níos ___. (faiseanta)", "x": "faiseanta", "en": "The red scarf is more fashionable.", "why": "A vowel at the end doesn't change."},
+     {"q": "Tá an cáca seo níos ___ ná an ceann eile. (milis)", "x": "milse", "en": "This cake is sweeter than the other one.", "why": "A vowel goes: milis, milse."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "The scarf is cheaper than the cap.", "x": "Tá an scaif níos saoire ná an caipín.", "why": "Níos, the comparative, then ná."},
+     {"en": "Nóra is much older than Nina.", "x": "Tá Nóra i bhfad níos sine ná Nina.", "why": "Much older: i bhfad níos sine."},
+     {"en": "It is getting colder.", "x": "Tá sé ag éirí níos fuaire.", "why": "Getting: ag éirí."},
+     {"en": "The old shop was a little quieter.", "x": "Bhí an seansiopa beagán níos ciúine.", "why": "A little: beagán, before níos."},
+     {"en": "I bought a heavier coat.", "x": "Cheannaigh mé cóta níos troime.", "why": "Níos troime comes after the noun."},
+     {"en": "Is he taller than you?", "x": "An bhfuil sé níos airde ná tusa?", "why": "After ná, you is tusa."}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "The shirt is dearer than the skirt.", "x": "Tá an léine níos daoire ná an sciorta.", "why": "Daor becomes daoire."},
+     {"en": "Liam is younger than Nóra.", "x": "Tá Liam níos óige ná Nóra.", "why": "A name doesn't change after ná."},
+     {"en": "She is taller than me.", "x": "Tá sí níos airde ná mise.", "alts": ["Tá sí níos airde ná mé."], "why": "Ard becomes airde, and after ná me is mise."},
+     {"en": "The red dress is more fashionable.", "x": "Tá an gúna dearg níos faiseanta.", "why": "Faiseanta ends in a vowel, so it doesn't change."},
+     {"en": "These socks are more comfortable.", "x": "Tá na stocaí seo níos compordaí.", "why": "Ach becomes aí."},
+     {"en": "This coat is much heavier.", "x": "Tá an cóta seo i bhfad níos troime.", "why": "Much heavier: i bhfad níos troime."},
+     {"en": "It was a little colder yesterday.", "x": "Bhí sé beagán níos fuaire inné.", "alts": ["Bhí sé rud beag níos fuaire inné.", "Inné bhí sé beagán níos fuaire.", "Inné bhí sé rud beag níos fuaire."], "why": "A little: beagán, before níos."},
+     {"en": "Is the jacket dearer than the coat?", "x": "An bhfuil an seaicéad níos daoire ná an cóta?", "why": "The question changes tá to an bhfuil and nothing else."}
+    ]}
+   ]
+  },
+  {
+   "id": "a2-05-l2",
+   "title": "Best and worst",
+   "canDo": "say which is the best, and say that two things are as good as each other",
+   "intro": "The most is is + the comparative, right after the noun: an teach is mó (the biggest house). As ... as is chomh ... le. A few common adjectives have an irregular comparative.",
+   "words": [
+    {"x": "fearr", "en": "better, best"},
+    {"x": "measa", "en": "worse, worst"},
+    {"x": "mó", "en": "bigger, biggest"},
+    {"x": "lú", "en": "smaller, smallest"},
+    {"x": "faide", "en": "longer, longest"},
+    {"x": "giorra", "en": "shorter, shortest"},
+    {"x": "teo", "en": "hotter, hottest"},
+    {"x": "fusa", "en": "easier, easiest"},
+    {"x": "gearr", "en": "short"},
+    {"x": "furasta", "en": "easy"},
+    {"x": "olc", "en": "bad"},
+    {"x": "tábhachtach", "en": "important"},
+    {"x": "crua", "en": "hard"},
+    {"x": "sláintiúil", "en": "healthy"},
+    {"x": "chomh", "en": "as"},
+    {"x": "cáilíocht (f)", "en": "quality"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Irregular comparatives"},
+    {"t": "table", "head": ["Adjective", "Comparative", "English"], "rows": [
+     ["maith, go maith", "fearr", "better, best"],
+     ["olc, go dona", "measa", "worse, worst"],
+     ["mór", "mó", "bigger, biggest"],
+     ["beag", "lú", "smaller, smallest"],
+     ["fada", "faide", "longer, longest"],
+     ["gearr", "giorra", "shorter, shortest"],
+     ["te", "teo", "hotter, hottest"],
+     ["furasta", "fusa", "easier, easiest"],
+     ["breá", "breátha", "finer, finest"]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "The <i>go</i> of <i>go maith</i> and <i>go dona</i> is dropped: <i>Tá an tae go maith, ach tá an caife níos fearr.</i>"},
+    {"t": "h", "text": "The most: noun + is + comparative"},
+    {"t": "list", "items": [
+     "<i>an teach is mó</i>: the biggest house",
+     "<i>an cóta is daoire</i>: the dearest coat",
+     "<i>an bhean is óige</i>: the youngest woman",
+     "<i>an ceann is fearr</i>: the best one",
+     "<i>na bróga is compordaí</i>: the most comfortable shoes",
+     "<i>an duine is óige acu</i>: the youngest of them"
+    ]},
+    {"t": "p", "html": "<i>níos</i> compares. <i>is</i> is for the top one: <i>Tá an teach seo níos mó</i> (this house is bigger), <i>Seo é an teach is mó</i> (this is the biggest house)."},
+    {"t": "h", "text": "Who is the tallest?"},
+    {"t": "list", "items": [
+     "<i>Is é Eoin an fear is airde.</i>: Eoin is the tallest man.",
+     "<i>Is í Róisín an cailín is óige.</i>: Róisín is the youngest girl.",
+     "<i>An í Nóra is sine? Is í. / Ní hí.</i>: Is Nóra the oldest? Yes. / No."
+    ]},
+    {"t": "h", "text": "Favourite: is fearr + le"},
+    {"t": "list", "items": [
+     "<i>an leabhar is fearr liom</i>: my favourite book",
+     "<i>an t-amhrán is fearr léi</i>: her favourite song",
+     "<i>Cé acu is fearr leat, tae nó caife?</i>: Which do you prefer, tea or coffee?",
+     "<i>Is fearr liom tae ná caife.</i>: I prefer tea to coffee."
+    ]},
+    {"t": "h", "text": "As ... as: chomh + adjective + le"},
+    {"t": "p", "html": "The ordinary adjective follows. <i>Chomh</i> puts h before a vowel and doesn't change a consonant. Before a verb, as is <b>agus</b>: <i>chomh mór agus atá sé</i>."},
+    {"t": "list", "items": [
+     "<i>chomh mór le Seán</i>: as big as Seán",
+     "<i>chomh hard liomsa</i>: as tall as me",
+     "<i>chomh hálainn leis an gceann eile</i>: as beautiful as the other one",
+     "<i>Níl sé chomh fuar agus a bhí sé inné.</i>: It isn't as cold as it was yesterday."
+    ]},
+    {"t": "h", "text": "More time"},
+    {"t": "list", "items": [
+     "<i>Tá níos mó ama agam anois.</i>: I have more time now."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Is é seo an siopa is saoire sa bhaile.", "en": "This is the cheapest shop in the town."},
+     {"x": "Tá an cháilíocht níos measa, ach tá an praghas níos fearr.", "en": "The quality is worse, but the price is better."},
+     {"x": "Níl an léine chomh daor leis an ngúna.", "en": "The shirt is not as dear as the dress."},
+     {"x": "Ceapaim go bhfuil an tsláinte níos tábhachtaí ná airgead.", "en": "I think that health is more important than money."},
+     {"x": "Tá an bóthar seo níos giorra, ach tá sé níos crua.", "en": "This road is shorter, but it is harder."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>an teach níos mó</i> is wrong for the biggest house: <i>an teach is mó</i>.<br><i>mo leabhar is fearr</i> is wrong for my favourite book: <i>an leabhar is fearr liom</i>.<br><i>chomh ard mar Sheán</i> is wrong: <i>chomh hard le Seán</i>."}
+   ],
+   "rules": [
+    "fearr, measa, mó, lú, faide, giorra, teo, fusa",
+    "The most: an teach is mó, an ceann is fearr",
+    "Is é Eoin an fear is airde. Is í Nóra is sine.",
+    "Favourite: an leabhar is fearr liom",
+    "chomh + adjective + le, h before a vowel: chomh hard le Seán"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "This is the biggest house.", "options": ["Seo é an teach níos mó.", "Seo é an teach is mó.", "Seo é an teach is mór."], "answer": 1, "why": "The biggest: is mó, after the noun."},
+     {"q": "The tea is better than the coffee.", "options": ["Tá an tae níos fearr ná an caife.", "Tá an tae níos maith ná an caife.", "Tá an tae is fearr ná an caife."], "answer": 0, "why": "Comparing two things: níos fearr."},
+     {"q": "my favourite book", "options": ["mo leabhar is fearr", "an leabhar níos fearr liom", "an leabhar is fearr liom"], "answer": 2, "why": "The book that is best with me: is fearr liom."},
+     {"q": "Eoin is as tall as Seán.", "options": ["Tá Eoin chomh ard le Seán.", "Tá Eoin chomh hard le Seán.", "Tá Eoin chomh hard mar Sheán."], "answer": 1, "why": "Chomh puts h before a vowel, and as is le."},
+     {"q": "Nóra is the oldest.", "options": ["Is í Nóra is sine.", "Tá Nóra is sine.", "Is í Nóra níos sine."], "answer": 0, "why": "Who it is takes is, and the oldest is is sine."},
+     {"q": "The weather is worse today.", "options": ["Tá an aimsir níos olc inniu.", "Tá an aimsir is measa inniu.", "Tá an aimsir níos measa inniu."], "answer": 2, "why": "Olc becomes measa, and níos compares."},
+     {"q": "It isn't as cold as it was yesterday.", "options": ["Níl sé chomh fuar agus a bhí sé inné.", "Níl sé níos fuaire agus a bhí sé inné.", "Níl sé chomh fuaire agus a bhí sé inné."], "answer": 0, "why": "The ordinary adjective after chomh, and agus before a verb."},
+     {"q": "Your friend is holding a red scarf and a blue one. How do you ask which one he prefers?", "options": ["Cé acu níos fearr leat?", "Cé acu is maith ná?", "Cé acu is fearr leat?"], "answer": 2, "why": "To prefer: is fearr le."},
+     {"q": "the youngest of them", "options": ["an duine níos óige acu", "an duine is óige acu", "an duine is óg acu"], "answer": 1, "why": "The youngest is is óige, and of them is acu."}
+    ]},
+    {"kind": "gap", "title": "Irregular forms", "help": "Put the adjective in brackets in its form after níos or is.", "items": [
+     {"q": "Tá an t-anraith níos ___ ná an ceapaire. (maith)", "x": "fearr", "en": "The soup is better than the sandwich.", "why": "Maith becomes fearr."},
+     {"q": "Tá an bóthar seo níos ___. (fada)", "x": "faide", "en": "This road is longer.", "why": "Fada becomes faide."},
+     {"q": "Tá an sciorta gorm níos ___ ná an sciorta dubh. (gearr)", "x": "giorra", "en": "The blue skirt is shorter than the black skirt.", "why": "Gearr becomes giorra."},
+     {"q": "Bhí an samhradh seo níos ___. (te)", "x": "teo", "en": "This summer was hotter.", "why": "Te becomes teo."},
+     {"q": "Tá an cheist seo níos ___. (furasta)", "x": "fusa", "en": "This question is easier.", "why": "Furasta becomes fusa."},
+     {"q": "Tá an seomra eile níos ___. (beag)", "x": "lú", "en": "The other room is smaller.", "why": "Beag becomes lú."},
+     {"q": "Tá an phian níos ___ inniu. (olc)", "x": "measa", "en": "The pain is worse today.", "why": "Olc becomes measa."},
+     {"q": "Seo é an teach is ___ sa tsráid. (mór)", "x": "mó", "en": "This is the biggest house in the street.", "why": "Mór becomes mó."},
+     {"q": "Is í Bríd an bhean is ___ sa bhaile. (sean)", "x": "sine", "en": "Bríd is the oldest woman in the town.", "why": "Sean becomes sine."},
+     {"q": "Sin an rud is ___. (tábhachtach)", "x": "tábhachtaí", "en": "That is the most important thing.", "why": "Ach becomes aí."}
+    ]},
+    {"kind": "gap", "title": "The small words", "help": "One word in each gap.", "items": [
+     {"q": "Is é Eoin an fear ___ airde anseo.", "x": "is", "en": "Eoin is the tallest man here.", "why": "The tallest: is airde."},
+     {"q": "Tá an léine seo ___ saoire ná an ceann sin.", "x": "níos", "en": "This shirt is cheaper than that one.", "why": "Comparing two: níos."},
+     {"q": "Tá an leabhar níos fearr ___ an scannán.", "x": "ná", "en": "The book is better than the film.", "why": "Than is ná."},
+     {"q": "Níl an gúna ___ daor leis an gculaith.", "x": "chomh", "en": "The dress is not as dear as the suit.", "why": "As is chomh, before the adjective."},
+     {"q": "Tá Róisín chomh glic ___ Seán.", "x": "le", "en": "Róisín is as sly as Seán.", "why": "As Seán is le Seán."},
+     {"q": "Níl an siopa chomh maith ___ a bhí sé.", "x": "agus", "alts": ["is"], "en": "The shop is not as good as it was.", "why": "Before a verb, as is agus."},
+     {"q": "Seo é an t-amhrán is fearr ___. (me)", "x": "liom", "en": "This is my favourite song.", "why": "Favourite: is fearr + le, and le + me is liom."},
+     {"q": "Níl an pictiúr eile chomh ___. (álainn)", "x": "hálainn", "en": "The other picture is not as beautiful.", "why": "Chomh puts h before a vowel."},
+     {"q": "Níl Seán chomh ___ le hEoin. (óg)", "x": "hóg", "en": "Seán is not as young as Eoin.", "why": "Chomh puts h before a vowel."},
+     {"q": "Cé ___ is fearr leat, an ceann dearg nó an ceann glas?", "x": "acu", "en": "Which do you prefer, the red one or the green one?", "why": "Which of them: cé acu."}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "This is the best shop in the town.", "x": "Seo é an siopa is fearr sa bhaile.", "alts": ["Is é seo an siopa is fearr sa bhaile.", "Seo an siopa is fearr sa bhaile."], "why": "The best: is fearr, after the noun."},
+     {"en": "Seán is the tallest man here.", "x": "Is é Seán an fear is airde anseo.", "alts": ["Is é Seán an fear is airde atá anseo."], "why": "Who it is takes is é."},
+     {"en": "What is your favourite film?", "x": "Cad é an scannán is fearr leat?", "alts": ["Cén scannán is fearr leat?", "Céard é an scannán is fearr leat?", "Cad é an scannán is fearr libh?", "Cén scannán is fearr libh?"], "why": "Favourite: is fearr + le."},
+     {"en": "The book is as good as the film.", "x": "Tá an leabhar chomh maith leis an scannán.", "why": "Chomh maith, then le, which is leis before an."},
+     {"en": "It isn't as hot as it was yesterday.", "x": "Níl sé chomh te agus a bhí sé inné.", "alts": ["Níl sé chomh te is a bhí sé inné.", "Níl sé chomh te is a bhí inné.", "Níl sé chomh te agus a bhí inné."], "why": "Before a verb, as is agus."},
+     {"en": "This question is easier.", "x": "Tá an cheist seo níos fusa.", "alts": ["Tá an cheist seo níos éasca.", "Is fusa an cheist seo."], "why": "Furasta becomes fusa."},
+     {"en": "Is Nóra the oldest?", "x": "An í Nóra is sine?", "alts": ["An í Nóra an duine is sine?", "An í Nóra an bhean is sine?", "An í Nóra an ceann is sine?"], "why": "Who it is: an í, and the oldest is is sine."},
+     {"en": "The weather is getting worse.", "x": "Tá an aimsir ag éirí níos measa.", "alts": ["Tá an aimsir ag dul in olcas."], "why": "Getting: ag éirí níos."},
+     {"en": "I prefer the short skirt.", "x": "Is fearr liom an sciorta gearr.", "why": "To prefer: is fearr le."}
+    ]}
+   ]
+  },
+  {
+   "id": "a2-05-l3",
+   "title": "In the clothes shop",
+   "canDo": "ask for clothes, try them on, say how they look and decide",
+   "intro": "Shopping for clothes: what you need, colours and sizes, putting on and taking off, what it costs and how it looks.",
+   "words": [
+    {"x": "siopa éadaí (m)", "en": "clothes shop"},
+    {"x": "custaiméir (m)", "en": "customer"},
+    {"x": "praghas (m)", "en": "price"},
+    {"x": "dath (m), dathanna", "en": "colour"},
+    {"x": "bándearg", "en": "pink"},
+    {"x": "dúghorm", "en": "dark blue"},
+    {"x": "bánghorm", "en": "light blue"},
+    {"x": "dorcha", "en": "dark"},
+    {"x": "geal", "en": "bright, light"},
+    {"x": "teann", "en": "tight"},
+    {"x": "scaoilte", "en": "loose"},
+    {"x": "galánta", "en": "elegant"},
+    {"x": "spéaclaí (m pl)", "en": "glasses"},
+    {"x": "crios (m), criosanna", "en": "belt"},
+    {"x": "caithim", "en": "I wear, I spend"},
+    {"x": "oireann do", "en": "suits"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "What you need: tá ... uaim, tá ... ag teastáil uaim"},
+    {"t": "table", "head": ["Irish", "English"], "rows": [
+     ["Tá cóta uaim.", "I need a coat. / I want a coat."],
+     ["Tá geansaí nua ag teastáil uait.", "You need a new jumper."],
+     ["Tá bróga uaidh. Tá bróga uaithi.", "He needs shoes. She needs shoes."],
+     ["Tá éadaí nua ag teastáil uainn.", "We need new clothes."],
+     ["Cad atá uaibh?", "What do you need? (several people)"],
+     ["Tá scaifeanna uathu.", "They need scarves."]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "In the shop"},
+    {"t": "list", "items": [
+     "<i>An féidir liom cabhrú leat?</i>: Can I help you?",
+     "<i>Níl mé ach ag féachaint, go raibh maith agat.</i>: I'm just looking, thank you.",
+     "<i>An bhfuil sé seo agaibh i ndath eile?</i>: Do you have this in another colour?",
+     "<i>i ngorm, i ndubh, i mbán</i>: in blue, in black, in white",
+     "<i>An bhfuil ceann níos mó agaibh?</i>: Do you have a bigger one?",
+     "<i>Cén uimhir a chaitheann tú?</i>: What size do you take? (shoes)",
+     "<i>Cé mhéad atá ar an léine seo?</i>: How much is this shirt?",
+     "<i>Cén praghas atá air?</i>: What price is it? (<i>uirthi</i> for a feminine noun, <i>orthu</i> for shoes)"
+    ]},
+    {"t": "h", "text": "Putting on, taking off, wearing"},
+    {"t": "list", "items": [
+     "<i>Cuir ort an seaicéad.</i>: Put on the jacket.",
+     "<i>Bain díot do chóta.</i>: Take off your coat.",
+     "<i>Tá gúna gorm uirthi.</i>: She's wearing a blue dress. (now)",
+     "<i>Caitheann sí spéaclaí.</i>: She wears glasses. (usually)"
+    ]},
+    {"t": "h", "text": "How it looks: ró + séimhiú, one word"},
+    {"t": "list", "items": [
+     "<i>Oireann sé duit.</i>: It suits you.",
+     "<i>Tá an dath go deas ort.</i>: The colour is nice on you.",
+     "<i>Tá sé róbheag dom.</i>: It's too small for me.",
+     "<i>Tá na bróga rótheann.</i>: The shoes are too tight.",
+     "<i>Tá an praghas ró-ard.</i>: The price is too high. (a hyphen before a vowel)",
+     "<i>Tá an bríste rómhór dó.</i>: The trousers are too big for him."
+    ]},
+    {"t": "h", "text": "Colours"},
+    {"t": "table", "head": ["Masculine", "Feminine: séimhiú", "English"], "rows": [
+     ["cóta dubh", "culaith dhubh", "a black coat, a black suit"],
+     ["hata buí", "léine bhuí", "a yellow hat, a yellow shirt"],
+     ["gúna bándearg", "scaif bhándearg", "a pink dress, a pink scarf"],
+     ["crios dúghorm", "léine dhúghorm", "a dark blue belt, a dark blue shirt"],
+     ["geansaí dúghlas", "culaith dhúghlas", "a dark green jumper, a dark green suit"]
+    ], "targetCols": [0, 1]},
+    {"t": "p", "html": "<i>Dorcha</i> and <i>geal</i> come after a colour: <i>gorm dorcha</i> (dark blue), <i>glas geal</i> (bright green)."},
+    {"t": "h", "text": "Deciding"},
+    {"t": "p", "html": "<i>Ceann</i> is one, for a thing, and is always masculine."},
+    {"t": "list", "items": [
+     "<i>an ceann seo, an ceann sin, an ceann eile</i>: this one, that one, the other one",
+     "<i>an ceann dearg</i>: the red one",
+     "<i>Tá sé ródhaor.</i>: It's too dear.",
+     "<i>Níl sé chomh compordach leis an gceann eile.</i>: It isn't as comfortable as the other one.",
+     "<i>Tógfaidh mé an ceann seo.</i>: I'll take this one.",
+     "<i>Smaoineoidh mé air.</i>: I'll think about it."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Bhí custaiméir sa siopa éadaí, agus bhí crios uaidh.", "en": "There was a customer in the clothes shop, and he wanted a belt."},
+     {"x": "Tá an sciorta galánta, ach tá sé beagán scaoilte.", "en": "The skirt is elegant, but it's a little loose."},
+     {"x": "Is maith liom an geansaí bánghorm, ach is fearr liom an ceann dorcha.", "en": "I like the light blue jumper, but I prefer the dark one."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Teastaíonn mé cóta</i> is wrong. What you need comes first: <i>Teastaíonn cóta uaim</i>, <i>Tá cóta ag teastáil uaim</i>.<br><i>Tá sí gúna gorm</i> is wrong for she's wearing: <i>Tá gúna gorm uirthi</i>.<br><i>róbheag do mé</i> is wrong: <i>róbheag dom</i>. <i>Róbheag agam</i> is heard too."}
+   ],
+   "rules": [
+    "I need: Tá cóta uaim. Tá cóta ag teastáil uaim.",
+    "cuir ort = put on, bain díot = take off",
+    "Wearing now: Tá gúna gorm uirthi.",
+    "ró + séimhiú: róbheag dom, rótheann, ródhaor",
+    "Colour after a feminine noun: léine bhuí, scaif dhearg"
+   ],
+   "sets": [
+    {"kind": "choose", "title": "What do you say?", "items": [
+     {"q": "You need a jumper.", "options": ["Tá geansaí uaim.", "Tá mé geansaí.", "Teastaíonn mé geansaí."], "answer": 0, "why": "To need: tá, the thing, then uaim."},
+     {"q": "The shoes are too small for you.", "options": ["Tá na bróga róbheag do mé.", "Tá na bróga róbheag dom.", "Tá na bróga níos beag dom."], "answer": 1, "why": "Too small is róbheag, and for me is dom."},
+     {"q": "You see a woman in a blue dress. You describe her.", "options": ["Tá sí gúna gorm.", "Tá gúna gorm fúithi.", "Tá gúna gorm uirthi."], "answer": 2, "why": "Clothes are on you: ar."},
+     {"q": "You want to see the shirt in black.", "options": ["An bhfuil sí agaibh i ndubh?", "An bhfuil sí agaibh i dubh?", "An bhfuil sí agaibh ar dubh?"], "answer": 0, "why": "I puts urú on dubh."},
+     {"q": "Your friend tries on a jacket, and it looks great.", "options": ["Oireann sé ort.", "Oireann sé leatsa.", "Oireann sé duit."], "answer": 2, "why": "To suit: oireann do."},
+     {"q": "The house is warm. Your guest still has his coat on.", "options": ["Cuir ort do chóta.", "Bain díot do chóta.", "Bain ort do chóta."], "answer": 1, "why": "To take off: bain díot."},
+     {"q": "The shopkeeper offers help, but you don't need anything.", "options": ["Níl mé ach ag féachaint, go raibh maith agat.", "Féach orm le do thoil, go raibh maith agat.", "Níl mé ach ag teastáil, go raibh maith agat."], "answer": 0, "why": "I'm just looking: Níl mé ach ag féachaint."},
+     {"q": "You want the yellow shirt.", "options": ["Tógfaidh mé an léine buí.", "Tógfaidh mé an léine bhuí.", "Tógfaidh mé an buí léine."], "answer": 1, "why": "Léine is feminine, so buí takes séimhiú."},
+     {"q": "You want the red one, not the green one.", "options": ["an cheann dhearg", "an dearg ceann", "an ceann dearg"], "answer": 2, "why": "Ceann is masculine, and the colour follows."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
+     {"q": "Tá cóta nua ag teastáil ___. (me)", "x": "uaim", "en": "I need a new coat.", "why": "Ó + me is uaim."},
+     {"q": "Tá bróga nua ___. (them)", "x": "uathu", "en": "They need new shoes.", "why": "Ó + them is uathu."},
+     {"q": "Cuir ___ an seaicéad seo, a Eoin.", "x": "ort", "en": "Put on this jacket, Eoin.", "why": "Put on: cuir ort."},
+     {"q": "Bain ___ do hata, a Sheáin.", "x": "díot", "en": "Take off your hat, Seán.", "why": "Take off: bain díot."},
+     {"q": "Cén praghas atá ___ an mbríste seo?", "x": "ar", "en": "What price are these trousers?", "why": "The price is on the thing: ar."},
+     {"q": "Oireann an gúna sin ___, a Nóra. (you)", "x": "duit", "en": "That dress suits you, Nóra.", "why": "Oireann do, and do + you is duit."},
+     {"q": "Tá an bríste seo ___. (ró + teann)", "x": "rótheann", "en": "These trousers are too tight.", "why": "Ró puts séimhiú on the adjective."},
+     {"q": "Tá léine ___ air. (bán)", "x": "bhán", "en": "He has a white shirt on.", "why": "Léine is feminine."},
+     {"q": "An bhfuil an geansaí seo agaibh i ___? (gorm)", "x": "ngorm", "en": "Do you have this jumper in blue?", "why": "I puts urú on gorm."},
+     {"q": "Tá an crios seo róghearr ___. (me)", "x": "dom", "alts": ["agam", "orm"], "en": "This belt is too short for me.", "why": "Too short for me: róghearr dom."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "I need a new belt.", "x": "Tá crios nua ag teastáil uaim.", "alts": ["Tá crios nua uaim.", "Teastaíonn crios nua uaim."], "why": "To need: tá ... uaim or tá ... ag teastáil uaim."},
+     {"en": "How much is this skirt?", "x": "Cé mhéad atá ar an sciorta seo?", "alts": ["Cén praghas atá ar an sciorta seo?", "Cá mhéad atá ar an sciorta seo?", "Cé mhéid atá ar an sciorta seo?"], "why": "The price is on the thing: ar."},
+     {"en": "Do you have this shirt in another colour?", "x": "An bhfuil an léine seo agaibh i ndath eile?", "alts": ["An bhfuil an léine seo agat i ndath eile?"], "why": "In another colour: i ndath eile."},
+     {"en": "The trousers are too tight for me.", "x": "Tá an bríste rótheann dom.", "alts": ["Tá an bríste rótheann agam.", "Tá an bríste rótheann orm.", "Tá an bríste róchúng dom.", "Tá an bríste róchúng agam."], "why": "Ró + séimhiú, then dom."},
+     {"en": "The dark blue scarf suits you.", "x": "Oireann an scaif dhúghorm duit.", "alts": ["Oireann an scaif dhúghorm daoibh.", "Oireann an scaif ghorm dhorcha duit."], "why": "Scaif is feminine, and to suit is oireann do."},
+     {"en": "She wears glasses.", "x": "Caitheann sí spéaclaí.", "alts": ["Bíonn spéaclaí uirthi."], "why": "Usually: caitheann."},
+     {"en": "I'll take the red one.", "x": "Tógfaidh mé an ceann dearg.", "alts": ["Glacfaidh mé an ceann dearg."], "why": "Ceann is masculine: dearg."},
+     {"en": "He has a black suit on.", "x": "Tá culaith dhubh air.", "alts": ["Tá culaith dhubh á caitheamh aige."], "why": "Culaith is feminine, and clothes are on you."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
+     {"bad": "Ceapaim tá an gúna go deas.", "x": "Ceapaim go bhfuil an gúna go deas.", "en": "I think the dress is nice.", "why": "Irish never leaves out go, and tá becomes bhfuil."},
+     {"bad": "Dúirt sí gur bhí sí tinn.", "x": "Dúirt sí go raibh sí tinn.", "en": "She said she was sick.", "why": "That was: go raibh."},
+     {"bad": "Sin é an fear cé atá sa siopa.", "x": "Sin é an fear atá sa siopa.", "en": "That's the man who is in the shop.", "why": "Who is: atá. Cé only asks."},
+     {"bad": "Má bheidh sé tirim amárach, rachaimid ag siúl.", "x": "Má bhíonn sé tirim amárach, rachaimid ag siúl.", "alts": ["Má bhíonn sé tirim amárach, rachaidh muid ag siúl.", "Má bhíonn sé tirim amárach rachaimid ag siúl."], "en": "If it's dry tomorrow, we'll go walking.", "why": "Má never takes the future: má bhíonn."},
+     {"bad": "Nuair a thagann tú amárach, feicfidh tú an teach.", "x": "Nuair a thiocfaidh tú amárach, feicfidh tú an teach.", "alts": ["Nuair a thiocfaidh tú amárach feicfidh tú an teach."], "en": "When you come tomorrow, you'll see the house.", "why": "Nuair a takes the future for what is to come."},
+     {"bad": "Ceapaim is scannán maith é.", "x": "Ceapaim gur scannán maith é.", "en": "I think it's a good film.", "why": "That + is: gur."},
+     {"bad": "Chuala mé gur d'fhág sé an baile.", "x": "Chuala mé gur fhág sé an baile.", "en": "I heard that he left the town.", "why": "The d' goes after gur."},
+     {"bad": "Sin í an bhean nach tá ag obair inniu.", "x": "Sin í an bhean nach bhfuil ag obair inniu.", "en": "That's the woman who isn't working today.", "why": "Who isn't: nach bhfuil."},
+     {"bad": "Tá an seaicéad níos daor ná an cóta.", "x": "Tá an seaicéad níos daoire ná an cóta.", "en": "The jacket is dearer than the coat.", "why": "Daor becomes daoire after níos."},
+     {"bad": "Is é Seán an fear níos airde sa teach.", "x": "Is é Seán an fear is airde sa teach.", "en": "Seán is the tallest man in the house.", "why": "The tallest: is airde."},
+     {"bad": "Níl an leabhar seo chomh éasca leis an gceann eile.", "x": "Níl an leabhar seo chomh héasca leis an gceann eile.", "alts": ["Níl an leabhar seo chomh héasca leis an cheann eile."], "en": "This book isn't as easy as the other one.", "why": "Chomh puts h before a vowel."},
+     {"bad": "Tá sí dochtúir maith.", "x": "Is dochtúir maith í.", "en": "She's a good doctor.", "why": "What someone is takes is."}
+    ]},
+    {"kind": "personal", "title": "Your own clothes", "items": [
+     {"prompt": "Write four or five sentences: what you are wearing now, what you like to wear, what is too big or too old, and what you need.", "checks": [
+      {"label": "At least four sentences", "type": "minSentences", "n": 4},
+      {"label": "What you are wearing: tá ... orm", "type": "regex", "pattern": "\\borm\\b"},
+      {"label": "A comparison: níos, is fearr or chomh", "type": "regex", "pattern": "níos|is fearr|chomh"},
+      {"label": "What you need: uaim", "type": "contains", "any": ["uaim"]}
+     ], "model": "Tá bríste dúghorm agus geansaí glas orm inniu. Is fearr liom éadaí scaoilte, mar tá siad níos compordaí. Tá mo chóta róbheag dom anois, agus níl sé chomh te agus a bhí sé. Tá cóta nua ag teastáil uaim."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a2-05-s1",
+   "title": "Níos sine, níos lú, níos deise",
+   "band": "A2",
+   "paras": [
+    [
+     {"x": "Dé Sathairn bhí díolachán mór ar an gcé, mar bhí baill nua ag teastáil ón leabharlann.", "en": "On Saturday there was a big sale on the quay, because the library needed new members."},
+     {"x": "Bhí seanéadaí ar bhord amháin agus seanleabhair ar bhord eile.", "en": "There were old clothes on one table and old books on another."},
+     {"x": "Ar maidin scríobh Cathal uimhir ina leabhar nótaí: seasca a haon.", "en": "In the morning Cathal wrote a number in his notebook: sixty one."},
+     {"x": "Tá leabharlann nua sa Bhaile Nua, fiche míle ón áit seo.", "en": "There is a new library in Baile Nua, twenty miles from here.", "s": "Cathal"},
+     {"x": "Tá sí níos mó agus níos teo ná an ceann seo.", "en": "It is bigger and warmer than this one.", "s": "Cathal"},
+     {"x": "Tá an ceann seo níos sine, níos lú agus níos deise.", "en": "This one is older, smaller and nicer.", "s": "Róisín"},
+     {"x": "Agus tá na daoine níos greannmhaire. Nach bhfuil?", "en": "And the people are funnier. Aren't they?", "s": "Róisín"},
+     {"x": "Níl aon duine sa Bhaile Nua chomh greannmhar leatsa, a Róisín.", "en": "Nobody in Baile Nua is as funny as you, Róisín.", "s": "Cathal"},
+     {"x": "Scríobh é sin i do leabhar nótaí!", "en": "Write that in your notebook!", "s": "Róisín"}
+    ],
+    [
+     {"x": "Chonaic Nóra gúna dúghorm ar an mbord, agus d'fhan sí ag féachaint air.", "en": "Nóra saw a dark blue dress on the table, and she stayed looking at it."},
+     {"x": "Sin é an gúna is deise anseo.", "en": "That is the nicest dress here.", "s": "Bríd"},
+     {"x": "Cé mhéad atá ar an gceann seo, a Bhríd?", "en": "How much is this one, Bríd?", "s": "Nóra"},
+     {"x": "Fiche euro, ach deich euro duitse.", "en": "Twenty euro, but ten euro for you.", "s": "Bríd"},
+     {"x": "Cathain a cheannaigh tú gúna nua?", "en": "When did you buy a new dress?", "s": "Bríd"},
+     {"x": "Deich mbliana ó shin.", "en": "Ten years ago.", "s": "Nóra"},
+     {"x": "Cuir ort é, mar sin!", "en": "Put it on, then!", "s": "Bríd"},
+     {"x": "Nuair a tháinig Nóra ar ais, ní dúirt Liam focal ar dtús.", "en": "When Nóra came back, Liam did not say a word at first."},
+     {"x": "Oireann sé duit.", "en": "It suits you.", "s": "Liam"},
+     {"x": "Tráthnóna chuir Cathal uimhir nua ina leabhar nótaí: seachtó a hocht.", "en": "In the evening Cathal put a new number in his notebook: seventy eight."}
+    ],
+    [
+     {"x": "Dé Luain chuaigh Nina agus Liam go Gaillimh, mar bhí péint uathu.", "en": "On Monday Nina and Liam went to Galway, because they needed paint."},
+     {"x": "I siopa leabhar fuair Nina seanleabhar scoile, agus bhí cárta ann.", "en": "In a bookshop Nina found an old schoolbook, and there was a card in it."},
+     {"x": "Féach ar an ainm, a Liam: Cáit Ní Bhriain, múinteoir, Baile an Chuain!", "en": "Look at the name, Liam: Cáit Ní Bhriain, teacher, Baile an Chuain!", "s": "Nina"},
+     {"x": "Chuir Liam an litir ar an mbord, in aice leis an gcárta.", "en": "Liam put the letter on the table, beside the card."},
+     {"x": "Scríobhann Cáit go hálainn.", "en": "Cáit writes beautifully.", "s": "Nina"},
+     {"x": "Ach tá an lámh sa litir níos cruinne, níos troime agus i bhfad níos measa.", "en": "But the hand in the letter is rounder, heavier and much worse.", "s": "Nina"},
+     {"x": "Mar sin, níor scríobh Cáit í.", "en": "So Cáit did not write it.", "s": "Nina"},
+     {"x": "Níor fhreagair Liam.", "en": "Liam did not answer."},
+     {"x": "Ar an mbus abhaile bhí sé níos ciúine ná riamh.", "en": "On the bus home he was quieter than ever."}
+    ],
+    [
+     {"x": "An oíche sin ghlan sé an tseanphéint den bhád, in aice leis an ainm.", "en": "That night he cleaned the old paint off the boat, beside the name."},
+     {"x": "Faoin bpéint bhán bhí focal eile, níos sine ná An Réalta.", "en": "Under the white paint there was another word, older than An Réalta."},
+     {"x": "Ní raibh ach leath den fhocal ann, i litreacha móra cruinne.", "en": "Only half of the word was there, in big round letters."},
+     {"x": "Capt.", "en": "Capt.", "s": "Liam"}
+    ]
+   ],
+   "gloss": [
+    {"x": "díolachán", "en": "sale"},
+    {"x": "baill", "en": "members"},
+    {"x": "seanéadaí, seanleabhair", "en": "old clothes, old books"},
+    {"x": "leabhar nótaí", "en": "notebook"},
+    {"x": "seasca a haon", "en": "sixty one"},
+    {"x": "níl aon duine", "en": "nobody is, there is nobody"},
+    {"x": "mar sin", "en": "so, then"},
+    {"x": "seachtó a hocht", "en": "seventy eight"},
+    {"x": "péint, seanphéint", "en": "paint, old paint"},
+    {"x": "siopa leabhar", "en": "bookshop"},
+    {"x": "seanleabhar scoile", "en": "old schoolbook"},
+    {"x": "lámh", "en": "hand, handwriting"},
+    {"x": "cruinn, níos cruinne", "en": "round, rounder"},
+    {"x": "den bhád, den fhocal", "en": "off the boat, of the word"},
+    {"x": "ní raibh ach leath ann", "en": "only half was there"},
+    {"x": "i litreacha móra cruinne", "en": "in big round letters"}
+   ],
+   "questions": [
+    {"q": "Why was there a sale on the quay?", "options": ["the library needed money for paint", "the library needed new members", "the library had too many books"], "answer": 1},
+    {"q": "What does Cathal say about the library in Baile Nua?", "options": ["it is bigger and warmer", "it is older and nicer", "it is smaller and quieter"], "answer": 0},
+    {"q": "How much does Nóra's dress cost her?", "options": ["twenty euro", "nothing", "ten euro"], "answer": 2},
+    {"q": "How many new members were there by the evening?", "options": ["seventeen", "sixty one", "seventy eight"], "answer": 0},
+    {"q": "How does Nina know that Cáit did not write the letter?", "options": ["the name on the card is different", "the card is older than the letter", "the writing is not the same"], "answer": 2},
+    {"q": "What was Liam like on the way home?", "options": ["he was angry with Nina", "he was very quiet", "he was talking about the boat"], "answer": 1},
+    {"q": "In English: where did Liam find the old word?", "accept": ["on the boat", "under the paint", "under the white paint", "on the boat under the paint", "under the paint on the boat", "on An Réalta", "boat"]}
+   ],
+   "recap": "The sale brings in seventeen members. Cáit's handwriting is not the handwriting in the letter. Under the paint on the boat Liam finds half a word: Capt."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a2-05-t1",
+   "title": "Cótaí don gheimhreadh",
+   "band": "A2",
+   "paras": [
+    [
+     {"x": "An Siopa Gorm, Gaillimh.", "en": "An Siopa Gorm, Galway."},
+     {"x": "Tá na cótaí is teo sa chathair againn.", "en": "We have the warmest coats in the city."},
+     {"x": "Tá siad againn i ndubh, i ndúghorm agus i ndúghlas.", "en": "We have them in black, dark blue and dark green."},
+     {"x": "Praghas: céad euro.", "en": "Price: a hundred euro."},
+     {"x": "Má cheannaíonn tú cóta roimh an Satharn, gheobhaidh tú scaif saor in aisce.", "en": "If you buy a coat before Saturday, you will get a scarf free."}
+    ],
+    [
+     {"x": "Galánta, Corcaigh.", "en": "Galánta, Cork."},
+     {"x": "Nach bhfuil tú tuirseach de na dathanna dorcha?", "en": "Aren't you tired of the dark colours?"},
+     {"x": "Tá ár gcótaí níos gile ná an samhradh: bándearg, buí agus bánghorm.", "en": "Our coats are brighter than the summer: pink, yellow and light blue."},
+     {"x": "Tá siad chomh héadrom le geansaí, agus níl cáilíocht níos fearr in Éirinn.", "en": "They are as light as a jumper, and there is no better quality in Ireland."},
+     {"x": "Praghas: dhá chéad euro.", "en": "Price: two hundred euro."}
+    ],
+    [
+     {"x": "An Dara Cóta, Baile an Chuain.", "en": "An Dara Cóta, Baile an Chuain."},
+     {"x": "Tá ár gcótaí níos sine, ach tá siad glan agus i bhfad níos saoire.", "en": "Our coats are older, but they are clean and much cheaper."},
+     {"x": "Is é fiche euro an praghas is airde sa siopa.", "en": "Twenty euro is the highest price in the shop."},
+     {"x": "Má tá cóta agat atá róbheag duit, tabhair dúinn é, agus gheobhaidh tú ceann eile.", "en": "If you have a coat that is too small for you, give it to us, and you will get another one."},
+     {"x": "Osclaímid ar an Satharn amháin.", "en": "We open on Saturdays only."}
+    ],
+    [
+     {"x": "Ar líne: cóta dubh, beagnach nua.", "en": "Online: black coat, almost new."},
+     {"x": "Cheannaigh mé é sa Siopa Gorm an tseachtain seo caite, ach tá sé rómhór dom.", "en": "I bought it in An Siopa Gorm last week, but it is too big for me."},
+     {"x": "Tá an scaif agam freisin, ach is fearr liom an scaif ná an cóta, agus fanfaidh sí agamsa.", "en": "I have the scarf too, but I prefer the scarf to the coat, and it will stay with me."},
+     {"x": "Seachtó euro. Glaoigh orm tráthnóna.", "en": "Seventy euro. Call me in the evening."}
+    ]
+   ],
+   "gloss": [
+    {"x": "saor in aisce", "en": "free, for nothing"},
+    {"x": "dhá chéad", "en": "two hundred"},
+    {"x": "roimh an Satharn", "en": "before Saturday"},
+    {"x": "ar an Satharn amháin", "en": "on Saturdays only"},
+    {"x": "ar líne", "en": "online"},
+    {"x": "beagnach", "en": "almost"}
+   ],
+   "questions": [
+    {"q": "Which shop has the dearest coats?", "options": ["An Siopa Gorm", "Galánta", "An Dara Cóta"], "answer": 1},
+    {"q": "You want a warm, dark coat and a free scarf. Where do you go?", "options": ["to An Siopa Gorm", "to An Dara Cóta", "to Galánta"], "answer": 0},
+    {"q": "What do the people in Galánta say about their coats?", "options": ["they are the warmest in Ireland", "they come with a free jumper", "they are as light as a jumper"], "answer": 2},
+    {"q": "What can you do in An Dara Cóta with a coat that is too small?", "options": ["get another one for it", "sell it for twenty euro", "get a bigger one by post"], "answer": 0},
+    {"q": "Why is the coat online for sale?", "options": ["it is too old", "it is too heavy", "it is too big"], "answer": 2},
+    {"q": "Does the scarf come with the coat online?", "options": ["Yes", "No", "It doesn't say"], "answer": 1}
+   ]
+  },
+  {
+   "id": "a2-05-t2",
+   "title": "Dhá leabharlann",
+   "band": "A2",
+   "paras": [
+    [
+     {"x": "Tá leabharlann sa Bhaile Nua agus leabharlann i mBaile an Chuain.", "en": "There is a library in Baile Nua and a library in Baile an Chuain."},
+     {"x": "Cé acu is fearr?", "en": "Which is better?"},
+     {"x": "Chuaigh mé go dtí an dá leabharlann an tseachtain seo caite.", "en": "I went to both libraries last week."}
+    ],
+    [
+     {"x": "Is í an leabharlann sa Bhaile Nua an ceann is mó sa chontae.", "en": "The library in Baile Nua is the biggest in the county."},
+     {"x": "Tá sí geal agus te, agus tá na cathaoireacha níos compordaí ná mo leaba.", "en": "It is bright and warm, and the chairs are more comfortable than my bed."},
+     {"x": "Osclaíonn sí ag a hocht ar maidin agus dúnann sí ag a naoi san oíche.", "en": "It opens at eight in the morning and closes at nine at night."},
+     {"x": "Ach bhí mé ann ar feadh an lae, agus níor labhair aon duine liom.", "en": "But I was there all day, and nobody spoke to me."},
+     {"x": "Is áit ghalánta í, ach tá sí beagán fuar ar bhealach eile.", "en": "It is an elegant place, but it is a little cold in another way.", "s": "Bean"}
+    ],
+    [
+     {"x": "Tá an leabharlann i mBaile an Chuain i bhfad níos lú agus níos sine.", "en": "The library in Baile an Chuain is much smaller and older."},
+     {"x": "Má bhíonn sé fliuch, bíonn uisce ar an urlár.", "en": "If it is wet, there is water on the floor."},
+     {"x": "Ach tá a fhios ag Máire, an leabharlannaí, cad a léann gach duine.", "en": "But Máire, the librarian, knows what everyone reads."},
+     {"x": "Nuair a tháinig mé isteach, thug sí leabhar dom, agus bhí an ceart aici.", "en": "When I came in, she gave me a book, and she was right."},
+     {"x": "Níl an áit chomh mór leis an gceann nua, ach is fearr liom í, mar tá an tae níos fearr.", "en": "The place is not as big as the new one, but I prefer it, because the tea is better.", "s": "Fear"}
+    ],
+    [
+     {"x": "Mar sin, cé acu is fearr?", "en": "So, which is better?"},
+     {"x": "Má tá ríomhaire uait, téigh go dtí an Baile Nua.", "en": "If you need a computer, go to Baile Nua."},
+     {"x": "Má tá cara uait, tar go Baile an Chuain.", "en": "If you need a friend, come to Baile an Chuain."},
+     {"x": "Ceapann an chomhairle nach bhfuil leabharlann bheag chomh tábhachtach le leabharlann mhór.", "en": "The council thinks that a small library is not as important as a big library."},
+     {"x": "Ní aontaím leo.", "en": "I do not agree with them."}
+    ]
+   ],
+   "gloss": [
+    {"x": "an dá leabharlann", "en": "both libraries"},
+    {"x": "cathaoireacha", "en": "chairs"},
+    {"x": "leaba", "en": "bed"},
+    {"x": "ar feadh an lae", "en": "all day"},
+    {"x": "aon duine", "en": "anyone"},
+    {"x": "ar bhealach eile", "en": "in another way"},
+    {"x": "urlár", "en": "floor"},
+    {"x": "mar sin", "en": "so"},
+    {"x": "ríomhaire", "en": "computer"}
+   ],
+   "questions": [
+    {"q": "What is good about the library in Baile Nua?", "options": ["the chairs and the hours", "the tea and the books", "the price and the bus"], "answer": 0},
+    {"q": "What did the writer not like there?", "options": ["it closes too early", "nobody spoke", "it was too cold to read"], "answer": 1},
+    {"q": "What happens in the old library in wet weather?", "options": ["nobody comes in to read", "the door doesn't close right", "there is water on the floor"], "answer": 2},
+    {"q": "Why does the man prefer the old library?", "options": ["it is nearer", "the tea is better", "it is quieter"], "answer": 1},
+    {"q": "What does the writer think in the end?", "options": ["the small library is important too", "the council is right about the library", "the new library is too dear"], "answer": 0},
+    {"q": "In English: what did Máire give the writer?", "accept": ["a book", "book", "the right book"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a2-05-h1",
+   "title": "Trí sheaicéad",
+   "band": "A2",
+   "kind": "talk",
+   "speakersNote": "a woman and her husband in a clothes shop",
+   "paras": [
+    [
+     {"x": "Cad a cheapann tú faoin gceann glas?", "en": "What do you think of the green one?", "s": "Bean"},
+     {"x": "Tá sé an-saor. Níl ach caoga euro air.", "en": "It's very cheap. It's only fifty euro.", "s": "Fear"},
+     {"x": "Is é an seaicéad is saoire sa siopa é.", "en": "It's the cheapest jacket in the shop.", "s": "Fear"},
+     {"x": "Is é, ach tá sé rótheann. Féach, ní féidir liom é a dhúnadh.", "en": "Yes, but it's too tight. Look, I can't close it.", "s": "Bean"}
+    ],
+    [
+     {"x": "Agus an ceann dubh? Tá sé níos galánta.", "en": "And the black one? It's more elegant.", "s": "Fear"},
+     {"x": "Cén praghas atá air?", "en": "What price is it?", "s": "Bean"},
+     {"x": "Céad euro.", "en": "A hundred euro.", "s": "Fear"},
+     {"x": "Níl sé sin chomh daor leis na bróga a cheannaigh tusa.", "en": "That isn't as dear as the shoes you bought.", "s": "Bean"},
+     {"x": "Ach tá sé chomh trom le cóta, agus siúlaim ar scoil gach maidin.", "en": "But it's as heavy as a coat, and I walk to school every morning.", "s": "Bean"},
+     {"x": "Is tusa an múinteoir is faiseanta sa scoil. Tá seaicéad maith uait.", "en": "You're the most fashionable teacher in the school. You need a good jacket.", "s": "Fear"}
+    ],
+    [
+     {"x": "Fan. Cuirfidh mé orm an ceann gorm.", "en": "Wait. I'll put on the blue one.", "s": "Bean"},
+     {"x": "Seachtó euro. Nach bhfuil sé beagán rómhór duit?", "en": "Seventy euro. Isn't it a little too big for you?", "s": "Fear"},
+     {"x": "Tá, ach beidh geansaí orm sa gheimhreadh.", "en": "It is, but I'll have a jumper on in winter.", "s": "Bean"},
+     {"x": "Tá sé níos éadroime ná an ceann dubh, agus oireann an dath dom.", "en": "It's lighter than the black one, and the colour suits me.", "s": "Bean"},
+     {"x": "Tógfaidh mé é.", "en": "I'll take it.", "s": "Bean"},
+     {"x": "Go maith. Tá tríocha euro againn fós, mar sin.", "en": "Good. So we still have thirty euro.", "s": "Fear"},
+     {"x": "Níl. Tá hata nua uaitse.", "en": "No. You need a new hat.", "s": "Bean"},
+     {"x": "Is é an hata sin an rud is sine sa teach.", "en": "That hat is the oldest thing in the house.", "s": "Bean"}
+    ]
+   ],
+   "gloss": [
+    {"x": "níl ach caoga euro air", "en": "it's only fifty euro"},
+    {"x": "é a dhúnadh", "en": "to close it"},
+    {"x": "fós", "en": "still"},
+    {"x": "mar sin", "en": "so"}
+   ],
+   "questions": [
+    {"q": "What is wrong with the green jacket?", "options": ["it's too heavy", "it's too tight", "it's too dear"], "answer": 1},
+    {"q": "How much is the black jacket?", "options": ["fifty euro", "seventy euro", "a hundred euro"], "answer": 2},
+    {"q": "Why doesn't she take the black one?", "options": ["it's too heavy", "she doesn't like black", "it's too big"], "answer": 0},
+    {"q": "Which jacket does she buy?", "options": ["the cheapest", "neither the cheapest nor the dearest", "the dearest"], "answer": 1},
+    {"q": "What is not perfect about the jacket she buys?", "options": ["the colour", "the price", "the size"], "answer": 2},
+    {"q": "Where does the woman work?", "options": ["in a school", "in a shop", "It isn't said"], "answer": 0},
+    {"q": "In English: what does she think her husband needs?", "accept": ["a hat", "a new hat", "hat", "new hat"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a2-05-d1",
+   "title": "níos, is and chomh",
+   "lines": [
+    {"x": "Tá an cóta seo níos daoire.", "en": "This coat is dearer."},
+    {"x": "Is é Eoin an fear is airde.", "en": "Eoin is the tallest man."},
+    {"x": "Tá an aimsir ag éirí níos fuaire.", "en": "The weather is getting colder."},
+    {"x": "Níl mise chomh hóg leatsa.", "en": "I am not as young as you."},
+    {"x": "Seo é an t-amhrán is fearr liom.", "en": "This is my favourite song."},
+    {"x": "Tá an léine bhuí i bhfad níos saoire.", "en": "The yellow shirt is much cheaper."},
+    {"x": "Tá an trá chomh hálainn leis an oileán.", "en": "The beach is as beautiful as the island."},
+    {"x": "Cé acu is fearr leat, an gúna nó an sciorta?", "en": "Which do you prefer, the dress or the skirt?"},
+    {"x": "Bain díot do chóta agus suigh síos.", "en": "Take off your coat and sit down."},
+    {"x": "Tá na bróga dubha róbheag dom.", "en": "The black shoes are too small for me."},
+    {"x": "Ceapaim go bhfuil an ceann eile níos compordaí.", "en": "I think the other one is more comfortable."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a2-05-tr1",
+   "title": "Three letters",
+   "intro": "Nina has three letters: the one from the wall, one from Nóra and an old one from Cáit. She tells Róisín what she sees.",
+   "lines": [
+    {"en": "There are three letters on the table.", "x": "Tá trí litir ar an mbord.", "alts": ["Tá trí litir ar an bhord."]},
+    {"en": "The letter from the wall is the oldest one.", "x": "Is í an litir ón mballa an ceann is sine.", "alts": ["Is í an litir ón mballa an litir is sine.", "Is í an litir ón mballa is sine.", "Is í an litir ón bhalla an ceann is sine."]},
+    {"en": "Nóra's letter is much longer.", "x": "Tá litir Nóra i bhfad níos faide.", "alts": ["Tá an litir ó Nóra i bhfad níos faide.", "Tá an litir a scríobh Nóra i bhfad níos faide."]},
+    {"en": "Cáit writes better than Nóra.", "x": "Scríobhann Cáit níos fearr ná Nóra.", "alts": ["Is fearr a scríobhann Cáit ná Nóra."]},
+    {"en": "The hand in the old letter is heavier than the other two.", "x": "Tá an lámh sa tseanlitir níos troime ná an dá cheann eile.", "alts": ["Tá an lámh sa tseanlitir níos troime ná an dá lámh eile.", "Tá an scríbhneoireacht sa tseanlitir níos troime ná an dá cheann eile."]},
+    {"en": "I think that a man wrote it.", "x": "Ceapaim gur scríobh fear í.", "alts": ["Sílim gur scríobh fear í.", "Is dóigh liom gur scríobh fear í.", "Creidim gur scríobh fear í.", "Ceapaim gur fear a scríobh í.", "Sílim gur fear a scríobh í.", "Is dóigh liom gur fear a scríobh í."]},
+    {"en": "That is the most interesting thing.", "x": "Sin é an rud is suimiúla.", "alts": ["Sin an rud is suimiúla.", "Is é sin an rud is suimiúla."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a2-05-b1",
+   "title": "The old coat and the new coat",
+   "sents": [
+    {"x": "Cheannaigh mé cóta nua Dé Sathairn.", "en": "I bought a new coat on Saturday."},
+    {"x": "Is é an cóta is daoire a cheannaigh mé riamh é.", "en": "It is the dearest coat I ever bought."},
+    {"x": "Tá an dath níos gile, agus tá sé i bhfad níos faiseanta ná an seancheann.", "en": "The colour is brighter, and it is much more fashionable than the old one."},
+    {"x": "Deir mo dheirfiúr go n-oireann sé dom.", "en": "My sister says that it suits me."},
+    {"x": "Ach níl sé chomh te leis an gcóta a bhí agam.", "en": "But it is not as warm as the coat that I had."},
+    {"x": "Tá an seancheann níos troime agus níos compordaí.", "en": "The old one is heavier and more comfortable."},
+    {"x": "Má bhíonn sé fuar amárach, cuirfidh mé orm an seancheann.", "en": "If it is cold tomorrow, I will put on the old one."},
+    {"x": "Beidh an ceann nua orm nuair a rachaidh mé go dtí an phictiúrlann.", "en": "I will have the new one on when I go to the cinema."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a2-05-sc1",
+   "title": "A jacket that fits",
+   "brief": "You are in a clothes shop. Be polite. Say what you need, ask for another colour, say it's too small, ask the price, compare it with another one and decide.",
+   "turns": [
+    {"npc": "Dia duit. An féidir liom cabhrú leat?", "npcEn": "Hello. Can I help you?", "intent": "Say hello and say that you need a jacket.", "accept": ["Dia is Muire duit. Tá seaicéad uaim.", "Dia is Muire duit. Tá seaicéad nua ag teastáil uaim, le do thoil.", "Ba mhaith liom seaicéad, le do thoil."], "require": [{"label": "Say what you need: seaicéad", "type": "contains", "any": ["seaicéad"]}, {"label": "Use uaim or ba mhaith liom", "type": "regex", "pattern": "uaim|ba mhaith liom"}]},
+    {"npc": "Seo ceann deas dubh.", "npcEn": "Here's a nice black one.", "intent": "Ask if they have it in another colour.", "accept": ["An bhfuil sé agaibh i ndath eile?", "Tá sé go deas. An bhfuil sé seo agaibh i ngorm?", "An bhfuil dath eile agaibh, le do thoil?"], "require": [{"label": "Ask for a colour: i ndath eile, i ngorm", "type": "regex", "pattern": "dath eile|dathanna|i n?(gorm|dearg|glas|donn|liath|buí)|i n(gorm|dearg|glas|donn|liath)|i mb(uí|án|ándearg|ánghorm)|i nd(úghorm|úghlas|earg|onn)"}, {"label": "Ask a question", "type": "question"}]},
+    {"npc": "Tá. Seo é i ndúghorm. Cuir ort é.", "npcEn": "Yes. Here it is in dark blue. Put it on.", "intent": "Say that it's nice, but too small for you.", "accept": ["Tá sé go deas, ach tá sé róbheag dom.", "Is maith liom an dath, ach tá sé róbheag dom.", "Tá sé go hálainn, ach tá sé rótheann dom."], "require": [{"label": "Say that it's nice", "type": "regex", "pattern": "deas|hálainn|álainn|is maith liom|is breá liom|galánta|go breá"}, {"label": "Use róbheag dom", "type": "regex", "pattern": "(róbheag|rótheann|róchúng|ró-bheag|ró-theann|róghearr) (dom|domsa|agam|orm)"}]},
+    {"npc": "Fadhb ar bith. Seo ceann níos mó.", "npcEn": "No problem. Here's a bigger one.", "intent": "Ask what price it is.", "accept": ["Cén praghas atá air?", "Cé mhéad atá air?", "Cé mhéad atá ar an gceann seo?"], "require": [{"label": "Ask the price", "type": "regex", "pattern": "praghas|mhéad|mhéid"}]},
+    {"npc": "Seachtó euro. Agus tá caoga euro ar an gceann glas seo.", "npcEn": "Seventy euro. And this green one is fifty euro.", "intent": "Compare the two: say one thing that is better and one that isn't.", "accept": ["Tá an ceann glas níos saoire, ach níl sé chomh galánta leis an gceann gorm.", "Tá an ceann glas níos saoire, ach tá an ceann gorm níos deise.", "Is fearr liom an ceann gorm, ach tá sé níos daoire."], "require": [{"label": "Compare with níos, chomh or is fearr", "type": "regex", "pattern": "níos|chomh|is fearr"}, {"label": "Name one of them: an ceann gorm, an ceann glas", "type": "regex", "pattern": "ceann|gceann"}]},
+    {"npc": "Tá an ceart agat. Cé acu is fearr leat?", "npcEn": "You're right. Which do you prefer?", "intent": "Decide: say which one you'll take, and say thank you.", "accept": ["Tógfaidh mé an ceann gorm, go raibh maith agat.", "Is fearr liom an ceann glas. Tógfaidh mé é, go raibh maith agat.", "Smaoineoidh mé air. Go raibh maith agat."], "require": [{"label": "Decide: tógfaidh mé, is fearr liom or smaoineoidh mé air", "type": "regex", "pattern": "tógfaidh|glacfaidh|ceannóidh|is fearr liom|smaoineoidh"}, {"label": "Say thank you", "type": "contains", "any": ["go raibh maith agat", "go raibh maith agaibh", "go raibh míle maith agat"]}]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a2-05-k1",
+   "title": "Which is better?",
+   "brief": "Compare shops, places, people and clothes. Say two or three sentences each time.",
+   "prompts": [
+    {"x": "Cén siopa is fearr leat, agus cén fáth?", "en": "Which shop do you prefer, and why?", "s": "Nina", "hints": ["is fearr liom", "níos saoire ná", "mar tá"], "model": [{"x": "Is fearr liom an siopa beag in aice le mo theach.", "en": "I prefer the small shop beside my house."}, {"x": "Tá sé níos daoire ná an siopa mór, ach tá na daoine níos cairdiúla.", "en": "It's dearer than the big shop, but the people are friendlier."}]},
+    {"x": "Cad a cheapann tú? An bhfuil an saol níos fearr sa chathair nó i sráidbhaile?", "en": "What do you think? Is life better in the city or in a village?", "s": "Eoin", "hints": ["ceapaim go bhfuil", "níos ciúine", "chomh ... le"], "model": [{"x": "Ceapaim go bhfuil an saol níos fearr i sráidbhaile.", "en": "I think life is better in a village."}, {"x": "Tá sé níos ciúine, agus tá na tithe níos saoire.", "en": "It's quieter, and the houses are cheaper."}, {"x": "Ach níl na siopaí chomh maith leis na siopaí sa chathair.", "en": "But the shops aren't as good as the shops in the city."}]},
+    {"x": "Cé hé an duine is sine i do theaghlach, agus cé hé an duine is óige?", "en": "Who is the oldest person in your family, and who is the youngest?", "s": "Nóra", "hints": ["is í ... an duine is sine", "níos óige ná mise"], "model": [{"x": "Is í mo sheanmháthair an duine is sine.", "en": "My grandmother is the oldest person."}, {"x": "Is é mo dheartháir Pól an duine is óige, ach tá sé níos airde ná mise.", "en": "My brother Pól is the youngest, but he is taller than me."}]},
+    {"x": "Cad é an scannán is fearr a chonaic tú riamh?", "en": "What is the best film you ever saw?", "s": "Nina", "hints": ["an scannán is fearr liom", "níos suimiúla ná"], "model": [{"x": "Is é Casablanca an scannán is fearr liom.", "en": "Casablanca is my favourite film."}, {"x": "Tá sé sean, ach ceapaim go bhfuil sé níos suimiúla ná na scannáin nua.", "en": "It's old, but I think it's more interesting than the new films."}]},
+    {"x": "Cad iad na héadaí is compordaí atá agat?", "en": "What are the most comfortable clothes you have?", "s": "Nóra", "hints": ["is compordaí", "caithim", "gach lá"], "model": [{"x": "Is iad mo sheanbhríste agus mo gheansaí gorm na héadaí is compordaí atá agam.", "en": "My old trousers and my blue jumper are the most comfortable clothes I have."}, {"x": "Caithim iad gach Domhnach.", "en": "I wear them every Sunday."}]},
+    {"role": "ask", "en": "Ask your partner which they prefer, the summer or the winter, and what their favourite colour is.", "hints": ["Cé acu is fearr leat", "an dath is fearr leat"], "model": [{"x": "Cé acu is fearr leat, an samhradh nó an geimhreadh?", "en": "Which do you prefer, the summer or the winter?"}, {"x": "Agus cad é an dath is fearr leat?", "en": "And what is your favourite colour?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a2-05-w1",
+   "title": "Two places",
+   "prompt": "Compare two places you know, with at least five comparisons. Say which one you prefer and why. 60 to 70 words.",
+   "minWords": 60,
+   "maxWords": 85,
+   "plan": ["The two places", "What is bigger, quieter or dearer", "What is as good in one as in the other", "Which one you prefer and why"],
+   "checks": [
+    {"label": "At least 60 words", "type": "minWords", "n": 60},
+    {"label": "Five comparisons: níos, is or chomh", "type": "regex", "pattern": "((níos|chomh|is (fearr|mó|lú|measa|sine|óige|daoire|saoire|deise|airde|ciúine|áille|teo|fuaire)) [\\s\\S]*){5}"},
+    {"label": "Use ná", "type": "regex", "pattern": "(^|\\s)ná\\s"},
+    {"label": "Use chomh ... le", "type": "regex", "pattern": "chomh [\\s\\S]*\\s(le|leis|léi|agus|is)\\s"},
+    {"label": "Say which one you prefer", "type": "contains", "any": ["is fearr liom", "is fearr"]}
+   ],
+   "model": "Tá mé i mo chónaí i nGaillimh, ach is as Corcaigh mé. Tá Corcaigh níos mó ná Gaillimh, agus tá na siopaí níos fearr. Ach tá Gaillimh níos ciúine, agus tá an fharraige níos áille. Níl na tithe i gCorcaigh chomh daor leis na tithe i nGaillimh. Ceapaim go bhfuil na daoine i nGaillimh níos cairdiúla. Is fearr liom Gaillimh, mar is í an áit is deise in Éirinn í."
+  },
+  {
+   "id": "a2-05-w2",
+   "title": "A message to the shop",
+   "prompt": "You bought clothes online and they are too small. Write to the shop: say what you bought and when, what is wrong, and ask for another size or colour. 50 words.",
+   "minWords": 45,
+   "maxWords": 75,
+   "plan": ["What you bought and when", "What is wrong", "What you would like now"],
+   "checks": [
+    {"label": "At least 45 words", "type": "minWords", "n": 45},
+    {"label": "Say what you bought", "type": "regex", "pattern": "cheannaigh|fuair"},
+    {"label": "Say what is too small: ró", "type": "regex", "pattern": "ró-?(bheag|theann|ghearr|chúng|mhór|scaoilte)"},
+    {"label": "Ask for another size or colour", "type": "regex", "pattern": "níos (mó|lú|faide|giorra)|dath|eile|uimhir"},
+    {"label": "Say please or thank you", "type": "regex", "pattern": "le do thoil|le bhur dtoil|go raibh (míle )?maith ag(at|aibh)"}
+   ],
+   "model": "A chara, cheannaigh mé léine bhán agus bríste dubh ar líne an tseachtain seo caite. Tháinig siad inné. Is maith liom an léine, ach tá an bríste róbheag dom agus róghearr. An bhfuil ceann níos mó agaibh? Agus an bhfuil an léine agaibh i ndath eile, i mbánghorm nó i mbándearg? Go raibh maith agaibh, Pól"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "The cap is cheaper than the scarf.", "options": ["Tá an caipín níos saor ná an scaif.", "Tá an caipín níos saoire ná an scaif.", "Tá an caipín is saoire ná an scaif."], "answer": 1, "why": "Saor becomes saoire, and níos compares.", "lesson": "a2-05-l1"},
+  {"kind": "choose", "q": "Your brother is stronger than you. What do you say?", "options": ["Tá sé níos láidre ná mise.", "Tá sé níos láidir ná mise.", "Tá sé níos mó láidir ná mé."], "answer": 0, "why": "Láidir becomes láidre.", "lesson": "a2-05-l1"},
+  {"kind": "choose", "q": "The story is getting stranger.", "options": ["Tá an scéal ag fáil níos aistí.", "Tá an scéal ag éirí níos aisteach.", "Tá an scéal ag éirí níos aistí."], "answer": 2, "why": "Getting is ag éirí, and each becomes í.", "lesson": "a2-05-l1"},
+  {"kind": "choose", "q": "the worst film", "options": ["an scannán níos measa", "an scannán is olc", "an scannán is measa"], "answer": 2, "why": "The worst: is measa, after the noun.", "lesson": "a2-05-l2"},
+  {"kind": "choose", "q": "Nina isn't as old as Máire.", "options": ["Níl Nina chomh sean le Máire.", "Níl Nina chomh sine le Máire.", "Níl Nina chomh sean mar Mháire."], "answer": 0, "why": "The ordinary adjective after chomh, then le.", "lesson": "a2-05-l2"},
+  {"kind": "choose", "q": "her favourite song", "options": ["a hamhrán is fearr", "an t-amhrán is fearr léi", "an t-amhrán níos fearr léi"], "answer": 1, "why": "Favourite: is fearr + le.", "lesson": "a2-05-l2"},
+  {"kind": "choose", "q": "You like the jumper, but not in green. What do you ask?", "options": ["An bhfuil sé agaibh i dath eile?", "An bhfuil sé agaibh ar dhath eile?", "An bhfuil sé agaibh i ndath eile?"], "answer": 2, "why": "I puts urú on dath.", "lesson": "a2-05-l3"},
+  {"kind": "choose", "q": "It's cold, and your friend is going out. What do you tell him?", "options": ["Bain díot do chóta.", "Cuir ort do chóta.", "Cuir air do chóta."], "answer": 1, "why": "Put on: cuir ort.", "lesson": "a2-05-l3"},
+  {"kind": "gap", "q": "Tá an seomra seo níos ___ ná an ceann eile. (glan)", "x": "glaine", "en": "This room is cleaner than the other one.", "why": "Glan becomes glaine.", "lesson": "a2-05-l1"},
+  {"kind": "gap", "q": "Tá na bróga seo níos ___. (compordach)", "x": "compordaí", "en": "These shoes are more comfortable.", "why": "Ach becomes aí.", "lesson": "a2-05-l1"},
+  {"kind": "gap", "q": "Seo é an lá is ___. (te)", "x": "teo", "en": "This is the hottest day.", "why": "Te becomes teo.", "lesson": "a2-05-l2"},
+  {"kind": "gap", "q": "Tá an fear seo chomh ___ le hEoin. (ard)", "x": "hard", "en": "This man is as tall as Eoin.", "why": "Chomh puts h before a vowel.", "lesson": "a2-05-l2"},
+  {"kind": "gap", "q": "Oireann na spéaclaí nua ___. (him)", "x": "dó", "en": "The new glasses suit him.", "why": "Oireann do, and do + him is dó.", "lesson": "a2-05-l3"},
+  {"kind": "type", "en": "Galway is nicer than Cork.", "x": "Tá Gaillimh níos deise ná Corcaigh.", "why": "Deas becomes deise.", "lesson": "a2-05-l1"},
+  {"kind": "type", "en": "The suit is much dearer.", "x": "Tá an chulaith i bhfad níos daoire.", "why": "Much dearer: i bhfad níos daoire.", "lesson": "a2-05-l1"},
+  {"kind": "type", "en": "Róisín is the youngest of them.", "x": "Is í Róisín an duine is óige acu.", "alts": ["Is í Róisín is óige acu.", "Is í Róisín an cailín is óige acu.", "Is í Róisín an ceann is óige acu.", "Is í Róisín an duine is óige díobh."], "why": "The youngest is is óige, and of them is acu.", "lesson": "a2-05-l2"},
+  {"kind": "type", "en": "The film is not as good as the book.", "x": "Níl an scannán chomh maith leis an leabhar.", "why": "As ... as: chomh ... le, which is leis before an.", "lesson": "a2-05-l2"},
+  {"kind": "type", "en": "The dress is too long for me.", "x": "Tá an gúna rófhada dom.", "alts": ["Tá an gúna rófhada agam.", "Tá an gúna rófhada orm.", "Tá an gúna ró-fhada dom."], "why": "Ró puts séimhiú on fada, and for me is dom.", "lesson": "a2-05-l3"},
+  {"kind": "type", "en": "She has a yellow scarf on.", "x": "Tá scaif bhuí uirthi.", "why": "Scaif is feminine, and clothes are on you.", "lesson": "a2-05-l3"},
+  {"kind": "order", "en": "They need new clothes.", "x": "Tá éadaí nua ag teastáil uathu.", "why": "What they need first, then ag teastáil uathu.", "lesson": "a2-05-l3"},
+  {"kind": "fix", "bad": "Is í Nóra an bhean níos sine sa teach.", "x": "Is í Nóra an bhean is sine sa teach.", "en": "Nóra is the oldest woman in the house.", "why": "The oldest: is sine.", "lesson": "a2-05-l2"},
+  {"kind": "fix", "bad": "Níl an scaif chomh hdaor leis an gcóta.", "x": "Níl an scaif chomh daor leis an gcóta.", "alts": ["Níl an scaif chomh daor leis an chóta."], "en": "The scarf is not as dear as the coat.", "why": "Chomh puts h before a vowel only.", "lesson": "a2-05-l2"}
+ ]
+}
