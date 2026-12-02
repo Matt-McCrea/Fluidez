@@ -8,6 +8,7 @@ global.Desk = { lang: null };
 ['data/verbs.js', 'data/vocab.js', 'data/idioms.js', 'data/connectors.js', 'data/word-rank.js', 'js/lib.bundle.js', 'js/engine.js', 'js/checker.js', 'desk/es/data/words.js', 'desk/es/proof.js', 'desk/es/lang.js',
   'data/scenes/a1.js', 'data/scenes/a2.js', 'data/scenes/b1.js', 'data/scenes/b2.js', 'data/scenes/c1.js'].forEach(f => vm.runInThisContext(fs.readFileSync(R + f, 'utf8'), { filename: f }));
 const D = global.Desk; D.lang = window.ES_LANG; D.grade = D.grade || D.lang.grade; D.check = D.check || D.lang.check;
+D.sets = {}; D.inCourse = () => false; D.screen = () => {}; vm.runInThisContext(fs.readFileSync(R + 'desk/core/lesson.js', 'utf8'), { filename: 'desk/core/lesson.js' });   /* the hint of the typed lines, which the page uses too */
 /* the page's own accepted(), cut out of desk/core/pages.js */
 const pg = fs.readFileSync(R + 'desk/core/pages.js', 'utf8');
 const fn = name => { const a = pg.search(new RegExp('\\n\\s*function ' + name + '\\(')); if (a < 0) throw new Error('pages.js has no ' + name); const open = pg.indexOf('{', a); let d = 0, i = open; for (; i < pg.length; i++) { if (pg[i] === '{') d++; else if (pg[i] === '}' && !--d) break; } return pg.slice(a, i + 1); };
@@ -31,7 +32,7 @@ L.files().forEach(f => { let src; try { src = L.parse(f); } catch (e) { bad(e.me
       if (new Set(o.y).size < o.y.length) bad(at + 'a y reply twice');
       o.req.forEach(r => { if (!r.label || /[–—]/.test(r.label) || /!t/.test(r.label)) bad(at + 'label'); });
       const free = Object.assign({}, t, { accept: [] });
-      o.y.forEach(y => { n++; const r = run(free, y); if (!r.ok) bad(at + 'REFUSED "' + y + '"  (missing: ' + (r.missing || []).map(m => m.label).join('; ') + ')'); });
+      o.y.forEach(y => { n++; const r = run(free, y); if (!r.ok) bad(at + 'REFUSED "' + y + '"  (missing: ' + (r.missing || []).map(m => m.label).join('; ') + (r.note ? ' ' + r.note : '') + ')'); });
       t.accept.forEach(y => { n++; const r = run(free, y); if (!r.ok) bad(at + 'a MODEL fails the checks: "' + y + '"  (' + (r.missing || []).map(m => m.label).join('; ') + ')'); });
       o.n.forEach(y => { n++; const r = run(t, y); if (r.ok) bad(at + 'ACCEPTED wrong reply "' + y + '"'); });
     });

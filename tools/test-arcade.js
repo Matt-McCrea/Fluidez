@@ -962,7 +962,8 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       W.Profile.set('C1'); GI.reset(); localStorage.removeItem('fluidez.vgrecent');
       let allT = {};
       draws('sverb', 200, {}).forEach(i => { allT[i.topic] = 1; });
-      ok(allT['tense:pluscsubj'] === 1 && allT['tense:impsubj'] === 1 && allT['tense:presente'] === 1, 'the default C1 set does not reach pluscsubj and the rest');
+      // the present's sentences end at A1, three levels below: it waits while nearer tenses have room (play-phone r4 M1)
+      ok(allT['tense:pluscsubj'] === 1 && allT['tense:impsubj'] === 1 && allT['tense:presubj'] === 1 && !allT['tense:presente'], 'the default C1 set does not reach pluscsubj and the rest, or deals the A1 present: ' + Object.keys(allT));
       const pc = draws('sverb', 20, { tenses: ['pluscsubj'] });
       ok(pc.length === 20 && pc.every(i => i.topic === 'tense:pluscsubj'), 'the pluscsubj chip tense was not honoured');
       // typed accepts the -se twin

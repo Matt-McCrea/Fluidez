@@ -43,6 +43,8 @@ Le lo di ayer. | Se lo di ayer.
 Ella habla como si sabe todo. | Ella habla como si supiera todo.`.split('\n').map(l => l.split(' | '));
 PAIRS.forEach(([w, r]) => { if (!P.proof(w).length) bad('missed: ' + w); P.proof(r).forEach(f => bad('false alarm: ' + r + ' | ' + r.slice(f.start, f.end) + ' | ' + f.msg)); });
 ['Yo que tú no lo haría.', 'No sé si vendría.', 'El lunes, cuando llegará el equipo, hay reunión.', 'Tengo treinta y un años.', 'Es en enero la fiesta, y el martes hay clase.', 'Unos zapatos azul marino.', 'Nos fuimos todos a pie porque nadie tenía carro.', 'Vamos a ver si llueve.', 'Se fue sin nada.', 'No conozco a nadie que hable ruso.', 'De nada. Nada más, gracias.', 'Más de cien personas. No tengo más que dos pesos.', 'El vino está bueno.'].forEach(r => P.proof(r).forEach(f => bad('false alarm: ' + r + ' | ' + r.slice(f.start, f.end) + ' | ' + f.msg)));
+/* round 4: fresh natural texts must pass, and the planted mistakes it learnt must still be caught */
+{ const N = JSON.parse(fs.readFileSync(R + 'tools/es/proof-native.json', 'utf8')); N.ok.forEach(t => P.proof(t).forEach(f => bad('false alarm on natural Spanish: ' + t + ' | ' + f.msg))); N.wrong.forEach(t => { if (!P.proof(t).length) bad('missed: ' + t); }); }
 /* seeded */
 let set = '', n = {}, hit = {}; const LEAST = { 'set 1': 38, 'set 2': 44, 'set 3': 42 };
 fs.readFileSync(R + 'tools/es/proof-seeded.txt', 'utf8').split('\n').forEach(l => { if (/^# /.test(l)) { set = l.slice(2).trim(); return; } const p = l.split(' | '); if (!set || p.length < 2) return; n[set] = (n[set] || 0) + 1; if (P.proof(p[0]).length) hit[set] = (hit[set] || 0) + 1; P.proof(p[1]).forEach(f => { if (!/starts with the sound i/.test(f.msg)) bad('false alarm: ' + p[1] + ' | ' + f.msg); }); });

@@ -76,7 +76,9 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     var VL = '\\p{L}\\p{M}', DET = { le: 'm', un: 'm', ce: 'm', du: 'm', au: 'm', cet: 'm', mon: 'm', ton: 'm', son: 'm', la: 'f', une: 'f', ma: 'f', ta: 'f', sa: 'f', cette: 'f' }, PLD = /^(les|des|mes|tes|ses|nos|vos|leurs|ces|aux|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|quinze|vingt|trente|plusieurs|quelques)$/, NUM = /^(deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent)$/;
     var SUBJ = { je: 'je', j: 'je', tu: 'tu', il: 'il', elle: 'il', on: 'il', nous: 'nous', vous: 'vous', ils: 'ils', elles: 'ils' };
     var OBJ = /^(ne|n|me|m|te|t|se|s|le|la|les|l|lui|leur|y|en|nous|vous)$/, SOBJ = /^(je|tu|il|elle|on|nous|vous|ils|elles|ne|n|me|te|m|t|se|qui|y|lui|leur|pour|de|sans|à|a|peux|peut|veux|veut|vais|va|faut|dois|doit|en|voilà|voici)$/;
-    function isSubjAt(i) { var l = ws[i].l; if (l !== 'nous' && l !== 'vous' && l !== 'elle' && l !== 'elles') return true; if (first(i)) return true; var p = ws[i - 1].l; if (l === 'elle' || l === 'elles') return !/^(avec|chez|pour|de|d|à|sans|et|ou|par|sur|vers|entre|contre|devant|derrière|après|avant)$/.test(p); return /^(et|mais|quand|si|où|est-ce)$/.test(p) && (p !== 'et' || T.slice(ws[i - 1].end, ws[i].start) === ' '); }
+    function isSubjAt(i) { var l = ws[i].l; if (l !== 'nous' && l !== 'vous' && l !== 'elle' && l !== 'elles') return true; if (first(i)) return true; var p = ws[i - 1].l;
+      /* after a time word and a comma: Hier, nous avons */
+      if (/^\s*,\s*$/.test(T.slice(ws[i - 1].end, ws[i].start)) && /^(hier|demain|hui|maintenant|ensuite|puis|après|enfin|alors|soir|matin|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|midi)$/.test(p) && (i === 1 || first(i - 1) || /^(ce|le|demain|hier)$/.test(ws[i - 2].l))) return true; if (l === 'elle' || l === 'elles') return !/^(avec|chez|pour|de|d|à|sans|et|ou|par|sur|vers|entre|contre|devant|derrière|après|avant)$/.test(p); return /^(et|mais|quand|si|où|est-ce)$/.test(p) && (p !== 'et' || T.slice(ws[i - 1].end, ws[i].start) === ' '); }
     function fin(w) { return P.F[w] || []; }
     function onlyVerb(w) { return !P.NV[w] && !G[w] && !A[w] && !P.NP[w]; }
     function sent(i) { var a = T.slice(0, ws[i].start), b = T.slice(ws[i].end), s = Math.max(a.lastIndexOf('.'), a.lastIndexOf('!'), a.lastIndexOf('?'), a.lastIndexOf(':'), a.lastIndexOf(';'), a.lastIndexOf('\n')), m = /[.!?:;\n]/.exec(b); return T.slice(s + 1, ws[i].end + (m ? m.index : b.length)); }
@@ -127,7 +129,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
         if (/^(il|on|tu|elle)$/.test(l) && vb === nx && nl === 'à') flag(w.start, nx.end, 'The verb avoir has no accent here: a, as.');
         /* the perfect */
         var k = j, ax = vb.l; var AVOIR = /^(ai|as|a|avons|avez|ont)$/, ETRE = /^(suis|es|est|sommes|êtes|sont)$/;
-        var q = k + 1, adv = /^(pas|déjà|jamais|bien|toujours|encore|beaucoup|rien|aussi|souvent|plus|tous|toutes|vraiment)$/; while (ws[q] && near(q - 1) && adv.test(ws[q].l)) q++;
+        var q = k + 1, adv = /^(pas|déjà|jamais|bien|toujours|encore|beaucoup|rien|aussi|souvent|plus|tous|toutes|vraiment|très|si|trop|assez|tellement|plutôt)$/; while (ws[q] && near(q - 1) && adv.test(ws[q].l)) q++;
         var pw = ws[q] && T.slice(ws[q - 1].end, ws[q].start) === ' ' ? ws[q].l : '', self = ws.slice(i + 1, k).some(function (z) { return /^(me|m|te|t|se|s)$/.test(z.l); }) || /^(nous|vous)$/.test(l) && ws.slice(i + 1, k).some(function (z) { return z.l === l; }), objb = ws.slice(i + 1, k).some(function (z) { return /^(le|la|les|l|me|m|te|t|se|s|en|nous|vous)$/.test(z.l); });
         if (pw && AVOIR.test(ax)) {
           var pp = P.PP[pw], MOVE = /^(aller|venir|arriver|partir|rester|tomber|naître|mourir|devenir|revenir|rentrer|retourner)$/;
@@ -163,7 +165,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       var hy = /^([^-]+)-(?:t-)?(tu|il|elle|on|ils|elles|je)$/.exec(l); if (hy && l !== 'est-ce') { var hf = fin(hy[1]).filter(function (r) { return r.t !== 'imper'; }); if (hf.length && !hf.some(function (r) { return r.p === SUBJ[hy[2]]; })) flag(w.start, w.end, 'Does ' + hy[1] + ' go with ' + hy[2] + '?'); if (pl === 'que' && i > 1 && ws[i - 2].l === 'est-ce') flag(ws[i - 2].start, w.end, 'After est-ce que the order stays: ' + hy[2] + ' ' + hy[1] + '.'); }
       if (l === 'est-ce' && touch && /^(tu|il|elle|vous|nous|on|ils|elles|je)$/.test(nl) && (first(i) || /^(où|quand|comment|pourquoi|combien)$/.test(pl))) flag(w.start, nx.end, 'est-ce que, with que.');
       /* a noun as the subject: Les enfants est, Mes parents habite, Ma sœur habitent */
-      if (nn && touch && gap(i + 1) === ' ' && (first(i) || /^(et|mais|parce|que|quand|si)$/.test(pl) && pl !== 'et' && pl !== 'que') && fin(nn).length && (onlyVerb(nn) || /^(est|sont|a|ont|va|vont|suis|ai|as|es)$/.test(nn)) && noun(nl) && !P.PP[nn]) {
+      if (nn && touch && gap(i + 1) === ' ' && (first(i) || /^(et|mais|parce|que|quand|si)$/.test(pl) && pl !== 'et' && pl !== 'que') && fin(nn).length && (onlyVerb(nn) || /^(est|sont|a|ont|va|vont|suis|ai|as|es)$/.test(nn) || ws[i + 3] && gap(i + 2) === ' ' && /^(dans|à|au|aux|avec|en|sur|chez|ensemble|souvent|bien|beaucoup|tous|ici|là)$/.test(ws[i + 3].l)) && noun(nl) && !P.PP[nn]) {   /* Les enfants joue dans: joue is the verb here */
         var ps = fin(nn).filter(function (r) { return r.t !== 'imper'; }).map(function (r) { return r.p; }), many = /^(les|mes|tes|ses|nos|vos|leurs|ces)$/.test(l) && P.NP[nl], one = (gd || /^(notre|votre|leur)$/.test(l)) && G[nl] && l !== 'du' && l !== 'au';
         var after = ws[i + 3] ? ws[i + 3].l : '';
         if (ps.length && many && ps.indexOf('ils') < 0 && !SUBJ[after]) flag(w.start, n2.end, 'Does ' + nn + ' go with ' + w.w + ' ' + nl + '?');
@@ -276,6 +278,10 @@ Desk.lang.check = function (c, text) {
     ((c && c.dictation) || []).forEach(function (d) { (d.lines || []).forEach(function (l) { if (l.x === it.x && l.alts) out = out.concat(l.alts); }); });
     return out;
   }
+  /* the letter names of lesson 1.2, as a learner types them (with or without the accent): a name spelt with them is its letters (desk/core/pages.js) */
+  L.letterNames = { a: 'A', 'bé': 'B', be: 'B', 'cé': 'C', ce: 'C', 'dé': 'D', de: 'D', e: 'E', effe: 'F', ef: 'F', 'gé': 'G', ge: 'G', hache: 'H', ache: 'H', i: 'I', ji: 'J', gi: 'J', ka: 'K',
+    elle: 'L', el: 'L', emme: 'M', em: 'M', enne: 'N', en: 'N', o: 'O', 'pé': 'P', pe: 'P', cu: 'Q', ku: 'Q', erre: 'R', er: 'R', esse: 'S', es: 'S', 'té': 'T', te: 'T', u: 'U', 'vé': 'V', ve: 'V',
+    'double vé': 'W', 'double ve': 'W', 'double v': 'W', 'doublevé': 'W', ixe: 'X', iks: 'X', 'i grec': 'Y', 'i grecque': 'Y', igrec: 'Y', 'zède': 'Z', zede: 'Z', zed: 'Z' };
   var g0 = L.grade; L.verbForms = forms;
   if (g0) L.grade = function (given, it) { var fs = forms(it.x).concat(sameSound(it)); return fs.length < 2 ? g0(given, it) : g0(given, Object.assign({}, it, { x: it.x, alts: fs.concat(it.alts || []) })); };
 })(Desk.lang);

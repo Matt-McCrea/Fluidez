@@ -347,7 +347,10 @@
          "qué lástima que",
          "es una lástima que",
          "qué tristeza que",
-         "me pone triste que"
+         "me pone triste que",
+         "me deprime que",
+         "me duele que",
+         "me hace daño que"
         ],
         "label": "sadness: es una pena que"
        },
@@ -370,7 +373,8 @@
          "siento no haber",
          "ojalá hubiera",
          "ojalá no hubiera",
-         "lamento no haber"
+         "lamento no haber",
+         "ojalá te hubiera hecho caso"
         ],
         "label": "regret: me arrepiento de or ojalá hubiera"
        }
@@ -544,7 +548,10 @@
         "qué lástima que",
         "es una lástima que",
         "qué tristeza que",
-        "me pone triste que"
+        "me pone triste que",
+        "me deprime que",
+        "me duele que",
+        "me hace daño que"
        ],
        "label": "sadness: es una pena que"
       },
@@ -567,7 +574,8 @@
         "siento no haber",
         "ojalá hubiera",
         "ojalá no hubiera",
-        "lamento no haber"
+        "lamento no haber",
+        "ojalá te hubiera hecho caso"
        ],
        "label": "regret: me arrepiento de or ojalá hubiera"
       }
@@ -1014,7 +1022,14 @@
          "no soporto que",
          "no aguanto que",
          "estoy harto de que",
-         "estoy harta de que"
+         "estoy harta de que",
+         "me enoja que",
+         "qué rabia",
+         "me da rabia",
+         "me da mucha rabia",
+         "no soporto",
+         "no aguanto",
+         "me molesta"
         ],
         "label": "to a friend: me da rabia que or no soporto que"
        },
@@ -1199,7 +1214,14 @@
         "no soporto que",
         "no aguanto que",
         "estoy harto de que",
-        "estoy harta de que"
+        "estoy harta de que",
+        "me enoja que",
+        "qué rabia",
+        "me da rabia",
+        "me da mucha rabia",
+        "no soporto",
+        "no aguanto",
+        "me molesta"
        ],
        "label": "to a friend: me da rabia que or no soporto que"
       },
@@ -1624,8 +1646,10 @@
       "en": "Relax, it's over now. Everything has a solution. Tomorrow we'll go to the clinic together. (to a friend)",
       "x": "Tranquila, ya pasó. Todo tiene solución. Mañana vamos juntas a la clínica.",
       "alts": [
-       "Tranquila, ya pasó. Todo tiene solución. Mañana vamos [juntas|juntos] a la clínica.", "Tranquilo, ya pasó. Todo tiene solución. Mañana vamos juntos a la clínica.",
-       "Tranquila, ya pasó. Todo tiene solución. Mañana [iremos|vamos a ir] [juntas|juntos] a la clínica.", "Tranquilo, ya pasó. Todo tiene solución. Mañana [iremos|vamos a ir] juntos a la clínica."
+       "Tranquila, ya pasó. Todo tiene solución. Mañana vamos [juntas|juntos] a la clínica.",
+       "Tranquilo, ya pasó. Todo tiene solución. Mañana vamos juntos a la clínica.",
+       "Tranquila, ya pasó. Todo tiene solución. Mañana [iremos|vamos a ir] [juntas|juntos] a la clínica.",
+       "Tranquilo, ya pasó. Todo tiene solución. Mañana [iremos|vamos a ir] juntos a la clínica."
       ]
      },
      {
@@ -1665,7 +1689,14 @@
          "ya pasó",
          "todo va a salir bien",
          "todo tiene solución",
-         "no te preocupes"
+         "no te preocupes",
+         "no pasa nada",
+         "no se preocupe",
+         "lo siento mucho",
+         "cuenta conmigo",
+         "estoy contigo",
+         "aquí estoy",
+         "ánimo"
         ],
         "label": "comfort: tranquila or todo tiene solución"
        },
@@ -1677,7 +1708,9 @@
          "no te rindas",
          "tú puedes",
          "ánimo",
-         "hágale"
+         "hágale",
+         "anímate",
+         "sigue intentándolo"
         ],
         "label": "encouragement: no te rindas or atrévete"
        }
@@ -1863,7 +1896,14 @@
         "ya pasó",
         "todo va a salir bien",
         "todo tiene solución",
-        "no te preocupes"
+        "no te preocupes",
+        "no pasa nada",
+        "no se preocupe",
+        "lo siento mucho",
+        "cuenta conmigo",
+        "estoy contigo",
+        "aquí estoy",
+        "ánimo"
        ],
        "label": "comfort: tranquila or todo tiene solución"
       },
@@ -1875,7 +1915,9 @@
         "no te rindas",
         "tú puedes",
         "ánimo",
-        "hágale"
+        "hágale",
+        "anímate",
+        "sigue intentándolo"
        ],
        "label": "encouragement: no te rindas or atrévete"
       }
@@ -2259,7 +2301,9 @@
          "en serio",
          "no puede ser",
          "no te creo",
-         "qué casualidad"
+         "qué casualidad",
+         "no me lo puedo creer",
+         "anda"
         ],
         "label": "a quick reaction: ¡no me digas! or ¿en serio?"
        },
@@ -2272,7 +2316,8 @@
          "qué raro que",
          "me llama la atención que",
          "es increíble que",
-         "es raro que"
+         "es raro que",
+         "me asombra que"
         ],
         "label": "what you find odd: me extraña que or qué raro que"
        }
@@ -2406,7 +2451,9 @@
         "en serio",
         "no puede ser",
         "no te creo",
-        "qué casualidad"
+        "qué casualidad",
+        "no me lo puedo creer",
+        "anda"
        ],
        "label": "a quick reaction: ¡no me digas! or ¿en serio?"
       },
@@ -2419,7 +2466,8 @@
         "qué raro que",
         "me llama la atención que",
         "es increíble que",
-        "es raro que"
+        "es raro que",
+        "me asombra que"
        ],
        "label": "what you find odd: me extraña que or qué raro que"
       }
@@ -2795,7 +2843,10 @@
          "bastante",
          "demasiado",
          "ísimo",
-         "ísima"
+         "ísima",
+         "enormemente",
+         "profundamente",
+         "superdifícil"
         ],
         "label": "a word like realmente, or -ísimo"
        },
@@ -2945,7 +2996,10 @@
         "bastante",
         "demasiado",
         "ísimo",
-        "ísima"
+        "ísima",
+        "enormemente",
+        "profundamente",
+        "superdifícil"
        ],
        "label": "a word like realmente, or -ísimo"
       },

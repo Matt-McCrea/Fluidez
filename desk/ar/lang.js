@@ -118,6 +118,13 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (/k[ai]$/.test(mp) && /k[aie]$/.test(ut) && mp.slice(-1) !== ut.slice(-1) && bones(ut) === bones(mp) && you(mp, it)) return ord + '-ka is to a man, -ki is to a woman.';
     if (/^h[aio]d/.test(ut) && /^hadh/.test(mp) && !/dh|th/.test(ut)) return ord + 'the sound is dh, as the th in this.';
     if (g.length < f.t.length) { var j; for (j = best.k + 1; j < f.t.length; j++) if (rx(f.re[j]).test(ut)) return best.k ? 'Something is missing after “' + Q(best.w - 1) + '”.' : 'Something is missing at the start.'; }
+    var pg = /^[tyn]?/.exec(ut)[0], pm = /^[tyn]?/.exec(mp)[0], rg = ut.slice(pg.length), rm = mp.slice(pm.length);
+    var same = g.length === f.t.length;
+    if (same && pg !== pm && /^[aiu]/.test(rg) && /^[aiu]/.test(rm) && bones(rg).length > 1 && bones(rg) === bones(rm)) return ord + WHO;
+    var fg = ut.replace(/(?:un|in|an|u|i)$/, ''), fm = same && !/an$/.test(mp) ? mp.replace(/(?:un|in|u|i)$/, '') : '';
+    if (/k[ai]$/.test(ut) && /k[ai]$/.test(mp) && ut.slice(-1) !== mp.slice(-1) && bones(ut) === bones(mp) && it && it.whole) return ord + '-ka is to a man, -ki is to a woman.';
+    if (fg.length > 3 && fm.length > 3 && !/k[ai]$/.test(ut + ' ' + mp) && !/k[ai] /.test(ut + ' ') && (fg === fm + 'a' || fg === fm + 'ah' || fg === fm + 'at')) return ord + 'the ending -a (ة) is for a woman or a feminine word. This one is masculine.';
+    if (fg.length > 3 && fm.length > 3 && !/k[ai]$/.test(mp) && /a[ht]?$/.test(fm) && fg === fm.replace(/a[ht]?$/, '')) return ord + 'this one is feminine: it ends in -a (ة).';
     var a = bones(ut), b = bones(mb);
     if (a && a === b) return (g.length > 1 ? ord + 'the' : 'The') + ' letters are right. Check the vowels and the end.';
     if (a && near(a, b) < 2 && Math.max(a.length, b.length) > 2) return (g.length > 1 ? ord + 'check' : 'Check') + ' the spelling.';
@@ -125,6 +132,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (com.length === 1) return (g.length < 2 ? 'Check' : ord + 'check') + AIM[com[0]] + '.';
     return g.length < 2 ? 'Another word is wanted.' : 'The model has another word where you wrote “' + Q(best.w) + '”.';
   }
+  var WHO = 'the start of the verb says who does it: أَ (a-) is I, تَ (ta-) you or she, يَ (ya-) he, نَ (na-) we.';
   /* -ka and -ki are you only on a word that takes an ending, in a line about you: not hunāka, dhālika */
   var NOTYOU = /^(?:hunaka|hunalika|dhalika|tilka|ulaika|kadhalika|mubaraka|taraka)$/;
   function you(w, it) { return !NOTYOU.test(plainT(w).replace(/[^a-z]/g, '')) && (!it || !it.en || /\byou(?:r|rs|rself)?\b/i.test(it.en)); }
@@ -201,8 +209,12 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     return m;
   }
   function like(t, s) { return has(t, s) || !SCRIPT.test(t) && !s.k && s.t.length > 3 && typed(t).slice(0, 3) === s.t.slice(0, 3) || SCRIPT.test(t) && !!s.k && s.k.length >= 3 && AR.loose(t).slice(0, 3) === s.k.slice(0, 3); }
+  /* the words of a mistake one after the other in one clause of the text */
+  function seq(text, B) { return String(text).split(/[.,;:!?،؛؟«»"()…]+/).some(function (c) { var g = gtoks(c), i; for (i = 0; i + B.length <= g.length; i++) if (B.every(function (s, j) { return has(g[i + j], s); })) return true; return false; }); }
   function watch(given, it) {
     var g = gtoks(given), W = watches(); if (!g.length || !W.length) return '';
+    /* a reply of a conversation says more than the line: only the mistake itself, word for word, and not where a model has it */
+    if (it.whole) { var hw = '', model = [it.x].concat(it.alts || []).filter(Boolean); W.forEach(function (w) { w.bad.forEach(function (B) { if (!hw && B.length > 1 && seq(given, B) && !model.some(function (x) { return seq(x, B); })) hw = w.say; }); }); return hw; }
     var ms = []; [it.x].concat(it.alts || []).filter(function (x) { return x && SCRIPT.test(x); }).forEach(function (x) { ms = ms.concat(specs(x)); });
     forms(it).forEach(function (f) { f.re.forEach(function (r) { ms.push({ k: null, re: r }); }); });
     var U = g.filter(function (t) { return !ms.some(function (s) { return has(t, s); }); }), hit = '', top = 0;
@@ -231,7 +243,8 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       a = AR.loose(g[i]); if (m.indexOf(a) >= 0) continue;
       if (/^ال/.test(a) && (j = m.indexOf(a.slice(2))) >= 0) return alNote(lat(M[j - 1]), lat(M[j + 1]), plainT(lat(M[j])).replace(/[^a-z]/g, ''), it, 's', /[ًٌٍ]ّ?[اى]?$/.test(M[j]));
       if ((j = m.indexOf('ال' + a)) >= 0) return 'Look at “' + g[i] + '”: the same word, with الْ (al-) before it.';
-      if (/^(?:هذا|هذه)$/.test(a) && m.some(function (w) { return /^(?:هذا|هذه)$/.test(w); })) return 'hādhā (هٰذَا) is this for a man or a masculine word, hādhihi (هٰذِهِ) for a woman or a feminine word.';
+      if (g.length === M.length && /^[اأتين]/.test(a) && a.length > 3 && (j = m.map(function (w) { return w.slice(1); }).indexOf(a.slice(1))) >= 0 && /^[اأتين]/.test(m[j]) && m[j][0] !== a[0] && !(/^[اأ]/.test(a) && /^[اأ]/.test(m[j]))) return 'Look at “' + g[i] + '”: ' + WHO;
+      if (/^(?:هذا|هذه)$/.test(a) && g[i + 1] && !/^(?:يا|هنا|هناك|في|من)$/.test(AR.loose(g[i + 1])) && m.indexOf(AR.loose(g[i + 1])) >= 0 && m.some(function (w) { return /^(?:هذا|هذه)$/.test(w); })) return 'hādhā (هٰذَا) is this for a man or a masculine word, hādhihi (هٰذِهِ) for a woman or a feminine word.';
       if (/^(?:ليس|ليست)$/.test(a) && m.some(function (w) { return /^(?:ليس|ليست)$/.test(w); })) return 'laysa (لَيْسَ) is for he or a masculine word, laysat (لَيْسَتْ) for she or a feminine word.';
     }
     return '';
@@ -246,13 +259,47 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (g.ok) return g;
     return { ok: false, near: false, note: why(given, forms(it), it) };
   }; })(Desk.lang.grade);
+  /* مِنْ فَضْلِكِ to a man: the letters are the model's, the vowel written on -k says the other person */
+  function kaki(given, it) {
+    var g = String(given).split(/[\s.,;:!?،؛؟«»"()…]+/).filter(Boolean), hit = '', fine = false;
+    [it.x].concat(it.alts || []).filter(function (x) { return x && SCRIPT.test(x); }).forEach(function (x) {
+      var t = String(x).split(/[\s.,;:!?،؛؟«»"()…]+/).filter(Boolean), off = ''; if (t.length !== g.length || !t.every(function (w, i) { return AR.loose(w) === AR.loose(g[i]); })) return;
+      t.forEach(function (w, i) { var a = /ك([َِ])ْ?$/.exec(g[i]), b = /ك([َِ])ْ?$/.exec(w); if (a && b && a[1] !== b[1] && !off) off = 'Look at “' + g[i] + '”: -ka (كَ) is to a man, -ki (كِ) is to a woman.'; });
+      if (off) hit = hit || off; else fine = true;
+    });
+    return fine ? '' : hit;
+  }
   Desk.lang.grade = (function (grade) { return function (given, it) {
-    var r = grade(given, it); if (r.ok || /Arabic letters\./.test(r.note || '')) return r;
+    var r = grade(given, it);
+    if (r.ok && SCRIPT.test(given) && AR.hasMarks(given)) { var kk = kaki(given, it); if (kk) return { ok: false, near: false, note: kk }; }
+    if (r.ok || /Arabic letters\./.test(r.note || '')) return r;
     var w = watch(given, it); if (w) return { ok: false, near: false, note: w };
     if (SCRIPT.test(given) && !r.note) { var s = scriptNote(given, it); if (s) return { ok: false, near: false, note: s }; }
     return r;
   }; })(Desk.lang.grade);
   Desk.lang.smallKinds = function (w) { return SCRIPT.test(w) ? kinds(w) : []; }; Desk.lang.smallKind = function (w) { return Desk.lang.smallKinds(w)[0] || ''; };
+  /* a conversation where you are a woman (panel r4): the models say anā with a word in ة (anā jadīda, anā muhandisa). The same word without ة,
+     in either script, is a man's: refused, with the line of lesson 1.2. Desk/core/pages.js accepted() asks before anything else. */
+  Desk.lang.selfCheck = function (given, acc) {
+    var fem = [], masc = {};
+    (acc || []).forEach(function (x) {
+      if (!SCRIPT.test(x)) return; var w = String(x).split(/[\s.,;:!?،؛؟«»"()…]+/).filter(Boolean), ok = [];
+      w.forEach(function (t, i) {
+        var lo = AR.loose(t).replace(/^و(?=ا)/, ''); if (!/ة[ً-ْ]*$/.test(t)) { if (lo.length > 2) masc[lo] = 1; ok[i] = false; return; }
+        ok[i] = i > 0 && (/^و?انا$/.test(AR.loose(w[i - 1])) || ok[i - 1]);
+        if (ok[i]) fem.push(t.replace(/[^ؠ-ٰٱ]/g, ''));
+      });
+    });
+    if (!fem.length) return '';
+    var lat = latinOnly(given), gs = String(given).split(/[\s.,;:!?،؛؟«»"()…]+/).filter(Boolean), hit = null;
+    fem.forEach(function (f) {
+      if (hit) return; var m = f.replace(/ة[ً-ْ]*$/, '').replace(/[ً-ْ]+$/, ''), ml = AR.loose(m); if (masc[ml]) return;   /* the models have the man's word too */
+      var full = low(AR.sentence(m)), re = rx(word(full, {}, true));
+      if (gs.some(function (g) { return lat ? re.test(typed(g)) && !/(?:a|ah|at|e|eh)$/.test(typed(g)) : AR.loose(g).replace(/^[وف]/, '') === ml; })) hit = { m: m, f: f, ml: full, fl: low(AR.sentence(f)) };
+    });
+    if (!hit) return '';
+    return 'You are a woman here, so ' + (lat ? hit.ml : hit.m + ' (' + hit.ml + ')') + ' is wrong. Words for people and adjectives add ة, said -a, for a woman: ' + (lat ? hit.fl : hit.f + ' (' + hit.fl + ')') + '.';
+  };
 
   /* the sound of a line: from the data of the course (sound.js looks there first), the dialect lines by hand, the rest from its marks */
   Desk.lang.sound = function (x) {
@@ -287,7 +334,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (c.type === 'say') return { pass: says(c.any, text), detail: '' }; if (c.type === 'none') return { pass: !says(c.any, text), detail: '' };
     var r = check(c, text); if (r.pass || !/[a-z]/i.test(text) || !(c.any || c.all)) return r;
     var ws = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
-    function has(w) { return forms({ x: w }).some(function (f) { var p = f.re.join(''), i, n; for (i = 0; i < ws.length; i++) for (n = 1; n <= f.t.length + 1 && i + n <= ws.length; n++) if (rx(p).test(ws.slice(i, i + n).join(''))) return true; return false; }); }
+    function has(w) { return forms({ x: w }).some(function (f) { var p = f.re.join('') + (f.t.length === 1 && f.t[0].length > 2 ? '(?:[uai]?(?:na|ka|ki|hu|ha|k)|i|ii|y|ya|uh)?' : ''), i, n;   /* one word may carry its ending of my, your, his (baiti, panel r4 m6) */ for (i = 0; i < ws.length; i++) for (n = 1; n <= f.t.length + 1 && i + n <= ws.length; n++) if (rx(p).test(ws.slice(i, i + n).join(''))) return true; return false; }); }
     if (c.type === 'contains' && c.any && c.any.some(has) || c.type === 'containsAll' && c.all && c.all.every(function (w) { return check({ type: 'contains', any: [w] }, text).pass || has(w); })) return { pass: true, detail: '' };
     return r;
   }; })(Desk.check);

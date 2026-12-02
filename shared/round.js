@@ -22,8 +22,8 @@
  *
  * Round.make(A). A = { UI, GC (shuffle, bandIndex), GI, GS, SRS, lang, dir, field (the item's key for the
  * foreign text), pair [word and phrase kinds], mix, words, phrases (kinds), near, opts(cfg) -> what the app's
- * dealer also wants, script (apps with another alphabet; see russkiy/js/gameround.js), claim(prompt, said)
- * (accept the learner's own answer), topicLabel(topic), practise(topic, item) }.
+ * dealer also wants, script (apps with another alphabet; see russkiy/js/gameround.js), keep (offer "Keep mine"),
+ * topicLabel(topic), practise(topic, item) }.
  * ========================================================================== */
 window.Round = (function () {
   function el(tag, cls, text) {
@@ -85,11 +85,13 @@ window.Round = (function () {
     return rows[rows.length - 1];
   }
   /* No topic (a tense, a tag) takes more than three questions in ten of a round, unless the learner chose what comes.
-   * o = the deal's opts (o.grind is the round's state: what it has dealt of each topic). */
+   * o = the deal's opts (o.grind is the round's state: what it has dealt of each topic). o.grind.wide = { key: share }: a topic
+   * that is nearly all the bank has at the learner's level (Spanish C1: pluscuamperfecto de subjuntivo) may take that share. */
   function full(o, key) {
     var g = o && o.grind;
     if (!g || !g.topic || g.pick || !key) return false;
-    var lim = g.count ? Math.max(1, Math.floor(g.count * 3 / 10)) : Math.max(3, Math.floor((g.dealt || 0) * 3 / 10));
+    var sh = g.wide && g.wide[key] > 0.3 ? g.wide[key] : 0.3;
+    var lim = g.count ? Math.max(1, Math.floor(g.count * sh + 1e-9)) : Math.max(3, Math.floor((g.dealt || 0) * sh + 1e-9));
     return (g.topic[key] || 0) >= lim;
   }
   // the rows whose topic still has room (all of them when none has)
@@ -159,6 +161,27 @@ window.Round = (function () {
     else if (/[a-zà-ÿа-я]['’]\s*$/i.test(before)) before = before.replace(/\s+$/, '');
     if (/['’]$/.test(a)) after = after.replace(/^\s+/, '');          // l'eau, not l' eau
     return [before, a, after];
+  }
+
+  /* The item's note after a typed miss speaks of what was typed (panel r4), or it is not shown: the note names a word that was typed, or the word
+   * typed is another form of the answer's word (same start, another end) that the note names, by the word or by its ending (-es), or a small word
+   * for another one the note names; where the note names a letter (no extra t), that letter is what differs. Words left out: the note stands. */
+  function noteFits(note, typed, answer) {
+    var low = function (s) { return String(s || '').toLowerCase().normalize('NFC'); }, W = function (s) { return low(s).replace(/['’]/g, ' ').match(/[\p{L}\p{M}]+/gu) || []; };
+    var t = W(typed), a = W(answer), n = W(note), N = low(note), ta = t.filter(function (w) { return a.indexOf(w) < 0; }), at = a.filter(function (w) { return t.indexOf(w) < 0; });
+    if (!ta.length) return true;
+    if (ta.some(function (w) { return n.indexOf(w) >= 0; })) return true;
+    var ends = [], lets = [], m, re = /(?:^|[\s(])-(\p{L}+)/gu, rl = /\b(?:extra|double|one|single|no|the|with|without|an?)\s+([b-df-hj-np-tv-z])(?![\p{L}])/gu;
+    while ((m = re.exec(N))) ends.push(m[1]); while ((m = rl.exec(N))) lets.push(m[1]);
+    return ta.some(function (x) { return at.some(function (y) {
+      var p = 0, s = 0; while (p < x.length && p < y.length && x[p] === y[p]) p++;
+      while (s < x.length - p && s < y.length - p && x[x.length - 1 - s] === y[y.length - 1 - s]) s++;
+      var dx = x.slice(p, x.length - s), dy = y.slice(p, y.length - s);
+      if (lets.length) return lets.some(function (l) { return (dx + dy).indexOf(l) >= 0; });
+      if (ends.length) return ends.some(function (e) { var ex = x.slice(-e.length) === e, ey = y.slice(-e.length) === e; return ex !== ey && (p >= 2 || x.length <= 4); });
+      if (n.indexOf(y) < 0) return false;
+      return x.length <= 3 && y.length <= 3 || p >= 3 && s <= 1 || p >= 2 && s === 0 && dx.length + dy.length >= 1 && Math.max(dx.length, dy.length) <= 3;
+    }); });
   }
 
   function make(A) {
@@ -482,7 +505,7 @@ window.Round = (function () {
         }
         if (item.id && S) {
           S.enrol(item.id);
-          item.before = JSON.stringify(S.state(item.id));            // a claim takes the lapse back
+          item.before = JSON.stringify(S.state(item.id));            // Keep mine takes the lapse back
           S.grade(item.id, false, { unsure: !!unsure });
         }
         if (window.ErrorLog && !item.retry && !replay) {
@@ -699,6 +722,26 @@ window.Round = (function () {
       }
       function noteNode(text, cls) { return native(el('div', 'g-fb-note' + (cls ? ' ' + cls : '')), text); }
 
+      /* Kept (Keep mine): the miss is taken back without a right: the record as it was, due tomorrow at the latest; out of the
+       * round's misses, its relearning and the mistakes list. */
+      function keepIt(item) {
+        if (item.id && S && S.restore && item.before) {
+          var rec = JSON.parse(item.before), td = S.today ? S.today() : null;
+          if (rec && td != null && rec.due > td + 1) {
+            if (rec.fs && rec.fs.due) rec.fs.due -= (rec.due - td - 1) * 864e5;
+            rec.due = td + 1;
+          }
+          S.restore(item.id, rec);
+        }
+        var EL = window.ErrorLog;
+        if (EL && EL.remove) EL.remove(EL.keyFor ? EL.keyFor({ id: item.id || null, kind: item.kind, front: item.prompt || item[F] || '', back: item.answer }) : item.id);
+        again = again.filter(function (x) { return x.item.id !== item.id; });
+        follow = follow.filter(function (x) { return x.item !== item; });
+        misses = misses.filter(function (x) { return x !== item; });
+        combo = comboBefore; rung = rungBefore;
+        flow.miss = 0;
+      }
+
       /* The panel after an answer. Against the clock a right answer needs none. */
       function showFeedback(item, result, timedOut, unsure, then) {
         shell.dataset.state = result;
@@ -723,9 +766,12 @@ window.Round = (function () {
         if (english) box.appendChild(noteNode(english, 'g-fb-en'));
         var why = item.note || (item.reveal && item.reveal !== ans.said && item.play !== 'build' ? item.reveal : null);
         if (item.kind === 'listen' && item.note) why = item.note;
+        /* a note that does not speak of what was typed is not shown: a plain answer line after a miss, nothing after a slip */
+        var unfit = result !== 'good' && typedIt && why && why === item.note && !noteFits(item.note, lastTyped, item.answer);
+        if (unfit) why = result === 'wrong' ? 'The answer is ' + String(item.answer).replace(/[.!?]+$/, '') + '.' : null;
         var whyEl = null;
         if (why) { whyEl = noteNode(why, 'g-fb-why'); box.appendChild(whyEl); }
-        if (item.noteAlt && whyEl) {
+        if (item.noteAlt && whyEl && !unfit) {
           var alt = el('button', 'g-peek', item.noteAltLabel || 'in English'), showing = 0, texts = [why, item.noteAlt];
           alt.type = 'button';
           alt.addEventListener('click', function () {
@@ -738,23 +784,29 @@ window.Round = (function () {
         if (item.others && item.others.length) box.appendChild(othersEl(item));
         fbHost.appendChild(box);
 
-        /* "That counts too": only where the learner wrote or built a line and the app said no. */
-        if (A.claim && isPair(item) && (typedIt || builtIt) && result === 'wrong' && !timedOut && item.prompt && !(GI.otherWord && GI.otherWord(item, lastTyped))) {
-          var mine = el('button', 'g-mine', 'Mine is right too');
+        /* "Keep mine", the desk's rule: only on a typed phrase of two words or more that the app said no to, where nothing is known
+         * to be wrong (no spelling slip, not a word of the list that means something else; GI.keepOk, where the app has one, also
+         * wants every word one of the language). Kept is not marked: not right, not wrong, not among the misses, and it comes back
+         * tomorrow. What was typed is never taken as right later on. */
+        var nWords = function (t) { return String(t || '').trim().split(/\s+/).filter(Boolean).length; };
+        if (A.keep && isPair(item) && typedIt && result === 'wrong' && !timedOut && !item.retry && item.prompt && nWords(item.answer) >= 2 && nWords(lastTyped) >= 2 &&
+            !(GI.otherWord && GI.otherWord(item, lastTyped)) && (!GI.keepOk || GI.keepOk(item, lastTyped.trim()))) {
+          var keepRow = el('div', 'g-keep');
+          var mine = el('button', 'g-mine', 'Keep mine');
           mine.type = 'button';
+          keepRow.appendChild(mine);
+          keepRow.appendChild(el('div', 'g-keep-say', 'Keep your wording. It is not marked; it comes back tomorrow.'));
           mine.addEventListener('click', function () {
-            A.claim(item.prompt, lastTyped.trim());
-            if (item.before && S.restore) S.restore(item.id, JSON.parse(item.before));
-            again = again.filter(function (x) { return x.item.id !== item.id; });
-            follow = follow.filter(function (x) { return x.item !== item; });
-            misses = misses.filter(function (x) { return x !== item; });
-            mine.disabled = true;
-            mine.textContent = cfg.claimText || 'Noted. It counts next time.';
-            combo = comboBefore; rung = rungBefore;
-            flow.miss = 0;
+            keepIt(item);
+            clear(box);
+            box.appendChild(el('div', 'g-fb-verdict', 'Kept, not marked'));
+            box.appendChild(foreign('div', 'g-fb-answer', lastTyped.trim()));
+            box.appendChild(noteNode('One good version: ' + item.answer));
+            box.appendChild(noteNode('It comes back tomorrow.'));
+            if (live) live.textContent = 'Kept, not marked. One good version: ' + item.answer + '. It comes back tomorrow.';
             shell.dataset.state = 'near';
           });
-          box.appendChild(mine);
+          box.appendChild(keepRow);
         }
 
         var go = el('button', 'g-continue', 'Next');
@@ -1171,9 +1223,14 @@ window.Round = (function () {
         if (!items.length) return null;
         var p = el('div', 'g-over-new' + (cls ? ' ' + cls : ''));
         p.appendChild(el('b', null, title));
-        var s = foreign('span', null);
-        items.forEach(function (t, i) { t = String(t).replace(/\.$/, ''); if (i) s.appendChild(document.createTextNode(', ')); s.appendChild(X ? X.node(t) : document.createTextNode(t)); });
-        p.appendChild(s);
+        // words in a line, joined by commas; a sentence (a comma of its own, or four words) one to a line, with its stop
+        var lines = items.some(function (t) { return /,/.test(t) || String(t).trim().split(/\s+/).length >= 4; });
+        if (lines) items.forEach(function (t) { var d = foreign('div', 'g-over-line'); d.appendChild(X ? X.node(String(t)) : document.createTextNode(String(t))); p.appendChild(d); });
+        else {
+          var s = foreign('span', null);
+          items.forEach(function (t, i) { t = String(t).replace(/\.$/, ''); if (i) s.appendChild(document.createTextNode(', ')); s.appendChild(X ? X.node(t) : document.createTextNode(t)); });
+          p.appendChild(s);
+        }
         return p;
       }
       function finish() {
@@ -1353,5 +1410,5 @@ window.Round = (function () {
     return { run: run, hooks: function (h) { Object.keys(h).forEach(function (k) { hooks[k] = h[k]; }); }, adapter: A };
   }
 
-  return { make: make, cap: cap, novice: novice, whole: whole, past: past, bandShare: bandShare, byLevel: byLevel, full: full, spread: spread, keepNew: keepNew, doneKey: doneKey, ask: ask, answers: answers, clash: clash, alsoRight: alsoRight, icon: icon };
+  return { make: make, cap: cap, novice: novice, whole: whole, noteFits: noteFits, past: past, bandShare: bandShare, byLevel: byLevel, full: full, spread: spread, keepNew: keepNew, doneKey: doneKey, ask: ask, answers: answers, clash: clash, alsoRight: alsoRight, icon: icon };
 })();

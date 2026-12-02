@@ -2933,6 +2933,12 @@
       },
       {
        "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:\\bterug (kom|komt|komen)\\b)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the verb second, terug at the end: ik kom zondag terug"
+      },
+      {
+       "type": "regex",
        "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
        "flags": "iu",
        "label": "say it without niet or geen"

@@ -112,6 +112,8 @@ function build() {
       out.w = it.why_es; out.we = it.why_en;
       if (it.tense === 'impneg') noOutside(out, it);
       if (openTense(out)) out.s = 1; out.e = british(it.en); out.b = it.band;
+      /* the English is shown, so it decides the tense: another tense's form is no longer also right (ya ponía la mesa is not had already set it) */
+      if (out.s && out.x) { const other = TENSES.filter(t => t !== it.tense).map(t => { try { return formIn(it, t); } catch (e) { return null; } }); out.x = out.x.filter(f => other.indexOf(f) < 0); if (!out.x.length) delete out.x; }
       items.push(out);
     });
   });

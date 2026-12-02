@@ -251,8 +251,8 @@
        },
        {
         "type": "regex",
-        "pattern": "\\b(los|las|unos|unas)\\s+[a-záéíóúñ]+s\\b",
-        "label": "a plural, with los or las"
+        "pattern": "\\b(los|las|unos|unas|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|muchos|muchas|varios|varias|algunos|algunas|mis|tus|sus|estos|estas|esos|esas|\\d+)\\s+[a-záéíóúñ]+s\\b",
+        "label": "a plural, with los, las or a number"
        }
       ],
       "model": "Hay una mesa blanca y una lámpara pequeña. Las sillas negras son nuevas."
@@ -372,8 +372,8 @@
       },
       {
        "type": "regex",
-       "pattern": "\\b(los|las|unos|unas)\\s+[a-záéíóúñ]+s\\b",
-       "label": "a plural, with los or las"
+       "pattern": "\\b(los|las|unos|unas|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|muchos|muchas|varios|varias|algunos|algunas|mis|tus|sus|estos|estas|esos|esas|\\d+)\\s+[a-záéíóúñ]+s\\b",
+       "label": "a plural, with los, las or a number"
       }
      ],
      "model": "Hay una mesa blanca y una lámpara pequeña. Las sillas negras son nuevas."
@@ -654,7 +654,8 @@
          "repet",
          "se dice",
          "significa",
-         "se escribe"
+         "se escribe",
+         "me repites porfa"
         ],
         "label": "what you want: más despacio, ¿me repites?, ¿cómo se dice…?"
        }
@@ -786,7 +787,8 @@
         "repet",
         "se dice",
         "significa",
-        "se escribe"
+        "se escribe",
+        "me repites porfa"
        ],
        "label": "what you want: más despacio, ¿me repites?, ¿cómo se dice…?"
       }

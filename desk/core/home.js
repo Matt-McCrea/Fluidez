@@ -221,18 +221,32 @@
   function canList(list) { var ul = D.el('ul', 'ticked'); list.forEach(function (x) { ul.appendChild(D.el('li', null, x)); }); return ul; }
   function writingBox(w, head) { var d = D.el('div', 'ownbox'); d.appendChild(D.el('div', 'small muted', head + w.title)); var t = D.el('div', 'reading', w.text); t.lang = D.lang.bcp; t.dir = D.lang.dir; t.style.whiteSpace = 'pre-wrap'; d.appendChild(t); d.appendChild(link(w.h, 'Open it', 'small')); return d; }
   function canDoOf(ch) { var l = ch.canDo || []; return l.length ? l : (ch.lessons || []).map(function (x) { return x.canDo; }).filter(Boolean); }
+  /* the lessons of a unit whose test questions are not all right yet (wrong, empty or kept in the last test, and not put right since),
+     in lesson order, each with how many are left. Before this was kept: the lessons the test named. */
+  function stillMissing(c, ch) {
+    var m = D.missOf(c.id), n = {};
+    if (m) Object.keys(m).forEach(function (k) { if (m[k]) n[m[k]] = (n[m[k]] || 0) + 1; }); else (D.lookOf(c.id) || []).forEach(function (id) { n[id] = 0; });
+    return (ch.lessons || []).filter(function (l) { return n.hasOwnProperty(l.id); }).map(function (l) { return { l: l, left: n[l.id], of: (ch.test || []).filter(function (t) { return t.lesson === l.id; }).length }; });
+  }
+  /* what a unit lets you do. All clear: the unit's own list, ticked. Something missing: the can do of each lesson, ticked only when its test questions were right or put right since */
+  function canBox(c, ch, done) {
+    var miss = done ? stillMissing(c, ch) : [], ids = miss.map(function (x) { return x.l.id; }), per = (ch.lessons || []).filter(function (l) { return l.canDo; });
+    if (!done || !miss.length || !per.length) { var u = canList(canDoOf(ch)); if (!done || miss.length) u.className = ''; return { ul: u, all: done && !miss.length }; }
+    var ul = D.el('ul', 'ticked');
+    per.forEach(function (l) { var li = D.el('li', null, l.canDo); if (ids.indexOf(l.id) >= 0) { li.className = 'notyet'; li.appendChild(document.createTextNode(' ')); li.appendChild(D.el('span', 'small muted', 'to look at again')); } ul.appendChild(li); });
+    return { ul: ul, all: false };
+  }
   /* the end of a unit: what you can do now, what you wrote, the next unit */
   function unitEnd(host, c, ch) {
     var p = D.el('section', 'panel unitend'), can = canDoOf(ch), own = ownWriting(c.id), te = testOf(c), g = te && D.gotOf(c.id, 'test', te.id), us = D.units().filter(function (x) { return !x.optional; }), nu = c.optional ? null : us[us.map(function (x) { return x.id; }).indexOf(c.id) + 1], last = !c.optional && (!nu || nu.band !== c.band);
     p.appendChild(D.el('h2', null, D.unitName(c) + ' is done')); if (g) p.appendChild(D.el('p', 'muted', 'The test: ' + g[0] + ' of ' + g[1] + ' right.'));
-    /* what the test showed missing is not ticked: those lessons stand apart, with a link */
-    var look = (D.lookOf(c.id) || []).map(function (id) { return (ch.lessons || []).filter(function (l) { return l.id === id; })[0]; }).filter(Boolean), lookCan = look.map(function (l) { return l.canDo; }).filter(Boolean);
-    can = can.filter(function (x) { return lookCan.indexOf(x) < 0; });
-    if (can.length) { p.appendChild(D.el('h3', null, 'What you can do now')); p.appendChild(canList(can)); }
+    /* what the test showed missing is not ticked until its questions are right: those lessons stand apart, with a link */
+    var look = stillMissing(c, ch), cb = canBox(c, ch, true);
+    if (can.length) { p.appendChild(D.el('h3', null, cb.all ? 'What you can do now' : 'What this unit teaches')); p.appendChild(cb.ul); }
     if (look.length) {
       p.appendChild(D.el('h3', null, 'To look at again')); var lu = D.el('ul', 'lookagain');
-      look.forEach(function (l) { var li = D.el('li'); li.appendChild(link('#/ch/' + c.id + '/lesson/' + encodeURIComponent(l.id), l.title)); if (l.canDo) li.appendChild(D.el('div', 'small muted', l.canDo)); lu.appendChild(li); });
-      p.appendChild(lu); p.appendChild(D.el('p', 'small muted', 'The questions you missed in the test come back on Home from tomorrow.'));
+      look.forEach(function (x) { var l = x.l, li = D.el('li'), hd = D.el('div'); hd.appendChild(link('#/ch/' + c.id + '/lesson/' + encodeURIComponent(l.id), l.title)); if (x.left && x.of) hd.appendChild(D.el('span', 'muted', ', ' + x.left + ' of ' + x.of + ' test questions to put right')); li.appendChild(hd); lu.appendChild(li); });
+      p.appendChild(lu); p.appendChild(D.el('p', 'small muted', 'The questions you missed in the test come back on Home from tomorrow. When they are right, the tick comes.'));
     }
     if (own.length) { p.appendChild(D.el('h3', null, 'What you wrote')); p.appendChild(writingBox(own[0], '')); if (own.length > 1) p.appendChild(link('#/mywork/writing', 'All your writing is in My work', 'small')); }
     var r = D.el('div', 'row'); r.style.marginTop = '16px';
@@ -258,7 +272,7 @@
       r.appendChild(link('#/reading', 'Read something', nu ? 'btn' : 'btn primary')); var mk = D.get('errs', []).length; if (mk) r.appendChild(link('#/mywork/mistakes', plural(mk, 'mistake') + ' to go over', 'btn')); if (D.lang.practice) r.appendChild(link('#/phone', 'Practise on your phone', 'btn')); r.appendChild(link('#/check/' + b, 'Take the level check', 'btn')); box.appendChild(r);
       if (!nb) box.appendChild(D.el('p', 'muted', 'This is the last level of the course. The lessons, the texts and the story stay open.'));
       box.appendChild(D.el('h2', null, dn === un.length ? 'What you can do now' : 'What this level teaches'));
-      un.forEach(function (c, i) { var ch = chs[i]; if (!ch) return; var can = canDoOf(ch); if (!can.length) return; var h = D.el('h3'); h.appendChild(link('#/ch/' + c.id, D.unitName(c) + ', ' + c.title)); box.appendChild(h); var l = canList(can); if (!D.unitDone(c.id)) l.className = ''; box.appendChild(l); });
+      un.forEach(function (c, i) { var ch = chs[i]; if (!ch) return; var can = canDoOf(ch); if (!can.length) return; var h = D.el('h3'); h.appendChild(link('#/ch/' + c.id, D.unitName(c) + ', ' + c.title)); box.appendChild(h); box.appendChild(canBox(c, ch, D.unitDone(c.id)).ul); });
     });
   });
   D.screen('chapter', function (host, args) {

@@ -22,7 +22,8 @@
   "Today Tomás is very tired, but Vale is calm.": ["Hoy Tomás está muy cansado, pero Vale está [tranquila|calmada]."],
   "How is the coffee?\nIt's really delicious.": ["¿[Cómo|Qué tal] está el café?\nEstá [muy rico|delicioso|buenísimo|riquísimo]."],
   "My friends are very nice.": ["Mis amigos son muy [amables|agradables].", "Mis amigas son muy [simpáticas|amables|agradables]."],
-  "How is the soup?\nIt's delicious.": ["¿Cómo está la sopa? Está [rica|muy rica|buenísima|deliciosa]."]
+  "How is the soup?\nIt's delicious.": ["¿Cómo está la sopa? Está [rica|muy rica|buenísima|deliciosa].", "¿[Qué tal|Cómo está] la sopa?\nEstá [rica|deliciosa|muy rica|buenísima|riquísima|muy buena].", "¿Qué tal la sopa? Está [rica|deliciosa|muy rica|buenísima|riquísima|muy buena]."],
+  "The coffee is cold.": ["El [café|tinto] está frío.", "Está frío el [café|tinto]."]
  },
  "nt-origen-a1": {
   "How old are you? (to a friend)": ["¿Qué edad tienes?"]
@@ -2179,7 +2180,7 @@
   "How awful, I'm so sorry!": ["¡[Qué horror|Qué horrible|Qué terrible], [lo siento mucho|lo siento muchísimo|cuánto lo siento|lo lamento mucho]!"],
   "Really? I wasn't expecting that.": ["[¿De verdad?|¿En serio?] No [me lo esperaba|lo esperaba|esperaba eso|me esperaba eso]."],
   "Uh-huh, yes, go on. (to a friend)": ["Ajá, sí, [sigue|continúa]."],
-  "What a shame! And how is your grandmother doing? (to a friend)": ["¡[Qué pena|Qué pesar|Qué lástima]! ¿Y [cómo sigue tu abuela|tu abuela cómo sigue|cómo está tu abuela|tu abuela cómo está]?"],
+  "What a shame! And how is your grandmother doing? (to a friend)": ["¡[Qué lástima|Qué pesar]! ¿Y [cómo sigue tu abuela|tu abuela cómo sigue|cómo está tu abuela|tu abuela cómo está]?"],
   "I understand, please go on. (to someone you call usted)": ["Comprendo, [siga|continúe], por favor."]
  },
  "fn-interrumpir-b1": {
@@ -3070,7 +3071,7 @@
   "I know exactly how you feel. (to a friend)": ["Sé [exactamente|perfectamente|muy bien] cómo te sientes.", "Entiendo [exactamente|perfectamente] cómo te sientes."],
   "The same thing happened to me.": ["Me [pasó|ocurrió|sucedió] lo mismo.", "A mí me [pasó|ocurrió|sucedió] lo mismo.", "Lo mismo me pasó a mí.", "A mí me pasó igual."],
   "Don't be afraid of making mistakes. (to a friend)": ["No [tengas miedo de|tengas miedo a|temas|le tengas miedo a] [equivocarte|cometer errores].", "No te dé miedo equivocarte."],
-  "Don't give up, you're almost there. (to a friend)": ["No te des por [vencido|vencida], ya casi [lo logras|lo consigues|llegas]."],
+  "Don't give up, you're almost there. (to a friend)": ["No te des por [vencido|vencida], ya casi [lo logras|lo consigues|llegas].", "No te rindas, ya casi [llegas|lo logras|lo tienes|lo consigues|terminas].", "No te rindas, [ya te falta poco|ya falta poco|que ya casi llegas]."],
   "I'm so sorry you've had to go through this. (to a friend)": ["[Siento|Lamento] [mucho|muchísimo] que hayas [tenido que pasar|pasado] por esto.", "Me da mucha pena que hayas tenido que pasar por esto."],
   "Don't worry, everything will work out. (to someone you call usted)": ["No se preocupe, todo [va a salir bien|saldrá bien|se va a solucionar|se solucionará|se va a resolver|se resolverá]."],
   "Dare to try it! (to a friend)": ["¡[Atrévete|Anímate] a [intentarlo|probarlo|probar]!"],
@@ -3435,12 +3436,14 @@
   "If I had to paint a tomato, I would draw a red heart.": ["Si tuviera que pintar un tomate, [dibujaría|pintaría] un corazón rojo."]
  },
  "nt-sabor-olor-b2": {
-  "Lemon is too sour to eat on its own.": ["El limón es demasiado [agrio|ácido] para [comerlo|comérselo] solo."]
+  "Lemon is too sour to eat on its own.": ["El limón es demasiado [agrio|ácido] para [comerlo|comérselo] solo."],
+  "The coffee has a wonderful aroma.": ["El [café|tinto] tiene un aroma [maravilloso|delicioso|riquísimo|buenísimo|increíble|exquisito].", "El [café|tinto] tiene un [maravilloso|delicioso|rico] aroma."]
  },
  "nt-edad-vejez-b2": {
-  "The fish has to be fresh.": ["El pescado [tiene que|debe] estar fresco."],
+  "The fish has to be fresh.": ["El pescado [tiene que|debe] estar fresco.", "El pescado [tiene que|debe] [estar|ser] fresco."],
   "The film premieres on Friday.": ["Estrenan la película el viernes."],
-  "He's a mature man, about fifty.": ["Es un hombre maduro de [unos|como] cincuenta años."]
+  "He's a mature man, about fifty.": ["Es un hombre maduro de [unos|como] cincuenta años."],
+  "He's a newborn; he's only two days old.": ["Es un recién nacido[;|,|.] [solo tiene|tiene solo|apenas tiene|tiene apenas] dos días (de nacido)."]
  },
  "b2-08-t": {
   "My sister is driving her new car for the first time this weekend.": ["Mi hermana va a estrenar [carro|su carro nuevo] este fin de semana.", "Mi hermana estrena su carro nuevo este fin de semana."],
@@ -3830,7 +3833,7 @@
   "We heard the noise at about one in the morning.": ["[Oímos|Escuchamos] el ruido [como a|a eso de|más o menos a] la una de la [madrugada|mañana].", "[Oímos|Escuchamos] el ruido alrededor de la una de la [madrugada|mañana]."]
  },
  "b2-18-t": {
-  "It's a pity the trip is so short.": ["[Es una lástima|Es una pena|Qué lástima|Qué pena] que el viaje sea tan corto."],
+  "It's a pity the trip is so short.": ["[Es una lástima|Es una pena|Qué lástima|Qué pesar] que el viaje sea tan corto."],
   "Hernando's trip to Medellín went well.": ["El viaje de Hernando a Medellín [salió|resultó|fue] bien.", "A Hernando le fue bien en su viaje a Medellín."],
   "And the worst?\nOn the downside, there are days I do not speak to anyone.": ["¿Y lo peor?\nEn contra, hay días [en que|en los que] no hablo con nadie."],
   "The worst is over, Tomás.": ["Lo peor ya pasó, Tomás."],
@@ -4545,12 +4548,16 @@
   "Regarding the assembly, we understand there will be a quorum.": ["[Con respecto a la|Respecto a la|En relación con la] asamblea, [tenemos conocimiento de que|entendemos que|sabemos que] habrá quórum."]
  },
  "dc-ironia-c1": {
-  "Thanks for your help, I don't know what I'd have done without you. (to a friend)": ["Gracias por tu ayuda, no sé qué haría sin ti."],
-  "Yes, as punctual as ever.": ["Sí, [muy|tan] puntual, como siempre."],
-  "Andrés arrived forty minutes late to his own meeting, and Laura said: as punctual as ever.": ["Andrés llegó cuarenta minutos tarde a su propia reunión, y Laura [dijo|comentó]: [puntualísimo|muy puntual], como siempre."],
-  "The new boss cancelled the whole team's holidays. What a lovely gesture to start the year!": ["[El nuevo jefe|El jefe nuevo] canceló las vacaciones de todo el equipo. ¡Qué [lindo|bonito] [detalle|gesto] para empezar el año!"],
-  "It is striking that nobody on the board remembered such an important detail. (formal)": ["[Es|Resulta] [llamativo|curioso|sorprendente] que nadie en la junta [recordara|haya recordado] un detalle tan importante."],
-  "One must congratulate those responsible for their extraordinary foresight. The bridge fell down a week after it opened. (formal)": ["[Cabe|Hay que|Debemos] felicitar a los responsables por su extraordinaria previsión. El puente [se cayó|se derrumbó] una semana después de [la|su] inauguración."]
+  "Thanks for your help, I don't know what I'd have done without you. (to a friend)": ["Gracias por tu ayuda, no sé qué haría sin ti.", "[Gracias|Mil gracias|Muchas gracias] por [tu ayuda|la ayuda|ayudarme], no sé qué [habría|hubiera] hecho sin ti.", "[Gracias|Mil gracias|Muchas gracias] por [tu ayuda|la ayuda|ayudarme], no sé qué [habría|hubiera] hecho yo sin ti.", "[Gracias|Mil gracias] por [tu ayuda|la ayuda], ¿qué [habría|hubiera] hecho (yo) sin ti?"],
+  "Yes, as punctual as ever.": ["Sí, [muy|tan] puntual, como siempre.", "Sí, [puntual|puntualísimo|puntualísima|tan puntual] como siempre.", "Sí, [puntual|puntualísimo|puntualísima], como siempre.", "Sí, [puntual|puntualísimo|puntualísima] como de costumbre."],
+  "Andrés arrived forty minutes late to his own meeting, and Laura said: as punctual as ever.": ["Andrés llegó cuarenta minutos tarde a su propia reunión, y Laura [dijo|comentó]: [puntualísimo|muy puntual], como siempre.", "Andrés llegó cuarenta minutos tarde a su propia reunión, y Laura dijo: [puntualísimo|puntual|tan puntual], como siempre.", "Andrés llegó cuarenta minutos tarde a su propia reunión, y Laura dijo: [puntualísimo|puntual|tan puntual] como siempre.", "Andrés llegó con cuarenta minutos de retraso a su propia reunión, y Laura dijo: [puntualísimo|puntual] como siempre."],
+  "The new boss cancelled the whole team's holidays. What a lovely gesture to start the year!": ["[El nuevo jefe|El jefe nuevo] canceló las vacaciones de todo el equipo. ¡Qué [lindo|bonito] [detalle|gesto] para empezar el año!", "[El nuevo jefe|El jefe nuevo] canceló las vacaciones de todo el equipo. ¡Qué [buen|lindo|bonito] detalle para [empezar|comenzar|arrancar] el año!", "[El nuevo jefe|El jefe nuevo] canceló las vacaciones de todo el equipo. ¡Qué detalle tan [bonito|lindo] para [comenzar|arrancar] el año!"],
+  "It is striking that nobody on the board remembered such an important detail. (formal)": ["[Es|Resulta] [llamativo|curioso|sorprendente] que nadie en la junta [recordara|haya recordado] un detalle tan importante.", "[Llama la atención|Es llamativo|Es curioso|Resulta curioso|Resulta llamativo] que nadie [en|de] la junta (directiva) [recordara|recordase|haya recordado|se acordara de|se haya acordado de] un detalle tan importante.", "No deja de ser [llamativo|curioso] que nadie [en|de] la junta (directiva) [recordara|haya recordado|se acordara de] un detalle tan importante."],
+  "One must congratulate those responsible for their extraordinary foresight. The bridge fell down a week after it opened. (formal)": ["[Cabe|Hay que|Debemos] felicitar a los responsables por su extraordinaria previsión. El puente [se cayó|se derrumbó] una semana después de [la|su] inauguración."],
+  "It cost a trifle: three million pesos.": ["[Costó|Nos costó|Me costó|Salió en|Valió] [una bobadita|una bobada|una miseria|una nada|casi nada|nada]: tres millones de pesos."],
+  "We resolved, needless to say, absolutely nothing.": ["Resolvimos, [cómo no|como siempre|por supuesto|obviamente|claro|como era de esperarse|para variar], absolutamente nada.", "Resolvimos, [cómo no|como siempre|por supuesto|obviamente|claro|como era de esperarse|para variar], nada de nada.", "[Como era de esperarse|Obviamente|Por supuesto], no resolvimos absolutamente nada."],
+  "They charged us a trifle to fix the car: two million pesos and three weeks of waiting.": ["Nos cobraron [una bobadita|una bobada|una miseria|una nada|casi nada] por [arreglar|arreglarnos|reparar] el carro: dos millones de pesos y tres semanas de espera."],
+  "She said it was a brilliant idea, but ironically, and her boss took it seriously.": ["(Ella) dijo que era una idea [genial|buenísima|brillante], pero [con ironía|irónicamente|en tono irónico|de forma irónica|en broma|con sarcasmo], y su jefe se lo tomó en serio.", "(Ella) dijo que era una idea [genial|buenísima|brillante], pero lo dijo [con ironía|irónicamente|en tono irónico|en broma], y su jefe se lo tomó en serio."]
  },
  "dc-valores-ilocutivos-c1": {
   "Shall I help you with the boxes? (to a friend)": ["¿Quieres que te ayude con las cajas?"],
@@ -4589,7 +4596,9 @@
   "I have my doubts about whether this will really work with such a small team.": ["Tengo mis dudas [sobre|de|acerca de] si esto va a funcionar [de verdad|realmente] con un equipo tan [pequeño|reducido]."],
   "You have a point; however, before deciding we need to weigh up what it will cost. (to a colleague)": ["Tienes [algo|parte] de razón; [sin embargo|no obstante|aun así], antes de decidir [hay que|tenemos que] [valorar|evaluar] [lo que|cuánto] va a costar."],
   "I'm not saying he isn't a great scientist, but so far he hasn't proved it.": ["(Yo) no [digo|estoy diciendo] que no sea un gran científico, pero [hasta ahora|hasta el momento|todavía] no lo ha demostrado."],
-  "There's no doubt the plan is solid, unless the market changes soon.": ["No cabe duda de que el plan es sólido, [a no ser que|salvo que|a menos que] [el mercado cambie|cambie el mercado] pronto."]
+  "There's no doubt the plan is solid, unless the market changes soon.": ["No cabe duda de que el plan es sólido, [a no ser que|salvo que|a menos que] [el mercado cambie|cambie el mercado] pronto."],
+  "I don't know, I didn't think the film was that good.": ["No sé qué decirte[,|;|:] (a mí) no me pareció tan buena la película.", "No sé qué decirte[,|;|:] (a mí) la película no me pareció tan buena.", "No sé[,|;] (a mí) la película no me pareció tan buena.", "No sé[,|;] (a mí) no me pareció tan buena la película."],
+  "I don't know what to tell you; I didn't think the film was that good, though the music was excellent.": ["No sé qué decirte[,|;|:] (a mí) la película no me pareció tan buena, aunque la música [era|fue|estuvo] excelente.", "No sé qué decirte[,|;|:] (a mí) no me pareció tan buena la película, aunque la música [era|fue|estuvo] excelente."]
  },
  "fn-sorpresa-admiracion-c1": {
   "I'm surprised nobody has noticed.": ["Me [sorprende|extraña] que nadie [se haya dado cuenta|lo haya notado]."],
@@ -4606,11 +4615,11 @@
   "How's your dad doing? (after an illness)": ["¿Cómo [está|sigue|va] tu [papá|padre]?"],
   "How did the interview go? (to a friend)": ["¿Cómo te fue con la entrevista?"],
   "The worst is over, thank God.": ["Lo peor ya pasó, gracias a Dios.", "Gracias a Dios, lo peor ya pasó."],
-  "And how's your work thing going? (to a friend)": ["¿Y [cómo va|qué tal] lo [tuyo del|del] trabajo?"],
+  "And how's your work thing going? (to a friend)": ["¿Y [cómo va|qué tal] lo [tuyo del|del] trabajo?", "¿Y cómo vas con lo del trabajo?", "¿Y cómo va lo del trabajo?", "¿Y qué tal lo del trabajo?", "¿Y lo del trabajo, cómo va?", "¿Y cómo te va con lo del trabajo?"],
   "How is your mum doing after the operation? I hope she's feeling better now. (to a friend)": ["¿Cómo [sigue|está] tu [mamá|madre] después de la [operación|cirugía]? [Espero que|Ojalá] ya [se sienta|esté] mejor."],
-  "Well, not great, but we're getting by. And how about you, how are things?": ["Bueno, no muy bien, pero [ahí vamos|vamos tirando]. ¿Y tú, [qué tal|cómo estás|cómo vas|cómo van las cosas]?"],
+  "Well, not great, but we're getting by. And how about you, how are things?": ["Bueno, no muy bien, pero [ahí vamos|vamos tirando]. ¿Y tú, [qué tal|cómo estás|cómo vas|cómo van las cosas]?", "[Bueno|Pues|Bueno, pues] no muy bien, pero ahí vamos. ¿Y [lo tuyo|tú], [qué tal|cómo va|cómo vas]?", "[Bueno|Pues|Bueno, pues], no muy bien, pero ahí vamos. ¿Y [lo tuyo|tú], [qué tal|cómo va|cómo vas]?", "[Bueno|Pues] no tan bien, pero ahí vamos. ¿Y [lo tuyo|tú], [qué tal|cómo va|cómo vas]?", "[Bueno|Pues] no muy bien, pero ahí vamos. ¿Y a ti cómo te va?"],
   "Much better, thank God: the worst is over and he's going home on Friday.": ["Mucho mejor, gracias a Dios: [ya pasó lo peor|lo peor ya pasó] y el viernes [se va|vuelve|regresa] [para|a] [la casa|su casa|casa]."],
-  "Well, what can I say, it's been a complicated month, but it seems the bad patch is over.": ["[Bueno|Pues], qué te puedo decir, ha sido un mes [complicado|difícil], pero parece que ya [pasó|se acabó|terminó] la mala racha."],
+  "Well, what can I say, it's been a complicated month, but it seems the bad patch is over.": ["[Bueno|Pues], qué te puedo decir, ha sido un mes [complicado|difícil], pero parece que ya [pasó|se acabó|terminó] la mala racha.", "[Bueno|Pues|Bueno, pues], [qué te digo|qué te cuento|para qué te voy a contar], [ha sido|fue] un mes [complicado|difícil|duro], pero parece que [ya pasó la mala racha|la mala racha ya pasó|ya se acabó la mala racha].", "[Pues|Bueno], para qué te voy a contar, [ha sido|fue] un mes complicado, pero parece que ya pasó la mala racha."],
   "Nothing new around here. And what happened with the apartment you wanted to buy?": ["Por aquí, [sin novedad|nada nuevo]. ¿Y en qué quedó lo del apartamento que querías comprar?"],
   "I'm calling to ask how your family is; I heard about your brother and I was worried. (to a friend)": ["Te llamo para [preguntarte|saber] cómo está tu familia; [supe|me enteré de] lo de tu hermano y me [quedé|puse] [preocupada|preocupado]."]
  },

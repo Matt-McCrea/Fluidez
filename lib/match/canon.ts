@@ -69,6 +69,24 @@ export interface Canon {
 }
 
 const MOVABLE_ONE = new Set(['ya', 'también', 'siempre', 'hoy', 'ayer', 'mañana', 'anoche', 'ahora', 'todavía', 'normalmente', 'generalmente', 'luego']);
+/** Time words a time of day goes with: "el martes por la tarde", "hoy en la noche", "mañana por la tarde" are one time. */
+const DAYLIKE = /^(hoy|mañana|ayer|anoche|anteayer|lunes|martes|miércoles|jueves|viernes|sábado|domingo|sábados|domingos|día|noche|un|una|\d+)$/;
+const TIME_OF_DAY = /^(por|en)_la_(mañana|tarde|noche)$/;
+/** An adverbial that stays where it is written, because there it belongs to the words around it:
+ *  hoy día, hoy por hoy, ahora sí, el martes por la tarde, siempre cuando, todavía no he, lo de Yesid ayer, luego bailó (what came next). */
+function stuck(ts: readonly string[], i: number): boolean {
+  const w = ts[i], prev = ts[i - 1] ?? '', next = ts[i + 1] ?? '';
+  if (TIME_OF_DAY.test(w) && DAYLIKE.test(prev)) return true;
+  if (TIME_OF_DAY.test(next) && !TIME_OF_DAY.test(w)) return true;
+  if (w === 'hoy' && /^(día|por|mismo|en)$/.test(next)) return true;
+  if (w === 'ahora' && /^(sí|mismo)$/.test(next)) return true;
+  if (/^(cuando|si|que|porque|aunque|mientras|donde)$/.test(next)) return true;
+  if (prev && verbReadings(prev).some((a) => a.inf === 'haber') && !participleOf(next)) return true;
+  if (ts[i - 2] === 'de' && i === ts.length - 1) return true;
+  if (w === 'luego' && i === 0 && verbReadings(next).some((a) => a.tense === 'preterito')) return true;
+  return false;
+}
+
 const MOVABLE_MULTI: readonly string[][] = [
   ['a', 'veces'], ['todos', 'los', 'días'], ['todas', 'las', 'semanas'], ['esta', 'noche'], ['esta', 'mañana'], ['esta', 'tarde'],
   ['el', 'fin', 'de', 'semana'], ['la', 'semana', 'pasada'], ['el', 'año', 'pasado'], ['por', 'la', 'mañana'], ['por', 'la', 'tarde'], ['por', 'la', 'noche'],
@@ -336,13 +354,14 @@ export function canon(text: string): Canon {
   for (let i = 0; i < kept.length; i++) {
     const k = kept[i];
     const prev = kept[i - 1]?.t;
-    const movable = (MOVABLE_ONE.has(k.t) || k.t.includes('_')) && !(prev && (PREPOSITIONS.has(prev) || DETERMINERS.has(prev)));
+    const movable = (MOVABLE_ONE.has(k.t) || k.t.includes('_')) && !(prev && (PREPOSITIONS.has(prev) || DETERMINERS.has(prev))) && !stuck(kept.map((x) => x.t), i);
     if (movable) advs.push({ t: k.t, slot: rest.length, legal: false });
     else rest.push(k);
   }
   const vg = verbGroup(rest.map((r) => r.t));
   const legal = new Set([0, rest.length]);
-  if (vg) { legal.add(vg[0]); legal.add(vg[1]); }
+  // after the verb group, but not after a gerund or an infinitive that its object follows: "me dormí viendo anoche una serie"
+  if (vg) { legal.add(vg[0]); const last = rest[vg[1] - 1]?.t ?? ''; if (vg[1] === rest.length || !(gerundOf(last) || isInfinitive(last) || splitEnclitic(last))) legal.add(vg[1]); }
   for (const a of advs) a.legal = legal.has(a.slot);
   return { toks: rest, pronouns, experiencer, advs, accentSlips };
 }

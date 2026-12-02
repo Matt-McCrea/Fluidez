@@ -118,7 +118,7 @@ h1:focus,h2:focus,#page:focus{outline:none}[role=status]:focus{outline:none}.w:f
 .gitem.linkbtn{width:100%;text-align:start;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding:8px}
 .duebox{border:1px solid var(--line);border-radius:var(--rad);background:var(--paper);padding:10px 24px;margin:0 0 16px;display:flex;flex-direction:column;gap:6px}
 .storycard{border-left-color:var(--line)}.opening{font-family:var(--read);margin-top:8px;max-width:60ch}.storynext{margin-top:18px;border-top:1px dotted var(--line);padding-top:12px}
-.ticked{list-style:none;padding:0;margin:4px 0 10px}.ticked li{padding:3px 0 3px 26px;position:relative}.ticked li::before{content:"\2713";color:var(--good);position:absolute;left:2px}
+.ticked{list-style:none;padding:0;margin:4px 0 10px}.ticked li{padding:3px 0 3px 26px;position:relative}.ticked li::before{content:"\2713";color:var(--good);position:absolute;left:2px}.ticked li.notyet::before{content:"\25CB";color:var(--muted)}
 .ownbox{border-inline-start:3px solid var(--line);padding:4px 16px;margin:8px 0}.ownbox .reading{font-size:var(--t3);line-height:1.55}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .unitend h3{margin-top:1em}.phonecard{display:flex;gap:18px;align-items:center;margin-top:16px}.qr{flex:none;border:1px solid var(--line);border-radius:8px;background:#fff}.phonefold{margin-top:14px}.phonefold summary{cursor:pointer;color:var(--muted)}
 .lookagain{list-style:none;padding:0;margin:8px 0 16px}.lookagain li{padding:7px 0;border-bottom:1px dotted var(--line);max-width:72ch}.lookagain a{color:var(--accent)}
@@ -212,3 +212,5 @@ del,.fixline s.fixwas{background:none;color:var(--muted);text-decoration:line-th
 /* a conversation line as on the phone: the name over it, the speaker in its own column, the English under it on asking */
 .bubble .bname{display:block;font:600 var(--t1)/1.4 var(--body);color:var(--accent);margin-bottom:2px}.bubble>.row{flex-wrap:nowrap;align-items:flex-start;justify-content:space-between;gap:12px}.bubble>.row>.say{flex:none;margin-top:2px}.bubble>.row>.tx{font-size:var(--t4);line-height:1.5}
 .bubble .btn.small.ghost{padding:2px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.compose>.row{margin-top:6px}
+/* right to left: a corrected line keeps the edge of its gap row (560 px, as the theme sets the row), and its Latin stands right under it, on the same edge */
+.set li:has(>.q[dir=rtl])>.fb>.fixline[dir=rtl],.set li:has(>.q[dir=rtl])>.fb>.fixline[dir=rtl]+.tr{max-width:560px}.fb>.fixline[dir=rtl]+.tr{text-align:right}

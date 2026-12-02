@@ -99,7 +99,8 @@ langs.forEach(lang => {
       const seq = round(A.verbs, 0.74);
       const t = {};
       seq.forEach(x => { all++; by[BANDS.indexOf(x.it.cefr)]++; const k = topicOf(x.it); t[k] = (t[k] || 0) + 1; });
-      const mx = Math.max(...Object.values(t));
+      const mx = Math.max(...Object.entries(t).map(([k, v]) => lang === 'es' && lv === 'C1' && k === 'tense:pluscsubj' ? Math.min(v, 3) : v));
+      if (lang === 'es' && lv === 'C1') ok((t['tense:pluscsubj'] || 0) <= 5, n + 'the C1 tense took more than half a round: ' + JSON.stringify(t));
       tops.push(mx); if (mx > 3) worstTop = JSON.stringify(t);
       if (d >= 3) oldMax = Math.max(oldMax, seq.filter(x => x.old).length);
       w.next(d < 5 ? 1 : 7);           // a week apart at the end: much is due
@@ -108,13 +109,22 @@ langs.forEach(lang => {
     const pb = Math.min(BANDS.indexOf(lv), Math.max(...GI.bank ? GI.bank(A.verbs).map(g => BANDS.indexOf(g.b)) : [4]));
     const share = b => by[b] / all, at = share(pb), low = by.slice(0, Math.max(0, pb - 1)).reduce((a, b) => a + b, 0) / all;
     if (show) console.log(n + BANDS.map((b, i) => b + ' ' + Math.round(share(i) * 100)).join(' ') + ', most of one tense in a round ' + Math.max(...tops) + ', old at most ' + oldMax);
-    // Spanish C1: the bank's C1 sentences are nearly all pluscuamperfecto de subjuntivo, and a tense has three of ten
-    ok(at >= (lang === 'es' && lv === 'C1' ? 0.35 : 0.5), n + 'the level leads with ' + Math.round(at * 100) + '% of ' + all + ': ' + by);
+    // Spanish C1: the bank's C1 sentences are nearly all pluscuamperfecto de subjuntivo, which may take half a round
+    ok(at >= (lang === 'es' && lv === 'C1' ? 0.45 : 0.5), n + 'the level leads with ' + Math.round(at * 100) + '% of ' + all + ': ' + by);
     ok(low <= 0.15, n + Math.round(low * 100) + '% two levels below or more: ' + by);
     ok(Math.max(...tops) <= 3, n + 'a tense took more than three of ten: ' + worstTop);
     ok(oldMax <= 6, n + oldMax + ' of ten were due ones');
   });
 });
+
+/* Spanish C1 as the panel played it: Play then Verbs on nine days of three weeks; Play's misses must not pull Verbs down to B1 */
+if (langs.indexOf('es') !== -1) {
+  const w = world('es', 101), round = player(w, 201), by = [0, 0, 0, 0, 0]; let day = 0;
+  w.sb.Profile.set('C1');
+  [0, 1, 2, 6, 7, 8, 13, 14, 18].forEach(d => { w.next(d - day); day = d; round('smix', 0.74); round('sverb', 0.74).forEach(x => by[BANDS.indexOf(x.it.cefr)]++); });
+  const all = by.reduce((a, b) => a + b, 0);
+  ok(by[4] / all >= 0.4 && (by[0] + by[1] + by[2]) / all <= 0.15, 'es C1 after Play: Verbs dealt ' + by + ' (A1 to C1)');
+}
 
 /* two misses in a row lower the level one band, never more (shared/round.js) */
 {
@@ -143,6 +153,28 @@ if (langs.indexOf('es') !== -1) {
   ok(it2 && it2.play === 'type' && ph2.alt.every(a => it2.accept.indexOf(a) !== -1) && it2.options && it2.options.length === 4, 'es: a missed phrase typed takes what Frases takes, and has its options: ' + JSON.stringify(it2 && [it2.play, it2.accept]));
   const it3 = GI.deckItem([{ id: wd.id, es: wd.es, en: wd.en, cefr: 'B1' }], r, { tapFirst: true });
   ok(it3 && it3.cefr === wd.c && it3.options && it3.options.every(o => WL.some(e => e.es === o)), 'es: a missed word comes back as a word of the list');
+  // Words: the options are of the answer's kind (play-phone r4 m5: "underneath" among a noun, a plural and an adjective)
+  const shp = {}; WL.forEach(e => { shp[e.es] = e.shape; });
+  ok(['debajo', 'vacío', 'desaparecido', 'exacto', 'vacaciones'].map(x => shp[x]).join() === 'adv,adj,adj,adj,n0' && shp['el/la amante'] === 'n', 'es: word kinds ' + ['debajo', 'vacío', 'desaparecido', 'exacto', 'vacaciones', 'el/la amante'].map(x => shp[x]));
+  { const w2 = world('es', 6), rw = player(w2, 8); w2.sb.Profile.set('B1'); let n = 0, mixed = [];
+    for (let d = 0; d < 6; d++) { rw('sword', 0.8).forEach(x => { const o = x.it.options; if (!o || x.it.kind !== 'vocab') return; n++; if (new Set(o.map(v => shp[v])).size > 1) mixed.push(x.it.prompt + ': ' + o.join(' / ')); }); w2.next(1); }
+    ok(n > 30 && mixed.length <= n * 0.05, 'es B1 Words: options of another kind in ' + mixed.length + ' of ' + n + ': ' + mixed.slice(0, 3).join('; ')); }
+  // Keep mine (shared/round.js), the desk's rule: a typed phrase of two words or more, unmarked, never right later, back tomorrow
+  { const w3 = world('es', 12), host = new El('div'); w3.sb.Profile.set('A2');
+    const P3 = w3.sb.GameItems.phraseList().list.filter(e => e.n >= 2 && e.n <= 5)[0], st = {}; st[P3.id] = { reps: 2, box: 3, due: w3.S.today() - 1, r1: 1, last: w3.S.today() - 5, consecCorrect: 2, passed: true };
+    w3.sb.localStorage.setItem('fluidez.srs', JSON.stringify(st));
+    const it = w3.sb.GameItems.deckItem([{ id: P3.id, es: P3.es, en: P3.en, cefr: 'A2' }], rngOf(3), {});
+    const play = (said) => { host.children = []; w3.sb.GameRound.run(host, { key: 'k', title: 't', kind: 'sphrase', hue: '#000', count: 1, replay: [it], onExit() {}, onFinish() { return null; } });
+      const inp = host.all(x => x.tagName === 'input')[0]; inp.value = said; inp.fire('input'); inp.fire('keydown', { key: 'Enter' }); w3.flush(); return host.all(x => /^g-mine/.test(x.className))[0]; };
+    ok(it.play === 'type', 'es: the Keep mine test phrase is not typed');
+    ok(!play('zzzz qqqq'), 'es: Keep mine offered for words of no list');
+    const s0 = w3.S.state(P3.id), b = play('algo distinto');
+    ok(b && b.textContent === 'Keep mine', 'es: Keep mine not offered for a two-word line of the language: ' + (b && b.textContent));
+    if (b) { b.click(); const txt = host.textContent, s1 = w3.S.state(P3.id);
+      ok(/Kept, not marked/.test(txt) && !/Not this time/.test(txt), 'es: after Keep mine the panel says two things: ' + txt.slice(0, 160));
+      ok(s1 && s1.lapses === s0.lapses && s1.due <= w3.S.today() + 1, 'es: a kept line is marked or not back tomorrow: ' + JSON.stringify([s0, s1]));
+      ok(w3.sb.GameItems.grade(it, 'algo distinto') !== 'good', 'es: a kept line counts as right later'); }
+  }
   // the commonest words are for beginners
   ok(WL.slice(0, 250).every(e => e.c === 'A1') && WL.slice(250, 800).every(e => e.c === 'A1' || e.c === 'A2'), 'es: a word of the first 800 above A2');
 }

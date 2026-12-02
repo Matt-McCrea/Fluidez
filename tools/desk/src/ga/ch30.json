@@ -3185,15 +3185,21 @@
      ],
      "require": [
       {
+       "label": "say it without ní or níl",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|n[ií]l[ií]m|n[ií]l[ií]m[ií]d|n[ií]lt[eé][aá]r|n[ií][oó]r|n[ií][oó]rbh|ch[aá]|ch[aá]n|n[ií][^\\p{L}\\p{M}\\d]+(?:bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[uú]|(?:h|n-?|t-?)?[uú]|(?:nd|dh|d)[uú][ií]rt|(?:bhf|fh|f)[eé][ií]d[ií]r|(?:ng|gh|g)[aá]|(?:bhf|fh|f)[ií][uú]|(?:bhf|fh|f)[ií][oó]s|(?:mh|m)[aá][ií]th|(?:nd|dh|d)[oó][ií]gh|(?:gc|ch|c)[oó][ií]r|(?:gc|ch|c)[eé][aá]rt|(?:bhf|fh|f)[eé][aá]rr|(?:gc|ch|c)[uú][ií]mh[ií]n|(?:mh|m)[ií]n[ií]c|(?:mb|bh|b)[eé][aá]g|(?:mh|m)[ií]s[eé]|(?:dt|th|t)[uú]s[aá]|(?:ts|sh|s)[ií]nn[eé]|(?:ts|sh|s)[ií]bhs[eé]|(?:ts|sh|s)[ií][aá]ds[aá]n)[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
        "label": "say who you are",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:ts|sh|s)[eé][oó]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm|(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mh|m)[aá]th[aá][ií]r|mh[aá]th[aá][ií]r|(?:h|n-?|t-?)?[aá]th[aá][ií]r|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:ts|sh|s)[eé][oó]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm|(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mh|m)[aá]th[aá][ií]r|(?:mh|m)[aá]th[aá][ií]r|(?:h|n-?|t-?)?[aá]th[aá][ií]r|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
        "label": "say your son is Pól",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)[oó]l|ph[oó][ií]l|(?:bp|ph|p)[oó][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)[oó]l|(?:bp|ph|p)[oó][ií]l|(?:bp|ph|p)[oó][ií]l)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -3224,7 +3230,7 @@
       {
        "label": "say he failed",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:th[eé][ií]p|(?:dt|th|t)[eé][ií]p[eé][aá]nn|th[eé][ií]p[eé][aá]nn|n[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií]gh|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií]|(?:nd|dh|d)r[oó]chmh[aá]rc[\\p{L}\\p{M}]*|(?:nd|dh|d)[oó]n[aá]|n[ií][^\\p{L}\\p{M}\\d]+bhf[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[aá]s|n[ií][oó]r[^\\p{L}\\p{M}\\d]+r[ií]th[eé][aá]dh|chl[ií]s)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[eé][ií]p|(?:dt|th|t)[eé][ií]p[eé][aá]nn|(?:dt|th|t)[eé][ií]p[eé][aá]nn|n[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií]gh|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií]|(?:nd|dh|d)r[oó]chmh[aá]rc[\\p{L}\\p{M}]*|(?:nd|dh|d)[oó]n[aá]|n[ií][^\\p{L}\\p{M}\\d]+bhf[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[aá]s|n[ií][oó]r[^\\p{L}\\p{M}\\d]+r[ií]th[eé][aá]dh|(?:gc|ch|c)l[ií]s)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -3259,6 +3265,12 @@
      ],
      "require": [
       {
+       "label": "say it without ní or níl",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|n[ií]l[ií]m|n[ií]l[ií]m[ií]d|n[ií]lt[eé][aá]r|n[ií][oó]r|n[ií][oó]rbh|ch[aá]|ch[aá]n|n[ií][^\\p{L}\\p{M}\\d]+(?:bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[uú]|(?:h|n-?|t-?)?[uú]|(?:nd|dh|d)[uú][ií]rt|(?:bhf|fh|f)[eé][ií]d[ií]r|(?:ng|gh|g)[aá]|(?:bhf|fh|f)[ií][uú]|(?:bhf|fh|f)[ií][oó]s|(?:mh|m)[aá][ií]th|(?:nd|dh|d)[oó][ií]gh|(?:gc|ch|c)[oó][ií]r|(?:gc|ch|c)[eé][aá]rt|(?:bhf|fh|f)[eé][aá]rr|(?:gc|ch|c)[uú][ií]mh[ií]n|(?:mh|m)[ií]n[ií]c|(?:mb|bh|b)[eé][aá]g|(?:mh|m)[ií]s[eé]|(?:dt|th|t)[uú]s[aá]|(?:ts|sh|s)[ií]nn[eé]|(?:ts|sh|s)[ií]bhs[eé]|(?:ts|sh|s)[ií][aá]ds[aá]n)[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
        "label": "say the questions were too hard",
        "type": "regex",
        "pattern": "(?<![\\p{L}\\p{M}\\d])(?:r[oó]dh[eé][aá]c[aá][ií]r|r[oó]fh[oó][ií]rf[eé]|r[oó][- ]?dh[eé][aá]c[aá][ií]r|r[oó]fh[aá]d[aá]|(?:nd|dh|d)[eé][aá]c[aá][ií]r|(?:gc|ch|c)[eé][ií]st[eé][aá]nn[aá]|(?:gc|ch|c)[eé][ií]st|(?:h|n-?|t-?)?[aá]n[- ]?(?:nd|dh|d)[eé][aá]c[aá][ií]r|r[oó][- ]?ch[aá]st[aá]|(?:gc|ch|c)[aá]st[aá]|r[oó][- ]?(?:h|n-?|t-?)?[aá]rd)(?![\\p{L}\\p{M}\\d])",
@@ -3267,7 +3279,7 @@
       {
        "label": "say what he likes",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[aá][ií]th|(?:mb|bh|b)r[eé][aá]|(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn|(?:bhf|fh|f)[eé][aá]rr)[^\\p{L}\\p{M}\\d]+l[eé][\\p{L}\\p{M}]*|(?:dt|th|t)[aá][ií]tn[ií][oó]nn|th[aá][ií]t[ií]n|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[uú][ií]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]g[eé]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ts|sh|s)[uú][ií]m|(?:ts|sh|s)p[eé][ií]s|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)r[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]g[eé])(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[aá][ií]th|(?:mb|bh|b)r[eé][aá]|(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn|(?:bhf|fh|f)[eé][aá]rr)[^\\p{L}\\p{M}\\d]+l[eé][\\p{L}\\p{M}]*|(?:dt|th|t)[aá][ií]tn[ií][oó]nn|(?:dt|th|t)[aá][ií]t[ií]n|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[uú][ií]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]g[eé]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ts|sh|s)[uú][ií]m|(?:ts|sh|s)p[eé][ií]s|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)r[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]g[eé])(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -3285,7 +3297,7 @@
       {
        "label": "say what you think",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]p[aá][ií]m|(?:ts|sh|s)[ií]l[ií]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó][ií]gh[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:gc|ch|c)r[eé][ií]d[ií]m|(?:mh|m)[eé][aá]s[aá][ií]m|(?:nd|dh|d)[aá]r[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+th[uú][aá][ií]r[ií]m|(?:bhf|fh|f)[eé][ií]ct[eé][aá]r[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:ts|sh|s)[ií]l[ií]m[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m|(?:mh|m)[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+fh[eé][ií]ct[eé][aá]r[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]p[aá][ií]m|(?:ts|sh|s)[ií]l[ií]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó][ií]gh[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:gc|ch|c)r[eé][ií]d[ií]m|(?:mh|m)[eé][aá]s[aá][ií]m|(?:nd|dh|d)[aá]r[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][aá][ií]r[ií]m|(?:bhf|fh|f)[eé][ií]ct[eé][aá]r[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:ts|sh|s)[ií]l[ií]m[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m|(?:mh|m)[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]ct[eé][aá]r[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       }
      ],
@@ -3302,15 +3314,27 @@
      ],
      "require": [
       {
+       "label": "ask about the class",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][oó]lch[oó][ií]rm|(?:ng|gh|g)l[aá][oó]f[aá][ií]dh|(?:ng|gh|g)l[aá][oó]ch)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
+       "label": "say it without ní or níl",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|n[ií]l[ií]m|n[ií]l[ií]m[ií]d|n[ií]lt[eé][aá]r|n[ií][oó]r|n[ií][oó]rbh|ch[aá]|ch[aá]n|n[ií][^\\p{L}\\p{M}\\d]+(?:bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[uú]|(?:h|n-?|t-?)?[uú]|(?:nd|dh|d)[uú][ií]rt|(?:bhf|fh|f)[eé][ií]d[ií]r|(?:ng|gh|g)[aá]|(?:bhf|fh|f)[ií][uú]|(?:bhf|fh|f)[ií][oó]s|(?:mh|m)[aá][ií]th|(?:nd|dh|d)[oó][ií]gh|(?:gc|ch|c)[oó][ií]r|(?:gc|ch|c)[eé][aá]rt|(?:bhf|fh|f)[eé][aá]rr|(?:gc|ch|c)[uú][ií]mh[ií]n|(?:mh|m)[ií]n[ií]c|(?:mb|bh|b)[eé][aá]g|(?:mh|m)[ií]s[eé]|(?:dt|th|t)[uú]s[aá]|(?:ts|sh|s)[ií]nn[eé]|(?:ts|sh|s)[ií]bhs[eé]|(?:ts|sh|s)[ií][aá]ds[aá]n)[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
        "label": "say that's great",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ts|sh|s)[aá]st[aá]|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:h|n-?|t-?)?[oó][ií]r[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]dhb|n[ií][^\\p{L}\\p{M}\\d]+bh[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]dhb|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:gc|ch|c)[ií]nnt[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+fh[eé][aá]bh[aá]s|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[ií][oó]nt[aá]ch|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|(?:ts|sh|s)[aá]s[uú][ií]l|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+l[eé][oó]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá]st[aá]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+r[uú]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|th[aá]r[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[aá]rr|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[aá]l[aá][ií]nn|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé][aá]s|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:ts|sh|s)[aá]st[aá]|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:h|n-?|t-?)?[oó][ií]r[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]dhb|n[ií][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]dhb|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:gc|ch|c)[ií]nnt[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][aá]bh[aá]s|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[ií][oó]nt[aá]ch|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|(?:ts|sh|s)[aá]s[uú][ií]l|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+l[eé][oó]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá]st[aá]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+r[uú]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:dt|th|t)[aá]r[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[aá]rr|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[aá]l[aá][ií]nn|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé][aá]s|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
        "label": "ask what time",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+l[aá]|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]c[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+bh[ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+bh[ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+th[oó]s[aá][ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+bh[eé][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+l[aá]|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]c[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[oó]s[aá][ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[eé][ií]dh)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       }
      ],
@@ -3358,6 +3382,12 @@
      ],
      "require": [
       {
+       "label": "say it without ní or níl",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|n[ií]l[ií]m|n[ií]l[ií]m[ií]d|n[ií]lt[eé][aá]r|n[ií][oó]r|n[ií][oó]rbh|ch[aá]|ch[aá]n|n[ií][^\\p{L}\\p{M}\\d]+(?:bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[uú]|(?:h|n-?|t-?)?[uú]|(?:nd|dh|d)[uú][ií]rt|(?:bhf|fh|f)[eé][ií]d[ií]r|(?:ng|gh|g)[aá]|(?:bhf|fh|f)[ií][uú]|(?:bhf|fh|f)[ií][oó]s|(?:mh|m)[aá][ií]th|(?:nd|dh|d)[oó][ií]gh|(?:gc|ch|c)[oó][ií]r|(?:gc|ch|c)[eé][aá]rt|(?:bhf|fh|f)[eé][aá]rr|(?:gc|ch|c)[uú][ií]mh[ií]n|(?:mh|m)[ií]n[ií]c|(?:mb|bh|b)[eé][aá]g|(?:mh|m)[ií]s[eé]|(?:dt|th|t)[uú]s[aá]|(?:ts|sh|s)[ií]nn[eé]|(?:ts|sh|s)[ií]bhs[eé]|(?:ts|sh|s)[ií][aá]ds[aá]n)[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
        "label": "say you will ring tomorrow",
        "type": "regex",
        "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)l[aá][oó]f[aá][ií]dh|(?:ng|gh|g)l[aá][oó]ch|(?:gc|ch|c)[uú][ií]rf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)l[aá][oó]ch|(?:gc|ch|c)[uú][ií]rf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)c[aá][ií]rt|(?:ts|sh|s)c[aá][ií]rt|(?:bhf|fh|f)[oó]n|(?:bhf|fh|f)[oó][ií]n|(?:ng|gh|g)l[aá][oó]f[aá]d|(?:bhf|fh|f)[ií]llf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[ií][oó]cf[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[ií][oó]cf[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]s|(?:mb|bh|b)[eé][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]s)(?![\\p{L}\\p{M}\\d])",
@@ -3366,7 +3396,7 @@
       {
        "label": "say tomorrow",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]m[aá]r[aá]ch|l[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]rn[aá][^\\p{L}\\p{M}\\d]+mh[aá]r[aá]ch|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m[aá]r[aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]m[aá]r[aá]ch|l[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]rn[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]r[aá]ch|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m[aá]r[aá]ch)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -3378,7 +3408,7 @@
       {
        "label": "about the concert",
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][oó]lch[oó][ií]rm|ch[eé][oó]lch[oó][ií]rm|(?:gc|ch|c)[eé][oó]lch[oó][ií]rm[eé][aá]ch[aá]|(?:gc|ch|c)[eé][oó]l|(?:gc|ch|c)[uú][ií]rm[^\\p{L}\\p{M}\\d]+ch[eé][oó][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][oó]lch[oó][ií]rm|(?:gc|ch|c)[eé][oó]lch[oó][ií]rm|(?:gc|ch|c)[eé][oó]lch[oó][ií]rm[eé][aá]ch[aá]|(?:gc|ch|c)[eé][oó]l|(?:gc|ch|c)[uú][ií]rm[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][oó][ií]l)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       }
      ],

@@ -25,10 +25,13 @@
     ['im chónaí', 'i mo chónaí', M], ['id chónaí', 'i do chónaí', M], ['nílid', 'níl siad', M], ['bhfuilir', 'bhfuil tú', M], ['bhís', 'bhí tú', M], ['rabhais', 'raibh tú', M], ['ná feaca', 'nach bhfaca', M], ['dúras', 'dúirt mé', M], ['adúirt', 'dúirt', M], ['sa leagan so', 'sa leagan seo', M], ['gaoluinn', 'gaeilge', M], ['ngaoluinn', 'ngaeilge', M], ['dtige', 'dtaga', X], ['na céibhe', 'na cé', X],
     ['scairt mé', 'ghlaoigh mé', U], ['scairt tú', 'ghlaoigh tú', U], ['scairt sé', 'ghlaoigh sé', U], ['scairt sí', 'ghlaoigh sí', U], ['scairt siad', 'ghlaoigh siad', U], ['scairtfidh', 'glaofaidh', U], ['scairtfeadh', 'ghlaofadh', U], ['scairtfeadh', 'nglaofadh', U]];
   /* Munster dein (do, make) with its particles and endings: dhein sé, dheineas, níor dheinis, ar dheineadar, go ndein, deineadh */
-  [['dhein', 'rinne'], ['níor dhein', 'ní dhearna'], ['ar dhein', 'an ndearna'], ['gur dhein', 'go ndearna'], ['nár dhein', 'nach ndearna'], ['ndein', 'ndearna'], ['go ndein', 'go ndearna'], ['nach ndein', 'nach ndearna'], ['ná dein', 'nach ndearna'], ['ná dhein', 'nach ndearna']].forEach(function (x) {
+  [['dhein', 'rinne'], ['níor dhein', 'ní dhearna'], ['ar dhein', 'an ndearna'], ['gur dhein', 'go ndearna'], ['nár dhein', 'nach ndearna'], ['ndein', 'ndearna'], ['go ndein', 'go ndearna'], ['nach ndein', 'nach ndearna'], ['ná dhein', 'nach ndearna']].forEach(function (x) {
     var r = /rinne$/.test(x[1]);
-    [['', ''], ['eas', ' mé'], ['is', ' tú'], ['ís', ' tú'], ['eamair', r ? 'amar' : 'mar'], ['eamar', r ? 'amar' : 'mar'], ['eadar', ' siad'], ['eadh', r ? 'adh' : 'dh']].forEach(function (e) { FORM.push([x[0] + e[0], x[1] + e[1], M]); });
+    /* no -eadh here: dheineadh is the past habitual, and after níor, ar, gur, nár the autonomous past keeps its d (níor deineadh, panel r4) */
+    [['', ''], ['eas', ' mé'], ['is', ' tú'], ['ís', ' tú'], ['eamair', r ? 'amar' : 'mar'], ['eamar', r ? 'amar' : 'mar'], ['eadar', ' siad']].forEach(function (e) { FORM.push([x[0] + e[0], x[1] + e[1], M]); });
   });
+  /* the imperative, the past habitual and the autonomous past of dein (panel r4) */
+  [['dein', 'déan'], ['ná dein', 'ná déan'], ['dheineadh', 'dhéanadh'], ['ndeineadh', 'ndéanadh'], ['níor deineadh', 'ní dhearnadh'], ['ar deineadh', 'an ndearnadh'], ['gur deineadh', 'go ndearnadh'], ['nár deineadh', 'nach ndearnadh']].forEach(function (x) { FORM.push([x[0], x[1], M]); });
   [['deineadh', 'rinneadh'], ['dheintear', 'déantar'], ['deintear', 'déantar'], ['ndeintear', 'ndéantar'], ['dheineann', 'déanann'], ['ndeineann', 'ndéanann'], ['dheinfidh', 'déanfaidh'], ['dheinfead', 'déanfaidh mé'], ['dheinfinn', 'dhéanfainn'], ['ndeinfinn', 'ndéanfainn'],
     /* ní fheaca, an bhfeacaís: the Munster past of feic */
     ['thánag', 'tháinig mé'], ['thánamair', 'thángamar'], ['thánadar', 'tháinig siad'], ['thánais', 'tháinig tú'], ['dtánag', 'dtáinig mé'], ['dtánadar', 'dtáinig siad'],
@@ -41,7 +44,7 @@
   /* the words of the three dialect pages of the grammar book (tools/ga/test-dialect.js checks every row) */
   [['canathaobh', 'cén fáth'], ['gaelainn', 'gaeilge'], ['ngaelainn', 'ngaeilge'], ['falla', 'balla'], ['garsún', 'buachaill'], ['chun an dochtúra', 'chuig an dochtúir'], ['molaimíd', 'molaimid']].forEach(function (x) { FORM.push([x[0], x[1], M]); });
   [['a dhéananns', 'a dhéanann'], ["'am", 'agam'], ["'ad", 'agat'], ["'ainn", 'againn'], ['thrí', 'trí'], ['chaon', 'gach aon'], ['fata', 'práta'], ['feilm', 'feirm'], ['feilméara', 'feirmeoir'], ['gallaoireach', 'gallúnach'], ['feiliúnach', 'oiriúnach'],
-    ['fearacht', 'cosúil le'], ['cé is moite de', 'seachas'], ['cinnt ar', 'teip ar'], ['caoi mhaith', 'staid mhaith'], ['gasúr', 'páiste'], ['gasúir', 'páistí'], ['ngasúr', 'bpáistí'], ['aithneachtáil', 'aithint'], ['carrannaí', 'carranna'], ['áiteachaí', 'áiteanna'], ['bróig', 'bróg'], ['fuinneoig', 'fuinneog']].forEach(function (x) { FORM.push([x[0], x[1], C]); });
+    ['fearacht', 'cosúil le'], ['cé is moite de', 'seachas'], ['cinnt ar', 'teip ar'], ['caoi mhaith', 'staid mhaith'], ['gasúr', 'páiste'], ['gasúir', 'páistí'], ['ngasúr', 'bpáistí'], ['aithneachtáil', 'aithint'], ['carrannaí', 'carranna'], ['áiteachaí', 'áiteanna'], ['bróig', 'bróg'], ['fuinneoig', 'fuinneog'], ['chuile shórt', 'gach rud'], ['mhaith léi a theacht', 'mhaith léi teacht'], ['mhaith leis a theacht', 'mhaith leis teacht'], ['mhaith liom a theacht', 'mhaith liom teacht']].forEach(function (x) { FORM.push([x[0], x[1], C]); });
   [['ghní', 'déanann'], ['ghním', 'déanaim'], ['bheir', 'tugann'], ['bheirim', 'tugaim'], ['bhéarfaidh', 'tabharfaidh'], ['go dtáinig', 'gur tháinig'], ['go dtug', 'gur thug'], ['beannóchaidh', 'beannóidh'], ['ceannóchaidh', 'ceannóidh'], ['a bhíos', 'a bhíonn'], ['dul a chaint', 'dul ag caint'], ['pill', 'fill'], ['phill', "d'fhill"], ['pillfidh', 'fillfidh'],
     ['fá dtaobh de', 'mar gheall ar'], ['eadar', 'idir'], ['ionsar', 'chuig'], ['fad le', 'go dtí'], ['chun an bhaile', 'abhaile'], ["'na bhaile", 'abhaile'], ['doiligh', 'deacair'], ['gasta', 'tapa'], ['gairid', 'gearr'], ['barúil', 'tuairim'], ['bealach mór', 'bóthar'], ['tábla', 'bord'], ['cál', 'cabáiste'], ['préata', 'práta'],
     ['girseach', 'cailín'], ['stócach', 'ógánach'], ['níon', 'iníon'], ['falsa', 'leisciúil'], ['gnóitheach', 'gnóthach'], ['pronntanas', 'bronntanas'], ['gaosán', 'srón'], ['brachán', 'leite'], ['cliú', 'clú'], ['coimhéad', 'féach'], ['chan', 'ní']].forEach(function (x) { FORM.push([x[0], x[1], U]); });
@@ -63,6 +66,8 @@
   var LONG = [['bhí mé ag ceapadh', 'cheap mé'], ['bhí sé ag ceapadh', 'cheap sé'], ['bhí sí ag ceapadh', 'cheap sí'], ['tá mé ag ceapadh', 'ceapaim'], ['táim ag ceapadh', 'ceapaim'], ['tá sé ag ceapadh', 'ceapann sé'], ['tá sí ag ceapadh', 'ceapann sí'], ['an bhfuil tú ag ceapadh', 'an gceapann tú'],
     ['mheas', 'cheap'], ['shíl', 'cheap'], ['measaim', 'ceapaim'], ['measann', 'ceapann'], ['síleann', 'ceapann'], ['is dóigh liom', 'ceapaim'], ['an síleann', 'an gceapann'], ['an measann', 'an gceapann']];
   /* to fail in or at: níor éirigh le, theip ar */
+  /* panel r4 (learner-ga 3, 4): good Irish in other words (Ó Dónaill: an lá arna mhárach, moch, leacht cuimhneacháin, spraoi) */
+  SAME = SAME.concat([['tada', 'aon rud'], ['dada', 'aon rud'], ['faic', 'aon rud'], ['an lá arna mhárach', 'an lá dár gcionn'], ['go moch', 'go luath'], ['ag spraoi', 'ag súgradh'], ['an leacht cuimhneacháin', 'an cuimhneachán'], ['leacht cuimhneacháin', 'cuimhneachán']]);
   [['liom', 'orm'], ['leat', 'ort'], ['leis', 'air'], ['léi', 'uirthi'], ['linn', 'orainn'], ['libh', 'oraibh'], ['leo', 'orthu']].forEach(function (x) { ['sa scrúdú', 'sna scrúduithe', 'sa scrúdú tiomána'].forEach(function (w) { SAME.push(['níor éirigh ' + x[0] + ' ' + w, 'theip ' + x[1] + ' ' + w]); }); });
   /* can: tig le (Ó Dónaill, no region) with every form of le */
   ['liom', 'leat', 'leis', 'léi', 'linn', 'libh', 'leo', 'le'].forEach(function (l) {
@@ -109,7 +114,9 @@
           put(we, b, m); if (t === 'coinn' || t === 'gnath') put(they, b, s);
           if (t === 'caite' && m && v.v !== 'abair') { f = m.replace(/amar$/, ''); if (f === m) f = m.replace(/omar$/, ''); f = f.replace(/o$/, '');
             var br = /omar$/.test(m) ? 'o' : 'a'; put(munster, f + br + 's', b + ' mé'); put(munster, f + br + 'dar', b + ' siad');
-            var f2 = /[eiéí][^aeiouáéíóú]*e$/.test(f) ? f.replace(/e$/, '') : f; put(munster, f2 + (f2 === f ? (br === 'o' ? 'ais' : 'ais') : 'is'), b + ' tú'); put(munster, f2 + (f2 === f ? 'aís' : 'ís'), b + ' tú'); if (/a$/.test(f2)) { put(munster, f2 + 'is', b + ' tú'); put(munster, f2 + 'ís', b + ' tú'); }
+            /* the you form: cheannaís, d'imís from -íomar (panel r4: not cheannaíais); chuiris, d'fhanais from -amar */
+            if (br === 'o') put(munster, f + 's', b + ' tú');
+            else { var f2 = /[eiéí][^aeiouáéíóú]*e$/.test(f) ? f.replace(/e$/, '') : f; put(munster, f2 + (f2 === f ? 'ais' : 'is'), b + ' tú'); put(munster, f2 + (f2 === f ? 'aís' : 'ís'), b + ' tú'); if (/a$/.test(f2)) { put(munster, f2 + 'is', b + ' tú'); put(munster, f2 + 'ís', b + ' tú'); } }
             put(munster, m.replace(/mar$/, 'mair'), m); }
           if (t !== 'caite' && m && /mid$|mis$/.test(m)) put(munster, m.replace(/mid$/, 'míd'), m);
           if (t === 'lait' && /(ann|aíonn|íonn)$/.test(b)) { put(munster, b.replace(/eann$/, 'ir').replace(/aíonn$/, 'aír').replace(/íonn$/, 'ír').replace(/ann$/, 'air'), b + ' tú'); put(munster, b.replace(/eann$/, 'id').replace(/aíonn$/, 'aíd').replace(/íonn$/, 'íd').replace(/ann$/, 'aid'), b + ' siad'); }

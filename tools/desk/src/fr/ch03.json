@@ -2280,6 +2280,12 @@
        "label": "say what you do not like"
       },
       {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:aime pas de\\b|aime pas d['’])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "after aimer the article: le, la, les"
+      },
+      {
        "type": "proof",
        "label": "the right forms"
       }
@@ -2678,6 +2684,24 @@
    "lesson": "a1-03-l3",
    "x": "qui",
    "en": "who"
+  },
+  {
+   "kind": "match",
+   "lesson": "a1-03-l3",
+   "x": "où",
+   "en": "where"
+  },
+  {
+   "kind": "match",
+   "lesson": "a1-03-l3",
+   "x": "pourquoi",
+   "en": "why"
+  },
+  {
+   "kind": "match",
+   "lesson": "a1-03-l2",
+   "x": "beaucoup",
+   "en": "a lot"
   }
  ]
 }

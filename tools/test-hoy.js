@@ -180,6 +180,32 @@ ok(T.judge({ it: item('q', 'a2-1') }, 'a2-1') === 'good' && T.judge({ it: item('
   }
   ok(T.chipsOf(L.items[6]).join(' ') === 'Les petits chats sont noirs' && !T.chipsOf(L.items[0]) && !T.chipsOf(L.items[5]), 'a line of three words or more is put in order, a word is not');
 })();
+// options of the answer's kind (play-phone r4 m1, m2): no option twice by its stress mark, no letter among words, a question only
+// among questions, a one-word gap without ¿ ? !, a sentence among sentences
+(() => {
+  const g = (q, x) => ({ k: 'gap', q, x });
+  const L = { id: 'lk', items: [g('Вчера́ я ___ до́ма. (быть, a man)', 'был'), g('Вчера́ она́ ___ до́ма. (быть)', 'была́'), g('Вчера́ мы ___ до́ма. (быть)', 'бы́ли'),
+    g('Вчера́ ___ хо́лодно. (быть)', 'бы́ло'), g('Оно́ ___ там. (быть)', 'было'), g('ко___ (cat)', 'т'), g('___ос (nose)', 'н'), g('фо́то на стен___ (the ending)', 'е́'), g('Ча́йник ___ столе́. (on)', 'на'),
+    g('Ключ ___ шкафу́. (in)', 'в'), g('Я ___ дом. (see)', 'ви́жу'), item('Are you coming?', '¿Vienes?'), item('Where is it?', '¿Dónde está?'), item('Is it cold?', '¿Hace frío?'),
+    item('Who is it?', '¿Quién es?'), item('to want', 'querer'), item('to see', 'ver'), item('to go', 'ir'), item('The juice is two dinars.', 'El jugo cuesta dos.'), item('eleven', 'once'),
+    item('The door is old.', 'La puerta es vieja.'), item('The house is new.', 'La casa es nueva.'), item('fifteen', 'quince'), item('It is cold.', 'Hace frío.')] };
+  const C = { id: 'ck', band: 'A1', n: 1, lessons: [L] }, E = { id: 'lk', ch: 'ck', chapter: C, lesson: L }, at = x => L.items.filter(i => i.x === x)[0];
+  const strip = v => v.normalize('NFD').replace(/\u0301/g, '');
+  for (let i = 0; i < 20; i++) {
+    const a = T.optionsFor({ e: E, it: at('был'), key: 'k' }) || [];
+    ok(new Set(a.map(strip)).size === a.length, 'an option twice by its stress mark: ' + a);
+    const b = T.optionsFor({ e: E, it: at('на'), key: 'k' }) || [];
+    ok(!b.some(v => /^(т|н|е́)$/.test(v)), 'a letter among prepositions: ' + b);
+    const c = T.optionsFor({ e: E, it: at('т'), key: 'k' }) || [];
+    ok(c.every(v => v.length <= 2), 'a word among letters: ' + c);
+    const d = T.optionsFor({ e: E, it: at('¿Vienes?'), key: 'k' });
+    ok(!d || d.every(v => /\?/.test(v)), 'a question among words: ' + d);
+    const f = T.optionsFor({ e: E, it: at('querer'), key: 'k' });
+    ok(!f || f.every(v => !/[ .?]/.test(v)), 'a word among sentences: ' + f);
+    const h = T.optionsFor({ e: E, it: at('El jugo cuesta dos.'), key: 'k' });
+    ok(!h || h.every(v => /\s/.test(v)), 'a sentence among words: ' + h);
+  }
+})();
 // Irish: a gap cued by its word offers only that word's forms; with too few it is typed
 (() => {
   (0, eval)(fs.readFileSync(path.join(__dirname, '..', 'gaeilge', 'js', 'ga-text.js'), 'utf8'));

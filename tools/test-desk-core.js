@@ -23,6 +23,7 @@ T += DAY; ok(D.review.mistakes().length === 1, 'a mistake of yesterday does not 
 D.errorClear('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, 'a mistake right on a later day stays');
 err('Hello', 'type'); D.errorDrop('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, '"mine means the same" keeps the mistake');
 err('Hello'); D.errorClear('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, 'a mistake that cannot be asked again stays for ever');
+D.setMiss('a1-05', { 'a1-05/test#3': 'l3', 'a1-05/test#4': 'l3' }); D.errorClear('a1-05/test#3', 'q'); ok(JSON.stringify(D.missOf('a1-05')) === '{"a1-05/test#4":"l3"}', 'a test question put right later still holds back its can do');
 ok(D.review.askable({ ref: 'a1-01/story/s', q: 'Who?', x: 'hola' }) === null, 'a question on a text is asked without its text');
 const ma = D.review.askable({ ref: 'r', kind: 'match', q: 'hola', x: 'hello' }); ok(ma && ma.kind === 'type' && ma.item.en === 'hello' && ma.item.x === 'hola', 'a pair comes back asking for English');
 /* ---- right at two reviews: not asked again ---- */
@@ -52,6 +53,8 @@ LANGS.forEach(l => {
     Object.keys((window.DESK_COURSE || {}).speakers || {}).forEach(s => { const w = s.split(' ')[0]; if (w.length > 1 && !N['-' + w]) { const o = D.orderChips({ x: s + ' x.', chips: null }, N); ok(o[0] === w, l + ' ' + c.id + ': a name lost its capital: ' + o[0]); } });
   });
   console.log(l, n, 'word order items');
+  /* a unit test never ends with one or two pairs to match (panel r4 learner-four m8): the pairs come in sets of eight */
+  ch.forEach(c => { const m = (Array.isArray(c.test) ? c.test : (c.test || {}).items || []).filter(t => t.kind === 'match').length % 8; ok(!m || m >= 3, l + ' ' + c.id + ': the test has a set of ' + m + ' pairs to match'); });
   /* level check: about 30 questions a level, spread over the units, none asked word for word in a lesson */
   const LC = window.DESK_COURSE.chapters.filter(c => !c.optional && !c.library); D.hasAudio = () => true;
   [...new Set(LC.map(c => c.band))].forEach(b => {
@@ -88,6 +91,13 @@ ok(D.savedState({ s: 'ok', m: 1, t: 2 }).s === 'kept' && D.savedState({ s: 'ok',
 { const t = D.tallyOf([{ s: 'ok', t: 1 }, { s: 'kept', t: 2 }, { s: 'bad', t: 2 }, { s: '' }], [false, false, false, false]); ok(t.right === 1 && t.kept === 1 && t.look === 1 && t.open === 1 && t.left === 2, 'kept is not right, not a mistake, and done: ' + JSON.stringify(t)); }
 ok(!/may be right|Mine means the same|Counted as yours/.test(rd('core/lesson.js') + rd('core/pages.js')), 'words of the old button are back');
 D.lang.isVerb = () => false; D.inCourse = () => true; D.currentChapter = () => null;
+/* Keep mine (panel r4): never in tests, on gaps or one word, after a named fault or on a word in no list; a kept line stays among the mistakes */
+{ const L0 = rd('core/lesson.js'), g0 = D.lang.grade, k0 = D.lang.known; let note = 'The model has another word where you wrote "x".'; D.lang.grade = () => ({ ok: false, near: false, note }); D.lang.known = w => !/zzkw|blorp/.test(w); const c0 = D.inCourse; D.inCourse = w => !/zzkw|blorp/.test(w);
+  ok(/opts\.test \|\| opts\.noErr \|\| !u\.canKeep/.test(L0) && /kind: 'gap'[^\n]*canKeep: false/.test(L0), 'Keep mine in a unit test or on a gap');
+  ok(!/keepMine\([^\n]*errorDrop|function keepLine\(i\) \{ D\.errorDrop/.test(L0 + rd('core/pages.js')), 'a kept answer leaves the mistakes');
+  ok(D.keepOk('Estoy cansada hoy', ['Hoy estoy cansada.']) && !D.keepOk('cansada', ['cansada']) && !D.keepOk('zzkw blorp', ['Hoy estoy cansada.']), 'Keep mine on a good wording, not on one word or nonsense');
+  note = 'Look at “estoy”: check the verb form.'; ok(!D.keepOk('Estoy cansada hoy', ['Hoy estoy cansada.']), 'Keep mine after a named fault');
+  D.lang.grade = g0; D.lang.known = k0; D.inCourse = c0; }
 [['Estoy un poco cansado', 'Hablo un poco de español.'], ['Siga derecho y gire', 'La biblioteca está enfrente del parque.'], ['Apuesto que Vale viene', 'Seguro que Vale viene mañana.']].forEach(([g, x]) => { const h = D.hintFor(g, [x]); ok(!/right too|wrong|Read the English/.test(h), 'a hint judges what it cannot know: ' + h); });
 ok(/^The model has another order/.test(D.hintFor('hago la comida', ['la hago comida'].concat([])) || D.hintFor('la hago comida', ['hago la comida'])), 'order: ' + D.hintFor('la hago comida', ['hago la comida']));
 ok(D.plainNote('The model has another word where you wrote "zzkw". Yours may be right too.', 'Mon zzkw est grand') === 'Not the model’s wording at the second word.' && D.plainNote('The words are right, but not in this order.', 'x') === 'The model has another order.' && D.plainNote('Look again at "a" and the words around it.', 'a') === '', 'notes of a grader that call another wording wrong');

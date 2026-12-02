@@ -37,7 +37,12 @@ window.Desk = (function () {
   /* a full list: over 400 the newest that were put right go first, for the review asks the oldest first; nothing that still waits is dropped under 800 */
   D.capErrors = function (a) { a = a.slice(); for (var i = 0; i < a.length && a.length > 400;) { if (a[i].fixed) a.splice(i, 1); else i++; } return a.slice(0, 800); };
   function errOut(ref, q, keep) { if (!ref || !q) return; D.update('errs', [], function (a) { var hit = 0, b = a.filter(function (z) { if (!(z.ref === ref && z.q === q)) return true; hit++; if (!keep || !z.kind || D.day(z.ts) < D.day()) return false; if (!z.fixed) z.fixed = D.now(); return true; }); return hit ? b : undefined; }); }
-  D.errorClear = function (ref, q) { errOut(ref, q, true); };
+  D.errorClear = function (ref, q) { errOut(ref, q, true); missOut(ref); };
+  /* what the last unit test showed missing: prog.miss[ch] = { '<ch>/test#n': lesson id }, set when the test is checked.
+     A question leaves when it is answered right later (review, the earlier questions of a lesson or test, the test again). */
+  D.missOf = function (ch) { var m = D.get('prog', {}).miss; return m && m[ch] || null; };
+  D.setMiss = function (ch, m) { D.update('prog', { done: {} }, function (p) { p.miss = p.miss || {}; p.miss[ch] = m; }); };
+  function missOut(ref) { var m = /^(.+)\/test#\d+$/.exec(ref || ''), cur = m && D.missOf(m[1]); if (!cur || !Object.prototype.hasOwnProperty.call(cur, ref)) return; D.update('prog', { done: {} }, function (p) { delete p.miss[m[1]][ref]; }); }
   D.errorDrop = function (ref, q) { errOut(ref, q, false); };
   /* questions of earlier lessons and units that came back: 'rev' store, one record a question {n: right, c: asked, d: day}. Right at two such reviews: not asked again. */
   D.revKey = function (ch, kind, it) { return ch + '|' + D.hash(kind + '|' + (it.q || it.en || it.bad || '') + '|' + (it.x || '')); };

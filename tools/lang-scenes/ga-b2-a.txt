@@ -1,11 +1,13 @@
 def THX | go raibh / buí* / míle / maith agat / maith agaibh
-def WANT | ba mhaith / b'fhearr / ba bhreá / ba mhian / ba chaoin / fonn / teastaíonn / theastaigh / uaim / ag iarraidh / is maith liom / féidir liom / bhféadfainn / dtig liom / thig liom / cead agam / ceadaithe
+def WANT | ba maith / b'fhearr / ba breá / ba mian / ba caoin / fonn / teastaíonn / teastaigh / uaim / ag iarraidh / is maith liom / féidir liom / bhféadfainn / dtig liom / tig liom / cead agam / ceadaithe
+def NEG | níl / nílim / nílimid / níltear / níor / níorbh / cha / chan / ní (bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|a|á|e|é|i|í|o|ó|u|ú|dúirt|féidir|gá|fiú|fios|maith|dóigh|cóir|ceart|fearr|cuimhin|minic|beag|mise|tusa|sinne|sibhse|siadsan)*
 # b2-01-sc1
 @ 1
+not say it without ní or níl | $NEG
 need thank her | $THX
 need give your name | nuala
-need say you are a member | ball / baill / bhall / baint le / páirteach
-need say it is the tenants' association | cumann / tionónta* / ceann den chumann
+need say you are a member | ball / baill / ball / baint le / páirteach
+need say it is the tenants' association | cumann / tionónta* / ceann den cumann
 not say you are not a member | níl mé .. ball / nílim .. ball / ní ball
 y {Go raibh maith agat|Míle buíochas|Tá mé buíoch díot}, a Nina. {Nuala is ainm dom|Is mise Nuala|Mise Nuala}, agus is ball de chumann na dtionóntaí mé.
 y Buíochas leat. Nuala m'ainm, agus tá mé i mo bhall den chumann tionóntaí.
@@ -16,9 +18,10 @@ n Go raibh maith agat. Is mise Máire, agus is ball de chumann na dtionóntaí m
 n Go raibh maith agat. Is mise Nuala.
 n Go raibh maith agat. Is mise Nuala, ach níl mé i mo bhall den chumann.
 @ 2
+not say it without ní or níl | $NEG
 need say there are about sixty members | s(h)?easca / 60
 need say most are young people | óg / óga / óige / ógánach* / ógánaigh / lucht óg / glúin óg
-need say it is most of them | formhór / bunús / tromlach / is mó / mórchuid / cuid mhór / móramh / an chuid is mó / cuid mhór acu
+need say it is most of them | formhór / bunús / tromlach / is mó / mórchuid / cuid mór / móramh / an cuid is mó / cuid mór acu
 not say they are old | aosta / aosach / sean*
 y Tá timpeall seasca ball againn, agus is daoine óga a bhformhór.
 y Tá thart ar 60 ball sa chumann, agus an chuid is mó acu óg.
@@ -29,7 +32,7 @@ n Tá seasca ball againn, agus is daoine aosta formhór acu.
 n Tá thart ar ochtó ball againn, agus is daoine óga formhór acu.
 n Níl cead againn fanacht sna tithe sa samhradh.
 @ 3
-need say the tenants are not allowed to stay | cead* / cosc / ligtear / ní féidir / níl .. in ann / ní thig / caithfidh .. (imeacht|bogadh|dul amach) / díbirt / dhíbirt / cur amach
+need say the tenants are not allowed to stay | cead* / cosc / ligtear / ní féidir / níl .. in ann / ní tig / caithfidh .. (imeacht|bogadh|dul amach) / díbirt / díbirt / cur amach
 need say it is in the summer | samhradh / samhraidh
 need say visitors are the cause | cuairteoir* / turasóir* / daoine saoire / lucht saoire / custaiméir*
 need say they pay more | íoc* / níos mó / níos airde / tuilleadh / breis / cíos níos
@@ -47,8 +50,8 @@ n Tá leath na dteaghlach ag obair sa chaifé.
 need say half of the families | leath / leathchuid
 need say they have children at school | páist* / leanaí / clann / daltaí / scoláirí
 need say it is here | scoil* / ag freastal
-need say they cannot move | ní féidir .. (bog*|aistr*|athrú|athraigh*) / níl .. in ann .. (bog*|aistr*|athrú) / ní thig .. (bog*|aistr*) / ní fhéadfaidís / ní bheadh sé éasca / deacair .. (bog*|aistr*)
-need say every year | gach bliain / gach aon bhliain / bliain ar bhliain / bliain i ndiaidh bliana / bliain go bliain / go bliantúil
+need say they cannot move | ní féidir .. (bog*|aistr*|athrú|athraigh*) / níl .. in ann .. (bog*|aistr*|athrú) / ní tig .. (bog*|aistr*) / ní féadfaidís / ní beadh sé éasca / deacair .. (bog*|aistr*)
+need say every year | gach bliain / gach aon bliain / bliain ar bliain / bliain i ndiaidh bliana / bliain go bliain / go bliantúil
 not say there are no children | níl páistí / gan páistí
 y Tá páistí ar scoil anseo ag leath de na teaghlaigh, agus ní féidir leo aistriú gach bliain.
 y Tá a gclann ag freastal ar an scoil anseo ag leath na dteaghlach, agus ní fhéadfaidís bogadh bliain i ndiaidh bliana.
@@ -59,7 +62,8 @@ n Tá páistí ar scoil anseo ag leath na dteaghlach, agus is féidir leo bogadh
 n Tá páistí ar scoil anseo ag cúpla teaghlach, agus ní féidir leo bogadh gach bliain.
 n Táimid ag iarraidh ar an gcomhairle tríocha teach a thógáil.
 @ 5
-need ask the council | comhairle / chomhairle
+not say it without ní or níl | $NEG
+need ask the council | comhairle / comhairle
 need ask them to listen to the tenants | éist* / éisteacht / cluas
 need ask for thirty houses | tríocha / tríochad / 30
 need ask them to build | tóg* / tógáil
@@ -75,6 +79,7 @@ n Iarraimid ar an gcomhairle éisteacht leis na tionóntaí agus fiche teach a t
 n Iarraimid ar na tionóntaí éisteacht leis an gcomhairle agus tríocha teach a thógáil.
 n Níl cead againn fanacht sna tithe sa samhradh.
 @ 6
+not say it without ní or níl | $NEG
 need thank Nina | $THX
 need say half of the houses | leath / leathchuid
 need say they are empty | folamh / folmha / díomhaoin / gan duine / gan aon duine / gan áitritheoir*
@@ -91,10 +96,11 @@ n Déarfainn go bhfuil leath de na tithe ar an gcé lán sa gheimhreadh. Go raib
 n Tá tríocha teach ag teastáil uainn. Go raibh maith agat.
 # b2-02-sc1
 @ 1
+not say it without ní or níl | $NEG
 need thank the agent | $THX
 need say you would like to see it | $WANT
 need say it is the kitchen | cistin
-need say it is the big one, and first | mór / ollmhór / fairsing / ar dtús / ar tús / ar dtosach / chéad / sula / roimh / tos* / tús
+need say it is the big one, and first | mór / ollmhór / fairsing / ar dtús / ar tús / ar dtosach / céad / sula / roimh / tos* / tús
 not say you do not want it | níor mhaith / ní theastaíonn / níl fonn / níl mé ag iarraidh
 y Go raibh maith agat. Ba bhreá liom an chistin mhór a fheiceáil ar dtús.
 y Míle buíochas. B'fhearr liom tosú leis an gcistin mhór, más é do thoil é.
@@ -106,8 +112,9 @@ n Go raibh maith agat. Ba mhaith liom an seomra leapa mór a fheiceáil ar dtús
 n Go raibh maith agat. Níor mhaith liom an chistin mhór a fheiceáil ar dtús.
 n Ba mhaith liom an chistin mhór a fheiceáil ar dtús.
 @ 2
+not say it without ní or níl | $NEG
 need say the view of the harbour | radharc / amharc / cuan / cuain
-need say it is beautiful | álainn / breá / deas / iontach / aoibhinn / taitneamhach / galánta / draíochtúil / ar fheabhas / sármhaith / go hálainn
+need say it is beautiful | álainn / breá / deas / iontach / aoibhinn / taitneamhach / galánta / draíochtúil / ar feabhas / sármhaith / go hálainn
 need ask if the house is damp | tais / taise / fliuch / fliche / fliuchras / taisleach
 question
 not say the view is bad | go dona / gránna / suarach / olc
@@ -122,6 +129,7 @@ n Tá an radharc ar an gcuan go hálainn, agus tá an teach tais.
 n An bhfuil an radharc ar an gcuan go hálainn?
 n Tá an radharc ar an gcuan go dona, agus an bhfuil an teach tais?
 @ 3
+not say it without ní or níl | $NEG
 need ask about the cost | cosn* / costas / praghas / méad / méid / daor / airgead / airgid / táille / íoc
 need say it is for the roof or the repair | díon / dín / deis* / caoi / cóiri* / athchóir* / obair
 not ask how long | cén fhad / cé chomh fada / ama / seachtain*
@@ -136,7 +144,8 @@ n Cé chomh fada a thógfadh sé an díon a dheisiú?
 n Cé mhéad a chosnódh sé an póirse a ghlanadh?
 n An bhfuil an teach tais?
 @ 4
-need ask the price | praghas / luach / costas / cosn* / mhéad .. (teach|tí|tigh)
+not say it without ní or níl | $NEG
+need ask the price | praghas / luach / costas / cosn* / méad .. (teach|tí|tigh)
 need ask about the deposit | éarlais / éarlaise / dípoisit / dipiseat / díphosit / airgead síos / airgid síos / airgead tosaigh / íocaíocht tosaigh
 not ask about rent | cíos
 y Cad é an praghas atá ar an teach, agus cé mhéad atá le híoc mar éarlais?
@@ -151,7 +160,7 @@ n Cé mhéad cíos atá ar an teach, agus cad faoin éarlais?
 @ 5
 need ask about broadband | leathanb* / idirlín / idirlíon / wifi / wi fi / líonra / nasc / ceangal
 need ask about planning permission | pleanáil / pleanála / cead*
-need say it is for a sunroom | grianán / grianáin / gréine / ghréine / conservatory / seomra solais / seomra gloine
+need say it is for a sunroom | grianán / grianáin / gréine / gréine / conservatory / seomra solais / seomra gloine
 question
 not ask about the roof | díon
 y An bhfuil leathanbhanda sa teach, agus an bhféadfainn cead pleanála a fháil do sheomra gréine?
@@ -164,6 +173,7 @@ n An bhfuil leathanbhanda ann?
 n An bhfuil cead pleanála ag teastáil don díon, agus an bhfuil an teach tais?
 n Níl leathanbhanda ann, agus ní bhfaighinn cead pleanála le haghaidh grianáin.
 @ 6
+not say it without ní or níl | $NEG
 need say you must talk to the bank | banc / bainc / baincéir*
 need say it is about a mortgage | morgáis* / iasacht / iasachta
 need say you will call | glao* / scairt* / fón* / fóin* / teagmháil / ríomhphost / téacs*
@@ -180,8 +190,9 @@ n Caithfidh mé labhairt leis an mbanc, agus glaofaidh mé ort Dé Luain.
 n Caithfidh mé labhairt leis an mbanc faoi mhorgáiste.
 # b2-03-sc1
 @ 1
+not say it without ní or níl | $NEG
 need say you would like it | $WANT
-need say it is a copy | cóip / chóip / cóipeanna
+need say it is a copy | cóip / cóip / cóipeanna
 need say it is the minutes | miontuairisc* / taifead / tuairisc*
 not say you do not want it | níor mhaith / níl mé ag iarraidh / ní theastaíonn
 y Dia duit. Ba mhaith liom cóip de mhiontuairiscí cruinnithe a fháil.
@@ -194,7 +205,8 @@ n Ba mhaith liom cóip d'fhoirm a fháil.
 n Níor mhaith liom cóip de na miontuairiscí.
 n Ba mhaith liom cruinniú a bheith agam leis an rúnaí.
 @ 2
-need say it is the harbour committee | cuan / cuain / coiste / choiste
+not say it without ní or níl | $NEG
+need say it is the harbour committee | cuan / cuain / coiste / coiste
 need say the day is the fourteenth | 14 / ceathrú lá déag / ceathrú déag / ceathair déag / ceathar déag / 14ú / 14d
 need say the month is March | márta / 14/3 / 14.3 / 14.03
 not name another month | eanáir / feabhra / aibreán / bealtaine / meitheamh / iúil / lúnasa / mheán fómhair / deireadh fómhair / samhain / nollaig
@@ -208,7 +220,8 @@ n Cruinniú de choiste an chuain a bhí ann ar an gceathrú lá déag d'Aibreán
 n Cruinniú de choiste an chuain a bhí ann ar an gcúigiú lá déag de Mhárta.
 n Ba mhaith liom cóip a fháil.
 @ 3
-need ask where the office is | cá / cén áit / cén t-urlár / cén seoladh / cén treo / cén bealach / conas a théim / conas a rachaidh / conas a bhfaighinn / conas dul / cén chaoi
+not say it without ní or níl | $NEG
+need ask where the office is | cá / cén áit / cén t-urlár / cén seoladh / cén treo / cén bealach / conas a téim / conas a rachaidh / conas a bhfaighinn / conas dul / cén caoi
 need ask if it is open | oscail* / oscailt / dúnta / dúnadh / dúnann
 need say it is now | anois / faoi láthair / i láthair na huaire / fós / ag an am seo
 question
@@ -222,6 +235,7 @@ n Cá bhfuil an oifig sin?
 n An bhfuil an oifig oscailte anois?
 n Cathain a bheidh an chóip uait?
 @ 4
+not say it without ní or níl | $NEG
 need say you are writing an article | alt / ailt / aiste / tuairisc* / scéal / scríob* / scríbh* / ag déanamh
 need say it is for the local paper | páipéar / nuachtán / nuacht / áitiúil
 need say a line | líne / abairt / focal / sliocht / mír
@@ -237,7 +251,8 @@ n Tá alt á scríobh agam don pháipéar áitiúil, agus níl aon líne ar lár
 n Tá mé ag obair don chomhairle. Sílim go bhfuil líne ar lár.
 n Tá orm an chóip a fháil roimh an Aoine.
 @ 5
-need say you want it | $WANT / de dhíth / gá / caithfidh / ní mór / tá orm / beidh orm / agam / faigh* / fháil
+not say it without ní or níl | $NEG
+need say you want it | $WANT / de díth / gá / caithfidh / ní mór / tá orm / beidh orm / agam / faigh* / fáil
 need say Friday | aoine
 need say before | roimh / faoi / faoin / sula / déanaí ná / déardaoin
 not say after | tar éis / i ndiaidh
@@ -251,8 +266,9 @@ n Teastaíonn sí uaim tar éis an Luain.
 n Teastaíonn sí uaim tar éis Dé hAoine.
 n Teastaíonn sí uaim roimh Dé Máirt.
 @ 6
+not say it without ní or níl | $NEG
 need thank the official | $THX / comaoin
-need ask about a fee | táille / táillí / íoc* / cosn* / costas / praghas / saor / airgead / airgid / mhéad / mhéid
+need ask about a fee | táille / táillí / íoc* / cosn* / costas / praghas / saor / airgead / airgid / méad / méid
 question
 y Go raibh maith agat. An mbeidh aon táille orm?
 y Míle buíochas. Cé mhéad a chosnóidh sé?
@@ -265,8 +281,10 @@ n Cé mhéad a chosnóidh sé?
 n Go raibh maith agat. Líonfaidh mé an fhoirm.
 # b2-04-sc1
 @ 1
+not say your work experience | ar fáil
+not say it without ní or níl | $NEG
 need say how long | bliain / bliana / blianta / mí / míonna / seachtain* / ó / ón / le fada / le tamall / tamall / caite
-need say what you do | mar / i mo / bím / déanaim / oibrím / scríobhaim / múinim / díolaim / cabhraím / freastalaím / eagraím / bainistím / ag déanamh / ag múineadh / ag díol / ag scríobh / ag cabhrú / ag freastal / ag eagrú / ag plé / ag déileáil / ag glanadh / ag tabhairt / mo phost / mo jab / mo ról / mo chuid oibre / mo dhualgais / bainisteoir / rúnaí / altra / múinteoir / iriseoir / oibrí / ag obair i / ag obair mar / ag obair do / ag obair in / ag obair sa / ag obair sna / ag obair ar / ag obair ag / *aim / *ím
+need say what you do | mar / i mo / bím / déanaim / oibrím / scríobhaim / múinim / díolaim / cabhraím / freastalaím / eagraím / bainistím / ag déanamh / ag múineadh / ag díol / ag scríobh / ag cabhrú / ag freastal / ag eagrú / ag plé / ag déileáil / ag glanadh / ag tabhairt / mo post / mo jab / mo ról / mo cuid oibre / mo dualgais / bainisteoir / rúnaí / altra / múinteoir / iriseoir / oibrí / ag obair i / ag obair mar / ag obair do / ag obair in / ag obair sa / ag obair sna / ag obair ar / ag obair ag / *aim / *ím
 not say you are not working | nílim ag obair / níl mé ag obair / gan obair
 y Táim ag obair san ospidéal le ceithre bliana, mar altra.
 y Oibrím mar mhúinteoir ar scoil le cúig bliana anuas.
@@ -277,9 +295,11 @@ y Tá mé fostaithe anseo le seacht mbliana, agus déanaim cúram de na cuntais.
 n Tá mé ag obair i siopa.
 n Nílim ag obair faoi láthair.
 n Ba mhaith liom scileanna nua a fhoghlaim.
+y Is féidir, cinnte. Tá mé cleachta le brú, mar d'oibrigh mé in ospidéal ar feadh bliana.
+n Beidh mé ar fáil ón gcéad lá de mhí Iúil. Táim buíoch díbh.
 @ 2
-need say you know about local affairs | cur amach / eolas / eolais / eol / eolach / eolasach / taithí / aithne / tuig* / a fhios / léargas / fios / ar an eolas
-need say it is local | áitiúil / áitiúla / cheantar / ceantar / ceantair / pobal / phobal / comharsanacht / baile / bhaile
+need say you know about local affairs | cur amach / eolas / eolais / eol / eolach / eolasach / taithí / aithne / tuig* / a fios / léargas / fios / ar an eolas
+need say it is local | áitiúil / áitiúla / ceantar / ceantar / ceantair / pobal / pobal / comharsanacht / baile / baile
 need say you want to learn | foghlaim* / ag cur le / forbairt / feabhsú
 need say it is new skills | scil* / eolas nua / rudaí nua / nithe nua / taithí nua
 not say you know little | níl mórán / níl aon eolas / níl cur amach
@@ -293,8 +313,8 @@ n Níl mórán eolais agam ar chúrsaí áitiúla, ach ba mhaith liom scileanna 
 n Tá cur amach maith agam ar chúrsaí áitiúla.
 n Táim ag obair i siopa le trí bliana.
 @ 3
-need say it is a good question | ceist (mhaith|dheas|dheacair|chasta|ghéar|spéisiúil|iontach|an-mhaith|fhiúntach|bhreá|cheart) / maith an cheist
-need name a weakness | bím / bíonn / níl mé / nílim / ní bhím / ní féidir liom / is deacair liom / deacracht / easpa / laige / laigí / go dona / mífhoighn* / ró* / míshásta
+need say it is a good question | ceist (maith|deas|deacair|casta|géar|spéisiúil|iontach|an-mhaith|fiúntach|breá|ceart) / maith an ceist
+need name a weakness | bím / bíonn / níl mé / nílim / ní bím / ní féidir liom / is deacair liom / deacracht / easpa / laige / laigí / go dona / mífhoighn* / ró* / míshásta
 not say you have none | níl aon laige / gan laige / níl laigeacht ar bith
 y Ceist mhaith í sin. Bím mífhoighneach uaireanta.
 y Is ceist dheacair í sin. Is é an laige atá orm ná go mbím rómhall ag críochnú rudaí.
@@ -306,22 +326,25 @@ n Ceist mhaith í sin. Níl aon laige agam.
 n Ceist dheacair í sin.
 n Bím mífhoighneach uaireanta.
 @ 4
-need say yes | is féidir / in ann / tá / is ea / cinnte / féadaim / thig liom / tig liom
-need say you are used to it | cleacht* / taithí / nós / ní chuireann .. isteach / ní cur isteach
-need give an example | sampla / mar / nuair / anuraidh / uair / lá amháin / tharla / bhí / d'oibrigh / ar nós / i rith
+not say it without ní or níl | $NEG
+need say yes | is féidir / in ann / tá / is ea / cinnte / féadaim / tig liom / tig liom
+need say you are used to it | cleacht* / taithí / nós / ní cuireann .. isteach / ní cur isteach
+need give an example | sampla / mar / nuair / anuraidh / uair / lá amháin / tarla / bhí / d'oibrigh / ar nós / i rith
 not say you cannot | ní féidir / níl .. cleacht
 y Is féidir. Tá mé cleachta leis, mar bíonn brú orm i rith an lae ag obair sa leabharlann.
 y Táim in ann. Tá taithí mhaith agam air; anuraidh chríochnaigh mé tuarascáil i dtrí lá.
-y Tá, cinnte. Táim cleachta le brú; tharla sé an mhí seo caite nuair a chuir mé deich alt ar fáil in aon seachtain.
+y Tá, cinnte. Táim cleachta le brú; tharla sé an mhí seo caite nuair a chuir mé deich n-alt ar fáil in aon seachtain.
 y Is ea. Tá cleachtadh agam air, mar shampla nuair a bhí orm an siopa a bhainistiú ina n-aonar.
 y Féadaim, gan dabht. Tá mé cleachtaithe leis ó bhí mé ag obair san ospidéal.
-y Tig liom. Tá taithí agam ar bhrú: lá amháin chuir mé gach ordú ar fáil roimh meán lae.
+y Tig liom. Tá taithí agam ar bhrú: lá amháin chuir mé gach ordú ar fáil roimh mheán lae.
 n Ní féidir liom. Níl mé cleachta le brú.
 n Is féidir liom. Tá mé cleachta leis.
 n Is féidir liom. Anuraidh scríobh mé alt.
 @ 5
+not ask about the duties | cleachta / faoi bhrú
+not say it without ní or níl | $NEG
 need ask about the duties | dualga* / cúram* / cúraimí / ról / freagrach* / tasc* / obair / oibre / cuid oibre / lá oibre
-need ask it | cad / céard / cé na / cén / cé acu / an bhfuil / an mbeadh / fháil amach / fhiafraí / fiafr* / inis / mionsonraí / eolas / faoi
+need ask it | cad / céard / cé na / cén / cé acu / an bhfuil / an mbeadh / fáil amach / fiafraí / fiafr* / inis / mionsonraí / eolas / faoi
 y Tá. Cad iad na dualgais a bheadh orm sa phost?
 y An bhféadfá a rá liom cad iad na cúraimí a bheadh ar an duine sa ról seo?
 y Tá ceist agam: cén sórt oibre a bheadh le déanamh agam gach lá?
@@ -331,8 +354,9 @@ y Ba mhaith liom fiafraí faoi na tascanna a bheadh le déanamh agam gach lá.
 n Cé mhéad a íocfaí liom?
 n Níl aon cheist agam.
 n Cathain a thosóinn?
+n Is féidir. Tá mé cleachta le bheith ag obair faoi bhrú, mar bíonn an siopa lán gach Satharn.
 @ 6
-need ask if there would be a chance | mbeadh / mbeidh / mbeinn / bhfaighinn / bhfaighfinn / bhfaighidh mé / bhféadfainn / bhfuil .. deis / bhfuil .. seans / bhfuil .. cead / dtugtar / dtabharfaí / dtabharfar / féidir liom / fiafraí / fhiafraí / cuirfí
+need ask if there would be a chance | mbeadh / mbeidh / mbeinn / bhfaighinn / bhfaighfinn / bhfaighidh mé / bhféadfainn / bhfuil .. deis / bhfuil .. seans / bhfuil .. cead / dtugtar / dtabharfaí / dtabharfar / féidir liom / fiafraí / fiafraí / cuirfí
 need say it is training | oiliún* / oiliúint / traen* / cúrsa / cúrsaí / foghlaim / forbairt / teagasc / ranganna
 y An mbeadh deis agam oiliúint a fháil ar an trealamh nua?
 y An mbeadh seans agam cúrsa traenála a dhéanamh?
@@ -344,7 +368,8 @@ n An mbeadh deis agam sos a ghlacadh?
 n Oiliúint a bheadh uaim.
 n Cad iad na dualgais a bheadh orm?
 @ 7
-need say you would be available | fáil / saor / réidh / in ann / tos* / ó / ón / beidh / bheinn / tá mé / táim
+not say it without ní or níl | $NEG
+need say you would be available | fáil / saor / réidh / in ann / tos* / ó / ón / beidh / beinn / tá mé / táim
 need say July | iúil / iúl
 need say the first | céad / 1ú / 1 / lá amháin / ar dtús / tús
 need thank them | $THX / comaoin
@@ -360,7 +385,8 @@ n Bheinn ar fáil ón gcéad lá d'Iúil.
 n Níl aon cheist agam. Go raibh maith agaibh.
 # b2-05-sc1
 @ 1
-need welcome her | fáilte / dia / lá maith / maidin mhaith / áthas / sásta / as teacht
+not say it without ní or níl | $NEG
+need welcome her | fáilte / dia / lá maith / maidin maith / áthas / sásta / as teacht
 need say you are the presenter | láithreoir / óstach / stiúrthóir / agallóir / cur i láthair / cláir
 need ask if she is Professor Nic Aodha | nic aodha / ollamh
 question
@@ -375,7 +401,8 @@ n Fáilte romhat. Is mise an tOllamh Nic Aodha.
 n Fáilte romhat. An tusa an láithreoir?
 n Fáilte romhat. Is mise an láithreoir. Cén teideal is fearr leat?
 @ 2
-need ask which she prefers | fearr / maith / mhaith / mian / roghn* / tosaíocht / cuma / cén teideal / cé acu / cén ceann
+not say it without ní or níl | $NEG
+need ask which she prefers | fearr / maith / maith / mian / roghn* / tosaíocht / cuma / cén teideal / cé acu / cén ceann
 need say Professor | ollamh
 need say Doctor | dochtúir
 y Cén teideal ba mhaith leat, an tOllamh nó an Dochtúir?
@@ -388,6 +415,7 @@ n Cén teideal is fearr leat, an tOllamh nó an tAthair?
 n Is fearr liom an tOllamh.
 n Cárb as thú?
 @ 3
+not say it without ní or níl | $NEG
 need thank her | $THX
 need ask where she is from | cá / cárb as / cad as / cén áit / cén baile / cén ceantar / cén contae
 need say by birth | dúchas / bunús / bunadh / rugadh / breith / ar dtús
@@ -401,7 +429,8 @@ n Go raibh maith agat. Cén aois thú?
 n Go raibh maith agat. Cárb as thú anois?
 n Cárb as thú ó dhúchas?
 @ 4
-need say Donegal | dún na ngall / conallach / tír chonaill / leitir ceanainn / donegal
+not say it without ní or níl | $NEG
+need say Donegal | dún na ngall / conallach / tír conaill / leitir ceanainn / donegal
 need say Scotland | albain / albanach / alban / scotland / albanaigh
 need say mother | máthair / máthar / mam / mamaí
 not talk about yourself | mo mháthair / mo mham
@@ -416,6 +445,7 @@ n Mar sin, is bean as Dún na nGall thú arbh as Éirinn do mháthair.
 n Mar sin, is fear as Dún na nGall mé, agus ba as Albain mo mháthair.
 n Mar sin, is Conallach thú arbh as Albain d'athair.
 @ 5
+not say it without ní or níl | $NEG
 need ask about historian | staraí / staraithe / stair / staire / staraíocht
 need ask about being known | aithne / aithnítear / cáil / cáiliúil / cáiliúla / clú / aithnid
 question
@@ -429,9 +459,10 @@ n An mar mhúinteoir is fearr aithne ort?
 n Is staraí thú.
 n Cárb as thú?
 @ 6
+not say it without ní or níl | $NEG
 need give her title | ollamh / dochtúir
 need give her name | nic aodha / eibhlín
-need say where she is from | dún na ngall / conallach / leitir ceanainn / tír chonaill / donegal
+need say where she is from | dún na ngall / conallach / leitir ceanainn / tír conaill / donegal
 need say what she is known for | staraí / staraithe / stair / leabhar* / mainistir* / cáil / aithne / údar / scríobh*
 y Dia daoibh, a éisteoirí. Is í an tOllamh Eibhlín Nic Aodha an t-aoi atá agam inniu. Is as Leitir Ceanainn í, agus tá cáil uirthi mar staraí.
 y Fáilte romhaibh. Anseo liom tá an tOllamh Nic Aodha, bean ó Dhún na nGall a scríobh leabhar nua faoi na mainistreacha.
@@ -444,7 +475,7 @@ n Seo Eibhlín Nic Aodha. Tá sí as Dún na nGall agus is staraí í.
 n Seo an tOllamh Eibhlín Nic Aodha. Tá cáil uirthi mar staraí.
 # b2-06-sc1
 @ 1
-need disagree | ní aontaím / ní aontóinn / níl an ceart agat / níl tú ceart / ní dóigh liom / ní cheapaim / ní shílim / níl mé ag aontú / nílim ag aontú / ní hea / ní mar sin
+need disagree | ní aontaím / ní aontóinn / níl an ceart agat / níl tú ceart / ní dóigh liom / ní ceapaim / ní sílim / níl mé ag aontú / nílim ag aontú / ní hea / ní mar sin
 need say it is the other one | eile / dara / ceann eile
 need say it is nicer | deise / áille / fearr / breátha / taitneamhaí / galánta / deas / álainn / dathúla / breá
 not agree | tá an ceart agat / is fearr liom an mhuiríne
@@ -460,7 +491,7 @@ n Ní aontaím leat.
 @ 2
 need agree | ceart / aontaím / fíor / go díreach / cinnte / sin é / tuigim / ceart go leor / is ea / gan amhras
 need talk about the jobs | post / poist / postanna / jabanna / fostaíocht / obair
-need say there are fewer | leath / lú / ní leath / gann / oiread / chomh / ach
+need say there are fewer | leath / lú / ní leath / gann / oiread / comh / ach
 not disagree | ní aontaím / níl an ceart agat
 y Tá an ceart agat. Níl leath an oiread post sa cheann eile.
 y Aontaím leat faoi sin. Tá i bhfad níos lú post sa phlean eile.
@@ -473,7 +504,7 @@ n Tá an ceart agat. Beidh níos mó post sa cheann eile.
 n Cad a chosnódh sé?
 @ 3
 need disagree | ní / níl / ach / ní aontaím / ní fíor / mícheart / ní hea / ní mar sin
-need say the other wall is as long | chomh fada / fada / fad / ar aon fhad / comhfhad / céanna
+need say the other wall is as long | chomh fada / fada / ar aon fhad / comhfhad / céanna / an fad céanna
 not say it is shorter | níos giorra / níos gearr
 y Ní bheadh. Tá an balla eile chomh fada céanna.
 y Ní hea. Tá an balla sa phlean eile ar aon fhad leis.
@@ -484,9 +515,12 @@ y Mícheart. Beidh an balla eile fada go leor, an fad céanna.
 n Aontaím leat. Beidh an cuan níos sábháilte.
 n Níl sin fíor. Tá an balla eile i bhfad níos giorra.
 n Tá an balla eile chomh fada céanna.
+n Ní aontaím leat. Tá an ceann eile i bhfad níos deise.
+n Ar an iomlán, ní bheadh aon duine míshásta ar fad leis ach oiread, agus b'fhearr é sin.
 @ 4
-need say the marina | muiríne / mhuiríne / marina / plean / ceann seo / chéad cheann / ceann mór
-need say three times as much | trí oiread / a trí / trí huaire / trí uair / faoi thrí / 3
+not say it without ní or níl | $NEG
+need say the marina | muiríne / muiríne / marina / plean / ceann seo / céad ceann / ceann mór
+need say three times as much | trí oiread / a trí / trí huaire / trí uair / faoi trí / 3
 need say it is the cost | cosn* / costas / costasa* / daor* / daoir* / praghas / airgead / airgid / íoc*
 not say it is less | níos lú
 y Chosnódh an mhuiríne trí oiread.
@@ -499,9 +533,9 @@ n Chosnódh an mhuiríne dhá oiread.
 n Chosnódh an mhuiríne trí huaire níos lú.
 n Beidh seasca post ann.
 @ 5
-need say no | ní hea / ní mar sin / níl / ní fíor / ní aontaím / ní bheadh / mícheart / ní dóigh liom / ní cheart
-need say the more they spend | dá mhéad / dá mhéid / dá mhó / níos mó .. níos mó / mar is mó .. is mó / is mó .. is mó
-need say they will want it back | ar ais / iarraidh / uathu / teastóidh / theastóidh / éileoidh / éileamh / súil / aisíoc / filleadh
+need say no | ní hea / ní mar sin / níl / ní fíor / ní aontaím / ní beadh / mícheart / ní dóigh liom / ní ceart
+need say the more they spend | dá méad / dá méid / dá mó / níos mó .. níos mó / mar is mó .. is mó / is mó .. is mó
+need say they will want it back | ar ais / iarraidh / uathu / teastóidh / teastóidh / éileoidh / éileamh / súil / aisíoc / filleadh
 need say it is about spending | caith* / cosna* / íoc*
 not say they will want less | is lú / níos lú
 y Ní hea. Dá mhéad a chaitheann siad, is mó a bheidh siad ag iarraidh ar ais.
@@ -514,9 +548,10 @@ n Sea. Dá mhéad a chaitheann siad, is fearr é.
 n Ní hea. Dá mhéad a chaitheann siad, is lú a bheidh siad ag iarraidh.
 n Ní hea. Chosnódh an mhuiríne trí oiread.
 @ 6
-need propose a third plan | tríú / plean eile / plean nua / ceann eile / rogha eile / molaim / moladh / mholadh / réiteach eile / ceann nua
-need say a longer wall | balla .. (faide|fada|fhada) / (faide|fada) .. balla
-need say fewer boats | lú bád / lú báid / lú bhád / níos lú .. (bád|báid|árthach|árthaí|long|bháid) / (bád|báid|árthaí) .. níos lú
+not say it without ní or níl | $NEG
+need propose a third plan | tríú / plean eile / plean nua / ceann eile / rogha eile / molaim / moladh / moladh / réiteach eile / ceann nua
+need say a longer wall | balla .. (faide|fada|fada) / (faide|fada) .. balla
+need say fewer boats | lú bád / lú báid / lú bád / níos lú .. (bád|báid|árthach|árthaí|long|báid) / (bád|báid|árthaí) .. níos lú
 need say more jobs | níos mó (post|poist|postanna|jabanna|fostaíocht) / (post|poist|postanna|fostaíocht) .. níos mó / breis (post|postanna|poist) / tuilleadh (post|postanna|poist)
 not say more boats | níos mó bád / níos mó báid
 not say a shorter wall | giorra / níos gearr
@@ -545,9 +580,9 @@ n Níl a fhios agam. Is fearr é sin.
 n Ar an iomlán, ní bheadh aon duine sásta leis.
 # b2-07-sc1
 @ 1
-need welcome the listeners | fáilte / dia daoibh / tráthnóna maith / maidin mhaith / a chairde / a éisteoirí / lá maith
+need welcome the listeners | fáilte / dia daoibh / tráthnóna maith / maidin maith / a cairde / a éisteoirí / lá maith
 need say it is about local radio | raidió / stáisiún / craoltóir / craoladh / raidiónna
-need say it is the question whether it is needed | gá / teast* / riachtanach / riachtanas / tábhachtach / fiúntach / úsáideach / fiú / de dhíth
+need say it is the question whether it is needed | gá / teast* / riachtanach / riachtanas / tábhachtach / fiúntach / úsáideach / fiú / de díth
 y Fáilte romhaibh. Is é an cheist atá againn ná an bhfuil gá le raidió áitiúil.
 y Dia daoibh, a éisteoirí. Beimid ag plé anocht an bhfuil raidió áitiúil riachtanach.
 y A chairde, fáilte. Tá ceist againn: an bhfuil stáisiún raidió pobail ag teastáil?
@@ -558,8 +593,9 @@ n Fáilte romhaibh. Cuirfidh mé ceist ar Mhicheál.
 n Fáilte romhaibh. Is é an cheist atá againn ná an bhfuil an aimsir go maith.
 n An mbíonn tú ag éisteacht leis an stáisiún?
 @ 2
-need speak to Micheál | mhichíl / michíl / micheál / mhicheál / ortsa / duitse / ort / tú
-need ask if he listens | éist* / éisteacht / cloi* / cluin* / chuala
+not say it without ní or níl | $NEG
+need speak to Micheál | michíl / michíl / micheál / micheál / ortsa / duitse / ort / tú
+need ask if he listens | éist* / éisteacht / cloi* / cluin* / cuala
 need say it is the station | stáisiún / raidió / clár / cláir
 question
 not speak to Áine | a áine
@@ -573,6 +609,7 @@ n A Áine, an éisteann tú leis an stáisiún?
 n A Mhichíl, cad é do bharúil faoi na fógraí?
 n A Mhichíl, an dtaitníonn an stáisiún leat?
 @ 3
+not say it without ní or níl | $NEG
 need thank him | $THX
 need speak to Áine | áine / tusa / fútsa / duitse
 need ask her opinion | barúil / tuairim / ceap* / síl* / meas* / dar leat / fútsa
@@ -588,7 +625,7 @@ n Go raibh maith agat. Cad é an fhadhb?
 @ 4
 need stop him | fan / stop* / stad* / leithscéal / nóiméad / nóiméid / fág / ná bris / ná cuir isteach / cuir stop / go réidh
 need tell him to let her finish | lig / críochn* / críoch / seans / deis / fág di / ligean
-need speak to Micheál | mhichíl / michíl / micheál / mhicheál / dó / ná / isteach
+need speak to Micheál | michíl / michíl / micheál / micheál / dó / ná / isteach
 not tell Áine to stop | fan .. a áine / stad .. a áine
 not say let him finish | lig dó
 y Fan nóiméad, a Mhichíl, lig di críochnú.
@@ -601,8 +638,8 @@ n Fan, a Áine! Lig do Mhichíl críochnú.
 n Lig dó críochnú, a Mhichíl.
 n Cad é do bharúil, a Áine?
 @ 5
-need ask about the advertisements | fógra* / fhógra*
-need ask if it is the biggest problem | fadhb / mhó / mó / measa / príomh* / tromchúis* / cúis / deacracht
+need ask about the advertisements | fógra* / fógra*
+need ask if it is the biggest problem | fadhb / mó / mó / measa / príomh* / tromchúis* / cúis / deacracht
 question
 y An iad na fógraí an fhadhb is mó, mar sin?
 y Mar sin, an iad na fógraí an rud is measa faoin stáisiún?
@@ -614,9 +651,10 @@ n An bhfuil an aimsir go maith inniu?
 n An iad na glaonna an fhadhb is mó?
 n Tá an iomarca fógraí ann.
 @ 6
-need say on the other hand | os a choinne / ar an (taobh|dtaobh|láimh) eile / áfach / ach / mar sin féin / ó thaobh amháin / thaobh eile / dtaobh eile
+not say it without ní or níl | $NEG
+need say on the other hand | os a coinne / ar an (taobh|dtaobh|láimh) eile / áfach / ach / mar sin féin / ó taobh amháin / taobh eile / dtaobh eile
 need say money | airgea* / airgid / maoin* / cistí / ioncam / ioncaim / urraíocht
-need say the station needs it | teast* / de dhíth / gá / riachtan* / ní mór / caithfidh / ag iarraidh / uaidh
+need say the station needs it | teast* / de díth / gá / riachtan* / ní mór / caithfidh / ag iarraidh / uaidh
 need say the station | stáisiún / stáisiúin / raidió / raidiónna / clár / uaidh / air / aige
 not say it needs no money | ní theastaíonn / níl airgead / níl .. de dhíth / níl gá le hairgead
 y Os a choinne sin, tá airgead ag teastáil ón stáisiún.
@@ -629,8 +667,9 @@ n Os a choinne sin, tá an iomarca fógraí ag an stáisiún.
 n Tá airgead ag teastáil ón stáisiún.
 n Os a choinne sin, níl airgead ag teastáil ón stáisiún.
 @ 7
+not say it without ní or níl | $NEG
 need sum up | focal scoir / is léir / is cosúil / is é .. ná / is éard / aontaí* / achoimre / achomair / i mbeagán focal / tríd is tríd / ar an iomlán / dealraíonn / go ginearálta
-need say you must leave it there | fhág* / fág* / thart / críoch* / deireadh / stop* / stad* / am / dún*
+need say you must leave it there | fág* / fág* / tart / críoch* / deireadh / stop* / stad* / am / dún*
 need thank the panel | $THX
 y Mar fhocal scoir, is léir go bhfuil gá leis an raidió ach go bhfuil an iomarca fógraí ann. Caithfimid é a fhágáil ansin. Míle buíochas leis an bpainéal.
 y Is cosúil go n-aontaíonn sibh go bhfuil gá leis an stáisiún. Fágfaimid ansin é. Go raibh míle maith agaibh.
@@ -643,7 +682,8 @@ n Míle buíochas leis an bpainéal. Caithfimid é a fhágáil ansin.
 n Mar fhocal scoir, is léir go bhfuil gá leis an raidió. Míle buíochas leis an bpainéal.
 # b2-08-sc1
 @ 1
-need say you found a document | fuair* / tháinig .. ar / aimsí* / aimsigh* / doiciméad / páipéar / leathanach / cóip / bileog / scríbhinn
+not say it without ní or níl | $NEG
+need say you found a document | fuair* / táinig .. ar / aimsí* / aimsigh* / doiciméad / páipéar / leathanach / cóip / bileog / scríbhinn
 need say it was in a book | leabh*
 need say you need advice | comhairle / cabhair / cúnamh / treoir / cabhrú / cabhraigh / eolas
 y Go raibh maith agat. Fuair mé doiciméad i leabhar, agus tá comhairle uaim.
@@ -656,7 +696,7 @@ n Fuair mé doiciméad i leabhar.
 n Ba mhaith liom comhairle a fháil faoi mo theach.
 n Fuair mé doiciméad ar an mbord, agus tá comhairle uaim.
 @ 2
-need say it is not known who left it | ní fios / níl .. fhios / ní eol / anaithnid / níl aon eolas / níl .. cinnte
+need say it is not known who left it | ní fios / níl .. fios / ní eol / anaithnid / níl aon eolas / níl .. cinnte
 need say there is no name | ainm / ainmn* / síni* / aitheantas
 not say you know who | tá a fhios agam / is eol dom
 y Ní fios cé a d'fhág ann é. Níl ainm ar bith air.
@@ -682,8 +722,8 @@ n Leathanach de mhiontuairiscí is ea é, agus tá an rud atá ann sa taifead oi
 n Is leathanach as leabhar é.
 n Níl ainm air.
 @ 4
-need say you have not shown it | níor / ní fhaca / níl .. (feicthe|léirithe) / ní dhearna / ní thaispeáin / ní raibh
-need ask if you may publish it | foilsi* / i gcló / craol* / scaip* / poibliú / phoibliú / cur ar fáil
+need say you have not shown it | níor / ní faca / níl .. (feicthe|léirithe) / ní dearna / ní taispeáin / ní raibh
+need ask if you may publish it | foilsi* / i gcló / craol* / scaip* / poibliú / poibliú / cur ar fáil
 need ask if it is allowed | cead* / ceart / féidir / bhféadfainn / dleathach / dlí / dlíthiúil / ceadú
 not say you showed it | thaispeáin mé
 y Níor thaispeáin. An bhfuil cead agam é a fhoilsiú?
@@ -696,8 +736,9 @@ n Thaispeáin mé don chomharsa é. An bhfuil cead agam é a fhoilsiú?
 n Níor thaispeáin. Cad atá scríofa ann?
 n Níor thaispeáin. Tá an doiciméad i leabhar.
 @ 5
+not say it without ní or níl | $NEG
 need say you understand | tuig* / ceart go leor / ar aon nós / maith go leor / ó
-need ask what you are entitled to do | cheart / ceart / cead* / féidir / dhéanamh / dleathach / dlíthiúil / bhfuil sé de
+need ask what you are entitled to do | ceart / ceart / cead* / féidir / déanamh / dleathach / dlíthiúil / bhfuil sé de
 question
 y Tuigim. Cad atá ceadaithe dom, mar sin?
 y Ceart go leor. Cad é an ceart atá agam a dhéanamh?
@@ -721,6 +762,7 @@ n Cad atá ceadaithe dom?
 n Má dhiúltaítear dom.
 n Cad a tharlóidh má cheadaítear dom?
 @ 7
+not say it without ní or níl | $NEG
 need ask what to do first | ar dtús / ar tús / céad / tús / tos* / sula / roimh / dtosach
 need ask | cad / céard / cén / conas / cá
 need thank the solicitor | $THX
@@ -733,11 +775,11 @@ y Go raibh maith agat go mór. Conas a thosóinn?
 n Cad ba chóir dom a dhéanamh ar dtús?
 n Go raibh maith agat as do chomhairle.
 n Go raibh maith agat. Cad a tharlóidh má dhiúltaítear dom?
-def ASK | éil* / iarr* / lorg* / uainn / uaim / ba mhaith / teast* / de dhíth / ár n-éileamh / ba cheart / ní mór / ag iarraidh
+def ASK | éil* / iarr* / lorg* / uainn / uaim / ba maith / teast* / de díth / ár n-éileamh / ba ceart / ní mór / ag iarraidh
 # b2-09-sc1
 @ 1
-need say it is lovely | álainn / breá / deas / iontach / galánta / dathúil / taitneamhach / tarraingteach / ar fheabhas / sármhaith
-need say you are not in favour | níl .. (ar a shon|ar son|i bhfabhar|ar thaobh|sásta|tacú) / ina aghaidh / in aghaidh / i gcoinne / ina choinne / ní aontaím / ní thacaím / ní thaitníonn / ní thaobhaím / ní mholaim
+need say it is lovely | álainn / breá / deas / iontach / galánta / dathúil / taitneamhach / tarraingteach / ar feabhas / sármhaith
+need say you are not in favour | níl .. (ar a son|ar son|i bhfabhar|ar taobh|sásta|tacú) / ina aghaidh / in aghaidh / i gcoinne / ina coinne / ní aontaím / ní tacaím / ní taitníonn / ní taobhaím / ní molaim
 not say you are in favour | tá mé ar a shon / tá mé i bhfabhar
 y Tá sé go hálainn, ach níl mé ar a shon.
 y Is óstán breá é, ach tá mé ina aghaidh.
@@ -751,7 +793,7 @@ n Níl mé ar a shon.
 @ 2
 need admit | admh* / tuig* / ceart / fíor / cinnte / aontaím / séan* / glacaim / dar ndóigh / gan amhras / gan dabht
 need talk about jobs | post / poist / postanna / obair / fostaíocht / jabanna
-need say they are needed | gá / ghá / teast* / de dhíth / riachtan* / tábhachtach
+need say they are needed | gá / gá / teast* / de díth / riachtan* / tábhachtach
 not say they are not needed | nach bhfuil gá / níl gá / ní gá / ní theastaíonn
 y Admhaím go bhfuil postanna ag teastáil.
 y Tuigim go bhfuil gá le postanna.
@@ -763,10 +805,11 @@ n Admhaím nach bhfuil gá le postanna.
 n Níl gá le postanna.
 n Admhaím go bhfuil an t-óstán go hálainn.
 @ 3
-need say although or even so | cé / ach / mar sin féin / áfach / ina dhiaidh sin / fós / ina ainneoin
+not say it without ní or níl | $NEG
+need say although or even so | cé / ach / mar sin féin / áfach / ina diaidh sin / fós / ina ainneoin
 need say the shore | cladach / trá / cósta / cois farraige
 need say it must be open | oscail* / oscailt / saor / poiblí / ar fáil / rochtain / gan srian
-need say to everyone | gach duine / chách / cách / pobal / ar fad / daoine / éinne / go léir
+need say to everyone | gach duine / cách / cách / pobal / ar fad / daoine / éinne / go léir
 not say it should be closed | dún* / gan rochtain / príobháideach
 y Cé go dtuigim é sin, caithfidh an cladach fanacht oscailte do gach duine.
 y Tuigim do chás, ach ba cheart an trá a fhágáil ar oscailt do chách.
@@ -792,6 +835,7 @@ n Is fíor sin. Siúlaim ann gach lá.
 n Ní fíor sin. Siúlaim ann uair sa tseachtain.
 n Ní fíor sin. Tá an baile ciúin.
 @ 5
+not say it without ní or níl | $NEG
 need say you understand the case | tuig* / ceart / fíor / admh* / cinnte / glacaim / aithním / fírinne / pointe
 need say but | ach / mar sin féin / áfach
 need say the hotel | óstán / óstáin / foirgnea* / foirgnim* / tógáil / dearadh / plean
@@ -807,21 +851,21 @@ n Tuigim do chás, ach tá an t-óstán róbheag.
 n Tuigim do chás.
 n Tá an t-óstán rómhór.
 @ 6
-need say if it were smaller | níos lú / níos beag / beag / bheag / laghd* / gearr* / measartha / níos ísle / níos giorra / ní bheadh ró
-need say you would accept | glac* / sásta / aontóinn / aontaím / thacóinn / tacóinn / vót* / ceadóinn / ceart go leor / ní bheinn .. (aghaidh|choinne) / ní bheadh fadhb
+need say if it were smaller | níos lú / níos beag / beag / beag / laghd* / gearr* / measartha / níos ísle / níos giorra / ní beadh ró
+need say you would accept | glac* / sásta / aontóinn / aontaím / tacóinn / tacóinn / vót* / ceadóinn / ceart go leor / ní beinn .. (aghaidh|coinne) / ní beadh fadhb
 not say you would refuse | ní ghlacfainn / ní bheinn sásta / ní aontóinn
 y Dá mbeadh an t-óstán níos lú, ghlacfainn leis.
 y Dá laghdófaí a mhéid, bheinn sásta glacadh leis.
 y Ghlacfainn leis dá mbeadh sé níos lú ná sin.
 y Dá ndéanfaí níos measartha é, aontóinn leis.
-y Dá mbeadh an foirgneamh níos beag, ní bheinn ina aghaidh.
+y Dá mbeadh an foirgneamh níos lú, ní bheinn ina aghaidh.
 y Dá mbeadh sé i bhfad níos lú, thacóinn leis go fonnmhar.
 n Dá mbeadh an t-óstán níos lú, ní ghlacfainn leis.
 n Dá mbeadh an t-óstán níos mó, ghlacfainn leis.
 n Ghlacfainn leis.
 @ 7
-need say you are friends | cairde / cairdeas / cara / chara / compánach / compánaigh
-need say even so | mar sin féin / fiú / fós / i gcónaí / ina dhiaidh sin / áfach / ach / ar aon nós
+need say you are friends | cairde / cairdeas / cara / cara / compánach / compánaigh
+need say even so | mar sin féin / fiú / fós / i gcónaí / ina diaidh sin / áfach / ach / ar aon nós
 need offer tea | tae / caife / deoch / pionta / braon / cupán
 not say you are not friends | ní cairde / níl .. cairde / ní bheimid .. cairde
 y Mar sin féin, is cairde sinn. Ar mhaith leat cupán tae?
@@ -835,7 +879,8 @@ n Mar sin féin, is cairde sinn.
 n Ba mhaith liom cupán tae.
 # b2-10-sc1
 @ 1
-need ask for a pay rise | ardú / méadú / níos airde / níos mó .. pá / tuarastal / tuarastail / pá / pháigh / suas
+not say it without ní or níl | $NEG
+need ask for a pay rise | ardú / méadú / níos airde / níos mó .. pá / tuarastal / tuarastail / pá / páigh / suas
 need say ten per cent | deich / 10 / 10%
 need ask for it | $ASK
 not say a cut | laghdú / níos ísle / níos lú
@@ -850,7 +895,7 @@ n Táimid ag éileamh laghdú pá de dheich faoin gcéad.
 n Táimid ag iarraidh seachtain saoire breise.
 @ 2
 need say you understand | tuig* / aithním / is léir / glacaim leis / ceart go leor / is eol dúinn
-need say you cannot wait | (ní|níl|nílimid|ní fhéadfaimid|ní fhéadfaimis|ní bheimid) .. (fanacht|feitheamh|fan|cur siar|moilliú|moill)
+need say you cannot wait | (ní|níl|nílimid|ní féadfaimid|ní féadfaimis|ní beimid) .. (fanacht|feitheamh|fan|cur siar|moilliú|moill)
 not say you will wait | fanfaimid / fanfaidh muid / fanfaidh sinn
 y Tuigim é sin, ach ní féidir linn fanacht.
 y Tuigimid bhur gcás, ach ní féidir linn fanacht bliain eile.
@@ -873,9 +918,10 @@ n Glacfaimid leis sin, go raibh maith agat.
 n Tá trí faoin gcéad go maith.
 n Cad faoi ragobair?
 @ 4
-need say you would do overtime | ragobair / rago* / uaireanta breise / obair bhreise / breis ama / ama breise / breis oibre
-need say on condition | choinníoll / choinníollacha / chuntar / má / dá / ach go / ach má / sa chás go / ar an tuiscint
-need say it must be paid | íoc* / pá / pháigh / airgead / airgid / luach saothair / táille
+not say it without ní or níl | $NEG
+need say you would do overtime | ragobair / rago* / uaireanta breise / obair breise / breis ama / ama breise / breis oibre
+need say on condition | coinníoll / coinníollacha / cuntar / má / dá / ach go / ach má / sa cás go / ar an tuiscint
+need say it must be paid | íoc* / pá / páigh / airgead / airgid / luach saothair / táille
 not say you would not | ní dhéanfaimis / ní dhéanfadh muid / ní bheimis / ní oibreoimis / ní fhéadfaimis / ní aontaímid / ní aontóimid / diúltaímid
 not say unpaid | gan íoc / saor in aisce / gan íocaíocht
 y Dhéanfaimis, ar choinníoll go n-íocfar an ragobair.
@@ -889,9 +935,9 @@ n Dhéanfaimis ragobair gan íoc ar bith.
 n Ní bheidh aon ragobair ar an Domhnach.
 @ 5
 need ask them | $ASK / ná / impí* / geall* / achainí
-need say not to let anyone go | scaoil* / ligean .. (siúl|siúil|amach|ar shiúl|uaibh) / lig .. (imeacht|amach|as) / dífhost* / bris* / bhaint .. (post|obair) / fáil réidh le / cail* .. post / post .. cail* / lomadh / laghdú .. post / briseadh
+need say not to let anyone go | scaoil* / ligean .. (siúl|siúil|amach|ar siúl|uaibh) / lig .. (imeacht|amach|as) / dífhost* / bris* / baint .. (post|obair) / fáil réidh le / cail* .. post / post .. cail* / lomadh / laghdú .. post / briseadh
 need say not | gan / ná / nach / nár
-need say this year | mbliana / bliain seo / rith na bliana / sa bhliain
+need say this year | mbliana / bliain seo / rith na bliana / sa bliain
 not say next year | chugainn / dár gcionn / amárach
 y Iarraimid oraibh gan aon duine a scaoileadh i mbliana.
 y Ba mhaith linn go ngeallfadh sibh gan aon duine a ligean chun siúil i mbliana.
@@ -903,6 +949,7 @@ n Iarraimid oraibh aon duine a scaoileadh i mbliana.
 n Iarraimid oraibh gan aon duine a scaoileadh an bhliain seo chugainn.
 n Táimid ag iarraidh ardú pá de dheich faoin gcéad.
 @ 6
+not say it without ní or níl | $NEG
 need say it is a fair compromise | comhréiteach / réiteach / cothrom / réasúnta / ceart / cuí / sásúil / fiúntach / maith
 need say the members | baill / oibrithe / fostaithe / lucht oibre / comhaltaí / fúthu / dóibh / acusan
 need say it is for them to decide | cinneadh / cinn* / socr* / vót* / fúthu / faoi na / dóibh / acu / acusan
@@ -918,8 +965,9 @@ n Is comhréiteach dona é, ach faoi na baill atá an cinneadh.
 n Is comhréiteach cothrom é, agus liomsa an cinneadh.
 n Is comhréiteach cothrom é.
 @ 7
+not say it without ní or níl | $NEG
 need say you will call | glao* / glaoch* / scairt* / fón* / fóin* / teagmháil / inseoidh / déarfaidh / ríomhphost / téacs* / freagra / scríob* / in iúl
-need say after | tar éis / i ndiaidh / nuair / chomh luath / ach
+need say after | tar éis / i ndiaidh / nuair / comh luath / ach
 need say the vote | vót* / ballóid / cinn*
 not say it is you who votes | dom vót* / dom féin vót*
 not say before | roimh
@@ -934,10 +982,11 @@ n Glaofaidh mé oraibh tar éis dom vótáil.
 n Tá an cinneadh faoi na baill.
 # b2-11-sc1
 @ 1
+not say it without ní or níl | $NEG
 need say you are on the pier | cé / céibh* / cuan
-need say part of the wall | balla / bhalla / ballaí
-need say it was destroyed | scrios* / bris* / bhris* / tit* / thit* / leag* / damáist* / mill* / réab*
-need say last night | aréir / san oíche / oíche / thar oíche / i rith na hoíche
+need say part of the wall | balla / balla / ballaí
+need say it was destroyed | scrios* / bris* / bris* / tit* / tit* / leag* / damáist* / mill* / réab*
+need say last night | aréir / san oíche / oíche / tar oíche / i rith na hoíche
 not say it is undamaged | slán / gan damáiste
 y Tá mé ar an gcé. Scriosadh cuid den bhalla aréir.
 y Táim ag an gcé i mBaile an Chuain, agus briseadh píosa mór den bhalla aréir.
@@ -949,9 +998,10 @@ n Tá mé ar an gcé. Tá an balla slán inniu.
 n Tá mé sa bhaile. Scriosadh cuid den bhalla aréir.
 n Scriosadh cuid den bhalla ar an gcé inné.
 @ 2
+not say it without ní or níl | $NEG
 need say the time was between one and two | a haon / 1 / haon / t-aon / 01
-need say two boats | dhá bhád / dhá long / dhá árthach / dhá churach / 2 bhád
-need say they had gone | imithe / imigh / caillte / cailleadh / báite / báthadh / scriosta / ar iarraidh / ar shiúl / amach / leagtha
+need say two boats | dhá bád / dhá long / dhá árthach / dhá curach / 2 bád
+need say they had gone | imithe / imigh / caillte / cailleadh / báite / báthadh / scriosta / ar iarraidh / ar siúl / amach / leagtha
 need say the emergency services came | éigeandál* / garda / gardaí / tarrth* / cabhair / seirbhís* / RNLI / dóiteáin / otharcharr
 y Idir a haon agus a dó ar maidin. Faoin am ar tháinig na seirbhísí éigeandála, bhí dhá bhád imithe cheana féin.
 y Tharla sé idir a haon agus a dó a chlog san oíche. Bhí dhá bhád caillte nuair a tháinig an garda cósta.
@@ -963,10 +1013,10 @@ n Idir a haon agus a dó ar maidin. Bhí dhá bhád imithe.
 n Idir a trí agus a ceathair ar maidin. Faoin am ar tháinig na seirbhísí éigeandála, bhí dhá bhád imithe cheana.
 n Idir a haon agus a dó ar maidin. Faoin am ar tháinig na seirbhísí éigeandála, bhí trí bhád imithe.
 @ 3
-need say two were hurt | beirt / dhá dhuine / dhá / 2
+need say two were hurt | beirt / dhá duine / dhá / 2
 need say hurt | gort*
 need say one man was nearly drowned | bádh / báthadh / báit* / ag báthadh / bá
-need say nearly | beag nár / beagnach / nach mór / ar bheagán / ar chaolach / gar do / ar tí / cóngarach
+need say nearly | beag nár / beagnach / nach mór / ar beagán / ar caolach / gar do / ar tí / cóngarach
 not say nobody was hurt | níor gortaíodh / níl aon duine gortaithe
 y Gortaíodh beirt, agus is beag nár bádh fear amháin.
 y Gortaíodh, faraor. Gortaíodh beirt, agus ba bheag nár bádh fear amháin.
@@ -978,7 +1028,8 @@ n Níor gortaíodh aon duine.
 n Gortaíodh beirt, agus bádh fear amháin.
 n Gortaíodh triúr, agus is beag nár bádh fear amháin.
 @ 4
-need say they are clearing the road | glan* / bóthar / bhóthar / bhóthair / bóthair / bóithre
+not say it without ní or níl | $NEG
+need say they are clearing the road | glan* / bóthar / bóthar / bóthair / bóthair / bóithre
 need say it is with a digger | tochalt* / tochailt* / inneall / meaisín / tarracóir / trucail / bulldozer
 need say the council | comhairle
 need say the pier is closed | dún* / cosc / cuir stop / cuireadh stop / druid*
@@ -993,7 +1044,7 @@ n Tá siad ag glanadh an bhóthair le tochaltóir, ach tá an ché oscailte.
 n Tá siad ag glanadh an bhóthair le tochaltóir.
 n Dhún an chomhairle an ché.
 @ 5
-need say it is not known | níl .. fhios / ní fios / ní eol / níl .. ar eolas / níl .. soiléir / níl .. cinnte / ní féidir .. rá / níl .. eolas
+need say it is not known | níl .. fios / ní fios / ní eol / níl .. ar eolas / níl .. soiléir / níl .. cinnte / ní féidir .. rá / níl .. eolas
 need say yet | fós / go fóill / go dtí seo / faoi láthair / anois / díreach
 need say there will be details | sonraí / mionsonraí / eolas / eolais / figiúirí / cuntas / toradh / tuarascáil / meastachán
 need say Friday | aoine
@@ -1008,11 +1059,12 @@ n Tá a fhios againn go bhfuil an damáiste mór. Beidh na sonraí acu faoin Aoi
 n Níl a fhios againn fós.
 n Níl a fhios againn fós, ach beidh na sonraí acu faoin Luan.
 @ 6
-need say part of the wall is about to fall | tit* / thit* / ag teacht anuas / ag sleamhnú
-need say the wall | balla / bhalla
+not say it without ní or níl | $NEG
+need say part of the wall is about to fall | tit* / tit* / ag teacht anuas / ag sleamhnú
+need say the wall | balla / balla
 need say people are asked | iarr* / molt* / mola* / comhairle / ord* / rá le / impí* / achainí / ná
 need say to stay home | fan* / fanacht / fanaigí
-need say home or away from it | bhaile / baile / istigh / sa teach / ina dtithe / sna tithe / amach / ar shiúl
+need say home or away from it | baile / baile / istigh / sa teach / ina dtithe / sna tithe / amach / ar siúl
 y Tá cuid den bhalla ar tí titim, agus iarrtar ar dhaoine fanacht sa bhaile.
 y Tá, mar tá cuid den bhalla ar tí titim. Moltar do dhaoine fanacht istigh.
 y Tá go cinnte. Tá cuid den bhalla chun titim, agus iarrtar ar gach duine fanacht sa bhaile.
@@ -1023,13 +1075,14 @@ n Tá cuid den bhalla ar tí titim, agus iarrtar ar dhaoine teacht go dtí an ch
 n Níl contúirt ar bith ann anois.
 n Tá cuid den bhalla ar tí titim.
 @ 7
-need say you will have spoken to the coastguard | garda cósta / garda cuain / garda an chósta / garda farraige / cósta
+not say it without ní or níl | $NEG
+need say you will have spoken to the coastguard | garda cósta / garda cuain / garda an cósta / garda farraige / cósta
 need say you will talk or see them | beidh / labhróidh / feicfidh / buailfidh / bual* / glaofaidh / cuirfidh / tar éis / faoin am sin
 need say talk | labh* / caint / plé / feic* / buail* / bual* / glao* / comhrá
-need say by then | faoin am / faoi mheán lae / roimh / sula / meán lae / ag an am sin
+need say by then | faoin am / faoi meán lae / roimh / sula / meán lae / ag an am sin
 not say you will not | ní bheidh / ní labhróidh / ní bheimid
 y Beidh mé tar éis labhairt leis an ngarda cósta faoin am sin.
-y Ceart go leor. Beidh caint déanta agam leis an ngarda cósta roimh meán lae.
+y Ceart go leor. Beidh caint déanta agam leis an ngarda cósta roimh mheán lae.
 y Go maith. Beidh an garda cósta feicthe agam faoin am sin.
 y Beidh comhrá déanta agam leis an ngarda cósta faoi mheán lae.
 y Labhróidh mé leis an ngarda cósta sula mbeidh sé meán lae.

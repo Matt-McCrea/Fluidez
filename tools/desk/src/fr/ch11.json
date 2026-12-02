@@ -2239,6 +2239,12 @@
        "label": "ask how long"
       },
       {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü][^\\p{L}\\d]+r[eéèêë]st[eéèêë]s|r[eéèêë]st[eéèêë]s-t[uùûü]|v[oôö][uùûü]s[^\\p{L}\\d]+r[eéèêë]st[eéèêë]z|r[eéèêë]st[eéèêë]z-v[oôö][uùûü]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "ask about her: elle reste"
+      },
+      {
        "type": "proof",
        "label": "the right forms"
       }

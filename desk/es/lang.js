@@ -31,9 +31,10 @@
     try { (E.analyzeToken(w) || []).forEach(function (a) { if (a.accentExact) out.push(a); }); } catch (e) { /* none */ }
     return out;
   }
-  function isWordAsTyped(w) {      // is this spelling, accents and all, itself a real form or word?
-    var p = window.EsProof; if (p && p.known) return p.known(w);
-    return readings(w).length > 0;
+  function isWordAsTyped(w) {      // is this spelling, accents and all, itself a real form or word? The look-up's lexicon counts too: rebosó, cansón
+    var p = window.EsProof, L = window.ESLookup; if (p && p.known && p.known(w)) return true;
+    try { var lw = String(w).toLowerCase(), cs = L && L.cards ? L.cards(lw) : []; if (cs.length && !cs.some(function (c) { var x = L.bare(c.x); return x !== lw && L.deacc(x) === L.deacc(lw); })) return true; } catch (e) { /* no look-up on this page */ }   // the look-up folds accents: cancion finds canción, and that is no word
+    return !(p && p.known) && readings(w).length > 0;
   }
   /* words that are two words, with and without the accent: say which is which */
   var ACC_PAIR = { tu: 'Tú (with an accent) is you; tu is your.', el: 'Él (with an accent) is he; el is the.', si: 'Sí (with an accent) is yes; si is if.', mi: 'Mí (with an accent) is me after a word like para; mi is my.', se: 'Sé (with an accent) is I know; se is the little word of se llama.', te: 'Té (with an accent) is tea; te is you, as in te llamo.', mas: 'Más (with an accent) is more.',
@@ -65,12 +66,28 @@
   function wordNote(g, want) {
     var w = want[0]; if (!w || /\s/.test(g) || want.indexOf(g) >= 0) return '';
     if (ART_G[g] && want.every(function (x) { return ART_G[x]; })) return 'Check the article: masculine or feminine, one or more?';
+    if (g === 'también' && w === 'tampoco') return 'After a no, "too" becomes tampoco: no fumo, y yo tampoco (me neither).';
+    if (g === 'tampoco' && w === 'también') return 'Tampoco answers a no. After a yes, Spanish says también: yo también (me too).';
     var inf = function (x) { return readings(x).map(function (r) { return r.inf; }); };
     var gi = inf(g), wi = want.reduce(function (a, x) { return a.concat(inf(x)); }, []);
+    /* the verb first: vive for vives is a person, llueve for llueva a mood, not an ending of gender */
+    var vos = (E.analyzeToken(g) || []).some(function (a) { return a.person === 'vosotros'; });
+    if (vos && !want.some(function (x) { return (E.analyzeToken(x) || []).some(function (a) { return a.person === 'vosotros'; }); })) return 'That is the vosotros form, used in Spain. This course says ustedes, with the ellos form: ' + w + '.';
+    var gr = readings(g), wr = want.reduce(function (a, x) { return a.concat(readings(x)); }, []);
+    var sameV = gr.filter(function (t) { return wr.some(function (x) { return x.inf === t.inf; }) && (t.tense !== 'imperativo' || wr.some(function (x) { return x.tense === 'imperativo'; })); });
+    if (sameV.length && !sameV.some(function (t) { return wr.some(function (x) { return x.tense === t.tense && x.person === t.person; }); })) {
+      if (wr.some(function (x) { return /subj/.test(x.tense); }) && !sameV.some(function (t) { return /subj/.test(t.tense); })) return 'Right verb, but here it takes the subjunctive: ' + w + '.';
+      var st0 = sameV.filter(function (t) { return wr.some(function (x) { return x.tense === t.tense; }); })[0];
+      if (st0) return 'Right verb, but check who does it: "' + g + '" is for ' + (PERSON_EN[st0.person] || st0.person) + '; here it is ' + (PERSON_EN[wr[0].person] || wr[0].person) + '.';
+      return 'Right verb, other tense: "' + g + '" is ' + tenseName(sameV[0].tense).toLowerCase() + '; here it is ' + tenseName(wr[0].tense).toLowerCase() + '.';
+    }
+    /* a plural after a consonant, a noun that ends in -e */
+    if (!gr.length && /[^aeiouáéíóú]s$/.test(fold(g)) && fold(w) === fold(g).replace(/s$/, 'es')) return 'After a consonant the plural adds -es: ' + w + '.';
+    if (!gr.length && fold(w) === fold(g) + 'e') return 'This word ends in -e in Spanish: ' + w + '.';
     if (gi.some(function (i) { return /^(?:ser|estar)$/.test(i); }) && wi.some(function (i) { return /^(?:ser|estar)$/.test(i); }) && !gi.some(function (i) { return wi.indexOf(i) >= 0; })) return 'Ser or estar? Think again about which one fits.';
     var far = function (x) { return /^est/.test(x) ? 1 : /^es/.test(x) ? 2 : 3; };
     if (DEM.test(g) && want.every(function (x) { return DEM.test(x); }) && far(g) !== far(w)) return 'Near or far? Este, ese or aquel: look again.';
-    if (fold(g) !== fold(w) && fold(g).replace(/(?:o|a|os|as|e|es)$/, '') === fold(w).replace(/(?:o|a|os|as|e|es)$/, '') && fold(g).length > 2) return 'Check the ending: masculine or feminine, one or more?';
+    if (fold(g) !== fold(w) && !(gr.length && wr.length) && (fold(g).replace(/(?:o|a|os|as|e|es)$/, '') === fold(w).replace(/(?:o|a|os|as|e|es)$/, '') || fold(w) === fold(g) + 'a' || fold(g) === fold(w) + 'a' || fold(w) === fold(g) + 'as' || fold(g) === fold(w) + 'as') && fold(g).length > 2) return 'Check the ending: masculine or feminine, one or more?';   // inglés for inglesa too
     /* salo, haco, quieremos: not a word, but the verb's regular ending on its stem */
     if (!isWordAsTyped(g) && wi.length) {
       var R = readings(w)[0], v = R && R.inf, st = v && v.replace(/(?:ar|er|ir|ír)(?:se)?$/, '');
@@ -110,7 +127,7 @@
   var DAYS = 'semana|mes|año|lunes|martes|miércoles|jueves|viernes|sábado|domingo|verano|fin de semana';
   var SAME = [
     [wrx('acá'), 'aquí'], [wrx('(?<!más )allá(?! (?:él|ella|ellos|ellas|usted|ustedes|tú))'), 'allí'],
-    [wrx('aún(?! así)'), 'todavía'], [wrx('de pronto'), 'de repente'], [wrx('(?<!desde )(?<!hasta )luego de'), 'después de'],
+    [wrx('aún(?! así)'), 'todavía'], [wrx('(?<!desde )(?<!hasta )luego de'), 'después de'],
     [wrx('(da|dé|daba|daría|dio) lo mismo'), '$1 igual'],
     [wrx('departamento(s?)'), 'apartamento$1'], [wrx('droguería(s?)'), 'farmacia$1'], [wrx('autobús'), 'bus'], [wrx('autobuses'), 'buses'],
     [wrx('(?:auto|automóvil|coche)'), 'carro'], [wrx('(?:autos|automóviles|coches)'), 'carros'], [wrx('cabello'), 'pelo'], [wrx('cabellos'), 'pelos'], [wrx('sueldo(s?)'), 'salario$1'],
@@ -134,7 +151,7 @@
   }
   var LINKS = /^(?:estar|ponerse|poner|andar|seguir|parecer|quedar|quedarse)$/, DEG = /^(?:muy|tan|más|bien|poco|un|algo|demasiado|todo|toda|medio|bastante|súper)$/;
   function same(text, en, model) {
-    var s = String(text).replace(/¡/g, ' ').replace(/!/g, '.').replace(/\s+/g, ' ').replace(/ \./g, '.').trim(), P = window.EsProof, D = driveForms();
+    var s = (/¡\s*(?:pero\s+)?si(?!\p{L})/iu.test(text) ? String(text) : String(text).replace(/¡/g, ' ').replace(/!/g, '.')).replace(/\s+/g, ' ').replace(/ \./g, '.').trim(), P = window.EsProof, D = driveForms();   // ¡si yo no fui!: not a condition
     SAME.forEach(function (p) { s = s.replace(p[0], p[1]); });
     s = s.replace(/\p{L}+/gu, function (w) { return D[w.toLowerCase()] || w; });
     /* enojado, bravo, enfadado: the mood of a person, after estar and the like */
@@ -245,6 +262,7 @@
     var need = ms.filter(function (m) { return PLEASE.test(m); });
     if (need.length) { if (!PLEASE.test(g) || !pleaseEdge(g)) { ms = ms.filter(function (m) { return !PLEASE.test(m); }); if (!ms.length) return null; } else { g = noPlease(g); ms = need.map(noPlease); } }
     ms = ms.filter(function (m, i) { return m && ms.indexOf(m) === i; }); if (!ms.length) return null;
+    if (ms.some(function (m) { return /de repente/i.test(m); }) && !ms.some(function (m) { return /de pronto/i.test(m); })) g = g.replace(wrx('de pronto'), 'de repente');   // one way only: in Colombia de pronto is also maybe
     var tries = [g], subs = optionalSubjects(g, cue).slice(0, 3), n = 1 << subs.length;
     for (var k = 1; k < n; k++) tries.push(cut(g, subs.filter(function (t, i) { return k & (1 << i); })));
     for (var i = 0; i < tries.length; i++) { var r; try { r = match(tries[i], ms); } catch (e) { r = null; } if (r && r.pass) return r; }
@@ -257,7 +275,7 @@
    * no gender (the lawyer, my cousins) in the feminine, with all that agrees with it; "the cheapest one", "the other one" in the
    * feminine when no noun says what it is. tools/test-es-forms.js checks every form this makes over the whole course. */
   function PX() { var p = window.EsProof; if (p) p.build(); return p ? p._ : { FORMS: {}, NOUN: {}, ADJ: {} }; }
-  function tokz(s) { var out = [], re = /[\p{L}\p{M}\d]+|[,;:.?!…]/gu, m; s = String(s); while ((m = re.exec(s))) { if (/^[,;:.?!…]$/.test(m[0])) { if (out.length) out[out.length - 1].p = (out[out.length - 1].p || '') + m[0]; } else out.push({ w: m[0].toLowerCase(), cap: /^\p{Lu}/u.test(m[0]) && m.index > 0 && !/[.?!¿¡]\s*$/.test(s.slice(0, m.index)), p: '' }); } return out; }
+  function tokz(s) { var out = [], re = /[\p{L}\p{M}\d]+|[,;:.?!…]/gu, m; s = String(s); while ((m = re.exec(s))) { if (/^[,;:.?!…]$/.test(m[0])) { if (out.length) out[out.length - 1].p = (out[out.length - 1].p || '') + m[0]; } else out.push({ w: m[0].toLowerCase(), cap: /^\p{Lu}/u.test(m[0]) && m.index > 0 && !/[.?!¿¡]\s*$/.test(s.slice(0, m.index)), p: '' }); } out.ex = /¡/.test(s); return out; }
   function wordsOf(ts) { return ts.map(function (t) { return t.w; }); }
   var NOTV = /^(?:como|para|sobre|entre|bajo|nada|uno|una|todo|contra|sino|cerca|mañana|tarde|bien|mal|nada|cosa|casa|algo|ante|hay)$/, DETV = /^(?:el|un|una|unos|unas|mi|tu|su|mis|tus|sus|este|esta|estos|estas|ese|esa|esos|esas|al|del|de|a|en|con|por|para|sin|nuestro|nuestra|otro|otra|mucho|mucha|cada|muy|más|tan)$/;
   function finAt(ts, i) {
@@ -271,12 +289,15 @@
   /* time and place phrases that may move, as runs of words */
   var DAYS2 = '(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo|sábados|domingos)', NUM2 = '(?:\\d+|un|una|unos|unas|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|sesenta|cien|mil|varios|varias|muchos|muchas|pocos|pocas)', UNIT2 = '(?:segundos?|minutos?|horas?|días?|semanas?|mes|meses|años?|décadas?|siglos?|rato)';
   var MOVE = new RegExp('^(?:' + [
-    'hoy por hoy', 'hoy en día', '(?:hoy|ahora|ya|aquí|allá|ahí) mismo', 'al día siguiente', 'el día siguiente', 'al otro día', 'al final', 'al principio', 'por fin', 'de repente', 'de pronto', 'a veces', 'de vez en cuando', 'a menudo', 'por suerte', 'por desgracia', 'por supuesto', 'sin duda', 'por lo visto', 'al parecer', 'en realidad', 'de hecho', 'otra vez', 'de nuevo', 'una vez', 'esta (?:mañana|tarde|noche|semana|vez)', 'este (?:mes|año|fin de semana|' + DAYS2 + ')', '(?:el|este) fin de semana(?: pasado| que viene| próximo)?', 'los fines de semana', 'el (?:mes|año|' + DAYS2 + ')(?: pasado| que viene| próximo| siguiente)?', 'la semana (?:pasada|que viene|próxima|siguiente)', 'el próximo (?:mes|año|fin de semana|' + DAYS2 + ')', 'la próxima semana', 'los ' + DAYS2, 'todos los (?:días|años|meses|' + DAYS2 + '|fines de semana|veranos)', 'todas las (?:semanas|mañanas|tardes|noches)', 'cada (?:día|semana|mes|año|vez|' + DAYS2 + ')', '(?:por|en) la (?:mañana|tarde|noche)', 'de (?:noche|día|madrugada)', 'a la una(?: y media| y cuarto| en punto)?', 'a las ' + NUM2 + '(?: y media| y cuarto| en punto)?(?: de la (?:mañana|tarde|noche))?', 'a (?:mediodía|medianoche)', 'hace ' + NUM2 + ' ' + UNIT2, '(?:en|dentro de) ' + NUM2 + ' ' + UNIT2, 'durante ' + NUM2 + ' ' + UNIT2, NUM2 + ' ' + UNIT2 + ' (?:después|antes|más tarde)', NUM2 + ' veces(?: al día| a la semana| por semana| al mes| al año)?', 'en (?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|verano|invierno|vacaciones|navidad|diciembre|\\d{4})', 'desde (?:hace ' + NUM2 + ' ' + UNIT2 + '|ayer|\\d{4}|el ' + DAYS2 + ')', 'para (?:mañana|el ' + DAYS2 + ')',
+    'hoy en día', '(?:hoy|ahora|ya|aquí|allá|ahí) mismo', 'al día siguiente', 'el día siguiente', 'al otro día', 'al final', 'al principio', 'por fin', 'de repente', 'a veces', 'de vez en cuando', 'a menudo', 'por suerte', 'otra vez', 'de nuevo', 'una vez (?:al día|a la semana|por semana|al mes|al año)', 'una vez', 'esta (?:mañana|tarde|noche|semana|vez)', 'este (?:mes|año|fin de semana|' + DAYS2 + ')', '(?:el|este) fin de semana(?: pasado| que viene| próximo)?', 'los fines de semana', 'el (?:mes|año|' + DAYS2 + ')(?: pasado| que viene| próximo| siguiente| entrante)?', 'la semana (?:pasada|que viene|próxima|siguiente)', 'el próximo (?:mes|año|fin de semana|' + DAYS2 + ')', 'la próxima semana', 'los ' + DAYS2, 'todos los (?:días|años|meses|' + DAYS2 + '|fines de semana|veranos)', 'todas las (?:semanas|mañanas|tardes|noches)', 'cada (?:día|semana|mes|año|' + DAYS2 + ')', '(?:por|en) la (?:mañana|tarde|noche)', 'de (?:noche|día|madrugada)', 'a la una(?: y media| y cuarto| en punto)?', 'a las ' + NUM2 + '(?: y media| y cuarto| en punto)?(?: de la (?:mañana|tarde|noche))?', 'a (?:mediodía|medianoche)', 'hace ' + NUM2 + ' ' + UNIT2, '(?:en|dentro de) ' + NUM2 + ' ' + UNIT2, 'durante ' + NUM2 + ' ' + UNIT2, NUM2 + ' ' + UNIT2 + ' (?:después|antes|más tarde)', NUM2 + ' veces (?:al día|a la semana|por semana|al mes|al año)', 'en (?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|verano|invierno|vacaciones|navidad|diciembre|\\d{4})', 'desde (?:hace ' + NUM2 + ' ' + UNIT2 + '|ayer|\\d{4}|el ' + DAYS2 + ')',
     'a la (?:izquierda|derecha)', '(?:por|cerca de) (?:aquí|acá)', '(?:aquí|acá) cerca',
-    '(?:hoy|ayer|anoche|anteayer|ahora|entonces|temprano|luego|después|antes|pronto|siempre|todavía|también|aquí|acá|allá|allí|ahí|afuera|adentro|normalmente|generalmente|finalmente|seguramente|probablemente|últimamente|nuevamente|realmente|afortunadamente|lamentablemente|desgraciadamente|sinceramente)'
+    '(?:hoy|ayer|anoche|anteayer|ahora|siempre|todavía|aquí|acá|allá|allí|ahí|afuera|adentro|normalmente|generalmente|últimamente)'
   ].join('|') + ')(?= |$)');
   var PLACE2 = /^(?:casa|café|cafetería|oficina|ciudad|parque|tienda|banco|calle|hotel|restaurante|plaza|barrio|centro|mercado|estación|terminal|universidad|colegio|escuela|hospital|aeropuerto|biblioteca|iglesia|cocina|sala|cuarto|habitación|baño|jardín|edificio|país|pueblo|finca|playa|montaña|panadería|farmacia|droguería|supermercado|teatro|cine|museo|gimnasio|trabajo|empresa|reunión|fiesta|clase|bus|carro|tienda|esquina|internet|campo|costa|mar|río|patio|apartamento|almacén)$/;
   var NOT_LOC2 = /^(?:poner|ponerse|meter|dejar|colocar|guardar|echar|tirar|sentarse|instalar|ubicar|esconder|subir|quedar|quedarse|pensar|confiar|creer|consistir|tardar|insistir|convertir|convertirse|entrar|participar|fijarse|interesarse|soñar|especializarse|basarse|apoyarse|caber|caer|meterse)$/;
+  var TIMEW = /^(?:hoy|mañana|ayer|anoche|anteayer|lunes|martes|miércoles|jueves|viernes|sábado|domingo|sábados|domingos|día|noche|tarde|semana|fecha)$/;
+  var PLACEW = /^(?:a la (?:izquierda|derecha)|(?:por|cerca de) (?:aquí|acá)|(?:aquí|acá) cerca|(?:aquí|allá|ahí) mismo|aquí|acá|allá|allí|ahí|afuera|adentro)$/;
+  var NUMW2 = /^(?:\d+|uno|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\p{L}+|veint\p{L}*|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien|ciento|\p{L}*cient[oa]s|quinient[oa]s|mil|medio|media|cuarto)$/u;
   function blockAt(ts, i) {
     var w = ts[i].w, pv = i ? ts[i - 1].w : '', rest = wordsOf(ts.slice(i, i + 9)).join(' '), m = MOVE.exec(rest), n = m ? m[0].split(' ').length : 0;
     if (n === 1 && /^(?:antes|después|luego)$/.test(w) && ts[i + 1] && /^(?:de|que)$/.test(ts[i + 1].w)) n = 0;
@@ -294,8 +315,22 @@
       else { if (/^(?:el|la|mi|tu|su|este|esta|ese|esa|nuestro|nuestra|un|una)$/.test(ts[k].w) && !ts[k].p) k++; if (ts[k] && PLACE2.test(ts[k].w) && (k > i + 1 || ts[k].w === 'casa')) { n = k + 1 - i; if (ts[k + 1] && ts[k + 1].w === 'de' && !ts[k].p && ts[k + 2]) { var q = k + 2; if (/^(?:la|el|mi|tu|su)$/.test(ts[q].w)) q++; if (ts[q] && (ts[q].cap || PLACE2.test(ts[q].w))) n = q + 1 - i; } } }
       if (n && ts[i + n] && !ts[i + n - 1].p && (PX().ADJ[ts[i + n].w] || adjFem(ts[i + n].w) || /^(?:de|del)$/.test(ts[i + n].w))) n = 0;   // en la casa verde
       if (n && i && !(finAt(ts, i - 1) || nonFin(ts[i - 1].w) || ts[i - 1].p || /mente$|^(?:no|ya|también|siempre|ahora|hoy|ayer)$/.test(ts[i - 1].w))) n = 0;   // una panadería en Manizales: the place is the noun's
+      if (n && ts[i + n] && !ts[i + n - 1].p && (PX().NOUN[ts[i + n].w] || NOUNS()[ts[i + n].w] || NUMW2.test(ts[i + n].w))) n = 0;   // en la casa número ochenta: the place goes on
       if (n) n = -n;   // a place: not with a verb of putting or being somewhere
     }
+    /* never off a word that measures it (mucho antes, un poco después), never off what follows it (al final de, hoy que) */
+    if (n && /^(?:mucho|poco|bastante|algo|demasiado|muy|tan|tanto|más|menos|casi|hasta|incluso|solo|sólo|justo|aun|aún|apenas|ni|tiempo|rato)$/.test(pv)) n = 0;
+    if (n === 1 && (new RegExp('^' + UNIT2 + '$').test(pv) || NUMW2.test(pv))) n = 0;   // un minuto antes, dos días después
+    if (n > 0 && !ts[i + n - 1].p) { var m2 = MOVE.exec(wordsOf(ts.slice(i + n, i + n + 8)).join(' ')); if (m2 && /^(?:(?:por|en) la (?:mañana|tarde|noche)|a las? )/.test(m2[0])) n += m2[0].split(' ').length; }   // el domingo en la mañana, el viernes a las siete: one phrase
+    var txt = wordsOf(ts.slice(i, i + Math.abs(n))).join(' '), nxw = n && ts[i + Math.abs(n)] && !ts[i + Math.abs(n) - 1].p ? ts[i + Math.abs(n)].w : '';
+    if (n && /^(?:(?:por|en) la (?:mañana|tarde|noche)|a las? |de la )/.test(txt) && (TIMEW.test(pv) || NUMW2.test(pv) || /^(?:como|de|hasta|desde|entre|no|un|una)$/.test(pv))) n = 0;   // hoy en la tarde, el martes por la tarde, de ocho a cinco, como a las nueve
+    if (n && i && /^(?:no|como)$/.test(pv)) n = 0;   // el martes, no el lunes
+    if (n && /^(?:día|por|sí|ya|mismo|entrante|pasado|pasada)$/.test(nxw)) n = 0;   // hoy día, hoy por hoy, ahora sí
+    if (n && nxw && (PX().ADJ[nxw] || adjFem(nxw)) && !finAt(ts, i + Math.abs(n))) n = 0;   // el año entrante
+    if (n && /^de (?:noche|día|madrugada)$/.test(txt) && readings(pv).some(function (r) { return r.inf === 'hacer' || r.inf === 'hacerse'; })) n = 0;   // se hizo de noche
+    if (n && /^aquí|^acá/.test(txt) && nxw && readings(nxw).some(function (r) { return r.inf === 'tener'; }) || n && /^(?:la|lo|las|los)$/.test(nxw) && /^(?:aquí|acá)$/.test(txt)) n = 0;   // aquí tienes: it hands something over
+    if (n && ts[i + Math.abs(n)] && !ts[i + Math.abs(n) - 1].p && /^(?:de|del|que|como|cuando|donde)$/.test(ts[i + Math.abs(n)].w)) n = 0;
+    if (n > 0 && PLACEW.test(wordsOf(ts.slice(i, i + n)).join(' '))) n = -n;   // aquí, a la derecha: a place too
     for (var j = i; j < i + Math.abs(n) - 1; j++) if (ts[j].p) return 0;   // no comma inside
     return n;
   }
@@ -303,15 +338,36 @@
   var OPENS = /^(?:que|si|cuando|aunque|porque|mientras|donde|quien|quienes|cual|cuales|pero|sino|y|e|o|u|ni|como|apenas|hasta|para|sin|antes|después|al|pues|entonces)$/;
   function segs(ts) {
     var bl = [], i, out = [], cur = [];
-    for (i = 0; i < ts.length;) { var n = blockAt(ts, i); if (n) { var lb = bl[bl.length - 1]; if (lb && lb[1] === i && !ts[i - 1].p && !lb[2] && n > 0) lb[1] = i + n; else bl.push([i, i + Math.abs(n), n < 0]); i += Math.abs(n); } else i++; }   // el domingo por la mañana is one
+    for (i = 0; i < ts.length;) { var n = blockAt(ts, i); if (n) { var lb = bl[bl.length - 1]; if (lb && lb[1] === i && !ts[i - 1].p && !lb[2] && n > 0 && /^(?:por|en|a|de)$/.test(ts[i].w)) lb[1] = i + n; else bl.push([i, i + Math.abs(n), n < 0]); i += Math.abs(n); } else i++; }   // el domingo por la mañana is one
     var inBlock = function (k) { return bl.some(function (b) { return k > b[0] && k < b[1]; }); };
-    var opens = function (k) { var w = ts[k].w, nx = ts[k + 1]; if (w === 'que' && (nx && nonFin(nx.w) && !PX().NOUN[nx.w] && !finAt(ts, k + 1) || ts.slice(Math.max(0, k - 3), k).some(function (t) { return /^(?:más|menos|mejor|peor|mayor|menor)$/.test(t.w); }))) return false; if (/^(?:para|sin|hasta|antes|después|al|como)$/.test(w)) return !!nx && (/^(?:que|de)$/.test(nx.w) || nonFin(nx.w) && !PX().NOUN[nx.w]); return OPENS.test(w); };
+    var opens = function (k) { var w = ts[k].w, nx = ts[k + 1]; if (w === 'que' && (nx && nonFin(nx.w) && !PX().NOUN[nx.w] && !finAt(ts, k + 1) && k && (/^(?:nada|algo|mucho|poco|más|menos|tanto|hay|qué)$/.test(ts[k - 1].w) || readings(ts[k - 1].w).some(function (r) { return /^(?:tener|haber)$/.test(r.inf); })) || ts.slice(Math.max(0, k - 3), k).some(function (t) { return /^(?:más|menos|mejor|peor|mayor|menor)$/.test(t.w); }))) return false; if (/^(?:para|sin|hasta|antes|después|al|como)$/.test(w)) return !!nx && (/^(?:que|de)$/.test(nx.w) || nonFin(nx.w) && !PX().NOUN[nx.w]); return OPENS.test(w); };
     for (i = 0; i < ts.length; i++) { if (cur.length && !inBlock(i) && (opens(i) || ts[i - 1].p)) { out.push(cur); cur = []; } cur.push(i); }
     if (cur.length) out.push(cur);
     /* a phrase set off at the start with a comma belongs to what follows it */
     for (i = 0; i < out.length - 1; i++) { var s0 = out[i], b0 = bl.filter(function (b) { return b[0] === s0[0] && b[1] === s0[s0.length - 1] + 1; })[0]; if (b0 && !OPENS.test(ts[out[i + 1][0]].w)) { out[i + 1] = s0.concat(out[i + 1]); out.splice(i, 1); i--; } }
+    /* y, o, pero join two clauses only when both have a verb of their own: treinta y nueve, blanco y negro, alemana y muy simpática are one piece */
+    for (i = 1; i < out.length; i++) { var c0 = ts[out[i][0]], nx0 = ts[out[i][0] + 1]; if (/^(?:y|e|o|u|ni|pero|sino)$/.test(c0.w) && (!clauseFin(ts, out[i]) || !clauseFin(ts, out[i - 1]) || nx0 && NUMW2.test(nx0.w))) { out[i - 1] = out[i - 1].concat(out[i]); out.splice(i, 1); i--; } }
     return { segs: out, blocks: bl };
   }
+  function clauseFin(ts, sg) { return sg.some(function (k) { var w = ts[k].w; return finAt(ts, k) && (readings(w).some(function (r) { return !/^(?:gerundio|participio|infinitivo)$/.test(r.tense) && !(r.tense === 'presente' && r.person === 'yo'); }) || !(PX().NOUN[w] || PX().ADJ[w] || NOUNS()[w])); }); }
+  /* a clause that says which one (el libro que compré, la casa donde vivo): nothing moves in it, and nothing before it moves away from it */
+  var COMPL = /^(?:de|a|en|con|por|para|hasta|ya|así|sin|aunque|más|menos|mejor|peor|mayor|menor|tanto|tan|bien|claro|ojalá|pues|y|o|pero|sino|cierto|obvio|seguro|posible|probable|importante|necesario|verdad|lástima|pena|pesar|lógico|raro|normal|increíble|mal|qué|ahora|siempre|no|sí)$/;
+  function relSeg(ts, sg) {
+    var k = sg[0], w = ts[k].w; if (!k || !/^(?:que|quien|quienes|donde|cual|cuales|cuyo|cuya|cuyos|cuyas|cuando)$/.test(w)) return false;
+    var pv = ts[k - 1]; if (/[,;:]/.test(pv.p)) return w !== 'cuando';
+    if (w === 'cuando') return /^(?:día|días|momento|vez|época|tiempo|año|años|hora|noche|tarde|mañana|semana|mes)$/.test(pv.w);
+    if (finAt(ts, k - 1) || nonFin(pv.w) && !PX().NOUN[pv.w]) return false;
+    if (/^(?:de|a|en|con|por|para)$/.test(pv.w)) { var p2 = ts[k - 2]; return !!p2 && !(finAt(ts, k - 2) || nonFin(p2.w) || /^(?:antes|después|pesar|hecho|seguro|segura|seguros|seguras|contento|contenta|contentos|contentas|cansado|cansada|orgulloso|orgullosa)$/.test(p2.w) || PX().ADJ[p2.w] && !PX().NOUN[p2.w]); }
+    return !COMPL.test(pv.w);
+  }
+  /* a clause that ends where a new one begins, or at the end */
+  function closesSeg(ts, S, sg) {
+    var L = sg[sg.length - 1]; if (L === ts.length - 1 || /[;:.?!…]/.test(ts[L].p)) return true;
+    var nx = S.segs[S.segs.indexOf(sg) + 1]; if (!nx || relSeg(ts, nx) || /^(?:que|si|como|donde|quien|quienes|cual|cuales)$/.test(ts[nx[0]].w)) return false;   // le horrorizaba que...: the clause goes on
+    return clauseFin(ts, nx) || /^(?:para|sin|al|antes|después|hasta)$/.test(ts[nx[0]].w) && nx.some(function (k) { return nonFin(ts[k].w) && !PX().NOUN[ts[k].w]; });
+  }
+  var CMPW = /^(?:más|menos|mejor|peor|mayor|menor|tan|tanto|tanta|tantos|tantas|igual|mismo|misma)$/;
+  function compSeg(ts, S, sg) { var i0 = -1; sg.forEach(function (k) { if (i0 < 0 && CMPW.test(ts[k].w)) i0 = k; }); if (i0 < 0) return false; var nx = S.segs[S.segs.indexOf(sg) + 1]; return sg.some(function (k) { return k > i0 && /^(?:que|de|del|como)$/.test(ts[k].w); }) || !!nx && /^(?:como|que)$/.test(ts[nx[0]].w); }
   function render2(ts) { return ts.map(function (t) { return t.w + (!t.p ? '' : t === ts[ts.length - 1] ? (/[.?!]/.test(t.p) ? t.p.replace(/[,;:]/g, '') : '') : t.p.replace(/[.?!…]/g, '')); }).join(' ') + (ts.length && !/[.?!]/.test(ts[ts.length - 1].p || '') && ts.some(function (t) { return /[?]/.test(t.p || ''); }) ? '?' : ''); }
   var WH = /^(?:qué|cómo|dónde|cuándo|quién|quiénes|cuánto|cuánta|cuántos|cuántas|cuál|cuáles|adónde|por)$/;
   /* every order with one phrase moved inside its own clause */
@@ -324,17 +380,42 @@
       var vi = -1; for (var r = 0; r < rest.length; r++) if (finAt(ts, rest[r])) { vi = r; break; }
       if (vi < 0) return;
       if (rest.filter(function (k) { return finAt(ts, k) && !readings(ts[k].w).some(function (x) { return x.inf === 'haber'; }) || false; }).length > 1 && rest.filter(function (k) { return finAt(ts, k); }).length > 1 && !(rest.length === 2)) { var fs2 = rest.filter(function (k) { return finAt(ts, k); }); var cx2 = vcx(ts, fs2[0]); if (fs2.some(function (k) { return k >= cx2[1]; })) return; }   // two verbs, two clauses: the phrase may be either's
-      if (b[2]) { var inf = readings(ts[rest[vi]].w).map(function (x) { return x.inf.replace(/se$/, ''); }); if (inf.some(function (x) { return NOT_LOC2.test(x) || /^(?:estar|ser)$/.test(x) && ts[rest[vi]].w !== 'hay'; })) return; }
+      if (b[2]) { var cxp = vcx(ts, rest[vi]), inf = []; for (var q = cxp[0]; q < cxp[1]; q++) inf = inf.concat(readings(ts[q].w).map(function (x) { return x.inf.replace(/se$/, ''); }), (PX().FORMS[ts[q].w] || []).map(function (r) { return String(r[2]).replace(/se$/, ''); }), /(?:[aeií]r)(?:se|me|te|nos|lo|la|le|los|las|les)*$/.test(ts[q].w) ? [ts[q].w.replace(/(?:se|me|te|nos|lo|la|le|los|las|les)+$/, '').replace(/í/, 'i')] : []); if (inf.some(function (x) { return NOT_LOC2.test(x) || /^(?:estar|ser)$/.test(x) && ts[rest[vi]].w !== 'hay'; })) return; }   // ¿has estado en Cartagena?
       var cx = vcx(ts, rest[vi]), va = rest.indexOf(cx[0]) < 0 ? vi : rest.indexOf(cx[0]), vb = rest.indexOf(cx[1] - 1) + 1; if (vb <= 0) vb = vi + 1;
       var later = rest.slice(vb).some(function (k) { return nonFin(ts[k].w) && !PX().NOUN[ts[k].w] && !finAt(ts, k); }); if (later && b[0] > rest[vb - 1]) return;   // dejar la playa para mañana: the phrase may be the infinitive's
-      var after2 = ts[seg[seg.length - 1] + 1], ends = !after2 || /[;:.?!]/.test(ts[seg[seg.length - 1]].p) || /^(?:y|e|o|u|pero|sino|cuando|si|aunque|porque|mientras|pues)$/.test(after2.w);
-      var comp = rest.some(function (k, q) { return ts[k].w === 'que' && rest.slice(Math.max(0, q - 3), q).some(function (j) { return /^(?:más|menos|mejor|peor|mayor|menor)$/.test(ts[j].w); }); });
-      var spots = ends && !comp ? [0, rest.length] : [0], nxt = ts[rest[vb]]; if (!nxt || /^(?:el|la|los|las|un|una|mi|tu|su|mis|tus|sus|a|al|en|con|para|por|de|del|desde|hasta|que|este|esta|ese|esa)$/.test(nxt.w) || piece.length === 1 && /^(?:ya|siempre|nunca|también|todavía|aún|casi)$/.test(piece[0].w)) spots.push(vb);
+      /* only from one edge of its own clause to the other: never into the middle, never in a clause that says which one, never in a comparison */
+      if (relSeg(ts, seg) || compSeg(ts, S, seg) || !closesSeg(ts, S, seg)) return;
+      if (/^(?:hasta|como|para|sin|antes|después|al)$/.test(ts[seg[0]].w) && seg[0] !== b[0]) return;
+      var off = OPENS.test(ts[seg[0]].w) && seg[0] !== b[0] ? 1 : 0, pos = rest.filter(function (k) { return k < b[0]; }).length, CO = /^(?:y|e|o|u|ni|pero|sino)$/;
+      if (b[0] - 1 > seg[0] && CO.test(ts[b[0] - 1].w) || seg.indexOf(b[1]) >= 0 && CO.test(ts[b[1]].w)) return;   // hoy y mañana: a pair stays a pair
+      if (seg.slice(0, -1).some(function (k) { return k >= b[1] && /[,;:]/.test(ts[k].p); }) || S.blocks.some(function (o) { return o !== b && (o[1] === b[0] || o[0] === b[1]); })) return;   // no martes, sino el miércoles; aquí adentro
+      var edgeTaken = function (at) { var k = at === rest.length ? rest[rest.length - 1] : rest[at]; return S.blocks.some(function (o) { return o !== b && (at === rest.length ? o[1] - 1 === k : o[0] === k); }); };
       var imper = readings(ts[rest[vi]].w).some(function (r) { return /^(?:imperativo|impneg)$/.test(r.tense); });
-      if (b[2] && va > 0) spots = spots.filter(function (x) { return x !== 0; });   // en Lima ella vive: a place in front wants the verb next
-      if (!imper && (va === 0 || OPENS.test(ts[rest[va - 1]].w) || CLW.test(ts[rest[va - 1]].w) || piece.length === 1 && /^(?:ya|siempre|nunca|también|tampoco|todavía|aún|casi|ahora|hoy|ayer|mañana|luego|entonces|anoche|normalmente|generalmente)$/.test(piece[0].w))) spots.push(va);
-      if (nxt && (PX().ADJ[nxt.w] || adjFem(nxt.w) || /^(?:más|menos|mucho|bien|mal|poco|tanto|también|tampoco)$/.test(nxt.w))) spots = spots.filter(function (x) { return x !== vb; }); if (rest.slice(0, va).some(function (k) { return WH.test(ts[k].w); })) spots = ends ? [rest.length, vb] : [vb];
-      if (/^(?:que|si|cuando|aunque|porque|mientras|donde|pero|y|o|como)$/.test(ts[rest[0]].w)) spots = spots.map(function (x) { return x === 0 ? 1 : x; });
+      var spots = pos === off && rest.length > off ? [rest.length] : pos === rest.length ? [off] : [];
+      if (rest.length - off < 2) return;   // aquí tienes: too short to move
+      var si = S.segs.indexOf(seg), nxs = S.segs[si + 1], pvs = S.segs[si - 1];
+      if (piece.length === 1 && /^(?:luego|después|antes|entonces)$/.test(piece[0].w) && pos === off && (off || b[0] && ts[b[0] - 1].p)) return;   // primero comimos, luego...: it says what came next
+      if (spots[0] === rest.length && nxs && /^(?:y|e|o|u|ni|pero|sino)$/.test(ts[nxs[0]].w)) return;   // siempre hacía la tarea y ayudaba: the phrase may be for both
+      if (seg.some(function (k) { return k !== seg[0] && CO.test(ts[k].w) && (spots[0] === rest.length ? k > b[0] : k < b[0]); })) return;   // never across y or pero
+      if (spots[0] === off && b[2] && rest.indexOf(cx[1] - 1) !== rest.length - 1 && !(cx[1] - 1 >= b[0])) return;   // busco trabajo en un colegio: the place may be the noun's
+      if (spots[0] === off && off && va !== off) return;
+      var W = function (k) { return ts[k] ? ts[k].w : ''; }, rl = rest[rest.length - 1], r0 = rest[off];
+      if (/^(?:de|del|a|al|en|con|por|para|sin|sobre|el|la|los|las|un|una|que|y|o|nadie|nada|todo|todos|yo|tú|él|ella|usted|ellos|ellas|ustedes)$/.test(W(rl)) && spots[0] === rest.length) return;   // voy a hablar de…; no encontró las llaves nadie
+      if (readings(W(rl)).some(function (r) { return r.inf === 'haber'; })) return;   // todavía no he: nothing after the helper
+      if (spots[0] === off && (TIMEW.test(W(r0)) || /^(?:luego|después|antes|entonces|ya|todavía|ahora|siempre|nunca|también|tampoco|primero)$/.test(W(r0)))) return;
+      if (spots[0] === rest.length && TIMEW.test(W(rl))) return;   // no quedan boletas para el sábado ahora   // mañana hay reunión a las nueve
+      if (spots[0] === off && /^(?:ojalá|quizás|quizá|tal|a)$/.test(W(r0))) return;   // ojalá hubiera hablado contigo antes
+      if (spots[0] === off && va > off && rest.slice(va, vi).some(function (k) { return /^(?:lo|la|los|las)$/.test(W(k)); })) return;   // las flores nos las compró el lunes: the thing named first stays first
+      if (spots[0] === off && rest.some(function (k, q) { return W(k) === 'lo' && W(rest[q + 1]) === 'de'; })) return;   // ¿supiste lo de Yesid ayer?
+      if (spots[0] === off && b[0] > 1 && (PX().NOUN[W(b[0] - 1)] || NOUNS()[W(b[0] - 1)]) && /^(?:de|del|al|a|en|para|con|sin|sobre)$/.test(W(b[0] - 2))) return;   // antes del viaje en junio
+      if (/^(?:otra vez|de nuevo|una vez|a veces|de repente)$/.test(wordsOf(piece).join(' ')) && rest.some(function (k) { return /^(?:no|nunca|jamás)$/.test(W(k)); })) return;   // que no llegara tarde otra vez
+      if (piece[0].w === 'hace' && readings(ts[rest[vi]].w).some(function (r) { return r.tense === 'presente'; })) return;   // tengo fiebre hace tres días: so long, and still
+      if (piece.length === 1 && piece[0].w === 'siempre' && spots[0] === rest.length && !(seg[seg.length - 1] === ts.length - 1 || /[.;:?!]/.test(ts[seg[seg.length - 1]].p))) return;   // siempre me alegro cuando...
+      if (spots[0] === off && b[0] && readings(ts[b[0] - 1].w).some(function (x) { return /^(?:decir|poner|anunciar|indicar|marcar|señalar|preguntar|responder|contestar|escribir)$/.test(x.inf); })) return;   // la invitación dice a las siete: that is what it says   // que una hora antes yo saliera: in a clause that is part of another, the verb comes next
+      if (pos === off && /,/.test(endP) && b[1] - 1 !== seg[seg.length - 1]) return;   // al final, no vale la pena: a word to the listener stays first
+      if (spots[0] === off && !(seg[0] === 0 || off || /[.;:?!]/.test(ts[seg[0] - 1].p) || pvs && subStart(ts, pvs[0]))) return;   // Ana, que vive en Chile, viene en julio: the clause began before
+      spots = spots.filter(function (at) { return !edgeTaken(at); });   // mañana hay reunión a las nueve: one phrase on each side stays so
+      if (spots[0] === off && (imper || b[2] && (off || va !== off) || rest.slice(off, va + 1).some(function (k) { return WH.test(ts[k].w); }))) spots = [];   // pronto escríbeme; en Lima ella vive; ¿los sábados qué haces?
       spots.forEach(function (at) {
         var segNew = rest.slice(0, at).map(function (k) { return { w: ts[k].w, p: ts[k].p }; }).concat(piece, rest.slice(at).map(function (k) { return { w: ts[k].w, p: ts[k].p }; }));
         if (b[1] - 1 === seg[seg.length - 1] && endP) segNew[segNew.length - 1 === at + piece.length - 1 ? segNew.length - 1 : segNew.length - 1].p = endP;
@@ -347,13 +428,20 @@
   }
   /* a subordinate clause first or last */
   var SUB1 = /^(?:si|cuando|aunque|mientras|apenas|en cuanto|hasta que|desde que|antes de|antes de que|después de|después de que|al|para|para que|sin|sin que|a pesar de|siempre que|cada vez que|una vez que|ya que|en caso de|en caso de que|de ser así)(?= |$)/;
-  var NOT_BEFORE2 = /^(?:y|o|e|u|ni|pero|sino|que|como|porque|aun|solo|apenas|casi|por|de|desde|hasta|para|hace|mucho|cada|todo|tal|incluso|justo|es|fue|era|son|será|sería|sea|fuera|no)$/;
-  var WHETHER2 = /^(?:saber|preguntar|decir|dudar|ver|averiguar|depender|importar|avisar|confirmar|mirar|imaginar|recordar|olvidar|entender|parecer|revisar|explicar|esperar|querer|decidir)$/;
+  var NOT_BEFORE2 = /^(?:en|a|con|sobre|y|o|e|u|ni|pero|sino|que|como|porque|aun|solo|apenas|casi|por|de|desde|hasta|para|hace|mucho|cada|todo|tal|incluso|justo|es|fue|era|son|será|sería|sea|fuera|no)$/;
+  var WHETHER2 = /^(?:saber|preguntar|decir|dudar|ver|averiguar|depender|importar|avisar|confirmar|mirar|imaginar|recordar|olvidar|entender|parecer|revisar|explicar|esperar|querer|decidir|resolver|definir|determinar|consultar|comprobar|verificar|investigar|analizar|evaluar|estudiar|considerar|discutir|aclarar|establecer|probar|calcular|pensar|contar|fijar|fijarse|notar|ignorar)$/;
   function subStart(ts, i) {
     var r = wordsOf(ts.slice(i, i + 6)).join(' '), m = SUB1.exec(r); if (!m) return false; var n = m[0].split(' ').length, nx = ts[i + n];
-    if (/^(?:al|para|sin|antes de|después de|a pesar de|en caso de)$/.test(m[0]) && !(nx && (nonFin(nx.w) && !PX().NOUN[nx.w] || CLW.test(nx.w) && ts[i + n + 1] && nonFin(ts[i + n + 1].w)))) return false;
+    if (/^(?:al|para|sin|antes de|después de|a pesar de|en caso de)$/.test(m[0]) && !(nx && (isInf(nx.w) || CLW.test(nx.w) && ts[i + n + 1] && isInf(ts[i + n + 1].w)))) return false;   // al súper is no clause
     if (m[0] === 'si' && nx && /^(?:bien|no|es|acaso)$/.test(nx.w)) return false;
+    if (m[0] === 'al' && nx && nx.w === 'parecer' || m[0] === 'para' && nx && /^(?:ser|decir|decirlo|serte|serle|terminar|acabar|concluir|empezar|comenzar|resumir|cerrar|finalizar|abreviar)$/.test(nx.w) || m[0] === 'en cuanto' && nx && nx.w === 'a') return false;   // al parecer, para ser sincero: a word to the listener, not a clause
     return true;
+  }
+  var INFS = null;
+  function isInf(w) {   // a real infinitive, with its little words on: llegar, tocarla, decírnoslo
+    if (!INFS) { INFS = Object.create(null); var F = PX().FORMS; Object.keys(F).forEach(function (k) { F[k].forEach(function (r) { INFS[String(r[2]).replace(/se$/, '')] = 1; }); }); }
+    var b = String(w).replace(/(?:me|te|se|nos|lo|la|le|los|las|les)+$/, '').normalize('NFD').replace(/[\u0301]/g, '').normalize('NFC');
+    return /(?:ar|er|ir)$/.test(b) && (!!INFS[b] || readings(w).some(function (r) { return r.tense === 'infinitivo'; }));
   }
   function hasV(ts) { return ts.some(function (t, k) { return finAt(ts, k) || nonFin(t.w) && !PX().NOUN[t.w]; }); }
   function commaIn2(ts) { return ts.slice(0, -1).some(function (t) { return /[,;:]/.test(t.p); }); }
@@ -361,15 +449,19 @@
     var out = [];
     if (subStart(ts, 0)) {
       var k = -1; for (var i = 1; i < ts.length - 1; i++) if (/,/.test(ts[i].p) && hasV(ts.slice(0, i + 1))) { k = i; break; }
-      if (k > 0) { var sub = ts.slice(0, k + 1), main = ts.slice(k + 1); if (hasV(main) && !commaIn2(main) && !/^(?:y|e|o|u|pero|sino|que|porque|entonces|pues|así|ni)$/.test(main[0].w)) out.push(render2(main.concat(sub))); }
+      if (k > 0) { var sub = ts.slice(0, k + 1), main = ts.slice(k + 1); if (hasV(main) && !commaIn2(main) && !/^(?:y|e|o|u|pero|sino|que|porque|entonces|pues|así|ni)$/.test(main[0].w) && !main.some(function (t) { return /^(?:que|si|cuando|aunque|porque|mientras|donde|como|quien|quienes|cual|cuales|lo)$/.test(t.w); }) && !ts.ex) out.push(render2(main.concat(sub))); }   // no lo es: lo is the clause; ¡si yo no fui!   // at the end it would join the last clause of several
     }
     for (var p = 2; p < ts.length - 1; p++) {
       if (!subStart(ts, p) || ts[p - 1].p || /^(?:sin|antes|después)$/.test(ts[p].w)) continue;
       var mn = ts.slice(0, p), sb = ts.slice(p);
       if (commaIn2(mn) || commaIn2(sb) || NOT_BEFORE2.test(mn[mn.length - 1].w) || !hasV(sb)) continue;
+      if (mn.some(function (t) { return CMPW.test(t.w) || t.w === 'tal'; }) || sb.some(function (t) { return /^(?:y|e|o|u|pero|sino)$/.test(t.w); }) || readings(mn[mn.length - 1].w).some(function (r) { return r.inf === 'estar'; }) || mn[mn.length - 1].w === 'estar') continue;   // me enredé tanto al explicar... que; deben de estar al llegar
+      if (ts[p].w === 'si' && (PX().ADJ[mn[mn.length - 1].w] || /^(?:bien|claro|seguro|cierto)$/.test(mn[mn.length - 1].w) || mn.some(function (t) { return (PX().FORMS[t.w] || []).some(function (r) { return WHETHER2.test(String(r[2]).replace(/se$/, '')); }); }))) continue;   // no está claro si; no he entendido bien si
+      if (/^(?:hasta|desde|para|de)$/.test(ts[p].w) || ts[p].w === 'sin' && ts[p + 1] && ts[p + 1].w === 'que' || mn.some(function (t) { return /^(?:que|quien|quienes|donde|cual|cuales)$/.test(t.w); })) continue;   // hasta que, para + infinitive stay last; nothing out of a clause that says which one
       var vs = mn.filter(function (t, k) { return finAt(mn, k); }); if (vs.length !== 1 && !(vs.length === 0 && hasV(mn))) continue;
       if (ts[p].w === 'si' && mn.some(function (t) { return readings(t.w).some(function (r) { return WHETHER2.test(r.inf.replace(/se$/, '')); }) || WHETHER2.test(t.w.replace(/(?:se|me|te|lo|la|le|nos)+$/, '')); })) continue;
-      if (/^(?:fue|es|era)$/.test(mn[0].w) && mn.length <= 3) continue;
+      if (/^(?:fue|es|era|será|sería|son|eran|fueron|serán|serían)$/.test(mn[0].w) || ts[p].w === 'cuando') continue;   // era una tarde cuando...; ya nos íbamos cuando...: the cuando clause is what happened next   // era una tarde fría cuando sonó el teléfono
+      if (ts[p].w === 'si' && nonFin(mn[mn.length - 1].w) && !PX().NOUN[mn[mn.length - 1].w]) continue;   // queda por resolver si: whether
       out.push(render2(sb.concat(mn))); break;
     }
     return out;
@@ -381,19 +473,23 @@
     var S = segs(ts), out = [];
     S.segs.forEach(function (seg) {
       var s = seg.map(function (k) { return ts[k]; }), off = 0; if (OPENS.test(s[0].w)) off = 1;
+      if (/^(?:hasta|como|para|sin|antes|después|al)$/.test(s[0].w)) return;   // hasta los globos se caen: hasta is even
+      var inBl = function (l) { return l.some(function (t) { var k = ts.indexOf(t); return S.blocks.some(function (b) { return k >= b[0] && k < b[1]; }); }); };
       var vi = -1; for (var r = off; r < s.length; r++) if (finAt(s, r)) { vi = r; break; } if (vi < 0) return;
       var cx = vcx(s, vi), inf = readings(s[vi].w).filter(function (x) { return /él\/ella|ellos/.test(x.person); }).map(function (x) { return x.inf.replace(/se$/, ''); }); if (!inf.length) return;
       var np = s.slice(off, cx[0]), tail = s.slice(cx[1]), isNP = function (l) { var z = l.length && l[l.length - 1].w; return l.length && l.length <= 4 && (l.length === 1 || NOUNS()[z] || PX().NOUN[z] || l[l.length - 1].cap || PX().ADJ[z]) && (SUBJ_HEAD.test(l[0].w) && l.length >= 2 || l.length === 1 && (l[0].cap || /^(?:eso|esto|ella|él|ellos|ellas|usted|ustedes)$/.test(l[0].w))) && !l.slice(0, -1).some(function (t) { return t.p; }); };
-      var put = function (a) { out.push(render2(ts.slice(0, seg[0]).concat(a, ts.slice(seg[seg.length - 1] + 1)))); };
+      var put = function (a) { var e = ts[seg[seg.length - 1]].p, c = a.map(function (t) { return { w: t.w, p: t.p, cap: t.cap }; }); c.forEach(function (t, q) { if (q < c.length - 1 && t.p === e) t.p = ''; }); c[c.length - 1].p = e; out.push(render2(ts.slice(0, seg[0]).concat(c, ts.slice(seg[seg.length - 1] + 1)))); };   // the comma that closed the clause still closes it
       var head = s.slice(0, off);
       var lastSeg = seg[seg.length - 1], closes = lastSeg === ts.length - 1 || /[;:.?!]/.test(ts[lastSeg].p) || ts[lastSeg + 1] && /^(?:y|e|o|u|pero|sino|cuando|si|aunque|porque|mientras|pues)$/.test(ts[lastSeg + 1].w), after = ts[lastSeg + 1];
-      if (isNP(np) && closes && !/^(?:eso|esto|aquello)$/.test(np[0].w) && !tail.some(function (t) { return nonFin(t.w) && !PX().NOUN[t.w]; }) && (inf.some(function (x) { return UNACC.test(x); }) && tail.length <= 3 || !tail.length)) put(head.concat(s.slice(cx[0], cx[1]), tail, np));
+      /* only a plain subject (el bus, mi hermana, Ana) and one verb that says something happens to it, with nothing else in the clause: llegó el bus / el bus llegó */
+      var dat = s.slice(cx[0], vi).some(function (t) { return /^(?:me|te|le|nos|les)$/.test(t.w); }), sez = s.slice(cx[0], vi).some(function (t) { return t.w === 'se'; });
+      var plainV = inf.some(function (x) { return /^(?:llegar|venir|salir|entrar|ocurrir|suceder|morir|nacer|caer|existir|aparecer|desaparecer|funcionar|regresar)$/.test(x) || /^(?:gustar|encantar|doler|interesar|importar|preocupar|molestar|faltar|sobrar|convenir|fascinar|quedar)$/.test(x) && dat || /^(?:ir|acabar|morir|caer|romper|dañar|perder|olvidar|quemar|ir)$/.test(x) && sez; }) && (cx[1] === vi + 1 || cx[1] === vi + 2 && readings(s[vi].w).some(function (x) { return x.inf === 'haber'; }));   // one verb, or haber and its participle: viene retrasado is not
+      var pl = function (l) { return /^(?:los|las|mis|tus|sus|estos|estas|esos|esas|nuestros|nuestras)$/.test(l[0].w); }, agrees = function (l) { return readings(s[vi].w).some(function (x) { return x.person === (pl(l) ? 'ellos' : 'él/ella'); }); };
+      var subj = function (l) { return isNP(l) && (l.length >= 2 || l[0].cap) && !/^(?:eso|esto|aquello)$/.test(l[0].w) && agrees(l) && !inBl(l) && !l.slice(1).some(function (t) { return /^(?:a|al|de|del|en|con|por|para|sin|que)$/.test(t.w); }); }, okSeg = closesSeg(ts, S, seg) && !relSeg(ts, seg) && !(off && WH.test(s[0].w)) && !s.slice(off, cx[0]).some(function (t) { return WH.test(t.w); });
+      if (plainV && okSeg && subj(np) && !tail.length) put(head.concat(s.slice(cx[0], cx[1]), np));
+      if (plainV && okSeg && !np.length && subj(tail)) put(head.concat(tail, s.slice(cx[0], cx[1])));
       if (np.length === 1 && /^(?:eso|esto)$/.test(np[0].w) && tail.length === 1 && /^(?:lo|el|la|los|las)$/.test(tail[0].w) && after && after.w === 'que' && readings(s[vi].w).some(function (x) { return x.inf === 'ser'; })) put(head.concat(s.slice(cx[0], cx[1]), np, tail));
       if (!np.length && tail.length === 1 && /^(?:eso|esto)$/.test(tail[0].w) && after && after.w === 'que' && readings(s[vi].w).some(function (x) { return x.inf === 'ser'; })) put(head.concat(tail, s.slice(cx[0], cx[1])));
-      if (!np.length && tail.length >= 2 && (!off || !WH.test(s[0].w))) {
-        var copv = inf.some(function (x) { return /^(?:ser|estar|quedar|parecer|seguir)$/.test(x); }), a = copv ? 1 : 0, n2 = tail.slice(a);
-        if (isNP(n2) && inf.some(function (x) { return UNACC.test(x); }) && (!copv || adjFem(tail[0].w) || PX().ADJ[tail[0].w]) && closes) put(head.concat(n2, s.slice(cx[0], cx[1]), tail.slice(0, a)));
-      }
     });
     return out;
   }
@@ -561,6 +657,16 @@
     var fin = function (ws) { return ws.filter(function (w) { return readings(w).some(function (r) { return !/^(?:gerundio|participio|infinitivo)$/.test(r.tense); }) && !/^(?:como|para|sobre|entre|bajo|nada|uno|una|todo|casa|cosa)$/.test(w); }); };
     var best = forms.map(function (f) { return words(f).map(function (t) { return t.w; }); }).sort(function (a, b) { return Math.abs(a.length - g.length) - Math.abs(b.length - g.length); })[0] || [];
     var gv = fin(g), mv = fin(best);
+    /* one word differs from a model: say what that word's mistake is, the verb before the ending (vive for vives, llueve for llueva, también for tampoco, salo, inglés) */
+    var GENERIC = /^(?:We had a different word|The model has another word|Look again at|Check the spelling|Check the ending: it has to agree|Check the verb ending|Check the subject|"[^"]+" is not)/;
+    if (!note || GENERIC.test(note)) {
+      var cueEn = String(it.en || '');
+      if (/\(to (?:a friend|your (?:son|daughter|brother|sister|mum|dad|cousin))|\(informal\)/i.test(cueEn) && g.indexOf('usted') >= 0 && !forms.some(function (f) { return /(?<!\p{L})usted(?!\p{L})/iu.test(f); })) return 'To a friend, Spanish uses tú, not usted.';
+      if (/\((?:formal|polite)\)|\(to someone you call usted\)/i.test(cueEn) && g.indexOf('tú') >= 0 && !forms.some(function (f) { return /(?<!\p{L})tú(?!\p{L})/iu.test(f); })) return 'This one is formal: use usted, not tú.';
+      if (g.indexOf('usted') >= 0 && g.some(function (w) { return readings(w).some(function (r) { return r.person === 'tú' && r.tense !== 'imperativo'; }) && !readings(w).some(function (r) { return r.person !== 'tú'; }); })) return 'With usted the verb takes the él or ella form: ¿Cómo está usted?, usted vive.';
+      var one = null; forms.forEach(function (f) { var m = words(f).map(function (t) { return t.w; }); if (one || m.length !== g.length) return; var d = []; m.forEach(function (w, i) { if (w !== g[i]) d.push(i); }); if (d.length === 1) one = [g[d[0]], m[d[0]]]; });
+      if (one && E.deaccent(one[0]) !== E.deaccent(one[1])) { var wn = wordNote(one[0], [one[1]]); if (wn) return wn; }
+    }
     if (/different order/.test(note) && gv.length > 1 && gv.slice().sort().join() === mv.slice().sort().join() && gv.join() !== mv.join()) return 'Two verbs have changed places. Which one goes with which part?';
     var cond = function (w) { return readings(w).some(function (r) { return r.tense === 'condicional'; }); };
     for (var i = 0; i < g.length; i++) if (g[i] === 'si' && g.slice(i + 1, i + 4).some(cond) && !forms.some(function (f) { return /(?<!\p{L})si(?!\p{L})(?:\s+\p{L}+){0,3}?\s+\p{L}+(?:ría|rías|ríamos|rían)(?!\p{L})/iu.test(f); })) return 'After si, never the conditional: si tuviera (an idea), si tengo (real).';
@@ -571,7 +677,7 @@
     if (mended !== given) { var r2 = grade0(mended, it); if (r2.ok) { var off = words(given).filter(function (t) { return acc[E.deaccent(t.w)] && acc[E.deaccent(t.w)] !== t.w; }).map(function (t) { return t.w; }); return 'Only the accents are off, and here they change the word: look at ' + off.slice(0, 2).map(function (w) { return '"' + w + '"'; }).join(' and ') + '.'; } }
     /* malgrado, ancora: not a Spanish word */
     var odd = words(given).filter(function (t) { return t.w.length > 3 && !isWordAsTyped(t.w) && !/^\p{Lu}/u.test(given.slice(t.start, t.start + 1)) && !forms.some(function (f) { return E.deaccent(f.toLowerCase()).indexOf(E.deaccent(t.w).slice(0, 4)) >= 0; }); })[0];
-    if (odd && /another word|small word|not needed|Look again at/.test(note)) return '"' + odd.w + '" is not a Spanish word this course knows. Check the spelling, or use another word.';
+    if (odd && /another word|small word|not needed|Look again at/.test(note)) return '"' + odd.w + '" is not in our word list. Check the spelling; if it is a real word, yours may be right too.';
     return note;
   }
   function grade(given, it) {
@@ -755,7 +861,7 @@
     code: 'es', name: 'Spanish', dir: 'ltr', bcp: 'es-CO',
     practice: { url: '../../juegos/', name: 'Juegos', audio: { js: '../../data/word-audio.js', glob: 'ES_WORD_AUDIO', base: '../../juegos/', suffix: '' } },
     accents: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'],
-    _reshape: { genderForms: genderForms, phraseMoves: function (s) { return phraseMoves(tokz(s)); }, clauseMoves: function (s) { return clauseMoves(tokz(s)); }, subjectMoves: function (s) { return subjectMoves(tokz(s)); } },
+    _reshape: { segs: function (s) { var t = tokz(s); return segs(t).segs.map(function (g) { return g.map(function (k) { return t[k].w; }).join(' '); }); }, genderForms: genderForms, phraseMoves: function (s) { return phraseMoves(tokz(s)); }, clauseMoves: function (s) { return clauseMoves(tokz(s)); }, subjectMoves: function (s) { return subjectMoves(tokz(s)); } },
     conj: conj, fold: fold, strip: strip, expand: expand, smallKind: smallKind, isVerb: isVerb, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
     proofNote: 'spelling, agreement and a set of common mistakes with verbs and prepositions',
     proof: function (text) { return window.EsProof ? window.EsProof.proof(text) : []; }

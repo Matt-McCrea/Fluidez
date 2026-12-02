@@ -1139,8 +1139,8 @@
        },
        {
         "type": "regex",
-        "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras)(?![a-záéíóúñ])",
-        "label": "the other person: él, ella, tú…"
+        "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras|mi|tu|su|mis|tus|sus)(?![a-záéíóúñ])",
+        "label": "the other person: él, ella, tú, mi hermano…"
        },
        {
         "type": "person",
@@ -1282,8 +1282,8 @@
       },
       {
        "type": "regex",
-       "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras)(?![a-záéíóúñ])",
-       "label": "the other person: él, ella, tú…"
+       "pattern": "(^|[^a-záéíóúñ])(él|ella|ellos|ellas|tú|usted|ustedes|nosotros|nosotras|mi|tu|su|mis|tus|sus)(?![a-záéíóúñ])",
+       "label": "the other person: él, ella, tú, mi hermano…"
       },
       {
        "type": "person",

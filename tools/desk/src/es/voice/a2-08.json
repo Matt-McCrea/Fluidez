@@ -281,7 +281,8 @@
         "type": "containsAny",
         "words": [
          "medir",
-         "probar"
+         "probar",
+         "puedo probármelo"
         ],
         "label": "ask to try it on: ¿Me lo puedo medir?"
        },
@@ -417,7 +418,8 @@
        "type": "containsAny",
        "words": [
         "medir",
-        "probar"
+        "probar",
+        "puedo probármelo"
        ],
        "label": "ask to try it on: ¿Me lo puedo medir?"
       },
@@ -507,7 +509,7 @@
     "en": "How nice!"
    },
    {
-    "x": "¡Qué pena!",
+    "x": "¡Qué lástima!",
     "en": "What a shame!"
    },
    {
@@ -563,7 +565,7 @@
      "<i>¡No me digas!</i>: You don't say!",
      "<i>¿Y qué pasó?</i>: And what happened?",
      "<i>¡Qué bien!</i>: How nice!",
-     "<i>¡Qué pena!</i>: What a shame! In Colombia, also I'm so sorry.",
+     "<i>¡Qué lástima!</i>: What a shame! (In Colombia <i>¡Qué pena!</i> means I'm so sorry, how embarrassing.)",
      "<i>Lo siento, es que tengo prisa. Luego hablamos</i>: Sorry, I'm in a hurry. We'll talk later."
     ]
    },
@@ -759,7 +761,8 @@
         "type": "containsAny",
         "words": [
          "de parte de quién",
-         "con quién hablo"
+         "con quién hablo",
+         "quién eres"
         ],
         "label": "ask who it is"
        },
@@ -905,7 +908,8 @@
        "type": "containsAny",
        "words": [
         "de parte de quién",
-        "con quién hablo"
+        "con quién hablo",
+        "quién eres"
        ],
        "label": "ask who it is"
       },

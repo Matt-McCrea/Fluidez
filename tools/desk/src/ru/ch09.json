@@ -2439,7 +2439,7 @@
   {
    "id": "a1-09-s1",
    "title": "Nina Pavlovna's kitchen",
-   "brief": "You are in Nina Pavlovna's kitchen. You tell her what you saw yesterday and answer her questions. Use вы.",
+   "brief": "You are Emma in Nina Pavlovna's kitchen. You tell her what you saw yesterday and answer her questions. Use вы.",
    "turns": [
     {
      "npc": "Здра́вствуйте! Где вы бы́ли вчера́?",
@@ -2447,7 +2447,6 @@
      "intent": "Say you were in the garden.",
      "accept": [
       "Вчера́ я была́ в саду́.",
-      "Вчера́ я был в саду́.",
       "Я вчера́ была́ в саду́."
      ],
      "require": [
@@ -2461,6 +2460,12 @@
        "label": "say where",
        "type": "regex",
        "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[^\\p{L}\\p{M}\\d]+са́?ду́?|в[^\\p{L}\\p{M}\\d]+бо́?та́?ни́?ч[её]́?ско́?м[^\\p{L}\\p{M}\\d]+са́?ду́?|са́?д[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it as Emma, a woman: я была",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:я́?[^\\p{L}\\p{M}\\d]+бы́?л|я́?[^\\p{L}\\p{M}\\d]+вч[её]́?ра́?[^\\p{L}\\p{M}\\d]+бы́?л|я́?[^\\p{L}\\p{M}\\d]+вч[её]́?ра́?[^\\p{L}\\p{M}\\d]+в[её]́?сь[^\\p{L}\\p{M}\\d]+д[её]́?нь[^\\p{L}\\p{M}\\d]+бы́?л|я́?[^\\p{L}\\p{M}\\d]+в[её]́?сь[^\\p{L}\\p{M}\\d]+д[её]́?нь[^\\p{L}\\p{M}\\d]+бы́?л|вч[её]́?ра́?[^\\p{L}\\p{M}\\d]+бы́?л|бы́?л[^\\p{L}\\p{M}\\d]+в[^\\p{L}\\p{M}\\d]+са́?ду́?)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -2478,15 +2483,20 @@
      "npcEn": "And whom did you see there?",
      "intent": "Say you saw Anton.",
      "accept": [
-      "Я ви́дел Анто́на.",
       "Я ви́дела Анто́на.",
-      "Там я ви́дел Анто́на."
+      "Там я ви́дела Анто́на."
      ],
      "require": [
       {
        "label": "say whom you saw",
        "type": "regex",
        "pattern": "(?<![\\p{L}\\p{M}\\d])(?:а́?нто́?н[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it as Emma, a woman: я видела",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:я́?[^\\p{L}\\p{M}\\d]+ви́?д[её]́?л|я́?[^\\p{L}\\p{M}\\d]+та́?м[^\\p{L}\\p{M}\\d]+ви́?д[её]́?л|ви́?д[её]́?л[^\\p{L}\\p{M}\\d]+а́?нто́?на́?)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {
@@ -2531,8 +2541,8 @@
      "intent": "Say you worked all day.",
      "accept": [
       "Я весь день рабо́тала.",
-      "Я рабо́тал весь день.",
-      "Весь день я рабо́тал."
+      "Я рабо́тала весь день.",
+      "Весь день я рабо́тала."
      ],
      "require": [
       {
@@ -2545,6 +2555,12 @@
        "label": "say how long",
        "type": "regex",
        "pattern": "(?<![\\p{L}\\p{M}\\d])(?:в[её]́?сь[^\\p{L}\\p{M}\\d]+д[её]́?нь|ц[её]́?лы́?й[^\\p{L}\\p{M}\\d]+д[её]́?нь|с[^\\p{L}\\p{M}\\d]+у́?тра́?|д[её]́?нь)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it as Emma, a woman: я работала",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:я́?[^\\p{L}\\p{M}\\d]+ра́?бо́?та́?л|я́?[^\\p{L}\\p{M}\\d]+та́?м[^\\p{L}\\p{M}\\d]+ра́?бо́?та́?л|ра́?бо́?та́?л[^\\p{L}\\p{M}\\d]+в[её]́?сь[^\\p{L}\\p{M}\\d]+д[её]́?нь|ра́?бо́?та́?л[^\\p{L}\\p{M}\\d]+ц[её]́?лы́?й[^\\p{L}\\p{M}\\d]+д[её]́?нь|я́?[^\\p{L}\\p{M}\\d]+в[её]́?сь[^\\p{L}\\p{M}\\d]+д[её]́?нь[^\\p{L}\\p{M}\\d]+ра́?бо́?та́?л)(?![\\p{L}\\p{M}\\d])",
        "flags": "iu"
       },
       {

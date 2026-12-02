@@ -195,10 +195,15 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   }
   function gtoks(s) { return String(s).split(/[\s.,;:!?¿¡«»"“”()…]+/).map(function (w) { return w.replace(/[-‐']/g, ''); }).filter(function (w) { return /[\p{L}]/u.test(w); }); }
   function has(t, s) { return CY.test(t) ? rb(t) === s.k : rx(s.re).test(typed(t)); }
-  function like(t, s) { if (has(t, s)) return true; if (s.k.length < 4) return false; return CY.test(t) ? rb(t).slice(0, 4) === s.k.slice(0, 4) : typed(t).slice(0, 3) === s.v.slice(0, 3) && typed(t).length > 3; }
+  /* in Latin letters a word must be there as itself: kh- is not enough for хо́лодно */
+  function like(t, s) { if (has(t, s)) return true; if (s.k.length < 4 || !CY.test(t)) return false; return rb(t).slice(0, 4) === s.k.slice(0, 4); }
+  /* the words of a mistake one after the other in one clause of the text */
+  function seq(text, B) { return String(text).split(/[.,;:!?¿¡«»"“”()…]+/).some(function (c) { var g = gtoks(c), i; for (i = 0; i + B.length <= g.length; i++) if (B.every(function (s, j) { return has(g[i + j], s); })) return true; return false; }); }
   function watch(given, it) {
     var g = gtoks(given), W = watches(); if (!g.length || !W.length) return '';
     var model = [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }), ms = [];
+    /* a reply of a conversation says more than the line: only the mistake itself, word for word, and not where a model has it */
+    if (it.whole) { var hw = ''; W.forEach(function (w) { w.bad.forEach(function (B) { if (!hw && B.length > 1 && seq(given, B) && !model.some(function (x) { return seq(x, B); })) hw = w.say; }); }); return hw; }
     model.forEach(function (x) { ms = ms.concat(specs(x)); }); forms(it).forEach(function (f) { f.re.forEach(function (r, i) { ms.push({ k: rb(f.t[i]), re: r }); }); });
     var U = g.filter(function (t) { return !ms.some(function (s) { return has(t, s); }); }), hit = '', top = 0;
     /* the line whose mistake is most fully in the answer */
@@ -225,13 +230,17 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   }
   function scriptNote(given, it) {
     var g = ctoks(given), m = null, hs = -1, i, j;
-    [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }).forEach(function (x) { var t = ctoks(x), h = t.filter(function (w) { return g.indexOf(w) >= 0; }).length; if (h > hs) { hs = h; m = t; } });
+    [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }).forEach(function (x) { var t = ctoks(x), h = t.filter(function (w) { return g.indexOf(w) >= 0; }).length * 100 + t.filter(function (w, k) { return g[k] === w || g[k] && w.length > 2 && g[k].slice(0, 3) === w.slice(0, 3); }).length * 10 + (t.length === g.length ? 1 : 0); if (h > hs) { hs = h; m = t; } });   /* the model with most of the words, then in their places */
     if (!m || !g.length) return '';
     for (i = 0; i < g.length; i++) for (j = 0; j + 1 < m.length; j++) if (g[i] === m[j] + m[j + 1] && g.indexOf(m[j]) < 0) return 'Look at “' + g[i] + '”: that is two words.';
     if (g.length !== m.length) return '';
-    var d = g.map(function (w, k) { return w !== m[k] ? k : -1; }).filter(function (k) { return k >= 0; }); if (d.length !== 1) return '';
-    var w = g[d[0]], t = m[d[0]];
-    if (isWord(w)) return formNote(w, w, t);
+    var d = g.map(function (w, k) { return w !== m[k] ? k : -1; }).filter(function (k) { return k >= 0; });
+    /* two words in other forms of the model's words: хочу́ си́няя ла́мпа for си́нюю ла́мпу */
+    if (d.length === 2) { var two = d.map(function (k) { var a = g[k], b = m[k], q = 0; while (q < a.length && a[q] === b[q]) q++; return (isWord(a) ? formNote(a, a, b) : '') || (q >= 3 && a.length - q <= 2 && b.length - q <= 2 && /^[аеёиоуыэюяйьмтлхвш]*$/.test(a.slice(q) + b.slice(q)) ? 'Look at “' + a + '”: check how it ends.' : ''); }); return two[0] && two[1] ? two[0] : ''; }
+    if (d.length !== 1) return '';
+    var w = g[d[0]], t = m[d[0]], p = 0; while (p < w.length && w[p] === t[p]) p++;
+    if (isWord(w)) { var com = (KIND[w] || []).filter(function (k) { return (KIND[t] || []).indexOf(k) >= 0; }); return formNote(w, w, t) || (com.length === 1 && com[0] === 'a pronoun' ? 'Look at “' + w + '”: check the pronoun.' : ''); }
+    if (p >= 3 && w.length - p <= 2 && t.length - p <= 2 && /^[аеёиоуыэюяйьмтлхвш]*$/.test(w.slice(p) + t.slice(p))) return 'Look at “' + w + '”: check how it ends.';   /* an ending, not a letter typed twice (паппа) */
     if (t.length >= 3 && lev(w, t) <= (t.length >= 5 ? 2 : 1)) return g.length < 2 ? 'Check the spelling.' : 'Look at “' + w + '”: check the spelling.';
     return '';
   }

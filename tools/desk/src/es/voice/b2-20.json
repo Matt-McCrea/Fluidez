@@ -308,7 +308,9 @@
          "se dirige",
          "dirigirse",
          "en dirección a",
-         "hacia"
+         "hacia",
+         "se dirigió a la salida",
+         "siga derecho"
         ],
         "label": "which way: diríjase a, en dirección a"
        },
@@ -318,7 +320,8 @@
          "empuj",
          "hale",
          "halar",
-         "jale"
+         "jale",
+         "tire"
         ],
         "label": "a door: empuje, hale"
        },
@@ -328,7 +331,8 @@
          "al fondo",
          "a mano izquierda",
          "a mano derecha",
-         "derecho"
+         "derecho",
+         "a la derecha"
         ],
         "label": "where: al fondo, a mano derecha"
        },
@@ -457,7 +461,9 @@
         "se dirige",
         "dirigirse",
         "en dirección a",
-        "hacia"
+        "hacia",
+        "se dirigió a la salida",
+        "siga derecho"
        ],
        "label": "which way: diríjase a, en dirección a"
       },
@@ -467,7 +473,8 @@
         "empuj",
         "hale",
         "halar",
-        "jale"
+        "jale",
+        "tire"
        ],
        "label": "a door: empuje, hale"
       },
@@ -477,7 +484,8 @@
         "al fondo",
         "a mano izquierda",
         "a mano derecha",
-        "derecho"
+        "derecho",
+        "a la derecha"
        ],
        "label": "where: al fondo, a mano derecha"
       },
@@ -2230,7 +2238,9 @@
         "words": [
          "boca arriba",
          "boca abajo",
-         "de lado"
+         "de lado",
+         "acostado",
+         "tumbado"
         ],
         "label": "a sleeping position: boca arriba or de lado"
        },
@@ -2242,7 +2252,10 @@
          "acostad",
          "dobladas",
          "recta",
-         "derecho"
+         "derecho",
+         "sentado",
+         "tumbado",
+         "parado"
         ],
         "label": "a posture: de rodillas, de pie or con las rodillas dobladas"
        },
@@ -2250,7 +2263,8 @@
         "type": "containsAny",
         "words": [
          "al revés",
-         "al derecho"
+         "al derecho",
+         "del revés"
         ],
         "label": "worn the wrong way: al revés"
        }
@@ -2366,7 +2380,9 @@
        "words": [
         "boca arriba",
         "boca abajo",
-        "de lado"
+        "de lado",
+        "acostado",
+        "tumbado"
        ],
        "label": "a sleeping position: boca arriba or de lado"
       },
@@ -2378,7 +2394,10 @@
         "acostad",
         "dobladas",
         "recta",
-        "derecho"
+        "derecho",
+        "sentado",
+        "tumbado",
+        "parado"
        ],
        "label": "a posture: de rodillas, de pie or con las rodillas dobladas"
       },
@@ -2386,7 +2405,8 @@
        "type": "containsAny",
        "words": [
         "al revés",
-        "al derecho"
+        "al derecho",
+        "del revés"
        ],
        "label": "worn the wrong way: al revés"
       }
@@ -2716,7 +2736,9 @@
         "words": [
          "a distancia",
          "distanci",
-         "falta para"
+         "falta para",
+         "a cuánto queda el banco",
+         "cuántos kilómetros faltan para medellín"
         ],
         "label": "a distancia, distanciarse or ¿cuánto falta?"
        }
@@ -2842,7 +2864,9 @@
        "words": [
         "a distancia",
         "distanci",
-        "falta para"
+        "falta para",
+        "a cuánto queda el banco",
+        "cuántos kilómetros faltan para medellín"
        ],
        "label": "a distancia, distanciarse or ¿cuánto falta?"
       }
@@ -3627,7 +3651,9 @@
         "type": "containsAny",
         "words": [
          "la raíz",
-         "raíces"
+         "raíces",
+         "el origen",
+         "la procedencia"
         ],
         "label": "the root: la raíz del problema"
        }
@@ -3757,7 +3783,9 @@
        "type": "containsAny",
        "words": [
         "la raíz",
-        "raíces"
+        "raíces",
+        "el origen",
+        "la procedencia"
        ],
        "label": "the root: la raíz del problema"
       }

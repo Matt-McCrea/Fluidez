@@ -19,3 +19,6 @@ Report: write `docs/panel/<round>/<your name>.md`, at most about 120 lines, plai
 ## Round 2 and later
 Earlier reports and fix logs are in docs/panel/r1 (and r2, r3). Walk first with fresh eyes and write down what you see; only then read the earlier reports of your field and check on screen that what was called fixed is fixed (say: fixed, half fixed, not fixed, made worse). New faults count most, above all any that the fixes brought in. The same finding twice is worth more than five new small ones. The copy at 8140 is the frozen state of the round.
 Put scripts in a file with the Write tool in your scratch folder, then run the file. No heredocs, no rm, no storage clearing: for a fresh start use a new profile folder. If a call is refused, stop that step and report it; do not resend it in another form.
+
+## Round 4, the last
+This is the final round. Besides findings, end your report with a verdict of at most ten lines for your field: what is now excellent, what still holds the product back from being fabulous, and what you would do next with more time. "Mine means the same" was replaced in round 3 by "Keep mine" (unmarked) on purpose: judge whether that works for a learner.

@@ -2165,6 +2165,12 @@
        "label": "one or the other"
       },
       {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non[^\\p{L}]*$)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "refuse with a reason"
+      },
+      {
        "type": "proof",
        "label": "the right forms"
       }

@@ -68,6 +68,7 @@
 .g-fb-note.g-fb-en { margin-top:2px; font-style:normal; color:var(--muted); }
 .g-fb-line.is-typed { margin-top:6px; }
 .g-correct .g-mine { margin-top:10px; min-height:44px; }
+.g-correct .g-keep-say { margin-top:6px; font-size:.9rem; color:var(--muted, inherit); }
 .g-correct .g-peek { color:var(--muted); }
 
 /* against the clock the line of points stands under the bar */
@@ -273,6 +274,8 @@ button.voice-btn { inline-size:44px; block-size:44px; min-height:44px; }
 .g-over-back { font-weight:600; color:var(--text); }
 .g-over-new.is-right { text-align:center; }
 .g-over-new.is-right span { color:var(--muted); }
+.g-over-new .g-over-line { margin-top:2px; }
+.g-over-new.is-right .g-over-line { color:var(--muted); }
 /* reading the Latin letters (Talk) */
 .sp-how { margin:0 0 10px; padding:0 14px; border:1px solid var(--border); border-radius:var(--radius, 12px); background:var(--panel); }
 .sp-how summary { min-height:48px; display:flex; align-items:center; font-weight:650; cursor:pointer; }

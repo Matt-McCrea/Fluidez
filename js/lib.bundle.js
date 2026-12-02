@@ -6644,6 +6644,21 @@ var LIB = (() => {
 
   // lib/match/canon.ts
   var MOVABLE_ONE = /* @__PURE__ */ new Set(["ya", "tambi\xE9n", "siempre", "hoy", "ayer", "ma\xF1ana", "anoche", "ahora", "todav\xEDa", "normalmente", "generalmente", "luego"]);
+  var DAYLIKE = /^(hoy|mañana|ayer|anoche|anteayer|lunes|martes|miércoles|jueves|viernes|sábado|domingo|sábados|domingos|día|noche|un|una|\d+)$/;
+  var TIME_OF_DAY = /^(por|en)_la_(mañana|tarde|noche)$/;
+  function stuck(ts, i) {
+    var _a2, _b;
+    const w = ts[i], prev2 = (_a2 = ts[i - 1]) != null ? _a2 : "", next = (_b = ts[i + 1]) != null ? _b : "";
+    if (TIME_OF_DAY.test(w) && DAYLIKE.test(prev2)) return true;
+    if (TIME_OF_DAY.test(next) && !TIME_OF_DAY.test(w)) return true;
+    if (w === "hoy" && /^(día|por|mismo|en)$/.test(next)) return true;
+    if (w === "ahora" && /^(sí|mismo)$/.test(next)) return true;
+    if (/^(cuando|si|que|porque|aunque|mientras|donde)$/.test(next)) return true;
+    if (prev2 && verbReadings(prev2).some((a) => a.inf === "haber") && !participleOf(next)) return true;
+    if (ts[i - 2] === "de" && i === ts.length - 1) return true;
+    if (w === "luego" && i === 0 && verbReadings(next).some((a) => a.tense === "preterito")) return true;
+    return false;
+  }
   var MOVABLE_MULTI = [
     ["a", "veces"],
     ["todos", "los", "d\xEDas"],
@@ -6883,7 +6898,7 @@ var LIB = (() => {
     return !rs.some((a) => a.accentExact) && rs.some(fits);
   }
   function canon(text) {
-    var _a2, _b, _c, _d, _e;
+    var _a2, _b, _c, _d, _e, _f, _g;
     const fig = figures(text);
     let ts = fig.toks;
     let accentSlips2 = fig.slips;
@@ -6969,7 +6984,7 @@ var LIB = (() => {
     for (let i = 0; i < kept.length; i++) {
       const k = kept[i];
       const prev2 = (_e = kept[i - 1]) == null ? void 0 : _e.t;
-      const movable = (MOVABLE_ONE.has(k.t) || k.t.includes("_")) && !(prev2 && (PREPOSITIONS2.has(prev2) || DETERMINERS.has(prev2)));
+      const movable = (MOVABLE_ONE.has(k.t) || k.t.includes("_")) && !(prev2 && (PREPOSITIONS2.has(prev2) || DETERMINERS.has(prev2))) && !stuck(kept.map((x) => x.t), i);
       if (movable) advs.push({ t: k.t, slot: rest.length, legal: false });
       else rest.push(k);
     }
@@ -6977,7 +6992,8 @@ var LIB = (() => {
     const legal = /* @__PURE__ */ new Set([0, rest.length]);
     if (vg) {
       legal.add(vg[0]);
-      legal.add(vg[1]);
+      const last = (_g = (_f = rest[vg[1] - 1]) == null ? void 0 : _f.t) != null ? _g : "";
+      if (vg[1] === rest.length || !(gerundOf(last) || isInfinitive(last) || splitEnclitic(last))) legal.add(vg[1]);
     }
     for (const a of advs) a.legal = legal.has(a.slot);
     return { toks: rest, pronouns, experiencer, advs, accentSlips: accentSlips2 };
@@ -7722,6 +7738,7 @@ var LIB = (() => {
       if (k < 0) return [];
       const sub2 = toks.slice(0, k + 1), main2 = toks.slice(k + 1);
       if (!hasVerb(main2) || commaIn(main2) || /^(y|e|o|u|pero|sino|que|porque|entonces|pues|así|ni)$/.test(low(main2[0]))) return [];
+      if (main2.some((t) => low(t) === "lo")) return [];
       return [joined(main2, sub2, stop, false)];
     }
     const p = toks.findIndex((t, i) => i > 0 && CLAUSE.test(low(t)));
@@ -7733,6 +7750,8 @@ var LIB = (() => {
       var _a3;
       return /^haber/.test(low(t)) && (low(t) === "haber" || ((_a3 = splitEnclitic(low(t))) == null ? void 0 : _a3.base) === "haber");
     })) return [];
+    const before = low(main[main.length - 1]);
+    if (/^(en|a|al|con|sobre|bien|claro|seguro|cierto|obvio|evidente)$/.test(before) || low(sub[0]) === "si" && !!participleOf(before)) return [];
     if (NOT_BEFORE.test(low(main[main.length - 1])) || low(sub[0]) !== "aunque" && asksWhether(main.map(low)) || low(sub[0]) === "si" && /^(bien|no|es|acaso)$/.test(low(sub[1]))) return [];
     return [joined(sub, main, stop, true)];
   }
@@ -7819,6 +7838,7 @@ var LIB = (() => {
     const oneClause = (rest, place) => {
       const verb = finiteCandidates(rest);
       if (verb.length !== 1 || commaIn(rest) || rest.some((t) => SUBORDINATING.test(low(t)) || low(t) === "hay")) return false;
+      if (!place && verb[0].analyses.length && verb[0].analyses.every((a) => a.tense === "presente")) return false;
       const bare4 = verb[0].index === rest.length - 1 && !/mente$/.test(low(rest[verb[0].index - 1]));
       if (bare4 && (place || verb[0].analyses.some((a) => a.inf === "ser" || a.inf === "estar"))) return false;
       if (!place) return true;

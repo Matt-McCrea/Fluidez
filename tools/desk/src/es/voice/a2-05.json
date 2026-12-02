@@ -1892,7 +1892,12 @@
         "words": [
          "puedes",
          "debes",
-         "lo mejor es"
+         "lo mejor es",
+         "es importante dormir bien",
+         "es necesario hacer ejercicio",
+         "hay que descansar",
+         "tienes que descansar",
+         "tienes que trabajar menos"
         ],
         "label": "puedes, debes or lo mejor es"
        },
@@ -1900,7 +1905,10 @@
         "type": "containsAny",
         "words": [
          "tienes que",
-         "hay que"
+         "hay que",
+         "debes ir al médico",
+         "es importante dormir bien",
+         "es necesario hacer ejercicio"
         ],
         "label": "tienes que or hay que"
        },
@@ -1909,7 +1917,8 @@
         "words": [
          "te ayudo",
          "le ayudo",
-         "que te ayude"
+         "que te ayude",
+         "puedo ayudarte"
         ],
         "label": "an offer: ¿Te ayudo?"
        }
@@ -2043,7 +2052,12 @@
        "words": [
         "puedes",
         "debes",
-        "lo mejor es"
+        "lo mejor es",
+        "es importante dormir bien",
+        "es necesario hacer ejercicio",
+        "hay que descansar",
+        "tienes que descansar",
+        "tienes que trabajar menos"
        ],
        "label": "puedes, debes or lo mejor es"
       },
@@ -2051,7 +2065,10 @@
        "type": "containsAny",
        "words": [
         "tienes que",
-        "hay que"
+        "hay que",
+        "debes ir al médico",
+        "es importante dormir bien",
+        "es necesario hacer ejercicio"
        ],
        "label": "tienes que or hay que"
       },
@@ -2060,7 +2077,8 @@
        "words": [
         "te ayudo",
         "le ayudo",
-        "que te ayude"
+        "que te ayude",
+        "puedo ayudarte"
        ],
        "label": "an offer: ¿Te ayudo?"
       }
@@ -2410,7 +2428,10 @@
         "words": [
          "qué tal si",
          "por qué no",
-         "y si"
+         "y si",
+         "vamos a bailar",
+         "tomamos algo",
+         "vienes al gimnasio"
         ],
         "label": "¿Qué tal si…?, ¿Por qué no…? or ¿Y si…?"
        },
@@ -2426,7 +2447,14 @@
          "me parece bien",
          "claro",
          "qué pena",
-         "pero"
+         "pero",
+         "de acuerdo",
+         "vale",
+         "genial",
+         "encantada",
+         "encantado",
+         "lo siento no puedo",
+         "es que tengo que trabajar"
         ],
         "label": "their answer: ¡Listo!, Sí, pero…, Qué pena…"
        }
@@ -2551,7 +2579,10 @@
        "words": [
         "qué tal si",
         "por qué no",
-        "y si"
+        "y si",
+        "vamos a bailar",
+        "tomamos algo",
+        "vienes al gimnasio"
        ],
        "label": "¿Qué tal si…?, ¿Por qué no…? or ¿Y si…?"
       },
@@ -2567,7 +2598,14 @@
         "me parece bien",
         "claro",
         "qué pena",
-        "pero"
+        "pero",
+        "de acuerdo",
+        "vale",
+        "genial",
+        "encantada",
+        "encantado",
+        "lo siento no puedo",
+        "es que tengo que trabajar"
        ],
        "label": "their answer: ¡Listo!, Sí, pero…, Qué pena…"
       }
@@ -2880,7 +2918,9 @@
          "puedes",
          "por qué no",
          "hay que",
-         "debes"
+         "debes",
+         "te aconsejo esperar",
+         "yo que tú lo pensaría"
         ],
         "label": "advice: lo mejor es…, hay que…"
        }
@@ -3009,7 +3049,9 @@
         "puedes",
         "por qué no",
         "hay que",
-        "debes"
+        "debes",
+        "te aconsejo esperar",
+        "yo que tú lo pensaría"
        ],
        "label": "advice: lo mejor es…, hay que…"
       }

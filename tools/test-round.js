@@ -14,6 +14,12 @@ global.window = {}; global.document = {};
 (0, eval)(read('shared/round.js'));
 const R = window.Round;
 
+// the note after a typed miss speaks of what was typed, or it is not shown (panel r4 learner-four M3)
+[['With tu the verb ends in -es: tu t\'appelles.', 'apelles', 'appelles', false], ['With tu the verb ends in -es: tu t\'appelles.', 'appelle', 'appelles', true],
+ ['Heet has no extra t.', 'heeten', 'heet', false], ['Heet has no extra t.', 'heett', 'heet', true], ['Ik goes with ben.', 'Ik heet Clare', 'Ik ben Clare.', false],
+ ['Ik goes with ben.', 'Ik bent Clare', 'Ik ben Clare.', true], ['Ik goes with ben.', 'Ik Clare', 'Ik ben Clare.', true], ['Not sont: ils ont.', 'sont', 'ont', true]]
+  .forEach(([n, t, a, w]) => ok(R.noteFits(n, t, a) === w, 'note "' + n + '" after "' + t + '" for "' + a + '" shown: ' + !w + ', should be ' + w));
+
 // how hard the next question may be
 const A1 = 0, A2 = 1, B2 = 3;
 ok(R.cap({ run: 0, miss: 0 }, A1, 0) === 0, 'a round starts at the level, not above it');

@@ -90,6 +90,8 @@ export function clauseOrderVariants(es: string, toks: readonly Tok[]): string[] 
     if (k < 0) return [];
     const sub = toks.slice(0, k + 1), main = toks.slice(k + 1);
     if (!hasVerb(main) || commaIn(main) || /^(y|e|o|u|pero|sino|que|porque|entonces|pues|así|ni)$/.test(low(main[0]))) return [];
+    // "Aunque parezca fácil, no lo es": lo is the clause before it
+    if (main.some((t) => low(t) === 'lo')) return [];
     return [joined(main, sub, stop, false)];
   }
   // the clause last: from its opening word to the end. The main clause has the one verb the clause hangs on, and no verb of saying or asking
@@ -101,6 +103,9 @@ export function clauseOrderVariants(es: string, toks: readonly Tok[]): string[] 
   if (/^(fue|es|era|será|sería)$/.test(low(main[0])) && main.length <= 3 && /^(entonces|ayer|hoy|ahora|ahí|allí|aquí|allá|así|anoche|en)$/.test(low(main[1]))) return [];
   // "Siento no haberte escuchado cuando me hablaste": the clause belongs to the perfect inside, and in front of siento it says another thing
   if (main.some((t) => /^haber/.test(low(t)) && (low(t) === 'haber' || splitEnclitic(low(t))?.base === 'haber'))) return [];
+  // "se centró en si", "no está claro si", "no he entendido bien si": the clause is what the words before it are about
+  const before = low(main[main.length - 1]);
+  if (/^(en|a|al|con|sobre|bien|claro|seguro|cierto|obvio|evidente)$/.test(before) || (low(sub[0]) === 'si' && !!participleOf(before))) return [];
   if (NOT_BEFORE.test(low(main[main.length - 1])) || (low(sub[0]) !== 'aunque' && asksWhether(main.map(low))) || (low(sub[0]) === 'si' && /^(bien|no|es|acaso)$/.test(low(sub[1])))) return [];
   return [joined(sub, main, stop, true)];
 }
@@ -164,6 +169,8 @@ export function movedPhraseVariants(es: string, toks: readonly Tok[]): string[] 
   const oneClause = (rest: readonly Tok[], place: boolean) => {
     const verb = finiteCandidates(rest);
     if (verb.length !== 1 || commaIn(rest) || rest.some((t) => SUBORDINATING.test(low(t)) || low(t) === 'hay')) return false;
+    // "Tengo fiebre hace tres días": with a present, hace says how long, and in front it reads as when
+    if (!place && verb[0].analyses.length && verb[0].analyses.every((a) => a.tense === 'presente')) return false;
     // "En Bogotá, nací" and "Hace una década, eso fue": the phrase was what the verb was saying. An adverb gives the verb something to stand on
     const bare = verb[0].index === rest.length - 1 && !/mente$/.test(low(rest[verb[0].index - 1]));
     if (bare && (place || verb[0].analyses.some((a) => a.inf === 'ser' || a.inf === 'estar'))) return false;

@@ -291,7 +291,16 @@
          "muy bonito",
          "gracias por",
          "qué detalle",
-         "..."
+         "...",
+         "bonito negocio el que hiciste",
+         "vaya golazo",
+         "qué genio",
+         "qué inteligente",
+         "qué belleza",
+         "qué maravilla",
+         "qué bien",
+         "muy bien hecho",
+         "felicitaciones"
         ],
         "label": "an ironic phrase: -ísimo, como siempre, cómo no, or three dots"
        },
@@ -431,7 +440,16 @@
         "muy bonito",
         "gracias por",
         "qué detalle",
-        "..."
+        "...",
+        "bonito negocio el que hiciste",
+        "vaya golazo",
+        "qué genio",
+        "qué inteligente",
+        "qué belleza",
+        "qué maravilla",
+        "qué bien",
+        "muy bien hecho",
+        "felicitaciones"
        ],
        "label": "an ironic phrase: -ísimo, como siempre, cómo no, or three dots"
       },
@@ -961,12 +979,12 @@
  },
  "dc-metaforas-c1": {
   "id": "dc-metaforas-c1",
-  "title": "Describing people with nouns (un plomo, un lince)",
-  "canDo": "describe people with expressions like ser un plomo, and use como si",
-  "intro": "Ser un / una + noun says what someone is like: es un plomo, he's a terrible bore. Como si + past subjunctive means as if.",
+  "title": "Describing people with nouns (un cansón, un lince)",
+  "canDo": "describe people with expressions like ser un cansón, and use como si",
+  "intro": "Ser un / una + noun says what someone is like: es un cansón, he's a terrible bore (in Spain and Argentina: es un plomo). Como si + past subjunctive means as if.",
   "words": [
    {
-    "x": "ser un plomo",
+    "x": "ser un cansón",
     "en": "to be a crashing bore"
    },
    {
@@ -1010,7 +1028,7 @@
    {
     "t": "list",
     "items": [
-     "<i>ser un plomo</i>: to be a terrible bore (<i>plomo</i>: lead)",
+     "<i>ser un cansón</i>: to be a terrible bore (in Spain and Argentina <i>ser un plomo</i>, from <i>plomo</i>, lead)",
      "<i>ser un lince</i>: to be razor-sharp (<i>lince</i>: lynx)",
      "<i>ser una fiera para</i>: to be brilliant at (<i>fiera</i>: wild animal)",
      "<i>ser un gallina</i>: to be a coward, a chicken",
@@ -1021,7 +1039,7 @@
    },
    {
     "t": "p",
-    "html": "Most of these nouns keep their gender: <i>Marta es un plomo</i>. <i>Gallina</i> changes: a man is <i>un gallina</i>, a woman <i>una gallina</i>."
+    "html": "Most of these nouns keep their gender: <i>Marta es un lince</i>. <i>Gallina</i> changes: a man is <i>un gallina</i>, a woman <i>una gallina</i>."
    },
    {
     "t": "h",
@@ -1102,7 +1120,7 @@
       "en": "The report is, so to speak, an exercise in optimism."
      },
      {
-      "x": "No le pidas ayuda, es un plomo y no para de quejarse.",
+      "x": "No le pidas ayuda, es un cansón y no para de quejarse.",
       "en": "Do not ask him for help, he is a bore and never stops complaining."
      },
      {
@@ -1117,7 +1135,7 @@
    }
   ],
   "rules": [
-   "A bore: es un plomo. Sharp: es un lince. Brilliant: es una fiera.",
+   "A bore: es un cansón. Sharp: es un lince. Brilliant: es una fiera.",
    "A chicken: es un gallina, es una gallina",
    "As if: como si + past subjunctive, como si no supiera",
    "To cost an arm and a leg: costar un ojo de la cara",
@@ -1134,10 +1152,10 @@
       "options": [
        "Es un lince.",
        "Es un cielo.",
-       "Es un plomo."
+       "Es un cansón."
       ],
       "answer": 0,
-      "why": "Un lince = razor-sharp. Un cielo = an angel, un plomo = a terrible bore."
+      "why": "Un lince = razor-sharp. Un cielo = an angel, un cansón = a terrible bore."
      },
      {
       "q": "Which form goes in the gap?",
@@ -2235,7 +2253,12 @@
          "en eso me convenciste",
          "en eso tienes razón",
          "en eso tiene razón",
-         "no digo que"
+         "no digo que",
+         "tienes razón en que",
+         "tiene razón en que",
+         "reconozco que",
+         "es cierto que",
+         "estoy de acuerdo en que"
         ],
         "label": "accept a point: no te falta razón or no digo que"
        },
@@ -2366,7 +2389,12 @@
         "en eso me convenciste",
         "en eso tienes razón",
         "en eso tiene razón",
-        "no digo que"
+        "no digo que",
+        "tienes razón en que",
+        "tiene razón en que",
+        "reconozco que",
+        "es cierto que",
+        "estoy de acuerdo en que"
        ],
        "label": "accept a point: no te falta razón or no digo que"
       },
@@ -2720,7 +2748,9 @@
          "de piedra",
          "sin palabras",
          "quién lo iba a decir",
-         "parece mentira"
+         "parece mentira",
+         "no me lo esperaba",
+         "nunca lo hubiera imaginado"
         ],
         "label": "how you reacted: me quedé de piedra, sin palabras"
        }
@@ -2849,7 +2879,9 @@
         "de piedra",
         "sin palabras",
         "quién lo iba a decir",
-        "parece mentira"
+        "parece mentira",
+        "no me lo esperaba",
+        "nunca lo hubiera imaginado"
        ],
        "label": "how you reacted: me quedé de piedra, sin palabras"
       }
@@ -3196,7 +3228,13 @@
          "cómo sigue",
          "cómo te fue",
          "cómo va",
-         "qué tal"
+         "qué tal",
+         "en qué quedó",
+         "en qué quedaron",
+         "cómo vas",
+         "qué pasó con",
+         "cómo está",
+         "cómo están"
         ],
         "label": "ask about their life: ¿Cómo sigue...? or ¿Cómo te fue en...?"
        },
@@ -3324,7 +3362,13 @@
         "cómo sigue",
         "cómo te fue",
         "cómo va",
-        "qué tal"
+        "qué tal",
+        "en qué quedó",
+        "en qué quedaron",
+        "cómo vas",
+        "qué pasó con",
+        "cómo está",
+        "cómo están"
        ],
        "label": "ask about their life: ¿Cómo sigue...? or ¿Cómo te fue en...?"
       },
@@ -3640,7 +3684,8 @@
          "ya, ya",
          "como siempre",
          "divino",
-         "muy chistos"
+         "muy chistos",
+         "pues sí que estamos bien"
         ],
         "label": "an ironic phrase: qué sorpresa, qué detalle, como siempre"
        }
@@ -3771,7 +3816,8 @@
         "ya, ya",
         "como siempre",
         "divino",
-        "muy chistos"
+        "muy chistos",
+        "pues sí que estamos bien"
        ],
        "label": "an ironic phrase: qué sorpresa, qué detalle, como siempre"
       }
@@ -3811,7 +3857,7 @@
   "canDo": [
    "recognise irony and sarcasm, and use them",
    "understand questions that are really criticism or greetings",
-   "describe people with metaphors, such as es un plomo",
+   "describe people with metaphors, such as es un lince",
    "doubt and counter an argument",
    "express surprise and admiration"
   ]

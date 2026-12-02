@@ -12,8 +12,8 @@ window.GameRound = window.Round.make({
     return { silent: cfg.silent, tense: cfg.lockTense, tenses: cfg.tenses, anyBand: cfg.anyBand, theme: cfg.theme, only: cfg.only,
       tapFirst: cfg.tapFirst, themes: cfg.themes, tile: cfg.tile, tags: cfg.tags, vfilter: cfg.vfilter };
   },
-  // "Mine is right too" (js/accepted.js)
-  claim: function (prompt, said) { if (window.Accepted) window.Accepted.add(prompt, said); },
+  // "Keep mine" (shared/round.js), the desk's rule: kept is not marked, never taken as right, and comes back
+  keep: true,
   known: function (cfg) { return window.GameItems.knownCounts(cfg.kind, cfg.tile); },
   // what else the end screen says (the words are js/arcade.js's)
   cover: function (cfg) {

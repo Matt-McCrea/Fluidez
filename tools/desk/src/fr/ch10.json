@@ -2766,7 +2766,7 @@
      "require": [
       {
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\d])(?:pr[eéèêë]f[eéèêë]r[eéèêë]|[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+m[iîï][eéèêë][uùûü]x|[cç]h[oôö][iîï]s[iîï]s|préfér\\p{L}+)(?![\\p{L}\\d])",
+       "pattern": "(?<![\\p{L}\\d])(?:pr[eéèêë]f[eéèêë]r[eéèêë]|[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+m[iîï][eéèêë][uùûü]x|[cç]h[oôö][iîï]s[iîï]s|préfér\\p{L}+|^[^\\p{L}]*(la chambre|celle) (de|du|près))(?![\\p{L}\\d])",
        "flags": "iu",
        "label": "say what you prefer"
       },
@@ -2900,7 +2900,7 @@
      "require": [
       {
        "type": "regex",
-       "pattern": "(?<![\\p{L}\\d])(?:[oôö]n[^\\p{L}\\d]+pr[eéèêë]nd|pr[eéèêë]n[oôö]ns|j[eéèêë][^\\p{L}\\d]+pr[eéèêë]nds|(je|on) choisi(s|t)|[cç]h[oôö][iîï]s[iîï]ss[oôö]ns)(?![\\p{L}\\d])",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö]n[^\\p{L}\\d]+pr[eéèêë]nd|pr[eéèêë]n[oôö]ns|j[eéèêë][^\\p{L}\\d]+pr[eéèêë]nds|(je|on) choisi(s|t)|[cç]h[oôö][iîï]s[iîï]ss[oôö]ns|^[^\\p{L}]*(la chambre|celle) (de|du|près))(?![\\p{L}\\d])",
        "flags": "iu",
        "label": "decide"
       },

@@ -111,15 +111,15 @@ window.GameItems = (function () {
       .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   }
 
-  /* Everything the corpus accepts for this item's English, plus anything the
-   * learner has successfully argued for (js/accepted.js). */
+  /* Everything the corpus accepts for this item's English, plus, in the classic app, anything the learner has argued
+   * for (js/accepted.js). Juegos (window.Round) has "Keep mine" instead: kept is never taken as right. */
   function altsFor(en) {
     var out = [];
     var k = enKey(en);
     if (!k) return out;
     var corpus = own(index().byEnglish, k);
     if (corpus) out = out.concat(corpus);
-    if (window.Accepted) out = out.concat(window.Accepted.forEnglish(k));
+    if (window.Accepted && !window.Round) out = out.concat(window.Accepted.forEnglish(k));
     return out;
   }
 
@@ -1538,6 +1538,21 @@ window.GameItems = (function () {
   }
   // Round.full: no topic (a tense, a tag of a tile) over three in ten of a round; Round.byLevel: one row by level
   function full(opts, key) { return !!(window.Round && window.Round.full && window.Round.full(opts, key)); }
+  /* In Verbos, a tense that is nearly all the bank has at the learner's level (C1: the pluscuamperfecto de subjuntivo, 150 of
+   * 175 rows) may take half a round: held to three of ten, it would leave the other places to tenses that end at B1. */
+  var wideMemo = {};
+  function widen(opts) {
+    var g = opts && opts.grind;
+    if (!g || g.wide || opts.gkind !== 'sverb') return;
+    var band = playerBand();
+    if (!wideMemo[band]) {
+      var n = {}, all = 0, w = {};
+      (window.VERB_GAPS || []).forEach(function (x) { if (x.b === band) { n[x.t] = (n[x.t] || 0) + 1; all++; } });
+      Object.keys(n).forEach(function (t) { if (all >= 20 && n[t] >= all * 0.6) w['tense:' + t] = 0.5; });
+      wideMemo[band] = w;
+    }
+    g.wide = wideMemo[band];
+  }
   function tdy() { return window.SRS && window.SRS.today ? window.SRS.today() : Math.floor(Date.now() / 864e5); }
   function neverAsked(id) { var c = srsStore()[id]; return !c || typeof c !== 'object' || !(c.reps > 0); }
   function bankItem(tk, rng, pred, opts) {
@@ -1690,14 +1705,19 @@ window.GameItems = (function () {
     var easy = !chosen && novice() ? easyVerb : null;
     if (easy && !vgFor('presente').some(function (g) { return easyVerb(g); })) easy = function (g) { return easyVerb(g, true); };
     // a tense that has sentences at the learner's level comes more often than one that has only easier ones
+    widen(opts);
     var pbx = bandIx(playerBand()), rec = vgRecent(), tw = !chosen && window.Round ? tenses.map(function (t) {
       var d = pbx - leadOf(vgFor(t).filter(function (x) { return rec.indexOf(x.q) === -1; }), pbx);      // what it has left that was not just dealt
-      return d === 0 ? 8 : d === 1 ? 3 : 1;
+      return d === 0 ? (opts && opts.grind && opts.grind.wide && opts.grind.wide['tense:' + t] ? 24 : 8) : d === 1 ? 3 : 1;      // the level's own tense, where it is nearly all the level has, three times as often
     }) : null;
     var room = tenses.filter(function (t) { return !full(opts, 'tense:' + t); });
     if (room.length && room.length < tenses.length) {           // a tense that has had three of ten waits
       if (tw) tw = tw.filter(function (_, k) { return room.indexOf(tenses[k]) !== -1; });
       tenses = room;
+    }
+    if (tw) {                                 // the level below before two below: a tense whose rows end two levels down waits while a nearer one has room
+      var near = tenses.filter(function (_, k) { return tw[k] >= 3; });
+      if (near.length && near.length < tenses.length) { tw = tw.filter(function (x) { return x >= 3; }); tenses = near; }
     }
     if (opts && opts.fresh) {                 // a place for one never asked: the tenses that have one at the level
       var fr = tenses.filter(function (t) {
@@ -1788,7 +1808,7 @@ window.GameItems = (function () {
     list.sort(function (a, b) { return a.key - b.key || (a.verb === b.verb ? 0 : a.verb ? -1 : 1); });
     var byTheme = {}, byEn = {};
     list.forEach(function (e, i) {
-      e.pos = i; e.shape = e.verb ? 'v' : wordKind(e.es);
+      e.pos = i; e.shape = e.verb ? 'v' : wordShape(e);
       // the commonest words are for beginners whatever a lesson labels them: the first 250 at most A1, up to 800 at most A2
       var top = i < 250 ? 0 : i < 800 ? 1 : 9;
       if (bandIx(e.c) > top) e.c = BANDS[top];
@@ -1809,11 +1829,16 @@ window.GameItems = (function () {
     }
     var th = e.th ? G.byTheme[e.th] : null;
     function near(o, d) { return Math.abs(o.pos - e.pos) <= d; }
+    /* options of the answer's own kind first (wordShape: a noun among nouns, an adverb among adverbs), of its theme and
+     * near its rank where it can; another kind only where the list has too few of its own */
+    var kin = { n: 'n0', n0: 'n' }[e.shape];
     var stages = [
       function () { return th ? th.filter(function (o) { return near(o, 300) && o.shape === e.shape; }) : []; },
-      function () { return th ? th.filter(function (o) { return near(o, 300); }) : []; },
       function () { return G.list.filter(function (o) { return near(o, 300) && o.shape === e.shape; }); },
       function () { return G.list.filter(function (o) { return near(o, 1000) && o.shape === e.shape; }); },
+      function () { return G.list.filter(function (o) { return o.shape === e.shape; }); },
+      function () { return kin ? G.list.filter(function (o) { return near(o, 1000) && o.shape === kin; }) : []; },
+      function () { return th ? th.filter(function (o) { return near(o, 300); }) : []; },
       function () { return G.list; }
     ];
     for (var s = 0; s < stages.length && chosen.length < 3; s++) {
@@ -2044,7 +2069,24 @@ window.GameItems = (function () {
   }
   /* Of the learner's own phrases ('id:' entries in themes): how many a round could ask today
    * (due, missed or new, none learnt). Under ROUND_LOW the sheet and the end screen say so. */
-  /* "Mine is right too" is not offered for a word of the list that means something else (hola for empezamos, cosa for el arma). */
+  /* "Keep mine" (shared/round.js) where nothing is known to be wrong, as on the desk: two words or more, every word one of the
+   * answer's or of the language's (the word and phrase lists, the verb sentences), and not a word of the list that means something else. */
+  var KEEP_W = null;
+  function keepWordsOf(t, into) { String(t || '').toLowerCase().split(/[^a-záéíóúüñ]+/).forEach(function (w) { if (w) into[w] = 1; }); return into; }
+  function keepOk(item, said) {
+    var w = keepWordsOf(said, {}), ws = Object.keys(w);
+    if (String(said || '').trim().split(/\s+/).length < 2 || otherWord(item, said)) return false;
+    if (!KEEP_W) {
+      KEEP_W = {};
+      grindList().list.forEach(function (e) { keepWordsOf(e.es, KEEP_W); });
+      phraseList().list.forEach(function (e) { keepWordsOf(e.es, KEEP_W); (e.alt || []).forEach(function (a) { keepWordsOf(a, KEEP_W); }); });
+      (window.VERB_GAPS || []).forEach(function (g) { keepWordsOf(String(g.q).replace(/\([^)]*\)/g, ' '), KEEP_W); keepWordsOf(g.a, KEEP_W); });
+    }
+    var own = {};
+    (item.accept || [item.answer]).concat(acceptFor(item)).forEach(function (a) { keepWordsOf(a, own); });
+    return ws.length > 0 && ws.every(function (x) { return own[x] || KEEP_W[x]; });
+  }
+  /* "Keep mine" is not offered for a word of the list that means something else (hola for empezamos, cosa for el arma). */
   function otherWord(item, said) {
     var t = bareEs(String(said || '').trim().toLowerCase()), gl = glossSet(item.en || item.prompt), hit = false, same = false;
     if (!t || /\s/.test(t)) return false;
@@ -2362,6 +2404,7 @@ window.GameItems = (function () {
   function slotItem(n, kind, rng, opts) {
     var mix = kind === 'smix', verbs = mix || kind === 'sverb', gram = mix || kind === 'sgram';
     if (!verbs && !gram) return null;
+    widen(opts);
     var o = mix ? { flow: opts && opts.flow, tenses: novice() ? ['presente'] : null, done: opts && opts.done, grind: opts && opts.grind } : opts || {};
     if (o.vfilter && verbPred(o.vfilter)) return null;
     var start = (mix || kind === 'sverb') && novice(), tiles = gram && !start ? (o.tile ? [o.tile] : GR_TILES.filter(gameOn)) : [];
@@ -2409,13 +2452,19 @@ window.GameItems = (function () {
       else if (/^gr:/.test(x.id) && tiles.indexOf(String(x.id).split(':')[1]) !== -1) { var g = grById(x.id); if (g) t = g.k + ':' + g.t; }
       if (t) { all[t] = (all[t] || 0) + 1; if (!x.ok) n[t] = (n[t] || 0) + 1; }
     });
-    // the topic with the highest share missed, of at least four answers: not the one asked most
-    Object.keys(n).filter(function (t) { return n[t] >= 2 && all[t] >= 4; })
+    // the topic with the highest share missed, of at least four answers: not the one asked most, nor one whose sentences end two levels below
+    Object.keys(n).filter(function (t) { return n[t] >= 2 && all[t] >= 4 && !farBelow(t, o); })
       .sort(function (a, b) { return n[b] / all[b] - n[a] / all[a]; }).some(function (t) {
       got = ofTopic(t, null, true, rng, o);
       return !!got;
     });
     return got;
+  }
+  // a topic whose sentences end two levels or more below the learner's (a C1 learner's present): not for a weak slot
+  function farBelow(t, o) {
+    var k = t.slice(0, t.indexOf(':')), tag = t.slice(k.length + 1), pb = bandIx(playerBand());
+    var rows = k === 'v' ? vgFor(tag) : tagged(k, o).filter(function (g) { return String(g.t) === tag; });
+    return !!rows.length && pb - leadOf(rows, pb) >= 2;
   }
   /* A sentence of one topic ('v:' + tense, or tile + ':' + tag): never asked (fresh), or else any that is not learnt. */
   function ofTopic(t, notId, freshOnly, rng, o) {
@@ -2600,6 +2649,24 @@ window.GameItems = (function () {
     }
     return false;
   }
+  /* A word's kind for its options, from its Spanish and the first sense of its English (the list has no part of speech):
+   * n a noun with its article, n0 one without, adv, adj, prep, num, cal (days and months), fn (pronouns, question and joining words), phr. */
+  var ADV_EN = /^(here|there|over here|over there|underneath|under|below|above|beneath|inside|outside|indoors|outdoors|behind|in front|nearby|near|far|far away|away|up|upstairs|down|downstairs|neither|not either|on top|now|right now|right away|straight away|then|today|tonight|tomorrow|yesterday|always|never|already|still|yet|soon|later|early|late|again|also|too|very|quite|rather|almost|nearly|enough|only|just|maybe|perhaps|well|badly|together|instead|anyway|ago|once|twice|everywhere|somewhere|nowhere|anywhere|ahead|back|forward|so|thus|therefore|however|sometimes|often|seldom|rarely|usually|really|of course|certainly|surely|indeed|at least|at once|immediately|suddenly|slowly|quickly|fast|less|more|most|a lot|a little|much|completely|absolutely|exactly|totally|afterwards|after|before|meanwhile|besides|even|of course)\b/;
+  var FN_EN = /^(i|you|he|she|it|we|they|me|him|her|us|them|mine|yours|his|hers|ours|theirs|this|that|these|those|this one|that one|someone|somebody|something|nothing|nobody|no one|everyone|everybody|everything|all|each|every|any|some|which|who|whom|what|whose|where|when|how|why|how much|how many|and|or|but|nor|if|whether|because|although|though|unless|while|than|as|like|yes|no|not|there is|there are|with you|with me|yourself|myself|itself|oneself)\b/;
+  var NUM_EN = /^(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven|eigh|nine)teen|(twen|thir|for|fif|six|seven|eigh|nine)ty(-\w+)?|a hundred|one hundred|\w+ hundred|hundred|a thousand|thousand|a million|million|\d)\b/;
+  var ADJ_EN = /(al|ic|ous|ful|ive|able|ible|less|ent|ant|ish|ese|an|ed|ing|ary|ory|y|ar|ate)$|^(blue|grey|gray|brown|green|red|black|white|pink|purple|orange|young|old|new|big|small|good|bad|free|faithful|true|fat|thin|tall|short|long|deaf|blind|mute|calm|clean|clear|cool|warm|hot|cold|wet|dry|rich|poor|sad|glad|safe|sick|strong|weak|wise|wild|whole|main|minor|major|common|modern|human|same|other|own|last|next|full|fair|firm|fresh|kind|real|right|wrong|sure|loose|tight|vast|rude|brave|smart|proud)$/;
+  function wordShape(e) {
+    var es = String(e.es), e1 = String(e.en || '').toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;]/)[0].trim();
+    if (/^(el|la|los|las|un|una)[\s\/]/i.test(es)) return 'n';
+    if (/\(question\)|\(conjunction\)|\(relative\)/.test(String(e.en)) || FN_EN.test(e1) && !/^(that|this) (is|was)\b/.test(e1)) return /mente$/.test(es) ? 'adv' : 'fn';
+    if (NUM_EN.test(e1) || /^\d/.test(es)) return 'num';
+    if (/^(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december)$/.test(e1)) return 'cal';
+    if (/mente$/.test(es) || ADV_EN.test(e1)) return 'adv';
+    if (/\s/.test(es)) return 'phr';
+    if (/^(to|by|for|with|without|from|of|in|on|at|about|against|between|among|during|since|until|through|towards?|across|along|according to|despite|except|behind|after)$/.test(e1)) return 'prep';
+    if (!/\s/.test(e1) && ADJ_EN.test(e1) || /o$/.test(es) || /(a|os|as)$/.test(es) && !/(ión|dad|ma|ía)$/.test(es) && !e.th) return 'adj';
+    return 'n0';
+  }
   function wordKind(es) {
     if (/^(el|la|los|las|un|una)\s/i.test(es)) return 'n';
     if (/^[^\s]+(ar|er|ir)(se)?$/i.test(es)) return 'v';
@@ -2760,7 +2827,7 @@ window.GameItems = (function () {
   }
 
   return {
-    otherWord: otherWord, levelGames: levelGames, verbosTenses: verbosTensesFor, knownCounts: knownCounts, phraseAccept: phraseAccept, easyVerb: easyVerb, startVerbs: startVerbs, verbsKnown: verbsKnown,
+    otherWord: otherWord, keepOk: keepOk, levelGames: levelGames, verbosTenses: verbosTensesFor, knownCounts: knownCounts, phraseAccept: phraseAccept, easyVerb: easyVerb, startVerbs: startVerbs, verbsKnown: verbsKnown,
     draw: draw, next: next, grade: grade, reset: reset, index: index, words: words,
     setFocus: setFocus, weakItem: weakItem, deckItem: deckItem, missDeck: missDeck,
     conjPrompt: conjPrompt, knownCard: knownCard,

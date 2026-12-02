@@ -178,6 +178,7 @@ n Je aime la musique.
 n J'aime du café.
 @ 4
 need say what you do not like | aime pas / aime pas / déteste / n'aime (ni|plus)
+not after aimer the article: le, la, les | r:aime pas de\b / r:aime pas d'
 y Je n'aime pas le thé.
 y Je n'aime pas les chiens.
 y Je déteste le foot.
@@ -187,6 +188,7 @@ n J'aime le café.
 n Je n'aime pas du café.
 n Je ne pas aime le café.
 n Je n'aime pas café.
+n Je n'aime pas de café.
 @ 5
 need use parce que | r:parce qu(e |')\p{L}+[^]*
 not say why you speak it | n'habite pas / ne travaille pas / n'aime pas (le français|la france) / déteste
@@ -213,13 +215,14 @@ n C'est ma sœur.
 n Ce n'est pas ma mère.
 n Elle est ma mère.
 @ 2
-need say it is your father | mon (père|papa) / c'est (bien )?lui
+need say it is your father | mon (père|papa) / c'est (bien )?lui / c'est papa
 yes
 affirm
 y Oui, c'est mon papa.
 y Oui, le monsieur, c'est mon père.
 y Oui, c'est bien mon père.
 y Oui, c'est mon père, il s'appelle John.
+y Oui, c'est papa.
 y Oui, c'est lui.
 n Non, c'est mon père.
 n Oui, c'est ma père.
@@ -491,6 +494,7 @@ n Je vais fais du vélo.
 @ 2
 need say yes or no | oui / d'accord / plaisir / bonne idée / super / volontiers / pourquoi pas / ça me dit / non / peux pas / aime pas / r:désolée? / je dois / r:géniale? / merci
 not one or the other | r:^[^\p{L}]*oui,? je ne peux pas / r:^[^\p{L}]*non,? (bonne idée|d'accord|avec plaisir|j'adore|ça me dit)
+not refuse with a reason | r:^[^\p{L}]*non[^\p{L}]*$
 y Oui, avec plaisir !
 y Super idée, j'adore le vélo.
 y Non, désolée, je dois travailler.
@@ -501,6 +505,7 @@ n Oui, je ne peux pas.
 n Non, j'adore ça !
 n Oui, je veux fais du vélo.
 n Il est beau.
+n Non.
 @ 3
 need say it is cold | froid / degrés / brr / brrr / glacial / frais
 need say what you put on | mettre / mets / porter / prendre / r:manteaux? / r:pulls? / bonnet / écharpe / gants / veste
@@ -616,7 +621,7 @@ n Pardon, je vais parle à monsieur Morel.
 n Désolée, Claire.
 # a1-10
 @ 1
-need say what you prefer | préfère / aime mieux / choisis / r:préfér\p{L}+
+need say what you prefer | préfère / aime mieux / choisis / r:préfér\p{L}+ / r:^[^\p{L}]*(la chambre|celle) (de|du|près)
 need say which room | cadran / gare / celle / première / deuxième / r:la (plus|moins)
 affirm
 not préférer, without de | préfère de
@@ -625,6 +630,7 @@ y J'aime mieux la chambre de la gare.
 y La chambre de la rue du Cadran, je la préfère.
 y Je préfère la première, rue du Cadran.
 y Je préfère la chambre de la gare, elle est grande.
+y La chambre de la gare.
 n Je ne préfère pas la chambre de la gare.
 n Je préfère de la chambre de la gare.
 n Je préfère le chambre de la gare.
@@ -668,7 +674,7 @@ n Oui, je lui connais.
 n Oui, je ne le connais pas.
 n Non, je le connais.
 @ 5
-need decide | on prend / prenons / je prends / r:(je|on) choisi(s|t) / choisissons
+need decide | on prend / prenons / je prends / r:(je|on) choisi(s|t) / choisissons / r:^[^\p{L}]*(la chambre|celle) (de|du|près)
 need give a reason | parce que / r:parce qu' / car / est / plus / moins / préfère
 affirm
 y On prend la chambre de la gare parce qu'elle est plus grande.
@@ -676,6 +682,7 @@ y Prenons la chambre de la rue du Cadran, elle est moins chère.
 y Je choisis celle de la rue du Cadran : elle est très calme.
 y On prend celle de la gare, c'est moins cher.
 y On prend la première, parce que je la préfère.
+y La chambre de la rue du Cadran, parce qu'elle est moins chère.
 n On prend la chambre de la gare.
 n On ne prend pas la chambre de la gare, elle est chère.
 n On prend la chambre de la gare parce que elle est grande.
@@ -699,6 +706,7 @@ n Bonjour, y a-t-il un homme avec un vélo rouge ?
 @ 2
 question
 need ask how long | combien de temps / longtemps / combien de (jours|nuits) / jusqu'à quand / quand .. part
+not ask about her: elle reste | tu restes / restes-tu / vous restez / restez-vous
 y Elle reste combien de jours ?
 y Combien de nuits reste-t-elle ?
 y Est-ce qu'elle reste longtemps ?
@@ -708,6 +716,7 @@ n Elle reste longtemps.
 n Combien temps reste-t-elle ?
 n Quand arrive-t-elle ?
 n Combien de temps restes-t-elle ?
+n Combien de temps tu restes ?
 @ 3
 need be polite | merci / s'il vous plaît / volontiers / avec plaisir / je voudrais / si possible
 vous

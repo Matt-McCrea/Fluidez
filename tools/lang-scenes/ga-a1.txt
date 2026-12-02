@@ -1,13 +1,15 @@
 def THX | go raibh (míle )?maith (agat|agaibh|aghat) / grma / míle buíochas / buíochas / míle (a )?maith agat / go raibh céad maith agat / tá mé buíoch / go raibh maith a'at
-def BYE | slán / slán leat / slán agat / feicfidh mé / feicfimid / oíche mhaith / slán go fóill / tchífidh mé / beannacht / ádh mór / bíodh lá
-def HELLO | dia duit / dia dhuit / dia is muire / dia's muire / dé bheatha* / haigh / heileo / maidin mhaith / tráthnóna maith / móra duit / conas atá / fáilte / lá maith
-def NAME | is mise / mise / is ainm (dom|domh|dhom) / m'ainm / seo / (is )?me / ainm
-def WELL | tá mé / táim / (tá )?go (maith|breá|hiontach|deas|hálainn) / níl mé / nílim / níl caill orm / níl aon chaill orm / ceart go leor / níl (gearán|locht) / maith go leor / tuirseach / sásta / tá sé
-def ASKBACK | agus tusa / agus tú féin / agus tú / conas atá / conas tá / cén chaoi .. bhfuil / cad é mar / cad mar / goidé mar / tú féin / an bhfuil tú / conas taoi
-def PLS | le do thoil / más é do thoil é / le bhur dtoil / led thoil
+def BYE | slán / slán leat / slán agat / feicfidh mé / feicfimid / oíche maith / slán go fóill / tchífidh mé / beannacht / ádh mór / bíodh lá
+def HELLO | dia duit / dia duit / dia is muire / dia's muire / dé beatha* / haigh / heileo / maidin maith / tráthnóna maith / móra duit / conas atá / fáilte / lá maith
+def NAME | is mise / mise / is ainm (dom|domh|dom) / m'ainm / seo / (is )?me / ainm
+def WELL | tá mé / táim / (tá )?go (maith|breá|hiontach|deas|hálainn) / níl mé / nílim / níl caill orm / níl aon caill orm / ceart go leor / níl (gearán|locht) / maith go leor / tuirseach / sásta / tá sé
+def ASKBACK | agus tusa / agus tú féin / agus tú / conas atá / conas tá / cén caoi .. bhfuil / cad é mar / cad mar / goidé mar / tú féin / an bhfuil tú / conas taoi
+def PLS | le do toil / más é do toil é / le bur dtoil / led toil
 def CAN | tá / is féidir
+def NEG | níl / nílim / nílimid / níltear / níor / níorbh / cha / chan / ní (bh|ch|dh|fh|gh|mh|ph|sh|th|r|l|n|a|á|e|é|i|í|o|ó|u|ú|dúirt|féidir|gá|fiú|fios|maith|dóigh|cóir|ceart|fearr|cuimhin|minic|beag|mise|tusa|sinne|sibhse|siadsan)*
 # a1-01-sc1
 @ 1
+not say it without ní or níl | $NEG
 need greet her back | $HELLO
 not greet her | slán
 y {Dia is Muire duit, a Nóra|Dia is Muire dhuit|Dia's Muire duit}!
@@ -16,16 +18,24 @@ y Dia is Muire duit. Conas atá tú?
 n Slán!
 n Go raibh maith agat.
 n Cad is ainm duit?
+y Dia duit, a Nóra. Is mise Nina.
+y Tá mé go maith, go raibh maith agat. Conas atá tú?
 @ 2
-need say your name | $NAME
-not say it of yourself | is ainm (duit|dó|di) / is mise nóra / slán
+not say it without ní or níl | $NEG
+need say your name | is mise / mise / is ainm (dom|domh|dhom|domsa) / m'ainm / atá orm / an t-ainm atá orm / ainm dom
+not say it of yourself | is mise nóra / slán / is ainm (dó|di)
 y Nina is ainm domsa.
 y {Is mise Clara|Mise Nina|Nina atá orm, is mise Nina}.
 y Dia duit. Is mise Nina. Fáilte!
 y Go raibh maith agat, a Nóra. Nina is ainm dom.
 n Nina is ainm duit.
+n Tá mé Nina.
 n Nóra is ainm di.
 n Slán, a Nóra.
+y Is mise Sam. Cad is ainm duit?
+y Nina atá orm.
+n Tá mé go maith. Agus tusa?
+n Tá mé gnóthach, ach tá mé sásta.
 @ 3
 need say how you are | $WELL
 need ask her back | $ASKBACK
@@ -36,6 +46,7 @@ n Tá mé go maith.
 n Agus tusa?
 n Slán. Agus tusa?
 @ 4
+not answer whether you are busy | go maith / tuirseach / agus tusa / conas atá / tá tú
 need answer with the verb | tá / níl / táim / nílim / beagán
 not answer her | slán / an bhfuil
 y {Níl mé gnóthach|Níl mé gnóthach inniu|Táim an-ghnóthach|Tá, beagán|Nílim}.
@@ -43,7 +54,10 @@ y Tá mé gnóthach go leor, a Nóra.
 n Sea.
 n An bhfuil tú gnóthach?
 n Slán!
+n Tá mé go maith. Agus tusa?
+n Tá tú gnóthach.
 @ 5
+not say it without ní or níl | $NEG
 need thank her | $THX
 need say goodbye | $BYE
 not say goodbye | dia duit / fáilte
@@ -55,7 +69,7 @@ n Slán!
 n Go raibh maith agat, a Nóra.
 # a1-02-sc1
 @ 1
-need greet him, or say how you are | $WELL
+need greet him, or say how you are | (tá mé |táim )?go (maith|breá|hiontach|deas|hálainn) / níl caill orm / níl aon chaill orm / ceart go leor / níl (gearán|locht) / maith go leor / tuirseach / sásta / tinn / an-mhaith / thar barr
 not greet him | slán / oíche mhaith
 y {Dia duit, a Eoin|Maidin mhaith, a Eoin|Maidin mhaith duit}! {Táim go maith.|Tá mé go hiontach. Agus tusa?}
 y Maidin mhaith. Níl caill orm.
@@ -63,7 +77,12 @@ y Tá mé beagán tuirseach, a Eoin.
 n Slán, a Eoin. Tá mé go maith.
 n Conas atá tú?
 n Oíche mhaith! Tá mé go maith.
+y Tá, ach tá mé sásta.
+y Tá sé deacair, ach tá sé go maith.
+n Tá mé ag foghlaim Gaeilge.
+n Tá mé i mo chónaí i nGaillimh anois.
 @ 2
+not say it without ní or níl | $NEG
 need say where you are from | is as / as / ó / ón / rugadh
 not say it of yourself | cárb as / as (tú|thú) / as .. (thú|tú) / ní as
 y {Is as Albain mé|As Londain mé|Is as Sasana ó dhúchas mé|Tá mé as Meiriceá}.
@@ -74,6 +93,7 @@ n Is as Corcaigh tú.
 n Tá mé sa bhaile.
 n Cárb as duit?
 @ 3
+not say it without ní or níl | $NEG
 need say that you live there | cónaí / ag fanacht / conaí / cónaím / i / sa / san
 need name the town, after i | i .. * / sa .. * / san .. * / anseo
 not say it of yourself | ina (chónaí|cónaí) / i do (chónaí|chonaí) / níl / as
@@ -93,16 +113,21 @@ n Níl Gaeilge agam.
 n Tá tú ag foghlaim Gaeilge.
 n Tá sé go maith.
 @ 5
-need answer with the verb | tá / níl
-not answer him | an bhfuil / sea / ní hea / slán
+need answer with the verb | tá sé / níl sé / =tá, / =tá. / =tá! / =níl, / =níl. / =níl!
+not answer him | an bhfuil / sea / ní hea / slán / is ea
 y {Tá|Tá sé an-deacair|Níl sé deacair|Níl, tá sé go maith|Tá sé deacair go leor}.
 y Níl sé ródheacair.
 y Tá, ach is maith liom é.
 n Sea, tá.
 n Ní hea.
 n An bhfuil sé deacair?
+y Tá, beagán. Tá mé ag foghlaim Gaeilge.
+n Tá mé ag foghlaim Gaeilge.
+n Is ea, tá sé deacair.
+n Tá beagán Gaeilge agam.
 # a1-03-sc1
 @ 1
+not say it without ní or níl | $NEG
 need say what work you do | is .. mé / táim ag obair / tá mé ag obair / ag obair / is .. mise / i mo / oibrím / mac léinn
 not say it of yourself | is .. (thú|tú) / tá tú / ní / an .. thú / is as
 y {Is dochtúir mé|Is múinteoir mise|Is altra mé, a Sheáin|Is feirmeoir mé}.
@@ -110,9 +135,11 @@ y Tá mé ag obair i siopa.
 y Dia is Muire duit. Is tiománaí bus mé.
 y Tá mé i mo mhúinteoir.
 n Is cócaire thú.
+n Is mé múinteoir.
 n Ní múinteoir mé.
 n Is as Sasana mé.
 @ 2
+not say it without ní or níl | $NEG
 need say where you are from | is as / as / ó / ón / rugadh
 not say it of yourself | cárb as / as .. (thú|tú) / ní as
 y {Is as Londain mé|As Éirinn mé|Is as an bhFrainc mé|As Albain}.
@@ -122,6 +149,7 @@ n Is as Corcaigh thú.
 n Cárb as duit?
 n Is múinteoir mé.
 @ 3
+not say it without ní or níl | $NEG
 need say it is Eoin | eoin
 not it is Eoin | ní hé / cé hé / seán / eoin is ainm dom / is mise
 y {Is é Eoin é|Eoin|Sin Eoin|Is é Eoin an tiománaí|Eoin is ainm dó}.
@@ -150,6 +178,7 @@ n Tá mé tuirseach.
 n Tá sí tinn.
 # a1-04-sc1
 @ 1
+not say it without ní or níl | $NEG
 need return the greeting | $HELLO
 need say beside the bank | in aice / le taobh / taobh leis / cois / láimh le / in aice leis
 need name the bank | banc
@@ -163,8 +192,9 @@ n Tá an leabharlann in aice leis an mbanc.
 n Dia is Muire duit. Tá an leabharlann in aice leis an bpáirc.
 n Dia is Muire duit. Níl an leabharlann in aice leis an mbanc.
 @ 2
-need say on the left | ar chlé / clé / ar thaobh na láimhe clé
-need say at the park | páirc* / pháirc*
+not say it without ní or níl | $NEG
+need say on the left | ar clé / clé / ar taobh na láimhe clé
+need say at the park | páirc* / páirc*
 not say on the left | ar dheis / níl
 y {Tá sé ansin, ar chlé ag an bpáirc|Ag an bpáirc, ar chlé|Tá an stad ar chlé, in aice leis an bpáirc}.
 y Tá fáilte romhat. Tá sé ar chlé, ag an bpáirc.
@@ -173,16 +203,19 @@ n Tá sé ar dheis, ag an bpáirc.
 n Tá sé ar chlé.
 n Níl sé ar chlé, ag an bpáirc.
 @ 3
+not say it without ní or níl | $NEG
 need say yes, with the verb | tá / in aice
 need say beside the sea | farraige / trá / cois farraige
-not say yes | níl / sea / an bhfuil
+not say yes | níl / sea / an bhfuil / tá mé ag dul
 y {Tá caife maith in aice na farraige|Tá, cois farraige|Tá. Tá sé in aice leis an bhfarraige}.
 y Tá caife ann, taobh leis an bhfarraige.
 y Tá, tá caife deas cois na farraige.
 n Níl, níl caife anseo.
 n Tá, tá caife in aice leis an mbanc.
 n Sea, tá.
+n Tá mé ag dul go dtí an trá. Slán!
 @ 4
+not say it without ní or níl | $NEG
 need say you are learning Irish | foghlaim
 need say you work in the library | obair .. leabharlann* / oibrím .. leabharlann* / leabharlann*
 not say it of yourself | tá (tú|sé|sí) ag / níl
@@ -194,6 +227,7 @@ n Tá mé ag foghlaim Gaeilge.
 n Tá sé ag foghlaim Gaeilge agus ag obair sa leabharlann.
 n Níl mé ag foghlaim Gaeilge ná ag obair sa leabharlann.
 @ 5
+not say it without ní or níl | $NEG
 need say you are going to the beach | trá / cois farraige
 need say you are going | ag dul / ag siúl / rachaidh / téim
 need say goodbye | $BYE
@@ -206,7 +240,8 @@ n Níl mé ag dul go dtí an trá. Slán!
 n Tá mé ag dul go dtí an banc. Slán!
 # a1-05-sc1
 @ 1
-need say mother | máthair / mháthair / mam / mamaí / mamaidh
+not say it without ní or níl | $NEG
+need say mother | máthair / máthair / mam / mamaí / mamaidh
 not say she is yours | (d'|do )mháthair / ní hí / a mháthair / m'athair / deirfiúr
 y {Is í mo mháthair|Mo mháthair|Sin mo mháthair|Is í sin mo mháthair féin}.
 y Mo mháthair atá ann.
@@ -225,6 +260,7 @@ n Is é, is é m'athair é.
 n Sin é mo dheartháir.
 n Ní hé. Sin é do dheartháir.
 @ 3
+not say it without ní or níl | $NEG
 need say you have a sister | tá / deirfiúr / aon deirfiúr
 need say her name | áine
 not say yes, her name | níl / is ainm (dó|dom|duit) / beirt
@@ -235,6 +271,7 @@ n Níl deirfiúr agam.
 n Tá deirfiúr agam. Áine is ainm dó.
 n Tá deirfiúr amháin agam.
 @ 4
+not say it without ní or níl | $NEG
 need say in Galway | gaillimh
 not say she lives there | níl / tá (mé|tú|sé) / táim / i mo chónaí
 y {Tá sí i nGaillimh|I gcathair na Gaillimhe, i nGaillimh|Tá Áine ina cónaí i nGaillimh}.
@@ -243,8 +280,10 @@ y Tá sí ina cónaí i nGaillimh anois.
 n Tá mé i mo chónaí i nGaillimh.
 n Tá sí ina cónaí i gCorcaigh.
 n Níl sí ina cónaí i nGaillimh.
+n Tá sí ina chónaí i Gaillimh.
 @ 5
-need say two children | beirt / dhá pháiste / dhá phaiste / dhá leanbh
+not say it without ní or níl | $NEG
+need say two children | beirt / dhá páiste / dhá paiste / dhá leanbh
 not say she has two | níl / aige / agam / agat / triúr
 y {Tá beirt aici|Tá, beirt|Beirt pháistí|Tá. Tá beirt aici, mac agus iníon}.
 y Tá beirt leanaí aici.
@@ -265,8 +304,9 @@ n Dia is Muire duit! Tá mé saor Dé Sathairn.
 n Níl, tá mé gnóthach Dé Sathairn.
 n Dia is Muire duit! Tá tú gnóthach Dé Sathairn.
 @ 2
+not say it without ní or níl | $NEG
 need say you are free | saor / tá
-need ask what time | cén t-am / cathain / cén uair / cad a chlog / cá huair / cén t-am é
+need ask what time | cén t-am / cathain / cén uair / cad a clog / cá huair / cén t-am é
 not say you are free | níl / gnóthach / tá tú saor / an bhfuil tú saor
 y {Tá mé saor|Tá, tá mé saor Dé Domhnaigh|Tá}. {Cén t-am?|Cathain?|Cén uair?}
 y Táim saor an Domhnach. Cén t-am, a Eoin?
@@ -276,7 +316,7 @@ n Tá mé saor Dé Domhnaigh.
 n Cén t-am?
 @ 3
 need say you are working | ag obair / níl (mé )?saor / nílim saor / gnóthach / oibrím
-need ask about three o'clock | a trí / trí a chlog / a 3
+need ask about three o'clock | a trí / trí a clog / a 3
 need ask him | an bhfuil / cad faoi / conas faoi / céard faoi / an féidir / ceart go leor / oireann
 not say you are working | tá mé saor / táim saor
 y {Tá mé ag obair ansin|Níl, bím ag obair|Táim ag obair}. {An bhfuil tú saor ag a trí?|Cad faoi a trí a chlog?}
@@ -286,6 +326,7 @@ n Tá mé saor. Ag a trí a chlog?
 n Tá mé ag obair.
 n Tá mé ag obair. An bhfuil tú saor ag a ceathair a chlog?
 @ 4
+not say it without ní or níl | $NEG
 need say 0 8 5 2 4 in words | náid .. hocht .. cúig .. dó .. ceathair / náid .. ocht .. cúig .. dó .. ceathair / 08524 / 0 8 5 2 4
 y {Tá an uimhir agam: náid, a hocht, a cúig, a dó, a ceathair|A náid, a hocht, a cúig, a dó, a ceathair|Náid ocht cúig dó ceathair}.
 y Is é m'uimhir: náid, a hocht, a cúig, a dó, a ceathair.
@@ -294,6 +335,7 @@ n Náid, a hocht, a ceathair, a dó, a cúig.
 n A hocht, a cúig, a dó, a ceathair.
 n Náid, a hocht, a cúig, a trí, a ceathair.
 @ 5
+not say it without ní or níl | $NEG
 need say yes, with the verb | tá / táim / tiocfaidh / beidh
 need say on the bus | bus
 need say goodbye | $BYE
@@ -307,8 +349,9 @@ n Tá mé ag teacht ar an mbus.
 n Tá, tá mé ag teacht ar an traein. Slán!
 # a1-07-sc1
 @ 1
+not say it without ní or níl | $NEG
 need ask for tea or coffee | tae / caife / caifé
-need greet him, or be polite | $PLS / $HELLO / ba mhaith liom
+need greet him, or be polite | $PLS / $HELLO / ba maith liom
 not ask for it | níor mhaith / ní maith / an maith / cé mhéad
 y {Dia is Muire duit, a Sheáin|Dia's Muire duit}. {Cupán caife, le do thoil|Ba mhaith liom tae, le do thoil|An féidir liom cupán tae a fháil?}
 y Dia is Muire duit. Tabhair dom cupán caife, más é do thoil é.
@@ -317,7 +360,7 @@ n Níor mhaith liom cupán tae.
 n Dia is Muire duit. Ba mhaith liom anraith.
 n Cupán tae.
 @ 2
-need say no | níor mhaith / níl / ní / níor
+need say no | níor maith / níl / ní / níor
 need thank him | $THX
 not say no | ba mhaith / ní hea / cinnte
 y {Níor mhaith|Níor mhaith liom é|Níor mhaith liom anraith inniu}, {go raibh maith agat|míle buíochas}.
@@ -326,7 +369,9 @@ y Níor mhaith liom, a Sheáin. Go raibh míle maith agat.
 n Ba mhaith, go raibh maith agat.
 n Níor mhaith.
 n Ní hea, go raibh maith agat.
+y Níor mhaith, go raibh maith agat. Cé mhéad atá air?
 @ 3
+not say it without ní or níl | $NEG
 need say which you want | cáca / ceapair* / císte
 not say what you prefer | níor mhaith / is fearr leat / cad is fearr
 y {Is fearr liom na ceapairí|Cáca, le do thoil|Píosa cáca, más é do thoil é|Is breá liom cáca}.
@@ -336,8 +381,8 @@ n Is fearr leat cáca.
 n Ba mhaith liom anraith.
 n Cad is fearr leat?
 @ 4
-need say yes or no to the milk | níor mhaith / ba mhaith / bainne / níl / tá
-need ask how much it is | cé mhéad / cá mhéad / cén praghas / cad é an praghas / an mó / cad a chosnaíonn / cén costas / cé mhéid
+need say yes or no to the milk | níor maith / ba maith / bainne / níl / tá
+need ask how much it is | cé méad / cá méad / cén praghas / cad é an praghas / an mó / cad a cosnaíonn / cén costas / cé méid
 not say yes or no | ní hea / sea / an maith leat
 y {Ba mhaith, le do thoil|Níor mhaith liom bainne|Ba mhaith liom braon bainne}. {Cé mhéad atá air sin?|Cén praghas atá air?|Cé mhéad é?}
 y Níor mhaith. Cá mhéad atá air?
@@ -346,6 +391,7 @@ n Ba mhaith, go raibh maith agat.
 n Cé mhéad atá air?
 n Sea. Cé mhéad atá air?
 @ 5
+not say it without ní or níl | $NEG
 need hand it over | seo / sin / gabh
 need thank him | $THX
 need say goodbye | $BYE
@@ -366,7 +412,7 @@ n Níl slaghdán orm.
 n Dia is Muire duit. Tá slaghdán ort.
 n Dia is Muire duit. Tá mé go maith.
 @ 2
-need say where it hurts | ceann / cheann / droim* / dhroim / bolg / bholg / cos* / chos / scornach / lámh / goile
+need say where it hurts | ceann / ceann / droim* / droim / bolg / bolg / cos* / cos / scornach / lámh / goile
 not say it of yourself | níl / i do / ina / cá bhfuil
 y {Tá pian i mo chos|Tá. Tá pian uafásach i mo dhroim|I mo cheann|Tá mo bholg tinn}.
 y Tá, i mo bholg.
@@ -385,6 +431,7 @@ n Tá ocras orm, ach níl tart orm.
 n Tá ocras agus tart orm.
 n Níl ocras orm.
 @ 4
+not say it without ní or níl | $NEG
 need name water, tea or soup | uisce / tae / anraith
 not say you need it | níl / uait / aige / cad atá
 y {Uisce, le do thoil|Cupán tae, le do thoil|Tá gloine uisce uaim|Ba mhaith liom anraith|Teastaíonn tae uaim}.
@@ -406,7 +453,8 @@ n Níl imní orm. Slán!
 n Ní hea. Go raibh maith agat. Slán!
 # a1-09-sc1
 @ 1
-need say when you get up | éirím / éiríonn mé / bím i mo shuí / ag a / ar a / dúisím
+not say it without ní or níl | $NEG
+need say when you get up | éirím / éiríonn mé / bím i mo suí / ag a / ar a / dúisím
 not say it of yourself | ní éirím / éiríonn (tú|sé|sí) / d'éirigh / tosaím / a luí / luím / téim a chodladh
 y {Éirím go luath, ag a sé|De ghnáth éirím ag a seacht|Ag a hocht a chlog, de ghnáth|Maidin mhaith! Éirím ar a naoi}.
 y Éirím ag ceathrú tar éis a seacht.
@@ -424,6 +472,7 @@ n Sea, arán.
 n D'ith mé arán.
 n Itheann tú bricfeasta.
 @ 3
+not say it without ní or níl | $NEG
 need say when you start | tosaím / tosaíonn mé / tosnaím / ag a / ar a / túsaím
 need ask when he finishes | cathain / cén t-am / cén uair / cá huair / agus tusa / agus tú féin / críochnaíonn
 not ask about him | cathain a chríochnaím / tosaíonn tú ag
@@ -434,7 +483,7 @@ n Tosaím ag a naoi.
 n Cathain a chríochnaíonn tú?
 n Tosaíonn tú ag a naoi.
 @ 4
-need say how you go | téim / ní théim / siúlaim / bus / tiomáinim / rothar / traein / téann mé
+need say how you go | téim / ní théim / siúlaim abhaile / siúlaim .. abhaile / =siúlaim. / =siúlaim, / bus / tiomáinim / rothar / traein / téann mé
 not answer with téim | sea / téann (tú|sé) / chuaigh / rachaidh
 y {Téim|Ní théim|Ní théim, téim abhaile ar an traein|Téim. Tá an bus go maith|Siúlaim abhaile gach lá}.
 y Ní théim ar an mbus, tiomáinim.
@@ -442,7 +491,9 @@ y Téim ar an mbus, ach siúlaim uaireanta.
 n Sea, ar an mbus.
 n Téann tú ar an mbus.
 n Chuaigh mé abhaile ar an mbus.
+n Siúlaim sa pháirc agus léim.
 @ 5
+// a not is fine here (Ní ithim, ach ólaim ...)
 need say two things | (*im|*ím|*ann mé|*íonn mé) .. (agus|ansin|freisin|*im|*ím|*ann mé) / léim .. *im
 not say it of yourself | (d'|bhí|chuaigh|shiúil) / siúlann tú / léann tú / cad a dhéanann
 y {Léim agus siúlaim|Féachaim ar an teilifís agus ithim|Éistim le ceol agus ólaim tae}.
@@ -452,9 +503,14 @@ y Buailim le cairde agus siúlaim cois farraige.
 n Siúlann tú agus léann tú gach oíche.
 n Shiúil mé agus léigh mé leabhar.
 n Cad a dhéanann tú?
+y Ithim. Ithim arán agus im.
+y Ní ithim, ach ólaim cupán caife.
+y Ithim, agus ólaim cupán tae.
 # a1-10-sc1
 @ 1
-need say where you were | bhí (mé|muid) / bhíomar / bhíos / sa / san / ar an / ag an / i
+not say where you were | =bhuail, / =bhuail. / bhuail mé le
+not say it without ní or níl | $NEG
+need say where you were | bhí (mé|muid) / bíomar / bíos / sa / san / ar an / ag an / i
 not say it of yourself, yesterday | ní raibh / bhí (tú|sé|sí) / tá mé / táim / beidh / níl
 y {Bhí mé ag obair sa leabharlann|Sa bhaile|Bhí mé i nGaillimh|Bhíos ar an trá}.
 y Inné bhí mé i gCorcaigh le mo mháthair.
@@ -462,6 +518,8 @@ y Bhí muid sa chaife.
 n Tá mé sa bhaile.
 n Ní raibh mé sa bhaile.
 n Bhí sé sa bhaile.
+n Bhuail mé le Seán ag an droichead.
+n Bhuail. Bhuail mé leis ag an stad bus.
 @ 2
 need say no | ní raibh
 need say it was wet | fliuch / ag cur báistí / báisteach / ag báisteach / ag cur fearthainne
@@ -473,7 +531,8 @@ n Bhí, bhí sé go maith.
 n Níl, tá sé fliuch.
 n Bhí sé fliuch.
 @ 3
-need say yes, with the verb | bhuail / casadh
+not say it without ní or níl | $NEG
+need say yes, with the verb | buail / casadh
 need say where | sa / san / ag an / ar an / i / ag / in aice / leis an
 not say yes, where | níor bhuail / sea / buailim / buailfidh
 y {Bhuail mé leis sa leabharlann|Bhuail, ar an trá|Bhuail, ag an stad bus|Bhuail mé leis i nGaillimh}.
@@ -483,7 +542,9 @@ n Níor bhuail mé le Seán.
 n Sea, sa chaife.
 n Buailim leis sa chaife.
 @ 4
-need say what you bought | cheannaigh (mé|muid) / cheannaíos / fuair mé / cheannaíomar / *
+not say what you bought | d'fhan / níor fhan / bhuail / ní raibh
+not say it without ní or níl | $NEG
+need say what you bought | cheannaigh (mé|muid) / cheannaíos / fuair mé / cheannaíomar / bainne / arán / im / cáis / úll* / leabhar / cóta / mála / bronntanas / nuachtán / feoil / iasc / bláth* / tae / caife / milseáin / glasraí / torthaí / siúcra / ubh / uibheacha / seacláid / bia / brioscaí / fíon / beoir / éadaí / bróga / geansaí / hata / cárta / ticéad / iris / bríste / sú
 not say it of yourself, yesterday | níor cheannaigh / cheannaigh (tú|sé|sí) / ceannaím / ceannóidh / cad a cheannaigh / sea
 y {Cheannaigh mé bainne|Bainne agus arán|Cheannaíos leabhar|Cheannaigh mé bronntanas do Mháire}.
 y Inné cheannaigh mé cóta nua.
@@ -491,9 +552,12 @@ y Fuair mé mála deas.
 n Cheannaigh sé arán.
 n Ceannaím arán.
 n Níor cheannaigh mé arán.
+n Bhí mé sa leabharlann inné.
+n D'fhan, agus léigh mé leabhar.
+n Bhuail mé le Seán ag an droichead.
 @ 5
-need answer with the verb | d'fhan / níor fhan / d'fhanas
-need add one thing you did | d'* / (bhí|chuaigh|shiúil|léigh|rinne|cheannaigh|bhuail|chonaic|scríobh|tháinig|chuir|ghlaoigh|ghlan|chodail|fhéach|thosaigh|labhair|bhreathnaigh|chríochnaigh|tháinig|chaith|fuair|thug|dúirt|chuala|shuigh|shnámh|dhamhsaigh|chan|chócaráil)
+need answer with the verb | d'fhan / níor fan / d'fhanas
+need add one thing you did | d'* / (bhí|cuaigh|siúil|léigh|rinne|ceannaigh|buail|conaic|scríobh|táinig|cuir|glaoigh|glan|codail|féach|tosaigh|labhair|breathnaigh|críochnaigh|táinig|caith|fuair|tug|dúirt|cuala|suigh|snámh|damhsaigh|can|cócaráil)
 not answer with the verb | sea / fanaim / fanfaidh / d'fhan (tú|sé|sí)
 y D'fhan mé sa bhaile {agus d'fhéach mé ar an teilifís|agus bhí mé ag léamh}.
 y D'fhan. Chodail mé.
@@ -505,7 +569,8 @@ n Sea.
 n D'fhan sé sa bhaile.
 # a1-11-sc1
 @ 1
-need say straight ahead | díreach / ar aghaidh / chun tosaigh / lean ar aghaidh
+not say it without ní or níl | $NEG
+need say straight ahead | díreach / ar aghaidh / cun tosaigh / lean ar aghaidh
 not say straight ahead | ná / ar chlé / ar dheis / níl
 y {Téigh ar aghaidh, díreach ar aghaidh|Gabh díreach ar aghaidh|Siúil díreach ar aghaidh|Lean ar aghaidh díreach}.
 y Dia is Muire duit! Tá sí díreach ar aghaidh.
@@ -514,7 +579,7 @@ n Cas ar chlé.
 n Ná téigh díreach ar aghaidh.
 n Téigh abhaile.
 @ 2
-need say turn right | ar dheis / deis
+need say turn right | ar deis / deis
 not turn right | ná cas ar dheis / (cas|téigh) ar chlé ag / ní cas / casann
 y Ná cas ar chlé, {ach cas ar dheis ag an gcoirnéal|téigh ar dheis ag an gcúinne}.
 y Ní hea. Cas ar dheis ag an gcoirnéal.
@@ -524,7 +589,7 @@ n Cas ar chlé ag an gcoirnéal.
 n Ná cas ar dheis, cas ar chlé.
 n Téigh díreach ar aghaidh.
 @ 3
-need say you did not | ní fhaca / ní fhacas / níor
+need say you did not | ní fhaca / ní fhacas / níor (fheic|fhéach|thug)
 not you did not | chonaic / ní fheicim / níl / ní hea / ní fhaca (tú|sé)
 y {Ní fhaca mé bus ar bith|Ní fhaca mé|Ní fhaca, a chara|Tá brón orm, ní fhaca mé é}.
 y Ní fhacas aon bhus.
@@ -532,7 +597,9 @@ y Ní fhaca mé bus anseo.
 n Chonaic mé bus.
 n Ní fheicim.
 n Níl.
+n Níor mhaith, go raibh maith agat. Caithfidh mé dul abhaile.
 @ 4
+not say it without ní or níl | $NEG
 need say you can | is féidir / cinnte / ar ndóigh / tig liom / fáilte / gan amhras / cabhróidh / tabhair dom / gan dabht
 not say you can | ní féidir / níl / sea / ní thig / is féidir leat
 y {Is féidir, cinnte|Is féidir liom|Cinnte, is féidir|Is féidir, a chara|Ar ndóigh}!
@@ -542,8 +609,8 @@ n Ní féidir.
 n Is féidir leat.
 n Níl mé ábalta.
 @ 5
-need say yes, or that you must go | ba mhaith / caithfidh / tá orm / ní mór / cinnte / ba bhreá
-need thank her, or say that you must go | $THX / caithfidh / tá orm / ní mór / ba bhreá
+need say yes, or that you must go | ba maith / caithfidh / tá orm / ní mór / cinnte / ba breá
+need thank her, or say that you must go | $THX / caithfidh / tá orm / ní mór / ba breá
 not say it of yourself | caithfidh tú / ar mhaith leat / sea / is maith
 y {Ba mhaith, go raibh míle maith agat|Ba mhaith liom tae, go raibh maith agat|Ba bhreá liom cupán tae, go raibh maith agat}!
 y Go raibh maith agat, ach caithfidh mé dul abhaile.
@@ -554,7 +621,7 @@ n Ba mhaith.
 n Is maith, go raibh maith agat.
 # a1-12-sc1
 @ 1
-need say there will be a party | cóisir / féasta / oíche mhór / ceiliúradh
+need say there will be a party | cóisir / féasta / oíche mór / ceiliúradh
 need say it of the future | beidh / beimid / déanfaidh / tá .. againn / tá .. agam / eagróidh
 not there will be a party | ní bheidh / bhí / agat / cad a dhéanfaidh
 y {Beidh cóisir agam, a Sheáin|Beidh cóisir againn Dé Sathairn|Dia is Muire duit! Beidh cóisir ann}!
@@ -564,6 +631,7 @@ n Ní bheidh cóisir agam.
 n Bhí cóisir agam Dé Sathairn.
 n Beidh mé ag obair.
 @ 2
+not say where it will be | a chlog / an dtiocfaidh / ar mhaith leat / tosóidh
 need say where | sa / san / ag / i / ar / in aice / anseo / go dtí
 not it will be there | ní bheidh / bhí (sí|sé) / cá
 y {Sa bhaile|I mo theach|Sa chaife|Beidh sí i dteach Nóra|Ar an trá, má bhíonn an aimsir go maith}.
@@ -572,8 +640,12 @@ y Beidh sé ag mo theach.
 n Ní bheidh sí sa leabharlann.
 n Bhí sí sa leabharlann.
 n Cá mbeidh sí?
+y Beidh cóisir againn sa bhaile.
+n Tosóidh sí ag a hocht a chlog.
+n An dtiocfaidh tú ar ball?
 @ 3
-need say when it will start | a (haon|dó|trí|ceathair|cúig|sé|seacht|hocht|naoi|deich) / haon déag / leathuair / ceathrú / meán / a chlog / san oíche
+not say when it will start | an dtiocfaidh / ar mhaith leat
+need say when it will start | a (haon|dó|trí|ceathair|cúig|sé|seacht|hocht|naoi|deich) / haon déag / leathuair / ceathrú / meán / a clog / san oíche
 not it will start | níor / thosaigh / ní thosóidh / críochnóidh / cén t-am
 y {Ag a naoi|Tosóidh sé ag a hocht|Ar a seacht a chlog|Beidh tús léi ag a hocht|Ag leathuair tar éis a hocht}.
 y Tosóidh an chóisir ag a deich a chlog.
@@ -581,8 +653,9 @@ y Timpeall a hocht, b'fhéidir.
 n Thosaigh sí ag a hocht.
 n Ní thosóidh sí ag a hocht.
 n Tosóidh sí Dé Sathairn.
+n An dtiocfaidh tú ag a naoi a chlog?
 @ 4
-need ask if he will come | an dtiocfaidh / ar mhaith leat / an mbeidh tú / tar / an féidir leat / an bhfuil tú ag teacht / an bhféadfá / nach dtiocfaidh
+need ask if he will come | an dtiocfaidh / ar mhaith leat / an mbeidh tú / tar (ar|isteach|chuig|go|ansin|ina dhiaidh|nuair|ag|in|chugainn|anall) / =tar. / =tar! / an féidir leat / an bhfuil tú ag teacht / an bhféadfá / nach dtiocfaidh
 not ask him | ná tar / tiocfaidh mé / an dtiocfaidh (sé|sí|mé)
 y {An dtiocfaidh tú ina dhiaidh sin?|An mbeidh tú ag teacht níos déanaí?|Ar mhaith leat teacht ag a naoi?|An féidir leat teacht ar ball?}
 y Ceart go leor. Tar ar ball!
@@ -590,7 +663,9 @@ y An dtiocfaidh tú tar éis a hocht?
 n Tiocfaidh mé ar ball.
 n Ná tar ar ball.
 n An dtiocfaidh sé ar ball?
+n Tosóidh sí ag leathuair tar éis a seacht.
 @ 5
+not say it without ní or níl | $NEG
 need wish him a happy birthday, or say he is welcome | breithe / fáilte / comhghairdeas
 not wish it | go raibh maith agat / níl fáilte
 y {Lá breithe sona, a Sheáin|Lá breithe sona duit, a chara|Tá fáilte romhat|Lá breithe maith agat|Beidh fáilte mhór romhat}!

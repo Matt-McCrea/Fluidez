@@ -93,6 +93,8 @@ function english(text) {   // a table cell or an option in English: not ours to 
 }
 /* ní + faigh: urú in the past, the future and the conditional only (10.4, note (a)); ní fhaigheann, ní fhaightear */
 function faighAfterNi(c) { const t = c.an.filter(a => a.l === 'faigh').map(a => a.t), o = []; if (t.some(x => /^(Past|Fut|Cond)$/.test(x))) o.push(Ecl(c.b)); if (t.some(x => /^(Pres|PresCont|PastCont)$/.test(x))) o.push(L(c.b)); return o; }
+/* CONSISTENCY 2: adverbs of place and time, prepositions and prepositional pronouns take gur, ní and ba with no h or b' */
+const COP_ADV = /^(anseo|ansin|ansiúd|ann|inné|inniu|amárach|anocht|aréir|arú|ag|ar|as|i|ó|ón|idir|agam|agat|aige|aici|againn|agaibh|acu|orm|ort|air|uirthi|orainn|oraibh|orthu|uaim|uait|uaidh|uaithi|uainn|uaibh|uathu|asam|asat|aisti|asainn|asaibh|astu|amuigh|istigh|amach|isteach|abhus|anall|anonn|aníos|anuas)$/;
 /* 9.3.2: the plural forms used after numbers; déag keeps its d after them (9.3.2(e)) and after euro (9.3.1(f)) */
 const COUNTED = /^(m?bh?liana|n-uaire|h?uaire|seachtaine|b?pingine|d?troithe|g?cloigne|d?treana|bhf?ichid|euro)$/;
 function checkSentence(text) {
@@ -106,9 +108,21 @@ function checkSentence(text) {
     const prev = i > 0 && T[i - 1].w ? T[i - 1].w.toLowerCase() : '', prev2 = i > 1 && T[i - 1].w && T[i - 2].w ? T[i - 2].w.toLowerCase() : '';
     const n = T[i + 1] && T[i + 1].w, nn = n && T[i + 2] && T[i + 2].w;
     if (!known(w)) rep('error', 'unknown word', w);
+    // ---- the copula before an adverb or a preposition (7.2, CONSISTENCY 2): ba anseo, not b'anseo (panel r4)
+    if (/^b'/i.test(w) && COP_ADV.test(lw.slice(2))) rep('error', "b' before an adverb or a preposition", w, 'ba ' + w.slice(2));
     if (!n) continue;
     const nc = cands(n), nf = FUNC.has(n.toLowerCase()) && !has(nc, isN);
     const nb = mut => nc.filter(c => c.mut === mut);
+    // ---- the copula in front of a vowel (7.2.1, 7.2.2; panel r4)
+    { const ln = n.toLowerCase(), n3 = T[i + 2] && T[i + 2].w, n4 = T[i + 3] && T[i + 3].w;
+      if (lw === 'gur' && /^(é|í|iad|ea|eisean|ise|iadsan)$/.test(ln) && !(n3 && n3.toLowerCase() === 'a' && n4 && has(cands(n4), isVN) && !has(cands(n4), isV))) rep('error', 'gurb before é, í, iad, ea', w + ' ' + n, 'gurb ' + n);
+      if (lw === 'gurb' && COP_ADV.test(ln)) rep('error', 'gur before an adverb or a preposition', w + ' ' + n, 'gur ' + n + ' (past: gurbh ' + n + ', 7.2.2 B)');
+      if (lw === 'ní' && /^h/.test(ln) && COP_ADV.test(ln.slice(1))) rep('error', 'ní with no h before an adverb or a preposition', w + ' ' + n, 'ní ' + n.slice(1));
+      if (/^(arbh|níorbh|nárbh|gurbh|murarbh|cérbh|dárbh)$/.test(lw) && !/^([aeiouáéíóú]|fh[aeiouáéíóú])/i.test(n)) rep('error', lw + ' only before a vowel or fh', w + ' ' + n, lw.replace(/bh$/, '') + ' ' + n);
+      if (lw === 'ba' && /^([aeiouáéíóú]|fh[aeiouáéíóú])/i.test(n) && !/^(é|í|ea|éard|eisean|ise|iad|iadsan)$/.test(ln) && !COP_ADV.test(ln) && nc.length && nc.every(c => c.an.every(a => isN(a) || isA(a)))) rep('error', "b' before a noun or adjective in a vowel", w + ' ' + n, "b'" + n);
+      // an t-, sa t-: a compound in sean- takes the gender of its noun (an tseanscoil, sa tseanbhean)
+      const sm = /^sean(.+)$/.exec(ln); if (/^(an|sa|den|don|ón|faoin)$/.test(lw) && sm) { const rc = cands(sm[1]).filter(c => c.an.some(isN)); if (rc.length && rc.every(c => c.an.every(a => !isN(a) || a.g === 'f'))) rep('error', lw + ' + feminine sean- word', w + ' ' + n, 't' + n); }
+    }
 
     // ---- verbal particles
     const vc = nc.filter(c => c.an.some(isV)), vonly = verbOnly(n);

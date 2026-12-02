@@ -2350,6 +2350,12 @@
       },
       {
        "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]n[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+br[iîï]nk)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "on the Brink: op de Brink"
+      },
+      {
+       "type": "regex",
        "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
        "flags": "iu",
        "label": "say it without niet or geen"

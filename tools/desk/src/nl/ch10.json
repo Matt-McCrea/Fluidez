@@ -3040,7 +3040,7 @@
      "accept": [
       "Ja, dat kan. Dank u wel.",
       "Ja, vier uur is goed. Dank u wel.",
-      "Ja, ik kan vandaag om vier uur komen."
+      "Ja, ik kan vandaag om vier uur komen. Dank u wel."
      ],
      "free": true,
      "require": [
@@ -3073,6 +3073,12 @@
        "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:om (een|twee|drie|vijf|zes|tien) uur)(?![\\p{L}\\d]))",
        "flags": "iu",
        "label": "at four"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk|b[eéèêë]d[aàâä]nkt|m[eéèêë]r[cç][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
       },
       {
        "type": "proof",

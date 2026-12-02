@@ -391,6 +391,7 @@ n Tien uur is goed.
 n Om half vier, graag.
 @ 4
 need choose the Brink | de brink
+not on the Brink: op de Brink | in de brink
 affirm
 y De Brink is leuk.
 y Liever op de Brink.
@@ -401,6 +402,7 @@ n In de keuken.
 n Niet op de Brink.
 n Op het Brink.
 n In het centrum.
+n In de Brink.
 @ 5
 need see you tomorrow: tot morgen | tot morgen / tot dan
 affirm
@@ -672,7 +674,10 @@ need say it is fine | ja / dat kan / goed / prima / graag / ik kan / fijn
 yes
 affirm
 u
+drop Ja, ik kan vandaag om vier uur komen.
++ Ja, ik kan vandaag om vier uur komen. Dank u wel.
 not at four | r:om (een|twee|drie|vijf|zes|tien) uur
+need thank her | dank / bedankt / merci
 y Ja, vier uur is prima. Dank u wel.
 y Ja hoor, dat is goed. Dank u.
 y Graag, dank u wel.
@@ -682,6 +687,7 @@ n Nee, om vier uur kan ik.
 n Ja, dat kan niet.
 n Dank je, dat is goed.
 n Ja, om vijf uur is goed. Dank u wel.
+n Ja, dat is goed.
 @ 5
 need thank her | dank u / bedankt / hartelijk dank
 need say goodbye | tot / dag / fijne dag
@@ -711,6 +717,7 @@ n Ik wil geen twee retourtjes naar Terschelling.
 n Twee retourtjes, alstublieft.
 @ 2
 need Sunday | r:zondag\p{L}*
+not the verb second, terug at the end: ik kom zondag terug | r:\bterug (kom|komt|komen)\b
 affirm
 y Op zondag.
 y Ik wil op zondag terug.
@@ -721,6 +728,7 @@ n Niet zondag.
 n In zondag.
 n Ik kom maandag terug.
 n Ik terugkom zondag.
+n Ik terug kom zondag.
 @ 3
 need ask what time | r:(hoe laat|wanneer) (vertrekt|gaat|vaart)
 need the boat | boot / veerboot / veer / hij

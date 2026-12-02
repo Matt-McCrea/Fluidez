@@ -24,5 +24,13 @@ L.ready().then(() => {
       if (it.options && !P && !/___/.test(it.q || '')) { const r = it.options[it.answer]; it.options.forEach(o => { if (o === r || o.split(' ').length < 3 || !/^[A-ZÁÉÍÓÚ]/.test(o)) return; const g = L.grade(o, { x: r, en: it.q }); ok(!g.ok || g.near && /long marks|hyphen/.test(g.note), l.id + ' a wrong option would be marked right for ' + r + ': ' + o + ' (' + g.note + ')'); }); }
     })));
   });
+  // panel r4: one-word Watch outs and a second "is wrong" in a line are said; a particle before the form makes it another form (níor fhan mé)
+  const unit = id => { const c = H.chapters.find(x => x.id === id); H.at(c); H.W.location.hash = '#/ch/' + id; };
+  unit('a1-12'); [['Ceannfaidh mé arán', 'Ceannóidh mé arán.', /Ceannfaidh is wrong/], ['Ithfidh mé an dinnéar', 'Íosfaidh mé an dinnéar.', /ithfidh are wrong/]].forEach(x => { const g = L.grade(x[0], { x: x[1] }); ok(!g.ok && x[2].test(g.note || ''), x[0] + ': ' + g.note); });
+  unit('a1-10'); { const g = L.grade('Níor fhan mé sa teach', { x: 'Níor fhan mé sa bhaile.' }); ok(!/Fhan mé and/.test(g.note || ''), 'níor fhan mé is told the Watch out of fhan mé: ' + g.note); }
+  H.at(null);
+  // a stock reason that names what the answer already has does not fit it (learner-ga r4 1)
+  [['Dia duit ar maidin, a Sheáin', 'Calling Seán: a Sheáin.', false], ['Dia duit ar maidin, a Sheán', 'Calling Seán: a Sheáin.', true], ['Ba do Nóra a thug mé an litir', 'In a direct clause, use a thug.', false],
+    ['An bhféadfá a rá liom cá bhfuil an tsaotharlann?', 'Saotharlann is feminine: an tsaotharlann.', false], ['Cá bhfuil an saotharlann?', 'Saotharlann is feminine: an tsaotharlann.', true]].forEach(x => ok(L.whyFits(x[0], x[1]) === x[2], 'whyFits ' + x[0] + ' / ' + x[1]));
   console.log(bad ? bad + ' of ' + n + ' FAILED' : 'marks: ' + n + ' checks passed'); process.exit(bad ? 1 : 0);
 });

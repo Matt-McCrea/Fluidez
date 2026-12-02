@@ -143,7 +143,7 @@
     "items": [
      "<i>¡Qué bien!</i>: That's great!",
      "<i>¿En serio?</i>: Really?",
-     "<i>¡Qué pena!</i>: What a shame! In Colombia, also I'm so sorry.",
+     "<i>¡Qué lástima!</i>: What a shame! (In Colombia <i>¡Qué pena!</i> means I'm so sorry, how embarrassing.)",
      "<i>Vaya, lo siento</i>: Oh no, I'm sorry",
      "<i>Menos mal</i>: Thank goodness",
      "<i>¡Qué va!</i>: Not at all! (mostly Spain)"
@@ -356,7 +356,10 @@
         "type": "containsAny",
         "words": [
          "me siento",
-         "estoy"
+         "estoy",
+         "tengo hambre",
+         "tengo mucho frío",
+         "me duele la cabeza"
         ],
         "label": "how you feel: me siento… or estoy…"
        },
@@ -499,7 +502,10 @@
        "type": "containsAny",
        "words": [
         "me siento",
-        "estoy"
+        "estoy",
+        "tengo hambre",
+        "tengo mucho frío",
+        "me duele la cabeza"
        ],
        "label": "how you feel: me siento… or estoy…"
       },
@@ -874,7 +880,9 @@
          "qué bueno",
          "qué chévere",
          "qué alegría",
-         "qué suerte"
+         "qué suerte",
+         "me alegro mucho por ti",
+         "genial"
         ],
         "label": "¡Qué bien!, ¡Qué chévere!…"
        },
@@ -1015,7 +1023,9 @@
         "qué bueno",
         "qué chévere",
         "qué alegría",
-        "qué suerte"
+        "qué suerte",
+        "me alegro mucho por ti",
+        "genial"
        ],
        "label": "¡Qué bien!, ¡Qué chévere!…"
       },
@@ -1400,7 +1410,11 @@
         "type": "containsAny",
         "words": [
          "que te vaya",
-         "ojalá"
+         "ojalá",
+         "que cumplas muchos más",
+         "que descanses",
+         "que la pases bien",
+         "que te mejores"
         ],
         "label": "a wish: que te vaya bien, ojalá…"
        },
@@ -1409,7 +1423,9 @@
         "words": [
          "no te preocupes",
          "tranquila",
-         "no pasa nada"
+         "no pasa nada",
+         "no se preocupe",
+         "tranquilo"
         ],
         "label": "don't worry: no te preocupes, tranquila…"
        }
@@ -1524,7 +1540,11 @@
        "type": "containsAny",
        "words": [
         "que te vaya",
-        "ojalá"
+        "ojalá",
+        "que cumplas muchos más",
+        "que descanses",
+        "que la pases bien",
+        "que te mejores"
        ],
        "label": "a wish: que te vaya bien, ojalá…"
       },
@@ -1533,7 +1553,9 @@
        "words": [
         "no te preocupes",
         "tranquila",
-        "no pasa nada"
+        "no pasa nada",
+        "no se preocupe",
+        "tranquilo"
        ],
        "label": "don't worry: no te preocupes, tranquila…"
       }
@@ -1854,7 +1876,8 @@
          "te gustaría",
          "le gustaría",
          "te provoca",
-         "le provoca"
+         "le provoca",
+         "quieres un café"
         ],
         "label": "the invitation: ¿Te gustaría…? or ¿Te provoca…?"
        },
@@ -1868,7 +1891,9 @@
          "buen viaje",
          "buen provecho",
          "suerte",
-         "éxitos"
+         "éxitos",
+         "felices vacaciones",
+         "que aproveche"
         ],
         "label": "a wish: ¡Buen viaje!, ¡Mucha suerte!…"
        }
@@ -2017,7 +2042,8 @@
         "te gustaría",
         "le gustaría",
         "te provoca",
-        "le provoca"
+        "le provoca",
+        "quieres un café"
        ],
        "label": "the invitation: ¿Te gustaría…? or ¿Te provoca…?"
       },
@@ -2031,7 +2057,9 @@
         "buen viaje",
         "buen provecho",
         "suerte",
-        "éxitos"
+        "éxitos",
+        "felices vacaciones",
+        "que aproveche"
        ],
        "label": "a wish: ¡Buen viaje!, ¡Mucha suerte!…"
       }
@@ -2104,7 +2132,7 @@
     "en": "Get well soon!"
    },
    {
-    "x": "¡Qué pena!",
+    "x": "¡Qué lástima!",
     "en": "What a shame!"
    },
    {

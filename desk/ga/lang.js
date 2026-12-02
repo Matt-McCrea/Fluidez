@@ -111,8 +111,16 @@ Desk.lang = Desk.lite({ data: ['verbs.js', 'words.js', '../../desk/ga/data-verbs
       if (b.tabs) b.tabs.forEach(function (t) { walk(t.blocks); });
       [].concat(b.items || [], b.html || []).forEach(function (h) { if (typeof h !== 'string' || !/wrong/.test(h)) return;
         h.split(/<br\s*\/?>|<\/li>|<\/p>/).forEach(function (line) {
-          line = line.replace(/<b>Watch out\.?<\/b>\s*/i, ''); var m = /^([\s\S]*?)\b(?:is|are) wrong\b/.exec(line); if (!m) return;
-          var bad = [], re = /<i>([\s\S]*?)<\/i>/g, k; while ((k = re.exec(m[1]))) plainT(k[1]).split(/,\s+/).forEach(function (x) { if (x.trim().split(/\s+/).length > 1) bad.push(T.fold(x)); });
+          line = line.replace(/<b>Watch out\.?<\/b>\s*/i, '');
+          /* every "is wrong" of the line, each with the words in italics of its own sentence; one word too, when it is a list of single
+           * words or a word of four letters or more (panel r4: Ceannfaidh is wrong too, Téfaidh, tagfaidh, ithfidh are wrong) */
+          var bad = [], rw = /\b(?:is|are) wrong\b/g, m, from = 0;
+          while ((m = rw.exec(line))) {
+            var seg = line.slice(from, m.index); from = m.index + m[0].length;
+            var mask = seg.replace(/<i>[\s\S]*?<\/i>/g, function (x) { return new Array(x.length + 1).join('x'); }), cut0 = Math.max(mask.lastIndexOf('. '), mask.lastIndexOf('! '), mask.lastIndexOf('? ')); seg = seg.slice(cut0 + 1);
+            var re = /<i>([\s\S]*?)<\/i>/g, k; while ((k = re.exec(seg))) { var ps = plainT(k[1]).split(/,\s+/); if (ps.some(function (x) { return x.trim().split(/\s+/).length > 2; })) ps = [plainT(k[1])];
+              ps.forEach(function (x) { var n = x.trim().split(/\s+/).length; if (n > 1 || n === 1 && T.fold(x).length >= 4) bad.push(T.fold(x)); }); }
+          }
           var say = plainT(line); if (bad.length && say) l.push({ bad: bad, say: /[.!?]$/.test(say) ? say : say + '.' });
         });
       });
@@ -121,7 +129,9 @@ Desk.lang = Desk.lite({ data: ['verbs.js', 'words.js', '../../desk/ga/data-verbs
   }
   function watchLine(given, acc) {
     var c = Desk.currentChapter && Desk.currentChapter(), g = ' ' + T.fold(given) + ' ', A = acc.map(function (a) { return ' ' + T.fold(a) + ' '; }), hit = '';
-    watches(c).some(function (w) { return w.bad.some(function (b) { if (g.indexOf(' ' + b + ' ') < 0 || A.some(function (a) { return a.indexOf(' ' + b + ' ') >= 0; })) return false; hit = w.say; return true; }); });
+    /* a form after a particle is another form: níor fhan mé is right where fhan mé alone is wrong (panel r4) */
+    var PRT = /(?:^| )(?:ní|níor|ar|gur|nár|nach|an|go|má|sular|murar|cár|dá|mura|sula|a) $/;
+    watches(c).some(function (w) { return w.bad.some(function (b) { var k = g.indexOf(' ' + b + ' '); if (k < 0 || A.some(function (a) { return a.indexOf(' ' + b + ' ') >= 0; })) return false; while (k >= 0 && /^([bcdfgmpst]h|d')/.test(b) && PRT.test(g.slice(0, k + 1))) k = g.indexOf(' ' + b + ' ', k + 1); if (k < 0) return false; hit = w.say; return true; }); });
     return hit;
   }
   var SETS = [['agam', 'at me'], ['agat', 'at you'], ['aige', 'at him'], ['aici', 'at her'], ['againn', 'at us'], ['agaibh', 'at you (more than one)'], ['acu', 'at them'],
@@ -171,6 +181,16 @@ Desk.lang = Desk.lite({ data: ['verbs.js', 'words.js', '../../desk/ga/data-verbs
     try { var mm = matcher(); if (mm && mm.known) mm.known(s); } catch (e) {}
     K = { v: window.GA_VERBS, r: window.GA_ROOMS, s: s }; return s;
   }
+  /* panel r4 (learner-ga 1): does an item's stock reason name a fault of this answer? Not when every Irish form the reason prescribes
+   * ("Calling Seán: a Sheáin.", "use a thug") is already in it. For the core to ask before it shows it.why beside a wrong answer. */
+  L.whyFits = function (given, why) {
+    var g = ' ' + T.fold(given) + ' ', frags = [], EN = /^(the|is|of|to|for|with|and|it|you|in|on|at|be|not|no|that|this|before|after|its|one|two|three)$/;
+    String(why || '').split(/(?<=[.!?])\s+/).forEach(function (s) {
+      var m = /(?::|\buse|\bis|\bsay)\s+([^:]+?)[.!?]?$/i.exec(s); if (!m) return;
+      m[1].split(/,\s*|\s+or\s+/).forEach(function (f) { var ws = T.fold(f).split(' ').filter(Boolean); if (ws.length && ws.every(function (w) { return !EN.test(w) && L.known(w); })) frags.push(ws.join(' ')); });
+    });
+    return !frags.length || !frags.every(function (f) { return g.indexOf(' ' + f + ' ') >= 0; });
+  };
   L.known = function (w) { if (k0 && k0(w)) return true; var f = T.fold(w), s = knownSet(); return !!(s[f] || s[T.demutate(f)] || s[f.replace(/^(?:h|n-|t-)/, '')]); };
 
   function marks(g, given, acc) {

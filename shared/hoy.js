@@ -448,7 +448,7 @@ window.Hoy = (function () {
     var v = it.k === 'choose' ? (it.a != null ? it.a : it.x) : (it.x != null ? it.x : it.a);
     return String(v == null ? '' : v);
   }
-  function normOpt(s) { return String(s).trim().toLowerCase().replace(/[¡!¿?.؟]/g, '').replace(/\s+/g, ' ').trim(); }      // "Dia duit" and "Dia duit." are one answer
+  function normOpt(s) { return String(s).trim().toLowerCase().replace(/[\u0300\u0301]/g, '').replace(/[¡!¿?.؟]/g, '').replace(/\s+/g, ' ').trim(); }      // "Dia duit" and "Dia duit.", "было" and "бы́ло" are one answer
   // two options are one answer; in a choice the author wrote, the marks may be the point
   function sameOpt(it, a, b) { return it.k === 'choose' ? String(a).trim().toLowerCase().replace(/\.$/, '') === String(b).trim().toLowerCase().replace(/\.$/, '') : normOpt(a) === normOpt(b); }
   /* The words of a lesson's own texts in the language: to find the other forms of an answer (noir: noire, noirs). */
@@ -487,8 +487,31 @@ window.Hoy = (function () {
     if (/^[A-ZÁÉÍÓÚ]/.test(ans)) out = out.map(function (f) { return f.charAt(0).toUpperCase() + f.slice(1); });
     return out;
   }
+  /* WHAT KIND OF ANSWER a question has, so that a wrong option never stands out by its shape: a piece of a word (a letter or an
+   * ending, "ко___") or a word; a question or not; a sentence (its English starts with a capital and ends with a stop) or a word. */
+  function lineOf(it) { return String(it.q || '').split('\n')[0]; }
+  function isFrag(it) { return it.k === 'gap' && /[\p{L}\p{M}]___|___[\p{L}\p{M}]/u.test(lineOf(it)); }
+  function isAsk(v) { return /[?？؟]/.test(v); }
+  function isSentence(it) { return it.k === 'type' && /^[¿¡"“]?[A-Z]/.test(lineOf(it)) && /[.!?]\s*(\([^()]*\)\s*)?$/.test(lineOf(it)); }
+  function capOf(v) { var c = String(v).replace(/^[¿¡"“«]+/, '').charAt(0); return c.toLowerCase() === c.toUpperCase() ? null : c !== c.toLowerCase(); }
+  function caseAs(v, ans) {                            // a form of the answer's own word in the answer's case: "Está" at the start, "está" inside
+    var c = capOf(ans), w = String(v);
+    if (c == null || capOf(w) == null || capOf(w) === c) return w;
+    return (c ? w.charAt(0).toUpperCase() : w.charAt(0).toLowerCase()) + w.slice(1);
+  }
   function optionsFor(row) {
     var it = row.it, ans = answerOf(it), opts = [], n0 = ans.split(/\s+/).length, banned = [ans].concat(it.alts || []).map(normOpt);
+    /* a wrong option of the answer's kind: the same number of words (two either way for a long line), a question only among
+     * questions, a sentence among sentences, the same capital, a letter only among letters; in a gap for one word no ¿ ? ! . */
+    function sameKind(o, v) {
+      var n = v.split(/\s+/).length;
+      if (isFrag(o) !== isFrag(it) || isAsk(v) !== isAsk(ans)) return false;
+      if (n0 <= 3 ? n !== n0 : Math.abs(n - n0) > 2) return false;
+      if (it.k === 'type' && isSentence(it) !== isSentence(o)) return false;
+      if (capOf(v) !== capOf(ans)) return false;
+      if (it.k === 'gap' && n0 === 1 && /[¿?¡!.؟]/.test(v)) return false;
+      return !(v.trim().length === 1 && ans.trim().length > 2);
+    }
     function add(v) {
       v = String(v == null ? '' : v);
       if (!v || opts.length >= 4 || opts.some(function (o) { return sameOpt(it, o, v); })) return;
@@ -506,13 +529,22 @@ window.Hoy = (function () {
       var mine = row.e.lesson.items || [], unit = [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }));
       /* A gap for one word: other forms of that word first. Not where "you" in the English could be two persons. */
       var vague = /^(es|ar|ru)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
-      if (it.k === 'gap' && n0 === 1 && !vague) shuffle(tokensOf(CFG.lang === 'es' ? mine : unit)).forEach(function (w) { if (sameStem(ans, w) && banned.indexOf(normOpt(w)) === -1) add(w); });
-      /* Then answers of the same kind, the nearest in length: a word among words, a phrase among phrases. */
-      function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6) + (/[?？؟]/.test(v) === /[?？؟]/.test(ans) ? 0 : 6); }
-      [[mine, 0], [unit, 0], [mine, 2], [unit, 2]].forEach(function (p) {
-        shuffle(p[0].filter(function (o) { return o !== it && o.k !== 'choose' && Math.abs(answerOf(o).split(/\s+/).length - n0) <= p[1]; })).sort(function (a, b) { return far(a) - far(b); }).forEach(function (o) {
-          var v = answerOf(o);
-          if (v && banned.indexOf(normOpt(v)) === -1 && v.split(/\s+/).length <= 6) add(v);
+      if (it.k === 'gap' && n0 === 1 && !vague && !isFrag(it)) shuffle(tokensOf(CFG.lang === 'es' ? mine : unit)).forEach(function (w) { w = caseAs(w, ans); if (sameStem(ans, w) && banned.indexOf(normOpt(w)) === -1) add(w); });
+      /* Then answers of the same kind (sameKind), the nearest in length. */
+      function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6); }
+      // and where the unit has too few of the kind, the lessons before it, the nearest first
+      var f = flat(), before = [];
+      for (var b = (row.e.pos == null ? -1 : row.e.pos) - 1; b >= 0 && b >= row.e.pos - 30; b--) if (f[b].chapter !== row.e.chapter) before = before.concat(f[b].lesson.items || []);
+      // a gap cued in English, "(them)", first among answers of gaps cued in English: small words among small words
+      function cue(o) { var m = o.k === 'gap' && /\(([^()]+)\)\s*\.?\s*$/.exec(lineOf(o)); return !m ? 0 : /^[a-z ,'’-]+$/i.test(m[1]) ? 1 : 2; }
+      var c0 = cue(it);
+      [c0 === 1, false].forEach(function (byCue) {
+        [[mine, 0], [unit, 0], [before, 0], [mine, 2], [unit, 2], [before, 2]].forEach(function (p) {
+          if (opts.length >= 4) return;
+          shuffle(p[0].filter(function (o) { return o !== it && o.k !== 'choose' && Math.abs(answerOf(o).split(/\s+/).length - n0) <= p[1] && (!byCue || cue(o) === 1); })).sort(function (a, b) { return far(a) - far(b); }).forEach(function (o) {
+            var v = answerOf(o);
+            if (v && banned.indexOf(normOpt(v)) === -1 && v.split(/\s+/).length <= 6 && sameKind(o, v)) add(v);
+          });
         });
       });
     }
@@ -620,7 +652,7 @@ window.Hoy = (function () {
       'border:2px solid var(--border,#ccc);border-radius:12px}.hoy-in:focus{outline:none;border-color:var(--accent,#27a)}' +
       '.hoy-fb:empty{display:none}.hoy-fb{margin-block:12px;padding:12px 16px;border-radius:12px;border:1px solid var(--border,#ccc);background:var(--panel,#fff);line-height:1.45}' +
       '.hoy-fb b{display:block;font-size:.9rem}.hoy-fb .hoy-said{font-size:1.2rem;font-weight:650;margin-block-start:2px}.hoy-fb.hoy-good{border-color:var(--good,#1f9d78)}.hoy-fb.hoy-bad{border-color:var(--bad,#c0392b)}' +
-      '.hoy-said u{text-decoration-thickness:2px;text-underline-offset:4px;font-weight:800}' +
+      '.hoy-said u{text-decoration-thickness:2px;text-underline-offset:4px;font-weight:800}.hoy-rights .hoy-said{margin-block:4px;line-height:1.4}.hoy-rights .hoy-said u{font-weight:650}' +
       '.hoy-dock{position:sticky;inset-block-end:0;z-index:5;min-block-size:78px;margin-block-start:auto;margin-inline:-16px;padding:2px 16px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg,#fff)}' +
       '.hoy-opts+.hoy-fb+.hoy-dock,.hoy-in+.hoy-fb+.hoy-dock{margin-block-start:0}.hoy-in+.hoy-fb{margin-block-end:auto}.hoy-fb{scroll-margin-block-end:96px}' +
       '.hoy-score{font-size:2.2rem;font-weight:700;margin-block:10px;text-align:center}' +
@@ -837,6 +869,7 @@ window.Hoy = (function () {
       var answered = false, ans = answerOf(it), fb = el('div', 'hoy-fb'), dock = el('div', 'hoy-dock');
       fb.setAttribute('role', 'status');
 
+      var typedNow = null;   /* what was typed, so a note is shown only when it speaks of it (Round.noteFits) */
       function settle(verdict, unsure) {
         if (answered) return;
         answered = true;
@@ -855,7 +888,7 @@ window.Hoy = (function () {
         var eng = it.k === 'type' ? text : lines.slice(1).join(' ');
         eng = eng.replace(/\s*\([^()]*___[^()]*\)/g, '');           // the sound line with the hole in it: the answer stands above
         if (eng) fb.appendChild(el('div', 'hoy-muted', eng));
-        if (it.w) fb.appendChild(el('div', null, String(it.w)));
+        if (it.w && (verdict === 'good' || typedNow == null || !(window.Round && window.Round.noteFits) || window.Round.noteFits(it.w, typedNow, ans))) fb.appendChild(el('div', null, String(it.w)));
         var last = idx === rows.length - 1;
         clear(dock);
         var nx = btn(last ? T().finish : T().next, 'hoy-primary', function () { if (last) results(); else { idx++; ask(); } });
@@ -935,7 +968,7 @@ window.Hoy = (function () {
           if (answered) return;
           var v = String(inp.value).trim();
           inp.disabled = true; go.disabled = true;
-          if (v) settle(judge(row, v)); else settle('wrong', true);
+          typedNow = v; if (v) settle(judge(row, v)); else settle('wrong', true);
         });
         inp.addEventListener('input', function () { var v = String(inp.value).trim(); go.textContent = v ? T().check : T().idk; go.className = 'hoy-btn' + (v ? ' hoy-primary' : ''); });
         inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); if (String(inp.value).trim()) go.click(); } });
@@ -969,10 +1002,12 @@ window.Hoy = (function () {
         by[d]++;
       });
       if (goods.length) {
-        var gp = el('p', 'hoy-p');
-        gp.appendChild(el('b', null, 'Right: '));
-        goods.forEach(function (row, i) { if (i) gp.appendChild(document.createTextNode(', ')); gp.appendChild(tgt('span', answerOf(row.it).replace(/\.$/, ''))); });
+        var gp = el('p', 'hoy-p');                     // one line each, with its stops: sentences never run together
+        gp.appendChild(el('b', null, 'Right:'));
         w.appendChild(gp);
+        var gl = el('div', 'hoy-rights');
+        goods.forEach(function (row) { gl.appendChild(saidNode(row)); });
+        w.appendChild(gl);
       }
       days.sort(function (x, y) { return x - y; });
       var bits = days.map(function (d) { return by[d] + (d === 1 ? ' tomorrow' : ' in ' + d + ' days'); });

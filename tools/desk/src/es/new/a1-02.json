@@ -596,13 +596,9 @@
         "prompt": "Spell your first name with the names of the letters. Then give your email address in words.",
         "checks": [
          {
-          "type": "containsAny",
-          "words": [
-           "me llamo",
-           "soy",
-           "mi nombre"
-          ],
-          "label": "your name"
+          "type": "regex",
+          "pattern": "(^|[^a-záéíóúñ])(a|be|ce|de|e|efe|ge|hache|i|jota|ka|ele|eme|ene|eñe|o|pe|cu|erre|ere|ese|te|u|uve|ve|doble ve|doble uve|equis|i griega|ye|zeta)[ ,;.-]+(a|be|ce|de|e|efe|ge|hache|i|jota|ka|ele|eme|ene|eñe|o|pe|cu|erre|ere|ese|te|u|uve|ve|doble ve|doble uve|equis|i griega|ye|zeta)[ ,;.-]+(a|be|ce|de|e|efe|ge|hache|i|jota|ka|ele|eme|ene|eñe|o|pe|cu|erre|ere|ese|te|u|uve|ve|doble ve|doble uve|equis|i griega|ye|zeta)(?![a-záéíóúñ])",
+          "label": "your name, letter by letter: ese, a, eme…"
          },
          {
           "type": "containsAny",
