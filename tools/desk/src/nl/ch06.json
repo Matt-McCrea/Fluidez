@@ -373,14 +373,14 @@
       },
       {
        "en": "It is a quarter past two.",
-       "x": "Het is kwart over twee.",
-       "alts": []
+       "x": "Het is kwart over twee."
       },
       {
        "en": "I work from eight to five.",
        "x": "Ik werk van acht tot vijf.",
        "alts": [
-        "Ik werk van acht uur tot vijf uur."
+        "Ik werk van acht uur tot vijf uur.",
+        "Ik werk van 8 uur tot 5 uur."
        ]
       },
       {
@@ -394,7 +394,9 @@
        "en": "At eight o'clock I am in the kitchen.",
        "x": "Om acht uur ben ik in de keuken.",
        "alts": [
-        "Ik ben om acht uur in de keuken."
+        "Ik ben om acht uur in de keuken.",
+        "Om 8 uur ben ik in de keuken.",
+        "Ik ben om 8 uur in de keuken."
        ]
       },
       {
@@ -458,6 +460,10 @@
          "type": "regex",
          "pattern": "\\b(om|van|tot)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik werk op maandag en dinsdag van negen tot vijf. Om half zes ben ik in de keuken."
@@ -828,7 +834,9 @@
        "en": "I get up at seven.",
        "x": "Ik sta om zeven uur op.",
        "alts": [
-        "Om zeven uur sta ik op."
+        "Om zeven uur sta ik op.",
+        "Ik sta om 7 uur op.",
+        "Om 7 uur sta ik op."
        ]
       },
       {
@@ -852,7 +860,19 @@
         "Zij belt om acht uur haar moeder.",
         "Ze belt om acht uur haar moeder.",
         "Zij belt haar moeder om acht uur.",
-        "Ze belt haar moeder om acht uur."
+        "Ze belt haar moeder om acht uur.",
+        "Om 8 uur belt zij haar moeder op.",
+        "Om 8 uur belt ze haar moeder op.",
+        "Zij belt om 8 uur haar moeder op.",
+        "Ze belt om 8 uur haar moeder op.",
+        "Zij belt haar moeder om 8 uur op.",
+        "Ze belt haar moeder om 8 uur op.",
+        "Om 8 uur belt ze haar moeder.",
+        "Om 8 uur belt zij haar moeder.",
+        "Zij belt om 8 uur haar moeder.",
+        "Ze belt om 8 uur haar moeder.",
+        "Zij belt haar moeder om 8 uur.",
+        "Ze belt haar moeder om 8 uur."
        ]
       },
       {
@@ -872,13 +892,18 @@
       },
       {
        "en": "I see the cat.",
-       "x": "Ik zie de kat."
+       "x": "Ik zie de kat.",
+       "alts": [
+        "Ik zie de poes."
+       ]
       },
       {
        "en": "Joost comes home at five.",
        "x": "Joost komt om vijf uur thuis.",
        "alts": [
-        "Om vijf uur komt Joost thuis."
+        "Om vijf uur komt Joost thuis.",
+        "Joost komt om 5 uur thuis.",
+        "Om 5 uur komt Joost thuis."
        ]
       }
      ]
@@ -994,6 +1019,10 @@
          "type": "regex",
          "pattern": "\\bom\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik sta om zeven uur op. Om acht uur ga ik weg. Om vijf uur kom ik thuis."
@@ -1380,7 +1409,9 @@
        "en": "I always have breakfast at seven.",
        "x": "Ik ontbijt altijd om zeven uur.",
        "alts": [
-        "Om zeven uur ontbijt ik altijd."
+        "Om zeven uur ontbijt ik altijd.",
+        "Ik ontbijt altijd om 7 uur.",
+        "Om 7 uur ontbijt ik altijd."
        ]
       },
       {
@@ -1391,7 +1422,13 @@
         "Eerst was ik me, dan kleed ik me aan.",
         "Eerst was ik me en dan kleed ik me aan.",
         "Ik was me eerst en dan kleed ik me aan.",
-        "Ik was me eerst en daarna kleed ik me aan."
+        "Ik was me eerst en daarna kleed ik me aan.",
+        "Eerst was ik mij, daarna kleed ik mij aan.",
+        "Eerst was ik mij en daarna kleed ik mij aan.",
+        "Eerst was ik mij, dan kleed ik mij aan.",
+        "Eerst was ik mij en dan kleed ik mij aan.",
+        "Ik was mij eerst en dan kleed ik mij aan.",
+        "Ik was mij eerst en daarna kleed ik mij aan."
        ]
       },
       {
@@ -1536,6 +1573,10 @@
          "type": "regex",
          "pattern": "\\b(altijd|meestal|vaak|soms|nooit)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Eerst eet ik met mijn zus. Daarna neem ik een douche. Ik drink altijd thee en ik drink nooit koffie. Om elf uur ga ik slapen."
@@ -2073,7 +2114,11 @@
      "alts": [
       "Zij ontbijt altijd om zeven uur.",
       "Om zeven uur ontbijt ze altijd.",
-      "Om zeven uur ontbijt zij altijd."
+      "Om zeven uur ontbijt zij altijd.",
+      "Ze ontbijt altijd om 7 uur.",
+      "Zij ontbijt altijd om 7 uur.",
+      "Om 7 uur ontbijt ze altijd.",
+      "Om 7 uur ontbijt zij altijd."
      ]
     },
     {
@@ -2091,7 +2136,11 @@
      "alts": [
       "Om vijf uur gaat zij naar huis.",
       "Ze gaat om vijf uur naar huis.",
-      "Zij gaat om vijf uur naar huis."
+      "Zij gaat om vijf uur naar huis.",
+      "Om 5 uur gaat ze naar huis.",
+      "Om 5 uur gaat zij naar huis.",
+      "Ze gaat om 5 uur naar huis.",
+      "Zij gaat om 5 uur naar huis."
      ]
     },
     {
@@ -2109,7 +2158,11 @@
      "alts": [
       "Om elf uur gaat zij slapen.",
       "Ze gaat om elf uur slapen.",
-      "Zij gaat om elf uur slapen."
+      "Zij gaat om elf uur slapen.",
+      "Om 11 uur gaat ze slapen.",
+      "Om 11 uur gaat zij slapen.",
+      "Ze gaat om 11 uur slapen.",
+      "Zij gaat om 11 uur slapen."
      ]
     }
    ]
@@ -2122,11 +2175,17 @@
    "sents": [
     {
      "x": "Ik sta om zeven uur op.",
-     "en": "I get up at seven."
+     "en": "I get up at seven.",
+     "alts": [
+      "Ik sta om 7 uur op."
+     ]
     },
     {
      "x": "Eerst was ik me, daarna kleed ik me aan.",
-     "en": "First I wash, then I get dressed."
+     "en": "First I wash, then I get dressed.",
+     "alts": [
+      "Eerst was ik mij, daarna kleed ik mij aan."
+     ]
     },
     {
      "x": "Dan ontbijt ik.",
@@ -2138,7 +2197,10 @@
     },
     {
      "x": "Ik werk tot vijf uur.",
-     "en": "I work until five."
+     "en": "I work until five.",
+     "alts": [
+      "Ik werk tot 5 uur."
+     ]
     },
     {
      "x": "Dan ga ik naar huis.",
@@ -2150,7 +2212,10 @@
     },
     {
      "x": "Om elf uur ga ik slapen.",
-     "en": "At eleven I go to sleep."
+     "en": "At eleven I go to sleep.",
+     "alts": [
+      "Om 11 uur ga ik slapen."
+     ]
     }
    ]
   }
@@ -2169,6 +2234,37 @@
       "Ja, graag!",
       "Ja, graag.",
       "Graag!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä]|gr[aàâä][aàâä]g|l[eéèêë][uùûü]k|l[eéèêë]kk[eéèêë]r|g[oôö][eéèêë]d[^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë]|g[eéèêë]z[eéèêë]ll[iîï]g|pr[iîï]m[aàâä]|[oôö]k[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[uùûü]|[uùûü]w|[aàâä]lst[uùûü]bl[iîï][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say je, not u"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2179,6 +2275,31 @@
       "Ik werk van acht tot vijf.",
       "Van acht tot vijf.",
       "Ik werk van acht uur tot vijf uur."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(acht|8)[^]*tot[^]*(vijf|5|17))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "from eight to five"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(op|in|om) (acht|8))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "van acht tot vijf"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2189,6 +2310,25 @@
       "Half drie is goed.",
       "Ik vind half drie goed.",
       "Om half drie, graag."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:h[aàâä]lf[^\\p{L}\\d]+dr[iîï][eéèêë]|h[aàâä]lfdr[iîï][eéèêë]|half 3|(14|2)[.:]30)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "half drie (half past two)"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2199,6 +2339,25 @@
       "Op de Brink.",
       "Op de Brink, graag.",
       "Op de Brink is goed."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[eéèêë][^\\p{L}\\d]+br[iîï]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "choose the Brink"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2209,6 +2368,25 @@
       "Dag Joost, tot morgen!",
       "Tot morgen, dag!",
       "Dag! Tot morgen!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[oôö]t[^\\p{L}\\d]+m[oôö]rg[eéèêë]n|t[oôö]t[^\\p{L}\\d]+d[aàâä]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "see you tomorrow: tot morgen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2503,7 +2681,13 @@
     "Hij belt zijn zus om zes uur op.",
     "Om zes uur belt hij zijn zus.",
     "Hij belt om zes uur zijn zus.",
-    "Hij belt zijn zus om zes uur."
+    "Hij belt zijn zus om zes uur.",
+    "Om 6 uur belt hij zijn zus op.",
+    "Hij belt om 6 uur zijn zus op.",
+    "Hij belt zijn zus om 6 uur op.",
+    "Om 6 uur belt hij zijn zus.",
+    "Hij belt om 6 uur zijn zus.",
+    "Hij belt zijn zus om 6 uur."
    ],
    "why": "Op goes to the end.",
    "lesson": "a1-06-l2"
@@ -2558,7 +2742,9 @@
    "en": "Samir always has breakfast at six.",
    "x": "Samir ontbijt altijd om zes uur.",
    "alts": [
-    "Om zes uur ontbijt Samir altijd."
+    "Om zes uur ontbijt Samir altijd.",
+    "Samir ontbijt altijd om 6 uur.",
+    "Om 6 uur ontbijt Samir altijd."
    ],
    "why": "Altijd goes after the verb and the subject.",
    "lesson": "a1-06-l3"

@@ -25,6 +25,16 @@ const out = [], bad = [], seen = {}, seenEn = {};
     out.push(Object.assign({ _o: out.length }, p));
   });
 });
+// other ways of saying it: tools/fr/src/phrase-alts.txt by hand, then the rules of phrase-rules.js; never an alternative that is the line itself
+{
+  const X = require(path.join(ROOT, 'francais', 'js', 'fr-text.js')), R = require('./phrase-rules.js'), hand = {};
+  fs.readFileSync(path.join(__dirname, 'src', 'phrase-alts.txt'), 'utf8').split('\n').forEach((l, i) => { if (!l.trim() || l.startsWith('//')) return; const p = l.split(' | ').map(x => x.trim()); if (p.length < 2) return bad.push('phrase-alts.txt:' + (i + 1) + ': no alternative'); if (!seen[p[0]]) return bad.push('phrase-alts.txt:' + (i + 1) + ': no such phrase: ' + p[0]); if (/[–—]|\s-\s/.test(l)) return bad.push('phrase-alts.txt:' + (i + 1) + ': dash'); hand[p[0]] = p.slice(1); });
+  out.forEach(p => {
+    const all = (p.alt || []).concat(hand[p.fr] || []), own = X.fold(p.fr), got = {}, keep = [];
+    all.concat(R.alts(Object.assign({}, p, { alt: all }))).forEach(a => { const k = X.fold(a); if (k === own || got[k]) return; got[k] = 1; keep.push(a); });
+    if (keep.length) p.alt = keep; else delete p.alt;
+  });
+}
 // the order of play: tier, then theme (greetings before emergencies), then as written
 const ORDER = ['saluer', 'moi', 'conversation', 'magasin', 'aide', 'temps', 'maison', 'sentiments', 'meteo', 'travail', 'fete'], place = th => (ORDER.indexOf(th) + 100) % 100;
 out.sort((a, b) => a.t - b.t || place(a.th) - place(b.th) || a._o - b._o);

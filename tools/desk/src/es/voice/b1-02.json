@@ -14,7 +14,7 @@
     "en": "I think it's wrong that…"
    },
    {
-    "x": "Me parece fatal que…",
+    "x": "Me parece terrible que…",
     "en": "I think it's awful that…"
    },
    {
@@ -53,7 +53,7 @@
    },
    {
     "t": "p",
-    "html": "<i>Me parece fatal que…</i> means I think it's awful that… In Colombia people also say <i>me parece terrible que…</i>"
+    "html": "<i>Me parece terrible que…</i> means I think it's awful that… In Spain people also say <i>me parece fatal que…</i>"
    },
    {
     "t": "ex",
@@ -104,7 +104,7 @@
     "t": "ex",
     "items": [
      {
-      "x": "Me parece fatal que hayan cancelado el vuelo sin avisar.",
+      "x": "Me parece terrible que hayan cancelado el vuelo sin avisar.",
       "en": "I think it's awful that they cancelled the flight without warning."
      },
      {
@@ -160,7 +160,7 @@
        "The neighbour"
       ],
       "answer": 0,
-      "x": "A mi mamá le parece fatal que fume.",
+      "x": "A mi mamá le parece terrible que fume.",
       "why": "A mi mamá le parece = my mother thinks."
      },
      {
@@ -171,8 +171,8 @@
        "It's awful"
       ],
       "answer": 2,
-      "x": "Me parece fatal que cancelen vuelos sin avisar.",
-      "why": "Me parece fatal = I think it's awful."
+      "x": "Me parece terrible que cancelen vuelos sin avisar.",
+      "why": "Me parece terrible = I think it's awful."
      },
      {
       "q": "Does she want you to be free?",
@@ -237,7 +237,7 @@
     "items": [
      {
       "en": "I think it's awful that they want to close the park.",
-      "x": "Me parece fatal que quieran cerrar el parque."
+      "x": "Me parece terrible que quieran cerrar el parque."
      },
      {
       "en": "It's good to help others.",
@@ -279,7 +279,7 @@
       "checks": [
        {
         "type": "regex",
-        "pattern": "parece (muy )?(bien|mal|genial|fatal) que",
+        "pattern": "parece (muy )?(bien|mal|genial|fatal|terrible) que",
         "label": "me parece bien que or me parece mal que"
        },
        {
@@ -358,7 +358,7 @@
       "The neighbour"
      ],
      "answer": 0,
-     "x": "A mi mamá le parece fatal que fume.",
+     "x": "A mi mamá le parece terrible que fume.",
      "why": "A mi mamá le parece = my mother thinks."
     }
    ],
@@ -372,8 +372,8 @@
       "It's awful"
      ],
      "answer": 2,
-     "x": "Me parece fatal que cancelen vuelos sin avisar.",
-     "why": "Me parece fatal = I think it's awful."
+     "x": "Me parece terrible que cancelen vuelos sin avisar.",
+     "why": "Me parece terrible = I think it's awful."
     }
    ],
    [
@@ -397,7 +397,7 @@
      "checks": [
       {
        "type": "regex",
-       "pattern": "parece (muy )?(bien|mal|genial|fatal) que",
+       "pattern": "parece (muy )?(bien|mal|genial|fatal|terrible) que",
        "label": "me parece bien que or me parece mal que"
       },
       {

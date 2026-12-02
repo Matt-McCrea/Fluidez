@@ -1,0 +1,836 @@
+// Conversations of the Dutch desk: format in tools/fr/scenes.js.
+# a1-01
+@ 1
+need greet her | goedemiddag / goeiemiddag / goedendag / dag / hallo
+need say you are Clare | (ik ben|ik heet|mijn naam is) .. clare / r:(ben|heet|is) clare / dat ben ik
+affirm
+not say u, not je | hoi / je / jij
+y Dag mevrouw, ik heet Clare.
+y Hallo, ja, ik ben Clare.
+y Goedemiddag, mijn naam is Clare.
+y Goedemiddag mevrouw Bos. Ja, dat ben ik.
+y Dag, ja, ik ben Clare Doyle.
+n Goedemiddag. Ik ben niet Clare.
+n Goedemiddag. Ik bent Clare.
+n Hoi, ik ben Clare.
+n Ik ben Clare.
+@ 2
+need say you come from Ireland: uit | r:uit [^.?!]*(ierland|dublin|cork|galway|limerick|belfast) / ik ben iers / ik ben een ierse
+affirm
+y Ik kom uit Cork, in Ierland.
+y Uit Ierland.
+y Ik kom uit Ierland, uit Cork.
+y Ik ben Iers. Ik kom uit Ierland.
+y Ik kom uit Dublin.
+n Ik kom van Ierland.
+n Ik kom niet uit Ierland.
+n Ik kom uit Nederland.
+n Ik komt uit Ierland.
+@ 3
+question
+need ask for her name with u, uw | hoe heet u / wat is uw naam / wat is uw voornaam / heet u
+u
+y Wat is uw voornaam?
+y Wat is uw naam, mevrouw?
+y En hoe heet u?
+y Mevrouw Bos, hoe heet u?
+y Wat is uw voornaam, alstublieft?
+n Hoe heet je?
+n Ik heet Clare.
+n Hoe heet uw?
+n Hoe u heet?
+@ 4
+need greet him | hoi / hallo / dag / hey / goedemiddag
+need say who you are | r:(ik ben|ik heet|mijn naam is) clare
+affirm
+y Hoi Samir, ik ben Clare.
+y Dag Samir, ik heet Clare.
+y Hallo! Mijn naam is Clare.
+y Hallo, ik ben Clare. Leuk je te ontmoeten.
+y Hoi Samir! Ik ben Clare, uit Ierland.
+n Hoi Samir.
+n Hoi, ik ben Samir.
+n Hoi Samir, ik is Clare.
+n Hoi Samir. Ik ben niet Clare.
+@ 5
+need thank her | dank u / bedankt / hartelijk dank
+u
+yes
+affirm
+y Dank u wel, het is heel mooi.
+y Ja, het is goed, dank u.
+y Heel erg bedankt, mevrouw Bos.
+y Dank u wel! Een mooie kamer.
+y Ja, mooi! Dank u wel.
+n Dank je wel.
+n Ja, het is goed.
+n Nee, het is niet goed. Dank u wel.
+n Dank uw wel.
+# a1-02
+@ 1
+need say hello | hoi / hallo / dag / hey / goedemorgen / goeiemorgen
+need give your name | r:(ik ben|ik heet|mijn naam is) \p{L}+
+affirm
+je
+y Hallo, ik ben Clare.
+y Hoi Joost, mijn naam is Clare.
+y Goedemorgen, ik heet Clare Doyle.
+y Dag Joost, ik ben Clare.
+y Hoi, ik ben Tom.
+n Hoi Joost.
+n Hoi, ik heb Clare.
+n Hoi, ik ben niet Clare.
+n Hoi, ik heten Clare.
+@ 2
+need spell it, letter by letter | r:\p{L}(?:[\s,.:-]+\p{L}(?!\p{L})){2,}
+affirm
+not it is spelled so | het zijn / ik spelt
+y D-o-y-l-e.
+y Het is D, O, Y, L, E.
+y Je spelt het zo: d, o, y, l, e.
+y Doyle: d o y l e.
+y W, A, L, S, H.
+n Doyle.
+n Ik heet Doyle.
+n Dat is niet D, O, Y, L, E.
+n Ik spelt D, O, Y, L, E.
+@ 3
+need say the number: eenendertig | eenendertig / 31
+affirm
+not age with zijn: ik ben | ik heb / hebt / heeft
+y Ik ben 31.
+y Ik ben 31 jaar oud.
+y Eenendertig jaar.
+y Ik ben eenendertig jaar oud.
+y Ik ben eenendertig, en jij?
+n Ik heb eenendertig jaar.
+n Ik ben niet eenendertig.
+n Ik ben dertig.
+n Ik ben eenendertig jaren.
+@ 4
+need say where you live | ik woon / woon ik / r:^[^\p{L}]*in
+need in Deventer | in deventer
+affirm
+y Ik woon nu in Deventer.
+y In Deventer.
+y Ik woon in de Appelstraat in Deventer.
+y Ik woon hier, in Deventer.
+y Nu woon ik in Deventer.
+n Ik woon niet in Deventer.
+n Ik woont in Deventer.
+n Ik woon op Deventer.
+n Ik kom in Deventer.
+@ 5
+need give a phone number in digits | r:\d[\d \-.]{4,}
+affirm
+not mijn nummer is | ik ben / ik heb
+y 06 98 76 54 32
+y 0687654321
+y Mijn telefoonnummer is 06 44 55 66 77.
+y Het is 06-12345678.
+y Mijn nummer is 0612345679.
+n Mijn telefoonnummer is geel.
+n Ik heb geen telefoon.
+n Mijn nummer is niet 06 12 34 56 78.
+n Ik ben 06 12 34 56 78.
+# a1-03
+@ 1
+need greet her | goedemiddag / goeiemiddag / goedendag / dag / hallo
+need ask where the bed is | r:waar (is|staat|vind|kan|zie)[^.!]*bed
+question
+u
+y Dag mevrouw, waar is het bed?
+y Goedemiddag. En waar staat het bed?
+y Hallo, waar is het bed, alstublieft?
+y Goedemiddag! Waar staat mijn bed?
+y Goedendag mevrouw, waar is het bed?
+n Waar is het bed?
+n Goedemiddag. Waar is de bed?
+n Goedemiddag. Het bed staat daar.
+n Goedemiddag. Waar het bed is?
+@ 2
+question
+need a table | tafel
+need ask if there is one | is er / staat er / staat hier / heeft de kamer / heeft u / hebt u / zie ik
+u
+affirm
+y Is er ook een tafel?
+y Staat hier ook een tafel?
+y Heeft de kamer een tafel?
+y Is er in de kamer een tafel?
+y Staat er ook een tafel in de kamer?
+y Heeft u een tafel?
+n Er is een tafel in de kamer.
+n Is er een stoel in de kamer?
+n Is er het tafel?
+n Heb je een tafel?
+@ 3
+need say you have no lamp: geen | r:geen (grote |kleine |mooie |nieuwe )?lamp(en)?
+y Er is geen lamp.
+y Maar ik heb geen lamp.
+y Ik heb nog geen lamp.
+y Mooi, maar er is geen lamp.
+y Ik heb geen lampen.
+n Ik heb een lamp.
+n Ik heb niet een lamp.
+n Ik heb geen stoel.
+n Ik geen heb lamp.
+@ 4
+question
+need the window | raam
+need ask if it is open | open
+affirm
+y Is het raam nu open?
+y Staat het raam open, mevrouw?
+y Is dat raam open?
+y Kan het raam open?
+y Is het raam ook open?
+n Het raam is open.
+n Is het raam dicht?
+n Is de raam open?
+n Is de kast open?
+@ 5
+need say it is good | goed / goede / mooi / mooie / fijn / fijne / prima / leuk / leuke / ja
+need thank her | dank u / bedankt / hartelijk dank
+u
+yes
+affirm
+y Ja, prima. Dank u wel!
+y De kamer is mooi, dank u wel.
+y Ja, heel goed. Dank u.
+y Het is een fijne kamer. Dank u wel, mevrouw.
+y Ja hoor, de kamer is goed, bedankt.
+n Nee, de kamer is niet goed. Dank u wel.
+n Ja, de kamer is goed. Dank je wel.
+n De kamer is goed.
+n Ja, het kamer is goed. Dank u wel.
+# a1-04
+@ 1
+need say it is your sister | mijn (grote |kleine |jonge |oude |lieve )?(zus|zusje)
+affirm
+not dat is | dat zijn
+y Dat is mijn zusje.
+y Dat is mijn zus, Maeve.
+y Mijn zus.
+y Dit is mijn grote zus.
+y O, dat is mijn zus Maeve!
+n Dat is niet mijn zus.
+n Dat is mijn broer.
+n Deze is mijn zus.
+n Dat zijn mijn zus.
+@ 2
+need say the number: achtentwintig | achtentwintig / 28
+affirm
+not age with zijn: ze is | heeft / hij
+y Ze is 28.
+y Zij is achtentwintig jaar oud.
+y Achtentwintig.
+y Mijn zus is 28 jaar.
+y Ze is nu achtentwintig.
+n Ze heeft achtentwintig jaar.
+n Ze is niet achtentwintig.
+n Ze is dertig.
+n Hij is achtentwintig.
+@ 3
+need say it is your brother | mijn (jonge |kleine |jongste |lieve )?(broer|broertje)
+need say he is young | jong / jonge / jongste / jonger
+affirm
+not he, not she | zij is / ze is / oud
+y Dat is mijn jonge broer.
+y Dat is mijn broertje, hij is nog jong.
+y Mijn broer. Hij is heel jong.
+y Die jongen is mijn broer. Hij is jong.
+y O, dat is mijn kleine broer, hij is nog jong.
+n Dat is mijn broer.
+n Dat is mijn broer. Hij is niet jong.
+n Dat is mijn broer. Hij is oud.
+n Dat is mijn broer. Zij is jong.
+@ 4
+need say yes | ja
+need say that they live there | r:wonen / cork / daar
+yes
+affirm
+not they: wonen | r:(ze|zij) woont
+y Ja, ze wonen ook daar.
+y Ja, mijn vader en moeder wonen daar.
+y Ja, ze wonen daar ook.
+y Ja, in Cork.
+y Ja, mijn ouders wonen allebei in Cork.
+n Nee, mijn ouders wonen in Cork.
+n Ja, mijn ouders woont in Cork.
+n Ja, ze wonen niet in Cork.
+n Ja, ze woont in Cork.
+@ 5
+need say yes | ja
+need say it is big | grote / groot / veel
+yes
+affirm
+not big, not small | klein / kleine
+y Ja, mijn familie is heel groot.
+y Ja, heel groot!
+y Ja, ik heb een erg grote familie.
+y Ja, ik heb veel broers en zussen.
+y Ja, best groot.
+n Nee, ik heb een grote familie.
+n Ja, ik heb een groot familie.
+n Ja, ik heb een kleine familie.
+n Ja, ik heb geen grote familie.
+# a1-05
+@ 1
+need coffee | koffie
+need with milk | met (een beetje |warme |veel |wat )?melk
+affirm
+u
+y Koffie met melk, alstublieft.
+y Voor mij een koffie met melk, graag.
+y Mag ik een kopje koffie met melk, alstublieft?
+y Ik neem een koffie met melk.
+y Goedemiddag, ik wil graag koffie met melk.
+n Ik wil koffie zonder melk.
+n Ik wil geen koffie met melk.
+n Een kopje van koffie met melk, graag.
+n Een thee met melk.
+@ 2
+need with cheese | kaas / kaasbroodje
+yes
+affirm
+u
+not with, not without | zonder
+y Ja, graag een broodje kaas.
+y Ja, een broodje kaas, alstublieft.
+y Ja, met kaas, graag.
+y Graag! Ik neem een broodje met kaas.
+y Ja, ik wil graag een broodje kaas.
+n Nee, geen broodje met kaas.
+n Ja, ik neem een broodje met ham.
+n Ja, ik neemt een broodje met kaas.
+n Ja, een broodje zonder kaas.
+@ 3
+need a small one | klein / kleine / kleintje
+affirm
+not small, not big | groot / grote
+not een klein broodje | een kleine broodje
+y Klein, graag.
+y Een kleine, alstublieft.
+y Doe maar een klein broodje.
+y Ik neem een klein broodje.
+y Klein is goed, dank u.
+n Een groot broodje, graag.
+n Een kleine broodje, graag.
+n Geen klein broodje.
+n Een broodje, graag.
+@ 4
+need ask for apple cake | appeltaart / appelgebak / taart
+affirm
+yes
+u
+not say it without van | stuk van / stukje van
+y Ja, appeltaart, alstublieft.
+y Ja, een stuk appeltaart, graag.
+y Ik neem ook een stukje appeltaart.
+y Heeft u appeltaart?
+y Mag ik ook appeltaart, alstublieft?
+n Nee, dank u. Geen appeltaart.
+n Ja, een stukje van appeltaart.
+n Ja, een broodje, graag.
+n Heb je appeltaart?
+@ 5
+need hand over the money | alstublieft / hier / kijk / r:(tien|twintig|\d+) euro
+need thank him | dank u / bedankt / hartelijk dank
+u
+yes
+affirm
+y Hier, alstublieft. Dank u wel!
+y Alstublieft. Bedankt!
+y Hier is twintig euro. Dank u wel.
+y Kijk, alstublieft, en dank u wel.
+y Alstublieft. Dank u, tot ziens.
+n Dank u wel.
+n Alsjeblieft. Dank je wel.
+n Nee, dank u wel. Alstublieft.
+n Ik heb geen geld, alstublieft. Dank u.
+# a1-06
+@ 1
+need say yes | ja / graag / leuk / lekker / goed idee / gezellig / prima / oké
+yes
+affirm
+je
+y Ja, leuk!
+y Ja, gezellig!
+y Goed idee!
+y Ja, dat is leuk.
+y Oké, graag.
+n Nee, dank je.
+n Ja, maar ik wil niet.
+n Ja, ik wilt graag.
+n Goedemorgen.
+@ 2
+need from eight to five | r:(acht|8)[^]*tot[^]*(vijf|5|17)
+affirm
+not van acht tot vijf | r:(op|in|om) (acht|8)
+y Van 8 tot 5.
+y Ik werk morgen van acht tot vijf.
+y Van acht uur tot vijf uur.
+y Morgen werk ik van acht tot vijf.
+y Van acht uur 's ochtends tot vijf uur 's middags.
+n Ik werk van vijf tot acht.
+n Ik werk niet van acht tot vijf.
+n Morgen ik werk van acht tot vijf.
+n Ik werk in acht tot vijf.
+@ 3
+need half drie (half past two) | half drie / halfdrie / r:half 3 / r:(14|2)[.:]30
+affirm
+y Half drie is prima.
+y Om half drie is goed voor mij.
+y Ik kan om half drie.
+y Doe maar half drie.
+y Voor mij is half drie goed.
+n Half drie is niet goed.
+n Half twee is goed.
+n Tien uur is goed.
+n Om half vier, graag.
+@ 4
+need choose the Brink | de brink
+affirm
+y De Brink is leuk.
+y Liever op de Brink.
+y Op de Brink, alsjeblieft.
+y Ik wil graag naar de Brink.
+y Laten we naar de Brink gaan.
+n In de keuken.
+n Niet op de Brink.
+n Op het Brink.
+n In het centrum.
+@ 5
+need see you tomorrow: tot morgen | tot morgen / tot dan
+affirm
+y Tot morgen!
+y Doei, tot morgen!
+y Dag, tot morgen om half drie.
+y Goed, tot morgen!
+y Tot morgen, Joost.
+n Tot zondag!
+n Dag, Joost!
+n Goedemorgen, Joost.
+n Nee, niet tot morgen.
+# a1-07
+@ 1
+need say good afternoon | goedemiddag / goeiemiddag / goedendag / dag
+need the Kerkstraat | kerkstraat
+need ask where it is | r:waar is / r:waar de kerkstraat is / r:ik (zoek|wil naar|moet naar|ga naar) / r:hoe (kom|loop|ga) ik / r:(weet|kent) u / r:waar ligt
+u
+affirm
+y Goedemiddag, ik zoek de Kerkstraat.
+y Dag meneer, waar is de Kerkstraat?
+y Goedemiddag, hoe kom ik in de Kerkstraat?
+y Goedemiddag. Weet u waar de Kerkstraat is?
+y Goedemiddag, kunt u mij zeggen waar de Kerkstraat is?
+n Waar is de Kerkstraat?
+n Goedemiddag. De Kerkstraat is daar.
+n Goedemiddag, weet je waar de Kerkstraat is?
+n Goedemiddag, ik zoekt de Kerkstraat.
+@ 2
+need say that you do not know it | r:ken [^.?!]*niet / r:niet bekend / r:nooit / r:de eerste keer
+no
+y Nee, sorry, ik ken het plein niet.
+y Nee, ik ben hier niet bekend.
+y Nee, ik ken Zutphen helemaal niet.
+y Ik ken Zutphen niet, ik kom uit Deventer.
+y Nee, ik ken de stad niet.
+n Ja, ik ken Zutphen.
+n Nee, ik ken Zutphen.
+n Nee, ik niet ken Zutphen.
+n Nee, ik ken geen Zutphen.
+@ 3
+need ask him to say it again | nog een keer / nog eens / herhalen / opnieuw
+u
+affirm
+y Nog een keer, alstublieft.
+y Kunt u dat nog een keer langzaam zeggen?
+y Sorry, kunt u het herhalen?
+y Nog een keer, langzaam graag.
+y Wilt u dat nog eens zeggen, alstublieft?
+n Kun je dat nog een keer zeggen?
+n Zeg het niet nog een keer.
+n Dank u wel, ik begrijp het.
+n Kunt u langzaam lopen?
+@ 4
+need straight on | rechtdoor
+need left | linksaf / links
+affirm
+not left, not right | rechtsaf / rechts
+y Dus rechtdoor tot de kerk en dan links.
+y Eerst rechtdoor, dan linksaf.
+y Rechtdoor, bij de kerk linksaf, de tweede straat.
+y Ik loop rechtdoor en bij de kerk ga ik links.
+y Oké, rechtdoor en dan linksaf bij de kerk.
+n Dan linksaf.
+n Rechtdoor tot de kerk, dan rechtsaf.
+n Eerst ik ga rechtdoor, dan linksaf.
+n Ik ga niet rechtdoor, ik ga linksaf.
+@ 5
+need thank him | dank u / bedankt / hartelijk dank
+need say goodbye | tot ziens / dag / fijne dag / goedemiddag / fijne middag / prettige dag / goedendag
+u
+y Dank u wel, dag meneer!
+y Hartelijk dank. Tot ziens!
+y Dank u, fijne dag nog!
+y Bedankt, tot ziens.
+y Dank u wel en een fijne middag.
+n Dank je wel, dag!
+n Dank u wel.
+n Tot ziens!
+# a1-08
+@ 1
+need say what you are painting | aan het schilderen / ik schilder
+question
+need ask what he is doing | jij / je
+affirm
+y Ik schilder de poot. En jij?
+y Ik ben de poot van de kast aan het schilderen. Wat doe jij?
+y Ik ben aan het schilderen. En wat doe jij?
+y De poot aan het schilderen! En jij?
+y Ik ben een kast aan het schilderen, en jij?
+n Ik ben de poot aan het schilderen.
+n Ik ben schilderen. En jij?
+n Ik ben niet aan het schilderen. En jij?
+n Ik ben de poot aan schilderen. En jij?
+@ 2
+need agree | goed idee / ja / leuk / graag / prima / gezellig / goed / lekker / oké
+question
+need ask what | wat / waar / zullen we / wil je
+yes
+affirm
+je
+not wil je, without -t | wilt je / wilt jij
+y Leuk! Wat wil je doen?
+y Ja, graag! Wat gaan we doen?
+y Prima. Waar heb je zin in?
+y Ja, leuk. Wat zullen we doen?
+y Gezellig! Wat wil jij graag doen?
+n Nee, wat wil je doen?
+n Goed idee!
+n Leuk! Wat wilt je doen?
+n Leuk! Wat wilt u doen?
+@ 3
+need the river | rivier
+need rather: liever | liever / leuker / mooier / voorkeur / het liefst / beter
+affirm
+not the river, not the market | r:(liever|het liefst) naar de markt
+y Ik ga veel liever naar de rivier.
+y Liever naar de rivier!
+y Naar de rivier vind ik leuker.
+y Ik vind de rivier leuker dan de markt.
+y Ik ga het liefst naar de rivier.
+n Ik ga liever naar de markt dan naar de rivier.
+n Ik ga liever niet naar de rivier.
+n Ik ga meer graag naar de rivier.
+n Ik liever ga naar de rivier.
+@ 4
+need ten o'clock | r:(om )?(tien|10)( uur)?
+affirm
+not om tien uur | op tien / op 10 / in tien
+not ten | half tien / over tien / voor tien
+y Om tien uur, goed?
+y Tien uur, is dat goed?
+y Laten we om tien uur gaan.
+y Om 10 uur?
+y Wat vind je van tien uur?
+n Om twaalf uur?
+n Op tien uur?
+n Niet om tien uur.
+n Om tien uur we gaan.
+@ 5
+need agree | afgesproken / ja / goed / prima / oké / leuk / top / tot zaterdag / tot dan
+yes
+affirm
+not Saturday | tot zondag / tot vrijdag / tot morgen / op zaterdag tot
+y Ja, leuk! Tot zaterdag!
+y Prima, tot zaterdag.
+y Goed, tot dan!
+y Oké, afgesproken!
+y Tot zaterdag!
+n Nee, dat kan niet.
+n Goed, tot zondag!
+n Ja, tot zaterdag niet.
+n Dank je.
+# a1-09
+@ 1
+need Zutphen | zutphen
+need by train | met de trein
+need the perfect | gegaan / geweest / gereisd / gereden
+affirm
+y Ik ben met de trein naar Zutphen geweest.
+y Ik ben zaterdag met de trein naar Zutphen gegaan.
+y Zaterdag ben ik met de trein naar Zutphen gegaan.
+y Met de trein ben ik naar Zutphen gegaan.
+y Ik ben met de trein naar Zutphen gereisd.
+n Ik heb met de trein naar Zutphen gegaan.
+n Ik ga met de trein naar Zutphen.
+n Ik ben niet met de trein naar Zutphen gegaan.
+n Ik ben met trein naar Zutphen gegaan.
+@ 2
+need the furniture maker | meubelmaker / dekker
+affirm
+not the perfect | ik zie / ik zien / we zien
+y Ik heb daar een oude meubelmaker gezien.
+y Daar heb ik een oude meubelmaker gezien.
+y Een oude meubelmaker.
+y Ik heb een oude meubelmaker ontmoet.
+y We hebben meneer Dekker gezien, een oude meubelmaker.
+n Ik heb geen meubelmaker gezien.
+n Ik ben een oude meubelmaker gezien.
+n Ik zie een oude meubelmaker.
+n Ik heb een oud meubelmaker gezien.
+@ 3
+need two sisters | zussen / zusters / zusjes
+yes
+affirm
+not hij heeft verteld | hij is
+y Ja, hij heeft veel over twee zussen verteld.
+y Ja, heel veel. Over twee zussen.
+y Ja, over twee zussen!
+y Ja, hij vertelde veel over twee zussen.
+y Ja, hij heeft een verhaal over twee zussen verteld.
+n Nee, hij heeft over twee zussen niet veel verteld.
+n Ja, hij heeft veel verteld over twee zus.
+n Ja, hij is veel verteld over twee zussen.
+n Ja, hij heeft niets verteld over twee zussen.
+@ 4
+need apple cake | appeltaart / taart
+need tea | thee
+affirm
+not the past | r:(we|wij) (eten|drinken) / r:ik (eet|drink) / zijn .. (gegeten|gedronken)
+y Appeltaart, en we hebben thee gedronken.
+y We hebben appeltaart gegeten en thee gedronken.
+y Ik heb een stuk appeltaart gegeten en thee gedronken.
+y Een stuk appeltaart en een kopje thee.
+y Wij aten appeltaart en dronken thee.
+n We hebben geen appeltaart gegeten en geen thee gedronken.
+n We hebben appeltaart geeten en thee gedronken.
+n We eten appeltaart en drinken thee.
+n We hebben koffie gedronken.
+@ 5
+need agree | goed idee / ja / leuk / graag / afgesproken / gezellig / prima / oké
+yes
+affirm
+je
+y Ja, leuk!
+y Ja, graag!
+y Gezellig! Tot volgende week.
+y Prima, goed idee.
+y Leuk, doen we!
+n Nee, dank je.
+n Ja, maar ik kan niet.
+n Ja, ik wilt graag.
+n Tot morgen.
+# a1-10
+@ 1
+need greet | goedemorgen / goeiemorgen / goedendag / dag / hallo
+need say who you are | ik ben / mijn naam is / r:met \p{L}+ / ik heet
+need an appointment | afspraak
+affirm
+u
+y Goedemorgen, u spreekt met Clare Doyle. Kan ik een afspraak maken?
+y Goedemorgen, met Tom Walsh. Ik wil graag een afspraak maken.
+y Goedemorgen, mijn naam is Clare Doyle. Ik wil een afspraak maken.
+y Dag, ik ben Clare Doyle. Mag ik een afspraak maken, alstublieft?
+y Goedemorgen, met Clare Doyle. Ik heb een afspraak nodig.
+n Goedemorgen, ik wil graag een afspraak maken.
+n Goedemorgen, met Clare Doyle. Ik wil geen afspraak.
+n Goedemorgen, met Clare Doyle. Ik wil maken een afspraak.
+n Goedemorgen, ik ben Clare Doyle. Ik ben ziek.
+@ 2
+need fever | koorts
+need a sore throat | keel / keelpijn / r:keel[^.?!]*pijn
+not you have them | geen koorts / geen keelpijn / niet ziek
+not ik heb koorts | ben koorts / ben keelpijn / heb pijn keel
+y Ik heb keelpijn en ook koorts.
+y Mijn keel doet pijn en ik heb koorts.
+y Ik heb koorts, en mijn keel doet zeer.
+y Ik voel me niet goed. Ik heb koorts en keelpijn.
+y Koorts en keelpijn.
+n Ik heb geen koorts, maar wel keelpijn.
+n Ik ben koorts en keelpijn.
+n Ik heb koorts.
+n Ik voel niet goed. Ik heb koorts en keelpijn.
+@ 3
+need say how long | dag / dagen / week / sinds / gisteren / vanaf / vanochtend / uur
+not you have had it | geen koorts
+not al … dagen | r:voor (twee|drie|een|\d) dag(en)?
+y Sinds maandag.
+y Ja, al drie dagen.
+y Twee dagen.
+y Nee, sinds gisteren.
+y Ik heb sinds zaterdag koorts.
+n Ja, ik heb koorts.
+n Ik heb drie dagen geen koorts.
+n Ik heb al twee dag koorts.
+n Ik heb koorts voor twee dagen.
+@ 4
+need say it is fine | ja / dat kan / goed / prima / graag / ik kan / fijn
+yes
+affirm
+u
+not at four | r:om (een|twee|drie|vijf|zes|tien) uur
+y Ja, vier uur is prima. Dank u wel.
+y Ja hoor, dat is goed. Dank u.
+y Graag, dank u wel.
+y Dat kan, dank u.
+y Ja, ik kom om vier uur. Bedankt!
+n Nee, om vier uur kan ik.
+n Ja, dat kan niet.
+n Dank je, dat is goed.
+n Ja, om vijf uur is goed. Dank u wel.
+@ 5
+need thank her | dank u / bedankt / hartelijk dank
+need say goodbye | tot / dag / fijne dag
+u
+y Dank u wel, tot vanmiddag.
+y Bedankt, tot straks.
+y Dank u, tot vier uur!
+y Dank u wel, fijne dag!
+y Hartelijk dank. Dag!
+n Dank je, tot ziens!
+n Dank u wel.
+n Tot ziens!
+# a1-11
+@ 1
+need two return tickets | r:(twee|2) (retourtjes|retours|retourkaartjes|kaartjes heen en terug)
+need to Terschelling | terschelling
+affirm
+u
+y Goedemorgen, mag ik twee retourtjes Terschelling?
+y Twee retourtjes naar Terschelling, graag.
+y Ik wil graag twee retours naar Terschelling.
+y Ja, twee kaartjes heen en terug naar Terschelling, alstublieft.
+y Goedemorgen. Twee retourtjes naar Terschelling, alstublieft.
+n Goedemorgen, twee enkeltjes naar Terschelling, alstublieft.
+n Twee retourtje naar Terschelling.
+n Ik wil geen twee retourtjes naar Terschelling.
+n Twee retourtjes, alstublieft.
+@ 2
+need Sunday | r:zondag\p{L}*
+affirm
+y Op zondag.
+y Ik wil op zondag terug.
+y Zondag, graag.
+y Zondagmiddag, alstublieft.
+y We komen zondag terug.
+n Niet zondag.
+n In zondag.
+n Ik kom maandag terug.
+n Ik terugkom zondag.
+@ 3
+need ask what time | r:(hoe laat|wanneer) (vertrekt|gaat|vaart)
+need the boat | boot / veerboot / veer / hij
+u
+affirm
+y Hoe laat gaat de boot?
+y Alstublieft. Wanneer vertrekt de boot?
+y Kijk, alstublieft. Hoe laat vertrekt de veerboot?
+y Hier is vijftig euro. Hoe laat gaat de boot weg?
+y Alstublieft. Hoe laat vaart de boot?
+n Alstublieft. De boot vertrekt.
+n Alstublieft. Hoe laat komt de boot aan?
+n Alstublieft. Hoe laat vertrek de boot?
+n Alstublieft. Hoe laat de boot vertrekt?
+@ 4
+question
+need wait | wachten / wachtkamer
+need ask where | waar / hier / ergens / haven / wachtkamer
+u
+affirm
+y Waar kunnen we even wachten?
+y Kan ik hier wachten?
+y Waar moeten we wachten?
+y Is er een wachtkamer?
+y Kunnen we ergens wachten?
+n Ik wacht hier.
+n Waar kan ik wacht?
+n Hoe lang moeten we wachten?
+n Waar we kunnen wachten?
+@ 5
+need thank her | dank u / bedankt / hartelijk dank
+need say goodbye | tot ziens / dag / fijne dag / goedemorgen / prettige dag
+u
+y Dank u, fijne dag!
+y Bedankt. Tot ziens!
+y Hartelijk dank, dag mevrouw.
+y Dank u wel en tot ziens.
+y Dank u wel, fijne dag nog.
+n Dank je wel, tot ziens!
+n Dank u wel.
+n Tot ziens!
+# a1-12
+@ 1
+need say who you are | r:(ik ben|ik heet|mijn naam is) \p{L}+
+need congratulate him | gefeliciteerd
+need on his aunt: met je tante | met je tante / met jouw tante
+not say who you are | ik ben niet
+y Nee, ik ben Anna. Gefeliciteerd met je tante!
+y Hoi, ik heet Anna. Gefeliciteerd met jouw tante!
+y Ik ben Anna, uit Cork. Gefeliciteerd met je tante!
+y Hoi Ruben, ik ben Anna. Van harte gefeliciteerd met je tante.
+y Dag, ik ben Anna. Gefeliciteerd met je tante, Ruben!
+n Hoi, ik ben Anna. Gefeliciteerd met uw tante!
+n Hoi, ik ben Anna.
+n Hoi, ik ben Anna. Gefeliciteerd op je tante!
+n Ik ben niet Anna. Gefeliciteerd met je tante.
+@ 2
+need say where you are from: uit | r:uit (cork|ierland)
+need say where you live | woon
+affirm
+y Ik kom uit Cork, maar ik woon in Deventer.
+y Uit Cork, in Ierland. Ik woon nu in Deventer.
+y Ik kom uit Ierland, uit Cork, en ik woon in Deventer.
+y Ik ben Iers, ik kom uit Cork. Nu woon ik in Deventer.
+y Ik kom uit Ierland. Ik woon hier in Deventer.
+n Ik kom niet uit Ierland, ik woon in Deventer.
+n Ik kom van Cork en ik woon in Deventer.
+n Ik kom uit Cork.
+n Ik kom uit Cork. Nu ik woon in Deventer.
+@ 3
+need say yes | ja / graag / leuk / natuurlijk
+yes
+affirm
+je
+y Ja, leuk!
+y Ja, natuurlijk.
+y Heel graag!
+y Ja, dat is leuk.
+y Graag, dank je.
+n Nee, liever later.
+n Ja, ik wilt graag.
+n Ja, ik wil niet met haar praten.
+n Dag, Ruben.
+@ 4
+need congratulate her | gefeliciteerd
+need on her sister: met uw zus | met uw zus / met uw zuster
+yes
+affirm
+u
+y Ja, dat klopt. Gefeliciteerd met uw zus!
+y Ja, goedemiddag. Gefeliciteerd met uw zus, mevrouw.
+y Ja, ik kom uit Cork. Gefeliciteerd met uw zus!
+y Ja, dat ben ik! Van harte gefeliciteerd met uw zus.
+y Ja, ik heet Anna. Gefeliciteerd met uw zuster.
+n Ja, dat ben ik. Gefeliciteerd met je zus!
+n Nee. Gefeliciteerd met uw zus!
+n Ja, dat ben ik. Gefeliciteerd voor uw zus!
+n Ja, dat ben ik.
+@ 5
+need say when | jarig / verjaardag / r:(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)
+need invite her | r:nodig [^.?!]*uit / komt u / u komen / wilt u / r:uitnodigen / u bent welkom / bent u welkom
+u
+affirm
+y Ik ben jarig op vijf mei. Ik nodig u uit.
+y Op drie maart. Komt u ook?
+y Ik ben op 10 mei jarig. Komt u ook?
+y Mijn verjaardag is in augustus. U bent welkom!
+y Ik ben in juli jarig en ik nodig u graag uit.
+y Ik ben jarig op twee april. Wilt u ook komen?
+n Ik ben jarig op twaalf juni.
+n Ik ben jarig op twaalf juni. Kom je ook?
+n Ik ben jarig op twaalf juni. Ik uitnodig u graag.
+n Ik ben jarig in juli. Ik nodig u niet uit.

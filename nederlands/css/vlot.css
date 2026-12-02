@@ -870,16 +870,20 @@ h2, .g-prompt, .g-over-score, .arc-stats-top h2, .arc-jugar-k, .arc-name, .arc-m
 .arc-data { border-color:currentColor; color:var(--on); }
 .arc-data:hover { color:var(--on); border-color:currentColor; }
 /* Speel: the Mondrian grid, a white panel cut by thick black lines */
+/* --jh: the height of the red block, which holds Speel and its line; taller where the line takes two */
 .arc-jugar {
+  --jh:84px;
   background:
     linear-gradient(#111,#111) 66% 0 / 3px 100% no-repeat,
-    linear-gradient(#111,#111) 0 84px / 100% 3px no-repeat,
-    linear-gradient(var(--red),var(--red)) 0 0 / 66% 84px no-repeat,
-    linear-gradient(var(--yellow),var(--yellow)) 100% 0 / 34% 84px no-repeat,
-    linear-gradient(var(--accent),var(--accent)) 100% 100% / calc(34% - 3px) calc(100% - 87px) no-repeat,
+    linear-gradient(#111,#111) 0 var(--jh) / 100% 3px no-repeat,
+    linear-gradient(var(--red),var(--red)) 0 0 / 66% var(--jh) no-repeat,
+    linear-gradient(var(--yellow),var(--yellow)) 100% 0 / 34% var(--jh) no-repeat,
+    linear-gradient(var(--accent),var(--accent)) 100% 100% / calc(34% - 3px) calc(100% - var(--jh) - 3px) no-repeat,
     #fff;
   padding:0 !important; min-height:140px; border:3px solid #111;
 }
+.arc-jugar-k + .arc-jugar-t { min-height:calc(var(--jh) - 49px); }
+@media (max-width:380px) { .arc-jugar { --jh:106px; min-height:162px; } }
 .arc-jugar-k { color:#fff; padding:12px 18px 0; font-size:2rem; line-height:1.15; }
 .arc-jugar-t { color:#fff; padding:0 18px; font-weight:700; }
 .arc-jugar-s { display:block; margin:0 !important; padding:14px 8px 12px 18px; color:#111; max-width:64%; font-weight:600; }

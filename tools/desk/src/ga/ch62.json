@@ -3077,7 +3077,15 @@
     },
     {
      "x": "Bhíomar ag iomramh in aghaidh na gaoithe.",
-     "en": "We were rowing against the wind."
+     "en": "We were rowing against the wind.",
+     "alts": [
+      "Bhí muid ag iomramh in aghaidh na gaoithe.",
+      "Bhíomar ag rámhaíocht in aghaidh na gaoithe.",
+      "Bhí muid ag rámhaíocht in aghaidh na gaoithe.",
+      "Bhíomar ag iomramh i gcoinne na gaoithe.",
+      "Bhí muid ag iomramh i gcoinne na gaoithe.",
+      "Bhíomar ag rámhaíocht i gcoinne na gaoithe."
+     ]
     },
     {
      "x": "Tháinig an bháisteach aduaidh i lár na hoíche.",
@@ -3254,11 +3262,17 @@
      ],
      "require": [
       {
-       "label": "Ask which way",
+       "label": "ask which way you are going",
        "type": "regex",
-       "pattern": "(cén treo|cá |cén bealach|siar|soir|ó dheas|ó thuaidh)[^?]*\\?"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)r[eé][oó]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[eé][aá]l[aá]ch|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][oó]bh|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:nd|dh|d)[uú]l|r[aá]ch[aá][ií]m[ií]d|r[aá]ch[aá][ií]dh|dt[eé][ií]m[ií]d|dt[eé][aá]nn|nd[eé][aá]ch[aá][ií]gh|bhf[uú][ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g|bhf[uú][ií]l[ií]m[ií]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g|bhf[uú][ií]l[ií]m[ií]d)|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:ts|sh|s)[ií][aá]r|(?:ts|sh|s)[oó][ií]r|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]s|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+th[uú][aá][ií]dh|(?:h|n-?|t-?)?[aá]n[eé][aá]s|(?:h|n-?|t-?)?[aá]d[uú][aá][ií]dh|ch[uú][ií]g)|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]t[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:nd|dh|d)[uú]l|r[aá]ch[aá][ií]m[ií]d|dt[eé][ií]m[ií]d|dt[eé][aá]nn))(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Siar ó dheas, go dtí an t-oileán.",
@@ -3271,11 +3285,19 @@
      ],
      "require": [
       {
-       "label": "Ask about the wind",
+       "label": "ask about the wind",
        "type": "regex",
-       "pattern": "(gaoth|ghaoth|ngaoth)[^?]*\\?"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[aá][oó]th|gh[aá][oó]th|(?:h|n-?|t-?)?[aá]n[ií][aá]r|(?:h|n-?|t-?)?[aá]n[oó][ií]r|(?:h|n-?|t-?)?[aá]n[eé][aá]s|(?:h|n-?|t-?)?[aá]d[uú][aá][ií]dh|(?:ng|gh|g)[aá][oó][ií]th[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask where it comes from",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[aá]s[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé]n|(?:h|n-?|t-?)?[aá]s[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá]d|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)r[eé][oó]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][oó]bh|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]t|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:h|n-?|t-?)?[aá]n[ií][aá]r|(?:h|n-?|t-?)?[aá]n[oó][ií]r|(?:h|n-?|t-?)?[aá]n[eé][aá]s|(?:h|n-?|t-?)?[aá]d[uú][aá][ií]dh|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+th[uú][aá][ií]dh|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]s|(?:ts|sh|s)[ií][aá]r|(?:ts|sh|s)[oó][ií]r)|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+th[uú][aá][ií]dh|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]s|(?:h|n-?|t-?)?[oó]n[^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú][aá][ií]sc[eé][aá]rt|(?:nd|dh|d)[eé][ií]sc[eé][aá]rt|(?:h|n-?|t-?)?[ií][aá]rth[aá]r|(?:h|n-?|t-?)?[oó][ií]rth[eé][aá]r)|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+gh[aá][oó]th|(?:h|n-?|t-?)?[aá]n[ií][aá]r|(?:h|n-?|t-?)?[aá]n[oó][ií]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Aniar aneas, agus beidh sí inár n-aghaidh ar feadh tamaill.",
@@ -3288,16 +3310,19 @@
      ],
      "require": [
       {
-       "label": "Ask when",
+       "label": "ask when",
        "type": "regex",
-       "pattern": "cathain|cén uair|cén t-am"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+h[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)r[aá]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "The tide",
+       "label": "ask about the tide",
        "type": "regex",
-       "pattern": "taoide|lag trá|lán mara|trá"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][oó][ií]d[eé]|(?:dt|th|t)[aá][oó][ií]ll[eé]|(?:dt|th|t)r[aá]|l[aá]n[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]r[aá]|(?:mh|m)[uú][ií]r|(?:dt|th|t)[uú][ií]l[eé]|mh[uú][ií]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Ag a dó. Beidh lag trá ann ansin.",
@@ -3310,16 +3335,25 @@
      ],
      "require": [
       {
-       "label": "The bird",
+       "label": "ask about the bird",
        "type": "regex",
-       "pattern": "éan|éin"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[eé][aá]n|(?:h|n-?|t-?)?[eé][ií]n|(?:h|n-?|t-?)?[eé][aá]nl[aá][ií]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Big and white, or over there",
+       "label": "ask what it is",
        "type": "regex",
-       "pattern": "bán|thall|ansin"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n|(?:gc|ch|c)[aá]d|(?:gc|ch|c)[eé][aá]rd|(?:ng|gh|g)[oó][ií]d[eé]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "describe it big and white or over there",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá]n|(?:mh|m)[oó]r|th[aá]ll|(?:h|n-?|t-?)?[uú]d|(?:h|n-?|t-?)?[aá]ns[ií]n|(?:ts|sh|s)[ií]n|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]t[ií]lt)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Gainéad. Fan ort, agus feicfidh tú ag tumadh é.",
@@ -3331,16 +3365,31 @@
      ],
      "require": [
       {
-       "label": "Never seen one",
+       "label": "say you have never seen one",
        "type": "regex",
-       "pattern": "ní fhaca|níl gainéad feicthe|den chéad uair"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:r[ií][aá]mh|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]cth[aá]s|n[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]cth[aá]s|(?:nd|dh|d)[eé]n[^\\p{L}\\p{M}\\d]+ch[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ch[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá]|n[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:ch[oó]n[aá][ií]c|th[uú]g)|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:bhf|fh|f)[eé][ií]cth[eé]|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask where they nest",
+       "label": "ask about their nests",
        "type": "regex",
-       "pattern": "(cá |cén áit)[^?]*nead"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[eé][aá]d[\\p{L}\\p{M}]*|n[eé][aá]d[aá][ií]gh[\\p{L}\\p{M}]*|n[eé][aá]d[aá][ií][\\p{L}\\p{M}]*|n[eé][aá]d[aá]ch[\\p{L}\\p{M}]*|gc[uú][ií]d[^\\p{L}\\p{M}\\d]+n[eé][aá]d[aá]ch[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask where",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]t|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+gc[eé]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+ch[uú][ií]d|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][oó]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you have seen them often",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:ch[oó]n[aá][ií]c[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+ch[eé][aá]n[aá]|ch[oó]n[aá][ií]c[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]n[ií]c|(?:bhf|fh|f)[eé][ií]c[ií]m[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]n[ií]c|ch[oó]n[aá][ií]c[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][aá]d[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]n[ií]c)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Ar na haillte, taobh thiar den oileán.",
@@ -3352,16 +3401,29 @@
      ],
      "require": [
       {
-       "label": "The cloud in the west",
+       "label": "mention the cloud",
        "type": "regex",
-       "pattern": "scamall|spéir"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)c[aá]m[aá]ll|(?:ts|sh|s)c[aá]m[aá][ií]ll|(?:ts|sh|s)p[eé][ií]r|(?:ts|sh|s)t[oó][ií]rm|(?:mb|bh|b)[aá][ií]st[eé][aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask if it's safe",
+       "label": "say you do not like it",
        "type": "regex",
-       "pattern": "(sábháilte|baol|contúirt|dainséar)[^?]*\\?"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|n[ií][^\\p{L}\\p{M}\\d]+th[aá][ií]tn[ií][oó]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá]st[aá]|(?:nd|dh|d)[oó]n[aá]|(?:nd|dh|d)r[oó]chch[uú]m[aá]|(?:nd|dh|d)[oó]rch[aá]|(?:h|n-?|t-?)?[eé][aá]gl[aá]|(?:h|n-?|t-?)?[ií]mn[ií]|(?:mb|bh|b)[uú][aá]rth[aá]|(?:gc|ch|c)[uú]m[aá]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]g[eé][aá]n|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|n[eé][ií]rbh[ií]s[eé][aá]ch|(?:ng|gh|g)r[uú][aá]m[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask if it is safe",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[aá]bh[aá][ií]l[\\p{L}\\p{M}]*|(?:mb|bh|b)[aá][oó]l|(?:gc|ch|c)[oó]nt[uú][ií]rt[\\p{L}\\p{M}]*|(?:nd|dh|d)[aá][ií]ns[eé][aá]r[\\p{L}\\p{M}]*|(?:ts|sh|s)l[aá]n|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá go fóill. Rachaimid abhaile roimh an mbáisteach.",
@@ -3374,16 +3436,25 @@
      ],
      "require": [
       {
-       "label": "Say you're glad",
+       "label": "say you are glad",
        "type": "regex",
-       "pattern": "áthas|maith|sásta|faoiseamh"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]th[aá]s|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|(?:ts|sh|s)[aá]st[aá]|(?:bhf|fh|f)[aá][oó][ií]s[eé][aá]mh|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá]|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[ií][oó]nt[aá]ch|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|th[aá]r[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[aá]rr|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask what time",
+       "label": "ask what time",
        "type": "regex",
-       "pattern": "(cén t-am|cathain|cén uair)[^?]*\\?"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)r[aá]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask about getting back",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]s|(?:h|n-?|t-?)?[aá]bh[aá][ií]l[eé]|(?:bhf|fh|f)[ií]ll[\\p{L}\\p{M}]*|(?:ts|sh|s)r[oó][ií]ch[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[eé][aá]cht|ch[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

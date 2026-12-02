@@ -30,7 +30,8 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   var DE = { 'б': '[bp]', 'в': '[vwf]', 'г': '[gk]', 'д': '[dt]', 'ж': '(?:zh|j|sh)', 'з': '[zs]' }, VO = { 'с': '[sz]', 'т': '[td]', 'к': '[kcg]', 'п': '[pb]', 'ш': '(?:sh|zh)' };
   var L2 = { 'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'е': 'e', 'ё': 'yo', 'ж': 'zh', 'з': 'z', 'и': 'i', 'й': 'y', 'к': 'k', 'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'у': 'u', 'ф': 'f', 'х': 'kh', 'ц': 'ts', 'ч': 'ch', 'ш': 'sh', 'щ': 'shch', 'ъ': '', 'ы': 'y', 'ь': '', 'э': 'e', 'ю': 'yu', 'я': 'ya' };
   function latinOnly(s) { return /[a-z]/i.test(String(s).normalize('NFD')) && !CY.test(s); }
-  function typed(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, ''); }
+  /* Polish and Czech letters count as their sounds: czy, szkoła, žena */
+  function typed(s) { return String(s).toLowerCase().replace(/[čć]|cz/g, 'ch').replace(/[šś]|sz/g, 'sh').replace(/[žż]/g, 'zh').replace(/ł/g, 'l').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, ''); }
   function clean(x) { return String(x).replace(/\([^()Ѐ-ӿ]*[a-z][^()Ѐ-ӿ]*\)/gi, ' ').normalize('NFD').replace(/й/g, 'й').replace(/ё/g, 'ё').replace(/Й/g, 'Й').replace(/Ё/g, 'Ё').toLowerCase(); }
   var MEM = Object.create(null);
   /* one Russian word (stress marks kept) as a pattern of the ways it is written in Latin */
@@ -38,14 +39,27 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (MEM[w] != null) return MEM[w];
     var L = [], i, s = ''; for (i = 0; i < w.length; i++) { if (w[i] === '́') { if (L.length) L[L.length - 1].s = 1; } else if (/[а-яё]/.test(w[i])) L.push({ c: w[i], s: w[i] === 'ё' ? 1 : 0 }); }
     var vs = L.filter(function (l) { return V.indexOf(l.c) >= 0; }), marked = vs.some(function (l) { return l.s; }), bare = L.map(function (l) { return l.c; }).join('');
-    if (vs.length === 1 && bare !== 'не' && bare !== 'на' && bare !== 'но') vs[0].s = 1;
+    if (vs.length === 1 && !CLITIC.test(bare)) vs[0].s = 1;
+    if (L.length === 1 && ONE[bare]) return (MEM[w] = ONE[bare]);                                         // в саду́ and f Tómski, с and z
+    s = pat1(L, vs, marked, bare);
+    /* the reading the desk prints under the line is always right: zhyvú, sichás, pazhálsta */
+    var tr = window.RU && RU.translit ? typed(RU.translit(w)) : ''; if (tr && !rx(s).test(tr)) s = '(?:' + s + '|' + tr + ')';
+    return (MEM[w] = s);
+  }
+  var CLITIC = /^(?:не|на|но|до|по|о|об|во|со|ко|за|из|от|без|под|над|про|при|ни)$/, ONE = { 'в': '[vwf]', 'к': '[kg]', 'с': '[sz]' };
+  function pat1(L, vs, marked, bare) {
+    var i, s = '';
     for (i = 0; i < L.length; i++) {
       var c = L[i].c, st = L[i].s || !marked && vs.length > 1 && 0, n = L[i + 1] && L[i + 1].c, p = L[i - 1] && L[i - 1].c, rest = bare.slice(i), soft = !p || V.indexOf(p) >= 0 || p === 'ь' || p === 'ъ';
       if (/^тьс?я|^ться|^тся/.test(rest) && /^тьс|^тс/.test(rest)) { s += '(?:t?sya|tsa|tsia|tsja)'; i = L.length; break; }
       if (rest.indexOf('вств') === 0) { s += '[vw]?'; continue; }
       if (rest.indexOf('лнц') === 0 || rest.indexOf('здн') === 0 && 0) { s += 'l?'; continue; }
+      if (rest === 'ий') { s += '(?:iy|ij|ii|i|yy|y)'; i = L.length; break; }                               // russky, sini; never -ee: that is the neuter
+      if (rest === 'ее' && !st && !L[i + 1].s) { s += '(?:(?:ye|e)(?:ye|je|e|yi)|' + (/[жшщчц]/.test(p || '') ? 'y(?:ye|je|e)' : 'i(?:ye|je)') + ')'; i = L.length; break; }   // khoroshee, kharoshyye; never -iy: that is the masculine
+      if (rest === 'е' && !st && p && V.indexOf(p) >= 0) { s += '(?:ye|je|ie|e|yi)'; continue; }            // novoye, novye: the last e is always heard
+      if (/^[дт]ц/.test(rest) && p !== 'з') { s += '[dt]?(?:ts|c|tz)'; i++; continue; }                     // dvatsat, dvadtsat
       if (c === 'д' && /^(?:дн|дц|дк)/.test(rest) && p === 'з') { s += 'd?'; continue; }
-      if (c === 'ч' && /^что|^чтобы/.test(rest) || c === 'ч' && /^ч(?:но|на)/.test(rest) && /^(?:конеч|скуч|яич)/.test(bare)) { s += '(?:ch|sh)'; continue; }
+      if (c === 'ч' && /^что|^чтобы/.test(rest) || c === 'ч' && /^ч(?:но|на|ни|ны)/.test(rest) && /^(?:конеч|скуч|яич)/.test(bare)) { s += '(?:ch|sh)'; continue; }
       if (/^йст/.test(rest)) { s += '(?:y|i|j)?'; continue; }
       if (/^сч/.test(rest)) { s += '(?:shch|sch|sh|sc)'; i++; continue; }
       if (c === 'г' && /^г[оё]/.test(rest) && /[оеё]$/.test(bare.slice(0, i)) && (i === L.length - 2 || /^го(?:дня)/.test(rest) && 1)) { s += '[gv]'; continue; }
@@ -56,7 +70,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
         else if (c === 'у') s += '(?:u|ou|oo)';
         else if (c === 'э') s += 'e';
         else if (c === 'ы') s += '(?:y|i|iy|ui)';
-        else if (c === 'и') s += n && /[яею]/.test(n) ? '(?:iy|i|y)?' : soft && p ? '(?:i|ee|yi|ii)' : '(?:i|ee)';
+        else if (c === 'и') s += n === 'й' ? '(?:i|yi|ii)' : n && /[яею]/.test(n) ? '(?:iy|i|y)?' : soft && p ? '(?:i|ee|yi|ii)' : '(?:i|ee)';
         else if (c === 'е') s += st ? '(?:ye|je|ie|e|yeh)' : '(?:ye|yi|je|ie|e|i|y)';
         else if (c === 'ё') s += '(?:yo|jo|io|o|ye|e)';
         else if (c === 'ю') s += '(?:yu|ju|iu|you' + (soft ? '' : '|u') + ')';
@@ -70,13 +84,15 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       if (c === 'ь' && n && /[оиеёюя]/.test(n)) k = '[yij]?';
       s += k;
     }
-    return (MEM[w] = s);
+    return s;
   }
   function nums(s) { return (String(s).match(/\d+/g) || []).join(' '); }
   function words(x) { return clean(x).split(/[^а-яё́-]+/).map(function (w) { return w.replace(/-/g, ''); }).filter(function (w) { return /[а-яё]/.test(w); }); }
   var RX = Object.create(null);
   function rx(p, open) { var k = (open ? '>' : '') + p; return RX[k] || (RX[k] = new RegExp('^(?:' + p + ')' + (open ? '' : '$'))); }
-  function forms(it) { return [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }).map(function (x) { var t = words(x); return { x: x, t: t, re: t.map(pat) }; }).filter(function (f) { return f.t.length; }); }
+  /* the reading of the whole line, word by word, as printed under it: f Tómski, ni dom */
+  function heard(x) { return window.RU && RU.translit ? RU.translit(String(x).replace(/\([^()Ѐ-ӿ]*[a-z][^()Ѐ-ӿ]*\)/gi, ' ')).split(/\s+/).map(typed).filter(Boolean) : []; }
+  function forms(it) { return [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }).map(function (x) { var t = words(x), re = t.map(pat), h = heard(x); if (h.length === t.length) re = re.map(function (r, i) { return rx(r).test(h[i]) ? r : '(?:' + r + '|' + h[i] + ')'; }); return { x: x, t: t, re: re }; }).filter(function (f) { return f.t.length; }); }
   function match(given, it) {
     var J = typed(given), hit = null; if (!J) return null; forms(it).some(function (f) { if (nums(given) === nums(f.x) && rx(f.re.join('')).test(J)) { hit = f; return true; } return false; });
     return hit || ([].concat(it.tr || []).some(function (t) { return typed(t) === J && nums(t) === nums(given); }) ? { x: it.x } : null);
@@ -97,10 +113,38 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (uw == null) return best.k ? 'Something is missing after “' + g[g.length - 1] + '”.' : 'Something is missing at the start.';
     if (mt == null) return ord.slice(0, -1) + ' it is not needed.';
     if (f.t.length > 1 && g.length === f.t.length && f.re.every(function (r) { return g.some(function (x) { return rx(r).test(typed(x)); }); })) return 'The words are right, but not in this order.';
-    var a = bones(uw), b = bones(lit(mt)), one = g.length < 2;
-    if (a && a === b || near(a, b) < 2 && Math.max(a.length, b.length) > 2) { var x = typed(uw), y = lit(mt), p = 0; while (p < x.length && x[p] === y[p]) p++; return (one ? 'Check ' : ord + 'check ') + (p > 2 && x.slice(-2) !== y.slice(-2) && p >= Math.min(x.length, y.length) - 3 ? 'how it ends.' : 'the spelling.'); }
-    if (g.length < f.t.length) { var j; for (j = best.k + 1; j < f.t.length; j++) if (rx(f.re[j]).test(typed(uw))) return best.k ? 'Something is missing after “' + g[best.w - 1] + '”.' : 'Something is missing at the start.'; }
-    return one ? 'Another word is wanted.' : 'The model has another word where you wrote “' + uw + '”. Yours may be right too.';
+    var a = bones(uw), b = bones(lit(mt)), one = g.length < 2, tw = typed(uw), mb = rb(mt), cw = rb(cyr(uw));
+    /* another form of the word (moy for мои́, kniga for кни́ги) is a mistake of form, not of spelling */
+    if (cw !== mb && isWord(cw) && !rx(f.re[best.k]).test(tw)) { var fn = formNote(uw, cw, mb); if (fn) return fn; }
+    if (f.t[best.k + 1] && rx(f.re[best.k] + f.re[best.k + 1]).test(tw)) return ord + 'that is two words.';
+    if (g.length < f.t.length) { var j; for (j = best.k + 1; j < f.t.length; j++) if (rx(f.re[j]).test(tw)) return best.k ? 'Something is missing after “' + g[best.w - 1] + '”.' : 'Something is missing at the start.'; }
+    if (a && a === b || near(a, b) < 2 && Math.max(a.length, b.length) > 2) { var x = tw, y = lit(mt), p = 0; while (p < x.length && x[p] === y[p]) p++; return (one ? 'Check ' : ord + 'check ') + (p > 2 && x.slice(-2) !== y.slice(-2) && p >= Math.min(x.length, y.length) - 3 ? 'how it ends.' : 'the spelling.'); }
+    var com = kinds(uw).filter(function (k) { return (KIND[mb] || []).indexOf(k) >= 0; });
+    if (com.length === 1) return (one ? 'Check' : ord + 'check') + AIM[com[0]] + '.';
+    return one ? 'Another word is wanted.' : 'The model has another word where you wrote “' + uw + '”.';
+  }
+  function rb(s) { return RU.strip(String(s)).replace(/ /g, ''); }
+  /* ---- small words by kind: a hint names the kind where two differ ---- */
+  var SMALL = {
+    'a pronoun': 'я ты он она оно мы вы они меня тебя его её нас вас их мне тебе ему ей нам вам им',
+    'a possessive': 'мой моя моё мои твой твоя твоё твои наш наша наше наши ваш ваша ваше ваши свой своя своё свои его её их',
+    'a preposition': 'в во на с со к ко у о об от до из за под над перед по для без через про при',
+    'a question word': 'кто что где куда откуда когда как почему зачем сколько чей чья чьё чьи какой какая какое какие',
+    'this or that': 'это этот эта эти тот та то те', 'a negative': 'не нет ни', 'a linking word': 'и а но или'
+  }, AIM = { 'a pronoun': ' the pronoun', 'a possessive': ' the word for my, your, our', 'a preposition': ' the preposition', 'a question word': ' the question word', 'this or that': ' this or that', 'a negative': ' the word for not', 'a linking word': ' the linking word' }, KIND = Object.create(null), SMALLRE = [];
+  Object.keys(SMALL).forEach(function (k) { SMALL[k].split(' ').forEach(function (w) { var b = rb(w); (KIND[b] = KIND[b] || []).push(k); SMALLRE.push({ k: k, w: w }); }); });
+  function kinds(w) { if (CY.test(w)) return KIND[rb(w)] || []; var t = typed(w), out = []; SMALLRE.forEach(function (s) { if (out.indexOf(s.k) < 0 && rx(pat(s.w)).test(t)) out.push(s.k); }); return out; }
+  /* a real word: a small word, a word of the course or of the word lists */
+  var LEXSET = null, LEXSN = -1;
+  function isWord(b) { if (!b) return false; if (KIND[b]) return true; var L = lex(); if (!LEXSET || LEXSN !== LEXN) { LEXSET = Object.create(null); LEXSN = LEXN; L.forEach(function (e) { LEXSET[rb(e.w)] = 1; }); } return !!LEXSET[b] || !!(Desk.lang.known && Desk.lang.known(b)); }
+  /* мой for мои́: my for one or for more than one. Else another form of the word, or another word */
+  var POSS = { 'мой': ['мои', 'my'], 'твой': ['твои', 'your'], 'свой': ['свои', 'your own'] };
+  function formNote(q, g, m) {
+    if (POSS[g] && POSS[g][0] === m) return 'For more than one, ' + POSS[g][1] + ' is ' + m + ', not ' + g + '.';
+    if (POSS[m] && POSS[m][0] === g) return 'For one thing (a masculine word), ' + POSS[m][1] + ' is ' + m + ', not ' + g + '.';
+    var p = 0; while (p < g.length && g[p] === m[p]) p++;
+    if (p >= 3 || p >= 2 && g.length < 5 && m.length < 5) return 'Look at “' + q + '”: that is another form of the word. Check how it ends.';
+    return '';
   }
   /* Latin words written as the Russian words they stand for, where the open units have them */
   var LEX = null, LEXN = -1, CONV = Object.create(null);
@@ -123,7 +167,75 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       var g = String(given).split(/\s+/).map(typed), F = forms({ x: x })[0]; if (!F) return; var h = F.re.filter(function (r) { return g.some(function (w) { return rx(r).test(w); }); }).length * 2 - F.re.length * 0.5; if (h > hs || !out) { hs = h; out = { x: x }; } });
     return out && out.x;
   }
-  Desk.lang.latin = { only: latinOnly, match: match, forms: forms, why: why, typed: typed, best: best, cyr: toCyr };
+  /* ---- the mistakes a lesson warns of ("Я говорю́ ру́сский is wrong. Say ..."): typed in either script, they get the lesson's own line ---- */
+  function plainH(h) { return String(h).replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function spec(w) { var c = clean(w).replace(/-/g, ''); return { k: rb(c), re: pat(c), v: lit(rb(c)) }; }
+  function specs(x) { return words(x).map(function (w) { return spec(w); }); }
+  /* one watch line: {bad: [[spec]], good: [[spec]], say} */
+  function watchLines(c) {
+    var out = [];
+    (c.lessons || []).forEach(function (L) { (function walk(bs) { (bs || []).forEach(function (b) {
+      if (b.tabs) b.tabs.forEach(function (t) { walk(t.blocks); });
+      (b.items || []).concat(b.html || []).forEach(function (h) { if (typeof h === 'string') String(h).split(/<br\s*\/?>/i).forEach(function (seg) {
+        var at = seg.search(/\b(?:is|are) wrong\b/); if (at < 0) return;
+        var pre = seg.slice(0, at), cut = Math.max(pre.lastIndexOf(': '), pre.lastIndexOf('. ')), from = cut < 0 ? 0 : cut + 2, bad = [], good = [], bx = [], gx = [], m, re = /<([ib])>([\s\S]*?)<\/\1>/g;
+        while ((m = re.exec(pre.slice(from)))) if (CY.test(m[2])) { bad.push(specs(m[2])); bx.push(plainH(m[2])); }
+        var rest = seg.slice(at).split(/(?<=[.!?])\s+/), say = [], k;
+        for (k = 0; k < rest.length; k++) { say.push(rest[k]); if (/<b>/.test(rest[k])) break; }
+        say = say.join(' '); re = /<b>([\s\S]*?)<\/b>/g; while ((m = re.exec(say))) if (CY.test(m[1])) { good.push(specs(m[1])); gx.push(plainH(m[1])); }
+        if (bad.length) out.push({ bad: bad, good: good, bx: bx, gx: gx, say: plainH(seg.slice(from, at) + say) });
+      }); });
+    }); })(L.blocks); });
+    return out;
+  }
+  var WOF = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function watches() {
+    var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return [];
+    var w = WOF && WOF.get(c); if (!w) { w = watchLines(c); if (WOF) WOF.set(c, w); } return w;
+  }
+  function gtoks(s) { return String(s).split(/[\s.,;:!?¿¡«»"“”()…]+/).map(function (w) { return w.replace(/[-‐']/g, ''); }).filter(function (w) { return /[\p{L}]/u.test(w); }); }
+  function has(t, s) { return CY.test(t) ? rb(t) === s.k : rx(s.re).test(typed(t)); }
+  function like(t, s) { if (has(t, s)) return true; if (s.k.length < 4) return false; return CY.test(t) ? rb(t).slice(0, 4) === s.k.slice(0, 4) : typed(t).slice(0, 3) === s.v.slice(0, 3) && typed(t).length > 3; }
+  function watch(given, it) {
+    var g = gtoks(given), W = watches(); if (!g.length || !W.length) return '';
+    var model = [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }), ms = [];
+    model.forEach(function (x) { ms = ms.concat(specs(x)); }); forms(it).forEach(function (f) { f.re.forEach(function (r, i) { ms.push({ k: rb(f.t[i]), re: r }); }); });
+    var U = g.filter(function (t) { return !ms.some(function (s) { return has(t, s); }); }), hit = '', top = 0;
+    /* the line whose mistake is most fully in the answer */
+    W.forEach(function (w) { w.bad.forEach(function (B) {
+      var sc = B.filter(function (s) { return g.some(function (t) { return has(t, s); }); }).length / B.length; if (sc <= top) return;
+      var gk = {}; w.good.forEach(function (G) { G.forEach(function (s) { gk[s.k] = 1; }); });
+      var D = B.filter(function (s) { return !gk[s.k]; }), O = B.filter(function (s) { return gk[s.k]; });
+      if (D.some(function (s) { return ms.some(function (m) { return m.k === s.k; }); })) return;
+      if (!D.length) { var i, ok = false; for (i = 0; i + B.length <= g.length && !ok; i++) ok = B.every(function (s, j) { return has(g[i + j], s); }); if (ok) { hit = w.say; top = sc; } return; }
+      if (!D.every(function (s) { return g.some(function (t) { return has(t, s); }); }) || !D.some(function (s) { return U.some(function (t) { return has(t, s); }); })) return;
+      if (O.filter(function (s) { return g.some(function (t) { return like(t, s); }); }).length * 2 < O.length) return;
+      hit = w.say; top = sc;
+    }); });
+    return hit;
+  }
+  /* ---- Russian letters: a real word for another is not a spelling slip; two words written as one; a slip inside a word ---- */
+  function ctoks(s) { return RU.strip(String(s)).split(' ').filter(Boolean); }
+  function lev(a, b) { var d = [], i, j; for (i = 0; i <= a.length; i++) { d[i] = [i]; for (j = 1; j <= b.length; j++) d[i][j] = i ? Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) : j; } return d[a.length][b.length]; }
+  function formSlip(given, it) {
+    var a = [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x) && RU.loose(x) === RU.loose(given); })[0]; if (!a) return '';
+    var g = ctoks(given), m = ctoks(a), i; if (g.length !== m.length) return '';
+    for (i = 0; i < g.length; i++) if (g[i] !== m[i] && isWord(g[i])) return formNote(g[i], g[i], m[i]) || 'Look at “' + g[i] + '”: that is another word. Check the spelling.';
+    return '';
+  }
+  function scriptNote(given, it) {
+    var g = ctoks(given), m = null, hs = -1, i, j;
+    [it.x].concat(it.alts || []).filter(function (x) { return x && CY.test(x); }).forEach(function (x) { var t = ctoks(x), h = t.filter(function (w) { return g.indexOf(w) >= 0; }).length; if (h > hs) { hs = h; m = t; } });
+    if (!m || !g.length) return '';
+    for (i = 0; i < g.length; i++) for (j = 0; j + 1 < m.length; j++) if (g[i] === m[j] + m[j + 1] && g.indexOf(m[j]) < 0) return 'Look at “' + g[i] + '”: that is two words.';
+    if (g.length !== m.length) return '';
+    var d = g.map(function (w, k) { return w !== m[k] ? k : -1; }).filter(function (k) { return k >= 0; }); if (d.length !== 1) return '';
+    var w = g[d[0]], t = m[d[0]];
+    if (isWord(w)) return formNote(w, w, t);
+    if (t.length >= 3 && lev(w, t) <= (t.length >= 5 ? 2 : 1)) return g.length < 2 ? 'Check the spelling.' : 'Look at “' + w + '”: check the spelling.';
+    return '';
+  }
+  Desk.lang.latin = { only: latinOnly, match: match, forms: forms, why: why, typed: typed, best: best, cyr: toCyr, watch: watch, watchLines: watchLines };
 
   Desk.lang.grade = (function (grade) { return function (given, it) {
     if (!latinOnly(given) || ![it.x].concat(it.alts || []).some(function (x) { return CY.test(x || ''); })) return grade(given, it);
@@ -132,9 +244,19 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     if (f || g.ok) return { ok: true, near: true, note: 'Right. In Russian letters: ' + (f ? f.x : it.x) };
     return { ok: false, near: false, note: why(given, forms(it)) };
   }; })(Desk.lang.grade);
+  Desk.lang.grade = (function (grade) { return function (given, it) {
+    var r = grade(given, it), cy = CY.test(given);
+    if (r.ok && r.near && cy) { var fs = formSlip(given, it); if (fs) return { ok: false, near: false, note: fs }; }
+    if (r.ok || /Russian letters\./.test(r.note || '')) return r;
+    var w = watch(given, it); if (w) return { ok: false, near: false, note: w };
+    if (cy && !r.note) { var s = scriptNote(given, it); if (s) return { ok: false, near: false, note: s }; }
+    return r;
+  }; })(Desk.lang.grade);
+  Desk.lang.smallKinds = function (w) { return KIND[rb(w)] || []; }; Desk.lang.smallKind = function (w) { return (KIND[rb(w)] || [])[0] || ''; };
   /* replies of a conversation and the writing lists: Latin words count as the Russian ones */
   Desk.lang.fold = (function (fold) { return function (s) { return s && latinOnly(s) ? fold(toCyr(s)) : fold(s); }; })(Desk.lang.fold);
-  if (Desk.check) Desk.check = (function (check) { return function (c, text) { var r = check(c, text); return r.pass || !/[a-z]/i.test(text) || /^m(?:in|ax)/.test(c.type) ? r : check(c, toCyr(text)); }; })(Desk.check);
+  /* none: what a reply must not say (tools/lang-scenes) */
+  if (Desk.check) Desk.check = (function (check) { return function (c, text) { if (c.type === 'none') return { pass: !new RegExp(c.pattern, c.flags || 'iu').test(toCyr(text)), detail: '' }; var r = check(c, text); return r.pass || !/[a-z]/i.test(text) || /^m(?:in|ax)/.test(c.type) ? r : check(c, toCyr(text)); }; })(Desk.check);
   /* a word looked up by its sound: privet */
   Desk.lang.lookup = (function (look) { return function (q, opt) {
     if (!latinOnly(q)) return look(q, opt);

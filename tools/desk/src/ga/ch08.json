@@ -71,7 +71,15 @@
     },
     {
      "x": "Cad atá ort?",
-     "en": "what is wrong with you?"
+     "en": "what is wrong with you?",
+     "alts": [
+      "Cad atá oraibh?",
+      "Céard atá oraibh?",
+      "Céard atá ort?",
+      "Cad atá cearr leat?",
+      "Céard atá cearr leat?",
+      "Cad é atá ort?"
+     ]
     }
    ],
    "blocks": [
@@ -1046,7 +1054,11 @@
          "label": "What you need",
          "type": "contains",
          "any": [
-          "uaim"
+          "uaim",
+          "de dhíth",
+          "ag teastáil",
+          "teastaíonn",
+          "ní mór dom"
          ]
         }
        ],
@@ -2332,11 +2344,19 @@
      ],
      "require": [
       {
-       "label": "Say you are sick or have a cold",
+       "label": "say you are sick or have a cold",
        "type": "regex",
-       "pattern": "tá (mé|slaghdán|tinneas)|táim"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[ií]nn|(?:ts|sh|s)l[aá]ghd[aá]n|(?:mb|bh|b)r[eé][oó][ií]t[eé]|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:bhf|fh|f)l[ií][uú]|(?:bp|ph|p)[ií][aá]n[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[oó]rm|(?:gc|ch|c)[aá]s[aá]cht|(?:mh|m)[oó]th[aá][ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+))?(?:dt|th|t)[ií]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)l[aá]ghd[aá]n|(?:(?:h|n-?|t-?)?[oó]rt|(?:h|n-?|t-?)?[aá][ií]r|(?:h|n-?|t-?)?[uú][ií]rth[ií])|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An bhfuil pian ort? Cá bhfuil an phian?",
@@ -2349,11 +2369,19 @@
      ],
      "require": [
       {
-       "label": "Use i mo and a part of the body with séimhiú",
+       "label": "say where it hurts",
        "type": "regex",
-       "pattern": "i mo (cheann|dhroim|bholg|chos|lámh)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]nn|ch[eé][aá]nn|(?:nd|dh|d)r[oó][ií]m[\\p{L}\\p{M}]*|dhr[oó][ií]m|(?:mb|bh|b)[oó]lg|bh[oó]lg|(?:gc|ch|c)[oó]s[\\p{L}\\p{M}]*|ch[oó]s|(?:ts|sh|s)c[oó]rn[aá]ch|l[aá]mh|(?:ng|gh|g)[oó][ií]l[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]|(?:h|n-?|t-?)?[ií]n[aá]|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+bhf[uú][ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá brón orm. An bhfuil ocras ort, nó tart?",
@@ -2366,20 +2394,25 @@
      ],
      "require": [
       {
-       "label": "Not hungry: Níl ocras orm",
-       "type": "contains",
-       "any": [
-        "níl ocras orm"
-       ]
+       "label": "say you are not hungry",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]cr[aá]s|n[ií]l|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]cr[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thirsty: tá tart orm",
-       "type": "contains",
-       "any": [
-        "tá tart orm"
-       ]
+       "label": "say you are thirsty",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]rt)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it so",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá]rt|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]cr[aá]s|(?:(?:h|n-?|t-?)?[oó]rt|(?:h|n-?|t-?)?[aá][ií]r|(?:h|n-?|t-?)?[uú][ií]rth[ií]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cad atá uait anois?",
@@ -2392,14 +2425,19 @@
      ],
      "require": [
       {
-       "label": "Say what you need with uaim, or what you would like",
-       "type": "contains",
-       "any": [
-        "uaim",
-        "ba mhaith liom"
-       ]
+       "label": "name water, tea or soup",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[uú][ií]sc[eé]|(?:dt|th|t)[aá][eé]|(?:h|n-?|t-?)?[aá]nr[aá][ií]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you need it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:h|n-?|t-?)?[uú][aá][ií]t|(?:h|n-?|t-?)?[aá][ií]g[eé]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Seo duit. An bhfuil imní ort?",
@@ -2412,16 +2450,31 @@
      ],
      "require": [
       {
-       "label": "Answer Níl",
+       "label": "say you are not worried",
        "type": "regex",
-       "pattern": "níl"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thank her",
+       "label": "thank her",
        "type": "regex",
-       "pattern": "go raibh (míle )?maith agat"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:(?:h|n-?|t-?)?[aá]g[aá]t|(?:h|n-?|t-?)?[aá]g[aá][ií]bh|(?:h|n-?|t-?)?[aá]gh[aá]t)|(?:ng|gh|g)rm[aá]|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]['’](?:h|n-?|t-?)?[aá]t)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say goodbye",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó][ií]ll|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mb|bh|b)[eé][aá]nn[aá]cht|(?:h|n-?|t-?)?[aá]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d]+l[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you are not worried",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]mn[ií]|n[ií][^\\p{L}\\p{M}\\d]+h[eé][aá]|(?:h|n-?|t-?)?[oó]rt)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2450,6 +2503,14 @@
        "x": "Tá slaghdán orm.",
        "en": "I have a cold."
       }
+     ],
+     "alts": [
+      "Cad atá oraibh?",
+      "Céard atá oraibh?",
+      "Céard atá ort?",
+      "Cad atá cearr leat?",
+      "Céard atá cearr leat?",
+      "Cad é atá ort?"
      ]
     },
     {
@@ -2503,7 +2564,13 @@
      "model": [
       {
        "x": "Tá dochtúir uaim, le do thoil.",
-       "en": "I need a doctor, please."
+       "en": "I need a doctor, please.",
+       "alts": [
+        "Le do thoil, tá dochtúir uaim.",
+        "Teastaíonn dochtúir uaim le do thoil.",
+        "Tá dochtúir ag teastáil uaim, le do thoil.",
+        "Tá dochtúir de dhíth orm, le do thoil."
+       ]
       }
      ],
      "model2": [
@@ -2543,7 +2610,10 @@
      "model": [
       {
        "x": "An bhfuil tart ort?",
-       "en": "Are you thirsty?"
+       "en": "Are you thirsty?",
+       "alts": [
+        "An bhfuil tart oraibh?"
+       ]
       }
      ]
     },
@@ -2557,7 +2627,18 @@
      "model": [
       {
        "x": "Cad atá uait?",
-       "en": "What do you want?"
+       "en": "What do you want?",
+       "alts": [
+        "Cad a theastaíonn uait?",
+        "Cad atá uaibh?",
+        "Céard atá uaibh?",
+        "Céard atá uait?",
+        "Cad a theastaíonn uaibh?",
+        "Céard a theastaíonn uaibh?",
+        "Céard a theastaíonn uait?",
+        "Cad atá ag teastáil uait?",
+        "Céard atá ag teastáil uait?"
+       ]
       }
      ]
     }
@@ -2602,7 +2683,8 @@
      "label": "Say what you need with uaim",
      "type": "contains",
      "any": [
-      "uaim"
+      "uaim",
+      "teastaíonn"
      ]
     },
     {

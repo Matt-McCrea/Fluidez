@@ -113,8 +113,9 @@
   document.addEventListener('focusin', function (e) { if (inSet(e.target)) fold(true); else if (node && !node.contains(e.target) && !(e.target.closest && e.target.closest('.accentbar'))) fold(false); });
   document.addEventListener('click', function (e) { if (inSet(e.target)) fold(true); else if (e.target.closest && e.target.closest('#page') && !inSet(document.activeElement)) fold(false); });
   D.dock.rules = function (list) {
-    if (!rulesBox) return; D.clear(rulesBox); rulesBtn = rulesList = null; if (!list || !list.length) { syncTitle(); return; }
-    document.body.classList.remove('nodock'); rulesBox.appendChild(D.el('h3', null, 'Rules for this page'));
+    /* the rules wait behind the Notes button: the page keeps one width, and the column opens only when asked for */
+    if (!rulesBox) return; D.clear(rulesBox); rulesBtn = rulesList = null; if (tabBtn) tabBtn.textContent = list && list.length ? 'Rules and notes' : 'Notes'; if (!list || !list.length) { syncTitle(); return; }
+    rulesBox.appendChild(D.el('h3', null, 'Rules for this page'));
     rulesBtn = D.btn('Show the rules', 'btn small', function () { fold(false); }); rulesBtn.hidden = true; rulesBox.appendChild(rulesBtn);
     var ul = D.el('ul', 'rules'); list.forEach(function (r) { ul.appendChild(D.html('li', null, clean(r))); }); rulesBox.appendChild(ul); rulesList = ul; syncTitle();
   };

@@ -866,7 +866,7 @@
     },
     {
      "t": "note",
-     "html": "<b>لَا</b> lā is no, and it can't mean <i>is not</i>: <i>lā hunā</i> is wrong, say <b>لَيْسَ هُنَا</b> laysa hunā."
+     "html": "<b>لَا</b> lā is no, and it can't mean <i>is not</i>: <i>لَا هُنَا</i> (lā hunā) is wrong, say <b>لَيْسَ هُنَا</b> (laysa hunā)."
     },
     {
      "t": "h",
@@ -1276,7 +1276,18 @@
           "هناك",
           "وهناك",
           "hunaka",
-          "hunāka"
+          "hunāka",
+          "يوجد",
+          "توجد",
+          "فيه",
+          "فيها",
+          "في شارعي",
+          "yujad",
+          "yujadu",
+          "fi shari",
+          "fi sharii",
+          "فِي شَارِعِي",
+          "فِي الشَّارِعِ"
          ]
         },
         {
@@ -1302,7 +1313,7 @@
    "id": "a1-03-3",
    "title": "Letters 3",
    "canDo": "Read any vowelled word slowly and put words in order in Arabic script.",
-   "intro": "Read the last six letters, the hamza and the special letters at the ends of words. That makes all twenty-eight letters. You also learn the order of the alphabet. From unit 4 you answer in Arabic letters only, so practise typing them here.",
+   "intro": "Read the last six letters, the hamza and the special letters at the ends of words. That makes all twenty-eight letters. You also learn the order of the alphabet. From unit 4, answer in Arabic letters where you can, so practise typing them here. Latin letters still count.",
    "words": [
     {
      "x": "قَلَم",
@@ -2868,45 +2879,39 @@
      ],
      "require": [
       {
-       "label": "Greet her",
-       "type": "contains",
+       "label": "greet her",
+       "type": "say",
        "any": [
         "مَرْحَبًا",
-        "وَمَرْحَبًا",
-        "marḥaban",
-        "marhaban",
         "أَهْلًا",
-        "وَأَهْلًا",
-        "ahlan"
+        "أَهْلَا وَسَهْلَا",
+        "اَلسَّلَامُ عَلَيْكُمْ",
+        "هَلَا",
+        "صَبَاح",
+        "مَسَاء",
+        "أَلُو"
        ]
       },
       {
-       "label": "Say in",
-       "type": "contains",
+       "label": "say in the kitchen",
+       "type": "say",
        "any": [
-        "فِي",
-        "وَفِي",
-        "fī",
-        "fi"
+        "فِي الْمَطْبَخِ",
+        "بِالْمَطْبَخِ",
+        "مَطْبَخ"
        ]
       },
       {
-       "label": "Say the kitchen",
-       "type": "contains",
+       "label": "it is in the kitchen",
+       "type": "none",
        "any": [
-        "الْمَطْبَخِ",
-        "وَالْمَطْبَخِ",
-        "al-maṭbakh",
-        "al-matbakhi",
-        "al-matbakh",
-        "l-maṭbakh",
-        "l-matbakhi",
-        "l-matbakh",
-        "al-maṭbakhi",
-        "l-maṭbakhi"
+        "لَيْسَ",
+        "لَا",
+        "أَيْنَ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "أَنَا فِي الْمَطْبَخِ. هَلْ هُوَ عَلَى الطَّاوِلَةِ؟",
@@ -2932,43 +2937,41 @@
      ],
      "require": [
       {
-       "label": "Say not",
-       "type": "contains",
+       "label": "say it is not on the table",
+       "type": "say",
        "any": [
+        "لَا",
         "لَيْسَ",
-        "وَلَيْسَ",
-        "laysa"
+        "مِش",
+        "مُو"
        ]
       },
       {
-       "label": "Say box",
-       "type": "contains",
+       "label": "say it is in a box",
+       "type": "say",
        "any": [
-        "صُنْدُوقٍ",
-        "وَصُنْدُوقٍ",
-        "ṣundūq",
-        "sunduqin",
-        "sunduq",
-        "ṣundūqin",
-        "صندوقا",
-        "وصندوقا"
+        "صُنْدُوق",
+        "عُلْبَة"
        ]
       },
       {
-       "label": "Say small",
-       "type": "contains",
+       "label": "say small",
+       "type": "say",
        "any": [
-        "صَغِيرٍ",
-        "وَصَغِيرٍ",
-        "ṣaghīr",
-        "saghirin",
-        "saghir",
-        "ṣaghīrin",
-        "صغيرا",
-        "وصغيرا"
+        "صَغِير"
+       ]
+      },
+      {
+       "label": "in a small box",
+       "type": "none",
+       "any": [
+        "نَعَمْ",
+        "كَبِير",
+        "لَيْسَ فِي"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "وَأَيْنَ الصُّنْدُوقُ؟",
@@ -2994,46 +2997,36 @@
      ],
      "require": [
       {
-       "label": "Say under",
-       "type": "contains",
+       "label": "say under the chair",
+       "type": "say",
        "any": [
-        "تَحْتَ",
-        "وَتَحْتَ",
-        "taḥta",
-        "tahta"
+        "تَحْتَ الْكُرْسِيِّ",
+        "تَحْتَ كُرْسِيّ"
        ]
       },
       {
-       "label": "Say the chair",
-       "type": "contains",
+       "label": "say next to the door",
+       "type": "say",
        "any": [
-        "الْكُرْسِيِّ",
-        "وَالْكُرْسِيِّ",
-        "al-kursī",
-        "al-kursiyyi",
-        "al-kursi",
-        "l-kursī",
-        "l-kursiyyi",
-        "l-kursi"
+        "بِجَانِبِ الْبَابِ",
+        "جَانِبَ الْبَابِ",
+        "جَنْبَ الْبَابِ",
+        "عِنْدَ الْبَابِ",
+        "قُرْبَ الْبَابِ"
        ]
       },
       {
-       "label": "Say next to",
-       "type": "contains",
+       "label": "under, next to",
+       "type": "none",
        "any": [
-        "بِجَانِبِ",
-        "وَبِجَانِبِ",
-        "bi-jānibi",
-        "bi-janibi",
-        "بِجِوَارِ",
-        "وَبِجِوَارِ",
-        "bi-jiwār",
-        "bi-jiwari",
-        "bi-jiwar",
-        "bi-jiwāri"
+        "لَيْسَ",
+        "عَلَى الْكُرْسِيِّ",
+        "فَوْقَ",
+        "خَلْفَ الْبَابِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هُنَاكَ صُنْدُوقٌ، لٰكِنْ لَيْسَ هُنَاكَ مِفْتَاحٌ!",
@@ -3059,27 +3052,41 @@
      ],
      "require": [
       {
-       "label": "Ask with hal",
-       "type": "contains",
+       "label": "ask about a card",
+       "type": "say",
        "any": [
-        "هَلْ",
-        "وَهَلْ",
-        "hal"
+        "بِطَاقَة",
+        "كَرْت"
        ]
       },
       {
-       "label": "Say card",
-       "type": "contains",
+       "label": "say in the box",
+       "type": "say",
        "any": [
-        "بِطَاقَةٌ",
-        "وَبِطَاقَةٌ",
-        "biṭāqa",
-        "bitaqatun",
-        "bitaqa",
-        "biṭāqatun"
+        "فِي الصُّنْدُوقِ",
+        "فِيهِ",
+        "صُنْدُوق",
+        "هُنَاكَ",
+        "فِي"
+       ]
+      },
+      {
+       "label": "ask it",
+       "type": "say",
+       "any": [
+        "هَلْ",
+        "؟"
+       ]
+      },
+      {
+       "label": "ask",
+       "type": "none",
+       "any": [
+        "مِفْتَاح"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "نَعَمْ، وَالْمِفْتَاحُ خَلْفَ الْبِطَاقَةِ! شُكْرًا يَا نُورَا.",
@@ -3105,47 +3112,44 @@
      ],
      "require": [
       {
-       "label": "Answer thanks",
-       "type": "contains",
+       "label": "say she is welcome",
+       "type": "say",
        "any": [
         "عَفْوًا",
-        "وَعَفْوًا",
-        "ʿafwan",
-        "afwan",
-        "'afwan"
+        "أَهْلًا",
+        "لَا شُكْرَ عَلَى وَاجِبٍ",
+        "تِكْرَمِي",
+        "الْعَفْو",
+        "أَهْلَا وَسَهْلَا",
+        "وَلَا يَهِمّ"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "السَّلَامَةِ",
-        "وَالسَّلَامَةِ",
-        "as-salāma",
-        "as-salamati",
-        "as-salama",
-        "s-salāma",
-        "s-salamati",
-        "s-salama",
-        "اللِّقَاءِ",
-        "وَاللِّقَاءِ",
-        "al-liqāʾ",
-        "al-liqai",
-        "al-liqa",
-        "al-liqa'i",
-        "al-liqa'",
-        "l-liqāʾ",
-        "l-liqai",
-        "l-liqa",
-        "l-liqa'i",
-        "l-liqa'",
-        "as-salāmati",
-        "s-salāmati",
-        "al-liqāʾi",
-        "l-liqāʾi"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد"
+       ]
+      },
+      {
+       "label": "say goodbye",
+       "type": "none",
+       "any": [
+        "مَرْحَبًا",
+        "أَنَا دِينَا"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

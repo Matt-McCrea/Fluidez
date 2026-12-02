@@ -293,7 +293,7 @@ y No es verdad. Tiene muchísimo trabajo, pero le manda saludos.
 y No crea, abuela, es que está muy ocupada. Pregunta mucho por usted.
 n Sí, ya no se acuerda de nadie.
 n Ella trabaja mucho.
-npc: Abuela: ¿A que hoy hay muchos buses para la plaza? | I bet there are a lot of buses to the market today, aren't there?
+npc: Abuela: ¿Cierto que hoy hay muchos buses para la plaza? | I bet there are a lot of buses to the market today, aren't there?
 intent: You've understood: she wants you to take her. Say that she could have asked you, and that you'll take her with pleasure.
 need say she could have asked | podía / podría / hubiera / haber* / dígame / pídame / pedir* / decirme / entendí / indirecta
 need say you'll take her | llev* / acompañ* / vamos
@@ -805,10 +805,10 @@ npc: Don Efraín: Por fuera está impecable. Mírelo por dentro. | On the outsid
 intent: Say that the appearance is fine, but that you've been told the engine is no use at all.
 need say the appearance is fine | apariencia / aspecto / por fuera / pinta / se ve / bonito / luce
 need say the engine | motor
-need say it's no use | no sirve / trasto / dañad* / mal / inútil / deja mucho / deficiente / catastróf* / no funciona
+need say it's no use | no sirve / trasto / chatarra / dañad* / mal / inútil / deja mucho / deficiente / catastróf* / no funciona
 usted
 + La apariencia es buena, pero me dijeron que el motor no sirve para nada.
-+ Por fuera está bien; el motor, según me contaron, es un trasto.
++ Por fuera está bien; el motor, según me contaron, es una chatarra.
 y De aspecto está bien, pero me dijeron que el motor no sirve para nada.
 y Se ve muy bien, pero según dicen el motor deja mucho que desear.
 y Por fuera está perfecto, pero tengo entendido que el motor está muy mal.
@@ -820,7 +820,7 @@ need say you're clumsy | torpe / mal* / negad* / no sé / no se me da / no soy /
 need say your sister is good at it | hermana
 usted
 + Yo soy torpe para los motores. La dura es mi hermana.
-+ No, a mí no se me da bien. La que es buena para eso es mi hermana.
++ No, yo no soy bueno para eso. La que es buena para la mecánica es mi hermana.
 y Soy muy torpe con los motores; a la que se le dan bien es a mi hermana.
 y No, yo soy malo para eso. La que sabe de motores es mi hermana.
 y No se me da nada bien la mecánica; mi hermana sí es una dura.
@@ -840,7 +840,7 @@ n Le doy los veinte.
 n Diez millones, ni un peso más.
 
 ## c1-26 xs-c1-26 | La decisión
-brief: Your friend Pilar asks how you decided to sell the farm. Use tú.
+brief: Your friend Pilar asks how you decided to sell the farm (it had one cow, your father's). Use tú.
 npc: Pilar: ¿De verdad la vendiste? ¿Cuándo lo decidiste? | Did you really sell it? When did you decide?
 intent: Say that you slept on it and that it dawned on you that you weren't happy there.
 need say you slept on it | almohada / lo pens* / vueltas / reflexion* / dándole vueltas / le di vueltas / lo consult*
@@ -994,3 +994,109 @@ y Tiene un carácter fuerte y siempre habla de política.
 y Es muy amable, y le encanta contar historias de su juventud.
 n No sé.
 n Gracias, señor.
+
+## b2-02 xs-b2-02 | El parqueadero de bicicletas
+brief: In the building's lobby, doña Marta, an older neighbour, says the new bike rack in the car park was a waste of the building's money. Argue the other side politely; use usted.
+npc: Marta: Ese parqueadero de bicicletas fue plata perdida. Aquí nadie monta en bicicleta. | That bike rack was money down the drain. Nobody here rides a bike.
+intent: Say that, according to the administrator, it cost less than a million pesos.
+need give a source | según / de acuerdo con / la administración dice / el administrador dice / la administradora dice / dicen que / el administrador .. que / la administradora .. que
+need say it cost little | menos de / no llega a / poco / casi nada / barato / un millón / millón / mil pesos
+usted
++ Según el administrador, costó menos de un millón de pesos.
++ De acuerdo con la administración, no llegó al millón de pesos.
+y Según la administradora, costó menos de un millón.
+y El administrador dice que costó menos de un millón de pesos, doña Marta.
+y De acuerdo con la administradora, no costó ni un millón.
+n Costó menos de un millón de pesos.
+n Según el administrador, costó tres millones.
+npc: Marta: Pues igual es plata. Y los que montan en bicicleta son dos o tres. | Well, it's still money. And the people who ride a bike are two or three.
+intent: Grant her that few people use it today, but say that this doesn't mean they won't use it.
+need grant her the point | es cierto / es verdad / tiene razón / reconozco / de acuerdo / puede ser / sí, pocos / sí, son pocos
+need say it doesn't follow | no significa / no quiere decir / eso no .. que / sin embargo / pero / no obstante
+usted
++ Es cierto que hoy son pocos; sin embargo, eso no significa que no la vayan a usar.
++ Tiene razón en que son pocos, pero eso no quiere decir que no vaya a haber más.
+y Es verdad que pocos la usan hoy, pero eso no significa que no la usen mañana.
+y Reconozco que son pocos; no obstante, no quiere decir que siempre vaya a ser así.
+y Tiene razón, son pocos; sin embargo, eso no quiere decir que no vayan a ser más.
+n Es cierto, nadie la usa.
+n No es cierto, todo el mundo monta en bicicleta.
+npc: Marta: ¿Y usted cree que eso va a cambiar? | And you think that's going to change?
+intent: Say yes: since it was put in, there are already six bikes, and fortunately nobody leaves them on the stairs.
+need say there are already six | seis / 6 / ya hay / ya son / ya tenemos
+need a word like afortunadamente | afortunadamente / por suerte / por fortuna / menos mal
+usted
++ Sí. Desde que lo pusieron ya hay seis bicicletas y, afortunadamente, nadie las deja en las escaleras.
++ Creo que sí: ya hay seis, y por suerte ya nadie las deja en la escalera.
+y Sí, ya son seis bicicletas, y afortunadamente nadie las deja en las escaleras.
+y Claro. Ya hay seis, y menos mal ya no están en las escaleras.
+y Sí, ya tenemos seis bicicletas y, por fortuna, nadie las deja en las escaleras.
+n No, nunca va a cambiar.
+n Hay dos bicicletas en las escaleras.
+npc: Marta: Bueno, puede ser. ¿Y entonces qué propone? | Well, maybe. So what do you suggest?
+intent: Propose waiting six months and looking at the figures again at the next residents' meeting.
+need make a proposal | propongo / sugiero / qué tal si / por qué no / podríamos / deberíamos / le propongo / esperemos / esperar
+need six months | seis meses / medio año / 6 meses
+need the meeting | asamblea / reunión / junta
+usted
++ Le propongo que esperemos seis meses y que revisemos las cifras en la próxima asamblea.
++ ¿Qué tal si esperamos seis meses y lo hablamos en la próxima asamblea?
+y Propongo esperar seis meses y revisar las cifras en la próxima reunión.
+y Podríamos esperar medio año y mirar los números en la próxima asamblea.
+y Sugiero que esperemos seis meses y lo hablemos en la próxima junta.
+n Le propongo que quitemos el parqueadero mañana.
+n No propongo nada.
+
+## c1-07 xs-c1-07 | ¿Entrar o no a la cooperativa?
+brief: Late at night, after closing, Vale says again that the café should stay out of the neighbours' cooperative. You think it should join. Argue it through with her, as a friend; use tú.
+npc: Vale: Yo sigo pensando lo mismo: si entramos a la cooperativa, perdemos la libertad de decidir. | I still think the same: if we join the cooperative, we lose the freedom to decide.
+intent: Grant her that you'd have to agree things with others, but say that, far from losing freedom, you'd gain bargaining power.
+need grant the point | es cierto / es verdad / tienes razón / reconozco / admito / de acuerdo / sí, habría que / sí, tendríamos que
+need far from | lejos de / al contrario / todo lo contrario / en lugar de / en vez de / más bien
+need gain strength | fuerza / poder / ganar* / ganamos / tendríamos más / negociar / peso
+tu
++ Es cierto que tendríamos que ponernos de acuerdo con otros, pero, lejos de perder libertad, ganaríamos fuerza para negociar.
++ Tienes razón en que habría que consultar más; sin embargo, lejos de perder, ganaríamos poder frente a Altamira.
+y Reconozco que habría que decidir con otros, pero lejos de perder libertad, tendríamos más fuerza para negociar.
+y Admito que tendríamos que consultar todo; aun así, en lugar de perder, ganaríamos peso frente a Altamira.
+y Es verdad que habría que ponerse de acuerdo, pero al contrario: tendríamos más poder para negociar.
+n Tienes razón, mejor no entramos.
+n Lejos de la cooperativa estamos mejor.
+npc: Vale: ¿Fuerza? Si cada vecino jala para su lado. | Strength? When every neighbour pulls their own way.
+intent: Answer that everything points to the opposite: at the last meeting forty neighbours voted the same way.
+need everything points | todo indica / todo apunta / los hechos / la prueba / lo demuestra / demuestra / prueba de ello / basta ver
+need forty voted | cuarenta / 40 / votaron / votó / la misma
+tu
++ Todo indica lo contrario: en la última asamblea, cuarenta vecinos votaron lo mismo.
++ Todo apunta a lo contrario. Basta ver que en la última reunión votaron cuarenta personas en el mismo sentido.
+y Los hechos dicen otra cosa: cuarenta vecinos votaron lo mismo en la última asamblea.
+y Todo indica que no: en la última asamblea cuarenta vecinos votaron igual.
+y Todo apunta a lo contrario: cuarenta vecinos votaron lo mismo en la asamblea.
+n Sí, cada uno jala para su lado.
+n Cuarenta vecinos no fueron a la asamblea.
+npc: Vale: Una votación no es una empresa. ¿Y si la cooperativa se quiebra? | A vote isn't a business. And what if the cooperative goes bust?
+intent: Say that even if it went bust, the café would keep its own premises, and what's more, the risk is small.
+need even if | aun si / incluso si / aunque / aun cuando
+need keep the premises | el local / el café / nuestro local / seguiría / conservaríamos / nos quedaríamos / sería nuestro / seguiríamos
+need what's more | es más / además / más aún / encima / por otra parte
+tu
++ Aun si se quebrara, el local seguiría siendo nuestro; es más, el riesgo es pequeño.
++ Incluso si quebrara, conservaríamos el local. Además, el riesgo es mínimo.
+y Aunque se quebrara, nos quedaríamos con el café; es más, el riesgo es poco.
+y Aun cuando se quebrara, el local seguiría siendo del café, y además el riesgo es bajo.
+y Incluso si se quebrara, conservaríamos el local; además, el riesgo es muy pequeño.
+n Si se quiebra, perdemos el local.
+n Es más, el riesgo es enorme.
+npc: Vale: Bueno, me estás convenciendo. Pero no firmo nada hasta leer los estatutos. | Well, you're convincing me. But I'm not signing anything until I've read the rules.
+intent: Agree, and advise her to read them with Mariana, who knows about this.
+need agree | de acuerdo / me parece bien / listo / claro / está bien / perfecto / dale
+need advise | te aconsejo / te recomiendo / deberías / mejor / sería bueno / ¿por qué no
+need Mariana | Mariana
+tu
++ De acuerdo. Te aconsejo que los leas con Mariana, que sabe de esto.
++ Me parece bien. Deberías leerlos con Mariana; ella sabe de estos temas.
+y Listo, pero te recomiendo leerlos con Mariana, que entiende de eso.
+y Claro. ¿Por qué no los lees con Mariana? Ella sabe mucho de esto.
+y Perfecto. Mejor léelos con Mariana, que sabe de estatutos.
+n No, no los leas.
+n De acuerdo, firmo ya mismo.

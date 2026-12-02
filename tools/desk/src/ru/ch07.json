@@ -585,13 +585,9 @@
         },
         {
          "label": "someone else has",
-         "type": "contains",
-         "any": [
-          "у него",
-          "у неё",
-          "у нас",
-          "у них"
-         ]
+         "type": "regex",
+         "pattern": "\\bу\\s+(?!меня|тебя|вас)[а-яё]",
+         "flags": "i"
         }
        ],
        "model": "У меня́ есть биле́т и телефо́н. У нас есть кот."
@@ -2400,7 +2396,28 @@
       "До́брый день. Э́то ста́рая откры́тка.",
       "Здра́вствуйте! Вот откры́тка."
      ],
-     "tr": "Zdrástvuyti. Shto éta?"
+     "tr": "Zdrástvuyti. Shto éta?",
+     "require": [
+      {
+       "label": "greet her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:здра́?вству́?й(?:т[её]́?)|здра́?сьт[её]́?|до́?бры́?й[^\\p{L}\\p{M}\\d]+(?:д[её]́?нь|в[её]́?ч[её]́?р)|до́?бро́?[её]́?[^\\p{L}\\p{M}\\d]+у́?тро́?|до́?бро́?го́?[^\\p{L}\\p{M}\\d]+(?:дня́?|в[её]́?ч[её]́?ра́?))(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is a postcard",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:о́?ткры́?тка́?|о́?ткры́?тку́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "it is a postcard",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:н[её]́?[^\\p{L}\\p{M}\\d]+о́?ткры́?тка́?|при́?в[её]́?т|по́?ка́?|ты́?|т[её]́?бя́?|т[её]́?б[её]́?|тво́?й|тво́?я́?|тво́?[её]́?|здра́?вству́?й|ха́?й)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      }
+     ],
+     "free": true
     },
     {
      "npc": "Отку́да она́?",
@@ -2413,14 +2430,14 @@
      ],
      "require": [
       {
-       "label": "says из",
-       "type": "contains",
-       "any": [
-        "из"
-       ]
+       "label": "say it is from Omsk",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:и́?з[^\\p{L}\\p{M}\\d]+о́?мска́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
      ],
-     "tr": "Atkúda aná?"
+     "tr": "Atkúda aná?",
+     "free": true
     },
     {
      "npc": "У вас есть а́дрес?",
@@ -2433,14 +2450,20 @@
      ],
      "require": [
       {
-       "label": "says нет",
-       "type": "contains",
-       "any": [
-        "нет"
-       ]
+       "label": "say there is none",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:н[её]́?т|б[её]́?з[^\\p{L}\\p{M}\\d]+а́?др[её]́?са́?|н[её]́?[^\\p{L}\\p{M}\\d]+ви́?жу́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "there is none",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:[её]́?сть|фа́?ми́?ли́?и́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
      ],
-     "tr": "U vas yestʹ ádris?"
+     "tr": "U vas yestʹ ádris?",
+     "free": true
     },
     {
      "npc": "А фами́лия есть?",
@@ -2453,14 +2476,20 @@
      ],
      "require": [
       {
-       "label": "says нет",
-       "type": "contains",
-       "any": [
-        "нет"
-       ]
+       "label": "say there is none",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:н[её]́?т|б[её]́?з[^\\p{L}\\p{M}\\d]+фа́?ми́?ли́?и́?|н[её]́?[^\\p{L}\\p{M}\\d]+ви́?жу́?|н[её]́?[^\\p{L}\\p{M}\\d]+зна́?ю́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "there is none",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:[её]́?сть|а́?др[её]́?са́?[^\\p{L}\\p{M}\\d]+н[её]́?т)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
      ],
-     "tr": "A famíliya yestʹ?"
+     "tr": "A famíliya yestʹ?",
+     "free": true
     },
     {
      "npc": "У меня́ сейча́с есть вре́мя. Вот телефо́н.",
@@ -2473,14 +2502,26 @@
      ],
      "require": [
       {
-       "label": "says thank you",
-       "type": "contains",
-       "any": [
-        "спаси́бо"
-       ]
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:спа́?си́?бо́?|бла́?го́?да́?рю́?|бо́?льшо́?[её]́?[^\\p{L}\\p{M}\\d]+спа́?си́?бо́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you have a key",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:клю́?ч)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you have it",
+       "type": "none",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:н[её]́?т[^\\p{L}\\p{M}\\d]+клю́?ча́?|у́?[^\\p{L}\\p{M}\\d]+ва́?с|у́?[^\\p{L}\\p{M}\\d]+н[её]́?го́?)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
      ],
-     "tr": "U minyá sichás yestʹ vrémya. Vot tilifón."
+     "tr": "U minyá sichás yestʹ vrémya. Vot tilifón.",
+     "free": true
     }
    ]
   }

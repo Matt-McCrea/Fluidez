@@ -235,7 +235,7 @@
               if (saved[i]) return;
               bs.forEach(function (z) { z.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true');
               if (k === q.answer) { b.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; D.errorClear(ref, q.q); keep(i, { ok: true }); lock(); }
-              else { b.classList.add('bad'); b.disabled = true; fb.className = 'fb bad'; fb.textContent = 'Not that one. Try another.'; wrong++; D.error({ ref: ref, q: q.q, x: q.options[q.answer], given: o, rule: '' }); if (wrong === 1) opts.appendChild(D.btn('Show answer', 'btn small ghost', function () { bs[q.answer].classList.add('good'); fb.textContent = ''; keep(i, { ok: false, shown: true }); lock(); })); }
+              else { b.classList.add('bad'); b.disabled = true; fb.className = 'fb bad'; D.fbText(fb, 'Not that one. Try another.'); wrong++; D.error({ ref: ref, q: q.q, x: q.options[q.answer], given: o, rule: '' }); if (wrong === 1) opts.appendChild(D.btn('Show answer', 'btn small ghost', function () { bs[q.answer].classList.add('good'); fb.textContent = ''; keep(i, { ok: false, shown: true }); lock(); })); }
             });
           });
           lock = function () { bs.forEach(function (b) { b.disabled = true; }); var sh = opts.querySelector('.btn'); if (sh) sh.remove(); };
@@ -244,6 +244,7 @@
           if (saved[i]) { bs[q.answer].classList.add('good'); lock(); if (saved[i].ok) { fb.className = 'fb good'; fb.textContent = 'Right.'; } }
         } else {
           var f = box({ label: 'Answer to question ' + (i + 1) }), r = D.el('div', 'row'), tries = 0, shown, acc = q.accept || [];
+          var keptLook = function () { f.value = saved[i].given || ''; f.readOnly = true; go.disabled = true; f.classList.remove('good', 'bad'); fb.className = 'fb'; fb.innerHTML = D.keptText(acc[0] || ''); if (shown) shown.remove(); };
           var go = D.btn('Check', 'btn small', function () {
             if (saved[i]) return; if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write your answer first.'; return; }
             var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) }); if (!g.ok && D.holds(f.value, acc)) g = { ok: true, near: false, whole: true };
@@ -251,15 +252,16 @@
             if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; if (g.whole) { fb.appendChild(document.createTextNode(' The short answer: ')); fb.appendChild(D.target(acc[0])); } D.errorClear(ref, q.q); keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
             else {
               tries++; f.classList.add('bad'); fb.className = 'fb bad';
-              if (tries === 1) { var hq = D.hintFor(f.value, acc); fb.textContent = ['Not quite.', /may be right|not the words asked|differs from the answer|[Aa]nother word is wanted/.test(hq) || toks(f.value).length < 2 && !/accent|spelling|ends|verb/.test(hq) ? '' : hq, 'Look at the text again.'].filter(Boolean).join(' '); }
-              else { var b = bestAlt(f.value, acc[0], acc.slice(1)); fb.appendChild(D.html('span', null, b.html)); }
+              if (tries === 1) { var hq = D.hintFor(f.value, acc); D.fbText(fb, ['Not quite.', /^(Not the |The model )/.test(hq) || toks(f.value).length < 2 && !/accent|spelling|ends|verb/.test(hq) ? '' : hq, 'Look at the text again.'].filter(Boolean).join(' ')); }
+              else { var b = bestAlt(f.value, acc[0], acc.slice(1)); fb.innerHTML = D.missHead('Not quite.'); fb.appendChild(D.html('span', 'fixline', b.html)); }
               D.error({ ref: ref, q: q.q, x: acc[0], given: f.value, rule: '' });
-              if (tries === 2 && !shown) { shown = D.btn('Show answers', 'btn small ghost', function () { fb.className = 'fb'; fb.textContent = ''; fb.appendChild(D.target(acc[0])); keep(i, { ok: false, shown: true }); f.readOnly = true; go.disabled = true; shown.remove(); }); r.appendChild(shown); }
+              if (tries >= 2) D.keepMine(fb, function () { keep(i, { ok: false, kept: true, given: f.value }); D.errorDrop(ref, q.q); keptLook(); });
+              if (tries === 2 && !shown) { shown = D.btn('Show answers', 'btn small ghost', function () { fb.className = 'fb'; fb.textContent = ''; fb.appendChild(D.target(acc[0])); keep(i, { ok: false, shown: true }); f.readOnly = true; go.disabled = true; shown.remove(); if (f.value.trim()) D.keepMine(fb, function () { keep(i, { ok: false, kept: true, given: f.value }); D.errorDrop(ref, q.q); keptLook(); }); }); r.appendChild(shown); }
             }
           });
           f.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); go.click(); } });
           bx.appendChild(f); r.insertBefore(go, r.firstChild); bx.appendChild(r);
-          if (saved[i]) { f.readOnly = true; go.disabled = true; if (saved[i].ok) { f.value = saved[i].given || ''; f.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; } else { fb.appendChild(D.target(acc[0] || '')); } if (f.fit) setTimeout(f.fit, 0); }
+          if (saved[i]) { f.readOnly = true; go.disabled = true; if (saved[i].ok) { f.value = saved[i].given || ''; f.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; } else if (saved[i].kept) keptLook(); else { fb.appendChild(D.target(acc[0] || '')); } if (f.fit) setTimeout(f.fit, 0); }
         }
         bx.appendChild(fb); qbox.appendChild(bx);
       });
@@ -502,10 +504,10 @@
         f.classList.toggle('good', g.ok); f.classList.toggle('bad', !g.ok); D.clear(fb);
         fb.className = 'fb ' + (g.ok ? 'good' : 'bad');
         if (g.ok) { fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
-        else if (tries <= 1) { fb.textContent = 'Not quite. ' + (latin(f.value, line) && g.note || dictHint(f.value, model(f.value, line))); }
+        else if (tries <= 1) { D.fbText(fb, 'Not quite. ' + (latin(f.value, line) && g.note || dictHint(f.value, model(f.value, line)))); }
         else {
-          fb.appendChild(document.createTextNode('Not quite. In your line, green is missing and red is extra: '));
-          var b2 = bestAlt(f.value, model(f.value, line)); fb.appendChild(D.html('span', null, b2.html)); if (g.note) fb.appendChild(D.el('div', 'small', g.note));
+          D.fbText(fb, 'Not quite. Your line, with what is missing underlined and what is extra crossed out:');
+          var b2 = bestAlt(f.value, model(f.value, line)); fb.appendChild(D.html('span', 'fixline', b2.html)); if (g.note) fb.appendChild(D.el('div', 'small', g.note));
         }
         if (g.ok || tries > 1) { if (line.en) { en.hidden = false; bEn.textContent = 'Hide English'; } if (line.tr) fb.appendChild(D.el('div', 'tr', line.tr)); }
       }
@@ -513,8 +515,8 @@
         var prev = st.got[i] || {};
         if (keep) { if (prev.err) D.errorClear(ref, 'Dictation, line ' + (i + 1)); st.got[i] = { given: f.value, ok: false, shown: true, err: false, tries: prev.tries || 0 }; save(); }
         stopAll(); f.readOnly = true; f.classList.remove('good', 'bad'); D.clear(fb); fb.className = 'fb';
-        fb.appendChild(D.el('div', 'small muted', 'What you wrote, with the differences (green is missing, red is extra):'));
-        fb.appendChild(D.html('div', null, D.diff(f.value, model(f.value, line))));
+        fb.appendChild(D.el('div', 'small muted', 'What you wrote, with what is missing underlined and what is extra crossed out:'));
+        fb.appendChild(D.html('div', 'fixline', D.diff(f.value, model(f.value, line))));
         var an = D.el('div'); an.appendChild(D.el('span', 'small muted', 'Answer: ')); an.appendChild(D.target(line.x)); fb.appendChild(an);
         if (line.tr) fb.appendChild(D.el('div', 'tr', line.tr));
         if (line.en) { en.hidden = false; bEn.textContent = 'Hide English'; }
@@ -836,7 +838,7 @@
     return out.length >= 3 ? out.slice(0, 6) : [];
   }
 
-  /* paragraph workshop: done only when every line is right, shown, or accepted as "mine means the same" */
+  /* paragraph workshop: done only when every line is right, shown, or kept as it was written (st.self: not marked) */
   function workshop(host, c, it) {
     var lines = it.lines || [], ref = c.id + '/translate/' + it.id, key = 'tr/' + ref;
     var st = D.get('ans', {})[key] || {}; st.given = st.given || []; st.shown = st.shown || []; st.ok = st.ok || []; st.self = st.self || []; st.tries = st.tries || [];
@@ -869,18 +871,19 @@
     bShow.hidden = true; row.appendChild(bCheck); row.appendChild(bShow); host.appendChild(row); host.appendChild(msg);
     function showLine(i) {
       st.shown[i] = true; enEls[i].classList.remove('on'); var l = lines[i], fb = fbs[i]; fields[i].readOnly = true; fields[i].classList.remove('bad');
-      D.clear(fb); fb.className = 'fb'; fb.appendChild(D.el('span', 'small muted', 'Answer: ')); fb.appendChild(D.target(l.x)); if (l.tr) fb.appendChild(D.el('div', 'tr', l.tr));
+      D.clear(fb); fb.className = 'fb'; fb.appendChild(D.el('span', 'small muted', 'One good version: ')); fb.appendChild(D.target(l.x)); if (l.tr) fb.appendChild(D.el('div', 'tr', l.tr));
+      if (fields[i].value.trim()) D.keepMine(fb, function () { keepLine(i); });
     }
     function l0(i) { return D.lang.strip ? D.lang.strip(lines[i].x) : lines[i].x; }
-    function accept(i) { D.errorDrop(ref, lines[i].en); enEls[i].classList.remove('on'); st.self[i] = true; fields[i].readOnly = true; fields[i].classList.remove('bad'); fields[i].classList.add('good'); D.clear(fbs[i]); fbs[i].className = 'fb good'; fbs[i].textContent = 'Counted as yours. You wrote: \u201C' + fields[i].value + '\u201D. One good version: ' + D.dot(l0(i)); save(); status(); }
+    function keepLine(i) { D.errorDrop(ref, lines[i].en); enEls[i].classList.remove('on'); st.self[i] = true; st.shown[i] = false; fields[i].readOnly = true; fields[i].classList.remove('good', 'bad'); fbs[i].className = 'fb'; fbs[i].innerHTML = D.keptText(l0(i)); save(); status(); }
     function missLine(i, l, v) {
-      var fb = fbs[i], n = st.tries[i] = (st.tries[i] || 0) + 1, f = fields[i];
+      var fb = fbs[i], n = st.tries[i] = (st.tries[i] || 0) + 1, f = fields[i], note = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr, en: l.en }).note, OPEN = /^(Not the |The model )/, h = note && !OPEN.test(note) ? note : D.hintFor(v, [l.x].concat(l.alts || [])) || note, open = OPEN.test(h);
       f.classList.add('bad'); f.classList.remove('good'); fb.className = 'fb bad'; D.clear(fb);
-      if (n === 1) { var g1 = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr, en: l.en }).note, mine1 = D.mineOk(v, l), h1 = g1 && !/^Look again/.test(g1) ? g1 : D.hintFor(v, [l.x].concat(l.alts || [])); if (!mine1) h1 = h1.replace(/\s*Yours may be right too[^.]*\./, ''); fb.textContent = ['Not quite.', h1].filter(Boolean).join(' '); if (mine1) { var r1 = D.el('span'); r1.appendChild(document.createTextNode(' ')); r1.appendChild(D.btn('Mine means the same', 'btn small ghost', function () { accept(i); })); fb.appendChild(r1); } return; }
-      var b = bestAlt(v, l.x, l.alts); fb.appendChild(D.el('span', 'small muted', 'Red is yours, green is missing: ')); fb.appendChild(D.html('span', null, b.html));
+      if (n === 1) { D.fbText(fb, [open ? '' : 'Not quite.', h].filter(Boolean).join(' ') || 'Not quite.'); return; }
+      var b = bestAlt(v, l.x, l.alts); fb.appendChild(D.el('span', 'small muted', 'Crossed out is yours, underlined is in the model:')); fb.appendChild(D.html('span', 'fixline', b.html));
       var act = D.el('div', 'row'), good = D.el('div', 'small'); good.hidden = true; good.appendChild(D.el('span', 'muted', 'One good version: ')); good.appendChild(D.target(l.x)); if (l.tr) good.appendChild(D.el('div', 'tr', l.tr));
       act.appendChild(D.btn('Compare with one good version', 'btn small', function () { good.hidden = !good.hidden; }));
-      if (D.mineOk(v, l)) act.appendChild(D.btn('Mine means the same', 'btn small', function () { accept(i); }));
+      D.keepMine(act, function () { keepLine(i); });
       fb.appendChild(act); fb.appendChild(good);
     }
     function checkAll() { D.whenReady(checkAll1); }
@@ -905,7 +908,7 @@
     }
     lines.forEach(function (l, i) {
       if (st.ok[i]) { fields[i].classList.add('good'); fbs[i].className = 'fb good'; fbs[i].textContent = 'Right.'; }
-      else if (st.self[i]) { accept(i); }
+      else if (st.self[i]) { keepLine(i); }
       else if (st.shown[i]) showLine(i);
       else if ((st.tries[i] || 0) > 0 && fields[i].value.trim()) { var n0 = st.tries[i]; st.tries[i] = n0 - 1; missLine(i, l, fields[i].value); }
     });
@@ -1233,11 +1236,14 @@
     function startsWith(x, who) { var m = /^\s*([^:.!?]{1,30}):\s/.exec(String(x || '')); return !!m && (fold(m[1]) === fold(who) || fold(m[1]).split(' ')[0] === fold(who).split(' ')[0]); }
     function npc(t) {
       var b = D.el('div', 'bubble'), r = D.el('div', 'row');
-      var who = t.s != null ? speakerName(t.s) : ''; if (who && !startsWith(t.npc, who)) { var sp = D.el('b', 'small', who + ':'); if (D.guess(who) === 'x') sp.lang = D.lang.bcp; sp.style.marginInlineEnd = '6px'; r.appendChild(sp); }
-      r.appendChild(D.target(t.npc)); var s = D.sayBtn(t.npc); if (s) r.appendChild(s);
+      var who = t.s != null ? speakerName(t.s) : '', line = String(t.npc || ''), m = /^\s*([^:.!?]{1,30}):\s+/.exec(line);
+      if (m && !who) { var P = (D.course() || {}).people || {}, nm = Array.isArray(P) ? P.map(function (p) { return p.name || ''; }) : Object.keys(P); if (nm.some(function (n) { return fold(n) === fold(m[1]) || fold(n).split(' ')[0] === fold(m[1]); })) who = m[1]; }
+      if (m && who && startsWith(line, who)) line = line.slice(m[0].length);
+      if (who) { var sp = D.el('b', 'bname', who); if (D.guess(who) === 'x') sp.lang = D.lang.bcp; b.appendChild(sp); }
+      r.appendChild(D.target(line)); var s = D.sayBtn(t.npc); if (s) r.appendChild(s);
       b.appendChild(r);
       if (t.tr) b.appendChild(D.el('div', 'tr', t.tr));
-      if (t.npcEn) { var en = D.el('div', 'muted small', t.npcEn); en.hidden = true; var tg = D.btn('English', 'btn small ghost', function () { en.hidden = !en.hidden; }); b.appendChild(tg); b.appendChild(en); }
+      if (t.npcEn) { var en = D.el('div', 'muted small', t.npcEn); en.hidden = true; var tg = D.btn('Show the English', 'btn small ghost', function () { en.hidden = !en.hidden; tg.textContent = en.hidden ? 'Show the English' : 'Hide the English'; tg.setAttribute('aria-expanded', en.hidden ? 'false' : 'true'); }); tg.setAttribute('aria-expanded', 'false'); b.appendChild(tg); b.appendChild(en); }
       return b;
     }
     /* under each reply that is not one of the models: a good version, with what differs, so that a mistake the talk goes past is still seen */
@@ -1250,10 +1256,16 @@
         var bx = Lt.best(h.given, acc);
         if (bx) { var lv = D.el('div', 'goodver'); lv.lang = 'en'; lv.dir = 'ltr'; lv.appendChild(D.el('span', 'small muted', 'In ' + D.lang.name + ' letters: ')); lv.appendChild(D.target(bx)); b.appendChild(lv); }
       } else if (acc.length && !same(h.given, acc)) {
-        var best = bestAlt(h.given || '', acc[0], acc.slice(1)), gv = D.el('div', 'goodver'), many = t.free || !h.given || marks(best.html) > toks(best.x).length; gv.lang = 'en'; gv.dir = 'ltr';
-        gv.appendChild(D.el('span', 'small muted', 'A good version: ')); if (many) gv.appendChild(D.target(best.x)); else gv.appendChild(D.html('span', 'tx', best.html)); b.appendChild(gv);
+        var best = bestAlt(h.given || '', acc[0], acc.slice(1)), gv = D.el('div', 'goodver'), slip = !!h.given && (!h.ok || slipIn(h.given, best.x)), many = !slip || !h.given || marks(best.html) > toks(best.x).length; gv.lang = 'en'; gv.dir = 'ltr';
+        gv.appendChild(D.el('span', 'small muted', slip ? 'A good version: ' : 'Another good version: ')); if (many) gv.appendChild(D.target(best.x)); else gv.appendChild(D.html('span', 'tx', best.html)); b.appendChild(gv);
       }
       if (!h.ok && !h.shown) b.appendChild(D.el('div', 'muted small', 'You went on from here without a matching reply.')); else if (!h.ok) b.appendChild(D.el('div', 'muted small', 'You went on after seeing replies that would work.')); return b;
+    }
+    /* something in the reply is known to be wrong: the proofreader says so, or a word is another form of a word that stands in the model at that place */
+    function slipIn(v, x) {
+      try { var P = D.lang.proof, a = P && P(v); if (Array.isArray(a) && a.length) { var b = P(x); if (!Array.isArray(b) || a.length > b.length) return true; } } catch (e) { /* nothing is said */ }
+      var html = D.diff(v, x), m, re = /<del>([^<]*)<\/del>(?:\s*<del>[^<]*<\/del>)*\s*<ins>([^<]*)<\/ins>/g; while ((m = re.exec(html))) { if (D.oneWord && D.oneWord(m[1].replace(/[.,;:!?\u00bf\u00a1]/g, ''), m[2].replace(/[.,;:!?\u00bf\u00a1]/g, ''))) return true; }
+      return false;
     }
     function same(v, acc) { return acc.some(function (a) { return fold(toks(v).join(' ')) === fold(toks(a).join(' ')); }); }
     var STOP = /^(a|al|el|la|los|las|un|una|unos|unas|de|del|y|e|o|u|en|que|me|te|se|le|lo|les|nos|mi|tu|su|mis|tus|sus|por|con|para|es|no|si|yo|tú|tu|usted|ella|él|con)$/;
@@ -1289,14 +1301,55 @@
       for (i = 0; i < acc.length; i++) { gr = D.grade(given, { x: acc[i] }); if (gr.ok) return { ok: true, fix: fx.join(', ') }; if (fold(toks(given).join(' ')) === fold(toks(acc[i]).join(' '))) return { ok: true, fix: fx.join(', ') }; }
       var req = t.require || [], bad = req.filter(function (q) { return !D.check(q, given).pass; });
       if (bad.length) return { ok: false, missing: bad };
+      /* what is said has to be what a model says where it is nearly a model: a "not" left out, my for your, a small word put before another word, a word of English */
+      var code = D.lang.code, says = function (label) { return { ok: false, missing: [{ label: label }] }; };
+      var NEG = { es: /^(no|ni|nunca|jamas|tampoco|sin)$/, fr: /^(pas|jamais|rien|personne|aucun|aucune|non|sans|ni|plus|guère)$/, nl: /^(niet|geen|nooit|niemand|niets|niks|nergens|nee|zonder)$/, ga: /^(ní|níl|níor|nár|gan|cha|chan|nílim|nílimid|níltear|níorbh)$/, ru: /^(не|нет|ни|нельзя|никогда|никто|ничего|без)$/, ar: /^(لا|ليس|ليست|لست|ليسوا|ما|لم|لن|بلا|بدون|غير|مش|مو)$/ }[code];
+      var plain = function (w) { return /^(ga|ar)$/.test(code) ? fold(w) : fold(w).normalize('NFD').replace(code === 'ru' ? /\u0301/g : /[\u0300-\u036f]/g, '').normalize('NFC'); };
+      var ELID = { j: 'je', n: 'ne', m: 'me', t: 'te', s: 'se', d: 'de', l: 'le', qu: 'que', c: 'ce' }, clausesOf = function (x, whole) { return String(x).split(/[.?!\u00bf\u00a1;:,\u2026\u061f\u060c]+/).map(function (c) { return toks(!whole && (code === 'fr' || code === 'ga') ? c.replace(/['\u2019]/g, ' ') : c).map(plain).map(function (w) { return code === 'fr' && !whole && ELID[w] || w; }); }).filter(function (c) { return c.length; }); };
+      var G = clausesOf(given), A = []; acc.forEach(function (a) { A = A.concat(clausesOf(a)); });
+      var inOrder = function (a, b) { var k = 0, n = 0; b.forEach(function (w) { for (var j = k; j < a.length; j++) if (a[j] === w) { k = j + 1; n++; return; } }); return n; };
+      if (NEG && acc.length) {
+        var neg = function (c) { return function (w) { return NEG.test(w) && !(code === 'fr' && /^(plus|personne|rien|jamais)$/.test(w) && c.indexOf('ne') < 0); }; }, turned = G.some(function (g) {
+          if (g.length < 2 || g.some(neg(g))) return false;
+          return A.some(function (a) {
+            if (!a.some(neg(a))) return false; var b = a.filter(function (w) { return !neg(a)(w) && !(code === 'fr' && w === 'ne'); }), n = inOrder(g, b); if (b.length < 2 || n < Math.min(3, b.length) || n * 4 < b.length * 3) return false;
+            return n * 4 >= g.length * 3 && !A.some(function (z) { return !z.some(neg(z)) && inOrder(g, z) >= n; });
+          });
+        });
+        if (turned) return says('a word for not');
+      }
+      var POSS = { es: [/^(mi|mis)$/, /^(tu|tus)$/], fr: [/^(mon|ma|mes)$/, /^(ton|ta|tes|votre|vos)$/], nl: [/^mijn$/, /^(jouw|uw)$/], ga: [/^mo$/, /^do$/], ru: [/^(мой|моя|мое|мои|мою|моей|моего|моих)$/, /^(твой|твоя|твое|твои|твою|твоей|твоего|твоих|ваш|ваша|ваше|ваши)$/] }[code];
+      if (POSS && acc.length) {
+        var side = function (w) { return POSS[0].test(w) ? 0 : POSS[1].test(w) ? 1 : -1; }, has = function (sd, noun) { return A.some(function (a) { return a.some(function (w, j) { return (sd < 0 || side(w) === sd) && side(w) >= 0 && a[j + 1] === noun; }); }); };
+        if (G.some(function (g) { return g.some(function (w, j) { var sd = side(w), noun = g[j + 1]; return sd >= 0 && noun && !has(sd, noun) && has(1 - sd, noun) && !A.some(function (a) { return a.some(function (z, q) { return z === noun && !(q && side(a[q - 1]) >= 0); }); }); }); })) return says('whose it is (check the word for my or your)');
+      }
+      /* two words of a model the other way round: la hago, est il, ken ik after nee. In Spanish only where one of them is a small word that has its place */
+      var SMALLGA = /^(an|na|ag|ar|as|chuig|de|do|faoi|i|in|le|ó|roimh|thar|trí|mo|a|bhur|go)$/, SMALLES = /^(el|la|los|las|un|una|unos|unas|de|del|al|a|en|con|por|para|sin|mi|mis|tu|tus|su|sus|que|me|te|se|lo|le|les|nos)$/;
+      var G2 = clausesOf(given, 1), A2 = []; acc.forEach(function (a) { A2 = A2.concat(clausesOf(a, 1)); });
+      if (/^(es|fr|nl|ga)$/.test(code) && acc.length && G2.some(function (g) {
+        var A = A2; if (A.some(function (a) { return a.join(' ') === g.join(' '); })) return false;
+        for (var j = 0; j + 1 < g.length; j++) { if (g[j] === g[j + 1] || code === 'es' && !SMALLES.test(g[j]) && !SMALLES.test(g[j + 1]) || code === 'ga' && j > 0 && !SMALLGA.test(g[j]) && !SMALLGA.test(g[j + 1])) continue; var h = g.slice(); h[j] = g[j + 1]; h[j + 1] = g[j]; if (A.some(function (a) { return a.join(' ') === h.join(' '); })) return true; }
+        return false;
+      })) return says('the words in their right order');
+      if (D.isEn && /^(ru|ar)$/.test(code)) { var lat = toks(given).filter(function (w) { return /^[a-z]+$/i.test(w) && D.isEn(w.toLowerCase()) && (code === 'ru' || !/^(man|in|an|ana|la|ma|min|ya|fi|hal|wa|bi|li|al|kam|ila|hiya|huwa|is|am|be|do|so|on|or|as|he|me|we)$/i.test(w)); })[0]; if (lat) return says('\u201C' + lat + '\u201D in ' + D.lang.name); }
+      if (D.isEn && !/^(ru|ar)$/.test(code)) {
+        var seen = acc.concat(t.npc || '', t.intent && D.lang.code ? (String(t.intent).match(/\p{Lu}\p{L}+/gu) || []) : []).join(' '), own = toks(seen).map(plain), en = toks(given).filter(function (w) { return own.indexOf(plain(w)) < 0 && D.isEn(w.toLowerCase()) && !(D.lang.known && D.lang.known(w)) && !(D.inCourse && D.inCourse(w)); })[0];
+        if (en) return says('\u201C' + en + '\u201D in ' + D.lang.name);
+      }
       if (numberMissing(t, given)) return { ok: false, missing: [], thin: true };
       if (acc.length && !(t.free && req.length) && !covers(given, acc, req.length)) return { ok: false, missing: [], thin: true };
       if (!acc.length && !req.length) return { ok: false, missing: [] };
       return { ok: true, fix: fx.join(', ') };
     }
+    /* a word of the reply that is in no list: not a name, not in the models or the line before, and not mixed in from another alphabet */
+    function oddWord(t, given) {
+      if (!D.known || !/^(es|fr|nl)$/.test(D.lang.code)) return ''; var own = {}; (t.accept || []).concat(t.npc || '').forEach(function (a) { toks(a).forEach(function (w) { own[fold(w)] = 1; }); });
+      var ODD = { es: /w|sh|th|ck|ee|oo|[bcdfghjklmnpqrstvwxzñ]{4}|^[^aeiouyáéíóúü]+$/i, fr: /w|sh|th|ck|ee|oo|[bcdfghjklmnpqrstvwxzç]{4}|^[^aeiouyàâéèêëîïôûùü]+$/i, nl: /q|x|c[^h]|th|sh|[bcdfghjklmnpqrstvwxz]{5}|^[^aeiouy]+$/i }[D.lang.code];
+      return toks(given).filter(function (w) { if (!ODD.test(w) && !D.isEn(w)) return false; var parts = w.split(/['\u2019-]/).filter(function (z) { return z.length > 2; }); return /^\p{Ll}/u.test(w) && w.length > 2 && !own[fold(w)] && !D.known(w) && !D.known(w.toLowerCase()) && parts.some(function (z) { return !own[fold(z)] && !D.known(z); }) && String(t.intent || '').toLowerCase().indexOf(w.toLowerCase()) < 0; })[0] || '';
+    }
     function hintFor(t) {
       var acc = t.accept || [], req = t.require || [];
-      if (req.length && req[0].label) return 'Your reply needs: ' + req.map(function (q) { return q.label || q.type; }).join('; ').replace(/[.]+$/, '') + '.';
+      req = req.filter(function (q) { return q.type !== 'verbOk'; }); if (req.length && req[0].label) return 'Your reply needs: ' + req.map(function (q) { return q.label || q.type; }).join('; ').replace(/[.]+$/, '') + '.';
       if (acc.length) { var cw = contentWords(acc[0]); if (cw.length) return 'Words to work with: ' + cw.slice(0, 3).join(', ') + '.'; }
       return 'Read what the other person said again, then do what the line above asks.';
     }
@@ -1311,18 +1364,19 @@
         var rr = D.el('div', 'row'); rr.appendChild(D.btn('Have it again', 'btn', function () { hist = []; drawn = 0; save(); draw(); })); comp.appendChild(rr); comp.appendChild(foot(c, 'scene', it.id, { check: function () { return { left: hist.filter(function (h) { return !h.ok && !h.shown; }).length, one: 'reply is', what: 'replies are' }; } })); return;
       }
       var t = turns[i2]; if (drawn === i2 * 2) { chat.appendChild(npc(t)); drawn++; }
-      var bx = D.el('div', 'stack'), miss = 0, shownEx = false, hintBox = D.el('div'); bx.style.marginTop = '12px';
+      var bx = D.el('div', 'stack compose'), miss = 0, asked = '', shownEx = false, hintBox = D.el('div'); bx.style.marginTop = '12px';
       bx.appendChild(D.el('p', 'yourturn', 'Your turn: ' + t.intent));
       var f = box({ label: 'Your reply. ' + t.intent }), fb = D.el('div', 'fb'), ex = D.el('div'); fb.setAttribute('aria-live', 'polite');
       var row = D.el('div', 'row');
       var send = D.btn('Reply', 'btn primary', function () { D.whenReady(reply); });
       function reply() {
         var v = f.value.trim(); if (!v) { fb.className = 'fb'; fb.textContent = 'Write your reply first.'; f.focus(); return; } var r = accepted(t, v);
+        var odd = r.ok && oddWord(t, v); if (odd && asked !== odd) { asked = odd; D.clear(fb); fb.className = 'fb'; fb.textContent = '\u201C' + odd + '\u201D is not in the word list here. Check the spelling, or use another word. If it is right, press Reply again.'; f.focus(); return; }
         if (r.ok) { D.errorClear(ref + '#' + (i2 + 1), t.intent); hist.push({ given: v, ok: true, fix: r.fix || '' }); save(); draw(); return; }
         miss++; D.clear(fb); D.clear(ex); fb.className = 'fb bad';
         if (r.missing && r.missing.length) {
-          fb.textContent = 'Not quite yet. Still needed:';
-          var ul = D.el('ul'); r.missing.forEach(function (m) { ul.appendChild(D.el('li', null, m.label || m.type)); }); fb.appendChild(ul);
+          D.fbText(fb, 'Not quite yet. Still needed:');
+          var ul = D.el('ul'); r.missing.forEach(function (m) { ul.appendChild(D.el('li', null, m.type === 'verbOk' ? 'the verb in another form: ' + m.label : m.label || m.type)); }); fb.appendChild(ul);
         } else {
           var acc = t.accept || [], b = acc.length ? bestAlt(v, acc[0], acc.slice(1)) : null, w = b ? insWords(b.html).map(function (z) { return z.replace(/[.,;:!?\u00bf\u00a1]/g, ''); }).filter(Boolean).slice(0, 3) : [];
           fb.textContent = 'Not quite yet. ' + (w.length ? (w.length > 1 ? 'Words of a good reply that are not there: ' : 'A word of a good reply that is not there: ') + w.join(', ') + '. ' : '') + 'Read what to say again: ' + D.dot(t.intent);

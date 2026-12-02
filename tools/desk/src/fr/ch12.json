@@ -400,7 +400,10 @@
       {
        "en": "He did not answer her.",
        "x": "Il ne lui a pas répondu.",
-       "why": "ne + lui + a + pas + répondu."
+       "why": "ne + lui + a + pas + répondu.",
+       "alts": [
+        "Il lui a pas répondu."
+       ]
       },
       {
        "en": "We gave them a packet.",
@@ -522,6 +525,10 @@
          "type": "regex",
          "pattern": "\\b(lui|leur|me)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je téléphone à ma mère le dimanche. Je lui parle de mon travail. Mes amis ? Je leur écris souvent."
@@ -989,6 +996,9 @@
         "parce",
         "qu'elle",
         "arrive"
+       ],
+       "alts": [
+        "Parce qu'elle arrive, il sourit."
        ]
       },
       {
@@ -1070,6 +1080,10 @@
          "type": "regex",
          "pattern": "parce qu|donc|quand|pendant qu|\\bqui\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Samedi, j'ai oublié ma clé. D'abord, j'ai téléphoné à ma voisine, puis j'ai attendu devant la porte. Elle est rentrée tard parce que le tram est parti sans elle."
@@ -1445,7 +1459,9 @@
        "x": "Elle n'a rien dit, et elle est restée là.",
        "why": "rester takes être, and a woman: restée.",
        "alts": [
-        "Elle n'a rien dit et est restée là."
+        "Elle n'a rien dit et est restée là.",
+        "Elle a rien dit, et elle est restée là.",
+        "Elle a rien dit et est restée là."
        ]
       },
       {
@@ -1519,6 +1535,9 @@
         "bord",
         "de",
         "l'eau"
+       ],
+       "alts": [
+        "Au bord de l'eau elle respire."
        ]
       },
       {
@@ -1533,6 +1552,10 @@
         "a",
         "un",
         "bruit"
+       ],
+       "alts": [
+        "Il y a tout à coup un bruit.",
+        "Il y a un bruit tout à coup."
        ]
       },
       {
@@ -1563,6 +1586,9 @@
         "et",
         "un",
         "point"
+       ],
+       "alts": [
+        "Il y a un point et une virgule."
        ]
       },
       {
@@ -1601,6 +1627,10 @@
          "type": "regex",
          "pattern": "\\b(j['’]ai|avons|ont|a)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "L'été dernier, je suis allée au bord de la mer. Ma sœur est venue avec moi. Nous sommes restées une semaine. Nous avons vu des villes très belles."
@@ -2068,7 +2098,8 @@
      "alts": [
       "Il a attendu là quatre heures.",
       "Il a attendu pendant quatre heures.",
-      "Il y a attendu pendant quatre heures."
+      "Il y a attendu pendant quatre heures.",
+      "Il a attendu là pendant 4 heures."
      ]
     },
     {
@@ -2096,7 +2127,8 @@
      "en": "He said to her: \"I have read your letters.\"",
      "x": "Il lui a dit : « J'ai lu tes lettres. »",
      "alts": [
-      "Il lui a dit : J'ai lu tes lettres."
+      "Il lui a dit : J'ai lu tes lettres.",
+      "Il lui a dit : « J'ai lu vos lettres. »"
      ]
     },
     {
@@ -2124,7 +2156,10 @@
     },
     {
      "x": "Il a attendu pendant quatre heures.",
-     "en": "He waited for four hours."
+     "en": "He waited for four hours.",
+     "alts": [
+      "Il a attendu pendant 4 heures."
+     ]
     },
     {
      "x": "À 16 h 10, un vélo rouge est arrivé.",
@@ -2136,7 +2171,10 @@
     },
     {
      "x": "Il lui a dit : « J'ai lu tes lettres. »",
-     "en": "He said to her: \"I have read your letters.\""
+     "en": "He said to her: \"I have read your letters.\"",
+     "alts": [
+      "Il lui a dit : « J'ai lu vos lettres. »"
+     ]
     },
     {
      "x": "Ils sont rentrés à la maison, et l'horloge marche de nouveau.",
@@ -2157,21 +2195,40 @@
      "intent": "Greet him and say how long it has been.",
      "accept": [
       "Paul ! Oui, c'est moi. Ça fait deux ans !",
-      "Bonjour Paul ! Ça fait trois ans que nous ne nous sommes pas vus.",
-      "Salut Paul ! Oui, ça fait longtemps."
+      "Salut Paul ! Oui, ça fait longtemps.",
+      "Bonjour Paul ! Ça fait trois ans, non ?"
      ],
      "require": [
       {
-       "label": "Say how long",
-       "type": "contains",
-       "any": [
-        "longtemps",
-        "ans",
-        "an",
-        "mois"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö]nj[oôö][uùûü]r|s[aàâä]l[uùûü]t|p[aàâä][uùûü]l|[oôö][uùûü][iîï]|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet him"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:l[oôö]ngt[eéèêë]mps|(ans?|mois|années?|semaines)(?!\\p{L}))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say how long"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j['’]ai \\p{L}+ ans)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "how long it has been"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Qu'est-ce que tu as fait depuis ?",
@@ -2184,12 +2241,17 @@
      ],
      "require": [
       {
-       "label": "Use the perfect",
        "type": "regex",
-       "pattern": "(j['’]ai|je suis)",
-       "flags": "i"
+       "pattern": "(?<![\\p{L}\\d])(?:(j['’]ai|je suis|je me suis|nous avons|on a|nous sommes|on est) (?:beaucoup |bien |aussi |tout |un peu )?(?!une?|ici|aussi|anglais|français|ravi)\\p{L}*(é|ée|és|ées|i|ie|is|ise|u|ue|us|it|ert)(?!\\p{L}))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you did, in the perfect"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Et aujourd'hui, tu habites où ?",
@@ -2202,13 +2264,35 @@
      ],
      "require": [
       {
-       "label": "Use depuis",
-       "type": "contains",
-       "any": [
-        "depuis"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}h[aàâä]b[iîï]t[eéèêë]|j[eéèêë][^\\p{L}\\d]+v[iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you live"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[eéèêë]p[uùûü][iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "use depuis"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}[aàâä][iîï][^\\p{L}\\d]+h[aàâä]b[iîï]t[eéèêë]|j[^\\p{L}\\d]{0,2}[aàâä][iîï][^\\p{L}\\d]+v[eéèêë][cç][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the present after depuis"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tu es contente de ton travail ?",
@@ -2221,12 +2305,23 @@
      ],
      "require": [
       {
-       "label": "Use parce que",
        "type": "regex",
-       "pattern": "parce qu",
-       "flags": "i"
+       "pattern": "(?<![\\p{L}\\d])(?:parce qu(e |['’])\\p{L}+[^]*)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "use parce que"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui[^]*(déteste|n['’]aime pas)|^[^\\p{L}]*non[^]*parce que j['’]aime)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "a reason that fits your yes or no"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Et demain, qu'est-ce que tu vas faire ?",
@@ -2239,10 +2334,33 @@
      ],
      "require": [
       {
-       "label": "Ask him something",
-       "type": "question"
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:v[aàâä][iîï]s|[oôö]n[^\\p{L}\\d]+v[aàâä]|j[eéèêë][^\\p{L}\\d]+d[oôö][iîï]s|j[eéèêë][^\\p{L}\\d]+r[eéèêë]st[eéèêë]|j[eéèêë][^\\p{L}\\d]+p[aàâä]rs|demain,? je (?!suis|me suis)\\p{L}+)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you are going to do"
+      },
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[uùûü]|t[oôö][iîï]|t['’]|[aàâä]v[eéèêë][cç][^\\p{L}\\d]+m[oôö][iîï]|[oôö]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask him"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:v[oôö][uùûü]s|v[oôö]tr[eéèêë]|v[oôö]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say tu, not vous"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2594,7 +2712,10 @@
    "x": "Je ne connais pas la femme qui arrive.",
    "why": "Qui replaces the subject.",
    "kind": "type",
-   "lesson": "a1-12-l2"
+   "lesson": "a1-12-l2",
+   "alts": [
+    "Je connais pas la femme qui arrive."
+   ]
   },
   {
    "en": "He smiles because he is happy.",

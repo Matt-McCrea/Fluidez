@@ -2386,7 +2386,7 @@
     },
     {
      "t": "p",
-     "html": "In May is <b>فِي مَايُو</b> (fī māyū) or <b>فِي شَهْرِ مَايُو</b> (fī shahri māyū), in the month of May. Month names never end in -n."
+     "html": "In May is <b>فِي مَايُو</b> (fī māyū) or <b>فِي شَهْرِ مَايُو</b> (fī shahri māyū), in the month of May."
     },
     {
      "t": "h",
@@ -3820,44 +3820,58 @@
      ],
      "require": [
       {
-       "label": "I am well",
-       "type": "contains",
+       "label": "say you are well",
+       "type": "say",
        "any": [
-        "بخير",
-        "bi-khayr",
-        "bi-khayrin",
-        "وبخير"
+        "بِخَيْر",
+        "خَيْر",
+        "اَلْحَمْدُ لِلّٰهِ",
+        "جَيِّدَة",
+        "تَمَام",
+        "مَنِيحَة",
+        "كُوَيِّسَة",
+        "حَالِي جَيِّد",
+        "عَلَى مَا يُرَام"
        ]
       },
       {
-       "label": "busy",
-       "type": "contains",
+       "label": "ask if he is busy",
+       "type": "say",
        "any": [
-        "مشغول",
-        "مشغولا",
-        "mashghūl",
-        "mashghul",
-        "mashghulun",
-        "mashghūlun",
-        "mashghūlan",
-        "mashghulan",
-        "ومشغول",
-        "ومشغولا"
+        "مَشْغُول",
+        "مَشْغُولًا",
+        "عِنْدَكَ وَقْت",
+        "عِنْدَكَ",
+        "فَاضِي"
        ]
       },
       {
-       "label": "Saturday",
-       "type": "contains",
+       "label": "name Saturday",
+       "type": "say",
        "any": [
-        "السبت",
-        "as-sabt",
-        "s-sabt",
-        "as-sabti",
-        "s-sabti",
-        "والسبت"
+        "السَّبْت",
+        "يَوْمَ السَّبْتِ"
+       ]
+      },
+      {
+       "label": "ask it",
+       "type": "say",
+       "any": [
+        "هَلْ",
+        "؟"
+       ]
+      },
+      {
+       "label": "well, with him",
+       "type": "none",
+       "any": [
+        "لَسْتُ",
+        "مَشْغُولَة",
+        "الْأَحَد"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "نَعَمْ، يَوْمَ السَّبْتِ سَأَعْمَلُ فِي الْبَيْتِ. مَاذَا تُرِيدِينَ أَنْ تَفْعَلِي؟",
@@ -3884,49 +3898,45 @@
      ],
      "require": [
       {
-       "label": "I want to",
-       "type": "contains",
+       "label": "say you want to go",
+       "type": "say",
        "any": [
-        "أريد أن",
-        "urīdu an",
-        "uridu an",
-        "urid an"
+        "أُرِيد*",
+        "أَذْهَب*",
+        "نَذْهَب*",
+        "أَوَدُّ",
+        "أُحِبُّ"
        ]
       },
       {
-       "label": "the library",
-       "type": "contains",
+       "label": "name the library",
+       "type": "say",
        "any": [
-        "المكتبة",
-        "al-maktaba",
-        "l-maktaba",
-        "al-maktabati",
-        "l-maktabati",
-        "al-maktabatu",
-        "l-maktabatu",
-        "والمكتبة"
+        "الْمَكْتَبَةِ",
+        "مَكْتَبَة"
        ]
       },
       {
-       "label": "with you, or together",
-       "type": "contains",
+       "label": "say with him",
+       "type": "say",
        "any": [
-        "معك",
-        "معا",
-        "maʿaka",
-        "maaka",
-        "ma'aka",
-        "maʿaki",
-        "maaki",
-        "ma'aki",
-        "maʿan",
-        "maan",
-        "ma'an",
-        "ومعك",
-        "ومعا"
+        "مَعَكَ",
+        "مَعًا",
+        "سَوَا",
+        "نَذْهَب*",
+        "مَعَ"
+       ]
+      },
+      {
+       "label": "you want to",
+       "type": "none",
+       "any": [
+        "لَا أُرِيدُ",
+        "وَحْدِي"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "فِكْرَةٌ جَيِّدَةٌ! لٰكِنْ يَوْمَ الْأَحَدِ سَأَكُونُ فِي الْمَدْرَسَةِ. مَتَى سَنَذْهَبُ؟",
@@ -3955,38 +3965,36 @@
      ],
      "require": [
       {
-       "label": "Monday",
-       "type": "contains",
+       "label": "name Monday",
+       "type": "say",
        "any": [
-        "الاثنين",
-        "al-ithnayni",
-        "l-ithnayni",
-        "al-ithnayn",
-        "l-ithnayn",
-        "والاثنين"
+        "الِاثْنَيْن",
+        "الْاِثْنَيْنِ",
+        "اِثْنَيْن",
+        "الْإِثْنَيْن",
+        "التَّنِين"
        ]
       },
       {
-       "label": "five o'clock",
-       "type": "contains",
+       "label": "say at five",
+       "type": "say",
        "any": [
-        "الخامسة",
-        "al-khāmisa",
-        "l-khāmisa",
-        "al-khamisa",
-        "l-khamisa",
-        "al-khamisatu",
-        "l-khamisatu",
-        "al-khāmisatu",
-        "l-khāmisatu",
-        "al-khamisati",
-        "l-khamisati",
-        "al-khāmisati",
-        "l-khāmisati",
-        "والخامسة"
+        "الْخَامِسَةِ",
+        "خَمْسَة",
+        "الْخَامِسَة",
+        "5",
+        "٥"
+       ]
+      },
+      {
+       "label": "Monday",
+       "type": "none",
+       "any": [
+        "لَا"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "فِي السَّاعَةِ الْخَامِسَةِ سَأَكُونُ مَعَ سَلْمَى. هَلِ السَّاعَةُ السَّادِسَةُ مُمْكِنَةٌ؟",
@@ -4015,64 +4023,67 @@
      ],
      "require": [
       {
-       "label": "of course",
-       "type": "contains",
+       "label": "say of course",
+       "type": "say",
        "any": [
-        "طبعا",
-        "ṭabʿan",
-        "taban",
-        "tab'an",
-        "وطبعا"
+        "نَعَمْ",
+        "أَجَلْ",
+        "طَبْعًا",
+        "أَكِيد",
+        "أَيْوَه",
+        "بِالطَّبْعِ",
+        "بِالتَّأْكِيدِ",
+        "مُمْكِن",
+        "مُمْكِنَة",
+        "مُنَاسِب",
+        "حَسَنًا",
+        "جَيِّد",
+        "تَمَام"
        ]
       },
       {
-       "label": "I will be",
-       "type": "contains",
+       "label": "say you will be there",
+       "type": "say",
        "any": [
-        "سأكون",
-        "sa-akūn",
-        "sa-akūnu",
-        "sa-akun",
-        "sa-akunu",
-        "saakun",
-        "saakunu",
-        "وسأكون"
+        "سَأَكُونُ",
+        "أَكُونُ",
+        "أَنْتَظِرُكَ",
+        "سَأَنْتَظِرُكَ",
+        "أَرَاكَ",
+        "سَأَنْتَظِر*"
        ]
       },
       {
-       "label": "in front of the building",
-       "type": "contains",
+       "label": "say in front of the building",
+       "type": "say",
        "any": [
-        "أمام البناية",
-        "amāma l-bināya",
-        "amama l-binaya",
-        "amama al-binaya",
-        "amama l-binayati",
-        "amama al-binayati",
-        "amāma l-bināyati"
+        "أَمَامَ الْبِنَايَةِ",
+        "أَمَامَ",
+        "قُدَّامَ"
        ]
       },
       {
-       "label": "six o'clock",
-       "type": "contains",
+       "label": "say at six",
+       "type": "say",
        "any": [
-        "السادسة",
-        "as-sādisa",
-        "s-sādisa",
-        "as-sadisa",
-        "s-sadisa",
-        "as-sadisatu",
-        "s-sadisatu",
-        "as-sādisatu",
-        "s-sādisatu",
-        "as-sadisati",
-        "s-sadisati",
-        "as-sādisati",
-        "s-sādisati",
-        "والسادسة"
+        "السَّادِسَةِ",
+        "سِتَّة",
+        "6",
+        "٦"
+       ]
+      },
+      {
+       "label": "you will be there",
+       "type": "none",
+       "any": [
+        "لَا",
+        "لَنْ",
+        "خَلْفَ",
+        "سَتَكُونُ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "جَيِّدٌ. هَلْ سَتَذْهَبُ دِينَا مَعَنَا؟",
@@ -4099,30 +4110,47 @@
      ],
      "require": [
       {
-       "label": "She will not go",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
-        "لن تذهب",
-        "lan tadhhab",
-        "lan tadhhaba"
+        "لَا",
+        "لَنْ"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "مع السلامة",
-        "maʿa s-salāma",
-        "maa s-salama",
-        "maa as-salama",
-        "ma'a s-salama",
-        "ma'a as-salama",
-        "ma a s-salama",
-        "maa s-salamati",
-        "maʿa s-salāmati"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد",
+        "إِلَى يَوْمِ"
+       ]
+      },
+      {
+       "label": "she will not",
+       "type": "none",
+       "any": [
+        "نَعَمْ",
+        "سَتَذْهَبُ"
+       ]
+      },
+      {
+       "label": "no",
+       "type": "none",
+       "any": [
+        "لَنْ أَذْهَبَ"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

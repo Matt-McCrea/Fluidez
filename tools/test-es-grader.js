@@ -266,9 +266,9 @@ let alarms = 0; said.forEach(t => window.EsProof.proof(t).forEach(f => { if (CLO
 /* ---- gender: in every accepted form, in all its written-out alternatives, the article agrees with its noun (una [queja|reclamo] accepts "una reclamo") ---- */
 window.EsProof.build();
 const NOUN = window.EsProof._.NOUN, ART = { el: 'm', un: 'm', los: 'm', unos: 'm', del: 'm', al: 'm', este: 'm', ese: 'm', aquel: 'm', estos: 'm', esos: 'm', varios: 'm', la: 'f', una: 'f', las: 'f', unas: 'f', esta: 'f', esa: 'f', aquella: 'f', estas: 'f', esas: 'f', varias: 'f' };
-const EL_F = /^(?:agua|águila|ala|alba|alma|alza|ama|ancla|área|arma|arpa|asma|aula|ave|acta|habla|hacha|hada|hambre)$/, BOTH = /^(?:gerente|agente|concejal|cura|radio|fiera|bebé|paciente|testigo|culpable|principiante|juez|máquina|gallina|es|mil|grande|menor|doble|final|total|menos|cuales|no|sí|la|las|los|a|y|o|que|era|duda|abajo|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|veintitrés|treinta|\p{L}+[ie]nta)$/u;
+const EL_F = /^(?:agua|águila|ala|alba|alma|alza|ama|ancla|área|arma|arpa|asma|aula|ave|acta|habla|hacha|hada|hambre)$/, BOTH = /^(?:azul|verde|gerente|agente|concejal|cura|radio|fiera|bebé|paciente|testigo|culpable|principiante|juez|máquina|gallina|es|mil|grande|menor|doble|final|total|menos|cuales|no|sí|la|las|los|a|y|o|que|era|duda|abajo|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|veintitrés|treinta|\p{L}+[ie]nta)$/u;
 /* la envío, los perdí: the pronoun and its verb */
-const PRON = /^(?:la|los|las) (?:encuentro|envío|leo|paso|pago|saludo|lea|vi|perdí|espera|cuenta|cambia|llamo|llevo|recuerdo|cobro|uso|vea|llamé|he|ha|han)$/;
+const PRON = /^(?:la|los|las) (?:voy|vas|va|vamos|van|encuentro|envío|leo|paso|pago|saludo|lea|vi|perdí|espera|cuenta|cambia|llamo|llevo|recuerdo|cobro|uso|vea|llamé|he|ha|han)$/;
 /* [a|b(c)] written out in full, to 4000 forms (the grader stops at 64) */
 function full(p) {
   let i = 0; const cap = a => a.length > 4000 ? a.slice(0, 4000) : a, prod = (a, b) => { const o = []; for (const x of a) for (const y of b) { o.push(x + y); if (o.length > 4000) return o; } return o; };

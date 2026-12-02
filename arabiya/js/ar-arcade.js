@@ -1176,14 +1176,10 @@
     paint();
     wrap.appendChild(chips);
     wrap.appendChild(el('div', 'arc-group', 'Sound'));
-    var ap = button('arc-chip', null, function () { GC.setPref('autoplay', !GC.autoplay()); pa(); });
-    var pa = function () { ap.textContent = 'Play the answer after each question: ' + (GC.autoplay() ? 'on' : 'off'); ap.classList.toggle('on', GC.autoplay()); };
-    pa();
-    wrap.appendChild(ap);
-    var sw = button('arc-chip', null, function () { GS.setSilent(!GS.silent()); ps(); });
-    var ps = function () { sw.textContent = 'Game tones: ' + (GS.silent() ? 'off' : 'on'); sw.classList.toggle('on', !GS.silent()); };
-    ps();
-    wrap.appendChild(sw);
+    var snd = el('div', 'arc-rows');          // switches, as in the other apps
+    snd.appendChild(SH.toggle('Play the answer after each question', function () { return GC.autoplay(); }, function (on) { GC.setPref('autoplay', on); }));
+    snd.appendChild(SH.toggle('Game tones', function () { return !GS.silent(); }, function (on) { GS.setSilent(!on); }));
+    wrap.appendChild(snd);
     wrap.appendChild(el('div', 'arc-group', 'Keyboard'));
     wrap.appendChild(button('arc-chip', 'Show the Arabic keyboard guide again', function () {
       try { localStorage.removeItem('talaqa.kbd'); } catch (e) {}

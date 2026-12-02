@@ -425,6 +425,9 @@
         "dans",
         "la",
         "maison"
+       ],
+       "alts": [
+        "Dans la maison il y a une cour."
        ]
       },
       {
@@ -458,6 +461,9 @@
         "et",
         "une",
         "fenêtre"
+       ],
+       "alts": [
+        "Il y a une fenêtre et une table."
        ]
       },
       {
@@ -509,8 +515,12 @@
         {
          "label": "Say where",
          "type": "regex",
-         "pattern": "\\bdans\\b",
+         "pattern": "\\b(dans|chez|à la maison|à côté|devant|derrière|sur|sous|en face|près)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Dans la maison, il y a une table, des fenêtres et une horloge. Dans la rue, il y a un magasin."
@@ -986,7 +996,7 @@
         {
          "label": "A person",
          "type": "regex",
-         "pattern": "voisin|ami|enfant|famille|[ée]tudiant|professeur",
+         "pattern": "voisin|ami|enfant|famille|[ée]tudiant|professeur|homme|femme|monsieur|madame|dame|fille|gar[çc]on|gens|personne|couple|b[ée]b[ée]|chien|chat",
          "flags": "i"
         },
         {
@@ -994,6 +1004,10 @@
          "type": "regex",
          "pattern": "il y a",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Une voisine est professeure. Dans l'immeuble, il y a un bureau et un escalier."
@@ -1469,6 +1483,10 @@
          "type": "regex",
          "pattern": "j['’]ai (un|une|des|deux|trois|quatre|cinq)\\b (?!ans)",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'ai vingt-cinq ans. J'ai un frère et j'ai un chat."
@@ -1979,7 +1997,10 @@
     },
     {
      "x": "Théo a quinze ans. Il est grand.",
-     "en": "Théo is fifteen. He is tall."
+     "en": "Théo is fifteen. He is tall.",
+     "alts": [
+      "Théo a 15 ans. Il est grand."
+     ]
     },
     {
      "x": "Nina est dans la chambre. Il y a un bureau, une table et une horloge.",
@@ -2009,9 +2030,46 @@
      "accept": [
       "Oui, je suis Nina. Enchantée, Claire.",
       "Oui, je m'appelle Nina. Enchantée.",
-      "Oui, je suis Nina, de Leeds.",
       "Oui. Enchantée !",
-      "Oui, je suis Nina. Enchantée !"
+      "Oui, je suis Nina. Enchantée !",
+      "Oui, c'est moi. Enchantée, Claire !"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö][uùûü][iîï]|[cç][^\\p{L}\\d]{0,2}[eéèêë]st[^\\p{L}\\d]+m[oôö][iîï]|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+n[iîï]n[aàâä]|j[eéèêë][^\\p{L}\\d]+m[^\\p{L}\\d]{0,2}[aàâä]pp[eéèêë]ll[eéèêë][^\\p{L}\\d]+n[iîï]n[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[eéèêë]n[cç]h[aàâä]nt[eéèêë](?:[eéèêë])?|[eéèêë]n[cç]h[aàâä]nt[eéèêë]|enchanté.?|r[aàâä]v[iîï](?:[eéèêë])?|ravie?|contente?|pl[aàâä][iîï]s[iîï]r|heureu(x|se))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you are pleased"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}[aàâä][iîï][^\\p{L}\\d]+(?:[eéèêë]n[cç]h[aàâä]nt[eéèêë]|[eéèêë]n[cç]h[aàâä]nt[eéèêë][eéèêë]|n[iîï]n[aàâä]))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "enchantée, with je suis or alone"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2022,6 +2080,25 @@
       "J'ai vingt-cinq ans.",
       "J'ai vingt-cinq ans, et toi ?",
       "Moi, j'ai vingt-cinq ans."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}[aàâä][iîï][^\\p{L}\\d]+(?:25|v[iîï]ngt-[cç][iîï]nq)[^\\p{L}\\d]+[aàâä]ns|^[^\\p{L}]*(moi,? )?(25|vingt[- ]cinq) ans)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "age with avoir: j'ai … ans"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2033,6 +2110,43 @@
       "J'ai un frère et une sœur.",
       "Oui, j'ai un frère. J'ai une sœur aussi.",
       "Oui, un frère et une sœur."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:frères?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you have a brother"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(sœur|soeur)s?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you have a sister"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "j'ai"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2044,6 +2158,23 @@
       "Oui. Il y a un magasin dans la maison ?",
       "Oui. Il y a un magasin ici ?",
       "Oui. Le magasin, qu'est-ce que c'est ?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:magasins?|b[oôö][uùûü]t[iîï]q[uùûü][eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask about the shop"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2054,6 +2185,25 @@
       "Merci, Claire. Au revoir !",
       "Merci. Au revoir, Claire !",
       "Merci, Claire. Salut !"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]r[cç][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][uùûü][^\\p{L}\\d]+r[eéèêë]v[oôö][iîï]r|s[aàâä]l[uùûü]t|[aàâä][^\\p{L}\\d]+b[iîï][eéèêë]nt[oôö]t|[aàâä][^\\p{L}\\d]+d[eéèêë]m[aàâä][iîï]n|[aàâä][^\\p{L}\\d]+pl[uùûü]s|b[oôö]nn[eéèêë][^\\p{L}\\d]+j[oôö][uùûü]rn[eéèêë][eéèêë]|b[oôö]nn[eéèêë][^\\p{L}\\d]+s[oôö][iîï]r[eéèêë][eéèêë]|[cç][iîï][aàâä][oôö])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say goodbye"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2391,6 +2541,9 @@
     "dans",
     "la",
     "maison"
+   ],
+   "alts": [
+    "Dans la maison il y a un escalier."
    ]
   },
   {

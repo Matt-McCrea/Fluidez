@@ -144,6 +144,24 @@ const snapJson = JSON.stringify(T.state().items); T.state(); H.init({ ns: 'x.', 
 ok(JSON.stringify(T.state().items) === snapJson, 'migration is not stable on a second load');
 H.init({ ns: 'x.', lang: 'xx', check: (g, o) => (g === o.x ? 'good' : 'wrong') }); H.load(() => {});
 
+// new questions: one from each lesson in turn, the least asked first, the newest of equals; one question, one card
+(() => {
+  const E = (id, pos) => ({ id, pos }), rows = [];
+  ['a', 'b', 'c', 'd', 'e'].forEach((id, p) => { for (let i = 0; i < 3; i++) rows.push({ e: E(id, p), key: id + i, it: item('q' + id + i, 'x' + id + i) }); });
+  ok(T.pickNew(rows, 5).map(r => r.e.id).join('') === 'edcba', 'new questions not one from each lesson, newest first: ' + T.pickNew(rows, 5).map(r => r.e.id).join(''));
+  ok(T.pickNew(rows, 5, { e: 2, d: 1 }).map(r => r.e.id).join('') === 'cbadc', 'the least asked lesson not first: ' + T.pickNew(rows, 5, { e: 2, d: 1 }).map(r => r.e.id).join(''));
+  ok(T.pickNew(rows.slice(0, 3), 3).length === 3, 'one lesson alone does not fill the round');
+  const row = (k, q, x) => ({ e: E('z', 0), key: q, it: { k, q, x } });
+  ok(T.clash(row('type', 'Where do you live?', '¿Dónde vives?'), row('gap', '¿Dónde ___ tú?', 'vives')), 'a gap whose line is the answer of another was not seen');
+  ok(T.clash(row('type', 'the university', 'la universidad'), row('type', 'The university is big.', 'La universidad es grande.')), 'a word in a sentence of the round was not seen');
+  ok(!T.clash(row('gap', 'Es ___ ti.', 'para'), row('gap', 'Salgo ___ Cali.', 'para')), 'two gaps for one small word are not a clash');
+  // a question now given by an earlier lesson takes the learner's record from the lesson that gave it before
+  const keep = T.state().items, kOld = 'l2|old', it0 = packs.chapters[0].lessons[0].items[11];
+  T.state().items = { [kOld]: { st: 3, due: 1, last: 1, fin: 1 } }; it0.d = [kOld]; T.register(T.byId('l1'));
+  ok(T.finished(T.itemKey(T.byId('l1'), it0)) === false && T.waiting() && T.finished(T.itemKey(T.byId('l1'), it0)), 'a finished question that moved lesson is asked again');
+  delete it0.d; T.state().items = keep;
+})();
+
 // options and judging
 const o = T.optionsFor({ e: T.byId('l2'), it: item('q', 'a2-1'), key: 'z' });
 ok(o && o.length === 4 && o.indexOf('a2-1') !== -1, 'tap options need four with the answer');
@@ -161,6 +179,17 @@ ok(T.judge({ it: item('q', 'a2-1') }, 'a2-1') === 'good' && T.judge({ it: item('
     ok(g && g.indexOf('noire') !== -1 && g.indexOf('noirs') !== -1, 'a gap without the other forms of its word: ' + g);
   }
   ok(T.chipsOf(L.items[6]).join(' ') === 'Les petits chats sont noirs' && !T.chipsOf(L.items[0]) && !T.chipsOf(L.items[5]), 'a line of three words or more is put in order, a word is not');
+})();
+// Irish: a gap cued by its word offers only that word's forms; with too few it is typed
+(() => {
+  (0, eval)(fs.readFileSync(path.join(__dirname, '..', 'gaeilge', 'js', 'ga-text.js'), 'utf8'));
+  window.GA_WORDS = [{ ga: 'cnoc', gs: 'cnoic', pl: 'cnoic' }];
+  H.init({ ns: 'g.', lang: 'ga', check: (g, o2) => (g === o2.x ? 'good' : 'wrong') }); H.load(() => {});
+  const L = { id: 'lg', items: [{ k: 'gap', q: 'bun an ___ (cnoc)', x: 'chnoic' }, { k: 'gap', q: 'Ceapaim go ___ sí Gaeilge.', x: 'dtuigeann' }, { k: 'type', q: 'I believe', x: 'creidim' }, { k: 'type', q: 'I think', x: 'sílim' }, { k: 'gap', q: 'Tá sé ___ (leabhar)', x: 'leabhar' }] }, C = { id: 'cg', lessons: [L] }, E = { id: 'lg', chapter: C, lesson: L };
+  for (let i = 0; i < 10; i++) { const o2 = T.optionsFor({ e: E, it: L.items[0], key: 'g' }); ok(o2 && o2.length === 4 && o2.indexOf('chnoic') >= 0 && o2.every(x => /^(c|ch|gc)no[ic]/.test(x)), 'Irish gap options not forms of its word: ' + o2); }
+  ok(T.optionsFor({ e: E, it: L.items[4], key: 'g' }) === null, 'an Irish gap whose word has too few forms is not typed');
+  delete window.GA; delete window.GA_WORDS;
+  H.init({ ns: 'x.', lang: 'xx', check: (g, o2) => (g === o2.x ? 'good' : 'wrong') }); H.load(() => {});
 })();
 // codes as they are written anywhere
 ['A1-1.2', '#A1-1.2', 'A11.2', 'a1 1.2', 'A1 1-2'].forEach(c => ok(JSON.stringify(T.parseCode(c)) === JSON.stringify({ band: 'A1', n: 1, i: 2 }), 'code ' + c));

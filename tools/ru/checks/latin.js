@@ -33,7 +33,27 @@ const GOOD = `Приве́т!|privet, Privet!, privyet
 Я живу́ в То́мске.|ya zhivu v Tomske, ja zhivu f Tomske
 кни́га на столе́|kniga na stole, kniga na stalye
 Мы здесь, а они́ там.|my zdes a oni tam, mi zdes' a ani tam
-конфе́ты|konfety, kanfety`;
+конфе́ты|konfety, kanfety
+хоро́ший|khoroshiy, kharoshyy, kharoshy, horoshi, khoroshij
+Э́то хоро́ший дом.|eto khoroshiy dom, eta kharoshy dom
+хоро́шее|khoroshee, kharosheye, kharoshyye
+хоро́шие|khoroshie, khoroshiye, kharoshyye
+но́вые|novye, novyye, novie
+больши́е|bolshie, bolshiye
+большо́е|bolshoe, bolshoye, balshoye
+ру́сские|russkie, russkiye
+си́ний|siniy, siny, sini
+си́нее|sinee, sineye
+ру́сский|russky, russkiy, ruskiy, russki
+ма́ленький|malenky, malenkiy, malinkiy
+лёгкий|lyogky, lyogkiy, lyokhky
+но́вый|novy, novyy, noviy
+два́дцать|dvatsat, dvadtsat, dvacat, dvadcat, dvatsat'
+три́дцать|tritsat, tridtsat, trittsat
+оди́ннадцать|odinatsat, odinnadtsat, adinnatsat
+пятна́дцать|pyatnatsat, pyatnadtsat
+яи́чница|yaishnitsa, yaichnitsa, yiishnitsa
+коне́чно|konechno, kaneshna`;
 const BAD = `нос|sok, nas, noz nos
 кот|kto, kat, tot
 мой|moya, moyo
@@ -52,7 +72,20 @@ const BAD = `нос|sok, nas, noz nos
 окно́|okna
 До свида́ния!|do svidanie, privet
 Где но́мер 7?|gde nomer 5
-спаси́бо|pozhaluysta, spasi`;
+спаси́бо|pozhaluysta, spasi
+хоро́ший|khoroshee, kharosheye, khoroshaya
+Э́то хоро́ший дом.|eto khoroshee dom, eto khoroshaya dom
+си́ний|sinee, sinyaya
+ма́ленький|malenkee, malenkoye, malenkaya
+но́вый|novoye, novaya, novee
+два́дцать|dvenadtsat, tridtsat, dva
+хоро́шее|khoroshiy, khoroshy, khoroshaya, khoroshie
+хоро́шие|khoroshiy, khoroshaya
+си́нее|siniy, sinyaya, sinie
+но́вые|novyy, novy, novoye
+больши́е|bolshoy
+большо́е|bolshoy, bolshie
+ру́сские|russkiy, russkaya`;
 module.exports = ({ RU, eq, ROOT }) => {
   const R = ROOT || path.resolve(__dirname, '../../..'), M = require(R + '/tools/desk/lite-run.js').make('ru'), D = M.W.Desk, G = M.lang.grade, bad = []; let n = 0;
   const run = (T, ok) => T.split('\n').forEach(l => { const [x, g] = l.split('|'); (/,.*,/.test(x) ? [g] : g.split(', ')).forEach(z => { n++; const r = G(z.trim(), { x, tr: RU.translit(x) }); if (r.ok !== ok) bad.push(z + (ok ? ' refused for ' : ' taken for ') + x + ' ' + r.note); else if (ok && !/In Russian letters/.test(r.note)) bad.push(z + ': the Russian is not shown'); else if (!ok && !r.note) bad.push(z + ' has no reason'); }); });

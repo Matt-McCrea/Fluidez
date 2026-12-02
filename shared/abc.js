@@ -724,7 +724,7 @@ window.ABC = (function () {
 
     MK.listen = function (ctx) {
       var r = ctx.rng();
-      if (r < 0.5 || !cfg.syll) return hearLetter(ctx) || hearWord(ctx);
+      if (r < 0.5 || !cfg.syll || due(ctx)) return hearLetter(ctx) || hearWord(ctx);
       if (r < 0.75) return hearSyll(ctx) || hearLetter(ctx) || hearWord(ctx);
       return hearWord(ctx) || hearLetter(ctx);
     };
@@ -960,7 +960,11 @@ window.ABC = (function () {
     function due(ctx) {
       var a = ctx.state.asked || {}, d = ctx.fresh.filter(function (id) { return !a[id]; });
       if (!d.length) return null;
-      return d.some(function (id) { return BY[id].snd; }) ? DUEW : { listen: 2, look: 2 };      // ь has no sound to ask
+      var w = {};
+      if (d.some(function (id) { return BY[id].snd; })) w.sounds = 3;
+      if (d.some(function (id) { return ctx.canHear(BY[id].nm); })) w.listen = 2;
+      if (d.some(function (id) { return setsOf(id).length > 0; })) w.look = 2;
+      return w.sounds || w.listen || w.look ? w : null;
     }
     function pickGame(ctx, weights, all, again) {
       var list = cfg.games.filter(function (x) { return (all || weights[x.key]) && (again || x.key !== ctx.state.lastGame) && !(x.hear && !ctx.hearing) && !(x.draws && ctx.noDraw); });
@@ -989,7 +993,7 @@ window.ABC = (function () {
             }
             continue;
           }
-          g = pickGame(ctx, (tries < 24 && due(ctx)) || LEARNW, false, tries > 8);
+          var dw = tries < 24 && due(ctx); g = pickGame(ctx, dw || LEARNW, false, tries > 8 || !!dw && Object.keys(dw).length < 2);
           if (ctx.rules.length && tries < 20 && g && g.key === 'pairs') continue;
         } else if (gameKey === 'mix') {
           if (ctx.state.memoryOf) g = gameOf('write');
@@ -2382,7 +2386,10 @@ window.ABC = (function () {
         b.style.setProperty('--g', g.hue);
         b.setAttribute('data-game', g.key);
         var art = el('span', 'abc-art a-' + g.key);
-        g.art.forEach(function (x) { art.appendChild(x.nat === false ? el('span', 'abc-art-t' + (x.cls ? ' ' + x.cls : ''), x.t) : nat(x.t, 'abc-art-n' + (x.cls ? ' ' + x.cls : ''))); });
+        g.art.forEach(function (x) {
+          if (x.t === '🔊' && window.Round) { var sp = el('span', 'abc-art-t abc-art-spk'); sp.appendChild(window.Round.icon()); art.appendChild(sp); return; }      // the drawn speaker, as everywhere
+          art.appendChild(x.nat === false ? el('span', 'abc-art-t' + (x.cls ? ' ' + x.cls : ''), x.t) : nat(x.t, 'abc-art-n' + (x.cls ? ' ' + x.cls : '')));
+        });
         b.appendChild(art);
         var nm = el('span', 'abc-gname');
         nm.appendChild(el('b', null, g.en));

@@ -370,7 +370,12 @@
       },
       {
        "en": "My name is Nina.",
-       "x": "Je m'appelle Nina."
+       "x": "Je m'appelle Nina.",
+       "alts": [
+        "Moi, c'est Nina.",
+        "Mon nom est Nina.",
+        "Je suis Nina."
+       ]
       },
       {
        "en": "What is your name? (to a friend)",
@@ -430,7 +435,6 @@
       {
        "q": "Je ___ Nina.",
        "x": "m'appelle",
-       "alts": [],
        "en": "My name is Nina.",
        "why": "Je m'appelle = my name is."
       },
@@ -473,14 +477,18 @@
         {
          "label": "Your name",
          "type": "regex",
-         "pattern": "\\b(m['’ ]appelle|je suis|c['’]est)\\b",
+         "pattern": "\\b(m['’ ]appelle|je suis|c['’]est|mon nom)\\b|moi,? c['’]est",
          "flags": "i"
         },
         {
          "label": "Ask their name",
          "type": "regex",
-         "pattern": "appelez|appelles|et (vous|toi)",
+         "pattern": "appelez|appelles|et (vous|toi)|(votre|ton) nom|c['’]est quoi,? ton nom|vous êtes qui|qui êtes-vous|tu es qui",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Bonjour, madame. Je m'appelle Nina. Vous vous appelez comment ?"
@@ -918,7 +926,11 @@
        "en": "Sorry!",
        "x": "Pardon !",
        "alts": [
-        "Pardon"
+        "Pardon",
+        "Désolé !",
+        "Désolée !",
+        "Excusez-moi !",
+        "Excuse-moi !"
        ]
       },
       {
@@ -931,8 +943,7 @@
       },
       {
        "en": "Yes, it is a card.",
-       "x": "Oui, c'est une carte.",
-       "alts": []
+       "x": "Oui, c'est une carte."
       }
      ],
      "help": "Type the French word or sentence."
@@ -953,7 +964,7 @@
         {
          "label": "The letters, one by one",
          "type": "regex",
-         "pattern": "(\\b[a-zé]\\b[ ,.]+){3}",
+         "pattern": "(?:(?<![a-zé])[a-zé](?:[ ,.\\-]+)){3}",
          "flags": "i"
         },
         {
@@ -961,6 +972,10 @@
          "type": "regex",
          "pattern": "(comment|[çc]a) .*s['’ ][ée]crit",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je m'appelle Nina Walsh. W, a, l, s, h. Et Haddad, comment ça s'écrit ?"
@@ -1376,8 +1391,7 @@
       },
       {
        "en": "It is Samia.",
-       "x": "C'est Samia.",
-       "alts": []
+       "x": "C'est Samia."
       },
       {
        "en": "Who is it?",
@@ -1388,7 +1402,10 @@
       },
       {
        "en": "I am from Leeds.",
-       "x": "Je suis de Leeds."
+       "x": "Je suis de Leeds.",
+       "alts": [
+        "Je viens de Leeds."
+       ]
       },
       {
        "en": "She is a student. She is French too.",
@@ -1486,6 +1503,10 @@
          "type": "regex",
          "pattern": "et (vous|toi)|\\?",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je m'appelle Nina. Je suis de Leeds, je suis anglaise et je suis assistante. Et vous ?"
@@ -2003,7 +2024,11 @@
      "alts": [
       "Je suis anglaise, de Leeds.",
       "Je suis anglaise et je suis de Leeds.",
-      "Je suis anglaise, je viens de Leeds."
+      "Je suis anglaise, je viens de Leeds.",
+      "Je suis anglais, je suis de Leeds.",
+      "Je suis anglais, de Leeds.",
+      "Je suis anglais et je suis de Leeds.",
+      "Je suis anglais, je viens de Leeds."
      ]
     },
     {
@@ -2043,11 +2068,17 @@
     },
     {
      "x": "Je suis professeur. Je suis français.",
-     "en": "I am a teacher. I am French."
+     "en": "I am a teacher. I am French.",
+     "alts": [
+      "Je suis enseignant. Je suis français."
+     ]
     },
     {
      "x": "Je suis de Besançon.",
-     "en": "I am from Besançon."
+     "en": "I am from Besançon.",
+     "alts": [
+      "Je viens de Besançon."
+     ]
     },
     {
      "x": "Et vous ? Vous êtes anglaise ?",
@@ -2055,7 +2086,11 @@
     },
     {
      "x": "Vous êtes assistante ici ?",
-     "en": "Are you an assistant here?"
+     "en": "Are you an assistant here?",
+     "alts": [
+      "Est-ce que vous êtes assistante ici ?",
+      "Êtes-vous assistante ici ?"
+     ]
     },
     {
      "x": "Samia est ici aussi. Elle est infirmière.",
@@ -2088,6 +2123,37 @@
       "Bonjour, madame. Je m'appelle Nina.",
       "Bonjour. Je m'appelle Nina Walsh.",
       "Bonjour, madame. Je suis Nina Walsh."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö]nj[oôö][uùûü]r|b[oôö]ns[oôö][iîï]r|[eéèêë]n[cç]h[aàâä]nt[eéèêë](?:[eéèêë])?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+m[^\\p{L}\\d]{0,2}[aàâä]pp[eéèêë]ll[eéèêë](?:[^.?!]*[^\\p{L}\\d.?!])r|je m['’]appelle \\p{L}+|moi,? c['’]est \\p{L}+|m[oôö]n[^\\p{L}\\d]+n[oôö]m[^\\p{L}\\d]+[eéèêë]st|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+(?:n[iîï]n[aàâä]|w[aàâä]lsh|m[aàâä]d[aàâä]m[eéèêë]|m[oôö]ns[iîï][eéèêë][uùûü]r)|je suis (?!une?|infirm|assist|angl|profes|de )\\p{L}+ \\p{L}+|je suis (?!une?|infirm|assist|angl|profes|ici)\\p{L}+(?=[,.!]?$))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give your name"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2100,6 +2166,31 @@
       "Ça s'écrit W, A, L, S, H.",
       "C'est W, A, L, S, H.",
       "Walsh, W, A, L, S, H."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(?:double[ -])?\\p{L}(?:[\\s,.:-]+(?:double[ -]|deux )?\\p{L}(?!\\p{L})){2,})(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "spell the name, letter by letter"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[cç][aàâä][^\\p{L}\\d]+[eéèêë][cç]r[iîï]t|[cç][^\\p{L}\\d]{0,2}[eéèêë]st[^\\p{L}\\d]+[eéèêë][cç]r[iîï]t)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "ça s'écrit"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2112,6 +2203,31 @@
       "Oui, je suis de Leeds.",
       "Oui, je suis anglaise. Je suis de Leeds.",
       "Oui, je suis anglaise et je suis de Leeds."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+(?:(?:tr[eéèêë]s[^\\p{L}\\d]+))?(?:[aàâä]ngl[aàâä][iîï]s|[aàâä]ngl[aàâä][iîï]s[eéèêë]|[iîï]rl[aàâä]nd[aàâä][iîï]s|[iîï]rl[aàâä]nd[aàâä][iîï]s[eéèêë]|br[iîï]t[aàâä]nn[iîï]q[uùûü][eéèêë]|[eéèêë][cç][oôö]ss[aàâä][iîï]s|[eéèêë][cç][oôö]ss[aàâä][iîï]s[eéèêë]|g[aàâä]ll[oôö][iîï]s|g[aàâä]ll[oôö][iîï]s[eéèêë]|[aàâä]m[eéèêë]r[iîï][cç][aàâä][iîï]n|[aàâä]m[eéèêë]r[iîï][cç][aàâä][iîï]n[eéèêë]|[aàâä][uùûü]str[aàâä]l[iîï][eéèêë]n|[aàâä][uùûü]str[aàâä]l[iîï][eéèêë]nn[eéèêë]|[cç][aàâä]n[aàâä]d[iîï][eéèêë]n|[cç][aàâä]n[aàâä]d[iîï][eéèêë]nn[eéèêë]|d[eéèêë]|d[^\\p{L}\\d]{0,2})|j[eéèêë][^\\p{L}\\d]+v[iîï][eéèêë]ns|[oôö][uùûü][iîï][^\\p{L}\\d]+(?:[aàâä]ngl[aàâä][iîï]s[eéèêë]|[aàâä]ngl[aàâä][iîï]s)|d[eéèêë][^\\p{L}\\d]+l[eéèêë][eéèêë]ds)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you are from"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2124,6 +2240,43 @@
       "Non, je suis assistante, madame.",
       "Non, je suis assistante. Et vous ?",
       "Non, madame, je suis assistante."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:n[oôö]n|p[aàâä]s[^\\p{L}\\d]+[iîï]nf[iîï]rm[iîï][eéèêë]r[eéèêë]|p[aàâä]s[^\\p{L}\\d]+[iîï]nf[iîï]rm[iîï][eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say no"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s(?:[^.?!]*[^\\p{L}\\d.?!])(?:[aàâä]ss[iîï]st[aàâä]nt[eéèêë]|[aàâä]ss[iîï]st[aàâä]nt))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you are an assistant"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say no, not yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(?:[uùûü]n|[uùûü]n[eéèêë])[^\\p{L}\\d]+(?:[aàâä]ss[iîï]st[aàâä]nt[eéèêë]|[aàâä]ss[iîï]st[aàâä]nt))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "without un or une"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(?:n[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+p[aàâä]s|s[uùûü][iîï]s[^\\p{L}\\d]+p[aàâä]s)[^\\p{L}\\d]+(?:[aàâä]ss[iîï]st[aàâä]nt[eéèêë]|[aàâä]ss[iîï]st[aàâä]nt))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say that you are an assistant"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2136,6 +2289,25 @@
       "Au revoir !",
       "Au revoir, madame. Merci !",
       "Merci, au revoir !"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][uùûü][^\\p{L}\\d]+r[eéèêë]v[oôö][iîï]r|[aàâä][^\\p{L}\\d]+b[iîï][eéèêë]nt[oôö]t|[aàâä][^\\p{L}\\d]+d[eéèêë]m[aàâä][iîï]n|[aàâä][^\\p{L}\\d]+pl[uùûü]s[^\\p{L}\\d]+t[aàâä]rd|[aàâä][^\\p{L}\\d]+t[oôö][uùûü]t[^\\p{L}\\d]+[aàâä][^\\p{L}\\d]+l[^\\p{L}\\d]{0,2}h[eéèêë][uùûü]r[eéèêë]|b[oôö]nn[eéèêë][^\\p{L}\\d]+j[oôö][uùûü]rn[eéèêë][eéèêë]|b[oôö]nn[eéèêë][^\\p{L}\\d]+s[oôö][iîï]r[eéèêë][eéèêë]|b[oôö]n[^\\p{L}\\d]+[aàâä]pr[eéèêë]s-m[iîï]d[iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say goodbye"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2465,7 +2637,12 @@
    "kind": "type",
    "en": "My name is Samia.",
    "x": "Je m'appelle Samia.",
-   "lesson": "a1-01-l1"
+   "lesson": "a1-01-l1",
+   "alts": [
+    "Moi, c'est Samia.",
+    "Mon nom est Samia.",
+    "Je suis Samia."
+   ]
   },
   {
    "kind": "type",
@@ -2498,7 +2675,8 @@
    "en": "Are you English? (polite, to a woman)",
    "x": "Vous êtes anglaise ?",
    "alts": [
-    "Êtes-vous anglaise ?"
+    "Êtes-vous anglaise ?",
+    "Est-ce que vous êtes anglaise ?"
    ],
    "lesson": "a1-01-l3"
   },
@@ -2514,7 +2692,6 @@
    "kind": "gap",
    "q": "Samia est ___ Angers.",
    "x": "d'",
-   "alts": [],
    "en": "Samia is from Angers.",
    "why": "Before a vowel de becomes d'.",
    "lesson": "a1-01-l2"

@@ -42,12 +42,12 @@ T We ate in a small restaurant. The food was delicious. => Comimos en un restaur
 T I bought a bike, but the brakes don't work. => Compré una bicicleta, pero los frenos no funcionan. / Compré una [bicicleta|bici|cicla], pero los frenos no [funcionan|sirven].
 T We'll travel by train. The journey lasts six hours. => Viajaremos en tren. El viaje dura seis horas. / [Viajaremos|Vamos a viajar] en tren. El viaje [dura|demora|se demora] seis horas.
 T There was an accident. The driver is fine. => Hubo un accidente. El conductor está bien. / Hubo un accidente. [El conductor|La conductora|El chofer] está bien.
-F Encontré un hotel barato. Un cuarto tenía vista al mar, el único que quedaba. => Encontré un hotel barato. El cuarto tenía vista al mar, el único que quedaba. | The room of a hotel already named: el cuarto.
+F Compré un carro usado. Un motor estaba dañado. => Compré un carro usado. El motor estaba dañado. | The engine of a car already named: el motor.
 F Compré una camisa y un pantalón. Una camisa es azul. => Compré una camisa y un pantalón. La camisa es azul. | The second time: la camisa.
 P Write about a place you went to (un, una), and then two things in it or about it (el, la). || El sábado fui a un café nuevo. El mesero era muy amable y la música era buena. || first time, with un or una :: \b(?:un|una) [a-záéíóúñ]+ || then with el or la :: \.\s*(?:[Ee]l|[Ll]a|[Ll]os|[Ll]as) [a-záéíóúñ]+ (?:era|eran|estaba|estaban|es|son|está|tenía|tiene)
 
 # gr-nucleo-verbal-tipos-a2
-T I've worked here for ten years. => He trabajado aquí diez años. / He trabajado aquí (por|durante) diez años. / Llevo diez años trabajando aquí. / Hace diez años que trabajo aquí. / Trabajo aquí desde hace diez años.
+T I've worked here for ten years. => He trabajado aquí diez años. / He trabajado aquí [por|durante] diez años. / Llevo diez años trabajando aquí. / Hace diez años que trabajo aquí. / Trabajo aquí desde hace diez años.
 T What are you cooking? (to a friend) => ¿Qué estás cocinando? / ¿Qué [estás cocinando|cocinas]?
 T We're going to buy a house. => Vamos a comprar una casa. / Vamos a comprar (una) casa.
 T The soup looks good, but it's cold. => La sopa parece buena, pero está fría. / La sopa [parece|se ve] [buena|rica], pero está fría.

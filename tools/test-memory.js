@@ -3,9 +3,12 @@
  *   node tools/test-memory.js [es|ga|fr|nl|ru|ar ...]
  * 1  js/srs.js of each app: same-day rights, early rights, misses, timeouts, learnt, old records, every item ends.
  * 2  shared/hoy.js on the real packs for 60 days: never asked under 5% at a lesson and two rounds a day, misses back the
- *    next day, nothing finished asked again, and every question ends; at a lesson and four rounds a day for 120 days most are
+ *    next day, nothing finished asked again, and every question ends; of the questions asked first 60% or more what
+ *    the lessons teach (not words), every lesson taken in asked within three rounds, no answer standing in another
+ *    question of its round; a whole unit taken in at once, one round on days 0, 1, 3 and 8: every lesson asked; at a lesson and four rounds a day for 120 days most are
  *    finished; late right answers get credit while the queue is long, a choice takes three days; the card shows no number above 30.
- * 3  the packs: at most 12 questions, no choice that asks for English, words in no list first.
+ * 3  the packs: at most 12 questions, at most 4 words, the rest what the lesson teaches; no choice that asks for English;
+ *    one question one card (no word or line given by two lessons).
  * 4  js/gameround.js and the items of each app for 60 days of real rounds: relearning, slots, nothing learnt dealt.
  * 5  desk/core: the review is offered whenever questions of lessons are due, and a full list of mistakes keeps what waits. */
 'use strict';
@@ -114,11 +117,15 @@ function today60(lang, perDay, rounds, p, seed, len) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
   const H = c.Hoy.init({ ns: 'x.', lang, check: () => 'good' }); H.load(() => {}); const T = H._t;
   const all = []; c.PRACTICE_PACKS.chapters.forEach(ch => ch.lessons.forEach(l => { if (l.items.length) all.push(l.id); }));
-  const asked = {}; const firstOn = {}, second = []; let idx = 0, missNext = 0, missN = 0, finAsked = 0, moved = 0, due0 = {}, days = 0, left = 1;
+  const asked = {}; const firstOn = {}, second = [], regAt = {}, firstRound = {}; let nRound = 0, firstN = 0, firstS = 0, clashes = 0; let idx = 0, missNext = 0, missN = 0, finAsked = 0, moved = 0, due0 = {}, days = 0, left = 1;
   const day = () => Math.floor((now - new Date(now).getTimezoneOffset() * 60000) / DAY);
   const play = () => {
     const rows = T.buildRound(), t = day(), back = [];
+    rows.forEach((row, i) => rows.slice(i + 1).forEach(o => { if (T.clash(row, o)) { clashes++; if (clashes < 3) console.error('   clash', JSON.stringify([row.it.q, row.it.x || row.it.a, o.it.q, o.it.x || o.it.a])); } }));
+    nRound++;
     rows.forEach(row => {
+      if (!asked[row.key]) { firstN++; if (!row.it.v) firstS++; }
+      if (firstRound[row.e.id] == null) firstRound[row.e.id] = nRound;
       const rec0 = T.state().items[row.key], typed = T.isTyped(row, T.optionsFor(row)), good = r() < p;
       if (T.finished(row.key)) finAsked++;
       if (rec0 && rec0.last === t && good) { const d = rec0.due; T.answered(row, 'good', typed); if (T.state().items[row.key].due !== d) moved++; }
@@ -134,13 +141,15 @@ function today60(lang, perDay, rounds, p, seed, len) {
   const doDay = n => { for (let k = 0; k < n; k++) { const w = T.waiting(); if (k && !w.n) break; if (!play()) break; } };
   for (; days < (len || 60); days++) {
     for (let k = 0; k < perDay && idx < all.length; k++) { T.setPosition(T.byId(all[idx++])); if (perDay === 1 || k === perDay - 1) T.takeIn(H.position()); }
+    Object.keys(T.state().lessons).forEach(id => { if (regAt[id] == null) regAt[id] = nRound + 1; });
     doDay(rounds); now += DAY;
   }
   let tot = 0, never = 0; const items = () => { const o = []; Object.keys(T.state().lessons).forEach(id => { const e = T.byId(id); e && e.lesson.items.forEach(it => o.push(T.itemKey(e, it))); }); return [...new Set(o)]; };
   items().forEach(k => { tot++; if (!asked[k]) never++; });
   if (len) { const l = items(); second.sort((a, b) => a - b); return { fin: l.filter(k => T.finished(k)).length / l.length, wait: T.waiting().n, second: second[second.length >> 1] }; }
   let extra = 0; while (left && extra < 1500) { doDay(rounds); now += DAY; extra++; left = items().filter(k => !T.finished(k)).length; }
-  return { lessons: Object.keys(T.state().lessons).length, tot, never: never / tot, missOk: missNext / Math.max(1, missN), finAsked, moved, left, extra };
+  const slow = Object.keys(regAt).filter(id => T.byId(id).lesson.items.length && regAt[id] + 2 < nRound && !(firstRound[id] <= regAt[id] + 2));
+  return { slow, share: firstS / firstN, clashes, lessons: Object.keys(T.state().lessons).length, tot, never: never / tot, missOk: missNext / Math.max(1, missN), finAsked, moved, left, extra };
 }
 langs.forEach(lang => {
   [[1, 2], [3, 12]].forEach(([perDay, rounds]) => {
@@ -148,7 +157,10 @@ langs.forEach(lang => {
     const o = today60(lang, perDay, rounds, 0.8, 11), n = `${lang}, ${perDay} lessons and up to ${rounds} rounds a day: `;
     console.log(n + `${o.lessons} lessons, ${o.tot} questions, never asked ${(100 * o.never).toFixed(1)}%, misses asked the next day ${(100 * o.missOk).toFixed(0)}%, all finished ${o.extra} days after the last`);
     ok(o.never < 0.05, n + 'never asked ' + o.never); ok(o.missOk > 0.97, n + 'misses not asked the next day ' + o.missOk);
-    ok(!o.finAsked, n + 'finished questions asked: ' + o.finAsked); ok(!o.moved, n + 'days that should not move moved: ' + o.moved); ok(o.left === 0, n + 'questions that never end: ' + o.left);
+    ok(!o.finAsked, n + 'finished questions asked: ' + o.finAsked);
+    console.log(n + `asked first: ${(100 * o.share).toFixed(0)}% what the lessons teach, lessons not asked within three rounds ${o.slow.length}`);
+    ok(o.share >= 0.6, n + 'of the questions asked first, what the lessons teach: ' + o.share); ok(!o.slow.length, n + 'lessons not asked within three rounds of being taken in: ' + o.slow.slice(0, 5));
+    ok(!o.clashes, n + 'questions whose answer stands in another of the round: ' + o.clashes); ok(!o.moved, n + 'days that should not move moved: ' + o.moved); ok(o.left === 0, n + 'questions that never end: ' + o.left);
   });
 });
 
@@ -159,11 +171,35 @@ langs.forEach(lang => {      // one lesson and four rounds a day for 120 days, 8
   ok(m(x => x.fin) > 0.6, n + 'finished ' + m(x => x.fin)); ok(m(x => x.second) <= 10, n + 'second asking after ' + m(x => x.second)); ok(m(x => x.wait) < 350, n + 'waiting ' + m(x => x.wait));
 });
 
+/* a whole unit taken in at once (the desk done, then the phone opened from the last lesson's code): one round on days 0, 1, 3, 8 */
+langs.forEach(lang => {
+  let now = new Date(2026, 11, 7, 10).getTime(); const store = {}, r = rngOf(17);
+  class D2 extends Date { constructor(...a) { if (a.length) super(...a); else super(now); } static now() { return now; } }
+  const M = {}; Object.getOwnPropertyNames(Math).forEach(k => { M[k] = Math[k]; }); M.random = rngOf(18);
+  const c = { Date: D2, Math: M, console, addEventListener() {}, localStorage: { getItem: k => k in store ? store[k] : null, setItem: (k, v) => { store[k] = String(v); } } };
+  c.window = c; vm.createContext(c);
+  vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, 'packs.js'), 'utf8'), c); vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
+  let units = 0, missed = [], qs = 0, sq = 0; const start = now;
+  c.PRACTICE_PACKS.chapters.forEach((ch, ci) => {
+    const H = c.Hoy.init({ ns: 'u' + ci + '.', lang, check: () => 'good' }); H.load(() => {}); const T = H._t, seen = {}; now = start;
+    const last = ch.lessons[ch.lessons.length - 1]; T.setPosition(T.byId(last.id)); T.takeIn(H.position()); units++;
+    [0, 1, 2, 5].forEach(d => { now += d * DAY; T.buildRound().forEach(row => { qs++; if (!row.it.v) sq++; seen[row.e.id] = 1; T.answered(row, r() < 0.8 ? 'good' : 'wrong', T.isTyped(row, T.optionsFor(row))); }); });
+    ch.lessons.forEach(l => { if (l.items.length && !seen[l.id]) missed.push(l.id); });
+  });
+  console.log(`${lang}, a unit at once, ${units} units, rounds on days 0, 1, 3, 8: ${(100 * sq / qs).toFixed(0)}% what the lessons teach, lessons never asked ${missed.length}`);
+  ok(!missed.length, lang + ': a unit at once, lessons not asked in four rounds: ' + missed.slice(0, 6)); ok(sq / qs >= 0.6, lang + ': a unit at once, what the lessons teach ' + sq / qs);
+});
+
 /* ---- 3. the packs ----------------------------------------------------------- */
 langs.forEach(lang => {
   const c = {}; c.window = c; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(ROOT, APPS[lang].packs, 'packs.js'), 'utf8'), c);
+  const once = {}, bareW = t => String(t).normalize('NFC').toLowerCase().replace(/[\u0300\u0301]/g, '').replace(/\s*\([^)]*\)/g, '').replace(/[.…!?¿¡]/g, '').replace(/^(el|la|los|las|un|una|le|les|l'|une|de|het|een|an|na)\s+/, '').trim();
   c.PRACTICE_PACKS.chapters.forEach(ch => ch.lessons.forEach(l => {
     ok(l.items.length <= 12, lang + ' ' + l.id + ': ' + l.items.length + ' questions');
+    ok(l.items.filter(i => i.v).length <= 4, lang + ' ' + l.id + ': more than four words');
+    ok(l.items.length < 8 || l.items.filter(i => !i.v).length >= l.items.length / 2, lang + ' ' + l.id + ': more words than what the lesson teaches');
+    ok(!l.items[0] || !l.items[0].v, lang + ' ' + l.id + ': a word first');
+    l.items.forEach(i => { const k = i.k === 'type' && String(i.x).split(/\s+/).length <= 3 && !/:/.test(i.q) ? 'w:' + bareW(i.x) : i.k + ':' + i.q + '|' + (i.x || i.a); ok(!once[k] || once[k] === l.id, lang + ' ' + l.id + ': given by ' + once[k] + ' too: ' + k); once[k] = once[k] || l.id; });
     l.items.forEach(i => {
       const a = String(i.x || i.a);
       if (i.k === 'choose') ok((lang !== 'ru' || /[а-яё]/i.test(a)) && (lang !== 'ar' || /[ء-ي]/.test(a)) && !/(?<!\p{L})(the|you|she|they|because|someone|doesn't|isn't|don't)(?!\p{L})/iu.test(a), lang + ' ' + l.id + ': a choice asks for English: ' + i.q + ' => ' + a);

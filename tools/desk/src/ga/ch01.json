@@ -19,23 +19,48 @@
    "words": [
     {
      "x": "Dia duit",
-     "en": "hello (to one person)"
+     "en": "hello (to one person)",
+     "alts": [
+      "Dia dhuit."
+     ]
     },
     {
      "x": "Dia is Muire duit",
-     "en": "hello (in reply)"
+     "en": "hello (in reply)",
+     "alts": [
+      "Dia's Muire duit.",
+      "Dia's Muire dhuit.",
+      "Dia is Muire dhuit."
+     ]
     },
     {
      "x": "Dia daoibh",
-     "en": "hello (to several people)"
+     "en": "hello (to several people)",
+     "alts": [
+      "Dia dhaoibh."
+     ]
     },
     {
      "x": "Is mise Nina",
-     "en": "I am Nina"
+     "en": "I am Nina",
+     "alts": [
+      "Nina is ainm dom.",
+      "Mise Nina.",
+      "Is mé Nina.",
+      "Nina atá orm."
+     ]
     },
     {
      "x": "Cad is ainm duit?",
-     "en": "what is your name?"
+     "en": "what is your name?",
+     "alts": [
+      "Cad is ainm dhuit?",
+      "Céard is ainm duit?",
+      "Cén t-ainm atá ort?",
+      "Céard is ainm dhuit?",
+      "Cad é an t-ainm atá ort?",
+      "Cá hainm atá ort?"
+     ]
     },
     {
      "x": "Nina is ainm dom",
@@ -157,7 +182,14 @@
       },
       {
        "x": "Nóra is ainm dom.",
-       "en": "My name is Nóra."
+       "en": "My name is Nóra.",
+       "alts": [
+        "Is mise Nóra.",
+        "Nóra atá orm.",
+        "Nóra an t-ainm atá orm.",
+        "Is é Nóra m'ainm.",
+        "Is é Nóra an t-ainm atá orm."
+       ]
       }
      ]
     },
@@ -354,7 +386,15 @@
       {
        "en": "What is your name?",
        "x": "Cad is ainm duit?",
-       "why": "Cad, what, comes first."
+       "why": "Cad, what, comes first.",
+       "alts": [
+        "Cad is ainm dhuit?",
+        "Céard is ainm duit?",
+        "Cén t-ainm atá ort?",
+        "Céard is ainm dhuit?",
+        "Cad é an t-ainm atá ort?",
+        "Cá hainm atá ort?"
+       ]
       },
       {
        "en": "Her name is Nóra.",
@@ -752,7 +792,10 @@
       },
       {
        "x": "fear ait",
-       "en": "a strange man"
+       "en": "a strange man",
+       "alts": [
+        "fear aisteach"
+       ]
       },
       {
        "x": "ceol maith",
@@ -998,7 +1041,10 @@
       {
        "en": "a strange man",
        "x": "fear ait",
-       "why": "The adjective comes second."
+       "why": "The adjective comes second.",
+       "alts": [
+        "fear aisteach"
+       ]
       },
       {
        "en": "Who?",
@@ -1034,7 +1080,12 @@
    "words": [
     {
      "x": "Conas atá tú?",
-     "en": "how are you?"
+     "en": "how are you?",
+     "alts": [
+      "Conas tá tú?",
+      "Cad é mar atá tú?",
+      "Cén chaoi a bhfuil tú?"
+     ]
     },
     {
      "x": "tá",
@@ -1219,7 +1270,12 @@
       },
       {
        "x": "Tá mé gnóthach, ach tá mé sásta.",
-       "en": "I am busy, but I am happy."
+       "en": "I am busy, but I am happy.",
+       "alts": [
+        "Táim gnóthach, ach táim sásta.",
+        "Tá mé gnóthach, ach táim sásta.",
+        "Táim gnóthach, ach tá mé sásta."
+       ]
       }
      ]
     }
@@ -1399,7 +1455,13 @@
       {
        "en": "I am well, thank you.",
        "x": "Tá mé go maith, go raibh maith agat",
-       "why": "go maith comes right after the person."
+       "why": "go maith comes right after the person.",
+       "alts": [
+        "Táim go maith, go raibh maith agat.",
+        "Go maith, go raibh maith agat.",
+        "Tá mé go maith, go raibh maith agaibh.",
+        "Tá mé go breá, go raibh maith agat."
+       ]
       },
       {
        "en": "We are tired, but we are happy.",
@@ -1545,7 +1607,10 @@
      {
       "x": "Dia duit!",
       "en": "Hello!",
-      "s": "Máire"
+      "s": "Máire",
+      "alts": [
+       "Dia dhuit."
+      ]
      },
      {
       "x": "Dia is Muire duit. Is mise Nina.",
@@ -1565,7 +1630,12 @@
      {
       "x": "Tá mé gnóthach, ach tá mé sásta.",
       "en": "I am busy, but I am happy.",
-      "s": "Máire"
+      "s": "Máire",
+      "alts": [
+       "Táim gnóthach, ach táim sásta.",
+       "Tá mé gnóthach, ach táim sásta.",
+       "Táim gnóthach, ach tá mé sásta."
+      ]
      }
     ],
     [
@@ -1593,7 +1663,15 @@
      {
       "x": "Cad is ainm duit?",
       "en": "What is your name?",
-      "s": "Róisín"
+      "s": "Róisín",
+      "alts": [
+       "Cad is ainm dhuit?",
+       "Céard is ainm duit?",
+       "Cén t-ainm atá ort?",
+       "Céard is ainm dhuit?",
+       "Cad é an t-ainm atá ort?",
+       "Cá hainm atá ort?"
+      ]
      },
      {
       "x": "Nina is ainm dom. Agus tusa?",
@@ -1794,7 +1872,12 @@
      {
       "x": "Tá mé gnóthach, ach tá mé sásta.",
       "en": "I am busy, but I am happy.",
-      "s": "Seán"
+      "s": "Seán",
+      "alts": [
+       "Táim gnóthach, ach táim sásta.",
+       "Tá mé gnóthach, ach táim sásta.",
+       "Táim gnóthach, ach tá mé sásta."
+      ]
      }
     ],
     [
@@ -2030,7 +2113,13 @@
     },
     {
      "x": "Tá mé go maith, go raibh maith agat.",
-     "en": "I am well, thank you."
+     "en": "I am well, thank you.",
+     "alts": [
+      "Táim go maith, go raibh maith agat.",
+      "Go maith, go raibh maith agat.",
+      "Tá mé go maith, go raibh maith agaibh.",
+      "Tá mé go breá, go raibh maith agat."
+     ]
     },
     {
      "x": "Níl Eoin anseo.",
@@ -2168,16 +2257,19 @@
      ],
      "require": [
       {
-       "label": "Use the reply to Dia duit",
-       "type": "contains",
-       "any": [
-        "Dia is Muire duit",
-        "Dia is Muire dhuit",
-        "Dia's Muire duit",
-        "Dia's Muire dhuit"
-       ]
+       "label": "greet her back",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]t|(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+dh[uú][ií]t|(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]r[eé]|(?:nd|dh|d)[ií][aá]['’](?:ts|sh|s)[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]r[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá][\\p{L}\\p{M}]*|h[aá][ií]gh|h[eé][ií]l[eé][oó]|(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[oó]r[aá][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]t|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|(?:bhf|fh|f)[aá][ií]lt[eé]|l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "greet her",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is mise Nóra. Cad is ainm duit?",
@@ -2190,15 +2282,19 @@
      ],
      "require": [
       {
-       "label": "Give your name with Is mise or is ainm dom",
-       "type": "contains",
-       "any": [
-        "is mise",
-        "is ainm dom",
-        "mise"
-       ]
+       "label": "say your name",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[oó]m|(?:nd|dh|d)[oó]mh|dh[oó]m)|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm|(?:ts|sh|s)[eé][oó]|(?:(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+))?(?:mh|m)[eé]|(?:h|n-?|t-?)?[aá][ií]nm)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|(?:nd|dh|d)[oó]|(?:nd|dh|d)[ií])|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé][^\\p{L}\\p{M}\\d]+n[oó]r[aá]|(?:ts|sh|s)l[aá]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Fáilte! Conas atá tú?",
@@ -2211,26 +2307,19 @@
      ],
      "require": [
       {
-       "label": "Say how you are",
-       "type": "contains",
-       "any": [
-        "tá mé",
-        "táim",
-        "go maith",
-        "níl mé",
-        "nílim"
-       ]
+       "label": "say how you are",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[aá][ií]m|(?:(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+))?(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[aá][ií]th|(?:mb|bh|b)r[eé][aá]|h[ií][oó]nt[aá]ch|(?:nd|dh|d)[eé][aá]s|h[aá]l[aá][ií]nn)|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií]l[ií]m|n[ií]l[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]ll[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+ch[aá][ií]ll[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|n[ií]l[^\\p{L}\\p{M}\\d]+(?:(?:ng|gh|g)[eé][aá]r[aá]n|l[oó]cht)|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:dt|th|t)[uú][ií]rs[eé][aá]ch|(?:ts|sh|s)[aá]st[aá]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask her back",
-       "type": "contains",
-       "any": [
-        "agus tusa",
-        "conas atá tú",
-        "conas tá tú"
-       ]
+       "label": "ask her back",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s[aá]|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]n|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+ch[aá][oó][ií][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?bhf[uú][ií]l|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]r|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]r|(?:ng|gh|g)[oó][ií]d[eé][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]r|(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]n|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][oó][ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá mé go maith. An bhfuil tú gnóthach?",
@@ -2243,16 +2332,19 @@
      ],
      "require": [
       {
-       "label": "Answer with the verb",
-       "type": "contains",
-       "any": [
-        "tá",
-        "níl",
-        "táim",
-        "nílim"
-       ]
+       "label": "answer with the verb",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]|n[ií]l|(?:dt|th|t)[aá][ií]m|n[ií]l[ií]m|(?:mb|bh|b)[eé][aá]g[aá]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "answer her",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith. Tá Máire anseo anois. Slán!",
@@ -2265,21 +2357,25 @@
      ],
      "require": [
       {
-       "label": "Thank her",
-       "type": "contains",
-       "any": [
-        "go raibh maith agat",
-        "go raibh míle maith agat"
-       ]
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:(?:h|n-?|t-?)?[aá]g[aá]t|(?:h|n-?|t-?)?[aá]g[aá][ií]bh|(?:h|n-?|t-?)?[aá]gh[aá]t)|(?:ng|gh|g)rm[aá]|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]['’](?:h|n-?|t-?)?[aá]t)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
-       "any": [
-        "slán"
-       ]
+       "label": "say goodbye",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó][ií]ll|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mb|bh|b)[eé][aá]nn[aá]cht|(?:h|n-?|t-?)?[aá]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d]+l[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say goodbye",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]t|(?:bhf|fh|f)[aá][ií]lt[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2300,14 +2396,25 @@
      "model": [
       {
        "x": "Dia is Muire duit.",
-       "en": "Hello. (in reply)"
+       "en": "Hello. (in reply)",
+       "alts": [
+        "Dia's Muire duit.",
+        "Dia's Muire dhuit.",
+        "Dia is Muire dhuit."
+       ]
       }
      ],
      "model2": [
       {
        "x": "Dia duit.",
-       "en": "Hello. (to one person, first)"
+       "en": "Hello. (to one person, first)",
+       "alts": [
+        "Dia dhuit."
+       ]
       }
+     ],
+     "alts": [
+      "Dia dhuit."
      ]
     },
     {
@@ -2320,14 +2427,35 @@
      "model": [
       {
        "x": "Is mise Nina.",
-       "en": "I am Nina."
+       "en": "I am Nina.",
+       "alts": [
+        "Nina is ainm dom.",
+        "Mise Nina.",
+        "Is mé Nina.",
+        "Nina atá orm."
+       ]
       }
      ],
      "model2": [
       {
        "x": "Nóra is ainm dom.",
-       "en": "My name is Nóra."
+       "en": "My name is Nóra.",
+       "alts": [
+        "Is mise Nóra.",
+        "Nóra atá orm.",
+        "Nóra an t-ainm atá orm.",
+        "Is é Nóra m'ainm.",
+        "Is é Nóra an t-ainm atá orm."
+       ]
       }
+     ],
+     "alts": [
+      "Cad is ainm dhuit?",
+      "Céard is ainm duit?",
+      "Cén t-ainm atá ort?",
+      "Céard is ainm dhuit?",
+      "Cad é an t-ainm atá ort?",
+      "Cá hainm atá ort?"
      ]
     },
     {
@@ -2340,7 +2468,13 @@
      "model": [
       {
        "x": "Tá mé go maith, go raibh maith agat.",
-       "en": "I am well, thank you."
+       "en": "I am well, thank you.",
+       "alts": [
+        "Táim go maith, go raibh maith agat.",
+        "Go maith, go raibh maith agat.",
+        "Tá mé go maith, go raibh maith agaibh.",
+        "Tá mé go breá, go raibh maith agat."
+       ]
       }
      ],
      "model2": [
@@ -2348,6 +2482,11 @@
        "x": "Tá mé tuirseach.",
        "en": "I am tired."
       }
+     ],
+     "alts": [
+      "Conas tá tú?",
+      "Cad é mar atá tú?",
+      "Cén chaoi a bhfuil tú?"
      ]
     },
     {
@@ -2360,7 +2499,12 @@
      "model": [
       {
        "x": "Tá mé gnóthach, ach tá mé sásta.",
-       "en": "I am busy, but I am happy."
+       "en": "I am busy, but I am happy.",
+       "alts": [
+        "Táim gnóthach, ach táim sásta.",
+        "Tá mé gnóthach, ach táim sásta.",
+        "Táim gnóthach, ach tá mé sásta."
+       ]
       }
      ],
      "model2": [
@@ -2400,17 +2544,39 @@
      "model": [
       {
        "x": "Cad is ainm duit?",
-       "en": "What is your name?"
+       "en": "What is your name?",
+       "alts": [
+        "Cad is ainm dhuit?",
+        "Céard is ainm duit?",
+        "Cén t-ainm atá ort?",
+        "Céard is ainm dhuit?",
+        "Cad é an t-ainm atá ort?",
+        "Cá hainm atá ort?"
+       ]
       }
      ],
      "model2": [
       {
        "x": "Is mise Nina.",
-       "en": "I am Nina."
+       "en": "I am Nina.",
+       "alts": [
+        "Nina is ainm dom.",
+        "Mise Nina.",
+        "Is mé Nina.",
+        "Nina atá orm."
+       ]
       },
       {
        "x": "Cad is ainm duit?",
-       "en": "What is your name?"
+       "en": "What is your name?",
+       "alts": [
+        "Cad is ainm dhuit?",
+        "Céard is ainm duit?",
+        "Cén t-ainm atá ort?",
+        "Céard is ainm dhuit?",
+        "Cad é an t-ainm atá ort?",
+        "Cá hainm atá ort?"
+       ]
       }
      ]
     },
@@ -2424,7 +2590,12 @@
      "model": [
       {
        "x": "Conas atá tú?",
-       "en": "How are you?"
+       "en": "How are you?",
+       "alts": [
+        "Conas tá tú?",
+        "Cad é mar atá tú?",
+        "Cén chaoi a bhfuil tú?"
+       ]
       }
      ]
     }

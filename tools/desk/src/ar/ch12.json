@@ -991,8 +991,8 @@
       [
        "I'd love to!",
        "بِكُلِّ سُرُورٍ!",
-       "يا رِيت!",
-       "يا رِيت!"
+       "يا رَيْت!",
+       "يا رَيْت!"
       ],
       [
        "Sorry, I can't today",
@@ -2183,7 +2183,7 @@
       },
       {
        "x": "الْقِطَارُ عَلَى الرَّصِيفِ الثَّانِي.",
-       "en": "The train is at the second platform.",
+       "en": "The train is on platform two.",
        "tr": "al-qiṭāru ʿalā r-raṣīfi th-thānī."
       }
      ]
@@ -2382,10 +2382,10 @@
       {
        "q": "Where is the train?",
        "options": [
-        "at platform one",
-        "at platform four",
-        "at platform three",
-        "at platform seven"
+        "on platform one",
+        "on platform four",
+        "on platform three",
+        "on platform seven"
        ],
        "answer": 1,
        "why": "الرَّابِع = fourth.",
@@ -2640,8 +2640,8 @@
         "miftaha ghurfati min fadlika",
         "miftāḥu l-ghurfa min faḍlika",
         "miftahu l-ghurfa min fadlika",
-        "miftah l-ghurf min fadlika",
-        "miftah al-ghurf min fadlika"
+        "miftah l-ghurfa min fadlika",
+        "miftah al-ghurfa min fadlika"
        ],
        "why": "the key of my room = مِفْتَاحُ غُرْفَتِي.",
        "tr": "miftāḥu ghurfatī, min faḍlika."
@@ -2812,7 +2812,86 @@
           "أنا من",
           "وأنا من",
           "jinsiyyati",
-          "al-jinsiyya"
+          "al-jinsiyya",
+          "أنا بريطاني",
+          "وأنا بريطاني",
+          "أنا بريطانية",
+          "وأنا بريطانية",
+          "أنا إنجليزي",
+          "وأنا إنجليزي",
+          "أنا إنجليزية",
+          "وأنا إنجليزية",
+          "أنا إنكليزي",
+          "وأنا إنكليزي",
+          "أنا إنكليزية",
+          "وأنا إنكليزية",
+          "أنا أمريكي",
+          "وأنا أمريكي",
+          "أنا أمريكية",
+          "وأنا أمريكية",
+          "أنا أيرلندي",
+          "وأنا أيرلندي",
+          "أنا أيرلندية",
+          "وأنا أيرلندية",
+          "أنا إيرلندي",
+          "وأنا إيرلندي",
+          "أنا إيرلندية",
+          "وأنا إيرلندية",
+          "أنا اسكتلندي",
+          "وأنا اسكتلندي",
+          "أنا اسكتلندية",
+          "وأنا اسكتلندية",
+          "أنا كندي",
+          "وأنا كندي",
+          "أنا كندية",
+          "وأنا كندية",
+          "أنا أسترالي",
+          "وأنا أسترالي",
+          "أنا أسترالية",
+          "وأنا أسترالية",
+          "أنا فرنسي",
+          "وأنا فرنسي",
+          "أنا فرنسية",
+          "وأنا فرنسية",
+          "أنا ألماني",
+          "وأنا ألماني",
+          "أنا ألمانية",
+          "وأنا ألمانية",
+          "أنا إيطالي",
+          "وأنا إيطالي",
+          "أنا إيطالية",
+          "وأنا إيطالية",
+          "أنا إسباني",
+          "وأنا إسباني",
+          "أنا إسبانية",
+          "وأنا إسبانية",
+          "أنا هولندي",
+          "وأنا هولندي",
+          "أنا هولندية",
+          "وأنا هولندية",
+          "أنا عربي",
+          "وأنا عربي",
+          "أنا عربية",
+          "وأنا عربية",
+          "أنا أردني",
+          "وأنا أردني",
+          "أنا أردنية",
+          "وأنا أردنية",
+          "أنا مصري",
+          "وأنا مصري",
+          "أنا مصرية",
+          "وأنا مصرية",
+          "أنا سوري",
+          "وأنا سوري",
+          "أنا سورية",
+          "وأنا سورية",
+          "أنا لبناني",
+          "وأنا لبناني",
+          "أنا لبنانية",
+          "وأنا لبنانية",
+          "ana min",
+          "ana biritani",
+          "ana biritaniyya"
          ]
         },
         {
@@ -2826,7 +2905,83 @@
           "أعمل",
           "وأعمل",
           "mihnati",
-          "al-mihna"
+          "al-mihna",
+          "أنا مهندس",
+          "وأنا مهندس",
+          "أنا مهندسة",
+          "وأنا مهندسة",
+          "أنا طالب",
+          "وأنا طالب",
+          "أنا طالبة",
+          "وأنا طالبة",
+          "أنا مدرس",
+          "وأنا مدرس",
+          "أنا مدرسة",
+          "وأنا مدرسة",
+          "أنا معلم",
+          "وأنا معلم",
+          "أنا معلمة",
+          "وأنا معلمة",
+          "أنا طبيب",
+          "وأنا طبيب",
+          "أنا طبيبة",
+          "وأنا طبيبة",
+          "أنا كاتب",
+          "وأنا كاتب",
+          "أنا كاتبة",
+          "وأنا كاتبة",
+          "أنا عامل",
+          "وأنا عامل",
+          "أنا عاملة",
+          "وأنا عاملة",
+          "أنا موظف",
+          "وأنا موظف",
+          "أنا موظفة",
+          "وأنا موظفة",
+          "أنا محام",
+          "وأنا محام",
+          "أنا محامية",
+          "وأنا محامية",
+          "أنا صحفي",
+          "وأنا صحفي",
+          "أنا صحفية",
+          "وأنا صحفية",
+          "أنا ممرض",
+          "وأنا ممرض",
+          "أنا ممرضة",
+          "وأنا ممرضة",
+          "أنا مبرمج",
+          "وأنا مبرمج",
+          "أنا مبرمجة",
+          "وأنا مبرمجة",
+          "أنا سائق",
+          "وأنا سائق",
+          "أنا سائقة",
+          "وأنا سائقة",
+          "أنا طباخ",
+          "وأنا طباخ",
+          "أنا طباخة",
+          "وأنا طباخة",
+          "أنا مدير",
+          "وأنا مدير",
+          "أنا مديرة",
+          "وأنا مديرة",
+          "أنا بائع",
+          "وأنا بائع",
+          "أنا بائعة",
+          "وأنا بائعة",
+          "أنا متقاعد",
+          "وأنا متقاعد",
+          "أنا متقاعدة",
+          "وأنا متقاعدة",
+          "ana muhandis",
+          "ana muhandisa",
+          "ana talib",
+          "ana taliba",
+          "ana mudarris",
+          "ana mudarrisa",
+          "ana tabib",
+          "ana tabiba"
          ]
         },
         {
@@ -3699,31 +3854,41 @@
      ],
      "require": [
       {
-       "label": "says go",
-       "type": "contains",
+       "label": "tell him not to worry",
+       "type": "say",
        "any": [
-        "سِرْ",
-        "وَسِرْ",
-        "اِمْشِ",
-        "sir",
-        "وَامْشِ",
-        "imsh",
-        "imshi",
-        "wa mshi",
-        "mshi"
+        "لَا تَقْلَقْ",
+        "لَا تَخَفْ",
+        "لَا مُشْكِلَةَ",
+        "مَا تِقْلَق"
        ]
       },
       {
-       "label": "says do not worry",
-       "type": "contains",
+       "label": "say straight on",
+       "type": "say",
        "any": [
-        "تَقْلَقْ",
-        "وَتَقْلَقْ",
-        "taqlaq"
+        "إِلَى الْأَمَامِ",
+        "الْأَمَامِ",
+        "مُسْتَقِيمًا",
+        "دُغْرِي",
+        "أَمَامَكَ",
+        "عَلَى طُول"
+       ]
+      },
+      {
+       "label": "straight on, to a man",
+       "type": "none",
+       "any": [
+        "لَا تَقْلَقِي",
+        "سِيرِي",
+        "يَمِينًا",
+        "يَسَارًا",
+        "لَا تَسِرْ"
        ]
       }
      ],
-     "tr": "marḥaban yā Nūrā. anā amāma l-maqhā. kayfa aṣilu ilā l-bināya?"
+     "tr": "marḥaban yā Nūrā. anā amāma l-maqhā. kayfa aṣilu ilā l-bināya?",
+     "free": true
     },
     {
      "npc": "أَنَا الْآنَ أَمَامَ الْمَدْرَسَةِ. وَبَعْدَ ذٰلِكَ؟",
@@ -3740,36 +3905,28 @@
      ],
      "require": [
       {
-       "label": "says turn",
-       "type": "contains",
-       "any": [
-        "اِنْعَطِفْ",
-        "وَانْعَطِفْ",
-        "inʿaṭif",
-        "inatif",
-        "in'atif",
-        "wa natif",
-        "natif"
-       ]
-      },
-      {
-       "label": "says right",
-       "type": "contains",
+       "label": "say right",
+       "type": "say",
        "any": [
         "يَمِينًا",
         "الْيَمِينِ",
-        "وَيَمِينًا",
-        "yamīnan",
-        "yaminan",
-        "وَالْيَمِينِ",
-        "yamīn",
-        "yamin",
-        "yamīni",
-        "yamini"
+        "يَمِين",
+        "عَالْيَمِين"
+       ]
+      },
+      {
+       "label": "right, to a man",
+       "type": "none",
+       "any": [
+        "يَسَارًا",
+        "الْيَسَارِ",
+        "اِنْعَطِفِي",
+        "لَا تَنْعَطِفْ"
        ]
       }
      ],
-     "tr": "anā l-āna amāma l-madrasa. wa baʿda dhālika?"
+     "tr": "anā l-āna amāma l-madrasa. wa baʿda dhālika?",
+     "free": true
     },
     {
      "npc": "هُنَا شَوَارِعُ كَثِيرَةٌ! أَيُّ شَارِعٍ شَارِعُكُمْ؟",
@@ -3792,19 +3949,26 @@
      ],
      "require": [
       {
-       "label": "says the second",
-       "type": "contains",
+       "label": "say the second",
+       "type": "say",
        "any": [
+        "الثَّانِي",
         "الثَّانِيَ",
-        "وَالثَّانِيَ",
-        "thānī",
-        "thani",
-        "thāniya",
-        "thaniya"
+        "ثَانِي"
+       ]
+      },
+      {
+       "label": "the second, to a man",
+       "type": "none",
+       "any": [
+        "الثَّالِثَ",
+        "الْأَوَّلَ",
+        "لَا تَأْخُذْ"
        ]
       }
      ],
-     "tr": "hunā shawāriʿu kathīra! ayyu shāriʿin shāriʿukum?"
+     "tr": "hunā shawāriʿu kathīra! ayyu shāriʿin shāriʿukum?",
+     "free": true
     },
     {
      "npc": "رَأَيْتُ بَقَّالَةَ هَانِي! وَالْآنَ؟",
@@ -3826,29 +3990,48 @@
      ],
      "require": [
       {
-       "label": "says wait",
-       "type": "contains",
+       "label": "ask him to wait",
+       "type": "say",
        "any": [
-        "اِنْتَظِرْ",
-        "وَانْتَظِرْ",
-        "intaẓir",
-        "intazir",
-        "wa ntazir",
-        "ntazir"
+        "اِنْتَظِرْ*",
+        "اِنْتَظِرْنِي",
+        "اِنْتَظِر",
+        "تَنْتَظِر*",
+        "اِسْتَنَّى"
        ]
       },
       {
-       "label": "is polite",
-       "type": "contains",
+       "label": "say in front of",
+       "type": "say",
        "any": [
-        "فَضْلِكَ",
-        "وَفَضْلِكَ",
-        "faḍlika",
-        "fadlika"
+        "أَمَامَ",
+        "قُدَّامَ"
+       ]
+      },
+      {
+       "label": "say please",
+       "type": "say",
+       "any": [
+        "مِنْ فَضْلِكَ",
+        "مِنْ فَضْلَكْ",
+        "لَوْ سَمَحْتَ",
+        "مِنْ فَضْلِك",
+        "رَجَاءً",
+        "هَلْ"
+       ]
+      },
+      {
+       "label": "wait, to a man",
+       "type": "none",
+       "any": [
+        "لَا تَنْتَظِرْ",
+        "اِنْتَظِرِي",
+        "خَلْفَ"
        ]
       }
      ],
-     "tr": "raʾaytu baqqālata Hānī! wa l-ān?"
+     "tr": "raʾaytu baqqālata Hānī! wa l-ān?",
+     "free": true
     },
     {
      "npc": "شُكْرًا جَزِيلًا! هَلْ عِنْدَكُمْ شَايٌ؟",
@@ -3865,18 +4048,55 @@
      ],
      "require": [
       {
-       "label": "asks him to sit",
-       "type": "contains",
+       "label": "say of course",
+       "type": "say",
+       "any": [
+        "نَعَمْ",
+        "أَجَلْ",
+        "طَبْعًا",
+        "أَكِيد",
+        "أَيْوَه",
+        "بِالطَّبْعِ",
+        "بِالتَّأْكِيدِ",
+        "أَهْلًا"
+       ]
+      },
+      {
+       "label": "ask him to come in",
+       "type": "say",
+       "any": [
+        "تَفَضَّلْ",
+        "اُدْخُلْ",
+        "تَعَالَ",
+        "تَفَضَّل",
+        "أَهْلَا"
+       ]
+      },
+      {
+       "label": "ask him to sit",
+       "type": "say",
        "any": [
         "اِجْلِسْ",
         "وَاجْلِسْ",
-        "ijlis",
-        "wa jlis",
-        "jlis"
+        "جْلِسْ",
+        "اُقْعُدْ",
+        "تَجْلِس*",
+        "اِجْلِس",
+        "اِرْتَحْ"
+       ]
+      },
+      {
+       "label": "to a man",
+       "type": "none",
+       "any": [
+        "تَفَضَّلِي",
+        "اِجْلِسِي",
+        "لَا"
        ]
       }
      ],
-     "tr": "shukran jazīlan! hal ʿindakum shāy?"
+     "tr": "shukran jazīlan! hal ʿindakum shāy?",
+     "free": true
     }
    ]
   }
@@ -4196,7 +4416,7 @@
   {
    "id": "a1-12-w2",
    "title": "An answer to Ramzi",
-   "prompt": "Answer Ramzi in a letter of about 100 words. Tell him about your months of Arabic: how it was in the beginning, what you do now, and what you will do next.",
+   "prompt": "Answer Ramzi in a letter of about 100 words. Tell him about your months of Arabic: how it was in the beginning, what you do now, and what you will do next. Give one reason, with لِأَنَّ.",
    "minWords": 100,
    "maxWords": 180,
    "plan": [
@@ -4231,7 +4451,15 @@
       "al-ʿazīz",
       "al-ʿazīzu",
       "al-aziz",
-      "al-azizu"
+      "al-azizu",
+      "أخي",
+      "أختي",
+      "عزيزتي",
+      "صديقتي",
+      "akhi",
+      "ukhti",
+      "azizati",
+      "sadiqati"
      ]
     },
     {
@@ -4290,7 +4518,13 @@
       "li-anni",
       "liannī",
       "lianni",
-      "li'anni"
+      "li'anni",
+      "بسبب",
+      "لذلك",
+      "لهذا",
+      "لكي",
+      "bisabab",
+      "lidhalik"
      ]
     },
     {

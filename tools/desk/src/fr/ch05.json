@@ -524,8 +524,12 @@
         {
          "label": "How",
          "type": "regex",
-         "pattern": "à (pied|v[ée]lo)|a (pied|velo)|en (tram|train|bus|voiture|m[ée]tro)|le (tram|train|bus|m[ée]tro)",
+         "pattern": "à (pied|v[ée]lo)|a (pied|velo)|en (tram|train|bus|voiture|m[ée]tro|v[ée]lo|taxi)|le (tram|train|bus|m[ée]tro)|je marche|je cours|je conduis|je roule",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je vais à l'école en tram. Je vais à la gare à pied."
@@ -986,6 +990,9 @@
         "et",
         "la",
         "gare"
+       ],
+       "alts": [
+        "L'hôpital est entre la gare et la poste."
        ]
       },
       {
@@ -1051,6 +1058,10 @@
          "type": "regex",
          "pattern": "pr[èe]s|loin|[àa] c[ôo]t[ée]|en face|devant|derri[èe]re|entre",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'habite rue du Pont. Ma maison est à côté de la poste, en face d'une école."
@@ -1422,8 +1433,11 @@
       {
        "q": "Je travaille ___ lundi.",
        "x": "le",
-       "why": "le lundi.",
-       "en": "I work every Monday."
+       "why": "le lundi, or chaque lundi: every Monday.",
+       "en": "I work every Monday.",
+       "alts": [
+        "chaque"
+       ]
       },
       {
        "q": "Il est ___ heures.",
@@ -1451,7 +1465,8 @@
        "x": "Il est six heures et demie.",
        "alts": [
         "Il est six heures trente.",
-        "Il est dix-huit heures trente."
+        "Il est dix-huit heures trente.",
+        "Il est 6 heures et demie."
        ]
       },
       {
@@ -1459,7 +1474,8 @@
        "x": "Il est neuf heures moins le quart.",
        "alts": [
         "Il est huit heures quarante-cinq.",
-        "Il est vingt heures quarante-cinq."
+        "Il est vingt heures quarante-cinq.",
+        "Il est 9 heures moins le quart."
        ]
       },
       {
@@ -1468,7 +1484,8 @@
        "alts": [
         "Il est seize heures dix.",
         "Il est 16 h 10.",
-        "Il est 4 h 10."
+        "Il est 4 h 10.",
+        "Il est 4 heures dix."
        ]
       },
       {
@@ -1541,6 +1558,10 @@
          "type": "regex",
          "pattern": "heure|midi|minuit|\\d ?h",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je travaille le lundi et le mardi, de neuf heures à dix-sept heures."
@@ -1920,7 +1941,9 @@
        "alts": [
         "Un billet pour Lyon, s'il vous plaît.",
         "J'aimerais un billet pour Lyon, s'il vous plaît.",
-        "Je voudrais un billet pour Lyon, s'il te plaît."
+        "Je voudrais un billet pour Lyon, s'il te plaît.",
+        "Je prends un billet pour Lyon, s'il vous plaît.",
+        "Je vais prendre un billet pour Lyon, s'il vous plaît."
        ]
       },
       {
@@ -1969,7 +1992,10 @@
         "Le petit-déjeuner est à quelle heure ?",
         "À quelle heure est le petit-déjeuner ?",
         "C'est à quelle heure, le petit déjeuner ?",
-        "À quelle heure est-ce qu'on peut prendre le petit déjeuner ?"
+        "À quelle heure est-ce qu'on peut prendre le petit déjeuner ?",
+        "Le petit déjeuner, c'est à quelle heure ?",
+        "À quelle heure est servi le petit déjeuner ?",
+        "À quelle heure le petit déjeuner est-il servi ?"
        ]
       },
       {
@@ -1979,7 +2005,9 @@
        "alts": [
         "La salle de bains est où ?",
         "Où est la salle de bain ?",
-        "Où se trouve la salle de bains ?"
+        "Où se trouve la salle de bains ?",
+        "La salle de bains, c'est où ?",
+        "C'est où, la salle de bains ?"
        ]
       },
       {
@@ -2011,6 +2039,9 @@
         "l'hôtel",
         "en",
         "bus"
+       ],
+       "alts": [
+        "Nous allons en bus à l'hôtel."
        ]
       },
       {
@@ -2104,6 +2135,10 @@
          "type": "regex",
          "pattern": "personne|nuit",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Bonjour, je voudrais un aller-retour pour Dole, s'il vous plaît. C'est combien ? Bonsoir, vous avez une chambre pour deux personnes, pour trois nuits ?"
@@ -2586,20 +2621,26 @@
    "lines": [
     {
      "en": "Take the tram in front of the station.",
-     "x": "Prenez le tram devant la gare."
+     "x": "Prenez le tram devant la gare.",
+     "alts": [
+      "Prends le tram devant la gare."
+     ]
     },
     {
      "en": "Go to the bridge.",
      "x": "Allez au pont.",
      "alts": [
-      "Allez jusqu'au pont."
+      "Allez jusqu'au pont.",
+      "Va au pont.",
+      "Va jusqu'au pont."
      ]
     },
     {
      "en": "At the bridge, turn left.",
      "x": "Au pont, tournez à gauche.",
      "alts": [
-      "Tournez à gauche au pont."
+      "Tournez à gauche au pont.",
+      "Tourne à gauche au pont."
      ]
     },
     {
@@ -2607,7 +2648,9 @@
      "x": "Allez tout droit : le musée est à droite.",
      "alts": [
       "Allez tout droit, le musée est à droite.",
-      "Allez tout droit : le musée est sur la droite."
+      "Allez tout droit : le musée est sur la droite.",
+      "Va tout droit : le musée est à droite.",
+      "Va tout droit : le musée est sur la droite."
      ]
     },
     {
@@ -2639,7 +2682,10 @@
     },
     {
      "x": "Elle prend le tram, mais ce n'est pas le bon tram.",
-     "en": "She takes the tram, but it is not the right tram."
+     "en": "She takes the tram, but it is not the right tram.",
+     "alts": [
+      "Elle prend le tram, mais c'est pas le bon tram."
+     ]
     },
     {
      "x": "Près du pont, elle va tout droit, puis elle tourne à gauche.",
@@ -2647,7 +2693,10 @@
     },
     {
      "x": "Karim vient au musée avec elle à cinq heures.",
-     "en": "Karim comes to the museum with her at five."
+     "en": "Karim comes to the museum with her at five.",
+     "alts": [
+      "Karim vient au musée avec elle à 5 heures."
+     ]
     },
     {
      "x": "Le musée est en face de la place.",
@@ -2680,6 +2729,37 @@
       "Bonjour, oui, il est près du pont.",
       "Bonjour. Le musée est près du pont Battant.",
       "Bonjour, il est près du pont."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö]nj[oôö][uùûü]r|b[oôö]ns[oôö][iîï]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet them"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:pr[eéèêë]s(?:[^.?!]*[^\\p{L}\\d.?!])p[oôö]nt|[aàâä][^\\p{L}\\d]+[cç][oôö]t[eéèêë](?:[^.?!]*[^\\p{L}\\d.?!])p[oôö]nt|[aàâä][^\\p{L}\\d]+d[eéèêë][uùûü]x[^\\p{L}\\d]+m[iîï]n[uùûü]t[eéèêë]s(?:[^.?!]*[^\\p{L}\\d.?!])p[oôö]nt|j[uùûü]st[eéèêë][^\\p{L}\\d]+[aàâä]pr[eéèêë]s[^\\p{L}\\d]+l[eéèêë][^\\p{L}\\d]+p[oôö]nt|[eéèêë]n[^\\p{L}\\d]+f[aàâä][cç][eéèêë][^\\p{L}\\d]+d[uùûü][^\\p{L}\\d]+p[oôö]nt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is near the bridge"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:l[oôö][iîï]n)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "near, not far"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2692,6 +2772,31 @@
       "Non, il n'est pas loin, c'est à dix minutes à pied.",
       "Non, il est près d'ici.",
       "Non, il n'est pas loin."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:l[oôö][iîï]n|pr[eéèêë]s|minutes?|[aàâä][^\\p{L}\\d]+[cç][oôö]t[eéèêë]|mètres?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is not far"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say no, not yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(?<!pas )(?<!pas très )(?<!pas trop )(?<!pas si )(?<!pas bien )loin|p[aàâä]s[^\\p{L}\\d]+(?:(?:tr[eéèêë]s[^\\p{L}\\d]+|t[oôö][uùûü]t[^\\p{L}\\d]+))?pr[eéèêë]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "not far"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2705,15 +2810,41 @@
      ],
      "require": [
       {
-       "label": "gives a direction",
-       "type": "contains",
-       "any": [
-        "gauche",
-        "droite",
-        "tout droit"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(gauche|droite|tout droit|travers|pont|rue)[^]*(gauche|droite|tout droit|travers|pont|au bout))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give two directions"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|(va|tourne|prends|continue|traverse)(?!\\p{L}))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "tell them: tournez, prenez, allez"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[aàâä][^\\p{L}\\d]+l[aàâä][^\\p{L}\\d]+(?:g[aàâä][uùûü][cç]h[eéèêë]|dr[oôö][iîï]t[eéèêë]))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "à gauche, à droite"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Il est ouvert aujourd'hui ?",
@@ -2723,6 +2854,25 @@
       "Oui, il est ouvert.",
       "Non, aujourd'hui c'est lundi : il est fermé.",
       "Oui, il est ouvert de dix heures à dix-huit heures."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:ouverte?|fermée?|[oôö][uùûü]vr[eéèêë]|f[eéèêë]rm[eéèêë]|j[uùûü]sq[uùûü][^\\p{L}\\d]{0,2}[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say if it is open or closed"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? (il |c['’])est fermé|^[^\\p{L}]*non,? (il |c['’])est ouvert|^[^\\p{L}]*oui,? (il )?n['’]est)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say one or the other, yes or no"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2733,6 +2883,31 @@
       "À dix heures.",
       "Il ouvre à dix heures.",
       "Il est ouvert de dix heures à dix-huit heures."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:heures?|m[iîï]d[iîï]|\\d+ ?h|\\d+:\\d\\d)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say a time"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:f[eéèêë]rm[eéèêë]|il est (une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|\\d+) ?(h|heures?))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "when it opens"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -3030,7 +3205,8 @@
    "x": "Il est cinq heures.",
    "lesson": "a1-05-l3",
    "alts": [
-    "Il est dix-sept heures."
+    "Il est dix-sept heures.",
+    "Il est 5 heures."
    ]
   },
   {

@@ -47,6 +47,14 @@ const WHY = {
   kana: '*كَانَ* before the present: used to, or was doing.',
   majhul: 'Passive: the doer is not named. The past passive goes u then i (*كُتِبَ*).'
 };
+/* A1 asks I, you, he, she and we; the plural and the two come from A2. Each note names the ending of its person (panel r3) */
+const MANY = new Set(['antum', 'antunna', 'hum', 'hunna', 'antuma', 'huma', 'humaf']);
+const PEND = {
+  madi: { ana: '*ـْتُ*', anta: '*ـْتَ*', anti: '*ـْتِ*', hiya: '*ـَتْ*', nahnu: '*ـْنَا*', antum: '*ـْتُمْ*', antunna: '*ـْتُنَّ*', hum: '*ـُوا*', hunna: '*ـْنَ*', antuma: '*ـْتُمَا*', huma: '*ـَا*', humaf: '*ـَتَا*' },
+  pres: { anti: '*تَـ* and *ـِينَ*', antum: '*تَـ* and *ـُونَ*', antunna: '*تَـ* and *ـْنَ*', hum: '*يَـ* and *ـُونَ*', hunna: '*يَـ* and *ـْنَ*', antuma: '*تَـ* and *ـَانِ*', huma: '*يَـ* and *ـَانِ*', humaf: '*تَـ* and *ـَانِ*' },
+  cut: { anti: '*ـِي*', antum: '*ـُوا*', antunna: '*ـْنَ*', hum: '*ـُوا*', hunna: '*ـْنَ*', antuma: '*ـَا*', huma: '*ـَا*', humaf: '*ـَا*' }
+};
+const PGROUP = { madi: 'madi', mudari: 'pres', la: 'pres', kana: 'pres', mustaqbal: 'pres', lam: 'cut', lan: 'cut', amr: 'cut' };
 // the small alif of the demonstratives, written the same way everywhere
 const dagger = q => q.replace(/هَذَا/g, 'هٰذَا').replace(/هَذِهِ/g, 'هٰذِهِ').replace(/ذَلِكَ/g, 'ذٰلِكَ').replace(/هَذَانِ/g, 'هٰذَانِ');
 // a form that ends in a silent letter meets the next word's article or joining alif: ـَتْ to ـَتِ, ـْ to ـِ
@@ -94,8 +102,9 @@ function afal() {
       const who = fr.t === 'majhul' ? ({ huwa: 'it, he', hiya: 'it (f), she' }[p] || PERS_EN[p]) : PERS_EN[p];
       const cue = fr.t === 'majhul' ? 'passive, ' + (tense === 'mudari_m' ? 'present, ' : 'past, ') + who : fr.t === 'amr' ? 'order, ' + who : fr.t === 'kana' ? 'used to, was doing, ' + who : fr.t === 'mudari' ? 'present, ' + who : who;
       const q = dagger(fr.q);
+      const pe = (PEND[PGROUP[fr.t]] || {})[p], band = fr.b || v.b;
       const row = { k: 'afal', q, c: v.en.replace(/^to /, '') + ' · ' + cue, a, o: shuffle(o, fr.q), e: fr.e,
-        w: fr.w || WHY[fr.t], b: fr.b || v.b, t: fr.t, v: fr.v, p };
+        w: (fr.w || WHY[fr.t]) + (pe && !fr.w ? ' For ' + PERS_EN[p] + ': ' + pe + '.' : ''), b: band === 'A1' && MANY.has(p) ? 'A2' : band, t: fr.t, v: fr.v, p };
       if (fr.x && fr.x.length) row.x = fr.x;
       out.push(row);
     });
@@ -143,7 +152,7 @@ function jumu() {
     const un = x => x.replace(/ُونَ$/, 'ُون');                 // the plural ending is written the same way everywhere
     const sound = /(ون|ين|ات)$/.test(st) && st.slice(0, -2).indexOf(sing.replace(/ة$/, '')) === 0;
     const fem = w.g === 'f' || /ة$/.test(sing);
-    const cantFake = /[ىءا]$/.test(sing.replace(/ة$/, ''));   // مُسْتَشْفَى, صَلَاة, شَيْء: no plain ـَات or ـُونَ
+    const cantFake = /[ىءاآ]$/.test(sing.replace(/ة$/, ''));   // مُسْتَشْفَى, صَلَاة, شَيْء: no plain ـَات or ـُونَ
     const stem = stemOf(w.ar);
     const fakeSound = fem ? stem + 'َات' : w.ar + 'ُون', fakeAt = stem + 'َات';
     const peers = shuffle(withPl.filter(x => x !== w && S(x.pl).length === st.length), w.ar).slice(0, 6).map(x => un(x.pl));
@@ -174,14 +183,22 @@ function attach(noun, i) {
     const stem = noun.slice(0, -1);
     return stem + (i === 0 ? 'ئِي' : 'ؤ' + suf);
   }
+  if (FIVE.has(S(noun)) && i) return noun.replace(/[ً-ْ]+$/, '') + 'ُو' + suf.replace(/^ُ/, '');   // أَبُوهُ, أَخُوهُ: a long ū (the five nouns)
   const base = noun.replace(/ة$/, 'ت');
   return i === 0 ? base + 'ِي' : base + suf;
 }
+const FIVE = new Set(['أب', 'أخ', 'حم']);
 // nouns that make no sense with a possessive, or no sense in this sentence
 const NO_POSS = new Set('نَاس مِصْر عَالَم شَمْس قَمَر رِيح اِمْرَأَة رَجُل بَيْض بَصَل تُفَّاح خُضَار شَخْص نَار جَبَل أَسَد رِيَاضِيَّات بَحْر نَهْر سَمَاء أَرْض صَحْرَاء حَيَوَان فِيل بَقَرَة جَمَل ثَلْج مَطَر بَرْد حَرَارَة شِتَاء صَيْف رَبِيع خَرِيف طَقْس غَابَة جَزِيرَة رَمْل'.split(' ').map(S));
+// no sense with any owner (their Syria, our human being, my north): the place in the grid stays empty, so no other line moves
+const NO_OWNER = new Set('سُورِيَّة سُورِيَا لُبْنَان إِنْسَان شَمَال جَنُوب شَرْق غَرْب سَحَابَة نَجْم فَصْل أَمْر حَرَكَة بُحَيْرَة تَارِيخ'.split(' ').map(S));
 const BODY_ONE = new Set(W.filter(w => w.th === 'body' && w.pos === 'n').map(w => S(w.ar)));              // a part of the body is not ours or theirs together
-const NO_POSS_I = { [S('زَوْجَة')]: [4, 5], [S('زَوْج')]: [1, 3, 5] };   // the forms that give nonsense: her wife, our husband
-const EN_PLURAL = new Set(['clothes', 'glasses']);
+const OWN_ONE = new Set(W.filter(w => w.th === 'clothes' && w.pos === 'n').map(w => S(w.ar)));             // nor a hat or a shirt
+// A1 asks the endings of desk lesson 4.1 (my, your to a man and to a woman, his, her, our); their comes at A2
+const RULE_A1 = 'The possessive is an ending on the noun: *ـِي* my, *ـُكَ* your (to a man), *ـُكِ* your (to a woman), *ـُهُ* his, *ـُهَا* her, *ـُنَا* our. *ة* becomes *ت* before it.';
+const RULE_A2 = 'The possessive is an ending on the noun: *ـِي* my, *ـُكَ* *ـُكِ* your, *ـُهُ* his, *ـُهَا* her, *ـُنَا* our, *ـُكُمْ* your (more than one), *ـُهُمْ* their. *ة* becomes *ت* before it.';
+const NO_POSS_I = { [S('زَوْجَة')]: [2, 4, 5, 7], [S('زَوْج')]: [1, 3, 5, 7] };   // the forms that give nonsense: her wife, our husband, their wife
+const EN_PLURAL = new Set(['clothes', 'glasses', 'potatoes', 'tomatoes', 'bananas', 'oranges', 'trousers']);
 const PREP = { // preposition: [my, your m, your f, his, her, our, your pl, their]
   'عِنْدَ': ['عِنْدِي', 'عِنْدَكَ', 'عِنْدَكِ', 'عِنْدَهُ', 'عِنْدَهَا', 'عِنْدَنَا', 'عِنْدَكُمْ', 'عِنْدَهُمْ'],
   'مَعَ': ['مَعِي', 'مَعَكَ', 'مَعَكِ', 'مَعَهُ', 'مَعَهَا', 'مَعَنَا', 'مَعَكُمْ', 'مَعَهُمْ'],
@@ -199,8 +216,10 @@ function damair() {
   const out = [];
   // possessives on the commonest concrete nouns
   nouns.filter(w => ['A1', 'A2'].indexOf(w.b) !== -1 && ['people', 'body', 'home', 'clothes', 'food', 'town', 'school', 'nature'].indexOf(w.th) !== -1 && !/,|\(/.test(w.en) && !/[اىو]$|ي$|ء$/.test(S(w.ar)) && !/^ال/.test(S(w.ar)) && !NO_POSS.has(S(w.ar)) && !/^noun/.test(w.en)).slice(0, 160).forEach((w, n) => {
-    [0, 1, 3, 4, 5, 7].forEach(i => {
-      if ((n + i) % 3) return;               // a third of the grid is plenty
+    [0, 1, 3, 4, 5, 7].forEach(i0 => {
+      if ((n + i0) % 3 || NO_OWNER.has(S(w.ar))) return;               // a third of the grid is plenty
+      const i = i0 === 7 && w.b === 'A1' ? 2 : i0;
+      if (i >= 5 && OWN_ONE.has(S(w.ar))) return;
       if ((NO_POSS_I[S(w.ar)] || []).indexOf(i) !== -1 || i >= 5 && BODY_ONE.has(S(w.ar))) return;
       const joined = x => x.replace(/^اِ/, 'ا');   // after هٰذَا the alif of اِبْن joins and has no vowel
       const forms = POSS.map((_, j) => joined(attach(w.ar, j)));
@@ -209,7 +228,7 @@ function damair() {
       if (!o) return;
       const en = w.en.split(/[,;]/)[0].replace(/^an? /, ''), plural = EN_PLURAL.has(en);
       out.push({ k: 'damair', q: (w.g === 'f' ? 'هٰذِهِ' : 'هٰذَا') + ' ___', c: `${POSS[i][1]} ${en}`, a: forms[i], o: shuffle(o, 'd' + w.ar + i), n: w.ar,
-        e: `${plural ? 'These are' : 'This is'} ${POSS[i][1]} ${en}.`, w: 'The possessive is an ending on the noun: *ـِي* my, *ـُكَ* your, *ـُهُ* his, *ـُهَا* her. *ة* becomes *ت* before it.',
+        e: `${plural ? 'These are' : 'This is'} ${POSS[i][1]} ${en}.`, w: FIVE.has(S(w.ar)) ? `*أَب* and *أَخ* take a long ū before the ending: *أَبُوهُ*, *أَخُوهُ*. My has *ـِي*: *أَبِي*, *أَخِي*.` : w.b === 'A1' ? RULE_A1 : RULE_A2,
         b: w.b === 'A1' ? 'A1' : 'A2', t: 'poss' });
     });
   });
@@ -455,7 +474,7 @@ function harakatA1(errs) {
     const plain = na + 'ُ', dbl = na.charAt(0) + 'ّ' + plain.slice(1);
     const pool = [sun ? 'الْ' + plain : 'ال' + dbl].concat(fakeVowels(a.slice(a.search(/[َ-ِ]/) >= 0 ? 0 : 0)).filter(x => x !== a), ['َ', 'ِ', 'ُ'].map(m => (sun ? 'ال' + dbl : 'الْ' + plain).replace(/^(ال(?:ْ)?.ّ?)[َُِ]/, '$1' + m)));
     put(q, gloss(w.en) ? 'the ' + (H.en[na] || gloss(w.en)) : '', a, pool.filter(x => x !== a), e,
-      sun ? `*${na.charAt(0)}* is a sun letter: the *ل* is silent and the letter doubles.` : `*${na.charAt(0)}* is a moon letter: the *ل* is said, with sukūn.`, 'article');
+      (sun ? `*${na.charAt(0)}* is a sun letter: the *ل* is silent and the letter doubles.` : `*${na.charAt(0)}* is a moon letter: the *ل* is said, with sukūn.`) + ` The word keeps its own vowels: *${na}*.`, 'article');
   });
   H.shadda.forEach(([na, pos, cas, def, q, e]) => {
     const w = wordOf.get(pos + na); if (!w) return errs.push('harakat-a1: no ' + na);
@@ -465,7 +484,7 @@ function harakatA1(errs) {
     // the doubling on another letter
     const moved = []; for (let j = 1; j < drop.length - 1; j++) if (/[ب-غف-هوي]/.test(drop[j]) && /[َ-ِ]/.test(drop[j + 1]) && j + 1 !== i) moved.push(drop.slice(0, j + 1) + 'ّ' + drop.slice(j + 1));
     const pool = [form(drop)].concat(moved.map(form), fakeVowels(na).filter(x => x !== drop).map(form));
-    put(q, H.en[na] || gloss(w.en), a, pool, e, `*ّ* (shadda) doubles the letter: *${AR.translit(na)}*.`.replace(/\*([^*]*)\*\.$/, '$1.'), 'shadda');
+    put(q, H.en[na] || gloss(w.en), a, pool, e, `The shadda *ـّ* doubles the letter: *${AR.translit(na)}*.`.replace(/\*([^*]*)\*\.$/, '$1.'), 'shadda');
   });
   H.person.forEach(([q, vv, p, e]) => {
     const v = verbOf.get(vv); if (!v) return errs.push('harakat-a1: no ' + vv);

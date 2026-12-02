@@ -346,12 +346,18 @@
       {
        "en": "The house is big.",
        "x": "Tá an teach mór.",
-       "why": "teach is masculine: no change."
+       "why": "teach is masculine: no change.",
+       "alts": [
+        "Is mór an teach."
+       ]
       },
       {
        "en": "The island is small.",
        "x": "Tá an t-oileán beag.",
-       "why": "A masculine vowel takes t-."
+       "why": "A masculine vowel takes t-.",
+       "alts": [
+        "Is beag an t-oileán."
+       ]
       },
       {
        "en": "Where is the school?",
@@ -810,7 +816,10 @@
        "x": "Tá an banc in aice leis an scoil.",
        "why": "in aice le + an = in aice leis an; sc stays.",
        "alts": [
-        "Tá an banc taobh leis an scoil."
+        "Tá an banc taobh leis an scoil.",
+        "Tá an banc in aice na scoile.",
+        "Tá an banc le taobh na scoile.",
+        "Tá an banc le hais na scoile."
        ]
       },
       {
@@ -818,7 +827,8 @@
        "x": "Tá an trá ar dheis.",
        "why": "On the right is ar dheis.",
        "alts": [
-        "Tá an trá ar thaobh na láimhe deise."
+        "Tá an trá ar thaobh na láimhe deise.",
+        "Tá an trá ar an taobh deas."
        ]
       },
       {
@@ -850,7 +860,10 @@
       {
        "en": "The woman is at the bus stop.",
        "x": "Tá an bhean ag an stad bus.",
-       "why": "st never changes."
+       "why": "st never changes.",
+       "alts": [
+        "Tá an bhean ag stad an bhus."
+       ]
       }
      ]
     },
@@ -975,7 +988,14 @@
     },
     {
      "x": "Cad atá ar siúl agat?",
-     "en": "what are you doing?"
+     "en": "what are you doing?",
+     "alts": [
+      "Cad atá tú a dhéanamh?",
+      "Cad atá á dhéanamh agat?",
+      "Cad tá ar siúl agat?",
+      "Cad atá ar bun agat?",
+      "Céard atá ar siúl agat?"
+     ]
     }
    ],
    "blocks": [
@@ -1266,7 +1286,7 @@
         "Cad atá ar bun agat?",
         "Céard atá ar siúl agat?"
        ],
-       "why": "ar siúl = going on; agat = at you."
+       "why": "In Cad atá ar siúl agat, ar siúl is going on and agat is at you. Cad atá tú a dhéanamh says the same."
       },
       {
        "en": "He is not working.",
@@ -1277,7 +1297,9 @@
        "en": "We are walking to the bridge.",
        "x": "Táimid ag siúl go dtí an droichead.",
        "alts": [
-        "Tá muid ag siúl go dtí an droichead."
+        "Tá muid ag siúl go dtí an droichead.",
+        "Táimid ag siúl chuig an droichead.",
+        "Tá muid ag siúl chuig an droichead."
        ],
        "why": "We are is táimid; go dtí an makes no urú."
       },
@@ -1294,12 +1316,18 @@
       {
        "en": "Nina is talking to Eoin.",
        "x": "Tá Nina ag caint le hEoin.",
-       "why": "le adds h before a vowel."
+       "why": "le adds h before a vowel.",
+       "alts": [
+        "Tá Nina ag labhairt le hEoin."
+       ]
       },
       {
        "en": "They are waiting at the door.",
        "x": "Tá siad ag fanacht ag an doras.",
-       "why": "d does not change after ag an."
+       "why": "d does not change after ag an.",
+       "alts": [
+        "Tá siad ag feitheamh ag an doras."
+       ]
       }
      ]
     },
@@ -1389,7 +1417,10 @@
      {
       "x": "Cá bhfuil an scoil?",
       "en": "Where is the school?",
-      "s": "Nina"
+      "s": "Nina",
+      "alts": [
+       "Cén áit a bhfuil an scoil?"
+      ]
      },
      {
       "x": "Tá an scoil ar chlé, in aice leis an bpáirc.",
@@ -1889,7 +1920,10 @@
     },
     {
      "x": "Cá bhfuil an fhuinneog?",
-     "en": "Where is the window?"
+     "en": "Where is the window?",
+     "alts": [
+      "Cén áit a bhfuil an fhuinneog?"
+     ]
     },
     {
      "x": "Tá an cárta sa bhosca.",
@@ -2036,14 +2070,31 @@
      ],
      "require": [
       {
-       "label": "beside the bank: in aice leis an mbanc",
-       "type": "contains",
-       "any": [
-        "in aice leis an mbanc",
-        "in aice leis an bhanc"
-       ]
+       "label": "return the greeting",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]t|(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+dh[uú][ií]t|(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]r[eé]|(?:nd|dh|d)[ií][aá]['’](?:ts|sh|s)[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]r[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá][\\p{L}\\p{M}]*|h[aá][ií]gh|h[eé][ií]l[eé][oó]|(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[oó]r[aá][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]t|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|(?:bhf|fh|f)[aá][ií]lt[eé]|l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say beside the bank",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]c[eé]|l[eé][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][oó]bh|(?:dt|th|t)[aá][oó]bh[^\\p{L}\\p{M}\\d]+l[eé][ií]s|(?:gc|ch|c)[oó][ií]s|l[aá][ií]mh[^\\p{L}\\p{M}\\d]+l[eé]|(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]c[eé][^\\p{L}\\p{M}\\d]+l[eé][ií]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "name the bank",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá]nc)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say beside the bank",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+mb[aá]nc|(?:h|n-?|t-?)?[oó]s[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[oó]mh[aá][ií]r|(?:ts|sh|s)l[aá]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go raibh maith agat. Agus cá bhfuil an stad bus?",
@@ -2056,21 +2107,25 @@
      ],
      "require": [
       {
-       "label": "on the left: ar chlé",
-       "type": "contains",
-       "any": [
-        "ar chlé"
-       ]
+       "label": "say on the left",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+chl[eé]|(?:gc|ch|c)l[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+th[aá][oó]bh[^\\p{L}\\p{M}\\d]+n[aá][^\\p{L}\\p{M}\\d]+l[aá][ií]mh[eé][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)l[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "at the park: ag an bpáirc",
-       "type": "contains",
-       "any": [
-        "ag an bpáirc",
-        "ag an pháirc"
-       ]
+       "label": "say at the park",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)[aá][ií]rc[\\p{L}\\p{M}]*|ph[aá][ií]rc[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say on the left",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dh[eé][ií]s|n[ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An bhfuil caife anseo?",
@@ -2083,19 +2138,25 @@
      ],
      "require": [
       {
-       "label": "yes by repeating the verb: Tá",
+       "label": "say yes, with the verb",
        "type": "regex",
-       "pattern": "^\\s*tá"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]|(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]c[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "beside the sea: in aice leis an bhfarraige",
-       "type": "contains",
-       "any": [
-        "leis an bhfarraige",
-        "leis an fharraige"
-       ]
+       "label": "say beside the sea",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[aá]rr[aá][ií]g[eé]|(?:dt|th|t)r[aá]|(?:gc|ch|c)[oó][ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]rr[aá][ií]g[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say yes",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:ts|sh|s)[eé][aá]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus tusa, cad atá ar siúl agat anseo?",
@@ -2108,20 +2169,25 @@
      ],
      "require": [
       {
-       "label": "learning Irish: ag foghlaim Gaeilge",
-       "type": "contains",
-       "any": [
-        "ag foghlaim gaeilge"
-       ]
+       "label": "say you are learning Irish",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[oó]ghl[aá][ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "working in the library: ag obair sa leabharlann",
-       "type": "contains",
-       "any": [
-        "ag obair sa leabharlann"
-       ]
+       "label": "say you work in the library",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó]b[aá][ií]r[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?l[eé][aá]bh[aá]rl[aá]nn[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[oó][ií]br[ií]m[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?l[eé][aá]bh[aá]rl[aá]nn[\\p{L}\\p{M}]*|l[eé][aá]bh[aá]rl[aá]nn[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|(?:ts|sh|s)[eé]|(?:ts|sh|s)[ií])[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g|n[ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith! Tá mé ag dul go dtí an banc. Slán!",
@@ -2134,20 +2200,31 @@
      ],
      "require": [
       {
-       "label": "going to the beach: ag dul go dtí an trá",
-       "type": "contains",
-       "any": [
-        "ag dul go dtí an trá"
-       ]
+       "label": "say you are going to the beach",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)r[aá]|(?:gc|ch|c)[oó][ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]rr[aá][ií]g[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "say goodbye: slán",
-       "type": "contains",
-       "any": [
-        "slán"
-       ]
+       "label": "say you are going",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú]l|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][uú]l|r[aá]ch[aá][ií]dh|(?:dt|th|t)[eé][ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say goodbye",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó][ií]ll|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mb|bh|b)[eé][aá]nn[aá]cht|(?:h|n-?|t-?)?[aá]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d]+l[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:(?:ts|sh|s)[eé]|(?:ts|sh|s)[ií]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2177,6 +2254,9 @@
        "x": "Tá an scoil ar chlé.",
        "en": "The school is on the left."
       }
+     ],
+     "alts": [
+      "Cén áit a bhfuil an scoil?"
      ]
     },
     {
@@ -2190,7 +2270,13 @@
      "model": [
       {
        "x": "Tá an banc in aice leis an scoil.",
-       "en": "The bank is beside the school."
+       "en": "The bank is beside the school.",
+       "alts": [
+        "Tá an banc in aice na scoile.",
+        "Tá an banc le taobh na scoile.",
+        "Tá an banc le hais na scoile.",
+        "Tá an banc taobh leis an scoil."
+       ]
       }
      ],
      "model2": [
@@ -2198,6 +2284,9 @@
        "x": "Tá an banc ar dheis.",
        "en": "The bank is on the right."
       }
+     ],
+     "alts": [
+      "Cén áit a bhfuil an banc?"
      ]
     },
     {
@@ -2211,7 +2300,10 @@
      "model": [
       {
        "x": "Tá mé ag ól tae.",
-       "en": "I am drinking tea."
+       "en": "I am drinking tea.",
+       "alts": [
+        "Táim ag ól tae."
+       ]
       }
      ],
      "model2": [
@@ -2219,6 +2311,13 @@
        "x": "Tá mé ag foghlaim Gaeilge. Tá sé deacair, ach tá mé sásta.",
        "en": "I am learning Irish. It is hard, but I am happy."
       }
+     ],
+     "alts": [
+      "Cad atá tú a dhéanamh?",
+      "Cad atá á dhéanamh agat?",
+      "Cad tá ar siúl agat?",
+      "Cad atá ar bun agat?",
+      "Céard atá ar siúl agat?"
      ]
     },
     {
@@ -2252,7 +2351,18 @@
      "model": [
       {
        "x": "Dia duit! Cá bhfuil an leabharlann, le do thoil?",
-       "en": "Hello! Where is the library, please?"
+       "en": "Hello! Where is the library, please?",
+       "alts": [
+        "Dia duit! Cá bhfuil an leabharlann, más é do thoil é?",
+        "Dia duit. Le do thoil, cá bhfuil an leabharlann?",
+        "Dia duit! Cén áit a bhfuil an leabharlann, le do thoil?",
+        "Dia dhuit! Cá bhfuil an leabharlann, le do thoil?",
+        "Dia duit! Cén áit a bhfuil an leabharlann, más é do thoil é?",
+        "Dia dhuit! Cá bhfuil an leabharlann, más é do thoil é?",
+        "Dia dhuit. Le do thoil, cá bhfuil an leabharlann?",
+        "Dia dhuit! Cén áit a bhfuil an leabharlann, le do thoil?",
+        "Dia dhuit! Cén áit a bhfuil an leabharlann, más é do thoil é?"
+       ]
       }
      ]
     },
@@ -2266,7 +2376,14 @@
      "model": [
       {
        "x": "Cad atá ar siúl agat?",
-       "en": "What are you doing?"
+       "en": "What are you doing?",
+       "alts": [
+        "Cad atá tú a dhéanamh?",
+        "Cad atá á dhéanamh agat?",
+        "Cad tá ar siúl agat?",
+        "Cad atá ar bun agat?",
+        "Céard atá ar siúl agat?"
+       ]
       }
      ]
     }

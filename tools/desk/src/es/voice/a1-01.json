@@ -1774,8 +1774,8 @@
    {
     "t": "list",
     "items": [
-     "<i>Querido Antonio,</i>: Dear Antonio,",
-     "<i>Querida Marta,</i>: Dear Marta,",
+     "<i>Querido Antonio:</i> Dear Antonio,",
+     "<i>Querida Marta:</i> Dear Marta,",
      "<i>Estimado señor Pérez:</i> Dear Mr Pérez,",
      "<i>Estimada señora López:</i> Dear Mrs López,",
      "<i>Un saludo</i>: Best wishes (at the end)"
@@ -1783,7 +1783,7 @@
    },
    {
     "t": "p",
-    "html": "<i>Querido</i> and <i>Querida</i> are for family and friends, with a comma. <i>Estimado</i> and <i>Estimada</i> are formal, with a colon. Use <i>-o</i> when you write to a man and <i>-a</i> when you write to a woman."
+    "html": "<i>Querido</i> and <i>Querida</i> are for family and friends. <i>Estimado</i> and <i>Estimada</i> are formal. Both take a colon after the name, where English has a comma. Use <i>-o</i> when you write to a man and <i>-a</i> when you write to a woman."
    },
    {
     "t": "h",
@@ -1815,7 +1815,7 @@
       "en": "How are you? So-so, to be honest."
      },
      {
-      "x": "Querida abuela, ¿Qué tal estás?",
+      "x": "Querida abuela: ¿Qué tal estás?",
       "en": "Dear grandma, How are you?"
      },
      {
@@ -1823,7 +1823,7 @@
       "en": "Dear Mrs López: I'm writing to..."
      },
      {
-      "x": "Querido Marcos, ¡cuánto tiempo!",
+      "x": "Querido Marcos: ¡Cuánto tiempo!",
       "en": "Dear Marcos, it's been so long!"
      }
     ]

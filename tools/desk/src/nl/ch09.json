@@ -440,7 +440,8 @@
        "en": "He phoned her yesterday.",
        "x": "Hij heeft haar gisteren opgebeld.",
        "alts": [
-        "Gisteren heeft hij haar opgebeld."
+        "Gisteren heeft hij haar opgebeld.",
+        "Hij heeft gisteren haar opgebeld."
        ],
        "chips": [
         "hij",
@@ -476,6 +477,10 @@
         "in",
         "Cork",
         "gewoond"
+       ],
+       "alts": [
+        "Clare heeft gewoond in Cork.",
+        "In Cork heeft Clare gewoond."
        ]
       }
      ]
@@ -496,7 +501,7 @@
         {
          "label": "When",
          "type": "regex",
-         "pattern": "gisteren|vorige week|lang geleden",
+         "pattern": "gisteren|vorige week|lang geleden|afgelopen|vanochtend|vanmorgen|eergisteren|vorig weekend|vorig jaar",
          "flags": "i"
         },
         {
@@ -504,6 +509,10 @@
          "type": "regex",
          "pattern": "\\b(niet|geen)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Gisteren heb ik gewerkt en gekookt. Vorige week heb ik veel geleerd. Ik heb niet geschilderd."
@@ -947,6 +956,10 @@
          "type": "regex",
          "pattern": "nooit|ooit|al eens",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heb een boek gelezen en een fiets gekocht. Ik heb Zutphen nooit gezien."
@@ -1431,6 +1444,9 @@
         "in",
         "Deventer",
         "gebleven"
+       ],
+       "alts": [
+        "In Deventer is Willemien gebleven."
        ]
       },
       {
@@ -1464,6 +1480,10 @@
          "type": "regex",
          "pattern": "\\b(was|waren|had|hadden)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Vorig jaar ben ik naar Zutphen gegaan. Ik ben twee dagen gebleven. Het was mooi."
@@ -1978,7 +1998,9 @@
      "en": "That was nearly thirty years ago.",
      "x": "Dat is bijna dertig jaar geleden.",
      "alts": [
-      "Dat was bijna dertig jaar geleden."
+      "Dat was bijna dertig jaar geleden.",
+      "Dat is bijna 30 jaar geleden.",
+      "Dat was bijna 30 jaar geleden."
      ]
     }
    ]
@@ -1991,7 +2013,10 @@
    "sents": [
     {
      "x": "Gisteren heb ik gewerkt.",
-     "en": "Yesterday I worked."
+     "en": "Yesterday I worked.",
+     "alts": [
+      "Ik heb gisteren gewerkt."
+     ]
     },
     {
      "x": "Ik heb een kastje gemaakt.",
@@ -2007,7 +2032,10 @@
     },
     {
      "x": "Mijn zus heeft mij opgebeld.",
-     "en": "My sister phoned me."
+     "en": "My sister phoned me.",
+     "alts": [
+      "Mijn zus heeft me opgebeld."
+     ]
     },
     {
      "x": "Wij hebben lang gepraat.",
@@ -2038,6 +2066,37 @@
       "Ik ben met de trein naar Zutphen gegaan.",
       "Ik ben naar Zutphen gegaan, met de trein.",
       "In het weekend ben ik met de trein naar Zutphen gegaan."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:z[uùûü]tph[eéèêë]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "Zutphen"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]t[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+tr[eéèêë][iîï]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "by train"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[eéèêë]g[aàâä][aàâä]n|g[eéèêë]w[eéèêë][eéèêë]st|g[eéèêë]r[eéèêë][iîï]sd|g[eéèêë]r[eéèêë]d[eéèêë]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the perfect"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2048,6 +2107,31 @@
       "Ik heb een oude meubelmaker gezien.",
       "Ik heb meneer Dekker gezien.",
       "Ik heb Kees Dekker gezien, de meubelmaker."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë][uùûü]b[eéèêë]lm[aàâä]k[eéèêë]r|d[eéèêë]kk[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the furniture maker"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+z[iîï][eéèêë]|[iîï]k[^\\p{L}\\d]+z[iîï][eéèêë]n|w[eéèêë][^\\p{L}\\d]+z[iîï][eéèêë]n)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the perfect"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2058,6 +2142,37 @@
       "Ja, hij heeft veel verteld over twee zussen.",
       "Ja, hij heeft veel verteld. Over twee zussen.",
       "Ja, veel. Hij heeft over twee zussen verteld."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:z[uùûü]ss[eéèêë]n|z[uùûü]st[eéèêë]rs|z[uùûü]sj[eéèêë]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "two sisters"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:h[iîï]j[^\\p{L}\\d]+[iîï]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "hij heeft verteld"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2068,6 +2183,37 @@
       "Ik heb appeltaart gegeten en thee gedronken.",
       "Wij hebben appeltaart gegeten en thee gedronken.",
       "Appeltaart en thee. Wij hebben veel gegeten."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä]pp[eéèêë]lt[aàâä][aàâä]rt|t[aàâä][aàâä]rt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "apple cake"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:th[eéèêë][eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "tea"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(we|wij) (eten|drinken)|ik (eet|drink)|z[iîï]jn(?:[^.?!]*[^\\p{L}\\d.?!])(?:g[eéèêë]g[eéèêë]t[eéèêë]n|g[eéèêë]dr[oôö]nk[eéèêë]n))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the past"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2078,6 +2224,37 @@
       "Goed idee. Afgesproken!",
       "Ja, afgesproken.",
       "Goed idee, afgesproken. Tot volgende week."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë]|j[aàâä]|l[eéèêë][uùûü]k|gr[aàâä][aàâä]g|[aàâä]fg[eéèêë]spr[oôö]k[eéèêë]n|g[eéèêë]z[eéèêë]ll[iîï]g|pr[iîï]m[aàâä]|[oôö]k[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "agree"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[uùûü]|[uùûü]w|[aàâä]lst[uùûü]bl[iîï][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say je, not u"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]

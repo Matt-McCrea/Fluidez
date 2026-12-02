@@ -379,7 +379,11 @@
       {
        "en": "I am called Samir.",
        "x": "Ik heet Samir.",
-       "why": "Heten means to be called."
+       "why": "Heten means to be called.",
+       "alts": [
+        "Mijn naam is Samir.",
+        "Ik ben Samir."
+       ]
       },
       {
        "en": "I come from Ireland.",
@@ -411,7 +415,9 @@
        "en": "Good morning, Mrs Bos.",
        "x": "Goedemorgen, mevrouw Bos.",
        "alts": [
-        "Goedemorgen mevrouw Bos."
+        "Goedemorgen mevrouw Bos.",
+        "Goeiemorgen, mevrouw Bos.",
+        "Goede morgen, mevrouw Bos."
        ],
        "why": "Mevrouw + surname."
       },
@@ -479,6 +485,10 @@
          "type": "regex",
          "pattern": "kom uit",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Goedemiddag, ik ben Clare. Ik kom uit Ierland."
@@ -946,6 +956,10 @@
          "type": "regex",
          "pattern": "\\b(de|het|een) \\S+[\\s\\S]*\\b(de|het|een) \\S+",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heet Clare. Ik kom uit Ierland. De deur, het boek."
@@ -1404,13 +1418,13 @@
         {
          "label": "Your name",
          "type": "regex",
-         "pattern": "\\bik (ben|heet)\\b",
+         "pattern": "\\bik (ben|heet)\\b|mijn naam is",
          "flags": "i"
         },
         {
          "label": "Ask their name",
          "type": "regex",
-         "pattern": "hoe heet (je|jij|u)|wie ben (je|jij)",
+         "pattern": "hoe heet (je|jij|u)|wie ben (je|jij)|wat is (je|jouw|uw) naam",
          "flags": "i"
         },
         {
@@ -1418,6 +1432,10 @@
          "type": "regex",
          "pattern": "waar kom(t)? (je|jij|u)|kom (je|jij) uit",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Hallo, ik heet Clare. Hoe heet je? Waar kom je vandaan?"
@@ -2002,7 +2020,10 @@
     {
      "x": "Hoi! Ik ben Samir. Hoe heet je?",
      "en": "Hi! I am Samir. What is your name?",
-     "s": "Samir"
+     "s": "Samir",
+     "alts": [
+      "Hoi! Ik ben Samir. Hoe heet u?"
+     ]
     },
     {
      "x": "Hoi Samir. Ik heet Clare.",
@@ -2012,7 +2033,10 @@
     {
      "x": "Waar kom je vandaan, Clare?",
      "en": "Where do you come from, Clare?",
-     "s": "Samir"
+     "s": "Samir",
+     "alts": [
+      "Waar komt u vandaan, Clare?"
+     ]
     },
     {
      "x": "Ik kom uit Ierland. En jij?",
@@ -2064,13 +2088,35 @@
      ],
      "require": [
       {
-       "label": "Say your name",
-       "type": "contains",
-       "any": [
-        "Clare"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë][iîï][eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë]d[eéèêë]nd[aàâä]g|d[aàâä]g|h[aàâä]ll[oôö])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(?:[iîï]k[^\\p{L}\\d]+b[eéèêë]n|[iîï]k[^\\p{L}\\d]+h[eéèêë][eéèêë]t|m[iîï]jn[^\\p{L}\\d]+n[aàâä][aàâä]m[^\\p{L}\\d]+[iîï]s)(?:[^.?!]*[^\\p{L}\\d.?!])[cç]l[aàâä]r[eéèêë]|(ben|heet|is) clare|d[aàâä]t[^\\p{L}\\d]+b[eéèêë]n[^\\p{L}\\d]+[iîï]k)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you are Clare"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:h[oôö][iîï]|j[eéèêë]|j[iîï]j)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Aangenaam. Waar kom je vandaan?",
@@ -2083,13 +2129,23 @@
      ],
      "require": [
       {
-       "label": "Name the country",
-       "type": "contains",
-       "any": [
-        "Ierland"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:uit [^.?!]*(ierland|dublin|cork|galway|limerick|belfast)|[iîï]k[^\\p{L}\\d]+b[eéèêë]n[^\\p{L}\\d]+[iîï][eéèêë]rs|[iîï]k[^\\p{L}\\d]+b[eéèêë]n[^\\p{L}\\d]+[eéèêë][eéèêë]n[^\\p{L}\\d]+[iîï][eéèêë]rs[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you come from Ireland: uit"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Ik ben mevrouw Bos. Ik kom uit Deventer.",
@@ -2099,6 +2155,29 @@
       "Hoe heet u?",
       "Hoe heet u, mevrouw Bos?",
       "Heet u Willemien?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:h[oôö][eéèêë][^\\p{L}\\d]+h[eéèêë][eéèêë]t[^\\p{L}\\d]+[uùûü]|w[aàâä]t[^\\p{L}\\d]+[iîï]s[^\\p{L}\\d]+[uùûü]w[^\\p{L}\\d]+n[aàâä][aàâä]m|w[aàâä]t[^\\p{L}\\d]+[iîï]s[^\\p{L}\\d]+[uùûü]w[^\\p{L}\\d]+v[oôö][oôö]rn[aàâä][aàâä]m|h[eéèêë][eéèêë]t[^\\p{L}\\d]+[uùûü])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask for her name with u, uw"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2109,6 +2188,31 @@
       "Hoi Samir. Ik ben Clare.",
       "Hallo Samir. Ik heet Clare.",
       "Hoi, ik ben Clare. Aangenaam."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:h[oôö][iîï]|h[aàâä]ll[oôö]|d[aàâä]g|h[eéèêë]y|g[oôö][eéèêë]d[eéèêë]m[iîï]dd[aàâä]g)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet him"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(ik ben|ik heet|mijn naam is) clare)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say who you are"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2122,13 +2226,35 @@
      ],
      "require": [
       {
-       "label": "Use u",
-       "type": "contains",
-       "any": [
-        "dank u"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2242,7 +2368,8 @@
      "type": "contains",
      "any": [
       "ik ben",
-      "ik heet"
+      "ik heet",
+      "mijn naam"
      ]
     },
     {

@@ -700,7 +700,8 @@
        "en": "She is a member of the women's association.",
        "x": "Tá sí ina ball de chumann na mban.",
        "alts": [
-        "Is ball de chumann na mban í."
+        "Is ball de chumann na mban í.",
+        "Is ball í de chumann na mban."
        ],
        "why": "Ina ball: her, so no séimhiú. Then na mban."
       },
@@ -736,7 +737,8 @@
        "x": "Chuala mé ceol na n-éan le breacadh an lae.",
        "alts": [
         "Chuala mé ceol na n-éan ag breacadh an lae.",
-        "Le breacadh an lae chuala mé ceol na n-éan."
+        "Le breacadh an lae chuala mé ceol na n-éan.",
+        "Chuala mé ceol na n-éan le fáinne an lae."
        ],
        "why": "The plural is weak, so it is na n-éan."
       },
@@ -1362,7 +1364,11 @@
       {
        "en": "The names of those women are in the book.",
        "x": "Tá ainmneacha na mban sin sa leabhar.",
-       "why": "Sin means those (with no change)."
+       "why": "Sin means those (with no change).",
+       "alts": [
+        "Tá ainmneacha na mban siúd sa leabhar.",
+        "Tá ainmneacha na mban úd sa leabhar."
+       ]
       },
       {
        "en": "They put pressure on the elderly people.",
@@ -1378,7 +1384,9 @@
        "x": "Níl ainmneacha na gcathracha móra ar eolas agam.",
        "alts": [
         "Níl ainmneacha na gcathracha móra agam.",
-        "Níl a fhios agam ainmneacha na gcathracha móra."
+        "Níl a fhios agam ainmneacha na gcathracha móra.",
+        "Níl eolas agam ar ainmneacha na gcathracha móra.",
+        "Ní eol dom ainmneacha na gcathracha móra."
        ],
        "why": "The plural is strong, so it is na gcathracha móra."
       },
@@ -1853,7 +1861,9 @@
         "Tá formhór na ndaoine sa bhaile sásta leis an phlean nua.",
         "Tá bunús na ndaoine sa bhaile sásta leis an bplean nua.",
         "Tá an chuid is mó de na daoine sa bhaile sásta leis an bplean nua.",
-        "Tá tromlach na ndaoine sa bhaile sásta leis an bplean nua."
+        "Tá tromlach na ndaoine sa bhaile sásta leis an bplean nua.",
+        "Tá formhór mhuintir an bhaile sásta leis an bplean nua.",
+        "Tá mórchuid na ndaoine sa bhaile sásta leis an bplean nua."
        ],
        "why": "Formhór na ndaoine, and sásta doesn't change."
       },
@@ -1864,7 +1874,8 @@
         "Tá líon na bpáistí sa scoil ag laghdú.",
         "Tá líon na leanaí sa scoil ag titim.",
         "Tá líon na leanaí sa scoil ag laghdú.",
-        "Tá líon na ndaltaí sa scoil ag titim."
+        "Tá líon na ndaltaí sa scoil ag titim.",
+        "Tá líon na bpáistí sa scoil ag dul i laghad."
        ],
        "why": "Number: líon + genitive."
       },
@@ -1932,7 +1943,11 @@
         "Tugann an t-eagras sin go leor tacaíochta do dhídeanaithe.",
         "Tugann an t-eagras sin cuid mhór tacaíochta do dhídeanaithe.",
         "Tugann an t-eagras sin a lán tacaíochta do theifigh.",
-        "Tugann an t-eagras sin go leor tacaíochta do theifigh."
+        "Tugann an t-eagras sin go leor tacaíochta do theifigh.",
+        "Tugann an t-eagras sin neart tacaíochta do dhídeanaithe.",
+        "Tugann an t-eagras sin mórán tacaíochta do dhídeanaithe.",
+        "Tugann an t-eagras sin tacaíocht mhór do dhídeanaithe.",
+        "Tugann an eagraíocht sin a lán tacaíochta do dhídeanaithe."
        ],
        "why": "A lán takes the genitive: tacaíochta."
       }
@@ -2402,7 +2417,12 @@
      {
       "x": "Cad atá ort?",
       "en": "What's wrong with you?",
-      "s": "Róisín"
+      "s": "Róisín",
+      "alts": [
+       "Cad tá ort?",
+       "Céard atá ort?",
+       "Cad é atá ort?"
+      ]
      },
      {
       "x": "Cuimhne, a Róisín.",
@@ -3488,24 +3508,37 @@
      ],
      "require": [
       {
-       "label": "Thank her",
-       "type": "contains",
-       "any": [
-        "go raibh maith",
-        "go raibh míle"
-       ]
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh|(?:mb|bh|b)[uú][ií][\\p{L}\\p{M}]*|(?:mh|m)[ií]l[eé]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Give your name",
+       "label": "give your name",
        "type": "regex",
-       "pattern": "is mise|is ainm|m'ainm|nuala"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[uú][aá]l[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "A member of the tenants' association",
+       "label": "say you are a member",
        "type": "regex",
-       "pattern": "na dtionóntaí"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá]ll|(?:mb|bh|b)[aá][ií]ll|bh[aá]ll|(?:mb|bh|b)[aá][ií]nt[^\\p{L}\\p{M}\\d]+l[eé]|(?:bp|ph|p)[aá][ií]rt[eé][aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is the tenants' association",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[uú]m[aá]nn|(?:dt|th|t)[ií][oó]n[oó]nt[aá][\\p{L}\\p{M}]*|(?:gc|ch|c)[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé]n[^\\p{L}\\p{M}\\d]+ch[uú]m[aá]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you are not a member",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mb|bh|b)[aá]ll|n[ií]l[ií]m[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mb|bh|b)[aá]ll|n[ií][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[aá]ll)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cé mhéad ball atá agaibh, agus cé hiad?",
@@ -3518,21 +3551,31 @@
      ],
      "require": [
       {
-       "label": "About sixty members",
+       "label": "say there are about sixty members",
        "type": "regex",
-       "pattern": "s(h)?easca"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)(?:(?:h))?(?:h|n-?|t-?)?[eé][aá]sc[aá]|60)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Most of them: young",
+       "label": "say most are young people",
        "type": "regex",
-       "pattern": "formhór|bunús|is mó|tromlach"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó]g|(?:h|n-?|t-?)?[oó]g[aá]|(?:h|n-?|t-?)?[oó][ií]g[eé]|(?:h|n-?|t-?)?[oó]g[aá]n[aá]ch[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[oó]g[aá]n[aá][ií]gh|l[uú]cht[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]g|(?:ng|gh|g)l[uú][ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]g)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Young people",
+       "label": "say it is most of them",
        "type": "regex",
-       "pattern": "óg"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[oó]rmh[oó]r|(?:mb|bh|b)[uú]n[uú]s|(?:dt|th|t)r[oó]ml[aá]ch|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:mh|m)[oó]rch[uú][ií]d|(?:gc|ch|c)[uú][ií]d[^\\p{L}\\p{M}\\d]+mh[oó]r|(?:mh|m)[oó]r[aá]mh|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ch[uú][ií]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:gc|ch|c)[uú][ií]d[^\\p{L}\\p{M}\\d]+mh[oó]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]c[uú])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say they are old",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][oó]st[aá]|(?:h|n-?|t-?)?[aá][oó]s[aá]ch|(?:ts|sh|s)[eé][aá]n[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cad í an fhadhb?",
@@ -3544,24 +3587,37 @@
      ],
      "require": [
       {
-       "label": "Not allowed: níl cead ag",
+       "label": "say the tenants are not allowed to stay",
        "type": "regex",
-       "pattern": "cead|cosc|ní féidir"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]d[\\p{L}\\p{M}]*|(?:gc|ch|c)[oó]sc|l[ií]gt[eé][aá]r|n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]nn|n[ií][^\\p{L}\\p{M}\\d]+th[ií]g|(?:gc|ch|c)[aá][ií]thf[ií]dh[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:h|n-?|t-?)?[ií]m[eé][aá]cht|(?:mb|bh|b)[oó]g[aá]dh|(?:nd|dh|d)[uú]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m[aá]ch)|(?:nd|dh|d)[ií]b[ií]rt|dh[ií]b[ií]rt|(?:gc|ch|c)[uú]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]m[aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "In the summer",
-       "type": "contains",
-       "any": [
-        "samhradh",
-        "tsamhraidh"
-       ]
+       "label": "say it is in the summer",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[aá]mhr[aá]dh|(?:ts|sh|s)[aá]mhr[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Visitors pay more",
+       "label": "say visitors are the cause",
        "type": "regex",
-       "pattern": "cuairteoir|turasóir|gcuairteoir"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[uú][aá][ií]rt[eé][oó][ií]r[\\p{L}\\p{M}]*|(?:dt|th|t)[uú]r[aá]s[oó][ií]r[\\p{L}\\p{M}]*|(?:nd|dh|d)[aá][oó][ií]n[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá][oó][ií]r[eé]|l[uú]cht[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá][oó][ií]r[eé]|(?:gc|ch|c)[uú]st[aá][ií]m[eé][ií]r[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say they pay more",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií][oó]c[\\p{L}\\p{M}]*|n[ií][oó]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|n[ií][oó]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]rd[eé]|(?:dt|th|t)[uú][ií]ll[eé][aá]dh|(?:mb|bh|b)r[eé][ií]s|(?:gc|ch|c)[ií][oó]s[^\\p{L}\\p{M}\\d]+n[ií][oó]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say they are allowed",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][aá]d[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d[aá][ií]th[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cad faoi na teaghlaigh a bhfuil páistí acu?",
@@ -3573,16 +3629,43 @@
      ],
      "require": [
       {
-       "label": "Half of the families",
+       "label": "say half of the families",
        "type": "regex",
-       "pattern": "leath (na dteaghlach|de na teaghlaigh)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[eé][aá]th|l[eé][aá]thch[uú][ií]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "They can't move",
+       "label": "say they have children at school",
        "type": "regex",
-       "pattern": "ní féidir|níl siad in ann|deacair|bogadh|aistriú"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)[aá][ií]st[\\p{L}\\p{M}]*|l[eé][aá]n[aá][ií]|(?:gc|ch|c)l[aá]nn|(?:nd|dh|d)[aá]lt[aá][ií]|(?:ts|sh|s)c[oó]l[aá][ií]r[ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is here",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)c[oó][ií]l[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)r[eé][aá]st[aá]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say they cannot move",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:mb|bh|b)[oó]g[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]str[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]thr[uú]|(?:h|n-?|t-?)?[aá]thr[aá][ií]gh[\\p{L}\\p{M}]*)|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]nn[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:mb|bh|b)[oó]g[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]str[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]thr[uú])|n[ií][^\\p{L}\\p{M}\\d]+th[ií]g[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:mb|bh|b)[oó]g[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]str[\\p{L}\\p{M}]*)|n[ií][^\\p{L}\\p{M}\\d]+fh[eé][aá]df[aá][ií]d[ií]s|n[ií][^\\p{L}\\p{M}\\d]+bh[eé][aá]dh[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][aá]sc[aá]|(?:nd|dh|d)[eé][aá]c[aá][ií]r[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:mb|bh|b)[oó]g[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]str[\\p{L}\\p{M}]*))(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say every year",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[aá]ch[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)l[ií][aá][ií]n|(?:ng|gh|g)[aá]ch[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+bhl[ií][aá][ií]n|(?:mb|bh|b)l[ií][aá][ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+bhl[ií][aá][ií]n|(?:mb|bh|b)l[ií][aá][ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+nd[ií][aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)l[ií][aá]n[aá]|(?:mb|bh|b)l[ií][aá][ií]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)l[ií][aá][ií]n|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)l[ií][aá]nt[uú][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say there are no children",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[aá][ií]st[ií]|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[aá][ií]st[ií])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cad atá á iarraidh agaibh ar an gcomhairle?",
@@ -3594,16 +3677,43 @@
      ],
      "require": [
       {
-       "label": "Listen to the tenants",
+       "label": "ask the council",
        "type": "regex",
-       "pattern": "éisteacht le"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]mh[aá][ií]rl[eé]|ch[oó]mh[aá][ií]rl[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thirty houses",
+       "label": "ask them to listen to the tenants",
        "type": "regex",
-       "pattern": "tríocha teach"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[eé][ií]st[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[eé][ií]st[eé][aá]cht|(?:gc|ch|c)l[uú][aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask for thirty houses",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)r[ií][oó]ch[aá]|(?:dt|th|t)r[ií][oó]ch[aá]d|30)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask them to build",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[oó]g[\\p{L}\\p{M}]*|(?:dt|th|t)[oó]g[aá][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say the council asked you",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)['’](?:h|n-?|t-?)?[ií][aá]rr[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ch[oó]mh[aá][ií]rl[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]r[aá][ií]nn|(?:h|n-?|t-?)?[ií][aá]rr[aá]nn[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ch[oó]mh[aá][ií]rl[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]r[aá][ií]nn|(?:h|n-?|t-?)?[ií][aá]rrt[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]r[aá][ií]nn)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
+       "label": "ask the tenants to listen",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+n[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[ií][oó]n[oó]nt[aá][ií][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[eé][ií]st[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus dá mbeadh comhairleoir ag éisteacht leat anois, cad a déarfá?",
@@ -3615,24 +3725,43 @@
      ],
      "require": [
       {
-       "label": "Half of the houses",
+       "label": "thank Nina",
        "type": "regex",
-       "pattern": "leath (na dtithe|de na tithe)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh|(?:mb|bh|b)[uú][ií][\\p{L}\\p{M}]*|(?:mh|m)[ií]l[eé]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Empty in winter",
+       "label": "say half of the houses",
        "type": "regex",
-       "pattern": "folamh|folmha"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[eé][aá]th|l[eé][aá]thch[uú][ií]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thank her",
-       "type": "contains",
-       "any": [
-        "go raibh maith",
-        "go raibh míle"
-       ]
+       "label": "say they are empty",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[oó]l[aá]mh|(?:bhf|fh|f)[oó]lmh[aá]|(?:nd|dh|d)[ií][oó]mh[aá][oó][ií]n|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]n[eé]|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[uú][ií]n[eé]|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]tr[ií]th[eé][oó][ií]r[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is in winter",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[eé][ií]mhr[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say they are full",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:l[aá]n|(?:bp|ph|p)l[oó]d[aá][ií]th[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is summer",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[aá]mhr[aá]dh|(?:ts|sh|s)[aá]mhr[aá][ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3820,7 +3949,7 @@
     {
      "label": "An opinion or a suggestion",
      "type": "regex",
-     "pattern": "ceapaim|sílim|is dóigh|creidim|ba c(heart|hóir)|táim den tuairim|tá mé den tuairim|dar liom|i mo thuairim"
+     "pattern": "c(h)?eapaim|s(h)?ílim|m(h)?easaim|c(h)?reidim|is dóigh liom|dar liom|i mo thuairim|feictear dom|sílim|is dóigh|creidim|ba c(heart|hóir)|táim den tuairim|tá mé den tuairim|dar liom|i mo thuairim"
     }
    ],
    "model": "Is baile beag cois farraige é an baile seo, agus tá beagán os cionn dhá mhíle duine ina gcónaí ann. Is as an áit formhór na ndaoine, ach le deich mbliana anuas tháinig go leor teaghlach nua. Is de bhunadh na Polainne cuid acu, agus tháinig cuid eile ón Úcráin. Tá trí theanga le cloisteáil anois i gclós na scoile.\n\nCeapaim gur athrú maith é sin. Bhí líon na bpáistí ag titim, agus bhíomar buartha faoin scoil. Anois tá rang nua ann, agus tá foireann na gcailíní níos láidre ná riamh.\n\nAch tá imní orm faoi rud amháin. Tá praghas na dtithe ag ardú, agus ní féidir leis an aos óg teach a cheannach anseo. Imíonn formhór na ndaoine óga go dtí an chathair, agus ní fhilleann siad. Mura n-athraíonn sé sin, beidh tithe saoire againn, fuinneoga dorcha sa gheimhreadh agus doirse na siopaí dúnta. Ba cheart do na comhairleoirí éisteacht le glór an aosa óig anois. Tá siad ag caint le fada, ach níl mórán daoine ag éisteacht leo."

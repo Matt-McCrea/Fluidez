@@ -3704,19 +3704,29 @@
      ],
      "require": [
       {
-       "label": "says كَانَتْ",
-       "type": "contains",
+       "label": "say it was wonderful",
+       "type": "say",
        "any": [
-        "كَانَتْ",
-        "وَكَانَتْ",
-        "kānat",
-        "kanat",
-        "kānati",
-        "kanati"
+        "رَائِعَة",
+        "مُمْتَازَة",
+        "جَمِيلَة",
+        "مُدْهِشَة",
+        "حُلْوَة"
+       ]
+      },
+      {
+       "label": "it was wonderful",
+       "type": "none",
+       "any": [
+        "لَيْسَتْ",
+        "لَمْ",
+        "سَيِّئَة",
+        "سَتَكُونُ"
        ]
       }
      ],
-     "tr": "kayfa kānati r-riḥla?"
+     "tr": "kayfa kānati r-riḥla?",
+     "free": true
     },
     {
      "npc": "مَاذَا رَأَيْتُمْ هُنَاكَ؟",
@@ -3738,18 +3748,44 @@
      ],
      "require": [
       {
-       "label": "says we saw",
-       "type": "contains",
+       "label": "say we saw",
+       "type": "say",
        "any": [
         "رَأَيْنَا",
-        "وَرَأَيْنَا",
-        "raʾaynā",
-        "raayna",
-        "ra'ayna"
+        "شُفْنَا",
+        "شَاهَدْنَا"
+       ]
+      },
+      {
+       "label": "name the houses",
+       "type": "say",
+       "any": [
+        "بُيُوت",
+        "بُيُوتًا",
+        "الْبُيُوتَ",
+        "بَيْت"
+       ]
+      },
+      {
+       "label": "say old",
+       "type": "say",
+       "any": [
+        "قَدِيمَة",
+        "الْقَدِيمَةَ"
+       ]
+      },
+      {
+       "label": "old",
+       "type": "none",
+       "any": [
+        "جَدِيدَة",
+        "لَمْ",
+        "رَأَيْتُ"
        ]
       }
      ],
-     "tr": "mādhā raʾaytum hunāka?"
+     "tr": "mādhā raʾaytum hunāka?",
+     "free": true
     },
     {
      "npc": "وَكَيْفَ كَانَ الطَّقْسُ؟",
@@ -3769,27 +3805,29 @@
      ],
      "require": [
       {
-       "label": "says كَانَ",
-       "type": "contains",
+       "label": "say hot",
+       "type": "say",
        "any": [
-        "كَانَ",
-        "وَكَانَ",
-        "kāna",
-        "kana"
+        "حَارًّا",
+        "حَارّ",
+        "حَرّ",
+        "سَاخِن*",
+        "شَوْب"
        ]
       },
       {
-       "label": "says hot",
-       "type": "contains",
+       "label": "hot, in the past",
+       "type": "none",
        "any": [
-        "حَارًّا",
-        "وَحَارًّا",
-        "ḥārran",
-        "harran"
+        "لَمْ",
+        "بَارِد*",
+        "لَيْسَ",
+        "سَيَكُون*"
        ]
       }
      ],
-     "tr": "wa kayfa kāna ṭ-ṭaqs?"
+     "tr": "wa kayfa kāna ṭ-ṭaqs?",
+     "free": true
     },
     {
      "npc": "لِمَاذَا يَسْكُنُ مُوسَى فِي السَّلْطِ الْآنَ؟",
@@ -3812,29 +3850,43 @@
      ],
      "require": [
       {
-       "label": "says because he",
-       "type": "contains",
+       "label": "say because",
+       "type": "say",
        "any": [
         "لِأَنَّهُ",
-        "وَلِأَنَّهُ",
-        "li-annahu",
-        "liannahu",
-        "li'annahu"
+        "لِأَنَّ",
+        "بِسَبَبِ"
        ]
       },
       {
-       "label": "says he fell",
-       "type": "contains",
+       "label": "say he fell",
+       "type": "say",
        "any": [
         "وَقَعَ",
-        "وَوَقَعَ",
-        "waqaʿa",
-        "waqaa",
-        "waqa'a"
+        "سَقَطَ",
+        "وِقِع"
+       ]
+      },
+      {
+       "label": "say on the stairs",
+       "type": "say",
+       "any": [
+        "السُّلَّمِ",
+        "الدَّرَجِ",
+        "سُلَّم"
+       ]
+      },
+      {
+       "label": "he fell",
+       "type": "none",
+       "any": [
+        "لَمْ",
+        "وَقَعَتْ"
        ]
       }
      ],
-     "tr": "limādhā yaskunu Mūsā fī s-Salṭi l-ān?"
+     "tr": "limādhā yaskunu Mūsā fī s-Salṭi l-ān?",
+     "free": true
     },
     {
      "npc": "وَمَتَى رَجَعْتُمْ؟",
@@ -3854,27 +3906,52 @@
      ],
      "require": [
       {
-       "label": "says we came back",
-       "type": "contains",
+       "label": "say we came back",
+       "type": "say",
        "any": [
         "رَجَعْنَا",
-        "وَرَجَعْنَا",
-        "rajaʿnā",
-        "rajana",
-        "raja'na"
+        "عُدْنَا",
+        "رِجِعْنَا"
        ]
       },
       {
-       "label": "asks how it was",
-       "type": "contains",
+       "label": "say in the evening",
+       "type": "say",
+       "any": [
+        "الْمَسَاءِ",
+        "مَسَاءً",
+        "مَسَاء"
+       ]
+      },
+      {
+       "label": "ask about her day",
+       "type": "say",
        "any": [
         "كَيْفَ",
-        "وَكَيْفَ",
-        "kayfa"
+        "يَوْمُكِ"
+       ]
+      },
+      {
+       "label": "name her day",
+       "type": "say",
+       "any": [
+        "يَوْمُكِ",
+        "يَوْمَكِ",
+        "كَانَ يَوْم"
+       ]
+      },
+      {
+       "label": "in the evening, in the past",
+       "type": "none",
+       "any": [
+        "سَنَرْجِعُ",
+        "صَبَاح",
+        "لَمْ"
        ]
       }
      ],
-     "tr": "wa matā rajaʿtum?"
+     "tr": "wa matā rajaʿtum?",
+     "free": true
     }
    ]
   }

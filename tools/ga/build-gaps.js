@@ -145,11 +145,13 @@ function briathra(it, why) {
   if (syn && t !== 'ord' && (it.p === 'muid' || (it.p === 'siad' && (t === 'coinn' || t === 'gnath')))) {
     const an = GA.formAfter(pt, verb, t, 'se'); if (an) x.push(an + ' ' + PRON[it.p]);
   }
+  for (const m of String(it.w || '').matchAll(/ -([^\s"]+) means "/g)) if (a.slice(-m[1].length) !== m[1]) return why('the reason names the ending -' + m[1] + ', the answer is ' + a);
   return { k: 'briathra', q: it.q, a, x: x.length ? x : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b,
            t: it.t, tt: it.t === 'saor' ? t : undefined, v: it.v, p: it.p, pt: pt || undefined, s: it.s || tenseOpen(it.q, t) || undefined };
 }
 /* No word of the sentence settles the tense, so another option would be right too: the English shows at once (s).
- * Fadó and nuair a bhí mé óg settle nothing: Bhí rí ann fadó. A word for again and again, or a tense in the cue, does. */
+ * Fadó and nuair a bhí mé óg settle nothing: Bhí rí ann fadó. In a when clause only the clause itself counts.
+ * A word for again and again, or a tense in the cue, does. */
 const SETTLES = {
   caite: /(^| )(inné|aréir|anuraidh|arú inné|ó shin|seo caite|seo a chuaigh thart)(?=[ ,.?!]|$)/i,
   fhaist: /(^| )(amárach|arú amárach|seo chugainn|i gceann)(?=[ ,.?!]|$)/i,
@@ -157,7 +159,7 @@ const SETTLES = {
   gnath: /(^| )(gach (?!rud)|i gcónaí|uair sa )/i,
   coinn: /(^| )(dá|murach) |mura mbe/i
 };
-function tenseOpen(q, t) { const r = SETTLES[t === 'gnathlait' ? 'lait' : t]; return r && !r.test(q) ? 1 : 0; }
+function tenseOpen(q, t) { const r = SETTLES[t === 'gnathlait' ? 'lait' : t]; const c = /^(?:Nuair|Má|Sula|Sular) .*___[^,]*,/.exec(q); return r && !r.test(c ? c[0] : q) ? 1 : 0; }
 // ag + verbal noun: "Tá sí ag ___ (ól) tae." -> "ól"; "Bhí siad ag ___ (imir) peil." -> "imirt".
 // Options: the verbal noun and finite forms of the same verb, all real words.
 function agItem(it, verb, why) {
@@ -334,6 +336,7 @@ function ginideach(it, why) {
 function seimhiu(it, why) {
   if (it.t === 'gin') return ginideach(it, why);
   if (!it.base || !RULES[it.r]) return why('needs base and r (len ecl t ts h none)');
+  if (/^(euro|cent)$/.test(it.base) && it.r !== 'none') return why('euro and cent never change (9.3.1)');
   if (!it.t) return why('no topic t');
   const m = /___ \(([^)]*)\)/.exec(it.q);
   if (!m || m[1].split(',')[0].trim() !== it.base) return why('cue must start with the base: "___ (' + it.base + ')"');

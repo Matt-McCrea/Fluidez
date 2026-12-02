@@ -271,13 +271,17 @@
       {
        "en": "I do not get up early.",
        "x": "Je ne me lève pas tôt.",
-       "why": "ne + me + verb + pas."
+       "why": "ne + me + verb + pas.",
+       "alts": [
+        "Je me lève pas tôt."
+       ]
       },
       {
        "en": "Do you get up at seven? (to a friend)",
        "x": "Tu te lèves à sept heures ?",
        "alts": [
-        "Est-ce que tu te lèves à sept heures ?"
+        "Est-ce que tu te lèves à sept heures ?",
+        "Tu te lèves à 7 heures ?"
        ],
        "why": "tu goes with te."
       },
@@ -533,6 +537,10 @@
          "type": "regex",
          "pattern": "heure|matin|soir|midi|minuit|\\d ?h",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je me lève à sept heures. D'abord je me lave, ensuite je m'habille. Le soir, je me promène et je me couche à onze heures."
@@ -1024,6 +1032,10 @@
          "type": "regex",
          "pattern": "\\b(lis|lit|lisons|lire|sors|sort|sortons|sortir|vois|voyons|voir|dors|dormons|dormir|[ée]cris|[ée]crivons|[ée]crire|finis|pars|partons|choisis|attends|r[ée]ponds)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Le soir, je fais la cuisine. Le dimanche, je sors et je vois mes amis."
@@ -1247,13 +1259,18 @@
       {
        "en": "I have to leave at eight.",
        "x": "Je dois partir à huit heures.",
-       "why": "devoir + infinitive."
+       "why": "devoir + infinitive.",
+       "alts": [
+        "Je dois partir à 8 heures."
+       ]
       },
       {
        "en": "You must not speak. (a general rule)",
        "x": "Il ne faut pas parler.",
        "alts": [
-        "On ne doit pas parler."
+        "On ne doit pas parler.",
+        "Il faut pas parler.",
+        "On doit pas parler."
        ],
        "why": "il ne faut pas = you must not."
       },
@@ -1277,18 +1294,26 @@
        "x": "Elle ne dort jamais l'après-midi.",
        "why": "ne + verb + jamais.",
        "alts": [
-        "L'après-midi, elle ne dort jamais."
+        "L'après-midi, elle ne dort jamais.",
+        "Elle dort jamais l'après-midi.",
+        "L'après-midi, elle dort jamais."
        ]
       },
       {
        "en": "I see nothing.",
        "x": "Je ne vois rien.",
-       "why": "ne + verb + rien."
+       "why": "ne + verb + rien.",
+       "alts": [
+        "Je vois rien."
+       ]
       },
       {
        "en": "He no longer works at the lycée.",
        "x": "Il ne travaille plus au lycée.",
-       "why": "ne + verb + plus."
+       "why": "ne + verb + plus.",
+       "alts": [
+        "Il travaille plus au lycée."
+       ]
       },
       {
        "en": "They have to wait. (men)",
@@ -1376,6 +1401,9 @@
         "avant",
         "huit",
         "heures"
+       ],
+       "alts": [
+        "Avant huit heures il faut partir."
        ]
       },
       {
@@ -1531,6 +1559,10 @@
          "type": "regex",
          "pattern": "jamais",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je dois partir à huit heures tous les jours. Le soir, je lis souvent. Je ne travaille jamais le dimanche."
@@ -1924,7 +1956,10 @@
       {
        "en": "I have a fever.",
        "x": "J'ai de la fièvre.",
-       "why": "de la fièvre, with no un or une."
+       "why": "de la fièvre, with no un or une.",
+       "alts": [
+        "J'ai de la température."
+       ]
       },
       {
        "en": "She has a cold.",
@@ -1940,7 +1975,9 @@
        "why": "une pharmacie = a chemist's.",
        "alts": [
         "La pharmacie est où ?",
-        "Où se trouve la pharmacie ?"
+        "Où se trouve la pharmacie ?",
+        "La pharmacie, c'est où ?",
+        "C'est où, la pharmacie ?"
        ]
       },
       {
@@ -1953,7 +1990,9 @@
         "Vous avez quelque chose pour le mal de gorge ?",
         "Vous avez quelque chose contre le mal de gorge ?",
         "Avez-vous quelque chose pour le mal de gorge ?",
-        "Avez-vous quelque chose contre le mal de gorge ?"
+        "Avez-vous quelque chose contre le mal de gorge ?",
+        "Est-ce que vous avez quelque chose pour le mal de gorge ?",
+        "Est-ce que vous avez quelque chose contre le mal de gorge ?"
        ]
       },
       {
@@ -2047,6 +2086,9 @@
         "de",
         "la",
         "gare"
+       ],
+       "alts": [
+        "Près de la gare il y a une pharmacie ?"
        ]
       },
       {
@@ -2080,6 +2122,10 @@
          "type": "regex",
          "pattern": "je (dois|me |prends|reste|bois|dors|vais|lis|mange|travaille|ne )|il faut",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Aujourd'hui, ça va bien, mais j'ai un peu mal au dos. Quand j'ai un rhume, je bois du thé et je me repose."
@@ -2558,19 +2604,26 @@
       "Il va au pont tous les jours à quatre heures.",
       "Chaque jour, à quatre heures, il va au pont.",
       "Il va au pont à quatre heures tous les jours.",
-      "Chaque jour à quatre heures, il va au pont."
+      "Chaque jour à quatre heures, il va au pont.",
+      "Tous les jours à 4 heures, il va au pont."
      ]
     },
     {
      "en": "He never answers my questions.",
-     "x": "Il ne répond jamais à mes questions."
+     "x": "Il ne répond jamais à mes questions.",
+     "alts": [
+      "Il répond jamais à mes questions."
+     ]
     },
     {
      "en": "At ten he goes to bed, but he does not sleep much.",
      "x": "À dix heures, il se couche, mais il ne dort pas beaucoup.",
      "alts": [
       "Il se couche à dix heures, mais il ne dort pas beaucoup.",
-      "À 10 heures, il se couche, mais il ne dort pas beaucoup."
+      "À 10 heures, il se couche, mais il ne dort pas beaucoup.",
+      "À dix heures, il se couche, mais il dort pas beaucoup.",
+      "Il se couche à dix heures, mais il dort pas beaucoup.",
+      "À 10 heures, il se couche, mais il dort pas beaucoup."
      ]
     }
    ]
@@ -2583,7 +2636,10 @@
    "sents": [
     {
      "x": "Le matin, je me lève à sept heures.",
-     "en": "In the morning I get up at seven."
+     "en": "In the morning I get up at seven.",
+     "alts": [
+      "Le matin, je me lève à 7 heures."
+     ]
     },
     {
      "x": "Je me lave, je m'habille et je prends un café.",
@@ -2591,15 +2647,24 @@
     },
     {
      "x": "Je ne mange pas beaucoup.",
-     "en": "I do not eat much."
+     "en": "I do not eat much.",
+     "alts": [
+      "Je mange pas beaucoup."
+     ]
     },
     {
      "x": "À huit heures, je vais au lycée.",
-     "en": "At eight I go to the lycée."
+     "en": "At eight I go to the lycée.",
+     "alts": [
+      "À 8 heures, je vais au lycée."
+     ]
     },
     {
      "x": "Je finis à quatre heures.",
-     "en": "I finish at four."
+     "en": "I finish at four.",
+     "alts": [
+      "Je finis à 4 heures."
+     ]
     },
     {
      "x": "Le soir, je fais la cuisine, je lis un peu et je me couche tôt.",
@@ -2622,6 +2687,37 @@
       "Oui, j'adore la musique !",
       "Oui, je veux bien faire de la musique avec toi.",
       "Oui, j'aime beaucoup ça !"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][iîï]m[eéèêë]|[aàâä]d[oôö]r[eéèêë]|v[eéèêë][uùûü]x|pl[aàâä][iîï]s[iîï]r|[eéèêë]nv[iîï][eéèêë]|b[oôö]nn[eéèêë][^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you like it"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[uùûü]s[iîï]q[uùûü][eéèêë]|[cç][aàâä]|g[uùûü][iîï]t[aàâä]r[eéèêë]|[cç]h[aàâä]nt[eéèêë]r|j[oôö][uùûü][eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "music"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2631,7 +2727,39 @@
      "accept": [
       "Je travaille tous les jours et je finis à quatre heures.",
       "Je finis à quatre heures tous les jours.",
-      "Je travaille le matin et je finis à quatre heures."
+      "Je travaille le matin et je finis à quatre heures.",
+      "Je travaille tous les jours jusqu'à seize heures."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[oôö][uùûü]s[^\\p{L}\\d]+l[eéèêë]s[^\\p{L}\\d]+j[oôö][uùûü]rs|[cç]h[aàâä]q[uùûü][eéèêë][^\\p{L}\\d]+j[oôö][uùûü]r|d[uùûü][^\\p{L}\\d]+l[uùûü]nd[iîï][^\\p{L}\\d]+[aàâä][uùûü][^\\p{L}\\d]+v[eéèêë]ndr[eéèêë]d[iîï]|l[eéèêë][^\\p{L}\\d]+m[aàâä]t[iîï]n|t[oôö][uùûü]t[eéèêë][^\\p{L}\\d]+l[aàâä][^\\p{L}\\d]+s[eéèêë]m[aàâä][iîï]n[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say when you work"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:q[uùûü][aàâä]tr[eéèêë][^\\p{L}\\d]+h[eéèêë][uùûü]r[eéèêë]s|(16|4) ?h|s[eéèêë][iîï]z[eéèêë][^\\p{L}\\d]+h[eéèêë][uùûü]r[eéèêë]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say when you finish"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[oôö][uùûü]t[^\\p{L}\\d]+l[eéèêë]s[^\\p{L}\\d]+j[oôö][uùûü]rs|t[oôö][uùûü]s[^\\p{L}\\d]+l[eéèêë]s[^\\p{L}\\d]+j[oôö][uùûü]r)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "tous les jours"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2642,6 +2770,25 @@
       "Non, je ne travaille jamais le soir. Je fais la cuisine.",
       "Je dois faire la cuisine, mais je peux sortir ensuite.",
       "Le soir, je lis ou je fais la cuisine."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë]|j['’])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you do"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non,? je dois travailler|^[^\\p{L}]*oui,? je ne (travaille|dois) (pas|jamais))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes or no, not both"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2652,6 +2799,25 @@
       "Oui, jeudi à huit heures, c'est parfait.",
       "Je ne peux pas jeudi, mais je peux vendredi.",
       "Oui, ça va. Jeudi à huit heures."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö][uùûü][iîï]|d[^\\p{L}\\d]{0,2}[aàâä][cç][cç][oôö]rd|parfait|[cç][aàâä][^\\p{L}\\d]+v[aàâä]|s[uùûü]p[eéèêë]r|[oôö]k|j[eéèêë][^\\p{L}\\d]+p[eéèêë][uùûü]x|p[eéèêë][uùûü]x[^\\p{L}\\d]+p[aàâä]s|[iîï]mp[oôö]ss[iîï]bl[eéèêë]|désolée?|j[eéèêë][uùûü]d[iîï]|b[oôö]nn[eéèêë][^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë]|tr[eéèêë]s[^\\p{L}\\d]+b[iîï][eéèêë]n|[cç][aàâä][^\\p{L}\\d]+m[aàâä]r[cç]h[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is fine, or that you cannot"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? je ne peux pas|^[^\\p{L}]*non,? (jeudi,? )?(à huit heures,? )?(c['’]est (parfait|bien|bon)|d['’]accord|parfait))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say one or the other"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2662,6 +2828,31 @@
       "Je n'ai pas de guitare, mais j'aime écouter.",
       "Je n'ai rien, mais j'adore la musique.",
       "Je n'ai pas d'instrument, mais je peux écouter."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[aàâä]s|r[iîï][eéèêë]n|s[aàâä]ns)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you have no instrument"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:écout\\p{L}*|m[uùûü]s[iîï]q[uùûü][eéèêë]|[cç]h[aàâä]nt[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you like listening"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+p[aàâä]s|d[eéèêë]t[eéèêë]st[eéèêë]|n['’]aime)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "like"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2992,7 +3183,9 @@
    "why": "il ne faut pas + infinitive; de after pas.",
    "lesson": "a1-07-l3",
    "alts": [
-    "On ne doit pas faire de bruit."
+    "On ne doit pas faire de bruit.",
+    "Il faut pas faire de bruit.",
+    "On doit pas faire de bruit."
    ]
   },
   {
@@ -3079,7 +3272,10 @@
    "x": "Je voudrais un rendez-vous, s'il vous plaît.",
    "alts": [
     "J'aimerais un rendez-vous, s'il vous plaît.",
-    "Je voudrais prendre rendez-vous, s'il vous plaît."
+    "Je voudrais prendre rendez-vous, s'il vous plaît.",
+    "Un rendez-vous, s'il vous plaît.",
+    "Je prends un rendez-vous, s'il vous plaît.",
+    "Je vais prendre un rendez-vous, s'il vous plaît."
    ],
    "why": "un rendez-vous = an appointment.",
    "lesson": "a1-07-l4"

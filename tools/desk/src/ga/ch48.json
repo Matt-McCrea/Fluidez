@@ -3383,24 +3383,37 @@
      ],
      "require": [
       {
-       "label": "Thank the agent",
-       "type": "contains",
-       "any": [
-        "go raibh maith",
-        "go raibh míle"
-       ]
+       "label": "thank the agent",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh|(?:mb|bh|b)[uú][ií][\\p{L}\\p{M}]*|(?:mh|m)[ií]l[eé]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "The big kitchen",
+       "label": "say you would like to see it",
        "type": "regex",
-       "pattern": "c(h)?istin m(h)?ór"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:mb|bh|b)['’]fh[eé][aá]rr|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+bhr[eé][aá]|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[ií][aá]n|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+ch[aá][oó][ií]n|(?:bhf|fh|f)[oó]nn|(?:dt|th|t)[eé][aá]st[aá][ií][oó]nn|th[eé][aá]st[aá][ií]gh|(?:h|n-?|t-?)?[uú][aá][ií]m|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][aá]rr[aá][ií]dh|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:bhf|fh|f)[eé][ií]d[ií]r[^\\p{L}\\p{M}\\d]+l[ií][oó]m|bhf[eé][aá]df[aá][ií]nn|dt[ií]g[^\\p{L}\\p{M}\\d]+l[ií][oó]m|th[ií]g[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m|(?:gc|ch|c)[eé][aá]d[aá][ií]th[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "To see",
+       "label": "say it is the kitchen",
        "type": "regex",
-       "pattern": "fheiceáil|feiceáil"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[ií]st[ií]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is the big one, and first",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[oó]r|(?:h|n-?|t-?)?[oó]llmh[oó]r|(?:bhf|fh|f)[aá][ií]rs[ií]ng|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dt[uú]s|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dt[oó]s[aá]ch|ch[eé][aá]d|(?:ts|sh|s)[uú]l[aá]|r[oó][ií]mh|(?:dt|th|t)[oó]s[\\p{L}\\p{M}]*|(?:dt|th|t)[uú]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you do not want it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][oó]r[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|n[ií][^\\p{L}\\p{M}\\d]+th[eé][aá]st[aá][ií][oó]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][aá]rr[aá][ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Seo í. Cuireadh fuinneog nua isteach anuraidh.",
@@ -3412,16 +3425,41 @@
      ],
      "require": [
       {
-       "label": "A view of: radharc ar",
+       "label": "say the view of the harbour",
        "type": "regex",
-       "pattern": "radharc"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:r[aá]dh[aá]rc|(?:h|n-?|t-?)?[aá]mh[aá]rc|(?:gc|ch|c)[uú][aá]n|(?:gc|ch|c)[uú][aá][ií]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask if it's damp",
+       "label": "say it is beautiful",
        "type": "regex",
-       "pattern": "(an bhfuil|an mbíonn)[^?]*(tais|taise|fliuch)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]l[aá][ií]nn|(?:mb|bh|b)r[eé][aá]|(?:nd|dh|d)[eé][aá]s|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn|(?:dt|th|t)[aá][ií]tn[eé][aá]mh[aá]ch|(?:ng|gh|g)[aá]l[aá]nt[aá]|(?:nd|dh|d)r[aá][ií][oó]cht[uú][ií]l|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+fh[eé][aá]bh[aá]s|(?:ts|sh|s)[aá]rmh[aá][ií]th|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[aá]l[aá][ií]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask if the house is damp",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][ií]s|(?:dt|th|t)[aá][ií]s[eé]|(?:bhf|fh|f)l[ií][uú]ch|(?:bhf|fh|f)l[ií]ch[eé]|(?:bhf|fh|f)l[ií][uú]chr[aá]s|(?:dt|th|t)[aá][ií]sl[eé][aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "say the view is bad",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]n[aá]|(?:ng|gh|g)r[aá]nn[aá]|(?:ts|sh|s)[uú][aá]r[aá]ch|(?:h|n-?|t-?)?[oó]lc)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
+      },
+      {
+       "label": "say the house is damp",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[eé][aá]ch[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá][ií]s|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[eé][aá]ch[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)l[ií][uú]ch)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Bhí an póirse tais, ach tá insliú curtha isteach ann. Tá an díon le deisiú fós.",
@@ -3434,20 +3472,25 @@
      ],
      "require": [
       {
-       "label": "How much",
+       "label": "ask about the cost",
        "type": "regex",
-       "pattern": "mhéad|mhéid|costas|praghas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]sn[\\p{L}\\p{M}]*|(?:gc|ch|c)[oó]st[aá]s|(?:bp|ph|p)r[aá]gh[aá]s|(?:mh|m)[eé][aá]d|(?:mh|m)[eé][ií]d|(?:nd|dh|d)[aá][oó]r|(?:h|n-?|t-?)?[aá][ií]rg[eé][aá]d|(?:h|n-?|t-?)?[aá][ií]rg[ií]d|(?:dt|th|t)[aá][ií]ll[eé]|(?:h|n-?|t-?)?[ií][oó]c)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "The roof",
-       "type": "contains",
-       "any": [
-        "díon",
-        "dhíon",
-        "dín"
-       ]
+       "label": "say it is for the roof or the repair",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][oó]n|(?:nd|dh|d)[ií]n|(?:nd|dh|d)[eé][ií]s[\\p{L}\\p{M}]*|(?:gc|ch|c)[aá][oó][ií]|(?:gc|ch|c)[oó][ií]r[ií][\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]thch[oó][ií]r[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[oó]b[aá][ií]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask how long",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+fh[aá]d|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+ch[oó]mh[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d[aá]|(?:h|n-?|t-?)?[aá]m[aá]|(?:ts|sh|s)[eé][aá]cht[aá][ií]n[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Deich míle euro, a deir an t-ailtire. Tá praghas an tí beagán níos ísle dá bharr.",
@@ -3460,18 +3503,25 @@
      ],
      "require": [
       {
-       "label": "The price",
+       "label": "ask the price",
        "type": "regex",
-       "pattern": "p(h)?raghas|cé mhéad atá ar an teach"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)r[aá]gh[aá]s|l[uú][aá]ch|(?:gc|ch|c)[oó]st[aá]s|(?:gc|ch|c)[oó]sn[\\p{L}\\p{M}]*|mh[eé][aá]d[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:dt|th|t)[eé][aá]ch|(?:dt|th|t)[ií]|(?:dt|th|t)[ií]gh))(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "The deposit",
-       "type": "contains",
-       "any": [
-        "éarlais"
-       ]
+       "label": "ask about the deposit",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[eé][aá]rl[aá][ií]s|(?:h|n-?|t-?)?[eé][aá]rl[aá][ií]s[eé]|(?:nd|dh|d)[ií]p[oó][ií]s[ií]t|(?:nd|dh|d)[ií]p[ií]s[eé][aá]t|(?:nd|dh|d)[ií]ph[oó]s[ií]t|(?:h|n-?|t-?)?[aá][ií]rg[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][oó]s|(?:h|n-?|t-?)?[aá][ií]rg[ií]d[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][oó]s|(?:h|n-?|t-?)?[aá][ií]rg[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[oó]s[aá][ií]gh|(?:h|n-?|t-?)?[ií][oó]c[aá][ií][oó]cht[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[oó]s[aá][ií]gh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask about rent",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[ií][oó]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Dhá chéad míle, agus éarlais fiche míle. An bhfuil aon cheist eile agat?",
@@ -3484,27 +3534,35 @@
      ],
      "require": [
       {
-       "label": "Ask about broadband",
-       "type": "contains",
-       "any": [
-        "leathanbhanda",
-        "idirlíon"
-       ]
-      },
-      {
-       "label": "Ask about planning permission",
-       "type": "contains",
-       "any": [
-        "cead pleanála",
-        "chead pleanála"
-       ]
-      },
-      {
-       "label": "The sunroom",
+       "label": "ask about broadband",
        "type": "regex",
-       "pattern": "g(h)?rianáin|g(h)?rianán"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[eé][aá]th[aá]nb[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[ií]d[ií]rl[ií]n|(?:h|n-?|t-?)?[ií]d[ií]rl[ií][oó]n|w[ií]f[ií]|w[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[ií]|l[ií][oó]nr[aá]|n[aá]sc|(?:gc|ch|c)[eé][aá]ng[aá]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask about planning permission",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)l[eé][aá]n[aá][ií]l|(?:bp|ph|p)l[eé][aá]n[aá]l[aá]|(?:gc|ch|c)[eé][aá]d[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is for a sunroom",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)r[ií][aá]n[aá]n|(?:ng|gh|g)r[ií][aá]n[aá][ií]n|(?:ng|gh|g)r[eé][ií]n[eé]|ghr[eé][ií]n[eé]|(?:gc|ch|c)[oó]ns[eé]rv[aá]t[oó]ry|(?:ts|sh|s)[eé][oó]mr[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[oó]l[aá][ií]s|(?:ts|sh|s)[eé][oó]mr[aá][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)l[oó][ií]n[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "ask about the roof",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][oó]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá leathanbhanda ann, agus is dóigh liom go bhfaighfeá an cead. An gcuirfidh tú tairiscint isteach?",
@@ -3516,21 +3574,37 @@
      ],
      "require": [
       {
-       "label": "The bank",
+       "label": "say you must talk to the bank",
        "type": "regex",
-       "pattern": "banc|m(h)?banc|b(h)?anc"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá]nc|(?:mb|bh|b)[aá][ií]nc|(?:mb|bh|b)[aá][ií]nc[eé][ií]r[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "A mortgage",
+       "label": "say it is about a mortgage",
        "type": "regex",
-       "pattern": "m(h)?orgáiste"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[oó]rg[aá][ií]s[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[ií][aá]s[aá]cht|(?:h|n-?|t-?)?[ií][aá]s[aá]cht[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Call on Monday",
+       "label": "say you will call",
        "type": "regex",
-       "pattern": "luain|luan"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)l[aá][oó][\\p{L}\\p{M}]*|(?:ts|sh|s)c[aá][ií]rt[\\p{L}\\p{M}]*|(?:bhf|fh|f)[oó]n[\\p{L}\\p{M}]*|(?:bhf|fh|f)[oó][ií]n[\\p{L}\\p{M}]*|(?:dt|th|t)[eé][aá]gmh[aá][ií]l|r[ií][oó]mhph[oó]st|(?:dt|th|t)[eé][aá]cs[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is on Monday",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[uú][aá][ií]n|l[uú][aá]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "name another day",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[aá][ií]rt|(?:gc|ch|c)[eé][aá]d[aá][oó][ií]n|(?:nd|dh|d)[eé][aá]rd[aá][oó][ií]n|(?:h|n-?|t-?)?[aá][oó][ií]n[eé]|(?:ts|sh|s)[aá]th[aá]rn|(?:nd|dh|d)[oó]mhn[aá]ch)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3730,7 +3804,7 @@
     {
      "label": "Your opinion",
      "type": "regex",
-     "pattern": "ceapaim|sílim|is (dóigh|fearr|breá|maith|cuimhin) l|is fearr|dar liom|i mo thuairim|ba mhaith|b'fhearr"
+     "pattern": "c(h)?eapaim|s(h)?ílim|m(h)?easaim|c(h)?reidim|is dóigh liom|dar liom|i mo thuairim|feictear dom|sílim|is (dóigh|fearr|breá|maith|cuimhin) l|is fearr|dar liom|i mo thuairim|ba mhaith|b'fhearr"
     }
    ],
    "model": "Tá teach mo sheanmháthar suite ar thaobh an chnoic, ag bun an bhóthair chaoil. Teach beag bán atá ann, agus tá póirse os comhair an dorais. Ó fhuinneog na cistine bige tá radharc agat ar an inbhear agus ar na báid.\n\nNuair a bhí mé óg, bhíodh garraí mór ar chúl an tí, agus d'fhásadh mo sheanmháthair prátaí ann. Bhíodh nead na fáinleoige faoin díon, agus chloisimis an lon dubh sa chrann caorthainn i lár an tsamhraidh. Bhí boladh an fhraoigh ar fud na háite.\n\nTá athrú mór tagtha ar an áit. Tá daoine eile sa teach anois, agus tá grianán gloine acu san áit a raibh an garraí. Cuireadh sconsa ard thart ar an léana freisin. Ceapaim go bhfuil an teach níos teo, ach níl sé chomh cairdiúil. Is fearr liom an seanteach, cé go raibh sé tais. Nuair a shiúlaim thar an ngeata, féachaim suas i gcónaí, agus bíonn áthas orm nuair a fheicim na fáinleoga ag eitilt isteach faoin díon nua."

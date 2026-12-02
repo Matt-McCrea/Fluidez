@@ -238,7 +238,11 @@
       },
       {
        "x": "Tá cara agam a mhúineann Gaeilge.",
-       "en": "I have a friend who teaches Irish."
+       "en": "I have a friend who teaches Irish.",
+       "alts": [
+        "Tá cara agam a mhúineann an Ghaeilge.",
+        "Tá cara liom a mhúineann Gaeilge."
+       ]
       },
       {
        "x": "Is maith liom gach rud a dhíolann an siopadóir sin.",
@@ -823,7 +827,11 @@
       },
       {
        "x": "Ní chreidim an rud a dúirt an t-úinéir.",
-       "en": "I don't believe what the owner said."
+       "en": "I don't believe what the owner said.",
+       "alts": [
+        "Ní chreidim an méid a dúirt an t-úinéir.",
+        "Ní chreidim a ndúirt an t-úinéir."
+       ]
       }
      ]
     },
@@ -1876,7 +1884,10 @@
      {
       "x": "Tá a fhios agam.",
       "en": "I know.",
-      "s": "Róisín"
+      "s": "Róisín",
+      "alts": [
+       "Tá fhios agam."
+      ]
      },
      {
       "x": "Ach is fear é nach n-insíonn gach rud.",
@@ -2673,7 +2684,10 @@
    "lines": [
     {
      "x": "Cé hé an fear atá ag an doras?",
-     "en": "Who is the man who is at the door?"
+     "en": "Who is the man who is at the door?",
+     "alts": [
+      "Cé hé an fear sin atá ag an doras?"
+     ]
     },
     {
      "x": "Is altra í a oibríonn san oíche.",
@@ -2820,21 +2834,31 @@
      ],
      "require": [
       {
-       "label": "Say who you are",
-       "type": "contains",
-       "any": [
-        "is mise",
-        "mise",
-        "is ainm dom",
-        "m'ainm"
-       ]
+       "label": "say hello",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|dh[uú][ií]t|(?:nd|dh|d)[aá][oó][ií]bh|(?:h|n-?|t-?)?[ií]s)|(?:nd|dh|d)[ií][aá]['’](?:ts|sh|s)|h[aá][ií]gh|h[eé][ií]l[eé][oó]|(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[oó]r[aá]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:bhf|fh|f)[aá][ií]lt[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá][\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say where you come from",
+       "label": "say who you are",
        "type": "regex",
-       "pattern": "is as|rugadh|tógadh|ó |baile dúchais|i mo chónaí|as "
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[oó]m|(?:nd|dh|d)[oó]mh|dh[oó]m)|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm|(?:ts|sh|s)[eé][oó]|(?:h|n-?|t-?)?[aá]ns[eé][oó]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]nt|(?:h|n-?|t-?)?[aá]t[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+l[aá]bh[aá][ií]rt)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say where you come from",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[oó]|r[uú]g[aá]dh|(?:gc|ch|c)[oó]n[aá][ií]|th[aá][ií]n[ií]g)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+th[uú]s[aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|(?:nd|dh|d)[oó]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Fáilte romhat! Agus cén post atá agat?",
@@ -2847,11 +2871,19 @@
      ],
      "require": [
       {
-       "label": "Say what work you do",
+       "label": "say what work you do",
        "type": "regex",
-       "pattern": "ag obair|oibrím|\\bis [^.]* mé|post agam|ar scor|as obair|mac léinn"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:h|n-?|t-?)?[oó][ií]br[ií]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mh|m)[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mh|m)[ií]s[eé]|(?:mh|m)[uú][ií]n[ií]m|(?:bp|ph|p)[oó]st|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)c[oó]r|(?:mh|m)[aá]c[^\\p{L}\\p{M}\\d]+l[eé][ií]nn|(?:nd|dh|d)[ií]fh[oó]st[aá][ií]th[eé]|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[oó]st|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)t[aá][ií]d[eé][aá]r|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:mh|m)[uú][ií]n[eé][aá]dh|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]ghl[aá][ií]m|(?:dt|th|t)[ií][oó]m[aá][ií]n[ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?th[uú]|(?:h|n-?|t-?)?[oó][ií]br[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|(?:ts|sh|s)[eé])|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[oó]st|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go hiontach. An maith leat an obair?",
@@ -2864,16 +2896,25 @@
      ],
      "require": [
       {
-       "label": "Say that you like it",
+       "label": "say that you like it",
        "type": "regex",
-       "pattern": "is (maith|breá)|taitníonn"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá]|(?:dt|th|t)[aá][ií]tn[ií][oó]nn|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn|(?:gc|ch|c)[ií]nnt[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][aá]rr)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Give a reason",
+       "label": "say why",
        "type": "regex",
-       "pattern": "mar |tá (an|na) |níl (an|na) |bíonn|bím"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[aá]r|(?:dt|th|t)[oó][ií]sc|(?:h|n-?|t-?)?[oó][ií]r|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bhr[ií]|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+th[aá]rl[aá]|(?:dt|th|t)[aá]|n[ií]l|(?:mb|bh|b)[ií][oó]nn|(?:mb|bh|b)[ií]m|(?:mb|bh|b)[uú][aá][ií]l[ií]m|(?:h|n-?|t-?)?[oó][ií]br[ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you like it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|n[ií][^\\p{L}\\p{M}\\d]+th[aá][ií]tn[ií][oó]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[uú][aá]th)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is maith sin.",
@@ -2886,11 +2927,23 @@
      ],
      "require": [
       {
-       "label": "Ask about his work",
+       "label": "ask about work",
        "type": "regex",
-       "pattern": "cén (sórt oibre|post|obair)|cá n-oibríonn|cad a dhéanann"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:h|n-?|t-?)?[oó][ií]br[eé]|(?:bp|ph|p)[oó]st|n[- ]?(?:h|n-?|t-?)?[oó][ií]br[ií][oó]nn|(?:h|n-?|t-?)?[oó][ií]br[ií][oó]nn|(?:gc|ch|c)[eé][ií]rd|(?:ts|sh|s)l[ií][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá]|j[aá]b|bh[eé][aá]th[aá]|dh[eé][aá]n[aá]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "ask him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:(?:h|n-?|t-?)?[oó][ií]br[ií]m|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[oó]st[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Bhí mé ag obair mar mheicneoir, ach tá mé ar scor anois. Cé hí an bhean sin ag an doras?",
@@ -2903,18 +2956,31 @@
      ],
      "require": [
       {
-       "label": "The woman who works: a oibríonn or atá ag obair",
+       "label": "say she is the woman",
        "type": "regex",
-       "pattern": "a oibríonn|atá ag obair"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][aá]n|(?:mh|m)[aá][ií]r[eé]|(?:h|n-?|t-?)?[ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "In the library",
-       "type": "contains",
-       "any": [
-        "sa leabharlann"
-       ]
+       "label": "say she works in the library",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[eé][aá]bh[aá]rl[aá]nn[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say works",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó][ií]br[ií][oó]nn|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:h|n-?|t-?)?[oó]b[aá][ií]r|l[eé][aá]bh[aá]rl[aá]nn[aá][ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "she works there",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[aá]ch[^\\p{L}\\p{M}\\d]+n[- ]?(?:h|n-?|t-?)?[oó][ií]br[ií][oó]nn|(?:nd|dh|d)['’](?:h|n-?|t-?)?[oó][ií]br[ií]gh|n[ií]l|(?:(?:h|n-?|t-?)?[oó][ií]br[ií]m|(?:dt|th|t)[aá][ií]m))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Á, Máire! Caithfidh mé labhairt léi.",
@@ -2927,16 +2993,31 @@
      ],
      "require": [
       {
-       "label": "Say it was nice",
+       "label": "say it was nice to talk",
        "type": "regex",
-       "pattern": "deas|áthas|breá|thaitin|go raibh maith"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[eé][aá]s|(?:h|n-?|t-?)?[aá]th[aá]s|(?:mb|bh|b)r[eé][aá]|th[aá][ií]t[ií]n|(?:mh|m)[aá][ií]th|h[aá]l[aá][ií]nn|(?:bp|ph|p)l[eé][ií]s[ií][uú]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say goodbye",
+       "label": "say goodbye",
        "type": "regex",
-       "pattern": "slán|oíche mhaith"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[eé][aá]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:mb|bh|b)[eé][aá]nn[aá]cht[\\p{L}\\p{M}]*|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:l[aá]|(?:h|n-?|t-?)?[oó][ií]ch[eé])|(?:mb|bh|b)[uú][aá][ií]lf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say to talk to him",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[aá]bh[aá][ií]rt|(?:gc|ch|c)[aá][ií]nt|(?:mb|bh|b)[uú][aá]l[aá]dh|(?:gc|ch|c)[oó]mhr[aá]|(?:gc|ch|c)[aá]s[aá]dh|(?:h|n-?|t-?)?[aá][ií]thn[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "it was nice",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+r[aá][ií]bh|n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3158,7 +3239,7 @@
     {
      "label": "Say what you think or like",
      "type": "regex",
-     "pattern": "is maith|is breá|ceapaim|sílim|is dóigh|taitníonn|dar liom"
+     "pattern": "is maith|is breá|c(h)?eapaim|s(h)?ílim|m(h)?easaim|c(h)?reidim|is dóigh liom|dar liom|i mo thuairim|feictear dom|sílim|is dóigh|taitníonn|dar liom"
     }
    ],
    "model": "Tá bean ina cónaí in aice liom a rugadh i Londain, ach tógadh i sráidbhaile beag in Albain í. Tá sí ag obair mar altra, agus oibríonn sí san oíche. Is ise an duine a chabhraigh liom anuraidh, mar bhris mé mo chos. Cheannaigh sí bia dom gach lá, agus níor thóg sí airgead riamh. Ceapaim gur duine iontach í, agus is breá liom an cáca a dhéanann sí."
@@ -3328,7 +3409,8 @@
    "en": "I was born in Ireland.",
    "x": "Rugadh in Éirinn mé.",
    "alts": [
-    "Rugadh mé in Éirinn."
+    "Rugadh mé in Éirinn.",
+    "In Éirinn a rugadh mé."
    ],
    "why": "Rugadh mé means I was born.",
    "lesson": "a2-03-l2"

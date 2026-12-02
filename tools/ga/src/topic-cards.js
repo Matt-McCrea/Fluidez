@@ -50,10 +50,10 @@ C('len-prep', 'seimhiu', 'After a preposition', 'Réamhfhocail',
   [['no change', 'séimhiú', 'urú'], ['ag Pól', 'ó Phól', 'i bPáras'], ['le Cáit', 'do Cháit', 'i gCiarraí'], ['chuig Máire', 'ar Mháire', 'i Maigh Eo']],
   ['Bhí siad ag caint faoi Pheadar. = They were talking about Peadar.', 'Tá cónaí orm i gCorcaigh. = I live in Cork.'], null);
 C('len-num', 'seimhiu', 'After a number', 'Uimhreacha',
-  ['*Aon* to *sé* (1 to 6) take séimhiú: *dhá theach*, *ceithre chupán*. After *aon* not on d, t, s: *aon teach*.', '*Seacht* to *deich* (7 to 10) take urú: *seacht gcupán*, *ocht n-euro*.'],
+  ['*Aon* to *sé* (1 to 6) take séimhiú: *dhá theach*, *ceithre chupán*. After *aon* not on d, t, s: *aon teach*.', '*Seacht* to *deich* (7 to 10) take urú: *seacht gcupán*, *ocht n-úll*. *Euro* and *cent* never change: *ocht euro*.'],
   'The noun stays singular.',
   [['', 'cupán', 'bord', 'úll'], ['2', 'dhá chupán', 'dhá bhord', 'dhá úll'], ['5', 'cúig chupán', 'cúig bhord', 'cúig úll'], ['7', 'seacht gcupán', 'seacht mbord', 'seacht n-úll'], ['10', 'deich gcupán', 'deich mbord', 'deich n-úll']],
-  ['Tá ceithre chupán sa chófra. = There are four cups in the press.', 'Tá seacht n-euro ar an mbord. = There are seven euro on the table.'], null);
+  ['Tá ceithre chupán sa chófra. = There are four cups in the press.', 'Tá seacht n-úll sa mhála. = There are seven apples in the bag.'], null);
 C('len-adj', 'seimhiu', 'Adjective after a noun', 'Aidiacht i ndiaidh ainmfhocail',
   ['After a feminine noun the adjective takes séimhiú: *bean chairdiúil*, *léine ghlan*.', 'After a masculine noun it does not change: *lá breá*, *ceacht furasta*.'],
   'Only when the adjective stands right after its noun. After *tá* it never changes: *tá an bhean cairdiúil*. A vowel, l, n or r shows no séimhiú: *bean ard*.',

@@ -8,7 +8,10 @@
  *   late           while more than sixty are due, a right answer earns every step its wait was long enough for
  *   no change      a second right on the same day, or a right before its day
  *   a round        misses, then due questions (most overdue first), and questions never asked yet
- *                  (4 of 10, 6 when more than ten of them wait, 7 when more than twenty), from the oldest and the newest lesson in turn
+ *                  (4 of 10, 6 when more than ten of them wait, 7 when more than twenty): one from each lesson in turn, the lesson
+ *                  least asked first (the newest of equals), at most half a round from one lesson, so that every lesson since the
+ *                  last visit is asked at once; inside a lesson in the pack's order (what it teaches first)
+ *   one round      no question whose answer stands in another of the same round (a word in a sentence, a gap's words in a line)
  *   no end stops   "Next ten" for as long as anything waits; nothing finished is ever asked again
  *
  *   Hoy.init({ ns, lang, check, host, foreign, packsUrl, htmlLang, top, onOpen, onExit })
@@ -345,6 +348,18 @@ window.Hoy = (function () {
   function itemKey(e, it) { return e.id + '|' + hash((it.q || '') + '|' + (it.x != null ? it.x : it.a)); }
   function rec(key) { var s = state(); return s.items[key] || null; }
   function finished(key) { var r = rec(key); return !!r && r.fin != null; }
+  /* A question a lesson gave before 2 Dec 2026 may now be given by an earlier lesson only (one question, one card): it carries
+   * the old keys in d, and the learner's record goes with it once, the furthest on first. */
+  function adopt(key, it) {
+    var s = state();
+    if (s.items[key] || !it.d) return;
+    var best = null;
+    it.d.forEach(function (k) {
+      var r = s.items[k];
+      if (r && (!best || (r.fin != null) - (best.fin != null) > 0 || ((r.fin != null) === (best.fin != null) && (r.st || 0) > (best.st || 0)))) best = r;
+    });
+    if (best) { s.items[key] = JSON.parse(JSON.stringify(best)); save(); }
+  }
   /* every question of the registered lessons, in course order */
   function allRows() {
     var s = state(), out = [], seen = {};
@@ -352,16 +367,17 @@ window.Hoy = (function () {
       if (!s.lessons[e.id]) return;
       (e.lesson.items || []).forEach(function (it) {
         var key = itemKey(e, it);
-        if (!seen[key]) { seen[key] = 1; out.push({ e: e, it: it, key: key }); }
+        if (!seen[key]) { seen[key] = 1; adopt(key, it); out.push({ e: e, it: it, key: key }); }
       });
     });
     return out;
   }
   /* { due: most urgent first, fresh: never asked, rest: asked, waiting for their day, soonest first, n } */
   function waitingRows() {
-    var td = today(), w = { due: [], fresh: [], rest: [] };
+    var td = today(), w = { due: [], fresh: [], rest: [], asked: {} };
     allRows().forEach(function (row) {
       var r = rec(row.key);
+      if (r) w.asked[row.e.id] = (w.asked[row.e.id] || 0) + 1;
       if (!r) w.fresh.push(row);
       else if (r.fin != null) return;
       else (r.due <= td ? w.due : w.rest).push(row);
@@ -375,27 +391,58 @@ window.Hoy = (function () {
     w.n = w.due.length + w.fresh.length;
     return w;
   }
-  // from the oldest lesson and the newest in turn, inside a lesson in the pack's order
-  function pickNew(fresh, n) {
-    var by = [], at = {}, out = [];
-    fresh.forEach(function (row) { if (!at[row.e.id]) by.push(at[row.e.id] = []); at[row.e.id].push(row); });
+  /* New questions: each time from the lesson asked least so far (of equals the newest), at most half the round from one
+   * lesson while others wait, inside a lesson in the pack's order. ok(row) says whether a question fits the round (and takes it). */
+  function pickNew(fresh, n, asked, ok) {
+    var by = [], at = {}, out = [], got = {}, cap = Math.max(1, Math.ceil(n / 2));
+    fresh.forEach(function (row) { if (!at[row.e.id]) by.push(at[row.e.id] = { e: row.e, rows: [] }); at[row.e.id].rows.push(row); });
+    function count(L) { return ((asked && asked[L.e.id]) || 0) + (got[L.e.id] || 0); }
     while (out.length < n && by.length) {
-      var i = out.length % 2 ? 0 : by.length - 1;
-      out.push(by[i].shift());
-      if (!by[i].length) by.splice(i, 1);
+      var open = by.filter(function (L) { return (got[L.e.id] || 0) < cap; });
+      if (!open.length) { cap++; continue; }
+      open.sort(function (a, b) { return count(a) - count(b) || b.e.pos - a.e.pos; });
+      var L = open[0], row = L.rows.shift();
+      if (!ok || ok(row)) { out.push(row); got[L.e.id] = (got[L.e.id] || 0) + 1; }
+      if (!L.rows.length) by.splice(by.indexOf(L), 1);
     }
     return out;
   }
+  /* What a question shows in the language once it is answered, and what it asks for: a question whose answer stands in
+   * another of the round is not asked with it. A word: anywhere in the other; a gap or a choice: with the words around it. */
+  function plain(t) { return ' ' + String(t || '').normalize('NFC').toLowerCase().replace(/[\u0300\u0301]/g, '').replace(/\([^)]*\)/g, ' ').replace(/[.,;:!?¿¡…"“”«»؟،]/g, ' ').replace(/\s+/g, ' ').trim() + ' '; }
+  function shown(row) {
+    var it = row.it, l0 = String(it.q || '').split('\n')[0], ans = answerOf(it), out = [ans];
+    if (it.k !== 'type') out.push(l0.split('___').join(ans));
+    if (it.k === 'choose') out = out.concat(it.o || []).concat(String(it.q || '').split('\n').slice(1));
+    return out.map(plain).join('|');
+  }
+  function asks(row) {
+    var it = row.it, ans = answerOf(it), l0 = String(it.q || '').split('\n')[0];
+    if (it.k === 'type') return plain(ans).replace(/^ | $/g, '').length >= 2 ? plain(ans) : null;
+    if (l0.indexOf('___') === -1) return it.k === 'choose' && ans.split(/\s+/).length >= 2 ? plain(ans) : null;
+    var p = l0.split('___'), b = plain(p[0]).trim().split(' ').pop(), a = plain(p.slice(1).join(' ')).trim().split(' ')[0];
+    return plain((b || '') + ' ' + ans + ' ' + (a || ''));
+  }
+  function clash(x, y) {
+    var ax = asks(x), ay = asks(y);
+    return (!!ax && shown(y).indexOf(ax) !== -1) || (!!ay && shown(x).indexOf(ay) !== -1);
+  }
+  function fits(list) { return function (row) { return !list.some(function (o) { return o.key === row.key || clash(o, row); }); }; }
 
   /* ---- building a round ---------------------------------------------------- */
   function buildRound(max) {
     max = max || ROUND;
     var w = waitingRows(), missed = w.due.filter(function (row) { return rec(row.key).m; }).length;
-    if (!w.n) return shuffle(w.rest.slice(0, max));               // extra practice: a right answer changes nothing
+    var take = [], ok = fits(take);
+    function from(list, n) { for (var i = 0; i < list.length && n > 0; i++) if (ok(list[i])) { take.push(list[i]); n--; } }
+    if (!w.n) { from(w.rest, max); return shuffle(take); }          // extra practice: a right answer changes nothing
     var nNew = w.fresh.length > 2 * max ? 7 : w.fresh.length > max ? 6 : 4;
     var nDue = Math.min(w.due.length, Math.max(max - Math.min(nNew, w.fresh.length), Math.min(missed, max - 2)));
-    var fresh = pickNew(w.fresh, max - nDue);
-    return shuffle(w.due.slice(0, nDue)).concat(shuffle(fresh));
+    from(w.due, nDue);
+    var due = take.slice();
+    pickNew(w.fresh, max - take.length, w.asked, function (row) { if (!ok(row)) return false; take.push(row); return true; });
+    if (take.length < max) from(w.due, max - take.length);         // places a new question could not fill
+    return shuffle(due).concat(shuffle(take.slice(due.length)));
   }
   function answerOf(it) {
     var v = it.k === 'choose' ? (it.a != null ? it.a : it.x) : (it.x != null ? it.x : it.a);
@@ -420,6 +467,26 @@ window.Hoy = (function () {
     while (n < x.length && n < y.length && x[n] === y[n]) n++;
     return x !== y && n >= 3 && n >= Math.min(x.length, y.length) - 2 && Math.abs(x.length - y.length) <= 3;
   }
+  /* Irish: a gap whose line ends in its word in brackets, "bun an ___ (cnoc)", asks for a form of that word (séimhiú, urú, the
+   * genitive or plural): the options are that word's forms only (with GA_WORDS' genitive and plural), never other words. Null
+   * when the cue is not one Irish word the answer comes from (an English cue, "(chuig, us)"). */
+  var _gaW = null;
+  function gaForms(it, ans) {
+    var G = typeof window !== 'undefined' && window.GA;
+    if (!CFG || CFG.lang !== 'ga' || it.k !== 'gap' || !G || !G.shapes || /\s/.test(ans)) return null;
+    var cue = /\(([^()]+)\)\s*$/.exec(String(it.q || '').split('\n')[0]);
+    if (!cue || /,/.test(cue[1])) return null;
+    var base = cue[1].trim().split(/\s+/)[0], lo = function (x) { return String(G.demutate(String(x).replace(/^d'/i, ''))).toLowerCase(); };
+    var b = lo(base), a = lo(ans), n = Math.min(3, b.length, a.length);
+    if (!b || b.slice(0, n) !== a.slice(0, n)) return null;
+    if (!_gaW && Array.isArray(window.GA_WORDS)) { _gaW = {}; window.GA_WORDS.forEach(function (w) { if (w && w.ga && !_gaW[w.ga.toLowerCase()]) _gaW[w.ga.toLowerCase()] = w; }); }
+    var roots = [base, ans], w = _gaW && _gaW[b];
+    if (w) [w.gs, w.pl].forEach(function (f) { if (f && !/\s/.test(f)) roots.push(f); });
+    var out = [];
+    roots.forEach(function (r) { G.shapes(G.demutate(r)).forEach(function (f) { if (out.indexOf(f) === -1) out.push(f); }); });
+    if (/^[A-ZÁÉÍÓÚ]/.test(ans)) out = out.map(function (f) { return f.charAt(0).toUpperCase() + f.slice(1); });
+    return out;
+  }
   function optionsFor(row) {
     var it = row.it, ans = answerOf(it), opts = [], n0 = ans.split(/\s+/).length, banned = [ans].concat(it.alts || []).map(normOpt);
     function add(v) {
@@ -430,6 +497,11 @@ window.Hoy = (function () {
     }
     add(ans);
     if (it.k === 'choose' && Array.isArray(it.o)) shuffle(it.o).forEach(add);
+    var forms = gaForms(it, ans);
+    if (forms) {                                       // Irish, a gap cued by its word: only forms of that word
+      shuffle(forms).forEach(add);
+      return opts.length >= 4 ? shuffle(opts) : null;   // too few forms: typed
+    }
     if (it.k !== 'choose') {
       var mine = row.e.lesson.items || [], unit = [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }));
       /* A gap for one word: other forms of that word first. Not where "you" in the English could be two persons. */
@@ -657,7 +729,7 @@ window.Hoy = (function () {
     if (never && deskUrl()) { w.appendChild(el('p', 'hoy-p hoy-muted', T().deskFirst)); w.appendChild(el('span', 'hoy-url', deskUrl())); }
     else if (info.count) w.appendChild(el('p', 'hoy-p hoy-muted', info.due ? dueLine(info.due) : T().newOn + at.title));
     else w.appendChild(el('p', 'hoy-p hoy-muted', info.rest ? T().rest : T().allDone));
-    var n10 = Math.min(ROUND, info.count);
+    var n10 = info.count ? buildRound().length : 0;
     if (info.count || info.rest) w.appendChild(btn(info.count ? T().start + (n10 > 1 ? ': ' + (n10 === 10 ? 'ten' : n10) + T().startN : '') : T().again, 'hoy-primary', function () { round(h); }));
     var nx = flat()[at.pos + 1];
     if (nx) w.appendChild(btn(T().done1 + nx.title, '', function () { setPosition(nx); home(h); }));
@@ -965,7 +1037,7 @@ window.Hoy = (function () {
     position: position, placeInfo: placeInfo, startAtFirst: startAtFirst, isNew: isNew, fromLink: fromLink, taughtTenses: taughtTenses, reached: reached,
     _t: { parseCode: parseCode, waiting: waitingRows, buildRound: buildRound, record: record, answered: takeAnswer, isTyped: isTyped, takeIn: takeIn, convert: convert, bare: bare,
           state: state, optionsFor: optionsFor, chipsOf: chipsOf, judge: judge, answerOf: answerOf, STEPS: STEPS, setPosition: setPosition, register: register,
-          setPacks: function (p) { PACKS = p; _flat = null; _reached = null; }, finished: finished, itemKey: itemKey, byId: byId, dueLine: dueLine }
+          setPacks: function (p) { PACKS = p; _flat = null; _reached = null; }, finished: finished, itemKey: itemKey, byId: byId, dueLine: dueLine, clash: clash, pickNew: pickNew }
   };
   return api;
 })();

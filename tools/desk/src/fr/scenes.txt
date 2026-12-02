@@ -1,0 +1,819 @@
+// Conversations of the French desk: format in tools/fr/scenes.js.
+# a1-01
+@ 1
+need greet her | bonjour / bonsoir / enchantée?
+need give your name | je m'appelle .. r / r:je m'appelle \p{L}+ / r:moi,? c'est \p{L}+ / mon nom est / je suis (nina|walsh|madame|monsieur) / r:je suis (?!une?|infirm|assist|angl|profes|de )\p{L}+ \p{L}+ / r:je suis (?!une?|infirm|assist|angl|profes|ici)\p{L}+(?=[,.!]?$)
+affirm
+vous
+y Bonjour, je m'appelle Anna Smith.
+y Bonjour madame, moi c'est Nina.
+y Bonjour, je suis Nina Walsh, enchantée.
+y Je m'appelle Nina. Bonjour, madame !
+y Bonsoir, mon nom est Nina Walsh.
+n Bonjour. Je appelle Nina Walsh.
+n Bonjour, je suis infirmière.
+n Salut, je m'appelle Nina.
+n Bonjour, je ne m'appelle pas Nina.
+@ 2
+need spell the name, letter by letter | r:(?:double[ -])?\p{L}(?:[\s,.:-]+(?:double[ -]|deux )?\p{L}(?!\p{L})){2,}
+affirm
+not ça s'écrit | ça écrit / c'est écrit
+y S, M, I, T, H.
+y W-A-L-S-H.
+y Ça s'écrit W, A, L, S, H, madame.
+y Walsh : w a l s h.
+y Mon nom s'écrit D, O, Y, L, E.
+n Walsh.
+n Je m'appelle Walsh.
+n Ça ne s'écrit pas W, A, L, S, H.
+n Ça écrit W, A, L, S, H.
+@ 3
+need say where you are from | je suis (très )?(anglais|anglaise|irlandais|irlandaise|britannique|écossais|écossaise|gallois|galloise|américain|américaine|australien|australienne|canadien|canadienne|de|d') / je viens / oui (anglaise|anglais) / de leeds
+yes
+affirm
+y Oui, je suis de Dublin.
+y Oui, je viens de Leeds.
+y Oui, je suis anglaise, je viens de Leeds.
+y Oui, anglaise, de Leeds.
+y Oui madame, je suis anglais.
+n Non, je suis anglaise.
+n Oui, je ne suis pas anglaise.
+n Oui, je suis Leeds.
+n Oui, j'ai anglaise.
+@ 4
+need say no | non / pas infirmière / pas infirmier
+need say you are an assistant | je suis .. (assistante|assistant)
+no
+not without un or une | (un|une) (assistante|assistant)
+not say that you are an assistant | (ne suis pas|suis pas) (assistante|assistant)
+y Non, madame. Je suis assistante d'anglais.
+y Non, moi, je suis assistante.
+y Non, je ne suis pas infirmière, je suis assistante.
+y Ah non, je suis assistant.
+y Non, je suis la nouvelle assistante.
+n Oui, je suis assistante.
+n Non, je ne suis pas assistante.
+n Non, je suis une assistante.
+n Non, je suis infirmière.
+@ 5
+need say goodbye | au revoir / à bientôt / à demain / à plus tard / à tout à l'heure / bonne journée / bonne soirée / bon après-midi
+vous
+y Merci, bonne journée !
+y Au revoir et merci.
+y À bientôt, madame.
+y Bonne journée, madame. Au revoir !
+y Merci à vous. À demain !
+n Bonjour, madame.
+n Salut, madame.
+n Merci, madame.
+# a1-02
+@ 1
+need say yes | oui / c'est moi / je suis nina / je m'appelle nina
+need say that you are pleased | enchantée? / enchanté / r:enchanté.? / ravie? / r:ravie? / r:contente? / plaisir / r:heureu(x|se)
+yes
+affirm
+not enchantée, with je suis or alone | j'ai (enchanté|enchantée|nina)
+drop Oui, je suis Nina, de Leeds.
++ Oui, c'est moi. Enchantée, Claire !
+y Oui, c'est moi. Enchantée !
+y Oui, enchantée, Claire !
+y Oui, je suis Nina. Ravie !
+y Salut, oui, c'est moi, Nina. Enchanté.
+y Oui, c'est bien moi. Enchantée de te rencontrer.
+n Non, je suis Nina. Enchantée.
+n Oui, je suis Nina.
+n Oui, je ne suis pas Nina. Enchantée.
+n Oui, j'ai Nina. Enchantée.
+@ 2
+need age with avoir: j'ai … ans | j'ai (25|vingt-cinq) ans / r:^[^\p{L}]*(moi,? )?(25|vingt[- ]cinq) ans
+affirm
+y J'ai 25 ans.
+y J'ai vingt-cinq ans. Et toi, Claire ?
+y Moi, j'ai 25 ans.
+y Vingt-cinq ans !
+y J'ai vingt-cinq ans, comme toi ?
+n Je suis vingt-cinq ans.
+n Tu as vingt-cinq ans.
+n J'ai vingt-cinq.
+n Je n'ai pas vingt-cinq ans.
+n J'ai trente ans.
+@ 3
+need say you have a brother | r:frères?
+need say you have a sister | r:(sœur|soeur)s?
+yes
+affirm
+not j'ai | je suis
+y Oui, j'ai deux frères et une sœur.
+y Oui, j'ai un petit frère et une grande sœur.
+y Oui ! Un frère et une sœur.
+y J'ai une sœur et un frère.
+y Oui, j'ai un frère, et j'ai aussi une sœur.
+n Je n'ai pas de frère et de sœur.
+n Oui, j'ai une frère et un sœur.
+n Oui, j'ai un frère.
+n Non, j'ai un frère et une sœur.
+n Oui, je suis un frère et une sœur.
+@ 4
+question
+need ask about the shop | r:magasins? / boutique
+y Oui, c'est quoi, le magasin ?
+y Oui. Le magasin est ouvert ?
+y Oui. Qui travaille dans le magasin ?
+y Il y a un magasin dans la maison, non ?
+y À qui est le magasin ?
+n Le magasin est grand.
+n Non, je n'ai pas de question.
+n Il y a un chien ici ?
+n Est-ce il y a un magasin dans la maison ?
+@ 5
+need thank her | merci
+need say goodbye | au revoir / salut / à bientôt / à demain / à plus / bonne journée / bonne soirée / ciao
+y Merci beaucoup. À bientôt !
+y Merci Claire, bonne journée !
+y D'accord, merci. Salut, Claire !
+y Merci pour tout, au revoir !
+y Ah, d'accord. Merci et à bientôt !
+n Merci.
+n Au revoir, Claire !
+n De rien, au revoir.
+# a1-03
+@ 1
+need give your name | je m'appelle / r:moi,? c'est / je suis
+need say where you live | j'habite / je vis / oui (ici|à)
+affirm
+y Salut, moi c'est Nina. J'habite à Besançon.
+y Je m'appelle Tom et j'habite à Cork.
+y Salut ! Je suis Nina et j'habite ici, à Besançon.
+y Moi, c'est Nina. Oui, j'habite ici.
+y Je m'appelle Nina. Oui, j'habite rue du Cadran.
+n Je m'appelle Nina.
+n Je habite à Besançon et je m'appelle Nina.
+n Je m'appelle Nina et je n'habite pas ici.
+n Je m'appelle Nina et j'habites ici.
+@ 2
+need say that you work | je travaille / je suis .. (professeure|professeur|prof|assistante|assistant|enseignante|enseignant) / j'enseigne / r:^[^\p{L}]*(oui,? )?(dans|au|à)
+need in a school | école / lycée / collège / r:assistante? / r:professeure?
+yes
+affirm
+y Oui, je travaille à l'école.
+y Oui, je suis prof dans un lycée.
+y Je travaille dans une école, je suis assistante.
+y Oui, dans un lycée !
+y Oui, je travaille au collège.
+n Non, je ne travaille pas dans une école.
+n Oui, je travailles dans une école.
+n Oui, je travaille dans un magasin.
+n Oui, je travaille dans un école.
+@ 3
+need say what you like | j'aime / j'adore / je préfère
+affirm
+y J'aime le chocolat et les chats.
+y J'aime lire.
+y J'aime beaucoup la musique.
+y Moi, j'adore le cinéma français.
+y J'aime danser et écouter de la musique.
+n Je n'aime pas la musique et le cinéma.
+n J'aime musique et cinéma.
+n Je aime la musique.
+n J'aime du café.
+@ 4
+need say what you do not like | aime pas / aime pas / déteste / n'aime (ni|plus)
+y Je n'aime pas le thé.
+y Je n'aime pas les chiens.
+y Je déteste le foot.
+y Je n'aime pas beaucoup le café.
+y Moi, je n'aime pas danser.
+n J'aime le café.
+n Je n'aime pas du café.
+n Je ne pas aime le café.
+n Je n'aime pas café.
+@ 5
+need use parce que | r:parce qu(e |')\p{L}+[^]*
+not say why you speak it | n'habite pas / ne travaille pas / n'aime pas (le français|la france) / déteste
+y Parce que mon mari est français.
+y Parce que je travaille en France.
+y Parce que j'aime beaucoup la langue.
+y C'est parce que j'habite à Besançon.
+y Parce que ma mère est française.
+n J'habite ici.
+n Parce que je n'habite pas ici.
+n Parce que je habite ici.
+n Parce que elle est française.
+# a1-04
+@ 1
+need say c'est ma mère | c'est .. ma (mère|maman) / r:^[^\p{L}]*ma (mère|maman)(?=[^\p{L}]*$)
+affirm
+y C'est ma maman.
+y La femme ? C'est ma mère.
+y Ça, c'est ma mère, Sarah.
+y C'est ma mère, elle s'appelle Anne.
+y Sur la photo, c'est ma mère.
+n C'est mon mère.
+n C'est ma sœur.
+n Ce n'est pas ma mère.
+n Elle est ma mère.
+@ 2
+need say it is your father | mon (père|papa) / c'est (bien )?lui
+yes
+affirm
+y Oui, c'est mon papa.
+y Oui, le monsieur, c'est mon père.
+y Oui, c'est bien mon père.
+y Oui, c'est mon père, il s'appelle John.
+y Oui, c'est lui.
+n Non, c'est mon père.
+n Oui, c'est ma père.
+n Ce n'est pas mon père.
+n Oui, c'est ton père.
+@ 3
+need talk about her | elle / ma mère / ma maman
+need say two things | et / mais / r:,\s*(elle|très|petite|grande|gentille|jeune) / r:elle est[^]*elle (est|a)
+not she, not he | il est / il a
+not agree with her | elle est .. (et|mais) (très )?(petit|grand|gentil|blond|brun|content|intelligent|patient|élégant)
+y Elle est blonde et très drôle.
+y Elle est petite, et elle a les cheveux noirs.
+y Ma mère est grande et elle est gentille.
+y Elle est très sympa et un peu timide.
+y Elle est intelligente, mais elle parle beaucoup.
+n Elle est petite.
+n Il est grand et gentil.
+n Elle est petit et gentille.
+n Elle est petite et gentil.
+@ 4
+need say no | non / pas mon chien
+need say whose dog it is: de ma sœur, à ma sœur | (de|à) ma (petite |grande )?sœur / (de|à) ma (petite |grande )?soeur
+no
+not say that it is your sister's | r:n'est pas (le chien de|à|celui de) ma
+y Non, il est à ma sœur.
+y Non, c'est le chien de ma petite sœur.
+y Non, le chien est à ma sœur.
+y Non, ce chien est à ma sœur, pas à moi.
+y Non, pas du tout, c'est le chien de ma sœur.
+n Oui, c'est le chien de ma sœur.
+n Non, c'est le chien de ma mère.
+n Non, c'est ma sœur chien.
+n Non, ce n'est pas le chien de ma sœur.
+n Non, c'est le chien de mon sœur.
+@ 5
+need say a colour | noir / blanc / gris / brun / marron / roux / beige / r:noire?s? et blanc
+not il, for le chien | elle est
+affirm
+y Il est brun.
+y Il est tout noir.
+y Blanc, avec une oreille noire.
+y Il est gris et blanc.
+y Le chien ? Il est blanc.
+n Elle est noir.
+n Il est noire.
+n Il est grand.
+n Il n'est pas noir.
+# a1-05
+@ 1
+need greet them | bonjour / bonsoir
+need say it is near the bridge | près .. pont / à côté .. pont / à deux minutes .. pont / juste après le pont / en face du pont
+affirm
+not near, not far | loin
+y Bonjour, le musée est à côté du pont.
+y Bonjour ! Il est tout près du pont.
+y Bonjour, madame. C'est près du pont Battant.
+y Bonjour, c'est à côté du pont.
+y Bonjour. Le musée ? Il est près du pont.
+n Bonjour. Le musée n'est pas près du pont.
+n Bonjour. Le musée est loin du pont.
+n Bonjour, le musée est près de le pont.
+n Le musée est près du pont.
+@ 2
+need say it is not far | loin / près / r:minutes? / à côté / r:mètres?
+no
+not not far | r:(?<!pas )(?<!pas très )(?<!pas trop )(?<!pas si )(?<!pas bien )loin / pas (très |tout )?près
+y Non, à cinq minutes.
+y Non, pas très loin.
+y Non, c'est tout près.
+y Non, c'est à cinq minutes à pied.
+y Non, il est à côté.
+y Ce n'est pas loin du tout.
+n Oui, il est loin.
+n Non, il est loin.
+n Non, il n'est pas près d'ici.
+n Non, c'est près de le pont.
+@ 3
+need give two directions | r:(gauche|droite|tout droit|travers|pont|rue)[^]*(gauche|droite|tout droit|travers|pont|au bout)
+vous
+affirm
+not tell them: tournez, prenez, allez | je / r:(va|tourne|prends|continue|traverse)(?!\p{L})
+not à gauche, à droite | à la (gauche|droite)
+y Tournez à gauche et continuez tout droit.
+y Vous allez tout droit, puis vous tournez à droite.
+y Prenez la deuxième rue à droite et traversez le pont.
+y Allez tout droit jusqu'au pont, puis à gauche.
+y À gauche, puis tout droit.
+n Allez tout droit.
+n Va tout droit, puis tourne à gauche.
+n N'allez pas tout droit, ne tournez pas à gauche.
+n Allez tout droit, puis tournez à la gauche.
+n Allez tout droit, puis tournez à le pont.
+@ 4
+need say if it is open or closed | r:ouverte? / r:fermée? / ouvre / ferme / jusqu'à
+not say one or the other, yes or no | r:^[^\p{L}]*oui,? (il |c')est fermé / r:^[^\p{L}]*non,? (il |c')est ouvert / r:^[^\p{L}]*oui,? (il )?n'est
+y Non, il est fermé.
+y Oui, il est ouvert aujourd'hui.
+y Oui, bien sûr, il est ouvert.
+y Non, il est fermé le lundi.
+y Oui, il ouvre à dix heures.
+n Oui, il est fermé.
+n Non, il est ouvert.
+n Il est dix heures.
+n Oui, il est ouverte.
+@ 5
+need say a time | r:heures? / midi / r:\d+ ?h / r:\d+:\d\d
+affirm
+not when it opens | ferme / r:il est (une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|\d+) ?(h|heures?)
+y À neuf heures et demie.
+y Il ouvre à neuf heures.
+y À 10 h.
+y Il est ouvert à partir de dix heures.
+y À midi, je crois.
+n Il ferme à dix heures.
+n Il est dix heures.
+n Il ouvre à dix heure.
+n Il n'ouvre pas à dix heures.
+# a1-06
+@ 1
+need greet | bonjour / bonsoir
+need ask for a kilo of apples | r:kilos?[^]*pommes? / r:pommes?[^]*kilos?
+affirm
+not un kilo de | r:kilo (pommes|des pommes|de les pommes)
+vous
+y Bonjour, je prends un kilo de pommes, s'il vous plaît.
+y Bonjour, un kilo de pommes.
+y Bonjour monsieur, je voudrais un kilo de pommes.
+y Bonjour, vous avez des pommes ? Un kilo, s'il vous plaît.
+y Bonjour, est-ce que je peux avoir un kilo de pommes ?
+n Bonjour, je voudrais un kilo pommes.
+n Bonjour, je ne veux pas de kilo de pommes.
+n Je voudrais un kilo de pommes.
+n Bonjour, je voudrais un kilo des pommes.
+@ 2
+need ask for vegetables | r:légumes? / r:carottes? / r:tomates? / r:salades? / pommes de terre / r:courgettes? / r:oignons? / haricots / r:poivrons? / r:poireaux?
+need ask for bread | pain / pains / r:baguettes?
+affirm
+not des, du, de la | r:(voudrais|veux|prends|et) (aussi )?(légumes|pain|tomates|carottes)
+y Oui, des tomates et une baguette, s'il vous plaît.
+y Je voudrais aussi du pain et des carottes.
+y Oui, un kilo de tomates et du pain.
+y Des légumes et une baguette.
+y Oui, je prends aussi des légumes et un pain.
+n Non, je ne veux pas de légumes et de pain.
+n Oui, je voudrais légumes et pain.
+n Oui, je voudrais des légumes.
+n Oui, je voudrais des légumes et de le pain.
+@ 3
+need say it is expensive | r:chers? / r:trop / r:beaucoup
+not expensive | pas (très |si |trop )?cher / bon marché / beaucoup cher
+y Oh là là, c'est cher !
+y C'est très cher.
+y Neuf euros cinquante, c'est beaucoup trop cher !
+y Ouh, c'est un peu cher, non ?
+y Je trouve ça cher.
+n Ce n'est pas cher.
+n C'est chère.
+n C'est bon marché.
+n C'est beaucoup cher.
+@ 4
+need say no to the bread | r:pas [^]*pain / sans (le )?pain / plus de pain / r:^[^\p{L}]*non,? merci
+no
+not no bread | r:non,? (merci,? )?je (veux|prends|voudrais) (du|le) pain
+y Non merci, pas de pain.
+y Non, je ne prends pas de pain.
+y Non, sans le pain, merci.
+y Non, finalement je ne veux pas le pain.
+y Non, merci, je ne veux plus de pain.
+y Non merci.
+n Oui, je veux le pain.
+n Non, je veux du pain.
+n Non, je ne veux pas du pain.
+n Non, je ne veux pas un pain.
+@ 5
+need say that is all | c'est tout / (ce|ça) sera tout / rien d'autre / ça ira
+need thank them | merci
+not c'est tout | n'est pas tout / il est tout
+y Ce sera tout, merci.
+y C'est tout. Merci et au revoir !
+y Voilà, c'est tout, merci madame.
+y Non, c'est tout, merci. Bonne journée !
+y Merci beaucoup, c'est tout pour aujourd'hui.
+n Ce n'est pas tout, merci.
+n Merci, au revoir.
+n C'est tout. Au revoir !
+n Il est tout, merci.
+# a1-07
+@ 1
+need say that you like it | aime / adore / veux / plaisir / envie / bonne idée
+need music | musique / ça / guitare / chanter / jouer
+yes
+affirm
+y Oui, avec plaisir ! J'aime la musique.
+y Oui, j'aime beaucoup la musique.
+y Bien sûr, j'adore ça !
+y Oui, bonne idée, j'aime la musique !
+y Super, j'adore jouer de la guitare.
+n Non, j'aime la musique.
+n Oui, je n'aime pas la musique.
+n Oui, j'aime musique.
+n Oui, j'adore jouer la guitare.
+@ 2
+need say when you work | tous les jours / chaque jour / du lundi au vendredi / le matin / toute la semaine
+need say when you finish | quatre heures / r:(16|4) ?h / seize heures
+affirm
+not tous les jours | tout les jours / tous les jour
++ Je travaille tous les jours jusqu'à seize heures.
+y Je travaille tous les jours jusqu'à quatre heures.
+y Tous les jours, et je finis à 16 h.
+y Je travaille chaque jour et je termine à quatre heures.
+y Du lundi au vendredi. Je finis à quatre heures.
+y Tous les jours. Je finis à seize heures.
+n Je travaille tous les jours et je finis à cinq heures.
+n Je ne travaille pas tous les jours, je finis à quatre heures.
+n Je travaille tous les jours et je finir à quatre heures.
+n Je travaille tout les jours et je finis à quatre heures.
+@ 3
+need say what you do | je / r:j'
+not say yes or no, not both | r:^[^\p{L}]*non,? je dois travailler / r:^[^\p{L}]*oui,? je ne (travaille|dois) (pas|jamais)
+y Le soir, je regarde la télé.
+y Oui, je dois préparer mes cours.
+y Non, le soir je suis libre.
+y Je mange et je lis.
+y Non, je ne travaille pas le soir.
+y Oui, je dois travailler le mardi soir.
+n Non, je dois travailler.
+n Le soir, je dois travaille.
+n Le soir, je me lever tôt.
+n Tu fais la cuisine.
+@ 4
+need say it is fine, or that you cannot | oui / d'accord / r:parfait / ça va / super / ok / je peux / peux pas / impossible / r:désolée? / jeudi / bonne idée / très bien / ça marche
+not say one or the other | r:^[^\p{L}]*oui,? je ne peux pas / r:^[^\p{L}]*non,? (jeudi,? )?(à huit heures,? )?(c'est (parfait|bien|bon)|d'accord|parfait)
+y Oui, d'accord.
+y Désolée, je ne peux pas. Samedi ?
+y Jeudi à huit heures, c'est bien.
+y Non, je ne peux pas jeudi. Vendredi soir ?
+y Parfait, à jeudi !
+y D'accord pour jeudi à huit heures.
+n Oui, je ne peux pas jeudi.
+n Non, jeudi, c'est parfait.
+n Oui, je peux viens jeudi.
+n Je travaille au lycée.
+@ 5
+need say that you have no instrument | pas / rien / sans
+need say that you like listening | r:écout\p{L}* / musique / chanter
+not like | aime pas / déteste / r:n'aime
+y Moi, je n'ai pas d'instrument, mais j'aime écouter.
+y Je n'ai pas d'instrument, mais j'adore la musique.
+y Je ne joue pas de musique, mais j'aime bien écouter.
+y Rien ! Mais j'aime écouter.
+y Je n'ai pas d'instrument, mais j'aime beaucoup t'écouter.
+n J'ai une guitare, mais je n'aime pas écouter.
+n Je n'ai pas un instrument, mais j'aime écouter.
+n J'ai une guitare et j'aime écouter.
+n Je n'ai pas d'instrument, mais j'aime écoute.
+# a1-08
+@ 1
+need say what you are going to do | je vais / on va / nous allons / sais pas / rien / je dois / je pense / peut-être / je reste / je voudrais / je veux
+y Je vais rester à la maison.
+y Je ne sais pas encore.
+y Rien de spécial, et toi ?
+y Samedi, je vais faire les courses.
+y On va au cinéma avec Karim.
+y Je vais travailler.
+n Je vais travaille.
+n Je suis allée au marché samedi.
+n J'ai mangé au restaurant.
+n Je vais fais du vélo.
+@ 2
+need say yes or no | oui / d'accord / plaisir / bonne idée / super / volontiers / pourquoi pas / ça me dit / non / peux pas / aime pas / r:désolée? / je dois / r:géniale? / merci
+not one or the other | r:^[^\p{L}]*oui,? je ne peux pas / r:^[^\p{L}]*non,? (bonne idée|d'accord|avec plaisir|j'adore|ça me dit)
+y Oui, avec plaisir !
+y Super idée, j'adore le vélo.
+y Non, désolée, je dois travailler.
+y Je ne peux pas, je n'ai pas de vélo.
+y Bonne idée, il va faire beau !
+y Volontiers !
+n Oui, je ne peux pas.
+n Non, j'adore ça !
+n Oui, je veux fais du vélo.
+n Il est beau.
+@ 3
+need say it is cold | froid / degrés / brr / brrr / glacial / frais
+need say what you put on | mettre / mets / porter / prendre / r:manteaux? / r:pulls? / bonnet / écharpe / gants / veste
+affirm
+not il fait froid | il est froid / je suis froid / je suis froide
+y Brr, c'est froid ! Je vais mettre un gros pull.
+y Il fait très froid ! Je vais porter mon manteau et mes gants.
+y C'est froid ! Je mets un pull chaud.
+y Quatre degrés ! Je vais prendre mon manteau.
+y Oh, il fait frais. Je vais mettre une veste.
+n Il est froid. Je vais mettre mon manteau.
+n Il fait froid.
+n Il fait chaud, je vais mettre une robe.
+n Il fait froid, mais je ne vais pas mettre de manteau.
+n Il fait froid, je vais mets mon manteau.
+@ 4
+question
+need ask where | où / quel endroit / quelle ville
+y On va où ?
+y Où allons-nous ?
+y Super ! Et on va où, alors ?
+y C'est où ?
+y Nous allons où exactement ?
+y Vous allez où ?
+n On va au marché.
+n Quand est-ce qu'on part ?
+n Où est-ce nous allons ?
+n Ou est la gare ?
+@ 5
+need agree | oui / d'accord / ça marche / r:parfaite? / ok / bien sûr / très bien / super
+need say when you will be home | r:heures? / r:\d+ ?h / soir / tard / maison / r:rentr\p{L}+ / demain / minuit
+not agree | pas d'accord / r:^[^\p{L}]*non
+y D'accord, je rentre à huit heures.
+y Oui, très bien. Je vais rentrer vers sept heures.
+y Ça marche ! Je dois être chez moi à six heures.
+y Oui, je suis d'accord, mais je rentre avant huit heures.
+y Parfait, on rentre le soir.
+n Non, je ne suis pas d'accord.
+n D'accord.
+n D'accord, je rentre à huit heure.
+n D'accord, je vais rentre à six heures.
+# a1-09
+@ 1
+need say you opened it | r:ouverte?
+need the door or the shop | porte / magasin
+affirm
+not the perfect with avoir | r:(sommes|est|suis) ouverte?s?
+y Nous avons ouvert la porte du magasin.
+y On a ouvert la porte grise.
+y J'ai ouvert la porte grise avec Théo.
+y Théo et moi, nous avons ouvert la porte grise du magasin.
+y Nous avons trouvé une clé et nous avons ouvert la porte grise.
+n Nous avons fermé la porte grise du magasin.
+n Nous n'avons pas ouvert la porte grise.
+n Nous sommes ouvert la porte grise.
+n Nous avons ouvrir la porte grise.
+@ 2
+need say where | dans / sur / sous / chez / derrière / à côté / devant
+affirm
+not the perfect with avoir | r:(sommes|suis|est) trouvée?s? / je trouve
+y Dans mon bureau.
+y Je l'ai trouvée dans un tiroir.
+y Avec une petite clé. J'ai trouvé la clé sur la table.
+y Nous avons trouvé la clé dans ma chambre.
+y Dans le tiroir de mon bureau, dans ma chambre.
+n Je n'ai pas trouvé la clé.
+n J'ai trouver la clé dans mon bureau.
+n Une petite clé.
+n Je suis trouvé la clé dans mon bureau.
+@ 3
+need say what you saw | r:vue?s? / il y a / il y avait / r:trouvée?s? / outils / photo / boîte / calendrier / poussière / montres / horloges
+affirm
+not the perfect with avoir | r:(sommes|suis|est) (vu|trouvé)e?s?
+y J'ai vu une photo.
+y On a vu une vieille boîte et des outils.
+y Nous avons vu un calendrier et beaucoup de poussière.
+y Des outils, une photo et une boîte.
+y Il y a des montres et une photo.
+n Je n'ai rien vu.
+n Nous sommes vu des outils.
+n J'ai voir une photo.
+n J'ai vu beaucoup des outils.
+@ 4
+need say what Théo did or found | r:trouvée?s? / ouvert / vu / pris
+yes
+affirm
+not il a trouvé | r:est (trouvé|ouvert|vu|pris)
+drop Oui, Théo est venu avec nous.
++ Oui, Théo est venu avec nous et il a trouvé une photo.
+y Oui, et il a trouvé une photo.
+y Oui, il est venu avec nous et il a trouvé une boîte.
+y Oui, Théo est descendu aussi. Il a trouvé des outils.
+y Oui, bien sûr. Il a trouvé un calendrier.
+y Oui, il a vu une boîte et une photo.
+n Non, il n'est pas descendu.
+n Oui, il est descendu avec nous.
+n Oui, il est trouvé une boîte.
+n Oui, il n'a rien trouvé.
+@ 5
+need say sorry | pardon / r:désolée?s? / r:excuse\p{L}*
+need say what you are going to do | r:(vais|allons|va) / je promets / ne .. plus
+not talk to him | r:(vais|allons|va) pas (lui )?parler
+drop Pardon, Claire. Nous avons fait du bruit.
++ Pardon, Claire. Nous allons parler à monsieur Morel.
+y Désolée, Claire. Je vais parler à monsieur Morel.
+y Pardon, on va lui parler demain.
+y Excuse-moi, Claire. Nous allons lui parler ce soir.
+y Je suis désolée. Je vais lui téléphoner.
+y Pardon ! Nous n'allons plus ouvrir cette porte.
+n Je vais parler à monsieur Morel demain.
+n Pardon, je ne vais pas parler à monsieur Morel.
+n Pardon, je vais parle à monsieur Morel.
+n Désolée, Claire.
+# a1-10
+@ 1
+need say what you prefer | préfère / aime mieux / choisis / r:préfér\p{L}+
+need say which room | cadran / gare / celle / première / deuxième / r:la (plus|moins)
+affirm
+not préférer, without de | préfère de
+y Moi, je préfère celle de la rue du Cadran.
+y J'aime mieux la chambre de la gare.
+y La chambre de la rue du Cadran, je la préfère.
+y Je préfère la première, rue du Cadran.
+y Je préfère la chambre de la gare, elle est grande.
+n Je ne préfère pas la chambre de la gare.
+n Je préfère de la chambre de la gare.
+n Je préfère le chambre de la gare.
+n Je préfère.
+@ 2
+need compare with plus, moins or aussi | plus / moins / r:aussi (?!,)\p{L}+
+not after the comparison: que | r:(plus|moins|aussi) \p{L}+ (de l'autre|comme l'autre)
+not yes or no, not both | r:^[^\p{L}]*non,? elle est plus grande[^\p{L}]*$ / r:^[^\p{L}]*oui,? elle est moins grande
+y Oui, mais elle est plus chère.
+y Non, elles sont aussi grandes.
+y C'est vrai, elle est plus grande, mais moins belle.
+y Non, la chambre de la rue du Cadran est plus grande.
+y Oui, elle est plus grande que l'autre.
+n Oui, elle est grande.
+n Oui, elle est plus bonne.
+n Oui, elle est plus grande de l'autre.
+n Non, elle est plus grande.
+@ 3
+need put la before the verb | je la trouve / je ne la trouve
+not yes or no, not both | r:^[^\p{L}]*oui,? je ne la trouve / r:^[^\p{L}]*non,? je la trouve (trop |très |un peu |assez )?chère
+y Oui, je la trouve très chère.
+y Non, je ne la trouve pas trop chère.
+y Oui, moi aussi, je la trouve chère.
+y Je la trouve un peu chère, oui.
+y Oui, je la trouve beaucoup trop chère.
+n Oui, elle est trop chère.
+n Oui, je le trouve trop chère.
+n Oui, je trouve la trop chère.
+n Oui, je ne la trouve pas chère.
+@ 4
+need put le before the verb | je le connais / je ne le connais / le connais
+not yes or no, not both | r:^[^\p{L}]*oui,? je ne le connais / r:^[^\p{L}]*non,? je le connais
+y Oui, je le connais bien.
+y Non, je ne le connais pas du tout.
+y Oui, je le connais, il est sympa.
+y Non, pas encore, je ne le connais pas.
+y Je le connais un peu, oui.
+n Oui, je connais.
+n Oui, je la connais.
+n Oui, je lui connais.
+n Oui, je ne le connais pas.
+n Non, je le connais.
+@ 5
+need decide | on prend / prenons / je prends / r:(je|on) choisi(s|t) / choisissons
+need give a reason | parce que / r:parce qu' / car / est / plus / moins / préfère
+affirm
+y On prend la chambre de la gare parce qu'elle est plus grande.
+y Prenons la chambre de la rue du Cadran, elle est moins chère.
+y Je choisis celle de la rue du Cadran : elle est très calme.
+y On prend celle de la gare, c'est moins cher.
+y On prend la première, parce que je la préfère.
+n On prend la chambre de la gare.
+n On ne prend pas la chambre de la gare, elle est chère.
+n On prend la chambre de la gare parce que elle est grande.
+n On prends la chambre de la gare, elle est plus grande.
+# a1-11
+@ 1
+need greet first | bonjour / bonsoir
+need a woman | femme / dame / cliente
+need with a red bicycle | vélo rouge
+question
+vous
+y Bonjour, est-ce qu'une femme avec un vélo rouge est ici ?
+y Bonjour, avez-vous une cliente avec un vélo rouge ?
+y Bonjour madame. Est-ce que vous avez une femme avec un vélo rouge à l'hôtel ?
+y Bonjour. Une femme avec un vélo rouge reste-t-elle ici ?
+y Bonjour, je cherche une dame avec un vélo rouge. Est-elle à l'hôtel ?
+n Y a-t-il une femme avec un vélo rouge ici ?
+n Bonjour, il y a une femme avec un vélo rouge.
+n Bonjour, est-ce qu'il y a une femme avec un rouge vélo ?
+n Bonjour, y a-t-il un homme avec un vélo rouge ?
+@ 2
+question
+need ask how long | combien de temps / longtemps / combien de (jours|nuits) / jusqu'à quand / quand .. part
+y Elle reste combien de jours ?
+y Combien de nuits reste-t-elle ?
+y Est-ce qu'elle reste longtemps ?
+y Jusqu'à quand reste-t-elle ?
+y Oui. Combien de temps est-ce qu'elle reste ?
+n Elle reste longtemps.
+n Combien temps reste-t-elle ?
+n Quand arrive-t-elle ?
+n Combien de temps restes-t-elle ?
+@ 3
+need be polite | merci / s'il vous plaît / volontiers / avec plaisir / je voudrais / si possible
+vous
+not yes or no, not both | r:^[^\p{L}]*oui,? (merci,? )?je ne (veux|peux) / r:^[^\p{L}]*non,? je voudrais (bien )?la voir
+y Oui, s'il vous plaît.
+y Non, merci.
+y Oui, avec plaisir, merci.
+y Oui, je voudrais bien la voir.
+y Pas maintenant, merci.
+n Oui.
+n Non, je voudrais la voir, s'il vous plaît.
+n Oui, je ne veux pas la voir, merci.
+n Oui, je voudrais la vois, s'il vous plaît.
+@ 4
+need say tomorrow | demain
+need give the time | 16 h 10 / 16h10 / r:16 ?[h:] ?10 / seize heures dix / quatre heures dix
+need at the bridge | pont
+not say it as it is | r:^[^\p{L}]*non / pas
+y Oui, s'il vous plaît : demain à 16 h 10, au pont.
+y Oui. Demain, seize heures dix, au pont.
+y Oui, demain à seize heures dix, sur le pont.
+y Dites-lui : demain à 16 h 10, au pont.
+y Oui, rendez-vous demain à 16h10 au pont.
+n Oui : demain au pont.
+n Oui : hier à 16 h 10, au pont.
+n Oui, pas demain à 16 h 10 au pont.
+n Oui, demain à 16 h 10, à le pont.
+@ 5
+need say your name | je m'appelle / je suis / mon nom est / r:moi,? c'est / nina / walsh / théo / marchand
+need thank them | merci
+affirm
+not je m'appelle and the name | m'appelle est
+y Je suis Nina Walsh, merci beaucoup.
+y Mon nom est Walsh, merci.
+y Je m'appelle Théo. Merci, au revoir.
+y Nina Walsh. Merci, madame.
+y Je m'appelle Nina Walsh, merci à vous.
+n Je m'appelle Nina Walsh.
+n Merci, madame.
+n Je m'appelle est Nina, merci.
+n Je ne m'appelle pas Nina, merci.
+# a1-12
+@ 1
+need greet him | bonjour / salut / paul / oui / coucou
+need say how long | longtemps / r:(ans?|mois|années?|semaines)(?!\p{L})
+not how long it has been | r:j'ai \p{L}+ ans
+affirm
+drop Bonjour Paul ! Ça fait trois ans que nous ne nous sommes pas vus.
++ Bonjour Paul ! Ça fait trois ans, non ?
+y Salut Paul ! Ça fait cinq ans !
+y Oui, c'est moi ! Ça fait très longtemps !
+y Paul ! Ça fait au moins deux ans !
+y Bonjour Paul, ça fait des années !
+y Salut ! Oui, ça fait longtemps, trois ans !
+n Salut Paul ! C'est moi.
+n Salut Paul, ça ne fait pas longtemps.
+n Salut Paul ! Ça fait deux an.
+n Bonjour Paul, j'ai trois ans.
+@ 2
+need say what you did, in the perfect | r:(j'ai|je suis|je me suis|nous avons|on a|nous sommes|on est) (?:beaucoup |bien |aussi |tout |un peu )?(?!une?|ici|aussi|anglais|français|ravi)\p{L}*(é|ée|és|ées|i|ie|is|ise|u|ue|us|it|ert)(?!\p{L})
+y J'ai étudié à Londres.
+y J'ai beaucoup travaillé et j'ai voyagé.
+y Je suis allée en Espagne, puis je suis venue ici.
+y J'ai fini mes études et j'ai trouvé un travail.
+y On a déménagé à Lyon.
+n Je travaille à Leeds.
+n J'ai allé en France.
+n J'ai travailler à Leeds.
+n Je vais travailler à Leeds.
+@ 3
+need say where you live | j'habite / je vis
+need use depuis | depuis
+affirm
+not the present after depuis | j'ai habité / j'ai vécu
+y J'habite à Besançon depuis un an.
+y Je vis ici depuis septembre.
+y Depuis six mois, j'habite rue du Cadran.
+y J'habite ici, à Besançon, depuis deux mois.
+y Depuis octobre, je vis à Besançon avec Samia.
+n J'habite à Besançon.
+n J'ai habité à Besançon depuis octobre.
+n J'habite à Besançon pour six mois.
+n Je n'habite pas à Besançon depuis octobre.
+@ 4
+need use parce que | r:parce qu(e |')\p{L}+[^]*
+not a reason that fits your yes or no | r:^[^\p{L}]*oui[^]*(déteste|n'aime pas) / r:^[^\p{L}]*non[^]*parce que j'aime
+y Oui, parce que mes collègues sont sympas.
+y Non, parce que c'est trop loin.
+y Oui, beaucoup, parce que j'aime les enfants.
+y Pas vraiment, parce que je travaille trop.
+y Oui, je suis très contente, parce que c'est intéressant.
+n Oui, j'aime mes élèves.
+n Oui, parce que je déteste mes élèves.
+n Non, parce que j'aime mon travail.
+n Oui, parce que ils sont gentils.
+@ 5
+need say what you are going to do | vais / on va / je dois / je reste / je pars / r:demain,? je (?!suis|me suis)\p{L}+
+question
+need ask him | tu / toi / r:t' / avec moi / on
+tu
+y Demain, je vais au marché. Tu veux venir ?
+y Je vais visiter le musée. Tu viens ?
+y Je vais faire du vélo. Tu viens avec moi ?
+y Demain, je vais au cinéma. Ça te dit de venir avec moi ?
+y Je vais me promener. Est-ce que tu veux venir avec moi ?
+n Demain, je vais visiter la Citadelle.
+n Demain, je vais visité la Citadelle. Tu viens ?
+n Je vais au marché. Vous voulez venir ?
+n Demain, je suis allée au marché. Tu viens ?

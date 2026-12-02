@@ -520,6 +520,9 @@
         "ook",
         "niet",
         "lekker"
+       ],
+       "alts": [
+        "Ook Samir voelt zich niet lekker."
        ]
       },
       {
@@ -568,6 +571,10 @@
          "type": "regex",
          "pattern": "pijn|koorts|verkouden|ziek|moe",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Vandaag voel ik me goed. Vorige week was ik ziek. Ik had hoofdpijn en ik ben thuis gebleven."
@@ -961,7 +968,11 @@
        "alts": [
         "We wonen hier al twee jaar.",
         "Wij wonen hier nu twee jaar.",
-        "We wonen hier nu twee jaar."
+        "We wonen hier nu twee jaar.",
+        "Wij wonen hier al 2 jaar.",
+        "We wonen hier al 2 jaar.",
+        "Wij wonen hier nu 2 jaar.",
+        "We wonen hier nu 2 jaar."
        ],
        "why": "Al + present tense."
       },
@@ -1069,6 +1080,9 @@
         "in",
         "de",
         "werkplaats"
+       ],
+       "alts": [
+        "In de werkplaats werkt hij niet meer."
        ]
       },
       {
@@ -1138,6 +1152,10 @@
          "type": "regex",
          "pattern": "nog (niet|geen)",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Het is koud en het regent. Ik heb al gegeten, maar ik heb nog niet gewerkt."
@@ -1609,6 +1627,9 @@
         "omdat",
         "niemand",
         "belt"
+       ],
+       "alts": [
+        "Omdat niemand belt, is ze boos."
        ]
       },
       {
@@ -1633,6 +1654,9 @@
         "waar",
         "zij",
         "woont"
+       ],
+       "alts": [
+        "Waar zij woont, weet ik niet."
        ]
       },
       {
@@ -1668,6 +1692,10 @@
          "type": "regex",
          "pattern": "(denk|hoop|geloof|weet)[\\s\\S]*\\b(dat|of)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben blij omdat mijn zus komt. Ik hoop dat de zon morgen schijnt."
@@ -2062,7 +2090,9 @@
         "Heeft u iets voor hoofdpijn?",
         "Hebt u iets voor hoofdpijn?",
         "Heeft u iets tegen de hoofdpijn?",
-        "Heeft u iets voor de hoofdpijn?"
+        "Heeft u iets voor de hoofdpijn?",
+        "Hebt u iets tegen de hoofdpijn?",
+        "Hebt u iets voor de hoofdpijn?"
        ]
       },
       {
@@ -2077,7 +2107,12 @@
       {
        "en": "Where is the pharmacy?",
        "x": "Waar is de apotheek?",
-       "why": "de apotheek = pharmacy."
+       "why": "de apotheek = pharmacy.",
+       "alts": [
+        "Waar zit de apotheek?",
+        "Waar vind ik de apotheek?",
+        "Waar ligt de apotheek?"
+       ]
       },
       {
        "en": "You have to take this medicine. (polite)",
@@ -2093,7 +2128,10 @@
        "why": "om tien uur = at ten.",
        "alts": [
         "Hij heeft een afspraak om tien uur.",
-        "Om tien uur heeft hij een afspraak."
+        "Om tien uur heeft hij een afspraak.",
+        "Hij heeft om 10 uur een afspraak.",
+        "Hij heeft een afspraak om 10 uur.",
+        "Om 10 uur heeft hij een afspraak."
        ]
       },
       {
@@ -2120,6 +2158,9 @@
         "al",
         "twee",
         "weken"
+       ],
+       "alts": [
+        "Al twee weken hoest ik."
        ]
       },
       {
@@ -2153,18 +2194,19 @@
       },
       {
        "en": "I go to the doctor because I have a fever.",
-       "x": "Ik ga naar de huisarts want ik heb koorts.",
+       "x": "Ik ga naar de huisarts, want ik heb koorts.",
        "chips": [
         "ik",
         "ga",
         "naar",
         "de",
-        "huisarts",
+        "huisarts,",
         "want",
         "ik",
         "heb",
         "koorts"
-       ]
+       ],
+       "alts": []
       },
       {
        "en": "One tablet twice a day.",
@@ -2191,6 +2233,9 @@
         "na",
         "het",
         "eten"
+       ],
+       "alts": [
+        "Neem na het eten het medicijn."
        ]
       }
      ]
@@ -2219,6 +2264,10 @@
          "type": "regex",
          "pattern": "\\bkan\\b|\\bkom\\b|komen|afspraak",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben verkouden en ik hoest al een week. Ik heb ook keelpijn. Ik wil graag een afspraak maken. Kan ik morgen om tien uur komen?"
@@ -2794,7 +2843,13 @@
       "Op zondag belt de stem om acht uur.",
       "Zondag belt de stem om acht uur.",
       "De stem belt op zondag om acht uur op.",
-      "De stem belt zondag om acht uur op."
+      "De stem belt zondag om acht uur op.",
+      "Op zondag belt de stem om 8 uur op.",
+      "Zondag belt de stem om 8 uur op.",
+      "Op zondag belt de stem om 8 uur.",
+      "Zondag belt de stem om 8 uur.",
+      "De stem belt op zondag om 8 uur op.",
+      "De stem belt zondag om 8 uur op."
      ]
     },
     {
@@ -2863,6 +2918,43 @@
       "Goedemorgen, ik ben Clare Doyle. Mag ik een afspraak maken?",
       "Goedemorgen, mijn naam is Clare Doyle. Ik wil graag een afspraak.",
       "Goedemorgen, met Clare Doyle. Ik wil graag een afspraak maken."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[eéèêë]m[oôö]rg[eéèêë]n|g[oôö][eéèêë][iîï][eéèêë]m[oôö]rg[eéèêë]n|g[oôö][eéèêë]d[eéèêë]nd[aàâä]g|d[aàâä]g|h[aàâä]ll[oôö])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+b[eéèêë]n|m[iîï]jn[^\\p{L}\\d]+n[aàâä][aàâä]m[^\\p{L}\\d]+[iîï]s|met \\p{L}+|[iîï]k[^\\p{L}\\d]+h[eéèêë][eéèêë]t)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say who you are"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä]fspr[aàâä][aàâä]k)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "an appointment"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2876,16 +2968,35 @@
      ],
      "require": [
       {
-       "label": "Names a symptom",
-       "type": "contains",
-       "any": [
-        "koorts",
-        "keel",
-        "hoofd",
-        "verkouden"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:k[oôö][oôö]rts)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "fever"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:k[eéèêë][eéèêë]l|k[eéèêë][eéèêë]lp[iîï]jn|keel[^.?!]*pijn)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "a sore throat"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:g[eéèêë][eéèêë]n[^\\p{L}\\d]+k[oôö][oôö]rts|g[eéèêë][eéèêë]n[^\\p{L}\\d]+k[eéèêë][eéèêë]lp[iîï]jn|n[iîï][eéèêë]t[^\\p{L}\\d]+z[iîï][eéèêë]k)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "you have them"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:b[eéèêë]n[^\\p{L}\\d]+k[oôö][oôö]rts|b[eéèêë]n[^\\p{L}\\d]+k[eéèêë][eéèêë]lp[iîï]jn|h[eéèêë]b[^\\p{L}\\d]+p[iîï]jn[^\\p{L}\\d]+k[eéèêë][eéèêë]l)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "ik heb koorts"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Heeft u al lang koorts?",
@@ -2895,6 +3006,31 @@
       "Ik heb al twee dagen koorts.",
       "Ik heb al drie dagen koorts.",
       "Nee, pas een dag."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]g|d[aàâä]g[eéèêë]n|w[eéèêë][eéèêë]k|s[iîï]nds|g[iîï]st[eéèêë]r[eéèêë]n|v[aàâä]n[aàâä]f|v[aàâä]n[oôö][cç]ht[eéèêë]nd|[uùûü][uùûü]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say how long"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:g[eéèêë][eéèêë]n[^\\p{L}\\d]+k[oôö][oôö]rts)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "you have had it"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:voor (twee|drie|een|\\d) dag(en)?)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "al … dagen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2905,6 +3041,43 @@
       "Ja, dat kan. Dank u wel.",
       "Ja, vier uur is goed. Dank u wel.",
       "Ja, ik kan vandaag om vier uur komen."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä]|d[aàâä]t[^\\p{L}\\d]+k[aàâä]n|g[oôö][eéèêë]d|pr[iîï]m[aàâä]|gr[aàâä][aàâä]g|[iîï]k[^\\p{L}\\d]+k[aàâä]n|f[iîï]jn)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is fine"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:om (een|twee|drie|vijf|zes|tien) uur)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "at four"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2915,6 +3088,31 @@
       "Dank u wel. Tot ziens!",
       "Dank u wel, tot vier uur.",
       "Dank u wel. Dag!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[oôö]t|d[aàâä]g|f[iîï]jn[eéèêë][^\\p{L}\\d]+d[aàâä]g)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say goodbye"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -3372,7 +3570,8 @@
     "Hebt u iets tegen keelpijn?",
     "Heeft u iets voor keelpijn?",
     "Hebt u iets voor keelpijn?",
-    "Heeft u iets tegen de keelpijn?"
+    "Heeft u iets tegen de keelpijn?",
+    "Hebt u iets tegen de keelpijn?"
    ],
    "why": "tegen = against.",
    "lesson": "a1-10-l4"

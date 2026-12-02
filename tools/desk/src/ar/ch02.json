@@ -2859,42 +2859,43 @@
      ],
      "require": [
       {
-       "label": "Say fine",
-       "type": "contains",
+       "label": "say you are fine",
+       "type": "say",
        "any": [
-        "بِخَيْرٍ",
-        "وَبِخَيْرٍ",
-        "bi-khayr",
-        "bi-khayrin",
-        "بخيرا",
-        "وبخيرا"
+        "بِخَيْر",
+        "خَيْر",
+        "اَلْحَمْدُ لِلّٰهِ",
+        "جَيِّدَة",
+        "تَمَام",
+        "مَنِيحَة",
+        "كُوَيِّسَة",
+        "حَالِي جَيِّد",
+        "عَلَى مَا يُرَام"
        ]
       },
       {
-       "label": "Ask what",
-       "type": "contains",
+       "label": "ask what this is",
+       "type": "say",
        "any": [
-        "مَا",
-        "وَمَا",
-        "mā",
-        "ma"
+        "مَا هٰذَا",
+        "مَا هٰذِهِ",
+        "مَاذَا",
+        "مَا هُوَ",
+        "شُو هَادَا",
+        "شُو",
+        "إِيش"
        ]
       },
       {
-       "label": "Say this",
-       "type": "contains",
+       "label": "fine",
+       "type": "none",
        "any": [
-        "هٰذَا",
-        "وَهٰذَا",
-        "hādhā",
-        "hadha",
-        "هٰذِهِ",
-        "وَهٰذِهِ",
-        "hādhihi",
-        "hadhihi"
+        "لَسْتُ",
+        "مَنْ هٰذَا"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هٰذَا صُنْدُوقٌ. هُوَ صُنْدُوقٌ قَدِيمٌ.",
@@ -2917,29 +2918,33 @@
      ],
      "require": [
       {
-       "label": "Say small",
-       "type": "contains",
+       "label": "say it is small",
+       "type": "say",
        "any": [
-        "صَغِيرٌ",
-        "وَصَغِيرٌ",
-        "ṣaghīr",
-        "saghirun",
-        "saghir",
-        "ṣaghīrun",
-        "صغيرا",
-        "وصغيرا"
+        "صَغِير",
+        "صَغِيرًا"
        ]
       },
       {
-       "label": "Say very",
-       "type": "contains",
+       "label": "say very",
+       "type": "say",
        "any": [
         "جِدًّا",
-        "وَجِدًّا",
-        "jiddan"
+        "كَثِيرًا",
+        "كِتِير"
+       ]
+      },
+      {
+       "label": "it is small",
+       "type": "none",
+       "any": [
+        "كَبِير",
+        "لَيْسَ",
+        "لَا"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "نَعَمْ. وَهٰذِهِ صُورَةٌ قَدِيمَةٌ.",
@@ -2965,27 +2970,43 @@
      ],
      "require": [
       {
-       "label": "Say beautiful, for a feminine word",
-       "type": "contains",
+       "label": "say it is beautiful",
+       "type": "say",
        "any": [
-        "جَمِيلَةٌ",
-        "وَجَمِيلَةٌ",
-        "jamīla",
-        "jamilatun",
-        "jamila",
-        "jamīlatun"
+        "جَمِيلَة",
+        "حُلْوَة",
+        "رَائِعَة"
        ]
       },
       {
-       "label": "Ask who",
-       "type": "contains",
+       "label": "ask who she is",
+       "type": "say",
        "any": [
         "مَنْ",
-        "وَمَنْ",
-        "man"
+        "مِين"
+       ]
+      },
+      {
+       "label": "name the lady",
+       "type": "say",
+       "any": [
+        "السَّيِّدَة",
+        "هٰذِهِ",
+        "هِيَ",
+        "سِتّ"
+       ]
+      },
+      {
+       "label": "it is beautiful",
+       "type": "none",
+       "any": [
+        "لَيْسَتْ",
+        "لَا",
+        "مَا هٰذِهِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هٰذِهِ هُدَى. وَهٰذَا الْبَابُ رَقْمُ خَمْسَةٍ.",
@@ -3011,38 +3032,37 @@
      ],
      "require": [
       {
-       "label": "Say room",
-       "type": "contains",
+       "label": "say room",
+       "type": "say",
        "any": [
-        "غُرْفَةٌ",
-        "وَغُرْفَةٌ",
-        "ghurfa",
-        "ghurfatun"
+        "غُرْفَة"
        ]
       },
       {
-       "label": "Say or",
-       "type": "contains",
+       "label": "say or",
+       "type": "say",
        "any": [
         "أَوْ",
-        "وَأَوْ",
-        "aw",
         "أَمْ",
-        "وَأَمْ",
-        "am"
+        "وَلَّا"
        ]
       },
       {
-       "label": "Say flat",
-       "type": "contains",
+       "label": "say flat",
+       "type": "say",
        "any": [
-        "شَقَّةٌ",
-        "وَشَقَّةٌ",
-        "shaqqa",
-        "shaqqatun"
+        "شَقَّة"
+       ]
+      },
+      {
+       "label": "ask",
+       "type": "none",
+       "any": [
+        "لَيْسَتْ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هٰذِهِ شَقَّةٌ كَبِيرَةٌ. مَعَ السَّلَامَةِ يَا نُورَا!",
@@ -3067,45 +3087,43 @@
      ],
      "require": [
       {
-       "label": "Thank him",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
         "شُكْرًا",
-        "وَشُكْرًا",
-        "shukran"
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "السَّلَامَةِ",
-        "وَالسَّلَامَةِ",
-        "as-salāma",
-        "as-salamati",
-        "as-salama",
-        "s-salāma",
-        "s-salamati",
-        "s-salama",
-        "اللِّقَاءِ",
-        "وَاللِّقَاءِ",
-        "al-liqāʾ",
-        "al-liqai",
-        "al-liqa",
-        "al-liqa'i",
-        "al-liqa'",
-        "l-liqāʾ",
-        "l-liqai",
-        "l-liqa",
-        "l-liqa'i",
-        "l-liqa'",
-        "as-salāmati",
-        "s-salāmati",
-        "al-liqāʾi",
-        "l-liqāʾi"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد"
+       ]
+      },
+      {
+       "label": "say goodbye",
+       "type": "none",
+       "any": [
+        "لَا شُكْرًا",
+        "مَرْحَبًا"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

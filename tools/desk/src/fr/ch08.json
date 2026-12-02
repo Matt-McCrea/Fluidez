@@ -279,20 +279,27 @@
       {
        "en": "She is not going to go out.",
        "x": "Elle ne va pas sortir.",
-       "why": "ne and pas go around va."
+       "why": "ne and pas go around va.",
+       "alts": [
+        "Elle va pas sortir."
+       ]
       },
       {
        "en": "Are you going to wait? (polite)",
        "x": "Vous allez attendre ?",
        "alts": [
-        "Est-ce que vous allez attendre ?"
+        "Est-ce que vous allez attendre ?",
+        "Allez-vous attendre ?"
        ],
        "why": "vous allez + infinitive."
       },
       {
        "en": "I have just arrived.",
        "x": "Je viens d'arriver.",
-       "why": "have just = venir de + infinitive."
+       "why": "have just = venir de + infinitive.",
+       "alts": [
+        "Je viens juste d'arriver."
+       ]
       },
       {
        "en": "They have just left. (men)",
@@ -312,7 +319,10 @@
       {
        "en": "Do you fancy it? (to a friend)",
        "x": "Ça te dit ?",
-       "why": "Ça te dit ? = Do you fancy it?"
+       "why": "Ça te dit ? = Do you fancy it?",
+       "alts": [
+        "Est-ce que ça te dit ?"
+       ]
       }
      ]
     },
@@ -549,6 +559,10 @@
          "type": "regex",
          "pattern": "ce soir|semaine|demain|dans |bient[ôo]t",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ce soir, je vais faire la cuisine. La semaine prochaine, je vais visiter un musée. Je viens de finir mon travail."
@@ -1060,6 +1074,10 @@
          "type": "regex",
          "pattern": "\\b(le|\\d+) ?\\S* (janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[ûu]t|septembre|octobre|novembre|d[ée]cembre)",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Aujourd'hui, il fait beau. En hiver, il pleut beaucoup. C'est le deux mars."
@@ -1359,7 +1377,8 @@
        "en": "Are you closing the window? (polite)",
        "x": "Vous fermez la fenêtre ?",
        "alts": [
-        "Est-ce que vous fermez la fenêtre ?"
+        "Est-ce que vous fermez la fenêtre ?",
+        "Fermez-vous la fenêtre ?"
        ],
        "why": "vous fermez."
       }
@@ -1581,6 +1600,10 @@
          "type": "regex",
          "pattern": "esp[èée]re",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je préfère le thé. J'achète du pain tous les samedis. J'espère visiter Lyon bientôt."
@@ -2022,7 +2045,11 @@
      "alts": [
       "On ne va pas partir samedi matin.",
       "Samedi matin, nous n'allons pas partir.",
-      "Samedi matin, on ne va pas partir."
+      "Samedi matin, on ne va pas partir.",
+      "Nous allons pas partir samedi matin.",
+      "On va pas partir samedi matin.",
+      "Samedi matin, nous allons pas partir.",
+      "Samedi matin, on va pas partir."
      ]
     },
     {
@@ -2099,6 +2126,19 @@
       "Je ne sais pas. Et toi ?",
       "Je vais me reposer.",
       "Je vais aller au marché."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+v[aàâä][iîï]s|[oôö]n[^\\p{L}\\d]+v[aàâä]|n[oôö][uùûü]s[^\\p{L}\\d]+[aàâä]ll[oôö]ns|s[aàâä][iîï]s[^\\p{L}\\d]+p[aàâä]s|r[iîï][eéèêë]n|j[eéèêë][^\\p{L}\\d]+d[oôö][iîï]s|j[eéèêë][^\\p{L}\\d]+p[eéèêë]ns[eéèêë]|p[eéèêë][uùûü]t-[eéèêë]tr[eéèêë]|j[eéèêë][^\\p{L}\\d]+r[eéèêë]st[eéèêë]|j[eéèêë][^\\p{L}\\d]+v[oôö][uùûü]dr[aàâä][iîï]s|j[eéèêë][^\\p{L}\\d]+v[eéèêë][uùûü]x)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you are going to do"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2109,6 +2149,25 @@
       "D'accord, bonne idée !",
       "Oui, ça me dit !",
       "Je ne peux pas, je dois travailler."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö][uùûü][iîï]|d[^\\p{L}\\d]{0,2}[aàâä][cç][cç][oôö]rd|pl[aàâä][iîï]s[iîï]r|b[oôö]nn[eéèêë][^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë]|s[uùûü]p[eéèêë]r|v[oôö]l[oôö]nt[iîï][eéèêë]rs|p[oôö][uùûü]rq[uùûü][oôö][iîï][^\\p{L}\\d]+p[aàâä]s|[cç][aàâä][^\\p{L}\\d]+m[eéèêë][^\\p{L}\\d]+d[iîï]t|n[oôö]n|p[eéèêë][uùûü]x[^\\p{L}\\d]+p[aàâä]s|[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+p[aàâä]s|désolée?|j[eéèêë][^\\p{L}\\d]+d[oôö][iîï]s|géniale?|m[eéèêë]r[cç][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes or no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? je ne peux pas|^[^\\p{L}]*non,? (bonne idée|d['’]accord|avec plaisir|j['’]adore|ça me dit))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "one or the other"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2119,6 +2178,37 @@
       "Il fait froid ! Je vais mettre mon manteau.",
       "Quatre degrés ? Je vais mettre un manteau et des chaussures.",
       "Il fait froid, mais ça va. Je mets mon manteau."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:fr[oôö][iîï]d|d[eéèêë]gr[eéèêë]s|brr|brrr|gl[aàâä][cç][iîï][aàâä]l|fr[aàâä][iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is cold"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]ttr[eéèêë]|m[eéèêë]ts|p[oôö]rt[eéèêë]r|pr[eéèêë]ndr[eéèêë]|manteaux?|pulls?|b[oôö]nn[eéèêë]t|[eéèêë][cç]h[aàâä]rp[eéèêë]|g[aàâä]nts|v[eéèêë]st[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you put on"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]l[^\\p{L}\\d]+[eéèêë]st[^\\p{L}\\d]+fr[oôö][iîï]d|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+fr[oôö][iîï]d|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s[^\\p{L}\\d]+fr[oôö][iîï]d[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "il fait froid"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2129,6 +2219,23 @@
       "Où est-ce que nous allons ?",
       "Il vient aussi ? Où est-ce qu'on va ?",
       "Super ! On va où ?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö][uùûü]|q[uùûü][eéèêë]l[^\\p{L}\\d]+[eéèêë]ndr[oôö][iîï]t|q[uùûü][eéèêë]ll[eéèêë][^\\p{L}\\d]+v[iîï]ll[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask where"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2139,6 +2246,31 @@
       "D'accord. Je vais être à la maison à six heures.",
       "Oui, d'accord. Nous allons rentrer le soir.",
       "D'accord, mais je dois être à la maison à sept heures."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö][uùûü][iîï]|d[^\\p{L}\\d]{0,2}[aàâä][cç][cç][oôö]rd|[cç][aàâä][^\\p{L}\\d]+m[aàâä]r[cç]h[eéèêë]|parfaite?|[oôö]k|b[iîï][eéèêë]n[^\\p{L}\\d]+s[uùûü]r|tr[eéèêë]s[^\\p{L}\\d]+b[iîï][eéèêë]n|s[uùûü]p[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "agree"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:heures?|\\d+ ?h|s[oôö][iîï]r|t[aàâä]rd|m[aàâä][iîï]s[oôö]n|rentr\\p{L}+|d[eéèêë]m[aàâä][iîï]n|m[iîï]n[uùûü][iîï]t)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say when you will be home"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:p[aàâä]s[^\\p{L}\\d]+d[^\\p{L}\\d]{0,2}[aàâä][cç][cç][oôö]rd|^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "agree"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2378,7 +2510,11 @@
    "alts": [
     "On ne va pas sortir ce soir.",
     "Ce soir, nous n'allons pas sortir.",
-    "Ce soir, on ne va pas sortir."
+    "Ce soir, on ne va pas sortir.",
+    "Nous allons pas sortir ce soir.",
+    "On va pas sortir ce soir.",
+    "Ce soir, nous allons pas sortir.",
+    "Ce soir, on va pas sortir."
    ],
    "why": "ne ... pas round aller.",
    "lesson": "a1-08-l1"

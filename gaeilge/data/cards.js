@@ -6642,7 +6642,7 @@ w.GA_CARDS = {
     "en": "*Aon* to *sé* (1 to 6) take séimhiú: *dhá theach*, *ceithre chupán*. After *aon* not on d, t, s: *aon teach*."
    },
    {
-    "en": "*Seacht* to *deich* (7 to 10) take urú: *seacht gcupán*, *ocht n-euro*."
+    "en": "*Seacht* to *deich* (7 to 10) take urú: *seacht gcupán*, *ocht n-úll*. *Euro* and *cent* never change: *ocht euro*."
    }
   ],
   "how": {
@@ -6688,8 +6688,8 @@ w.GA_CARDS = {
     "en": "There are four cups in the press."
    },
    {
-    "ga": "Tá seacht n-euro ar an mbord.",
-    "en": "There are seven euro on the table."
+    "ga": "Tá seacht n-úll sa mhála.",
+    "en": "There are seven apples in the bag."
    }
   ]
  },

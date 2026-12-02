@@ -153,7 +153,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Déag</b> becomes <b>dhéag</b> after a noun that ends in a vowel: <i>bosca dhéag, mála dhéag, siopa dhéag</i>."
+     "html": "<b>Déag</b> becomes <b>dhéag</b> after a noun that ends in a vowel: <i>bosca dhéag, mála dhéag, siopa dhéag</i>. After <i>euro</i> it stays <i>déag</i>: <i>ceithre euro déag</i>."
     },
     {
      "t": "h",
@@ -2444,7 +2444,10 @@
      {
       "x": "An féidir liom íoc le cárta?",
       "en": "Can I pay by card?",
-      "s": "Bean"
+      "s": "Bean",
+      "alts": [
+       "An bhfuil mé in ann íoc le cárta?"
+      ]
      },
      {
       "x": "Tá brón orm, ní féidir.",
@@ -2457,7 +2460,7 @@
       "s": "Bean"
      },
      {
-      "x": "Agus seo duit do shóinseáil: ceithre euro dhéag.",
+      "x": "Agus seo duit do shóinseáil: ceithre euro déag.",
       "en": "And here's your change: fourteen euro.",
       "s": "Fear"
      },
@@ -2735,19 +2738,25 @@
      ],
      "require": [
       {
-       "label": "Ask the price",
+       "label": "say hello",
        "type": "regex",
-       "pattern": "mhéad|mhéid|praghas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|dh[uú][ií]t|(?:nd|dh|d)[aá][oó][ií]bh|(?:h|n-?|t-?)?[ií]s)|(?:nd|dh|d)[ií][aá]['’](?:ts|sh|s)|h[aá][ií]gh|h[eé][ií]l[eé][oó]|(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[oó]r[aá]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:bhf|fh|f)[aá][ií]lt[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá][\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say the apples: na húlla",
-       "type": "contains",
-       "any": [
-        "húlla",
-        "húill"
-       ]
+       "label": "ask the price",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+mh[eé][aá]d|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)r[aá]gh[aá]s|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)r[aá]gh[aá]s|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][ií]d|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+ch[oó]sn[aá][ií][oó]nn|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[oó]st[aá]s|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "name the apples",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[uú]ll|(?:h|n-?|t-?)?[uú]ll[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Caoga cent an ceann.",
@@ -2761,16 +2770,19 @@
      ],
      "require": [
       {
-       "label": "Six of them: sé cinn",
+       "label": "say six",
        "type": "regex",
-       "pattern": "sé (cinn|úll)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[ií]nn|(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú]ll|(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+h[uú]ll[aá]|(?:ts|sh|s)[eé]|6)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say please",
+       "label": "six",
        "type": "regex",
-       "pattern": "le (do|bhur) thoil|más é do thoil é"
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]cht|(?:gc|ch|c)[uú][ií]g|(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][uú]r[oó]|n[ií]|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Seo duit. Aon rud eile?",
@@ -2783,11 +2795,25 @@
      ],
      "require": [
       {
-       "label": "A kilo of potatoes: cileagram prátaí",
+       "label": "say a kilo",
        "type": "regex",
-       "pattern": "(cileagram|chileagram|kilo|cíló) (prátaí|fataí)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[ií]l[eé][aá]gr[aá]m|(?:gc|ch|c)[ií]l[eé][aá]gr[aá][ií]m|(?:gc|ch|c)[ií]l[eé]|k[ií]l[oó]|(?:gc|ch|c)[ií]l[eé][oó])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "name potatoes",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bp|ph|p)r[aá]t[aá][ií]|(?:bp|ph|p)r[aá]t[aá][ií]|(?:bhf|fh|f)[aá]t[aá][ií]|(?:bp|ph|p)r[aá]t[aá][\\p{L}\\p{M}]*|phr[aá]t[aá][ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you want them",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]|n[ií]l|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Seo iad na cinn is fearr. Sé euro an cileagram.",
@@ -2800,11 +2826,19 @@
      ],
      "require": [
       {
-       "label": "Too dear: ródhaor",
+       "label": "say they are too dear",
        "type": "regex",
-       "pattern": "ródhaor|an-daor|daor"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:r[oó]dh[aá][oó]r|r[oó][- ]?dh[aá][oó]r|(?:nd|dh|d)[aá][oó]r|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][oó]m[aá]rc[aá]|r[oó]ch[oó]st[aá]s[aá]ch|(?:h|n-?|t-?)?[aá]n[- ]?(?:nd|dh|d)[aá][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "too dear",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][aá]d|r[oó]bh[eé][aá]g|(?:ts|sh|s)[aá][oó]r|(?:nd|dh|d)[uú][ií]t)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Bhuel, tá na cinn bheaga anseo níos saoire. Trí euro.",
@@ -2818,11 +2852,25 @@
      ],
      "require": [
       {
-       "label": "The small ones: na cinn bheaga",
+       "label": "say the small ones",
        "type": "regex",
-       "pattern": "na cinn|na prátaí"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][aá]g|(?:mb|bh|b)[eé][aá]g[aá]|bh[eé][aá]g[aá]|n[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[ií]nn[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n|n[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[ií]nn[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][oó])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you will take them",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[oó]gf[aá][ií]dh|(?:dt|th|t)[aá]bh[aá][ií]r|(?:ng|gh|g)l[aá]cf[aá][ií]dh|(?:mb|bh|b)[eé][ií]dh|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:gc|ch|c)[eé][aá]nn[oó][ií]dh|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][aá]rr[^\\p{L}\\p{M}\\d]+l[ií][oó]m|l[eé][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó][^\\p{L}\\p{M}\\d]+th[oó][ií]l|(?:dt|th|t)[oó]gf[aá]d|(?:mh|m)[aá]r[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you will take them",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+th[oó]gf[aá][ií]dh|n[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[ií]nn[^\\p{L}\\p{M}\\d]+mh[oó]r[aá]|n[ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Sin sé euro.",
@@ -2835,16 +2883,25 @@
      ],
      "require": [
       {
-       "label": "Can I: an féidir liom",
+       "label": "speak of a card",
        "type": "regex",
-       "pattern": "an féidir|an bhfuil"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]rt[aá]|ch[aá]rt[aá]|gc[aá]rt[aá]|(?:gc|ch|c)[aá]rt[aá][ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Pay by card: íoc le cárta",
+       "label": "ask if you can pay",
        "type": "regex",
-       "pattern": "íoc[^.?]*cárta|cárta[^.?]*íoc"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[eé][aá]df[aá][ií]nn|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+dt[oó]g[aá]nn|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ngl[aá]c[aá]nn|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+dt[ií]g)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r[^\\p{L}\\p{M}\\d]+l[ií][oó]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][oó]c|(?:h|n-?|t-?)?[aá][ií]rg[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[ií]r[ií]m)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

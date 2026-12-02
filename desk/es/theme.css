@@ -24,3 +24,10 @@
 ::selection{background:var(--mark);color:var(--ink)}
 .tx,.w{font-family:var(--read)}
 @media (max-width:820px){[data-screen=ch] #rail::before{margin:-10px -18px 0}}
+
+/* round 3: the face of the desk on Home and Lessons, in the phone app's own pattern and colours (docs/app-themes.md) */
+.face{background:#fff3d1;color:#1d1d1b;border:2px solid #1d1d1b;box-shadow:4px 4px 0 #1d1d1b;border-radius:18px;padding-top:42px}
+.face::before{bottom:auto;height:16px;background:repeating-linear-gradient(135deg,#e4252b 0 8px,#ffc20e 8px 16px,#0f4fbf 16px 24px,#0c9a52 24px 32px,#ff7a00 32px 40px);border-bottom:2px solid #1d1d1b}
+.face .fname{font:900 2.4rem/1.05 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}.face .fhello{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-weight:700}
+[data-theme=dark] .face{background:#2a2216;color:#f1e9d6;border-color:#f1e9d6;box-shadow:4px 4px 0 #000}[data-theme=dark] .face::before{border-bottom-color:#f1e9d6}
+@media (max-width:820px){.face{padding-top:30px;padding-bottom:14px}}

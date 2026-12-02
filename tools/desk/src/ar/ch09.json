@@ -667,7 +667,17 @@
           "كثير",
           "وكثير",
           "كثيرون",
-          "وكثيرون"
+          "وكثيرون",
+          "كثيرين",
+          "كثيرات",
+          "كثيرا",
+          "kathira",
+          "katheera",
+          "kathir",
+          "katheer",
+          "kteer",
+          "kathiratun",
+          "kathiran"
          ]
         },
         {
@@ -679,7 +689,17 @@
           "قليل",
           "وقليل",
           "بعض",
-          "وبعض"
+          "وبعض",
+          "قليلون",
+          "قليلين",
+          "قليلات",
+          "قليلا",
+          "qalila",
+          "qaleela",
+          "qalil",
+          "qaleel",
+          "qalilun",
+          "alil"
          ]
         }
        ],
@@ -2391,7 +2411,7 @@
     },
     {
      "t": "p",
-     "html": "The noun after them is singular and ends in -in. <b>مِئَتَانِ</b> and <b>أَلْفَانِ</b> lose their <b>نِ</b> before it."
+     "html": "The noun after them is singular and ends in -in. <b>مِئَتَانِ</b> and <b>أَلْفَانِ</b> lose their <b>نِ</b> before it. After بِ and other prepositions they are <b>مِئَتَيْ</b> and <b>أَلْفَيْ</b>: <b>بِمِئَتَيْ جُنَيْهٍ</b> (bi-miʾatay junayh), for two hundred pounds."
     },
     {
      "t": "table",
@@ -2855,13 +2875,7 @@
         "khams miat junayh",
         "khamsumiʾati junayh",
         "khamsumiati junayh",
-        "khamsumia junayh",
-        "khamsumiāʾati junayh",
-        "khamsumiaati junayh",
-        "khamsumiaa junayh",
-        "khamsu miāʾati junayh",
-        "khamsu miaati junayh",
-        "khams miaa junayh"
+        "khamsumia junayh"
        ],
        "why": "After hundreds: singular in -in.",
        "tr": "khamsu miʾati junayh"
@@ -3745,35 +3759,42 @@
      ],
      "require": [
       {
-       "label": "a shirt",
-       "type": "contains",
+       "label": "say you are looking for it",
+       "type": "say",
        "any": [
-        "قميص",
-        "قميصا",
-        "qamīṣ",
-        "qamis",
-        "qamisun",
-        "qamīṣun",
-        "qamisin",
-        "qamīṣin",
-        "qamīṣan",
-        "qamisan",
-        "وقميص",
-        "وقميصا"
+        "أَبْحَثُ",
+        "أُرِيد*",
+        "أَحْتَاجُ",
+        "أُفَتِّشُ"
        ]
       },
       {
-       "label": "for my brother",
-       "type": "contains",
+       "label": "name the shirt",
+       "type": "say",
        "any": [
-        "لأخي",
-        "li-akhī",
-        "li-akhi",
-        "liakhi",
-        "ولأخي"
+        "قَمِيص",
+        "قَمِيصًا"
+       ]
+      },
+      {
+       "label": "say for your brother",
+       "type": "say",
+       "any": [
+        "لِأَخِي",
+        "أَخِي"
+       ]
+      },
+      {
+       "label": "for your brother",
+       "type": "none",
+       "any": [
+        "لَا",
+        "لِأُخْتِي",
+        "أَبِي"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "عِنْدَنَا هٰذَا الْقَمِيصُ الْأَبْيَضُ، وَهٰذَا الْقَمِيصُ الْأَزْرَقُ. أَيُّ قَمِيصٍ أَجْمَلُ؟",
@@ -3799,52 +3820,44 @@
      ],
      "require": [
       {
-       "label": "the blue one",
-       "type": "contains",
+       "label": "say the blue one",
+       "type": "say",
        "any": [
-        "الأزرق",
-        "al-azraq",
-        "l-azraq",
-        "al-azraqu",
-        "l-azraqu",
-        "والأزرق"
+        "الْأَزْرَقُ",
+        "أَزْرَق"
        ]
       },
       {
-       "label": "more beautiful, or better",
-       "type": "contains",
+       "label": "say more beautiful",
+       "type": "say",
        "any": [
-        "أجمل",
-        "أحسن",
-        "ajmal",
-        "ajmalu",
-        "ajmala",
-        "aḥsan",
-        "ahsan",
-        "ahsanu",
-        "aḥsanu",
-        "أفضل",
-        "afḍal",
-        "afdal",
-        "afdalu",
-        "afḍalu",
-        "وأجمل",
-        "وأحسن",
-        "وأفضل"
+        "أَجْمَلُ",
+        "أَحْسَنُ",
+        "أَفْضَلُ",
+        "أَحْلَى"
        ]
       },
       {
-       "label": "how much",
-       "type": "contains",
+       "label": "ask how much",
+       "type": "say",
        "any": [
-        "بكم",
-        "bi-kam",
-        "bikam",
-        "bikami",
-        "وبكم"
+        "بِكَمْ",
+        "كَمْ",
+        "سِعْر",
+        "ثَمَن",
+        "قَدِّيش"
+       ]
+      },
+      {
+       "label": "the blue one is more beautiful",
+       "type": "none",
+       "any": [
+        "الْأَبْيَضُ أَجْمَلُ",
+        "لَيْسَ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هُوَ بِثَلَاثِينَ دِينَارًا.",
@@ -3870,33 +3883,42 @@
      ],
      "require": [
       {
-       "label": "very expensive",
-       "type": "contains",
+       "label": "say it is expensive",
+       "type": "say",
        "any": [
-        "غال جدا",
-        "ghālin jiddan",
-        "ghalin jiddan",
-        "ghal jiddan",
-        "ghali jiddan"
+        "غَالٍ",
+        "غَالِي",
+        "غَالِيًا",
+        "كَثِير"
        ]
       },
       {
-       "label": "cheaper",
-       "type": "contains",
+       "label": "ask for something cheaper",
+       "type": "say",
        "any": [
-        "أرخص",
-        "arkhaṣ",
-        "arkhas",
-        "arkhasu",
-        "arkhaṣu",
-        "وأرخص"
+        "أَرْخَصُ",
+        "أَرْخَصَ",
+        "رَخِيص"
        ]
       },
       {
-       "label": "A question",
-       "type": "question"
+       "label": "ask it",
+       "type": "say",
+       "any": [
+        "هَلْ",
+        "؟"
+       ]
+      },
+      {
+       "label": "it is expensive",
+       "type": "none",
+       "any": [
+        "لَيْسَ غَالِيًا",
+        "لَيْسَ"
+       ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "طَبْعًا. الْقَمِيصُ الْأَبْيَضُ أَرْخَصُ: عَشَرَةُ دَنَانِيرَ.",
@@ -3922,34 +3944,39 @@
      ],
      "require": [
       {
-       "label": "I want, or I will buy",
-       "type": "contains",
+       "label": "say good",
+       "type": "say",
        "any": [
-        "أريد",
-        "سأشتري",
-        "urīd",
-        "urid",
-        "uridu",
-        "urīdu",
-        "sa-ashtarī",
-        "sa-ashtari",
-        "saashtari",
-        "وأريد",
-        "وسأشتري"
+        "جَيِّد",
+        "حَسَنًا",
+        "مُمْتَاز",
+        "طَيِّب",
+        "تَمَام",
+        "جَمِيل",
+        "رَائِع",
+        "حِلْو"
        ]
       },
       {
-       "label": "two shirts",
-       "type": "contains",
+       "label": "say two shirts",
+       "type": "say",
        "any": [
-        "قميصين",
-        "qamīṣayni",
-        "qamisayni",
-        "qamisayn",
-        "وقميصين"
+        "قَمِيصَيْنِ",
+        "قَمِيصَانِ",
+        "قَمِيصَيْن",
+        "اِثْنَيْنِ"
+       ]
+      },
+      {
+       "label": "two",
+       "type": "none",
+       "any": [
+        "لَا أُرِيدُ",
+        "ثَلَاثَة"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "تَفَضَّلِي. عِشْرُونَ دِينَارًا، مِنْ فَضْلِكِ.",
@@ -3976,40 +4003,50 @@
      ],
      "require": [
       {
-       "label": "Here you are, to a man",
-       "type": "contains",
+       "label": "say here you are",
+       "type": "say",
        "any": [
-        "تفضل",
-        "tafaḍḍal",
-        "tafaddal",
-        "وتفضل"
+        "تَفَضَّلْ",
+        "تَفَضَّل"
        ]
       },
       {
-       "label": "Thank him",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
-        "شكرا",
-        "وشكرا",
-        "shukran"
+        "شُكْرًا",
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "مع السلامة",
-        "maʿa s-salāma",
-        "maa s-salama",
-        "maa as-salama",
-        "ma'a s-salama",
-        "ma'a as-salama",
-        "ma a s-salama",
-        "maa s-salamati",
-        "maʿa s-salāmati"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد"
+       ]
+      },
+      {
+       "label": "to a man",
+       "type": "none",
+       "any": [
+        "تَفَضَّلِي"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

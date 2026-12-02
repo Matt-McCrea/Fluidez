@@ -363,7 +363,7 @@
       /* 3a. mucho, otro, este and the like with noun */
       if (DETS2[w] && nextAdj && !DETS[w]) {
         var nq = NOUN[n1.lw], dq = DETS2[w];
-        if (nq && n1.lw !== 'azúcar' && !(/^(?:poc|much|tant)/.test(w) && /ic[oa]s?$/.test(n1.lw)) && !(FORMS[n1.lw] && !(/^(?:algun|vari|much|otr|poc|ningun)[oa]s$/.test(w) && FORMS[n1.lw].every(function (x) { return x[0] === 'participio'; }))) && !ADJ[n1.lw] && !nq.person && !P_TIME[n1.lw] && !NONVERB[n1.lw]) {
+        if (nq && n1.lw !== 'azúcar' && !(w === 'poco' && p1 && /^(?:tan|muy|son|es|está|están|era|eran|estaba|estaban|fue|fueron|sea|sean|un|algo|bastante)$/.test(p1.lw)) && !(/^(?:poc|much|tant)/.test(w) && /ic[oa]s?$/.test(n1.lw)) && !(FORMS[n1.lw] && !(/^(?:algun|vari|much|otr|poc|ningun)[oa]s$/.test(w) && FORMS[n1.lw].every(function (x) { return x[0] === 'participio'; }))) && !ADJ[n1.lw] && !nq.person && !P_TIME[n1.lw] && !NONVERB[n1.lw]) {
           if (nq.g && dq[0] !== nq.g) add(t.s, n1.e, 'Does "' + t.w + '" match the gender of "' + n1.w + '"? Look again.');
           else if (nq.n && dq[1] !== nq.n) add(t.s, n1.e, 'Does "' + t.w + '" match the number of "' + n1.w + '" (one or many)? Look again.');
         }
@@ -674,7 +674,34 @@
     [rx('(?:se|me|te|nos|lo|la|le|ya|no|nunca|siempre|él|ella|usted) a (\\p{L}+(?:ado|ido|ído|cho|sto|rto|eto))'), 'Is this "ha", from "haber"? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio'; }) && !NOUN[lc(m[1])]; }],
     [rx('(?:han|habían|hayan|hubieran) sido (\\p{L}+)'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio' && /s$/.test(x[1]); }) && !NOUN[lc(m[1])] && !/s$/.test(m[1]); }],
     [rx('fueron (\\p{L}+(?:ado|ido|ído|cho|rito|isto|erto|uelto))'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio'; }) && !/^(?:lado|partido|marido|vestido|sentido|resultado|hecho|dicho|todo|puesto)$/.test(m[1]) && !/s$/.test(m[1]); }],
-    [rx('(?:fue|ha sido|había sido|será) (\\p{L}+(?:ados|adas|idos|idas|chos|chas|tos|tas))'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.every(function (x) { return x[0] === 'participio'; }) && !NOUN[lc(m[1])] && !ADJ[lc(m[1])]; }]
+    [rx('(?:fue|ha sido|había sido|será) (\\p{L}+(?:ados|adas|idos|idas|chos|chas|tos|tas))'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.every(function (x) { return x[0] === 'participio'; }) && !NOUN[lc(m[1])] && !ADJ[lc(m[1])]; }],
+    /* round 3: the mistakes a learner made in the unit tests, and the ones the lessons call wrong */
+    [rx('(?:soy|eres|es|somos|tiene que ser) (?:' + NUMW + '|\\d+) años(?! de| sin| que| desde| en| y| ya)'), 'Age takes "tener": tengo veinte años. Look again.'],
+    [rx('(?:\\d+|' + NUMW + ') anos'), '"Anos" is another word: years are "años". Look again.'],
+    [/(?<!\p{L})(?:soy|eres|es|somos|son) (?:un|una) (?:abogad[oa]|profesor|profesora|médic[oa]|doctor|doctora|enfermer[oa]|ingenier[oa]|estudiante|arquitect[oa]|periodista|mesero|mesera|contador|contadora|policía|cociner[oa])(?=[.,;!?]|$)/giu, 'A job after "ser" takes no "un" or "una": es abogado. Look again.'],
+    [rx('(?:mi|tu|su|la|nuestra) (?:casa|oficina|finca) (?:es|era) en'), 'Where a thing is takes "estar" or "quedar": mi casa queda en... Look again.'],
+    [rx('(?:mi|tu|su|el|nuestro) (?:apartamento|hotel|banco|barrio|colegio|edificio|pueblo) (?:es|era) en'), 'Where a thing is takes "estar" or "quedar": el hotel queda en... Look again.'],
+    [/(?<!\p{L})(?:sé|sabes|sabe|sabemos|saben|no sé) (?:Lisboa|Roma|París|Madrid|Londres|Bogotá|Medellín|Cali|Cartagena|México|Lima|Quito|Buenos Aires|Colombia|España|Francia|Italia|Portugal|Irlanda|Canadá|Barcelona|Berlín|Nueva York)(?!\p{L})/gu, 'For knowing a place Spanish uses "conocer". Look again.'],
+    [/(?<!\p{L})(?:conozco|conoces|conoce|conocemos|conocen|conocí|conoció) a (?:Lisboa|Roma|París|Madrid|Londres|Bogotá|Medellín|Cali|Cartagena|México|Lima|Quito|Buenos Aires|Colombia|España|Francia|Italia|Portugal|Irlanda|Canadá|Barcelona|Berlín|Nueva York)(?!\p{L})/giu, 'A place takes no "a" after "conocer": conozco Roma. Look again.'],
+    [rx('tan (?:fotos|libros|amigos|amigas|hermanos|hermanas|años|cosas|personas|horas|días|problemas|zapatos|carros|plata|dinero|tiempo|gente|trabajo|hambre|sed|frío|calor|suerte)'), 'Before a noun "as much" or "as many" is "tanto, tanta, tantos, tantas". Look again.'],
+    [rx('(?:prefiero|quiero|me gusta más|me gusta) (?:mío|mía|míos|mías|tuyo|tuya|tuyos|tuyas|suyo|suya|suyos|suyas)'), '"Mine" as a thing takes the article: el mío, la mía. Look again.'],
+    [rx('más bien que'), '"Better than" is "mejor que". Look again.'],
+    [/(?:^|[.!?¡] ?)¡?[Qq]ue (?:te|se|le) (?:mejoras|mejora)(?!\p{L})/gu, 'A wish with "que" takes the subjunctive: que te mejores. Look again.'],
+    [rx('se (?:preocupas|preocupes|levantas|acuestas|quedas|vas|sientas|olvidas|equivocas|mejoras|cuidas|molestas)'), '"Se" goes with he, she, usted and they; with tú it is "te". Look again.'],
+    [rx('(?:tengo|tienes|tiene|tenemos|tienen|tenía|tenías) muy (?:frío|calor|hambre|sed|sueño|miedo|prisa|suerte|razón)'), 'With tener these are nouns: mucho frío, mucha hambre. Look again.'],
+    [rx('(?:felicitaciones|felicidades) para (?:tu|su|el|la|tus|sus)'), 'Congratulations "on" something is "por". Look again.'],
+    [/(?<!\p{L})(?:don|doña) (?:Gómez|Ruiz|Torres|Pérez|López|García|Rodríguez|Martínez|Díaz|Restrepo|Quintero|Rojas|Castro|Herrera|Jiménez|Moreno|Vargas)(?![\p{L} ]*\p{Lu})/gu, '"Don" and "doña" go with the first name: don Hernando, señor López. Look again.'],
+    [/(?:^|[.!?¿¡] ?)(?:Mi|Tu|Su|La|El|Nuestra|Nuestro) (?:apartamento|casa|cuarto|edificio|barrio|ciudad|oficina|finca) hay(?!\p{L})/gu, 'Whose it is, and what it has, takes "tener": mi apartamento tiene... Look again.'],
+    [/¿\s*(?:Cuyo|Cuya|Cuyos|Cuyas)(?!\p{L})/gu, '"Whose?" as a question is "¿De quién?". Look again.'],
+    [rx('mucho (?:popular|grande|bonito|bonita|caro|cara|barato|barata|lejos|cerca|bueno|buena|malo|mala|difícil|fácil|importante|interesante|tarde|temprano|cansado|cansada|alto|alta|pequeño|pequeña)'), 'Before an adjective "very" is "muy". Look again.'],
+    [/¿\s*[Cc]ómo (?:mucho|mucha|muchos|muchas)(?!\p{L})/gu, '"How much" and "how many" are "cuánto, cuánta, cuántos, cuántas". Look again.'],
+    [rx('(?:azules|verdes|negros|negras|cafés|grises|rojos|rojas|blancos|blancas|amarillos|amarillas) (?:ojos|camisas|zapatos|carros|casas|paredes|flores|puertas|pantalones|medias)'), 'In Spanish the colour goes after the noun: ojos azules. Look again.'],
+    [rx('muy (?:enorme|enormes|fantástico|fantástica|delicioso|deliciosa|increíble|horrible|maravilloso|maravillosa|excelente|perfecto|perfecta|gigantesco|diminuto|espectacular|precioso|preciosa)'), 'This word is already very strong: it takes no "muy". Look again.'],
+    [rx('más mal(?! que nunca)'), '"Worse" is "peor". Look again.'],
+    [rx('(?:la|el|mi|tu|su|esa|ese|esta|este) (?:playa|casa|tienda|oficina|finca|ciudad|estación|terminal|parque|banco|hotel|colegio|universidad|droguería|farmacia|plaza|iglesia|aeropuerto|museo|restaurante|apartamento|barrio|pueblo) (?:es|era) (?:más |muy |un poco )?(?:lejos|cerca)(?! de que)'), 'Where a place is takes "estar" or "quedar": queda lejos. Look again.', function (m, text) { return !/(?:es|era) (?:más |muy )?(?:lejos|cerca) (?:de lo que|para)/i.test(text.slice(m.index, m.index + m[0].length + 12)); }],
+    [rx('(?:me|te|nos|le|les) se'), 'The order is "se me", "se te", "se le": se me ocurrió. Look again.'],
+    [rx('insist(?:ió|o|e|en|imos|ieron|ía|í) para que'), '"Insistir" goes with "en que". Look again.'],
+    [rx('(?:vino|viene|venía|vienen) en mente'), 'Spanish says "venir a la mente". Look again.'],
   ];
   function stock(text, T, add) {
     RULES.forEach(function (r) {

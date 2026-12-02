@@ -661,7 +661,9 @@ function backFor(c, stories, texts) {
     }
     return null;
   }
-  [stories[0], texts[0], stories[1], texts[1]].forEach(t => { if (t && out.length < 2) { const s = excerpt(t); if (s) out.push({ id: c.id + '-b' + (out.length + 1), title: 'Back into Spanish: ' + t.title, sents: s }); } });
+  /* A1 to B1: nothing to write back that a later unit teaches (the future perfect, hubiera + participle: B2) */
+  const late = x => /^(?:a1|a2|b1)-/.test(c.id) && (unitsOf.later(c.id, x, E).length > 0 || /(?<!\p{L})(?:habré|habrás|habrá|habremos|habrán|hubiera|hubieras|hubiéramos|hubieran|hubiese|habría|habrías|habríamos|habrían) \p{L}+(?:ado|ido|ído|to|cho|so)(?!\p{L})/iu.test(x));
+  [stories[0], texts[0], stories[1], texts[1]].forEach(t => { if (t && out.length < 2) { const s = excerpt(t); if (s && !s.some(z => late(z.x))) out.push({ id: c.id + '-b' + (out.length + 1), title: 'Back into Spanish: ' + t.title, sents: s }); } });
   return out;
 }
 const trUsed = {}, trRow = new Set();

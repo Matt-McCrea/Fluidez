@@ -67,7 +67,10 @@
     },
     {
      "x": "Cá ndeachaigh tú?",
-     "en": "where did you go?"
+     "en": "where did you go?",
+     "alts": [
+      "Cá háit a ndeachaigh tú?"
+     ]
     }
    ],
    "blocks": [
@@ -224,7 +227,10 @@
       },
       {
        "x": "Cad a dúirt sé?",
-       "en": "What did he say?"
+       "en": "What did he say?",
+       "alts": [
+        "Céard a dúirt sé?"
+       ]
       },
       {
        "x": "Chuamar go dtí an trá agus d'itheamar ceapairí.",
@@ -718,7 +724,10 @@
       },
       {
        "x": "Cas ar chlé ag an gcoirnéal.",
-       "en": "Turn left at the corner."
+       "en": "Turn left at the corner.",
+       "alts": [
+        "Ag an gcoirnéal cas ar chlé."
+       ]
       },
       {
        "x": "Siúil síos an tsráid agus cas ar dheis.",
@@ -1145,7 +1154,12 @@
      "items": [
       {
        "x": "Is féidir liom snámh.",
-       "en": "I can swim."
+       "en": "I can swim.",
+       "alts": [
+        "Tá snámh agam.",
+        "Tá mé in ann snámh.",
+        "Táim in ann snámh."
+       ]
       },
       {
        "x": "Ba mhaith liom dul abhaile.",
@@ -1686,7 +1700,10 @@
      {
       "x": "Dia daoibh.",
       "en": "Hello.",
-      "s": "Liam"
+      "s": "Liam",
+      "alts": [
+       "Dia dhaoibh."
+      ]
      },
      {
       "x": "Liam is ainm dom.",
@@ -1703,7 +1720,13 @@
      {
       "x": "Is mise Nina.",
       "en": "I am Nina.",
-      "s": "Nina"
+      "s": "Nina",
+      "alts": [
+       "Nina is ainm dom.",
+       "Mise Nina.",
+       "Is mé Nina.",
+       "Nina atá orm."
+      ]
      },
      {
       "x": "Fuair mé na leabhair.",
@@ -1795,7 +1818,10 @@
      {
       "x": "Dia daoibh!",
       "en": "Hello!",
-      "s": "Nóra"
+      "s": "Nóra",
+      "alts": [
+       "Dia dhaoibh."
+      ]
      },
      {
       "x": "Cá ndeachaigh sibh?",
@@ -2383,13 +2409,19 @@
      ],
      "require": [
       {
-       "label": "Use díreach ar aghaidh",
-       "type": "contains",
-       "any": [
-        "díreach ar aghaidh"
-       ]
+       "label": "say straight ahead",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií]r[eé][aá]ch|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]gh[aá][ií]dh|ch[uú]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[oó]s[aá][ií]gh|l[eé][aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]gh[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say straight ahead",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[aá]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+chl[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dh[eé][ií]s|n[ií]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus ansin? Ar chlé?",
@@ -2402,13 +2434,19 @@
      ],
      "require": [
       {
-       "label": "Use cas ar dheis",
-       "type": "contains",
-       "any": [
-        "cas ar dheis"
-       ]
+       "label": "say turn right",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dh[eé][ií]s|(?:nd|dh|d)[eé][ií]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "turn right",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dh[eé][ií]s|(?:(?:gc|ch|c)[aá]s|(?:dt|th|t)[eé][ií]gh)[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+chl[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g|n[ií][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá]s|(?:gc|ch|c)[aá]s[aá]nn)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go raibh maith agat. An bhfaca tú bus anseo?",
@@ -2421,13 +2459,19 @@
      ],
      "require": [
       {
-       "label": "Use ní fhaca",
-       "type": "contains",
-       "any": [
-        "ní fhaca"
-       ]
+       "label": "say you did not",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá]|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá]s|n[ií][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you did not",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:ch[oó]n[aá][ií]c|n[ií][^\\p{L}\\p{M}\\d]+fh[eé][ií]c[ií]m|n[ií]l|n[ií][^\\p{L}\\p{M}\\d]+h[eé][aá]|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá][^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|(?:ts|sh|s)[eé]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá an mála seo an-mhór. An féidir leat cabhrú liom?",
@@ -2440,13 +2484,19 @@
      ],
      "require": [
       {
-       "label": "Use is féidir",
-       "type": "contains",
-       "any": [
-        "is féidir"
-       ]
+       "label": "say you can",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r|(?:gc|ch|c)[ií]nnt[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+nd[oó][ií]gh|(?:dt|th|t)[ií]g[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:bhf|fh|f)[aá][ií]lt[eé]|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]mhr[aá]s|(?:gc|ch|c)[aá]bhr[oó][ií]dh|(?:dt|th|t)[aá]bh[aá][ií]r[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[aá]bht)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you can",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r|n[ií]l|(?:ts|sh|s)[eé][aá]|n[ií][^\\p{L}\\p{M}\\d]+th[ií]g|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r[^\\p{L}\\p{M}\\d]+l[eé][aá]t)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá tú an-deas! Ar mhaith leat cupán tae?",
@@ -2459,15 +2509,25 @@
      ],
      "require": [
       {
-       "label": "Use ba mhaith, níor mhaith or caithfidh mé",
-       "type": "contains",
-       "any": [
-        "ba mhaith",
-        "níor mhaith",
-        "caithfidh mé"
-       ]
+       "label": "say yes, or that you must go",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:gc|ch|c)[aá][ií]thf[ií]dh|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r|(?:gc|ch|c)[ií]nnt[eé]|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+bhr[eé][aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "thank her, or say that you must go",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:(?:h|n-?|t-?)?[aá]g[aá]t|(?:h|n-?|t-?)?[aá]g[aá][ií]bh|(?:h|n-?|t-?)?[aá]gh[aá]t)|(?:ng|gh|g)rm[aá]|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]['’](?:h|n-?|t-?)?[aá]t|(?:gc|ch|c)[aá][ií]thf[ií]dh|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+bhr[eé][aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá][ií]thf[ií]dh[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+mh[aá][ií]th[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:ts|sh|s)[eé][aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2530,7 +2590,10 @@
      "model": [
       {
        "x": "Ba mhaith, go raibh maith agat.",
-       "en": "Yes, I would, thank you."
+       "en": "Yes, I would, thank you.",
+       "alts": [
+        "Ba mhaith liom, go raibh maith agat."
+       ]
       }
      ],
      "model2": [
@@ -2550,7 +2613,11 @@
      "model": [
       {
        "x": "Ní féidir liom teacht.",
-       "en": "I cannot come."
+       "en": "I cannot come.",
+       "alts": [
+        "Níl mé in ann teacht.",
+        "Nílim in ann teacht."
+       ]
       }
      ],
      "model2": [
@@ -2578,6 +2645,9 @@
        "x": "Chuaigh mé abhaile.",
        "en": "I went home."
       }
+     ],
+     "alts": [
+      "Cá háit a ndeachaigh tú?"
      ]
     },
     {
@@ -2590,7 +2660,11 @@
      "model": [
       {
        "x": "An féidir leat cabhrú liom?",
-       "en": "Can you help me?"
+       "en": "Can you help me?",
+       "alts": [
+        "An féidir leat cuidiú liom?",
+        "An bhfuil tú in ann cabhrú liom?"
+       ]
       }
      ]
     },

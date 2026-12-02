@@ -363,7 +363,10 @@
      "items": [
       {
        "en": "My father is a teacher.",
-       "x": "Mon père est professeur."
+       "x": "Mon père est professeur.",
+       "alts": [
+        "Mon père est enseignant."
+       ]
       },
       {
        "en": "Her mother is a nurse.",
@@ -454,6 +457,10 @@
          "type": "regex",
          "pattern": "s['’]appelle|\\bans\\b|\\b(est|sont)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ma mère s'appelle Amy. Mon frère a vingt ans. Mes parents sont professeurs."
@@ -998,6 +1005,10 @@
          "type": "regex",
          "pattern": "\\b(et|mais)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ma sœur s'appelle Lucy. Elle est grande et très gentille."
@@ -1412,7 +1423,7 @@
         {
          "label": "A colour",
          "type": "regex",
-         "pattern": "vert|bleu|blanc|noir|rouge|gris|jaune",
+         "pattern": "vert|bleu|blanc|blanche|noir|rouge|gris|jaune|orange|violet|violette|marron|rose|beige|brun|brune",
          "flags": "i"
         },
         {
@@ -1420,6 +1431,10 @@
          "type": "regex",
          "pattern": "je (ne )?suis|[çc]a va",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "La porte est verte et les fenêtres sont blanches. Je suis contente, mais un peu fatiguée."
@@ -2001,13 +2016,13 @@
         {
          "label": "What you do",
          "type": "regex",
-         "pattern": "je (ne )?(suis|travaille|cherche)",
+         "pattern": "j['’](étudie|etudie|enseigne)|je (ne )?(suis|travaille|cherche|fais|vais)",
          "flags": "i"
         },
         {
          "label": "Where, or for whom",
          "type": "regex",
-         "pattern": "\\b(dans|pour|[àa]|au)\\b",
+         "pattern": "\\b(dans|pour|[àa]|au|chez|en|avec)\\b",
          "flags": "i"
         },
         {
@@ -2015,6 +2030,10 @@
          "type": "regex",
          "pattern": "\\b(mon|ma|mes)\\b.*\\b(est|sont|travaille|travaillent)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je suis professeure. Je travaille dans un lycée à Leeds. Mon frère est cuisinier et ma mère est retraitée."
@@ -2521,7 +2540,10 @@
    "lines": [
     {
      "en": "Théo is fifteen.",
-     "x": "Théo a quinze ans."
+     "x": "Théo a quinze ans.",
+     "alts": [
+      "Théo a 15 ans."
+     ]
     },
     {
      "en": "His mother, Claire, is very kind.",
@@ -2548,7 +2570,11 @@
      "alts": [
       "Ses amis ne sont pas très heureux : ils ont de vieux vélos.",
       "Ses amis ne sont pas très contents : ils ont des vieux vélos.",
-      "Ses amis ne sont pas très heureux : ils ont des vieux vélos."
+      "Ses amis ne sont pas très heureux : ils ont des vieux vélos.",
+      "Ses amis sont pas très contents : ils ont de vieux vélos.",
+      "Ses amis sont pas très heureux : ils ont de vieux vélos.",
+      "Ses amis sont pas très contents : ils ont des vieux vélos.",
+      "Ses amis sont pas très heureux : ils ont des vieux vélos."
      ]
     },
     {
@@ -2580,7 +2606,10 @@
     },
     {
      "x": "Ma sœur a vingt ans.",
-     "en": "My sister is twenty."
+     "en": "My sister is twenty.",
+     "alts": [
+      "Ma sœur a 20 ans."
+     ]
     },
     {
      "x": "Elle est étudiante et elle est jolie.",
@@ -2615,6 +2644,25 @@
       "C'est ma mère.",
       "La femme sur la photo, c'est ma mère.",
       "C'est ma mère, elle est professeure."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[cç][^\\p{L}\\d]{0,2}[eéèêë]st(?:[^.?!]*[^\\p{L}\\d.?!])m[aàâä][^\\p{L}\\d]+(?:m[eéèêë]r[eéèêë]|m[aàâä]m[aàâä]n)|^[^\\p{L}]*ma (mère|maman)(?=[^\\p{L}]*$))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say c'est ma mère"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2625,6 +2673,31 @@
       "Oui, c'est mon père.",
       "Oui, c'est mon père, il est professeur.",
       "Oui, c'est lui, c'est mon père."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[oôö]n[^\\p{L}\\d]+(?:p[eéèêë]r[eéèêë]|p[aàâä]p[aàâä])|[cç][^\\p{L}\\d]{0,2}[eéèêë]st[^\\p{L}\\d]+(?:(?:b[iîï][eéèêë]n[^\\p{L}\\d]+))?l[uùûü][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is your father"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2638,6 +2711,37 @@
       "Elle est grande et gentille.",
       "Elle est petite et gentille.",
       "Elle est jeune et très gentille."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[eéèêë]ll[eéèêë]|m[aàâä][^\\p{L}\\d]+m[eéèêë]r[eéèêë]|m[aàâä][^\\p{L}\\d]+m[aàâä]m[aàâä]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "talk about her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[eéèêë]t|m[aàâä][iîï]s|,\\s*(elle|très|petite|grande|gentille|jeune)|elle est[^]*elle (est|a))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say two things"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]l[^\\p{L}\\d]+[eéèêë]st|[iîï]l[^\\p{L}\\d]+[aàâä])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "she, not he"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[eéèêë]ll[eéèêë][^\\p{L}\\d]+[eéèêë]st(?:[^.?!]*[^\\p{L}\\d.?!])(?:[eéèêë]t|m[aàâä][iîï]s)[^\\p{L}\\d]+(?:(?:tr[eéèêë]s[^\\p{L}\\d]+))?(?:p[eéèêë]t[iîï]t|gr[aàâä]nd|g[eéèêë]nt[iîï]l|bl[oôö]nd|br[uùûü]n|[cç][oôö]nt[eéèêë]nt|[iîï]nt[eéèêë]ll[iîï]g[eéèêë]nt|p[aàâä]t[iîï][eéèêë]nt|[eéèêë]l[eéèêë]g[aàâä]nt))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "agree with her"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2651,15 +2755,35 @@
      ],
      "require": [
       {
-       "label": "uses de",
-       "type": "contains",
-       "any": [
-        "de ma",
-        "de mon",
-        "de mes"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:n[oôö]n|p[aàâä]s[^\\p{L}\\d]+m[oôö]n[^\\p{L}\\d]+[cç]h[iîï][eéèêë]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say no"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(?:d[eéèêë]|[aàâä])[^\\p{L}\\d]+m[aàâä][^\\p{L}\\d]+(?:(?:p[eéèêë]t[iîï]t[eéèêë][^\\p{L}\\d]+|gr[aàâä]nd[eéèêë][^\\p{L}\\d]+))?s(?:œ|oe)[uùûü]r|(?:d[eéèêë]|[aàâä])[^\\p{L}\\d]+m[aàâä][^\\p{L}\\d]+(?:(?:p[eéèêë]t[iîï]t[eéèêë][^\\p{L}\\d]+|gr[aàâä]nd[eéèêë][^\\p{L}\\d]+))?s[oôö][eéèêë][uùûü]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say whose dog it is: de ma sœur, à ma sœur"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say no, not yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n['’]est pas (le chien de|à|celui de) ma)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say that it is your sister's"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Il est noir ou blanc, le chien ?",
@@ -2669,6 +2793,31 @@
       "Il est noir.",
       "Il est blanc.",
       "Il est noir et blanc."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:n[oôö][iîï]r|bl[aàâä]n[cç]|gr[iîï]s|br[uùûü]n|m[aàâä]rr[oôö]n|r[oôö][uùûü]x|b[eéèêë][iîï]g[eéèêë]|noire?s? et blanc)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say a colour"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[eéèêë]ll[eéèêë][^\\p{L}\\d]+[eéèêë]st)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "il, for le chien"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -3001,6 +3150,9 @@
     "belle",
     "vieille",
     "maison"
+   ],
+   "alts": [
+    "C'est une vieille maison très belle."
    ]
   },
   {

@@ -427,7 +427,7 @@
       var paintLow = function () {
         var r = pfocus.indexOf('mine') !== -1 && window.GameItems.mineReady ? window.GameItems.mineReady(focusThemes(pfocus)) : null;
         lowBox.hidden = !(r && r.low);
-        if (r && r.low) lowTxt.textContent = 'Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.';
+        if (r && r.low) lowTxt.textContent = (r.ready ? 'Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.' : 'Your phrases are all done for today. They come back when they are due.');
       };
       function paintCov() { paintLow(); pcovLine.textContent = phrasesText(focusThemes(pfocus)); }
       paintCov();

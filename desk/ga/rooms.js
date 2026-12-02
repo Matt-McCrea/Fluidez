@@ -62,6 +62,7 @@
         inp.addEventListener('input', function () { noun = inp.value.trim(); if (by[noun]) { gender = by[noun].g; gsel.querySelector('select').value = gender; } out(); });
         function out() {
           D.clear(res); if (!noun) { res.appendChild(D.el('p', 'muted', 'Type a noun.')); return; }
+          if (/\s/.test(noun)) { var lead = noun.replace(/\s+\S+$/, ''); res.appendChild(D.el('p', 'muted', 'Type the noun on its own and leave out \u201C' + lead + '\u201D: the room puts what comes before it from the list.')); return; }
           var c = ctxOf(ctxId), w = by[noun];
           if (c.cons && vowel(noun)) { res.appendChild(D.el('p', 'muted', 'This room does not cover nouns that start with a vowel after ' + c.label.split(' ')[0] + '. Try a consonant, or another number.')); return; }
           var r = c.res(noun, gender), line = D.el('p', 'big tx'); line.lang = 'ga'; line.innerHTML = '<span class="muted">' + D.esc(c.label) + ' + ' + D.esc(noun) + '</span> &rarr; <b>' + D.esc(r.text) + '</b>';

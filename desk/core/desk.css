@@ -152,3 +152,63 @@ input[type=radio],input[type=checkbox]{accent-color:var(--accent)}.filebtn:focus
 .words2 li{flex-wrap:wrap}.words2 li>.winfo{flex:1 0 100%;order:9;margin-top:-4px}.stack>p{margin-bottom:0}
 @media (max-width:1180px){#dock.word .found{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}#dock.word .entry:has(.tablewrap){grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-content:start}#dock.word .entry>.tablewrap{grid-column:2;grid-row:1/span 6}#dock.word .entry>:not(.tablewrap){grid-column:1}#dock.word .entry table.t{margin:0}}
 .bar+p{margin-top:12px}
+
+/* round 3 of the panel: feedback that teaches, one filled button, one column that stays put, each desk its own face, a short header when narrow */
+/* feedback: one short line in red, then the right sentence large in ink, the right words underlined in green, what was written struck through */
+.fb{font-size:var(--t2);margin-top:6px}.fb.bad{color:var(--ink)}.fbhead{color:var(--bad);font-weight:600}
+.fixline{display:block;font-family:var(--read);font-size:var(--t4);line-height:1.6;color:var(--ink);margin:3px 0 2px;max-width:68ch}
+ins,.fixline u.fixok{background:none;color:var(--good);text-decoration:underline 2px;text-underline-offset:4px;border-radius:0;padding:0;font-weight:600}
+del,.fixline s.fixwas{background:none;color:var(--muted);text-decoration:line-through 1.5px;border-radius:0;padding:0;font-weight:400}
+.fb .why{display:block;margin-top:3px;font-size:var(--t2);color:var(--muted)}.fb.good{color:var(--good)}.fb .fixline+.tr{display:block;margin-top:-2px}
+.field.bad{background:var(--paper)}.opt.bad{background:var(--paper)}.opts .opt.bad::after{content:"\00a0\2717";color:var(--bad);font-weight:700}.opts .opt.good::after{content:"\00a0\2713";color:var(--good);font-weight:700}
+/* one filled button on a screen: the way on, at its end. Check and the buttons inside a page are drawn in outline */
+.btn.check,[data-screen=ch] #page .btn.primary:not(.pagefoot .btn,.askbox .btn,.testres+.row .btn){background:var(--paper);color:var(--ink);border-color:var(--ink);font-weight:600}
+[data-screen=ch] #page .btn.primary:not(.pagefoot .btn,.askbox .btn,.testres+.row .btn):hover{border-color:var(--accent);color:var(--accent)}
+/* one column: 760 of text on every step, Previous and Next at its right edge on every page of a unit */
+#page,.nodock #page{max-width:calc(var(--edge) + 798px);padding-right:38px}#page.wide,.nodock #page.wide{max-width:calc(var(--edge) + 1132px)}
+#page.wide>.stepbar,#page.wide>div>.stepbar,#page.wide .pagefoot{max-width:760px}
+.stepbar{max-width:760px}
+@media (max-width:1180px){#page,.nodock #page{padding-right:32px}}
+/* home: the face of the desk, then the page and a column beside it */
+.face{position:relative;isolation:isolate;min-height:160px;margin:0 0 30px;padding:26px 34px;border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:8px;background:var(--side);color:var(--ink)}
+.face::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.face .fname{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;font:700 2.5rem/1.1 var(--head)}.face .fnative{font-family:var(--read);font-weight:400}
+.face .fhello{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:var(--t4)}.face .fhello .tx{font-family:var(--read);font-size:var(--t5)}.face .say{color:inherit}.face .say:hover{background:color-mix(in srgb,currentColor 14%,transparent)}
+.homegrid{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:0 48px;align-items:start}.homegrid>.homemain{min-width:0;max-width:760px}
+.sixwords{border:1px solid var(--line);background:var(--paper);border-radius:var(--rad);padding:18px 20px 12px;margin-top:6px;position:sticky;top:88px}
+.sixwords h2{margin:0 0 2px;font-size:var(--t4)}.sixwords .lt{margin:0 0 8px;color:var(--muted);font-size:var(--t2)}.sixwords ul{list-style:none;margin:0;padding:0}
+.sixwords li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 6px;align-items:center;padding:7px 0;border-top:1px dotted var(--line)}.sixwords li .tx{font-size:var(--t4)}.sixwords li .en{grid-column:1;color:var(--muted);font-size:var(--t2)}.sixwords li .tr{grid-column:1;display:block}.sixwords li .say{grid-column:2;grid-row:1}.sixwords .go{margin:10px 0 4px;display:inline-block;color:var(--accent);font-weight:600;text-decoration:none}.sixwords .go:hover{text-decoration:underline}
+@media (max-width:1180px){.homegrid{grid-template-columns:minmax(0,1fr)}.sixwords{position:static;max-width:760px;margin-top:26px}}
+/* foreign words keep one face, the reading face, in buttons and boxes too; English keeps the face of the page */
+.opt [lang]:not([lang^=en]),.opt[lang]:not([lang^=en]),.chip[lang]:not([lang^=en]),.chips [lang]:not([lang^=en]),.field[lang]:not([lang^=en]):not(.searchbox){font-family:var(--read)}
+.opt .tx[lang]:not([lang^=en]),.opt>[lang]:not([lang^=en]){font-size:var(--t4)}.board .tx:not([lang]){font-family:var(--body)}
+/* matching: two columns on one row grid; a joined pair shares a colour and a number */
+.set .board{grid-auto-flow:row dense;gap:8px 26px;align-items:start}.board>.stack{display:contents}.board>.stack:first-child>*{grid-column:1}.board>.stack:last-child>*{grid-column:2}
+.board>.stack>.row{gap:4px}.board .row>.opt{flex:1 1 100%}.board .opt{min-height:48px;width:100%;display:flex;align-items:center;gap:10px}.board .fb:empty{display:none}
+.board .opt .tag{flex:none;width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;font:700 var(--t1)/1 var(--body);color:var(--muted)}.board .opt .tag:empty{visibility:hidden}
+.board .opt.joined .tag{color:#fff;background:var(--pc,var(--pick))}.board .opt.joined{background:color-mix(in srgb,var(--pc,var(--pick)) 12%,var(--paper));border-color:var(--pc,var(--pick))}
+.board .opt.p0{--pc:#2b5fa8}.board .opt.p1{--pc:#7a4fa0}.board .opt.p2{--pc:#1f7a6a}.board .opt.p3{--pc:#a8572b}.board .opt.p4{--pc:#3f6a1f}.board .opt.p5{--pc:#a03a68}.board .opt.p6{--pc:#3a5f7a}.board .opt.p7{--pc:#806a1a}
+[data-theme=dark] .board .opt.joined .tag{color:#111}[data-theme=dark] .board .opt.p0{--pc:#8db4f0}[data-theme=dark] .board .opt.p1{--pc:#c4a3e6}[data-theme=dark] .board .opt.p2{--pc:#7fd6c4}[data-theme=dark] .board .opt.p3{--pc:#f0ab84}[data-theme=dark] .board .opt.p4{--pc:#a9d68a}[data-theme=dark] .board .opt.p5{--pc:#f09cc3}[data-theme=dark] .board .opt.p6{--pc:#9cc3e0}[data-theme=dark] .board .opt.p7{--pc:#e0cc7f}
+.board .opt.good,.board .opt.bad{background:var(--paper)}
+/* the reading after a word in a line of English: its own left to right span, a little apart, never broken */
+.sndt{margin-inline-start:.3em;white-space:nowrap;color:var(--muted);font:400 var(--t2)/1.45 var(--body);unicode-bidi:isolate}
+/* search as a button where the header has to be short */
+.searchbtn{display:none}
+@media (max-width:820px){
+ #app{display:grid;grid-template-columns:minmax(0,1fr) auto;position:relative}.mid{display:contents}
+ #rail,[data-screen=ch] #rail{grid-column:1;grid-row:1;position:static;height:auto;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:6px 14px;padding:8px 8px 8px 16px;border-right:0;border-bottom:1px solid var(--line);overflow:visible}
+ #rail::before{display:none}.brand span,.practice,.chnav{display:none}.brand b{font-size:var(--t4);white-space:nowrap}
+ .nav{flex-direction:row;flex-wrap:wrap;gap:0 2px}.nav a,[data-screen=ch] .nav a{padding:4px 8px;font-size:var(--t2);white-space:nowrap}
+ .topbar{grid-column:2;grid-row:1;position:static;padding:8px 16px 8px 4px;border-bottom:1px solid var(--line);gap:8px;align-self:stretch}
+ #page{grid-column:1/-1;grid-row:2}
+ .searchwrap{display:none}.searchbtn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%}
+ .topbar.sopen .searchwrap{display:block;position:absolute;left:12px;right:12px;top:6px;z-index:30;max-width:none}.searchwrap kbd{display:none}
+ #dock{max-height:40vh}
+ .face{min-height:0;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 20px;padding:14px 20px;margin-bottom:18px}#page .face .fname{font-size:var(--t5)}#page .face .fhello{font-size:var(--t3)}
+}
+.stepend:has(.askbox .panel) .pagefoot .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--ink)}
+/* a word list row: the word and its speaker never part, the English starts after them, the grammar note has a line of its own */
+.words2 li>.wx{flex:0 1 auto;min-width:40%;max-width:100%}.words2 li>.wx .nb{white-space:nowrap}.words2 li>.wx+.muted{flex:1 1 30%}
+/* a conversation line as on the phone: the name over it, the speaker in its own column, the English under it on asking */
+.bubble .bname{display:block;font:600 var(--t1)/1.4 var(--body);color:var(--accent);margin-bottom:2px}.bubble>.row{flex-wrap:nowrap;align-items:flex-start;justify-content:space-between;gap:12px}.bubble>.row>.say{flex:none;margin-top:2px}.bubble>.row>.tx{font-size:var(--t4);line-height:1.5}
+.bubble .btn.small.ghost{padding:2px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}.compose>.row{margin-top:6px}

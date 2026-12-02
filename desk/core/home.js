@@ -56,9 +56,32 @@
 
   /* ---- home ---- */
   function link(href, text, cls) { var a = D.el('a', cls || '', text); a.href = href; return a; }
-  D.screen('home', function (host) {
-    if (fresh()) return welcome(host);
-    var nx = D.nextStep(), done = Object.keys(D.get('prog', {}).done || {}).length;
+  /* the face of the desk, as on its phone app: the name (in both scripts where there are two), a word of welcome, the app's own pattern (theme.css) */
+  var FACE = { es: { hello: 'Bienvenida' }, ga: { hello: 'Fáilte' }, fr: { hello: 'Bienvenue' }, nl: { hello: 'Welkom' }, ru: { native: 'Свобо́дно', hello: 'Добро́ пожа́ловать' }, ar: { native: 'طَلَاقَة', hello: 'أَهْلًا' } };
+  function face(host) {
+    var f = FACE[D.lang.code] || {}, b = D.el('div', 'face'), n = D.el('p', 'fname'); b.dataset.face = D.lang.code;
+    n.appendChild(D.el('span', 'fbrand', D.brand())); if (f.native) { var s = D.el('span', 'fnative', f.native); s.lang = D.lang.bcp; s.dir = D.lang.dir; s.dataset.nosnd = '1'; n.appendChild(s); } b.appendChild(n);
+    if (f.hello) { var h = D.el('p', 'fhello'); h.appendChild(D.el('span', null, 'Welcome')); h.appendChild(D.target(f.hello, { plain: true })); var sb = D.sayBtn(f.hello); if (sb) h.appendChild(sb); b.appendChild(h); }
+    host.appendChild(b);
+  }
+  /* beside the page: the words of the next lesson, with their sound */
+  var NUM = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
+  function sixWords(grid, nx) {
+    var c = nx ? nx.c : D.units().filter(function (x) { return !x.optional; })[0], lid = nx && nx.st.part === 'lesson' ? nx.st.id : null; if (!c) return;
+    D.loadChapter(c.id).then(function (ch) {
+      if (!grid.isConnected) return;
+      var L = ch.lessons.filter(function (l) { return l.id === lid; })[0] || ch.lessons.filter(function (l) { return !D.isDone(ch.id, 'lesson', l.id); })[0]; if (!L) return;
+      var ws = (L.words || []).filter(function (w) { return w.x && w.en && String(w.x).length <= 28 && !/…|\.\.\.|_/.test(w.x); }).slice(0, 6); if (ws.length < 3) return;
+      var side = D.el('aside', 'sixwords'), h = D.el('h2', null, 'Lesson ' + (ch.lessons.indexOf(L) + 1) + ' in ' + NUM[ws.length] + ' words'); h.id = 'sixw'; side.setAttribute('aria-labelledby', 'sixw'); side.appendChild(h); side.appendChild(D.el('p', 'lt', L.title));
+      var ul = D.el('ul'); ws.forEach(function (w) { var li = D.el('li'); li.appendChild(D.target(w.x)); var sb = D.sayBtn(w.x); if (sb) li.appendChild(sb); var t = Array.isArray(w.tr) ? w.tr[0] : w.tr; if (t) { var tr = D.el('span', 'tr', t); tr.dir = 'ltr'; li.appendChild(tr); } li.appendChild(D.el('span', 'en', w.en)); ul.appendChild(li); }); side.appendChild(ul);
+      side.appendChild(link(D.stepHash(ch.id, { part: 'lesson', id: L.id }), D.isDone(ch.id, 'lesson', L.id) || D.stepState(ch.id, { part: 'lesson', id: L.id }) ? 'Open the lesson' : 'Start the lesson', 'go')); grid.appendChild(side);
+    }, function () {});
+  }
+  function homeGrid(page) { page.classList.add('wide'); face(page); var g = D.el('div', 'homegrid'), m = D.el('div', 'homemain'); g.appendChild(m); page.appendChild(g); return { grid: g, main: m }; }
+  D.screen('home', function (page) {
+    var hg = homeGrid(page), host = hg.main;
+    if (fresh()) { welcome(host); sixWords(hg.grid, null); return; }
+    var nx = D.nextStep(), done = Object.keys(D.get('prog', {}).done || {}).length; sixWords(hg.grid, nx);
     host.appendChild(D.el('h1', null, 'What to do next'));
     awayCard(host);
     if (nx) {
@@ -161,7 +184,7 @@
   /* ---- lessons: the contents page ---- */
   D.screen('lessons', function (host, args) {
     var bands = bandsOf(), nx = D.nextStep(), b = bands.indexOf(args.id) >= 0 ? args.id : (nx ? nx.c.band : bands[0]), q = '';
-    host.classList.add('wide'); host.appendChild(D.el('h1', null, 'Lessons'));
+    host.classList.add('wide'); face(host); host.appendChild(D.el('h1', null, 'Lessons'));
     host.appendChild(D.el('p', 'muted', 'Every unit and its lessons. Nothing is locked: open any one you like.'));
     host.appendChild(levelTests()); if (!D.units(b).some(function (c) { return (c.counts || {}).hear || (c.counts || {}).talk; }) && D.units().some(function (c) { return (c.counts || {}).hear; })) host.appendChild(D.el('p', 'muted', b + ' has no listening and no speaking pages yet, because its texts have no recordings.')); if (bands.length > 1) { var tabs = D.el('div', 'tabsbar'); tabs.setAttribute('role', 'tablist'); bands.forEach(function (x) { var t = D.el('button', null, D.levelName(x)); t.type = 'button'; t.setAttribute('role', 'tab'); t.setAttribute('aria-selected', x === b ? 'true' : 'false'); t.addEventListener('click', function () { D.go('#/lessons/' + x); }); tabs.appendChild(t); }); host.appendChild(tabs); }
     var fi = D.el('input', 'field'); fi.type = 'search'; fi.placeholder = 'Filter these lessons, for example: ' + ({ es: 'past, por, directions', fr: 'past, gender, directions', nl: 'past, word order, directions', ru: 'genitive, aspect, directions', ar: 'past, plural, directions', ga: 'past, genitive, directions' }[D.lang.code] || 'past, directions'); fi.setAttribute('aria-label', 'Filter lessons'); fi.style.maxWidth = '460px'; host.appendChild(fi);
@@ -202,7 +225,15 @@
   function unitEnd(host, c, ch) {
     var p = D.el('section', 'panel unitend'), can = canDoOf(ch), own = ownWriting(c.id), te = testOf(c), g = te && D.gotOf(c.id, 'test', te.id), us = D.units().filter(function (x) { return !x.optional; }), nu = c.optional ? null : us[us.map(function (x) { return x.id; }).indexOf(c.id) + 1], last = !c.optional && (!nu || nu.band !== c.band);
     p.appendChild(D.el('h2', null, D.unitName(c) + ' is done')); if (g) p.appendChild(D.el('p', 'muted', 'The test: ' + g[0] + ' of ' + g[1] + ' right.'));
+    /* what the test showed missing is not ticked: those lessons stand apart, with a link */
+    var look = (D.lookOf(c.id) || []).map(function (id) { return (ch.lessons || []).filter(function (l) { return l.id === id; })[0]; }).filter(Boolean), lookCan = look.map(function (l) { return l.canDo; }).filter(Boolean);
+    can = can.filter(function (x) { return lookCan.indexOf(x) < 0; });
     if (can.length) { p.appendChild(D.el('h3', null, 'What you can do now')); p.appendChild(canList(can)); }
+    if (look.length) {
+      p.appendChild(D.el('h3', null, 'To look at again')); var lu = D.el('ul', 'lookagain');
+      look.forEach(function (l) { var li = D.el('li'); li.appendChild(link('#/ch/' + c.id + '/lesson/' + encodeURIComponent(l.id), l.title)); if (l.canDo) li.appendChild(D.el('div', 'small muted', l.canDo)); lu.appendChild(li); });
+      p.appendChild(lu); p.appendChild(D.el('p', 'small muted', 'The questions you missed in the test come back on Home from tomorrow.'));
+    }
     if (own.length) { p.appendChild(D.el('h3', null, 'What you wrote')); p.appendChild(writingBox(own[0], '')); if (own.length > 1) p.appendChild(link('#/mywork/writing', 'All your writing is in My work', 'small')); }
     var r = D.el('div', 'row'); r.style.marginTop = '16px';
     if (last && D.units(c.band).every(function (x) { return x.optional || D.unitDone(x.id); })) { r.appendChild(link('#/end/' + c.band, 'The end of ' + c.band, 'btn primary')); if (nu) r.appendChild(link('#/ch/' + nu.id, 'Go to ' + nu.band + ' ' + D.unitName(nu), 'btn')); }

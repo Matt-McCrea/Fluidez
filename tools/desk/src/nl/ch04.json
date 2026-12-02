@@ -490,6 +490,10 @@
          "type": "regex",
          "pattern": "woon|wonen|woont",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Mijn broer heet Tom. Hij woont in Dublin. Mijn ouders wonen in Cork."
@@ -918,7 +922,9 @@
        "en": "The little blue cupboard is closed.",
        "x": "Het kleine blauwe kastje is dicht.",
        "alts": [
-        "Het blauwe kastje is dicht."
+        "Het blauwe kastje is dicht.",
+        "Het kleine blauwe kastje is gesloten.",
+        "Het blauwe kastje is gesloten."
        ]
       }
      ]
@@ -963,14 +969,18 @@
         {
          "label": "A person",
          "type": "regex",
-         "pattern": "\\b(mijn|de|een|hij|zij|ze)\\b.*\\b(is|heeft)\\b",
+         "pattern": "\\b(mijn|de|een|hij|zij|ze|die|dat)\\b.*\\b(is|heeft|ziet)\\b",
          "flags": "i"
         },
         {
          "label": "Describing words",
          "type": "regex",
-         "pattern": "(groot|grote|klein|kleine|oude?|jonge?|nieuwe?|mooie?|lief|lieve|donkere?|blonde?|blauwe?|groene?|rood|rode|vriendelijke?)\\b[\\s\\S]*(groot|grote|klein|kleine|oude?|jonge?|nieuwe?|mooie?|lief|lieve|donkere?|blonde?|blauwe?|groene?|rood|rode|vriendelijke?)\\b",
+         "pattern": "\\b(groot|grote|klein|kleine|oud|oude|jong|jonge|nieuw|nieuwe|mooi|mooie|lief|lieve|donker|donkere|blond|blonde|blauw|blauwe|groen|groene|rood|rode|vriendelijk|vriendelijke|aardig|aardige|leuk|leuke|lang|lange|kort|korte|wit|witte|zwart|zwarte|geel|gele|rustig|rustige|grappig|grappige|slim|slimme|gezellig|gezellige|bruin|bruine|grijs|grijze|dik|dikke|dun|dunne|sterk|sterke|lekker|lekkere)\\b[\\s\\S]*\\b(groot|grote|klein|kleine|oud|oude|jong|jonge|nieuw|nieuwe|mooi|mooie|lief|lieve|donker|donkere|blond|blonde|blauw|blauwe|groen|groene|rood|rode|vriendelijk|vriendelijke|aardig|aardige|leuk|leuke|lang|lange|kort|korte|wit|witte|zwart|zwarte|geel|gele|rustig|rustige|grappig|grappige|slim|slimme|gezellig|gezellige|bruin|bruine|grijs|grijze|dik|dikke|dun|dunne|sterk|sterke|lekker|lekkere)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Mijn zus is jong en heel vriendelijk. Ik heb een klein rood bed."
@@ -1453,6 +1463,10 @@
          "type": "regex",
          "pattern": "\\b(niet|geen|niemand)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Dit is mijn vriendin Anna en dat is haar broer. Hij is niet blond. Die jongen is heel lief."
@@ -2060,15 +2074,24 @@
     },
     {
      "x": "Hun huis is oud, maar het is heel mooi.",
-     "en": "Their house is old, but it is very nice."
+     "en": "Their house is old, but it is very nice.",
+     "alts": [
+      "Hun huis is oud, maar het is erg mooi."
+     ]
     },
     {
      "x": "Ze hebben een grote kat.",
-     "en": "They have a big cat."
+     "en": "They have a big cat.",
+     "alts": [
+      "Ze hebben een grote poes."
+     ]
     },
     {
      "x": "Die kat is niet lief!",
-     "en": "That cat is not sweet!"
+     "en": "That cat is not sweet!",
+     "alts": [
+      "Die poes is niet lief!"
+     ]
     }
    ]
   }
@@ -2087,6 +2110,31 @@
       "Dit is mijn zus.",
       "Dat is mijn zus.",
       "Dat is mijn zus Maeve."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[iîï]jn[^\\p{L}\\d]+(?:(?:gr[oôö]t[eéèêë][^\\p{L}\\d]+|kl[eéèêë][iîï]n[eéèêë][^\\p{L}\\d]+|j[oôö]ng[eéèêë][^\\p{L}\\d]+|[oôö][uùûü]d[eéèêë][^\\p{L}\\d]+|l[iîï][eéèêë]v[eéèêë][^\\p{L}\\d]+))?(?:z[uùûü]s|z[uùûü]sj[eéèêë]))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is your sister"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:d[aàâä]t[^\\p{L}\\d]+z[iîï]jn)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "dat is"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2097,6 +2145,31 @@
       "Mijn zus is achtentwintig.",
       "Ze is achtentwintig.",
       "Ze is achtentwintig jaar."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][cç]ht[eéèêë]ntw[iîï]nt[iîï]g|28)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say the number: achtentwintig"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:h[eéèêë][eéèêë]ft|h[iîï]j)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "age with zijn: ze is"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2107,6 +2180,37 @@
       "Mijn broer. Hij is jong.",
       "Dat is mijn broer. Hij is jong.",
       "Dat is mijn broer en hij is jong."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[iîï]jn[^\\p{L}\\d]+(?:(?:j[oôö]ng[eéèêë][^\\p{L}\\d]+|kl[eéèêë][iîï]n[eéèêë][^\\p{L}\\d]+|j[oôö]ngst[eéèêë][^\\p{L}\\d]+|l[iîï][eéèêë]v[eéèêë][^\\p{L}\\d]+))?(?:br[oôö][eéèêë]r|br[oôö][eéèêë]rtj[eéèêë]))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is your brother"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[oôö]ng|j[oôö]ng[eéèêë]|j[oôö]ngst[eéèêë]|j[oôö]ng[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say he is young"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:z[iîï]j[^\\p{L}\\d]+[iîï]s|z[eéèêë][^\\p{L}\\d]+[iîï]s|[oôö][uùûü]d)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "he, not she"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2117,6 +2221,43 @@
       "Ja, mijn ouders wonen in Cork.",
       "Ja, mijn ouders wonen ook in Cork.",
       "Ja, ze wonen in Cork."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:wonen|[cç][oôö]rk|d[aàâä][aàâä]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that they live there"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(ze|zij) woont)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "they: wonen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2127,6 +2268,43 @@
       "Ja, ik heb een grote familie.",
       "Ja, mijn familie is groot.",
       "Ja, ik heb een heel grote familie."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:gr[oôö]t[eéèêë]|gr[oôö][oôö]t|v[eéèêë][eéèêë]l)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is big"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:kl[eéèêë][iîï]n|kl[eéèêë][iîï]n[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "big, not small"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2455,7 +2633,9 @@
     "Hij is niet lang, maar hij is erg vriendelijk.",
     "Hij is niet groot maar hij is heel vriendelijk.",
     "Hij is niet groot, maar heel vriendelijk.",
-    "Hij is niet groot, maar wel heel vriendelijk."
+    "Hij is niet groot, maar wel heel vriendelijk.",
+    "Hij is niet groot, maar erg vriendelijk.",
+    "Hij is niet groot, maar wel erg vriendelijk."
    ],
    "lesson": "a1-04-l3"
   },

@@ -50,7 +50,16 @@
     });
     return units[best];
   }
-  D.levelCheck = { pool: pool, draw: draw, weakUnit: weakUnit, sense: sense };
+  /* where to start: under two thirds right, the first unit with two questions or more of which half or more are missed, where that comes before the likeliest place.
+     A unit with one question never decides alone. Listening has no say. */
+  function startUnit(units, rows) {
+    var w = weakUnit(units, rows), ids = units.map(function (u) { return u.id; }), rs = rows.filter(function (r) { return !r.hear; }), ok = rs.filter(function (r) { return r.ok; }).length, by = {};
+    if (!rs.length || ok * 3 >= rs.length * 2) return w;
+    rs.forEach(function (r) { var z = by[r.unit] = by[r.unit] || { n: 0, ok: 0 }; z.n++; if (r.ok) z.ok++; });
+    for (var i = 0; i < ids.indexOf(w.id); i++) { var z = by[ids[i]]; if (z && z.n >= 2 && z.ok * 2 <= z.n) return units[i]; }
+    return w;
+  }
+  D.levelCheck = { pool: pool, draw: draw, weakUnit: weakUnit, startUnit: startUnit, sense: sense };
 
   function bands() { var out = []; D.units().forEach(function (c) { if (out.indexOf(c.band) < 0) out.push(c.band); }); return out; }
   D.screen('check', function (host, a) {
@@ -94,9 +103,9 @@
             u = nb && D.units(nb).filter(function (c) { return !c.optional; })[0];
             res.appendChild(D.el('p', null, u ? 'You know most of ' + b + '. Start with ' + D.levelName(nb) + ', or take its check first.' : 'You know most of this level, which is the last one here. Open any lesson you like.')); if (u) { start(u); var l1 = D.el('a', 'btn', 'Take the ' + nb + ' check'); l1.href = '#/check/' + nb; r.appendChild(l1); }
           } else {
-            u = given && ok >= rows.length / 3 ? weakUnit(un, rows) : un[0];
-            res.appendChild(D.el('p', null, u === un[0] ? (pb2 && ok < rows.length / 3 ? 'This level is early for you. Take the check of the level below first.' : 'Start with the first unit of this level.') : 'From ' + D.unitName(u) + ', ' + u.title + ', on you missed more. Start there.'));
-            var low = pb2 && ok < rows.length / 3; if (low) { var l2 = D.el('a', 'btn primary', 'Take the ' + pb2 + ' check'); l2.href = '#/check/' + pb2; r.appendChild(l2); } start(u, low ? 'btn' : ''); if (u !== un[0]) start(un[0], 'btn');
+            var plainRows = rows.filter(function (x) { return !x.hear; }), low = pb2 && plainRows.filter(function (x) { return x.ok; }).length * 3 < plainRows.length;
+            u = given ? startUnit(un, rows) : un[0]; low = low && u === un[0];
+            res.appendChild(D.el('p', null, u === un[0] ? (low ? 'This level is early for you. Take the check of the level below first.' : 'Start with the first unit of this level.') : 'From ' + D.unitName(u) + ', ' + u.title + ', on you missed more. Start there.')); if (low) { var l2 = D.el('a', 'btn primary', 'Take the ' + pb2 + ' check'); l2.href = '#/check/' + pb2; r.appendChild(l2); } start(u, low ? 'btn' : ''); if (u !== un[0]) start(un[0], 'btn');
           }
           res.appendChild(r);
           var by = {}; rows.forEach(function (x) { if (x.hear) return; var z = by[x.unit] = by[x.unit] || { n: 0, ok: 0 }; z.n++; if (x.ok) z.ok++; });

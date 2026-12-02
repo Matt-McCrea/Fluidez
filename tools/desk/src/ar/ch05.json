@@ -1453,7 +1453,18 @@
           "دائما",
           "ودائما",
           "عادة",
-          "وعادة"
+          "وعادة",
+          "كُلَّ يَوْمٍ",
+          "kull yawm",
+          "kul yawm",
+          "kul yom",
+          "kull yom",
+          "kulla yawm",
+          "dayman",
+          "daiman",
+          "adatan",
+          "aadatan",
+          "3adatan"
          ]
         },
         {
@@ -1461,7 +1472,12 @@
          "type": "contains",
          "any": [
           "أحيانا",
-          "وأحيانا"
+          "وأحيانا",
+          "أَحْيَانًا",
+          "ahyanan",
+          "ahyaanan",
+          "ahianan",
+          "a7yanan"
          ]
         },
         {
@@ -1469,7 +1485,9 @@
          "type": "contains",
          "any": [
           "لا",
-          "ولا"
+          "ولا",
+          "la",
+          "laa"
          ]
         }
        ],
@@ -3026,29 +3044,40 @@
      ],
      "require": [
       {
-       "label": "Says good morning back",
-       "type": "contains",
+       "label": "say good morning back",
+       "type": "say",
        "any": [
-        "صَبَاحُ",
-        "ṣabāḥ",
-        "sabah",
-        "ṣabāḥu",
-        "sabahu",
-        "وصباح"
+        "صَبَاحُ النُّورِ",
+        "صَبَاح",
+        "صَبَاحُ الْخَيْرِ"
        ]
       },
       {
-       "label": "Says you are well",
-       "type": "contains",
+       "label": "say you are well",
+       "type": "say",
        "any": [
-        "بِخَيْرٍ",
-        "bi-khayr",
-        "bi-khayrin",
-        "بخيرا",
-        "وبخير"
+        "بِخَيْر",
+        "خَيْر",
+        "اَلْحَمْدُ لِلّٰهِ",
+        "جَيِّدَة",
+        "تَمَام",
+        "مَنِيحَة",
+        "كُوَيِّسَة",
+        "حَالِي جَيِّد",
+        "عَلَى مَا يُرَام"
+       ]
+      },
+      {
+       "label": "well",
+       "type": "none",
+       "any": [
+        "لَسْتُ",
+        "لَيْسَ",
+        "مَسَاء"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "مَاذَا تَشْرَبِينَ فِي الصَّبَاحِ؟",
@@ -3071,27 +3100,32 @@
      ],
      "require": [
       {
-       "label": "Says I drink",
-       "type": "contains",
+       "label": "say what you drink",
+       "type": "say",
        "any": [
         "أَشْرَبُ",
-        "ashrab",
-        "ashrabu",
-        "وأشرب"
+        "شَاي",
+        "شَايًا",
+        "قَهْوَة",
+        "مَاء",
+        "حَلِيب",
+        "عَصِير",
+        "شَايًا"
        ]
       },
       {
-       "label": "Says usually",
-       "type": "contains",
+       "label": "say it of yourself",
+       "type": "none",
        "any": [
-        "عَادَةً",
-        "ʿādatan",
-        "adatan",
-        "'adatan",
-        "وعادة"
+        "لَا أَشْرَبُ",
+        "تَشْرَبِينَ",
+        "يَشْرَبُ",
+        "تَشْرَبُ",
+        "آكُلُ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "أَيْنَ تَعْمَلِينَ؟",
@@ -3117,20 +3151,36 @@
      ],
      "require": [
       {
-       "label": "Says I work",
-       "type": "contains",
+       "label": "say you work in an office",
+       "type": "say",
        "any": [
-        "أَعْمَلُ",
-        "وَأَعْمَلُ",
-        "aʿmal",
-        "amal",
-        "a'mal",
-        "aʿmalu",
-        "amalu",
-        "a'malu"
+        "مَكْتَب",
+        "مَكْتَبِي",
+        "شَرِكَة"
+       ]
+      },
+      {
+       "label": "say in the city",
+       "type": "say",
+       "any": [
+        "مَدِينَة",
+        "الْمَدِينَةِ",
+        "عَمَّان",
+        "وَسَط"
+       ]
+      },
+      {
+       "label": "say it of yourself",
+       "type": "none",
+       "any": [
+        "لَا أَعْمَلُ",
+        "تَعْمَلِينَ",
+        "يَعْمَلُ",
+        "بَيْت"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "وَمَتَى تَرْجِعِينَ مِنَ الْعَمَلِ؟",
@@ -3153,51 +3203,34 @@
      ],
      "require": [
       {
-       "label": "Says I come back",
-       "type": "contains",
+       "label": "say in the evening",
+       "type": "say",
        "any": [
-        "أَرْجِعُ",
-        "أَعُودُ",
-        "arjiʿ",
-        "arji",
-        "arji'",
-        "arjiʿu",
-        "arjiu",
-        "arji'u",
-        "aʿūd",
-        "aud",
-        "a'ud",
-        "aʿūdu",
-        "audu",
-        "a'udu",
-        "وأرجع",
-        "وأعود"
+        "مَسَاء",
+        "الْمَسَاءِ",
+        "مَسَاءً"
        ]
       },
       {
-       "label": "Says when",
-       "type": "contains",
+       "label": "say before dinner",
+       "type": "say",
        "any": [
-        "الْمَسَاءِ",
-        "قَبْلَ",
-        "al-masāʾ",
-        "al-masa",
-        "al-masa'",
-        "al-masāʾi",
-        "al-masai",
-        "al-masa'i",
-        "l-masāʾ",
-        "l-masa",
-        "l-masa'",
-        "l-masāʾi",
-        "l-masai",
-        "l-masa'i",
-        "qabla",
-        "والمساء",
-        "وقبل"
+        "قَبْلَ الْعَشَاءِ",
+        "قَبْلَ"
+       ]
+      },
+      {
+       "label": "before, in the evening",
+       "type": "none",
+       "any": [
+        "بَعْدَ",
+        "صَبَاح",
+        "تَرْجِعِينَ",
+        "لَا أَرْجِعُ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هَلْ تَعْرِفِينَ النَّاسَ فِي الْبِنَايَةِ؟",
@@ -3217,30 +3250,42 @@
      ],
      "require": [
       {
-       "label": "Says I know",
-       "type": "contains",
+       "label": "say you know Sami",
+       "type": "say",
        "any": [
-        "أَعْرِفُ",
-        "aʿrif",
-        "arif",
-        "a'rif",
-        "aʿrifu",
-        "arifu",
-        "a'rifu",
-        "وأعرف"
+        "أَعْرِفُ سَامِي",
+        "أَعْرِفُ سَامِيًا",
+        "أَعْرِفُ جَارِي",
+        "سَامِي"
        ]
       },
       {
-       "label": "Says not with لَا",
-       "type": "contains",
+       "label": "say you do not know",
+       "type": "say",
        "any": [
+        "لَا أَعْرِفُ",
         "لَا",
-        "وَلَا",
-        "lā",
-        "la"
+        "مَا بَعْرِف"
+       ]
+      },
+      {
+       "label": "name Musa",
+       "type": "say",
+       "any": [
+        "مُوسَى"
+       ]
+      },
+      {
+       "label": "Sami, not Musa",
+       "type": "none",
+       "any": [
+        "لَا أَعْرِفُ سَامِي",
+        "أَعْرِفُ مُوسَى وَلَا",
+        "لَا تَعْرِف*"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

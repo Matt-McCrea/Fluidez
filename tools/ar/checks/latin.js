@@ -32,7 +32,27 @@ const GOOD = `أَمَامَ الْمَدْرَسَةِ|amam al-madrasa, amam l-
 مِنْ لِيدْز|min Leeds, min lidz
 دِينَا وَهُدَى وَسَلْمَى فِي عَمَّانَ|Dina wa Huda wa Salma fi Amman; dina wa hoda wa salma fi 3amman
 عِنْدِي طِفْلَانِ|indi tiflan, 3indi tiflani, 'indi tiflaan
-لَيْسَ هُنَاكَ سَرِيرٌ فِي الْغُرْفَةِ|lays hunak sarir fi al-ghurfa, laysa hunaka sarirun fi l-ghurfa, laysa hunak sareer fil ghurfa`;
+لَيْسَ هُنَاكَ سَرِيرٌ فِي الْغُرْفَةِ|lays hunak sarir fi al-ghurfa, laysa hunaka sarirun fi l-ghurfa, laysa hunak sareer fil ghurfa
+أُرِيدُ الْقَهْوَةَ الْبَارِدَةَ|uridu al-qahwa al-barida, urid al-qahwa al-barida, uridu l-qahwata l-barida
+أُرِيدُ الْقَهْوَةَ|uridu al-qahwa, uridu l-qahwata
+خَمْسَةَ عَشَرَ دِينَارًا|khamsa ashara dinaran, khamsata ashara dinaran
+دَفَعَ خَمْسَةَ دَنَانِيرَ|dafaa khamsa dananir
+رَكِبْنَا الْحَافِلَةَ إِلَى السَّلْطِ أَمْسِ|rakibna l-hafila ila s-Salti amsi
+مَا اسْمُكَ؟|ma ismuka, ma smuka, ma ismuk
+مَا اسْمُكِ؟|ma ismuki, ma smuki
+يَعْرِفُ الْجِيرَانُ اسْمَهُ|yarifu l-jiranu ismahu
+ثُمَّ انْتَقَلَ|thumma intaqala, thumma ntaqala
+اُكْتُبِي اسْمَكِ|uktubi ismaki
+هٰذَا الَّذِي|hadha alladhi
+عِنْدِي سَيَّارَةٌ|indi sayyara, indi sayyaratun
+سَيَّارَةُ أَحْمَدَ|sayyarat ahmad, sayyaratu ahmad
+غُرْفَةُ|ghurfat
+يَوْمُ الْجُمُعَةِ|yom al-jum3a, yawm al-jumua
+يَوْم|yom
+بَيْت|bet
+رَأْس|raas, ras
+لَوْ سَمَحْتَ|law samaht, law samahta
+لَوْ سَمَحْتِ|law samaht, law samahti`;
 const BAD = `أَنْتَ|anti, ana, anta anti
 أَنْتِ|anta, ant
 هُوَ|hiya, hu
@@ -56,7 +76,17 @@ const BAD = `أَنْتَ|anti, ana, anta anti
 حَمَّام|hamal
 خَلْفَ الْبَيْتِ|khalf bayt, al-bayt khalf, khalf al-bab
 لَيْسَ|laysat, laysu
-فِي|fa, ala`;
+فِي|fa, ala
+مَا اسْمُكَ؟|ma ismuki, ma smuki
+مَا اسْمُكِ؟|ma ismuka
+اُكْتُبِي اسْمَكِ|uktubi ismuka
+عِنْدِي سَيَّارَةٌ|indi sayyarat
+طَاوِلَةٌ|tawilat
+مُهَنْدِسَةٌ|muhandisat
+الْمَدْرَسَةُ|al-madrasat
+لَوْ سَمَحْتَ|law samahti
+لَوْ سَمَحْتِ|law samahta
+بِنْت|bayt`;
 module.exports = ({ AR, eq, ROOT }) => {
   const R = ROOT || path.resolve(__dirname, '../../..'), M = require(R + '/tools/desk/lite-run.js').make('ar'), G = M.lang.grade;
   const split = s => s.split(s.includes(';') ? ';' : ',').map(z => z.trim()).filter(Boolean);

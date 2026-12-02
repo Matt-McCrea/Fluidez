@@ -235,7 +235,10 @@
      "items": [
       {
        "x": "Tháinig litir chugainn ón gcomhairle.",
-       "en": "A letter came to us from the council."
+       "en": "A letter came to us from the council.",
+       "alts": [
+        "Tháinig litir ón gcomhairle chugainn."
+       ]
       },
       {
        "x": "Cuirfidh mé teachtaireacht chucu anocht.",
@@ -580,7 +583,11 @@
       {
        "en": "She got a parcel from Seán.",
        "x": "Fuair sí beart ó Sheán.",
-       "why": "Get from: faigh ó, with séimhiú on Seán."
+       "why": "Get from: faigh ó, with séimhiú on Seán.",
+       "alts": [
+        "Fuair sí pacáiste ó Sheán.",
+        "Fuair sí beartán ó Sheán."
+       ]
       },
       {
        "en": "How much did you pay for the stamps?",
@@ -610,7 +617,8 @@
         "Thóg mé an litir as an gclúdach.",
         "Bhain mé an litir amach as an gclúdach.",
         "Thóg mé an litir amach as an gclúdach.",
-        "Bhain mé an litir as an chlúdach."
+        "Bhain mé an litir as an chlúdach.",
+        "Thóg mé amach an litir as an gclúdach."
        ],
        "why": "Out of: as, and as an puts urú on c."
       },
@@ -619,7 +627,9 @@
        "x": "Thug fear an phoist beart dom.",
        "alts": [
         "Thug fear an phoist dom beart.",
-        "Thug an fear poist beart dom."
+        "Thug an fear poist beart dom.",
+        "Thug an postaire beart dom.",
+        "Thug fear an phoist pacáiste dom."
        ],
        "why": "Tabhair do means give to."
       },
@@ -627,7 +637,8 @@
        "en": "They didn't answer us.",
        "x": "Níor fhreagair siad muid.",
        "alts": [
-        "Níor fhreagair siad sinn."
+        "Níor fhreagair siad sinn.",
+        "Níor thug siad freagra orainn."
        ],
        "why": "Freagair has no preposition."
       }
@@ -880,7 +891,11 @@
       },
       {
        "x": "D'iarr sí orm cabhrú léi.",
-       "en": "She asked me to help her."
+       "en": "She asked me to help her.",
+       "alts": [
+        "D'iarr sí orm cuidiú léi.",
+        "D'iarr sí cabhair orm."
+       ]
       }
      ]
     },
@@ -1194,7 +1209,9 @@
        "x": "Cad a chuala tú fúithi?",
        "alts": [
         "Cad a chuala sibh fúithi?",
-        "Céard a chuala tú fúithi?"
+        "Céard a chuala tú fúithi?",
+        "Cad a chuala tú mar gheall uirthi?",
+        "Cad a chuala tú ina taobh?"
        ],
        "why": "Faoi + her becomes fúithi."
       },
@@ -1238,7 +1255,8 @@
        "x": "Tá eagla uirthi roimh an madra.",
        "alts": [
         "Tá faitíos uirthi roimh an madra.",
-        "Tá eagla uirthi roimh an mhadra."
+        "Tá eagla uirthi roimh an mhadra.",
+        "Tá scanradh uirthi roimh an madra."
        ],
        "why": "Eagla roimh means afraid of."
       },
@@ -1248,7 +1266,10 @@
        "alts": [
         "Fút féin atá sé, a Liam.",
         "A Liam, fútsa atá sé.",
-        "Fútsa atá sé sin, a Liam."
+        "Fútsa atá sé sin, a Liam.",
+        "Tá sé fút, a Liam.",
+        "Fút atá sé, a Liam.",
+        "Tá sé fútsa, a Liam."
        ],
        "why": "Up to you is fútsa."
       },
@@ -1263,7 +1284,11 @@
       {
        "en": "The key fell off the chair.",
        "x": "Thit an eochair den chathaoir.",
-       "why": "Den means off the (with séimhiú)."
+       "why": "Den means off the (with séimhiú).",
+       "alts": [
+        "Thit an eochair anuas den chathaoir.",
+        "Thit an eochair ón gcathaoir."
+       ]
       }
      ]
     }
@@ -1684,7 +1709,8 @@
        "en": "The journey takes half an hour.",
        "x": "Tógann an turas leathuair.",
        "alts": [
-        "Tógann an turas leathuair an chloig."
+        "Tógann an turas leathuair an chloig.",
+        "Tógann an turas leathuair a chloig."
        ],
        "why": "It takes, for time: tógann."
       },
@@ -1695,7 +1721,8 @@
         "Cé mhéad atá ar an ticéad?",
         "Cá mhéad a chosnaíonn an ticéad?",
         "Cé mhéid a chosnaíonn an ticéad?",
-        "Cén praghas atá ar an ticéad?"
+        "Cén praghas atá ar an ticéad?",
+        "Cé mhéad an ticéad?"
        ],
        "why": "Cost: cosnaíonn, with séimhiú after a."
       },
@@ -1727,7 +1754,8 @@
         "An bhfuil suim agaibh i gceol?",
         "An bhfuil suim agat sa cheol?",
         "An bhfuil suim agaibh sa cheol?",
-        "An bhfuil spéis agat i gceol?"
+        "An bhfuil spéis agat i gceol?",
+        "An bhfuil spéis agat sa cheol?"
        ],
        "why": "Suim i means interested in."
       },
@@ -1743,7 +1771,9 @@
        "en": "She reaches the office at nine o'clock.",
        "x": "Sroicheann sí an oifig ag a naoi a chlog.",
        "alts": [
-        "Sroicheann sí an oifig ag a naoi."
+        "Sroicheann sí an oifig ag a naoi.",
+        "Baineann sí an oifig amach ag a naoi a chlog.",
+        "Baineann sí an oifig amach ag a naoi."
        ],
        "why": "Sroich has no preposition."
       },
@@ -2233,7 +2263,14 @@
      },
      {
       "x": "Cén aois thú?",
-      "en": "How old are you?"
+      "en": "How old are you?",
+      "alts": [
+       "Cén aois atá agat?",
+       "Cén aois atá tú?",
+       "Cad is aois duit?",
+       "Cén aois tusa?",
+       "Cén aois tú?"
+      ]
      },
      {
       "x": "Tá mise sé bliana is fiche.",
@@ -2730,7 +2767,12 @@
     },
     {
      "x": "Bain díot do chóta, a Eoin.",
-     "en": "Take off your coat, Eoin."
+     "en": "Take off your coat, Eoin.",
+     "alts": [
+      "Bain do chóta díot, a Eoin.",
+      "A Eoin, bain díot do chóta.",
+      "A Eoin, bain do chóta díot."
+     ]
     },
     {
      "x": "D'fhiafraigh sí díom faoin seoladh.",
@@ -2874,16 +2916,25 @@
      ],
      "require": [
       {
-       "label": "Say good morning",
+       "label": "say good morning",
        "type": "regex",
-       "pattern": "maidin|dia duit|dia is muire"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:nd|dh|d)[ií][aá][^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|dh[uú][ií]t|(?:nd|dh|d)[aá][oó][ií]bh|(?:h|n-?|t-?)?[ií]s)|(?:nd|dh|d)[ií][aá]['’](?:ts|sh|s)|h[aá][ií]gh|h[eé][ií]l[eé][oó]|(?:mh|m)[aá][ií]d[ií]n[^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:dt|th|t)r[aá]thn[oó]n[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:mh|m)[oó]r[aá]|(?:gc|ch|c)[oó]n[aá]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:bhf|fh|f)[aá][ií]lt[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+bh[eé][aá]th[aá][\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say who you are",
+       "label": "say who you are",
        "type": "regex",
-       "pattern": "is mise|is ainm|m'ainm|seo |anseo|mise"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[oó]m|(?:nd|dh|d)[oó]mh|dh[oó]m)|(?:mh|m)['’](?:h|n-?|t-?)?[aá][ií]nm|(?:ts|sh|s)[eé][oó]|(?:h|n-?|t-?)?[aá]ns[eé][oó]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]nt|(?:h|n-?|t-?)?[aá]t[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+l[aá]bh[aá][ií]rt)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[uú][ií]t|(?:nd|dh|d)[oó]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Conas is féidir liom cabhrú leat?",
@@ -2896,21 +2947,37 @@
      ],
      "require": [
       {
-       "label": "Say you sent a parcel",
+       "label": "say that you sent it",
        "type": "regex",
-       "pattern": "(sheol|chuir|phostáil)[^.?!]*beart"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:sh[eé][oó]l|ch[uú][ií]r[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|sh[eé][oó]l[aá]s|ch[uú][ií]r[eé][aá]s|ch[uú][ií]r|ph[oó]st[aá][ií]l|sh[eé][oó]l[aá]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "To your brother: chuig",
+       "label": "say a parcel",
        "type": "regex",
-       "pattern": "chuig mo dheartháir"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][aá]rt|bh[eé][aá]rt|(?:bp|ph|p)[aá]rs[aá]l|(?:bp|ph|p)[aá]c[aá][ií]st[eé]|ph[aá]c[aá][ií]st[eé]|(?:mb|bh|b)[oó]sc[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Last week",
+       "label": "say to your brother",
        "type": "regex",
-       "pattern": "seachtain seo caite|seachtain seo a chuaigh thart|seachtain ó shin"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:dh[eé][aá]rth[aá][ií]r|(?:nd|dh|d)[eé][aá]rth[aá][ií]r|(?:nd|dh|d)r[ií][oó]th[aá][ií]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say last week",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]cht[aá][ií]n|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+sh[ií]n|(?:ts|sh|s)[eé][aá]cht[aá][ií]n[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][oó][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]t[eé]|l[aá]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+ts[eé][aá]cht[aá][ií]n[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][oó])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you sent it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][oó]r|(?:bhf|fh|f)[uú][aá][ií]r|(?:ts|sh|s)[eé][oó]lf[aá][ií]dh|(?:gc|ch|c)[uú][ií]rf[ií]dh|ch[uú][ií]r[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]rth[aá][ií]r|sh[eé][oó]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An bhfuair sé é?",
@@ -2923,16 +2990,25 @@
      ],
      "require": [
       {
-       "label": "Say he didn't get it",
+       "label": "say he did not get it",
        "type": "regex",
-       "pattern": "ní bhfuair|níor tháinig"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+bhf[uú][aá][ií]r|n[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:th[aá][ií]n[ií]g|shr[oó][ií]ch|(?:bhf|fh|f)[uú][aá][ií]r)|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]g[eé]|n[ií][^\\p{L}\\p{M}\\d]+bhf[uú][aá][ií]r[eé][aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask where it is",
+       "label": "ask where it is",
        "type": "regex",
-       "pattern": "cá bhfuil|cén áit"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+bhf[uú][ií]l|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+h[aá][ií]t|(?:gc|ch|c)[aá]r|(?:gc|ch|c)[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]t|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+th[aá]rl[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]t)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "he did not",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:fuair[^\\p{L}\\p{M}\\d]+sé[^\\p{L}\\p{M}\\d]+é|n[ií][^\\p{L}\\p{M}\\d]+bhf[aá][ií]gh[ií]dh|n[ií][^\\p{L}\\p{M}\\d]+bhf[aá][ií]gh[eé][aá]nn)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cén uimhir atá ar an ticéad?",
@@ -2945,11 +3021,13 @@
      ],
      "require": [
       {
-       "label": "The number 4 0 7 2",
+       "label": "say four, zero, seven, two",
        "type": "regex",
-       "pattern": "ceathair[\\s\\S]*náid[\\s\\S]*seacht[\\s\\S]*dó|4\\s*0\\s*7\\s*2"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]th[aá][ií]r[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?n[aá][ií]d[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:ts|sh|s)[eé][aá]cht[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:nd|dh|d)[oó]|4072|4[^\\p{L}\\p{M}\\d]+0[^\\p{L}\\p{M}\\d]+7[^\\p{L}\\p{M}\\d]+2)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Fan nóiméad. Tá sé fós i nGaillimh, mar bhí moill ar an traein.",
@@ -2962,11 +3040,25 @@
      ],
      "require": [
       {
-       "label": "Ask when",
+       "label": "ask when",
        "type": "regex",
-       "pattern": "(cathain|cén lá|cén uair|cén t-am)[^?]*(thiocfaidh|bheidh|gheobhaidh|sroichfidh|shroichfidh)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+h[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+l[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[aá]t[aá]|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+fh[aá]d[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d[aá]|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+fh[aá]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it will come",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[ií][oó]cf[aá][ií]dh|(?:mb|bh|b)[eé][ií]dh|gh[eé][oó]bh[aá][ií]dh|(?:ts|sh|s)r[oó][ií]chf[ií]dh|(?:h|n-?|t-?)?[aá]nn|(?:dt|th|t)[eé][aá]cht|(?:ts|sh|s)[eé][aá]ch[aá]df[\\p{L}\\p{M}]*|mb[eé][ií]dh|bhf[aá][ií]gh[ií]dh|th[ií][oó]cf[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask of the future",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+th[aá][ií]n[ií]g|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+th[aá][ií]n[ií]g)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Beidh sé ann amárach, roimh mheán lae.",
@@ -2980,16 +3072,19 @@
      ],
      "require": [
       {
-       "label": "Say thank you",
+       "label": "thank them",
        "type": "regex",
-       "pattern": "go raibh (míle )?maith|buíochas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+|(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:(?:h|n-?|t-?)?[aá]g[aá]t|(?:h|n-?|t-?)?[aá]g[aá][ií]bh|(?:h|n-?|t-?)?[aá]gh[aá]t|(?:h|n-?|t-?)?[aá]g[aá]ts[aá])|(?:ng|gh|g)rm[aá]|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch|(?:dt|th|t)[aá][ií]m[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say goodbye",
+       "label": "say goodbye",
        "type": "regex",
-       "pattern": "slán|lá maith"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[eé][aá]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:mb|bh|b)[eé][aá]nn[aá]cht[\\p{L}\\p{M}]*|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:l[aá]|(?:h|n-?|t-?)?[oó][ií]ch[eé])|(?:mb|bh|b)[uú][aá][ií]lf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3091,7 +3186,13 @@
       },
       {
        "x": "Cé chomh fada a thógann sé?",
-       "en": "How long does it take?"
+       "en": "How long does it take?",
+       "alts": [
+        "Cé chomh fada is a thógann sé?",
+        "Cé chomh fada agus a thógann sé?",
+        "Cá fhad a thógann sé?",
+        "Cén fhad a thógann sé?"
+       ]
       }
      ]
     },

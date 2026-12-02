@@ -82,6 +82,8 @@
     if (list.indexOf(f) !== -1) return 'good';
     var b = bare(input), near = false;
     for (var i = 0; i < list.length; i++) if (bare(list[i]) === b) { near = true; break; }
+    /* a hyphen left out or put in (Est ce que, Y-a-t-il, Parlez vous): right, with the spelling shown */
+    if (!near) { var nh = b.replace(/-/g, ' '); for (var h = 0; h < list.length; h++) if (bare(list[h]).replace(/-/g, ' ') === nh) return 'near'; }
     if (!near) return 'wrong';
     // an accent slip that spells another real form or option is the trap
     var t = traps();

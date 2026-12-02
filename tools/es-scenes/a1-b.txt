@@ -77,6 +77,7 @@ n Gracias, ya es tarde, ¿tú me entiendes?
 # sc-u09-b
 @ t1
 need say you don't sleep well | no .. (duerm*|dorm*) / (duerm*|dorm*) .. (mal|poco|nada) / insomnio / sueño .. mal / desvel*
+not say when you go to bed (that comes next) | acuest* / acost* / (diez|10)
 usted
 y No he podido dormir bien en estos días.
 y Duermo muy mal, señora.
@@ -84,6 +85,7 @@ y Casi no duermo.
 y Tengo insomnio.
 y Buenas tardes, no puedo dormir por la noche.
 n Duermo muy bien, gracias.
+n Me acuesto a las diez, pero duermo muy poco.
 n No duermo bien, ¿tú me puedes ayudar?
 @ t2
 need say you go to bed at ten | (acuest*|acost*|cama) .. (diez|10) / (diez|10) .. (acuest*|acost*|cama)
@@ -818,7 +820,7 @@ n Simón siempre dice eso.
 n Rosa vendía buñuelos.
 @ t6
 need say sorry | perdón / perdone / perdóneme / disculp* / lo siento / pena / perdones
-need offer a coffee | tint* / caf*
+need offer a coffee | un (tint*|caf*) / (traigo|preparo|sirvo|quiere|quieres|provoca|tómese|tome|invito|ofrezco|regalo|doy|hago) .. (tint*|caf*)
 usted
 y Disculpe otra vez. ¿Le traigo un café?
 y Lo siento mucho, doña Gloria. Le preparo un tinto.
@@ -826,6 +828,7 @@ y Mil perdones. ¿Un tintico para dormir mejor?
 y Perdóneme de nuevo. ¿Quiere un cafecito?
 y Qué pena otra vez. Venga, le sirvo un café.
 n Perdón otra vez.
+n Perdón. Es que había un hombre en el café.
 n ¿Quiere un tinto?
 
 # sc-u13-a

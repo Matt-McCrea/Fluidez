@@ -16,13 +16,13 @@ page: How sure you are
 What do you think of the plan? (formal) | ¿Qué le parece el plan? / ¿Qué opina del plan? / ¿Qué piensa del plan?
 It's possible that we'll have to change the date. | Es posible que tengamos que cambiar la fecha.
 It's clear that he made a mistake. | Está claro que se equivocó. / Es claro que se equivocó.
-It's a pity that you can't come. (to a friend) | Es una pena que no puedas venir. / Es una lástima que no puedas venir. / Qué pena que no puedas venir.
+It's a pity that you can't come. (to a friend) | Es una lástima que no puedas venir. / Es una pena que no puedas venir. / Qué pena que no puedas venir.
 Perhaps she doesn't know. (use quizás with the subjunctive) | Quizás no lo sepa. / Quizás no sepa. / Quizá no lo sepa. / Quizás ella no lo sepa.
 I don't agree with that decision. | No estoy de acuerdo con esa decisión.
 It's already night time: we should go back. | Ya es de noche: deberíamos volver. / Ya es de noche: deberíamos regresar. / Ya es de noche, deberíamos volver.
 
 ## b1-02
-main: (?:a favor|en contra|me parece (?:muy )?(?:bien|mal|fatal)|está (?:muy )?(?:bien|mal)|tienes razón|tiene razón|es cierto|pero|aunque|dudo|depende|sino|por otr[oa] (?:lado|parte)|de acuerdo)
+main: (?:a favor|en contra|me parece (?:muy )?(?:bien|mal|fatal|terrible)|está (?:muy )?(?:bien|mal)|tienes razón|tiene razón|es cierto|pero|aunque|dudo|depende|sino|por otr[oa] (?:lado|parte)|de acuerdo)
 scenes: sc-u29-a
 writing: w-u28-12 w-u29-08 w-u29-10 w-u29-12
 task n-b1-02-a | Phones in the classroom | 80 160
@@ -30,7 +30,7 @@ prompt: Your town wants to forbid phones in schools. Write to a friend who is in
 model: Hola, Marta: leí lo que escribiste. Tienes razón en una cosa: es cierto que los niños se distraen en clase. Estoy a favor de guardar los celulares durante las clases, pero estoy en contra de prohibirlos en el recreo. Me parece bien que los profesores pongan reglas claras; en cambio, me parece mal que nadie pregunte a los papás. Además, dudo que una prohibición cambie mucho: en la casa van a seguir igual. El problema no es el celular, sino el aburrimiento. ¿Tú qué harías con los tuyos?
 check: accept a point: es cierto que, tienes razón, es verdad :: (?:es cierto|tienes razón|es verdad|de acuerdo)
 check: for and against: a favor de, en contra de :: (?:a favor|en contra)
-check: me parece bien que or me parece mal que + subjunctive :: me parece (?:muy )?(?:bien|mal|fatal|perfecto|justo|injusto) que \S+
+check: me parece bien que or me parece mal que + subjunctive :: me parece (?:muy )?(?:bien|mal|fatal|terrible|perfecto|justo|injusto) que \S+
 check: dudo que + subjunctive :: dudo que \S+
 check: no ... sino :: no [^.]*,? sino
 check: at least 5 sentences :: @minSentences n=5
@@ -47,7 +47,7 @@ It's true, although, on the other hand, we need the money. | Es cierto, aunque, 
 I'm against building there. (a man or a woman) | Estoy en contra de construir ahí. / Estoy en contra de construir [allá|allí]. / Estoy en contra de que construyan [ahí|allá|allí].
 Do you really think so? I don't believe it. (to a friend) | ¿De verdad lo crees? (Yo) no lo creo. / ¿Tú crees? (Yo) no lo creo. / ¿De verdad crees eso? No lo creo. / ¿De verdad crees? No lo creo.
 It wasn't on Monday, but on Tuesday. | No fue el lunes, sino el martes.
-I think it's terrible that they cancel flights. (use me parece fatal que) | Me parece fatal que cancelen (los) vuelos.
+I think it's terrible that they cancel flights. (use me parece terrible que) | Me parece terrible que cancelen (los) vuelos. / Me parece fatal que cancelen (los) vuelos.
 Well done! You did it. (to a friend) | ¡Bien hecho! Lo lograste. / ¡Bien hecho! Lo conseguiste.
 They don't want to sell; they want to rent. (use sino que) | No quieren vender, sino arrendar. / No quieren vender, sino que quieren arrendar. / No quieren vender, sino alquilar.
 
@@ -95,12 +95,12 @@ check: si + present, then the future, twice :: (?:(?:^|[\s.,])si [^.]*[\s\S]*){2
 check: cuando, antes de que or para que + subjunctive :: (?:cuando|antes de que|para que|hasta que|en cuanto) \S+
 check: at least 6 sentences :: @minSentences n=6
 page: Advice and conditions
-If it rains tomorrow, we'll cancel the trip. | Si llueve mañana, cancelaremos el viaje. / Si llueve mañana, vamos a cancelar el viaje. / Si mañana llueve, cancelaremos el viaje.
+If it rains tomorrow, we'll cancel the trip. | Si llueve mañana, cancelaremos el viaje. / Si [mañana llueve|llueve mañana], [cancelaremos|vamos a cancelar|cancelamos] el viaje.
 You should sleep a bit more. (to a friend) | Deberías dormir un poco más. / Debes dormir un poco más.
 Let me know when you arrive. (to a friend) | Avísame cuando llegues.
 I'm leaving you the keys so that you can come in. (to a friend) | Te dejo las llaves para que puedas entrar. / Te dejo las llaves para que entres.
 We have to leave before it starts to rain. | Tenemos que salir antes de que empiece a llover. / Tenemos que irnos antes de que empiece a llover. / Tenemos que salir antes de que comience a llover.
-How about having dinner at my place on Friday? (to a friend) | ¿Qué te parece cenar en mi casa el viernes? / ¿Qué te parece si cenamos en mi casa el viernes? / ¿Y si cenamos en mi casa el viernes?
+How about having dinner at my place on Friday? (to a friend) | ¿Qué te parece cenar en mi casa el viernes? / ¿[Qué te parece si|Qué tal si|Y si] cenamos en mi casa el viernes?
 The party takes place every year in July. (use se celebra) | La fiesta se celebra todos los años en julio. / La fiesta se celebra cada año en julio.
 page: When, until, without
 I'll wait here until you come back. (to a friend) | Esperaré aquí hasta que vuelvas. / Voy a esperar aquí hasta que vuelvas. / Espero aquí hasta que vuelvas. / Esperaré aquí hasta que regreses.

@@ -1355,7 +1355,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         const ni = playP(1, { count: 10, gkind: 'sphrase' }, fresh())[0];
         ok(ni.answer === withNote.es && ni.note === withNote.note && ni.noteOnRight, 'a phrase note is not on the item');
         const gr = fs.readFileSync(path.join(ROOT, 'shared/round.js'), 'utf8');
-        ok(/item\.noteOnRight && item\.note/.test(gr) && /item\.note \|\|/.test(gr), 'the round does not show a phrase note after a right answer and a miss');
+        ok(/item\.note \|\|/.test(gr) && /if \(timed && result === 'good'\) \{ setTimeout/.test(gr), 'a calm round shows a phrase note after a right answer and a miss; against the clock a right answer moves on');
       }
 
       // coverage

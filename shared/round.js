@@ -41,7 +41,7 @@ window.Round = (function () {
   function cap(flow, pb, lo) {
     var base = Math.max(pb, lo || 0);
     if (!flow) return lo > pb ? lo : base + 1;
-    if (flow.miss >= 2) return Math.max(lo || 0, base - 2, Math.min(base - 1, flow.band == null ? base : flow.band - 1));
+    if (flow.miss >= 2) return Math.max(lo || 0, base - 1);                     // one band down at most, never below the level less one
     if (flow.miss === 1) return Math.max(lo || 0, base - 1, Math.min(base, flow.band == null ? base : flow.band));
     return flow.run >= 3 ? base + 1 : base;
   }
@@ -71,6 +71,33 @@ window.Round = (function () {
   }
   /* How a round shares its sentences among the bands: d is the sentence's band less the learner's. */
   function bandShare(d) { return d === 0 ? 65 : d === 1 ? 15 : d > 1 ? 4 : d === -1 ? 16 : d === -2 ? 3 : 1; }
+  /* One of several rows by level, as every draw shares them: the highest band up to pb that the rows have leads (bandShare),
+   * shared among the rows of each band. bx(row) is the row's band as an index; w(row), when given, multiplies. */
+  function byLevel(rows, pb, bx, rng, w) {
+    if (!rows || !rows.length) return null;
+    var lead = -1, nOf = {}, i;
+    rows.forEach(function (r) { var b = bx(r); if (b <= pb && b > lead) lead = b; });
+    if (lead === -1) lead = pb;
+    rows.forEach(function (r) { var d = bx(r) - lead; nOf[d] = (nOf[d] || 0) + 1; });
+    var ws = rows.map(function (r) { var d = bx(r) - lead; return bandShare(d) / nOf[d] * (w ? w(r) : 1); });
+    var at = (rng || Math.random)() * ws.reduce(function (t, x) { return t + x; }, 0);
+    for (i = 0; i < rows.length; i++) { at -= ws[i]; if (at < 0) return rows[i]; }
+    return rows[rows.length - 1];
+  }
+  /* No topic (a tense, a tag) takes more than three questions in ten of a round, unless the learner chose what comes.
+   * o = the deal's opts (o.grind is the round's state: what it has dealt of each topic). */
+  function full(o, key) {
+    var g = o && o.grind;
+    if (!g || !g.topic || g.pick || !key) return false;
+    var lim = g.count ? Math.max(1, Math.floor(g.count * 3 / 10)) : Math.max(3, Math.floor((g.dealt || 0) * 3 / 10));
+    return (g.topic[key] || 0) >= lim;
+  }
+  // the rows whose topic still has room (all of them when none has)
+  function spread(rows, keyOf, o) {
+    if (!o || !o.grind || o.grind.pick) return rows;
+    var f = rows.filter(function (r) { return !full(o, keyOf(r)); });
+    return f.length ? f : rows;
+  }
   /* Three of ten places are kept for words (or phrases) never asked, whatever is waiting: the 3rd, 6th and 9th of a round of
    * their own, and in a mix the 2nd, 5th and 8th word (or phrase) of it. With more than twenty waiting two of ten, with more than forty one. st = the round's state of one list: asked, fresh. */
   function doneKey(q, a) { return String(q || '').replace(/_{3,}/g, '＿＿＿') + '|' + a; }
@@ -161,7 +188,9 @@ window.Round = (function () {
       var rung = Math.min(rungCap, cfg.startRung || GS.startRung());
       var lives = cfg.lives || (cfg.sudden ? 1 : 0), livesLeft = lives;
       var counted = !!cfg.count, timed = !counted, noRec = !!(cfg.practice || cfg.noRecord || cfg.replay);
-      var grindState = { asked: 0, newN: 0, used: {} };          // what this round has dealt of words and phrases
+      var grindState = { asked: 0, newN: 0, used: {},            // what this round has dealt of words and phrases
+        topic: {}, dealt: 0, count: cfg.count || 0,              // and of each topic (Round.full)
+        pick: !!((cfg.tenses && cfg.tenses.length) || (cfg.topics && cfg.topics.length) || (cfg.tags && cfg.tags.length) || cfg.topic || cfg.deck || cfg.vf || cfg.irr || cfg.vfilter) };
       var perItemClock = !cfg.duration && !counted;
       var flow = { run: 0, miss: 0, band: null };                // how it is going: Round.cap
       var replay = cfg.replay ? cfg.replay.slice() : null;
@@ -179,7 +208,7 @@ window.Round = (function () {
       function show(item) {
         current = item;
         dealt++;
-        if (!item.retry) doneKeys[doneKey(item.prompt, item.answer)] = 1;
+        if (!item.retry) { doneKeys[doneKey(item.prompt, item.answer)] = 1; grindState.dealt++; var tk = item.tk || item.topic; if (tk) grindState.topic[tk] = (grindState.topic[tk] || 0) + 1; }
         resolved = false;
         itemStart = Date.now();
         itemWindow = perItemClock ? suddenWindow(runLen) : GS.limitFor(item) * 3;
@@ -502,7 +531,7 @@ window.Round = (function () {
           var deck = GI.missDeck(cfg.kind, 20, cfg.tile);
           for (var d = 0; d < 6 && deck.length; d++) {
             var cand = GI.deckItem(deck, rng, { tapFirst: cfg.tapFirst });
-            if (cand && !usedPrompts[keyOf(cand)]) { revisit = cand; break; }
+            if (cand && !usedPrompts[keyOf(cand)] && !full(dealOpts(), cand.tk || cand.topic)) { revisit = cand; break; }
           }
         }
         var item = revisit, fallback = null;
@@ -670,11 +699,10 @@ window.Round = (function () {
       }
       function noteNode(text, cls) { return native(el('div', 'g-fb-note' + (cls ? ' ' + cls : '')), text); }
 
-      /* The panel after an answer. Against the clock a right answer needs none (a phrase with a note holds a moment). */
+      /* The panel after an answer. Against the clock a right answer needs none. */
       function showFeedback(item, result, timedOut, unsure, then) {
         shell.dataset.state = result;
-        var held = (item.noteOnRight && item.note) || (item.others && item.others.length);
-        if (timed && result === 'good' && !held) { setTimeout(function () { if (!ended) then(); }, 170); return; }
+        if (timed && result === 'good') { setTimeout(function () { if (!ended) then(); }, 170); return; }      // against the clock a right answer moves on, note or not
 
         pause();
         clear(fbHost); clear(foot);
@@ -711,7 +739,7 @@ window.Round = (function () {
         fbHost.appendChild(box);
 
         /* "That counts too": only where the learner wrote or built a line and the app said no. */
-        if (A.claim && (typedIt || builtIt) && result === 'wrong' && !timedOut && item.prompt && !(GI.otherWord && GI.otherWord(item, lastTyped))) {
+        if (A.claim && isPair(item) && (typedIt || builtIt) && result === 'wrong' && !timedOut && item.prompt && !(GI.otherWord && GI.otherWord(item, lastTyped))) {
           var mine = el('button', 'g-mine', 'Mine is right too');
           mine.type = 'button';
           mine.addEventListener('click', function () {
@@ -1325,5 +1353,5 @@ window.Round = (function () {
     return { run: run, hooks: function (h) { Object.keys(h).forEach(function (k) { hooks[k] = h[k]; }); }, adapter: A };
   }
 
-  return { make: make, cap: cap, novice: novice, whole: whole, past: past, bandShare: bandShare, keepNew: keepNew, doneKey: doneKey, ask: ask, answers: answers, clash: clash, alsoRight: alsoRight, icon: icon };
+  return { make: make, cap: cap, novice: novice, whole: whole, past: past, bandShare: bandShare, byLevel: byLevel, full: full, spread: spread, keepNew: keepNew, doneKey: doneKey, ask: ask, answers: answers, clash: clash, alsoRight: alsoRight, icon: icon };
 })();

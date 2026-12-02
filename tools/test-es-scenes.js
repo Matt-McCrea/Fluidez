@@ -42,6 +42,7 @@ const placed = new Set([].concat(...Object.values(U).map(u => u.scenes)));
 placed.forEach(id => { if (!seen[id] || (args.length && !args.includes(id))) return; all[id].turns.forEach(t0 => {
   const o = seen[id][t0.id]; if (!o) { bad(id + ' ' + t0.id + ': no checks'); return; } const acc = t0.accept.filter(x => !o.drop.includes(x)).concat(o.plus);
   const cs = F.checks({ accept: acc, require: o.req, intent: o.intent || t0.intent }, o.y, E); if (!cs.length) return;
+  cs.forEach(c => { if (/^(casar|mamar|multar|animar|llenar|cortar)$/.test(c.inf)) bad(id + ' ' + t0.id + ': a verb line made of a noun or a name: ' + c.label); });
   acc.concat(o.y).forEach(x => cs.forEach(c => { n++; if (!D.lang.check(c, x).pass) bad(id + ' ' + t0.id + ': a right reply is refused for "' + c.label + '": ' + x); }));
   acc.slice(0, 3).forEach(x => x.split(/(\p{L}+)/u).forEach((w, i, all1) => {
     const r = E.analyzeToken(w.toLowerCase()).filter(a => a.accentExact && a.person !== 'vosotros'); if (!r.length || new Set(r.map(a => a.inf.replace(/se$/, ''))).size > 1) return;

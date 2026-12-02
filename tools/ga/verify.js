@@ -91,6 +91,10 @@ function english(text) {   // a table cell or an option in English: not ours to 
   const unk = ws.filter(w => !known(w)), en = ws.filter(w => engl.has(w));
   return unk.length > 0 && unk.some(w => engl.has(w)) && en.length >= ws.length * 0.6;
 }
+/* ní + faigh: urú in the past, the future and the conditional only (10.4, note (a)); ní fhaigheann, ní fhaightear */
+function faighAfterNi(c) { const t = c.an.filter(a => a.l === 'faigh').map(a => a.t), o = []; if (t.some(x => /^(Past|Fut|Cond)$/.test(x))) o.push(Ecl(c.b)); if (t.some(x => /^(Pres|PresCont|PastCont)$/.test(x))) o.push(L(c.b)); return o; }
+/* 9.3.2: the plural forms used after numbers; déag keeps its d after them (9.3.2(e)) and after euro (9.3.1(f)) */
+const COUNTED = /^(m?bh?liana|n-uaire|h?uaire|seachtaine|b?pingine|d?troithe|g?cloigne|d?treana|bhf?ichid|euro)$/;
 function checkSentence(text) {
   text = String(text).replace(/\((m|f|pl|[a-z ]*)\)/g, ' ').replace(/(^|\s)-\S+/g, ' ');
   const out = [], T = tokenise(text);
@@ -111,7 +115,7 @@ function checkSentence(text) {
     const wantAny = (ws, rule, lvl) => { if (ws.indexOf(n) === -1 && ws.map(x => x.toLowerCase()).indexOf(n.toLowerCase()) === -1) rep(lvl || 'error', rule, w + ' ' + n, ws.filter((x, k) => ws.indexOf(x) === k).slice(0, 3).join(' / ')); };
     if (vc.length && vonly && !(lw === 'an' && /^th?é$/.test(n)) && n !== 'tapaigh') {
       const abair = c => c.an.some(a => a.l === 'abair'), faigh = c => c.an.some(a => a.l === 'faigh'), auto = c => c.an.some(a => a.pn === 'Auto' && a.t === 'Past');
-      if (lw === 'ní' && !/^(hé|hí|hiad|hea|hionann)$/.test(n)) wantAny(vc.reduce((o, c) => o.concat(abair(c) ? [c.b] : faigh(c) && /^(f(uair|uar|aigh))/.test(c.b) ? [Ecl(c.b), L(c.b)] : [L(c.b)]), []), 'ní + verb');
+      if (lw === 'ní' && !/^(hé|hí|hiad|hea|hionann)$/.test(n)) wantAny(vc.reduce((o, c) => o.concat(abair(c) ? [c.b] : faigh(c) && /^(f(uair|uar|aigh))/.test(c.b) ? faighAfterNi(c) : [L(c.b)]), []), 'ní + verb');
       else if (['an', 'mura', 'go', 'nach', 'sula', 'cá', 'dá'].indexOf(lw) >= 0) {
         const vowelN = lw !== 'an'; wantAny(vc.map(c => GA.eclipse(c.b, { noVowel: !vowelN })).concat(lw === 'go' || lw === 'nach' || lw === 'dá' ? vc.filter(c => c.mut === 'L' && /go|nach/.test('')).map(c => n) : []), lw + ' + verb');
       } else if (['níor', 'nár', 'gur', 'ar', 'murar', 'sular', 'cár'].indexOf(lw) >= 0) wantAny(vc.reduce((o, c) => o.concat(auto(c) ? [c.b, L(c.b)] : [L(c.b)]), []), lw + ' + verb');
@@ -190,6 +194,8 @@ function checkSentence(text) {
       else if (!ok.length && nounOnly && !/^(dá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich|céad|chéad)$/.test(n)) rep('error', 'na + singular', w + ' ' + n, 'a plural or a feminine genitive');
     }
     // ---- numbers
+    if (/^(n-?euro|h-?euro|t-?euro|gcent|chent)$/i.test(n) && (NUM_L.has(lw) || NUM_E.has(lw) || /^(an|aon|na)$/.test(lw))) rep('error', 'euro and cent never change', w + ' ' + n, /euro/i.test(n) ? 'euro' : 'cent');
+    if ((NUM_L.has(lw) || NUM_E.has(lw) || lw === 'aon') && nn && /^dh?éag$/.test(nn)) { const dh = /[aeiouáéíóú]$/i.test(n) && !COUNTED.test(n.toLowerCase()); if (dh !== (nn === 'dhéag')) rep('error', 'déag or dhéag', n + ' ' + nn, n + (dh ? ' dhéag' : ' déag')); }
     if ((NUM_L.has(lw) || NUM_E.has(lw)) && strictN && !(lw === 'trí' && false) && !/^(déag|dhéag|chéad|gcéad|mhíle|míle|is)$/.test(n)) {
       const base = nc.map(c => c.b);
       if (!(lw === 'dá' && has(nc, isV)) && !(lw === 'sé' && !/^(a|na|dhá)$/.test(prev) && (has(nc, isA) || has(nc, isVN))) && !(lw === 'sé' && has(nc, isV)) && !(COUNT_PL[n] || base.some(b => COUNT_PL[b]))) {

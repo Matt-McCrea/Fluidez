@@ -114,7 +114,7 @@ He looks very much like his mother. | Se parece mucho a su [mamá|madre].
 The ring is silver, not gold. | El anillo es de plata, no de oro.
 page: The best and the worst
 It's the best restaurant in the city. | Es el mejor restaurante de la ciudad.
-My sister is older than me. | Mi hermana es mayor que yo. / Mi hermana es más grande que yo.
+My sister is older than me. | Mi hermana es mayor que yo.
 There are fewer people today than yesterday. | Hoy hay menos gente que ayer. / Hay menos gente hoy que ayer.
 He explained everything clearly. | Explicó todo claramente. / Lo explicó todo claramente. / Explicó todo con claridad.
 A friend of mine lives there. (a woman) | Una amiga mía vive [allá|allí|ahí]. / [Allá|Allí|Ahí] vive una amiga mía.
@@ -217,7 +217,7 @@ page: Shop, phone and bank
 Can I try it on? (a jacket) | ¿Puedo probármela? / ¿Me la puedo probar?
 These trousers are too big for me. | Este pantalón me queda grande. / Estos pantalones me quedan grandes. / Este pantalón me queda muy grande. / Estos pantalones me quedan muy grandes.
 Could I speak to Mrs Díaz, please? | ¿Puedo hablar con la señora Díaz, por favor? / ¿Podría hablar con la señora Díaz, por favor? / ¿Me comunica con la señora Díaz, por favor?
-I bought it on Saturday and it doesn't work. (a radio) | Lo compré el sábado y no [funciona|sirve].
+I bought it on Saturday and it doesn't work. (a radio) | Lo compré el sábado y no [funciona|sirve]. / La compré el sábado y no [funciona|sirve].
 English is spoken here. | Aquí se habla inglés. / Se habla inglés aquí.
 Do you know Cartagena? (to a friend) | ¿Conoces Cartagena?
 I want to open an account. | Quiero abrir una cuenta. / Quisiera abrir una cuenta.
@@ -241,18 +241,18 @@ check: say you are happy for her :: (?:feliz|contento|contenta|alegr)
 check: one wish with que or ojalá :: (?:que te vaya|que tengas|ojalá|que todo)
 task n-a2-09-a | Five pieces of news | 40 120
 prompt: Five friends have written to you. Answer each one in a sentence or two: Ana has a baby, Luis has a bad cold, Marta has an exam tomorrow, Pablo has lost his job, and Sara is going on a trip. Ask one of them how they feel.
-model: Ana, ¡felicitaciones por el bebé! ¡Qué alegría! Luis, qué pena: que te mejores pronto. ¿Cómo te sientes hoy? Marta, que te vaya muy bien en el examen. ¡Suerte! Pablo, lo siento mucho. No te preocupes. Sara, ¡buen viaje! Que descanses.
+model: Ana, ¡felicitaciones por el bebé! ¡Qué alegría! Luis, qué pesar: que te mejores pronto. ¿Cómo te sientes hoy? Marta, que te vaya muy bien en el examen. ¡Suerte! Pablo, lo siento mucho. No te preocupes. Sara, ¡buen viaje! Que descanses.
 check: congratulate: felicitaciones, felicidades :: felici(?:taciones|dades)
 check: get well: que te mejores :: que te mejores
 check: good luck: que te vaya bien, suerte :: (?:que te vaya|suerte)
-check: sorry: lo siento, qué pena, no te preocupes :: (?:lo siento|qué pena|no te preocupes|qué mal)
+check: sorry: lo siento, qué pesar, no te preocupes :: (?:lo siento|qué pesar|qué lástima|no te preocupes|qué mal)
 check: ask how someone feels :: ¿(?:Cómo|Qué tal|Estás|Te sientes)[^?]*\?
 page: How are you feeling?
 How do you feel today? (to a friend) | ¿Cómo te sientes hoy? / ¿Cómo estás hoy?
 I've had a stomach ache since Sunday. | Me duele el estómago desde el domingo. / Tengo dolor de estómago desde el domingo.
 Congratulations on the new job! | ¡Felicitaciones por el nuevo trabajo! / ¡Felicitaciones por el trabajo nuevo! / ¡Felicidades por el nuevo trabajo!
 Get well soon! (to a friend) | ¡Que te mejores pronto! / ¡Mejórate pronto! / ¡Que te mejores!
-I'm sorry. What a shame! | Lo siento. ¡Qué pena! / Lo siento. ¡Qué lástima! / Lo siento. ¡Qué pesar!
+I'm sorry. What a shame! | Lo siento. ¡Qué lástima! / Lo siento. ¡Qué pesar!
 What would you like to do this summer? (to a friend) | ¿Qué te gustaría hacer este verano?
 I'm very sleepy and my eyes hurt. | Tengo mucho sueño y me duelen los ojos.
 page: Good news, bad news
@@ -380,7 +380,7 @@ Besides, it's a very quiet place. | Además, es un lugar muy tranquilo. / Ademá
 I'm writing to ask you for another chance. (to a friend) | Te escribo para pedirte otra oportunidad.
 In short, it was a good trip. | En resumen, fue un buen viaje. / En conclusión, fue un buen viaje.
 He works every Saturday and he isn't happy at all. | Trabaja todos los sábados y no está nada contento. / Trabaja todos los sábados y no es nada feliz. / Trabaja todos los sábados y no está nada feliz.
-Try it another time. (to a friend, the dish) | Pruébalo otra vez. / Prueba otra vez.
+Try it again. (to a friend, the dish) | Pruébalo otra vez. / Prueba otra vez.
 
 ## a2-14
 main: \b(?:el|la|los|las|un|una|unos|unas)\b

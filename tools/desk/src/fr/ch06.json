@@ -395,7 +395,9 @@
        "en": "We do not eat meat.",
        "x": "Nous ne mangeons pas de viande.",
        "alts": [
-        "On ne mange pas de viande."
+        "On ne mange pas de viande.",
+        "Nous mangeons pas de viande.",
+        "On mange pas de viande."
        ]
       },
       {
@@ -420,7 +422,8 @@
        "en": "Do you eat eggs? (to a friend)",
        "x": "Tu manges des œufs ?",
        "alts": [
-        "Est-ce que tu manges des œufs ?"
+        "Est-ce que tu manges des œufs ?",
+        "Manges-tu des œufs ?"
        ]
       }
      ]
@@ -521,6 +524,10 @@
          "type": "regex",
          "pattern": "pas (de |d['’])|n['’]aime pas",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je mange du pain et des œufs et je bois du thé. Je ne mange pas de viande."
@@ -907,7 +914,10 @@
        "alts": [
         "Je voudrais une tasse de thé, s'il te plaît.",
         "J'aimerais une tasse de thé, s'il vous plaît.",
-        "Je prendrais une tasse de thé, s'il vous plaît."
+        "Je prendrais une tasse de thé, s'il vous plaît.",
+        "Une tasse de thé, s'il vous plaît.",
+        "Je prends une tasse de thé, s'il vous plaît.",
+        "Je vais prendre une tasse de thé, s'il vous plaît."
        ]
       },
       {
@@ -956,7 +966,9 @@
        "why": "pas d' before a vowel.",
        "alts": [
         "Je ne peux pas payer, je n'ai pas de sous.",
-        "Je ne peux pas payer. Je n'ai pas d'argent."
+        "Je ne peux pas payer. Je n'ai pas d'argent.",
+        "Je peux pas payer, j'ai pas d'argent.",
+        "Je peux pas payer, j'ai pas de sous."
        ]
       },
       {
@@ -1006,7 +1018,7 @@
         {
          "label": "Order",
          "type": "regex",
-         "pattern": "voudrais|prends",
+         "pattern": "voudrais|prends|j['’]aimerais|\\b(un|une)\\b",
          "flags": "i"
         },
         {
@@ -1020,6 +1032,10 @@
          "type": "regex",
          "pattern": "addition|payer",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Bonjour, je voudrais une tasse de thé et une tarte, s'il vous plaît. L'addition, s'il vous plaît."
@@ -1418,7 +1434,8 @@
        "en": "We begin at eight.",
        "x": "Nous commençons à huit heures.",
        "alts": [
-        "On commence à huit heures."
+        "On commence à huit heures.",
+        "Nous commençons à 8 heures."
        ]
       },
       {
@@ -1503,6 +1520,10 @@
          "type": "regex",
          "pattern": "cuisine",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "À la maison, je mange du poisson et des légumes. J'aime le gâteau au citron. Dans ma cuisine, il y a une longue table."
@@ -1979,7 +2000,8 @@
      "en": "That comes to twelve euros fifty.",
      "x": "Ça fait douze euros cinquante.",
      "alts": [
-      "Ça fait 12 euros 50."
+      "Ça fait 12 euros 50.",
+      "Ça fait 12 euros cinquante."
      ]
     },
     {
@@ -2015,7 +2037,10 @@
     },
     {
      "x": "Samia ne mange pas de gâteau.",
-     "en": "Samia does not eat cake."
+     "en": "Samia does not eat cake.",
+     "alts": [
+      "Samia mange pas de gâteau."
+     ]
     },
     {
      "x": "Elle boit un café.",
@@ -2023,11 +2048,18 @@
     },
     {
      "x": "Ça fait six euros.",
-     "en": "That comes to six euros."
+     "en": "That comes to six euros.",
+     "alts": [
+      "Ça fait 6 euros."
+     ]
     },
     {
      "x": "Je peux payer ?",
-     "en": "Can I pay?"
+     "en": "Can I pay?",
+     "alts": [
+      "Est-ce que je peux payer ?",
+      "Puis-je payer ?"
+     ]
     },
     {
      "x": "Nous mangeons une galette ensemble.",
@@ -2050,6 +2082,43 @@
       "Bonjour, je voudrais un kilo de pommes, s'il vous plaît.",
       "Bonjour ! Un kilo de pommes, s'il vous plaît.",
       "Bonjour, madame. Je voudrais un kilo de pommes."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö]nj[oôö][uùûü]r|b[oôö]ns[oôö][iîï]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:kilos?[^]*pommes?|pommes?[^]*kilos?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask for a kilo of apples"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:kilo (pommes|des pommes|de les pommes))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "un kilo de"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2060,6 +2129,37 @@
       "Oui, je voudrais des légumes et du pain.",
       "Des légumes et du pain, s'il vous plaît.",
       "Je voudrais des légumes et du pain, s'il vous plaît."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:légumes?|carottes?|tomates?|salades?|p[oôö]mm[eéèêë]s[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+t[eéèêë]rr[eéèêë]|courgettes?|oignons?|h[aàâä]r[iîï][cç][oôö]ts|poivrons?|poireaux?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask for vegetables"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[aàâä][iîï]n|p[aàâä][iîï]ns|baguettes?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask for bread"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(voudrais|veux|prends|et) (aussi )?(légumes|pain|tomates|carottes))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "des, du, de la"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2072,6 +2172,25 @@
       "C'est trop cher, madame.",
       "C'est cher !",
       "C'est trop cher !"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:chers?|trop|beaucoup)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is expensive"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:p[aàâä]s[^\\p{L}\\d]+(?:(?:tr[eéèêë]s[^\\p{L}\\d]+|s[iîï][^\\p{L}\\d]+|tr[oôö]p[^\\p{L}\\d]+))?[cç]h[eéèêë]r|b[oôö]n[^\\p{L}\\d]+m[aàâä]r[cç]h[eéèêë]|b[eéèêë][aàâä][uùûü][cç][oôö][uùûü]p[^\\p{L}\\d]+[cç]h[eéèêë]r)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "expensive"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2083,6 +2202,31 @@
       "Non, merci, pas de pain.",
       "Non, merci, je ne prends pas le pain.",
       "Non, je ne veux pas de pain, merci."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:pas [^]*pain|s[aàâä]ns[^\\p{L}\\d]+(?:(?:l[eéèêë][^\\p{L}\\d]+))?p[aàâä][iîï]n|pl[uùûü]s[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+p[aàâä][iîï]n|^[^\\p{L}]*non,? merci)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say no to the bread"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say no, not yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:non,? (merci,? )?je (veux|prends|voudrais) (du|le) pain)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "no bread"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2094,6 +2238,31 @@
       "Oui, c'est tout, merci beaucoup.",
       "Merci, c'est tout. Au revoir, madame.",
       "C'est tout, merci."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[cç][^\\p{L}\\d]{0,2}[eéèêë]st[^\\p{L}\\d]+t[oôö][uùûü]t|(?:[cç][eéèêë]|[cç][aàâä])[^\\p{L}\\d]+s[eéèêë]r[aàâä][^\\p{L}\\d]+t[oôö][uùûü]t|r[iîï][eéèêë]n[^\\p{L}\\d]+d[^\\p{L}\\d]{0,2}[aàâä][uùûü]tr[eéèêë]|[cç][aàâä][^\\p{L}\\d]+[iîï]r[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that is all"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]r[cç][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank them"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[^\\p{L}\\d]{0,2}[eéèêë]st[^\\p{L}\\d]+p[aàâä]s[^\\p{L}\\d]+t[oôö][uùûü]t|[iîï]l[^\\p{L}\\d]+[eéèêë]st[^\\p{L}\\d]+t[oôö][uùûü]t)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "c'est tout"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2365,7 +2534,10 @@
    "alts": [
     "Je voudrais un verre d'eau, s'il te plaît.",
     "J'aimerais un verre d'eau, s'il vous plaît.",
-    "J'aimerais un verre d'eau, s'il te plaît."
+    "J'aimerais un verre d'eau, s'il te plaît.",
+    "Un verre d'eau, s'il vous plaît.",
+    "Je prends un verre d'eau, s'il vous plaît.",
+    "Je vais prendre un verre d'eau, s'il vous plaît."
    ],
    "lesson": "a1-06-l2"
   },
@@ -2397,7 +2569,10 @@
    "kind": "type",
    "en": "She does not eat meat.",
    "x": "Elle ne mange pas de viande.",
-   "lesson": "a1-06-l1"
+   "lesson": "a1-06-l1",
+   "alts": [
+    "Elle mange pas de viande."
+   ]
   },
   {
    "kind": "gap",

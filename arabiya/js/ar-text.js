@@ -164,6 +164,7 @@
       if (ch === 'ا' || ch === 'ٱ') {
         if (atStart && i === 0) { out += L.length === 1 && !vow ? 'ā' : (vow || (has(x, SUKUN) ? '' : 'i')); continue; }          // a joining alif: ism, ibn
         if (vow && vow !== 'an' && vow !== 'ā' && vow !== 'a') { out += vow; continue; }
+        if (has(prev, KASRA) && next && next.c === 'ئ') continue;                       // مِائَة is miʾa
         if (i === L.length - 1 && prev && prev.c === 'و' && !vowelOf(prev) && L.length > 2 && prev.m.indexOf(SHADDA) === -1) continue;   // katabū, taʿālaw
         if (/an$/.test(out) && has(prev, TAN_F)) continue;                             // the alif that only carries -an
         if (/ā$/.test(out)) continue;
@@ -216,6 +217,8 @@
     if (!P.art && /^[aiu]$/.test(v) && /^[كه]$/.test(last.c) && (last.c === 'ه' || v !== 'u') && !has(last, SHADDA) && P.L.length > 2) return s;   // a pronoun ending
     if ((/(ū|ī)na$|ayni$/.test(s) || /āni$/.test(s) && (!P.art || /tāni$/.test(s))) && P.L.length > 4 && last.c === 'ن') return s;
     if (/(tunna|unna|inna|hunna)$/.test(s)) return s;
+    // the past: katabtu, katabta, katabti. The vowel says who it is (bint, ukht and waqt are nouns; bayt, zayt too)
+    if (last.c === 'ت' && /^[aiu]$/.test(v) && has(P.L[P.L.length - 2], SUKUN) && !P.art && (P.L.length > 3 && vowelOf(P.L[P.L.length - 3]) || P.L.length === 3 && (/^[ui]$/.test(vowelOf(P.L[0])) && !/^(بنت|[أا]خت)$/.test(bareOf(P.L)) || bareOf(P.L) === 'لست'))) return s;
     if (/yya$/.test(s) && !/iyya$/.test(s)) return s;                                    // ʿalayya
     if (v === 'a' && !P.art && /^(.|sh|th|dh|kh|gh)(ā(.|sh|th|dh|kh|gh)(a(.|sh|th|dh|kh|gh))?|a(.|sh|th|dh|kh|gh)\2?[aiu](.|sh|th|dh|kh|gh)|a(.)\10a(.|sh|th|dh|kh|gh))a$/.test(s)) return s;         // a past verb: qāla, ḥadatha
     s = s.replace(/baʿdu$/, 'baʿdU').replace(/(in|un|i|u|a)$/, '').replace('U', 'u');

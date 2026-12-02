@@ -3965,16 +3965,31 @@
      ],
      "require": [
       {
-       "label": "Answer: is mé",
+       "label": "say it was you",
        "type": "regex",
-       "pattern": "is m(é|ise)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|(?:mh|m)[ií]s[eé]|(?:ts|sh|s)[eé][aá]|bh[ií]|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+l[ií][oó]ms[aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]n|(?:dt|th|t)[aá]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[eé][aá]rt|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][aá]|(?:bhf|fh|f)[ií][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thank her",
+       "label": "thank her",
        "type": "regex",
-       "pattern": "go raibh (míle )?maith agat|buíoch"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th|(?:mb|bh|b)[uú][ií][oó]ch[\\p{L}\\p{M}]*|[\\p{L}\\p{M}]*(?:mb|bh|b)[uú][ií][oó]ch|(?:mb|bh|b)[uú][ií][oó]ch[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "mention her ringing",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)l[aá][oó][\\p{L}\\p{M}]*|(?:ts|sh|s)c[aá][ií]rt|(?:bhf|fh|f)[oó]n|(?:dt|th|t)[eé]l[eé]f[oó]n[\\p{L}\\p{M}]*|(?:dt|th|t)[eé][aá]gmh[aá][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it was not you",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé]|n[ií][oó]rbh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií][^\\p{L}\\p{M}\\d]+h[eé][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[aá]ch[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cad atá á dhéanamh agat faoi láthair?",
@@ -3987,16 +4002,25 @@
      ],
      "require": [
       {
-       "label": "Say what you do",
+       "label": "say what your work is",
        "type": "regex",
-       "pattern": "ag \\S+|is \\S+ (mé|mise)|i mo "
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:mh|m)[uú][ií]n[\\p{L}\\p{M}]*|(?:mh|m)[uú][ií]nt[eé][oó][ií]r|r[uú]n[aá][ií]|(?:h|n-?|t-?)?[oó][ií]br[ií]|(?:ts|sh|s)[ií][oó]p[aá]d[oó][ií]r|(?:nd|dh|d)[oó]cht[uú][ií]r|(?:mb|bh|b)[aá]n[aá]ltr[aá]|(?:gc|ch|c)[oó]g[aá][ií]s[eé][oó][ií]r|(?:h|n-?|t-?)?[ií]nn[eé][aá]lt[oó][ií]r|(?:gc|ch|c)[oó]c[aá][ií]r[eé]|(?:dt|th|t)[ií][oó]m[aá]n[aá][ií]|(?:bhf|fh|f)[eé][ií]rm[eé][oó][ií]r|(?:h|n-?|t-?)?[ií][aá]sc[aá][ií]r[eé]|(?:ng|gh|g)r[uú][aá]g[aá][ií]r[eé]|(?:h|n-?|t-?)?[oó][ií]f[ií]g[eé][aá]ch|r[ií][aá]rth[oó][ií]r|(?:gc|ch|c)[uú]nt[aá]s[oó][ií]r|(?:ts|sh|s)cr[ií]bhn[eé][oó][ií]r|(?:h|n-?|t-?)?[eé][aá]l[aá][ií][oó]nt[oó][ií]r|(?:h|n-?|t-?)?[aá]ltr[aá]|(?:nd|dh|d)l[ií][oó]d[oó][ií]r|l[eé][aá]bh[aá]rl[aá]nn[aá][ií]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[ií][oó]l|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[oó]c[aá][ií]r[eé][aá]cht|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)r[eé][aá]st[aá]l|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[ií][oó]m[aá][ií]nt|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[eé][aá]g[aá]sc|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá]bhr[uú]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)cr[ií][oó]bh|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[oó]g[aá][ií]l|(?:bp|ph|p)[oó]st|(?:ts|sh|s)[ií][oó]p[aá]|(?:h|n-?|t-?)?[oó][ií]f[ií]g|(?:ts|sh|s)c[oó][ií]l|(?:h|n-?|t-?)?[oó]sp[ií]d[eé][aá]l|(?:mh|m)[oó]n[aá]rch[aá]|(?:mb|bh|b)[ií][aá]l[aá]nn|(?:h|n-?|t-?)?[oó]llsc[oó][ií]l|(?:gc|ch|c)l[eé][aá]cht[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say how long: le",
+       "label": "say how long",
        "type": "regex",
-       "pattern": "\\ble (bliain|dhá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich|fada|tamall|cúpla|blianta|mí|breis)|anuas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)l[ií][aá][ií]n|(?:mb|bh|b)l[ií][aá]n[aá]|bhl[ií][aá][ií]n|(?:mb|bh|b)l[ií][aá]nt[aá]|(?:mh|m)[ií][oó]nn[aá]|mh[ií]|(?:mh|m)[ií]|(?:ts|sh|s)[eé][aá]cht[aá][ií]n[\\p{L}\\p{M}]*|l[eé][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]d[aá]|(?:dt|th|t)[aá]m[aá]ll|(?:mb|bh|b)r[eé][ií]s|(?:h|n-?|t-?)?[aá]n[uú][aá]s|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+sh[ií]n|r[oó][ií]mh[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][oó]|(?:h|n-?|t-?)?[oó][^\\p{L}\\p{M}\\d]+bh[ií]|l[eé][aá]thbhl[ií][aá][ií]n|(?:gc|ch|c)[uú]pl[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you have no work",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bp|ph|p)[oó]st|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:ng|gh|g)[aá]n[^\\p{L}\\p{M}\\d]+ph[oó]st|(?:nd|dh|d)[ií][oó]mh[aá][oó][ií]n|(?:nd|dh|d)[ií]fh[oó]st[aá][ií]th[eé]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]l)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cad é an rud is mó a mheall chun an phoist seo thú?",
@@ -4009,11 +4033,19 @@
      ],
      "require": [
       {
-       "label": "Give a reason",
+       "label": "say what you like about it",
        "type": "regex",
-       "pattern": "rud is|is breá liom|suim|taitn|thaitn|thaitin|mar |toisc|mheall|ba bhreá|ba mhaith"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)r[eé][aá]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:dt|th|t)[aá][ií]tn[\\p{L}\\p{M}]*|th[aá][ií]tn[\\p{L}\\p{M}]*|(?:bhf|fh|f)[eé][aá]rr[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:h|n-?|t-?)?[aá][oó][ií]bh[ií]nn|(?:ts|sh|s)[uú][ií]m|(?:ts|sh|s)[uú]lt|(?:dt|th|t)[aá][ií]tn[eé][aá]mh|(?:ng|gh|g)r[aá]|(?:h|n-?|t-?)?[aá]ns[aá]|(?:ts|sh|s)p[eé][ií]s|(?:mh|m)[oó]|(?:nd|dh|d)[eé][ií]s[eé]|(?:h|n-?|t-?)?[aá][ií]ll[eé]|mh[eé][aá]ll|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+bhr[eé][aá]|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|r[uú]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you dislike it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[uú][aá]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:bhf|fh|f)[uú][aá]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|n[ií][^\\p{L}\\p{M}\\d]+th[aá][ií]tn[ií][oó]nn|n[ií][^\\p{L}\\p{M}\\d]+th[aá][ií]t[ií]n|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[uú][ií]m|n[ií][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá][^\\p{L}\\p{M}\\d]+l[ií][oó]m|n[ií][^\\p{L}\\p{M}\\d]+bh[aá][ií]n[ií]m|n[ií][^\\p{L}\\p{M}\\d]+ch[uú][ií]r[eé][aá]nn)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cad a dhéanfá dá gceapfaí thú?",
@@ -4026,11 +4058,13 @@
      ],
      "require": [
       {
-       "label": "Say what you would do: I would",
+       "label": "say something you would do",
        "type": "regex",
-       "pattern": "f(a)?inn\\b|óinn\\b|eoinn\\b|bheinn|dhéanfainn|bheadh|ba mhaith"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]nn|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+mh[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+bhr[eé][aá][^\\p{L}\\p{M}\\d]+l[ií][oó]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith. An bhfuil aon cheist agat ormsa?",
@@ -4043,16 +4077,19 @@
      ],
      "require": [
       {
-       "label": "Ask when",
+       "label": "ask when",
        "type": "regex",
-       "pattern": "cathain|cén uair|cén lá|cá huair"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+l[aá]|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+h[uú][aá][ií]r|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+ch[oó]mh[^\\p{L}\\p{M}\\d]+l[uú][aá]th|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)r[aá]th|n[uú][aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Mention the answer",
+       "label": "ask about an answer",
        "type": "regex",
-       "pattern": "freagra|scéala|cinneadh|a fhios|cloisfidh|gcloisfidh|chloisfidh"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)r[eé][aá]gr[aá]|(?:ts|sh|s)c[eé][aá]l[aá]|(?:gc|ch|c)[ií]nn[eé][aá]dh|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+fh[ií][oó]s|(?:gc|ch|c)l[oó][ií]sf[ií]dh|(?:gc|ch|c)l[oó][ií]sf[eé][aá]d|(?:bhf|fh|f)[oó]gr[aá]|(?:dt|th|t)[oó]r[aá]dh|(?:bhf|fh|f)[aá][ií]l|fh[aá][ií]l|gh[eé][oó]bh[aá][ií]dh|(?:bhf|fh|f)[aá][ií]gh[ií]dh|n[uú][aá]cht|(?:ts|sh|s)[oó]cr[aá][ií]th[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Haigh! Bhuel, conas a chuaigh sé?",
@@ -4065,11 +4102,25 @@
      ],
      "require": [
       {
-       "label": "I think that: go or gur",
+       "label": "say you think",
        "type": "regex",
-       "pattern": "(ceapaim|is dóigh liom|sílim|creidim|dar liom)[^.]*\\b(go|gur|gurb)\\b|dar liom"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]p[aá][ií]m|(?:ts|sh|s)[ií]l[ií]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó][ií]gh[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:gc|ch|c)r[eé][ií]d[ií]m|(?:nd|dh|d)[aá]r[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:mh|m)[eé][aá]s[aá][ií]m|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+th[uú][aá][ií]r[ií]m|(?:gc|ch|c)[eé][aá]p[aá]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mb|bh|b)[aá][^\\p{L}\\p{M}\\d]+dh[oó][ií]gh[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+bh[aá]r[uú][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it went well",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[aá][ií]th|fh[eé][aá]bh[aá]s|(?:mb|bh|b)[aá]rr|(?:mb|bh|b)r[eé][aá]|h[ií][oó]nt[aá]ch|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|(?:h|n-?|t-?)?[eé][ií]r[ií]gh|(?:h|n-?|t-?)?[eé][ií]r[ií]|(?:nd|dh|d)[eé][aá]s|(?:dt|th|t)[oó]gh[aá]|(?:ts|sh|s)[aá]st[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it went badly",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][oó]r|n[ií]|(?:nd|dh|d)[oó]n[aá]|(?:h|n-?|t-?)?[oó]lc|(?:h|n-?|t-?)?[aá][ií]nn[ií]s|(?:nd|dh|d)[eé][aá]c[aá][ií]r|(?:h|n-?|t-?)?[aá]nch[aá][ií]t[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An dtabharfaidh siad an post duit?",
@@ -4082,16 +4133,25 @@
      ],
      "require": [
       {
-       "label": "It's up to them: fúthu",
+       "label": "say it is up to them",
        "type": "regex",
-       "pattern": "fúthu"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[uú]th[uú]|(?:bhf|fh|f)[uú]th[uú]s[aá]n|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+l[eé][oó]|l[eé][oó]s[aá]n|l[eé][oó][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá]|(?:h|n-?|t-?)?[oó]rth[uú]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[aá]th|(?:h|n-?|t-?)?[ií][aá]ds[aá]n|(?:ts|sh|s)[ií][aá]ds[aá]n|(?:h|n-?|t-?)?[ií]n[aá][^\\p{L}\\p{M}\\d]+l[aá]mh[aá]|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+gc[ií]nn[eé][aá]dh|(?:h|n-?|t-?)?[aá]c[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]t[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "On Friday",
+       "label": "say you will have an answer",
        "type": "regex",
-       "pattern": "dé haoine|ar an aoine"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)r[eé][aá]gr[aá]|(?:ts|sh|s)c[eé][aá]l|(?:ts|sh|s)c[eé][aá]l[aá]|(?:gc|ch|c)l[oó][ií]sf[ií]dh|(?:h|n-?|t-?)?[eé][oó]l[aá]s|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+fh[ií][oó]s|(?:gc|ch|c)[ií]nn[eé][aá]dh|n[uú][aá]cht|(?:dt|th|t)[oó]r[aá]dh|(?:bhf|fh|f)[oó]gr[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say on Friday",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][oó][ií]n[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cogar, an bhfuil tú saor anocht?",
@@ -4104,16 +4164,25 @@
      ],
      "require": [
       {
-       "label": "Answer: tá",
+       "label": "say you are free",
        "type": "regex",
-       "pattern": "\\btá(im)?\\b"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]|(?:dt|th|t)[aá][ií]m|(?:ts|sh|s)[eé][aá]|(?:gc|ch|c)[ií]nnt[eé]|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[ií]nnt[eé]|(?:ts|sh|s)[aá][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Suggest something",
+       "label": "suggest something to do",
        "type": "regex",
-       "pattern": "imis|cad faoi|an dtiocfaidh|an rachaidh|ar mhaith|feicfidh|an mbeidh|buail|tar |cén fáth nach"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá][oó][ií]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+dt[ií][oó]cf[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+r[aá]ch[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+mh[aá][ií]th[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:mb|bh|b)[uú][aá][ií]l[ií]m[ií]s|(?:dt|th|t)[eé][ií]m[ií]s|(?:mb|bh|b)[uú][aá]lf[aá][ií]m[ií]d|r[aá]ch[aá][ií]m[ií]d|(?:dt|th|t)[aá]r|(?:nd|dh|d)[eé][aá]n[aá][ií]m[ií]s|(?:bhf|fh|f)[eé][aá]ch[aá][ií]m[ií]s|(?:nd|dh|d)[ií]nn[eé][aá]r|(?:bp|ph|p)[ií]ct[ií][uú]rl[aá]nn|(?:gc|ch|c)[aá][ií]f[eé]|(?:gc|ch|c)[aá][ií]f[eé]|(?:gc|ch|c)[eé][oó]l|(?:bp|ph|p)[uú]b|(?:bp|ph|p)[ií][oó]nt[aá]|(?:ts|sh|s)[ií][uú]l[oó][ií]d|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií][uú]l|(?:mb|bh|b)[ií][aá]|(?:gc|ch|c)l[uú][ií]ch[eé]|(?:ts|sh|s)c[aá]nn[aá]n|(?:dt|th|t)[aá][eé]|(?:mb|bh|b)[ií][aá]l[aá]nn|(?:gc|ch|c)[uú][aá][ií]rt|(?:nd|dh|d)[aá]mhs[aá]|(?:h|n-?|t-?)?[ií]th[eé]|(?:h|n-?|t-?)?[oó]l|(?:h|n-?|t-?)?[oó]st[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you are not free",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií]l[ií]m|n[ií][^\\p{L}\\p{M}\\d]+th[ií]g|n[ií][^\\p{L}\\p{M}\\d]+bh[eé][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -4368,7 +4437,7 @@
     {
      "label": "An example: mar shampla, nuair a, sa dara leath",
      "type": "regex",
-     "pattern": "mar shampla|nuair a|cuir i gcás|sa (chéad|dara)|ag an (tús|deireadh)|san áit"
+     "pattern": "mar shampla|go háirithe|ar nós|cosúil le|d'ith mé|d'ól mé|nuair a|cuir i gcás|sa (chéad|dara)|ag an (tús|deireadh)|san áit"
     }
    ],
    "model": "Is é An Teach Solais an dara húrscéal le Pól Mac Cába, agus fuair mé ar iasacht ón leabharlann é. Dhá chéad leathanach atá ann. Tá an scéal suite ar oileán beag sna seascaidí. Pléann sé le fear a thugann aire don solas, agus lena iníon, a bhfuil post faighte aici i Londain. Ní insíonn sí dó go bhfuil sí ag imeacht, agus ní insíonn sé di go bhfuil an solas le múchadh. Is é an rud is mó a thaitin liom ná an rud nach ndeirtear. Nuair a shuíonn an bheirt acu síos chun dinnéir, mar shampla, labhraíonn siad faoi phrátaí, agus tuigeann tú gach rud eile. Bhí díomá orm faoin tríú cuid, áfach. Tá sé beagáinín leadránach, agus tá an iomarca aimsire ann. Ar aon nós, chuaigh an clabhsúr i bhfeidhm orm thar aon rud eile, agus léigh mé faoi dhó é. Mholfainn an leabhar d'aon duine a d'fhág baile riamh, agus d'aon duine a d'fhan ann. Ní chosnaíonn sé ach deich euro, agus is fiú a dhá oiread é."

@@ -2938,40 +2938,56 @@
      ],
      "require": [
       {
-       "label": "Return the greeting: مَسَاءُ النُّورِ",
-       "type": "contains",
+       "label": "return the greeting",
+       "type": "say",
        "any": [
-        "مساء النور",
-        "masāʾu n-nūr",
-        "masau n-nur",
-        "masau n-nuri",
-        "masa an-nur",
-        "masa al-nur",
-        "masa' an-nur",
-        "masa'u n-nur"
+        "مَسَاءُ النُّورِ",
+        "مَسَاء",
+        "أَهْلًا",
+        "مَرْحَبًا"
        ]
       },
       {
-       "label": "My bag",
-       "type": "contains",
+       "label": "name your bag",
+       "type": "say",
        "any": [
-        "حقيبتي",
-        "ḥaqībatī",
-        "haqibati",
-        "وحقيبتي"
+        "حَقِيبَتِي",
+        "شَنْطَتِي",
+        "حَقِيبَة"
        ]
       },
       {
-       "label": "is not",
-       "type": "contains",
+       "label": "say it is not there",
+       "type": "say",
        "any": [
-        "ليست",
-        "laysat",
-        "laysati",
-        "وليست"
+        "لَيْسَتْ",
+        "لَيْسَ",
+        "لَا أَجِدُ",
+        "لَا",
+        "أَيْنَ",
+        "مِش"
+       ]
+      },
+      {
+       "label": "name your room",
+       "type": "say",
+       "any": [
+        "غُرْفَتِي",
+        "الْغُرْفَةِ",
+        "غُرْفَة"
+       ]
+      },
+      {
+       "label": "your bag",
+       "type": "none",
+       "any": [
+        "حَقِيبَتُكَ",
+        "حَقِيبَتُكِ",
+        "صَبَاح"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "مَا لَوْنُ حَقِيبَتِكِ؟ وَهَلْ هِيَ كَبِيرَةٌ؟",
@@ -2997,36 +3013,32 @@
      ],
      "require": [
       {
-       "label": "small, feminine",
-       "type": "contains",
+       "label": "say it is small",
+       "type": "say",
        "any": [
-        "صغيرة",
-        "وصغيرة",
-        "ṣaghīra",
-        "saghira",
-        "saghiratun",
-        "ṣaghīratun",
-        "saghiratin",
-        "ṣaghīratin",
-        "saghiratan",
-        "ṣaghīratan"
+        "صَغِيرَة",
+        "لَيْسَتْ كَبِيرَة"
        ]
       },
       {
-       "label": "blue, feminine",
-       "type": "contains",
+       "label": "say it is blue",
+       "type": "say",
        "any": [
-        "زرقاء",
-        "وزرقاء",
-        "zarqāʾ",
-        "zarqa",
-        "zarqa'",
-        "zarqau",
-        "zarqāʾu",
-        "zarqa'u"
+        "زَرْقَاء"
+       ]
+      },
+      {
+       "label": "small and blue",
+       "type": "none",
+       "any": [
+        "نَعَمْ",
+        "سَوْدَاء",
+        "لَيْسَتْ زَرْقَاء",
+        "لَيْسَتْ صَغِيرَة"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "مَاذَا فِي الْحَقِيبَةِ؟",
@@ -3053,58 +3065,53 @@
      ],
      "require": [
       {
-       "label": "a notebook",
-       "type": "contains",
+       "label": "say green notebook",
+       "type": "say",
        "any": [
-        "دفتر",
-        "ودفتر",
-        "daftar",
-        "daftarun",
-        "daftaru",
-        "daftari"
+        "دَفْتَر أَخْضَر",
+        "الدَّفْتَرُ الْأَخْضَرُ",
+        "دَفْتَرِي الْأَخْضَر",
+        "أَخْضَر"
        ]
       },
       {
-       "label": "a shirt",
-       "type": "contains",
+       "label": "name the notebook",
+       "type": "say",
        "any": [
-        "قميص",
-        "وقميص",
-        "qamīṣ",
-        "qamis",
-        "qamisun",
-        "qamīṣun",
-        "qamisin",
-        "qamīṣin"
+        "دَفْتَر",
+        "دَفْتَرِي",
+        "كُرَّاسَة"
        ]
       },
       {
-       "label": "green",
-       "type": "contains",
+       "label": "say shirt",
+       "type": "say",
        "any": [
-        "أخضر",
-        "akhḍar",
-        "akhdar",
-        "akhdaru",
-        "akhḍaru",
-        "وأخضر"
+        "قَمِيص",
+        "قَمِيصِي"
        ]
       },
       {
-       "label": "white",
-       "type": "contains",
+       "label": "say it is white",
+       "type": "say",
        "any": [
-        "أبيض",
-        "abyaḍ",
-        "abyad",
-        "abyadu",
-        "abyaḍu",
-        "abyada",
-        "abyaḍa",
-        "وأبيض"
+        "أَبْيَض",
+        "بَيْضَاء"
+       ]
+      },
+      {
+       "label": "they are in it",
+       "type": "none",
+       "any": [
+        "لَيْسَ",
+        "أَزْرَق",
+        "أَسْوَد",
+        "لَا",
+        "أَبْيَض وَقَمِيص"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هُنَا حَقِيبَةٌ زَرْقَاءُ، وَهُنَاكَ حَقِيبَةٌ سَوْدَاءُ. أَيُّ حَقِيبَةٍ لَكِ؟",
@@ -3130,40 +3137,34 @@
      ],
      "require": [
       {
-       "label": "the blue one, with الْ",
-       "type": "contains",
+       "label": "say the blue one",
+       "type": "say",
        "any": [
-        "الزرقاء",
-        "az-zarqāʾ",
-        "z-zarqāʾ",
-        "az-zarqa",
-        "z-zarqa",
-        "az-zarqau",
-        "z-zarqau",
-        "az-zarqāʾu",
-        "z-zarqāʾu",
-        "az-zarqa'",
-        "z-zarqa'",
-        "az-zarqa'u",
-        "z-zarqa'u",
-        "والزرقاء"
+        "زَرْقَاء",
+        "الزَّرْقَاءُ"
        ]
       },
       {
-       "label": "mine",
-       "type": "contains",
+       "label": "say it is yours",
+       "type": "say",
        "any": [
-        "لي",
-        "حقيبتي",
-        "lī",
-        "li",
-        "ḥaqībatī",
-        "haqibati",
-        "ولي",
-        "وحقيبتي"
+        "لِي",
+        "حَقِيبَتِي",
+        "حَقِيبَتِي"
+       ]
+      },
+      {
+       "label": "the blue one, yours",
+       "type": "none",
+       "any": [
+        "السَّوْدَاءُ",
+        "لَيْسَتْ",
+        "لَكَ",
+        "لَكِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "تَفَضَّلِي. هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟",
@@ -3189,40 +3190,49 @@
      ],
      "require": [
       {
-       "label": "Say no",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
-        "لا",
-        "lā",
-        "la",
-        "ولا"
+        "لَا"
        ]
       },
       {
-       "label": "Thank him",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
-        "شكرا",
-        "وشكرا",
-        "shukran"
+        "شُكْرًا",
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "مع السلامة",
-        "maʿa s-salāma",
-        "maa s-salama",
-        "maa as-salama",
-        "ma'a s-salama",
-        "ma'a as-salama",
-        "ma a s-salama",
-        "maa s-salamati",
-        "maʿa s-salāmati"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد"
+       ]
+      },
+      {
+       "label": "no",
+       "type": "none",
+       "any": [
+        "نَعَمْ"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

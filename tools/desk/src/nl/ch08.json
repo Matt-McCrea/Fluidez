@@ -384,6 +384,10 @@
          "type": "regex",
          "pattern": "\\b(hij|zij|ze|mijn|onze|wij|we)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben Nederlands aan het leren. Mijn zus zit in de kamer te lezen."
@@ -847,14 +851,18 @@
         {
          "label": "Compare",
          "type": "regex",
-         "pattern": "\\S+er dan\\b|net zo|niet zo|\\bmeer\\b|minder",
+         "pattern": "\\S+er dan\\b|net zo|niet zo|\\bmeer\\b|minder|even \\S+ als|zo \\S+ als",
          "flags": "i"
         },
         {
          "label": "Like best",
          "type": "regex",
-         "pattern": "liefst|liever|graag|houd|hou ",
+         "pattern": "liefst|liever|graag|houd|hou |leukst|mooist|lekkerst|fijnst",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Mijn broer is groter dan ik, maar ik ben ouder. Ik drink graag thee, maar het liefst drink ik koffie."
@@ -1186,7 +1194,8 @@
        "x": "Zullen we zaterdag gaan?",
        "alts": [
         "Zullen we op zaterdag gaan?",
-        "Zullen wij zaterdag gaan?"
+        "Zullen wij zaterdag gaan?",
+        "Zullen wij op zaterdag gaan?"
        ],
        "why": "The infinitive goes last."
       },
@@ -1221,7 +1230,9 @@
         "Wij gaan op vrijdag koken.",
         "We gaan op vrijdag koken.",
         "Wij koken vrijdag.",
-        "We koken vrijdag."
+        "We koken vrijdag.",
+        "Vrijdag koken wij.",
+        "Vrijdag koken we."
        ],
        "why": "The infinitive goes last."
       },
@@ -1341,6 +1352,10 @@
          "type": "regex",
          "pattern": "(maan|dins|woens|donder|vrij|zater|zon)dag|weekend|morgen|om \\S+ uur|om half|week",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Zullen we zaterdag samen koken? Om zes uur bij mij? Ik zal je vrijdag opbellen."
@@ -1894,8 +1909,12 @@
         {
          "label": "What you like best",
          "type": "regex",
-         "pattern": "liefst|graag|liever|mooist|lekkerst",
+         "pattern": "liefst|graag|liever|mooist|lekkerst|fijnst|leukst|\\bmooi\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Vandaag draag ik een donkere broek en een groene trui. Het liefst draag ik oude kleren."
@@ -2408,7 +2427,11 @@
      "alts": [
       "Samir is aan het koken. We kunnen om zeven uur eten.",
       "Samir kookt. We kunnen om zeven uur eten.",
-      "Samir kookt. Wij kunnen om zeven uur eten."
+      "Samir kookt. Wij kunnen om zeven uur eten.",
+      "Samir is aan het koken. Wij kunnen om 7 uur eten.",
+      "Samir is aan het koken. We kunnen om 7 uur eten.",
+      "Samir kookt. We kunnen om 7 uur eten.",
+      "Samir kookt. Wij kunnen om 7 uur eten."
      ]
     }
    ]
@@ -2421,7 +2444,10 @@
    "sents": [
     {
      "x": "Wat ben je aan het doen?",
-     "en": "What are you doing?"
+     "en": "What are you doing?",
+     "alts": [
+      "Wat bent u aan het doen?"
+     ]
     },
     {
      "x": "Ik ben een kastje aan het schilderen.",
@@ -2437,11 +2463,18 @@
     },
     {
      "x": "Over twee weken gaan wij naar huis.",
-     "en": "In two weeks we are going home."
+     "en": "In two weeks we are going home.",
+     "alts": [
+      "Over twee weken gaan we naar huis.",
+      "Over 2 weken gaan wij naar huis."
+     ]
     },
     {
      "x": "Zullen we dan koffie drinken?",
-     "en": "Shall we have coffee then?"
+     "en": "Shall we have coffee then?",
+     "alts": [
+      "Zullen wij dan koffie drinken?"
+     ]
     },
     {
      "x": "Afgesproken.",
@@ -2464,6 +2497,35 @@
       "Ik ben de poot aan het schilderen. En jij?",
       "Hoi Samir. Ik ben een poot aan het schilderen. Wat doe jij?",
       "Ik ben aan het schilderen. En jij, wat ben jij aan het doen?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][aàâä]n[^\\p{L}\\d]+h[eéèêë]t[^\\p{L}\\d]+s[cç]h[iîï]ld[eéèêë]r[eéèêë]n|[iîï]k[^\\p{L}\\d]+s[cç]h[iîï]ld[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you are painting"
+      },
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[iîï]j|j[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask what he is doing"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2474,6 +2536,53 @@
       "Goed idee. Wat wil je doen?",
       "Ja, goed idee. Wat vind je leuk?",
       "Goed idee! Wat wil jij doen?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[^\\p{L}\\d]+[iîï]d[eéèêë][eéèêë]|j[aàâä]|l[eéèêë][uùûü]k|gr[aàâä][aàâä]g|pr[iîï]m[aàâä]|g[eéèêë]z[eéèêë]ll[iîï]g|g[oôö][eéèêë]d|l[eéèêë]kk[eéèêë]r|[oôö]k[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "agree"
+      },
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:w[aàâä]t|w[aàâä][aàâä]r|z[uùûü]ll[eéèêë]n[^\\p{L}\\d]+w[eéèêë]|w[iîï]l[^\\p{L}\\d]+j[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask what"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[uùûü]|[uùûü]w|[aàâä]lst[uùûü]bl[iîï][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say je, not u"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:w[iîï]lt[^\\p{L}\\d]+j[eéèêë]|w[iîï]lt[^\\p{L}\\d]+j[iîï]j)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "wil je, without -t"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2484,6 +2593,37 @@
       "Ik ga liever naar de rivier.",
       "Ik wil liever naar de rivier gaan.",
       "Ik vind de rivier leuker."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:r[iîï]v[iîï][eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the river"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:l[iîï][eéèêë]v[eéèêë]r|l[eéèêë][uùûü]k[eéèêë]r|m[oôö][oôö][iîï][eéèêë]r|v[oôö][oôö]rk[eéèêë][uùûü]r|h[eéèêë]t[^\\p{L}\\d]+l[iîï][eéèêë]fst|b[eéèêë]t[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "rather: liever"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(liever|het liefst) naar de markt)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the river, not the market"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2494,6 +2634,37 @@
       "Zullen we om tien uur gaan?",
       "Om tien uur?",
       "Zullen we om tien uur afspreken?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(om )?(tien|10)( uur)?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ten o'clock"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[oôö]p[^\\p{L}\\d]+t[iîï][eéèêë]n|[oôö]p[^\\p{L}\\d]+10|[iîï]n[^\\p{L}\\d]+t[iîï][eéèêë]n)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "om tien uur"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:h[aàâä]lf[^\\p{L}\\d]+t[iîï][eéèêë]n|[oôö]v[eéèêë]r[^\\p{L}\\d]+t[iîï][eéèêë]n|v[oôö][oôö]r[^\\p{L}\\d]+t[iîï][eéèêë]n)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "ten"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2504,6 +2675,37 @@
       "Afgesproken!",
       "Ja, afgesproken. Tot zaterdag!",
       "Afgesproken. Tot zaterdag."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä]fg[eéèêë]spr[oôö]k[eéèêë]n|j[aàâä]|g[oôö][eéèêë]d|pr[iîï]m[aàâä]|[oôö]k[eéèêë]|l[eéèêë][uùûü]k|t[oôö]p|t[oôö]t[^\\p{L}\\d]+z[aàâä]t[eéèêë]rd[aàâä]g|t[oôö]t[^\\p{L}\\d]+d[aàâä]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "agree"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[oôö]t[^\\p{L}\\d]+z[oôö]nd[aàâä]g|t[oôö]t[^\\p{L}\\d]+vr[iîï]jd[aàâä]g|t[oôö]t[^\\p{L}\\d]+m[oôö]rg[eéèêë]n|[oôö]p[^\\p{L}\\d]+z[aàâä]t[eéèêë]rd[aàâä]g[^\\p{L}\\d]+t[oôö]t)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "Saturday"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2725,6 +2927,10 @@
     "vloer",
     "te",
     "lezen"
+   ],
+   "alts": [
+    "Hij zit te lezen op de vloer.",
+    "Op de vloer zit hij te lezen."
    ]
   },
   {
@@ -2815,7 +3021,8 @@
    "x": "Zij gaan morgen de deur schilderen.",
    "lesson": "a1-08-l3",
    "alts": [
-    "Morgen gaan zij de deur schilderen."
+    "Morgen gaan zij de deur schilderen.",
+    "De deur gaan zij morgen schilderen."
    ],
    "chips": [
     "zij",

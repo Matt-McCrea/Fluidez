@@ -2993,18 +2993,38 @@
      ],
      "require": [
       {
-       "label": "Says please",
-       "type": "contains",
+       "label": "say yes",
+       "type": "say",
+       "any": [
+        "نَعَمْ",
+        "أَجَلْ",
+        "طَبْعًا",
+        "أُرِيد*",
+        "أَيْوَه",
+        "مُمْكِن"
+       ]
+      },
+      {
+       "label": "say please",
+       "type": "say",
        "any": [
         "مِنْ فَضْلِكَ",
+        "مِنْ فَضْلَكْ",
         "لَوْ سَمَحْتَ",
-        "min faḍlika",
-        "min fadlika",
-        "law samaḥta",
-        "law samahta"
+        "شُكْرًا",
+        "رَجَاءً",
+        "مِنْ فَضْلِك"
+       ]
+      },
+      {
+       "label": "yes",
+       "type": "none",
+       "any": [
+        "لَا"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "تَفَضَّلِي. مَاذَا تُرِيدِينَ أَنْ تَشْرَبِي؟",
@@ -3027,27 +3047,40 @@
      ],
      "require": [
       {
-       "label": "Says without sugar",
-       "type": "contains",
+       "label": "name a drink",
+       "type": "say",
+       "any": [
+        "شَاي",
+        "شَايًا",
+        "قَهْوَة",
+        "عَصِير*",
+        "حَلِيب",
+        "لَيْمُون",
+        "مَاء",
+        "شَايً"
+       ]
+      },
+      {
+       "label": "say without sugar",
+       "type": "say",
        "any": [
         "بِدُونِ سُكَّرٍ",
+        "دُونَ سُكَّرٍ",
         "بِلَا سُكَّرٍ",
-        "مِنْ دُونِ سُكَّرٍ",
-        "bidūni sukkar",
-        "biduni sukkar",
-        "bidūni sukkarin",
-        "biduni sukkarin",
-        "bi-lā sukkar",
-        "bi-la sukkar",
-        "bi-lā sukkarin",
-        "bi-la sukkarin",
-        "min dūni sukkar",
-        "min duni sukkar",
-        "min dūni sukkarin",
-        "min duni sukkarin"
+        "بِدُون"
+       ]
+      },
+      {
+       "label": "without sugar",
+       "type": "none",
+       "any": [
+        "مَعَ سُكَّرٍ",
+        "لَا أُرِيدُ",
+        "مَعَ السُّكَّرِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "شُكْرًا. وَمَاذَا تُرِيدِينَ أَنْ تَأْكُلِي؟",
@@ -3068,47 +3101,31 @@
      ],
      "require": [
       {
-       "label": "Names the salad",
-       "type": "contains",
+       "label": "ask for a salad",
+       "type": "say",
        "any": [
-        "سَلَطَةً",
-        "وَسَلَطَةً",
-        "السَّلَطَةَ",
-        "salaṭa",
-        "salata",
-        "salaṭatan",
-        "salatatan",
-        "as-salaṭa",
-        "as-salata",
-        "as-salaṭata",
-        "as-salatata",
-        "s-salaṭa",
-        "s-salata",
-        "s-salaṭata",
-        "s-salatata",
-        "salaṭatun",
-        "salatatun",
-        "والسلطة"
+        "سَلَطَة"
        ]
       },
       {
-       "label": "Names the bread",
-       "type": "contains",
+       "label": "ask for bread",
+       "type": "say",
        "any": [
-        "وَخُبْزًا",
-        "خُبْزًا",
-        "وَخُبْزٌ",
-        "وَالْخُبْزَ",
-        "khubzan",
-        "khubz",
-        "khubzun",
-        "al-khubz",
-        "al-khubza",
-        "l-khubz",
-        "l-khubza"
+        "خُبْز",
+        "خُبْزًا"
+       ]
+      },
+      {
+       "label": "you want it",
+       "type": "none",
+       "any": [
+        "لَا أُرِيدُ",
+        "بِدُونِ",
+        "تُرِيدُ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟",
@@ -3130,37 +3147,30 @@
      ],
      "require": [
       {
-       "label": "Says no",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
-        "لَا",
-        "lā",
-        "la",
-        "ولا"
+        "لَا"
        ]
       },
       {
-       "label": "Asks for the bill",
-       "type": "contains",
+       "label": "ask for the bill",
+       "type": "say",
        "any": [
-        "الْحِسَابُ",
-        "الْحِسَابَ",
-        "al-ḥisāb",
-        "al-hisab",
-        "al-ḥisābu",
-        "al-hisabu",
-        "l-ḥisāb",
-        "l-hisab",
-        "l-ḥisābu",
-        "l-hisabu",
-        "al-ḥisāba",
-        "al-hisaba",
-        "l-ḥisāba",
-        "l-hisaba",
-        "والحساب"
+        "الْحِسَاب",
+        "حِسَاب",
+        "فَاتُورَة"
+       ]
+      },
+      {
+       "label": "no",
+       "type": "none",
+       "any": [
+        "نَعَمْ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "الْحِسَابُ ثَمَانِيَةُ دَنَانِيرَ.",
@@ -3179,25 +3189,34 @@
      ],
      "require": [
       {
-       "label": "Says here you are, to a man",
-       "type": "contains",
+       "label": "say here you are",
+       "type": "say",
        "any": [
         "تَفَضَّلْ",
-        "tafaḍḍal",
-        "tafaddal",
-        "وتفضل"
+        "تَفَضَّل"
        ]
       },
       {
-       "label": "Says thank you",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
         "شُكْرًا",
-        "shukran",
-        "وشكرا"
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
+       ]
+      },
+      {
+       "label": "to a man",
+       "type": "none",
+       "any": [
+        "تَفَضَّلِي"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

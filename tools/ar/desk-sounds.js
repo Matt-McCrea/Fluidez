@@ -2,8 +2,8 @@
 // the few lines the desk alone has are here. Writes desk/ar/sounds.js; stops where a cell has none. node tools/ar/desk-sounds.js
 const fs = require('fs'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
 const AR = require(R + 'arabiya/js/ar-text.js'), P = require(R + 'arabiya/data/phrases.js');
-const HAND = { lev: { 'آه / إيه': 'āh / ē', 'مين هاد؟': 'mīn hād?', 'شو التّاريخ اليَوْم؟': 'shu t-tārīkh il-yōm?', 'بْأَيّار': 'b-ayyār', 'بِالصّيف': 'bi-ṣ-ṣēf', 'كيف كان الفيلْم؟': 'kīf kān il-film?', 'مْسَكَّر': 'msakkar', 'يا رِيت!': 'ya rēt!' },
-  egy: { 'النَّهارْدَه كام في الشَّهْر؟': 'in-naharda kām fi sh-shahr?', 'في مايو': 'fi māyu', 'في الصّيف': 'fi ṣ-ṣēf', 'الفيلْم كان إزّاي؟': 'il-film kān izzāy?', 'مَقْفول': 'maʾfūl', 'يا رِيت!': 'ya rēt!' } };
+const HAND = { lev: { 'آه / إيه': 'āh / ē', 'مين هاد؟': 'mīn hād?', 'شو التّاريخ اليَوْم؟': 'shu t-tārīkh il-yōm?', 'بْأَيّار': 'b-ayyār', 'بِالصّيف': 'bi-ṣ-ṣēf', 'كيف كان الفيلْم؟': 'kīf kān il-film?', 'مْسَكَّر': 'msakkar', 'يا رَيْت!': 'ya rēt!' },
+  egy: { 'النَّهارْدَه كام في الشَّهْر؟': 'innahārda kām fi sh-shahr?', 'في مايو': 'fi māyu', 'في الصّيف': 'fi ṣ-ṣēf', 'الفيلْم كان إزّاي؟': 'il-film kān izzāy?', 'مَقْفول': 'maʾfūl', 'يا رَيْت!': 'ya rēt!' } };
 const M = { lev: {}, egy: {} }, n = AR.normalize, out = {}, miss = [];
 (Array.isArray(P) ? P : Object.values(P)).forEach(p => ['lev', 'egy'].forEach(d => { const x = p[d] || p.msa; if (x && p.tr && p.tr[d]) M[d][n(x)] = p.tr[d]; }));
 exports.cells = () => { const c = []; for (let i = 1; i <= 12; i++) { const d = JSON.parse(fs.readFileSync(R + 'tools/desk/src/ar/ch' + String(i).padStart(2, '0') + '.json', 'utf8'));

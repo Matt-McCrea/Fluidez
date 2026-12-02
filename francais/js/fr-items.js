@@ -195,6 +195,9 @@ window.FRItems = (function () {
     var d = opts && opts.done;
     return d ? pool.filter(function (g) { return !d[window.Round.doneKey(g.q, g.a)]; }) : pool;
   }
+  // a sentence's topic, as its item names it (Round.full: no topic over three in ten of a round)
+  function topicKey(g) { return g.k + ':' + (g.t || ''); }
+  function full(opts, key) { return !!(window.Round && window.Round.full && window.Round.full(opts, key)); }
   function dealGap(kind, rng, opts) {
     var pool = gapPool(kind, opts);
     if (!pool.length) return null;
@@ -211,6 +214,13 @@ window.FRItems = (function () {
     if (!fresh.length) {                 // everything is recent: the one dealt longest ago
       fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(a.q) - rec.lastIndexOf(b.q); })[0]];
     }
+    if (opts && opts.fresh) {           // a place kept for a sentence never asked, at the level
+      var la = -1;
+      fresh.forEach(function (g) { var i = bandIx(g.b); if (i <= pb && i > la) la = i; });
+      var nw = fresh.filter(function (g) { var c = stateOf(gapId(g)); return (!c || !(c.reps > 0)) && bandIx(g.b) >= la; });
+      if (nw.length) fresh = nw;
+    }
+    if (window.Round && window.Round.spread) fresh = window.Round.spread(fresh, topicKey, opts);
     var td = today();
     /* The player's own level leads whatever the size of the bank (after misses it is lower, Round.cap): 65% at the level, 15%
      * one band up, 16% one band below and next to nothing further down, shared among the sentences there. */
@@ -245,8 +255,9 @@ window.FRItems = (function () {
   }
   // ---- the calm round's slots ------------------------------------------------------
   /* Where a counted round does not draw at random (js/gameround.js asks with n = 1..10):
-   * 3, 6 and 9: the most overdue sentence, typed if it is known; with more than twenty overdue, all but 4.
-   * 4 and 8: a sentence never asked, from the topic missed most in the last two weeks. In the mix only 8, so that
+   * 3, 6 and 9: the most overdue sentence, typed if it is known; with more than twenty overdue 1, 5 and 10 too: six of ten at most.
+   * 4 and 8: a sentence never asked, from the topic missed most often (by share) in the last two weeks; 2 and 7 one never asked
+   * from any topic, by level. In the mix only 8, so that
    * words and phrases keep their share. Null when there is nothing of the kind: the round draws as always. */
   function gameOn(k) { return k === 'vb' || reached(GAME_FROM[k]); }
   // at the very start a mixed round has two verbs at the most, and none before the desk has had one
@@ -256,8 +267,12 @@ window.FRItems = (function () {
     if (!mix && GAP_KINDS.indexOf(kind) === -1) return null;
     var start = mix && novice();
     if (start && !startVerbs(opts)) return null;
-    var kinds = mix ? (start ? ['vb'] : GAP_KINDS.filter(gameOn)) : [kind], o = mix ? { flow: opts && opts.flow, done: opts && opts.done } : opts;
-    if (n === 4 || (n === 8 && mix)) return start || (mix && n === 4) ? null : weakItem(kinds, rng, o);
+    var kinds = mix ? (start ? ['vb'] : GAP_KINDS.filter(gameOn)) : [kind], o = mix ? { flow: opts && opts.flow, done: opts && opts.done, grind: opts && opts.grind } : opts;
+    if (mix && (n === 4 || n === 8)) return start || n === 4 ? null : weakItem(kinds, rng, o);
+    /* four places of ten for a sentence never asked, at the level: 4 and 8 from the weakest topic, 2 and 7 from any */
+    var freshO = Object.assign({}, opts, { fresh: 1 });
+    if (!mix && (n === 4 || n === 8)) return weakItem(kinds, rng, o) || dealGap(kind, rng, freshO);
+    if (!mix && (n === 2 || n === 7)) return dealGap(kind, rng, freshO);
     var always = n === 3 || n === 6 || n === 9;
     if (!always && mix) return null;
     var td = today(), due = [];
@@ -265,10 +280,10 @@ window.FRItems = (function () {
       var rows = gapPool(k, o), cap = capOf(o, rows);
       rows.forEach(function (g) {
         var c = stateOf(gapId(g));
-        if (bandIx(g.b) <= cap && c && !c.learnt && c.reps > 0 && c.due <= td && unasked([g], opts).length) due.push({ g: g, d: c.due });
+        if (bandIx(g.b) <= cap && c && !c.learnt && c.reps > 0 && c.due <= td && unasked([g], opts).length && !full(opts, topicKey(g))) due.push({ g: g, d: c.due });
       });
     });
-    if (!due.length || (!always && due.length <= 20)) return n === 8 ? weakItem(kinds, rng, o) : null;
+    if (!due.length || (!always && due.length <= 20)) return null;
     due.sort(function (a, b) { return a.d - b.d; });
     var g0 = pick(due.filter(function (x) { return x.d === due[0].d; }), rng).g;
     remember(recentKey(g0));
@@ -276,18 +291,20 @@ window.FRItems = (function () {
     return gapItem(g0);
   }
   function weakItem(kinds, rng, opts) {
-    var log = [], S = window.SRS, n = {}, best = null, td = today();
+    var log = [], S = window.SRS, n = {}, all = {}, best = null, td = today();
     try { log = JSON.parse(localStorage.getItem(S.reviewLogKey)) || []; } catch (e) { log = []; }
     if (!Array.isArray(log)) return null;
     log.forEach(function (x) {
-      if (!x || x.ok || !(x.day > td - 14) || String(x.id).indexOf('g:') !== 0) return;
+      if (!x || !(x.day > td - 14) || String(x.id).indexOf('g:') !== 0) return;
       var g = bankIndex().byId[x.id];
       if (!g || kinds.indexOf(g.k) === -1) return;
       var t = g.k + ':' + (g.t || '');
-      n[t] = (n[t] || 0) + 1;
+      all[t] = (all[t] || 0) + 1;
+      if (!x.ok) n[t] = (n[t] || 0) + 1;
     });
-    Object.keys(n).sort(function (a, b) { return n[b] - n[a]; }).some(function (t) {
-      if (n[t] < 2) return true;
+    // the topic with the highest share missed, of at least four answers: not the one asked most
+    Object.keys(n).filter(function (t) { return n[t] >= 2 && all[t] >= 4 && !full(opts, t); })
+      .sort(function (a, b) { return n[b] / all[b] - n[a] / all[a]; }).some(function (t) {
       best = topicRow(t.slice(0, t.indexOf(':')), t.slice(t.indexOf(':') + 1), null, true, rng, opts);
       return !!best;
     });
@@ -295,14 +312,17 @@ window.FRItems = (function () {
   }
   /* A sentence of one topic: never asked (fresh), or else any that is not learnt. */
   function topicRow(k, t, notId, freshOnly, rng, opts) {
-    var pool = gapPool(k, opts), cap = capOf(opts, pool), rec = recent();
+    if (full(opts, k + ':' + t)) return null;
+    var pool = gapPool(k, opts), cap = capOf(opts, pool), rec = recent(), lim = Math.min(cap, bandIx(playerBand())), la = -1;
+    pool.forEach(function (g) { var i = bandIx(g.b); if (String(g.t || '') === t && i <= lim && i > la) la = i; });      // never asked means at the level
     var rows = pool.filter(function (g) {
       if (!unasked([g], opts).length) return false;
       if (String(g.t || '') !== t || bandIx(g.b) > cap || gapId(g) === notId || rec.indexOf(recentKey(g)) !== -1) return false;
       var c = stateOf(gapId(g));
-      return freshOnly ? !c || !(c.reps > 0) : !(c && c.learnt);
+      return freshOnly ? (!c || !(c.reps > 0)) && bandIx(g.b) >= la : !(c && c.learnt);
     });
-    var g0 = pick(rows, rng);
+    // by level, as every draw: the bank is bigger below, so an even pick would lean low
+    var g0 = window.Round && window.Round.byLevel ? window.Round.byLevel(rows, Math.min(cap, bandIx(playerBand())), function (g) { return bandIx(g.b); }, rng) : pick(rows, rng);
     if (g0) remember(recentKey(g0));
     return g0;
   }
@@ -575,7 +595,12 @@ window.FRItems = (function () {
     var item = { kind: 'phrases', cefr: e.b, bonus: 0, id: e.id, topic: null, note: e.note, fr: e.fr, en: e.en,
       prompt: e.en, answer: e.fr, grind: p.mode, firstSight: p.mode === 'new', rank: e.rank + 1,
       noteOnRight: !!e.note };
-    if (known && e.n <= 6) { item.play = 'type'; item.accept = phraseAccept(e); return item; }
+    if (known && e.n <= 6) {          // typed; its four options ride along, so a second try in the round is tapped
+      item.play = 'type'; item.accept = phraseAccept(e);
+      var w6 = phraseDistractors(e, G, rng);
+      if (w6) item.options = shuffle([e.fr].concat(w6.map(function (o) { return o.fr; })), rng);
+      return item;
+    }
     if (known && e.n <= 8) {
       item.play = 'build'; item.words = phraseWords(e.fr); item.answer = item.words.join(' '); item.reveal = e.fr;
       return item;

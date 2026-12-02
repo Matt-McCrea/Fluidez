@@ -19,11 +19,11 @@ const A1 = 0, A2 = 1, B2 = 3;
 ok(R.cap({ run: 0, miss: 0 }, A1, 0) === 0, 'a round starts at the level, not above it');
 ok(R.cap({ run: 3, miss: 0 }, A1, 0) === 1, 'three right in a row open the next level');
 [0, 1, 2, 3].forEach(pb => [1, 2, 3].forEach(miss => [0, 1, 2, 3].forEach(band => {
-  const c = R.cap({ run: 0, miss, band }, pb, 0), floor = Math.max(0, pb - (miss === 1 ? 1 : 2));
+  const c = R.cap({ run: 0, miss, band }, pb, 0), floor = Math.max(0, pb - 1);
   ok(c <= Math.max(floor, Math.min(pb, band)), `never up after a miss: level ${pb}, missed at ${band}, ${miss} in a row`);
   ok(c >= floor, `one slip on an easy sentence does not hold the round there: level ${pb}, missed at ${band}, ${miss} in a row`);
 })));
-ok(R.cap({ run: 0, miss: 2, band: A2 }, B2, 0) === 1 && R.cap({ run: 0, miss: 2, band: B2 }, B2, 0) === 2, 'two misses in a row ease off');
+ok(R.cap({ run: 0, miss: 2, band: A2 }, B2, 0) === 2 && R.cap({ run: 0, miss: 5, band: A1 }, B2, 0) === 2, 'misses in a row ease off one band, never more');
 
 // places kept for new words, whatever waits
 (() => {

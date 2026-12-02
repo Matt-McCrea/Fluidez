@@ -295,7 +295,7 @@
       {
        "q": "It's a friend's birthday. What do you say?",
        "options": [
-        "Gelukkige verjaardag!",
+        "Gelukkig je verjaardag!",
         "Gefeliciteerd je verjaardag!",
         "Goede verjaardag!",
         "Gefeliciteerd met je verjaardag!"
@@ -396,7 +396,8 @@
         "Ik nodig jou uit voor mijn feest.",
         "Ik nodig u uit voor mijn feest.",
         "Ik nodig je uit voor mijn feestje.",
-        "Ik nodig je uit op mijn feest."
+        "Ik nodig je uit op mijn feest.",
+        "Voor mijn feest nodig ik je uit."
        ]
       },
       {
@@ -404,7 +405,8 @@
        "x": "Gefeliciteerd met je verjaardag!",
        "alts": [
         "Gefeliciteerd!",
-        "Van harte gefeliciteerd!"
+        "Van harte gefeliciteerd!",
+        "Gefeliciteerd met uw verjaardag!"
        ],
        "why": "Gefeliciteerd = congratulations."
       },
@@ -412,7 +414,8 @@
        "en": "Congratulations on your sister's birthday.",
        "x": "Gefeliciteerd met je zus!",
        "alts": [
-        "Gefeliciteerd met jouw zus!"
+        "Gefeliciteerd met jouw zus!",
+        "Gefeliciteerd met uw zus!"
        ],
        "why": "Met je zus = on your sister."
       },
@@ -421,7 +424,8 @@
        "x": "Ik kom graag.",
        "alts": [
         "Ik kom heel graag.",
-        "Ik wil graag komen."
+        "Ik wil graag komen.",
+        "Ik kom erg graag."
        ],
        "why": "Graag = gladly."
       },
@@ -538,6 +542,9 @@
         "voor",
         "mijn",
         "feest"
+       ],
+       "alts": [
+        "Voor mijn feest nodig ik je uit."
        ]
       },
       {
@@ -608,6 +615,10 @@
          "type": "regex",
          "pattern": "nodig|\\bkom je|feest|wil je",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben jarig op drie mei. Ik nodig je uit voor mijn feest, om acht uur. Er is taart. Kom je ook?"
@@ -956,7 +967,10 @@
       {
        "en": "When I was small, I had a cat.",
        "x": "Toen ik klein was, had ik een kat.",
-       "why": "After toen (when) the verb goes last."
+       "why": "After toen (when) the verb goes last.",
+       "alts": [
+        "Toen ik klein was, had ik een poes."
+       ]
       },
       {
        "en": "Then she went away.",
@@ -1175,6 +1189,10 @@
          "type": "regex",
          "pattern": "\\b(was|had|wilde|kon|moest|ging|woonde|waren|hadden)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Toen ik klein was, had ik een kat. Vroeger wilde ik altijd naar de zee."
@@ -1722,6 +1740,10 @@
          "type": "regex",
          "pattern": "\\b(vrouw|man|vriend|vriendin|zus|broer|oma|opa|tante|buurvrouw|collega|moeder|vader|mensen|iemand)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heb een vriendin die in Utrecht woont. Het boek dat zij mij gegeven heeft, is heel mooi."
@@ -2231,7 +2253,8 @@
         "geboren"
        ],
        "alts": [
-        "Mijn oma is geboren in 1940."
+        "Mijn oma is geboren in 1940.",
+        "In 1940 is mijn oma geboren."
        ]
       },
       {
@@ -2289,7 +2312,8 @@
         "seizoen"
        ],
        "alts": [
-        "De zomer vind ik het leukste seizoen."
+        "De zomer vind ik het leukste seizoen.",
+        "Het leukste seizoen vind ik de zomer."
        ]
       }
      ]
@@ -2324,6 +2348,10 @@
          "type": "regex",
          "pattern": "want|omdat",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Het is vandaag vijf maart. Ik ben op acht oktober 1990 geboren. Ik vind de zomer het leukst omdat de zon vaak schijnt."
@@ -2897,7 +2925,11 @@
      "alts": [
       "Lida is naar Terschelling gegaan en dertig jaar lang heeft niemand opgebeld.",
       "Lida is naar Terschelling gegaan en dertig jaar heeft niemand gebeld.",
-      "Lida is naar Terschelling gegaan en niemand heeft dertig jaar lang gebeld."
+      "Lida is naar Terschelling gegaan en niemand heeft dertig jaar lang gebeld.",
+      "Lida is naar Terschelling gegaan en 30 jaar lang heeft niemand gebeld.",
+      "Lida is naar Terschelling gegaan en 30 jaar lang heeft niemand opgebeld.",
+      "Lida is naar Terschelling gegaan en 30 jaar heeft niemand gebeld.",
+      "Lida is naar Terschelling gegaan en niemand heeft 30 jaar lang gebeld."
      ]
     }
    ]
@@ -2918,11 +2950,17 @@
     },
     {
      "x": "De zussen doen samen de la open.",
-     "en": "The sisters open the drawer together."
+     "en": "The sisters open the drawer together.",
+     "alts": [
+      "De zussen doen samen de lade open."
+     ]
     },
     {
      "x": "In de la ligt een lijst met tien dingen.",
-     "en": "In the drawer lies a list with ten things."
+     "en": "In the drawer lies a list with ten things.",
+     "alts": [
+      "In de lade ligt een lijst met tien dingen."
+     ]
     },
     {
      "x": "Negen dingen hebben ze gedaan.",
@@ -2934,7 +2972,10 @@
     },
     {
      "x": "Gefeliciteerd met je zus!",
-     "en": "Congratulations on your sister!"
+     "en": "Congratulations on your sister!",
+     "alts": [
+      "Gefeliciteerd met uw zus!"
+     ]
     }
    ]
   }
@@ -2953,6 +2994,37 @@
       "Hoi, ik ben Anna. Gefeliciteerd met je tante!",
       "Hoi Ruben, ik ben Anna. Gefeliciteerd met je tante!",
       "Dag Ruben, mijn naam is Anna. Gefeliciteerd met je tante!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(ik ben|ik heet|mijn naam is) \\p{L}+)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say who you are"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[eéèêë]f[eéèêë]l[iîï][cç][iîï]t[eéèêë][eéèêë]rd)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "congratulate him"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]t[^\\p{L}\\d]+j[eéèêë][^\\p{L}\\d]+t[aàâä]nt[eéèêë]|m[eéèêë]t[^\\p{L}\\d]+j[oôö][uùûü]w[^\\p{L}\\d]+t[aàâä]nt[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "on his aunt: met je tante"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+b[eéèêë]n[^\\p{L}\\d]+n[iîï][eéèêë]t)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say who you are"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2966,13 +3038,29 @@
      ],
      "require": [
       {
-       "label": "Says where you are from",
-       "type": "contains",
-       "any": [
-        "uit"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:uit (cork|ierland))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you are from: uit"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:w[oôö][oôö]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you live"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Dat is mijn moeder, de vrouw die bij de taart staat. Wil je met haar praten?",
@@ -2982,6 +3070,37 @@
       "Ja, graag.",
       "Ja, dat wil ik graag.",
       "Graag!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä]|gr[aàâä][aàâä]g|l[eéèêë][uùûü]k|n[aàâä]t[uùûü][uùûü]rl[iîï]jk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say yes"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[uùûü]|[uùûü]w|[aàâä]lst[uùûü]bl[iîï][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say je, not u"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2992,6 +3111,43 @@
       "Ja, dat ben ik. Gefeliciteerd met uw zus!",
       "Ja, ik ben Anna. Gefeliciteerd met uw zus!",
       "Ja, ik kom uit Ierland. Gefeliciteerd met uw zus!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[eéèêë]f[eéèêë]l[iîï][cç][iîï]t[eéèêë][eéèêë]rd)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "congratulate her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]t[^\\p{L}\\d]+[uùûü]w[^\\p{L}\\d]+z[uùûü]s|m[eéèêë]t[^\\p{L}\\d]+[uùûü]w[^\\p{L}\\d]+z[uùûü]st[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "on her sister: met uw zus"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -3002,6 +3158,37 @@
       "Ik ben jarig op twaalf juni. Ik nodig u graag uit.",
       "Ik ben jarig op drie december. Komt u ook?",
       "Ik ben jarig in juli. Ik nodig u graag uit."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[aàâä]r[iîï]g|v[eéèêë]rj[aàâä][aàâä]rd[aàâä]g|(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say when"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:nodig [^.?!]*uit|k[oôö]mt[^\\p{L}\\d]+[uùûü]|[uùûü][^\\p{L}\\d]+k[oôö]m[eéèêë]n|w[iîï]lt[^\\p{L}\\d]+[uùûü]|uitnodigen|[uùûü][^\\p{L}\\d]+b[eéèêë]nt[^\\p{L}\\d]+w[eéèêë]lk[oôö]m|b[eéèêë]nt[^\\p{L}\\d]+[uùûü][^\\p{L}\\d]+w[eéèêë]lk[oôö]m)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "invite her"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -3428,6 +3615,9 @@
     "blijft",
     "ze",
     "thuis"
+   ],
+   "alts": [
+    "Clare blijft thuis omdat ze ziek is."
    ]
   },
   {
@@ -3483,7 +3673,8 @@
     "werk"
    ],
    "alts": [
-    "Ik fiets in de lente vaak naar het werk."
+    "Ik fiets in de lente vaak naar het werk.",
+    "Vaak fiets ik in de lente naar het werk."
    ],
    "lesson": "a1-12-l4"
   }

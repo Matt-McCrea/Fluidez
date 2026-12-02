@@ -29,6 +29,7 @@
  * ========================================================================== */
 'use strict';
 const fs = require('fs'), path = require('path');
+const { british } = require('./es/build-gaps.js');
 const { form, formIn, seTwin, checkItem, TENSES } = require('./verbgaps/check-raw.js');
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'data/verb-gaps.js');
@@ -40,6 +41,31 @@ const CHECK = process.argv.indexOf('--check') !== -1;
 
 function norm(q) {
   return q.replace(/___\s*\([^)]*\)/, '_').toLowerCase().replace(/[^a-zñáéíóúü_\s]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/* A negative command: the no stands in the sentence, the gap holds the verb with its pronoun (typed with the no it is right too).
+ * Two wrong choices at least: without the no, usted and ustedes lose one. */
+function noOutside(out, it) {
+  if (!/^no /.test(out.a)) return;
+  const bare = f => String(f).replace(/^no /, ''), low = out.q.replace(/^___|([.!?¡¿] *)___/g, (m, b) => (b || '') + 'No ___');
+  out.q = low === out.q ? out.q.replace('___', 'no ___') : low;
+  out.x = (out.x || []).concat(out.a); out.a = bare(out.a);
+  const pres = it.person === 'nosotros' ? bare(formIn(it, 'presente') || '') : '';   // "no gastamos más hoy" is good Spanish too
+  out.o = out.o.map(bare).filter((f, n, l) => l.indexOf(f) === n && f !== pres);
+  (pres ? ['condicional', 'imperfecto'] : ['presente', 'imperativo', 'preterito', 'condicional']).forEach(t => {
+    const g = formIn(it, t); if (out.o.length < 3 && g && out.o.indexOf(bare(g)) === -1) out.o.push(bare(g));
+  });
+}
+
+/* An indicative row with no word that fixes the time (ahora, ayer, siempre, de niño...) and another indicative tense among the choices:
+ * two answers can be right, so the phone shows the English from the start (s: 1). */
+const TIME_CUE = /(?<!\p{L})(?:ahora|actualmente|ayer|anoche|anteayer|mañana|siempre|nunca|jamás|todavía|aún|de (?:niñ|pequeñ|joven|chiquit|adolescente)\p{L}*|el (?:año|mes|lunes|martes|miércoles|jueves|viernes|sábado|domingo|verano|invierno) (?:pasado|que viene|próximo)|la semana (?:pasada|que viene|próxima)|todos los|todas las|cada|a veces|normalmente|generalmente|usualmente|en este momento|hace (?:\p{L}+ )?(?:años|días|meses|semanas|rato|tiempo|poco)|alguna vez|últimamente|el próximo|la próxima|de repente|de pronto|en (?:19|20)\d\d|los (?:lunes|martes|miércoles|jueves|viernes|sábados|domingos|fines)|en la actualidad|hoy en día|al día siguiente|en aquel|en esa época|en el pasado|en el futuro|dentro de|si|antes de que|ojalá|que (?:\p{L}+ )?(?:tú|usted|él|ella)? ?___)(?!\p{L})/iu;
+const INDIC = /^(?:presente|preterito|imperfecto|futuro|perfecto|plusc)$/;
+function openTense(out) {
+  if (!INDIC.test(out.t) || out.s) return false;
+  const q = out.q.replace(/\([^)]*\)/g, ''), others = out.o.filter(f => f !== out.a && !/^(?:no )/.test(f));
+  if (TIME_CUE.test(q)) return false;
+  return others.some(f => ['presente', 'preterito', 'imperfecto', 'futuro', 'perfecto'].some(t => t !== out.t && formIn({ inf: out.i, person: out.p, q: out.q }, t) === f));
 }
 
 function build() {
@@ -83,7 +109,9 @@ function build() {
         if (tw !== right) x.push(tw);
       }
       if (x.length) out.x = x.filter((f, n) => x.indexOf(f) === n);
-      out.w = it.why_es; out.we = it.why_en; out.e = it.en; out.b = it.band;
+      out.w = it.why_es; out.we = it.why_en;
+      if (it.tense === 'impneg') noOutside(out, it);
+      if (openTense(out)) out.s = 1; out.e = british(it.en); out.b = it.band;
       items.push(out);
     });
   });

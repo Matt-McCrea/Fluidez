@@ -2151,7 +2151,14 @@
           "منه",
           "ومنه",
           "منها",
-          "ومنها"
+          "ومنها",
+          "معا",
+          "ومعا",
+          "سويا",
+          "maan",
+          "ma3an",
+          "ma'an",
+          "sawiyyan"
          ]
         }
        ],
@@ -3044,28 +3051,40 @@
      ],
      "require": [
       {
-       "label": "says it hurts me",
-       "type": "contains",
+       "label": "name your hand",
+       "type": "say",
        "any": [
-        "تُؤْلِمُنِي",
-        "وَتُؤْلِمُنِي",
-        "tuʾlimunī",
-        "tulimuni",
-        "tu'limuni"
+        "يَدِي",
+        "يَدَيَّ",
+        "إِيدِي"
        ]
       },
       {
-       "label": "names the hand",
-       "type": "contains",
+       "label": "say it hurts",
+       "type": "say",
        "any": [
-        "يَدِي",
-        "وَيَدِي",
-        "yadī",
-        "yadi"
+        "تُؤْلِمُنِي",
+        "أَلَم",
+        "تُؤْلِم*",
+        "تُوجِعُنِي",
+        "بِتُوجَعْنِي",
+        "يُؤْلِمُنِي",
+        "وَجَع"
+       ]
+      },
+      {
+       "label": "it hurts you",
+       "type": "none",
+       "any": [
+        "لَا تُؤْلِمُنِي",
+        "لَا",
+        "رَأْسِي",
+        "تُؤْلِمُكِ"
        ]
       }
      ],
-     "tr": "ṣabāḥu l-khayr, tafaḍḍal. mādhā yuʾlimuka?"
+     "tr": "ṣabāḥu l-khayr, tafaḍḍal. mādhā yuʾlimuka?",
+     "free": true
     },
     {
      "npc": "مَاذَا حَدَثَ؟",
@@ -3087,18 +3106,33 @@
      ],
      "require": [
       {
-       "label": "says I fell",
-       "type": "contains",
+       "label": "say you fell",
+       "type": "say",
        "any": [
         "وَقَعْتُ",
-        "وَوَقَعْتُ",
-        "waqaʿtu",
-        "waqatu",
-        "waqa'tu"
+        "سَقَطْتُ"
+       ]
+      },
+      {
+       "label": "say on the stairs",
+       "type": "say",
+       "any": [
+        "السُّلَّمِ",
+        "الدَّرَجِ",
+        "سُلَّم"
+       ]
+      },
+      {
+       "label": "you fell",
+       "type": "none",
+       "any": [
+        "لَمْ",
+        "سَأَقَعُ"
        ]
       }
      ],
-     "tr": "mādhā ḥadatha?"
+     "tr": "mādhā ḥadatha?",
+     "free": true
     },
     {
      "npc": "هَلْ ذَهَبْتَ إِلَى الْمُسْتَشْفَى؟",
@@ -3115,16 +3149,26 @@
      ],
      "require": [
       {
-       "label": "says did not",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
+        "لَا",
         "لَمْ",
-        "وَلَمْ",
-        "lam"
+        "مَا رُحْت"
+       ]
+      },
+      {
+       "label": "you did not go",
+       "type": "none",
+       "any": [
+        "نَعَمْ",
+        "لَا أَذْهَبُ",
+        "لَنْ أَذْهَبَ"
        ]
       }
      ],
-     "tr": "hal dhahabta ilā l-mustashfā?"
+     "tr": "hal dhahabta ilā l-mustashfā?",
+     "free": true
     },
     {
      "npc": "هَلْ عِنْدَكَ صُدَاعٌ أَيْضًا؟",
@@ -3143,16 +3187,26 @@
      ],
      "require": [
       {
-       "label": "says not",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
+        "لَا",
         "لَيْسَ",
-        "وَلَيْسَ",
-        "laysa"
+        "مَا عِنْدِي"
+       ]
+      },
+      {
+       "label": "you have none",
+       "type": "none",
+       "any": [
+        "نَعَمْ",
+        "عِنْدِي صُدَاع وَ",
+        "عِنْدَكِ"
        ]
       }
      ],
-     "tr": "hal ʿindaka ṣudāʿun ayḍan?"
+     "tr": "hal ʿindaka ṣudāʿun ayḍan?",
+     "free": true
     },
     {
      "npc": "هٰذَا دَوَاءٌ لِلْأَلَمِ. لَنْ تَكْتُبَ أُسْبُوعًا.",
@@ -3174,26 +3228,47 @@
      ],
      "require": [
       {
-       "label": "thanks her",
-       "type": "contains",
+       "label": "thank her",
+       "type": "say",
        "any": [
         "شُكْرًا",
-        "وَشُكْرًا",
-        "shukran"
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
        ]
       },
       {
-       "label": "asks when",
-       "type": "contains",
+       "label": "ask when",
+       "type": "say",
        "any": [
         "مَتَى",
-        "وَمَتَى",
-        "matā",
-        "mata"
+        "أَيْمَتَى"
+       ]
+      },
+      {
+       "label": "say come back",
+       "type": "say",
+       "any": [
+        "أَرْجِع*",
+        "أَعُود*",
+        "آتِي",
+        "الْعَوْدَة",
+        "أَرْجِعُ"
+       ]
+      },
+      {
+       "label": "when must you",
+       "type": "none",
+       "any": [
+        "سَأَرْجِعُ",
+        "تَرْجِعِينَ"
        ]
       }
      ],
-     "tr": "hādhā dawāʾun li-l-alam. lan taktuba usbūʿan."
+     "tr": "hādhā dawāʾun li-l-alam. lan taktuba usbūʿan.",
+     "free": true
     }
    ]
   }

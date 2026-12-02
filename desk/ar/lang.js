@@ -21,18 +21,22 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   var NAMES = { 'birīṭāniyā': 'britain|britania|britanya', 'līdz': 'leeds', 'lundun': 'london', 'lundunu': 'london', 'lunduna': 'london' };
   function latinOnly(s) { return /[a-z]/i.test(String(s).normalize('NFD')) && !SCRIPT.test(s); }
   /* what was typed, only its letters: 3 and 2 are the catches, 7 and 5 the h and the kh of text messages */
-  function typed(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/7/g, 'h').replace(/5/g, 'kh').replace(/[^a-z]/g, ''); }
+  function typed(s) { return digits(String(s)).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, ''); }
+  /* 9 and 6 are the ṣ and the ṭ, 2 and 3 the catches */
+  function digits(s) { return s.replace(/7/g, 'h').replace(/5/g, 'kh').replace(/9/g, 's').replace(/6/g, 't').replace(/[23'’‘`´]/g, ''); }
   function low(s) { return String(s).normalize('NFC').toLowerCase().replace(/[^\p{L}ʿʾ \-]/gu, ' ').replace(/\s+/g, ' ').trim(); }
   /* one word of the full spelling as a pattern. o: {last: the last short vowel may go, hard: exact doubling} */
   function body(s) {
     var out = '', i = 0, c, d;
     while (i < s.length) {
       c = s[i]; d = s.slice(i, i + 2);
-      if (/^(ay|aw)$/.test(d) && !/[aiuāīū]/.test(s[i + 2] || '')) { if (s[i + 2] === d[1]) { out += (d === 'ay' ? '(?:ayy|aiy|ay|ai|ei)' : '(?:aww|aw|au)'); i += 3; } else { out += d === 'ay' ? '(?:ay|ai|ei|ey)' : '(?:aw|au|ow|ou)'; i += 2; } continue; }
+      if (/^(ay|aw)$/.test(d) && !/[aiuāīū]/.test(s[i + 2] || '')) { if (s[i + 2] === d[1]) { out += (d === 'ay' ? '(?:ayy|aiy|ay|ai|ei)' : '(?:aww|aw|au)'); i += 3; } else { out += d === 'ay' ? '(?:ay|ai|ei|ey|e)' : '(?:aw|au|ow|ou|o)'; i += 2; } continue; }
       if (/^iyy/.test(s.slice(i))) { out += '(?:iyy|iy|i|ey)'; i += 3; continue; }
       if (d === 'iy') { out += '(?:iy|ey|i|y)'; i += 2; continue; }
       if (d === 'uw') { out += '(?:uw|ow|ouw|u|o|w)'; i += 2; continue; }
       if (DI[d]) { if (s.slice(i + 2, i + 4) === d) { out += '(?:' + d + '|' + d[0] + d + ')?' + DI[d]; i += 4; } else { out += DI[d]; i += 2; } continue; }
+      if (s.slice(i, i + 5) === 'jumuʿ') { out += '(?:j|g|dj)' + VOW.u + 'm' + VOW.u + '?'; i += 4; continue; }            // al-jumʿa is said too
+      if (c === 'a' && s[i + 1] === 'ʾ') { out += '(?:aa?|e)'; i++; continue; }            // raʾs, also typed raas
       if (VOW[c]) { out += VOW[c]; i++; continue; }
       if (c === 'ʿ' || c === 'ʾ') { i++; if (s[i] === c) i++; continue; }
       if (/[\p{L}]/u.test(c)) { var r = ONE[c] != null ? ONE[c] : c; if (s[i + 1] === c) { out += r + r + '?'; i += 2; } else { out += r; i++; } continue; }
@@ -40,32 +44,37 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     }
     return out;
   }
-  /* how the Arabic word ends tells what may be left out: fem -a(tun) keeps its a, -un and -in and a short vowel may go, -an may be -a */
-  function ending(t, E) {
+  /* how the Arabic word ends tells what may be left out: fem -a(tun) keeps its a, -un and -in and a short vowel may go, -an may be -a.
+   * -at is the feminine before the word that owns it (sayyarat ahmad); at the end of the line it is the plural. own: no article, no word after */
+  function ending(t, E, last, own) {
     if (KEEP.test(t) || t.replace(/[^\p{L}]/gu, '').length <= 2) return body(t);
     if (NAMES[t]) return '(?:' + body(t) + '|' + NAMES[t] + ')';
-    var k = E[t] || '', m;
-    if (k === 'fem') { m = /^(.*a)(t[aiu]n?)?$/.exec(t); if (m) return body(m[1].slice(0, -1)) + '[ae](?:h|t' + (m[2] ? '|' + body(m[2]) : '') + ')?'; }
+    var k = E[t] || E[plainT(t)] || '', m;
+    if (k === 'fem') { m = /^(.*?a)(t[aiu]n?)?$/.exec(t); if (m) return body(m[1].slice(0, -1)) + '[ae](?:h' + (!last || own && m[2] && m[2].length === 2 ? '|t' : '') + (m[2] ? '|' + body(m[2]) : '') + ')?'; }
     if (k === 'un' && (m = /^(.{2,})[ui]n$/.exec(t))) return body(m[1]) + '(?:' + body(t.slice(-2)) + ')?';
     if (k === 'an' && (m = /^(.{2,})an$/.exec(t))) return body(m[1]) + '(?:[ae]n|aa?)';
     if (/[aiu]$/.test(t) && !/(?:ay|aw)$/.test(t)) return body(t.slice(0, -1)) + '(?:' + VOW[t.slice(-1)] + (/a$/.test(t) && !k ? 'h?' : '') + ')?';
     return body(t);
   }
-  function word(tok, E) {
-    var seg = tok.split('-'), out = '', i, s, n;
+  function word(tok, E, last) {
+    var seg = tok.split('-'), out = '', i, s, n, end = seg[seg.length - 1];
     for (i = 0; i < seg.length - 1; i++) {
       s = seg[i]; n = seg[i + 1] || ''; var c = s.replace(/^[ai]/, '');
       if (c === 'l' || s === 'al' || s === 'il') out += '(?:[aeiu]?l)';
       else if (c && n.indexOf(c) === 0 && /^(?:sh|th|dh|[tdrzsṣḍṭẓnl])$/.test(c)) out += '(?:[aeiu]?(?:' + body(c) + '|l)' + (c === 'l' ? '' : '|[aeiu](?=' + body(c) + '))') + (c === 'l' ? ')' : '');
       else out += body(s);
     }
-    return out + ending(seg[seg.length - 1], E);
+    /* a joining alif may be typed where it is not said: ma ismuka, thumma intaqala, ana alladhi */
+    if (E['|' + end]) out += '[iueo]?'; else if (/^ll/.test(end)) out += '[ae]?';
+    return out + ending(end, E, last, seg.length < 2 || !/^[aeiu]?(?:l|sh|th|dh|[tdrzsṣḍṭẓn])$/.test(seg[seg.length - 2]));
   }
   /* the spellings of an Arabic line: said with its stops, and word by word in full */
   function ends(x, E) {
     x.split(/[\s\/]+/).forEach(function (w) {
-      w = w.replace(/[^ؠ-ٱ]/g, ''); if (!w) return; var full = low(AR.translit(w)), pause = low(AR.sentence(w)), k = /ة[ً-ْ]*$/.test(w) ? 'fem' : /[ٌٍ]$/.test(w) ? 'un' : /ً[اى]?$|ً$/.test(w) ? 'an' : 'v';
-      [full, pause].forEach(function (f) { f = f.split(' ').pop().split('-').pop(); if (k === 'fem' || !E[f]) E[f] = k; });
+      w = w.replace(/[^ؠ-ٱ]/g, ''); if (!w) return; var full = low(AR.translit(w)), pause = low(AR.sentence(w)), k = /ة[ً-ْ]*$/.test(w) ? 'fem' : /[ٌٍ]ّ?$/.test(w) ? 'un' : /ًّ?[اى]?$/.test(w) ? 'an' : 'v';
+      /* by the full spelling and by the plain one, so that a plain Latin answer key (jamila) keeps what its word may lose */
+      [full, pause].forEach(function (f) { f = f.split(' ').pop().split('-').pop(); [f, plainT(f)].forEach(function (z) { if (k === 'fem' || !E[z]) E[z] = k; }); });
+      var j = w.replace(/^[وف]َ/, '').replace(/^[بلك][َِ]/, ''); if (/^[اٱ](?!ل)/.test(j)) [AR.translit(j), AR.sentence(j)].forEach(function (f) { f = low(f); if (/^[aiu][^aiuāīū]/.test(f)) { E['|' + f.slice(1)] = 1; E[f.slice(1)] = E[f.slice(1)] || k; } });
     });
   }
   function forms(it) {
@@ -73,51 +82,81 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     A.forEach(function (x) { if (SCRIPT.test(x)) ends(String(x), E); });
     [].concat(it.tr || []).forEach(function (t) { out.push({ s: t, x: it.x }); });
     A.forEach(function (x) {
-      if (!SCRIPT.test(x)) { if (/[āīūḥṣḍṭẓʿʾ\-]/.test(x)) out.push({ s: x, x: it.x }); return; }
+      if (!SCRIPT.test(x)) { out.push({ s: x, x: it.x }); return; }
       if (!AR.hasMarks(x)) return; var flat = String(x).replace(/[.,;:!?()،؛؟…]/g, ' ').trim();
       out.push({ s: AR.sentence(x), x: x }); out.push({ s: AR.sentence(flat + ' يَا').replace(/ yā$/, ''), x: x }); out.push({ s: AR.sentence(flat), x: x });
     });
-    out.forEach(function (f) { f.t = low(f.s).split(' ').filter(Boolean); f.re = f.t.map(function (t) { return word(t, E); }); });
+    out.forEach(function (f) { f.E = E; f.t = low(f.s).split(' ').filter(Boolean); f.re = f.t.map(function (t, i) { return word(t, E, i === f.t.length - 1); }); });
     return out.filter(function (f) { return f.t.length; });
   }
   var RX = Object.create(null);
   function rx(p) { return RX[p] || (RX[p] = new RegExp('^(?:' + p + ')$')); }
   function pre(p) { p = '>' + p; return RX[p] || (RX[p] = new RegExp('^(?:' + p.slice(1) + ')')); }
-  function bones(w) { return typed(w).replace(/(?:ou|oo|ai|ei|ee|[aeiouy])+/g, '').replace(/(.)\1+/g, '$1').replace(/^l(?=.{2})/, ''); }
+  function bones(w) { return typed(w).replace(/kh/g, 'K').replace(/gh/g, 'G').replace(/sh/g, 'S').replace(/th/g, 'T').replace(/dh/g, 'D').replace(/(?:ou|oo|ai|ei|ee|[aeiouy])+/g, '').replace(/(.)\1+/g, '$1').replace(/^l(?=.{2})/, ''); }
   function near(a, b) { if (a === b) return 0; if (Math.abs(a.length - b.length) > 1) return 2; var i = 0; while (i < a.length && a[i] === b[i]) i++; return a.slice(i + 1) === b.slice(i + 1) || a.slice(i) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i) ? 1 : 2; }
   function plainT(s) { return low(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ʿʾ]/g, ''); }
   /* what is different, said of what was typed */
-  function why(given, F) {
-    var g = low(given.replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean), J = typed(given), best = null;
+  function why(given, F, it) {
+    var g = low(digits(String(given))).split(' ').filter(Boolean), J = typed(given), best = null, raw = String(given).trim().split(/\s+/).map(function (w) { return w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ''); }).filter(Boolean);
     F.forEach(function (f) {
       var k, m = null; for (k = f.re.length; k > 0; k--) { m = pre(f.re.slice(0, k).join('')).exec(J); if (m) { var at = m[0].length, n = 0, w = 0; while (w < g.length && n + typed(g[w]).length <= at) { n += typed(g[w]).length; w++; } if (n === at || w >= g.length) break; m = null; } }
       if (!k) w = 0; var hit = f.re.filter(function (r) { return g.some(function (x) { return rx(r).test(typed(x)); }); }).length;
       if (!best || k > best.k || k === best.k && hit > best.hit) best = { f: f, k: k, w: w || 0, hit: hit };
     });
     if (!best) return '';
-    var f = best.f, uw = g[best.w], mt = f.t[best.k], ord = 'Look at “' + uw + '”: ';
-    if (uw == null) return best.k ? 'Something is missing after “' + g[g.length - 1] + '”.' : 'Something is missing at the start.';
+    var f = best.f, uw = g[best.w], mt = f.t[best.k], Q = function (i) { return raw.length === g.length ? raw[i] : g[i]; }, ord = 'Look at “' + Q(best.w) + '”: ';
+    if (uw == null) return best.k ? 'Something is missing after “' + Q(g.length - 1) + '”.' : 'Something is missing at the start.';
     if (mt == null) return ord.slice(0, -1) + ' it is not needed.';
     if (f.t.length > 1 && f.re.every(function (r) { return g.some(function (x) { return rx(r).test(typed(x)); }); }) && g.length === f.t.length) return 'The words are right, but not in this order.';
-    var ut = typed(uw), mp = plainT(mt).replace(/[^a-z]/g, ''), art = /^(?:[ai]?l|[ai]?(sh|th|dh|[tdrzsṣḍṭẓn])(?=-\1))-/, mb = mt.replace(art, '');
-    if (mb !== mt && rx(word(mb, {})).test(ut)) return 'The same word, with al- before it.';
-    if (mb === mt && /^(?:al|el)/.test(ut) && rx(word(mt, {})).test(ut.slice(2))) return 'The same word, without al-.';
+    var ut = typed(uw), mp = plainT(mt).replace(/[^a-z]/g, ''), art = /^(?:[ai]?l|[ai]?(sh|th|dh|[tdrzsṣḍṭẓn])(?=-\1))-/, mb = mt.replace(art, ''), E = f.E || {};
+    if (mb !== mt && rx(word(mb, E)).test(ut)) return 'The same word, with al- before it.';
+    if (mb === mt && /^(?:al|el|il)/.test(ut) && rx(word(mt, E)).test(ut.slice(2)) || mb === mt && /^(?:al|el)$/.test(uw) && g[best.w + 1] && rx(word(mt, E)).test(typed(g[best.w + 1]))) return alNote(f.t[best.k - 1], f.t[best.k + 1], mp, it, 'l', /(?:un|in|an)$/.test(mt) || E[mt] === 'un' || E[mt] === 'an');
     if (/^an[td]?[ai]$|^[ae]nt$|^ent[aei]$|^inti$/.test(ut) && /^ant[ai]$/.test(mt)) return 'anta is to a man, anti is to a woman.';
     if (/^(?:huwa|hiya)$/.test(mt) && /^h[uoie]+[wy]?a?$/.test(ut)) return 'huwa is he, hiya is she.';
-    if (/k[ai]$/.test(mp) && /k[aie]$/.test(ut) && bones(ut) === bones(mp)) return ord + '-ka is to a man, -ki is to a woman.';
-    if (/^h[aio]d/.test(ut) && /^hādh/.test(mt) && !/dh|th/.test(ut)) return ord + 'the sound is dh, as the th in this.';
+    if (/^hadh(?:a|ihi)$/.test(mp) && /^h[aei]*(?:dh|th|d|z)[aei]*(?:h[aei]*)?$/.test(ut)) return 'hādhā is this for a man or a masculine word, hādhihi for a woman or a feminine word.';
+    if (/^laysat?$/.test(mp) && /^l[aei]+[iy]?s[aei]*t?$/.test(ut)) return 'laysa is for he or a masculine word, laysat for she or a feminine word.';
+    if (/k[ai]$/.test(mp) && /k[aie]$/.test(ut) && mp.slice(-1) !== ut.slice(-1) && bones(ut) === bones(mp) && you(mp, it)) return ord + '-ka is to a man, -ki is to a woman.';
+    if (/^h[aio]d/.test(ut) && /^hadh/.test(mp) && !/dh|th/.test(ut)) return ord + 'the sound is dh, as the th in this.';
+    if (g.length < f.t.length) { var j; for (j = best.k + 1; j < f.t.length; j++) if (rx(f.re[j]).test(ut)) return best.k ? 'Something is missing after “' + Q(best.w - 1) + '”.' : 'Something is missing at the start.'; }
     var a = bones(ut), b = bones(mb);
     if (a && a === b) return (g.length > 1 ? ord + 'the' : 'The') + ' letters are right. Check the vowels and the end.';
     if (a && near(a, b) < 2 && Math.max(a.length, b.length) > 2) return (g.length > 1 ? ord + 'check' : 'Check') + ' the spelling.';
-    if (g.length < f.t.length) { var j; for (j = best.k + 1; j < f.t.length; j++) if (rx(f.re[j]).test(ut)) return best.k ? 'Something is missing after “' + g[best.w - 1] + '”.' : 'Something is missing at the start.'; }
-    return g.length < 2 ? 'Another word is wanted.' : 'The model has another word where you wrote “' + uw + '”. Yours may be right too.';
+    var com = kinds(uw).filter(function (k) { return kinds(mt).indexOf(k) >= 0; });
+    if (com.length === 1) return (g.length < 2 ? 'Check' : ord + 'check') + AIM[com[0]] + '.';
+    return g.length < 2 ? 'Another word is wanted.' : 'The model has another word where you wrote “' + Q(best.w) + '”.';
   }
-  function note(given, f) {
+  /* -ka and -ki are you only on a word that takes an ending, in a line about you: not hunāka, dhālika */
+  var NOTYOU = /^(?:hunaka|hunalika|dhalika|tilka|ulaika|kadhalika|mubaraka|taraka)$/;
+  function you(w, it) { return !NOTYOU.test(plainT(w).replace(/[^a-z]/g, '')) && (!it || !it.en || /\byou(?:r|rs|rself)?\b/i.test(it.en)); }
+  /* al- where the word has none: after hādhā (this is a), on a word with an ending, on the first noun of a pair */
+  function alNote(prev, next, mp, it, how, indef) {
+    var A = how === 'l' ? 'al-' : 'الْ (al-)', P = function (w) { return plainT(w || '').replace(/[^a-z]/g, ''); };
+    if (it && /\b(?:my|your|his|her|our|their)\b/i.test(it.en || '') && /(?:i|ka|ki|k|hu|ha|na|kum|hum)$/.test(mp)) return 'No ' + A + ' on a word with an ending (-ī, -ka, -nā): the ending already says whose it is.';
+    if (next && !indef && !kinds(next).length || next && /^(?:[ai]?l|[ai]?(sh|th|dh|[tdrzsṣḍṭẓn])(?=-\1))-/.test(next)) return A + ' goes only on the last noun of the pair, never on the first.';
+    if (prev && /^(?:hadha|hadhihi|dhalika|tilka)$/.test(P(prev))) return 'No ' + A + ' here. hādhā with ' + A + ' after it is “this …”; without it, “this is a …”.';
+    return 'This word has no ' + A + ' here.';
+  }
+  /* ---- small words by kind: a hint names the kind where two differ ---- */
+  var SMALL = {
+    'a pronoun': 'أَنَا أَنْتَ أَنْتِ هُوَ هِيَ نَحْنُ أَنْتُمْ هُمْ',
+    'a preposition': 'فِي مِنْ مِنَ إِلَى عَلَى مَعَ عَنْ عِنْدَ بَيْنَ أَمَامَ خَلْفَ تَحْتَ فَوْقَ بِجَانِبِ',
+    'a question word': 'هَلْ مَاذَا أَيْنَ مَتَى كَيْفَ كَمْ لِمَاذَا',
+    'this or that': 'هٰذَا هٰذِهِ ذٰلِكَ تِلْكَ هٰؤُلَاءِ', 'a negative': 'لَيْسَ لَيْسَتْ لَمْ لَنْ'
+  }, AIM = { 'a pronoun': ' the pronoun', 'a preposition': ' the preposition', 'a question word': ' the question word', 'this or that': ' this or that', 'a negative': ' the word for not' }, KIND = null;
+  function kinds(w) {
+    if (!KIND) { KIND = { s: Object.create(null), l: [] }; Object.keys(SMALL).forEach(function (k) { SMALL[k].split(' ').forEach(function (x) { var b = AR.loose(x); (KIND.s[b] = KIND.s[b] || []).push(k); forms({ x: x }).forEach(function (f) { if (f.re.length === 1) KIND.l.push({ k: k, re: f.re[0] }); }); }); }); }
+    if (SCRIPT.test(w)) return KIND.s[AR.loose(w)] || [];
+    var t = typed(w), out = []; if (!t) return out;
+    if (/[āīūḥṣḍṭẓʿʾ]/.test(w)) { var b = AR.loose(w); if (KIND.s[b]) return KIND.s[b]; }
+    KIND.l.forEach(function (s) { if (out.indexOf(s.k) < 0 && rx(s.re).test(t)) out.push(s.k); }); return out;
+  }
+  function note(given, f, it) {
     var show = f.s.replace(/[.!]+$/, ''), J = low(given), sun = /(?:^| )[ai]?(sh|th|dh|[tdrzsṣḍṭẓn])-(?=\1)/.exec(f.s.toLowerCase());
-    var m = f.t.filter(function (t) { return /(?:k|t)[ai]$/.test(t) && typed(given).indexOf(plainT(t).replace(/[^a-z]/g, '')) < 0; })[0];
-    if (sun && /(?:^|[ -])[ae]l[- ]?(?:sh|th|dh|[tdrzsn])/.test(J)) return 'Right. The l of al- is said as the sun letter: ' + show;
-    if (m && /k[ai]$/.test(m)) return 'Right. The end shows who it is, -ka to a man and -ki to a woman: ' + show;
-    return 'Right. The full spelling: ' + show;
+    var m = f.t.filter(function (t) { return /k[ai]$/.test(t) && you(t, it) && typed(given).indexOf(plainT(t).replace(/[^a-z]/g, '')) < 0; })[0];
+    var out = SCRIPT.test(f.x) ? 'Right. In Arabic letters: ' + String(f.x).replace(/[.!]+$/, '') + ' (' + show + ').' : 'Right. The full spelling: ' + show + '.';
+    if (sun && /(?:^|[ -])[ae]l[- ]?(?:sh|th|dh|[tdrzsn])/.test(J)) out += ' The l of al- is said as the sun letter.';
+    else if (m) out += ' The end shows who it is, -ka to a man and -ki to a woman.';
+    return out;
   }
   /* ok: {ok, f}. it.tr (or a Latin model) says that Latin counts; a reply of a conversation has neither and always takes it */
   function allowed(it) { return !!(it.tr || !('tr' in it) || (it.alts || []).concat(it.x || []).some(function (a) { return a && latinOnly(a); })); }
@@ -127,16 +166,93 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
       var g = String(given).split(/\s+/).map(typed), F = forms({ x: x })[0]; if (!F) return; var h = F.re.filter(function (r) { return g.some(function (w) { return rx(r).test(w); }); }).length * 2 - F.re.length * 0.5; if (h > hs || !out) { hs = h; out = { x: x }; } });
     return out && out.x;
   }
-  Desk.lang.latin = { only: latinOnly, match: match, forms: forms, why: why, typed: typed, best: best };
+  /* ---- the mistakes a lesson warns of ("lā hunā is wrong, say laysa hunā"): typed in either script, they get the lesson's own line ---- */
+  function plainH(h) { return String(h).replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function bareTok(w) { return String(w).replace(/[^ؠ-ٰٱ]/g, ''); }
+  function specs(x) {
+    if (SCRIPT.test(x)) return String(x).split(/[\s\/]+/).map(bareTok).filter(Boolean).map(function (w) { var F = forms({ x: w }); return { w: w, k: AR.loose(w), re: F.length ? '(?:' + F.map(function (f) { return f.re.join(''); }).join('|') + ')' : '(?!)' }; });
+    return low(x).split(' ').filter(Boolean).map(function (w) { return { k: null, t: typed(w), re: word(w, {}, true) }; });
+  }
+  function watchLines(c) {
+    var out = [], U = unitWords(c);
+    (c.lessons || []).forEach(function (L) { (function walk(bs) { (bs || []).forEach(function (b) {
+      if (b.tabs) b.tabs.forEach(function (t) { walk(t.blocks); });
+      (b.items || []).concat(b.html || []).forEach(function (h) { if (typeof h === 'string') String(h).split(/<br\s*\/?>/i).forEach(function (seg) {
+        var at = seg.search(/\b(?:is|are) wrong\b/); if (at < 0) return;
+        var pre = seg.slice(0, at), cut = Math.max(pre.lastIndexOf(': '), pre.lastIndexOf('. ')), from = cut < 0 ? 0 : cut + 2, bad = [], good = [], bx = [], gx = [], m, re = /<([ib])>([\s\S]*?)<\/\1>/g;
+        while ((m = re.exec(pre.slice(from)))) if (SCRIPT.test(m[2]) || /[āīūḥṣḍṭẓʿʾ-]/.test(m[2])) { bad.push(specs(m[2])); bx.push(plainH(m[2])); }
+        var rest = seg.slice(at).split(/(?<=[.!?])\s+/), say = [], k;
+        for (k = 0; k < rest.length; k++) { say.push(rest[k]); if (/<b>/.test(rest[k])) break; }
+        say = say.join(' '); re = /<b>([\s\S]*?)<\/b>/g; while ((m = re.exec(say))) if (SCRIPT.test(m[1])) { good.push(specs(m[1])); gx.push(plainH(m[1])); }
+        bad.forEach(function (B) { B.forEach(function (z) { var o = z.k && U[z.k]; if (o && Object.keys(o).some(function (w) { return w !== z.w; })) z.amb = 1; }); });
+        if (bad.length) out.push({ bad: bad, good: good, bx: bx, gx: gx, say: plainH(seg.slice(from, at) + say) });
+      }); });
+    }); })(L.blocks); });
+    return out;
+  }
+  var WOF = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function watches() { var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return []; var w = WOF && WOF.get(c); if (!w) { w = watchLines(c); if (WOF) WOF.set(c, w); } return w; }
+  function gtoks(s) { return SCRIPT.test(s) ? String(s).split(/[\s.,;:!?،؛؟«»"()…]+/).map(bareTok).filter(Boolean) : low(digits(String(s))).split(' ').filter(Boolean); }
+  function has(t, s) { return SCRIPT.test(t) ? !!s.k && AR.loose(t) === s.k && (!s.amb || AR.hasMarks(t) && t.replace(/[^ؠ-ٰٱ]/g, '') === s.w) : rx(s.re).test(typed(t)); }
+  /* the marked words of a unit by their bare letters: a mistake that is a right word without its marks */
+  function unitWords(c) {
+    var m = Object.create(null);
+    (function walk(o) { if (!o) return; if (typeof o === 'string') { if (SCRIPT.test(o) && o.length < 600) String(o).replace(/<[^>]+>/g, ' ').split(/[\s.,;:!?،؛؟«»"()…\/]+/).forEach(function (w) { w = bareTok(w); if (w && AR.hasMarks(w)) (m[AR.loose(w)] = m[AR.loose(w)] || {})[w] = 1; }); return; } if (typeof o === 'object') Object.keys(o).forEach(function (k) { walk(o[k]); }); })(c.lessons && c.lessons.map(function (L) { return L.sets; }).concat(c.story || [], c.texts || [], c.dictation || [], c.translate || []));
+    return m;
+  }
+  function like(t, s) { return has(t, s) || !SCRIPT.test(t) && !s.k && s.t.length > 3 && typed(t).slice(0, 3) === s.t.slice(0, 3) || SCRIPT.test(t) && !!s.k && s.k.length >= 3 && AR.loose(t).slice(0, 3) === s.k.slice(0, 3); }
+  function watch(given, it) {
+    var g = gtoks(given), W = watches(); if (!g.length || !W.length) return '';
+    var ms = []; [it.x].concat(it.alts || []).filter(function (x) { return x && SCRIPT.test(x); }).forEach(function (x) { ms = ms.concat(specs(x)); });
+    forms(it).forEach(function (f) { f.re.forEach(function (r) { ms.push({ k: null, re: r }); }); });
+    var U = g.filter(function (t) { return !ms.some(function (s) { return has(t, s); }); }), hit = '', top = 0;
+    function inModel(s) { return ms.some(function (m) { return s.k ? m.k === s.k : rx(m.re).test(s.t); }); }
+    /* the line whose mistake is most fully in the answer */
+    W.forEach(function (w) { w.bad.forEach(function (B) {
+      var sc = B.filter(function (s) { return g.some(function (t) { return has(t, s); }); }).length / B.length; if (sc <= top) return;
+      var gk = {}, gs = []; w.good.forEach(function (G) { G.forEach(function (s) { gk[s.k] = 1; gs.push(s); }); });
+      function inGood(s) { return s.k ? !!gk[s.k] : gs.some(function (z) { return rx(z.re).test(s.t); }); }
+      var D = B.filter(function (s) { return !inGood(s); }), O = B.filter(inGood);
+      if (D.some(inModel)) return;
+      if (!D.length) { var i, ok = false; for (i = 0; i + B.length <= g.length && !ok; i++) ok = B.every(function (s, j) { return has(g[i + j], s); }); if (ok) { hit = w.say; top = sc; } return; }
+      if (!D.every(function (s) { return g.some(function (t) { return has(t, s); }); }) || !D.some(function (s) { return U.some(function (t) { return has(t, s); }); })) return;
+      if (O.filter(function (s) { return g.some(function (t) { return like(t, s); }); }).length * 2 < O.length) return;
+      hit = w.say; top = sc;
+    }); });
+    return hit;
+  }
+  /* ---- Arabic letters: الْ where the word has none, hādhā for hādhihi, laysa for laysat ---- */
+  function scriptNote(given, it) {
+    var g = gtoks(given), M = null, hs = -1;
+    [it.x].concat(it.alts || []).filter(function (x) { return x && SCRIPT.test(x); }).forEach(function (x) { var t = String(x).split(/[\s.,;:!?،؛؟«»"()…]+/).map(bareTok).filter(Boolean), h = t.filter(function (w) { return g.some(function (z) { return AR.loose(z) === AR.loose(w); }); }).length; if (h > hs) { hs = h; M = t; } });
+    if (!M || !g.length) return '';
+    var m = M.map(function (w) { return AR.loose(w); }), lat = function (w) { return w ? low(AR.translit(w)) : ''; }, i, j, a;
+    for (i = 0; i < g.length; i++) {
+      a = AR.loose(g[i]); if (m.indexOf(a) >= 0) continue;
+      if (/^ال/.test(a) && (j = m.indexOf(a.slice(2))) >= 0) return alNote(lat(M[j - 1]), lat(M[j + 1]), plainT(lat(M[j])).replace(/[^a-z]/g, ''), it, 's', /[ًٌٍ]ّ?[اى]?$/.test(M[j]));
+      if ((j = m.indexOf('ال' + a)) >= 0) return 'Look at “' + g[i] + '”: the same word, with الْ (al-) before it.';
+      if (/^(?:هذا|هذه)$/.test(a) && m.some(function (w) { return /^(?:هذا|هذه)$/.test(w); })) return 'hādhā (هٰذَا) is this for a man or a masculine word, hādhihi (هٰذِهِ) for a woman or a feminine word.';
+      if (/^(?:ليس|ليست)$/.test(a) && m.some(function (w) { return /^(?:ليس|ليست)$/.test(w); })) return 'laysa (لَيْسَ) is for he or a masculine word, laysat (لَيْسَتْ) for she or a feminine word.';
+    }
+    return '';
+  }
+  Desk.lang.latin = { only: latinOnly, match: match, forms: forms, why: why, typed: typed, best: best, watch: watch, watchLines: watchLines };
 
   Desk.lang.grade = (function (grade) { return function (given, it) {
     if (!latinOnly(given)) return grade(given, it);
     if (!allowed(it)) return { ok: false, near: false, note: 'Type it in Arabic letters. The letters are under the box.' };
     var g = grade(given, it), f = match(given, it); if (f && g.ok && low(given) === low(f.s)) return { ok: true, near: false, note: '' };
-    if (f) return { ok: true, near: true, note: note(given, f) };
+    if (f) return { ok: true, near: true, note: note(given, f, it) };
     if (g.ok) return g;
-    return { ok: false, near: false, note: why(given, forms(it)) };
+    return { ok: false, near: false, note: why(given, forms(it), it) };
   }; })(Desk.lang.grade);
+  Desk.lang.grade = (function (grade) { return function (given, it) {
+    var r = grade(given, it); if (r.ok || /Arabic letters\./.test(r.note || '')) return r;
+    var w = watch(given, it); if (w) return { ok: false, near: false, note: w };
+    if (SCRIPT.test(given) && !r.note) { var s = scriptNote(given, it); if (s) return { ok: false, near: false, note: s }; }
+    return r;
+  }; })(Desk.lang.grade);
+  Desk.lang.smallKinds = function (w) { return SCRIPT.test(w) ? kinds(w) : []; }; Desk.lang.smallKind = function (w) { return Desk.lang.smallKinds(w)[0] || ''; };
 
   /* the sound of a line: from the data of the course (sound.js looks there first), the dialect lines by hand, the rest from its marks */
   Desk.lang.sound = function (x) {
@@ -150,7 +266,25 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   Desk.lang.typeNote = 'Type Arabic letters or the Latin spelling. Lines, dots and the last vowels are never needed.';
 
   /* the writing lists and the replies of a conversation: a word they ask for may stand in plain Latin */
+  /* say: one of these phrases stands in it, in either script, with or without wa, fa, bi, li, al before it. none: no phrase does (tools/lang-scenes) */
+  var PART = "(?:w[aie]?|fa?)?(?:bi?|li?|ka|sa)?(?:[aeiu]?(?:l|sh|th|dh|[tdrzsn]))?";
+  function says(any, text) {
+    var at = AR.loose(String(text)).replace(/[^ؠ-ٱa-z ]/gi, ' ').split(/\s+/).filter(Boolean), lt = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
+    return any.some(function (x) {
+      if (x === '؟') return /[?؟]/.test(text);
+      var a = AR.loose(x).split(/\s+/).filter(Boolean), short = a[0].replace('*', '').length < 3, i, n;
+      function one(w, b, k) { var st = /\*$/.test(b); b = b.replace('*', ''); var m = k ? [w] : short ? [w, w.replace(/^[وف]/, '')] : [w, w.replace(/^[وف]/, ''), w.replace(/^[وف]?[بلكس]/, ''), w.replace(/^[وف]?[بك]?ال/, ''), w.replace(/^[وف]?لل/, '')]; return m.some(function (v) { return v === b || st && v.indexOf(b) === 0; }); }
+      for (i = 0; i + a.length <= at.length; i++) if (a.every(function (b, k) { return one(at[i + k], b, k); })) return true;
+      if (!lt.length) return false;
+      return forms({ x: x.replace(/\*/g, '') }).some(function (f) {
+        var p = f.re.map(function (r, k) { return (k ? '' : short ? '(?:w[aie]?|fa?)?' : PART) + r + (/\*$/.test(x.split(/\s+/)[k] || '') ? '[a-z]*' : k === f.re.length - 1 && f.t[k].length > 3 && !/[āīūēō]$/.test(f.t[k]) ? '(?:[ae]?t?[aiu]n?)?' : ''); }).join('');
+        for (i = 0; i < lt.length; i++) for (n = 1; n <= f.t.length + 1 && i + n <= lt.length; n++) if (rx(p).test(lt.slice(i, i + n).join(''))) return true;
+        return false;
+      });
+    });
+  }
   if (Desk.check) Desk.check = (function (check) { return function (c, text) {
+    if (c.type === 'say') return { pass: says(c.any, text), detail: '' }; if (c.type === 'none') return { pass: !says(c.any, text), detail: '' };
     var r = check(c, text); if (r.pass || !/[a-z]/i.test(text) || !(c.any || c.all)) return r;
     var ws = low(String(text).replace(/[3'’‘`´]/g, '').replace(/7/g, 'h').replace(/5/g, 'kh')).split(' ').filter(Boolean).map(typed);
     function has(w) { return forms({ x: w }).some(function (f) { var p = f.re.join(''), i, n; for (i = 0; i < ws.length; i++) for (n = 1; n <= f.t.length + 1 && i + n <= ws.length; n++) if (rx(p).test(ws.slice(i, i + n).join(''))) return true; return false; }); }

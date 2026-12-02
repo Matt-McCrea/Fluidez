@@ -5,9 +5,6 @@
 ## b2-01
 keep: w-u42-01 w-u42-04 w-u42-12
 ## b2-02
-keep: w-u42-10 w-u43-10 w-u43-11
-len: w-u42-10 80 150
-len: w-u43-11 90 160
 task u-b2-02 | Should people vote at sixteen | 160 240
 prompt: A newspaper asks its readers whether people should be able to vote at sixteen. Read "¿Debería votarse a los dieciséis años?" in this unit again, and answer with an argument of your own. Use at least one fact or opinion from the text and say where it comes from, answer the strongest point of the other side, and say how far you agree.
 plan: Say what you think in the first two sentences ; Give a source: según..., un estudio muestra que... ; Grant the other side a point, then answer it ; Use no creo que or no es que with the subjunctive ; End with a proposal
@@ -19,9 +16,22 @@ check: rephrase: es decir, o sea, dicho de otro modo :: (?:es decir|o sea|dicho 
 check: a word such as desafortunadamente, afortunadamente or necesariamente :: (?:des)?afortunadamente|necesariamente|lamentablemente|curiosamente|evidentemente|obviamente
 check: at least 8 sentences :: @minSentences n=8
 
+task u-b2-02b | A reply in the building's chat | 80 160
+prompt: An older neighbour, Marta, writes in the building's chat that the new bike rack in the car park was a waste of money. Answer her (usted) with an argument: give a source, grant her one point and answer it, and end with a proposal.
+plan: Say politely that you disagree ; Give a source: según... ; Grant her a point with es cierto que, then answer it with sin embargo ; Use no creo que with the subjunctive ; End with a proposal
+model: Doña Marta, entiendo su punto, pero no estoy de acuerdo. Según la administración, el parqueadero de bicicletas costó menos de un millón de pesos, es decir, lo que pagamos en dos meses de aseo. Es cierto que hoy pocos vecinos montan en bicicleta; sin embargo, eso no significa que no vayan a hacerlo. Desde que lo pusieron, ya hay seis bicicletas y, afortunadamente, nadie las deja en las escaleras. No creo que sea un desperdicio que el edificio piense en quienes no tienen carro. Le propongo que esperemos seis meses y que revisemos las cifras en la próxima asamblea.
+check: give a source: según, de acuerdo con :: (?:según|de acuerdo con|los datos|las cifras)
+check: grant a point: es cierto que, tiene razón :: (?:es cierto que|es verdad que|tiene razón|reconozco que)
+check: answer it: sin embargo, no obstante :: (?:sin embargo|no obstante|ahora bien|aun así)
+check: no creo que + subjunctive :: (?:no (?:creo|pienso|me parece) que|no es que) [^.]*
+check: a proposal: le propongo que, sugiero :: (?:propongo|sugiero|qué tal si|por qué no|deberíamos|podríamos)
+check: at least 5 sentences :: @minSentences n=5
+
 ## b2-03
 keep: w-u43-02 w-u43-06 w-u43-09
+take: w-u43-10 w-u43-11
 len: w-u43-02 80 160
+len: w-u43-11 90 160
 ## b2-04
 keep: w-u44-02
 take: w-u43-04 w-u50-07
@@ -125,6 +135,8 @@ swap: muchos centros => muchos colegios ; en el claustro anterior => en la reuni
 
 ## b2-16
 keep: o-b2e-pisos-turisticos-economia
+take: w-u42-10
+len: w-u42-10 80 150
 task u-b2-16 | Advice to a new colleague | 150 230
 prompt: Someone is taking over a job you know well, or a job you invent. Write them a handover letter (tú). Say what you were told to do when you arrived, what you regret not having done, and give advice and invitations with commands. Use infinitives, gerunds and past participles where Spanish prefers them.
 plan: On arriving: al + infinitive ; What they recommended to you: recomendar, permitir, invitar a ; What you regret: por no haber... ; Commands: advice, an invitation, a warning ; Dicho esto, to close
@@ -285,7 +297,7 @@ check: se for the procedure: se excluyeron, se publicará :: @sePassive
 check: a contrast: no obstante, ahora bien, si bien :: @connectorFrom class=contraargumentativo minLevel=B2
 
 ## c1-03
-keep: w-u53-01 w-u53-04 w-u53-08
+keep: w-u53-01 w-u53-08
 len: w-u53-01 110 220
 task u-c1-03 | Two ways to decide | 180 270
 prompt: Read "El alcalde que dijo que no" and "Cuarenta vecinos elegidos por sorteo" in this unit again. A citizens' forum asks you what the two cases have in common and what they show about who should decide. Bring the two together in one text: report what each one says without making it yours, soften your conclusions, and say what cannot be known yet.
@@ -445,6 +457,7 @@ swap: las últimas municipales => las últimas elecciones locales
 
 ## c1-14
 keep: o-c1e-financiacion-ciencia
+take: w-u53-04
 task u-c1-14 | Tax sugar, or not | 180 270
 prompt: Read "¿Sirve de algo gravar los refrescos?" in this unit again. Write two short texts from the same facts: first a tweet-like outburst from a tired shopkeeper (three or four exclamations, very informal), then the opening of an official report (formal, no exclamations). Use the article, gender, plurals, demonstratives and possessives of this unit where they change the meaning.
 plan: The shopkeeper: ¡Lo caro que...!, ¡La cara que...!, eso que dicen ; His troubles: tiene su..., lo mío ; The report: el que + subjunctive, este and aquel ; Nouns that change with gender or number ; One figure or fact from the text

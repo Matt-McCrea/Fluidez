@@ -402,6 +402,10 @@
          "type": "regex",
          "pattern": "brug|hoek|plein|kerk|station|rivier|straat|huis|school",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ga rechtdoor tot de brug. Steek de brug over. Neem dan de tweede straat links. Mijn huis is bij de kerk."
@@ -893,6 +897,10 @@
          "type": "regex",
          "pattern": "\\b(kan|kunnen|hoef|mag)\\b[\\s\\S]*\\b(niet|geen)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik moet morgen vroeg opstaan. Ik wil een kaartje kopen. Ik kan vandaag niet komen."
@@ -1331,7 +1339,7 @@
         {
          "label": "How you go",
          "type": "regex",
-         "pattern": "met de (trein|bus|fiets|auto|tram)|lopend|te voet|loop",
+         "pattern": "met de (trein|bus|fiets|auto|tram|metro|boot)|op de fiets|lopend|te voet|\\bloop\\b|\\bfiets\\b|\\brijd\\b|\\bauto\\b|\\bbus\\b|\\btrein\\b|\\btram\\b|\\bwandel",
          "flags": "i"
         },
         {
@@ -1339,6 +1347,10 @@
          "type": "regex",
          "pattern": "\\b(hem|haar|het|ze|hen)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ga met de bus naar het werk. Mijn collega heet Anna. Ik ken haar goed en ik zie haar elke dag."
@@ -1911,7 +1923,10 @@
    "sents": [
     {
      "x": "Ik moet morgen naar Zutphen.",
-     "en": "I have to go to Zutphen tomorrow."
+     "en": "I have to go to Zutphen tomorrow.",
+     "alts": [
+      "Morgen moet ik naar Zutphen."
+     ]
     },
     {
      "x": "Ik ga met de trein.",
@@ -1954,6 +1969,43 @@
       "Goedemiddag, waar is de Kerkstraat?",
       "Goedemiddag. Waar is de Kerkstraat, alstublieft?",
       "Goedemiddag, kunt u mij helpen? Waar is de Kerkstraat?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë][iîï][eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë]d[eéèêë]nd[aàâä]g|d[aàâä]g)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say good afternoon"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:k[eéèêë]rkstr[aàâä][aàâä]t)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the Kerkstraat"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:waar is|waar de kerkstraat is|ik (zoek|wil naar|moet naar|ga naar)|hoe (kom|loop|ga) ik|(weet|kent) u|waar ligt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask where it is"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -1964,6 +2016,25 @@
       "Nee, ik ken Zutphen niet.",
       "Nee, ik ken het plein niet.",
       "Nee, ik ken de stad niet goed."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:ken [^.?!]*niet|niet bekend|nooit|de eerste keer)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you do not know it"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*ja)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say no, not yes"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -1974,6 +2045,31 @@
       "Kunt u dat nog een keer zeggen? Langzaam, alstublieft.",
       "Kunt u het nog een keer zeggen, langzaam?",
       "Wilt u het nog een keer zeggen? Langzaam, alstublieft."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:n[oôö]g[^\\p{L}\\d]+[eéèêë][eéèêë]n[^\\p{L}\\d]+k[eéèêë][eéèêë]r|n[oôö]g[^\\p{L}\\d]+[eéèêë][eéèêë]ns|h[eéèêë]rh[aàâä]l[eéèêë]n|[oôö]pn[iîï][eéèêë][uùûü]w)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask him to say it again"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -1984,6 +2080,37 @@
       "Ik ga rechtdoor tot de kerk, dan linksaf.",
       "Rechtdoor tot de kerk en dan linksaf. Dank u wel.",
       "Ik loop rechtdoor tot de kerk en ga dan linksaf."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:r[eéèêë][cç]htd[oôö][oôö]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "straight on"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:l[iîï]nks[aàâä]f|l[iîï]nks)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "left"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:r[eéèêë][cç]hts[aàâä]f|r[eéèêë][cç]hts)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "left, not right"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -1994,6 +2121,31 @@
       "Dank u wel. Tot ziens!",
       "Dank u wel, meneer. Tot ziens.",
       "Dank u wel, tot ziens."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank him"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[oôö]t[^\\p{L}\\d]+z[iîï][eéèêë]ns|d[aàâä]g|f[iîï]jn[eéèêë][^\\p{L}\\d]+d[aàâä]g|g[oôö][eéèêë]d[eéèêë]m[iîï]dd[aàâä]g|f[iîï]jn[eéèêë][^\\p{L}\\d]+m[iîï]dd[aàâä]g|pr[eéèêë]tt[iîï]g[eéèêë][^\\p{L}\\d]+d[aàâä]g|g[oôö][eéèêë]d[eéèêë]nd[aàâä]g)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say goodbye"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2281,7 +2433,10 @@
    "en": "May I look for a moment?",
    "x": "Mag ik even kijken?",
    "why": "Mag ik asks permission.",
-   "lesson": "a1-07-l2"
+   "lesson": "a1-07-l2",
+   "alts": [
+    "Mag ik kijken?"
+   ]
   },
   {
    "kind": "gap",

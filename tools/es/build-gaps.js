@@ -246,6 +246,30 @@ function dropSet() {
   return fs.existsSync(f) ? new Set(JSON.parse(fs.readFileSync(f, 'utf8')).map(d => typeof d === 'string' ? d : d.q)) : new Set();
 }
 
+/* src/gaps/patch.json: { q: { s, x, e, w, both } } for single rows of any tile */
+const PATCH = (() => { const f = path.join(__dirname, 'src', 'gaps', 'patch.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; })();
+/* Both choices make a right sentence and only the English decides: it has to be on the screen from the start. */
+function bothRight(tile, r) {
+  if (tile !== 'subj') return false;
+  const o = r.o.join('/'), past = x => inSet(x, FORMS.impsubj), comp = x => /^(?:hubier|hubiés|habrí)\p{L}+ \p{L}+$/u.test(norm(x));
+  if (/(?<!\p{L})(?:dice|dicen|digo|dijo|dijeron) que (?:\p{L}+ ){0,3}___/iu.test(r.q) && r.o.length === 2) return true;      // a fact or an order
+  if (r.o.some(x => /^que /.test(x))) return true;                                                                                // prefiero quedarme, prefiero que se quede
+  if (/(?:^|[^\p{L}])(?:busc|quier|quer|necesit)\p{L}+ (?:a |un |una |el |la )?.*(?<!\p{L})que ___/iu.test(r.q) && !/no importa|cualquier|no conozco|quiera/i.test(r.q) && r.o.some(x => inSet(x, FORMS.presubj)) && r.o.some(x => inSet(x, FORMS.presente)) && !/(?:quier|quer|necesit)\p{L}+ que /iu.test(r.q)) return true;   // one I know of, or any
+  if (/^¿(?:hay|conoces) .*(?<!\p{L})que ___/iu.test(r.q)) return true;
+  if (/(?<!\p{L})si /i.test(r.q) && r.o.length === 2 && r.o.some(comp) && r.o.some(x => past(x) || inSet(x, FORMS.condicional))) return true;   // si fuera, si hubiera sido
+  return false;
+}
+const LANDS = { Finding: 'Encontrar', Calling: 'Llamar', Greeting: 'Saludar', Seeing: 'Ver', Reading: 'Leer', Buying: 'Comprar', Eating: 'Comer', Loving: 'Querer', Knowing: 'Conocer', Waiting: 'Esperar' };
+function reason(tile, r) {
+  const m = /^(\w+)(?: someone| for them)? lands straight on/.exec(r.w); if (m && LANDS[m[1]]) return LANDS[m[1]] + ' takes lo, la, los or las.';
+  if (tile === 'porpara' && /infinitive/i.test(r.w) && r.o.every(x => /^(?:por|para|porque)$/i.test(x)) && !/___ (?:(?:no|lo|la|me|te|se) )?\p{L}*(?:[aeií]r)(?:me|te|se|nos|lo|la|le|los|las)*(?!\p{L})/u.test(r.q))
+    return /^para$/i.test(r.a) ? (/___ qué/.test(r.q) ? 'Para qué asks what for.' : 'Para gives the goal.') : /^porque$/i.test(r.a) ? 'Porque gives a reason and takes a verb.' : 'Por gives the cause.';
+  return r.w;
+}
+/* the desk writes British English, and so does the phone */
+const GB = [[/\b([Mm])om(s|my)?\b/g, (m, a, b) => a + 'um' + (b || '')], [/\b([Nn])eighbor/g, '$1eighbour'], [/\b([Ff])avor(?=s?\b|ite)/g, '$1avour'], [/\b([Cc])olor(?=s?\b|ed|ful)/g, '$1olour'], [/\b([Cc])ancel(ed|ing)\b/g, '$1ancell$2'], [/\b([Tt])ravel(ed|ing|er)\b/g, '$1ravell$2'], [/\b([Gg])ray\b/g, '$1rey'], [/\b([Cc])enter\b/g, '$1entre'], [/\b([Tt])heater\b/g, '$1heatre'], [/\bsoccer\b/g, 'football'], [/\bSoccer\b/g, 'Football'], [/\b([Hh])umor\b/g, '$1umour'], [/\b([Jj])ewelry\b/g, '$1ewellery'], [/\b([Pp])ajamas\b/g, '$1yjamas']];
+const british = s => GB.reduce((x, r) => x.replace(r[0], r[1]), s);
+
 function buildTile(tile) {
   const rejected = [], byQ = new Map(), out = [], drop = dropSet();
   fromContrasts(tile, rejected).concat(fromAuthored(tile, rejected)).forEach(r => {
@@ -253,6 +277,10 @@ function buildTile(tile) {
     delete r._src; delete r._v; delete r._tn;
     if (drop.has(r.q)) return;
     if (r.w) r.w = r.w.charAt(0).toUpperCase() + r.w.slice(1);
+    const p = PATCH[r.q] || {}; if (p.e) r.e = p.e; r.w = p.w || reason(tile, r); r.e = british(r.e);
+    if (p.s || bothRight(tile, r)) r.s = 1;
+    if (p.q) r.q = p.q;
+    if (p.x || p.both) r.x = (r.x || []).concat(p.x || [], p.both ? r.o.filter(x => x !== r.a) : []);
     const g = gate(tile, r, { v, tn });
     if (g) { rejected.push(`${src} ${r.q}: ${g}`); return; }
     const key = norm(r.q), same = byQ.get(key) || [];
@@ -295,4 +323,4 @@ if (require.main === module) {
   });
   if (stale) process.exit(1);
 }
-module.exports = { buildTile, gate, TILES };
+module.exports = { buildTile, gate, TILES, british };

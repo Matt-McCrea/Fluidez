@@ -389,8 +389,7 @@
         "alts": [
          "Los sábados juego fútbol.",
          "Juego al fútbol los sábados.",
-         "Los sábados juego al fútbol.",
-         "Juego fútbol el sábado."
+         "Los sábados juego al fútbol."
         ]
        },
        {
@@ -416,8 +415,7 @@
         "alts": [
          "Los viernes vamos al cine.",
          "Vamos a cine los viernes.",
-         "Los viernes vamos a cine.",
-         "Vamos al cine el viernes."
+         "Los viernes vamos a cine."
         ]
        },
        {
@@ -514,11 +512,19 @@
          {
           "type": "containsAny",
           "words": [
-           "los",
-           "las",
+           "los lunes",
+           "los martes",
+           "los miércoles",
+           "los jueves",
+           "los viernes",
+           "los sábados",
+           "los domingos",
            "fin",
-           "hoy",
-           "por la"
+           "por la",
+           "en la mañana",
+           "en la tarde",
+           "en la noche",
+           "todos los"
           ],
           "label": "when: los sábados, los fines de semana"
          },

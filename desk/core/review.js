@@ -9,7 +9,7 @@
   /* a mistake as a question that can be asked again: {kind, item}, or null. The item knows which entry it is (_ref, _q). */
   function askable(e) {
     var ref = e.ref || '';
-    if (/\/(hear|story|texts)\//.test(ref) || /^(Dictation|There and back)/.test(e.q || '') || !e.q) return null;   /* needs its text or its recording */
+    if (/\/(hear|story|texts|scene)\//.test(ref) || /^(Dictation|There and back)/.test(e.q || '') || !e.q) return null;   /* needs its text or its recording */
     if (e.kind && e.item && D.canMix(e.kind)) return { kind: e.kind, item: Object.assign({}, e.item, { _ref: ref, _q: e.q }) };
     if (e.kind === 'match' && target(e.q) && e.x) return { kind: 'type', item: { en: e.x, x: e.q, _ref: ref, _q: e.q } };
     if (target(e.x)) return { kind: 'type', item: { en: e.q, x: e.x, why: e.rule || '', _ref: ref, _q: e.q } };
@@ -52,8 +52,15 @@
       var taken = {}; D.get('errs', []).forEach(function (e) { taken[e.ref] = 1; });
       var per = ls.map(function (l) {
         var c = D.loaded().filter(function (x) { return x.id === l.ch; })[0], L = c && (c.lessons || []).filter(function (x) { return x.id === l.id; })[0], its = [];
+        /* at a week and a month the unit's own new sentences come first: its test questions on this lesson, then a line of its translations */
+        var first = [];
+        if (L && l.age >= AGES[1]) {
+          (c.test || []).forEach(function (it, j) { var kd = it.kind || 'choose'; if (it.lesson !== l.id || !/^(gap|type|fix|order)$/.test(kd)) return; var rk = D.revKey(l.ch, kd, it), ref = l.ch + '/test#' + (j + 1), k = 'l' + D.hash(ref + rk); if (skip[k] || taken[ref] || !due(rk, l.age)) return; first.push({ kind: kd, item: Object.assign({}, it, { _ref: ref }), rk: rk, k: k }); });
+          (c.translate || []).forEach(function (t) { (t.lines || []).forEach(function (ln, j) { if (!ln.en || !ln.x || String(ln.x).split(/\s+/).length > 12) return; var it = { en: ln.en, x: ln.x, alts: ln.alts, tr: ln.tr }, rk = D.revKey(l.ch, 'type', it), ref = l.ch + '/translate/' + t.id + '#' + (j + 1), k = 'l' + D.hash(ref + rk); if (skip[k] || !due(rk, l.age)) return; first.push({ kind: 'type', item: Object.assign({}, it, { _ref: ref }), rk: rk, k: k }); }); });
+          first = shuffle(first).slice(0, 3);
+        }
         if (L) (L.sets || []).forEach(function (s, i) { if (s.kind !== 'type' && s.kind !== 'gap') return; (s.items || []).forEach(function (it, j) { var rk = D.revKey(l.ch, s.kind, it), ref = D.setKey(c, L, s, i) + '#' + (j + 1), k = 'l' + D.hash(ref + rk); if (skip[k] || taken[ref] || !due(rk, l.age)) return; its.push({ kind: s.kind, item: Object.assign({}, it, { _ref: ref }), rk: rk, k: k }); }); });
-        return shuffle(its);
+        return first.concat(shuffle(its));
       });
       for (var i = 0; out.length < n && per.some(function (l) { return l[i]; }); i++) per.forEach(function (l) { if (l[i] && out.length < n) out.push(l[i]); });
       return out;
@@ -65,8 +72,8 @@
   }
 
   /* ---- older questions in a unit test: five from the tests of the unit before and of the unit four before ---- */
-  function older(c, key) {
-    var us = D.units(), i = us.map(function (x) { return x.id; }).indexOf(c.id), from = i < 1 ? [] : [us[i - 1]].concat(i >= 4 ? [us[i - 4]] : []);
+  function older(c, key, n) {
+    n = n || 5; var us = D.units().filter(function (x) { return !x.optional; }), i = us.map(function (x) { return x.id; }).indexOf(c.id), from = [1, 2, 4].map(function (k) { return us[i - k]; }).filter(function (u, k) { return i - [1, 2, 4][k] >= 0 && u; });
     if (!from.length) return Promise.resolve([]);
     return Promise.all(from.map(function (u) { return D.loadChapter(u.id).catch(function () { return null; }); })).then(function (chs) {
       chs = chs.filter(Boolean);
@@ -74,8 +81,9 @@
       var kept = D.get('ans', {})[key], out = [];
       /* the same five until the test is taken again */
       if (Array.isArray(kept)) { kept.forEach(function (p) { var ch = chs.filter(function (x) { return x.id === p[0]; })[0], q = ch && make(ch, p[1]); if (q && q.rk === p[2]) out.push(q); }); return out; }
-      var pools = chs.map(function (ch) { return shuffle((ch.test || []).map(function (it, j) { return make(ch, j); }).filter(function (q) { return q && !D.revDone(q.rk); })); }), want = pools.length > 1 ? [3, 2] : [5];
-      pools.forEach(function (p, k) { out = out.concat(p.splice(0, want[k])); }); pools.forEach(function (p) { while (out.length < 5 && p.length) out.push(p.shift()); });
+      var seen = D.get('rev', {}), pools = chs.map(function (ch) { return shuffle((ch.test || []).map(function (it, j) { return make(ch, j); }).filter(function (q) { return q && !D.revDone(q.rk); })).sort(function (a, b) { return (seen[a.rk] ? 1 : 0) - (seen[b.rk] ? 1 : 0); }); });
+      /* in turn from each earlier test, the questions not asked yet first */
+      for (var r = 0; out.length < n && pools.some(function (p) { return p.length; }); r++) pools.forEach(function (p) { if (out.length < n && p.length) out.push(p.shift()); });
       out = shuffle(out); D.update('ans', {}, function (o) { o[key] = out.map(function (q) { return [q.ch, +/#(\d+)$/.exec(q.item._ref)[1] - 1, q.rk]; }); });
       return out;
     });

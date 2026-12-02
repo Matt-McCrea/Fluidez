@@ -626,14 +626,18 @@
       {
        "en": "I know that he didn't answer the letter.",
        "x": "Tá a fhios agam nár fhreagair sé an litir.",
-       "why": "That he didn't: nár, and no d'."
+       "why": "That he didn't: nár, and no d'.",
+       "alts": [
+        "Tá a fhios agam nár thug sé freagra ar an litir."
+       ]
       },
       {
        "en": "Did you hear that she moved to Cork?",
        "x": "Ar chuala tú gur bhog sí go Corcaigh?",
        "alts": [
         "Ar chuala sibh gur bhog sí go Corcaigh?",
-        "Ar chuala tú gur aistrigh sí go Corcaigh?"
+        "Ar chuala tú gur aistrigh sí go Corcaigh?",
+        "Ar airigh tú gur bhog sí go Corcaigh?"
        ],
        "why": "Ar for the question, gur for that."
       },
@@ -656,7 +660,8 @@
        "en": "I don't believe it!",
        "x": "Ní chreidim é!",
        "alts": [
-        "Ní chreidim é sin!"
+        "Ní chreidim é sin!",
+        "Ní chreidim sin."
        ],
        "why": "Ní puts séimhiú on creidim."
       },
@@ -664,7 +669,8 @@
        "en": "It is said that they separated.",
        "x": "Deirtear gur scar siad.",
        "alts": [
-        "Deirtear gur scar siad óna chéile."
+        "Deirtear gur scar siad óna chéile.",
+        "Deir siad gur scar siad."
        ],
        "why": "Sc doesn't change after gur."
       }
@@ -904,7 +910,11 @@
       },
       {
        "x": "Tá a fhios agam nach ndeachaigh siad go dtí an cruinniú.",
-       "en": "I know that they didn't go to the meeting."
+       "en": "I know that they didn't go to the meeting.",
+       "alts": [
+        "Tá a fhios agam nach ndeachaigh siad chuig an gcruinniú.",
+        "Tá a fhios agam nach ndeachaigh siad chuig an chruinniú."
+       ]
       },
       {
        "x": "Ceapaim go ndearna sí an obair cheana.",
@@ -1203,7 +1213,8 @@
        "x": "Chuala mé go raibh tú san ospidéal.",
        "alts": [
         "Chuala mé go raibh sibh san ospidéal.",
-        "Chuala mé go raibh tusa san ospidéal."
+        "Chuala mé go raibh tusa san ospidéal.",
+        "Chuala mé go raibh tú san otharlann."
        ],
        "why": "Bhí becomes go raibh."
       },
@@ -1233,7 +1244,9 @@
        "en": "Did you enjoy the meal? Yes.",
        "x": "Ar thaitin an béile leat? Thaitin.",
        "alts": [
-        "Ar thaitin an béile libh? Thaitin."
+        "Ar thaitin an béile libh? Thaitin.",
+        "Ar bhain tú taitneamh as an mbéile? Bhain.",
+        "Ar bhain tú sult as an mbéile? Bhain."
        ],
        "why": "The answer repeats the verb."
       },
@@ -1262,7 +1275,9 @@
         "Is trua é sin.",
         "Is mór an trua é sin.",
         "Is mór an trua sin.",
-        "Nach mór an trua é sin!"
+        "Nach mór an trua é sin!",
+        "Is trua é.",
+        "Is mór an trua é."
        ],
        "why": "Trua means a pity."
       }
@@ -1817,7 +1832,9 @@
        "alts": [
         "Fuair mo mhamó bás fadó.",
         "Fuair mo sheanmháthair bás i bhfad ó shin.",
-        "Fadó fuair mo sheanmháthair bás."
+        "Fadó fuair mo sheanmháthair bás.",
+        "Cailleadh mo sheanmháthair fadó.",
+        "D'éag mo sheanmháthair fadó."
        ],
        "why": "To die: bás after the person."
       },
@@ -2455,7 +2472,11 @@
      {
       "x": "Ní chreidim é!",
       "en": "I don't believe it!",
-      "s": "Bean"
+      "s": "Bean",
+      "alts": [
+       "Ní chreidim é sin!",
+       "Ní chreidim sin."
+      ]
      },
      {
       "x": "Chuala mé ar an raidió é, agus shíl mé go ndúirt siad baile eile.",
@@ -2939,16 +2960,29 @@
      ],
      "require": [
       {
-       "label": "Say how you are",
+       "label": "say you are well",
        "type": "regex",
-       "pattern": "tá mé|táim|go maith|go breá"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[aá][ií]m|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[aá][ií]th|(?:mb|bh|b)r[eé][aá]|h[ií][oó]nt[aá]ch)|n[ií]l[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]ll[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[eé][aá]r[aá]n|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask for news: aon scéal",
+       "label": "ask if there is news",
        "type": "regex",
-       "pattern": "scéal|nuacht"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)c[eé][aá]l[\\p{L}\\p{M}]*|n[uú][aá]cht|n[uú][aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "you are well",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)c[eé][aá]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá! Rugadh mac do mo dheirfiúr aréir.",
@@ -2961,16 +2995,25 @@
      ],
      "require": [
       {
-       "label": "Congratulate: comhghairdeas",
+       "label": "congratulate her",
        "type": "regex",
-       "pattern": "comhghaird"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]mhgh[aá][ií]rd[eé][aá]s|(?:gc|ch|c)[oó]mhgh[aá][ií]rd[eé][aá]ch[aá]s|(?:dt|th|t)r[eé][aá]sl[aá][ií]m|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+h[ií][oó]nt[aá]ch|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say you're glad: tá áthas orm",
+       "label": "say you are glad",
        "type": "regex",
-       "pattern": "áthas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]th[aá]s|l[uú]ch[aá][ií]r|r[ií]m[eé][aá]d|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+))?(?:(?:(?:h|n-?|t-?)?[aá]n[- ]?))?(?:ts|sh|s)[aá]st[aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:nd|dh|d)[eé][aá][- ]?(?:ts|sh|s)c[eé][aá]l|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá][^\\p{L}\\p{M}\\d]+l[ií][oó]m|(?:mb|bh|b)r[oó]d|(?:ng|gh|g)l[ií][oó]nd[aá]r|(?:ts|sh|s)[oó]n[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "glad",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)r[oó]n|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]th[aá]s|(?:dt|th|t)r[uú][aá])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go raibh maith agat. Agus agatsa, aon scéal?",
@@ -2983,19 +3026,31 @@
      ],
      "require": [
       {
-       "label": "Use gur bhog",
+       "label": "say you heard it",
        "type": "regex",
-       "pattern": "gur (bhog|aistrigh)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ch[uú][aá]l[aá]|ch[uú][aá]l[aá]s|(?:nd|dh|d)[uú][ií]rt|(?:nd|dh|d)[eé][ií]rt[eé][aá]r|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+ch[uú][aá]l[aá]|(?:nd|dh|d)[eé][ií]r|ch[uú][aá]l[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:nd|dh|d)[uú]r[aá]dh|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]n[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say who and where",
-       "type": "containsAll",
-       "all": [
-        "Áine",
-        "Doire"
-       ]
+       "label": "say she moved to Derry",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[oó][ií]r[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say she moved",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:bh[oó]g|(?:nd|dh|d)['’](?:h|n-?|t-?)?[aá][ií]str[ií]gh|(?:h|n-?|t-?)?[aá][ií]str[ií]gh|nd[eé][aá]ch[aá][ií]gh|ch[uú][aá][ií]gh|(?:h|n-?|t-?)?[aá][ií]str[ií]th[eé]|(?:ng|gh|g)[uú]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]m[ií]gh|(?:h|n-?|t-?)?[ií]n[aá][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[oó]n[aá][ií]|ch[oó]n[aá][ií]|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+bh[oó]g|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[oó]g[aá]dh|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]str[ií][uú])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "she moved to Derry",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[aá]r[^\\p{L}\\p{M}\\d]+bh[oó]g|n[ií][oó]r[^\\p{L}\\p{M}\\d]+bh[oó]g|(?:ng|gh|g)[uú]r[^\\p{L}\\p{M}\\d]+bh[oó]g[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is trua sin. Cé mhéad páiste atá aici?",
@@ -3008,13 +3063,19 @@
      ],
      "require": [
       {
-       "label": "Three people: triúr",
-       "type": "contains",
-       "any": [
-        "triúr"
-       ]
+       "label": "say three",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)r[ií][uú]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "she has three",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:n[ií]l|(?:h|n-?|t-?)?[aá]g[aá]m|(?:h|n-?|t-?)?[aá][ií]g[eé]|(?:h|n-?|t-?)?[aá]g[aá]t))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Ar chuala tú go bhfuair Seán carr nua, agus gur bhris sé é?",
@@ -3027,11 +3088,19 @@
      ],
      "require": [
       {
-       "label": "Say you don't believe it: ní chreidim",
+       "label": "say you do not believe it",
        "type": "regex",
-       "pattern": "ní chreidim"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+chr[eé][ií]d[ií]m|n[ií][^\\p{L}\\p{M}\\d]+chr[eé][ií]df[ií]nn|n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r|n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[ií][oó]r|n[ií][^\\p{L}\\p{M}\\d]+chr[eé][ií]d[eé][aá]nn|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[ií][oó]r|(?:nd|dh|d)[oó]chr[eé][ií]dt[eé]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá]g[aá]dh|(?:mb|bh|b)r[eé][aá]g|r[aá]fl[aá]|n[ií][oó]r[^\\p{L}\\p{M}\\d]+chr[eé][ií]d|n[ií][^\\p{L}\\p{M}\\d]+fh[eé][aá]df[aá]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you do not believe it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:(?:h|n-?|t-?)?[ií]s|(?:mb|bh|b)[aá])[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[ií][oó]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+gcr[eé][ií]d[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is fíor é! Seo mo stad anois.",
@@ -3044,16 +3113,31 @@
      ],
      "require": [
       {
-       "label": "Say goodbye: slán",
+       "label": "say goodbye, or you will see your friend",
        "type": "regex",
-       "pattern": "slán"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:bhf|fh|f)[eé][ií]cf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:dt|th|t)ch[ií]f[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:bhf|fh|f)[eé][ií]cf[eé][aá]d|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th|(?:mb|bh|b)[eé][aá]nn[aá]cht[\\p{L}\\p{M}]*|(?:mb|bh|b)[ií][oó]dh[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:l[aá]|(?:h|n-?|t-?)?[oó][ií]ch[eé])|(?:mb|bh|b)[uú][aá][ií]lf[ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "At the weekend",
+       "label": "say at the weekend",
        "type": "regex",
-       "pattern": "deireadh seachtaine"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[eé][ií]r[eé][aá]dh[^\\p{L}\\p{M}\\d]+(?:(?:n[aá][^\\p{L}\\p{M}\\d]+))?(?:ts|sh|s)[eé][aá]cht[aá][ií]n[eé]|(?:nd|dh|d)[eé][ií]r[eé][aá]dh[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][aá]cht[aá][ií]n[eé]|(?:nd|dh|d)[eé][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá]th[aá][ií]rn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you will see your friend",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[eé][ií]cf[ií]dh|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:mb|bh|b)[uú][aá][ií]lf[ií]dh|(?:mb|bh|b)[eé][ií]dh|(?:dt|th|t)ch[ií]f[ií]dh|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+dt[ií]|l[aá]bhr[oó][ií]dh|(?:ng|gh|g)l[aá][oó]f[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "you will",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+fh[eé][ií]cf[ií]dh|ch[oó]n[aá][ií]c|bh[uú][aá][ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3174,7 +3258,12 @@
      "model": [
       {
        "x": "Comhghairdeas! Tá áthas orm é sin a chloisteáil.",
-       "en": "Congratulations! I'm glad to hear that."
+       "en": "Congratulations! I'm glad to hear that.",
+       "alts": [
+        "Comhghairdeas! Tá áthas orm sin a chloisteáil.",
+        "Comhghairdeachas! Tá áthas orm é sin a chloisteáil.",
+        "Comhghairdeas leat! Tá áthas orm é sin a chloisteáil."
+       ]
       },
       {
        "x": "Conas atá do dheirfiúr?",

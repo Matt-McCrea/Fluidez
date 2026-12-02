@@ -221,11 +221,19 @@
      "items": [
       {
        "x": "Maidin mhaith, a Mháire.",
-       "en": "Good morning, Máire."
+       "en": "Good morning, Máire.",
+       "alts": [
+        "Dia duit ar maidin, a Mháire."
+       ]
       },
       {
        "x": "Conas atá tú, a Sheáin?",
-       "en": "How are you, Seán?"
+       "en": "How are you, Seán?",
+       "alts": [
+        "Conas tá tú, a Sheáin?",
+        "Cad é mar atá tú, a Sheáin?",
+        "Cén chaoi a bhfuil tú, a Sheáin?"
+       ]
       },
       {
        "x": "Tá báid anseo, a Eoin.",
@@ -436,7 +444,10 @@
       {
        "en": "Good morning, Máire.",
        "x": "Maidin mhaith, a Mháire.",
-       "why": "Speaking to Máire: a Mháire."
+       "why": "Speaking to Máire: a Mháire.",
+       "alts": [
+        "Dia duit ar maidin, a Mháire."
+       ]
       },
       {
        "en": "How are you, Seán?",
@@ -539,11 +550,23 @@
    "words": [
     {
      "x": "Cárb as duit?",
-     "en": "where are you from?"
+     "en": "where are you from?",
+     "alts": [
+      "Cé as thú?",
+      "Cad as thú?",
+      "Cá as duit?",
+      "Cad as duit?",
+      "Cárb as thú?"
+     ]
     },
     {
      "x": "Is as Sasana mé",
-     "en": "I am from England"
+     "en": "I am from England",
+     "alts": [
+      "Táim as Sasana.",
+      "Tá mé as Sasana.",
+      "Is as Sasana dom."
+     ]
     },
     {
      "x": "Éire",
@@ -682,7 +705,7 @@
     },
     {
      "t": "p",
-     "html": "Place names don't change after <i>as</i>. The exception is <b>Éire</b> (Ireland): from Ireland is <b>as Éirinn</b>."
+     "html": "Place names don't change after <i>as</i>: <i>as Corcaigh, as Sasana, as Meiriceá</i>. Two kinds are different. <b>Éire</b> (Ireland) becomes <b>as Éirinn</b>. A country whose name has <i>an</i> keeps it, and its first letter takes urú: <i>an Astráil</i>, so <b>Is as an Astráil mé</b>. The same: <i>as an bhFrainc</i> (France), <i>as an mBreatain Bheag</i> (Wales), <i>as an Nua-Shéalainn</i> (New Zealand). Canada has no <i>an</i>: <i>as Ceanada</i>."
     },
     {
      "t": "list",
@@ -701,7 +724,12 @@
       },
       {
        "x": "Is as Baile Átha Cliath í.",
-       "en": "She is from Dublin."
+       "en": "She is from Dublin.",
+       "alts": [
+        "Is as Baile Átha Cliath di.",
+        "Tá sí as Baile Átha Cliath.",
+        "Is as Áth Cliath í."
+       ]
       },
       {
        "x": "Tá baile anseo, ach níl cathair anseo.",
@@ -873,7 +901,12 @@
       {
        "en": "She is from Dublin.",
        "x": "Is as Baile Átha Cliath í",
-       "why": "The person comes last."
+       "why": "The person comes last.",
+       "alts": [
+        "Is as Baile Átha Cliath di.",
+        "Tá sí as Baile Átha Cliath.",
+        "Is as Áth Cliath í."
+       ]
       },
       {
        "en": "Where are you from, Eoin?",
@@ -883,7 +916,12 @@
       {
        "en": "I am from Scotland. And you?",
        "x": "Is as Albain mé. Agus tusa?",
-       "why": "Is as, place, person."
+       "why": "Is as, place, person.",
+       "alts": [
+        "Táim as Albain. Agus tusa?",
+        "Tá mé as Albain. Agus tusa?",
+        "Is as Albain dom. Agus tusa?"
+       ]
       },
       {
        "en": "Seán is from Galway too.",
@@ -1002,12 +1040,12 @@
         {
          "label": "Where you are from",
          "type": "regex",
-         "pattern": "((is|táim|tá mé) (as|ó) )"
+         "pattern": "((is|táim|tá mé) (as|ó|ón) )"
         },
         {
          "label": "Where a friend is from",
          "type": "regex",
-         "pattern": "((is( mise)?|táim|tá \\S+) (as|ó) [\\s\\S]*){2}"
+         "pattern": "((is( mise)?|táim|tá \\S+) (as|ó|ón) [\\s\\S]*){2}"
         },
         {
          "label": "Ask",
@@ -1047,7 +1085,12 @@
     },
     {
      "x": "Cá bhfuil tú i do chónaí?",
-     "en": "where do you live?"
+     "en": "where do you live?",
+     "alts": [
+      "Cá gcónaíonn tú?",
+      "Cá bhfuil cónaí ort?",
+      "Cén áit a bhfuil tú i do chónaí?"
+     ]
     },
     {
      "x": "tá sé ina chónaí",
@@ -1067,11 +1110,21 @@
     },
     {
      "x": "Tá beagán Gaeilge agam",
-     "en": "I have a little Irish"
+     "en": "I have a little Irish",
+     "alts": [
+      "Tá cúpla focal Gaeilge agam.",
+      "Tá beagáinín Gaeilge agam.",
+      "Tá roinnt Gaeilge agam."
+     ]
     },
     {
      "x": "Tá mé ag foghlaim Gaeilge",
-     "en": "I am learning Irish"
+     "en": "I am learning Irish",
+     "alts": [
+      "Táim ag foghlaim Gaeilge.",
+      "Tá mé ag foghlaim na Gaeilge.",
+      "Táim ag foghlaim na Gaeilge."
+     ]
     },
     {
      "x": "Béarla",
@@ -1395,7 +1448,12 @@
       {
        "en": "I live in Galway.",
        "x": "Tá mé i mo chónaí i nGaillimh",
-       "why": "i mo chónaí, then the place."
+       "why": "i mo chónaí, then the place.",
+       "alts": [
+        "Tá cónaí orm i nGaillimh.",
+        "Táim i mo chónaí i nGaillimh.",
+        "Cónaím i nGaillimh."
+       ]
       },
       {
        "en": "He is from Cork, but he lives in Derry.",
@@ -1466,7 +1524,8 @@
        "x": "Tá beagán Gaeilge agam.",
        "alts": [
         "Tá beagáinín Gaeilge agam.",
-        "Tá roinnt Gaeilge agam."
+        "Tá roinnt Gaeilge agam.",
+        "Tá cúpla focal Gaeilge agam."
        ],
        "why": "The language is at me, agam."
       },
@@ -1522,7 +1581,20 @@
           "deacair",
           "sásta",
           "go maith",
-          "beagán"
+          "beagán",
+          "an-deacair",
+          "ródheacair",
+          "éasca",
+          "an-éasca",
+          "furasta",
+          "an-fhurasta",
+          "an-mhaith",
+          "go breá",
+          "measartha",
+          "sách deacair",
+          "crua",
+          "an-chrua",
+          "go hiontach"
          ]
         }
        ],
@@ -2027,7 +2099,10 @@
     },
     {
      "x": "Maidin mhaith, a Mháire.",
-     "en": "Good morning, Máire."
+     "en": "Good morning, Máire.",
+     "alts": [
+      "Dia duit ar maidin, a Mháire."
+     ]
     },
     {
      "x": "Cárb as duit, a Sheáin?",
@@ -2035,7 +2110,11 @@
     },
     {
      "x": "Is as Meiriceá iad.",
-     "en": "They are from America."
+     "en": "They are from America.",
+     "alts": [
+      "Tá siad as Meiriceá.",
+      "Is as Meiriceá dóibh."
+     ]
     },
     {
      "x": "Tá Áine i nGaillimh anois.",
@@ -2043,7 +2122,11 @@
     },
     {
      "x": "Tá sé ina chónaí i gCorcaigh.",
-     "en": "He lives in Cork."
+     "en": "He lives in Cork.",
+     "alts": [
+      "Cónaíonn sé i gCorcaigh.",
+      "Tá cónaí air i gCorcaigh."
+     ]
     },
     {
      "x": "Tá sí ina cónaí i mBaile Átha Cliath.",
@@ -2055,7 +2138,12 @@
     },
     {
      "x": "Tá beagán Gaeilge agam.",
-     "en": "I have a little Irish."
+     "en": "I have a little Irish.",
+     "alts": [
+      "Tá cúpla focal Gaeilge agam.",
+      "Tá beagáinín Gaeilge agam.",
+      "Tá roinnt Gaeilge agam."
+     ]
     }
    ]
   }
@@ -2174,17 +2262,19 @@
      ],
      "require": [
       {
-       "label": "Say how you are",
-       "type": "contains",
-       "any": [
-        "tá mé",
-        "táim",
-        "níl mé",
-        "nílim",
-        "go maith"
-       ]
+       "label": "greet him, or say how you are",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[aá][ií]m|(?:(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+))?(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[aá][ií]th|(?:mb|bh|b)r[eé][aá]|h[ií][oó]nt[aá]ch|(?:nd|dh|d)[eé][aá]s|h[aá]l[aá][ií]nn)|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií]l[ií]m|n[ií]l[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]ll[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+ch[aá][ií]ll[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]rm|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|n[ií]l[^\\p{L}\\p{M}\\d]+(?:(?:ng|gh|g)[eé][aá]r[aá]n|l[oó]cht)|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:dt|th|t)[uú][ií]rs[eé][aá]ch|(?:ts|sh|s)[aá]st[aá]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "greet him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)l[aá]n|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[aá][ií]th)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cárb as duit?",
@@ -2197,15 +2287,19 @@
      ],
      "require": [
       {
-       "label": "Use Is as, with the place",
-       "type": "contains",
-       "any": [
-        "is as",
-        "tá mé as",
-        "táim as"
-       ]
+       "label": "say where you are from",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]n|r[uú]g[aá]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]rb[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[aá]s[^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|th[uú])|(?:h|n-?|t-?)?[aá]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:th[uú]|(?:dt|th|t)[uú])|n[ií][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is as Corcaigh mé. Cá bhfuil tú i do chónaí anois?",
@@ -2218,15 +2312,25 @@
      ],
      "require": [
       {
-       "label": "Use i mo chónaí",
-       "type": "contains",
-       "any": [
-        "i mo chónaí",
-        "tá cónaí orm",
-        "cónaím"
-       ]
+       "label": "say that you live there",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]n[aá][ií]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá]n[aá]cht|(?:gc|ch|c)[oó]n[aá][ií]|(?:gc|ch|c)[oó]n[aá][ií]m|(?:h|n-?|t-?)?[ií]|(?:ts|sh|s)[aá]|(?:ts|sh|s)[aá]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "name the town, after i",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?[\\p{L}\\p{M}]*|(?:ts|sh|s)[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?[\\p{L}\\p{M}]*|(?:ts|sh|s)[aá]n[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]ns[eé][oó])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]n[aá][^\\p{L}\\p{M}\\d]+(?:ch[oó]n[aá][ií]|(?:gc|ch|c)[oó]n[aá][ií])|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó][^\\p{L}\\p{M}\\d]+(?:ch[oó]n[aá][ií]|ch[oó]n[aá][ií])|n[ií]l|(?:h|n-?|t-?)?[aá]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith! An bhfuil Gaeilge agat?",
@@ -2239,15 +2343,19 @@
      ],
      "require": [
       {
-       "label": "Say something about your Irish",
-       "type": "contains",
-       "any": [
-        "beagán",
-        "ag foghlaim gaeilge",
-        "ag foghlaim na gaeilge"
-       ]
+       "label": "say you have a little, or are learning",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][aá]g[aá]n|(?:gc|ch|c)[uú]pl[aá][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]c[aá]l|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]ghl[aá][ií]m|(?:ng|gh|g)[ií][oó]t[aá][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[eé][aá]g|(?:bp|ph|p)[ií][oó]s[aá][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[eé][aá]g|(?:mb|bh|b)l[aá]s|r[uú]d[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[eé][aá]g|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]r[aá]n|(?:gc|ch|c)[uú][ií]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[aá][eé][ií]lg[eé]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]ghl[aá][ií]m|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[oó]ghl[aá][ií]m|(?:h|n-?|t-?)?[aá]g[aá]t[^\\p{L}\\p{M}\\d]+(?:(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+))?(?:h|n-?|t-?)?[eé][oó][ií]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An bhfuil sé deacair?",
@@ -2260,14 +2368,19 @@
      ],
      "require": [
       {
-       "label": "Answer with the verb",
-       "type": "contains",
-       "any": [
-        "tá",
-        "níl"
-       ]
+       "label": "answer with the verb",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]|n[ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "answer him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l|(?:ts|sh|s)[eé][aá]|n[ií][^\\p{L}\\p{M}\\d]+h[eé][aá]|(?:ts|sh|s)l[aá]n)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2288,7 +2401,13 @@
      "model": [
       {
        "x": "Tá mé go maith, go raibh maith agat.",
-       "en": "I am well, thank you."
+       "en": "I am well, thank you.",
+       "alts": [
+        "Táim go maith, go raibh maith agat.",
+        "Go maith, go raibh maith agat.",
+        "Tá mé go maith, go raibh maith agaibh.",
+        "Tá mé go breá, go raibh maith agat."
+       ]
       }
      ]
     },
@@ -2302,7 +2421,12 @@
      "model": [
       {
        "x": "Is as Sasana mé.",
-       "en": "I am from England."
+       "en": "I am from England.",
+       "alts": [
+        "Táim as Sasana.",
+        "Tá mé as Sasana.",
+        "Is as Sasana dom."
+       ]
       }
      ],
      "model2": [
@@ -2310,6 +2434,13 @@
        "x": "Is as Meiriceá mé.",
        "en": "I am from America."
       }
+     ],
+     "alts": [
+      "Cé as thú?",
+      "Cad as thú?",
+      "Cá as duit?",
+      "Cad as duit?",
+      "Cárb as thú?"
      ]
     },
     {
@@ -2323,7 +2454,12 @@
      "model": [
       {
        "x": "Tá mé i mo chónaí i nGaillimh.",
-       "en": "I live in Galway."
+       "en": "I live in Galway.",
+       "alts": [
+        "Tá cónaí orm i nGaillimh.",
+        "Táim i mo chónaí i nGaillimh.",
+        "Cónaím i nGaillimh."
+       ]
       }
      ],
      "model2": [
@@ -2331,6 +2467,11 @@
        "x": "Tá mé i mo chónaí i mBaile an Chuain.",
        "en": "I live in Baile an Chuain."
       }
+     ],
+     "alts": [
+      "Cá gcónaíonn tú?",
+      "Cá bhfuil cónaí ort?",
+      "Cén áit a bhfuil tú i do chónaí?"
      ]
     },
     {
@@ -2343,13 +2484,23 @@
      "model": [
       {
        "x": "Tá beagán Gaeilge agam.",
-       "en": "I have a little Irish."
+       "en": "I have a little Irish.",
+       "alts": [
+        "Tá cúpla focal Gaeilge agam.",
+        "Tá beagáinín Gaeilge agam.",
+        "Tá roinnt Gaeilge agam."
+       ]
       }
      ],
      "model2": [
       {
        "x": "Tá mé ag foghlaim Gaeilge.",
-       "en": "I am learning Irish."
+       "en": "I am learning Irish.",
+       "alts": [
+        "Táim ag foghlaim Gaeilge.",
+        "Tá mé ag foghlaim na Gaeilge.",
+        "Táim ag foghlaim na Gaeilge."
+       ]
       }
      ]
     },
@@ -2383,7 +2534,14 @@
      "model": [
       {
        "x": "Cárb as duit?",
-       "en": "Where are you from?"
+       "en": "Where are you from?",
+       "alts": [
+        "Cé as thú?",
+        "Cad as thú?",
+        "Cá as duit?",
+        "Cad as duit?",
+        "Cárb as thú?"
+       ]
       }
      ]
     },
@@ -2397,7 +2555,12 @@
      "model": [
       {
        "x": "Cá bhfuil tú i do chónaí?",
-       "en": "Where do you live?"
+       "en": "Where do you live?",
+       "alts": [
+        "Cá gcónaíonn tú?",
+        "Cá bhfuil cónaí ort?",
+        "Cén áit a bhfuil tú i do chónaí?"
+       ]
       }
      ]
     }

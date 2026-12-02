@@ -3075,32 +3075,37 @@
      ],
      "require": [
       {
-       "label": "Answer good evening",
-       "type": "contains",
+       "label": "answer his good evening",
+       "type": "say",
        "any": [
+        "مَسَاءُ النُّورِ",
+        "مَسَاءُ الْخَيْرِ",
         "النُّورِ",
-        "وَالنُّورِ",
-        "an-nūr",
-        "an-nuri",
-        "an-nur",
-        "n-nūr",
-        "n-nuri",
-        "n-nur",
-        "an-nūri",
-        "n-nūri"
+        "مَسَا"
        ]
       },
       {
-       "label": "Give your name",
-       "type": "contains",
+       "label": "say you are Nora",
+       "type": "say",
        "any": [
         "نُورَا",
-        "وَنُورَا",
-        "Nūrā",
-        "nura"
+        "نُورَة",
+        "نُور"
+       ]
+      },
+      {
+       "label": "it is your own name",
+       "type": "none",
+       "any": [
+        "أَنَا سَامِي",
+        "أَنْتِ نُورَا",
+        "صَبَاح",
+        "لَسْتُ",
+        "اِسْمُكَ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "تَشَرَّفْنَا يَا نُورَا. كَيْفَ حَالُكِ؟",
@@ -3122,40 +3127,57 @@
      ],
      "require": [
       {
-       "label": "Say fine",
-       "type": "contains",
+       "label": "say you are fine",
+       "type": "say",
        "any": [
-        "بِخَيْرٍ",
-        "وَبِخَيْرٍ",
-        "bi-khayr",
-        "bi-khayrin",
-        "بخيرا",
-        "وبخيرا"
+        "بِخَيْر",
+        "خَيْر",
+        "اَلْحَمْدُ لِلّٰهِ",
+        "جَيِّدَة",
+        "تَمَام",
+        "مَنِيحَة",
+        "كُوَيِّسَة",
+        "حَالِي جَيِّد",
+        "عَلَى مَا يُرَام"
        ]
       },
       {
-       "label": "Thank him",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
         "شُكْرًا",
-        "وَشُكْرًا",
-        "shukran"
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة",
+        "اَلْحَمْدُ لِلّٰهِ"
        ]
       },
       {
-       "label": "Ask about him",
-       "type": "contains",
+       "label": "ask how he is",
+       "type": "say",
        "any": [
-        "حَالُكَ",
-        "وَحَالُكَ",
-        "ḥāluka",
-        "haluka",
+        "كَيْفَ حَالُكَ",
+        "كَيْفَ حَالَكْ",
         "أَنْتَ",
-        "وَأَنْتَ",
-        "anta"
+        "كَيْفَكَ",
+        "كَيْفَ أَنْتَ",
+        "حَالُكَ",
+        "كِيفَك"
+       ]
+      },
+      {
+       "label": "fine",
+       "type": "none",
+       "any": [
+        "لَسْتُ",
+        "لَيْسَ",
+        "مِش"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "بِخَيْرٍ، شُكْرًا. هَلْ أَنْتِ جَدِيدَةٌ؟",
@@ -3180,39 +3202,34 @@
      ],
      "require": [
       {
-       "label": "Say yes",
-       "type": "contains",
+       "label": "say you are new",
+       "type": "say",
        "any": [
-        "نَعَمْ",
-        "وَنَعَمْ",
-        "naʿam",
-        "naam",
-        "na'am"
+        "جَدِيدَة",
+        "نَعَمْ"
        ]
       },
       {
-       "label": "Say new, as a woman",
-       "type": "contains",
+       "label": "say you are an engineer",
+       "type": "say",
        "any": [
-        "جَدِيدَةٌ",
-        "وَجَدِيدَةٌ",
-        "jadīda",
-        "jadidatun",
-        "jadida",
-        "jadīdatun"
+        "مُهَنْدِسَة"
        ]
       },
       {
-       "label": "Say engineer, as a woman",
-       "type": "contains",
+       "label": "say it of yourself, a woman",
+       "type": "none",
        "any": [
-        "مُهَنْدِسَةٌ",
-        "وَمُهَنْدِسَةٌ",
-        "muhandisa",
-        "muhandisatun"
+        "لَا",
+        "لَسْتُ",
+        "أَنْتَ مُهَنْدِس",
+        "مُدَرِّسَة",
+        "طَالِبَة",
+        "هِيَ مُهَنْدِسَة"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "أَهْلًا وَسَهْلًا! مِنْ أَيْنَ أَنْتِ؟",
@@ -3232,25 +3249,38 @@
      ],
      "require": [
       {
-       "label": "Say Britain",
-       "type": "contains",
+       "label": "say you are from Britain",
+       "type": "say",
        "any": [
         "بِرِيطَانِيَا",
-        "وَبِرِيطَانِيَا",
-        "Birīṭāniyā",
-        "biritaniya"
+        "بْرِيطَانِيَا",
+        "إِنْجِلْتِرَا",
+        "لِيدز",
+        "لُنْدُن"
        ]
       },
       {
-       "label": "Ask him",
-       "type": "contains",
+       "label": "ask where he is from",
+       "type": "say",
        "any": [
+        "مِنْ أَيْنَ",
         "أَنْتَ",
-        "وَأَنْتَ",
-        "anta"
+        "مِنْ وَيْن",
+        "أَيْنَ"
+       ]
+      },
+      {
+       "label": "from Britain",
+       "type": "none",
+       "any": [
+        "لَسْتُ",
+        "الْأُرْدُنِّ",
+        "أَنْتَ مِنْ بِرِيطَانِيَا",
+        "أَنْتِ مِنْ بِرِيطَانِيَا"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "أَنَا مِنْ عَمَّانَ. مَعَ السَّلَامَةِ يَا نُورَا!",
@@ -3275,55 +3305,51 @@
      ],
      "require": [
       {
-       "label": "Thank him",
-       "type": "contains",
+       "label": "thank him",
+       "type": "say",
        "any": [
         "شُكْرًا",
-        "وَشُكْرًا",
-        "shukran"
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة"
        ]
       },
       {
-       "label": "Say goodbye",
-       "type": "contains",
+       "label": "say goodbye",
+       "type": "say",
        "any": [
-        "السَّلَامَةِ",
-        "وَالسَّلَامَةِ",
-        "as-salāma",
-        "as-salamati",
-        "as-salama",
-        "s-salāma",
-        "s-salamati",
-        "s-salama",
-        "اللِّقَاءِ",
-        "وَاللِّقَاءِ",
-        "al-liqāʾ",
-        "al-liqai",
-        "al-liqa",
-        "al-liqa'i",
-        "al-liqa'",
-        "l-liqāʾ",
-        "l-liqai",
-        "l-liqa",
-        "l-liqa'i",
-        "l-liqa'",
-        "as-salāmati",
-        "s-salāmati",
-        "al-liqāʾi",
-        "l-liqāʾi"
+        "مَعَ السَّلَامَة",
+        "إِلَى اللِّقَاء",
+        "سَلَامُ عَلَيْكُمْ",
+        "سَلَام",
+        "تُصْبِح* عَلَى خَيْر",
+        "أَرَاكَ",
+        "أَرَاكِ",
+        "يَوْمًا سَعِيدًا",
+        "مَسَاءً سَعِيدًا",
+        "نَهَارُكَ سَعِيد"
        ]
       },
       {
-       "label": "Use his name",
-       "type": "contains",
+       "label": "use his name",
+       "type": "say",
        "any": [
-        "سَامِي",
-        "وَسَامِي",
-        "Sāmī",
-        "sami"
+        "سَامِي"
+       ]
+      },
+      {
+       "label": "it is him you speak to",
+       "type": "none",
+       "any": [
+        "أَنَا سَامِي",
+        "صَبَاح",
+        "مَسَاءُ النُّور"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

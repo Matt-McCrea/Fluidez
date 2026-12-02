@@ -336,11 +336,11 @@
       {
        "q": "Who is at home?",
        "options": [
-        "my father",
         "my mother",
+        "my father",
         "both of them"
        ],
-       "answer": 0,
+       "answer": 1,
        "why": "وَالِدِي = my father.",
        "x": "وَالِدِي فِي الْبَيْتِ، وَوَالِدَتِي لَيْسَتْ هُنَا.",
        "tr": "wālidī fī l-bayt, wa wālidatī laysat hunā."
@@ -358,11 +358,11 @@
       {
        "q": "your husband (to a woman)",
        "options": [
-        "زَوْجُكِ",
         "زَوْجُكَ",
-        "زَوْجُهَا"
+        "زَوْجُهَا",
+        "زَوْجُكِ"
        ],
-       "answer": 0,
+       "answer": 2,
        "why": "To a woman the ending is ـكِ."
       },
       {
@@ -2652,17 +2652,43 @@
      ],
      "require": [
       {
-       "label": "Says you are well",
-       "type": "contains",
+       "label": "say you are well",
+       "type": "say",
        "any": [
-        "بِخَيْرٍ",
-        "bi-khayr",
-        "bi-khayrin",
-        "بخيرا",
-        "وبخير"
+        "بِخَيْر",
+        "خَيْر",
+        "اَلْحَمْدُ لِلّٰهِ",
+        "جَيِّدَة",
+        "تَمَام",
+        "مَنِيحَة",
+        "كُوَيِّسَة",
+        "حَالِي جَيِّد",
+        "عَلَى مَا يُرَام"
+       ]
+      },
+      {
+       "label": "thank her",
+       "type": "say",
+       "any": [
+        "شُكْرًا",
+        "أَشْكُرُكَ",
+        "أَشْكُرُكِ",
+        "شُكْرٌ",
+        "مَشْكُور",
+        "مَشْكُورَة",
+        "اَلْحَمْدُ لِلّٰهِ"
+       ]
+      },
+      {
+       "label": "well",
+       "type": "none",
+       "any": [
+        "لَسْتُ",
+        "لَيْسَ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هٰذِهِ صُورَةُ عَائِلَتِي، وَهٰذَا ابْنِي.",
@@ -2683,31 +2709,37 @@
      ],
      "require": [
       {
-       "label": "Asks with مَا",
-       "type": "contains",
+       "label": "ask his name",
+       "type": "say",
        "any": [
-        "مَا",
-        "mā",
-        "ma",
-        "وما"
+        "اِسْمُهُ",
+        "سْمُهُ",
+        "سْمُ",
+        "اِسْم",
+        "اِسْمُ ابْنِكِ"
        ]
       },
       {
-       "label": "Uses the word for name",
-       "type": "contains",
+       "label": "say what",
+       "type": "say",
        "any": [
-        "اسْمُهُ",
-        "اسْمُ",
-        "ismuhu",
-        "smuhu",
-        "ism",
-        "ismu",
-        "smu",
-        "واسمه",
-        "واسم"
+        "مَا",
+        "مَاذَا",
+        "شُو",
+        "إِيش"
+       ]
+      },
+      {
+       "label": "his name",
+       "type": "none",
+       "any": [
+        "اِسْمُكِ",
+        "اِسْمُهَا",
+        "اِسْمُكَ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "اِسْمُهُ سَامِي، وَجَارُكِ سَامِي أَيْضًا! هَلْ عِنْدَكِ أُخْتٌ؟",
@@ -2727,36 +2759,32 @@
      ],
      "require": [
       {
-       "label": "Says you have one",
-       "type": "contains",
+       "label": "say you have a sister",
+       "type": "say",
        "any": [
-        "لِي",
-        "عِنْدِي",
-        "lī",
-        "li",
-        "ʿindī",
-        "indi",
-        "'indi",
-        "ولي",
-        "وعندي"
+        "أُخْت",
+        "أُخْتِي"
        ]
       },
       {
-       "label": "Uses the word for sister",
-       "type": "contains",
+       "label": "say she is in Leeds",
+       "type": "say",
        "any": [
-        "أُخْتٌ",
-        "أُخْتِي",
-        "ukht",
-        "ukhtun",
-        "ukhtī",
-        "ukhti",
-        "أختا",
-        "وأخت",
-        "وأختي"
+        "لِيدز"
+       ]
+      },
+      {
+       "label": "you have one",
+       "type": "none",
+       "any": [
+        "لَا",
+        "لَيْسَ",
+        "أَخ",
+        "عِنْدَكِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "وَهٰذِهِ قِطَّتِي. هَلْ عِنْدَكِ قِطَّةٌ؟",
@@ -2777,32 +2805,25 @@
      ],
      "require": [
       {
-       "label": "Uses the word for not",
-       "type": "contains",
+       "label": "say no",
+       "type": "say",
        "any": [
+        "لَا",
         "لَيْسَ",
-        "لَيْسَتْ",
-        "laysa",
-        "laysat",
-        "وليس",
-        "وليست"
+        "مَا عِنْدِي"
        ]
       },
       {
-       "label": "Says I have",
-       "type": "contains",
+       "label": "you do not have one",
+       "type": "none",
        "any": [
-        "عِنْدِي",
-        "لَدَيَّ",
-        "ʿindī",
-        "indi",
-        "'indi",
-        "ladayya",
-        "وعندي",
-        "ولدي"
+        "نَعَمْ",
+        "أُخْت",
+        "عِنْدَكِ"
        ]
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "هُنَا دَفْتَرٌ أَيْضًا، لٰكِنْ لَيْسَ لِي.",
@@ -2823,18 +2844,33 @@
      ],
      "require": [
       {
-       "label": "Asks whose",
-       "type": "contains",
+       "label": "ask whose it is",
+       "type": "say",
        "any": [
         "مَنْ",
         "لِمَنْ",
-        "man",
-        "li-man",
-        "ومن",
-        "ولمن"
+        "لِمِين"
+       ]
+      },
+      {
+       "label": "name the notebook, or it",
+       "type": "say",
+       "any": [
+        "دَفْتَر",
+        "هُوَ",
+        "هٰذَا"
+       ]
+      },
+      {
+       "label": "ask",
+       "type": "none",
+       "any": [
+        "مَا هٰذَا",
+        "دَفْتَرِي"
        ]
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

@@ -360,7 +360,8 @@
        "en": "I have lived here for six months.",
        "x": "J'habite ici depuis six mois.",
        "alts": [
-        "Ça fait six mois que j'habite ici."
+        "Ça fait six mois que j'habite ici.",
+        "J'habite ici depuis 6 mois."
        ],
        "why": "present + depuis."
       },
@@ -378,7 +379,8 @@
        "en": "She left three years ago.",
        "x": "Elle est partie il y a trois ans.",
        "alts": [
-        "Il y a trois ans, elle est partie."
+        "Il y a trois ans, elle est partie.",
+        "Elle est partie il y a 3 ans."
        ],
        "why": "ago = il y a."
       },
@@ -388,7 +390,8 @@
        "alts": [
         "Nous avons attendu deux heures.",
         "On a attendu pendant deux heures.",
-        "On a attendu deux heures."
+        "On a attendu deux heures.",
+        "Nous avons attendu pendant 2 heures."
        ],
        "why": "It's finished: pendant."
       },
@@ -396,7 +399,8 @@
        "en": "He arrives in three days.",
        "x": "Il arrive dans trois jours.",
        "alts": [
-        "Il va arriver dans trois jours."
+        "Il va arriver dans trois jours.",
+        "Il arrive dans 3 jours."
        ],
        "why": "in three days = dans trois jours."
       },
@@ -404,7 +408,8 @@
        "en": "The shop has been closed for thirty years.",
        "x": "Le magasin est fermé depuis trente ans.",
        "alts": [
-        "Ça fait trente ans que le magasin est fermé."
+        "Ça fait trente ans que le magasin est fermé.",
+        "Le magasin est fermé depuis 30 ans."
        ],
        "why": "Still closed: depuis."
       },
@@ -422,7 +427,11 @@
        "alts": [
         "Ça fait trente ans que Lucien ne travaille plus.",
         "Depuis trente ans, Lucien ne travaille plus.",
-        "Lucien n'a pas travaillé depuis trente ans."
+        "Lucien n'a pas travaillé depuis trente ans.",
+        "Ça fait trente ans que Lucien travaille plus.",
+        "Depuis trente ans, Lucien travaille plus.",
+        "Lucien a pas travaillé depuis trente ans.",
+        "Lucien ne travaille plus depuis 30 ans."
        ],
        "why": "present + depuis. ne ... plus = no longer."
       }
@@ -541,6 +550,10 @@
          "type": "regex",
          "pattern": "il y a",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'habite à Leeds depuis cinq ans. Je connais Tom depuis longtemps. Il y a deux ans, j'ai visité Nantes."
@@ -938,7 +951,9 @@
        "en": "We did not talk to each other. (Théo and Lucien)",
        "x": "Nous ne nous sommes pas parlé.",
        "alts": [
-        "On ne s'est pas parlé."
+        "On ne s'est pas parlé.",
+        "Nous nous sommes pas parlé.",
+        "On s'est pas parlé."
        ],
        "why": "Se parler: no ending."
       },
@@ -998,6 +1013,9 @@
         "sommes",
         "retrouvés",
         "ici"
+       ],
+       "alts": [
+        "Ici nous nous sommes retrouvés."
        ]
       },
       {
@@ -1065,6 +1083,10 @@
          "type": "regex",
          "pattern": "\\b(avec|sans|chez)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je me suis levée à sept heures et je me suis dépêchée. J'ai mangé avec ma sœur. À midi, je suis allée chez elle."
@@ -1429,7 +1451,10 @@
        "alts": [
         "Pouvez-vous m'aider ?",
         "Vous pouvez m'aider, monsieur ?",
-        "Est-ce que vous pouvez m'aider, monsieur ?"
+        "Est-ce que vous pouvez m'aider, monsieur ?",
+        "Pourriez-vous m'aider, monsieur ?",
+        "Pourriez-vous m'aider ?",
+        "Vous pourriez m'aider, monsieur ?"
        ],
        "why": "pouvez-vous + infinitive."
       },
@@ -1587,7 +1612,7 @@
         {
          "label": "A polite question",
          "type": "regex",
-         "pattern": "-vous|-t-il|-t-elle|-il |-ils ",
+         "pattern": "-vous|-t-il|-t-elle|-il |-ils |est-ce que vous|pourriez|auriez|savez-vous|vous (avez|pouvez|savez|connaissez)|s['’]il vous pla[iî]t",
          "flags": "i"
         },
         {
@@ -1601,6 +1626,10 @@
          "type": "regex",
          "pattern": "merci|remercie",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Bonjour, madame. Avez-vous une chambre pour demain ? Y a-t-il un musée près de la gare ? Je vous remercie. Cordialement, Nina Walsh"
@@ -2042,7 +2071,8 @@
      "en": "The shop has been closed for thirty years.",
      "x": "Le magasin est fermé depuis trente ans.",
      "alts": [
-      "Ça fait trente ans que le magasin est fermé."
+      "Ça fait trente ans que le magasin est fermé.",
+      "Le magasin est fermé depuis 30 ans."
      ]
     },
     {
@@ -2050,14 +2080,16 @@
      "x": "Lucien habite dans cette maison depuis quarante ans.",
      "alts": [
       "Lucien habite dans la maison depuis quarante ans.",
-      "Ça fait quarante ans que Lucien habite dans cette maison."
+      "Ça fait quarante ans que Lucien habite dans cette maison.",
+      "Lucien habite dans cette maison depuis 40 ans."
      ]
     },
     {
      "en": "Jeanne left thirty years ago.",
      "x": "Jeanne est partie il y a trente ans.",
      "alts": [
-      "Il y a trente ans, Jeanne est partie."
+      "Il y a trente ans, Jeanne est partie.",
+      "Jeanne est partie il y a 30 ans."
      ]
     },
     {
@@ -2067,7 +2099,12 @@
       "Depuis, l'horloge ne marche pas.",
       "Depuis ce jour, l'horloge ne marche plus.",
       "Depuis ce jour-là, l'horloge ne marche plus.",
-      "Depuis ce jour, l'horloge ne marche pas."
+      "Depuis ce jour, l'horloge ne marche pas.",
+      "Depuis, l'horloge marche plus.",
+      "Depuis, l'horloge marche pas.",
+      "Depuis ce jour, l'horloge marche plus.",
+      "Depuis ce jour-là, l'horloge marche plus.",
+      "Depuis ce jour, l'horloge marche pas."
      ]
     },
     {
@@ -2081,7 +2118,8 @@
      "en": "In two days Jeanne is going to arrive.",
      "x": "Dans deux jours, Jeanne va arriver.",
      "alts": [
-      "Jeanne va arriver dans deux jours."
+      "Jeanne va arriver dans deux jours.",
+      "Dans 2 jours, Jeanne va arriver."
      ]
     }
    ]
@@ -2094,11 +2132,18 @@
    "sents": [
     {
      "x": "Lucien habite dans la maison depuis quarante ans.",
-     "en": "Lucien has lived in the house for forty years."
+     "en": "Lucien has lived in the house for forty years.",
+     "alts": [
+      "Lucien habite dans la maison depuis 40 ans."
+     ]
     },
     {
      "x": "Il ne répare plus d'horloges depuis trente ans.",
-     "en": "He has not repaired any clocks for thirty years."
+     "en": "He has not repaired any clocks for thirty years.",
+     "alts": [
+      "Il répare plus d'horloges depuis trente ans.",
+      "Il ne répare plus d'horloges depuis 30 ans."
+     ]
     },
     {
      "x": "Mais depuis un mois, il travaille avec Théo.",
@@ -2106,7 +2151,10 @@
     },
     {
      "x": "Ils se sont rencontrés dans l'escalier il y a trois ans.",
-     "en": "They met on the stairs three years ago."
+     "en": "They met on the stairs three years ago.",
+     "alts": [
+      "Ils se sont rencontrés dans l'escalier il y a 3 ans."
+     ]
     },
     {
      "x": "Ils se sont disputés, puis ils se sont retrouvés.",
@@ -2136,13 +2184,39 @@
      ],
      "require": [
       {
-       "label": "Greet first",
-       "type": "contains",
-       "any": [
-        "bonjour"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö]nj[oôö][uùûü]r|b[oôö]ns[oôö][iîï]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet first"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:f[eéèêë]mm[eéèêë]|d[aàâä]m[eéèêë]|[cç]l[iîï][eéèêë]nt[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "a woman"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:v[eéèêë]l[oôö][^\\p{L}\\d]+r[oôö][uùûü]g[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "with a red bicycle"
+      },
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Oui, elle est ici depuis hier soir. Vous avez une question ?",
@@ -2155,14 +2229,21 @@
      ],
      "require": [
       {
-       "label": "Ask how long",
-       "type": "contains",
-       "any": [
-        "combien de temps",
-        "longtemps"
-       ]
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[cç][oôö]mb[iîï][eéèêë]n[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+t[eéèêë]mps|l[oôö]ngt[eéèêë]mps|[cç][oôö]mb[iîï][eéèêë]n[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+(?:j[oôö][uùûü]rs|n[uùûü][iîï]ts)|j[uùûü]sq[uùûü][^\\p{L}\\d]{0,2}[aàâä][^\\p{L}\\d]+q[uùûü][aàâä]nd|q[uùûü][aàâä]nd(?:[^.?!]*[^\\p{L}\\d.?!])p[aàâä]rt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask how long"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Elle reste deux jours. Voulez-vous la voir ?",
@@ -2172,6 +2253,31 @@
       "Non, merci. Je ne peux pas aujourd'hui.",
       "Oui, je voudrais la voir, s'il vous plaît.",
       "Non, pas ce soir. Merci."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]r[cç][iîï]|s[^\\p{L}\\d]{0,2}[iîï]l[^\\p{L}\\d]+v[oôö][uùûü]s[^\\p{L}\\d]+pl[aàâä][iîï]t|v[oôö]l[oôö]nt[iîï][eéèêë]rs|[aàâä]v[eéèêë][cç][^\\p{L}\\d]+pl[aàâä][iîï]s[iîï]r|j[eéèêë][^\\p{L}\\d]+v[oôö][uùûü]dr[aàâä][iîï]s|s[iîï][^\\p{L}\\d]+p[oôö]ss[iîï]bl[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "be polite"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:t[uùûü]|t[eéèêë]|t['’]|t[oôö][iîï]|t[oôö]n|t[aàâä]|t[eéèêë]s|s[aàâä]l[uùûü]t|[cç][oôö][uùûü][cç][oôö][uùûü])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say vous, not tu"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? (merci,? )?je ne (veux|peux)|^[^\\p{L}]*non,? je voudrais (bien )?la voir)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "yes or no, not both"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2185,16 +2291,35 @@
      ],
      "require": [
       {
-       "label": "Give the time",
-       "type": "contains",
-       "any": [
-        "16 h 10",
-        "16h10",
-        "seize heures dix",
-        "quatre heures dix"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[eéèêë]m[aàâä][iîï]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say tomorrow"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:16[^\\p{L}\\d]+h[^\\p{L}\\d]+10|16h10|16 ?[h:] ?10|s[eéèêë][iîï]z[eéèêë][^\\p{L}\\d]+h[eéèêë][uùûü]r[eéèêë]s[^\\p{L}\\d]+d[iîï]x|q[uùûü][aàâä]tr[eéèêë][^\\p{L}\\d]+h[eéèêë][uùûü]r[eéèêë]s[^\\p{L}\\d]+d[iîï]x)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give the time"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[oôö]nt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "at the bridge"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non|p[aàâä]s)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it as it is"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Très bien. Vous vous appelez comment ?",
@@ -2207,13 +2332,35 @@
      ],
      "require": [
       {
-       "label": "Say your name",
-       "type": "contains",
-       "any": [
-        "m'appelle"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+m[^\\p{L}\\d]{0,2}[aàâä]pp[eéèêë]ll[eéèêë]|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s|m[oôö]n[^\\p{L}\\d]+n[oôö]m[^\\p{L}\\d]+[eéèêë]st|moi,? c['’]est|n[iîï]n[aàâä]|w[aàâä]lsh|th[eéèêë][oôö]|m[aàâä]r[cç]h[aàâä]nd)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say your name"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]r[cç][iîï])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank them"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:m[^\\p{L}\\d]{0,2}[aàâä]pp[eéèêë]ll[eéèêë][^\\p{L}\\d]+[eéèêë]st)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "je m'appelle and the name"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2561,7 +2708,8 @@
    "en": "He has worked here for two years.",
    "x": "Il travaille ici depuis deux ans.",
    "alts": [
-    "Ça fait deux ans qu'il travaille ici."
+    "Ça fait deux ans qu'il travaille ici.",
+    "Il travaille ici depuis 2 ans."
    ],
    "why": "Still true, so present and depuis.",
    "kind": "type",

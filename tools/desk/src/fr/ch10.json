@@ -428,7 +428,10 @@
       {
        "en": "I do not see him.",
        "x": "Je ne le vois pas.",
-       "why": "ne + le + verb + pas."
+       "why": "ne + le + verb + pas.",
+       "alts": [
+        "Je le vois pas."
+       ]
       },
       {
        "en": "I am going to read it. (the letter)",
@@ -539,6 +542,10 @@
          "type": "regex",
          "pattern": "\\b(je|j['’]) ?(ne )?(le |la |les |l['’])",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'ai un ami, Tom. Je le connais bien. Je le vois le samedi et je l'aide souvent."
@@ -969,7 +976,10 @@
       {
        "en": "I have fewer keys than you. (to a friend)",
        "x": "J'ai moins de clés que toi.",
-       "why": "Fewer + noun = moins de."
+       "why": "Fewer + noun = moins de.",
+       "alts": [
+        "J'ai moins de clefs que toi."
+       ]
       },
       {
        "en": "Théo is the youngest in the house.",
@@ -1000,7 +1010,10 @@
       {
        "en": "The train is not faster than the bicycle.",
        "x": "Le train n'est pas plus rapide que le vélo.",
-       "why": "ne + est + pas."
+       "why": "ne + est + pas.",
+       "alts": [
+        "Le train est pas plus rapide que le vélo."
+       ]
       }
      ]
     },
@@ -1104,6 +1117,10 @@
          "type": "regex",
          "pattern": "\\bqu(e |['’])",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Mon frère est plus grand que moi, mais je suis aussi forte que lui."
@@ -1476,7 +1493,10 @@
       {
        "en": "These are her keys.",
        "x": "Ce sont ses clés.",
-       "why": "ce sont = these are, ses = her."
+       "why": "ce sont = these are, ses = her.",
+       "alts": [
+        "Ce sont ses clefs."
+       ]
       },
       {
        "en": "The letter is there.",
@@ -1495,7 +1515,11 @@
        "en": "We do not have their keys.",
        "x": "Nous n'avons pas leurs clés.",
        "alts": [
-        "On n'a pas leurs clés."
+        "On n'a pas leurs clés.",
+        "Nous avons pas leurs clés.",
+        "On a pas leurs clés.",
+        "Nous n'avons pas leurs clefs.",
+        "On n'a pas leurs clefs."
        ],
        "why": "Several keys, so leurs."
       },
@@ -1615,6 +1639,10 @@
          "type": "regex",
          "pattern": "\\b(ai|a|avons|ont|suis|est|sommes|sont)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Je me souviens d'une fête. Tout le monde est venu. Nous avons mangé et nous sommes rentrés tard."
@@ -2043,7 +2071,12 @@
         "Ça ne me va pas bien.",
         "Cela ne me va pas.",
         "Il ne me va pas.",
-        "Elle ne me va pas."
+        "Elle ne me va pas.",
+        "Ça me va pas.",
+        "Ça me va pas bien.",
+        "Cela me va pas.",
+        "Il me va pas.",
+        "Elle me va pas."
        ]
       },
       {
@@ -2061,7 +2094,9 @@
        "alts": [
         "Où sont les cabines d'essayage ?",
         "Les cabines sont où ?",
-        "Où se trouvent les cabines ?"
+        "Où se trouvent les cabines ?",
+        "Les cabines, c'est où ?",
+        "C'est où, les cabines ?"
        ]
       },
       {
@@ -2172,7 +2207,7 @@
         {
          "label": "A colour",
          "type": "regex",
-         "pattern": "noir|blanc|gris|rouge|bleu|vert|jaune|rose|marron",
+         "pattern": "noir|blanc|blanche|gris|rouge|bleu|vert|jaune|rose|marron|orange|violet|violette|beige",
          "flags": "i"
         },
         {
@@ -2180,6 +2215,10 @@
          "type": "regex",
          "pattern": "achet[ée]",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Aujourd'hui, je porte un pantalon noir et un pull gris. Samedi, j'ai acheté des chaussures rouges. Je les aime beaucoup."
@@ -2662,7 +2701,9 @@
      "x": "Il garde ses lettres, mais il ne les ouvre pas.",
      "alts": [
       "Il garde les lettres de Jeanne, mais il ne les ouvre pas.",
-      "Il garde ses lettres mais il ne les ouvre pas."
+      "Il garde ses lettres mais il ne les ouvre pas.",
+      "Il garde ses lettres, mais il les ouvre pas.",
+      "Il garde les lettres de Jeanne, mais il les ouvre pas."
      ]
     },
     {
@@ -2695,7 +2736,10 @@
     },
     {
      "x": "Il garde ses lettres, mais il ne les lit pas.",
-     "en": "He keeps her letters, but he does not read them."
+     "en": "He keeps her letters, but he does not read them.",
+     "alts": [
+      "Il garde ses lettres, mais il les lit pas."
+     ]
     },
     {
      "x": "Aujourd'hui, Nina va les lire pour lui.",
@@ -2721,13 +2765,35 @@
      ],
      "require": [
       {
-       "label": "Say what you prefer",
-       "type": "contains",
-       "any": [
-        "préfère"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:pr[eéèêë]f[eéèêë]r[eéèêë]|[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+m[iîï][eéèêë][uùûü]x|[cç]h[oôö][iîï]s[iîï]s|préfér\\p{L}+)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you prefer"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[cç][aàâä]dr[aàâä]n|g[aàâä]r[eéèêë]|[cç][eéèêë]ll[eéèêë]|pr[eéèêë]m[iîï][eéèêë]r[eéèêë]|d[eéèêë][uùûü]x[iîï][eéèêë]m[eéèêë]|la (plus|moins))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say which room"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:pr[eéèêë]f[eéèêë]r[eéèêë][^\\p{L}\\d]+d[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "préférer, without de"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Elle est plus grande, la chambre de la gare, non ?",
@@ -2740,12 +2806,29 @@
      ],
      "require": [
       {
-       "label": "Compare with plus, moins or aussi",
        "type": "regex",
-       "pattern": "\\b(plus|moins|aussi)\\b",
-       "flags": "i"
+       "pattern": "(?<![\\p{L}\\d])(?:pl[uùûü]s|m[oôö][iîï]ns|aussi (?!,)\\p{L}+)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "compare with plus, moins or aussi"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(plus|moins|aussi) \\p{L}+ (de l['’]autre|comme l['’]autre))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "after the comparison: que"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non,? elle est plus grande[^\\p{L}]*$|^[^\\p{L}]*oui,? elle est moins grande)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "yes or no, not both"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Et le prix ? Tu trouves la chambre de la gare chère ?",
@@ -2755,6 +2838,25 @@
       "Oui, je la trouve trop chère.",
       "Non, je ne la trouve pas chère.",
       "Oui, je la trouve un peu chère."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+l[aàâä][^\\p{L}\\d]+tr[oôö][uùûü]v[eéèêë]|j[eéèêë][^\\p{L}\\d]+n[eéèêë][^\\p{L}\\d]+l[aàâä][^\\p{L}\\d]+tr[oôö][uùûü]v[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "put la before the verb"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? je ne la trouve|^[^\\p{L}]*non,? je la trouve (trop |très |un peu |assez )?chère)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "yes or no, not both"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2768,13 +2870,23 @@
      ],
      "require": [
       {
-       "label": "Use connais",
-       "type": "contains",
-       "any": [
-        "connais"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+l[eéèêë][^\\p{L}\\d]+[cç][oôö]nn[aàâä][iîï]s|j[eéèêë][^\\p{L}\\d]+n[eéèêë][^\\p{L}\\d]+l[eéèêë][^\\p{L}\\d]+[cç][oôö]nn[aàâä][iîï]s|l[eéèêë][^\\p{L}\\d]+[cç][oôö]nn[aàâä][iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "put le before the verb"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*oui,? je ne le connais|^[^\\p{L}]*non,? je le connais)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "yes or no, not both"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Bon, on prend quelle chambre ?",
@@ -2787,13 +2899,29 @@
      ],
      "require": [
       {
-       "label": "Use prend",
-       "type": "contains",
-       "any": [
-        "prend"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö]n[^\\p{L}\\d]+pr[eéèêë]nd|pr[eéèêë]n[oôö]ns|j[eéèêë][^\\p{L}\\d]+pr[eéèêë]nds|(je|on) choisi(s|t)|[cç]h[oôö][iîï]s[iîï]ss[oôö]ns)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "decide"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[aàâä]r[cç][eéèêë][^\\p{L}\\d]+q[uùûü][eéèêë]|parce qu['’]|[cç][aàâä]r|[eéèêë]st|pl[uùûü]s|m[oôö][iîï]ns|pr[eéèêë]f[eéèêë]r[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give a reason"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -3154,7 +3282,8 @@
    "en": "He keeps them, but he does not open them.",
    "x": "Il les garde, mais il ne les ouvre pas.",
    "alts": [
-    "Il les garde mais il ne les ouvre pas."
+    "Il les garde mais il ne les ouvre pas.",
+    "Il les garde, mais il les ouvre pas."
    ],
    "why": "Les goes before each verb.",
    "kind": "type",

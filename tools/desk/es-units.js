@@ -15,7 +15,7 @@ fs.readdirSync(D).filter(f => /\.txt$/.test(f)).sort().forEach(f => {
     if ((m = /^## (\S+)$/.exec(line))) { if (UNITS[m[1]]) throw new Error(at + 'twice'); u = UNITS[m[1]] = { scenes: [], writing: [], tasks: [], edit: {}, pages: [] }; cur = page = null; return; }
     if (!u) throw new Error(at + line);
     if ((m = /^main: (.+)$/.exec(line))) { u.main = new RegExp(m[1], 'iu'); return; }
-    if ((m = /^(scenes|writing):\s*(.*)$/.exec(line))) { u[m[1]] = m[2].split(/\s+/).filter(Boolean); return; }
+    if ((m = /^(scenes|writing):\s*(.*)$/.exec(line))) { u[m[1]] = m[2].split(/\s+/).filter(Boolean); u['has_' + m[1]] = true; return; }
     if ((m = /^task (\S+) \| (.+?) \| (\d+) (\d+)$/.exec(line))) { cur = { id: m[1], title: m[2], prompt: '', minWords: +m[3], maxWords: +m[4], checks: [], model: '' }; u.tasks.push(cur); page = null; return; }
     if ((m = /^edit: (\S+)$/.exec(line))) { cur = u.edit[m[1]] = { checks: [] }; page = null; return; }
     if ((m = /^page: (.+)$/.exec(line))) { page = { title: m[1], lines: [] }; u.pages.push(page); cur = null; return; }
@@ -25,13 +25,15 @@ fs.readdirSync(D).filter(f => /\.txt$/.test(f)).sort().forEach(f => {
   });
 });
 // the first wording of a pattern: [a|b] is a, (words) stay out when they come after a space or at the start
-function expand1(p) { return p.replace(/\[([^\]|]+)\|[^\]]*\]/g, '$1').replace(/\([^)]*\)\s?/g, '').replace(/\s+/g, ' ').replace(/\s+([,.?!])/g, '$1').trim(); }
+function expand1(p) { return p.replace(/\[([^\]|]+)\|[^\]]*\]/g, '$1').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').replace(/\s+([,.?!])/g, '$1').trim(); }
 function place(ch, api) {
   const u = UNITS[ch.id]; if (!u) return; u.used = true;
-  ch.scenes = u.scenes.map(api.scene);
-  ch.writing = u.tasks.map(t => Object.assign({}, t)).concat(u.writing.map(id => { const o = api.writing(id, ch), e = u.edit[id]; if (e) { if (e.title) o.title = e.title; if (e.prompt) o.prompt = e.prompt; if (e.model) o.model = e.model; if (e.checks.length) o.checks = e.checks; e.used = true; } return o; }));
+  /* B2 and C1 units may give only their pages: what they leave out stays as built */
+  const full = /^(?:a1|a2|b1)-/.test(ch.id);
+  if (full || u.has_scenes) ch.scenes = u.scenes.map(api.scene);
+  if (full || u.has_writing || u.tasks.length) ch.writing = u.tasks.map(t => Object.assign({}, t)).concat(u.writing.map(id => { const o = api.writing(id, ch), e = u.edit[id]; if (e) { if (e.title) o.title = e.title; if (e.prompt) o.prompt = e.prompt; if (e.model) o.model = e.model; if (e.checks.length) o.checks = e.checks; e.used = true; } return o; }));
   Object.keys(u.edit).forEach(id => { if (!u.edit[id].used) throw new Error('units ' + ch.id + ': edit of ' + id + ', which is not in the unit'); });
-  ch.translate = u.pages.map((p, i) => ({ id: ch.id + '-t' + (i + 1), title: p.title, intro: 'Write each sentence in Spanish, then check them all together. More than one wording can be right.', lines: p.lines.map(l => Object.assign({}, l, l.alts ? { alts: l.alts.slice() } : {})) }));
+  if (full || u.pages.length) ch.translate = u.pages.map((p, i) => ({ id: ch.id + '-t' + (i + 1), title: p.title, intro: 'Write each sentence in Spanish, then check them all together. More than one wording can be right.', lines: p.lines.map(l => Object.assign({}, l, l.alts ? { alts: l.alts.slice() } : {})) }));
 }
 function done() {
   Object.keys(UNITS).forEach(id => { if (!UNITS[id].used) throw new Error('units: no unit ' + id); });

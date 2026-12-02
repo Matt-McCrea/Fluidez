@@ -121,9 +121,9 @@ function verbItem(f, kind) {
   const r = rng(hash(f.q + f.v));
   const pickW = kind === 'vid' ? wrong.slice(0, 3) : shuffle(wrong.slice(), r).slice(0, 3);
   const o = shuffle([a].concat(pickW), r);
-  const gloss = f.cue || (v.en || '').split(',')[0].replace(/\s*\(.*$/, '');
+  const gloss = f.cue || /^(по)?нравиться$/.test(RU.strip(v.inf)) && 'be liked' || (v.en || '').split(',')[0].replace(/\s*\(.*$/, '');
   const c = kind === 'vid' ? gloss + ' · ' + PLABEL[f.p] + ' · ' + TNAME[f.t]
-          : kind === 'dvizhenie' ? PLABEL[f.p]
+          : kind === 'dvizhenie' ? PLABEL[f.p] + (f.t === 'imp' ? '' : ' · ' + TNAME[f.t])      // the other tense is among the options: the cue names this one
           : gloss + ' · ' + PLABEL[f.p] + ' · ' + TNAME[f.t];
   return { k: kind, q, c, a, o, e: f.e, w: f.w ? RU.fromApostrophe(f.w) : defaultWhy(kind, f, v), b: f.b, t: f.t, v: v.inf, p: f.p };
 }
@@ -254,6 +254,8 @@ function prilag() {
       const par = parOf(lem.a); if (!par) return;
       if (isPoss && lem.dem === false && f.dem === false) { /* fine */ }
       if (isPoss && lem.dem && f.dem === false) return;
+      if (f.kindsOnly && f.kindsOnly.indexOf(nn.k) === -1 || !isPoss && (f.notAdj || []).indexOf(lem.a) !== -1) return;
+      if ((nn.not || []).some(z => z === f.id || !isPoss && (z === lem.a || z === f.id + ':' + lem.a))) return;
       const pl = !mass && !f.nopl && hash(nn.n + f.id + lem.a) % 3 === 0;
       const g = pl ? 'pl' : (nn.g || meta.g), forms = pl ? N.pl : N.sg;
       const nform = forms[CASE_AT[f.c]];
@@ -301,7 +303,9 @@ function prilag() {
     });
     picksP.forEach(f => {
       const ps = J.poss.filter(p => !(p.dem && f.dem === false));
-      mk(f, ps[hash(nn.n + f.id + 'p') % ps.length], true);
+      let po = ps[hash(nn.n + f.id + 'p') % ps.length];
+      if (po.a === f.own) { const rest = ps.filter(p => p.a !== f.own && (p.dem || p.a === 'твой' || p.a === 'ваш')); po = rest[hash(nn.n + f.id + 'own') % rest.length]; }   // Я ... мой, Мы ... наш: Russian says свой there
+      mk(f, po, true);
     });
   });
   out.forEach(x => {

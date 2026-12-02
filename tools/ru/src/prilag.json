@@ -1,61 +1,93 @@
 {
- "_about": "Прилагательные: the answer is computed. A noun (nouns.js) and an adjective or possessive (OpenRussian adjectives.csv, or the regular paradigm for наш and ваш) are put into a frame; the form is read off the table by the noun's gender, number, case and animacy. kinds: P person or animal, T thing, H home or place you live in, L other place, F food and drink.",
+ "_about": "Прилагательные: the answer is computed. A noun (nouns.js) and an adjective or possessive (OpenRussian adjectives.csv, or the regular paradigm for наш and ваш) are put into a frame; the form is read off the table by the noun's gender, number, case and animacy. kinds: P person or animal, T thing, H home or place you live in, L other place, F food and drink. A frame may have own (the possessive that would be свой there: мой after я, наш after мы), kindsOnly, and notAdj; a noun may have not: frames, adjectives or frame:adjective it is never put with. What is refused leaves its place empty, so no other sentence changes.",
  "nouns": [
   {
    "n": "друг",
    "k": "P",
    "en": "friend",
    "pl": "friends",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "брат",
    "k": "P",
    "en": "brother",
    "pl": "brothers",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "сестра",
    "k": "P",
    "en": "sister",
    "pl": "sisters",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "учитель",
    "k": "P",
    "en": "teacher",
    "pl": "teachers",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "врач",
    "k": "P",
    "en": "doctor",
    "pl": "doctors",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "студент",
    "k": "P",
    "en": "student",
    "pl": "students",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "мальчик",
    "k": "P",
    "en": "boy",
    "pl": "boys",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "девочка",
    "k": "P",
    "en": "girl",
    "pl": "girls",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "женщина",
@@ -63,7 +95,11 @@
    "en": "woman",
    "pl": "women",
    "t": "P",
-   "noposs": true
+   "noposs": true,
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "мужчина",
@@ -71,14 +107,22 @@
    "en": "man",
    "pl": "men",
    "t": "P",
-   "noposs": true
+   "noposs": true,
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "ребёнок",
    "k": "P",
    "en": "child",
    "pl": "children",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "сын",
@@ -86,35 +130,55 @@
    "k": "P",
    "en": "son",
    "pl": "sons",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "дочь",
    "k": "P",
    "en": "daughter",
    "pl": "daughters",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "сосед",
    "k": "P",
    "en": "neighbour",
    "pl": "neighbours",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "собака",
    "k": "P",
    "en": "dog",
    "pl": "dogs",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "кошка",
    "k": "P",
    "en": "cat",
    "pl": "cats",
-   "t": "P"
+   "t": "P",
+   "not": [
+    "none:плохой",
+    "none:умный"
+   ]
   },
   {
    "n": "книга",
@@ -142,7 +206,10 @@
    "k": "T",
    "en": "key",
    "pl": "keys",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "телефон",
@@ -156,14 +223,20 @@
    "k": "T",
    "en": "table",
    "pl": "tables",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "окно",
    "k": "T",
    "en": "window",
    "pl": "windows",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "письмо",
@@ -191,7 +264,10 @@
    "k": "T",
    "en": "hat",
    "pl": "hats",
-   "t": "TW"
+   "t": "TW",
+   "not": [
+    "длинный"
+   ]
   },
   {
    "n": "рубашка",
@@ -240,28 +316,40 @@
    "k": "T",
    "en": "chair",
    "pl": "chairs",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "кровать",
    "k": "T",
    "en": "bed",
    "pl": "beds",
-   "t": "TW"
+   "t": "TW",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "чашка",
    "k": "T",
    "en": "cup",
    "pl": "cups",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "тарелка",
    "k": "T",
    "en": "plate",
    "pl": "plates",
-   "t": "T"
+   "t": "T",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "дом",
@@ -275,7 +363,10 @@
    "k": "H",
    "en": "city",
    "pl": "cities",
-   "t": "H"
+   "t": "H",
+   "not": [
+    "where"
+   ]
   },
   {
    "n": "квартира",
@@ -289,7 +380,11 @@
    "k": "H",
    "en": "country",
    "pl": "countries",
-   "t": "C"
+   "t": "C",
+   "not": [
+    "where",
+    "pleased"
+   ]
   },
   {
    "n": "комната",
@@ -345,14 +440,22 @@
    "k": "L",
    "en": "station",
    "pl": "stations",
-   "t": "L"
+   "t": "L",
+   "not": [
+    "see:тёмный",
+    "love:большой"
+   ]
   },
   {
    "n": "банк",
    "k": "L",
    "en": "bank",
    "pl": "banks",
-   "t": "L"
+   "t": "L",
+   "not": [
+    "talk",
+    "love:большой"
+   ]
   },
   {
    "n": "школа",
@@ -365,51 +468,75 @@
    "n": "суп",
    "k": "F",
    "en": "soup",
-   "t": "F"
+   "t": "F",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "чай",
    "k": "F",
    "en": "tea",
-   "t": "A"
+   "t": "A",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "хлеб",
    "k": "F",
    "en": "bread",
-   "t": "M"
+   "t": "M",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "мясо",
    "k": "F",
    "en": "meat",
-   "t": "M"
+   "t": "M",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "молоко",
    "k": "F",
    "en": "milk",
-   "t": "M"
+   "t": "M",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "вода",
    "k": "F",
    "en": "water",
-   "t": "V"
+   "t": "V",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "рыба",
    "g": "f",
    "k": "F",
    "en": "fish",
-   "t": "F"
+   "t": "F",
+   "not": [
+    "talk"
+   ]
   },
   {
    "n": "яблоко",
    "k": "F",
    "en": "apple",
    "pl": "apples",
-   "t": "FX"
+   "t": "FX",
+   "not": [
+    "talk"
+   ]
   }
  ],
  "adjectives": [
@@ -683,7 +810,17 @@
    "b": "A1",
    "q": "Где ___ {n}?",
    "e": "Where is {X}?",
-   "epl": "Where are {X}?"
+   "epl": "Where are {X}?",
+   "notAdj": [
+    "хороший",
+    "плохой",
+    "красивый",
+    "интересный",
+    "добрый",
+    "умный",
+    "холодный",
+    "тёмный"
+   ]
   },
   {
    "id": "see",
@@ -691,7 +828,8 @@
    "kinds": "PTLHF",
    "b": "A1",
    "q": "Я ви'жу ___ {n}.",
-   "e": "I can see {X}."
+   "e": "I can see {X}.",
+   "own": "мой"
   },
   {
    "id": "buy",
@@ -700,7 +838,8 @@
    "b": "A1",
    "q": "Мы хоти'м купи'ть ___ {n}.",
    "e": "We want to buy {Y}.",
-   "poss": false
+   "poss": false,
+   "own": "наш"
   },
   {
    "id": "love",
@@ -708,7 +847,8 @@
    "kinds": "PTLHF",
    "b": "A2",
    "q": "Я о'чень люблю' ___ {n}.",
-   "e": "I really love {X}."
+   "e": "I really love {X}.",
+   "own": "мой"
   },
   {
    "id": "talk",
@@ -716,7 +856,8 @@
    "kinds": "PTLHF",
    "b": "A2",
    "q": "Мы говори'м {o} ___ {n}.",
-   "e": "We're talking about {X}."
+   "e": "We're talking about {X}.",
+   "own": "наш"
   },
   {
    "id": "live",
@@ -725,7 +866,8 @@
    "b": "A2",
    "q": "Я живу' в ___ {n}.",
    "e": "I live in {Y}.",
-   "nopl": true
+   "nopl": true,
+   "own": "мой"
   },
   {
    "id": "haveno",
@@ -752,7 +894,9 @@
    "kinds": "PHL",
    "b": "B1",
    "q": "Мы идём к ___ {n}.",
-   "e": "We're heading to {X}."
+   "e": "We're heading to {X}.",
+   "own": "наш",
+   "kindsOnly": "P"
   },
   {
    "id": "call",
@@ -760,7 +904,8 @@
    "kinds": "P",
    "b": "B1",
    "q": "Я звоню' ___ {n}.",
-   "e": "I'm calling {X}."
+   "e": "I'm calling {X}.",
+   "own": "мой"
   },
   {
    "id": "pleased",
@@ -768,7 +913,8 @@
    "kinds": "PTLHF",
    "b": "B1",
    "q": "Мы дово'льны ___ {n}.",
-   "e": "We're pleased with {X}."
+   "e": "We're pleased with {X}.",
+   "own": "наш"
   },
   {
    "id": "with",
@@ -776,7 +922,8 @@
    "kinds": "P",
    "b": "B1",
    "q": "Я иду' {s} ___ {n}.",
-   "e": "I'm going with {X}."
+   "e": "I'm going with {X}.",
+   "own": "мой"
   }
  ]
 }

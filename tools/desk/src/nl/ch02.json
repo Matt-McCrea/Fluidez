@@ -478,14 +478,18 @@
         {
          "label": "The letters, one by one",
          "type": "regex",
-         "pattern": "(\\b[a-z]\\b[ ,.]+){3}",
+         "pattern": "(?:(?<![a-zë])[a-z](?:[ ,.\\-]+)){3}",
          "flags": "i"
         },
         {
          "label": "Ask how it is spelt",
          "type": "regex",
-         "pattern": "hoe spel",
+         "pattern": "hoe (spel|schrijf)",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heet Clare Doyle. D, o, y, l, e. Hoe spel je Bakkali?"
@@ -992,6 +996,9 @@
         "in",
         "de",
         "werkplaats"
+       ],
+       "alts": [
+        "In de werkplaats werkt Clare."
        ]
       },
       {
@@ -1049,8 +1056,12 @@
         {
          "label": "Not",
          "type": "regex",
-         "pattern": "\\bniet\\b",
+         "pattern": "\\b(niet|geen|nooit)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik woon in Cork. Ik werk in een school. Ik spreek niet goed Nederlands."
@@ -1582,6 +1593,10 @@
          "type": "regex",
          "pattern": "nummer|\\d\\d",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben eenendertig. Mijn adres is Appelstraat 12. Mijn telefoonnummer is 06 12 34 56 78."
@@ -2013,6 +2028,9 @@
         "chauffeur",
         "in",
         "Deventer"
+       ],
+       "alts": [
+        "In Deventer is hij chauffeur."
        ]
       },
       {
@@ -2037,7 +2055,8 @@
         "Zwolle"
        ],
        "alts": [
-        "In Zwolle zoek ik werk."
+        "In Zwolle zoek ik werk.",
+        "Ik zoek in Zwolle werk."
        ]
       },
       {
@@ -2063,6 +2082,9 @@
         "in",
         "het",
         "ziekenhuis"
+       ],
+       "alts": [
+        "In het ziekenhuis werkt Samir ook."
        ]
       },
       {
@@ -2074,6 +2096,9 @@
         "werk",
         "doet",
         "u"
+       ],
+       "alts": [
+        "Wat doet u voor werk?"
        ]
       }
      ]
@@ -2102,6 +2127,10 @@
          "type": "regex",
          "pattern": "\\b(is|werkt|studeert|heet)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik ben lerares. Ik werk op een school in Cork. Anna is kok en zij werkt in Dublin."
@@ -2661,7 +2690,10 @@
     {
      "x": "Hoe heet je?",
      "en": "What is your name?",
-     "s": "Joost"
+     "s": "Joost",
+     "alts": [
+      "Hoe heet u?"
+     ]
     },
     {
      "x": "Ik heet Clare Doyle.",
@@ -2681,7 +2713,10 @@
     {
      "x": "Waar woon je?",
      "en": "Where do you live?",
-     "s": "Joost"
+     "s": "Joost",
+     "alts": [
+      "Waar woont u?"
+     ]
     },
     {
      "x": "Ik woon in Deventer.",
@@ -2696,12 +2731,18 @@
     {
      "x": "Ik ben eenendertig jaar.",
      "en": "I am thirty-one years old.",
-     "s": "Clare"
+     "s": "Clare",
+     "alts": [
+      "Ik ben eenendertig jaar oud."
+     ]
     },
     {
      "x": "Werk je in de werkplaats?",
      "en": "Do you work in the workshop?",
-     "s": "Joost"
+     "s": "Joost",
+     "alts": [
+      "Werkt u in de werkplaats?"
+     ]
     },
     {
      "x": "Ja, ik ben meubelmaker.",
@@ -2725,6 +2766,37 @@
       "Hoi Joost. Ik ben Clare.",
       "Hoi, ik heet Clare.",
       "Hoi, ik ben Clare Doyle."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:h[oôö][iîï]|h[aàâä]ll[oôö]|d[aàâä]g|h[eéèêë]y|g[oôö][eéèêë]d[eéèêë]m[oôö]rg[eéèêë]n|g[oôö][eéèêë][iîï][eéèêë]m[oôö]rg[eéèêë]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say hello"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(ik ben|ik heet|mijn naam is) \\p{L}+)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give your name"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[uùûü]|[uùûü]w|[aàâä]lst[uùûü]bl[iîï][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say je, not u"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2735,6 +2807,31 @@
       "D, o, y, l, e.",
       "D O Y L E",
       "D, O, Y, L, E."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:\\p{L}(?:[\\s,.:-]+\\p{L}(?!\\p{L})){2,})(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "spell it, letter by letter"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:h[eéèêë]t[^\\p{L}\\d]+z[iîï]jn|[iîï]k[^\\p{L}\\d]+sp[eéèêë]lt)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "it is spelled so"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2748,13 +2845,29 @@
      ],
      "require": [
       {
-       "label": "Say the number in words",
-       "type": "contains",
-       "any": [
-        "eenendertig"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[eéèêë][eéèêë]n[eéèêë]nd[eéèêë]rt[iîï]g|31)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say the number: eenendertig"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+h[eéèêë]b|h[eéèêë]bt|h[eéèêë][eéèêë]ft)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "age with zijn: ik ben"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "En waar woon je?",
@@ -2767,13 +2880,29 @@
      ],
      "require": [
       {
-       "label": "Say where you live",
-       "type": "contains",
-       "any": [
-        "ik woon"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+w[oôö][oôö]n|w[oôö][oôö]n[^\\p{L}\\d]+[iîï]k|^[^\\p{L}]*in)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you live"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[iîï]n[^\\p{L}\\d]+d[eéèêë]v[eéèêë]nt[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "in Deventer"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Wat is je telefoonnummer?",
@@ -2783,6 +2912,31 @@
       "06 12 34 56 78",
       "Het is 06 12 34 56 78.",
       "0612345678"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:\\d[\\d \\-.]{4,})(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give a phone number in digits"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[iîï]k[^\\p{L}\\d]+b[eéèêë]n|[iîï]k[^\\p{L}\\d]+h[eéèêë]b)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "mijn nummer is"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2906,7 +3060,8 @@
      "type": "contains",
      "any": [
       "ik ben",
-      "ik heet"
+      "ik heet",
+      "mijn naam"
      ]
     },
     {
@@ -2958,7 +3113,8 @@
      "type": "contains",
      "any": [
       "ik heet",
-      "ik ben"
+      "ik ben",
+      "mijn naam"
      ]
     },
     {

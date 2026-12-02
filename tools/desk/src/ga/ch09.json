@@ -671,7 +671,11 @@
      "items": [
       {
        "x": "Éirím ag a seacht a chlog.",
-       "en": "I get up at seven o'clock."
+       "en": "I get up at seven o'clock.",
+       "alts": [
+        "Éirím ar a seacht a chlog.",
+        "Éirím ag a seacht."
+       ]
       },
       {
        "x": "Oibríonn Máire sa leabharlann.",
@@ -1208,7 +1212,12 @@
      "items": [
       {
        "x": "Cad a dhéanann tú gach tráthnóna?",
-       "en": "What do you do every evening?"
+       "en": "What do you do every evening?",
+       "alts": [
+        "Cad a dhéanann sibh gach tráthnóna?",
+        "Céard a dhéanann sibh gach tráthnóna?",
+        "Céard a dhéanann tú gach tráthnóna?"
+       ]
       },
       {
        "x": "Ithim bricfeasta ag a hocht.",
@@ -1688,7 +1697,10 @@
      },
      {
       "x": "\"Tagaim anseo gach lá.\"",
-      "en": "\"I come here every day.\""
+      "en": "\"I come here every day.\"",
+      "alts": [
+       "Gach lá tagaim anseo."
+      ]
      },
      {
       "x": "Gach lá?",
@@ -2195,7 +2207,11 @@
     },
     {
      "x": "Éirím ag a seacht a chlog.",
-     "en": "I get up at seven o'clock."
+     "en": "I get up at seven o'clock.",
+     "alts": [
+      "Éirím ar a seacht a chlog.",
+      "Éirím ag a seacht."
+     ]
     },
     {
      "x": "Cathain a osclaíonn an leabharlann?",
@@ -2356,18 +2372,19 @@
      ],
      "require": [
       {
-       "label": "Say I get up: éirím",
-       "type": "contains",
-       "any": [
-        "éirím"
-       ]
+       "label": "say when you get up",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[eé][ií]r[ií]m|(?:h|n-?|t-?)?[eé][ií]r[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:mb|bh|b)[ií]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+sh[uú][ií]|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]|(?:nd|dh|d)[uú][ií]s[ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Give a time with ag",
+       "label": "say it of yourself",
        "type": "regex",
-       "pattern": "\\bag (a|leathuair|ceathrú)"
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][ií]r[ií]m|(?:h|n-?|t-?)?[eé][ií]r[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|(?:ts|sh|s)[eé]|(?:ts|sh|s)[ií])|(?:nd|dh|d)['’](?:h|n-?|t-?)?[eé][ií]r[ií]gh|(?:dt|th|t)[oó]s[aá][ií]m|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+l[uú][ií]|l[uú][ií]m|(?:dt|th|t)[eé][ií]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+ch[oó]dl[aá]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Éirím ag a cúig! An itheann tú bricfeasta?",
@@ -2380,13 +2397,19 @@
      ],
      "require": [
       {
-       "label": "Answer ithim or ní ithim",
-       "type": "contains",
-       "any": [
-        "ithim"
-       ]
+       "label": "answer with the verb",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]th[ií]m|(?:h|n-?|t-?)?[ií]th[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]th[ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "answer with ithim",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]|(?:h|n-?|t-?)?[ií]th[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:nd|dh|d)['’](?:h|n-?|t-?)?[ií]th|(?:h|n-?|t-?)?[ií][oó]sf[aá][ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cén t-am a thosaíonn tú?",
@@ -2399,20 +2422,25 @@
      ],
      "require": [
       {
-       "label": "Say I start: tosaím",
-       "type": "contains",
-       "any": [
-        "tosaím"
-       ]
+       "label": "say when you start",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[oó]s[aá][ií]m|(?:dt|th|t)[oó]s[aá][ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[oó]sn[aá][ií]m|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]|(?:dt|th|t)[uú]s[aá][ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask when he finishes: a chríochnaíonn",
-       "type": "contains",
-       "any": [
-        "chríochnaíonn"
-       ]
+       "label": "ask when he finishes",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]th[aá][ií]n|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[uú][aá][ií]r|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+h[uú][aá][ií]r|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s[aá]|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]n|(?:gc|ch|c)r[ií][oó]chn[aá][ií][oó]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask about him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]th[aá][ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+chr[ií][oó]chn[aá][ií]m|(?:dt|th|t)[oó]s[aá][ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Críochnaím ag a dó. An dtéann tú abhaile ar an mbus?",
@@ -2425,15 +2453,19 @@
      ],
      "require": [
       {
-       "label": "Use téim, ní théim or siúlaim",
-       "type": "contains",
-       "any": [
-        "téim",
-        "théim",
-        "siúlaim"
-       ]
+       "label": "say how you go",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[eé][ií]m|n[ií][^\\p{L}\\p{M}\\d]+th[eé][ií]m|(?:ts|sh|s)[ií][uú]l[aá][ií]m|(?:mb|bh|b)[uú]s|(?:dt|th|t)[ií][oó]m[aá][ií]n[ií]m|r[oó]th[aá]r|(?:dt|th|t)r[aá][eé][ií]n|(?:dt|th|t)[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "answer with téim",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]|(?:dt|th|t)[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:(?:dt|th|t)[uú]|(?:ts|sh|s)[eé])|ch[uú][aá][ií]gh|r[aá]ch[aá][ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cad a dhéanann tú gach tráthnóna?",
@@ -2446,11 +2478,19 @@
      ],
      "require": [
       {
-       "label": "Use two verbs in the I form",
+       "label": "say two things",
        "type": "regex",
-       "pattern": "[a-záéíóú](im|ím)\\b[\\s\\S]*[a-záéíóú](im|ím)([\\s.,!]|$)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]m|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]m|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[aá]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií][oó]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:h|n-?|t-?)?[aá]g[uú]s|(?:h|n-?|t-?)?[aá]ns[ií]n|(?:bhf|fh|f)r[eé][ií]s[ií]n|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]m|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]m|[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[aá]nn[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])|l[eé][ií]m[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?[\\p{L}\\p{M}]*(?:h|n-?|t-?)?[ií]m)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:(?:nd|dh|d)['’]|bh[ií]|ch[uú][aá][ií]gh|sh[ií][uú][ií]l)|(?:ts|sh|s)[ií][uú]l[aá]nn[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|l[eé][aá]nn[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+dh[eé][aá]n[aá]nn)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2471,7 +2511,11 @@
      "model": [
       {
        "x": "Éirím ag a seacht a chlog.",
-       "en": "I get up at seven o'clock."
+       "en": "I get up at seven o'clock.",
+       "alts": [
+        "Éirím ar a seacht a chlog.",
+        "Éirím ag a seacht."
+       ]
       }
      ],
      "model2": [
@@ -2534,7 +2578,11 @@
      "model": [
       {
        "x": "Léim sa bhaile i gcónaí.",
-       "en": "I always read at home."
+       "en": "I always read at home.",
+       "alts": [
+        "Léim i gcónaí sa bhaile.",
+        "Bím i gcónaí ag léamh sa bhaile."
+       ]
       }
      ],
      "model2": [
@@ -2562,6 +2610,11 @@
        "x": "Oibrím sa bhaile.",
        "en": "I work at home."
       }
+     ],
+     "alts": [
+      "Cá bhfuil tú ag obair?",
+      "Cá n-oibríonn sibh?",
+      "Cá bhfuil sibh ag obair?"
      ]
     },
     {
@@ -2574,7 +2627,12 @@
      "model": [
       {
        "x": "Cathain a chríochnaíonn tú?",
-       "en": "When do you finish?"
+       "en": "When do you finish?",
+       "alts": [
+        "Cathain a chríochnaíonn sibh?",
+        "Cén uair a chríochnaíonn sibh?",
+        "Cén uair a chríochnaíonn tú?"
+       ]
       }
      ]
     },
@@ -2588,7 +2646,10 @@
      "model": [
       {
        "x": "An éisteann tú le ceol?",
-       "en": "Do you listen to music?"
+       "en": "Do you listen to music?",
+       "alts": [
+        "An éisteann sibh le ceol?"
+       ]
       }
      ]
     }

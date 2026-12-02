@@ -14,7 +14,7 @@ window.GameRound = window.Round.make({
     if (c) out.push(c.text);
     if (cfg.kind === 'phrases') {
       var r = GI.mineReady(cfg.themes);
-      if (r.low) out.push('Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.');
+      if (r.low) out.push((r.ready ? 'Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.' : 'Your phrases are all done for today. They come back when they are due.'));
     }
     return out;
   }

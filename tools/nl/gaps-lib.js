@@ -320,10 +320,11 @@ function wwTemplate(it, a, v) {
   switch (it.t) {
     case 'ott': {
       const pron = p === 'jij' && it.inv ? 'jij after the verb' : p;
-      if (oddPresent && ['wij', 'jullie', 'zij'].indexOf(p) === -1) w = `${cap(pron)}: the present of ${v.v} is irregular, ${a}.`;
+      const P3 = p === 'hij' && !/(^|[^\p{L}])(hij|Hij)(?![\p{L}])/u.test(it.q) ? 'Hij, zij, het' : cap(p);
+      if (oddPresent && ['wij', 'jullie', 'zij'].indexOf(p) === -1) w = `${p === 'hij' ? P3 : cap(pron)}: the present of ${v.v} is irregular, ${a}.`;
       else if (p === 'ik' || (p === 'jij' && it.inv)) w = `${cap(pron)}: ${v.v} takes the stem, no ending${bareA === stem ? '' : ', here ' + a}.`;
-      else if ((p === 'jij' || p === 'u' || p === 'hij') && bareA === stem && /t$/.test(stem)) w = `${cap(p)}: the stem ends in t already, so ${a}.`;
-      else if (p === 'jij' || p === 'u' || p === 'hij') w = ending === 't' ? `${cap(p)}: stem plus t, ${a}.` : `${cap(p)}: the present of ${v.v} is ${a}.`;
+      else if ((p === 'jij' || p === 'u' || p === 'hij') && bareA === stem && /t$/.test(stem)) w = `${P3}: the stem ends in t already, so ${a}.`;
+      else if (p === 'jij' || p === 'u' || p === 'hij') w = ending === 't' ? `${P3}: stem plus t, ${a}.` : `${P3}: the present of ${v.v} is ${a}.`;
       else w = `${cap(p)}: the plural present is the infinitive, ${a}.`;
       wn = (m ? m + ': ' : '') + 'de tegenwoordige tijd.'; if (!m) w = pre + w; else w = pre + 'present tense. ' + w;
       break;

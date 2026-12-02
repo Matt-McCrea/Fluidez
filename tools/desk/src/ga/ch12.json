@@ -88,7 +88,12 @@
      "items": [
       {
        "x": "Beidh mé sa bhaile anocht.",
-       "en": "I will be at home tonight."
+       "en": "I will be at home tonight.",
+       "alts": [
+        "Anocht beidh mé sa bhaile.",
+        "Beidh mé ag baile anocht.",
+        "Anocht beidh mé ag baile."
+       ]
       },
       {
        "x": "Beimid ag obair amárach.",
@@ -551,7 +556,14 @@
           "amárach",
           "anocht",
           "ar ball",
-          "chugainn"
+          "chugainn",
+          "ar maidin",
+          "maidin",
+          "tráthnóna",
+          "san oíche",
+          "um thráthnóna",
+          "níos déanaí",
+          "ag a"
          ]
         }
        ],
@@ -724,7 +736,10 @@
       },
       {
        "x": "Cad a dhéanfaidh tú?",
-       "en": "What will you do?"
+       "en": "What will you do?",
+       "alts": [
+        "Céard a dhéanfaidh tú?"
+       ]
       }
      ]
     },
@@ -781,7 +796,14 @@
       },
       {
        "x": "Cathain a thiocfaidh tú?",
-       "en": "When will you come?"
+       "en": "When will you come?",
+       "alts": [
+        "Cathain a thiocfaidh sibh?",
+        "Cén uair a thiocfaidh tú?",
+        "Cén uair a thiocfaidh sibh?",
+        "Cá huair a thiocfaidh tú?",
+        "Cá huair a thiocfaidh sibh?"
+       ]
       }
      ]
     },
@@ -1127,7 +1149,12 @@
     },
     {
      "x": "Cén dáta atá ann inniu?",
-     "en": "what date is it today?"
+     "en": "what date is it today?",
+     "alts": [
+      "Cén dáta é inniu?",
+      "Cad é an dáta inniu?",
+      "Cén dáta atá inniu ann?"
+     ]
     },
     {
      "x": "lá breithe",
@@ -1135,7 +1162,10 @@
     },
     {
      "x": "Lá breithe sona duit!",
-     "en": "happy birthday!"
+     "en": "happy birthday!",
+     "alts": [
+      "Breithlá sona duit!"
+     ]
     }
    ],
    "blocks": [
@@ -1297,7 +1327,12 @@
      "items": [
       {
        "x": "Cén dáta atá ann inniu?",
-       "en": "What date is it today?"
+       "en": "What date is it today?",
+       "alts": [
+        "Cén dáta é inniu?",
+        "Cad é an dáta inniu?",
+        "Cén dáta atá inniu ann?"
+       ]
       },
       {
        "x": "Inniu an tríú lá de Bhealtaine.",
@@ -1309,7 +1344,13 @@
       },
       {
        "x": "Beidh mo lá breithe ann amárach.",
-       "en": "My birthday is tomorrow."
+       "en": "My birthday is tomorrow.",
+       "alts": [
+        "Amárach mo lá breithe.",
+        "Is é amárach mo lá breithe.",
+        "Beidh mo lá breithe amárach.",
+        "Beidh mo bhreithlá ann amárach."
+       ]
       },
       {
        "x": "Lá breithe sona duit, a Nóra!",
@@ -2343,7 +2384,11 @@
     {
      "x": "Éireoidh mé ag a sé a chlog amárach.",
      "en": "I will get up at six o'clock tomorrow.",
-     "s": "Liam"
+     "s": "Liam",
+     "alts": [
+      "Éireoidh mé amárach ag a sé a chlog.",
+      "Amárach éireoidh mé ag a sé a chlog."
+     ]
     },
     {
      "x": "Rachaidh mé go dtí an bád le Nóra agus ólfaimid tae in aice leis an uisce.",
@@ -2390,14 +2435,25 @@
      ],
      "require": [
       {
-       "label": "Use beidh and cóisir",
-       "type": "containsAll",
-       "all": [
-        "beidh",
-        "cóisir"
-       ]
+       "label": "say there will be a party",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó][ií]s[ií]r|(?:bhf|fh|f)[eé][aá]st[aá]|(?:h|n-?|t-?)?[oó][ií]ch[eé][^\\p{L}\\p{M}\\d]+mh[oó]r|(?:gc|ch|c)[eé][ií]l[ií][uú]r[aá]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of the future",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][ií]dh|(?:mb|bh|b)[eé][ií]m[ií]d|(?:nd|dh|d)[eé][aá]nf[aá][ií]dh|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[aá]g[aá][ií]nn|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[aá]g[aá]m|(?:h|n-?|t-?)?[eé][aá]gr[oó][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "there will be a party",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+bh[eé][ií]dh|bh[ií]|(?:h|n-?|t-?)?[aá]g[aá]t|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+dh[eé][aá]nf[aá][ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go hálainn! Cá mbeidh sí?",
@@ -2410,13 +2466,19 @@
      ],
      "require": [
       {
-       "label": "Use beidh",
-       "type": "contains",
-       "any": [
-        "beidh"
-       ]
+       "label": "say where",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[aá]|(?:ts|sh|s)[aá]n|(?:h|n-?|t-?)?[aá]g|(?:h|n-?|t-?)?[ií]|(?:h|n-?|t-?)?[aá]r|(?:h|n-?|t-?)?[ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]c[eé]|(?:h|n-?|t-?)?[aá]ns[eé][oó]|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+dt[ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "it will be there",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+bh[eé][ií]dh|bh[ií][^\\p{L}\\p{M}\\d]+(?:(?:ts|sh|s)[ií]|(?:ts|sh|s)[eé])|(?:gc|ch|c)[aá])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cén t-am a thosóidh sí?",
@@ -2429,14 +2491,19 @@
      ],
      "require": [
       {
-       "label": "Give a time with ag a",
-       "type": "contains",
-       "any": [
-        "ag a",
-        "ag leathuair"
-       ]
+       "label": "say when it will start",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+(?:h[aá][oó]n|(?:nd|dh|d)[oó]|(?:dt|th|t)r[ií]|(?:gc|ch|c)[eé][aá]th[aá][ií]r|(?:gc|ch|c)[uú][ií]g|(?:ts|sh|s)[eé]|(?:ts|sh|s)[eé][aá]cht|h[oó]cht|n[aá][oó][ií]|(?:nd|dh|d)[eé][ií]ch)|h[aá][oó]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé][aá]g|l[eé][aá]th[uú][aá][ií]r|(?:gc|ch|c)[eé][aá]thr[uú]|(?:mh|m)[eé][aá]n|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+chl[oó]g|(?:ts|sh|s)[aá]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó][ií]ch[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "it will start",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][oó]r|th[oó]s[aá][ií]gh|n[ií][^\\p{L}\\p{M}\\d]+th[oó]s[oó][ií]dh|(?:gc|ch|c)r[ií][oó]chn[oó][ií]dh|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[- ]?(?:h|n-?|t-?)?[aá]m)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Beidh mé ag obair go dtí a hocht a chlog.",
@@ -2449,14 +2516,19 @@
      ],
      "require": [
       {
-       "label": "Use an dtiocfaidh tú or ar mhaith leat",
-       "type": "contains",
-       "any": [
-        "an dtiocfaidh tú",
-        "ar mhaith leat"
-       ]
+       "label": "ask if he will come",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+dt[ií][oó]cf[aá][ií]dh|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+mh[aá][ií]th[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+mb[eé][ií]dh[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:dt|th|t)[aá]r|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]d[ií]r[^\\p{L}\\p{M}\\d]+l[eé][aá]t|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[eé][aá]cht|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[eé][aá]df[aá]|n[aá]ch[^\\p{L}\\p{M}\\d]+dt[ií][oó]cf[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[aá]r|(?:dt|th|t)[ií][oó]cf[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+dt[ií][oó]cf[aá][ií]dh[^\\p{L}\\p{M}\\d]+(?:(?:ts|sh|s)[eé]|(?:ts|sh|s)[ií]|(?:mh|m)[eé]))(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tiocfaidh, go raibh maith agat! Beidh mo lá breithe ann Dé Sathairn freisin.",
@@ -2469,14 +2541,19 @@
      ],
      "require": [
       {
-       "label": "Use lá breithe sona or tá fáilte romhat",
-       "type": "contains",
-       "any": [
-        "lá breithe sona",
-        "tá fáilte romhat"
-       ]
+       "label": "wish him a happy birthday, or say he is welcome",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)r[eé][ií]th[eé]|(?:bhf|fh|f)[aá][ií]lt[eé]|(?:gc|ch|c)[oó]mhgh[aá][ií]rd[eé][aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "wish it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|n[ií]l[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá][ií]lt[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2547,6 +2624,9 @@
        "x": "Íosfaidh mé cáca.",
        "en": "I will eat cake."
       }
+     ],
+     "alts": [
+      "Céard a íosfaidh tú?"
      ]
     },
     {
@@ -2565,8 +2645,17 @@
      "model2": [
       {
        "x": "Inniu an deichiú lá de Mheán Fómhair.",
-       "en": "Today is the tenth of September."
+       "en": "Today is the tenth of September.",
+       "alts": [
+        "Is é inniu an deichiú lá de Mheán Fómhair.",
+        "Inniu an deichiú lá de mhí Mheán Fómhair."
+       ]
       }
+     ],
+     "alts": [
+      "Cén dáta é inniu?",
+      "Cad é an dáta inniu?",
+      "Cén dáta atá inniu ann?"
      ]
     },
     {
@@ -2608,7 +2697,14 @@
      "model": [
       {
        "x": "Cathain a thiocfaidh tú?",
-       "en": "When will you come?"
+       "en": "When will you come?",
+       "alts": [
+        "Cathain a thiocfaidh sibh?",
+        "Cén uair a thiocfaidh tú?",
+        "Cén uair a thiocfaidh sibh?",
+        "Cá huair a thiocfaidh tú?",
+        "Cá huair a thiocfaidh sibh?"
+       ]
       }
      ]
     }

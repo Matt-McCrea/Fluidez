@@ -294,17 +294,27 @@
       {
        "en": "That is not the key.",
        "x": "Dat is niet de sleutel.",
-       "why": "Niet before de."
+       "why": "Niet before de.",
+       "alts": [
+        "Dat is de sleutel niet."
+       ]
       },
       {
        "en": "Is the window open?",
        "x": "Is het raam open?",
-       "why": "Raam is a het-word."
+       "why": "Raam is a het-word.",
+       "alts": [
+        "Is het venster open?"
+       ]
       },
       {
        "en": "The drawer is closed.",
        "x": "De la is dicht.",
-       "why": "La is a de-word."
+       "why": "La is a de-word.",
+       "alts": [
+        "De la is gesloten.",
+        "De lade is dicht."
+       ]
       },
       {
        "en": "The little cupboard is not open.",
@@ -319,7 +329,10 @@
       {
        "en": "Is the cupboard closed?",
        "x": "Is de kast dicht?",
-       "why": "Kast is a de-word."
+       "why": "Kast is a de-word.",
+       "alts": [
+        "Is de kast gesloten?"
+       ]
       }
      ]
     },
@@ -421,6 +434,9 @@
         "niet",
         "de",
         "sleutel"
+       ],
+       "alts": [
+        "Dat is de sleutel niet."
        ]
       },
       {
@@ -467,8 +483,12 @@
         {
          "label": "Open or closed",
          "type": "regex",
-         "pattern": "\\b(open|dicht)\\b",
+         "pattern": "\\b(open|dicht|gesloten|geopend|op slot)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heb een bed en een tafel. Ik heb geen lamp. Het raam is open."
@@ -796,7 +816,10 @@
       },
       {
        "en": "the windows",
-       "x": "de ramen"
+       "x": "de ramen",
+       "alts": [
+        "de vensters"
+       ]
       },
       {
        "en": "the cats",
@@ -936,6 +959,10 @@
          "type": "regex",
          "pattern": "\\b(twee|drie|vier|vijf|zes|zeven|acht|negen|tien)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik heb veel boeken en een paar planten. De kamer heeft twee ramen."
@@ -1354,7 +1381,8 @@
        "x": "Er staat een kast in de kamer.",
        "alts": [
         "Er is een kast in de kamer.",
-        "In de kamer staat een kast."
+        "In de kamer staat een kast.",
+        "In de kamer staat er een kast."
        ],
        "why": "A new thing needs er."
       },
@@ -1363,7 +1391,12 @@
        "x": "Er zijn twee ramen in de kamer.",
        "alts": [
         "Er zitten twee ramen in de kamer.",
-        "De kamer heeft twee ramen."
+        "De kamer heeft twee ramen.",
+        "In de kamer zijn er twee ramen.",
+        "In de kamer zijn twee ramen.",
+        "Er zijn twee vensters in de kamer.",
+        "Er zitten twee vensters in de kamer.",
+        "De kamer heeft twee vensters."
        ],
        "why": "Er zijn for a plural."
       },
@@ -1377,7 +1410,10 @@
       },
       {
        "en": "The cat sits behind the door.",
-       "x": "De kat zit achter de deur."
+       "x": "De kat zit achter de deur.",
+       "alts": [
+        "De poes zit achter de deur."
+       ]
       }
      ]
     },
@@ -1416,7 +1452,8 @@
        "alts": [
         "In de kamer staan twee stoelen.",
         "Er zijn twee stoelen in de kamer.",
-        "In de kamer zijn twee stoelen."
+        "In de kamer zijn twee stoelen.",
+        "Er staan in de kamer twee stoelen."
        ],
        "chips": [
         "er",
@@ -1492,6 +1529,10 @@
          "type": "regex",
          "pattern": "\\b(op|in|aan|naast|achter|onder|tussen|bij)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Het bed staat naast het raam. De lamp hangt aan de muur. Mijn boeken liggen op de vloer."
@@ -2011,12 +2052,17 @@
      "en": "There is a bed in the room.",
      "x": "Er staat een bed in de kamer.",
      "alts": [
-      "Er is een bed in de kamer."
+      "Er is een bed in de kamer.",
+      "In de kamer staat er een bed.",
+      "In de kamer staat een bed."
      ]
     },
     {
      "en": "The table stands next to the window.",
-     "x": "De tafel staat naast het raam."
+     "x": "De tafel staat naast het raam.",
+     "alts": [
+      "De tafel staat naast het venster."
+     ]
     },
     {
      "en": "There are two chairs and a lamp.",
@@ -2041,12 +2087,20 @@
      "x": "Er is geen sleutel in de la.",
      "alts": [
       "Er zit geen sleutel in de la.",
-      "Er ligt geen sleutel in de la."
+      "Er ligt geen sleutel in de la.",
+      "In de la is er geen sleutel.",
+      "In de la is geen sleutel.",
+      "Er is geen sleutel in de lade.",
+      "Er zit geen sleutel in de lade.",
+      "Er ligt geen sleutel in de lade."
      ]
     },
     {
      "en": "The little cupboard is closed.",
-     "x": "Het kastje is dicht."
+     "x": "Het kastje is dicht.",
+     "alts": [
+      "Het kastje is gesloten."
+     ]
     }
    ]
   }
@@ -2069,7 +2123,10 @@
     {
      "x": "De tafel staat naast het raam.",
      "en": "The table stands next to the window.",
-     "s": "Samir"
+     "s": "Samir",
+     "alts": [
+      "De tafel staat naast het venster."
+     ]
     },
     {
      "x": "En waar ligt de sleutel?",
@@ -2079,7 +2136,12 @@
     {
      "x": "Er is geen sleutel in de la.",
      "en": "There is no key in the drawer.",
-     "s": "Samir"
+     "s": "Samir",
+     "alts": [
+      "In de la is er geen sleutel.",
+      "In de la is geen sleutel.",
+      "Er is geen sleutel in de lade."
+     ]
     },
     {
      "x": "Er staat een doos met sleutels op de trap.",
@@ -2089,7 +2151,10 @@
     {
      "x": "Het blauwe kastje is dicht.",
      "en": "The little blue cupboard is closed.",
-     "s": "Clare"
+     "s": "Clare",
+     "alts": [
+      "Het blauwe kastje is gesloten."
+     ]
     },
     {
      "x": "Ja, en er is geen sleutel.",
@@ -2113,6 +2178,35 @@
       "Goedemiddag. Waar staat het bed?",
       "Dag mevrouw. Waar staat het bed?",
       "Goedemiddag, mevrouw. Waar is het bed?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d[eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë][iîï][eéèêë]m[iîï]dd[aàâä]g|g[oôö][eéèêë]d[eéèêë]nd[aàâä]g|d[aàâä]g|h[aàâä]ll[oôö])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "greet her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:waar (is|staat|vind|kan|zie)[^.!]*bed)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask where the bed is"
+      },
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2123,6 +2217,41 @@
       "Staat er een tafel in de kamer?",
       "Is er een tafel in de kamer?",
       "Is er een tafel?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[aàâä]f[eéèêë]l)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "a table"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[iîï]s[^\\p{L}\\d]+[eéèêë]r|st[aàâä][aàâä]t[^\\p{L}\\d]+[eéèêë]r|st[aàâä][aàâä]t[^\\p{L}\\d]+h[iîï][eéèêë]r|h[eéèêë][eéèêë]ft[^\\p{L}\\d]+d[eéèêë][^\\p{L}\\d]+k[aàâä]m[eéèêë]r|h[eéèêë][eéèêë]ft[^\\p{L}\\d]+[uùûü]|h[eéèêë]bt[^\\p{L}\\d]+[uùûü]|z[iîï][eéèêë][^\\p{L}\\d]+[iîï]k)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask if there is one"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2136,13 +2265,17 @@
      ],
      "require": [
       {
-       "label": "Use geen",
-       "type": "contains",
-       "any": [
-        "geen"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:geen (grote |kleine |mooie |nieuwe )?lamp(en)?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you have no lamp: geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Er staat een lamp naast het bed.",
@@ -2152,6 +2285,35 @@
       "Is het raam open?",
       "Is het raam open, mevrouw?",
       "Staat het raam open?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:r[aàâä][aàâä]m)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the window"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[oôö]p[eéèêë]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask if it is open"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2162,6 +2324,43 @@
       "Ja, de kamer is goed. Dank u wel.",
       "Ja, dank u wel.",
       "De kamer is goed, dank u wel."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:g[oôö][eéèêë]d|g[oôö][eéèêë]d[eéèêë]|m[oôö][oôö][iîï]|m[oôö][oôö][iîï][eéèêë]|f[iîï]jn|f[iîï]jn[eéèêë]|pr[iîï]m[aàâä]|l[eéèêë][uùûü]k|l[eéèêë][uùûü]k[eéèêë]|j[aàâä])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say it is good"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2419,7 +2618,10 @@
    "x": "Ik heb geen kat.",
    "why": "Geen replaces een.",
    "kind": "type",
-   "lesson": "a1-03-l1"
+   "lesson": "a1-03-l1",
+   "alts": [
+    "Ik heb geen poes."
+   ]
   },
   {
    "en": "The photos hang on the wall.",
@@ -2434,7 +2636,8 @@
    "alts": [
     "Er is een lamp in de kamer.",
     "In de kamer staat een lamp.",
-    "In de kamer is een lamp."
+    "In de kamer is een lamp.",
+    "In de kamer staat er een lamp."
    ],
    "why": "A new thing needs er.",
    "kind": "type",
@@ -2445,14 +2648,20 @@
    "x": "De kat zit onder de tafel.",
    "why": "Zitten is for sitting.",
    "kind": "type",
-   "lesson": "a1-03-l3"
+   "lesson": "a1-03-l3",
+   "alts": [
+    "De poes zit onder de tafel."
+   ]
   },
   {
    "en": "Where does the cat sit?",
    "x": "Waar zit de kat?",
    "why": "A cat sits: zit.",
    "kind": "type",
-   "lesson": "a1-03-l3"
+   "lesson": "a1-03-l3",
+   "alts": [
+    "Waar zit de poes?"
+   ]
   },
   {
    "q": "De deur is ___ open.",
@@ -2498,6 +2707,9 @@
     "op",
     "de",
     "stoel"
+   ],
+   "alts": [
+    "Op de stoel ligt de foto."
    ]
   },
   {
@@ -2513,6 +2725,9 @@
     "in",
     "de",
     "kamer"
+   ],
+   "alts": [
+    "Er staan in de kamer twee tafels."
    ]
   },
   {

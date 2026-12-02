@@ -51,6 +51,12 @@
 .g-opt.right::before { content:'✓ '; }
 .g-opt.wrong::before { content:'✗ '; }
 .g-opt.has-ru::before, .g-opt.has-ar::before, .g-opt.has-sp::before { content:none; }
+/* options in two lines (the word and its sound): the mark sits at the end of the box */
+.g-opt.has-ru, .g-opt.has-ar, .g-opt.has-sp { position:relative; }
+.g-opt.has-ru.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after,
+.g-opt.has-ru.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { position:absolute; right:14px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.05rem; }
+.g-opt.has-ru.right::after, .g-opt.has-ar.right::after, .g-opt.has-sp.right::after { content:'✓'; }
+.g-opt.has-ru.wrong::after, .g-opt.has-ar.wrong::after, .g-opt.has-sp.wrong::after { content:'✗'; }
 .g-correct { display:block; margin-top:12px; padding:12px 16px 14px; scroll-margin-bottom:96px; }
 .g-correct.is-right { border-left-color:var(--good); }
 .g-fb-verdict { font-size:.86rem; font-weight:700; color:var(--muted); margin-bottom:4px; }
@@ -233,7 +239,8 @@ button.voice-btn { inline-size:44px; block-size:44px; min-height:44px; }
 .spk-i { width:1.25em; height:1.25em; display:block; margin:auto; }
 .spk, .g-speaker, .abc-spk, .abc-hear, .speak-btn { color:var(--go); display:inline-flex; align-items:center; justify-content:center; }
 .spk[hidden], .speak-btn[hidden] { display:none; }
-.g-speaker .spk-i, .spk.big .spk-i, .abc-hear .spk-i { width:1.5em; height:1.5em; }
+.g-speaker .spk-i, .spk.big .spk-i, .abc-hear .spk-i, .abc-art-spk .spk-i { width:1.5em; height:1.5em; }
+.abc-art-spk { opacity:1; }
 /* conversation: the speaker stands on the name line, in a column of its own */
 .cv-bubble { padding:6px 10px 10px 14px; min-width:60%; }
 .cv-who { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:44px; margin:0; text-transform:none; letter-spacing:0; }

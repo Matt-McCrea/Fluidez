@@ -364,7 +364,8 @@
        "en": "I speak a little English.",
        "x": "Je parle un peu anglais.",
        "alts": [
-        "Je parle un peu l'anglais."
+        "Je parle un peu l'anglais.",
+        "Je parle un peu d'anglais."
        ]
       },
       {
@@ -482,7 +483,7 @@
         {
          "label": "Where you live",
          "type": "regex",
-         "pattern": "habite",
+         "pattern": "habite|\\bvis\\b|\\bvit\\b|\\bvivons\\b",
          "flags": "i"
         },
         {
@@ -496,6 +497,10 @@
          "type": "regex",
          "pattern": "parle",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'habite à Leeds. Je travaille dans une école. Je parle anglais et un peu français."
@@ -728,7 +733,6 @@
       {
        "q": "Elle ___ habite pas ici.",
        "x": "n'",
-       "alts": [],
        "en": "She does not live here.",
        "why": "Before a vowel ne becomes n'."
       },
@@ -855,17 +859,25 @@
      "items": [
       {
        "en": "I do not like coffee.",
-       "x": "Je n'aime pas le café."
+       "x": "Je n'aime pas le café.",
+       "alts": [
+        "J'aime pas le café."
+       ]
       },
       {
        "en": "She does not live here.",
-       "x": "Elle n'habite pas ici."
+       "x": "Elle n'habite pas ici.",
+       "alts": [
+        "Elle habite pas ici."
+       ]
       },
       {
        "en": "We do not have a key.",
        "x": "Nous n'avons pas de clé.",
        "alts": [
-        "On n'a pas de clé."
+        "On n'a pas de clé.",
+        "Nous avons pas de clé.",
+        "On a pas de clé."
        ]
       },
       {
@@ -886,7 +898,10 @@
       },
       {
        "en": "It is not a problem.",
-       "x": "Ce n'est pas un problème."
+       "x": "Ce n'est pas un problème.",
+       "alts": [
+        "C'est pas un problème."
+       ]
       }
      ]
     },
@@ -981,6 +996,10 @@
          "type": "regex",
          "pattern": "n['’]aime pas|d[ée]teste",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "J'aime le thé et j'adore la musique. Je n'aime pas marcher."
@@ -1463,7 +1482,10 @@
       },
       {
        "en": "I do not know.",
-       "x": "Je ne sais pas."
+       "x": "Je ne sais pas.",
+       "alts": [
+        "Je sais pas."
+       ]
       },
       {
        "en": "forty-one",
@@ -1565,6 +1587,10 @@
          "type": "regex",
          "pattern": "\\b(je|j['’])",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Où est-ce que tu travailles ? Pourquoi est-ce que tu es à Besançon ? Je travaille dans une école."
@@ -2046,7 +2072,10 @@
     },
     {
      "en": "He lives here, but he does not speak a lot.",
-     "x": "Il habite ici, mais il ne parle pas beaucoup."
+     "x": "Il habite ici, mais il ne parle pas beaucoup.",
+     "alts": [
+      "Il habite ici, mais il parle pas beaucoup."
+     ]
     },
     {
      "en": "I have a card from Nantes for Monsieur Morel.",
@@ -2054,7 +2083,10 @@
     },
     {
      "en": "He does not have a friend in Nantes.",
-     "x": "Il n'a pas d'ami à Nantes."
+     "x": "Il n'a pas d'ami à Nantes.",
+     "alts": [
+      "Il a pas d'ami à Nantes."
+     ]
     },
     {
      "en": "So who is J.?",
@@ -2067,7 +2099,10 @@
     },
     {
      "en": "I do not know.",
-     "x": "Je ne sais pas."
+     "x": "Je ne sais pas.",
+     "alts": [
+      "Je sais pas."
+     ]
     }
    ]
   }
@@ -2087,11 +2122,17 @@
     },
     {
      "x": "Je parle anglais, et un peu français.",
-     "en": "I speak English, and a little French."
+     "en": "I speak English, and a little French.",
+     "alts": [
+      "Je parle anglais, et un peu de français."
+     ]
     },
     {
      "x": "Je n'aime pas le café, mais j'adore le thé.",
-     "en": "I do not like coffee, but I love tea."
+     "en": "I do not like coffee, but I love tea.",
+     "alts": [
+      "J'aime pas le café, mais j'adore le thé."
+     ]
     },
     {
      "x": "Je cherche un ami pour parler français.",
@@ -2122,6 +2163,31 @@
       "Salut ! Je m'appelle Nina. J'habite ici.",
       "Je m'appelle Nina, et j'habite à Besançon.",
       "Salut, je m'appelle Nina. Oui, j'habite à Besançon."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+m[^\\p{L}\\d]{0,2}[aàâä]pp[eéèêë]ll[eéèêë]|moi,? c['’]est|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "give your name"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}h[aàâä]b[iîï]t[eéèêë]|j[eéèêë][^\\p{L}\\d]+v[iîï]s|[oôö][uùûü][iîï][^\\p{L}\\d]+(?:[iîï][cç][iîï]|[aàâä]))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where you live"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2134,6 +2200,37 @@
       "Oui, je suis assistante et je travaille dans un lycée.",
       "Oui, je travaille dans une école.",
       "Oui, je travaille au lycée."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[eéèêë][^\\p{L}\\d]+tr[aàâä]v[aàâä][iîï]ll[eéèêë]|j[eéèêë][^\\p{L}\\d]+s[uùûü][iîï]s(?:[^.?!]*[^\\p{L}\\d.?!])(?:pr[oôö]f[eéèêë]ss[eéèêë][uùûü]r[eéèêë]|pr[oôö]f[eéèêë]ss[eéèêë][uùûü]r|pr[oôö]f|[aàâä]ss[iîï]st[aàâä]nt[eéèêë]|[aàâä]ss[iîï]st[aàâä]nt|[eéèêë]ns[eéèêë][iîï]gn[aàâä]nt[eéèêë]|[eéèêë]ns[eéèêë][iîï]gn[aàâä]nt)|j[^\\p{L}\\d]{0,2}[eéèêë]ns[eéèêë][iîï]gn[eéèêë]|^[^\\p{L}]*(oui,? )?(dans|au|à))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say that you work"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[eéèêë][cç][oôö]l[eéèêë]|ly[cç][eéèêë][eéèêë]|[cç][oôö]ll[eéèêë]g[eéèêë]|assistante?|professeure?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "in a school"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2144,6 +2241,25 @@
       "J'aime la musique et le cinéma.",
       "J'adore le cinéma et la musique.",
       "J'adore la musique et j'aime beaucoup le cinéma."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:j[^\\p{L}\\d]{0,2}[aàâä][iîï]m[eéèêë]|j[^\\p{L}\\d]{0,2}[aàâä]d[oôö]r[eéèêë]|j[eéèêë][^\\p{L}\\d]+pr[eéèêë]f[eéèêë]r[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you like"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2154,6 +2270,19 @@
       "Je n'aime pas le café.",
       "Je déteste le café.",
       "Je n'aime pas le café, mais j'aime le thé."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+p[aàâä]s|[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+p[aàâä]s|d[eéèêë]t[eéèêë]st[eéèêë]|n[^\\p{L}\\d]{0,2}[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+(?:n[iîï]|pl[uùûü]s))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you do not like"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2166,6 +2295,25 @@
       "Parce que j'aime le français.",
       "Parce que j'habite à Besançon.",
       "Parce que j'aime la France."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:parce qu(e |['’])\\p{L}+[^]*)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "use parce que"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[^\\p{L}\\d]{0,2}h[aàâä]b[iîï]t[eéèêë][^\\p{L}\\d]+p[aàâä]s|n[eéèêë][^\\p{L}\\d]+tr[aàâä]v[aàâä][iîï]ll[eéèêë][^\\p{L}\\d]+p[aàâä]s|n[^\\p{L}\\d]{0,2}[aàâä][iîï]m[eéèêë][^\\p{L}\\d]+p[aàâä]s[^\\p{L}\\d]+(?:l[eéèêë][^\\p{L}\\d]+fr[aàâä]n[cç][aàâä][iîï]s|l[aàâä][^\\p{L}\\d]+fr[aàâä]n[cç][eéèêë])|d[eéèêë]t[eéèêë]st[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say why you speak it"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2421,7 +2569,9 @@
    "en": "We do not work here.",
    "x": "Nous ne travaillons pas ici.",
    "alts": [
-    "On ne travaille pas ici."
+    "On ne travaille pas ici.",
+    "Nous travaillons pas ici.",
+    "On travaille pas ici."
    ],
    "lesson": "a1-03-l2"
   },
@@ -2432,7 +2582,10 @@
    "alts": [
     "J'adore le café mais je n'aime pas le thé.",
     "J'aime le café, mais je n'aime pas le thé.",
-    "J'aime beaucoup le café, mais je n'aime pas le thé."
+    "J'aime beaucoup le café, mais je n'aime pas le thé.",
+    "J'adore le café, mais j'aime pas le thé.",
+    "J'aime le café, mais j'aime pas le thé.",
+    "J'aime beaucoup le café, mais j'aime pas le thé."
    ],
    "lesson": "a1-03-l2"
   },
@@ -2514,6 +2667,10 @@
     "de",
     "clés",
     ""
+   ],
+   "alts": [
+    "Combien de clés tu as ?",
+    "Combien tu as de clés ?"
    ]
   },
   {

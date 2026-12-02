@@ -2919,7 +2919,13 @@
     },
     {
      "x": "Ní chreidim an rud a dúirt sé.",
-     "en": "I don't believe what he said."
+     "en": "I don't believe what he said.",
+     "alts": [
+      "Ní chreidim an méid a dúirt sé.",
+      "Ní chreidim a ndúirt sé.",
+      "Ní chreideann mé an rud a dúirt sé.",
+      "Ní chreideann mé an méid a dúirt sé."
+     ]
     },
     {
      "x": "Tá sé de cheart agat cóip a fháil de gach a bhfuil ann.",
@@ -3066,16 +3072,25 @@
      ],
      "require": [
       {
-       "label": "The document",
+       "label": "say you found a document",
        "type": "regex",
-       "pattern": "doiciméad|dhoiciméad|ndoiciméad|bileog|bhileog|cóip|chóip|páipéar|pháipéar"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[uú][aá][ií]r[\\p{L}\\p{M}]*|th[aá][ií]n[ií]g[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[aá]r|(?:h|n-?|t-?)?[aá][ií]ms[ií][\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]ms[ií]gh[\\p{L}\\p{M}]*|(?:nd|dh|d)[oó][ií]c[ií]m[eé][aá]d|(?:bp|ph|p)[aá][ií]p[eé][aá]r|l[eé][aá]th[aá]n[aá]ch|(?:gc|ch|c)[oó][ií]p|(?:mb|bh|b)[ií]l[eé][oó]g|(?:ts|sh|s)cr[ií]bh[ií]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask for advice",
+       "label": "say it was in a book",
        "type": "regex",
-       "pattern": "comhairle|chomhairle|cabhair|cúnamh|chabhrú"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:l[eé][aá]bh[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you need advice",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]mh[aá][ií]rl[eé]|(?:gc|ch|c)[aá]bh[aá][ií]r|(?:gc|ch|c)[uú]n[aá]mh|(?:dt|th|t)r[eé][oó][ií]r|(?:gc|ch|c)[aá]bhr[uú]|(?:gc|ch|c)[aá]bhr[aá][ií]gh|(?:h|n-?|t-?)?[eé][oó]l[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cé a d'fhág an doiciméad sa leabhar?",
@@ -3088,16 +3103,25 @@
      ],
      "require": [
       {
-       "label": "It isn't known",
+       "label": "say it is not known who left it",
        "type": "regex",
-       "pattern": "ní fios|níl a fhios"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[ií][oó]s|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?fh[ií][oó]s|n[ií][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][oó]l|(?:h|n-?|t-?)?[aá]n[aá][ií]thn[ií]d|n[ií]l[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][oó]l[aá]s|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:gc|ch|c)[ií]nnt[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "No name",
+       "label": "say there is no name",
        "type": "regex",
-       "pattern": "ainm|síniú"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][ií]nm|(?:h|n-?|t-?)?[aá][ií]nmn[\\p{L}\\p{M}]*|(?:ts|sh|s)[ií]n[ií][\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]th[eé][aá]nt[aá]s)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you know who",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+fh[ií][oó]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][oó]l[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus cad atá scríofa ann?",
@@ -3110,16 +3134,25 @@
      ],
      "require": [
       {
-       "label": "What it is: minutes or notes of a meeting",
+       "label": "say it is minutes",
        "type": "regex",
-       "pattern": "miontuairisc|mhiontuairisc|nótaí|cruinni"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[ií][oó]nt[uú][aá][ií]r[ií]sc[\\p{L}\\p{M}]*|n[oó]t[aá][ií]|(?:gc|ch|c)r[uú][ií]nn[ií][uú]|(?:gc|ch|c)r[uú][ií]nn[ií]th[eé]|(?:h|n-?|t-?)?[aá]ch[oó][ií]mr[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "It isn't in the official record",
+       "label": "say the official record",
        "type": "regex",
-       "pattern": "oifigiúil|oifigiúla|taifead"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[oó][ií]f[ií]g[ií][uú][ií]l|(?:h|n-?|t-?)?[oó][ií]f[ií]g[ií][uú]l[aá]|(?:dt|th|t)[aá][ií]f[eé][aá]d|(?:dt|th|t)[aá][ií]f[ií]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it is not in it",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|n[ií]|n[aá]ch|(?:ng|gh|g)[aá]n|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+l[aá]r|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][aá]rr[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tuigim. Ar thaispeáin tú d'aon duine é?",
@@ -3132,16 +3165,31 @@
      ],
      "require": [
       {
-       "label": "Say that you haven't",
+       "label": "say you have not shown it",
        "type": "regex",
-       "pattern": "níor thaispeáin"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][oó]r|n[ií][^\\p{L}\\p{M}\\d]+fh[aá]c[aá]|n[ií]l[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:bhf|fh|f)[eé][ií]cth[eé]|l[eé][ií]r[ií]th[eé])|n[ií][^\\p{L}\\p{M}\\d]+dh[eé][aá]rn[aá]|n[ií][^\\p{L}\\p{M}\\d]+th[aá][ií]sp[eé][aá][ií]n|n[ií][^\\p{L}\\p{M}\\d]+r[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask about publishing",
+       "label": "ask if you may publish it",
        "type": "regex",
-       "pattern": "fhoilsiú|i gcló|craoladh|chraoladh"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[oó][ií]ls[ií][\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+gcl[oó]|(?:gc|ch|c)r[aá][oó]l[\\p{L}\\p{M}]*|(?:ts|sh|s)c[aá][ií]p[\\p{L}\\p{M}]*|(?:bp|ph|p)[oó][ií]bl[ií][uú]|ph[oó][ií]bl[ií][uú]|(?:gc|ch|c)[uú]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá][ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask if it is allowed",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][aá]d[\\p{L}\\p{M}]*|(?:gc|ch|c)[eé][aá]rt|(?:bhf|fh|f)[eé][ií]d[ií]r|bhf[eé][aá]df[aá][ií]nn|(?:nd|dh|d)l[eé][aá]th[aá]ch|(?:nd|dh|d)l[ií]|(?:nd|dh|d)l[ií]th[ií][uú][ií]l|(?:gc|ch|c)[eé][aá]d[uú])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say you showed it",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:th[aá][ií]sp[eé][aá][ií]n[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Níl. Tá ainmneacha ann, agus tá ceart chun príobháideachais ag gach duine.",
@@ -3154,16 +3202,23 @@
      ],
      "require": [
       {
-       "label": "Say that you understand",
+       "label": "say you understand",
        "type": "regex",
-       "pattern": "tuigim|ceart go leor"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[uú][ií]g[\\p{L}\\p{M}]*|(?:gc|ch|c)[eé][aá]rt[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+n[oó]s|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+l[eé][oó]r|(?:h|n-?|t-?)?[oó])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask what you may do",
+       "label": "ask what you are entitled to do",
        "type": "regex",
-       "pattern": "(cad|céard)[^?]*(dhéanamh|ceadaithe|cheart|chead|cead)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:ch[eé][aá]rt|(?:gc|ch|c)[eé][aá]rt|(?:gc|ch|c)[eé][aá]d[\\p{L}\\p{M}]*|(?:bhf|fh|f)[eé][ií]d[ií]r|dh[eé][aá]n[aá]mh|(?:nd|dh|d)l[eé][aá]th[aá]ch|(?:nd|dh|d)l[ií]th[ií][uú][ií]l|bhf[uú][ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá sé de cheart agat scríobh chuig an gcoiste agus gach a bhfuil acu a iarraidh.",
@@ -3176,16 +3231,19 @@
      ],
      "require": [
       {
-       "label": "If you are refused",
+       "label": "ask about being refused",
        "type": "regex",
-       "pattern": "diúlta|dhiúlta"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[ií][uú]lt[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask what then",
+       "label": "ask what will happen",
        "type": "regex",
-       "pattern": "cad|céard|conas"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]d|(?:gc|ch|c)[eé][aá]rd|(?:gc|ch|c)[oó]n[aá]s|(?:gc|ch|c)[eé]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is féidir leat achomharc a dhéanamh laistigh de cheithre seachtaine.",
@@ -3198,16 +3256,25 @@
      ],
      "require": [
       {
-       "label": "What to do first",
+       "label": "ask what to do first",
        "type": "regex",
-       "pattern": "ar dtús|chéad rud|an chéad"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+dt[uú]s|(?:h|n-?|t-?)?[aá]r[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s|(?:gc|ch|c)[eé][aá]d|(?:dt|th|t)[uú]s|(?:dt|th|t)[oó]s[\\p{L}\\p{M}]*|(?:ts|sh|s)[uú]l[aá]|r[oó][ií]mh|dt[oó]s[aá]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Thank the solicitor",
+       "label": "ask",
        "type": "regex",
-       "pattern": "maith agat|b(h)?uíoch"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]d|(?:gc|ch|c)[eé][aá]rd|(?:gc|ch|c)[eé]n|(?:gc|ch|c)[oó]n[aá]s|(?:gc|ch|c)[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "thank the solicitor",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh|(?:mb|bh|b)[uú][ií][\\p{L}\\p{M}]*|(?:mh|m)[ií]l[eé]|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá]t|(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[aá][ií]bh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

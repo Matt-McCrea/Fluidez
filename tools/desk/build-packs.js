@@ -1,6 +1,9 @@
 /* node tools/desk/build-packs.js <lang>: the phone practice packs from desk chapter data. es -> data/packs.js, others -> <app>/data/packs.js
- * A lesson gives at most 12 questions, so that a phone can keep up with the desk: first the lesson's words that the app's own
- * word and phrase lists do not have (they are nowhere else on the phone), then its sentences, then its other words.
+ * A lesson gives at most 12 questions, so that a phone can keep up with the desk. First what the lesson teaches: its typed
+ * sentences and gaps, one from each set in turn (the last set first), spread over each set, then choices, then longer lines;
+ * then at most four of its words (v: 1), first those the app's own lists do not have and its sentences do not hold.
+ * Written mixed: a sentence, a word, two sentences, a word. A question an earlier lesson already gives (the same word, the
+ * same line) is left out, so one question is one card; d on the question that stays holds the key it had here before.
  * i on a question and w on a lesson are the app's ids of words it does have: shared/hoy.js sends them to the Words game. */
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
@@ -54,26 +57,69 @@ CH.forEach(([, ch]) => ch.lessons.forEach(l => {
   count(LEX.en, l.canDo || ''); count(LEX.en, l.title || '');
 }));
 LEX.en.forEach(v => { LEX.ne += v; }); LEX.x.forEach(v => { LEX.nx += v; });
+/* ---- choosing a lesson's twelve ---------------------------------------------------------------------------------- */
+const MAX = 12, WORDS = 4;
+let nDup = 0, nWords = 0;
+/* how a question is kept on the phone (shared/hoy.js itemKey), and the keys of the packs now live: a question that leaves
+ * a lesson because an earlier lesson has it keeps the learner's record by its old key, in d on the question that stays */
+const hashK = t => { let h = 5381; t = String(t); for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+const keyOf = (lid, it) => lid + '|' + hashK((it.q || '') + '|' + (it.x != null ? it.x : it.a));
+const OLD = new Set(), OLD_D = {};
+(() => {
+  let t = '';
+  try { t = require('child_process').execFileSync('git', ['show', 'HEAD:' + APP + '/packs.js'], { cwd: R, encoding: 'utf8', maxBuffer: 1 << 27, stdio: ['ignore', 'pipe', 'ignore'] }); } catch (e) { return; }
+  const c = { window: {} }; try { vm.runInNewContext(t, c); } catch (e) { return; }
+  ((c.window.PRACTICE_PACKS || {}).chapters || []).forEach(ch => ch.lessons.forEach(l => l.items.forEach(it => { const k = keyOf(l.id, it); OLD.add(k); if (it.d) OLD_D[k] = (OLD_D[k] || []).concat(it.d); })));
+})();
+/* the line a question shows once answered, for comparing: no marks, stress, hints in brackets or case */
+const norm = t => String(t || '').normalize('NFC').toLowerCase().replace(/[̀́]/g, '').normalize('NFC').replace(/\([^)]*\)/g, ' ').replace(/[.,;:!?¿¡…"“”«»؟،]/g, ' ').replace(/\s+/g, ' ').trim();
+const filled = o => { const l0 = String(o.q).split('\n')[0]; return o.k === 'gap' ? l0.replace('___', o.x) : o.k === 'choose' ? (/___/.test(l0) ? l0.replace('___', o.a) : o.q + ' = ' + o.a) : o.x; };
+const gkey = o => o.v || (o.k === 'type' && wc(norm(o.x)) <= 3 && !/:/.test(o.q)) ? 'W:' + bare(o.x) : 'S:' + norm(filled(o));
+const GLOBAL = new Map();
+/* a typed line of one word: a word, not the lesson's point ("¿Me ayudas?" is a line, though the word list has it too) */
+const wordy = i => !/:/.test(i.en) && wc(norm(i.x)) === 1;
+/* a gap for an older word, cued in English: "Cheannódh sí an teach dá mbeadh ___ aici. (deposit)", why "Deposit: éarlais." */
+const wordGap = i => { const h = /\(([^()]+)\)\s*$/.exec(String(i.q)); return !!(h && i.why && String(i.why).toLowerCase().indexOf(h[1].toLowerCase().trim() + ':') === 0); };
+/* a set's questions in an order spread over it: first, middle, quarters, ... */
+const spread = a => { const o = [], n = a.length; for (let d = 1; o.length < n && d <= 64; d *= 2) for (let k = 0; k < d; k++) { const i = Math.floor(n * (2 * k + 1) / (2 * d)) - (d === 1 ? Math.floor(n / 2) : 0); if (i >= 0 && i < n && o.indexOf(i) < 0) o.push(i); } for (let i = 0; i < n; i++) if (o.indexOf(i) < 0) o.push(i); return o.map(i => a[i]); };
 CH.forEach(([c, ch]) => {
   out.push({ id: c.id, band: c.band, n: c.n, title: c.title, lessons: ch.lessons.map(l => {
-    const items = [], seen = new Set();
-    const put = it => { const k = it.k + '|' + (it.x || it.a) + '|' + it.q; if (seen.has(k)) return; seen.add(k); items.push(it); };
-    const by = { only: [], type: [], gap: [], choose: [], word: [] };
-    (l.sets || []).forEach(s => s.items.forEach(i => {   // kinds not named here (order, match, personal, fix) stay on the desk
-      if (s.kind === 'type' && i.en && wc(i.x) <= 6 && !/___/.test(i.x)) { const all = [...new Set(expand(i.x).concat(...(i.alts || []).map(expand)))]; const o = { k: 'type', q: i.en, x: all[0] }; if (all.length > 1) o.alts = all.slice(1, 14); if (i.why) o.w = i.why; by.type.push(o); }
-      if (s.kind === 'gap' && wc(i.x) <= 3 && wc(i.q) <= 14) { const o = { k: 'gap', q: i.q + (i.en ? '\n' + i.en : ''), x: i.x }; if (i.alts && i.alts.length) o.alts = [].concat(...i.alts.map(expand)); if (i.why) o.w = i.why; by.gap.push(o); }
-      if (s.kind === 'choose' && i.options.length <= 4 && i.options.every(x => String(x).length <= 44) && wc(i.q + ' ' + (i.x || '')) <= 26) { if (!inLanguage(i.q + (i.x ? '\n' + i.x : ''), i.options)) { dropped.push(l.id + ': ' + i.q + ' => ' + i.options[i.answer]); return; } const o = { k: 'choose', q: i.q + (i.x ? '\n' + i.x : ''), a: i.options[i.answer], o: i.options }; if (i.why) o.w = i.why; by.choose.push(o); }
-    }));
-    const ids = [];
-    (l.words || []).forEach(w => { const two = pairOf(w), x = two ? two[0] : firstForm(clean(w.x)); const id = KNOWN[bare(x)]; if (id && ids.indexOf(id) < 0) ids.push(id); if (!x || wc(x) > 5 || /[\/+()…\[\]]|subjuntivo|infinitivo/.test(x)) return; const o = { k: 'type', q: w.en, x }; if (two) o.alts = [two[1]]; if (id) o.i = id; (id ? by.word : by.only).push(o); });
-    const MAX = 12, take = (k, m) => { while (m-- > 0 && by[k].length && items.length < MAX) put(by[k].shift()); };
-    take('only', 8); take('gap', 3); take('type', 3); take('choose', 2);      // never words alone: at least the four sentences that 8 leave room for
-    ['only', 'word', 'type', 'gap', 'choose'].forEach(k => take(k, MAX));
+    const items = [], ids = [], words = [], sets = [], mine = new Set();
+    /* the questions the lesson can give: its sentences by set, and its words */
+    (l.sets || []).forEach(s => {
+      const c = [], late = /back again/i.test(s.title || '');
+      s.items.forEach(i => {
+        if (s.kind === 'type' && i.en && wc(i.x) <= 9 && !/___/.test(i.x)) { const all = [...new Set(expand(i.x).concat(...(i.alts || []).map(expand)))]; const o = { k: 'type', q: i.en, x: all[0] }; if (all.length > 1) o.alts = all.slice(1, 14); if (i.why) o.w = i.why; if (wordy(i)) words.push([3, o]); else c.push([wc(i.x) <= 6 ? 1 : 2, o]); }
+        if (s.kind === 'gap' && wc(i.x) <= 4 && wc(i.q) <= 16) { const o = { k: 'gap', q: i.q + (i.en ? '\n' + i.en : ''), x: i.x }; if (i.alts && i.alts.length) o.alts = [].concat(...i.alts.map(expand)); if (i.why) o.w = i.why; if (wordGap(i)) words.push([4, o]); else c.push([wc(i.x) <= 3 && wc(i.q) <= 14 ? 1 : 2, o]); }
+        if (s.kind === 'choose' && i.options.length <= 4 && i.options.every(x => String(x).length <= 44) && wc(i.q + ' ' + (i.x || '')) <= 26) { if (!inLanguage(i.q + (i.x ? '\n' + i.x : ''), i.options)) { dropped.push(l.id + ': ' + i.q + ' => ' + i.options[i.answer]); return; } const o = { k: 'choose', q: i.q + (i.x ? '\n' + i.x : ''), a: i.options[i.answer], o: i.options }; if (i.why) o.w = i.why; c.push([2, o]); }
+        /* a sentence put in order or put right, asked as the sentence: only when the lesson has too few others */
+        if ((s.kind === 'order' || s.kind === 'fix') && i.en && i.x && wc(i.x) <= 9) { const all = [...new Set(expand(i.x).concat(...(i.alts || []).map(expand)))]; const o = { k: 'type', q: i.en, x: all[0] }; if (all.length > 1) o.alts = all.slice(1, 14); if (i.why) o.w = i.why; c.push([3, o]); }
+      });
+      if (c.length) sets.push(spread(c).map(([t, o]) => ({ t: late ? 3 : t, o })).sort((x, y) => x.t - y.t));
+    });
+    const lw = [];
+    (l.words || []).forEach(w => { const two = pairOf(w), x = two ? two[0] : firstForm(clean(w.x)); const id = KNOWN[bare(x)]; if (id && ids.indexOf(id) < 0) ids.push(id); if (!x || wc(x) > 5 || /[\/+()…\[\]]|subjuntivo|infinitivo/.test(x)) return; const o = { k: 'type', q: w.en, x }; if (two) o.alts = [two[1]]; if (id) o.i = id; lw.push([id ? 2 : 1, o]); });
+    const wc0 = spread(lw).concat(spread(words)).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+    /* a question already given to an earlier lesson is one card: it stays there, and the learner's record of it here goes with it */
+    const fresh = o => { const g = gkey(o), lk = norm(filled(o)); if (mine.has(lk)) return false; if (GLOBAL.has(g)) { const kept = GLOBAL.get(g), k = keyOf(l.id, o); if (OLD.has(k) && kept !== o) { kept.d = kept.d || []; if (kept.d.indexOf(k) < 0) kept.d.push(k); } nDup++; return false; } return true; };
+    const keep = o => { mine.add(norm(filled(o))); GLOBAL.set(gkey(o), o); const k = keyOf(l.id, o); if (OLD_D[k]) o.d = [...new Set(OLD_D[k].concat(o.d || []))]; };
+    const nW = Math.min(WORDS, wc0.filter(o => !GLOBAL.has(gkey(o))).length), sMax = MAX - nW, S = [];
+    /* the lesson's point first: one from each set in turn, the last set first, typed sentences and gaps before choices, then longer ones */
+    const order = sets.slice().reverse();
+    [1, 2, 3].forEach(T => { let moved = true; while (moved && S.length < sMax) { moved = false; order.forEach(c => { if (S.length >= sMax) return; while (c.length && c[0].t <= T) { const o = c.shift().o; if (fresh(o)) { keep(o); S.push(o); moved = true; break; } } }); } });
+    /* then at most four words: first those nowhere else on the phone and in none of the lesson's sentences */
+    const inS = o => { const a = ' ' + norm(o.x) + ' '; return S.some(z => (' ' + norm(filled(z)) + ' ').indexOf(a) >= 0); };
+    const Wd = [];
+    [false, true].forEach(late => wc0.forEach(o => { if (Wd.length < WORDS && Wd.indexOf(o) < 0 && inS(o) === late && fresh(o)) { keep(o); o.v = 1; Wd.push(o); } }));
+    /* mixed: a sentence, a word, two sentences, a word, ... */
+    const slot = [1, 4, 7, 9];
+    while (S.length || Wd.length) items.push((slot.indexOf(items.length) >= 0 && Wd.length) || !S.length ? Wd.shift() : S.shift());
+    nWords += Wd.length + items.filter(o => o.v).length;
     if (items.length < 6) thin.push(l.id + ':' + items.length); n += items.length;
     const les = { id: l.id, title: l.title, items }; if (ids.length) les.w = ids; return les;
   }) });
 });
 const src = '/* GENERATED by tools/desk/build-packs.js. Do not edit. */\nwindow.PRACTICE_PACKS=' + JSON.stringify({ lang, chapters: out }) + ';\n';
 fs.writeFileSync(R + APP + '/packs.js', src);
-console.log(lang, out.length, 'chapters', n, 'items', Math.round(src.length / 1024) + 'KB', 'thin', thin.length, thin.slice(0, 6).join(' '), 'choices not in the language', dropped.length);
+console.log(lang, out.length, 'chapters', n, 'items', nWords, 'words', nDup, 'repeats left out', Math.round(src.length / 1024) + 'KB', 'thin', thin.length, thin.slice(0, 6).join(' '), 'choices not in the language', dropped.length);
 if (process.env.SHOW) console.log(dropped.join('\n'));

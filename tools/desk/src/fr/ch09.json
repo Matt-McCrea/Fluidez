@@ -251,13 +251,17 @@
       {
        "en": "I did not find the label.",
        "x": "Je n'ai pas trouvé l'étiquette.",
-       "why": "ne and pas go around avoir."
+       "why": "ne and pas go around avoir.",
+       "alts": [
+        "J'ai pas trouvé l'étiquette."
+       ]
       },
       {
        "en": "Did you forget the key? (polite)",
        "x": "Vous avez oublié la clé ?",
        "alts": [
-        "Est-ce que vous avez oublié la clé ?"
+        "Est-ce que vous avez oublié la clé ?",
+        "Avez-vous oublié la clé ?"
        ],
        "why": "vous avez oublié = you forgot."
       },
@@ -502,7 +506,7 @@
         {
          "label": "Two things",
          "type": "regex",
-         "pattern": "\\b(j['’]ai|avons|on a)\\b[\\s\\S]*\\b(j['’]ai|avons|on a|et)\\b",
+         "pattern": "\\b(j['’]ai|avons|on a|je suis|nous sommes|on est)\\b[\\s\\S]*\\b(j['’]ai|avons|on a|et|je suis|nous sommes|on est|je me suis)\\b",
          "flags": "i"
         },
         {
@@ -516,6 +520,10 @@
          "type": "regex",
          "pattern": "hier|matin|soir|semaine",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Hier, j'ai travaillé et j'ai écouté de la musique. Je n'ai pas visité le musée."
@@ -862,7 +870,10 @@
       {
        "en": "I said nothing.",
        "x": "Je n'ai rien dit.",
-       "why": "rien goes before the participle."
+       "why": "rien goes before the participle.",
+       "alts": [
+        "J'ai rien dit."
+       ]
       }
      ]
     },
@@ -1010,6 +1021,10 @@
          "type": "regex",
          "pattern": "il y a",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "La semaine dernière, j'ai lu un magazine et j'ai vu une amie. Il y a deux ans, j'ai fait du vélo à Nantes."
@@ -1361,12 +1376,18 @@
       {
        "en": "He did not stay.",
        "x": "Il n'est pas resté.",
-       "why": "ne and pas go around être."
+       "why": "ne and pas go around être.",
+       "alts": [
+        "Il est pas resté."
+       ]
       },
       {
        "en": "I did not go out last night. (a woman)",
        "x": "Je ne suis pas sortie hier soir.",
-       "why": "A woman: sortie."
+       "why": "A woman: sortie.",
+       "alts": [
+        "Je suis pas sortie hier soir."
+       ]
       },
       {
        "en": "Théo fell.",
@@ -1557,6 +1578,10 @@
          "type": "regex",
          "pattern": "rentr[ée]|reven|retourn[ée]",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Samedi, je suis allée à la mer. Je suis rentrée à six heures."
@@ -2019,14 +2044,18 @@
      "en": "He said nothing and went out.",
      "x": "Il n'a rien dit et il est sorti.",
      "alts": [
-      "Il n'a rien dit et est sorti."
+      "Il n'a rien dit et est sorti.",
+      "Il a rien dit et il est sorti.",
+      "Il a rien dit et est sorti."
      ]
     },
     {
      "en": "Nina called Monsieur Morel, but he did not answer.",
      "x": "Nina a appelé Monsieur Morel, mais il n'a pas répondu.",
      "alts": [
-      "Nina a appelé M. Morel, mais il n'a pas répondu."
+      "Nina a appelé M. Morel, mais il n'a pas répondu.",
+      "Nina a appelé Monsieur Morel, mais il a pas répondu.",
+      "Nina a appelé M. Morel, mais il a pas répondu."
      ]
     }
    ]
@@ -2078,6 +2107,37 @@
       "Nous avons ouvert la porte grise du magasin.",
       "Nous avons ouvert le magasin avec la petite clé.",
       "On a ouvert la porte grise avec une clé."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:ouverte?)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say you opened it"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[oôö]rt[eéèêë]|m[aàâä]g[aàâä]s[iîï]n)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the door or the shop"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(sommes|est|suis) ouverte?s?)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the perfect with avoir"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2088,6 +2148,31 @@
       "J'ai trouvé une petite clé dans mon bureau.",
       "J'ai trouvé la clé dans le bureau de ma chambre.",
       "J'ai trouvé la petite clé dans le tiroir de mon bureau."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]ns|s[uùûü]r|s[oôö][uùûü]s|[cç]h[eéèêë]z|d[eéèêë]rr[iîï][eéèêë]r[eéèêë]|[aàâä][^\\p{L}\\d]+[cç][oôö]t[eéèêë]|d[eéèêë]v[aàâä]nt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say where"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(sommes|suis|est) trouvée?s?|j[eéèêë][^\\p{L}\\d]+tr[oôö][uùûü]v[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the perfect with avoir"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2098,6 +2183,31 @@
       "Nous avons vu de la poussière, des outils et une photo.",
       "J'ai vu un calendrier, des outils et une boîte.",
       "Il y a beaucoup de poussière. Nous avons vu des outils."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:vue?s?|[iîï]l[^\\p{L}\\d]+y[^\\p{L}\\d]+[aàâä]|[iîï]l[^\\p{L}\\d]+y[^\\p{L}\\d]+[aàâä]v[aàâä][iîï]t|trouvée?s?|[oôö][uùûü]t[iîï]ls|ph[oôö]t[oôö]|b[oôö][iîï]t[eéèêë]|[cç][aàâä]l[eéèêë]ndr[iîï][eéèêë]r|p[oôö][uùûü]ss[iîï][eéèêë]r[eéèêë]|m[oôö]ntr[eéèêë]s|h[oôö]rl[oôö]g[eéèêë]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you saw"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(sommes|suis|est) (vu|trouvé)e?s?)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "the perfect with avoir"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2106,8 +2216,39 @@
      "intent": "Say yes and what Théo found.",
      "accept": [
       "Oui, il est descendu avec nous. Il a trouvé une boîte.",
-      "Oui, Théo est venu avec nous.",
-      "Oui, il est descendu et il a ouvert un tiroir."
+      "Oui, il est descendu et il a ouvert un tiroir.",
+      "Oui, Théo est venu avec nous et il a trouvé une photo."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:trouvée?s?|[oôö][uùûü]v[eéèêë]rt|v[uùûü]|pr[iîï]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what Théo did or found"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*non)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[eéèêë]|n['’]|p[aàâä]s|j[aàâä]m[aàâä][iîï]s|r[iîï][eéèêë]n|[aàâä][uùûü][cç][uùûü]n\\p{L}*)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without ne … pas"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:est (trouvé|ouvert|vu|pris))(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "il a trouvé"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2117,7 +2258,32 @@
      "accept": [
       "Pardon, Claire. Nous n'allons plus faire de bruit.",
       "Pardon ! Je vais parler à Monsieur Morel demain.",
-      "Pardon, Claire. Nous avons fait du bruit."
+      "Pardon, Claire. Nous allons parler à monsieur Morel."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:p[aàâä]rd[oôö]n|désolée?s?|excuse\\p{L}*)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say sorry"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(vais|allons|va)|j[eéèêë][^\\p{L}\\d]+pr[oôö]m[eéèêë]ts|n[eéèêë](?:[^.?!]*[^\\p{L}\\d.?!])pl[uùûü]s)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say what you are going to do"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:(vais|allons|va) pas (lui )?parler)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "talk to him"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2404,7 +2570,8 @@
    "en": "Two years ago he wrote a letter.",
    "x": "Il a écrit une lettre il y a deux ans.",
    "alts": [
-    "Il y a deux ans, il a écrit une lettre."
+    "Il y a deux ans, il a écrit une lettre.",
+    "Il a écrit une lettre il y a 2 ans."
    ],
    "why": "il y a deux ans = two years ago.",
    "lesson": "a1-09-l2"
@@ -2460,6 +2627,9 @@
     "arrivée",
     "hier",
     "matin"
+   ],
+   "alts": [
+    "Hier matin Samia est arrivée."
    ]
   },
   {
@@ -2488,7 +2658,9 @@
    "en": "We (Nina and Samia) did not go out.",
    "x": "Nous ne sommes pas sorties.",
    "alts": [
-    "On n'est pas sorties."
+    "On n'est pas sorties.",
+    "Nous sommes pas sorties.",
+    "On est pas sorties."
    ],
    "why": "sortir takes être; two women: -ies.",
    "lesson": "a1-09-l3"

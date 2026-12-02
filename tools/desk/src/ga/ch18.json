@@ -2877,16 +2877,25 @@
      ],
      "require": [
       {
-       "label": "Say something about your hair",
+       "label": "say what your hair is like",
        "type": "regex",
-       "pattern": "gruaig|maol|féasóg"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)r[uú][aá][ií]g|(?:ng|gh|g)r[uú][aá][ií]g[eé]|ghr[uú][aá][ií]g|(?:mh|m)[aá][oó]l|(?:bhf|fh|f)[oó]lt|(?:gc|ch|c)[aá]t[aá]ch|(?:bhf|fh|f)[ií][oó]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say it about yourself: orm, tá mé, agam or caithim",
+       "label": "say one more thing",
        "type": "regex",
-       "pattern": "orm|tá mé|táim|agam|caithim"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá]g[uú]s|(?:gc|ch|c)[aá][ií]th[\\p{L}\\p{M}]*|(?:bhf|fh|f)[eé][aá]s[oó]g|(?:ts|sh|s)p[eé][aá]cl[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá]rd|(?:mb|bh|b)[eé][aá]g|(?:ts|sh|s)[uú][ií]l[eé]|(?:h|n-?|t-?)?[ií]s[eé][aá]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)r[uú][aá][ií]g[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:(?:h|n-?|t-?)?[oó]rt|(?:h|n-?|t-?)?[uú][ií]rth[ií]|(?:h|n-?|t-?)?[aá][ií]r)|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+ch[uú]m[aá])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith. Cad iad na héadaí a bheidh ort?",
@@ -2899,16 +2908,31 @@
      ],
      "require": [
       {
-       "label": "Say what you will have on: beidh ... orm",
+       "label": "say what you will have on",
        "type": "regex",
-       "pattern": "beidh[^.?]* orm|caithfidh mé"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][ií]dh|(?:gc|ch|c)[aá][ií]thf[ií]dh|(?:gc|ch|c)[uú][ií]rf[ií]dh|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[oó]rm)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask what she looks like",
+       "label": "name a colour",
        "type": "regex",
-       "pattern": "cén chuma|cuma atá|agus tusa|conas a aithn|cén sórt gruaig|an bhfuil (gruaig|spéaclaí)"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[eé][aá]rg|(?:ng|gh|g)[oó]rm|(?:ng|gh|g)l[aá]s|(?:nd|dh|d)[uú]bh|(?:mb|bh|b)[aá]n|(?:mb|bh|b)[uú][ií]|(?:nd|dh|d)[oó]nn|l[ií][aá]th|(?:gc|ch|c)[oó]rcr[aá]|(?:mb|bh|b)[aá]nd[eé][aá]rg|(?:nd|dh|d)[uú]gh[oó]rm|(?:h|n-?|t-?)?[oó]r[aá][ií]st[eé]|gh[oó]rm|r[uú][aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask what she looks like",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[uú]m[aá]|(?:gc|ch|c)[eé]n[^\\p{L}\\p{M}\\d]+ch[aá][oó][ií][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[aá][ií]thn[\\p{L}\\p{M}]*|(?:h|n-?|t-?)?[aá][ií]thn[eé][oó][ií]dh|(?:gc|ch|c)[oó]n[aá]s|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s[aá]|(?:h|n-?|t-?)?[oó]rts[aá]|(?:h|n-?|t-?)?[aá]g[uú]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[eé][ií]n|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:bhf|fh|f)[aá][oó][ií][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]s[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "of yourself, then ask",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][ií]dh[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:gc|ch|c)[oó]t[aá][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:h|n-?|t-?)?[oó]rt)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá mé beag, agus tá gruaig rua orm. Beidh mála mór gorm agam.",
@@ -2920,19 +2944,25 @@
      ],
      "require": [
       {
-       "label": "Say thank you",
-       "type": "contains",
-       "any": [
-        "go raibh maith agat",
-        "go raibh míle maith agat"
-       ]
+       "label": "thank her",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+r[aá][ií]bh[^\\p{L}\\p{M}\\d]+(?:(?:(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+|(?:gc|ch|c)[eé][aá]d[^\\p{L}\\p{M}\\d]+))?(?:mh|m)[aá][ií]th[^\\p{L}\\p{M}\\d]+(?:(?:h|n-?|t-?)?[aá]g[aá]t|(?:h|n-?|t-?)?[aá]g[aá][ií]bh|(?:h|n-?|t-?)?[aá]gh[aá]t|(?:h|n-?|t-?)?[aá]g[aá]ts[aá])|(?:ng|gh|g)rm[aá]|(?:mh|m)[ií]l[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:mb|bh|b)[uú][ií][oó]ch[aá]s|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch|(?:dt|th|t)[aá][ií]m[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú][ií][oó]ch)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask how many bedrooms",
+       "label": "ask how many bedrooms",
        "type": "regex",
-       "pattern": "(cé|cá) (mhéad|mhéid) seomra"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][oó]mr[aá][\\p{L}\\p{M}]*|l[eé][aá]p[aá]|l[eé][aá]b[aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "ask how many",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d|(?:gc|ch|c)[aá][^\\p{L}\\p{M}\\d]+mh[eé][aá]d|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+mh[eé][ií]d|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+mh[eé][aá]d)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá ceithre sheomra leapa ann. Tá do sheomra ar an gcéad urlár.",
@@ -2945,15 +2975,29 @@
      ],
      "require": [
       {
-       "label": "Ask about the room",
+       "label": "ask what is in it",
        "type": "regex",
-       "pattern": "seomra|ann|leaba|cathaoir|cófra"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]d|(?:gc|ch|c)[eé][aá]rd|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií][aá]d|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l|(?:ng|gh|g)[oó][ií]d[eé]|(?:gc|ch|c)[aá]d[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask a question",
-       "type": "question"
+       "label": "name the room",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][oó]mr[aá]|(?:h|n-?|t-?)?[aá]nn|(?:h|n-?|t-?)?[ií]st[ií]gh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "ask",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+l[eé][aá]b[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé][oó]mr[aá])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá leaba mhór, bord agus dhá chathaoir ann. Tá fuinneog mhór ann freisin.",
@@ -2966,20 +3010,29 @@
      ],
      "require": [
       {
-       "label": "Say that's lovely",
+       "label": "say that is lovely",
        "type": "regex",
-       "pattern": "hálainn|álainn|deas|iontach|hiontach|go maith|go breá"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+(?:h[aá]l[aá][ií]nn|h[ií][oó]nt[aá]ch|(?:nd|dh|d)[eé][aá]s|(?:mb|bh|b)r[eé][aá]|(?:mh|m)[aá][ií]th)|(?:h|n-?|t-?)?[aá]l[aá][ií]nn|(?:h|n-?|t-?)?[ií][oó]nt[aá]ch|(?:ng|gh|g)[aá]l[aá]nt[aá]|(?:dt|th|t)[oó]gh[aá]|(?:bhf|fh|f)[oó][ií]rf[eé]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mb|bh|b)r[eé][aá])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Ask about the neighbours: comharsana",
-       "type": "contains",
-       "any": [
-        "comharsana",
-        "chomharsana",
-        "comharsa"
-       ]
+       "label": "ask about the neighbours",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[oó]mh[aá]rs[aá]n[\\p{L}\\p{M}]*)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "type": "question",
+       "label": "ask a question, with its question mark"
+      },
+      {
+       "label": "it is lovely",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá siad cineálta, ach tá siad an-chainteach!",
@@ -2992,16 +3045,31 @@
      ],
      "require": [
       {
-       "label": "Say what you are like",
+       "label": "say you are talkative or quiet",
        "type": "regex",
-       "pattern": "cainteach|ciúin|chiúin|cúthail|cairdiúil"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá][ií]nt[eé][aá]ch|ch[aá][ií]nt[eé][aá]ch|(?:gc|ch|c)[ií][uú][ií]n|ch[ií][uú][ií]n|(?:gc|ch|c)[uú]th[aá][ií]l|(?:gc|ch|c)[aá][ií]nt|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]nt)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say you'll see her on Saturday",
+       "label": "say you will see her",
        "type": "regex",
-       "pattern": "sathai?rn"
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:bhf|fh|f)[eé][ií]cf[ií]dh|(?:mb|bh|b)[uú][aá][ií]lf[ií]dh|(?:bhf|fh|f)[eé][ií]cf[ií]m[ií]d|(?:ts|sh|s)l[aá]n[^\\p{L}\\p{M}\\d]+(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+dt[ií]|(?:ng|gh|g)[oó][^\\p{L}\\p{M}\\d]+dt[ií]|(?:mb|bh|b)[eé][ií]dh[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)ch[ií]f[ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say on Saturday",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[aá]th[aá][ií]rn|(?:ts|sh|s)[aá]th[aá]rn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú][^\\p{L}\\p{M}\\d]+(?:gc|ch|c)[aá][ií]nt[eé][aá]ch|n[ií][^\\p{L}\\p{M}\\d]+fh[eé][ií]cf[ií]dh)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }

@@ -335,7 +335,8 @@
        "alts": [
         "Als het regent, nemen we de bus.",
         "Als het regent, gaan wij met de bus.",
-        "Als het regent, nemen wij de bus."
+        "Als het regent, nemen wij de bus.",
+        "We gaan met de bus als het regent."
        ],
        "why": "Verb straight after the comma."
       },
@@ -349,7 +350,11 @@
         "Als we aankomen, zal ik je opbellen.",
         "Als we aankomen, zal ik je bellen.",
         "Wanneer we aankomen, bel ik je op.",
-        "Wanneer we aankomen, bel ik je."
+        "Wanneer we aankomen, bel ik je.",
+        "Als wij aankomen, zal ik je opbellen.",
+        "Als wij aankomen, zal ik je bellen.",
+        "Wanneer wij aankomen, bel ik je op.",
+        "Wanneer wij aankomen, bel ik je."
        ],
        "why": "Aankomen is whole at the end."
       },
@@ -577,6 +582,10 @@
          "type": "regex",
          "pattern": "regen|zon|schijn|koud|warm|weer",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Als het regent, blijf ik thuis en lees ik een boek. Als de zon schijnt, ga ik naar het strand."
@@ -893,7 +902,10 @@
       {
        "en": "I go to the island to visit her.",
        "x": "Ik ga naar het eiland om haar te bezoeken.",
-       "why": "Om ... te."
+       "why": "Om ... te.",
+       "alts": [
+        "Om haar te bezoeken ga ik naar het eiland."
+       ]
       },
       {
        "en": "He takes the phone to call her.",
@@ -1022,6 +1034,9 @@
         "haar",
         "te",
         "bezoeken"
+       ],
+       "alts": [
+        "Om haar te bezoeken ga ik naar het eiland."
        ]
       },
       {
@@ -1054,6 +1069,9 @@
         "hoe",
         "het",
         "gaat"
+       ],
+       "alts": [
+        "Om te vragen hoe het gaat, belt ze me op."
        ]
       },
       {
@@ -1080,6 +1098,9 @@
         "om",
         "te",
         "vertrekken"
+       ],
+       "alts": [
+        "Om te vertrekken pak ik mijn tas."
        ]
       },
       {
@@ -1115,6 +1136,10 @@
          "type": "regex",
          "pattern": "\\bzin\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik leer Nederlands om met mijn oma te praten. Ik heb zin om te zwemmen."
@@ -1440,7 +1465,11 @@
        "x": "Ik woon er al drie jaar.",
        "why": "Er = there.",
        "alts": [
-        "Ik woon daar al drie jaar."
+        "Ik woon daar al drie jaar.",
+        "Al drie jaar woon ik er.",
+        "Ik woon er al 3 jaar.",
+        "Ik woon daar al 3 jaar.",
+        "Al 3 jaar woon ik er."
        ]
       },
       {
@@ -1488,7 +1517,11 @@
        "alts": [
         "We zijn er twee keer geweest.",
         "Wij zijn daar twee keer geweest.",
-        "We zijn daar twee keer geweest."
+        "We zijn daar twee keer geweest.",
+        "Wij zijn er 2 keer geweest.",
+        "We zijn er 2 keer geweest.",
+        "Wij zijn daar 2 keer geweest.",
+        "We zijn daar 2 keer geweest."
        ],
        "why": "Er goes before twee keer."
       }
@@ -1561,6 +1594,9 @@
         "al",
         "drie",
         "jaar"
+       ],
+       "alts": [
+        "Al drie jaar woon ik er."
        ]
       },
       {
@@ -1639,6 +1675,10 @@
          "type": "regex",
          "pattern": "\\b(al|sinds|keer)\\b",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik woon hier al drie jaar. Ik ken Amsterdam: ik ben er vier keer geweest. Broers heb ik niet, maar ik heb een zus."
@@ -2031,7 +2071,9 @@
        "why": "de nacht, de nachten.",
        "alts": [
         "Een tweepersoonskamer voor twee nachten, graag.",
-        "Een kamer voor twee personen voor twee nachten, alstublieft."
+        "Een kamer voor twee personen voor twee nachten, alstublieft.",
+        "Een tweepersoonskamer voor twee nachten, alsjeblieft.",
+        "Een kamer voor twee personen voor twee nachten, alsjeblieft."
        ]
       },
       {
@@ -2111,6 +2153,9 @@
         "kamer",
         "voor",
         "morgen"
+       ],
+       "alts": [
+        "Heeft u voor morgen nog een kamer?"
        ]
       },
       {
@@ -2124,6 +2169,9 @@
         "kamer",
         "te",
         "reserveren"
+       ],
+       "alts": [
+        "Om een kamer te reserveren bel ik."
        ]
       },
       {
@@ -2137,6 +2185,9 @@
         "we",
         "de",
         "auto"
+       ],
+       "alts": [
+        "We nemen de auto als het regent."
        ]
       },
       {
@@ -2152,7 +2203,8 @@
         "hotel"
        ],
        "alts": [
-        "In het hotel is er geen lift."
+        "In het hotel is er geen lift.",
+        "Er is in het hotel geen lift."
        ]
       },
       {
@@ -2192,6 +2244,10 @@
          "type": "regex",
          "pattern": "\\?",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Beste mevrouw, beste meneer, ik wil graag een tweepersoonskamer reserveren voor drie nachten, op naam van Doyle. Hoe laat is het ontbijt? Met vriendelijke groet, Clare Doyle"
@@ -2751,7 +2807,11 @@
       "Lida woont er al dertig jaar, en Willemien is er nog nooit geweest.",
       "Lida woont daar al dertig jaar en Willemien is daar nog nooit geweest.",
       "Lida woont er al dertig jaar en Willemien is er nooit geweest.",
-      "Lida woont daar al dertig jaar en Willemien is er nog nooit geweest."
+      "Lida woont daar al dertig jaar en Willemien is er nog nooit geweest.",
+      "Lida woont er al 30 jaar en Willemien is er nog nooit geweest.",
+      "Lida woont daar al 30 jaar en Willemien is daar nog nooit geweest.",
+      "Lida woont er al 30 jaar en Willemien is er nooit geweest.",
+      "Lida woont daar al 30 jaar en Willemien is er nog nooit geweest."
      ]
     },
     {
@@ -2771,7 +2831,11 @@
    "sents": [
     {
      "x": "Morgen gaan we met de trein en de boot naar het eiland.",
-     "en": "Tomorrow we go to the island by train and by boat."
+     "en": "Tomorrow we go to the island by train and by boat.",
+     "alts": [
+      "Morgen gaan wij met de trein en de boot naar het eiland.",
+      "We gaan morgen met de trein en de boot naar het eiland."
+     ]
     },
     {
      "x": "We vertrekken om half acht uit Deventer.",
@@ -2779,7 +2843,10 @@
     },
     {
      "x": "Als de trein vertraging heeft, missen we de boot.",
-     "en": "If the train has a delay, we miss the boat."
+     "en": "If the train has a delay, we miss the boat.",
+     "alts": [
+      "Als de trein vertraging heeft, missen wij de boot."
+     ]
     },
     {
      "x": "Ik neem een tas mee.",
@@ -2814,6 +2881,37 @@
       "Goedemorgen, twee retourtjes naar Terschelling, alstublieft.",
       "Goedemorgen, ik wil graag twee retourtjes naar Terschelling.",
       "Twee retourtjes Terschelling, alstublieft."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(twee|2) (retourtjes|retours|retourkaartjes|kaartjes heen en terug))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "two return tickets"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[eéèêë]rs[cç]h[eéèêë]ll[iîï]ng)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "to Terschelling"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2824,6 +2922,25 @@
       "Ik wil zondag terug.",
       "Zondag, alstublieft.",
       "Ik kom zondag terug."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:zondag\\p{L}*)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "Sunday"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2837,13 +2954,35 @@
      ],
      "require": [
       {
-       "label": "Asks about leaving",
-       "type": "contains",
-       "any": [
-        "vertrekt"
-       ]
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:(hoe laat|wanneer) (vertrekt|gaat|vaart))(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask what time"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:b[oôö][oôö]t|v[eéèêë][eéèêë]rb[oôö][oôö]t|v[eéèêë][eéèêë]r|h[iîï]j)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "the boat"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Om kwart over twaalf, maar de boot heeft een kwartier vertraging.",
@@ -2853,6 +2992,41 @@
       "Waar kunnen we wachten?",
       "Kunnen we in de haven wachten?",
       "Waar kan ik wachten?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "question",
+       "label": "ask a question"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:w[aàâä][cç]ht[eéèêë]n|w[aàâä][cç]htk[aàâä]m[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "wait"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:w[aàâä][aàâä]r|h[iîï][eéèêë]r|[eéèêë]rg[eéèêë]ns|h[aàâä]v[eéèêë]n|w[aàâä][cç]htk[aàâä]m[eéèêë]r)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask where"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2863,6 +3037,31 @@
       "Dank u wel. Tot ziens!",
       "Dank u wel, tot ziens.",
       "Dank u wel. Dag!"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank her"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:t[oôö]t[^\\p{L}\\d]+z[iîï][eéèêë]ns|d[aàâä]g|f[iîï]jn[eéèêë][^\\p{L}\\d]+d[aàâä]g|g[oôö][eéèêë]d[eéèêë]m[oôö]rg[eéèêë]n|pr[eéèêë]tt[iîï]g[eéèêë][^\\p{L}\\d]+d[aàâä]g)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "say goodbye"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -3259,6 +3458,9 @@
     "haar",
     "te",
     "bezoeken"
+   ],
+   "alts": [
+    "Om haar te bezoeken neem ik de bus."
    ]
   },
   {
@@ -3318,7 +3520,11 @@
     "van",
     "Doyle"
    ],
-   "lesson": "a1-11-l4"
+   "lesson": "a1-11-l4",
+   "alts": [
+    "Ik heb op naam van Doyle gereserveerd.",
+    "Op naam van Doyle heb ik gereserveerd."
+   ]
   }
  ]
 }

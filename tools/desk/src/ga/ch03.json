@@ -55,7 +55,17 @@
     },
     {
      "x": "Cén obair a dhéanann tú?",
-     "en": "what work do you do?"
+     "en": "what work do you do?",
+     "alts": [
+      "Cén obair atá agat?",
+      "Cén post atá agat?",
+      "Cad é an obair a dhéanann tú?",
+      "Cad a dhéanann tú?",
+      "Cén tslí bheatha atá agat?",
+      "Cén sórt oibre a dhéanann tú?",
+      "Cén obair a bhíonn ar siúl agat?",
+      "Cad í an obair a dhéanann tú?"
+     ]
     },
     {
      "x": "Is ea",
@@ -119,7 +129,10 @@
      "items": [
       {
        "x": "Is dochtúir í.",
-       "en": "She is a doctor."
+       "en": "She is a doctor.",
+       "alts": [
+        "Tá sí ina dochtúir."
+       ]
       },
       {
        "x": "Ní cócaire mé.",
@@ -131,7 +144,11 @@
       },
       {
        "x": "Is tiománaí bus é Eoin.",
-       "en": "Eoin is a bus driver."
+       "en": "Eoin is a bus driver.",
+       "alts": [
+        "Is tiománaí bus Eoin.",
+        "Tiománaí bus is ea Eoin."
+       ]
       },
       {
        "x": "Is leabharlannaí í Máire.",
@@ -447,7 +464,8 @@
         "Cén tslí bheatha atá agat?",
         "Cén sórt oibre a dhéanann tú?",
         "Cén obair a bhíonn ar siúl agat?",
-        "Cad í an obair a dhéanann tú?"
+        "Cad í an obair a dhéanann tú?",
+        "Cén obair atá agat?"
        ],
        "why": "obair = work."
       },
@@ -480,7 +498,7 @@
         {
          "label": "What you do",
          "type": "regex",
-         "pattern": "(^|[\\s.])is \\S+|i mo \\S+"
+         "pattern": "(^|[\\s.])is \\S+|i mo \\S+|oibr\\S*|ag obair|ag staidéar|ag foghlaim|ag múineadh|déanaim|múinim|tiomáinim|scríobhaim|díolaim"
         },
         {
          "label": "What you don't do",
@@ -534,11 +552,19 @@
     },
     {
      "x": "Cé hiad sin?",
-     "en": "who are they?"
+     "en": "who are they?",
+     "alts": [
+      "Cé hiad?",
+      "Cé hiad siúd?"
+     ]
     },
     {
      "x": "Cad é seo?",
-     "en": "what is this?"
+     "en": "what is this?",
+     "alts": [
+      "Cad é an rud seo?",
+      "Céard é seo?"
+     ]
     },
     {
      "x": "leabhar",
@@ -904,7 +930,8 @@
        "x": "Sin í Nóra.",
        "alts": [
         "Is í sin Nóra.",
-        "Siúd í Nóra."
+        "Siúd í Nóra.",
+        "Sin Nóra."
        ],
        "why": "A woman is í."
       },
@@ -931,7 +958,8 @@
        "en": "What is this?",
        "x": "Cad é seo?",
        "alts": [
-        "Céard é seo?"
+        "Céard é seo?",
+        "Cad é an rud seo?"
        ],
        "why": "Cad é is what is it."
       },
@@ -946,7 +974,10 @@
       {
        "en": "Is it a box?",
        "x": "An bosca é?",
-       "why": "an, thing, é."
+       "why": "an, thing, é.",
+       "alts": [
+        "An bosca atá ann?"
+       ]
       },
       {
        "en": "This is my friend, Seán.",
@@ -1932,11 +1963,19 @@
     },
     {
      "x": "Ní hea, is cócaire mé.",
-     "en": "No, I am a cook."
+     "en": "No, I am a cook.",
+     "alts": [
+      "Ní hea. Cócaire is ea mé."
+     ]
     },
     {
      "x": "Seo é mo chara, Seán.",
-     "en": "This is my friend, Seán."
+     "en": "This is my friend, Seán.",
+     "alts": [
+      "Is é seo mo chara, Seán.",
+      "Seo mo chara, Seán.",
+      "Seo é Seán, mo chara."
+     ]
     },
     {
      "x": "Cé hí sin? Sin í Nóra.",
@@ -1952,7 +1991,11 @@
     },
     {
      "x": "Is tiománaí bus é Eoin.",
-     "en": "Eoin is a bus driver."
+     "en": "Eoin is a bus driver.",
+     "alts": [
+      "Is tiománaí bus Eoin.",
+      "Tiománaí bus is ea Eoin."
+     ]
     },
     {
      "x": "Cén obair a dhéanann tú, a Mháire?",
@@ -2062,22 +2105,19 @@
      ],
      "require": [
       {
-       "label": "Use Is or Ní, the job, and mé",
-       "type": "contains",
-       "any": [
-        "is",
-        "ní"
-       ]
+       "label": "say what work you do",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mh|m)[eé]|(?:dt|th|t)[aá][ií]m[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:h|n-?|t-?)?[aá]g[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[oó]b[aá][ií]r|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mh|m)[ií]s[eé]|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó]|(?:h|n-?|t-?)?[oó][ií]br[ií]m|(?:mh|m)[aá]c[^\\p{L}\\p{M}\\d]+l[eé][ií]nn)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Put mé in your answer",
-       "type": "contains",
-       "any": [
-        "mé",
-        "mise"
-       ]
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:th[uú]|(?:dt|th|t)[uú])|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|n[ií]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?th[uú]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith! Cárb as duit?",
@@ -2090,15 +2130,19 @@
      ],
      "require": [
       {
-       "label": "Use Is as, with the place",
-       "type": "contains",
-       "any": [
-        "is as",
-        "tá mé as",
-        "táim as"
-       ]
+       "label": "say where you are from",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[oó]|(?:h|n-?|t-?)?[oó]n|r[uú]g[aá]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of yourself",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:gc|ch|c)[aá]rb[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s|(?:h|n-?|t-?)?[aá]s[^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:th[uú]|(?:dt|th|t)[uú])|n[ií][^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá]s)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Is as Baile an Chuain mé. Agus cé hé sin?",
@@ -2111,20 +2155,19 @@
      ],
      "require": [
       {
-       "label": "Name him",
-       "type": "contains",
-       "any": [
-        "eoin"
-       ]
+       "label": "say it is Eoin",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[eé][oó][ií]n)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Use é",
-       "type": "contains",
-       "any": [
-        "é"
-       ]
+       "label": "it is Eoin",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+h[eé]|(?:gc|ch|c)[eé][^\\p{L}\\p{M}\\d]+h[eé]|(?:ts|sh|s)[eé][aá]n|(?:h|n-?|t-?)?[eé][oó][ií]n[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[oó]m|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[ií]s[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go maith. An tiománaí bus thú?",
@@ -2137,21 +2180,19 @@
      ],
      "require": [
       {
-       "label": "Say no",
-       "type": "contains",
-       "any": [
-        "ní hea"
-       ]
+       "label": "say no",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+h[eé][aá]|n[ií]|n[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[ií][oó]m[aá]n[aá][ií])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "Say more, with mé",
-       "type": "contains",
-       "any": [
-        "mé",
-        "mise"
-       ]
+       "label": "say no",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][aá]|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:dt|th|t)[ií][oó]m[aá]n[aá][ií][^\\p{L}\\p{M}\\d]+(?:mb|bh|b)[uú]s[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Tá Eoin ciúin. An bhfuil sé tinn?",
@@ -2164,14 +2205,19 @@
      ],
      "require": [
       {
-       "label": "Say how he is",
-       "type": "contains",
-       "any": [
-        "tá sé",
-        "níl sé"
-       ]
+       "label": "answer, and say how he is",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé]|(?:dt|th|t)[aá]|(?:mb|bh|b)['’]fh[eé][ií]d[ií]r|n[ií]l[^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[eé]|n[ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say it of him",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:ts|sh|s)[eé][aá]|(?:h|n-?|t-?)?[aá]n[^\\p{L}\\p{M}\\d]+bhf[uú][ií]l|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|(?:dt|th|t)[aá][ií]m|n[ií]l[^\\p{L}\\p{M}\\d]+(?:mh|m)[eé]|n[ií]l[ií]m|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:dt|th|t)[uú]|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:ts|sh|s)[ií])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2192,7 +2238,13 @@
      "model": [
       {
        "x": "Is mac léinn mé.",
-       "en": "I am a student."
+       "en": "I am a student.",
+       "alts": [
+        "Mac léinn is ea mé.",
+        "Is mac léinn mise.",
+        "Is scoláire mé.",
+        "Is dalta mé."
+       ]
       }
      ],
      "model2": [
@@ -2200,6 +2252,16 @@
        "x": "Is múinteoir mé.",
        "en": "I am a teacher."
       }
+     ],
+     "alts": [
+      "Cén obair atá agat?",
+      "Cén post atá agat?",
+      "Cad é an obair a dhéanann tú?",
+      "Cad a dhéanann tú?",
+      "Cén tslí bheatha atá agat?",
+      "Cén sórt oibre a dhéanann tú?",
+      "Cén obair a bhíonn ar siúl agat?",
+      "Cad í an obair a dhéanann tú?"
      ]
     },
     {
@@ -2213,8 +2275,15 @@
      "model": [
       {
        "x": "Ní hea. Is cócaire mé.",
-       "en": "No. I am a cook."
+       "en": "No. I am a cook.",
+       "alts": [
+        "Ní hea. Cócaire is ea mé."
+       ]
       }
+     ],
+     "alts": [
+      "An dochtúir tú?",
+      "An dochtúir tusa?"
      ]
     },
     {
@@ -2248,7 +2317,12 @@
      "model": [
       {
        "x": "Is as Sasana mé.",
-       "en": "I am from England."
+       "en": "I am from England.",
+       "alts": [
+        "Táim as Sasana.",
+        "Tá mé as Sasana.",
+        "Is as Sasana dom."
+       ]
       }
      ],
      "model2": [
@@ -2268,7 +2342,17 @@
      "model": [
       {
        "x": "Cén obair a dhéanann tú?",
-       "en": "What work do you do?"
+       "en": "What work do you do?",
+       "alts": [
+        "Cén obair atá agat?",
+        "Cén post atá agat?",
+        "Cad é an obair a dhéanann tú?",
+        "Cad a dhéanann tú?",
+        "Cén tslí bheatha atá agat?",
+        "Cén sórt oibre a dhéanann tú?",
+        "Cén obair a bhíonn ar siúl agat?",
+        "Cad í an obair a dhéanann tú?"
+       ]
       }
      ]
     },
@@ -2282,7 +2366,12 @@
      "model": [
       {
        "x": "Cé hé sin?",
-       "en": "Who is that?"
+       "en": "Who is that?",
+       "alts": [
+        "Cé hé siúd?",
+        "Cé hé an fear sin?",
+        "Cé sin?"
+       ]
       }
      ]
     }

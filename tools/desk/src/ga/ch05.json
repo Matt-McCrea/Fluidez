@@ -639,7 +639,11 @@
       },
       {
        "x": "Seo í mo dheirfiúr.",
-       "en": "This is my sister."
+       "en": "This is my sister.",
+       "alts": [
+        "Is í seo mo dheirfiúr.",
+        "Seo mo dheirfiúr."
+       ]
       }
      ]
     },
@@ -1088,7 +1092,10 @@
       },
       {
        "x": "Tá beirt pháistí againn.",
-       "en": "We have two children."
+       "en": "We have two children.",
+       "alts": [
+        "Tá beirt chlainne againn."
+       ]
       },
       {
        "x": "Tá cúigear sa teaghlach.",
@@ -1656,7 +1663,10 @@
      },
      {
       "x": "Is dochtúir í.",
-      "en": "She is a doctor."
+      "en": "She is a doctor.",
+      "alts": [
+       "Tá sí ina dochtúir."
+      ]
      },
      {
       "x": "Tá a máthair agus a hathair ina gcónaí i nGaillimh.",
@@ -1688,7 +1698,15 @@
      },
      {
       "x": "Níl páistí aici.",
-      "en": "She does not have children."
+      "en": "She does not have children.",
+      "alts": [
+       "Níl aon pháistí aici.",
+       "Níl clann aici.",
+       "Níl aon chlann aici.",
+       "Níl páiste ar bith aici.",
+       "Níl páistí ar bith aici.",
+       "Níl clann ar bith aici."
+      ]
      },
      {
       "x": "Tá seomra ag Nina ina teach.",
@@ -1755,7 +1773,12 @@
      },
      {
       "x": "Conas atá tú?",
-      "en": "How are you?"
+      "en": "How are you?",
+      "alts": [
+       "Conas tá tú?",
+       "Cad é mar atá tú?",
+       "Cén chaoi a bhfuil tú?"
+      ]
      },
      {
       "x": "Tá mé go maith anseo.",
@@ -1933,7 +1956,10 @@
     },
     {
      "x": "Tá beirt pháistí againn.",
-     "en": "We have two children."
+     "en": "We have two children.",
+     "alts": [
+      "Tá beirt chlainne againn."
+     ]
     },
     {
      "x": "Níl a fhios agam.",
@@ -2066,13 +2092,19 @@
      ],
      "require": [
       {
-       "label": "my mother: mo mháthair",
-       "type": "contains",
-       "any": [
-        "mo mháthair"
-       ]
+       "label": "say mother",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mh|m)[aá]th[aá][ií]r|mh[aá]th[aá][ií]r|(?:mh|m)[aá]m|(?:mh|m)[aá]m[aá][ií]|(?:mh|m)[aá]m[aá][ií]dh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say she is yours",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:(?:nd|dh|d)['’]|(?:nd|dh|d)[oó][^\\p{L}\\p{M}\\d]+)mh[aá]th[aá][ií]r|n[ií][^\\p{L}\\p{M}\\d]+h[ií]|(?:h|n-?|t-?)?[aá][^\\p{L}\\p{M}\\d]+mh[aá]th[aá][ií]r|(?:mh|m)['’](?:h|n-?|t-?)?[aá]th[aá][ií]r|(?:nd|dh|d)[eé][ií]rf[ií][uú]r)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Agus an é sin d'athair?",
@@ -2085,20 +2117,25 @@
      ],
      "require": [
       {
-       "label": "no to An é: Ní hé",
-       "type": "contains",
-       "any": [
-        "ní hé"
-       ]
+       "label": "say no",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:n[ií][^\\p{L}\\p{M}\\d]+h[eé]|n[ií][^\\p{L}\\p{M}\\d]+h[eé][aá]|n[ií]|n[ií]l)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "my brother: mo dheartháir",
-       "type": "contains",
-       "any": [
-        "mo dheartháir"
-       ]
+       "label": "say brother",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:nd|dh|d)[eé][aá]rth[aá][ií]r|(?:nd|dh|d)[eé][aá]rth[aá][ií]r|(?:nd|dh|d)r[ií][oó]th[aá][ií]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say he is yours",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé][^\\p{L}\\p{M}\\d]+(?:(?:(?:ts|sh|s)[ií]n[^\\p{L}\\p{M}\\d]+))?(?:mh|m)['’](?:h|n-?|t-?)?[aá]th[aá][ií]r|(?:nd|dh|d)[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]rth[aá][ií]r|(?:nd|dh|d)[eé][ií]rf[ií][uú]r|(?:ts|sh|s)[eé][aá]|n[ií][^\\p{L}\\p{M}\\d]+h[eé][^\\p{L}\\p{M}\\d.?!](?:[^.?!]*[^\\p{L}\\p{M}\\d.?!])?(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+dh[eé][aá]rth[aá][ií]r[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[eé])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "An bhfuil deirfiúr agat?",
@@ -2111,20 +2148,25 @@
      ],
      "require": [
       {
-       "label": "one sister: deirfiúr amháin",
-       "type": "contains",
-       "any": [
-        "deirfiúr amháin"
-       ]
+       "label": "say you have a sister",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:dt|th|t)[aá]|(?:nd|dh|d)[eé][ií]rf[ií][uú]r|(?:h|n-?|t-?)?[aá][oó]n[^\\p{L}\\p{M}\\d]+(?:nd|dh|d)[eé][ií]rf[ií][uú]r)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
       },
       {
-       "label": "her name is Áine: Áine is ainm di",
-       "type": "contains",
-       "any": [
-        "áine is ainm di"
-       ]
+       "label": "say her name",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:h|n-?|t-?)?[aá][ií]n[eé])(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say yes, her name",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:h|n-?|t-?)?[ií]s[^\\p{L}\\p{M}\\d]+(?:h|n-?|t-?)?[aá][ií]nm[^\\p{L}\\p{M}\\d]+(?:(?:nd|dh|d)[oó]|(?:nd|dh|d)[oó]m|(?:nd|dh|d)[uú][ií]t)|(?:mb|bh|b)[eé][ií]rt)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Cá bhfuil sí ina cónaí?",
@@ -2137,13 +2179,19 @@
      ],
      "require": [
       {
-       "label": "in Galway: i nGaillimh",
-       "type": "contains",
-       "any": [
-        "i ngaillimh"
-       ]
+       "label": "say in Galway",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:ng|gh|g)[aá][ií]ll[ií]mh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say she lives there",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:dt|th|t)[aá][^\\p{L}\\p{M}\\d]+(?:(?:mh|m)[eé]|(?:dt|th|t)[uú]|(?:ts|sh|s)[eé])|(?:dt|th|t)[aá][ií]m|(?:h|n-?|t-?)?[ií][^\\p{L}\\p{M}\\d]+(?:mh|m)[oó][^\\p{L}\\p{M}\\d]+ch[oó]n[aá][ií])(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     },
     {
      "npc": "Go hálainn. An bhfuil páistí aici?",
@@ -2156,13 +2204,19 @@
      ],
      "require": [
       {
-       "label": "two children: beirt pháistí",
-       "type": "contains",
-       "any": [
-        "beirt pháistí"
-       ]
+       "label": "say two children",
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\p{M}\\d])(?:(?:mb|bh|b)[eé][ií]rt|dh[aá][^\\p{L}\\p{M}\\d]+ph[aá][ií]st[eé]|dh[aá][^\\p{L}\\p{M}\\d]+ph[aá][ií]st[eé]|dh[aá][^\\p{L}\\p{M}\\d]+l[eé][aá]nbh)(?![\\p{L}\\p{M}\\d])",
+       "flags": "iu"
+      },
+      {
+       "label": "say she has two",
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\p{M}\\d])(?:n[ií]l|(?:h|n-?|t-?)?[aá][ií]g[eé]|(?:h|n-?|t-?)?[aá]g[aá]m|(?:h|n-?|t-?)?[aá]g[aá]t|(?:dt|th|t)r[ií][uú]r)(?![\\p{L}\\p{M}\\d]))",
+       "flags": "iu"
       }
-     ]
+     ],
+     "free": true
     }
    ]
   }
@@ -2225,7 +2279,13 @@
      "model": [
       {
        "x": "Tá mé go maith, go raibh maith agat.",
-       "en": "I am well, thank you."
+       "en": "I am well, thank you.",
+       "alts": [
+        "Táim go maith, go raibh maith agat.",
+        "Go maith, go raibh maith agat.",
+        "Tá mé go maith, go raibh maith agaibh.",
+        "Tá mé go breá, go raibh maith agat."
+       ]
       }
      ],
      "model2": [
@@ -2233,6 +2293,11 @@
        "x": "Tá mé tuirseach.",
        "en": "I am tired."
       }
+     ],
+     "alts": [
+      "Conas tá tú?",
+      "Cad é mar atá tú?",
+      "Cén chaoi a bhfuil tú?"
      ]
     },
     {

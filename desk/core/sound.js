@@ -38,7 +38,7 @@
       [].forEach.call(n.childNodes, function (c) {
         if (c.nodeType === 3) { out += c.nodeValue; return; } if (c.nodeType !== 1) return;
         if (/^(INPUT|TEXTAREA|SELECT)$/.test(c.tagName)) { out += '___'; return; }
-        if (/^(BUTTON|DEL|SVG|svg)$/.test(c.tagName) || c.classList.contains('accentbar') || c.classList.contains('tr') || c.classList.contains('fb')) return;
+        if (/^(BUTTON|DEL|SVG|svg)$/.test(c.tagName) || c.classList.contains('accentbar') || c.classList.contains('tr') || c.classList.contains('sndt') || c.classList.contains('fb')) return;
         walk(c);
       });
     })(el); return out.replace(/\s+/g, ' ').trim();
@@ -69,13 +69,15 @@
     put(el);
   }
   function put(el) {
-    el.removeAttribute('data-snd'); el.classList.remove('sndi'); if (!on() || lettersItem(el)) return;
+    el.removeAttribute('data-snd'); el.classList.remove('sndi'); var old = el.nextElementSibling; if (old && old.classList.contains('sndt')) old.remove(); if (!on() || lettersItem(el)) return;
     var x = textOf(el), blank = /___/.test(x), chip = L.code === 'ru' && el.tagName === 'BUTTON'; if (!(chip ? SCRIPT : WORD).test(x) || /[a-z]{2}/i.test(x) || x.length > 900 || /[\p{L}\p{M}]_{3}|_{3}\p{L}/u.test(x)) return;
     if (!chip && x.split(/\s+/).every(function (w) { return w.replace(/[^\p{L}]/gu, '').length < 2; })) return;
     for (var n = el, k = 0; k < 2 && n; k++, n = n.parentElement) for (var s = n.nextElementSibling, j = 0; s && j < 3; s = s.nextElementSibling, j++) if (s.classList.contains('tr')) return;
     var t = blank ? x.split(/_{2,}/).map(function (p) { return SCRIPT.test(p) ? of(p) : p.trim(); }).join(' ___ ').replace(/\s+/g, ' ').trim() : of(x); if (!t) return;
     var b = bare(t), box = boxText(el); if (b === ' ' || box.indexOf(b) >= 0 || b.length > 4 && new RegExp(b.slice(0, -1) + '(?:[aiu]|[aiu]n|t[aiu]n?) ').test(box) || blank && /[a-zāīū\-] *___|___[ ,-]*[a-z]/i.test((el.closest('li') || el).textContent)) return;
-    el.setAttribute('data-snd', t); if (el.classList.contains('fx') || el.matches('.small') || el.closest('h1,h2,h3,summary,th,.spk')) el.classList.add('sndi');
+    /* in a line of English (a heading, a small line) the reading follows the word in brackets: in a left to right span of its own after it, so right to left text never takes it in */
+    if (el.classList.contains('fx') || el.matches('.small') || el.closest('h1,h2,h3,summary,th,.spk')) { el.classList.add('sndi'); var s = D.el('span', 'sndt', '(' + t + ')'); s.dir = 'ltr'; s.setAttribute('aria-hidden', 'true'); s.dataset.nosnd = '1'; el.insertAdjacentElement('afterend', s); return; }
+    el.setAttribute('data-snd', t);
   }
   function keys(bar) { [].forEach.call(bar.querySelectorAll('.acc'), function (b) { var s = (L.keySounds || {})[b.textContent]; if (s && on()) b.setAttribute('data-snd', s); else b.removeAttribute('data-snd'); }); }
   function scan(root) {
@@ -86,7 +88,7 @@
   }
   function all() { document.documentElement.dataset.latin = mode(); scan(document.body); }
   var css = document.createElement('style');
-  css.textContent = '[data-snd]::after{content:attr(data-snd);display:block;direction:ltr;unicode-bidi:isolate;text-align:start;color:var(--muted);font:400 var(--t2)/1.45 var(--body);white-space:normal}.reading[dir=rtl] [data-snd]::after,.reading p [data-snd]::after{text-align:inherit}[data-snd].sndi::after{display:inline;content:" (" attr(data-snd) ")"}.accentbar .acc[data-snd]{height:auto!important;padding:3px 6px 2px;line-height:1.15}.accentbar .acc[data-snd]::after{text-align:center;line-height:1.1}.reading .sent>[data-snd]{display:block;margin-bottom:6px}html[data-latin=off] .tr{display:none}';
+  css.textContent = '[data-snd]::after{content:attr(data-snd);display:block;direction:ltr;unicode-bidi:isolate;text-align:start;color:var(--muted);font:400 var(--t2)/1.45 var(--body);white-space:normal}.reading[dir=rtl] [data-snd]::after,.reading p [data-snd]::after{text-align:inherit}.accentbar .acc[data-snd]{height:auto!important;padding:3px 6px 2px;line-height:1.15}.accentbar .acc[data-snd]::after{text-align:center;line-height:1.1}.reading .sent>[data-snd]{display:block;margin-bottom:6px}html[data-latin=off] .tr{display:none}';
   document.head.appendChild(css);
   D.sound = { on: on, of: of, scan: all, typeNote: L.typeNote || '',
     settings: function (parent, radios, save) { radios(parent, 'Show Latin letters under the ' + L.name, [['auto', 'In A1 units 1 to 4'], ['all', 'Everywhere'], ['off', 'Never']], mode(), function (v) { save('latin', v); all(); }); } };

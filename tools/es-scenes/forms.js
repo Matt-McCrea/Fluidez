@@ -19,6 +19,14 @@ function ctx(w, i) {
 }
 const RARE = /^(?:vendar|comar|pasear|cerrar se|criar|salar|fundar)$/;   // vendemos is a form of vendar too
 const base = i => i.replace(/se$/, '');
+/* nouns of the desk's word list: la casa, la cocina, la cuenta are no verbs */
+let NOUNS = null;
+function nouns() {
+  if (NOUNS) return NOUNS; const fs = require('fs'), vm = require('vm'), R = require('path').resolve(__dirname, '../..') + '/', W = {}; W.window = W; vm.createContext(W);
+  try { ['data/verbs.js', 'js/lib.bundle.js', 'js/engine.js', 'desk/es/data/words.js', 'desk/es/proof.js'].forEach(f => vm.runInContext(fs.readFileSync(R + f, 'utf8'), W)); W.EsProof.build(); NOUNS = Object.assign({}, W.EsProof._.NOUN); } catch (e) { NOUNS = {}; }
+  'ayuda multa compra venta llamada cuenta casa cocina corto corta cortos cortas llena lleno llenas llenos mamá papá ánimo vuelta salida entrada espera visita charla duda queja nota prueba carga cena comida bebida pregunta respuesta firma marca pinta'.split(' ').forEach(w => { NOUNS[w] = 1; });
+  return NOUNS;
+}
 function readings(E, w) { return E.analyzeToken(w).filter(a => a.person !== 'vosotros'); }
 function toks(s) { return String(s).toLowerCase().split(/[^\p{L}]+/u).filter(Boolean); }
 const fold = (E, w) => E.deaccent(w.toLowerCase());
@@ -38,11 +46,14 @@ function checks(t, y, E) {
     return r;
   };
   const eat = (x, model) => String(x).split(/[.?!¿¡;:]+/).forEach(part => eat1(part, model));
-  const eat1 = (x, model) => { const w = toks(x);
+  const eat1 = (x, model) => { const w = toks(x), raw = String(x).split(/[^\p{L}]+/u).filter(Boolean);
     w.forEach((k, i) => {
       if (/^(?:voy|vas|va|vamos|van|iba|iban|íbamos)$/.test(k) && w[i + 1] === 'a' && /[aeií]r(?:me|te|se|lo|la|le|nos|los|las|les)*$/.test(w[i + 2] || '')) { infs.add(base(w[i + 2].replace(/(?:me|te|se|lo|la|le|nos|los|las|les)+$/, ''))); fut = true; }
       if (/^(?:hace|hacía)$/.test(k) && /^(?:un|una|dos|tres|cuatro|cinco|diez|poco|mucho|rato|tiempo|años|\d+|más|menos|como|casi|muchos|muchas|unos|unas)$/.test(w[i + 1] || '')) return;
-      let r = readings(E, k); const ex = r.filter(a => a.accentExact); if (ex.length) r = ex; if (!r.length) return; r = clear(r, w, i); if (/^(?:el|un|una|mi|mis|tu|tus|su|sus|este|esta|ese|esa|estos|estas|otro|otra|mucho|mucha|poco|poca|buen|mal|más|cada|todo|todos|tanto|demasiado|nuestro|nuestra|del|al|de|con|sin|por|en|para)$/.test(w[i - 1] || '')) return;
+      const okOnly = () => { readings(E, k).forEach(a => { (by[base(a.inf)] = by[base(a.inf)] || { ok: new Set(), rd: [], n: 0 }).ok.add(fold(E, k)); }); };   // said as a noun or a name: not wrong as a verb either
+      if (i > 0 && /^\p{Lu}/u.test(raw[i] || '')) return okOnly();   // a name: Tomás is no form of tomar
+      if ((nouns()[k] || /s$/.test(k) && nouns()[k.slice(0, -1)]) && !/^(?:me|te|se|lo|le|nos|les|no|yo|tú|él|ella|usted|nosotros|ellos|ustedes|que|y)$/.test(w[i - 1] || '') || /^(?:corto|corta|cortos|cortas|lleno|llena|llenos|llenas)$/.test(k)) return okOnly();   // la casa, la cocina, audio corto
+      let r = readings(E, k).filter(a => a.accentExact); if (!r.length) { readings(E, k).forEach(a => { (by[base(a.inf)] = by[base(a.inf)] || { ok: new Set(), rd: [], n: 0 }).ok.add(fold(E, k)); }); return; }   // mamá, ánimo, seria: no form of a verb as written, and not wrong either r = clear(r, w, i); if (/^(?:el|un|una|mi|mis|tu|tus|su|sus|este|esta|ese|esa|estos|estas|otro|otra|mucho|mucha|poco|poca|buen|mal|más|cada|todo|todos|tanto|demasiado|nuestro|nuestra|del|al|de|con|sin|por|en|para)$/.test(w[i - 1] || '')) return;
       r = r.filter(a => !RARE.test(a.inf)); if (!r.length) return; const ls = [...new Set(r.map(a => base(a.inf)))]; if (ls.length > 1) { ls.forEach(l => { (by[l] = by[l] || { ok: new Set(), rd: [], n: 0 }).ok.add(fold(E, k)); }); return; }
       if (/^(?:nombre|cuenta|cuentas|calle|parte|mesa|sal|sobre|entre|para|como|nada|ayuda|llamada|venta|compra|casa|cosa|trabajo|fin|lado|vale|café|tinto|pena|pan|baja|bajo|cerca|mandado|dentro|cargo|ajusta|este|bueno|junto|seguro)$/.test(k) && !/^(?:me|te|se|lo|la|le|nos|no|yo|y|que)$/.test(w[i - 1] || '')) return;
       const b = by[ls[0]] = by[ls[0]] || { ok: new Set(), rd: [], n: 0 }; b.ok.add(fold(E, k)); if (model) b.n++; r.forEach(a => b.rd.push({ t: a.tense, p: person(a.person), m: model }));

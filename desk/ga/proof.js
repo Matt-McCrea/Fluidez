@@ -14,7 +14,7 @@
   var NUM_L = set('dhá trí ceithre cúig'), NUM_E = set('seacht ocht naoi deich');
   var COMP = [['ar', 'feadh'], ['ar', 'fud'], ['ar', 'son'], ['de', 'bharr'], ['de', 'réir'], ['i', 'gcoinne'], ['i', 'lár'], ['i', 'láthair'], ['i', 'measc'], ['i', 'ndiaidh'], ['in', 'aghaidh'], ['le', 'haghaidh'], ['le', 'linn'], ['os', 'cionn'], ['os', 'comhair'], ['tar', 'éis'], ['thar', 'ceann'], ['i', 'rith'], ['go', 'ceann'], ['i', 'gceann'], ['ar', 'chúl'], ['i', 'gcomhair'], ['i', 'dteannta'], ['chun', ''], ['trasna', ''], ['timpeall', '']];
   var NAMES = set('Seán Siobhán Máire Micheál Pádraig Cáit Bríd Tomás Colm Ciarán Cathal Brian Fionnuala Peadar Pól Treasa Gráinne Sinéad Bairbre Diarmaid Donncha Dónall Tadhg Mairéad Méabh Síle Sorcha Fiachra Caitríona');
-  var SAY = set('ceapaim sílim creidim measaim');
+  var SAY = set('ceapaim sílim creidim measaim deirtear meastar ceaptar creidtear síltear');
   var INDEP = set('tá bhí beidh bheadh bíonn níl is nílim táim táimid bhíomar');
   var DEPOF = { tá: 'go bhfuil', bhí: 'go raibh', beidh: 'go mbeidh', bheadh: 'go mbeadh', bíonn: 'go mbíonn', níl: 'nach bhfuil', is: 'gur', nílim: 'nach bhfuilim', táim: 'go bhfuilim', táimid: 'go bhfuilimid', bhíomar: 'go rabhamar' };
   var PLACES = set('Gaillimh Corcaigh Conamara Ciarraí Cill Baile Béal Dún Tír Port Cúige Contae Dúlainn Corca Daingean Doire Trá Tiobraid Ceatharlach Cluain Dún Gaoth Páras Béarla Gaeilge Fraincis');
@@ -68,8 +68,17 @@
     return { cands: cands, person: person, map: map };
   }
 
+  function dist(a, b) { var m = a.length, n = b.length, d = [], i, j; for (i = 0; i <= m; i++) d[i] = [i]; for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); } return d[m][n]; }
   function make(data) {
-    var lex = lexicon(data), cands = lex.cands;
+    var lex = lexicon(data), cands = lex.cands, FORMS = set(data.forms || ''), WATCH = (data.watch || []).map(function (x) { return { bad: x[0].split(' '), say: x[1], right: x[2] || [], end: x[3] }; });
+    /* a word in no list of the course: is it spelt right? Only where a course word is near it, or it is written small */
+    function spelling(w) {
+      var l = w.toLowerCase().replace(/[’‘]/g, "'"); if (l.length < 4 || FORMS[l] || FUNC[l] || ENG[l] || cands(w).length || cands(l).length || FORMS[GA.demutate(l)] || /\d/.test(l)) return '';
+      var near = '', bd = 3; if (l.length >= 5) Object.keys(FORMS).forEach(function (f) { if (Math.abs(f.length - l.length) > 2 || f.charAt(0) !== l.charAt(0) && f.charAt(1) !== l.charAt(1)) return; var d = dist(l, f); if (d < bd && d <= (l.length >= 7 ? 2 : 1)) { bd = d; near = f; } });
+      if (/^[A-ZÁÉÍÓÚ]/.test(w) && !near) return '';
+      return '“' + w + '” is not in this course. Is it spelt right?' + (near ? ' The course has ' + (/^[A-ZÁÉÍÓÚ]/.test(w) ? near.charAt(0).toUpperCase() + near.slice(1) : near) + '.' : '');
+    }
     function some(c, f) { return c.some(function (x) { return x.an.some(f); }); }
     function isN(a) { return a.p === 'n'; } function isV(a) { return a.p === 'v'; } function isVN(a) { return a.p === 'vn'; } function isA(a) { return a.p === 'a' || a.p === 'a2' || a.p === 'va'; }
     function verbOnly(tok) { var c = cands(tok); return some(c, isV) && !some(c, function (a) { return a.p !== 'v'; }) && !FUNC[tok.toLowerCase()]; }
@@ -80,8 +89,8 @@
     function noun0(c) { return c.length && c.some(function (x) { return x.an.some(isN); }); }
     function genOf(c) { return c[0].an[0].f.gs; }
 
-    return function (text) {
-      text = String(text || ''); var src = text.replace(/[’‘]/g, "'"), out = [], W = [], m, re = /[\p{L}\p{M}]+(?:[-'][\p{L}\p{M}]+)*/gu;
+    return function (text, opts) {
+      text = String(text || ''); opts = opts || {}; var src = text.replace(/[’‘]/g, "'"), out = [], W = [], m, re = /[\p{L}\p{M}]+(?:[-'][\p{L}\p{M}]+)*/gu;
       while ((m = re.exec(src))) W.push({ w: m[0], l: m[0].toLowerCase(), s: m.index, e: m.index + m[0].length });
       W.forEach(function (t, i) { t.start = i === 0 || /[.!?:;\n"“”()]/.test(src.slice(W[i - 1].e, t.s)); t.adj = i > 0 && /^[ \t]+$/.test(src.slice(W[i - 1].e, t.s)); });
       function at(i) { return W[i] || null; }
@@ -116,7 +125,7 @@
 
         /* go, nach, an, ní, má and friends before a verb */
         if (/^(go|nach|an|ní|gur|nár|ar|má|mura|dá|sula)$/.test(l) && !(l === 'ar' && !t.start) && !(l === 'an' && n === 'is')) {
-          if (/^(go|nach)$/.test(l) && /^(tá|bhí|beidh|bheadh|bíonn|níl|is|táim|táimid|chonaic|chuaigh|rinne|fuair)$/.test(nl) && !(l === 'nach' && nl === 'is')) rep(i, i + 1, 'After ' + l + ' the verb has another form. What is ' + n + ' after ' + l + '?', 'go-tá');
+          if (/^(go|nach)$/.test(l) && /^(tá|bhí|beidh|bheadh|bíonn|níl|is|táim|táimid|chonaic|chuaigh|rinne|fuair|chonacthas|chuathas|rinneadh|fuarthas|dúradh|chonaiceamar|chuamar|rinneamar|fuaireamar|bhíomar|bhíothas)$/.test(nl) && !(l === 'nach' && nl === 'is')) rep(i, i + 1, 'After ' + l + ' the verb has another form. What is ' + n + ' after ' + l + '?', 'go-tá');
           else if (/^(gur|nár)$/.test(l) && /^(tá|bhí|raibh|beidh|níl|rinne|chonaic|chuaigh|dúirt|fuair|is|bhfuil)$/.test(nl)) rep(i, i + 1, 'This verb takes ' + (l === 'gur' ? 'go' : 'nach') + ', not ' + l + ', and its own form.', 'gur-irregular');
           else if (l === 'ar' && /^(raibh|bhí|rinne|chonaic|chuaigh|dúirt|fuair)$/.test(nl)) rep(i, i + 1, 'This verb takes an, not ar, and its own form.', 'ar-irregular');
           else if (/^(an|ní|mura)$/.test(l) && /^(tá|bhí|rinne|chonaic|chuaigh)$/.test(nl) && !(l === 'ní' && nl === 'bhí')) rep(i, i + 1, 'What form does ' + n + ' have after ' + l + '?', 'dep');
@@ -132,7 +141,7 @@
         if (hasV && vonly && !(/^[A-ZÁÉÍÓÚ]/.test(n)) && !(l === 'an' && /^th?é$/.test(n))) {
           var want = null, vc = nc.filter(function (c) { return c.an.some(isV); });
           var ab = function (c) { return c.an.some(function (a) { return a.v === 'abair'; }); }, fa = function (c) { return c.an.some(function (a) { return a.v === 'faigh'; }); }, au = function (c) { return c.an.some(function (a) { return isV(a) && a.pn === 'saor' && a.t === 'caite'; }); };
-          if (l === 'ní') want = [].concat.apply([], vc.map(function (c) { return ab(c) ? [c.b] : fa(c) ? [E(c.b), L(c.b)] : [L(c.b)]; }));
+          if (l === 'ní') want = [].concat.apply([], vc.map(function (c) { return ab(c) ? [c.b] : fa(c) ? (c.an.some(function (a) { return a.v === 'faigh' && /^(caite|fhaist|coinn)$/.test(a.t); }) ? [E(c.b), L(c.b)] : [L(c.b)]) : [L(c.b)]; }));
           else if (/^(an|mura|go|nach|sula|cá|dá)$/.test(l) && !/^t(-|s|[A-ZÁÉÍÓÚ])/.test(n)) want = vc.map(function (c) { return GA.eclipse(c.b, { noVowel: l === 'an' }); });
           else if (/^(nár|gur|murar|sular|cár)$/.test(l)) want = [].concat.apply([], vc.map(function (c) { return au(c) ? [c.b, L(c.b)] : [L(c.b)]; }));
           if (l === 'go' && vc.some(function (c) { return c.an.some(function (a) { return a.t === 'caite' && !/^(bí|feic|déan|faigh|téigh|abair)$/.test(a.v) && a.pn !== 'saor'; }) && c.mut === 'L'; })) { rep(i, i + 1, 'In the past, go becomes gur before most verbs.', 'gur'); want = null; }
@@ -248,12 +257,14 @@
         if (isBl && numOk && /^(dhá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich|fiche|tríocha|daichead|caoga|céad|aon)$/.test(l)) {
           var wantB = /^(trí|ceithre|cúig|sé)$/.test(l) ? 'bliana' : /^(seacht|ocht|naoi|deich)$/.test(l) ? 'mbliana' : /^(dhá|aon)$/.test(l) ? 'bhliain' : 'bliain';
           if (nl !== wantB && !(l === 'trí' && nl === 'bhliain') && !(l === 'sé' && !/^bh?liana?$/.test(nl)) && !(l === 'sé' && /^(tá|bhí|is|beidh|níl)$/.test(p) && nl === 'bliain')) rep(i, i + 1, 'Which form of bliain comes after ' + w + '?', 'bliain');
-        } else if (numOk && (NUM_L[l] || NUM_E[l]) && strictN && !hasV && !/^(bliana|huaire|uaire|cinn|scór|gcinn|euro|seachtaine|horlaí|troithe|fichid|pingine|lá|míle)$/.test(nl) && !(n2 && /^(déag|dhéag)$/.test(nn) && false)) {
+        } else if (numOk && (NUM_L[l] || NUM_E[l]) && strictN && !hasV && !/^(bliana|huaire|uaire|cinn|scór|gcinn|euro|cent|seachtaine|horlaí|troithe|fichid|pingine|lá|míle)$/.test(nl) && !(n2 && /^(déag|dhéag)$/.test(nn) && false)) {
           if (l === 'trí' && nl === 'uair' && !(n2 && nn === 'an') || /^(ceithre|cúig)$/.test(l) && /^h?uair$/.test(nl) && !(n2 && nn === 'an')) rep(i, i + 1, 'Three times is trí huaire. For hours say trí uair an chloig.', 'uair');
           else if (NUM_L[l] && un) ask(i, w, n);
           else if (NUM_E[l] && nc.every(function (c) { return c.mut !== 'E'; }) && (/^[bcdfgpt]/i.test(n) || VOW.test(n))) ask(i, w, n);
           else if ((l !== 'trí' || nc.every(function (c) { return c.mut === ''; })) && nc.every(function (c) { return c.an.some(function (a) { return a.n === 'p'; }) && c.an.every(function (a) { return isN(a) && a.full && (a.n === 'p' || a.c === 'g') && a.f.w !== c.b && a.f.gp !== c.b; }); })) rep(i, i + 1, 'One or more than one? After a number the noun stays singular.', 'num-plural');
         }
+        if ((NUM_L[l] || NUM_E[l] || /^(sé|aon|an)$/.test(l)) && /^(n-?euro|h-?euro|t-?euro|gcent|chent)$/.test(nl)) rep(i, i + 1, 'The words euro and cent do not change: ocht euro, trí cent, an euro.', 'euro');
+        if ((NUM_L[l] || NUM_E[l] || /^(sé|aon)$/.test(l)) && n2 && /^dh?éag$/.test(nn) && (nn === 'dhéag') !== (/[aeiouáéíóú]$/.test(nl) && !/^(m?bh?liana|n-uaire|h?uaire|seachtaine|b?pingine|d?troithe|g?cloigne|d?treana|bhf?ichid|euro)$/.test(nl))) rep(i + 1, i + 2, 'Déag or dhéag? Look at the last letter of ' + n + (nl === 'euro' ? '. After euro it is déag.' : '.'), 'déag');
         if (l === 'cúpla' && strictN && nc.every(function (c) { return c.an.every(function (a) { return isN(a) && a.full && a.n === 'p' && a.f.w !== c.b && a.f.gp !== c.b && a.f.gs !== c.b; }); })) rep(i, i + 1, 'After cúpla the noun stays singular.', 'num-plural');
         if (l === 'gach' && strictN && nc.every(function (c) { return c.an.every(function (a) { return isN(a) && a.full && a.n === 'p' && a.f.w !== c.b && a.f.gp !== c.b && a.f.gs !== c.b; }); })) rep(i, i + 1, 'After gach the noun stays singular.', 'num-plural');
         if (/^(ceithre|cúig|seacht|ocht|naoi|deich)$/.test(l) && /^n?dh?aoine$/.test(nl)) rep(i, i + 1, 'People have their own numbers: triúr, ceathrar, cúigear.', 'people');
@@ -331,6 +342,26 @@
         if (l === 'fáil' && /^(pósta|phósta)$/.test(nl) || /^(fuair|gheobhaidh)$/.test(l) && /^(sé|sí|siad|mé|muid)$/.test(nl) && n2 && nn === 'pósta') rep(i, l === 'fáil' ? i + 1 : i + 2, 'To get married is one verb: pós.', 'english');
         if (l === 'níos' && nl === 'mó' && n2 && cands(n2.w).length && cands(n2.w).every(function (c) { return c.an.every(function (a) { return a.p === 'a'; }); })) rep(i, i + 2, 'More + adjective: níos and one form of the adjective. Look up ' + n2.w + '.', 'comparison');
         if (l === 'rinne' && n2 && nn === 'dearmad' && W[i + 3] && W[i + 3].adj && W[i + 3].l === 'chun') rep(i, i + 3, 'Dearmad has no chun after it: Rinne mé dearmad glaoch.', 'english');
+        /* panel r3: the Watch outs of the lessons, as patterns */
+        if (l === 'is' && t.start && /^(mé|tú|muid|sibh|sinn)$/.test(nl) && n2 && !/^(an|na|a|féin|atá|ar|ag|as|i|ó|sa|san|le|leis|mise|é|í|iad|mo|do|ár|bhur|go|nach|ná|seo|sin)$/.test(nn) && !/^[A-ZÁÉÍÓÚ]/.test(n2.w) && cands(n2.w).length) rep(i, i + 2, 'Is or tá? With is the noun comes first: Is dalta mé. With an adjective, tá: Tá mé tuirseach.', 'is-mé');
+        if (l === 'is' && t.start && n2 && /^(sé|sí|siad)$/.test(nn) && nounOnly(nc) && !nextTo(i + 2)) rep(i + 2, i + 2, 'After is, use é, í or iad.', 'is-é');
+        if (l === 'as' && n === 'Éire') rep(i, i + 1, 'From Ireland: as Éirinn.', 'éire');
+        if (l === 'an' && /^(sé|sí|mé|tú|muid|siad|sibh|é|í|iad)$/.test(p) && /^(tá|bhí|níl|beidh|bhfuil|raibh|bíonn|táim|táimid)$/.test(pp) && some(nc, isA) && !noun) rep(i, i + 1, 'Very is one word with a hyphen: an-' + (/^[dts]/i.test(n) ? n : L(n)) + '.', 'an-');
+        if (l === 'go' && /^(sásta|tuirseach|tinn|gnóthach|beag|ard|óg|sean|ocrach|réidh|fliuch|tirim|blasta|saibhir|bocht|ciúin|lag|deacair|éasca|daor|leisciúil|cairdiúil|cliste)$/.test(nl) && p && (/^(tá|bhí|níl|beidh|bhfuil|raibh|bíonn|táim|táimid|nílim|bhíos)$/.test(p) || /^(tá|bhí|níl|beidh|bhfuil|raibh|bíonn)$/.test(pp) && /^(mé|tú|sé|sí|muid|sibh|siad)$/.test(p))) rep(i, i + 1, 'After tá, ' + n + ' takes no go: Tá mé ' + n + '. Only a few words take go, like go maith, go breá, go hiontach.', 'go-adj');
+        if (l === 'an' && (p === 'idir' || p === 'dtí' && pp === 'go') && GA.isLenited(n) && nc.length && nc.every(function (c) { return c.mut === 'L' && c.an.every(function (a) { return isN(a) && a.f.g === 'm'; }) && c.an.some(function (a) { return a.c === 'n' && a.n === 's'; }); })) rep(i, i + 1, 'After ' + (p === 'idir' ? 'idir an' : 'go dtí an') + ', ' + GA.demutate(n) + ' does not change: ' + w + ' ' + GA.demutate(n) + '.', 'go-dti');
+        if (/^(dhá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich)$/.test(l) && !/^(tá|bhí|níl|is|go|nach|an|ní|dúirt|deir)$/.test(p) && !(l === 'sé' && i > 0 && some(cands(W[i - 1].w), isV)) && noun && nc.every(function (c) { return c.an.every(function (a) { return isN(a) && a.n === 'p' && a.c === 'n' && a.f.w !== c.b && !/^(bliana|uaire|cinn|seachtaine|pingine|troithe|orlaí|ceann)$/.test(c.b); }); })) {
+          if (nc.some(function (c) { return c.an.some(function (a) { return lex.person[a.f.w]; }); })) rep(i, i + 1, 'People are counted with their own numbers: beirt, triúr, ceathrar, cúigear, seisear, seachtar, ochtar, naonúr, deichniúr.', 'people');
+          else if (l !== 'sé') rep(i, i + 1, 'After a number the noun is singular: ' + w + ' ' + nc[0].an[0].f.w + '.', 'number-sg');
+        }
+        if (/^m'[^aeiouáéíóú]/i.test(w) && !/^m'fh[aeiouáéíóúlr]/i.test(w)) rep(i, i, 'M\' is only for a vowel or fh. Before ' + w.slice(2) + ': mo ' + L(w.slice(2)) + '.', 'mo');
+        if (some(my, function (a) { return isV(a) && a.v === 'íoc'; }) && (/^(do|don)$/.test(nl) ? n2 : /^(mé|tú|sé|sí|muid|sibh|siad)$/.test(nl) && n2 && /^(do|don)$/.test(nn) && nextTo(i + 2))) { var ip = /^(do|don)$/.test(nl) ? n2 : nextTo(i + 2), ipw = GA.demutate(ip.l === 'an' && nextTo(W.indexOf(ip)) ? nextTo(W.indexOf(ip)).w : ip.w); if (!lex.person[ipw] && !NAMES[ipw] && !/^[A-ZÁÉÍÓÚ]/.test(ipw)) rep(i, W.indexOf(ip) - 1, 'To pay for something is íoc as: D\'íoc mé as an ticéad.', 'íoc'); }
+        if (some(my, function (a) { return isV(a) && a.v === 'scríobh' && a.t === 'caite'; }) && /^(scríobh|níor|nár|gur|ar)$/.test(l) === (l === 'scríobh') && n2 && /^(dom|duit|dó|di|dúinn|daoibh|dóibh)$/.test(nn) && !FUNC[nl] || l === 'scríobh' && n2 && /^(éinne|duine|sé|sí|mé|tú|siad|muid)$/.test(nl) && /^(dom|duit|dó|di|dúinn|daoibh|dóibh)$/.test(nn)) rep(i, i + 2, 'Wrote to somebody is scríobh chuig: Scríobh sí chugam.', 'scríobh');
+        if (/^(ghlaoigh|glaoigh|glaoim|glaonn|glaofaidh)$/.test(l) && /^(mé|tú|sé|sí|muid|sibh|siad)$/.test(nl) && n2 && (/^(an|na)$/.test(nn) || /^[A-ZÁÉÍÓÚ]/.test(n2.w) && NAMES[n2.w])) rep(i, i + 2, 'To phone somebody is glaoigh ar: Ghlaoigh mé ar an oifig.', 'glaoigh');
+        if (GA.isLenited(w) && !/^(ní|níor|an|ar|go|gur|nach|nár|ná|mura|murar|cá|cár|sula|sular|dá|a)$/.test(p) && /^(é|í|iad|mé|thú|sinn|sibh)$/.test(nl) && my.length && my.every(function (c) { return c.mut === 'L' && c.an.every(isV); }) && some(my, function (a) { return a.pn === 'saor' && a.t === 'caite'; })) rep(i, i, 'No séimhiú on this form of the past: ' + GA.demutate(w) + ' ' + n + '.', 'saor');
+        if (l === 'a' && /^(é|í|iad|sin|seo)$/.test(p) && mutable(n) && !/^[sm]/i.test(n) && nc.length && nc.every(function (c) { return c.mut === '' && c.an.every(isVN); })) ask(i, w, n);
+        if (l === 'na' && GA.isEclipsed(n) && nc.length && nc.every(function (c) { return c.an.every(function (a) { return isN(a) && a.full && a.n === 's' && a.f.gp && a.f.gp !== c.b; }); })) rep(i, i + 1, 'After na the plural has its own form: na ' + GA.eclipse(nc[0].an[0].f.gp) + '.', 'na-gp');
+        if (l === 'beirt' && nc.length && nc.every(function (c) { return c.an.every(function (a) { return isN(a) && a.n === 'p' && a.c === 'n' && a.f.gp && a.f.gp !== c.b; }); })) rep(i, i + 1, 'After beirt the noun is not this plural: beirt ' + L(nc[0].an[0].f.w) + '.', 'beirt');
+        if (l === 'na' && nl === 'muintir') rep(i, i + 1, 'Muintir is one word for a group, and singular: an mhuintir.', 'muintir');
         /* panel r2 */
         if (l === 'de' && /^(Márta|Bealtaine|Meitheamh|Feabhra|Samhain|Mí)$/.test(n)) ask(i, w, n);
         if (l === 'tine' && nl === 'cnámh') ask(i, w, n);
@@ -344,6 +375,19 @@
         if (/^(bailiú|gearradh|ceannach|díol|baint|cruinniú)$/.test(l) && p === 'ag' && nl === 'adhmad') rep(i, i + 1, 'After ag and the verb, the noun is in the genitive. What becomes of ' + n + '?', 'vn-gen');
         if (/^a$/.test(l) && i > 0 && NAMES[n] && src.slice(W[i - 1].e, t.s).indexOf(',') >= 0 && /^[A-ZÁÉÍÓÚ]/.test(n) && mutable(n) && !GA.isLenited(n) && /^\s*([.,!?]|$)/.test(src.slice(W[i + 1].e)) && !/^S[cfmptv]/.test(n)) ask(i, 'a', n);
       }
+      /* the lessons' own warnings, word for word */
+      var sents = [], si = 0; W.forEach(function (t, i) { if (t.start && i) si++; t.si = si; });
+      function sentOf(k) { return ' ' + W.filter(function (t) { return t.si === k; }).map(function (t) { return t.l.replace(/[’‘]/g, "'"); }).join(' ') + ' '; }
+      WATCH.forEach(function (w) {
+        for (var i = 0; i + w.bad.length <= W.length; i++) {
+          var ok = true; for (var k = 0; k < w.bad.length && ok; k++) { var t = W[i + k]; ok = t.l.replace(/[’‘]/g, "'") === w.bad[k] && (k === 0 || t.adj); }
+          if (!ok) continue; var j = i + w.bad.length - 1, sn = sentOf(W[i].si);
+          if (w.right.some(function (r) { return r && (' ' + w.bad.join(' ') + ' ').indexOf(' ' + r + ' ') < 0 && sn.indexOf(' ' + r + ' ') >= 0; })) continue;
+          if (w.end && W[j + 1] && W[j + 1].si === W[j].si) continue;
+          if (!out.some(function (o) { return o.start < W[j].e && o.end > W[i].s; })) rep(i, j, w.say, 'watch');
+        }
+      });
+      if (opts.spell) W.forEach(function (t, i) { if (t.start && /^[A-ZÁÉÍÓÚ]/.test(t.w) && !/^[A-ZÁÉÍÓÚ][a-záéíóú]/.test(t.w) || out.some(function (o) { return o.start <= t.s && o.end >= t.e; })) return; var m = spelling(t.start ? t.w.charAt(0).toLowerCase() + t.w.slice(1) : t.w); if (m) rep(i, i, m, 'spelling'); });
       return out.sort(function (a, b) { return a.start - b.start; });
     };
   }

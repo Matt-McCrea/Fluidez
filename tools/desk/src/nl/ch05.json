@@ -392,7 +392,8 @@
        "alts": [
         "Ik wil graag thee.",
         "Ik neem graag een thee.",
-        "Ik wil een thee, graag."
+        "Ik wil een thee, graag.",
+        "Ik wil een thee, alstublieft."
        ]
       },
       {
@@ -439,7 +440,9 @@
         "Wij willen de rekening, graag.",
         "We willen de rekening, graag.",
         "Mogen wij de rekening?",
-        "Mogen we de rekening?"
+        "Mogen we de rekening?",
+        "Wij willen de rekening, alstublieft.",
+        "We willen de rekening, alstublieft."
        ]
       }
      ]
@@ -544,6 +547,10 @@
          "type": "regex",
          "pattern": "rekening|betalen|afrekenen",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Mag ik een koffie met melk en een thee, alstublieft? En een stukje appeltaart, graag. Wij willen graag de rekening."
@@ -889,7 +896,10 @@
       },
       {
        "en": "The eggs cost three euros.",
-       "x": "De eieren kosten drie euro."
+       "x": "De eieren kosten drie euro.",
+       "alts": [
+        "De eieren kosten 3 euro."
+       ]
       },
       {
        "en": "I would like two kilos of apples.",
@@ -897,7 +907,9 @@
        "alts": [
         "Ik wil graag twee kilo appels, alstublieft.",
         "Mag ik twee kilo appels?",
-        "Mag ik twee kilo appels, alstublieft?"
+        "Mag ik twee kilo appels, alstublieft?",
+        "Ik wil graag twee kilo appels, alsjeblieft.",
+        "Mag ik twee kilo appels, alsjeblieft?"
        ]
       },
       {
@@ -910,7 +922,10 @@
       },
       {
        "en": "The bread costs two euros fifty.",
-       "x": "Het brood kost twee euro vijftig."
+       "x": "Het brood kost twee euro vijftig.",
+       "alts": [
+        "Het brood kost 2 euro vijftig."
+       ]
       },
       {
        "en": "Anything else?",
@@ -926,7 +941,11 @@
        "alts": [
         "Dat is zes euro.",
         "Dat wordt dan zes euro.",
-        "Dat wordt zes euro."
+        "Dat wordt zes euro.",
+        "Dat is dan 6 euro.",
+        "Dat is 6 euro.",
+        "Dat wordt dan 6 euro.",
+        "Dat wordt 6 euro."
        ]
       },
       {
@@ -996,6 +1015,10 @@
          "type": "regex",
          "pattern": "(hoeveel|wat) kost",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Ik wil graag een kilo appels en een stukje kaas, alstublieft. Wat kosten de eieren?"
@@ -1390,7 +1413,9 @@
         "Ik lust geen vis, maar ik lust wel kaas.",
         "Ik lust geen vis, maar wel kaas.",
         "Ik hou niet van vis, maar ik hou wel van kaas.",
-        "Ik hou niet van vis, maar wel van kaas."
+        "Ik hou niet van vis, maar wel van kaas.",
+        "Ik houd niet van vis, maar ik hou wel van kaas.",
+        "Ik houd niet van vis, maar wel van kaas."
        ]
       },
       {
@@ -1520,14 +1545,18 @@
         {
          "label": "What you do not like",
          "type": "regex",
-         "pattern": "lust|niet lekker|geen ",
+         "pattern": "lust|niet lekker|geen |niet van|hou niet|houd niet|vind .*niet",
          "flags": "i"
         },
         {
          "label": "Start with a time",
          "type": "regex",
-         "pattern": "(^|[.!?]\\s*)(vandaag|morgen|nu|dan|op (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag))",
+         "pattern": "(^|[.!?]\\s*)(vandaag|morgen|nu|dan|vanavond|elke dag|'s (morgens|ochtends|middags|avonds)|op (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag))",
          "flags": "i"
+        },
+        {
+         "type": "proof",
+         "label": "the right forms"
         }
        ],
        "model": "Vandaag eet ik kaas en brood. Ik drink thee. Ik lust geen vis."
@@ -2067,7 +2096,10 @@
     },
     {
      "en": "A kilo of apples costs three euros.",
-     "x": "Een kilo appels kost drie euro."
+     "x": "Een kilo appels kost drie euro.",
+     "alts": [
+      "Een kilo appels kost 3 euro."
+     ]
     },
     {
      "en": "Today she also buys fish for Mosterd.",
@@ -2083,7 +2115,8 @@
      "x": "Mosterd vindt vis heel lekker.",
      "alts": [
       "Mosterd vindt vis erg lekker.",
-      "Vis vindt Mosterd heel lekker."
+      "Vis vindt Mosterd heel lekker.",
+      "Vis vindt Mosterd erg lekker."
      ]
     },
     {
@@ -2115,7 +2148,10 @@
    "sents": [
     {
      "x": "Vandaag ben ik op de markt.",
-     "en": "Today I am at the market."
+     "en": "Today I am at the market.",
+     "alts": [
+      "Ik ben vandaag op de markt."
+     ]
     },
     {
      "x": "Ik koop een brood en vier eieren.",
@@ -2123,11 +2159,17 @@
     },
     {
      "x": "Het brood kost twee euro vijftig.",
-     "en": "The bread costs two euros fifty."
+     "en": "The bread costs two euros fifty.",
+     "alts": [
+      "Het brood kost 2 euro vijftig."
+     ]
     },
     {
      "x": "De eieren kosten drie euro.",
-     "en": "The eggs cost three euros."
+     "en": "The eggs cost three euros.",
+     "alts": [
+      "De eieren kosten 3 euro."
+     ]
     },
     {
      "x": "Dan wil ik graag een stukje kaas.",
@@ -2139,7 +2181,10 @@
     },
     {
      "x": "Dat is dan acht euro.",
-     "en": "That comes to eight euros."
+     "en": "That comes to eight euros.",
+     "alts": [
+      "Dat is dan 8 euro."
+     ]
     },
     {
      "x": "Alstublieft.",
@@ -2162,6 +2207,37 @@
       "Een koffie met melk, graag.",
       "Ik wil graag een koffie met melk.",
       "Mag ik een koffie met melk?"
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:k[oôö]ff[iîï][eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "coffee"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:m[eéèêë]t[^\\p{L}\\d]+(?:(?:[eéèêë][eéèêë]n[^\\p{L}\\d]+b[eéèêë][eéèêë]tj[eéèêë][^\\p{L}\\d]+|w[aàâä]rm[eéèêë][^\\p{L}\\d]+|v[eéèêë][eéèêë]l[^\\p{L}\\d]+|w[aàâä]t[^\\p{L}\\d]+))?m[eéèêë]lk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "with milk"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2172,6 +2248,43 @@
       "Ja, ik neem een broodje met kaas.",
       "Graag, een broodje met kaas.",
       "Ja, een broodje met kaas, graag."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:k[aàâä][aàâä]s|k[aàâä][aàâä]sbr[oôö][oôö]dj[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "with cheese"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:z[oôö]nd[eéèêë]r)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "with, not without"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2182,6 +2295,37 @@
       "Een klein broodje, graag.",
       "Ik wil graag een klein broodje.",
       "Een klein broodje, alstublieft."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:kl[eéèêë][iîï]n|kl[eéèêë][iîï]n[eéèêë]|kl[eéèêë][iîï]ntj[eéèêë])(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "a small one"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:gr[oôö][oôö]t|gr[oôö]t[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "small, not big"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:[eéèêë][eéèêë]n[^\\p{L}\\d]+kl[eéèêë][iîï]n[eéèêë][^\\p{L}\\d]+br[oôö][oôö]dj[eéèêë])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "een klein broodje"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2192,6 +2336,43 @@
       "Ja, een stukje appeltaart, graag.",
       "Mag ik een stukje appeltaart?",
       "Ja, ik wil graag een stukje appeltaart."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä]pp[eéèêë]lt[aàâä][aàâä]rt|[aàâä]pp[eéèêë]lg[eéèêë]b[aàâä]k|t[aàâä][aàâä]rt)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "ask for apple cake"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:st[uùûü]k[^\\p{L}\\d]+v[aàâä]n|st[uùûü]kj[eéèêë][^\\p{L}\\d]+v[aàâä]n)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without van"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     },
     {
@@ -2202,6 +2383,43 @@
       "Alstublieft. Dank u wel.",
       "Alstublieft, tien euro twintig. Dank u wel.",
       "Dank u wel. Alstublieft."
+     ],
+     "free": true,
+     "require": [
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:[aàâä]lst[uùûü]bl[iîï][eéèêë]ft|h[iîï][eéèêë]r|k[iîï]jk|(tien|twintig|\\d+) euro)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "hand over the money"
+      },
+      {
+       "type": "regex",
+       "pattern": "(?<![\\p{L}\\d])(?:d[aàâä]nk[^\\p{L}\\d]+[uùûü]|b[eéèêë]d[aàâä]nkt|h[aàâä]rt[eéèêë]l[iîï]jk[^\\p{L}\\d]+d[aàâä]nk)(?![\\p{L}\\d])",
+       "flags": "iu",
+       "label": "thank him"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:j[eéèêë]|j[iîï]j|j[oôö][uùûü]|j[oôö][uùûü]w|[aàâä]lsj[eéèêë]bl[iîï][eéèêë]ft|d[oôö][eéèêë][iîï]|h[oôö][iîï])(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say u, not je"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:^[^\\p{L}]*nee)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say yes, not no"
+      },
+      {
+       "type": "regex",
+       "pattern": "^(?![\\s\\S]*(?<![\\p{L}\\d])(?:n[iîï][eéèêë]t|g[eéèêë][eéèêë]n|n[oôö][oôö][iîï]t|n[iîï][eéèêë]ts|n[iîï][eéèêë]m[aàâä]nd)(?![\\p{L}\\d]))",
+       "flags": "iu",
+       "label": "say it without niet or geen"
+      },
+      {
+       "type": "proof",
+       "label": "the right forms"
+      }
      ]
     }
    ]
@@ -2515,7 +2733,10 @@
    "en": "The cheese costs four euros twenty.",
    "x": "De kaas kost vier euro twintig.",
    "why": "After a number euro stays singular.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l2",
+   "alts": [
+    "De kaas kost 4 euro twintig."
+   ]
   },
   {
    "kind": "choose",
@@ -2598,7 +2819,9 @@
     "Ik lust geen kaas, maar wel appels.",
     "Ik vind kaas niet lekker, maar appels wel.",
     "Ik hou niet van kaas, maar ik hou wel van appels.",
-    "Ik hou niet van kaas, maar wel van appels."
+    "Ik hou niet van kaas, maar wel van appels.",
+    "Ik houd niet van kaas, maar ik hou wel van appels.",
+    "Ik houd niet van kaas, maar wel van appels."
    ],
    "why": "Lusten for food, lekker vinden for liking.",
    "lesson": "a1-05-l3"

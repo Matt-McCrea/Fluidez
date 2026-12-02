@@ -7,6 +7,10 @@
 main: (?:soy|eres|es|somos|son|estoy|estás|está|estamos|están|llamo|trabaj[oaen]+s?|habl[oaen]+s?|viv[oe]n?s?|com[oe]n?s?)
 scenes: sc-u01-a
 writing: w-u01-16 w-u01-13 w-u01-02 w-u01-06 w-u02-16
+edit: w-u01-16
+check: Use a form of ser in the present: soy, eres, es :: @verbForm inf=ser tense=presente person=yo
+check: say you're pleased to meet her (mucho gusto, encantado, encantada) :: (?:mucho gusto|encantad[oa]|un placer|gusto en conocerla)
+check: say where you're from with de :: \bde\b
 edit: w-u02-16
 title: Two friends at the park
 prompt: Laura and Juan are two friends at the park. Write two sentences about the two of them: what they talk about and what they eat.
@@ -38,7 +42,7 @@ Where do you work? (to a friend) | ¿Dónde trabajas? / ¿En dónde trabajas?
 What is your name? (formal) | ¿Cómo se llama (usted)? / ¿Cuál es su nombre?
 How many people work here? | ¿Cuántas personas trabajan aquí?
 Who lives in this house? | ¿Quién vive en esta casa? / ¿Quiénes viven en esta casa?
-How much money is it? | ¿Cuánto dinero es?
+How much is it? | ¿Cuánto es? / ¿Cuánto cuesta? / ¿Cuánto vale?
 Why do you study Spanish? (to a friend) | ¿Por qué estudias español? / ¿Por qué aprendes español?
 How do you spell your last name? (formal) | ¿Cómo se escribe su apellido?
 page: Asking and answering
@@ -61,11 +65,11 @@ check: use tengo :: tengo
 check: use two numbers :: (?:(?:un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\S+|veint\S+|treinta|cuarenta|cincuenta|cien|\d+)\s[\s\S]*){2}
 check: an adjective in the plural: nuevos, grandes :: \S+s (?:\S+ y )?(?:\S+(?:os|as|es))
 check: at least 3 sentences :: @minSentences n=3
-task n-a1-03-b | Ten things for the class | 12 50
-prompt: You buy things for a Spanish class of ten people. Write what you need and how many of each. Use at least four numbers in words.
-model: Necesito diez libros y veinte lápices. También necesito dos mesas grandes, doce sillas y un diccionario español. No necesito teléfonos.
+task n-a1-03-b | Packing for a trip | 12 50
+prompt: Think of a trip you are really going to make. Write what you need to take and how many of each thing. Use at least four numbers in words.
+model: Necesito cuatro camisas, dos pantalones y diez medias. También necesito tres libros en español y un diccionario pequeño. No necesito más zapatos.
 check: four numbers in words :: (?:(?:un|una|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\S+|veint\S+|treinta|cuarenta|cincuenta|cien|ciento)\s[\s\S]*){4}
-check: a plural: libros, mesas, lápices :: (?:los|las|dos|tres|cuatro|cinco|seis|ocho|diez|doce|veinte|treinta|muchos|muchas) \S+s
+check: a plural: libros, camisas, zapatos :: (?:los|las|dos|tres|cuatro|cinco|seis|ocho|diez|doce|veinte|treinta|muchos|muchas) \S+s
 check: at least 2 sentences :: @minSentences n=2
 task n-a1-03-c | What you do and what you know | 12 50
 prompt: Write to a new friend (tú). Say one thing you do every day, what time of day you go out, one city you know and one thing you don't know. Use hago, salgo, conozco and sé.
@@ -188,7 +192,7 @@ I'm going to the bank and then to work. | Voy al banco y [luego|después] al tra
 No, it isn't expensive. | No, no es caro. / No, no es cara.
 I don't like this music. Me neither. (two people) | No me gusta esta música. A mí tampoco.
 My favourite colour is red. | Mi color [favorito|preferido] es el rojo. / Mi color [favorito|preferido] es rojo.
-I'm calling you tomorrow because today I can't. (to a friend) | Te llamo mañana porque hoy no puedo.
+I'll call you tomorrow because I can't today. (to a friend) | Te llamo mañana porque hoy no puedo.
 
 ## a1-07
 main: (?:me|te|se|nos) (?:levant|duch|acuest|acost|bañ|vist|llam)\p{L}*|(?:estoy|estás|está|estamos|están) \p{L}+ndo|a las? \p{L}+|(?:tengo|tienes|tiene|tenemos|hay) que
@@ -222,7 +226,7 @@ check: three times he + participle :: (?:he (?:\S+(?:ado|ido)|hecho|visto|dicho|
 check: todavía no he :: (?:todavía|aún) no (?:lo |la |los |las |me )?he
 check: ask with alguna vez :: ¿[^?]*alguna vez
 page: Have you ever?
-I've worked a lot this morning. | He trabajado mucho esta mañana. / Esta mañana he trabajado mucho.
+I've worked a lot this morning. | He trabajado mucho esta mañana. / Esta mañana he trabajado mucho. / Esta mañana trabajé mucho. / Trabajé mucho esta mañana.
 Have you ever been to Peru? (to a friend) | ¿Has estado alguna vez en Perú? / ¿Alguna vez has estado en Perú?
 I haven't seen that film yet. | Todavía no he visto esa película. / Aún no he visto esa película. / No he visto esa película todavía.
 My boss has just left. (a woman) | Mi jefa acaba de salir. / Mi jefa acaba de irse.
@@ -251,7 +255,7 @@ check: clothes with lleva :: lleva (?:un|una|unos|unas)
 check: a colour :: (?:blanc|negr|roj|amarill|verde|azul|gris|marr|naranja|rosad|morad|café)
 task n-a1-09-b | Guess the object | 20 70
 prompt: Describe something in your house without its name: size, colour, what it is made of, where it is and what it is for. End with a question for the reader.
-model: Es grande y de madera. Es de color marrón. Está en mi cuarto, al lado de la ventana. Sirve para poner los libros. ¿Qué es?
+model: Es grande y de madera. Es de color café. Está en mi cuarto, al lado de la ventana. Sirve para poner los libros. ¿Qué es?
 check: what it is made of: es de :: (?:^|\s)(?:es|son) (?:\S+ y )?de \S+
 check: where it is: está :: está
 check: what it is for: sirve para + infinitive :: sirven? para \S*[aei]r
@@ -290,8 +294,8 @@ I'll pay by card. | Pago con tarjeta. / Voy a pagar con tarjeta.
 Where's the change? I don't have it. | ¿Dónde está el cambio? (Yo) no lo tengo. / ¿Dónde están las vueltas? No las tengo.
 There's a lot of cheese and few eggs. | Hay mucho queso y pocos huevos.
 Can you lend me your pen? (to a friend) | ¿Me prestas tu [bolígrafo|esfero]? / ¿Me prestas el [bolígrafo|esfero]? / ¿Me puedes prestar tu [bolígrafo|esfero]?
-The room measures four metres. | El cuarto mide cuatro metros. / La habitación mide cuatro metros.
-I'd like a ticket, please. (buying it) | Quería un tiquete, por favor. / [Quiero|Quisiera|Me gustaría] un tiquete, por favor. / ¿Me [regala|da|vende] un tiquete, por favor?
+The room is four metres long. | El cuarto mide cuatro metros. / La habitación mide cuatro metros.
+I'd like a ticket, please. (buying it) | Quisiera un tiquete, por favor. / [Quiero|Quería|Me gustaría] un tiquete, por favor. / ¿Me [regala|da|vende] un tiquete, por favor?
 page: At the restaurant
 Can you bring me a spoon, please? (formal) | ¿Me trae una cuchara, por favor? / ¿Me puede traer una cuchara, por favor?
 The soup is delicious. I recommend it. | La sopa está [deliciosa|muy rica]. La recomiendo. / La sopa está [deliciosa|muy rica]. Se la recomiendo. / La sopa está [deliciosa|muy rica]. Te la recomiendo.
@@ -464,9 +468,9 @@ check: a day with el :: (?:^|\s)(?:el|los) (?:lunes|martes|miércoles|jueves|vie
 check: la with a noun :: (?:^|\s)la \S+
 check: el or un with a noun in ma: problema, tema, mapa, idioma, programa :: (?:el|un|del|al|los|unos) (?:\S+ )?(?:problem|tem|map|idiom|program|clim|sistem|poem|planet|dí)as?
 check: at least 3 sentences :: @minSentences n=3
-task n-a1-16-b | Two people | 20 70
-prompt: Introduce two people from your work or school to a friend. Use el señor, la señora, el doctor or la profesora with the last name, say what each one studies or studied, and one favourite colour.
-model: La señora Díaz es mi jefa y estudió Medicina. El señor Pardo es el contador. El color favorito de la señora Díaz es el verde, y el señor Pardo siempre lleva una camisa rosa.
+task n-a1-16-b | Someone you know | 20 70
+prompt: Tell a friend about a real person you work or study with. Use el señor, la señora, el doctor or la profesora with the last name, and say what the person studied, what they are like and one thing they always wear, with its colour.
+model: La señora Díaz es mi jefa. Estudió Medicina, pero trabaja en una oficina. Es muy seria y muy buena persona. Siempre lleva una camisa de color verde.
 check: el or la before the title: la señora, el señor :: (?:el|la|del|al) (?:señor|señora|doctor|doctora|profesor|profesora)
 check: a subject without an article: estudió Medicina :: estudi(?:a|ó|é|o|aba) \S+
 check: a colour with el or la colour word :: (?:el|color|camisa|de) (?:favorito )?(?:\S+ ){0,6}(?:azul|verde|rojo|negro|blanco|rosa|gris|amarillo|naranja)
@@ -476,7 +480,7 @@ The problem is the colour. | El problema es el color.
 My favourite colour is green. | Mi color favorito es el verde. / Mi color preferido es el verde. / Mi color favorito es verde.
 She studies medicine at the university. | (Ella) estudia Medicina en la universidad.
 The concert is on Tuesday afternoon. | El concierto es el martes por la tarde. / El concierto es el martes en la tarde.
-There was an accident in the street. | Hubo un accidente en la calle. / Hay un accidente en la calle.
+There was an accident in the street. | Hubo un accidente en la calle.
 Good morning, Mr Fernández. | Buenos días, señor Fernández.
 
 ## a1-17

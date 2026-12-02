@@ -363,6 +363,7 @@ function genreTemplate(it, a, w, pl, vow) {
     const def = ['le', 'la', "l'", 'les'].indexOf(la) !== -1;
     if (pl) return { w: `${N} is plural, so ${def ? 'les' : 'des'}.`, wf: `${N} est au pluriel : ${def ? 'les' : 'des'}.` };
     if (la === "l'") return { w: `${N} starts with a vowel sound, so le and la both become l'.`, wf: `${N} commence par une voyelle : l'.` };
+    if (H_ASP.test(it.n) && /^(le|la)$/.test(la)) return { w: `${N} is ${gw}, so ${a}. The h of ${it.n} does not join: ${a}, not l'.`, wf: `${N} est ${gf} : ${a}. Le h de ${it.n} est aspiré : ${a}, pas l'.` };
     return { w: `${N} is ${gw}, so ${a}.`, wf: `${N} est ${gf} : ${a}.` };
   }
   if (it.t === 'part') {
