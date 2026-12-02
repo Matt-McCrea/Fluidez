@@ -94,7 +94,7 @@ window.GA_BANK.forEach(g => { if (g.k === 'briathra' && /^(gnath|coinn)$/.test(g
 ].forEach(x => { const r = m(x[0], [x[1]]); ok(r || GA.check(x[0], [x[1]]) !== 'wrong', 'r3 dialect not taken: ' + x[0]); });
 [['Chuala mé gur phósadar siad', 'Chuala mé gur phós siad.'], ['Is fear sé', 'Is fear é.'], ['ná freagair sé', 'nár fhreagair sé'], ['Tá sé ag an ndoras', 'Tá sé ag an doras.']].forEach(x => ok(!m(x[0], [x[1]]), 'r3 a mistake is taken: ' + x[0]));
 // panel r4: verify.js knows the copula before a vowel (7.2.1, 7.2.2, CONSISTENCY 2) and an tseanscoil
-{ const V2 = require('./verify'), err = s => V2.checkSentence(s).some(r => r.lvl === 'error');
+if (fs.existsSync(path.join(__dirname, 'vendor', 'BuNaMo'))) { const V2 = require('./verify'), err = s => V2.checkSentence(s).some(r => r.lvl === 'error');
   ['Deir sí gur eisean eagarthóir an pháipéir.', 'Ba fhaoiseamh mór dúinn é.', 'Arbh tusa a ghlaoigh?', 'Dúirt sí gurb anseo a bhí an taisce.', 'Ní hanseo a fuarthas an leid.', "B'anseo a fuair mé an leid.", 'Bhí sí sa seanscoil.'].forEach(s => ok(err(s), 'verify.js lets through: ' + s));
   ["B'fhaoiseamh mór dúinn é.", 'Dúirt sí gurbh anseo a bhí sé.', 'Ní anseo a fuarthas an leid.', 'Ba anseo a fuair mé an leid.', "B'in é an rud.", 'Ba é Seán a rinne é.', 'Dar leis gur iad a fhoilsiú is fearr.', 'Bhí sí sa tseanscoil.'].forEach(s => ok(!err(s), 'verify.js calls right Irish wrong: ' + s)); }
 console.log(bad ? bad + ' of ' + n + ' FAILED' : 'dialect answers: ' + n + ' checks passed'); process.exit(bad ? 1 : 0);

@@ -164,7 +164,7 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
 
 // ---- one card a topic, why lines that explain, forms in use (1 Dec 2026, second) -------
 {
-  const CARDS = require(path.join(ROOT, 'gaeilge/data/cards.js')), V2 = require(path.join(__dirname, 'ga', 'verify.js'));
+  const CARDS = require(path.join(ROOT, 'gaeilge/data/cards.js')), V2 = fs.existsSync(path.join(__dirname, 'ga', 'vendor', 'BuNaMo')) ? require(path.join(__dirname, 'ga', 'verify.js')) : null;   // BuNaMo is not in the repo (CI has none): its checks are skipped there
   const w = { GACore: { BANDS: ['A1', 'A2', 'B1', 'B2'] }, GAItems: { GAME_KINDS: [] } };
   (new Function('window', fs.readFileSync(path.join(ROOT, 'gaeilge/js/ga-check.js'), 'utf8')))(w);
   const by = {};
@@ -174,7 +174,7 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
     const c = CARDS[k];
     eq(!!(c.name.en && c.name.ga && c.when.length && c.how.en && c.ex.length), true, 'card ' + k + ' is whole');
     eq(/\balt \d|section \d|\(\d\.\d/.test(JSON.stringify(c)), false, 'card ' + k + ' gives the rule, not a section number');
-    c.ex.forEach(e => { const er = V2.checkSentence(e.ga).filter(r => r.lvl === 'error'); eq(er.length, 0, 'card ' + k + ': ' + e.ga + ' ' + JSON.stringify(er[0])); });
+    if (V2) c.ex.forEach(e => { const er = V2.checkSentence(e.ga).filter(r => r.lvl === 'error'); eq(er.length, 0, 'card ' + k + ': ' + e.ga + ' ' + JSON.stringify(er[0])); });
   });
   const KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu', 'ceist', 'rel', 'goi', 'ma', 'gin', 'aid', 'uimh', 'adh', 'va', 'saor', 'cop', 'reamh', 'treo', 'ceart'];
   const bank = k => require(path.join(ROOT, 'gaeilge/data/gaps-' + k + '.js'));
