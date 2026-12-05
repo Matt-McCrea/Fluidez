@@ -1,9 +1,108 @@
-:root{--ctl:#738075;--bg:#f3f1e4;--paper:#fffdf4;--side:#e4e8d8;--line:#c5cbb2;--ink:#172a20;--muted:#4c5d51;--accent:#1c5a40;--soft:#e0ecdf;--mark:#f4e5b0}
-.brand b{color:var(--accent)}.continue{border-left-color:#b98a2c}
-[data-theme=dark]{--ctl:#8ba797;--bg:#0f2f23;--paper:#164a36;--side:#123a2b;--line:#3d6b55;--ink:#f6efdc;--muted:#c7d3c4;--accent:#dcb866;--accent-ink:#14261d;--soft:#1d5a42;--good:#8df0b8;--goodbg:#1b5a3c;--bad:#ffab9e;--badbg:#5a2c26;--mark:#5b5426}
+/* Líofa desk: Ór na Bóinne (Dec 2026). Light is the gallery T/r5/ga proposal 3 (lichen-grey limestone, the green cloth rail with gilt bands and a chain of K1's lozenges, the
+   kerbstone slab with a gilt rim, pieces in round-headed niches); night is T/r6/ga tuning 2, Brass at rest (An Fia Mór's deep green, thin old brass). Palettes are from those galleries.
+   Fonts bundled (SIL Open Font License 1.1): Spectral for text, Cormorant Unicase for the name only. */
+@font-face{font-family:'Spectral';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/Spectral-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Spectral';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/Spectral-400i-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Spectral';font-style:normal;font-weight:500 700;font-display:swap;src:url(fonts/Spectral-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Unicase';font-weight:600;font-display:swap;src:url(fonts/Cormorant-Unicase-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
-/* round 3: the face of the desk on Home and Lessons, in the phone app's own pattern and colours (docs/app-themes.md) */
-.face{background:radial-gradient(ellipse 60% 70% at 85% 30%,rgba(63,174,138,.16),transparent 70%),linear-gradient(112deg,transparent 0 38%,rgba(246,239,220,.05) 38.4%,transparent 39%),#0f3a2a;color:#f6efdc;padding-block:46px;border:1px solid rgba(201,162,78,.5)}
-.face::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2220%22%20viewBox%3D%220%200%2040%2020%22%3E%3Cpath%20d%3D%22M-2.0%208.30%20L-1.0%209.14%20L0.0%2010.00%20L1.0%2010.86%20L2.0%2011.70%20L3.0%2012.50%20L4.0%2013.23%20L5.0%2013.89%20L6.0%2014.45%20L7.0%2014.90%20L8.0%2015.23%20L9.0%2015.43%20L10.0%2015.50%20L11.0%2015.43%20L12.0%2015.23%20L13.0%2014.90%20L14.0%2014.45%20L15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%20L26.0%205.55%20L27.0%205.10%20L28.0%204.77%20L29.0%204.57%20L30.0%204.50%20L31.0%204.57%20L32.0%204.77%20L33.0%205.10%20L34.0%205.55%20L35.0%206.11%20L36.0%206.77%20L37.0%207.50%20L38.0%208.30%20L39.0%209.14%20L40.0%2010.00%20L41.0%2010.86%20L42.0%2011.70%22%20fill%3D%22none%22%20stroke%3D%22%23c8573e%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-2.0%208.30%20L-1.0%209.14%20L0.0%2010.00%20L1.0%2010.86%20L2.0%2011.70%20L3.0%2012.50%20L4.0%2013.23%20L5.0%2013.89%20L6.0%2014.45%20L7.0%2014.90%20L8.0%2015.23%20L9.0%2015.43%20L10.0%2015.50%20L11.0%2015.43%20L12.0%2015.23%20L13.0%2014.90%20L14.0%2014.45%20L15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%20L26.0%205.55%20L27.0%205.10%20L28.0%204.77%20L29.0%204.57%20L30.0%204.50%20L31.0%204.57%20L32.0%204.77%20L33.0%205.10%20L34.0%205.55%20L35.0%206.11%20L36.0%206.77%20L37.0%207.50%20L38.0%208.30%20L39.0%209.14%20L40.0%2010.00%20L41.0%2010.86%20L42.0%2011.70%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%20L6.0%205.55%20L7.0%205.10%20L8.0%204.77%20L9.0%204.57%20L10.0%204.50%20L11.0%204.57%20L12.0%204.77%20L13.0%205.10%20L14.0%205.55%20L15.0%206.11%20L16.0%206.77%20L17.0%207.50%20L18.0%208.30%20L19.0%209.14%20L20.0%2010.00%20L21.0%2010.86%20L22.0%2011.70%20L23.0%2012.50%20L24.0%2013.23%20L25.0%2013.89%20L26.0%2014.45%20L27.0%2014.90%20L28.0%2015.23%20L29.0%2015.43%20L30.0%2015.50%20L31.0%2015.43%20L32.0%2015.23%20L33.0%2014.90%20L34.0%2014.45%20L35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%20L6.0%205.55%20L7.0%205.10%20L8.0%204.77%20L9.0%204.57%20L10.0%204.50%20L11.0%204.57%20L12.0%204.77%20L13.0%205.10%20L14.0%205.55%20L15.0%206.11%20L16.0%206.77%20L17.0%207.50%20L18.0%208.30%20L19.0%209.14%20L20.0%2010.00%20L21.0%2010.86%20L22.0%2011.70%20L23.0%2012.50%20L24.0%2013.23%20L25.0%2013.89%20L26.0%2014.45%20L27.0%2014.90%20L28.0%2015.23%20L29.0%2015.43%20L30.0%2015.50%20L31.0%2015.43%20L32.0%2015.23%20L33.0%2014.90%20L34.0%2014.45%20L35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M-5.0%2013.89%20L-4.0%2013.23%20L-3.0%2012.50%20L-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-5.0%2013.89%20L-4.0%2013.23%20L-3.0%2012.50%20L-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%20L43.0%207.50%20L44.0%206.77%20L45.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%20L43.0%207.50%20L44.0%206.77%20L45.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23c8573e%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2240%22%20height%3D%2220%22%20viewBox%3D%220%200%2040%2020%22%3E%3Cpath%20d%3D%22M-2.0%208.30%20L-1.0%209.14%20L0.0%2010.00%20L1.0%2010.86%20L2.0%2011.70%20L3.0%2012.50%20L4.0%2013.23%20L5.0%2013.89%20L6.0%2014.45%20L7.0%2014.90%20L8.0%2015.23%20L9.0%2015.43%20L10.0%2015.50%20L11.0%2015.43%20L12.0%2015.23%20L13.0%2014.90%20L14.0%2014.45%20L15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%20L26.0%205.55%20L27.0%205.10%20L28.0%204.77%20L29.0%204.57%20L30.0%204.50%20L31.0%204.57%20L32.0%204.77%20L33.0%205.10%20L34.0%205.55%20L35.0%206.11%20L36.0%206.77%20L37.0%207.50%20L38.0%208.30%20L39.0%209.14%20L40.0%2010.00%20L41.0%2010.86%20L42.0%2011.70%22%20fill%3D%22none%22%20stroke%3D%22%23c8573e%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-2.0%208.30%20L-1.0%209.14%20L0.0%2010.00%20L1.0%2010.86%20L2.0%2011.70%20L3.0%2012.50%20L4.0%2013.23%20L5.0%2013.89%20L6.0%2014.45%20L7.0%2014.90%20L8.0%2015.23%20L9.0%2015.43%20L10.0%2015.50%20L11.0%2015.43%20L12.0%2015.23%20L13.0%2014.90%20L14.0%2014.45%20L15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%20L26.0%205.55%20L27.0%205.10%20L28.0%204.77%20L29.0%204.57%20L30.0%204.50%20L31.0%204.57%20L32.0%204.77%20L33.0%205.10%20L34.0%205.55%20L35.0%206.11%20L36.0%206.77%20L37.0%207.50%20L38.0%208.30%20L39.0%209.14%20L40.0%2010.00%20L41.0%2010.86%20L42.0%2011.70%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%20L6.0%205.55%20L7.0%205.10%20L8.0%204.77%20L9.0%204.57%20L10.0%204.50%20L11.0%204.57%20L12.0%204.77%20L13.0%205.10%20L14.0%205.55%20L15.0%206.11%20L16.0%206.77%20L17.0%207.50%20L18.0%208.30%20L19.0%209.14%20L20.0%2010.00%20L21.0%2010.86%20L22.0%2011.70%20L23.0%2012.50%20L24.0%2013.23%20L25.0%2013.89%20L26.0%2014.45%20L27.0%2014.90%20L28.0%2015.23%20L29.0%2015.43%20L30.0%2015.50%20L31.0%2015.43%20L32.0%2015.23%20L33.0%2014.90%20L34.0%2014.45%20L35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%20L6.0%205.55%20L7.0%205.10%20L8.0%204.77%20L9.0%204.57%20L10.0%204.50%20L11.0%204.57%20L12.0%204.77%20L13.0%205.10%20L14.0%205.55%20L15.0%206.11%20L16.0%206.77%20L17.0%207.50%20L18.0%208.30%20L19.0%209.14%20L20.0%2010.00%20L21.0%2010.86%20L22.0%2011.70%20L23.0%2012.50%20L24.0%2013.23%20L25.0%2013.89%20L26.0%2014.45%20L27.0%2014.90%20L28.0%2015.23%20L29.0%2015.43%20L30.0%2015.50%20L31.0%2015.43%20L32.0%2015.23%20L33.0%2014.90%20L34.0%2014.45%20L35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M-5.0%2013.89%20L-4.0%2013.23%20L-3.0%2012.50%20L-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M-5.0%2013.89%20L-4.0%2013.23%20L-3.0%2012.50%20L-2.0%2011.70%20L-1.0%2010.86%20L0.0%2010.00%20L1.0%209.14%20L2.0%208.30%20L3.0%207.50%20L4.0%206.77%20L5.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%20L43.0%207.50%20L44.0%206.77%20L45.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23d6bc80%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M35.0%2013.89%20L36.0%2013.23%20L37.0%2012.50%20L38.0%2011.70%20L39.0%2010.86%20L40.0%2010.00%20L41.0%209.14%20L42.0%208.30%20L43.0%207.50%20L44.0%206.77%20L45.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%23c8573e%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20d%3D%22M15.0%2013.89%20L16.0%2013.23%20L17.0%2012.50%20L18.0%2011.70%20L19.0%2010.86%20L20.0%2010.00%20L21.0%209.14%20L22.0%208.30%20L23.0%207.50%20L24.0%206.77%20L25.0%206.11%22%20fill%3D%22none%22%20stroke%3D%22%230f3a2a%22%20stroke-width%3D%223%22%2F%3E%3C%2Fsvg%3E");background-size:40px 20px;background-repeat:repeat-x;background-position:left 10px top 10px,left 10px bottom 10px}
-.face .fname{font:600 2.4rem/1.1 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;letter-spacing:.06em;color:#d6bc80}
-@media (max-width:820px){.face{padding-top:34px;padding-bottom:34px}}
+:root{--bg:#e4e6dc;--paper:#f8f8f1;--side:#dfe2d6;--line:#d0d2c5;--ctl:#777c70;--ink:#22281f;--muted:#4f574c;--accent:#2f5634;--accent-ink:#f8f8f1;--soft:#e0e5d3;--mark:#e0e5d3;
+--good:#2a6635;--goodbg:#e1ecd9;--bad:#ab3529;--badbg:#f5e3dc;--pick:#2f5634;--pickbg:#e0e5d3;
+--head:"Spectral",Georgia,serif;--body:"Spectral",Georgia,serif;--read:"Spectral",Georgia,serif;--rad:20px 13px 24px 12px/13px 20px 12px 22px;--look-w:208px;
+--rail:#26402d;--railInk:#efe9d5;--railInk2:#bccab6;--railOn:#e4e6dc;--railOnInk:#22352a;--railOnInk2:#4f574c;--railLine:#3d5a45;
+--gilt:#d2ae58;--gold:#8c6d22;--band:#d2ae58;--goldLine:#cbb77d;--rubric:#a8322b;--capInk:#4f574c;
+--stone:#545c52;--stoneInk:#f6f4ec;--stoneInk2:#dfe2d8;--stoneArt:#7a7455;--rim:#d2ae58;--frame:#bf9f50;--art:#d0d2c3;--art3:#c2b98f;
+--lozH:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2714%27%20viewBox%3D%270%200%2022%2014%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23bfa765%27%20stroke-opacity%3D%271%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M.5%207%2011%20.6%2021.5%207%2011%2013.4Z%27%2F%3E%3Cpath%20d%3D%27M6%207%2011%204%2016%207%2011%2010Z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");--lozV:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2714%27%20height%3D%2722%27%20viewBox%3D%270%200%2014%2022%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23d2ae58%27%20stroke-opacity%3D%270.75%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M7%20.5%2013.4%2011%207%2021.5%20.6%2011Z%27%2F%3E%3Cpath%20d%3D%27M7%206%2010%2011%207%2016%204%2011Z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+[data-theme=dark]{--bg:#172b21;--paper:#1c3228;--side:#13261c;--line:#304a3b;--ctl:#7b9384;--ink:#ebe5d3;--muted:#b7c3b8;--accent:#bba26a;--accent-ink:#14261c;--soft:#2c4a39;--mark:#2c4a39;
+--good:#8fd3a3;--goodbg:#1e3f2e;--bad:#f29a8c;--badbg:#3b2a23;--pick:#bba26a;--pickbg:#2c4a39;
+--rail:#13261c;--railInk:#ede6d3;--railInk2:#b0c1b1;--railOn:#284433;--railOnInk:#f5eedb;--railOnInk2:#c8d3c5;--railLine:#2f4a39;
+--gilt:#c8ad6e;--gold:#bda266;--band:#857350;--goldLine:#3e5040;--rubric:#e8907c;--capInk:#adb8a4;
+--stone:#20392c;--stoneInk:#f1ebd8;--stoneInk2:#c8d2c3;--stoneArt:#304532;--rim:#6f6442;--frame:#545137;--art:#213729;--art3:#294332;
+--lozH:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2722%27%20height%3D%2714%27%20viewBox%3D%270%200%2022%2014%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%234b5139%27%20stroke-opacity%3D%271%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M.5%207%2011%20.6%2021.5%207%2011%2013.4Z%27%2F%3E%3Cpath%20d%3D%27M6%207%2011%204%2016%207%2011%2010Z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");--lozV:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2714%27%20height%3D%2722%27%20viewBox%3D%270%200%2014%2022%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%238a7a50%27%20stroke-opacity%3D%270.45%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M7%20.5%2013.4%2011%207%2021.5%20.6%2011Z%27%2F%3E%3Cpath%20d%3D%27M7%206%2010%2011%207%2016%204%2011Z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
+body{font-size:1.0625rem}
+h1,h2,h3{font-weight:600}
+::selection{background:var(--mark);color:var(--ink)}
+.tag{color:var(--accent)}
+.chcard .tag,.unitrow .tag{color:var(--rubric);letter-spacing:.05em}
+.btn{border:1px solid var(--accent);color:var(--accent);background:transparent;font-weight:600;border-radius:16px 12px 18px 11px/12px 16px 11px 15px}
+[data-theme=dark] .btn{border-color:var(--accent)}
+.btn.primary,.btn.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.field,.searchbox{border:1px solid var(--ctl);background:#fdfdf8;border-radius:12px 9px 13px 8px/9px 12px 8px 11px}
+[data-theme=dark] .field,[data-theme=dark] .searchbox{background:#142820}
+.searchbox{border-radius:20px 14px 22px 13px/14px 20px 13px 19px}
+.continue,.chcard,.set,.model,.panel,.unitrow,.sixwords{border:1px solid var(--goldLine);border-radius:22px 14px 26px 12px/14px 22px 12px 24px}
+.levelcard{border-radius:22px 14px 26px 12px/14px 22px 12px 24px}
+.continue{border-left-width:1px}
+.chcard .bar i,.bar i{background:var(--accent)}
+table.t th{background:var(--soft)}
+#page>h1::after{content:"";display:block;height:14px;margin:6px 0 10px;background:var(--lozH) repeat-x left center/22px 14px}
+.face+h1::after{display:none}
+#page>h2,.homemain>h2{display:flex;align-items:center;gap:14px}
+#page>h2::after,.homemain>h2::after{content:"";flex:1;height:14px;background:var(--lozH) repeat-x left center/22px 14px}
+
+/* the cloth rail: green cloth, two gilt bands, the name stamped in gold, a chain of lozenges down the spine edge */
+#rail{padding:34px 28px 22px 16px;border-right:0;color:var(--railInk);--ink:var(--railInk);--muted:var(--railInk2);--accent:var(--gilt);--line:var(--railLine);--ctl:var(--band);
+background:linear-gradient(var(--band),var(--band)) 14px 12px/calc(100% - 38px) 1px no-repeat,linear-gradient(var(--band),var(--band)) 14px 18px/calc(100% - 38px) 1px no-repeat,
+var(--lozV) repeat-y right 5px top/14px 22px,
+repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px),var(--rail)}
+#rail .brand{text-align:center;padding-top:6px}
+#rail .brand b{font:600 34px/1 "Cormorant Unicase",Georgia,serif;letter-spacing:.02em;color:var(--gilt)}
+#rail .brand span{font-variant:small-caps;letter-spacing:.14em;color:var(--railInk2);font-size:.8125rem;margin-top:5px}
+#rail a{color:var(--railInk)}
+#rail .nav a{border-radius:12px 8px 14px 9px/9px 12px 8px 12px}
+#rail .nav a small,#rail .chnav .it,#rail .cnt{color:var(--railInk2)}
+#rail .nav a:hover,#rail .chnav a:hover{background:rgba(255,255,255,.07)}
+#rail .nav a.on,#rail .chnav .it.on{background:var(--railOn);color:var(--railOnInk);box-shadow:inset 0 -2px 0 var(--band)}
+#rail .nav a.on small,#rail .chnav .it.on,#rail .chnav .it.on *{color:var(--railOnInk)}
+#rail .nav a.on small{color:var(--railOnInk2)}
+#rail .chnav{border-top-color:var(--railLine)}
+#rail .chnav .done::after,#rail .cnt.all{color:#8fd3a3}
+#rail .tag,#rail .chtitle .tag{color:var(--railInk2)}
+#rail .practice{position:relative;background:transparent;border:1px solid var(--band);color:var(--railInk);font-weight:400;border-radius:16px 12px 18px 11px/12px 16px 11px 15px}
+.topbar{border-bottom-color:var(--line)}
+
+/* the face of Home: the kerbstone slab with a gilt rim and K1 cut in its right half, a lozenge rule under it */
+.face{background:var(--rim);color:var(--stoneInk);border:0;border-radius:0;padding:0 50px;min-height:166px;margin:0 0 30px;justify-content:center;
+clip-path:polygon(0 12%,1.2% 5%,4% 1.5%,22% 0,45% 1.5%,70% 5%,90% 9%,97% 12%,99.4% 16%,100% 22%,100% 78%,99% 86%,96% 90%,70% 94%,40% 99%,12% 100%,3% 98%,.6% 92%,0 84%)}
+.face::before{content:"";display:block;position:absolute;inset:2px;background:var(--stone);z-index:-1;clip-path:polygon(0 12%,1.2% 5%,4% 1.5%,22% 0,45% 1.5%,70% 5%,90% 9%,97% 12%,99.4% 16%,100% 22%,100% 78%,99% 86%,96% 90%,70% 94%,40% 99%,12% 100%,3% 98%,.6% 92%,0 84%)}
+.face .fname{display:none}
+.face .fhello{display:grid;grid-template-columns:auto auto 1fr;grid-template-areas:"t s ." "w w .";align-items:baseline;gap:6px 12px;color:var(--stoneInk)}
+.face .fhello>span:first-child{grid-area:w;font:400 1.0625rem var(--read);color:var(--stoneInk2)}
+.face .fhello .tx{grid-area:t;font:600 2.9rem/1.04 var(--head);letter-spacing:-.005em}
+.face .fhello .say{grid-area:s;color:var(--stoneInk)}
+.look-face{right:28px;top:8px;width:450px;height:150px}
+.look-face svg{width:100%;height:100%}.look-face svg path{fill:var(--stoneArt)}
+.face+.homegrid{padding-top:28px;background:var(--lozH) repeat-x left top/22px 14px}
+.face+.homegrid{margin-top:-16px}
+
+/* Home: the elk stands faint in the right column below the words of the lesson, its caption under it */
+.homegrid.looked{grid-template-rows:auto 1fr}
+.homegrid.looked>.sixwords{grid-column:2;grid-row:1}
+.look-home{grid-row:2;align-self:end;width:360px;margin:-90px -38px 0 -60px}
+body[data-part=home] .nz-in{border:0;box-shadow:none;background:none;padding:0;aspect-ratio:auto;border-radius:0}
+body[data-part=home] .look-pic svg path{fill:var(--art)}
+body[data-part=home] .look-plate figcaption{margin-left:60px;max-width:30ch}
+
+/* pieces: a round-headed niche with a double gilt edge, or a lintel for a wide piece; the drawing is faint inside */
+.look-pic .nz-in{box-sizing:border-box;aspect-ratio:5/6;padding:44px 12px 14px;border:1px solid var(--frame);border-radius:120px 120px 3px 3px;box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px var(--frame);background:var(--bg)}
+.look-pic .nz-in svg{width:100%;height:100%}
+.look-pic .nz-w .nz-in{aspect-ratio:auto;border-radius:3px;padding:14px 12px}
+.look-pic .nz-w .nz-in svg{height:auto}
+.look-pic svg path{fill:var(--art3)}
+.look-plate figcaption{font:italic .78rem/1.4 var(--head);color:var(--capInk);max-width:36ch}
+.look-plate figcaption b{font-style:normal;font-weight:600;color:var(--ink)}
+.look-plate figcaption b span{font-weight:400;font-style:italic;color:var(--capInk)}
+.look-col{max-width:var(--look-w)}
+
+/* Grammar: the Gaelic type along the foot of the page, with its caption */
+.look-foot{position:relative;height:auto;overflow:visible;margin-top:auto;z-index:0;padding:0 48px 26px var(--edge)}
+.look-foot .gf{display:flex;align-items:flex-end;gap:24px;max-width:860px}
+.look-foot .gf svg{flex:none;width:420px;height:auto}.look-foot .gf svg path{fill:var(--art)}
+.look-foot .gf p{margin:0;font:italic .78rem/1.4 var(--head);color:var(--capInk);max-width:30ch}.look-foot .gf p b{font-style:normal;font-weight:600;color:var(--ink)}
+body[data-part=grammar] #page{padding-bottom:36px}
+@media (max-width:820px){#rail{background-image:none;padding:10px 18px}.face{min-height:120px;padding:0 24px}.face .fhello .tx{font-size:2.2rem}.look-face{display:none}}
+#rail .practice::before{content:"";position:absolute;left:-2px;right:-4px;top:-18px;height:5px;border-top:1px solid var(--band);border-bottom:1px solid var(--band)}
+@media (min-width:1300px){body.nodock #page.wide~.look-plate .nz-in{padding:28px 8px 10px}}
+body[data-part=lessons] .look-plate{display:none}
+/* dark: the captioned piece in its niche is seen, at rest (about 2:1 on the ground), not lost */
+[data-theme=dark] .look-pic svg path{fill:#4f6047}[data-theme=dark] .look-pic .nz-in{border-color:#6b6444;box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px #6b6444}
