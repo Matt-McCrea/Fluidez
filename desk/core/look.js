@@ -1,8 +1,8 @@
 /* LOOK: the pictures of a desk, chosen by page. A desk gives only data and its own CSS: desk/<lang>/look.js calls Desk.look.set({...}).
-   A desk with no look.js is untouched. This file picks the piece for the page being shown, sets data-part, data-unit and data-piece on
+   A desk with no look.js is untouched. This file picks the piece for the page being shown, sets data-part, data-unit, data-n (the unit's number) and data-piece on
    body for the CSS, and puts the captioned piece and the bands where the layout allows (look.css). Pieces are decorative, never read.
    set({
-     pieces: { id: { title, caption, place, svg } }  svg is a whole <svg viewBox> string; the token @@ in its ids is made unique per use
+     pieces: { id: { title, caption, place, svg, native?, nlang? } }  native: the title in the language taught, set in a span (lang nlang, or cfg.nlang)  svg is a whole <svg viewBox> string; the token @@ in its ids is made unique per use
      units:   { chapterId: pieceId }   stories: { itemId: pieceId }   texts: { itemId or library chapterId: pieceId }
      parts:   { home, lessons, grammar, verbs, reading, practice, mywork, settings: pieceId }   (home is the fallback of every other page)
      bands:   { top, foot, rail, head: html string or function(pieceId) }  top under the header, foot along the bottom of the page, rail down the rail,
@@ -20,15 +20,15 @@
 
   /* the piece for the page shown: a story or text its own, a unit's other pages the unit's, Home the unit that is waiting, the parts a fixed one */
   L.pick = function (p, next) {
-    var c = L.cfg, a = p[0] || 'home', ch, id, part = a, unit = '';
+    var c = L.cfg, a = p[0] || 'home', ch, id, part = a, unit = '', n = '';
     if (a === 'ch') {
-      ch = D.courseChapter(p[1]); if (!ch) return null; unit = ch.id; part = p[2] || 'unit';
+      ch = D.courseChapter(p[1]); if (!ch) return null; unit = ch.id; n = ch.library ? '' : ch.n; part = p[2] || 'unit';
       var item = p[3] || (part === 'story' ? ((ch.storyIndex || [])[0] || {}).id : part === 'texts' ? ((ch.textIndex || [])[0] || {}).id : '');
       id = (part === 'story' && (c.stories || {})[item]) || (part === 'texts' && (c.texts || {})[item]) || (ch.library && (c.texts || {})[ch.id]) || (c.units || {})[ch.id];
-    } else if (a === 'home') { var nx = next && next.c; id = nx && !nx.library ? (c.units || {})[nx.id] : 0; if (nx) unit = nx.id; id = id || (c.parts || {}).home; }
+    } else if (a === 'home') { var nx = next && next.c; id = nx && !nx.library ? (c.units || {})[nx.id] : 0; if (nx) { unit = nx.id; n = nx.library ? '' : nx.n; } id = id || (c.parts || {}).home; }
     else id = (c.parts || {})[a] || (c.parts || {}).home;
     if (c.choose) { try { id = c.choose(p, id, part) || id; } catch (e) { /* keep the table's */ } }
-    return c.pieces[id] ? { id: id, part: part, unit: unit } : null;
+    return c.pieces[id] ? { id: id, part: part, unit: unit, n: n } : null;
   };
 
   function html(v, id) { return typeof v === 'function' ? v(id) : v; }
@@ -36,7 +36,7 @@
     var c = L.cfg, p = c.pieces[id], svg = p.svg.replace(/@@/g, 'k' + (++uid) + '_'), f = D.el('figure', 'look-plate');
     f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
     var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = c.frame ? c.frame(svg, p) : svg; f.appendChild(pic);
-    var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
+    var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; if (p.native) { var nv = D.el('span', null, p.native); nv.lang = p.nlang || c.nlang || ''; nv.setAttribute('data-nosnd', '1'); tb.appendChild(document.createTextNode(' ')); tb.appendChild(nv); } cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
   }
   function band(name, id) {
     var v = (L.cfg.bands || {})[name], h = typeof v === 'function' ? v(id, cur && cur.part, D.parts()) : v; if (!h) return null;
@@ -52,7 +52,7 @@
     var c = L.cfg, b = document.body; if (!c) return;
     var next = null; try { next = (D.parts()[0] || 'home') === 'home' && D.nextStep ? D.nextStep() : null; } catch (e) { /* none */ }
     cur = L.pick(D.parts(), next);
-    ['part', 'unit', 'piece'].forEach(function (k) { if (cur && cur[k]) b.dataset[k === 'piece' ? 'piece' : k] = cur[k]; else delete b.dataset[k]; });
+    ['part', 'unit', 'piece', 'n'].forEach(function (k) { if (cur && cur[k]) b.dataset[k === 'piece' ? 'piece' : k] = cur[k]; else delete b.dataset[k]; });
     var o = document.querySelector('.look-plate'); if (o) o.parentNode.removeChild(o);
     var host = document.getElementById('page'); if (!host || obs.length) { dress(); return; }
     var go = function () { if (!tick) tick = requestAnimationFrame(function () { tick = 0; dress(); }); };
