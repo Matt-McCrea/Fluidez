@@ -10,7 +10,8 @@
      slots:   { home: 1, plate: 1 }  home: the plate in Home's right column; plate: on every other page (side, or corner on stories and texts)
      choose:  function(parts, pieceId, part) -> pieceId   optional, lets a desk pick by more than the page (a verb, a kind of practice)
      bands may be functions(pieceId, part, parts): a band is drawn again when the page it is for changes
-     defs:    svg defs (patterns) a band or frame refers to       frame: function(svgString) -> html, the frame round a piece
+     defs:    svg defs (patterns) a band or frame refers to       frame: function(svgString, piece) -> html, the frame round a piece (and what hangs from it)
+     bands.face: appended inside Home's greeting slab (.face), for a desk that shapes it
    }) */
 (function () {
   var D = window.Desk, L = D.look = { cfg: null }, cur = null, uid = 0, obs = [], tick = 0, defs = null;
@@ -34,7 +35,7 @@
   function plate(id) {
     var c = L.cfg, p = c.pieces[id], svg = p.svg.replace(/@@/g, 'k' + (++uid) + '_'), f = D.el('figure', 'look-plate');
     f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
-    var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = c.frame ? c.frame(svg) : svg; f.appendChild(pic);
+    var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = c.frame ? c.frame(svg, p) : svg; f.appendChild(pic);
     var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
   }
   function band(name, id) {
@@ -64,6 +65,7 @@
     var c = L.cfg, host = document.getElementById('page'), mid = host && host.parentNode, rail = document.getElementById('rail'), top = D.topNode; if (!c || !host) return;
     var id = cur && cur.id, s = c.slots || {}, b, f = document.querySelector('.look-plate');
     if (top && stale(top, 'look-top', 'top')) { b = band('top', id); if (b) top.appendChild(b); }
+    var fc = host.querySelector('.face'); if (fc && stale(fc, 'look-face', 'face')) { b = band('face', id); if (b) fc.appendChild(b); }
     if (rail && stale(rail, 'look-rail', 'rail')) { b = band('rail', id); if (b) rail.appendChild(b); }
     if (mid && stale(mid, 'look-foot', 'foot')) { b = band('foot', id); if (b) mid.appendChild(b); }
     if (!id) return;

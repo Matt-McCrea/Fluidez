@@ -3,6 +3,8 @@
 .look-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
 .look-band{pointer-events:none;overflow:hidden}
 .look-band svg{display:block}
+/* a band inside Home's greeting slab: the desk places it (theme.css) */
+.look-face{position:absolute;pointer-events:none}
 .look-plate{margin:0;width:var(--look-w,208px)}
 .look-pic svg{display:block;width:100%;height:auto}
 .look-plate figcaption{margin-top:9px;font-size:.8125rem;line-height:1.42;color:var(--muted);max-width:36ch}
