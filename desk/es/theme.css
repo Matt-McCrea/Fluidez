@@ -1,33 +1,79 @@
-/* Spanish desk theme: warm cream reading paper, chiva red accent (the Juegos palette, calmed for long reading).
-   Contrast checked (WCAG 2.1): body ink 15.9:1 on paper, muted 7.6:1, accent text 6.5:1, white on accent 6.8:1,
-   control borders 3.2:1, good and bad 5.5:1 or better on their tints. The dark set passes the same tests. */
-:root{
---bg:#f7f0df;--paper:#fffbf1;--side:#f1e7cd;--line:#d8c9a4;--ctl:#8d7d58;
---ink:#231f18;--muted:#5c503a;
---accent:#b0222a;--accent-ink:#ffffff;--soft:#f6e9c6;
---good:#1d6b41;--goodbg:#e1f0e4;--bad:#a3261c;--badbg:#fae1dd;--mark:#ffe49a;
---chiva-yellow:#ffc20e;--chiva-blue:#0f4fbf;
---head:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
---read:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
---rad:8px}
-[data-theme=dark]{
---bg:#1a1713;--paper:#221e18;--side:#1e1a15;--line:#40382a;--ctl:#8a7d62;
---ink:#f1e9d6;--muted:#b9ad94;
---accent:#ff7b72;--accent-ink:#1a0b0a;--soft:#362d1d;
---good:#7fd0a0;--goodbg:#1c3226;--bad:#f4a39a;--badbg:#3a2220;--mark:#4d4220;
---chiva-yellow:#e0aa10;--chiva-blue:#6c9bff}
+/* Spanish desk theme: Verbena, a street party of the whole Spanish-speaking world under papel picado (Dec 2026; gallery T/r6/es).
+   Cream paper, a honey rail with a column of Puebla brick and Talavera tile and three ñandutí wheels (look.js), rounded cards, rosa mexicano for the main
+   action and cobalt for links, plum dusk at night. Fonts bundled (SIL Open Font License 1.1, Huerta Tipográfica, Argentina): Piazzolla for headings and Spanish,
+   Alegreya Sans for the rest. Contrast (WCAG 2.1 AA) checked on every page in light and dark with tools in the build folder. */
+@font-face{font-family:'Alegreya Sans';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/AlegreyaSans-i400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/AlegreyaSans-n400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/AlegreyaSans-n500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Alegreya Sans';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/AlegreyaSans-n700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Piazzolla';font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/Piazzolla-i400-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Piazzolla';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/Piazzolla-n400-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 
-/* the chiva's painted stripe along the top of the rail, and nowhere else */
-#rail::before{content:"";flex:none;height:5px;margin:-22px -16px 0;background:linear-gradient(90deg,var(--accent) 0 55%,var(--chiva-yellow) 55% 80%,var(--chiva-blue) 80% 100%)}
-.brand b{color:var(--accent)}
-.btn.primary,.btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+:root{--bg:#FBF4E6;--paper:#FFFDF8;--side:#F4E9D2;--line:#E3D4BC;--ctl:#8C7B6C;--ink:#2A1F1A;--muted:#5E4F46;--accent:#A8205A;--accent-ink:#FFFFFF;--soft:#F8E6EC;
+--good:#1D6B41;--goodbg:#E2EFE2;--bad:#A3261C;--badbg:#F9E2DC;--mark:#FBE29A;--pick:#1F4A8A;--pickbg:#E3EAF5;
+--head:"Piazzolla",Georgia,serif;--body:"Alegreya Sans",system-ui,sans-serif;--read:"Piazzolla",Georgia,serif;--rad:12px;--look-w:230px}
+[data-theme=dark]{--bg:#2A2124;--paper:#33292C;--side:#2F252A;--line:#4A3D3F;--ctl:#988477;--ink:#F5EAE2;--muted:#CDBAAE;--accent:#F28CB5;--accent-ink:#2A0F1B;--soft:#43303A;
+--good:#8FD9AE;--goodbg:#21382C;--bad:#F5AA9D;--badbg:#45282A;--mark:#5A4A22;--pick:#B5CBF5;--pickbg:#2D3A58;--sky:#33496E;--sand:#B8A57E}
+body{font-size:1.125rem}
+h1,h2,h3,h4{font-weight:700}
 ::selection{background:var(--mark);color:var(--ink)}
 .tx,.w{font-family:var(--read)}
-@media (max-width:820px){[data-screen=ch] #rail::before{margin:-10px -18px 0}}
+.btn{border-radius:20px}.btn.primary,.btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.field{border-radius:12px}
 
-/* round 3: the face of the desk on Home and Lessons, in the phone app's own pattern and colours (docs/app-themes.md) */
-.face{background:#fff3d1;color:#1d1d1b;border:2px solid #1d1d1b;box-shadow:4px 4px 0 #1d1d1b;border-radius:18px;padding-top:42px}
-.face::before{bottom:auto;height:16px;background:repeating-linear-gradient(135deg,#e4252b 0 8px,#ffc20e 8px 16px,#0f4fbf 16px 24px,#0c9a52 24px 32px,#ff7a00 32px 40px);border-bottom:2px solid #1d1d1b}
-.face .fname{font:900 2.4rem/1.05 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}.face .fhello{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-weight:700}
-[data-theme=dark] .face{background:#2a2216;color:#f1e9d6;border-color:#f1e9d6;box-shadow:4px 4px 0 #000}[data-theme=dark] .face::before{border-bottom-color:#f1e9d6}
-@media (max-width:820px){.face{padding-top:30px;padding-bottom:14px}}
+/* the rail: honey, with the brick and tile column down its edge and three wheels hung from it */
+#rail{background:#EEBF5E;border-right:0;padding-right:36px;color:#2A1D0E;--ink:#2A1D0E;--muted:#4F3A1C;--paper:#FFFAF0;--accent:#A8205A;--good:#1D6B41;--line:rgba(42,29,14,.3);--ctl:#6B4F26}
+[data-theme=dark] #rail{background:#3F3020;color:#F8EBD2;--ink:#F8EBD2;--muted:#D9C39C;--paper:#4F3C26;--accent:#F28CB5;--good:#8FD9AE;--line:rgba(248,235,210,.3);--ctl:#B79C6E}
+#rail::before{display:none}
+#rail a{color:var(--ink)}
+#rail .brand b{font-size:1.95rem;color:var(--ink)}
+#rail .nav a{border-radius:10px}
+#rail .nav a.on{background:#FFFAF0;color:#2A1D0E;box-shadow:inset 4px 0 0 #A8205A}
+[data-theme=dark] #rail .nav a.on{background:#4F3C26;color:#FFE3A6}
+#rail .nav a.on small{color:#5A4A35}[data-theme=dark] #rail .nav a.on small{color:#DCC8A2}
+#rail .chnav .it.on{background:#FFFAF0;color:#2A1D0E;border-radius:8px}[data-theme=dark] #rail .chnav .it.on{background:#4F3C26;color:#FFE3A6}
+#rail .tag{color:#7A1740}[data-theme=dark] #rail .tag{color:#F6A9C6}
+#rail .practice{background:#FFFAF0;border:1px solid #2A1D0E;color:#2A1D0E;border-radius:20px}
+[data-theme=dark] #rail .practice{background:transparent;border-color:#D9C39C;color:#F8EBD2}
+.look-rail{left:0;width:auto;box-shadow:none}
+.look-rail .rcol{position:absolute;right:0;top:0;width:22px;height:100%;box-shadow:-3px 0 0 #1F4A8A}
+.look-rail .rwheels{position:absolute;left:80px;bottom:76px;width:54px;height:166px}.look-rail .rwheels svg{width:54px;height:166px}
+body[data-screen=ch] .look-rail .rwheels{display:none}
+.topbar{border-bottom:0}
+
+/* the face of Home: a greeting in large type, no banner */
+.face{background:none;color:var(--ink);border:0;box-shadow:none;min-height:0;padding:0;margin:4px 0 14px;overflow:visible;border-radius:0;flex-direction:row;align-items:baseline;justify-content:flex-start}
+.face::before,.face::after{display:none}
+body:not([data-part=home]) .face{display:none}
+.face .fname{display:none}
+.face .fhello{font:700 2.9rem/1.1 var(--head);letter-spacing:0;text-transform:none}.face .fhello .tx{font-size:2.9rem}
+.face .fhello>span:first-child{display:block;font:600 var(--t2)/1.4 var(--body);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.continue,.chcard,.unitrow,.sixwords,.panel,.levelcard{border-radius:12px}
+
+/* pictures */
+.look-plate figcaption{font-family:var(--body);font-size:.9375rem}
+.look-plate figcaption b{font:600 1.0625rem/1.25 var(--head)}
+.look-home{width:266px;justify-self:end}
+.look-home .look-pic svg{overflow:visible}
+.look-home figcaption{text-align:center;margin-inline:auto}
+[data-theme=dark] .look-pic svg,[data-theme=dark] .look-rail svg,[data-theme=dark] .look-foot svg{filter:brightness(.9) saturate(.92)}
+body[data-part=grammar] .look-plate{display:none}
+
+/* the foot of Grammar, Verbs and My work stands at the end of the page, not stuck to the window */
+body[data-part=grammar] .look-foot,body[data-part=verbs] .look-foot,body[data-part=mywork] .look-foot{position:static;height:auto;overflow:hidden;margin-top:auto}
+.look-foot .street{position:relative;line-height:0;overflow:hidden;padding-top:0}
+.look-foot .street svg{display:block}.look-foot .street svg.picado{position:absolute;left:0;top:-4px;z-index:2}
+.look-foot .street>svg:last-child{margin-top:0}
+
+/* wooden type spelling the present of the verb */
+.typerow{display:flex;align-items:flex-end;gap:3px;padding:0 var(--edge) 16px;background:linear-gradient(#A8763E 0 3px,#8A5A34 3px) bottom/100% 16px no-repeat;min-height:72px;overflow:hidden}
+.typerow i{flex:none;width:26px;height:40px;border-radius:2px;background:var(--f);color:var(--k);font:700 22px/40px var(--head);font-style:normal;text-align:center;box-shadow:3px 3px 0 rgba(0,0,0,.18),inset -4px 0 0 rgba(0,0,0,.16);transform:rotate(var(--r)) translateY(calc(var(--l)*-1));transform-origin:50% 100%;margin-bottom:0}
+.typerow i.fl{width:22px;height:22px;margin:0 2px 8px;border-radius:50%;background:radial-gradient(circle,#FFF8EA 0 3px,var(--f) 3.5px 6px,#FFF8EA 6.5px 8px,var(--f) 8.5px 11px);box-shadow:none;transform:none}
+/* a shelf of books of the language */
+.shelf{display:flex;align-items:flex-end;gap:1.5px;padding:0 var(--edge) 14px;background:linear-gradient(#A8763E 0 3px,#8A5A34 3px) bottom/100% 14px no-repeat;min-height:100px;overflow:hidden}
+.shelf .bk{flex:none;width:70px;margin-right:6px}.shelf .bk svg{display:block;width:70px;height:auto}
+.shelf i{flex:none;width:var(--w);height:var(--h);background:var(--c);color:var(--k);border-radius:1.5px;box-shadow:inset -3px 0 0 rgba(0,0,0,.15),inset 0 8px 0 -6px #E9C46A,inset 0 -12px 0 -10px #E9C46A;font:600 var(--s,9px)/var(--w) var(--head);font-style:normal;letter-spacing:.02em;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;overflow:hidden;padding:12px 0;text-align:end}
+.shelf .pot{flex:none;position:relative;width:34px;height:60px;margin-left:8px}
+.shelf .pot b{position:absolute;left:4px;bottom:0;width:26px;height:22px;background:#B5573A;box-shadow:0 -3px 0 #9C4630}
+.shelf .pot u{position:absolute;width:8px;height:8px;border-radius:50%;background:#C2342F}.shelf .pot u:nth-child(1){left:2px;bottom:30px}.shelf .pot u:nth-child(2){left:11px;bottom:40px;background:#4E7A2E}.shelf .pot u:nth-child(3){left:20px;bottom:32px}.shelf .pot u:nth-child(4){left:6px;bottom:44px}.shelf .pot u:nth-child(5){left:22px;bottom:44px;background:#4E7A2E}
+@media (max-width:820px){.typerow,.shelf{display:none}}

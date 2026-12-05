@@ -8,6 +8,8 @@
      bands:   { top, foot, rail, head: html string or function(pieceId) }  top under the header, foot along the bottom of the page, rail down the rail,
               head at the top of the pages in headOn (data-part names)
      slots:   { home: 1, plate: 1 }  home: the plate in Home's right column; plate: on every other page (side, or corner on stories and texts)
+     choose:  function(parts, pieceId, part) -> pieceId   optional, lets a desk pick by more than the page (a verb, a kind of practice)
+     bands may be functions(pieceId, part, parts): a band is drawn again when the page it is for changes
      defs:    svg defs (patterns) a band or frame refers to       frame: function(svgString) -> html, the frame round a piece
    }) */
 (function () {
@@ -24,6 +26,7 @@
       id = (part === 'story' && (c.stories || {})[item]) || (part === 'texts' && (c.texts || {})[item]) || (ch.library && (c.texts || {})[ch.id]) || (c.units || {})[ch.id];
     } else if (a === 'home') { var nx = next && next.c; id = nx && !nx.library ? (c.units || {})[nx.id] : 0; if (nx) unit = nx.id; id = id || (c.parts || {}).home; }
     else id = (c.parts || {})[a] || (c.parts || {}).home;
+    if (c.choose) { try { id = c.choose(p, id, part) || id; } catch (e) { /* keep the table's */ } }
     return c.pieces[id] ? { id: id, part: part, unit: unit } : null;
   };
 
@@ -32,12 +35,15 @@
     var c = L.cfg, p = c.pieces[id], svg = p.svg.replace(/@@/g, 'k' + (++uid) + '_'), f = D.el('figure', 'look-plate');
     f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
     var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = c.frame ? c.frame(svg) : svg; f.appendChild(pic);
-    var cap = D.el('figcaption'); cap.appendChild(D.el('b', null, p.title)); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
+    var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
   }
   function band(name, id) {
-    var h = html((L.cfg.bands || {})[name], id); if (!h) return null;
-    var b = D.el('div', 'look-band look-' + name); b.setAttribute('aria-hidden', 'true'); b.innerHTML = h; return b;
+    var v = (L.cfg.bands || {})[name], h = typeof v === 'function' ? v(id, cur && cur.part, D.parts()) : v; if (!h) return null;
+    var b = D.el('div', 'look-band look-' + name); b.setAttribute('aria-hidden', 'true'); b.innerHTML = h; b.dataset.k = typeof v === 'function' ? key() : ''; return b;
   }
+  function key() { return (cur && cur.part) + '/' + D.parts().join('/'); }
+  /* a band made by a function follows the page: drawn again when the page it was made for has changed */
+  function stale(host, cls, name) { var o = host.querySelector('.' + cls), v = (L.cfg.bands || {})[name]; if (o && typeof v === 'function' && o.dataset.k !== key()) { o.parentNode.removeChild(o); return true; } return !o; }
   function put(el, parent, before) { if (el.parentNode !== parent) parent.insertBefore(el, before || null); }
 
   /* called by the router for every page: pick, set the body, drop the old plate */
@@ -57,9 +63,9 @@
   function dress() {
     var c = L.cfg, host = document.getElementById('page'), mid = host && host.parentNode, rail = document.getElementById('rail'), top = D.topNode; if (!c || !host) return;
     var id = cur && cur.id, s = c.slots || {}, b, f = document.querySelector('.look-plate');
-    if (top && !top.querySelector('.look-top')) { b = band('top', id); if (b) top.appendChild(b); }
-    if (rail && !rail.querySelector('.look-rail')) { b = band('rail', id); if (b) rail.appendChild(b); }
-    if (mid && !mid.querySelector('.look-foot')) { b = band('foot', id); if (b) mid.appendChild(b); }
+    if (top && stale(top, 'look-top', 'top')) { b = band('top', id); if (b) top.appendChild(b); }
+    if (rail && stale(rail, 'look-rail', 'rail')) { b = band('rail', id); if (b) rail.appendChild(b); }
+    if (mid && stale(mid, 'look-foot', 'foot')) { b = band('foot', id); if (b) mid.appendChild(b); }
     if (!id) return;
     var home = cur.part === 'home' && s.home, grid = host.querySelector('.homegrid');
     if (home || s.plate) {
