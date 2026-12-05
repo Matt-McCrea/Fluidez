@@ -1,7 +1,46 @@
-:root{--ctl:#767b8f;--bg:#f3f0e6;--paper:#fffdf6;--side:#ebe4d2;--line:#c9c5b4;--ink:#131c3f;--muted:#4f5672;--accent:#17478f;--soft:#e0e9f2;--read:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Amiri","Geeza Pro","Noto Naskh Arabic","Traditional Arabic",serif;--mark:#f6e5b3}
+/* Ṭalāqa desk: the Riad and Its Travels. Tin white paper, cobalt rail with a tile pilaster, a zellige band under the header and a dado along the foot,
+   and a captioned picture of a real place (look.js). Night is slate blue. Fonts are bundled (SIL Open Font License 1.1): Alegreya for Latin and
+   transliteration, Noto Naskh Arabic for Arabic, Reem Kufi for the unvowelled name only. */
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/Alegreya-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/Alegreya-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/NotoNaskhArabic-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Reem Kufi';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/ReemKufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+:root{--bg:#F5F1E7;--paper:#FFFDF8;--side:#ECE5D4;--line:#DCD3C2;--ink:#1E1B1A;--muted:#575048;--accent:#1F6A4C;--accent-ink:#FFFFFF;--soft:#E7EEF6;--good:#1F6A3A;--goodbg:#E5F0E7;--bad:#B3261E;--badbg:#F7E9E4;--mark:#F6E5B3;--pick:#1F4E8C;--pickbg:#E3EAF3;--ctl:#8B8172;
+--head:"Alegreya",Georgia,serif;--body:"Alegreya",Georgia,serif;--read:"Noto Naskh Arabic","Alegreya",serif;--readsize:1.18rem;
+--rail:#24528C;--rail-ink:#F4F0E6;--rail-muted:#CBD4E4;--zb:#1F4E8C;--zt:#2B8A8F;--zg:#2F7A5A;--zh:#C9922E;--zk:#1E1B1A;--zw:#F2EEE4;--look-w:208px}
+[data-theme=dark]{--bg:#1F2935;--paper:#273343;--side:#1A2330;--line:#3A4A60;--ink:#EEE8DC;--muted:#BDB7AC;--accent:#7FCBA4;--accent-ink:#0E1A14;--soft:#2D3E55;--good:#7BC59A;--goodbg:#1F3328;--bad:#F08A80;--badbg:#3A2A2E;--mark:#4D4526;--pick:#9DB8E8;--pickbg:#243652;--ctl:#7D8798;
+--rail:#23477A;--rail-ink:#EEE8DC;--rail-muted:#C9D3E2;--zb:#3263A8;--zt:#3A9399;--zg:#34806A;--zh:#C29240;--zk:#151B24;--zw:#CFC8B8}
+body{font-size:1.0625rem}
+h1,h2,h3{font-weight:700}
+.continue{border-left:4px solid var(--zb)}.chcard,.unitrow,.sixwords{border-top:4px solid var(--zh)}
+.btn,.field,.levelcard,.chcard,.continue,.sixwords,.panel,.practice{border-radius:3px}
+.chcard{border-radius:3px}
+
+/* the rail: cobalt, with the tile pilaster down its edge */
+#rail{background:var(--rail);color:var(--rail-ink);border-right:0;padding-right:54px;--ink:var(--rail-ink);--muted:var(--rail-muted);--paper:#F4F0E6;--accent:#E8BE6A;--good:#A8E0BF;--line:rgba(244,240,230,.28);--ctl:#9FB3D4}
+#rail a{color:var(--rail-ink)}
+#rail .nav a.on{color:#173A63}#rail .nav a.on small,#rail .chnav .it.on{color:#3B4B66}
+#rail .chnav .it.on,#rail .chnav .it.on *{color:#173A63}
+#rail .tag{color:#E8BE6A}
+#rail .practice{background:transparent;border-color:var(--ctl);color:var(--rail-ink)}
+#rail .brand b{color:var(--rail-ink)}
+#rail .brand::before{content:"طلاقة" / "";font:400 2.1rem/1.35 "Reem Kufi",sans-serif;color:#E8BE6A}
+.look-rail{box-shadow:-2px 0 0 var(--zk),-5px 0 0 var(--zw),-6px 0 0 var(--zk)}
+.topbar{border-bottom:0;padding-bottom:26px}
+.look-top{box-shadow:0 -2px 0 var(--zk)}
+.look-foot{box-shadow:0 -1px 0 var(--zk)}
+.look-plate figcaption{font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0}
+.look-plate figcaption b{font-size:.875rem}
+
+/* the face of Home: a welcome in Arabic, no banner */
+.face{background:none;color:var(--ink);min-height:0;padding:0;margin:4px 0 14px;overflow:visible;flex-direction:row;align-items:baseline;justify-content:flex-start}
+.face::before,.face::after{display:none}
+body:not([data-part=home]) .face{display:none}
+.face .fname{display:none}
+.face .fhello{font:700 2.05rem/1.25 var(--head)}.face .fhello .tx{color:var(--zb);font-size:1.5rem}
+[data-theme=dark] .face .fhello .tx{color:#9DB8E8}
+
 .tx[dir=rtl]{font-size:1.28em;line-height:1.9;unicode-bidi:isolate}[lang=ar]:not(.tx):not(.field):not(.accentbar){unicode-bidi:isolate}.field[dir=rtl]{font-family:var(--read);font-size:var(--t5);text-align:right}.reading .tx[dir=rtl]{font-size:1.35em;line-height:2.15}.reading{--dir:rtl}
-.continue{border-left-color:#c39a3a}
-[data-theme=dark]{--ctl:#7981a0;--bg:#0d1430;--paper:#151e42;--side:#111938;--line:#37426f;--ink:#f2ecd9;--muted:#b6bbd2;--accent:#5fd0c4;--accent-ink:#0b1a24;--soft:#1c2f55;--mark:#4d4526}
 .reading p,.reading.talkq{direction:rtl;text-align:right}.reading p>.muted,.reading .enline{direction:ltr;text-align:left}.reading .tr{direction:ltr;text-align:left}
 .set .q[dir=rtl],.exs li>div:first-child>.tx,.chips[dir=rtl]{text-align:right}.split .reading .para-en,.split .reading .btn{direction:ltr;text-align:left}
 
@@ -14,10 +53,5 @@ table.t td[dir=rtl]{text-align:left}.roombody p[dir=rtl],.roombody .marked,.sort
 .words2{grid-template-columns:minmax(0,1fr)}
 
 /* round 3: the face of the desk on Home and Lessons, in the phone app's own pattern and colours (docs/app-themes.md) */
-.face{background:#12204a;color:#f4efe2;padding-bottom:44px}
-.face::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%20viewBox%3D%220%200%2096%2096%22%3E%3Cg%20opacity%3D%220.22%22%3E%3Cpath%20d%3D%22M24.00%2024.00%20L9.94%2024.00%20L0.00%2033.94%20L-9.94%2024.00%20L-24.00%2024.00%20L-24.00%209.94%20L-33.94%200.00%20L-24.00%20-9.94%20L-24.00%20-24.00%20L-9.94%20-24.00%20L-0.00%20-33.94%20L9.94%20-24.00%20L24.00%20-24.00%20L24.00%20-9.94%20L33.94%20-0.00%20L24.00%209.94ZM14.11%205.84%20L5.84%2014.11%20L-5.84%2014.11%20L-14.11%205.84%20L-14.11%20-5.84%20L-5.84%20-14.11%20L5.84%20-14.11%20L14.11%20-5.84ZM120.00%2024.00%20L105.94%2024.00%20L96.00%2033.94%20L86.06%2024.00%20L72.00%2024.00%20L72.00%209.94%20L62.06%200.00%20L72.00%20-9.94%20L72.00%20-24.00%20L86.06%20-24.00%20L96.00%20-33.94%20L105.94%20-24.00%20L120.00%20-24.00%20L120.00%20-9.94%20L129.94%20-0.00%20L120.00%209.94ZM110.11%205.84%20L101.84%2014.11%20L90.16%2014.11%20L81.89%205.84%20L81.89%20-5.84%20L90.16%20-14.11%20L101.84%20-14.11%20L110.11%20-5.84ZM24.00%20120.00%20L9.94%20120.00%20L0.00%20129.94%20L-9.94%20120.00%20L-24.00%20120.00%20L-24.00%20105.94%20L-33.94%2096.00%20L-24.00%2086.06%20L-24.00%2072.00%20L-9.94%2072.00%20L-0.00%2062.06%20L9.94%2072.00%20L24.00%2072.00%20L24.00%2086.06%20L33.94%2096.00%20L24.00%20105.94ZM14.11%20101.84%20L5.84%20110.11%20L-5.84%20110.11%20L-14.11%20101.84%20L-14.11%2090.16%20L-5.84%2081.89%20L5.84%2081.89%20L14.11%2090.16ZM120.00%20120.00%20L105.94%20120.00%20L96.00%20129.94%20L86.06%20120.00%20L72.00%20120.00%20L72.00%20105.94%20L62.06%2096.00%20L72.00%2086.06%20L72.00%2072.00%20L86.06%2072.00%20L96.00%2062.06%20L105.94%2072.00%20L120.00%2072.00%20L120.00%2086.06%20L129.94%2096.00%20L120.00%20105.94ZM110.11%20101.84%20L101.84%20110.11%20L90.16%20110.11%20L81.89%20101.84%20L81.89%2090.16%20L90.16%2081.89%20L101.84%2081.89%20L110.11%2090.16ZM72.00%2072.00%20L57.94%2072.00%20L48.00%2081.94%20L38.06%2072.00%20L24.00%2072.00%20L24.00%2057.94%20L14.06%2048.00%20L24.00%2038.06%20L24.00%2024.00%20L38.06%2024.00%20L48.00%2014.06%20L57.94%2024.00%20L72.00%2024.00%20L72.00%2038.06%20L81.94%2048.00%20L72.00%2057.94ZM62.11%2053.84%20L53.84%2062.11%20L42.16%2062.11%20L33.89%2053.84%20L33.89%2042.16%20L42.16%2033.89%20L53.84%2033.89%20L62.11%2042.16Z%22%20fill%3D%22none%22%20stroke%3D%22%23e2b04a%22%20stroke-width%3D%225%22%20stroke-linejoin%3D%22miter%22%2F%3E%3Cpath%20d%3D%22M24.00%2024.00%20L9.94%2024.00%20L0.00%2033.94%20L-9.94%2024.00%20L-24.00%2024.00%20L-24.00%209.94%20L-33.94%200.00%20L-24.00%20-9.94%20L-24.00%20-24.00%20L-9.94%20-24.00%20L-0.00%20-33.94%20L9.94%20-24.00%20L24.00%20-24.00%20L24.00%20-9.94%20L33.94%20-0.00%20L24.00%209.94ZM14.11%205.84%20L5.84%2014.11%20L-5.84%2014.11%20L-14.11%205.84%20L-14.11%20-5.84%20L-5.84%20-14.11%20L5.84%20-14.11%20L14.11%20-5.84ZM120.00%2024.00%20L105.94%2024.00%20L96.00%2033.94%20L86.06%2024.00%20L72.00%2024.00%20L72.00%209.94%20L62.06%200.00%20L72.00%20-9.94%20L72.00%20-24.00%20L86.06%20-24.00%20L96.00%20-33.94%20L105.94%20-24.00%20L120.00%20-24.00%20L120.00%20-9.94%20L129.94%20-0.00%20L120.00%209.94ZM110.11%205.84%20L101.84%2014.11%20L90.16%2014.11%20L81.89%205.84%20L81.89%20-5.84%20L90.16%20-14.11%20L101.84%20-14.11%20L110.11%20-5.84ZM24.00%20120.00%20L9.94%20120.00%20L0.00%20129.94%20L-9.94%20120.00%20L-24.00%20120.00%20L-24.00%20105.94%20L-33.94%2096.00%20L-24.00%2086.06%20L-24.00%2072.00%20L-9.94%2072.00%20L-0.00%2062.06%20L9.94%2072.00%20L24.00%2072.00%20L24.00%2086.06%20L33.94%2096.00%20L24.00%20105.94ZM14.11%20101.84%20L5.84%20110.11%20L-5.84%20110.11%20L-14.11%20101.84%20L-14.11%2090.16%20L-5.84%2081.89%20L5.84%2081.89%20L14.11%2090.16ZM120.00%20120.00%20L105.94%20120.00%20L96.00%20129.94%20L86.06%20120.00%20L72.00%20120.00%20L72.00%20105.94%20L62.06%2096.00%20L72.00%2086.06%20L72.00%2072.00%20L86.06%2072.00%20L96.00%2062.06%20L105.94%2072.00%20L120.00%2072.00%20L120.00%2086.06%20L129.94%2096.00%20L120.00%20105.94ZM110.11%20101.84%20L101.84%20110.11%20L90.16%20110.11%20L81.89%20101.84%20L81.89%2090.16%20L90.16%2081.89%20L101.84%2081.89%20L110.11%2090.16ZM72.00%2072.00%20L57.94%2072.00%20L48.00%2081.94%20L38.06%2072.00%20L24.00%2072.00%20L24.00%2057.94%20L14.06%2048.00%20L24.00%2038.06%20L24.00%2024.00%20L38.06%2024.00%20L48.00%2014.06%20L57.94%2024.00%20L72.00%2024.00%20L72.00%2038.06%20L81.94%2048.00%20L72.00%2057.94ZM62.11%2053.84%20L53.84%2062.11%20L42.16%2062.11%20L33.89%2053.84%20L33.89%2042.16%20L42.16%2033.89%20L53.84%2033.89%20L62.11%2042.16Z%22%20fill%3D%22none%22%20stroke%3D%22%230a1433%22%20stroke-width%3D%222.6%22%20stroke-linejoin%3D%22miter%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");background-size:96px 96px}
-.face::after{content:"";position:absolute;left:0;right:0;bottom:12px;height:12px;z-index:-1;background:linear-gradient(135deg,#e2b04a 25%,transparent 25%) -6px 0/12px 12px,linear-gradient(225deg,#e2b04a 25%,transparent 25%) -6px 0/12px 12px,linear-gradient(315deg,#35c2b4 25%,transparent 25%) 0 0/12px 12px,linear-gradient(45deg,#35c2b4 25%,transparent 25%) 0 0/12px 12px;opacity:.9}
-.face .fname{font:700 2.4rem/1.2 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}.face .fnative{color:#f1cd7d;font-size:1.25em;line-height:1.3}.face .fhello .tx{color:#f1cd7d}.face [data-snd]::after{color:#d6dae8}
 /* a gap line of Arabic is one block under its English, not read across the page */
 .set li>.q[dir=rtl],.set li>.cue:has(+.q[dir=rtl]){max-width:560px}
-@media (max-width:820px){.face{padding-top:18px;padding-bottom:30px}}

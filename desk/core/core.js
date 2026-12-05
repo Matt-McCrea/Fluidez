@@ -456,7 +456,7 @@ window.Desk = (function () {
   var KNOWN = ['lessons', 'grammar', 'verbs', 'reading', 'practice', 'mywork', 'settings', 'phone', 'end', 'check', 'review'];
   function route() {
     var p = D.parts(), turn = ++routeTurn; D.stopAudio(); D.clear(host); host.className = 'page'; window.scrollTo(0, 0); D.dock.rules([]); D.dock.ref(p.join('/'));
-    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !D.get('notes', []).some(function (n) { return n.ref === D.noteRef(p); })); if (D.dock.told) D.dock.told(); renderRail();
+    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !D.get('notes', []).some(function (n) { return n.ref === D.noteRef(p); })); if (D.dock.told) D.dock.told(); renderRail(); if (D.look && D.look.cfg) D.look.route();
     setTimeout(function () { if (turn === routeTurn) land(turn); }, 0);
     function run(name, args) {
       if (turn !== routeTurn) return;
