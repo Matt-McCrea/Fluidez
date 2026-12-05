@@ -11,6 +11,7 @@
      choose:  function(parts, pieceId, part) -> pieceId   optional, lets a desk pick by more than the page (a verb, a kind of practice)
      bands may be functions(pieceId, part, parts): a band is drawn again when the page it is for changes
      defs:    svg defs (patterns) a band or frame refers to       frame: function(svgString, piece) -> html, the frame round a piece (and what hangs from it)
+     a band with an element of class look-bandcap (a caption) is read by screen readers, only its drawings are hidden
      bands.face: appended inside Home's greeting slab (.face), for a desk that shapes it
    }) */
 (function () {
@@ -40,7 +41,7 @@
   }
   function band(name, id) {
     var v = (L.cfg.bands || {})[name], h = typeof v === 'function' ? v(id, cur && cur.part, D.parts()) : v; if (!h) return null;
-    var b = D.el('div', 'look-band look-' + name); b.setAttribute('aria-hidden', 'true'); b.innerHTML = h; b.dataset.k = typeof v === 'function' ? key() : ''; return b;
+    var b = D.el('div', 'look-band look-' + name); b.setAttribute('aria-hidden', 'true'); b.innerHTML = h; if (b.querySelector('.look-bandcap')) { b.removeAttribute('aria-hidden'); [].forEach.call(b.querySelectorAll('svg'), function (v) { v.setAttribute('aria-hidden', 'true'); }); } b.dataset.k = typeof v === 'function' ? key() : ''; return b;
   }
   function key() { return (cur && cur.part) + '/' + D.parts().join('/'); }
   /* a band made by a function follows the page: drawn again when the page it was made for has changed */
