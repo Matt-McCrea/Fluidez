@@ -66,35 +66,35 @@
   /* https://en.wikipedia.org/wiki/Monserrate */
   add("co-bogota", "La Candelaria y Monserrate, Bogotá", "Monserrate rises to 3,152 m above central Bogotá, with a 17th century church on its summit.");
   /* https://en.wikipedia.org/wiki/Chiva_bus */
-  add("co-chiva", "Una chiva, Antioquia", "A colourful country bus with a wooden and metal body, a ladder and a rack on the roof. Chivas first appeared in Antioquia.");
-  /* https://whc.unesco.org/en/list/285 */
-  add("co-cartagena", "Getsemaní, Cartagena", "A colonial port district of Cartagena, part of the UNESCO listing for the city's port, fortresses and monuments.");
+  add("co-chiva", "Una chiva, Antioquia", "The first chiva was built in Medellín in 1908 on an imported American chassis, with a canvas roof and four benches.");
+  /* https://whc.unesco.org/en/list/285 and https://en.wikipedia.org/wiki/Port,_Fortresses_and_Group_of_Monuments,_Cartagena */
+  add("co-cartagena", "Getsemaní, Cartagena", "Getsemaní was walled from 1631 under Governor Francisco de Murga. Cartagena’s port, fortresses and monuments joined the UNESCO list in 1984.");
   /* https://en.wikipedia.org/wiki/Alebrije */
-  add("mx-alebrije", "Un alebrije, Oaxaca", "Carved from copal wood and painted in bright colours, an alebrije is a fantastic imaginary creature.");
-  /* https://en.wikipedia.org/wiki/Papel_picado */
-  add("mx-puebla", "Ladrillo y azulejo, Puebla", "Puebla is known for Talavera tiles. Papel picado, tissue paper cut in patterns, is strung across streets.");
+  add("mx-alebrije", "Un alebrije, Oaxaca", "Pedro Linares made the first alebrijes of papier-mâché in Mexico City in 1936. Oaxacan carvers later turned them into copal wood.");
+  /* https://en.wikipedia.org/wiki/Puebla_(city) https://ich.unesco.org/en/RL/artisanal-talavera-of-puebla-and-tlaxcala-mexico-and-ceramics-of-talavera-de-la-reina-and-el-puente-del-arzobispo-spain-making-process-01462 */
+  add("mx-puebla", "Ladrillo y azulejo, Puebla", "Puebla was founded in 1531. Its Talavera, with the ceramics of Talavera de la Reina in Spain, joined UNESCO's intangible heritage list in 2019.");
   /* https://en.wikipedia.org/wiki/Fileteado */
-  add("ar-filete", "Fileteado porteño, Buenos Aires", "Symmetrical scrolls, flowers and lettering, first painted on horse carts in the late 1800s, later on trucks and buses.");
+  add("ar-filete", "Fileteado porteño, Buenos Aires", "Fileteado began on horse carts at the end of the 1800s. UNESCO inscribed it on its intangible heritage list in 2015.");
   /* https://www.lonelyplanet.com/points-of-interest/el-caminito/394595 */
   add("ar-boca", "Caminito, La Boca", "Houses covered in corrugated zinc, said to have been brightened with paint left over from the ships in the port.");
   /* https://en.wikipedia.org/wiki/Historic_Centre_of_Cuzco */
   add("pe-cusco", "Un balcón sobre muro inca, Cusco", "After the conquest, Spanish builders raised colonial houses on the remaining Inca walls, whose stones fit without mortar.");
   /* https://es.wikipedia.org/wiki/Retablo_ayacuchano */
-  add("pe-retablo", "Un retablo, Ayacucho", "A painted wooden box with small figures inside, showing festivals, history and daily life.");
-  /* https://scalar.usc.edu/works/arh218/traditional-influence */
-  add("cu-habana", "Mediopuntos, La Habana Vieja", "Semicircular panels of coloured glass above doors and windows, called mediopuntos, light the rooms of old Havana houses.");
+  add("pe-retablo", "Un retablo, Ayacucho", "Anthropologists trace the retablo to the portable altars of 16th century Spain. Its figures are usually 6 to 7 cm tall.");
+  /* https://scalar.usc.edu/works/arh218/traditional-influence and https://en.wikipedia.org/wiki/Old_Havana */
+  add("cu-habana", "Mediopuntos, La Habana Vieja", "Havana was founded in 1519. Old Havana and its fortification system were inscribed on the UNESCO list in 1982.");
   /* https://en.wikipedia.org/wiki/Valpara%C3%ADso_funiculars */
   add("cl-valpo", "Ascensor Concepción, Valparaíso", "Valparaíso climbs its hills by funicular. Ascensor Concepción opened in 1883, the oldest of them.");
   /* https://en.wikipedia.org/wiki/Arco_de_Santa_Catalina */
   add("gt-antigua", "Arco de Santa Catalina, Antigua", "Built in the 1690s so cloistered nuns could cross between convent and school without going out on the street.");
   /* https://en.wikipedia.org/wiki/%C3%91andut%C3%AD */
-  add("py-nanduti", "Ñandutí, Itauguá", "Ñandutí means spider web in Guaraní: needle lace of round motifs on radiating threads, made in Itauguá, Paraguay.");
+  add("py-nanduti", "Ñandutí, Itauguá", "Ñandutí means spider web in Guaraní. Each disc of the lace is stretched on 120 to 150 radiating threads.");
   /* https://en.wikipedia.org/wiki/Mi_Telef%C3%A9rico */
   add("bo-lapaz", "Mi Teleférico, La Paz", "Cable cars link La Paz and El Alto, with snowy Illimani on the skyline. The system opened in 2014.");
   /* https://en.wikipedia.org/wiki/Cotopaxi */
   add("ec-cotopaxi", "El Cotopaxi", "A nearly symmetrical cone, 5,897 m high, rising from a high Andean plain south of Quito.");
   /* https://en.wikipedia.org/wiki/Old_San_Juan */
-  add("pr-sanjuan", "Calle San Sebastián, San Juan", "Old San Juan has narrow blue cobblestone streets and buildings with brightly coloured fronts and balconies.");
+  add("pr-sanjuan", "Calle San Sebastián, San Juan", "San Juan was founded in 1521. La Fortaleza and the San Juan National Historic Site joined the UNESCO list in 1983.");
   /* https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Torres_Garc%C3%ADa */
   add("uy-torres", "Universalismo constructivo, Montevideo", "After Joaquín Torres García: a grid holding plain pictorial signs, such as the sun. He called his style Constructive Universalism.");
   /* https://en.wikipedia.org/wiki/Angel_Falls */
@@ -114,37 +114,37 @@
   /* https://en.wikipedia.org/wiki/Casco_Viejo,_Panama */
   add("pa-casco", "Casco Viejo, Panamá", "Panama City's old quarter was settled in 1673 on a walled peninsula after pirates destroyed the first city in 1671.");
   /* https://en.wikipedia.org/wiki/St._Elizabeth%27s_Cathedral,_Malabo */
-  add("gq-malabo", "Catedral de Santa Isabel, Malabo", "Spanish is an official language of Equatorial Guinea. The cathedral of Santa Isabel in Malabo was consecrated in 1916.");
+  add("gq-malabo", "Catedral de Santa Isabel, Malabo", "The cathedral of Santa Isabel in Malabo was consecrated in 1916, when Equatorial Guinea was still Spanish Guinea.");
   /* https://en.wikipedia.org/wiki/Falles */
-  add("es-fallas", "Una falla, Valencia", "Giant satirical monuments of cardboard and papier-mâché fill the streets, then burn around midnight on 19 March.");
+  add("es-fallas", "Una falla, Valencia", "The fallas of Valencia burn around midnight on 19 March, the last night of the festival. UNESCO listed it in 2016.");
   /* https://en.wikipedia.org/wiki/H%C3%B3rreo */
-  add("es-horreo", "Un hórreo, Galicia", "A raised granary of northwest Spain: flat stones on top of its pillars keep rodents out of the grain.");
+  add("es-horreo", "Un hórreo, Galicia", "Hórreos are documented from the 9th century, and the oldest still standing date from the 15th. The longest, at Carnota, is 35 m.");
   /* https://en.wikipedia.org/wiki/Baserri */
-  add("es-baserri", "Un caserío, País Vasco", "In a baserri the stables sit under the same roof as the home, and many also have a cider press built in.");
+  add("es-baserri", "Un caserío, País Vasco", "Baserri means a farmstead outside a village, from basa, wild, and herri, settlement. The Igartubeiti baserri was built in 1530.");
   /* https://ich.unesco.org/en/RL/fiesta-of-the-patios-in-cordova-00846 */
-  add("es-patio", "Un patio, Córdoba", "Residents open their flowery courtyards to visitors for twelve days at the start of May.");
+  add("es-patio", "Un patio, Córdoba", "Córdoba’s patios open to visitors for twelve days at the start of May. UNESCO listed the fiesta in 2012.");
   /* https://en.wikipedia.org/wiki/Charango */
-  add("bo-charango", "Un charango, los Andes", "A small Andean string instrument with ten strings in five pairs, played in Bolivia, Peru, Ecuador, northern Chile and northwest Argentina.");
+  add("bo-charango", "Un charango, los Andes", "The charango was traditionally backed with a dried armadillo shell. Its present form is often placed in Potosí, in the early 18th century.");
   /* https://en.wikipedia.org/wiki/Vallenato */
   add("co-vallenato", "El vallenato, Valledupar", "Accordion, caja and guacharaca are the three traditional instruments of vallenato, from Colombia's Caribbean region.");
   /* https://en.wikipedia.org/wiki/Tagetes_erecta */
-  add("mx-cempasuchil", "Cempasúchil, Día de Muertos", "Marigolds, the flor de muertos, decorate altars and tombs for Día de Muertos in Mexico.");
+  add("mx-cempasuchil", "Cempasúchil, Día de Muertos", "The name comes from Nahuatl cempohualxochitl, twenty flower. The marigold is used for Día de Muertos on 2 November.");
   /* https://andina.pe/ingles/noticia-torito-pucara-simbolo-de-perpetua-identidad-andina-569359.aspx */
-  add("pe-torito", "Torito de Pucará, Puno", "Ceramic bulls from the Pucará area of Puno, placed in pairs on rooftops to bring protection and luck.");
+  add("pe-torito", "Torito de Pucará, Puno", "The toritos come from Checa Pupuja and take their name from the Pucará railway station, the nearest place to sell them.");
   /* https://es.wikipedia.org/wiki/Plater%C3%ADa_mapuche */
-  add("cl-plateria", "Platería mapuche", "Mapuche silver is hammered, cut, pierced and cast by a rütrafe, the silversmith. Shown as a technique, not any family's design.");
+  add("cl-plateria", "Platería mapuche", "Mapuche silver ornaments spread between 1840 and 1870, replacing glass beads, and the craft peaked towards the end of the 19th century.");
   /* https://en.wikipedia.org/wiki/Sumpango */
   add("gt-barrilete", "Barriletes gigantes, Sumpango", "On 1 November Sumpango holds its giant kite festival, with kites judged on creativity and flight, near the town cemetery.");
   /* https://en.wikipedia.org/wiki/Ceroxylon_quindiuense */
   add("co-cocora", "Valle de Cocora, Quindío", "Quindío wax palms, Colombia's national tree, reach about 45 m and rarely 60 m in the Andean forests.");
-  /* https://en.wikipedia.org/wiki/Pandebono */
-  add("co-tinto", "Un tinto, Bogotá", "A tinto is a small black coffee in Colombia. Pandebono, a cheese and cassava starch bread, goes with it.");
+  /* https://en.wikipedia.org/wiki/Coffee_Cultural_Landscape_of_Colombia */
+  add("co-tinto", "Un tinto, Bogotá", "In Colombia a tinto is a small black coffee; in Spain the word means red wine. The Coffee Cultural Landscape of Colombia joined the UNESCO list in 2011.");
   /* https://en.wikipedia.org/wiki/Andean_condor */
   add("pe-condor", "El cóndor, cañón del Colca", "Andean condors soar past the canyon walls on wings up to 3.3 m across; Cruz del Cóndor is a popular viewpoint.");
   /* https://en.wikipedia.org/wiki/Resplendent_quetzal */
   add("gt-quetzal", "El quetzal, bosque nuboso", "The male quetzal's tail streamers can be longer than his 36 to 40 cm body; wild avocados are an important food.");
   /* https://en.wikipedia.org/wiki/Axolotl */
-  add("mx-ajolote", "El ajolote, Xochimilco", "A salamander that keeps its feathery gills all its life. It survives in the wild mainly in the canals of Xochimilco.");
+  add("mx-ajolote", "El ajolote, Xochimilco", "Axolotl is Nahuatl for water dog or water twin. Xochimilco had 6,000 per square kilometre in 1998 and 100 in 2008.");
   /* https://whc.unesco.org/en/list/1 */
   add("ec-galapagos", "Las Galápagos", "Giant tortoises live on these volcanic islands, which Charles Darwin visited in 1835.");
   /* https://en.wikipedia.org/wiki/%C3%91 */
@@ -164,7 +164,7 @@
   /* https://en.wikipedia.org/wiki/Juana_In%C3%A9s_de_la_Cruz */
   add("mx-sorjuana", "Sor Juana Inés de la Cruz", "Poet and scholar of New Spain who lived in a convent in Mexico City. She died in 1695.");
   /* https://en.wikipedia.org/wiki/Papel_picado */
-  add("plaza", "La plaza de todos", "Papel picado over Illimani, the Volcán de Agua, Valparaíso, Bogotá, Havana and La Boca.");
+  add("plaza", "La plaza de todos", "Mexicans adapted tissue paper into papel picado near the middle of the 1800s. By 1970 it hung across streets for Día de Muertos.");
 
   var VSET = {"tener":"es-nebrija","hablar":"es-ene","escribir":"es-glosas","leer":"mx-sorjuana","soñar":"co-macondo","volar":"co-macondo","navegar":"cl-islanegra","aprender":"es-nebrija","decir":"es-rae","imaginar":"es-quijote","luchar":"es-quijote"}, VP = ["es-ene","es-glosas","es-nebrija","es-quijote","es-rae","co-macondo","cl-islanegra","mx-sorjuana"], PR = ["co-vallenato", "bo-charango", "es-ene", "cr-carreta", "es-fallas", "gt-barrilete", "mx-sorjuana", "pe-torito"];
   function sum(s) { var n = 0; for (var i = 0; i < s.length; i++) n += s.charCodeAt(i); return n; }
