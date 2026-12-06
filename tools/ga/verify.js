@@ -287,7 +287,7 @@ function collect(ch) {
     else if (kind === 'personal') push(p + '.model', it.model);
     else { push(p, it.x); (it.alts || []).forEach((a, i) => push(p + '.alts.' + i, a)); }
   }
-  ['story', 'texts', 'hear'].forEach(k => (ch[k] || []).forEach(t => { push(k + ' ' + t.id + ' title', t.title); t.paras.forEach((pp, pi) => pp.forEach((s, i) => push(t.id + '.' + pi + '.' + i, s.x))); (t.gloss || []).forEach((g, i) => push(t.id + '.gloss.' + i, g.x)); (t.questions || []).forEach((q, i) => (q.accept || []).forEach(a => push(t.id + '.q' + i, a))); }));
+  ['story', 'texts', 'hear'].forEach(k => (ch[k] || []).forEach(t => { push(k + ' ' + t.id + ' title', t.title); t.paras.forEach((pp, pi) => pp.forEach((s, i) => push(t.id + '.' + pi + '.' + i, s.x))); (t.gloss || []).forEach((g, i) => push(t.id + '.gloss.' + i, g.x)); (t.questions || []).forEach((q, i) => { (q.accept || []).forEach(a => push(t.id + '.q' + i, a)); if (q.en) { push(t.id + '.q' + i + '.q', String(q.q || '').replace(/_{3,}/g, '')); (q.options || []).forEach((o, k) => { if (!/^Alt \d+$/.test(o)) push(t.id + '.q' + i + '.o' + k, o); }); } }); }));
   (ch.dictation || []).forEach(d => d.lines.forEach((s, i) => push(d.id + '.' + i, s.x)));
   (ch.translate || []).forEach(d => d.lines.forEach((s, i) => { push(d.id + '.' + i, s.x); (s.alts || []).forEach(a => push(d.id + '.' + i + '.alt', a)); }));
   (ch.back || []).forEach(d => d.sents.forEach((s, i) => push(d.id + '.' + i, s.x)));
@@ -302,7 +302,7 @@ module.exports = { checkSentence, checkChapter, collect, known, cands, tokenise 
 if (require.main === module) {
   const a = process.argv.slice(2), opt = f => a.indexOf(f) >= 0, files = a.filter(x => x[0] !== '-'); let errs = 0, all = [];
   files.forEach(f => {
-    const rs = opt('--lines') ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).reduce((o, s, i) => o.concat(checkSentence(s).map(r => Object.assign({ path: 'line ' + (i + 1), s }, r))), []) : checkChapter(JSON.parse(fs.readFileSync(f, 'utf8')));
+    const rs = opt('--lines') ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).reduce((o, s, i) => o.concat(checkSentence(s).map(r => Object.assign({ path: 'line ' + (i + 1), s }, r))), []) : [].concat(JSON.parse(fs.readFileSync(f, 'utf8'))).reduce((o, ch) => o.concat(checkChapter(ch)), []);
     const e = rs.filter(r => r.lvl === 'error'), l = rs.filter(r => r.lvl === 'look'); errs += e.length; all = all.concat(rs);
     if (!opt('--json')) { console.log('== ' + path.basename(f) + ': ' + e.length + ' errors, ' + l.length + ' doubtful'); (opt('--look') ? rs : e).forEach(r => console.log((r.lvl === 'look' ? 'look  ' : 'ERROR ') + r.path + ' [' + r.rule + '] ' + r.tok + (r.want ? ' -> ' + r.want : '') + ' | ' + r.s.slice(0, 110))); }
   });

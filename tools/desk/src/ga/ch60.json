@@ -2828,79 +2828,123 @@
    ],
    "questions": [
     {
-     "q": "Why did nobody stop the sentence going out?",
+     "q": "Cén fáth nár chuir aon duine stop leis an abairt?",
      "options": [
+      "léigh Fionnuala í agus thaitin sí léi",
+      "níor léigh aon duine ach Nina an script",
+      "ní raibh sí sa script ar chor ar bith"
+     ],
+     "answer": 1,
+     "en": "Why did nobody stop the sentence going out?",
+     "optionsEn": [
       "Fionnuala had read it and liked it",
       "only Nina had read the script",
       "it wasn't in the script at all"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Why did people think of Seán?",
+     "q": "Cén fáth ar smaoinigh daoine ar Sheán?",
      "options": [
+      "bhí a fhios acu gur ghlac sé airgead an chomhlachta",
+      "dúirt Nina a ainm ar an aer",
+      "bhí sé sa stiúideo an lá sin"
+     ],
+     "answer": 0,
+     "en": "Why did people think of Seán?",
+     "optionsEn": [
       "they knew he had taken the company's money",
       "Nina said his name on the air",
       "he was in the studio that day"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does Bríd want to hear?",
+     "q": "Cad ba mhaith le Bríd a chloisteáil?",
      "options": [
+      "leithscéal",
+      "an taifeadadh",
+      "an cruthúnas"
+     ],
+     "answer": 2,
+     "en": "What does Bríd want to hear?",
+     "optionsEn": [
       "an apology",
       "the recording",
       "the proof"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What did Seán do at the meeting, according to his mother?",
+     "q": "Cad a rinne Seán ag an gcruinniú, dar lena mháthair?",
      "options": [
+      "scríobh sé na miontuairiscí",
+      "chuidigh sé leis an gcoinníoll",
+      "vótáil sé in aghaidh an phlean"
+     ],
+     "answer": 1,
+     "en": "What did Seán do at the meeting, according to his mother?",
+     "optionsEn": [
       "he wrote the minutes",
       "he seconded the condition",
       "he voted against the plan"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What did the station lose that evening?",
+     "q": "Cad a chaill an stáisiún an tráthnóna sin?",
      "options": [
+      "a chuid fógraí",
+      "a aturnae",
+      "a cheadúnas"
+     ],
+     "answer": 0,
+     "en": "What did the station lose that evening?",
+     "optionsEn": [
       "its advertisements",
       "its solicitor",
       "its licence"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Who wrote the apology that Fionnuala read?",
+     "q": "Cé a scríobh an leithscéal a léigh Fionnuala?",
      "options": [
+      "Fionnuala",
+      "an t-aturnae",
+      "Nina"
+     ],
+     "answer": 2,
+     "en": "Who wrote the apology that Fionnuala read?",
+     "optionsEn": [
       "Fionnuala",
       "the solicitor",
       "Nina"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "How was Nina received in the café?",
+     "q": "Cad a tharla nuair a chuaigh Nina isteach sa chaife?",
      "options": [
+      "d'iarr Seán uirthi imeacht",
+      "níor fhéach aon duine uirthi",
+      "bhí an doras faoi ghlas"
+     ],
+     "answer": 1,
+     "en": "What happened when Nina went into the café?",
+     "optionsEn": [
       "Seán asked her to leave",
       "nobody looked at her",
       "the door was locked"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "In English: what is number sixty-nine on the list?",
+     "q": "Cad atá in aice le huimhir seasca a naoi ar an liosta?",
      "accept": [
-      "a question",
-      "question",
-      "who took T home",
-      "a question: who took T home",
-      "who brought T home",
-      "a question, who took T home",
-      "who took T home?"
-     ]
+      "ceist",
+      "ceist: cé a thug T abhaile?",
+      "cé a thug T abhaile?",
+      "cé a thug T abhaile",
+      "ceist, cé a thug T abhaile",
+      "ní ainm é ach ceist",
+      "ceist atá ann",
+      "ceist, ní ainm"
+     ],
+     "en": "What is beside number sixty-nine on the list?"
     }
    ]
   }
@@ -3095,58 +3139,94 @@
    ],
    "questions": [
     {
-     "q": "What does the teacher like about the apology?",
+     "q": "Cad a thaitníonn leis an múinteoir faoin leithscéal?",
      "options": [
-      "it was short and came quickly",
-      "it made no excuse",
-      "it was read by the editor"
+      "bhí sé gearr agus tháinig sé go tapa",
+      "níor cuireadh \"ach\" ar bith leis",
+      "léigh an t-eagarthóir é"
      ],
-     "answer": 1
+     "answer": 1,
+     "en": "What does the teacher like about the apology?",
+     "optionsEn": [
+      "it was short and came quickly",
+      "no \"but\" was added to it",
+      "it was read by the editor"
+     ]
     },
     {
-     "q": "What does the second writer want?",
+     "q": "Cad ba mhaith leis an dara duine?",
      "options": [
+      "an leithscéal ag a deich a chlog freisin",
+      "leithscéal níos faide",
+      "tuairisceoir eile"
+     ],
+     "answer": 0,
+     "en": "What does the second person want?",
+     "optionsEn": [
       "the apology at ten o'clock too",
       "a longer apology",
       "another reporter"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Who does the third writer blame?",
+     "q": "Cé air a gcuireann an tríú duine an milleán?",
      "options": [
+      "ar an tuairisceoir óg",
+      "ar na héisteoirí",
+      "ar na daoine atá i gceannas"
+     ],
+     "answer": 2,
+     "en": "Who does the third person blame?",
+     "optionsEn": [
       "the young reporter",
       "the listeners",
       "the people in charge"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What is the fourth writer afraid of?",
+     "q": "Cén eagla atá ar an gceathrú duine?",
      "options": [
-      "that the real question will be dropped",
+      "go ligfear an cheist mhór i ndearmad",
+      "go ndúnfaidh Seán an caife",
+      "go luafar a hainm féin ina dhiaidh sin"
+     ],
+     "answer": 0,
+     "en": "What is the fourth person afraid of?",
+     "optionsEn": [
+      "that the big question will be dropped",
       "that Seán will close the café",
       "that she will be named next"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What is Micheál really asking people to do?",
+     "q": "Cad é atá Micheál ag iarraidh ar dhaoine a dhéanamh, i ndáiríre?",
      "options": [
+      "stopadh ag caint faoin bplean",
+      "dul isteach sa chaife",
+      "gearán a dhéanamh faoi bhlas an chaife"
+     ],
+     "answer": 1,
+     "en": "What is Micheál really asking people to do?",
+     "optionsEn": [
       "to stop talking about the plan",
       "to go into the café",
       "to complain about the coffee"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does the last message say about Nina?",
+     "q": "Cad a deir an teachtaireacht dheireanach faoi Nina?",
      "options": [
+      "d'fhan sí rófhada",
+      "ba cheart di fanacht",
+      "bhí sí níos tapúla ná formhór na ndaoine"
+     ],
+     "answer": 2,
+     "en": "What does the last message say about Nina?",
+     "optionsEn": [
       "she waited too long",
       "she should have waited",
       "she was quicker than most people"
-     ],
-     "answer": 2
+     ]
     }
    ]
   },
@@ -3163,6 +3243,10 @@
      {
       "x": "Ná bíodh náire ort, mar de réir suirbhé amháin déanann seachtar as gach deichniúr an rud céanna.",
       "en": "Don't be ashamed, because according to one survey seven in every ten do the same thing."
+     },
+     {
+      "x": "Ar an meán, tógann duine fásta a fhón ina lámh breis agus céad uair sa lá, agus is annamh a bhíonn cúis mhaith leis.",
+      "en": "On average, an adult takes their phone in their hand more than a hundred times a day, and there is seldom a good reason."
      },
      {
       "x": "Seo cúpla moladh a thabharfaidh an lámh in uachtar duit arís.",
@@ -3185,20 +3269,28 @@
      {
       "x": "Scríobh ar pháipéar í más gá, ach ná greamaigh an páipéar den scáileán.",
       "en": "Write it on paper if you have to, but don't stick the paper to the screen."
+     },
+     {
+      "x": "Más féidir é, iarr ar an láithreán cód a chur chuig d'fhón gach uair a théann tú isteach i do chuntas.",
+      "en": "If possible, ask the site to send a code to your phone every time you go into your account."
      }
     ],
     [
+     {
+      "x": "Má thiteann d'fhón isteach san fharraige, nó má ghoidtear é, is féidir ceann nua a cheannach an lá céanna.",
+      "en": "If your phone falls into the sea, or if it is stolen, you can buy a new one the same day."
+     },
      {
       "x": "Cad iad na rudaí nach féidir a cheannach arís?",
       "en": "What are the things that can't be bought again?"
      },
      {
-      "x": "Na grianghraif, na litreacha, guth do mháthar i seanteachtaireacht.",
-      "en": "The photographs, the letters, your mother's voice in an old message."
-     },
-     {
       "x": "Déan cúltaca díobh sin, ceann sa néal agus ceann eile ar ghléas sa bhaile, agus déan inniu é.",
       "en": "Make a backup of those, one in the cloud and another on a device at home, and do it today."
+     },
+     {
+      "x": "Ní thógann sé ach deich nóiméad, agus déanfaidh an gléas é gach oíche ina dhiaidh sin gan ceist a chur ort.",
+      "en": "It only takes ten minutes, and the device will do it every night after that without asking you."
      }
     ],
     [
@@ -3207,15 +3299,27 @@
       "en": "Then go into the settings and switch off every alert that doesn't come from a living person."
      },
      {
+      "x": "Ní de thimpiste a bhíonn na fógraí sin chomh minic sin: gach uair a fhéachann tú ar an scáileán, déanann comhlacht éigin airgead.",
+      "en": "It is no accident that those alerts are so frequent: every time you look at the screen, some company makes money."
+     },
+     {
       "x": "Ní gá don ghléas cur isteach ort chun a rá go bhfuil turscar nua tagtha.",
       "en": "The device doesn't need to disturb you to say that new spam has come."
      },
      {
       "x": "Má tá rud éigin tábhachtach ann, cuirfidh duine éigin glaoch ort.",
       "en": "If there's something important, someone will ring you."
+     },
+     {
+      "x": "Bhí seachtó fógra sa lá ag teacht chuig m'fhón féin, agus níl ach ceithre cinn anois.",
+      "en": "Seventy alerts a day used to come to my own phone, and there are only four now."
      }
     ],
     [
+     {
+      "x": "De réir taighde amháin, scaiptear bréagnuacht níos tapúla ná an fhírinne ar na meáin shóisialta.",
+      "en": "According to one piece of research, fake news spreads faster than the truth on social media."
+     },
      {
       "x": "Sula seolfaidh tú scéal ar aghaidh, cuir trí cheist.",
       "en": "Before you send a story on, ask three questions."
@@ -3231,6 +3335,10 @@
      {
       "x": "Ní ón mailís a thagann an leabhal de ghnáth, ach ón deifir.",
       "en": "It isn't from malice that libel usually comes, but from haste."
+     },
+     {
+      "x": "Má tá amhras ort, ná seol ar aghaidh é: ní bheidh aon duine níos measa as.",
+      "en": "If you're in doubt, don't send it on: nobody will be any the worse for it."
      }
     ],
     [
@@ -3241,6 +3349,10 @@
      {
       "x": "Fág an fón sa chistin istoíche agus ceannaigh clog.",
       "en": "Leave the phone in the kitchen at night and buy a clock."
+     },
+     {
+      "x": "Codlaíonn daoine níos fearr nuair nach mbíonn scáileán sa seomra leapa, agus ní chailleann siad faic.",
+      "en": "People sleep better when there is no screen in the bedroom, and they miss nothing."
      },
      {
       "x": "Ná tabhair aird air ag an mbord, agus ná lig ort go bhfuil tú ag éisteacht le duine nuair atá tú ag léamh.",
@@ -3261,8 +3373,8 @@
       "en": "The first week, I put my hand in my pocket twenty times a day, and there was nothing there but keys."
      },
      {
-      "x": "An dara seachtain, léigh mé dhá leabhar.",
-      "en": "The second week, I read two books."
+      "x": "An tríú seachtain, chuir mé glaoch ar chara nár labhair mé leis le bliain.",
+      "en": "The third week, I rang a friend I hadn't spoken to for a year."
      },
      {
       "x": "Faoi dheireadh na míosa bhí mé i dtaithí ar an gciúnas.",
@@ -3271,6 +3383,24 @@
      {
       "x": "Níor chuir sé as d'aon duine ach do mo mháthair, a bhí cinnte go raibh mé marbh.",
       "en": "It didn't bother anyone but my mother, who was sure that I was dead."
+     }
+    ],
+    [
+     {
+      "x": "Tá an fón ar ais i mo phóca anois, agus níl mé ag rá leat é a chaitheamh san fharraige.",
+      "en": "The phone is back in my pocket now, and I'm not telling you to throw it in the sea."
+     },
+     {
+      "x": "Bainim úsáid as gach lá, don obair, don bhanc agus don aimsir.",
+      "en": "I use it every day, for work, for the bank and for the weather."
+     },
+     {
+      "x": "Is uirlis mhaith é, ach is tusa a chaithfidh a shocrú cathain a bheidh sé i do lámh.",
+      "en": "It is a good tool, but it is you who must decide when it will be in your hand."
+     },
+     {
+      "x": "Agus cuir glaoch ar do mháthair.",
+      "en": "And ring your mother."
      }
     ]
    ],
@@ -3298,62 +3428,236 @@
     {
      "x": "deifir",
      "en": "haste"
+    },
+    {
+     "x": "duine fásta",
+     "en": "adult"
+    },
+    {
+     "x": "is annamh",
+     "en": "it is seldom"
+    },
+    {
+     "x": "goid, má ghoidtear",
+     "en": "steal, if (it) is stolen"
+    },
+    {
+     "x": "cód",
+     "en": "code"
+    },
+    {
+     "x": "de thimpiste",
+     "en": "by accident"
+    },
+    {
+     "x": "taighde",
+     "en": "research"
+    },
+    {
+     "x": "scaip, scaiptear",
+     "en": "spread, is spread"
+    },
+    {
+     "x": "na meáin shóisialta",
+     "en": "social media"
+    },
+    {
+     "x": "faic",
+     "en": "nothing"
+    },
+    {
+     "x": "uirlis",
+     "en": "tool"
     }
    ],
    "questions": [
     {
-     "q": "What makes a good password, according to the writer?",
+     "q": "Cén t-alt ina ndeirtear go ndéanann comhlachtaí airgead nuair a fhéachann tú ar an scáileán?",
      "options": [
-      "five words that don't belong together",
-      "a name nobody knows",
-      "a long list of numbers"
+      "Alt 3",
+      "Alt 4",
+      "Alt 6",
+      "Alt 8"
      ],
-     "answer": 0
+     "answer": 1,
+     "en": "Which paragraph says that companies make money when you look at the screen?",
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 6",
+      "Paragraph 8"
+     ]
     },
     {
-     "q": "May you write the password down?",
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Mí gan fón?",
      "options": [
-      "no, never",
-      "yes, but not where it can be seen",
-      "yes, on the device itself"
+      "Alt 1",
+      "Alt 5",
+      "Alt 6",
+      "Alt 7"
      ],
-     "answer": 1
+     "answer": 3,
+     "en": "Which paragraph would this title suit best: A month without a phone?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 5",
+      "Paragraph 6",
+      "Paragraph 7"
+     ]
     },
     {
-     "q": "Which alerts should stay on?",
+     "q": "Cén t-alt ina ndeirtear gur féidir fón nua a cheannach go tapa?",
      "options": [
-      "those about new spam",
-      "those from the settings",
-      "those from real people"
+      "Alt 3",
+      "Alt 2",
+      "Alt 4",
+      "Alt 8"
      ],
-     "answer": 2
+     "answer": 0,
+     "en": "Which paragraph says that a new phone can be bought quickly?",
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 8"
+     ]
     },
     {
-     "q": "What should you do if a story makes you angry?",
+     "q": "Cén abairt a théann i mbearna A?",
      "options": [
-      "wait before you send it",
-      "send it to someone you trust",
-      "write to the author"
+      "Na grianghraif, na litreacha, guth do mháthar i seanteachtaireacht.",
+      "Bí cinnte go bhfuil an luchtaire i do mhála nuair a théann tú ar saoire.",
+      "An dara seachtain, léigh mé dhá leabhar.",
+      "Má ghoidtear pasfhocal amháin, triailfear é ar gach láithreán eile a bhfuil cuntas agat air."
      ],
-     "answer": 0
+     "answer": 3,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "The photographs, the letters, your mother's voice in an old message.",
+      "Make sure the charger is in your bag when you go on holiday.",
+      "The second week, I read two books.",
+      "If one password is stolen, it will be tried on every other site where you have an account."
+     ]
     },
     {
-     "q": "What does the writer warn about at the table?",
+     "q": "Cén abairt a théann i mbearna B?",
      "options": [
-      "photographs of the food",
-      "pretending to listen",
-      "other people's phones"
+      "Bí cinnte go bhfuil an luchtaire i do mhála nuair a théann tú ar saoire.",
+      "Na grianghraif, na litreacha, guth do mháthar i seanteachtaireacht.",
+      "Má ghoidtear pasfhocal amháin, triailfear é ar gach láithreán eile a bhfuil cuntas agat air.",
+      "An dara seachtain, léigh mé dhá leabhar."
      ],
-     "answer": 1
+     "answer": 1,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "Make sure the charger is in your bag when you go on holiday.",
+      "The photographs, the letters, your mother's voice in an old message.",
+      "If one password is stolen, it will be tried on every other site where you have an account.",
+      "The second week, I read two books."
+     ]
     },
     {
-     "q": "Why was the writer's mother upset?",
+     "q": "Cén abairt a théann i mbearna C?",
      "options": [
-      "she had no phone herself",
-      "she got too many messages",
-      "she heard nothing for a month"
+      "Má ghoidtear pasfhocal amháin, triailfear é ar gach láithreán eile a bhfuil cuntas agat air.",
+      "Bí cinnte go bhfuil an luchtaire i do mhála nuair a théann tú ar saoire.",
+      "An dara seachtain, léigh mé dhá leabhar.",
+      "Na grianghraif, na litreacha, guth do mháthar i seanteachtaireacht."
      ],
-     "answer": 2
+     "answer": 2,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "If one password is stolen, it will be tried on every other site where you have an account.",
+      "Make sure the charger is in your bag when you go on holiday.",
+      "The second week, I read two books.",
+      "The photographs, the letters, your mother's voice in an old message."
+     ]
+    },
+    {
+     "q": "Cén áit, dar leis an scríbhneoir, ar cheart an fón a fhágáil istoíche?",
+     "options": [
+      "i do phóca",
+      "sa chistin",
+      "in aice na leapa",
+      "sa charr"
+     ],
+     "answer": 1,
+     "en": "Where, according to the writer, should you leave the phone at night?",
+     "optionsEn": [
+      "in your pocket",
+      "in the kitchen",
+      "beside the bed",
+      "in the car"
+     ]
+    },
+    {
+     "q": "Cén dearcadh atá ag an scríbhneoir ar dhaoine a thógann an fón ina lámh sula n-éiríonn siad?",
+     "options": [
+      "Ní cháineann sé iad, mar déanann a lán daoine é.",
+      "Ceapann sé gur cheart náire a bheith orthu.",
+      "Ceapann sé gur cheart dóibh an fón a chaitheamh uathu.",
+      "Is cuma leis faoi."
+     ],
+     "answer": 0,
+     "en": "What is the writer's attitude to people who take the phone in their hand before they get up?",
+     "optionsEn": [
+      "He doesn't blame them, because a lot of people do it.",
+      "He thinks they should be ashamed.",
+      "He thinks they should throw the phone away.",
+      "He doesn't care about it."
+     ]
+    },
+    {
+     "q": "Cad a thuigimid faoi mháthair an scríbhneora, cé nach ndeirtear go díreach é?",
+     "options": [
+      "Níl fón aici féin.",
+      "Tá sí ina cónaí sa teach céanna leis.",
+      "Is minic a chloiseann sí uaidh de ghnáth.",
+      "Ní maith léi leabhair."
+     ],
+     "answer": 2,
+     "en": "What do we understand about the writer's mother, though it isn't said directly?",
+     "optionsEn": [
+      "She doesn't have a phone herself.",
+      "She lives in the same house as him.",
+      "She usually hears from him often.",
+      "She doesn't like books."
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"cóip eile de rud, ar eagla go gcaillfí é\"?",
+     "options": [
+      "pasfhocal",
+      "socruithe",
+      "turscar",
+      "cúltaca"
+     ],
+     "answer": 3,
+     "en": "Which word in the text means \"another copy of something, in case it is lost\"?",
+     "optionsEn": [
+      "pasfhocal",
+      "socruithe",
+      "turscar",
+      "cúltaca"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 7,
+     "at": 2
     }
    ]
   }
@@ -3544,90 +3848,364 @@
    ],
    "questions": [
     {
-     "q": "What does Máire want Nina to do?",
+     "q": "Cad ba mhaith le Máire do Nina a dhéanamh?",
      "options": [
+      "teacht ag obair mar is gnách",
+      "a mhíniú cad a tharla",
+      "eochair a cailleadh a chuardach"
+     ],
+     "answer": 0,
+     "en": "What does Máire want Nina to do?",
+     "optionsEn": [
       "come to work as usual",
       "explain what happened",
       "look for a lost key"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What has Pádraig decided?",
+     "q": "Cad atá socraithe ag Pádraig?",
      "options": [
+      "níos lú a íoc",
+      "a fhógra a athrú",
+      "stop a chur lena chuid fógraí ar an stáisiún"
+     ],
+     "answer": 2,
+     "en": "What has Pádraig decided?",
+     "optionsEn": [
       "to pay less",
       "to change his advertisement",
       "to stop advertising on the station"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What is the most likely reason?",
+     "q": "Cén chúis is dóichí atá leis?",
      "options": [
+      "níl an t-airgead aige",
+      "tá sé ar thaobh Sheáin",
+      "tá sé ag díol an tsiopa"
+     ],
+     "answer": 1,
+     "en": "What is the most likely reason?",
+     "optionsEn": [
       "he can't afford it",
       "he is on Seán's side",
       "he is selling the shop"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Who decided that Róisín won't come on Sunday?",
+     "q": "Cé a shocraigh nach mbeidh Róisín sa leabharlann Dé Domhnaigh?",
      "options": [
       "Eoin",
       "Róisín",
-      "the school"
+      "an scoil"
      ],
-     "answer": 0
+     "answer": 0,
+     "en": "Who decided that Róisín won't come on Sunday?",
+     "optionsEn": [
+      "Eoin",
+      "Róisín",
+      "the school"
+     ]
     },
     {
-     "q": "What had happened to Róisín at school?",
+     "q": "Cad a tharla do Róisín ar scoil?",
      "options": [
+      "labhair múinteoir léi faoi Nina",
+      "d'fhiafraigh páistí di an í féin a scríobh an abairt",
+      "stop triúr cairde ag caint léi"
+     ],
+     "answer": 1,
+     "en": "What had happened to Róisín at school?",
+     "optionsEn": [
       "a teacher spoke to her about Nina",
       "children asked if the sentence was hers",
       "three friends stopped talking to her"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Ciarán want Nina to know about the letter?",
+     "q": "Cad ba mhaith le Ciarán a chur in iúl do Nina faoin litir?",
      "options": [
+      "gur oth leis gur scríobh sé í",
+      "nach rachaidh an scéal chun na cúirte",
+      "nárbh é féin a scríobh í"
+     ],
+     "answer": 2,
+     "en": "What does Ciarán want Nina to know about the letter?",
+     "optionsEn": [
       "he is sorry that he wrote it",
       "it will not go to court",
       "he did not write it"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Will Ciarán say that in public?",
+     "q": "An ndéarfaidh Ciarán é sin go poiblí?",
      "options": [
+      "Déarfaidh.",
+      "Ní déarfaidh.",
+      "Ní deir sé."
+     ],
+     "answer": 1,
+     "en": "Will Ciarán say that in public?",
+     "optionsEn": [
       "Yes",
       "No",
       "He doesn't say"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Who is the last caller most likely?",
+     "q": "Cé hí an bhean dheireanach, is dócha?",
      "options": [
+      "an bhean a mhúin do Nina conas arán a dhéanamh",
+      "máthair Sheáin",
+      "comharsa nach bhfuil aithne ag Nina uirthi"
+     ],
+     "answer": 0,
+     "en": "Who is the last caller, most likely?",
+     "optionsEn": [
       "the woman who taught Nina to make bread",
       "Seán's mother",
       "a neighbour Nina doesn't know"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "In English: how did Seán get home after the meeting?",
+     "q": "Conas a chuaigh Seán abhaile i ndiaidh an chruinnithe?",
      "accept": [
-      "he walked",
-      "on foot",
-      "walking",
-      "walked",
-      "he walked home",
-      "he walked alone",
-      "he walked home alone",
-      "by foot",
-      "he walked in the rain"
-     ]
+      "shiúil sé",
+      "shiúil sé abhaile",
+      "shiúil",
+      "ag siúl",
+      "de shiúl na gcos",
+      "shiúil sé abhaile ina aonar",
+      "shiúil sé ina aonar",
+      "ag siúl ina aonar",
+      "shiúil sé abhaile sa bháisteach",
+      "ar a chosa"
+     ],
+     "en": "How did Seán get home after the meeting?"
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-14-h2",
+   "title": "Rang ríomhaireachta",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Sinéad, who runs a computer class for older people in the library, on local radio",
+   "paras": [
+    [
+     {
+      "x": "Tráthnóna maith. Is mise Sinéad, agus bíonn rang ríomhaireachta agam sa leabharlann gach Céadaoin do dhaoine os cionn seasca.",
+      "en": "Good evening. I'm Sinéad, and I have a computer class in the library every Wednesday for people over sixty.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Nuair a thosaigh mé trí bliana ó shin, ní raibh ach ceathrar ann. Tá ocht nduine dhéag ag teacht anois.",
+      "en": "When I started three years ago, there were only four. Eighteen people are coming now.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Is í Peig an duine is sine sa rang. Tá sí dhá bhliain is nócha d'aois.",
+      "en": "Peig is the oldest person in the class. She is ninety-two.",
+      "s": "Sinéad"
+     }
+    ],
+    [
+     {
+      "x": "Ní hé an gléas an deacracht is mó a bhíonn acu, ach an eagla.",
+      "en": "It isn't the device that's their biggest difficulty, but fear.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Bíonn eagla orthu go mbrisfidh siad rud éigin má bhrúnn siad an cnaipe mícheart.",
+      "en": "They're afraid that they'll break something if they press the wrong button.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Mar sin deirim leo ar an gcéad lá nach féidir ríomhaire a bhriseadh le cnaipe. Bainigí triail as gach rud, a deirim.",
+      "en": "So I tell them on the first day that you can't break a computer with a button. Try everything, I say.",
+      "s": "Sinéad"
+     }
+    ],
+    [
+     {
+      "x": "Ansin cuirim ceist ar gach duine cad ba mhaith leis a dhéanamh, agus tosaímid leis sin.",
+      "en": "Then I ask everyone what they would like to do, and we start with that.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Theastaigh ó Pheig labhairt lena garmhac ar an scáileán. Tá sé ina chónaí san Astráil.",
+      "en": "Peig wanted to talk to her grandson on the screen. He lives in Australia.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Thóg sé sé seachtaine uirthi é a fhoghlaim, ach anois cuireann sí glaoch air gach Domhnach, agus taispeánann sé an trá di.",
+      "en": "It took her six weeks to learn it, but now she rings him every Sunday, and he shows her the beach.",
+      "s": "Sinéad"
+     }
+    ],
+    [
+     {
+      "x": "Ach labhraím faoi rud amháin gach seachtain: calaois ar líne.",
+      "en": "But I talk about one thing every week: online fraud.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Anuraidh fuair fear sa rang teachtaireacht a dúirt go raibh a chuntas bainc dúnta, agus go gcaithfeadh sé a phasfhocal a chur isteach.",
+      "en": "Last year a man in the class got a message that said his bank account was closed, and that he would have to put in his password.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Ar ámharaí an tsaoil, thug a iníon faoi deara é in am.",
+      "en": "Luckily, his daughter noticed it in time.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Mar sin seo an riail atá againn: ní iarrfaidh banc ar bith do phasfhocal ort choíche.",
+      "en": "So this is the rule we have: no bank will ever ask you for your password.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Má tá amhras ort, múch an fón agus cuir glaoch ar an mbanc ar an uimhir atá ar do chárta.",
+      "en": "If you're in doubt, switch off the phone and ring the bank on the number that's on your card.",
+      "s": "Sinéad"
+     }
+    ],
+    [
+     {
+      "x": "Ní raibh ríomhaire agam féin go dtí go raibh mé daichead bliain d'aois, mar sin tuigim dóibh.",
+      "en": "I didn't have a computer myself until I was forty, so I understand them.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Tá an rang saor in aisce, agus bíonn tae againn ag a haon déag.",
+      "en": "The class is free, and we have tea at eleven.",
+      "s": "Sinéad"
+     },
+     {
+      "x": "Má tá aithne agat ar dhuine a bhfuil leisce air teacht, tabhair leat é. Bíonn ríomhaire breise againn i gcónaí.",
+      "en": "If you know someone who is reluctant to come, bring them with you. We always have a spare computer.",
+      "s": "Sinéad"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ríomhaireacht",
+     "en": "computing"
+    },
+    {
+     "x": "deacracht",
+     "en": "difficulty"
+    },
+    {
+     "x": "brúigh, má bhrúnn",
+     "en": "press, if (they) press"
+    },
+    {
+     "x": "cnaipe",
+     "en": "button"
+    },
+    {
+     "x": "garmhac",
+     "en": "grandson"
+    },
+    {
+     "x": "an Astráil",
+     "en": "Australia"
+    },
+    {
+     "x": "cuntas bainc",
+     "en": "bank account"
+    },
+    {
+     "x": "ar ámharaí an tsaoil",
+     "en": "luckily"
+    },
+    {
+     "x": "in am",
+     "en": "in time"
+    },
+    {
+     "x": "tuigim dóibh",
+     "en": "I understand them, I sympathise with them"
+    },
+    {
+     "x": "saor in aisce",
+     "en": "free of charge"
+    },
+    {
+     "x": "leisce",
+     "en": "reluctance"
+    },
+    {
+     "x": "breise",
+     "en": "extra, spare"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bíonn an rang sa leabharlann gach ______.",
+     "accept": [
+      "Céadaoin",
+      "Dé Céadaoin"
+     ],
+     "en": "Gap: the class is in the library every ______."
+    },
+    {
+     "q": "Tá ______ ag teacht chuig an rang anois.",
+     "accept": [
+      "ocht nduine dhéag",
+      "18",
+      "18 duine"
+     ],
+     "en": "Gap: ______ are coming to the class now."
+    },
+    {
+     "q": "Is í ______ an duine is sine sa rang.",
+     "accept": [
+      "Peig"
+     ],
+     "en": "Gap: ______ is the oldest person in the class."
+    },
+    {
+     "q": "Tá garmhac Pheig ina chónaí ______.",
+     "accept": [
+      "san Astráil"
+     ],
+     "en": "Gap: Peig's grandson lives ______."
+    },
+    {
+     "q": "Thóg sé ______ ar Pheig é a fhoghlaim.",
+     "accept": [
+      "sé seachtaine",
+      "6 seachtaine"
+     ],
+     "en": "Gap: it took Peig ______ to learn to talk to him on the screen."
+    },
+    {
+     "q": "Ní iarrfaidh banc ar bith do ______ ort choíche.",
+     "accept": [
+      "phasfhocal"
+     ],
+     "en": "Gap: no bank will ever ask you for your ______."
+    },
+    {
+     "q": "Cuir glaoch ar an mbanc ar an uimhir atá ar do ______.",
+     "accept": [
+      "chárta",
+      "chárta bainc"
+     ],
+     "en": "Gap: ring the bank on the number that is on your ______."
+    },
+    {
+     "q": "Ní raibh ríomhaire ag Sinéad go dtí go raibh sí ______ bliain d'aois.",
+     "accept": [
+      "daichead",
+      "40"
+     ],
+     "en": "Gap: Sinéad didn't have a computer until she was ______."
     }
    ]
   }
@@ -4090,7 +4668,7 @@
      ],
      "model": [
       {
-       "x": "Bainim úsáid as chun glaoch ar mo mhuintir agus chun an nuacht a léamh.",
+       "x": "Bainim úsáid as an bhfón chun glaoch ar mo mhuintir agus chun an nuacht a léamh.",
        "en": "I use it to ring my family and to read the news."
       },
       {
@@ -4218,6 +4796,38 @@
       {
        "x": "Cuir in iúl dóibh go mbeidh tú déanach, ionas nach mbeidh siad ag fanacht leat.",
        "en": "Let them know that you'll be late, so that they won't be waiting for you."
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: an old woman at her kitchen table, talking to her grandchildren on a tablet. Picture 2: a family playing cards at a table, with their phones in a basket by the door. Compare them. Which do you prefer, and why?",
+     "s": "Seán",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá seanbhean ag bord na cistine, agus í ag caint lena garpháistí ar tháibléad.",
+       "en": "In the first picture an old woman is at the kitchen table, talking to her grandchildren on a tablet."
+      },
+      {
+       "x": "Sa dara pictiúr tá teaghlach ag imirt cártaí, agus tá na fóin ar fad i gciseán in aice an dorais.",
+       "en": "In the second picture a family is playing cards, and all the phones are in a basket beside the door."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an táibléad ná gur féidir leat daoine atá i bhfad uait a fheiceáil, fiú ar an taobh eile den domhan.",
+       "en": "The advantage of the tablet is that you can see people who are far away from you, even on the other side of the world."
+      },
+      {
+       "x": "Ar an taobh eile, ní féidir barróg a thabhairt do dhuine ar scáileán.",
+       "en": "On the other hand, you can't give someone a hug on a screen."
+      },
+      {
+       "x": "Is fearr liomsa an dara pictiúr, mar tugann gach duine aird ar a chéile nuair nach mbíonn fón ina lámh.",
+       "en": "I prefer the second picture, because everyone pays attention to each other when there's no phone in their hand."
       }
      ]
     }

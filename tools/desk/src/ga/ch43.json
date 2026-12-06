@@ -2265,8 +2265,14 @@
    ],
    "questions": [
     {
-     "q": "What happened to the notebook in the end?",
+     "q": "Cad a tharla don leabhar nótaí sa deireadh?",
+     "en": "What happened to the notebook in the end?",
      "options": [
+      "díoladh le comhlacht Fhiachra é",
+      "tugadh do mhúsaem é",
+      "fágadh sa teach é"
+     ],
+     "optionsEn": [
       "it was sold to Fiachra's company",
       "it was given to a museum",
       "it was left in the house"
@@ -2274,17 +2280,29 @@
      "answer": 1
     },
     {
-     "q": "Why is Fiachra helping?",
+     "q": "Cén fáth a bhfuil Fiachra ag cabhrú?",
+     "en": "Why is Fiachra helping?",
      "options": [
+      "teastaíonn uaidh an t-amhrán a thaifeadadh",
+      "d'iarr Gráinne air cabhrú léi",
+      "tá a fhios aige go ndearna sé dochar"
+     ],
+     "optionsEn": [
       "he wants to record the song",
-      "Gráinne asked him to",
+      "Gráinne asked him to help her",
       "he knows that he did harm"
      ],
      "answer": 2
     },
     {
-     "q": "What did Fiachra leave behind?",
+     "q": "Cad nár thug Fiachra leis?",
+     "en": "What didn't Fiachra bring with him?",
      "options": [
+      "a thaifeadán",
+      "a uaireadóir",
+      "a eochair"
+     ],
+     "optionsEn": [
       "his recorder",
       "his watch",
       "his key"
@@ -2292,8 +2310,14 @@
      "answer": 0
     },
     {
-     "q": "Why does the woman sit him down at the loom?",
+     "q": "Cén fáth a gcuireann an bhean ina shuí ag an seol é?",
+     "en": "Why does the woman sit him down at the loom?",
      "options": [
+      "tá lámha maithe aige",
+      "tá deifir air",
+      "tá cabhair uaithi leis an éadach"
+     ],
+     "optionsEn": [
       "he is good with his hands",
       "he is in a hurry",
       "she needs help with the cloth"
@@ -2301,8 +2325,14 @@
      "answer": 1
     },
     {
-     "q": "Why can't the last line be read?",
+     "q": "Cén fáth nach féidir an líne dheireanach a léamh?",
+     "en": "Why can't the last line be read?",
      "options": [
+      "gearradh an leathanach amach",
+      "níor scríobhadh riamh í",
+      "tháinig uisce isteach sa teach"
+     ],
+     "optionsEn": [
       "the page was cut out",
       "it was never written",
       "water came into the house"
@@ -2310,24 +2340,29 @@
      "answer": 2
     },
     {
-     "q": "Why does Gráinne think that your heart is wrong?",
+     "q": "Dúirt Fiachra do chroí. Cén fáth nach maith le Gráinne é?",
+     "en": "Fiachra said your heart. Why doesn't Gráinne like it?",
      "options": [
-      "it is too common in songs",
-      "it doesn't go with the tune",
+      "bíonn sé i ngach amhrán",
+      "ní oireann sé don cheol",
+      "ní Gaeilge mhaith é"
+     ],
+     "optionsEn": [
+      "it's in every song",
+      "it doesn't suit the tune",
       "it isn't good Irish"
      ],
      "answer": 0
     },
     {
-     "q": "In English: what is in front of Nina at the end, that she doesn't think of?",
+     "q": "Cad atá os comhair Nina ag an deireadh?",
+     "en": "What is in front of Nina at the end?",
      "accept": [
-      "the door",
-      "an open door",
-      "the open door",
-      "door",
-      "the door of the museum",
-      "the museum door",
-      "a door"
+      "an doras",
+      "doras an mhúsaeim",
+      "an doras oscailte",
+      "doras oscailte",
+      "doras"
      ]
     }
    ]
@@ -2446,8 +2481,14 @@
    ],
    "questions": [
     {
-     "q": "Where were the looms long ago?",
+     "q": "Cá mbíodh na seolta fadó?",
+     "en": "Where were the looms long ago?",
      "options": [
+      "sna cistineacha",
+      "sa mhúsaem",
+      "i monarcha"
+     ],
+     "optionsEn": [
       "in the kitchens",
       "in the museum",
       "in a factory"
@@ -2455,8 +2496,14 @@
      "answer": 0
     },
     {
-     "q": "What is done right after the wool is dried?",
+     "q": "Cad a dhéantar leis an olann díreach tar éis í a thriomú?",
+     "en": "What is done with the wool right after it is dried?",
      "options": [
+      "sníomhtar í",
+      "fitear í",
+      "dathaítear í"
+     ],
+     "optionsEn": [
       "it is spun",
       "it is woven",
       "it is dyed"
@@ -2464,42 +2511,58 @@
      "answer": 2
     },
     {
-     "q": "Why is weaving the hardest part?",
+     "q": "Cén fáth a bhfuil an obair ar an seol chomh deacair sin?",
+     "en": "Why is the work on the loom so hard?",
      "options": [
+      "tógann sé trí lá",
+      "feictear snáithe briste sa phátrún",
+      "tá an seol róthrom"
+     ],
+     "optionsEn": [
       "it takes three days",
-      "one broken thread can be seen",
+      "a broken thread is seen in the pattern",
       "the loom is too heavy"
      ],
      "answer": 1
     },
     {
-     "q": "What are visitors allowed to do?",
+     "q": "Cad is féidir leis na cuairteoirí a dhéanamh?",
+     "en": "What can visitors do?",
      "options": [
-      "touch the wool",
+      "an olann a láimhseáil",
+      "na seolta a úsáid",
+      "an t-éadach a ghearradh"
+     ],
+     "optionsEn": [
+      "handle the wool",
       "use the looms",
       "cut the cloth"
      ],
      "answer": 0
     },
     {
-     "q": "You have only Monday free. What is true?",
+     "q": "Níl tú saor ach Dé Luain. Cad atá fíor?",
+     "en": "You are only free on Monday. What is true?",
      "options": [
-      "you can see the weaving at three",
-      "you can't visit the museum",
-      "you can see only the tools"
+      "feicfidh tú duine ag fí ag a trí",
+      "ní féidir leat cuairt a thabhairt ar an teach",
+      "ní fheicfidh tú ach na huirlisí"
+     ],
+     "optionsEn": [
+      "you will see someone weaving at three",
+      "you can't visit the house",
+      "you will see only the tools"
      ],
      "answer": 1
     },
     {
-     "q": "In English: what might you have at home in an old coat?",
+     "q": "Cad a d'fhéadfadh a bheith agat i seanchóta sa bhaile?",
+     "en": "What might you have at home in an old coat?",
      "accept": [
-      "a lost pattern",
-      "one of the lost patterns",
-      "a pattern that was lost",
-      "one of the twenty patterns",
-      "one of the patterns",
-      "a lost tweed pattern",
-      "an old pattern"
+      "pátrún a cailleadh",
+      "ceann de na pátrúin a cailleadh",
+      "pátrún caillte",
+      "seanphátrún"
      ]
     }
    ]
@@ -2622,8 +2685,14 @@
    ],
    "questions": [
     {
-     "q": "Where did the stones of the house come from?",
+     "q": "Cá bhfuarthas clocha an tí?",
+     "en": "Where were the stones of the house got?",
      "options": [
+      "ón gcoill in aice leis",
+      "ó sheanchaisleán",
+      "ón trá"
+     ],
+     "optionsEn": [
       "from the wood beside it",
       "from an old castle",
       "from the beach"
@@ -2631,49 +2700,71 @@
      "answer": 1
     },
     {
-     "q": "What did the house do for people in the Famine?",
+     "q": "Cad a rinneadh do na daoine sa teach le linn an Ghorta?",
+     "en": "What was done for people at the house during the Famine?",
      "options": [
-      "it gave them food",
-      "it gave them work",
-      "it wrote down their names"
+      "tugadh bia dóibh",
+      "tugadh obair dóibh",
+      "scríobhadh a n-ainmneacha"
+     ],
+     "optionsEn": [
+      "they were given food",
+      "they were given work",
+      "their names were written down"
      ],
      "answer": 0
     },
     {
-     "q": "Why was nobody hurt in the fire?",
+     "q": "Cén fáth nár gortaíodh aon duine sa tine?",
+     "en": "Why was nobody hurt in the fire?",
      "options": [
+      "bhí an teach folamh",
+      "bhí siad ag seinm ceoil amuigh",
+      "bhí a fhios acu go raibh sé le tarlú"
+     ],
+     "optionsEn": [
       "the house was empty",
       "they were playing music outside",
-      "the family knew beforehand"
+      "they knew that it was going to happen"
      ],
      "answer": 2
     },
     {
-     "q": "What happened to Nóra at school there?",
+     "q": "Cad a tharla do Nóra ar scoil ann?",
+     "en": "What happened to Nóra at school there?",
      "options": [
+      "gearradh a hainm ar dhoras",
+      "ghearr sí a hainm ar dhoras",
+      "tógadh a scian uaithi"
+     ],
+     "optionsEn": [
       "somebody cut her name on a door",
       "she cut her name on a door",
-      "somebody took her knife"
+      "her knife was taken from her"
      ],
      "answer": 0
     },
     {
-     "q": "Why was the school closed?",
+     "q": "Cén fáth ar dúnadh an scoil?",
+     "en": "Why was the school closed?",
      "options": [
-      "it made no money",
-      "it had too few children",
-      "it burned down in a fire"
+      "ní raibh airgead ann",
+      "ní raibh go leor páistí ann",
+      "dódh sa tine í"
+     ],
+     "optionsEn": [
+      "there was no money",
+      "there weren't enough children",
+      "it was burned in a fire"
      ],
      "answer": 1
     },
     {
-     "q": "In English: what did people see there on Saturday night?",
+     "q": "Cad a chonacthas ann oíche Shathairn?",
+     "en": "What was seen there on Saturday night?",
      "accept": [
-      "a light",
-      "light",
-      "a light in the house",
-      "there was a light",
-      "lights"
+      "solas",
+      "solas sa teach"
      ]
     }
    ]
@@ -2828,26 +2919,44 @@
    ],
    "questions": [
     {
-     "q": "Why are there only three things?",
+     "q": "Cén fáth nach bhfuil ach trí rud ar taispeáint?",
+     "en": "Why are only three things on display?",
      "options": [
+      "tá an músaem nua",
+      "tá an díon á dheisiú",
+      "díoladh na rudaí eile"
+     ],
+     "optionsEn": [
       "the museum is new",
-      "work is being done on the roof",
-      "the rest were sold"
+      "the roof is being repaired",
+      "the other things were sold"
      ],
      "answer": 1
     },
     {
-     "q": "What was the fiddle made of?",
+     "q": "Cad as a ndearnadh an fhidil?",
+     "en": "What was the fiddle made of?",
      "options": [
+      "bosca agus cathaoir",
+      "bord agus bosca",
+      "adhmad seanbháid"
+     ],
+     "optionsEn": [
       "a box and a chair",
       "a table and a box",
-      "the wood of a boat"
+      "the wood of an old boat"
      ],
      "answer": 0
     },
     {
-     "q": "Which thing was not made where people think?",
+     "q": "Cén rud nach ndearnadh in Éirinn?",
+     "en": "Which thing wasn't made in Ireland?",
      "options": [
+      "an fhidil",
+      "an clog",
+      "an seál"
+     ],
+     "optionsEn": [
       "the fiddle",
       "the bell",
       "the shawl"
@@ -2855,8 +2964,14 @@
      "answer": 2
     },
     {
-     "q": "What was done to the shawl in this place?",
+     "q": "Cad a rinneadh leis an seál anseo?",
+     "en": "What was done to the shawl here?",
      "options": [
+      "fíodh é",
+      "deisíodh é",
+      "dathaíodh dearg é"
+     ],
+     "optionsEn": [
       "it was woven",
       "it was mended",
       "it was dyed red"
@@ -2864,8 +2979,14 @@
      "answer": 1
     },
     {
-     "q": "How does the guide feel about the red thread?",
+     "q": "Cad a cheapann an bhean faoin snáth dearg?",
+     "en": "What does the woman think of the red thread?",
      "options": [
+      "is maith léi é",
+      "tá náire uirthi faoi",
+      "ceapann sí gur botún é"
+     ],
+     "optionsEn": [
       "she likes it",
       "she is ashamed of it",
       "she thinks it was a mistake"
@@ -2873,8 +2994,14 @@
      "answer": 0
     },
     {
-     "q": "Where was the bell for forty years?",
+     "q": "Cá raibh an clog ar feadh daichead bliain?",
+     "en": "Where was the bell for forty years?",
      "options": [
+      "i nGaillimh",
+      "ar bhád",
+      "i dtobar na scoile"
+     ],
+     "optionsEn": [
       "in Galway",
       "on a boat",
       "in the school well"
@@ -2882,15 +3009,22 @@
      "answer": 2
     },
     {
-     "q": "What do the old man's words tell you?",
+     "q": "Cad a insíonn focail an tseanfhir duit?",
+     "en": "What do the old man's words tell you?",
      "options": [
-      "he made the bell",
-      "he helped to steal it",
-      "he found it in the well"
+      "go ndearna sé an clog",
+      "gur chabhraigh sé lena ghoid",
+      "go bhfuair sé sa tobar é"
+     ],
+     "optionsEn": [
+      "that he made the bell",
+      "that he helped to steal it",
+      "that he found it in the well"
      ],
      "answer": 1
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

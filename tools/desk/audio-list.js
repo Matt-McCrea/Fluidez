@@ -7,22 +7,31 @@ vm.runInContext(fs.readFileSync(path.join(dir, 'course.js'), 'utf8'), ctx);
 const course = ctx.window.DESK_COURSE || vm.runInContext('typeof DESK_COURSE!=="undefined"?DESK_COURSE:null', ctx);
 const meta = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'tools/desk/src', lang, 'meta.json'))); } catch (e) { return {}; } })();
 const out = [];
+const pid = (o, k, i) => k + ':' + String((o && (o.id || o.title)) || i);
 const strip = s => s;
 for (const c of course.chapters) {
-  if (c.library) continue;
+  if (c.library && lang === 'es') continue;   // Spanish shelves are not recorded
+  if (c.library) {   // other languages: the texts of a shelf are recorded, nothing else
+    vm.runInContext(fs.readFileSync(path.join(dir, 'ch', c.id + '.js'), 'utf8'), ctx);
+    const lch = ctx.window.CH, lseen = new Set(), llines = [];
+    (lch.texts || []).forEach((t, ti) => t.paras.forEach(p => p.forEach(s => { const x = String(s.x || '').trim(); if (x.length < 2 || lseen.has(x)) return; lseen.add(x); llines.push({ x, s: s.s || null, p: pid(t, 'text', ti) }); })));
+    out.push({ id: c.id, lines: llines }); continue;
+  }
   vm.runInContext(fs.readFileSync(path.join(dir, 'ch', c.id + '.js'), 'utf8'), ctx);
   const ch = ctx.window.CH, seen = new Set(), lines = [];
-  const add = (x, s) => { x = String(x || '').trim(); if (!x || x.length < 2 || seen.has(x) || /_{2,}|[\[\]…]{1}\s*$/.test(x) && /\[/.test(x)) return; seen.add(x); lines.push({ x, s: s || null }); };
+  let cur = null;
+  const add = (x, s) => { x = String(x || '').trim(); if (!x || x.length < 2 || seen.has(x) || /_{2,}|[\[\]…]{1}\s*$/.test(x) && /\[/.test(x)) return; seen.add(x); lines.push({ x, s: s || null, p: cur }); };
   const full = lang !== 'es' || ['A1', 'A2', 'B1'].includes(c.band);
   if (full) {
-    (ch.story || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
-    (ch.texts || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
-    (ch.scenes || []).forEach(sc => sc.turns.forEach(t => add(t.npc, (sc.speaker) || null)));
+    (ch.story || []).forEach((t, i) => { cur = pid(t, 'story', i); t.paras.forEach(p => p.forEach(s => add(s.x, s.s))); });
+    (ch.texts || []).forEach((t, i) => { cur = pid(t, 'text', i); t.paras.forEach(p => p.forEach(s => add(s.x, s.s))); });
+    (ch.scenes || []).forEach((sc, i) => { cur = pid(sc, 'scene', i); sc.turns.forEach(t => add(t.npc, (sc.speaker) || null)); });
   }
-  (ch.hear || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
-  if (full) (ch.talk || []).forEach(t => t.prompts.forEach(p => { if (p.role !== 'ask') add(p.x, p.s); (p.model || []).concat(p.model2 || []).forEach(s => add(s.x, s.s)); }));
-  (ch.dictation || []).forEach(d => d.lines.forEach(s => add(s.x, s.s)));
-  if (lang !== 'es' || (['A1', 'A2'].includes(c.band) && !c.optional)) (ch.lessons || []).forEach(l => {
+  (ch.hear || []).forEach((t, i) => { cur = pid(t, 'hear', i); t.paras.forEach(p => p.forEach(s => add(s.x, s.s))); });
+  if (full) (ch.talk || []).forEach((t, i) => { cur = pid(t, 'talk', i); t.prompts.forEach(p => { if (p.role !== 'ask') add(p.x, p.s); (p.model || []).concat(p.model2 || []).forEach(s => add(s.x, s.s)); }); });
+  (ch.dictation || []).forEach((d, i) => { cur = pid(d, 'dict', i); d.lines.forEach(s => add(s.x, s.s)); });
+  if (lang !== 'es' || (['A1', 'A2'].includes(c.band) && !c.optional)) (ch.lessons || []).forEach((l, i) => {
+    cur = pid(l, 'lesson', i);
     if (lang !== 'es') (l.words || []).forEach(w => add(w.x));
     const walk = bs => (bs || []).forEach(b => { if (b.t === 'ex') b.items.forEach(i => { const m = /^([A-ZÁÉÍÓÚÑ][\wáéíóúñ ]{1,18}): (.+)$/.exec(i.x); if (m && lang === 'es') add(m[2], m[1]); else add(i.x, i.s); }); if (b.t === 'tabs') b.tabs.forEach(t => walk(t.blocks)); });
     walk(l.blocks);

@@ -2156,17 +2156,29 @@
    ],
    "questions": [
     {
-     "q": "What made Nina think that Nóra had something to say?",
+     "q": "Conas a bhí a fhios ag Nina go raibh rud éigin ag teacht?",
+     "en": "How did Nina know that something was coming?",
      "options": [
-      "she asked for Liam",
+      "chuir sí ceist faoi Liam",
+      "ní dhearna sí gearán faoin anraith",
+      "níor ith sí aon rud"
+     ],
+     "optionsEn": [
+      "she asked about Liam",
       "she didn't complain about the soup",
-      "she wouldn't eat"
+      "she ate nothing"
      ],
      "answer": 1
     },
     {
-     "q": "What was Nóra doing at the school forty-one years ago?",
+     "q": "Cad a bhí ar siúl ag Nóra sa scoil bliain is daichead ó shin?",
+     "en": "What was Nóra doing at the school forty-one years ago?",
      "options": [
+      "bhí sí á glanadh",
+      "bhí sí ag múineadh",
+      "bhí sí ina dalta"
+     ],
+     "optionsEn": [
       "she was cleaning it",
       "she was teaching",
       "she was a pupil"
@@ -2174,46 +2186,76 @@
      "answer": 0
     },
     {
-     "q": "When did she cut the page?",
+     "q": "Cathain a ghearr sí an leathanach?",
+     "en": "When did she cut the page?",
      "options": [
+      "an oíche a d'imigh Liam",
+      "an lá roimh imeacht Liam",
+      "dhá lá tar éis imeacht Liam"
+     ],
+     "optionsEn": [
       "the night Liam left",
-      "the day before he left",
-      "two days after he left"
+      "the day before Liam left",
+      "two days after Liam left"
      ],
      "answer": 2
     },
     {
-     "q": "Why did she cut it?",
+     "q": "Cén fáth ar ghearr sí é?",
+     "en": "Why did she cut it?",
      "options": [
+      "bhí náire uirthi faoina ndearna sí",
+      "bhí fearg uirthi lena máthair agus le Liam",
+      "theastaigh uaithi lámh Liam a choinneáil"
+     ],
+     "optionsEn": [
       "she was ashamed of what she had done",
       "she was angry with her mother and with Liam",
-      "she wanted to keep Liam's handwriting for herself"
+      "she wanted to keep Liam's handwriting"
      ],
      "answer": 0
     },
     {
-     "q": "How did Róisín know about the money?",
+     "q": "Conas a bhí a fhios ag Róisín faoin airgead?",
+     "en": "How did Róisín know about the money?",
      "options": [
+      "d'inis Seán di é",
+      "chonaic sí ag an mbosca é",
+      "bhí boladh caife ón gclúdach"
+     ],
+     "optionsEn": [
       "Seán told her",
       "she saw him at the box",
-      "the envelope smelled of coffee"
+      "there was a smell of coffee from the envelope"
      ],
      "answer": 2
     },
     {
-     "q": "Why did Seán give the money?",
+     "q": "Cén fáth ar thug Seán an t-airgead?",
+     "en": "Why did Seán give the money?",
      "options": [
+      "theastaigh uaidh an t-amhrán a cheannach",
+      "fuair sé a chuid amhrán ó mháthair Nóra",
+      "fuair sé airgead ó Nóra don chaife uair amháin"
+     ],
+     "optionsEn": [
       "he wanted to buy the song",
-      "Nóra's mother had taught him his songs",
-      "Nóra had once lent him money for the café"
+      "he got his songs from Nóra's mother",
+      "he once got money from Nóra for the café"
      ],
      "answer": 1
     },
     {
-     "q": "What is different at the end when Liam goes out?",
+     "q": "Cad atá difriúil nuair a imíonn Liam ag an deireadh?",
+     "en": "What is different when Liam goes out at the end?",
      "options": [
+      "fágann sé an doras ar oscailt",
+      "deir sé slán leo",
+      "fágann sé an leathanach ag Nina"
+     ],
+     "optionsEn": [
       "he leaves the door open",
-      "he says goodbye",
+      "he says goodbye to them",
       "he leaves the page with Nina"
      ],
      "answer": 0
@@ -2373,8 +2415,14 @@
    ],
    "questions": [
     {
-     "q": "What shows that the thief knew the place?",
+     "q": "Conas atá a fhios againn go raibh eolas ag an ngadaí ar an áit?",
+     "en": "How do we know that the thief knew the place?",
      "options": [
+      "fágadh an fhuinneog ar oscailt",
+      "úsáideadh an eochair agus cuireadh ar ais í",
+      "labhair an gadaí leis an rúnaí"
+     ],
+     "optionsEn": [
       "the window was left open",
       "the key was used and put back",
       "the thief spoke to the secretary"
@@ -2382,8 +2430,14 @@
      "answer": 1
     },
     {
-     "q": "Who saw the cup last, as far as we know?",
+     "q": "Cé a chonaic an corn go deireanach, de réir an téacs?",
+     "en": "Who saw the cup last, according to the text?",
      "options": [
+      "Síle",
+      "Ciarán",
+      "Pól"
+     ],
+     "optionsEn": [
       "Síle",
       "Ciarán",
       "Pól"
@@ -2391,8 +2445,14 @@
      "answer": 0
     },
     {
-     "q": "Why was Eilís there?",
+     "q": "Cén fáth a raibh Eilís ann?",
+     "en": "Why was Eilís there?",
      "options": [
+      "chun an seomra a ghlanadh",
+      "chun an corn a fheiceáil",
+      "chun a scáth báistí a fháil"
+     ],
+     "optionsEn": [
       "to clean the room",
       "to see the cup",
       "to get her umbrella"
@@ -2400,34 +2460,44 @@
      "answer": 2
     },
     {
-     "q": "Why can't it be Pól, according to himself?",
+     "q": "Cén fáth nach é Pól an gadaí, dar leis féin?",
+     "en": "Why isn't Pól the thief, according to himself?",
      "options": [
+      "bhí sé sa bhaile lena mháthair",
+      "tá an corn rómhór don rothar",
+      "níl eochair aige"
+     ],
+     "optionsEn": [
       "he was at home with his mother",
-      "the cup is too big for his bicycle",
+      "the cup is too big for the bicycle",
       "he has no key"
      ],
      "answer": 1
     },
     {
-     "q": "What gave Dónall away?",
+     "q": "Conas a bhí a fhios ag an ngarda gurbh é Dónall a thóg é?",
+     "en": "How did the guard know that it was Dónall who took it?",
      "options": [
-      "he spoke of something nobody had mentioned",
-      "nobody had seen him at home that night",
+      "luaigh sé rud nár luaigh aon duine eile",
+      "ní fhaca aon duine sa bhaile é an oíche sin",
+      "dúirt sé gur chuma leis faoin gcorn"
+     ],
+     "optionsEn": [
+      "he mentioned something that nobody else had mentioned",
+      "nobody saw him at home that night",
       "he said that he didn't care about the cup"
      ],
      "answer": 0
     },
     {
-     "q": "In English: what did Dónall want to change on the cup?",
+     "q": "Cad a theastaigh ó Dhónall a athrú ar an gcorn?",
+     "en": "What did Dónall want to change on the cup?",
      "accept": [
-      "his name",
-      "the spelling of his name",
-      "the spelling",
-      "his name on it",
-      "a letter",
-      "one letter",
-      "his name was spelt wrong",
-      "name"
+      "litriú a ainm",
+      "a ainm",
+      "litir amháin",
+      "litir",
+      "an t-ainm"
      ]
     }
    ]
@@ -2544,8 +2614,14 @@
    ],
    "questions": [
     {
-     "q": "Why does Méabh go back to the island?",
+     "q": "Cén fáth a bhfilleann Méabh ar an oileán?",
+     "en": "Why does Méabh go back to the island?",
      "options": [
+      "fuarthas bád",
+      "fuair a hathair bás",
+      "scríobh an sagart chuici"
+     ],
+     "optionsEn": [
       "a boat was found",
       "her father has died",
       "the priest wrote to her"
@@ -2553,17 +2629,29 @@
      "answer": 0
     },
     {
-     "q": "Who can be believed on the island?",
+     "q": "Cé a insíonn an fhírinne ar an oileán?",
+     "en": "Who tells the truth on the island?",
      "options": [
-      "Méabh's father",
+      "athair an bhleachtaire",
+      "an sagart",
+      "ní insíonn aon duine í"
+     ],
+     "optionsEn": [
+      "the detective's father",
       "the priest",
-      "nobody"
+      "nobody does"
      ],
      "answer": 1
     },
     {
-     "q": "What does the reviewer find most interesting?",
+     "q": "Cad is suimiúla sa sraithscéal, de réir an léirmheasa?",
+     "en": "What is most interesting in the serial, according to the review?",
      "options": [
+      "an choir",
+      "an fharraige",
+      "an rud nach ndeir daoine"
+     ],
+     "optionsEn": [
       "the crime",
       "the sea",
       "what people don't say"
@@ -2571,8 +2659,14 @@
      "answer": 2
     },
     {
-     "q": "What is wrong with the third programme?",
+     "q": "Cad atá cearr leis an tríú clár?",
+     "en": "What is wrong with the third programme?",
      "options": [
+      "tá sé róghearr",
+      "tá sé tuirsiúil",
+      "sceitheann sé an chríoch"
+     ],
+     "optionsEn": [
       "it is too short",
       "it is boring",
       "it gives away the ending"
@@ -2580,8 +2674,14 @@
      "answer": 1
     },
     {
-     "q": "Why watch the first programme twice?",
+     "q": "Cén fáth ar cheart féachaint ar an gcéad chlár faoi dhó?",
+     "en": "Why should you watch the first programme twice?",
      "options": [
+      "is é an clár is fearr é",
+      "tá sé deacair a thuiscint",
+      "tá an leid ann"
+     ],
+     "optionsEn": [
       "it is the best one",
       "it is hard to understand",
       "the clue is in it"
@@ -2589,8 +2689,14 @@
      "answer": 2
     },
     {
-     "q": "The other review says that the serial is too slow. The reviewer thinks so too.",
+     "q": "Deirtear i léirmheas eile go bhfuil an sraithscéal rómhall. Aontaíonn údar an léirmheasa seo leis sin.",
+     "en": "Another review says that the serial is too slow. The writer of this review agrees with that.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2598,8 +2704,14 @@
      "answer": 1
     },
     {
-     "q": "There will be a second serial about Méabh.",
+     "q": "Beidh sraithscéal eile ann faoi Mhéabh.",
+     "en": "There will be another serial about Méabh.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2743,8 +2855,14 @@
    ],
    "questions": [
     {
-     "q": "Which book does she like best?",
+     "q": "Cén leabhar is fearr léi?",
+     "en": "Which book does she like best?",
      "options": [
+      "An Droichead Dubh",
+      "An Teach Solais",
+      "an scéinséir nua"
+     ],
+     "optionsEn": [
       "An Droichead Dubh",
       "An Teach Solais",
       "the new thriller"
@@ -2752,17 +2870,29 @@
      "answer": 1
     },
     {
-     "q": "What is true about An Droichead Dubh?",
+     "q": "Cad atá fíor faoi An Droichead Dubh?",
+     "en": "What is true about An Droichead Dubh?",
      "options": [
-      "it sold badly",
+      "níor díoladh mórán de",
+      "is do pháistí é",
+      "fuair sí a lán airgid as"
+     ],
+     "optionsEn": [
+      "not many were sold",
       "it is for children",
-      "it made her a lot of money"
+      "she got a lot of money from it"
      ],
      "answer": 2
     },
     {
-     "q": "How many copies of An Teach Solais were sold?",
+     "q": "An Teach Solais: cé mhéad cóip a díoladh?",
+     "en": "An Teach Solais: how many copies were sold?",
      "options": [
+      "naoi gcéad",
+      "míle",
+      "céad"
+     ],
+     "optionsEn": [
       "nine hundred",
       "a thousand",
       "a hundred"
@@ -2770,8 +2900,14 @@
      "answer": 0
     },
     {
-     "q": "Where did she write it?",
+     "q": "Cén áit ar scríobh sí é?",
+     "en": "Where did she write it?",
      "options": [
+      "san ospidéal",
+      "sa bhaile i mBaile Átha Cliath",
+      "ar an traein"
+     ],
+     "optionsEn": [
       "in the hospital",
       "at home in Dublin",
       "on the train"
@@ -2779,8 +2915,14 @@
      "answer": 2
     },
     {
-     "q": "Who was it written for?",
+     "q": "Cé dó ar scríobh sí é?",
+     "en": "Who did she write it for?",
      "options": [
+      "a hathair",
+      "a páistí",
+      "a máthair"
+     ],
+     "optionsEn": [
       "her father",
       "her children",
       "her mother"
@@ -2788,8 +2930,14 @@
      "answer": 0
     },
     {
-     "q": "What did her father think was real in the book?",
+     "q": "Cad a bhí inchreidte sa leabhar, dar lena hathair?",
+     "en": "What was credible in the book, according to her father?",
      "options": [
+      "an t-iascaire",
+      "an bád",
+      "an t-ospidéal"
+     ],
+     "optionsEn": [
       "the fisherman",
       "the boat",
       "the hospital"
@@ -2797,15 +2945,22 @@
      "answer": 1
     },
     {
-     "q": "Why, do you think, is it the book she loves?",
+     "q": "Cén fáth a dtaitníonn an leabhar sin chomh mór sin léi, i do thuairim?",
+     "en": "Why does she like that book so much, do you think?",
      "options": [
+      "bhí sé deacair é a scríobh",
+      "léigh a páistí é",
+      "chuala a hathair é roimh a bhás"
+     ],
+     "optionsEn": [
       "it was hard to write",
       "her children read it",
-      "her father heard it before he died"
+      "her father heard it before his death"
      ],
      "answer": 2
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

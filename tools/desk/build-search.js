@@ -19,6 +19,7 @@ let missing = 0;
 const words = new Map(); /* every word and phrase the course lists or glosses, for look-up (es has its own dictionary) */
 const addWord = w => { const x = strip(w && w.x), en = strip(w && w.en); if (lang !== 'es' && x && en && !words.has(x)) words.set(x, en); };
 course.chapters.forEach(c => {
+  if (c.library && lang !== 'es') return;   /* reading shelves are not units or lessons */
   let ch = null;
   try { vm.runInNewContext(fs.readFileSync(dir + 'ch/' + c.id + '.js', 'utf8'), { Desk: { chapter(x) { ch = x; } } }); } catch (e) { console.error(c.id + ': ' + e.message); }
   units.push({ id: c.id, t: c.title, k: uniq([c.goal].concat(c.canDo || (ch && ch.canDo) || [])).join(' | ') });

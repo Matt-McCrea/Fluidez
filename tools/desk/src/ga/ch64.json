@@ -2380,79 +2380,118 @@
    ],
    "questions": [
     {
-     "q": "Who was hurt in the fire?",
+     "q": "Cé a gortaíodh sa tine?",
      "options": [
+      "níor gortaíodh aon duine",
+      "fear dóiteáin",
+      "Dara"
+     ],
+     "answer": 0,
+     "en": "Who was hurt in the fire?",
+     "optionsEn": [
       "nobody",
       "a fireman",
       "Dara"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Why must Nina write about him as if about a stranger?",
+     "q": "Cén fáth a n-iarrann Fionnuala ar Nina scríobh faoi mar a scríobhfadh sí faoi strainséir?",
      "options": [
+      "deir an dlí é",
+      "tá aithne aici air",
+      "d'iarr sé féin uirthi é"
+     ],
+     "answer": 1,
+     "en": "Why does Fionnuala ask Nina to write about him as she would about a stranger?",
+     "optionsEn": [
       "because the law says so",
       "because she knows him",
       "because he asked her to"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Micheál accuse her of?",
+     "q": "Cad a chuireann Micheál ina leith?",
      "options": [
+      "bréaga a insint faoin mbuachaill",
+      "ainm an bhuachalla a lua róluath",
+      "taobh a ghlacadh nuair a d'oir sé di amháin"
+     ],
+     "answer": 2,
+     "en": "What does Micheál accuse her of?",
+     "optionsEn": [
       "telling lies about the boy",
       "naming the boy too soon",
       "taking a side only when it suited her"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "On whose behalf does Ciarán speak in court?",
+     "q": "Cé a d'iarr ar Chiarán labhairt sa chúirt?",
      "options": [
-      "nobody has asked him to speak",
-      "the company has asked him to",
-      "Dara's family has asked him to"
+      "níor iarr aon duine air",
+      "d'iarr an chuideachta air",
+      "d'iarr muintir Dhara air"
      ],
-     "answer": 0
+     "answer": 0,
+     "en": "Who asked Ciarán to speak in court?",
+     "optionsEn": [
+      "nobody asked him",
+      "the company asked him",
+      "Dara's family asked him"
+     ]
     },
     {
-     "q": "Which of these is not part of the sentence?",
+     "q": "Cé acu seo nach cuid den phianbhreith é?",
      "options": [
+      "fíneáil",
+      "bliain i bpríosún",
+      "obair ar an gcé"
+     ],
+     "answer": 1,
+     "en": "Which of these is not part of the sentence?",
+     "optionsEn": [
       "a fine",
       "a year in prison",
       "work on the pier"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What do the three dots mean?",
+     "q": "Cad is brí leis na trí phonc?",
      "options": [
+      "vótáil an duine ar son an phlean",
+      "tá an duine marbh",
+      "bhí trua ag Diarmaid don duine"
+     ],
+     "answer": 2,
+     "en": "What do the three dots mean?",
+     "optionsEn": [
       "the person voted for the plan",
       "the person is dead",
       "Diarmaid was sorry for the person"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What does Dara believe about the question on the list?",
+     "q": "Cad a chreideann Dara faoin gceist ag bun an liosta?",
      "options": [
+      "bhí an freagra ag a sheanathair",
+      "scríobh duine eile ann í",
+      "níl baint ar bith aici le Tadhg"
+     ],
+     "answer": 0,
+     "en": "What does Dara believe about the question at the bottom of the list?",
+     "optionsEn": [
       "his grandfather knew the answer",
       "somebody else wrote it there",
       "it has nothing to do with Tadhg"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "In English: what was found in the harbour?",
+     "q": "Cad a fuarthas sa chuan?",
      "accept": [
-      "a can of paint",
-      "can of paint",
-      "a paint can",
-      "paint can",
-      "a tin of paint",
-      "the can of paint",
-      "a paint tin"
-     ]
+      "canna péinte",
+      "an canna péinte",
+      "canna péinte a fuarthas"
+     ],
+     "en": "What was found in the harbour?"
     }
    ]
   }
@@ -2594,71 +2633,104 @@
    ],
    "questions": [
     {
-     "q": "How was the fire started?",
+     "q": "Conas a lasadh an tine?",
      "options": [
+      "le héadach a raibh peitreal air",
+      "le canna péinte",
+      "le cloch"
+     ],
+     "answer": 0,
+     "en": "How was the fire started?",
+     "optionsEn": [
       "with a cloth that had petrol on it",
       "with a can of paint",
       "with a stone"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Who noticed the fire?",
+     "q": "Cé a thug an tine faoi deara?",
      "options": [
+      "garda",
+      "fear sa chaife",
+      "bean a bhí amuigh lena madra"
+     ],
+     "answer": 2,
+     "en": "Who noticed the fire?",
+     "optionsEn": [
       "a guard",
       "a man in the café",
       "a woman out with her dog"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What did he say when he was questioned?",
+     "q": "Cad a dúirt sé nuair a ceistíodh é?",
      "options": [
+      "nach raibh sé ann",
+      "gurbh é féin a rinne é",
+      "gur íoc duine éigin é"
+     ],
+     "answer": 1,
+     "en": "What did he say when he was questioned?",
+     "optionsEn": [
       "that he wasn't there",
       "that he had done it",
       "that somebody paid him"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "According to his solicitor, has he been in court before?",
+     "q": "De réir a aturnae, an raibh sé os comhair cúirte roimhe seo?",
      "options": [
+      "Bhí",
+      "Ní raibh",
+      "Ní deirtear"
+     ],
+     "answer": 1,
+     "en": "According to his solicitor, has he been in court before?",
+     "optionsEn": [
       "Yes",
       "No",
       "Not said"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "When would the judge not have given probation?",
+     "q": "Cén uair nach dtabharfadh an breitheamh promhadh dó?",
      "options": [
+      "dá mbeadh duine ina chodladh thuas staighre",
+      "dá n-iarrfadh an chuideachta príosún",
+      "mura ngabhfadh sé leithscéal"
+     ],
+     "answer": 0,
+     "en": "When would the judge not have given him probation?",
+     "optionsEn": [
       "if somebody had been asleep upstairs",
       "if the company had asked for prison",
       "if he had not apologised"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What will happen if he does it again?",
+     "q": "Cad a tharlóidh má dhéanann sé arís é?",
      "options": [
+      "dúblófar an fhíneáil",
+      "oibreoidh sé ar feadh dhá bhliain",
+      "tabharfar ar ais os comhair na cúirte é"
+     ],
+     "answer": 2,
+     "en": "What will happen if he does it again?",
+     "optionsEn": [
       "the fine will be doubled",
       "he will work for two years",
       "he will be back before the court"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "In English: to whom did he apologise?",
+     "q": "Cé leis ar ghabh sé leithscéal?",
      "accept": [
-      "the people who were woken",
-      "to the people who were woken",
-      "the people he woke",
-      "the people who were woken up",
-      "people who were woken",
-      "to the people he woke",
-      "the people that were woken",
-      "those who were woken"
-     ]
+      "leis na daoine a dúisíodh",
+      "na daoine a dúisíodh",
+      "leis na daoine a dhúisigh sé",
+      "na daoine a dhúisigh sé"
+     ],
+     "en": "To whom did he apologise?"
     }
    ]
   },
@@ -2679,6 +2751,10 @@
      {
       "x": "Ach tá mé ar scor anois, agus ó tharla go bhfuil, is féidir liom a rá nach bhfuil mé cinnte go ndearna mé aon mhaitheas do leath acu.",
       "en": "But I'm retired now, and since I am, I can say that I'm not sure I did any good to half of them."
+     },
+     {
+      "x": "Iarradh orm an t-alt seo a scríobh tar éis an cháis cúirte i mBaile an Chuain an tseachtain seo caite, nuair a cuireadh fear óg ag obair ar an gcé in áit é a chur i bpríosún.",
+      "en": "I was asked to write this article after the court case in Baile an Chuain last week, when a young man was set to work on the pier instead of being put in prison."
      }
     ],
     [
@@ -2695,16 +2771,38 @@
       "en": "I couldn't look in the eyes of the people who were attacked and say the opposite."
      },
      {
-      "x": "Ach ní daoine mar sin an chuid is mó de na príosúnaigh.",
-      "en": "But most prisoners aren't people like that."
-     },
-     {
       "x": "Cuirtear i bpríosún iad ar feadh cúpla mí as rudaí beaga a ghoid, nó as fíneálacha nár íocadh.",
       "en": "They are put in prison for a few months for stealing small things, or for fines that weren't paid."
      },
      {
       "x": "Faoin am a ligtear amach iad, tá an post caillte, agus an t-árasán, agus uaireanta an teaghlach.",
       "en": "By the time they are let out, the job is lost, and the flat, and sometimes the family."
+     }
+    ],
+    [
+     {
+      "x": "Agus cad a fhoghlaimíonn siad istigh?",
+      "en": "And what do they learn inside?"
+     },
+     {
+      "x": "Roinneann buachaill a ghoid rothar cillín le fear a bhfuil fiche bliain caite aige ag díol drugaí.",
+      "en": "A boy who stole a bicycle shares a cell with a man who has spent twenty years selling drugs."
+     },
+     {
+      "x": "Bíonn drugaí le fáil sa phríosún chomh héasca is a bhíonn siad ar an tsráid.",
+      "en": "Drugs are as easy to get in prison as they are on the street."
+     },
+     {
+      "x": "Tagann cuid acu amach agus iad tugtha do na drugaí, cé nach raibh nuair a chuaigh siad isteach.",
+      "en": "Some of them come out addicted to drugs, though they weren't when they went in."
+     },
+     {
+      "x": "Is iomaí fear óg a chonaic mé ag dul isteach ina ghadaí beag agus ag teacht amach ina choirpeach.",
+      "en": "Many a young man I saw going in a petty thief and coming out a criminal."
+     },
+     {
+      "x": "Ní ar oifigigh an phríosúin atá an locht: déanann siad a ndícheall in áit atá plódaithe.",
+      "en": "It isn't the prison officers' fault: they do their best in a place that is overcrowded."
      }
     ],
     [
@@ -2729,10 +2827,6 @@
       "en": "He was furious for a week."
      },
      {
-      "x": "Sa dara seachtain, d'fhiafraigh sé díom conas a mheasctar moirtéal.",
-      "en": "In the second week, he asked me how mortar is mixed."
-     },
-     {
       "x": "Tá a chomhlacht féin aige anois, agus ochtar ag obair dó.",
       "en": "He has his own company now, and eight people working for him."
      }
@@ -2743,8 +2837,8 @@
       "en": "I'll be told that that's only one story, and it's true."
      },
      {
-      "x": "Cé gur oibrigh sé dósan, bhí daoine eile ann nár tháinig fiú an chéad lá.",
-      "en": "Although it worked for him, there were others who didn't come even on the first day."
+      "x": "Cé gur éirigh leis-sean, bhí daoine eile ann nár tháinig fiú an chéad lá.",
+      "en": "Although he succeeded, there were others who didn't come even on the first day."
      },
      {
       "x": "Ach féach ar na figiúirí.",
@@ -2761,6 +2855,32 @@
      {
       "x": "Dá mbeadh monarcha ann a dhéanfadh earraí mar sin, dhúnfaí í.",
       "en": "If there were a factory that made goods like that, it would be closed."
+     }
+    ],
+    [
+     {
+      "x": "Deir daoine eile gur pionós bog í an obair phobail, agus gur cheart smaoineamh ar an duine a ndearnadh an choir air.",
+      "en": "Other people say that community work is a soft punishment, and that we should think of the person the crime was done to."
+     },
+     {
+      "x": "Tá an ceart acu faoin íospartach, ar ndóigh.",
+      "en": "They are right about the victim, of course."
+     },
+     {
+      "x": "Nuair a bhí an fear óg úd ag deisiú na mballaí, sheas bean an tí ag an ngeata gach maidin ag féachaint air.",
+      "en": "When that young man was repairing the walls, the woman of the house stood at the gate every morning watching him."
+     },
+     {
+      "x": "Ní dúirt sí focal leis ar feadh coicíse.",
+      "en": "She didn't say a word to him for a fortnight."
+     },
+     {
+      "x": "An lá deireanach, thug sí cupán tae dó, agus d'ól sé ina sheasamh ag an ngeata é.",
+      "en": "On the last day, she gave him a cup of tea, and he drank it standing at the gate."
+     },
+     {
+      "x": "Ní bheidh sé sin le feiceáil i bhfigiúr ar bith, ach is cuimhin liom é.",
+      "en": "That won't be seen in any figure, but I remember it."
      }
     ],
     [
@@ -2818,70 +2938,244 @@
     {
      "x": "earraí",
      "en": "goods"
+    },
+    {
+     "x": "cás cúirte, an cháis cúirte",
+     "en": "court case, of the court case"
+    },
+    {
+     "x": "roinneann",
+     "en": "shares"
+    },
+    {
+     "x": "cillín",
+     "en": "cell"
+    },
+    {
+     "x": "tugtha do",
+     "en": "addicted to"
+    },
+    {
+     "x": "is iomaí",
+     "en": "many a"
+    },
+    {
+     "x": "oifigigh",
+     "en": "officers"
+    },
+    {
+     "x": "a ndícheall",
+     "en": "their best"
+    },
+    {
+     "x": "plódaithe",
+     "en": "overcrowded"
+    },
+    {
+     "x": "obair phobail",
+     "en": "community work"
+    },
+    {
+     "x": "íospartach",
+     "en": "victim"
+    },
+    {
+     "x": "úd",
+     "en": "that (already mentioned)"
+    },
+    {
+     "x": "coicís, coicíse",
+     "en": "fortnight"
     }
    ],
    "questions": [
     {
-     "q": "What does he think about prison?",
+     "q": "Cén t-alt ina ndeirtear go mbíonn drugaí le fáil sa phríosún?",
      "options": [
-      "it should be closed",
-      "it's needed for some people",
-      "everyone needs it"
+      "Alt 2",
+      "Alt 3",
+      "Alt 5",
+      "Alt 7"
      ],
-     "answer": 1
-    },
-    {
-     "q": "According to him, why are most prisoners in prison?",
-     "options": [
-      "for small things",
-      "for violence",
-      "for selling drugs"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What changed the young man?",
-     "options": [
-      "nine arrests",
-      "two spells in prison",
-      "a hundred hours of repairing walls"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "How does he answer people who say it's only one story?",
-     "options": [
-      "he says they are wrong",
-      "he admits it and gives figures",
-      "he tells a second story"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does he compare prison to in the fourth paragraph?",
-     "options": [
-      "a factory that makes bad goods",
-      "a school without teachers",
-      "a hospital"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Why does he say he was there when the door was opened again?",
-     "options": [
-      "he worked in the prison",
-      "he was sorry for the families",
-      "he saw what prison did to people"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In English: how many people work for the young man now?",
-     "accept": [
-      "eight",
-      "8",
-      "eight people"
+     "answer": 1,
+     "en": "In which paragraph are we told that drugs can be had in prison?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 5",
+      "Paragraph 7"
      ]
+    },
+    {
+     "q": "Cén t-alt ina dtugtar figiúirí faoi chostas an phríosúin?",
+     "options": [
+      "Alt 1",
+      "Alt 6",
+      "Alt 4",
+      "Alt 5"
+     ],
+     "answer": 3,
+     "en": "In which paragraph are figures given about the cost of prison?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 6",
+      "Paragraph 4",
+      "Paragraph 5"
+     ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: \"Cupán tae ag an ngeata\"?",
+     "options": [
+      "Alt 6",
+      "Alt 4",
+      "Alt 2",
+      "Alt 1"
+     ],
+     "answer": 0,
+     "en": "Which paragraph would this title fit best: \"A cup of tea at the gate\"?",
+     "optionsEn": [
+      "Paragraph 6",
+      "Paragraph 4",
+      "Paragraph 2",
+      "Paragraph 1"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Ní raibh mé i mo gharda riamh i gcathair mhór, áfach.",
+      "Ach ní fhaigheann sé pingin ná leithscéal nuair a chuirtear an gadaí i bpríosún.",
+      "Ach ní daoine mar sin an chuid is mó de na príosúnaigh.",
+      "Sa dara seachtain, d'fhiafraigh sé díom conas a mheasctar moirtéal."
+     ],
+     "answer": 2,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "I was never a guard in a big city, however.",
+      "But he gets neither a penny nor an apology when the thief is put in prison.",
+      "But most prisoners aren't people like that.",
+      "In the second week, he asked me how mortar is mixed."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Sa dara seachtain, d'fhiafraigh sé díom conas a mheasctar moirtéal.",
+      "Ach ní daoine mar sin an chuid is mó de na príosúnaigh.",
+      "Ach ní fhaigheann sé pingin ná leithscéal nuair a chuirtear an gadaí i bpríosún.",
+      "Ní raibh mé i mo gharda riamh i gcathair mhór, áfach."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "In the second week, he asked me how mortar is mixed.",
+      "But most prisoners aren't people like that.",
+      "But he gets neither a penny nor an apology when the thief is put in prison.",
+      "I was never a guard in a big city, however."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Ach ní daoine mar sin an chuid is mó de na príosúnaigh.",
+      "Ní raibh mé i mo gharda riamh i gcathair mhór, áfach.",
+      "Sa dara seachtain, d'fhiafraigh sé díom conas a mheasctar moirtéal.",
+      "Ach ní fhaigheann sé pingin ná leithscéal nuair a chuirtear an gadaí i bpríosún."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "But most prisoners aren't people like that.",
+      "I was never a guard in a big city, however.",
+      "In the second week, he asked me how mortar is mixed.",
+      "But he gets neither a penny nor an apology when the thief is put in prison."
+     ]
+    },
+    {
+     "q": "Cé mhéad de na daoine a scaoiltear saor a ghabhtar arís laistigh de thrí bliana?",
+     "options": [
+      "duine as gach deichniúr",
+      "beagnach leath acu",
+      "níos mó ná leath acu",
+      "beagnach gach duine acu"
+     ],
+     "answer": 1,
+     "en": "How many of the people who are released are arrested again within three years?",
+     "optionsEn": [
+      "one in ten",
+      "almost half of them",
+      "more than half of them",
+      "almost all of them"
+     ]
+    },
+    {
+     "q": "Cad é dearcadh an scríbhneora i leith an phríosúin?",
+     "options": [
+      "níor cheart duine ar bith a chur i bpríosún",
+      "is é an pionós is fearr é do gach coir",
+      "tá gá leis, ach ní don chuid is mó de na príosúnaigh",
+      "ba cheart níos mó príosún a thógáil"
+     ],
+     "answer": 2,
+     "en": "What is the writer's attitude to prison?",
+     "optionsEn": [
+      "nobody should be put in prison",
+      "it's the best punishment for every crime",
+      "it's needed, but not for most prisoners",
+      "more prisons should be built"
+     ]
+    },
+    {
+     "q": "Cad a thuigeann tú ó scéal an chupáin tae?",
+     "options": [
+      "bhí bean an tí ag iarraidh airgid uaidh",
+      "bhí an fear óg ina chónaí léi",
+      "ní raibh an obair críochnaithe aige",
+      "bhí an bhean sásta leis faoi dheireadh"
+     ],
+     "answer": 3,
+     "en": "What do you understand from the story of the cup of tea?",
+     "optionsEn": [
+      "the woman of the house wanted money from him",
+      "the young man lived with her",
+      "he hadn't finished the work",
+      "the woman was satisfied with him in the end"
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"an duine ar a ndéantar coir\"?",
+     "options": [
+      "coirpeach",
+      "íospartach",
+      "príosúnach",
+      "oifigeach"
+     ],
+     "answer": 1,
+     "en": "Which word in the article means \"the person a crime is done to\"?",
+     "optionsEn": [
+      "coirpeach",
+      "íospartach",
+      "príosúnach",
+      "oifigeach"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 3
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 5
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 2
     }
    ]
   }
@@ -3027,82 +3321,367 @@
    ],
    "questions": [
     {
-     "q": "Who will be in court this evening?",
+     "q": "Cé a bheidh os comhair na cúirte tráthnóna?",
      "options": [
+      "an bheirt fhear",
+      "úinéir an bháid",
+      "an fear atá tríocha bliain d'aois"
+     ],
+     "answer": 2,
+     "en": "Who will be in court this evening?",
+     "optionsEn": [
       "both men",
       "the owner of the boat",
       "the man who is thirty"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What became of the money from the post office?",
+     "q": "Cad a tharla don airgead ó oifig an phoist?",
      "options": [
+      "fuarthas é ar fad",
+      "fuarthas cuid de",
+      "ní bhfuarthas aon chuid de"
+     ],
+     "answer": 0,
+     "en": "What became of the money from the post office?",
+     "optionsEn": [
       "all of it was found",
       "some of it was found",
       "none of it was found"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What was the result of the forgery case?",
+     "q": "Conas a chríochnaigh an cás faoi bhrionnú?",
      "options": [
+      "cuireadh an bhean i bpríosún",
+      "fuarthas an bhean neamhchiontach",
+      "níor tugadh aon bhreithiúnas"
+     ],
+     "answer": 1,
+     "en": "How did the forgery case end?",
+     "optionsEn": [
       "the woman was sent to prison",
       "the woman was not guilty",
       "there was no judgement"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Who is being questioned about perjury?",
+     "q": "Cé atá á cheistiú faoi mhionn éithigh?",
      "options": [
+      "an bheirt fhinnéithe",
+      "an bhean",
+      "an fostóir"
+     ],
+     "answer": 2,
+     "en": "Who is being questioned about perjury?",
+     "optionsEn": [
       "the two witnesses",
       "the woman",
       "the employer"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why was the lorry driver not believed?",
+     "q": "Cén fáth nár creideadh tiománaí an leoraí?",
      "options": [
+      "bhí an buidéal lán",
+      "ní raibh casacht air",
+      "ní raibh aon bhuidéal ann"
+     ],
+     "answer": 0,
+     "en": "Why was the lorry driver not believed?",
+     "optionsEn": [
       "the bottle was full",
       "he had no cough",
       "there was no bottle"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "For how long is he without a licence?",
+     "q": "Cá fhad a bheidh sé gan cheadúnas?",
      "options": [
+      "sé mhí",
+      "dhá bhliain",
+      "ocht mbliana"
+     ],
+     "answer": 1,
+     "en": "For how long will he be without a licence?",
+     "optionsEn": [
       "six months",
       "two years",
       "eight years"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What would Bríd like?",
+     "q": "Cad ba mhaith le Bríd?",
      "options": [
+      "go ngabhfaí an gadaí",
+      "go bhfaighfí an chuid eile den airgead",
+      "go dtiocfadh an gadaí isteach chun tae"
+     ],
+     "answer": 2,
+     "en": "What would Bríd like?",
+     "optionsEn": [
       "that the thief be arrested",
       "that the rest of the money be found",
       "that the thief come in for tea"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "In English: why was the purse stolen, according to the note?",
+     "q": "Cén fáth ar goideadh an sparán, de réir an nóta?",
      "accept": [
-      "the thief was hungry",
-      "because the thief was hungry",
-      "hunger",
-      "the person was hungry",
-      "because the person was hungry",
-      "he was hungry",
-      "because he was hungry",
-      "they were hungry",
-      "she was hungry",
-      "because they were hungry"
-     ]
+      "bhí ocras air",
+      "bhí ocras ar an ngadaí",
+      "mar go raibh ocras air",
+      "mar bhí ocras air",
+      "bhí ocras uirthi",
+      "bhí ocras orthu",
+      "ocras",
+      "de bharr ocrais",
+      "bhí ocras ar an duine"
+     ],
+     "en": "Why was the purse stolen, according to the note?"
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-18-h2",
+   "title": "Na bóithre roimh an Nollaig",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Niall, a garda sergeant, on Raidió an Chuain before Christmas",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh, a chairde. Niall Ó Briain is ainm dom, agus is sáirsint mé i stáisiún na nGardaí sa Chlochán.",
+      "en": "Hello, friends. My name is Niall Ó Briain, and I'm a sergeant in the Garda station in Clifden.",
+      "s": "Niall"
+     },
+     {
+      "x": "Iarradh orm cúpla focal a rá faoi na bóithre roimh an Nollaig.",
+      "en": "I was asked to say a few words about the roads before Christmas.",
+      "s": "Niall"
+     },
+     {
+      "x": "Ní scéal deas é, ach is scéal tábhachtach é.",
+      "en": "It isn't a nice story, but it's an important one.",
+      "s": "Niall"
+     }
+    ],
+    [
+     {
+      "x": "Anuraidh, idir an chéad lá de mhí na Nollag agus Lá Caille, stopadh trí chéad tiománaí ag seicphointí sa cheantar seo.",
+      "en": "Last year, between the first of December and New Year's Day, three hundred drivers were stopped at checkpoints in this area.",
+      "s": "Niall"
+     },
+     {
+      "x": "Bhí ceithre dhuine dhéag acu ar meisce.",
+      "en": "Fourteen of them were drunk.",
+      "s": "Niall"
+     },
+     {
+      "x": "Stopadh cúigear acu sin ar maidin, ar a mbealach chun na hoibre.",
+      "en": "Five of those were stopped in the morning, on their way to work.",
+      "s": "Niall"
+     },
+     {
+      "x": "Chodail siad cúpla uair an chloig, agus cheap siad go raibh siad ceart go leor.",
+      "en": "They slept a few hours, and they thought they were all right.",
+      "s": "Niall"
+     },
+     {
+      "x": "Ní raibh. Fanann an t-alcól sa chorp i bhfad níos faide ná mar a cheapann daoine.",
+      "en": "They weren't. Alcohol stays in the body much longer than people think.",
+      "s": "Niall"
+     }
+    ],
+    [
+     {
+      "x": "Is é an luas an dara fadhb.",
+      "en": "Speed is the second problem.",
+      "s": "Niall"
+     },
+     {
+      "x": "Tá an teorainn luais caoga ciliméadar san uair ar an bpríomhshráid, agus tríocha taobh amuigh den scoil.",
+      "en": "The speed limit is fifty kilometres an hour on the main street, and thirty outside the school.",
+      "s": "Niall"
+     },
+     {
+      "x": "An mhí seo caite, rugadh ar thiománaí ag dul thar an scoil ar ochtó.",
+      "en": "Last month, a driver was caught going past the school at eighty.",
+      "s": "Niall"
+     },
+     {
+      "x": "Dúirt sé liom go raibh deifir air.",
+      "en": "He told me he was in a hurry.",
+      "s": "Niall"
+     },
+     {
+      "x": "Cuireadh trí phointe pionóis ar a cheadúnas, agus gearradh fíneáil céad seasca euro air.",
+      "en": "Three penalty points were put on his licence, and he was fined a hundred and sixty euro.",
+      "s": "Niall"
+     }
+    ],
+    [
+     {
+      "x": "Agus ná déanaigí dearmad ar an gcrios sábhála.",
+      "en": "And don't forget the seat belt.",
+      "s": "Niall"
+     },
+     {
+      "x": "Bíonn ionadh orm fós cé mhéad duine a thiomáineann gan é, go háirithe ar thurais ghearra.",
+      "en": "I'm still surprised how many people drive without it, especially on short journeys.",
+      "s": "Niall"
+     },
+     {
+      "x": "Maraíodh fear óg ar bhóthar an chladaigh trí bliana ó shin, dhá chéad méadar óna theach féin.",
+      "en": "A young man was killed on the shore road three years ago, two hundred metres from his own house.",
+      "s": "Niall"
+     },
+     {
+      "x": "Ní raibh a chrios sábhála air.",
+      "en": "He wasn't wearing his seat belt.",
+      "s": "Niall"
+     }
+    ],
+    [
+     {
+      "x": "Mar sin, seo an méid a iarraim oraibh.",
+      "en": "So this is what I ask of you.",
+      "s": "Niall"
+     },
+     {
+      "x": "Má bhíonn deoch agaibh, fágaigí an carr sa bhaile, agus ná tiomáinigí an mhaidin dár gcionn ach oiread.",
+      "en": "If you have a drink, leave the car at home, and don't drive the next morning either.",
+      "s": "Niall"
+     },
+     {
+      "x": "Beidh bus breise ag rith ón mbaile go dtí an Clochán gach Aoine agus Satharn go dtí an Nollaig, ar dhá euro.",
+      "en": "An extra bus will run from the town to Clifden every Friday and Saturday until Christmas, for two euro.",
+      "s": "Niall"
+     },
+     {
+      "x": "Beidh seicphointí againn gach oíche, agus ar maidin freisin.",
+      "en": "We'll have checkpoints every night, and in the morning too.",
+      "s": "Niall"
+     },
+     {
+      "x": "Nollaig shona daoibh, agus tagaigí abhaile slán.",
+      "en": "Happy Christmas to you, and come home safe.",
+      "s": "Niall"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "sáirsint",
+     "en": "sergeant"
+    },
+    {
+     "x": "Lá Caille",
+     "en": "New Year's Day"
+    },
+    {
+     "x": "seicphointí",
+     "en": "checkpoints"
+    },
+    {
+     "x": "teorainn luais",
+     "en": "speed limit"
+    },
+    {
+     "x": "rugadh ar",
+     "en": "was caught"
+    },
+    {
+     "x": "crios sábhála",
+     "en": "seat belt"
+    },
+    {
+     "x": "ar thurais ghearra",
+     "en": "on short journeys"
+    },
+    {
+     "x": "bóthar an chladaigh",
+     "en": "the shore road"
+    },
+    {
+     "x": "bus breise",
+     "en": "an extra bus"
+    },
+    {
+     "x": "slán",
+     "en": "safe"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Is ______ mé i stáisiún na nGardaí sa Chlochán.",
+     "accept": [
+      "sáirsint"
+     ],
+     "en": "Gap: I'm a ______ in the Garda station in Clifden."
+    },
+    {
+     "q": "Stopadh ______ tiománaí ag seicphointí sa cheantar seo anuraidh.",
+     "accept": [
+      "trí chéad",
+      "300"
+     ],
+     "en": "Gap: ______ drivers were stopped at checkpoints in this area last year."
+    },
+    {
+     "q": "Bhí ______ acu ar meisce.",
+     "accept": [
+      "ceithre dhuine dhéag",
+      "14",
+      "ceathrar déag"
+     ],
+     "en": "Gap: ______ of them were drunk."
+    },
+    {
+     "q": "Stopadh cúigear acu ar maidin, ar a mbealach ______.",
+     "accept": [
+      "chun na hoibre",
+      "chun oibre",
+      "go dtí an obair",
+      "chuig an obair"
+     ],
+     "en": "Gap: five of them were stopped in the morning, on their way ______."
+    },
+    {
+     "q": "Tá an teorainn luais ______ ciliméadar san uair ar an bpríomhshráid.",
+     "accept": [
+      "caoga",
+      "50"
+     ],
+     "en": "Gap: the speed limit is ______ kilometres an hour on the main street."
+    },
+    {
+     "q": "Gearradh fíneáil ______ euro air.",
+     "accept": [
+      "céad seasca",
+      "céad agus seasca",
+      "céad is seasca",
+      "160"
+     ],
+     "en": "Gap: he was fined ______ euro."
+    },
+    {
+     "q": "Ní raibh a ______ air.",
+     "accept": [
+      "chrios sábhála",
+      "chrios"
+     ],
+     "en": "Gap: he wasn't wearing his ______."
+    },
+    {
+     "q": "Beidh bus breise ag rith gach ______ agus Satharn.",
+     "accept": [
+      "Aoine",
+      "Dé hAoine"
+     ],
+     "en": "Gap: an extra bus will run every ______ and Saturday."
     }
    ]
   }
@@ -3754,6 +4333,38 @@
       {
        "x": "Ní fhaca mé a n-aghaidheanna, agus ní dúradh aon ainm.",
        "en": "I didn't see their faces, and no name was said."
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr mar phionós do dhuine óg, dar leat, agus cén fáth?",
+     "en": "Picture 1: a young man alone in a prison cell, looking out through the bars. Picture 2: a group of young people in bright jackets cleaning paint off a wall in the town, with an officer watching. Compare them. Which do you think is the better punishment for a young person, and why?",
+     "s": "Eoin",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá fear óg ina shuí leis féin i gcillín, agus é ag féachaint amach trí na barraí.",
+       "en": "In the first picture a young man is sitting alone in a cell, looking out through the bars."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an bpríosún go mbíonn an pobal sábháilte uaidh ar feadh tamaill.",
+       "en": "The advantage of prison is that the public is safe from him for a while."
+      },
+      {
+       "x": "Ar an taobh eile, is minic nach bhfoghlaimíonn sé aon rud istigh ach conas coir eile a dhéanamh.",
+       "en": "On the other hand, he often learns nothing inside except how to commit another crime."
+      },
+      {
+       "x": "Sa dara pictiúr tá grúpa daoine óga ag glanadh balla, agus muintir na háite ag siúl tharstu.",
+       "en": "In the second picture a group of young people are cleaning a wall, and the local people are walking past them."
+      },
+      {
+       "x": "B'fhearr liom an dara pionós do dhuine nach ndearna ach loitiméireacht, ach do dhuine foréigneach níl aon rogha ann ach an príosún.",
+       "en": "I'd prefer the second punishment for someone who has only done vandalism, but for a violent person there's no choice but prison."
       }
      ]
     }

@@ -296,12 +296,16 @@
       var pl = D.el('ul', 'steps'); pap.parts.forEach(function (x) { var s = st.filter(function (z) { return z.part === x[2] && z.id === x[3]; })[0]; if (!s) return; var li = D.el('li', 'step ' + D.stepState(c.id, s)), a = D.el('a'); a.href = D.stepHash(c.id, s); a.appendChild(tick(D.stepState(c.id, s))); a.appendChild(D.el('span', 'no', '')); var t = D.el('span'); t.appendChild(D.el('b', null, x[0] + ': ')); t.appendChild(document.createTextNode(s.title)); t.appendChild(D.el('span', 'small muted', '  ' + x[1])); a.appendChild(t); li.appendChild(a); pl.appendChild(li); });
       ps.appendChild(pl); host.appendChild(ps);
     }
-    var pending = c.lessons.filter(function (x) { return !D.isDone(c.id, 'lesson', x.id); }), know = D.el('div', 'row'); know.style.marginTop = '26px'; host.appendChild(know);
+    /* 'I already know this unit' ticks every part of it (lessons, story, reading, listening, writing, test), so Home goes on to the next unit */
+    var pending = D.steps(c.id).filter(function (s) { return D.stepState(c.id, s) !== 'done'; }), know = D.el('div', 'row'); know.style.marginTop = '26px'; host.appendChild(know);
     function ask() {
       D.clear(know); if (!pending.length) return;
-      know.appendChild(D.btn('I already know the lessons in this unit', 'btn', function () {
-        D.clear(know); know.appendChild(D.el('p', null, 'Tick ' + plural(pending.length, 'lesson') + ' as done? You can still open them.'));
-        var yes = D.btn('Yes, tick them', 'btn primary', function () { pending.forEach(function (x) { D.done(c.id, 'lesson', x.id, { k: 1 }); }); D.toast('Lessons ticked.'); D.reroute(); }); know.appendChild(yes); know.appendChild(D.btn('Cancel', 'btn ghost', ask)); yes.focus();
+      know.appendChild(D.btn('I already know this unit', 'btn', function () {
+        D.clear(know); var te = pending.filter(function (s) { return s.part === 'test'; })[0];
+        know.appendChild(D.el('p', null, 'Tick all ' + plural(pending.length, 'part') + ' of this unit as done, lessons, reading, listening, writing and the test? You can still open them.'));
+        var yes = D.btn('Yes, tick them', 'btn primary', function () { pending.forEach(function (s) { D.done(c.id, s.part, s.id, { k: 1 }); }); D.toast('Unit ticked.'); D.reroute(); }); know.appendChild(yes);
+        if (te) { var ta = D.el('a', 'btn', 'Take the test to be sure'); ta.href = D.stepHash(c.id, te); know.appendChild(ta); }
+        know.appendChild(D.btn('Cancel', 'btn ghost', ask)); yes.focus();
       }));
       var i = D.units(c.band).indexOf(c), nu = D.units()[D.units().map(function (x) { return x.id; }).indexOf(c.id) + 1]; if (nu) { var a = D.el('a', 'btn ghost', 'Go to the next unit'); a.href = '#/ch/' + nu.id; know.appendChild(a); }
     }
@@ -404,6 +408,8 @@
     var bands = bandsOf();
     if (bands.length > 1) { var st = group('Your level', 'Home goes to the start of this level. Nothing you have done is lost.'); radios(st, 'Level', bands.map(function (b) { return [b, D.levelName(b)]; }), s.startBand || bands[0], function (v) { startLevel(v); }); }
     if (D.lang.code === 'es') { var vg = group('Vosotros'); radios(vg, 'The you all of Spain (vosotros) in verb tables', [['', 'Hide it'], ['y', 'Show it']], s.vosotros ? 'y' : '', function (v) { save('vosotros', !!v); }); }
+
+    if (D.tour) { var tg = group('The tour', 'A short walk round the desk, one stop at a time.'); tg.appendChild(D.btn('Take the tour again', 'btn', function () { D.tour.start(); })); }
 
     var bk = group('Back up and restore', 'Your work is kept in this browser only. Save a file now and then. Restoring adds to what is here and never overwrites it.');
     var row = D.el('div', 'row'); bk.appendChild(row);

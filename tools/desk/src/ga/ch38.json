@@ -2423,35 +2423,59 @@
    ],
    "questions": [
     {
-     "q": "How does Nina know that Nóra was expecting her?",
+     "q": "Conas a bhí a fhios ag Nina go raibh Nóra ag fanacht léi?",
+     "en": "How did Nina know that Nóra was waiting for her?",
      "options": [
+      "bhí an tine ar lasadh",
+      "bhí dhá chupán ar an mbord",
+      "dúirt Nóra a hainm"
+     ],
+     "optionsEn": [
       "the fire was lit",
       "there were two cups on the table",
-      "Nóra called her name"
+      "Nóra said her name"
      ],
      "answer": 1
     },
     {
-     "q": "Where was Nóra's father in the evenings?",
+     "q": "Cá mbíodh athair Nóra san oíche?",
+     "en": "Where did Nóra's father use to be at night?",
      "options": [
+      "sa bhád",
+      "sa cheardlann",
+      "sa chaife"
+     ],
+     "optionsEn": [
       "in the boat",
       "in the workshop",
-      "at the café"
+      "in the café"
      ],
      "answer": 0
     },
     {
-     "q": "What did the two children do at the last line of the verse?",
+     "q": "Cad a dhéanadh na páistí ag an líne dheireanach?",
+     "en": "What did the children use to do at the last line?",
      "options": [
-      "they sang it alone",
+      "chanaidís leo féin í",
+      "dhéanaidís gáire faoina máthair",
+      "bhídís ag crónán lena máthair"
+     ],
+     "optionsEn": [
+      "they sang it on their own",
       "they laughed at their mother",
       "they hummed with their mother"
      ],
      "answer": 2
     },
     {
-     "q": "Who shut the door after Liam?",
+     "q": "Cé a dhún an doras i ndiaidh Liam?",
+     "en": "Who shut the door after Liam?",
      "options": [
+      "Nóra",
+      "a mháthair",
+      "Liam féin"
+     ],
+     "optionsEn": [
       "Nóra",
       "his mother",
       "Liam himself"
@@ -2459,26 +2483,44 @@
      "answer": 0
     },
     {
-     "q": "Why does everyone in the town hum at that place in the song?",
+     "q": "Cén fáth a mbíodh muintir an bhaile ag crónán ag an áit sin?",
+     "en": "Why did the people of the town use to hum at that place?",
      "options": [
-      "nobody ever knew the words",
-      "Nóra asked them to",
+      "ní raibh na focail riamh ag aon duine",
+      "d'iarr Nóra orthu é a dhéanamh",
+      "rinne siad aithris ar mháthair Nóra"
+     ],
+     "optionsEn": [
+      "nobody ever had the words",
+      "Nóra asked them to do it",
       "they copied Nóra's mother"
      ],
      "answer": 2
     },
     {
-     "q": "Why does Nina not ask for Nóra's line again?",
+     "q": "Cén fáth nach n-iarrann Nina líne Nóra arís?",
+     "en": "Why does Nina not ask for Nóra's line again?",
      "options": [
+      "tá dearmad déanta ag Nóra uirthi",
+      "deir Nóra nach dtabharfaidh sí di í",
+      "tá Liam ina sheasamh ag an doras"
+     ],
+     "optionsEn": [
       "Nóra has forgotten it",
-      "Nóra says she won't give it",
-      "Liam is at the door"
+      "Nóra says she won't give it to her",
+      "Liam is standing at the door"
      ],
      "answer": 1
     },
     {
-     "q": "Where did Eibhlín use to sing the verse?",
+     "q": "Cá gcanadh Eibhlín an véarsa?",
+     "en": "Where did Eibhlín use to sing the verse?",
      "options": [
+      "i Londain",
+      "i nDún Chaoin",
+      "ar an raidió"
+     ],
+     "optionsEn": [
       "in London",
       "in Dún Chaoin",
       "on the radio"
@@ -2486,10 +2528,12 @@
      "answer": 0
     },
     {
-     "q": "In English: before what day does Eibhlín want Nina to come?",
+     "q": "Cathain ba cheart do Nina teacht, dar le hEibhlín?",
+     "en": "According to Eibhlín, when should Nina come?",
      "accept": [
-      "Wednesday",
-      "before Wednesday"
+      "roimh an gCéadaoin",
+      "go luath, roimh an gCéadaoin",
+      "go luath"
      ]
     }
    ]
@@ -2622,8 +2666,14 @@
    ],
    "questions": [
     {
-     "q": "How often did the postman go to the island?",
+     "q": "Cathain a théadh fear an phoist go dtí an t-oileán?",
+     "en": "When did the postman use to go to the island?",
      "options": [
+      "gach lá",
+      "dhá uair sa tseachtain",
+      "uair sa mhí"
+     ],
+     "optionsEn": [
       "every day",
       "twice a week",
       "once a month"
@@ -2631,8 +2681,14 @@
      "answer": 1
     },
     {
-     "q": "What made the way home longer?",
+     "q": "Cén fáth a dtógadh sé dhá uair an chloig air teacht ar ais?",
+     "en": "Why did it take him two hours to come back?",
      "options": [
+      "an ghaoth",
+      "na rónta",
+      "an mála trom"
+     ],
+     "optionsEn": [
       "the wind",
       "the seals",
       "the heavy bag"
@@ -2640,8 +2696,14 @@
      "answer": 0
     },
     {
-     "q": "Why did he read Síle's letters to her?",
+     "q": "Cén fáth a léadh sé litreacha Shíle di?",
+     "en": "Why did he use to read Síle's letters to her?",
      "options": [
+      "bhí a súile go dona",
+      "bhí na litreacha i mBéarla",
+      "ní raibh sí in ann léamh"
+     ],
+     "optionsEn": [
       "her eyes were bad",
       "the letters were in English",
       "she couldn't read"
@@ -2649,8 +2711,14 @@
      "answer": 2
     },
     {
-     "q": "Who wrote the letter that he read that winter?",
+     "q": "Cé a scríobh an litir a léigh sé di an geimhreadh sin?",
+     "en": "Who wrote the letter that he read to her that winter?",
      "options": [
+      "mac Shíle",
+      "fear an phoist",
+      "comharsa i mBostún"
+     ],
+     "optionsEn": [
       "Síle's son",
       "the postman",
       "a neighbour in Boston"
@@ -2658,31 +2726,42 @@
      "answer": 1
     },
     {
-     "q": "Did Síle know?",
+     "q": "An raibh a fhios ag Síle cé a scríobh an litir?",
+     "en": "Did Síle know who wrote the letter?",
      "options": [
-      "Yes, it seems so",
+      "Bhí, is dóigh liom",
+      "Ní raibh, chreid sí é",
+      "D'inis a mac di ina dhiaidh sin"
+     ],
+     "optionsEn": [
+      "Yes, I think so",
       "No, she believed him",
       "Her son told her later"
      ],
      "answer": 0
     },
     {
-     "q": "How is the island now?",
+     "q": "Conas atá an t-oileán anois?",
+     "en": "How is the island now?",
      "options": [
+      "tá seacht dteaghlach ann",
+      "tá daoine i dteach Shíle amháin",
+      "níl aon duine ina chónaí ann"
+     ],
+     "optionsEn": [
       "there are seven families",
-      "only Síle's house is lived in",
+      "there are people in Síle's house only",
       "nobody lives there"
      ],
      "answer": 2
     },
     {
-     "q": "In English: what did Síle always give him?",
+     "q": "Cad a thugadh Síle dó i gcónaí?",
+     "en": "What did Síle always give him?",
      "accept": [
-      "an egg and a cake",
-      "egg and cake",
-      "a cake and an egg",
-      "eggs and cake",
-      "an egg and cake"
+      "ubh agus cáca",
+      "cáca agus ubh",
+      "ubh is cáca"
      ]
     }
    ]
@@ -2820,26 +2899,44 @@
    ],
    "questions": [
     {
-     "q": "What was special about Bríd's doll?",
+     "q": "Cad a bhí speisialta faoi bhábóg Bhríde?",
+     "en": "What was special about Bríd's doll?",
      "options": [
+      "bhí cos amháin uirthi",
+      "bhí gruaig fhada uirthi",
+      "tháinig sí ó Mheiriceá"
+     ],
+     "optionsEn": [
       "it had one leg",
-      "it had real hair",
+      "it had long hair",
       "it came from America"
      ],
      "answer": 0
     },
     {
-     "q": "Why did the children never say that the day was boring?",
+     "q": "Cén fáth nach ndeiridís riamh go raibh an lá leadránach?",
+     "en": "Why did they never use to say that the day was boring?",
      "options": [
+      "bhí an iomarca cluichí acu",
+      "gheobhaidís tuilleadh oibre",
+      "chloisfeadh an máistir iad"
+     ],
+     "optionsEn": [
       "they had too many games",
-      "they would be given more work",
+      "they would get more work",
       "the master would hear them"
      ],
      "answer": 1
     },
     {
-     "q": "Who used to run after Seán and his friends?",
+     "q": "Cé a ritheadh i ndiaidh Sheáin agus a chairde?",
+     "en": "Who used to run after Seán and his friends?",
      "options": [
+      "an Captaen",
+      "an máistir scoile",
+      "Bríd"
+     ],
+     "optionsEn": [
       "the Captain",
       "the schoolmaster",
       "Bríd"
@@ -2847,8 +2944,14 @@
      "answer": 2
     },
     {
-     "q": "What did the Captain do when the boys were in his boat?",
+     "q": "Cad a dhéanadh an Captaen nuair a bhíodh na buachaillí ina bhád?",
+     "en": "What did the Captain use to do when the boys were in his boat?",
      "options": [
+      "d'fhanadh sé ciúin",
+      "chuireadh sé amach iad",
+      "ghlaodh sé ar a máithreacha"
+     ],
+     "optionsEn": [
       "he kept quiet",
       "he put them out",
       "he called their mothers"
@@ -2856,30 +2959,42 @@
      "answer": 0
     },
     {
-     "q": "Róisín thinks that one thing was unfair long ago. What?",
+     "q": "Cad nach maith le Róisín faoin seansaol?",
+     "en": "What does Róisín not like about the old life?",
      "options": [
+      "ní bhíodh fón ag na páistí",
+      "bhíodh na cailíní ag obair",
+      "bhíodh obair bhaile ann gach oíche"
+     ],
+     "optionsEn": [
       "the children had no phones",
-      "the boys played and the girls worked",
-      "there was too much homework"
+      "the girls used to be working",
+      "there was homework every night"
      ],
      "answer": 1
     },
     {
-     "q": "What has Róisín in common with Seán?",
+     "q": "Cad a rinne Róisín, mar a rinne Seán fadó?",
+     "en": "What has Róisín done, as Seán did long ago?",
      "options": [
-      "she hides in the boat",
-      "she plays in front of the café",
-      "she has broken a window"
+      "chuaigh sí i bhfolach sa bhád",
+      "d'imir sí os comhair an chaife",
+      "bhris sí fuinneog amháin"
+     ],
+     "optionsEn": [
+      "she hid in the boat",
+      "she played in front of the café",
+      "she broke one window"
      ],
      "answer": 2
     },
     {
-     "q": "In English: what does Bríd like best about life now?",
+     "q": "Cad is fearr le Bríd faoin saol anois?",
+     "en": "What does Bríd like best about life now?",
      "accept": [
-      "central heating",
-      "the central heating",
-      "the heating",
-      "heating"
+      "an teas lárnach",
+      "teas lárnach",
+      "an teas"
      ]
     }
    ]
@@ -3061,8 +3176,14 @@
    ],
    "questions": [
     {
-     "q": "How often did the woman of the house bring her tea?",
+     "q": "Cé mhéad uair a thug bean an tí cupán tae di?",
+     "en": "How many times did the woman of the house give her a cup of tea?",
      "options": [
+      "gach maidin",
+      "uair amháin",
+      "gach Domhnach"
+     ],
+     "optionsEn": [
       "every morning",
       "once",
       "every Sunday"
@@ -3070,8 +3191,14 @@
      "answer": 1
     },
     {
-     "q": "How many fireplaces did she have to clean?",
+     "q": "Cé mhéad teallach a ghlanadh sí?",
+     "en": "How many fireplaces did she use to clean?",
      "options": [
+      "cúig cinn",
+      "sé cinn",
+      "seacht gcinn"
+     ],
+     "optionsEn": [
       "five",
       "six",
       "seven"
@@ -3079,17 +3206,29 @@
      "answer": 1
     },
     {
-     "q": "How many letters did Siobhán get in the big house?",
+     "q": "Cé mhéad litir a fuair Siobhán sa teach mór?",
+     "en": "How many letters did Siobhán get in the big house?",
      "options": [
-      "one",
-      "one a month",
-      "none"
+      "fuair sí ceann amháin",
+      "fuair sí ceann gach mí",
+      "ní bhfuair sí ceann ar bith"
+     ],
+     "optionsEn": [
+      "she got one",
+      "she got one a month",
+      "she didn't get any"
      ],
      "answer": 0
     },
     {
-     "q": "When did the girls eat meat?",
+     "q": "Cathain a d'itheadh na cailíní feoil?",
+     "en": "When did the girls use to eat meat?",
      "options": [
+      "faoi Nollaig amháin",
+      "i ndiaidh gach cóisire",
+      "ar an Domhnach"
+     ],
+     "optionsEn": [
       "only at Christmas",
       "after every party",
       "on Sundays"
@@ -3097,8 +3236,14 @@
      "answer": 2
     },
     {
-     "q": "Who broke the plate?",
+     "q": "Cé a bhris an pláta?",
+     "en": "Who broke the plate?",
      "options": [
+      "Úna",
+      "Siobhán",
+      "fear an tí"
+     ],
+     "optionsEn": [
       "Úna",
       "Siobhán",
       "the man of the house"
@@ -3106,24 +3251,37 @@
      "answer": 1
     },
     {
-     "q": "Why was Úna gone in the morning?",
+     "q": "Cén fáth a raibh Úna imithe ar maidin?",
+     "en": "Why was Úna gone in the morning?",
      "options": [
-      "she had found a job in London",
-      "she was sick",
-      "she took the blame"
+      "fuair sí post i Londain",
+      "bhí sí tinn an oíche sin",
+      "dúirt sí gur bhris sí féin é"
+     ],
+     "optionsEn": [
+      "she got a job in London",
+      "she was sick that night",
+      "she said that she broke it herself"
      ],
      "answer": 2
     },
     {
-     "q": "What was in the parcel from London?",
+     "q": "Cad a bhí sa bheart as Londain?",
+     "en": "What was in the parcel from London?",
      "options": [
+      "pláta",
+      "litir",
+      "grianghraf"
+     ],
+     "optionsEn": [
       "a plate",
       "a letter",
       "a photograph"
      ],
      "answer": 0
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

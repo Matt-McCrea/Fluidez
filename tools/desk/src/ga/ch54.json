@@ -2109,77 +2109,120 @@
    ],
    "questions": [
     {
-     "q": "Why did Róisín find the page?",
+     "q": "Cén fáth ar aimsigh Róisín an leathanach?",
      "options": [
+      "chonaic sí an té a d'fhág an leabhar",
+      "féachann sí ar an leathanach deireanach ar dtús i gcónaí",
+      "bhí sí ag fanacht leis an leabhar sin"
+     ],
+     "answer": 1,
+     "en": "Why did Róisín find the page?",
+     "optionsEn": [
       "she saw who left the book",
       "she always looks at the end of a book first",
       "she had been waiting for that book"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What is on the page that is not in the official minutes?",
+     "q": "Cad atá ar an mbileog nach bhfuil sna miontuairiscí oifigiúla?",
      "options": [
+      "coinníoll agus uimhreacha",
+      "ainmneacha na ndaoine a vótáil",
+      "síniú Threasa"
+     ],
+     "answer": 0,
+     "en": "What is on the page that is not in the official minutes?",
+     "optionsEn": [
       "a condition and figures",
       "the names of those who voted",
       "Treasa's signature"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What makes Nina and Róisín think they know the writer?",
+     "q": "Cén leid atá acu faoin té a scríobh é?",
      "options": [
+      "an síniú",
+      "an dúch gorm",
+      "an chaoi a scríobhtar uimhir"
+     ],
+     "answer": 2,
+     "en": "What makes Nina and Róisín think they know the writer?",
+     "optionsEn": [
       "the signature",
       "the blue ink",
       "the way a number is written"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "How does Nina handle the recipe afterwards, and why?",
+     "q": "Conas a láimhseálann Nina an t-oideas ina dhiaidh sin, agus cén fáth?",
      "options": [
+      "go tapa, mar tá sé sean",
+      "go cúramach, mar gheall ar an rud a thaispeánann sé",
+      "go garbh, mar tá fearg uirthi"
+     ],
+     "answer": 1,
+     "en": "How does Nina handle the recipe afterwards, and why?",
+     "optionsEn": [
       "quickly, because it is old",
       "gently, for what it shows",
       "badly, because she is angry"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Deirdre tell Nina she may do?",
+     "q": "Cad a deir Deirdre atá ceadaithe do Nina?",
      "options": [
+      "gach rud faoin gcruinniú a iarraidh",
+      "a rá cé a scríobh é, dar léi",
+      "an leathanach a fhoilsiú"
+     ],
+     "answer": 0,
+     "en": "What does Deirdre tell Nina she may do?",
+     "optionsEn": [
       "ask for everything about the meeting",
       "say who she thinks wrote it",
       "print the page"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does Deirdre say about staying silent?",
+     "q": "Cad a deir Deirdre faoin tost?",
      "options": [
+      "tá sé in aghaidh an dlí",
+      "cosnóidh an dlí Nina",
+      "is faoi Nina féin atá sé"
+     ],
+     "answer": 2,
+     "en": "What does Deirdre say about staying silent?",
+     "optionsEn": [
       "it is against the law",
       "the law will protect Nina",
       "Nina has to decide that herself"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What does Máire let Nina understand about the visitor?",
+     "q": "Cad a thugann Máire le fios faoin gcuairteoir?",
      "options": [
+      "gur strainséir a bhí ann",
+      "go bhfuil an duine sin buartha",
+      "go dtiocfaidh an duine ar ais"
+     ],
+     "answer": 1,
+     "en": "What does Máire let Nina understand about the visitor?",
+     "optionsEn": [
       "that it was a stranger",
       "that the person is troubled",
       "that the person will be back"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "In English: what number is on the page?",
+     "q": "Cén uimhir atá sa chúinne ar an leathanach?",
      "accept": [
-      "three",
+      "a trí",
+      "trí",
       "3",
-      "number three",
-      "page three",
-      "the number three"
-     ]
+      "uimhir a trí",
+      "leathanach a trí"
+     ],
+     "en": "What number is in the corner of the page?"
     }
    ]
   }
@@ -2343,65 +2386,102 @@
    ],
    "questions": [
     {
-     "q": "You live in Spain and you want to see some minutes. What applies?",
+     "q": "Tá tú i do chónaí sa Spáinn, agus ba mhaith leat miontuairiscí a fheiceáil. Cad atá fíor?",
      "options": [
+      "caithfidh tú é a iarraidh trí aturnae",
+      "is féidir leat é a iarraidh, agus ní gá duit a rá cén fáth",
+      "is féidir leat é a iarraidh má thugann tú cúis mhaith"
+     ],
+     "answer": 1,
+     "en": "You live in Spain and you want to see some minutes. What applies?",
+     "optionsEn": [
       "you must ask through a solicitor",
       "you may ask, and needn't say why",
       "you may ask if you give a good reason"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What do you need if you ask for someone else?",
+     "q": "Cad atá uait má iarrann tú thar ceann duine eile?",
      "options": [
+      "litir a shínigh an duine sin",
+      "dáta breithe an duine",
+      "cead ón gcúirt"
+     ],
+     "answer": 0,
+     "en": "What do you need if you ask for someone else?",
+     "optionsEn": [
       "a letter that the person signed",
       "the person's date of birth",
       "the permission of the court"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "When is there something to pay?",
+     "q": "Cathain a bhíonn rud le híoc?",
      "options": [
+      "nuair a dhéanann tú an t-iarratas",
+      "nuair a iarrann tú grianghraif",
+      "nuair a bhíonn an cuardach fada"
+     ],
+     "answer": 2,
+     "en": "When is there something to pay?",
+     "optionsEn": [
       "when you make the application",
       "when you ask for photographs",
       "when the search is long"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "A committee writes only: The notebook cannot be found. Is that a proper answer?",
+     "q": "Ní scríobhann coiste ach: Níl an leabhar nótaí le fáil. An freagra ceart é sin?",
      "options": [
+      "is ea, má tá sé i scríbhinn",
+      "ní hea, caithfidh sé a rá cár cuardaíodh é",
+      "ní hea, caithfidh an Coimisinéir é a sheoladh"
+     ],
+     "answer": 1,
+     "en": "A committee writes only: The notebook cannot be found. Is that a proper answer?",
+     "optionsEn": [
       "yes, if it is in writing",
       "no, it must say where it looked",
       "no, it must be sent by the Commissioner"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Who looks at an appeal first?",
+     "q": "Cé a fhéachann ar achomharc ar dtús?",
      "options": [
+      "oifigeach eile den chomhlacht céanna",
+      "an t-oifigeach a d'fhreagair roimhe",
+      "an Coimisinéir"
+     ],
+     "answer": 0,
+     "en": "Who looks at an appeal first?",
+     "optionsEn": [
       "another officer of the same body",
       "the officer who answered before",
       "the Commissioner"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What is forbidden while an appeal is going on?",
+     "q": "Cad nach bhfuil ceadaithe fad is atá achomharc ar siúl?",
      "options": [
+      "an dara hiarratas a dhéanamh",
+      "labhairt leis an gCoimisinéir",
+      "taifead a scriosadh"
+     ],
+     "answer": 2,
+     "en": "What is forbidden while an appeal is going on?",
+     "optionsEn": [
       "making a second application",
       "talking to the Commissioner",
       "destroying a record"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "In English: how long do you have to appeal?",
+     "q": "Cé mhéad ama atá agat chun achomharc a dhéanamh?",
      "accept": [
-      "four weeks",
-      "4 weeks"
-     ]
+      "ceithre seachtaine",
+      "4 seachtaine"
+     ],
+     "en": "How long do you have to appeal?"
     }
    ]
   },
@@ -2422,6 +2502,10 @@
      {
       "x": "Bhí sí ina cónaí ann le naoi mbliana, agus d'íoc sí an cíos gach mí dá raibh sí ann.",
       "en": "She had been living there for nine years, and she had paid the rent every month that she was there."
+     },
+     {
+      "x": "Ní raibh sí riamh i gcúirt, agus ní raibh aithne aici ar aturnae ar bith.",
+      "en": "She had never been in a court, and she didn't know any solicitor."
      }
     ],
     [
@@ -2432,6 +2516,14 @@
      {
       "x": "Cibé áit ar chuir sí ceist, dúradh an rud céanna léi: níl aon rud le déanamh.",
       "en": "Wherever she asked, she was told the same thing: there is nothing to be done."
+     },
+     {
+      "x": "Dúirt an chomhairle léi go mbeadh uirthi fanacht dhá bhliain ar theach eile.",
+      "en": "The council told her that she would have to wait two years for another house."
+     },
+     {
+      "x": "Dúirt cara léi go gcosnódh aturnae dhá mhíle euro ar a laghad, agus ní raibh a leithéid d'airgead aici.",
+      "en": "A friend told her that a solicitor would cost two thousand euro at least, and she had no such money."
      },
      {
       "x": "Cheap mé go raibh an dlí rómhór dom.",
@@ -2454,6 +2546,10 @@
       "en": "It took her three weeks."
      },
      {
+      "x": "Bhí sí ag obair i siopa i rith an lae, mar sin is ag bord na cistine a léigh sí é, san oíche.",
+      "en": "She was working in a shop during the day, so it was at the kitchen table that she read it, at night."
+     },
+     {
       "x": "Scríobh sí síos gach focal nár thuig sí, agus bhí dhá chóipleabhar lán sular chríochnaigh sí.",
       "en": "She wrote down every word that she didn't understand, and two copybooks were full before she finished."
      },
@@ -2464,10 +2560,6 @@
      {
       "x": "An té atá ina chónaí in áit le níos mó ná sé mhí, ní féidir é a chur amach gan fógra ceart, agus ní mór cúis a lua san fhógra.",
       "en": "A person who has been living in a place for more than six months cannot be put out without proper notice, and a reason must be given in the notice."
-     },
-     {
-      "x": "Ní raibh cúis ar bith luaite sa litir a fuair sise.",
-      "en": "There was no reason given in the letter that she got."
      }
     ],
     [
@@ -2476,12 +2568,12 @@
       "en": "She made a complaint to the tenancy tribunal."
      },
      {
-      "x": "Diúltaíodh di an chéad uair, mar ní raibh an fhoirm cheart aici.",
-      "en": "She was refused the first time, because she didn't have the right form."
-     },
-     {
       "x": "Cé go raibh sí ar tí éirí as, rinne sí achomharc, agus i mí Iúil tugadh lá di.",
       "en": "Although she was about to give up, she appealed, and in July she was given a day."
+     },
+     {
+      "x": "Ar maidin an lae sin, d'éirigh sí ag a cúig, agus léigh sí an fhoráil arís ag bord na cistine.",
+      "en": "On the morning of that day, she got up at five, and read the provision again at the kitchen table."
      },
      {
       "x": "Tháinig triúr thar ceann an úinéara: beirt aturnaetha agus urlabhraí.",
@@ -2490,7 +2582,9 @@
      {
       "x": "Tháinig Caitríona léi féin, agus na cóipleabhair faoina lámh aici.",
       "en": "Caitríona came by herself, with the copybooks under her arm."
-     },
+     }
+    ],
+    [
      {
       "x": "D'fhiafraigh duine de na haturnaetha díom cén cháilíocht a bhí agam sa dlí.",
       "en": "One of the solicitors asked me what qualification I had in law.",
@@ -2499,6 +2593,26 @@
      {
       "x": "Dúirt mé leis go raibh mé in ann léamh, agus d'iarr mé air leathanach a naoi a oscailt.",
       "en": "I told him that I could read, and I asked him to open page nine.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Léigh sé an fhoráil os ard, agus d'fhéach sé ar an urlabhraí.",
+      "en": "He read the provision out loud, and he looked at the spokesperson.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Ní dúirt aon duine den triúr focal ar feadh nóiméid.",
+      "en": "None of the three said a word for a minute.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Ansin d'iarr duine acu sos deich nóiméad.",
+      "en": "Then one of them asked for a ten-minute break.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Nuair a tháinig siad ar ais, níor luaigh siad leathanach a naoi arís.",
+      "en": "When they came back, they didn't mention page nine again.",
       "s": "Caitríona"
      }
     ],
@@ -2512,12 +2626,24 @@
       "en": "The tribunal said that her rights had been broken and that she was due compensation."
      },
      {
+      "x": "Fuair sí ceithre mhíle euro mar chúiteamh.",
+      "en": "She got four thousand euro in compensation."
+     },
+     {
+      "x": "Ní dhearna an t-úinéir nua achomharc, agus níor labhair sé léi riamh ó shin.",
+      "en": "The new owner didn't appeal, and he has never spoken to her since."
+     },
+     {
       "x": "Tá sí ina cónaí san árasán fós.",
       "en": "She is still living in the apartment."
      },
      {
       "x": "Tá an cíos níos airde anois, ach is de réir an dlí a ardaíodh é.",
       "en": "The rent is higher now, but it was raised according to the law."
+     },
+     {
+      "x": "Íocann sí é ar an gcéad lá de gach mí, agus coinníonn sí an admháil.",
+      "en": "She pays it on the first day of every month, and she keeps the receipt."
      }
     ],
     [
@@ -2530,8 +2656,12 @@
       "en": "It doesn't matter what story they have, she asks them the same question: did you read all that you signed?"
      },
      {
-      "x": "Ní mise an duine is cliste dá bhfuil sa teach seo.",
-      "en": "I'm not the cleverest person in this house.",
+      "x": "Ní ghlacann sí airgead ó aon duine, ach fágann cuid acu cáca nó buidéal fíona ar leac an dorais.",
+      "en": "She takes no money from anyone, but some of them leave a cake or a bottle of wine on the doorstep."
+     },
+     {
+      "x": "Ní thugaim comhairle dlí d'aon duine. Léimid an t-acht le chéile, sin an méid.",
+      "en": "I don't give anyone legal advice. We read the act together, that's all.",
       "s": "Caitríona"
      },
      {
@@ -2569,77 +2699,216 @@
     {
      "x": "a lua",
      "en": "to mention, to give"
+    },
+    {
+     "x": "cúirt",
+     "en": "court"
+    },
+    {
+     "x": "go gcosnódh",
+     "en": "that it would cost"
+    },
+    {
+     "x": "os ard",
+     "en": "out loud"
+    },
+    {
+     "x": "leac an dorais",
+     "en": "the doorstep"
+    },
+    {
+     "x": "admháil",
+     "en": "receipt"
     }
    ],
    "questions": [
     {
-     "q": "What was wrong with the letter in law?",
+     "q": "Cén t-alt ina ndeirtear cén fáth nach ndeachaigh sí chuig aturnae?",
      "options": [
-      "it gave no reason",
-      "it came in February",
-      "it was sent to the wrong person"
+      "Alt 2",
+      "Alt 4",
+      "Alt 5",
+      "Alt 6"
      ],
-     "answer": 0
-    },
-    {
-     "q": "Why did she go to the library?",
-     "options": [
-      "a solicitor sent her there",
-      "she had nowhere else to read",
-      "the law was hers too"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What made the act hard for her?",
-     "options": [
-      "only one copy could be found",
-      "she had left school young",
-      "it was not in Irish"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why was she refused the first time?",
-     "options": [
-      "she used the wrong form",
-      "she came too late",
-      "she had no solicitor"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "How did she answer the solicitor who asked about her qualification?",
-     "options": [
-      "she showed him a certificate",
-      "she said she didn't need to answer",
-      "she said she could read"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What is true about the rent now?",
-     "options": [
-      "it is lower than before",
-      "it went up legally",
-      "she doesn't pay it"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "In English: what does she ask everyone who comes to her?",
-     "accept": [
-      "did you read all that you signed",
-      "did you read everything you signed",
-      "did you read what you signed",
-      "whether they read all that they signed",
-      "whether they read what they signed",
-      "if they read what they signed",
-      "if they read everything they signed",
-      "have you read everything you signed",
-      "have you read what you signed",
-      "did they read all that they signed"
+     "answer": 0,
+     "en": "Which paragraph says why she didn't go to a solicitor?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 5",
+      "Paragraph 6"
      ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Trí seachtaine ag bord na cistine?",
+     "options": [
+      "Alt 1",
+      "Alt 3",
+      "Alt 5",
+      "Alt 7"
+     ],
+     "answer": 1,
+     "en": "Which paragraph would this title suit best: Three weeks at the kitchen table?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 3",
+      "Paragraph 5",
+      "Paragraph 7"
+     ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear nár labhair lucht an úinéara nuair a léadh an fhoráil?",
+     "options": [
+      "Alt 1",
+      "Alt 3",
+      "Alt 4",
+      "Alt 5"
+     ],
+     "answer": 3,
+     "en": "Which paragraph says that the owner's people didn't speak when the provision was read?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 5"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Diúltaíodh di an chéad uair, mar ní raibh an fhoirm cheart aici.",
+      "Ní raibh cúis ar bith luaite sa litir a fuair sise.",
+      "Chuir an t-úinéir nua glao uirthi an oíche sin chun a leithscéal a ghabháil.",
+      "Ní mise an duine is cliste dá bhfuil sa teach seo."
+     ],
+     "answer": 1,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "She was refused the first time, because she didn't have the right form.",
+      "There was no reason given in the letter that she got.",
+      "The new owner rang her that night to apologise.",
+      "I'm not the cleverest person in this house."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Ní raibh cúis ar bith luaite sa litir a fuair sise.",
+      "Ní mise an duine is cliste dá bhfuil sa teach seo.",
+      "Chuir an t-úinéir nua glao uirthi an oíche sin chun a leithscéal a ghabháil.",
+      "Diúltaíodh di an chéad uair, mar ní raibh an fhoirm cheart aici."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "There was no reason given in the letter that she got.",
+      "I'm not the cleverest person in this house.",
+      "The new owner rang her that night to apologise.",
+      "She was refused the first time, because she didn't have the right form."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Ní mise an duine is cliste dá bhfuil sa teach seo.",
+      "Chuir an t-úinéir nua glao uirthi an oíche sin chun a leithscéal a ghabháil.",
+      "Ní raibh cúis ar bith luaite sa litir a fuair sise.",
+      "Diúltaíodh di an chéad uair, mar ní raibh an fhoirm cheart aici."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "I'm not the cleverest person in this house.",
+      "The new owner rang her that night to apologise.",
+      "There was no reason given in the letter that she got.",
+      "She was refused the first time, because she didn't have the right form."
+     ]
+    },
+    {
+     "q": "Cé mhéad a fuair sí mar chúiteamh?",
+     "options": [
+      "míle euro",
+      "dhá mhíle euro",
+      "ceithre mhíle euro",
+      "naoi míle euro"
+     ],
+     "answer": 2,
+     "en": "How much did she get in compensation?",
+     "optionsEn": [
+      "a thousand euro",
+      "two thousand euro",
+      "four thousand euro",
+      "nine thousand euro"
+     ]
+    },
+    {
+     "q": "Cad a cheapann an scríbhneoir faoi Chaitríona?",
+     "options": [
+      "gur cheart di aturnae a bheith aici",
+      "gur bean chróga chliste í",
+      "go raibh an t-ádh dearg léi",
+      "gur chaill sí an iomarca ama"
+     ],
+     "answer": 1,
+     "en": "What does the writer think of Caitríona?",
+     "optionsEn": [
+      "that she should have a solicitor",
+      "that she is a brave, clever woman",
+      "that she was very lucky",
+      "that she lost too much time"
+     ]
+    },
+    {
+     "q": "Cén fáth, is dócha, nach ndúirt aon duine den triúr focal?",
+     "options": [
+      "Bhí siad tuirseach.",
+      "Níor chuala siad an fhoráil.",
+      "Bhí siad ag fanacht leis an úinéir.",
+      "Thuig siad go raibh an dlí ar a taobh."
+     ],
+     "answer": 3,
+     "en": "Why, probably, did none of the three say a word?",
+     "optionsEn": [
+      "They were tired.",
+      "They didn't hear the provision.",
+      "They were waiting for the owner.",
+      "They understood that the law was on her side."
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"airgead a thugtar do dhuine nuair a rinneadh éagóir air\"?",
+     "options": [
+      "cúiteamh",
+      "cíos",
+      "cáilíocht",
+      "táille"
+     ],
+     "answer": 0,
+     "en": "Which word in the text means \"money given to a person when they were wronged\"?",
+     "optionsEn": [
+      "cúiteamh",
+      "cíos",
+      "cáilíocht",
+      "táille"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 3,
+     "at": 6
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 1
+    },
+    {
+     "id": "C",
+     "para": 7,
+     "at": 4
     }
    ]
   }
@@ -2816,74 +3085,351 @@
    ],
    "questions": [
     {
-     "q": "Why shouldn't you write on the document?",
+     "q": "Cén fáth nár cheart duit aon rud a scríobh ar an doiciméad?",
      "options": [
+      "d'fhéadfadh daoine a rá gur tusa a scríobh é",
+      "laghdódh sé a luach",
+      "bheadh fearg ar an úinéir"
+     ],
+     "answer": 0,
+     "en": "Why shouldn't you write on the document?",
+     "optionsEn": [
       "people may say you wrote it",
       "it would be worth less money",
       "the owner would be angry"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What should you write on another piece of paper?",
-     "options": [
-      "who you think wrote it",
-      "when and where you got it",
-      "every word that is in it"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What was the trouble with the document in the fridge?",
-     "options": [
-      "it was lost",
-      "the ink ran",
-      "it smelled"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "All that is in the document is true. May you publish it?",
-     "options": [
-      "Yes",
-      "No",
-      "She doesn't say"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Who pays if you guess in public and you are wrong?",
-     "options": [
-      "you",
-      "the paper",
-      "the person who gave it to you"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "In English: what is the right time for an appeal?",
-     "accept": [
-      "four weeks",
-      "4 weeks"
      ]
     },
     {
-     "q": "You don't know who owns the document. What should you do?",
+     "q": "Cad ba cheart duit a scríobh ar pháipéar eile?",
      "options": [
+      "cé a scríobh é, dar leat",
+      "cathain agus cá bhfuair tú é",
+      "gach focal atá ann"
+     ],
+     "answer": 1,
+     "en": "What should you write on another piece of paper?",
+     "optionsEn": [
+      "who you think wrote it",
+      "when and where you got it",
+      "every word that is in it"
+     ]
+    },
+    {
+     "q": "Cad a bhí cearr leis an doiciméad sa chuisneoir?",
+     "options": [
+      "cailleadh é",
+      "bhí an dúch millte",
+      "bhí drochbholadh uaidh"
+     ],
+     "answer": 2,
+     "en": "What was the trouble with the document in the fridge?",
+     "optionsEn": [
+      "it was lost",
+      "the ink ran",
+      "it smelled"
+     ]
+    },
+    {
+     "q": "Tá gach a bhfuil sa doiciméad fíor. An bhfuil cead agat é a fhoilsiú?",
+     "options": [
+      "Tá",
+      "Níl",
+      "Ní deir sí"
+     ],
+     "answer": 1,
+     "en": "All that is in the document is true. May you publish it?",
+     "optionsEn": [
+      "Yes",
+      "No",
+      "She doesn't say"
+     ]
+    },
+    {
+     "q": "Cé a íocann má thugann tú buille faoi thuairim os ard agus má tá tú mícheart?",
+     "options": [
+      "tusa",
+      "an páipéar",
+      "an té a thug duit é"
+     ],
+     "answer": 0,
+     "en": "Who pays if you guess in public and you are wrong?",
+     "optionsEn": [
+      "you",
+      "the paper",
+      "the person who gave it to you"
+     ]
+    },
+    {
+     "q": "Cé mhéad ama atá ann chun achomharc a dhéanamh?",
+     "accept": [
+      "ceithre seachtaine",
+      "4 seachtaine"
+     ],
+     "en": "What is the right time for an appeal?"
+    },
+    {
+     "q": "Níl a fhios agat cé leis an doiciméad. Cad ba cheart duit a dhéanamh?",
+     "options": [
+      "é a thabhairt chuig an gcoiste",
+      "é a scriosadh",
+      "é a choinneáil agus cóip amháin a dhéanamh"
+     ],
+     "answer": 2,
+     "en": "You don't know who owns the document. What should you do?",
+     "optionsEn": [
       "bring it to the committee",
       "destroy it",
       "keep it and make one copy"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What matters most to Deirdre?",
+     "q": "Cad is tábhachtaí do Dheirdre?",
      "options": [
+      "go n-insítear an fhírinne",
+      "nach luaitear ainm an té a thug é",
+      "go mbíonn an t-achomharc in am"
+     ],
+     "answer": 1,
+     "en": "What matters most to Deirdre?",
+     "optionsEn": [
       "that the truth is told",
       "that the giver isn't named",
       "that the appeal is in time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-08-h2",
+   "title": "Ag bord na cistine",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Caitríona Ní Dhomhnaill, who won her own tenancy case, on local radio",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh. Is mise Caitríona Ní Dhomhnaill, agus níl mé i m'aturnae.",
+      "en": "Hello. I'm Caitríona Ní Dhomhnaill, and I'm not a solicitor.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Ach gach Máirt, tagann cúigear nó seisear chuig bord mo chistine, agus litir ina lámh ag gach duine acu.",
+      "en": "But every Tuesday, five or six people come to my kitchen table, each of them with a letter in their hand.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Litir ón úinéir a bhíonn ann de ghnáth, agus is beag duine acu a léigh go cúramach í.",
+      "en": "It's usually a letter from the owner, and few of them have read it carefully.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Seo iad na trí rud a deirim leo, gach uile sheachtain.",
+      "en": "Here are the three things I tell them, every single week.",
+      "s": "Caitríona"
+     }
+    ],
+    [
+     {
+      "x": "Ar an gcéad dul síos, coinnigh gach páipéar.",
+      "en": "In the first place, keep every piece of paper.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Cibé rud a fhaigheann tú ón úinéir, fiú cárta Nollag, cuir i mbosca é.",
+      "en": "Whatever you get from the owner, even a Christmas card, put it in a box.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Bhí bosca bróg agamsa, agus admháil ann do gach mí a d'íoc mé an cíos.",
+      "en": "I had a shoebox, with a receipt in it for every month I paid the rent.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Nuair a d'fhiafraigh an t-aturnae díom an raibh cruthúnas agam, leag mé an bosca ar an mbord.",
+      "en": "When the solicitor asked me whether I had proof, I put the box down on the table.",
+      "s": "Caitríona"
+     }
+    ],
+    [
+     {
+      "x": "Sa dara háit, féach ar an dáta.",
+      "en": "In the second place, look at the date.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Is iomaí litir a fheicim a thugann coicís do dhuine, nuair atá i bhfad níos mó ná sin ag dul dó de réir an dlí.",
+      "en": "I see many a letter that gives a person a fortnight, when they're due far more than that by law.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "An té atá ina chónaí in áit le níos mó ná sé mhí, tá sé i dteideal fógra níos faide, agus tá sé i dteideal cúis a chloisteáil.",
+      "en": "A person who has lived in a place for more than six months is entitled to longer notice, and is entitled to hear a reason.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Má tá tú in amhras, cuir glao ar an mbinse tionóntachta. Ní chosnaíonn an glao faic.",
+      "en": "If you're in doubt, ring the tenancy tribunal. The call costs nothing.",
+      "s": "Caitríona"
+     }
+    ],
+    [
+     {
+      "x": "Agus ar deireadh, ná fág an teach, agus ná sínigh aon rud, go dtí go mbeidh comhairle faighte agat.",
+      "en": "And finally, don't leave the house, and don't sign anything, until you have got advice.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Tháinig fear chugam anuraidh a raibh a chuid troscáin curtha i veain aige cheana féin.",
+      "en": "A man came to me last year who had already put his furniture in a van.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Bhí air é a iompar isteach arís an tráthnóna céanna, agus tá sé fós sa teach.",
+      "en": "He had to carry it back in the same evening, and he's still in the house.",
+      "s": "Caitríona"
+     }
+    ],
+    [
+     {
+      "x": "Is cuma cé chomh mór is atá an t-úinéir, agus is cuma cé mhéad aturnae atá aige.",
+      "en": "It doesn't matter how big the owner is, and it doesn't matter how many solicitors he has.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Is é an t-acht céanna atá ar a bhord siúd agus ar bhord do chistine.",
+      "en": "It's the same act that is on his table and on your kitchen table.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Má tá cóip den acht agat, tosaigh ar leathanach a naoi.",
+      "en": "If you have a copy of the act, start on page nine.",
+      "s": "Caitríona"
+     },
+     {
+      "x": "Agus bígí ag teacht: beidh an citeal ar siúl gach Máirt ag a seacht a chlog.",
+      "en": "And keep coming: the kettle will be on every Tuesday at seven o'clock.",
+      "s": "Caitríona"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "is beag duine",
+     "en": "few people"
+    },
+    {
+     "x": "gach uile",
+     "en": "every single"
+    },
+    {
+     "x": "bosca bróg",
+     "en": "shoebox"
+    },
+    {
+     "x": "admháil",
+     "en": "receipt"
+    },
+    {
+     "x": "leag mé",
+     "en": "I put down"
+    },
+    {
+     "x": "is iomaí",
+     "en": "many a"
+    },
+    {
+     "x": "coicís",
+     "en": "a fortnight"
+    },
+    {
+     "x": "ag dul dó",
+     "en": "due to him"
+    },
+    {
+     "x": "in amhras",
+     "en": "in doubt"
+    },
+    {
+     "x": "troscán, a chuid troscáin",
+     "en": "furniture, his furniture"
+    },
+    {
+     "x": "veain",
+     "en": "van"
+    },
+    {
+     "x": "iompar",
+     "en": "carry"
+    },
+    {
+     "x": "citeal",
+     "en": "kettle"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Tagann cúigear nó seisear chuici gach ______.",
+     "accept": [
+      "Máirt",
+      "Dé Máirt"
      ],
-     "answer": 1
+     "en": "Gap: five or six people come to her every ______."
+    },
+    {
+     "q": "Bhí ______ aici, agus admháil ann do gach mí.",
+     "accept": [
+      "bosca bróg"
+     ],
+     "en": "Gap: she had a ______, with a receipt in it for every month."
+    },
+    {
+     "q": "Is iomaí litir a fheiceann sí a thugann ______ do dhuine.",
+     "accept": [
+      "coicís",
+      "dhá sheachtain"
+     ],
+     "en": "Gap: she sees many a letter that gives a person ______."
+    },
+    {
+     "q": "An té atá ina chónaí in áit le níos mó ná ______, tá sé i dteideal fógra níos faide.",
+     "accept": [
+      "sé mhí",
+      "6 mhí"
+     ],
+     "en": "Gap: a person who has lived in a place for more than ______ is entitled to longer notice."
+    },
+    {
+     "q": "Má tá tú in amhras, cuir glao ar an ______.",
+     "accept": [
+      "mbinse tionóntachta",
+      "binse tionóntachta"
+     ],
+     "en": "Gap: if you're in doubt, ring the ______."
+    },
+    {
+     "q": "Bhí a chuid ______ curtha i veain ag fear amháin cheana féin.",
+     "accept": [
+      "troscáin",
+      "troscán"
+     ],
+     "en": "Gap: one man had already put his ______ in a van."
+    },
+    {
+     "q": "Má tá cóip den acht agat, tosaigh ar leathanach a ______.",
+     "accept": [
+      "naoi",
+      "9"
+     ],
+     "en": "Gap: if you have a copy of the act, start on page ______."
+    },
+    {
+     "q": "Beidh an citeal ar siúl gach Máirt ag a ______ a chlog.",
+     "accept": [
+      "seacht",
+      "7"
+     ],
+     "en": "Gap: the kettle will be on every Tuesday at ______ o'clock."
     }
    ]
   }
@@ -3439,6 +3985,38 @@
      "hints": [
       "cé acu",
       "cosc ar"
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: a solicitor's office, a woman asking a solicitor in a suit for advice across a big desk. Picture 2: a kitchen table, three neighbours reading a document together over tea. Compare them. Which do you prefer, and why?",
+     "s": "Deirdre",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá bean ag lorg comhairle in oifig an aturnae.",
+       "en": "In the first picture a woman is looking for advice in the solicitor's office."
+      },
+      {
+       "x": "Sa dara pictiúr tá triúr comharsan ag léamh doiciméid le chéile ag bord na cistine.",
+       "en": "In the second picture three neighbours are reading a document together at the kitchen table."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an aturnae ná go bhfuil an dlí ar eolas aige, agus go bhféadfadh sé labhairt thar do cheann sa chúirt.",
+       "en": "The advantage of the solicitor is that he knows the law, and that he could speak on your behalf in court."
+      },
+      {
+       "x": "Ar an taobh eile, ní chosnaíonn na comharsana faic, agus tá aithne acu ort.",
+       "en": "On the other hand, the neighbours cost nothing, and they know you."
+      },
+      {
+       "x": "Is fearr liomsa an dara pictiúr ar dtús, ach dá mbeadh cás cúirte ann, rachainn chuig an aturnae.",
+       "en": "I prefer the second picture to start with, but if there were a court case, I'd go to the solicitor."
+      }
      ]
     }
    ]

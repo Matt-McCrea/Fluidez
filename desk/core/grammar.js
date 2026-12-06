@@ -125,6 +125,7 @@
       see.forEach(function (o) { var li = D.el('li'), a = D.el('a', null, o.title); a.href = '#/grammar/' + encodeURIComponent(o.id); li.appendChild(a); if (o.short) li.appendChild(D.el('span', 'small muted', ' ' + o.short)); u2.appendChild(li); });
       s2.appendChild(u2); host.appendChild(s2);
     }
+    drill(host, p);
     if (D.dock && D.dock.ref) D.dock.ref('grammar/' + p.id);
   }
 
@@ -156,6 +157,111 @@
     }
     go.addEventListener('click', run); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(); } });
     host.appendChild(box);
+  }
+
+  /* ---- "Fill it in yourself": eight typed forms at the foot of a tense page. Forms and irregular marks come from the same tables as the Verbs page; nothing is stored. ---- */
+  var VOS = /^vosotros/i, pools = {};
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function tensesOf(p, tables) { return tables.filter(function (t) { return t.id !== 'nonfinite' && (covers(p, t.id) || forTense(t) === p); }); }
+  /* letters only, no vowel marks or stress: "j’étais" and "j' étais" meet */
+  function key(x) { return String(x == null ? '' : x).normalize('NFD').replace(/[\u0301\u064B-\u0652\u0670]/g, '').normalize('NFC').toLowerCase().replace(/[^\p{L}]+/gu, ''); }
+  var NOTPERSON = /^(not|question|if|don't|do not|present|past|future|conditional|negative|active|passive)\b/i;
+  /* the page's own list of irregular verbs: the tabs after its "Irregular verbs" heading -> [{inf, en, tables:[[{label, form}]]}] */
+  function tabVerbs(p) {
+    var bs = p.blocks || [], i = -1, out = []; bs.some(function (b, k) { if (b.t === 'h' && /^Irregular verbs/i.test(b.text || '')) { i = k; return true; } return false; }); if (i < 0) return out;
+    var tb = null; for (var k = i + 1; k < bs.length && bs[k].t !== 'h'; k++) if (bs[k].t === 'tabs') { tb = bs[k]; break; }
+    (tb ? tb.tabs : []).forEach(function (tab) {
+      var m = /^(.*?)\s*\((.*)\)\s*$/.exec(tab.label || ''); if (!m) return; var tables = [];
+      (tab.blocks || []).forEach(function (b) {
+        if (b.t !== 'table' || (b.head || []).some(function (h) { return /^(active|passive)$/i.test(h); })) return;
+        var rows = (b.rows || []).filter(function (r) { return r.length > 1 && r[0] && r[r.length - 1] && !NOTPERSON.test(r[0]) && !/[()?]/.test(String(r[r.length - 1])); }).map(function (r) { return { label: r[0], form: String(r[r.length - 1]).replace(/\s*!$/, '').trim() }; });
+        if (rows.length) tables.push(rows);
+      });
+      if (tables.length) out.push({ inf: m[1], en: m[2], tables: tables });
+    });
+    return out;
+  }
+  function combos(r) { var b = r[1], out = []; String(r[0]).split(/\s*[\/,]\s*/).concat([r[0]]).forEach(function (a) { out.push(a + ' ' + b, b + ' ' + a, a + b); }); return out.map(key); }
+  /* the page's rows for the drill: irr = irregular items (the page's tabs, and the Verbs page's marked letters); reg = regular rows of common verbs that are not in the tabs; miss = tab rows the conjugation tables do not give */
+  function poolFor(C, p) {
+    var k0 = D.lang.code + '/' + p.id; if (pools[k0]) return pools[k0];
+    var list = C.list(), reg = [], irr = [], miss = [], seen = {}, vos = D.setting && D.setting('vosotros'), tv = tabVerbs(p), listed = {}, byInf = {};
+    list.forEach(function (v) { byInf[key(v.inf)] = v; });
+    function addIrr(o) { var id = o.inf + '|' + o.r[0] + '|' + o.r[1]; if (!seen[id]) { seen[id] = 1; irr.push(o); } }
+    tv.forEach(function (v) {
+      listed[key(v.inf)] = 1; var known = byInf[key(v.inf)], ts = [], rows = [];
+      if (known) { try { ts = tensesOf(p, C.tables(known.inf)); } catch (e) { ts = []; } }
+      ts.forEach(function (t) { t.rows.forEach(function (r) { rows.push({ t: t, r: r, c: combos(r), b: key(r[1]), w: key(r[0]) }); }); });
+      v.tables.forEach(function (tab) {
+        tab.forEach(function (row) {
+          var kf = key(row.form), cand = rows.filter(function (x) { return x.c.indexOf(kf) >= 0; }); if (!cand.length) cand = rows.filter(function (x) { return x.b === kf; });
+          var hit = cand.filter(function (x) { return x.w === key(row.label); })[0] || cand.filter(function (x) { return !seen[known.inf + '|' + x.r[0] + '|' + x.r[1]]; })[0] || cand[0];
+          if (hit) addIrr({ inf: known.inf, en: v.en, t: hit.t, r: hit.r, irr: true });
+          else { if (rows.length) miss.push(v.inf + ' ' + row.label + ': ' + row.form); addIrr({ inf: v.inf, en: v.en, t: { name: '' }, r: [row.label, row.form], irr: true }); }
+        });
+      });
+    });
+    for (var i = 0; i < list.length && i < 320; i++) {
+      var v = list[i], ts; if (listed[key(v.inf)]) continue; try { ts = tensesOf(p, C.tables(v.inf)); } catch (e) { ts = []; }
+      ts.forEach(function (t) {
+        var rows = t.rows.filter(function (r) { return (vos || !VOS.test(r[0])) && r[1] && !/[()]/.test(r[1]); }), marked = rows.some(function (r) { return r[2]; });
+        rows.forEach(function (r) { var o = { inf: v.inf, en: v.en, t: t, r: r, irr: !!r[2] }; if (r[2]) addIrr(o); else if (!marked && i < 150) reg.push(o); });
+      });
+    }
+    var first = list.length ? tensesOf(p, C.tables(list[0].inf)) : [];
+    return (pools[k0] = { reg: reg, irr: irr, miss: miss, many: first.length > 1 });
+  }
+  D.gram.drillPool = function (p) { return D.lang.conj ? poolFor(D.lang.conj, p) : null; };
+  /* eight items, one per verb: about four irregular, the rest regular, persons mixed; verbs asked in the last set come last in line */
+  function deal(pool, avoid) {
+    var used = {}, out = []; avoid = avoid || {};
+    function take(from, n) { var sh = shuffle(from); sh.filter(function (o) { return !avoid[o.inf]; }).concat(sh.filter(function (o) { return avoid[o.inf]; })).forEach(function (o) { if (n > 0 && !used[o.inf] && out.length < 8) { used[o.inf] = 1; out.push(o); n--; } }); }
+    take(pool.irr, Math.min(4, pool.irr.length)); take(pool.reg, 8 - out.length); take(pool.irr, 8 - out.length);
+    return shuffle(out);
+  }
+  function drill(host, p) {
+    var C = D.lang && D.lang.conj; if (!C || !D.input || !D.grade) return;
+    var sec = D.el('section', 'panel gdrill'); sec.hidden = true; host.appendChild(sec);
+    (D.lang.ready ? D.lang.ready().catch(function () {}) : Promise.resolve()).then(function () {
+      var pool; try { pool = poolFor(C, p); } catch (e) { return; }
+      if (!pool.reg.length && !pool.irr.length) return;
+      sec.hidden = false; sec.appendChild(D.el('h2', null, 'Fill it in yourself'));
+      sec.appendChild(D.el('p', 'muted small', 'Type the form for each verb and person, then press Check.'));
+      var list = D.el('ol', 'drillist'), tools = D.el('div', 'row drilltools'), more = D.el('div', 'drillmore'), items = [], asked = {};
+      function build() {
+        D.clear(list); items = []; more.hidden = true;
+        deal(pool, asked).forEach(function (o, k) {
+          asked = k ? asked : {}; asked[o.inf] = 1; var li = D.el('li', 'drillitem'), q = D.el('div', 'drillq'), inp = D.input({ label: o.inf + ', ' + o.r[0] }), fb = D.el('div', 'fb small'), it = { o: o, inp: inp, fb: fb };
+          inp.classList.add('cell'); q.appendChild(tgt(o.inf, 'tx big')); q.appendChild(document.createTextNode(' ')); q.appendChild(D.el('span', 'muted', '(' + String(o.en || '') + '), '));
+          q.appendChild(D.el('b', null, o.r[0])); if (pool.many && o.t.name) q.appendChild(D.el('span', 'small muted', ', ' + o.t.name.replace(/ \(.*$/, '').toLowerCase()));
+          if (o.irr) { q.appendChild(document.createTextNode(' ')); q.appendChild(D.el('span', 'tag irrtag', 'irregular')); }
+          inp.addEventListener('keydown', function (e) { if (e.key !== 'Enter') return; e.preventDefault(); var n = items[k + 1]; if (n) n.inp.focus(); else checkAll(); });
+          li.appendChild(q); li.appendChild(inp); li.appendChild(fb); list.appendChild(li); items.push(it);
+        });
+      }
+      function checkAll() {
+        var any = false;
+        items.forEach(function (it) {
+          var v = it.inp.value, o = it.o, x = o.r[1]; D.clear(it.fb); if (!v.trim()) { it.inp.className = 'field cell'; return; } any = true;
+          var alts = String(x).split(/\s*[,\/]\s*/).filter(Boolean), g = D.grade(v, { x: alts[0], alts: alts.slice(1) });
+          if (g.near && alts.some(function (a) { return D.addedAccent(v, a); })) g = { ok: false };
+          it.inp.className = 'field cell ' + (g.ok ? 'good' : 'bad'); it.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad');
+          if (g.ok) it.fb.appendChild(document.createTextNode(g.near && g.note ? g.note : 'Right'));
+          else {
+            it.fb.appendChild(document.createTextNode('Not yet. It is '));
+            var sp = D.el('span', 'tx drillform'); sp.lang = D.lang.bcp; sp.dir = D.lang.dir; if (o.r[2]) sp.innerHTML = o.r[2]; else sp.textContent = x; it.fb.appendChild(sp);
+            if (/\s/.test(String(v).trim()) && /\s/.test(x) && D.html) { it.fb.appendChild(D.el('br')); it.fb.appendChild(D.html('span', 'small', D.diff(v, x))); }
+          }
+          var lt = D.lang.code === 'ar' && window.AR && window.AR.translit ? window.AR.translit(x) : ''; if (lt) { var ls = D.el('span', 'tr', ' ' + lt); ls.lang = 'ar-Latn'; ls.dir = 'ltr'; it.fb.appendChild(ls); }
+          var sb = D.sayBtn && D.sayBtn(x); if (sb) { it.fb.appendChild(document.createTextNode(' ')); it.fb.appendChild(sb); }
+        });
+        if (any) { more.hidden = false; var mb = more.querySelector('button'); if (mb) mb.focus(); }
+      }
+      more.hidden = true; more.appendChild(D.btn('Another set', 'btn primary drillanother', function () { build(); if (items[0]) items[0].inp.focus(); }));
+      tools.appendChild(D.btn('Check', 'btn primary drillcheck', checkAll));
+      tools.appendChild(D.btn('New verbs', 'btn ghost', function () { build(); if (items[0]) items[0].inp.focus(); }));
+      build(); sec.appendChild(list); sec.appendChild(more); sec.appendChild(tools);
+    });
   }
 
   D.screen('grammar', function (host, args) {

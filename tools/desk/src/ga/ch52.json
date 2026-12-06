@@ -2213,17 +2213,29 @@
    ],
    "questions": [
     {
-     "q": "Which of these is in the second plan?",
+     "q": "Cé acu seo atá sa dara plean?",
+     "en": "Which of these is in the second plan?",
      "options": [
-      "more yachts",
+      "níos mó bád do chuairteoirí",
+      "balla níos faide",
+      "cé nua"
+     ],
+     "optionsEn": [
+      "more boats for visitors",
       "a longer wall",
       "a new pier"
      ],
      "answer": 1
     },
     {
-     "q": "Why is Diarmaid sitting beside Nina?",
+     "q": "Cén fáth a bhfuil Diarmaid ina shuí in aice le Nina?",
+     "en": "Why is Diarmaid sitting beside Nina?",
      "options": [
+      "chun a insint di cé atá sna báid",
+      "chun a scíth a ligean roimh a rás féin",
+      "chun labhairt thar ceann na n-iascairí"
+     ],
+     "optionsEn": [
       "to tell her who is who",
       "to rest before his race",
       "to speak for the fishermen"
@@ -2231,17 +2243,29 @@
      "answer": 0
     },
     {
-     "q": "Whom does Diarmaid see in Ciarán?",
+     "q": "Cé a fheiceann Diarmaid i gCiarán?",
+     "en": "Whom does Diarmaid see in Ciarán?",
      "options": [
+      "fear díolacháin",
+      "an fear óg ón gcomhlacht",
+      "athair Chiaráin"
+     ],
+     "optionsEn": [
       "a salesman",
-      "the boy from the company",
+      "the young man from the company",
       "Ciarán's father"
      ],
      "answer": 2
     },
     {
-     "q": "What does Seán say about the second plan?",
+     "q": "Cad a deir Seán faoin dara plean?",
+     "en": "What does Seán say about the second plan?",
      "options": [
+      "tá sé níos deise agus níos saoire, ach ní thugann sé obair",
+      "tá sé níos fearr ná an chéad cheann",
+      "cosnaíonn sé an iomarca"
+     ],
+     "optionsEn": [
       "it is nicer and cheaper, but brings no work",
       "it is better than the first",
       "it costs too much"
@@ -2249,8 +2273,14 @@
      "answer": 0
     },
     {
-     "q": "What happens after his speech?",
+     "q": "Cad a tharlaíonn tar éis a chuid cainte?",
+     "en": "What happens after his speech?",
      "options": [
+      "imíonn na hiascairí",
+      "tugann daoine bualadh bos níos mó dó ná do na buaiteoirí",
+      "freagraíonn Ciarán é"
+     ],
+     "optionsEn": [
       "the fishermen leave",
       "people clap more than for the winners",
       "Ciarán answers him"
@@ -2258,8 +2288,14 @@
      "answer": 1
     },
     {
-     "q": "Why does Nina think he has something to hide?",
+     "q": "Cén fáth a gceapann Nina go bhfuil rud éigin á cheilt aige?",
+     "en": "Why does Nina think he has something to hide?",
      "options": [
+      "tá fearg air léi",
+      "insíonn sé bréag di",
+      "ní fhéachann sé uirthi"
+     ],
+     "optionsEn": [
       "he is angry with her",
       "he tells her a lie",
       "he won't look at her"
@@ -2267,16 +2303,17 @@
      "answer": 2
     },
     {
-     "q": "In English: what does she find on the company's list?",
+     "q": "Cén áit atá ar an líne dheireanach de liosta an chomhlachta?",
+     "en": "Which place is on the last line of the company's list?",
      "accept": [
-      "the café",
-      "the cafe",
-      "Seán's café",
-      "Seán's cafe",
-      "Sean's cafe",
-      "Sean's café",
-      "his café",
-      "his cafe"
+      "Caife Sheáin",
+      "caife Sheáin",
+      "Caifé Sheáin",
+      "Caife Sheáin, Sráid na Cé",
+      "caife Sheáin ar Shráid na Cé",
+      "an caife",
+      "a chaife",
+      "caife Sheáin féin"
      ]
     }
    ]
@@ -2287,6 +2324,7 @@
    "id": "b2-06-t1",
    "title": "Cúilín amháin sa deireadh",
    "band": "B2",
+   "exam": true,
    "paras": [
     [
      {
@@ -2306,6 +2344,28 @@
      {
       "x": "Bhí siad sa chluiche ceannais den chéad uair le seacht mbliana déag, agus ba é an cúl báire, Orla Ní Fhlatharta, a chuir ann iad.",
       "en": "They were in the final for the first time in seventeen years, and it was the goalkeeper, Orla Ní Fhlatharta, who put them there."
+     },
+     {
+      "x": "Sa tsraith i mí Aibreáin bhuaigh Gleann na mBroc orthu le naoi gcúilín, agus ní raibh súil ag mórán daoine go mbeadh an scéal difriúil an uair seo.",
+      "en": "In the league in April Gleann na mBroc beat them by nine points, and not many people expected the story to be different this time."
+     }
+    ],
+    [
+     {
+      "x": "Bhí breis is trí mhíle duine i bPáirc an Chontae, dhá oiread an tslua a bhí ann don chluiche céanna anuraidh.",
+      "en": "There were more than three thousand people in the County Ground, twice the crowd that was there for the same match last year."
+     },
+     {
+      "x": "Uair an chloig roimh an gcluiche ní raibh suíochán folamh fágtha.",
+      "en": "An hour before the match there wasn't an empty seat left."
+     },
+     {
+      "x": "Tháinig dhá bhus déag ó Bhaile an Chuain ar maidin, agus ní raibh fágtha sa bhaile, a dúirt fear amháin, ach na madraí agus na seanfhir.",
+      "en": "Twelve buses came from Baile an Chuain in the morning, and there was nobody left in the town, one man said, but the dogs and the old men."
+     },
+     {
+      "x": "Bhí gaoth láidir ag séideadh ó cheann amháin den pháirc go dtí an ceann eile.",
+      "en": "A strong wind was blowing from one end of the pitch to the other."
      }
     ],
     [
@@ -2320,6 +2380,10 @@
      {
       "x": "Fuair siad ocht gcúilín sula bhfuair Baile an Chuain a dara ceann.",
       "en": "They got eight points before Baile an Chuain got their second."
+     },
+     {
+      "x": "Bhí Orla Ní Fhlatharta gnóthach ón tús: shábháil sí dhá urchar a rachadh isteach sa líon murach í.",
+      "en": "Orla Ní Fhlatharta was busy from the start: she saved two shots that would have gone into the net but for her."
      },
      {
       "x": "Ag leath ama bhí sé chúilín eatarthu, agus bhí an chuma ar an scéal go mbeadh an choimhlint thart go luath.",
@@ -2344,6 +2408,12 @@
       "en": "The longer the match went on, the greater the noise."
      },
      {
+      "x": "Fuair Gleann na mBroc dhá chúilín eile, ach d'fhreagair Baile an Chuain le trí cinn.",
+      "en": "Gleann na mBroc got two more points, but Baile an Chuain answered with three."
+     }
+    ],
+    [
+     {
       "x": "Bhí na foirne ar comhscór agus dhá nóiméad fágtha.",
       "en": "The teams were level with two minutes left."
      },
@@ -2354,6 +2424,14 @@
      {
       "x": "Tháinig Orla amach, agus stop sí le barr a méar é.",
       "en": "Orla came out, and she stopped it with the tips of her fingers."
+     },
+     {
+      "x": "Ba í Orla an chéad duine a d'ardaigh siad ar a nguaillí.",
+      "en": "Orla was the first one they lifted onto their shoulders."
+     },
+     {
+      "x": "Bhí sí ag gáire agus ag caoineadh ag an am céanna.",
+      "en": "She was laughing and crying at the same time."
      }
     ],
     [
@@ -2367,8 +2445,8 @@
       "s": "Fear"
      },
      {
-      "x": "Ní raibh bainisteoir an Ghleanna, Siobhán Ní Laoi, chomh sásta céanna.",
-      "en": "The Gleann manager, Siobhán Ní Laoi, wasn't just as happy."
+      "x": "Dúirt sé freisin gur chaith sé sos leath ama ar fad ag caint faoin ngaoth, agus nár luaigh sé an scór ar chor ar bith.",
+      "en": "He also said that he spent the whole half-time break talking about the wind, and didn't mention the score at all."
      },
      {
       "x": "Dúirt sí go raibh an cic saor deireanach an-éagórach, ach nárbh é sin an fáth ar chaill siad.",
@@ -2380,14 +2458,45 @@
       "s": "Bean"
      },
      {
+      "x": "Dúirt sí go mbeidh Gleann na mBroc ar ais an bhliain seo chugainn, agus go mbeidh siad níos láidre ná riamh.",
+      "en": "She said that Gleann na mBroc will be back next year, and that they will be stronger than ever."
+     }
+    ],
+    [
+     {
       "x": "Is iad Na hOileáin, curaidh na bliana seo caite, a bheidh sa chluiche ceannais in aghaidh Bhaile an Chuain, ar an gcéad Domhnach de Lúnasa.",
       "en": "Na hOileáin, last year's champions, will be in the final against Baile an Chuain, on the first Sunday of August."
      },
      {
+      "x": "Níor chaill Na hOileáin cluiche ar bith le dhá bhliain, agus tá ceathrar dá n-imreoirí ar fhoireann an chontae.",
+      "en": "Na hOileáin haven't lost a match in two years, and four of their players are on the county team."
+     },
+     {
       "x": "Beidh dhá oiread dua ag teastáil an lá sin.",
       "en": "Twice as much effort will be needed that day."
+     },
+     {
+      "x": "Ach dá mhéad a chreideann na mná seo iontu féin, is ea is deacra iad a bhualadh.",
+      "en": "But the more these women believe in themselves, the harder they are to beat."
      }
     ]
+   ],
+   "gaps": [
+    {
+     "id": "A",
+     "para": 5,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 6,
+     "at": 3
+    },
+    {
+     "id": "C",
+     "para": 7,
+     "at": 3
+    }
    ],
    "gloss": [
     {
@@ -2413,77 +2522,218 @@
     {
      "x": "éagórach",
      "en": "unfair"
+    },
+    {
+     "x": "sraith",
+     "en": "league"
+    },
+    {
+     "x": "slua, an tslua",
+     "en": "crowd"
+    },
+    {
+     "x": "na seanfhir",
+     "en": "the old men"
+    },
+    {
+     "x": "urchar",
+     "en": "shot"
+    },
+    {
+     "x": "murach í",
+     "en": "but for her"
+    },
+    {
+     "x": "sa líon",
+     "en": "in the net"
+    },
+    {
+     "x": "ar a nguaillí",
+     "en": "onto their shoulders"
+    },
+    {
+     "x": "sos leath ama",
+     "en": "half-time break"
+    },
+    {
+     "x": "gortaithe",
+     "en": "injured"
+    },
+    {
+     "x": "foireann an chontae",
+     "en": "the county team"
     }
    ],
    "questions": [
     {
-     "q": "How long had Baile an Chuain waited for a final?",
+     "q": "Cén t-alt ina ndeirtear go raibh níos mó daoine ag an gcluiche ná mar a bhí anuraidh?",
+     "en": "In which paragraph are we told that there were more people at the match than last year?",
      "options": [
-      "seven years",
-      "seventeen years",
-      "since last year"
+      "Alt 2",
+      "Alt 3",
+      "Alt 7",
+      "Alt 8"
+     ],
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 7",
+      "Paragraph 8"
      ],
      "answer": 1
     },
     {
-     "q": "What helped Gleann na mBroc in the first half?",
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: An dá nóiméad dheireanacha?",
+     "en": "Which paragraph would this title suit best: The last two minutes?",
      "options": [
-      "the wind and their speed",
-      "a goal in the first minutes",
-      "their two young players"
+      "Alt 3",
+      "Alt 4",
+      "Alt 5",
+      "Alt 6"
+     ],
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 5",
+      "Paragraph 6"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear gur bhuaigh Gleann na mBroc ar Bhaile an Chuain níos luaithe sa bhliain?",
+     "en": "In which paragraph are we told that Gleann na mBroc beat Baile an Chuain earlier in the year?",
+     "options": [
+      "Alt 2",
+      "Alt 3",
+      "Alt 4",
+      "Alt 8"
+     ],
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 8"
      ],
      "answer": 0
     },
     {
-     "q": "Who got the goal?",
+     "q": "Cén abairt a théann i mbearna A?",
+     "en": "Which sentence goes in gap A?",
      "options": [
-      "the goalkeeper",
-      "a Gleann forward",
-      "a seventeen year old"
+      "Ní raibh bainisteoir an Ghleanna, Siobhán Ní Laoi, chomh sásta céanna.",
+      "Bhí beirt imreoirí de chuid an Ghleanna gortaithe roimh an gcluiche, agus níor imir siad.",
+      "Rith sí leath na páirce leis an liathróid, agus níor bhog an cúl báire go dtí go raibh an liathróid sa líon.",
+      "Soicind ina dhiaidh sin séideadh an fheadóg dheireanach, agus rith lucht leanúna Bhaile an Chuain isteach ar an bpáirc."
+     ],
+     "optionsEn": [
+      "The Gleann manager, Siobhán Ní Laoi, wasn't just as happy.",
+      "Two Gleann players were injured before the match, and they didn't play.",
+      "She ran half the length of the pitch with the ball, and the goalkeeper didn't move until the ball was in the net.",
+      "A second later the final whistle was blown, and the Baile an Chuain fans ran onto the pitch."
      ],
      "answer": 2
     },
     {
-     "q": "What was the score with two minutes left?",
+     "q": "Cén abairt a théann i mbearna B?",
+     "en": "Which sentence goes in gap B?",
      "options": [
-      "Baile an Chuain were a point ahead",
-      "they were level",
-      "Gleann na mBroc were ahead"
+      "Soicind ina dhiaidh sin séideadh an fheadóg dheireanach, agus rith lucht leanúna Bhaile an Chuain isteach ar an bpáirc.",
+      "Rith sí leath na páirce leis an liathróid, agus níor bhog an cúl báire go dtí go raibh an liathróid sa líon.",
+      "Ní raibh bainisteoir an Ghleanna, Siobhán Ní Laoi, chomh sásta céanna.",
+      "Bhí beirt imreoirí de chuid an Ghleanna gortaithe roimh an gcluiche, agus níor imir siad."
+     ],
+     "optionsEn": [
+      "A second later the final whistle was blown, and the Baile an Chuain fans ran onto the pitch.",
+      "She ran half the length of the pitch with the ball, and the goalkeeper didn't move until the ball was in the net.",
+      "The Gleann manager, Siobhán Ní Laoi, wasn't just as happy.",
+      "Two Gleann players were injured before the match, and they didn't play."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Bhí beirt imreoirí de chuid an Ghleanna gortaithe roimh an gcluiche, agus níor imir siad.",
+      "Ní raibh bainisteoir an Ghleanna, Siobhán Ní Laoi, chomh sásta céanna.",
+      "Soicind ina dhiaidh sin séideadh an fheadóg dheireanach, agus rith lucht leanúna Bhaile an Chuain isteach ar an bpáirc.",
+      "Rith sí leath na páirce leis an liathróid, agus níor bhog an cúl báire go dtí go raibh an liathróid sa líon."
+     ],
+     "optionsEn": [
+      "Two Gleann players were injured before the match, and they didn't play.",
+      "The Gleann manager, Siobhán Ní Laoi, wasn't just as happy.",
+      "A second later the final whistle was blown, and the Baile an Chuain fans ran onto the pitch.",
+      "She ran half the length of the pitch with the ball, and the goalkeeper didn't move until the ball was in the net."
      ],
      "answer": 1
     },
     {
-     "q": "Why did Gleann na mBroc lose, according to their own manager?",
+     "q": "Cé mhéad duine a bhí ag an gcluiche?",
+     "en": "How many people were at the match?",
      "options": [
-      "the last free kick",
-      "the change of wind",
-      "they gave up at half time"
+      "míle go leith",
+      "sé mhíle",
+      "breis is trí mhíle",
+      "seacht gcéad"
+     ],
+     "optionsEn": [
+      "one and a half thousand",
+      "six thousand",
+      "more than three thousand",
+      "seven hundred"
      ],
      "answer": 2
     },
     {
-     "q": "Who are Na hOileáin?",
+     "q": "Cad a cheapann an scríbhneoir faoin seans atá ag Baile an Chuain sa chluiche ceannais?",
+     "en": "What does the writer think of Baile an Chuain's chances in the final?",
      "options": [
-      "last year's champions",
-      "the team that lost the other semi-final",
-      "a new team"
+      "níl seans ar bith acu",
+      "buafaidh siad go héasca",
+      "ní deir an scríbhneoir aon rud faoi",
+      "beidh sé deacair, ach tá seans acu"
+     ],
+     "optionsEn": [
+      "they have no chance at all",
+      "they will win easily",
+      "the writer says nothing about it",
+      "it will be hard, but they have a chance"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cad a thuigimid ón méid a dúirt Máirtín Breathnach faoi leath ama?",
+     "en": "What do we understand from what Máirtín Breathnach said about half time?",
+     "options": [
+      "níor theastaigh uaidh go smaoineodh na himreoirí ar an scór",
+      "ní raibh a fhios aige cén scór a bhí ann",
+      "bhí fearg air leis an réiteoir",
+      "bhí sé cinnte go gcaillfidís"
+     ],
+     "optionsEn": [
+      "he didn't want the players to think about the score",
+      "he didn't know what the score was",
+      "he was angry with the referee",
+      "he was sure they would lose"
      ],
      "answer": 0
     },
     {
-     "q": "In English: what did the goalkeeper do at the end?",
-     "accept": [
-      "she stopped the last kick",
-      "she stopped the kick",
-      "stopped the last kick",
-      "she stopped it",
-      "she stopped the ball",
-      "she saved the last kick",
-      "she saved it",
-      "she saved the ball",
-      "she stopped the last kick with the tips of her fingers",
-      "stopped the ball"
-     ]
+     "q": "Cén focal san alt a chiallaíonn: an t-imreoir a sheasann sa chúl agus a stopann an liathróid?",
+     "en": "Which word in the text means: the player who stands in the goal and stops the ball?",
+     "options": [
+      "tosaí",
+      "cúl báire",
+      "cúlaí",
+      "bainisteoir"
+     ],
+     "optionsEn": [
+      "tosaí",
+      "cúl báire",
+      "cúlaí",
+      "bainisteoir"
+     ],
+     "answer": 1
     }
    ]
   },
@@ -2631,8 +2881,14 @@
    ],
    "questions": [
     {
-     "q": "Who pays most of the first plan?",
+     "q": "Cé a íocfaidh an chuid is mó den chéad phlean?",
+     "en": "Who pays most of the first plan?",
      "options": [
+      "an comhlacht",
+      "an rialtas",
+      "muintir na háite"
+     ],
+     "optionsEn": [
       "the company",
       "the government",
       "the people of the area"
@@ -2640,8 +2896,14 @@
      "answer": 0
     },
     {
-     "q": "Where will the fishermen go under the first plan?",
+     "q": "Faoin gcéad phlean, cá rachaidh na hiascairí?",
+     "en": "Where will the fishermen go under the first plan?",
      "options": [
+      "fanfaidh siad san áit a bhfuil siad",
+      "taobh amuigh den bhalla",
+      "go dtí an tseanché"
+     ],
+     "optionsEn": [
       "they stay where they are",
       "outside the wall",
       "to the old pier"
@@ -2649,8 +2911,14 @@
      "answer": 1
     },
     {
-     "q": "How do the two walls compare?",
+     "q": "Cad atá fíor faoin dá bhalla?",
+     "en": "How do the two walls compare?",
      "options": [
+      "tá an dara ceann níos giorra",
+      "tá siad chomh fada lena chéile",
+      "níl an chéad cheann chomh slán"
+     ],
+     "optionsEn": [
       "the second is shorter",
       "they are equally long",
       "the first is not as safe"
@@ -2658,8 +2926,14 @@
      "answer": 1
     },
     {
-     "q": "What does the second plan not have yet?",
+     "q": "Cad nach bhfuil ag an dara plean fós?",
+     "en": "What does the second plan not have yet?",
      "options": [
+      "spás do chuairteoirí",
+      "obair don gheimhreadh",
+      "deontas"
+     ],
+     "optionsEn": [
       "space for visitors",
       "work for the winter",
       "a grant"
@@ -2667,8 +2941,14 @@
      "answer": 2
     },
     {
-     "q": "What is better about its jobs, according to the second leaflet?",
+     "q": "Dar leis an dara bileog, cad atá níos fearr faoina phoist?",
+     "en": "What is better about its jobs, according to the second leaflet?",
      "options": [
+      "tá níos mó acu ann",
+      "tá pá níos fearr leo",
+      "maireann siad an bhliain ar fad"
+     ],
+     "optionsEn": [
       "there are more of them",
       "they are better paid",
       "they last all year"
@@ -2676,8 +2956,14 @@
      "answer": 2
     },
     {
-     "q": "What is a disadvantage of the second plan?",
+     "q": "Cén míbhuntáiste atá ag an dara plean?",
+     "en": "What is a disadvantage of the second plan?",
      "options": [
+      "tógfaidh sé blianta",
+      "dúnfar an tseanché",
+      "cosnaíonn sé níos mó"
+     ],
+     "optionsEn": [
       "it will take years",
       "the old pier will be closed",
       "it costs more"
@@ -2685,13 +2971,13 @@
      "answer": 0
     },
     {
-     "q": "In English: what does the first plan build behind the old pier?",
+     "q": "Cad a thógfar taobh thiar den tseanché sa chéad phlean?",
+     "en": "What will be built behind the old pier under the first plan?",
      "accept": [
-      "a car park",
-      "car park",
-      "the car park",
-      "a carpark",
-      "parking"
+      "carrchlós",
+      "an carrchlós",
+      "carrchlós ar chúl",
+      "carrchlós ar chúl na seanché"
      ]
     }
    ]
@@ -2899,8 +3185,14 @@
    ],
    "questions": [
     {
-     "q": "Which boat did the commentator bet on?",
+     "q": "Cén bád ar chuir an tráchtaire geall air?",
+     "en": "Which boat did the commentator bet on?",
      "options": [
+      "an Eala",
+      "an Rón",
+      "an Naomh Éanna"
+     ],
+     "optionsEn": [
       "the Eala",
       "the Rón",
       "the Naomh Éanna"
@@ -2908,8 +3200,14 @@
      "answer": 0
     },
     {
-     "q": "Why does the weather suit the big boats?",
+     "q": "Cén fáth a n-oireann an aimsir do na báid mhóra?",
+     "en": "Why does the weather suit the big boats?",
      "options": [
+      "tá an ghaoth níos láidre ná mar a bhí",
+      "tá an ghaoth níos laige ná mar a bhí",
+      "níl gaoth ar bith ann"
+     ],
+     "optionsEn": [
       "the wind is stronger than before",
       "the wind is lighter than before",
       "there is no wind"
@@ -2917,8 +3215,14 @@
      "answer": 1
     },
     {
-     "q": "Who is in front at the island?",
+     "q": "Cé atá chun tosaigh ag an oileán?",
+     "en": "Who is in front at the island?",
      "options": [
+      "an seol bán",
+      "an seol dearg",
+      "an seol gorm"
+     ],
+     "optionsEn": [
       "the white sail",
       "the red sail",
       "the blue sail"
@@ -2926,8 +3230,14 @@
      "answer": 2
     },
     {
-     "q": "Why does the Rón stop?",
+     "q": "Cén fáth a stopann an Rón?",
+     "en": "Why does the Rón stop?",
      "options": [
+      "buaileann sé carraig",
+      "titeann a sheol",
+      "níl captaen aige"
+     ],
+     "optionsEn": [
       "it hits a rock",
       "its sail falls",
       "it has no captain"
@@ -2935,8 +3245,14 @@
      "answer": 1
     },
     {
-     "q": "Which boat wins?",
+     "q": "Cén bád a bhuann?",
+     "en": "Which boat wins?",
      "options": [
+      "an Eala",
+      "an Naomh Éanna",
+      "an Ghráinne Mhaol"
+     ],
+     "optionsEn": [
       "the Eala",
       "the Naomh Éanna",
       "the Gráinne Mhaol"
@@ -2944,8 +3260,14 @@
      "answer": 2
     },
     {
-     "q": "Where does the Eala finish?",
+     "q": "Cén áit a bhfuil an Eala ag an deireadh?",
+     "en": "Where does the Eala finish?",
      "options": [
+      "sa chéad áit",
+      "sa dara háit",
+      "sa tríú háit"
+     ],
+     "optionsEn": [
       "first",
       "second",
       "third"
@@ -2953,8 +3275,14 @@
      "answer": 1
     },
     {
-     "q": "How did the winner do it?",
+     "q": "Conas a bhuaigh an captaen?",
+     "en": "How did the winner do it?",
      "options": [
+      "chuaigh sí taobh istigh den charraig",
+      "bhí an seol ba mhó aici",
+      "thosaigh sí roimh chách"
+     ],
+     "optionsEn": [
       "she went inside the rock",
       "she had the biggest sail",
       "she started first"
@@ -2962,13 +3290,277 @@
      "answer": 0
     },
     {
-     "q": "Why can the winner laugh at her uncle today?",
+     "q": "Cén fáth ar féidir leis an mbuaiteoir gáire a dhéanamh faoina huncail inniu?",
+     "en": "Why can the winner laugh at her uncle today?",
      "options": [
+      "dúirt sé go mbuafadh sí",
+      "bhí sé ar an mbád a stop",
+      "chríochnaigh sé sa tríú háit"
+     ],
+     "optionsEn": [
       "he said she would win",
       "he was on the boat that stopped",
       "he finished third"
      ],
      "answer": 1
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-06-h2",
+   "title": "Céad bliain de rásaí",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Micheál, a fisherman, on Raidió an Chuain before the regatta",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh, a chairde, agus go raibh maith agaibh as éisteacht.",
+      "en": "Hello, friends, and thank you for listening.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Iarradh orm cúpla focal a rá faoi stair an regáta, ós rud é go bhfuil sé céad bliain d'aois i mbliana.",
+      "en": "I was asked to say a few words about the history of the regatta, since it is a hundred years old this year.",
+      "s": "Micheál"
+     }
+    ],
+    [
+     {
+      "x": "Bhí an chéad regáta sa chuan seo sa bhliain 1926.",
+      "en": "The first regatta in this harbour was in 1926.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Ní raibh ann an bhliain sin ach ceithre churach, agus sagart an pharóiste ar an gcé le feadóg.",
+      "en": "That year there were only four currachs, and the parish priest on the pier with a whistle.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Bairille plúir a bhí sa duais, agus d'iompair an fhoireann a bhuaigh abhaile é ar a ndroim.",
+      "en": "The prize was a barrel of flour, and the crew that won carried it home on their backs.",
+      "s": "Micheál"
+     }
+    ],
+    [
+     {
+      "x": "An t-am sin, ba iad na Flathartaigh ab fhearr.",
+      "en": "At that time, the Flahertys were the best.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Bhuaigh siad seacht n-uaire as a chéile.",
+      "en": "They won seven times in a row.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Ba é mo sheanathair a chuir deireadh leis an tsraith sin, sa bhliain 1934, agus gan é ach sé bliana déag.",
+      "en": "It was my grandfather who ended that run, in 1934, when he was only sixteen.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Bhí a churach níos lú ná curach ar bith eile, ach ba í ab éadroime.",
+      "en": "His currach was smaller than any other, but it was the lightest.",
+      "s": "Micheál"
+     }
+    ],
+    [
+     {
+      "x": "Tá an regáta i bhfad níos mó anois, ar ndóigh.",
+      "en": "The regatta is much bigger now, of course.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Anuraidh bhí rásaí ann ó mhaidin go hoíche, agus bhí trí mhíle duine ar an gcé.",
+      "en": "Last year there were races from morning to night, and there were three thousand people on the pier.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Tá báid seoil ann freisin, agus rásaí do pháistí faoi dhá bhliain déag.",
+      "en": "There are sailing boats too, and races for children under twelve.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Ach dá mhéad a fhásann sé, is ea is lú a aithním é.",
+      "en": "But the more it grows, the less I recognise it.",
+      "s": "Micheál"
+     }
+    ],
+    [
+     {
+      "x": "Ní hé go bhfuil mé i gcoinne an athraithe.",
+      "en": "It's not that I'm against change.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Fadó bhí gach duine sa bhaile páirteach ann, agus b'in an rud ab fhearr faoi.",
+      "en": "Long ago everyone in the town took part in it, and that was the best thing about it.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Inniu tagann leath na gcurach ó bhailte eile, agus tá curacha nua acu a chosain trí huaire níos mó ná ár gcinn féin.",
+      "en": "Today half the currachs come from other towns, and they have new currachs that cost three times more than our own.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Agus caithfidh mé a admháil go bhfuil siad níos tapúla.",
+      "en": "And I have to admit that they're faster.",
+      "s": "Micheál"
+     }
+    ],
+    [
+     {
+      "x": "Mar sin, tá rud beag le hiarraidh agam oraibh.",
+      "en": "So I have a small thing to ask of you.",
+      "s": "Micheál"
+     },
+     {
+      "x": "An Satharn seo, tagaigí chuig an gcé ar a deich a chlog.",
+      "en": "This Saturday, come to the pier at ten o'clock.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Beidh rás speisialta ann sna seanchuracha, agus ní bheidh cead ag aon duine faoi bhun seasca bliain d'aois páirt a ghlacadh ann.",
+      "en": "There will be a special race in the old currachs, and nobody under sixty will be allowed to take part.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Is é Diarmaid an t-iomróir is sine a bheidh ann, agus deir sé go mbuafaidh sé.",
+      "en": "Diarmaid will be the oldest rower there, and he says he will win.",
+      "s": "Micheál"
+     },
+     {
+      "x": "Creidim é.",
+      "en": "I believe him.",
+      "s": "Micheál"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "bairille plúir",
+     "en": "a barrel of flour"
+    },
+    {
+     "x": "d'iompair",
+     "en": "carried"
+    },
+    {
+     "x": "ar a ndroim",
+     "en": "on their backs"
+    },
+    {
+     "x": "na Flathartaigh",
+     "en": "the Flahertys, the Ó Flatharta family"
+    },
+    {
+     "x": "as a chéile",
+     "en": "in a row"
+    },
+    {
+     "x": "deireadh a chur le",
+     "en": "to put an end to"
+    },
+    {
+     "x": "sraith",
+     "en": "run, series"
+    },
+    {
+     "x": "ab éadroime",
+     "en": "that was lightest"
+    },
+    {
+     "x": "ní hé go",
+     "en": "it's not that"
+    },
+    {
+     "x": "páirteach",
+     "en": "taking part"
+    },
+    {
+     "x": "a admháil",
+     "en": "to admit"
+    },
+    {
+     "x": "faoi bhun",
+     "en": "under"
+    },
+    {
+     "x": "iomróir",
+     "en": "rower"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bhí an chéad regáta sa chuan sa bhliain ______.",
+     "en": "Gap: the first regatta in the harbour was in ______.",
+     "accept": [
+      "1926",
+      "naoi déag fiche a sé",
+      "míle naoi gcéad fiche a sé"
+     ]
+    },
+    {
+     "q": "Bhí ______ ar an gcé le feadóg.",
+     "en": "Gap: ______ was on the pier with a whistle.",
+     "accept": [
+      "sagart an pharóiste",
+      "an sagart paróiste",
+      "sagart paróiste",
+      "an sagart",
+      "sagart"
+     ]
+    },
+    {
+     "q": "Bairille ______ a bhí sa duais.",
+     "en": "Gap: the prize was a barrel of ______.",
+     "accept": [
+      "plúir"
+     ]
+    },
+    {
+     "q": "Bhuaigh na Flathartaigh ______ as a chéile.",
+     "en": "Gap: the Flahertys won ______ in a row.",
+     "accept": [
+      "seacht n-uaire",
+      "7 n-uaire"
+     ]
+    },
+    {
+     "q": "Chuir seanathair an chainteora deireadh leis an tsraith sa bhliain ______.",
+     "en": "Gap: the speaker's grandfather ended that run in ______.",
+     "accept": [
+      "1934",
+      "naoi déag tríocha a ceathair",
+      "míle naoi gcéad tríocha a ceathair"
+     ]
+    },
+    {
+     "q": "Anuraidh bhí ______ duine ar an gcé.",
+     "en": "Gap: last year there were ______ people on the pier.",
+     "accept": [
+      "trí mhíle",
+      "3000",
+      "3,000",
+      "3 000"
+     ]
+    },
+    {
+     "q": "Chosain na curacha nua ______ níos mó ná curacha an bhaile.",
+     "en": "Gap: the new currachs cost ______ more than the local ones.",
+     "accept": [
+      "trí huaire",
+      "3 huaire"
+     ]
+    },
+    {
+     "q": "Is é ______ an t-iomróir is sine a bheidh sa rás speisialta.",
+     "en": "Gap: ______ will be the oldest rower in the special race.",
+     "accept": [
+      "Diarmaid"
+     ]
     }
    ]
   }
@@ -3577,6 +4169,38 @@
       {
        "x": "Cé acu ab fhearr leatsa?",
        "en": "Which of them would you prefer?"
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: a full county ground on final day, flags everywhere and thousands of fans. Picture 2: a small local pitch in the rain, a few parents watching an under-twelves match. Compare them, with the pros and cons of each. Which do you prefer, and why?",
+     "s": "Máire",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá páirc an chontae lán, agus tá bratacha ar gach taobh.",
+       "en": "In the first picture the county ground is full, and there are flags on every side."
+      },
+      {
+       "x": "Is é an buntáiste atá ag cluiche mór mar sin go mbíonn atmaisféar iontach ann.",
+       "en": "The advantage of a big match like that is that there's a great atmosphere."
+      },
+      {
+       "x": "Ach tá na ticéid daor, agus is ar éigean a fheiceann tú an liathróid ón suíochán is airde.",
+       "en": "But the tickets are dear, and you can hardly see the ball from the highest seat."
+      },
+      {
+       "x": "Ar an taobh eile, tá an pháirc bheag fliuch agus beagnach folamh, ach tá na páistí sona sásta ag imirt, agus dá laghad an slua is ea is gaire don imirt a bhíonn tú.",
+       "en": "On the other hand, the small pitch is wet and almost empty, but the children are happy playing, and the smaller the crowd, the closer you are to the play."
+      },
+      {
+       "x": "B'fhearr liomsa an dara ceann, mar tá aithne agam ar gach duine ann, ach ní chaillfinn cluiche ceannais ar ór na cruinne.",
+       "en": "I'd prefer the second one, because I know everyone there, but I wouldn't miss a final for all the gold in the world."
       }
      ]
     }

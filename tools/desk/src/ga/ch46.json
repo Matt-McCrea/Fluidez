@@ -2284,44 +2284,74 @@
    ],
    "questions": [
     {
-     "q": "Why did Seán open all the doors?",
+     "q": "Cén fáth ar oscail Seán na doirse go léir?",
+     "en": "Why did Seán open all the doors?",
      "options": [
+      "bhí sé róthe sa chaife",
+      "ionas go gcloisfí an ceol ar na báid",
+      "bhí an iomarca lampaí ann"
+     ],
+     "optionsEn": [
       "it was too hot in the café",
-      "people on the boats would hear the music",
+      "so that the music would be heard on the boats",
       "there were too many lamps"
      ],
      "answer": 1
     },
     {
-     "q": "Who owns the song now?",
+     "q": "Cé leis an t-amhrán anois?",
+     "en": "Who does the song belong to now?",
      "options": [
+      "le comhlacht Fhiachra",
+      "leis an leabharlann",
+      "ní le haon duine é"
+     ],
+     "optionsEn": [
       "Fiachra's company",
       "the library",
-      "nobody"
+      "it belongs to nobody"
      ],
      "answer": 2
     },
     {
-     "q": "What happened when Nóra came to the verse?",
+     "q": "Cad a tharla nuair a tháinig Nóra go dtí an véarsa?",
+     "en": "What happened when Nóra came to the verse?",
      "options": [
-      "she stopped, as always",
-      "she sang it through",
+      "stop sí, mar a stopadh sí i gcónaí",
+      "chan sí ó thús deireadh é",
+      "rinne sí dearmad ar an bhfonn"
+     ],
+     "optionsEn": [
+      "she stopped, as she always used to",
+      "she sang it from start to finish",
       "she forgot the tune"
      ],
      "answer": 0
     },
     {
-     "q": "Why is it a surprise that Róisín sings?",
+     "q": "Cén fáth nach raibh súil ag aon duine go gcanfadh Róisín?",
+     "en": "Why did nobody expect Róisín to sing?",
      "options": [
+      "níor mhúin aon duine an véarsa di",
+      "níor chan sí os comhair daoine le fada",
+      "bhí sí ag tabhairt aire dá fidil"
+     ],
+     "optionsEn": [
       "nobody taught her the verse",
-      "she gave up singing in front of people",
+      "she hadn't sung in front of people for a long time",
       "she was minding her fiddle"
      ],
      "answer": 1
     },
     {
-     "q": "Who sings the last line first?",
+     "q": "Cé a chanann an líne dheireanach ar dtús?",
+     "en": "Who sings the last line first?",
      "options": [
+      "Nóra",
+      "Róisín",
+      "Liam"
+     ],
+     "optionsEn": [
       "Nóra",
       "Róisín",
       "Liam"
@@ -2329,8 +2359,14 @@
      "answer": 2
     },
     {
-     "q": "Why did Máire keep the letter until then?",
+     "q": "Cén fáth ar choinnigh Máire an litir go dtí sin?",
+     "en": "Why did Máire keep the letter until then?",
      "options": [
+      "theastaigh uaithi go mbeadh an t-amhrán thart",
+      "bhí eagla uirthi í a oscailt",
+      "ní raibh an litir ach díreach tagtha"
+     ],
+     "optionsEn": [
       "she wanted the song to be over first",
       "she was afraid to open it",
       "it had only just come"
@@ -2338,8 +2374,14 @@
      "answer": 0
     },
     {
-     "q": "What does Nina see at the end?",
+     "q": "Cad a fheiceann Nina ag an deireadh?",
+     "en": "What does Nina see at the end?",
      "options": [
+      "bád ag imeacht gan solas",
+      "Fiachra ag dul abhaile leis féin",
+      "strainséir ag tomhas an chuain"
+     ],
+     "optionsEn": [
       "a boat leaving without a light",
       "Fiachra going home alone",
       "a stranger measuring the harbour"
@@ -2474,8 +2516,14 @@
    ],
    "questions": [
     {
-     "q": "Why did Nina not answer sooner?",
+     "q": "Cén fáth nár fhreagair Nina níos luaithe?",
+     "en": "Why did Nina not answer sooner?",
      "options": [
+      "chaill sí an litir",
+      "ní raibh am aici",
+      "bhí sí i gConamara"
+     ],
+     "optionsEn": [
       "she lost the letter",
       "she had no time",
       "she was in Conamara"
@@ -2483,17 +2531,29 @@
      "answer": 1
     },
     {
-     "q": "What was her Irish like when she left Bristol?",
+     "q": "Conas a bhí a cuid Gaeilge nuair a d'fhág sí Briostó?",
+     "en": "What was her Irish like when she left Bristol?",
      "options": [
+      "bhí cúpla focal aici",
+      "bhí sí in ann argóint as Gaeilge",
+      "bhí na briathra neamhrialta aici"
+     ],
+     "optionsEn": [
       "she knew a few words",
-      "she could argue in it",
+      "she could argue in Irish",
       "she knew the irregular verbs"
      ],
      "answer": 0
     },
     {
-     "q": "What does she say about the nurse?",
+     "q": "Cad a deir sí faoin mbanaltra?",
+     "en": "What does she say about the nurse?",
      "options": [
+      "rinne sí dearmad ar an tríú líne",
+      "chan sí ar an bhfón",
+      "tá cuimhne mhaith aici"
+     ],
+     "optionsEn": [
       "she forgot the third line",
       "she sang over the phone",
       "she has a good memory"
@@ -2501,17 +2561,29 @@
      "answer": 2
     },
     {
-     "q": "Why could the notebook not be read to the end?",
+     "q": "Cén fáth nárbh fhéidir an leabhar nótaí ar fad a léamh?",
+     "en": "Why could the whole notebook not be read?",
      "options": [
+      "gearradh leathanach as",
+      "chuaigh uisce air",
+      "bhí an scríbhneoireacht róbheag"
+     ],
+     "optionsEn": [
       "a page was cut out",
-      "it got wet",
+      "water got on it",
       "the writing was too small"
      ],
      "answer": 1
     },
     {
-     "q": "Why won't she say who hid the page?",
+     "q": "Cén fáth nach n-inseoidh sí cé a chuir an leathanach ann?",
+     "en": "Why won't she say who put the page there?",
      "options": [
+      "níl a fhios aici",
+      "ní léi an scéal sin",
+      "tá aithne ag Eithne ar an duine"
+     ],
+     "optionsEn": [
       "she doesn't know",
       "it isn't her story to tell",
       "Eithne knows the person"
@@ -2519,8 +2591,14 @@
      "answer": 1
     },
     {
-     "q": "Does Nina think the singer was wrong about everything?",
+     "q": "An gceapann Nina go raibh an t-amhránaí mícheart faoi gach rud?",
+     "en": "Does Nina think the singer was wrong about everything?",
      "options": [
+      "Ceapann",
+      "Ní cheapann",
+      "Ní deir sí"
+     ],
+     "optionsEn": [
       "Yes",
       "No",
       "She doesn't say"
@@ -2528,13 +2606,13 @@
      "answer": 1
     },
     {
-     "q": "In English: what would Nóra do for Eithne?",
+     "q": "Cad a dhéanfadh Nóra d'Eithne?",
+     "en": "What would Nóra do for Eithne?",
      "accept": [
-      "correct her Irish",
-      "correct Eithne's Irish",
-      "fix her Irish",
-      "correct Irish",
-      "she would correct her Irish"
+      "a cuid Gaeilge a cheartú",
+      "cheartódh sí a cuid Gaeilge",
+      "Gaeilge Eithne a cheartú",
+      "a Gaeilge a cheartú"
      ]
     }
    ]
@@ -2653,17 +2731,29 @@
    ],
    "questions": [
     {
-     "q": "Why did people stand in the boats?",
+     "q": "Cén fáth ar sheas daoine sna báid?",
+     "en": "Why did people stand in the boats?",
      "options": [
-      "there was no room inside",
+      "ní raibh go leor spáis istigh",
+      "bhí na doirse dúnta",
+      "theastaigh uathu na tinte a fheiceáil"
+     ],
+     "optionsEn": [
+      "there wasn't enough room inside",
       "the doors were closed",
       "they wanted to see the fires"
      ],
      "answer": 0
     },
     {
-     "q": "What happened when the bread was gone?",
+     "q": "Cad a tharla nuair a bhí an t-arán imithe?",
+     "en": "What happened when the bread was gone?",
      "options": [
+      "dhún Seán an chistin",
+      "chuaigh daoine abhaile",
+      "thug na comharsana bia leo"
+     ],
+     "optionsEn": [
       "Seán closed the kitchen",
       "people went home",
       "neighbours brought food"
@@ -2671,8 +2761,14 @@
      "answer": 2
     },
     {
-     "q": "Who didn't want to sing?",
+     "q": "Cé nach raibh sásta canadh?",
+     "en": "Who wasn't willing to sing?",
      "options": [
+      "Gráinne",
+      "Fiachra",
+      "Colm"
+     ],
+     "optionsEn": [
       "Gráinne",
       "Fiachra",
       "Colm"
@@ -2680,8 +2776,14 @@
      "answer": 1
     },
     {
-     "q": "Where was the page found?",
+     "q": "Cá bhfuarthas an leathanach?",
+     "en": "Where was the page found?",
      "options": [
+      "sa leabharlann",
+      "i seanteach",
+      "sa teach báid"
+     ],
+     "optionsEn": [
       "in the library",
       "in an old house",
       "in the boat house"
@@ -2689,8 +2791,14 @@
      "answer": 1
     },
     {
-     "q": "How can you hear the verse?",
+     "q": "Conas is féidir an véarsa a chloisteáil?",
+     "en": "How can you hear the verse?",
      "options": [
+      "an páipéar a cheannach",
+      "fanacht leis an gcéad cheolchoirm eile",
+      "dul go dtí an leabharlann"
+     ],
+     "optionsEn": [
       "buy the paper",
       "wait for the next concert",
       "go to the library"
@@ -2698,8 +2806,14 @@
      "answer": 2
     },
     {
-     "q": "Colm will ask a woman to teach him the song.",
+     "q": "Iarrfaidh Colm ar bhean an t-amhrán a mhúineadh dó.",
+     "en": "Colm will ask a woman to teach him the song.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2707,8 +2821,14 @@
      "answer": 2
     },
     {
-     "q": "Did Cathal answer the paper's question?",
+     "q": "Ar fhreagair Cathal ceist an pháipéir?",
+     "en": "Did Cathal answer the paper's question?",
      "options": [
+      "Níor fhreagair",
+      "D'fhreagair: deiseofar an díon",
+      "D'fhreagair, ach ní roimh an ngeimhreadh"
+     ],
+     "optionsEn": [
       "No",
       "Yes, the roof will be repaired",
       "Yes, but not before winter"
@@ -2857,8 +2977,14 @@
    ],
    "questions": [
     {
-     "q": "Nina was up all night.",
+     "q": "Bhí Nina ina suí ar feadh na hoíche.",
+     "en": "Nina was up all night.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2866,8 +2992,14 @@
      "answer": 0
     },
     {
-     "q": "All the people who came had tickets.",
+     "q": "Bhí ticéad ag gach duine a tháinig.",
+     "en": "All the people who came had tickets.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2875,8 +3007,14 @@
      "answer": 1
     },
     {
-     "q": "What does Nina think now about the café?",
+     "q": "Cad a cheapann Nina anois faoin gcaife?",
+     "en": "What does Nina think now about the café?",
      "options": [
+      "bhí sé róbheag",
+      "bhí sé níos fearr ná an halla",
+      "bhí an fharraige róglórach ann"
+     ],
+     "optionsEn": [
       "it was too small",
       "it was better than the hall",
       "the sea was too loud there"
@@ -2884,8 +3022,14 @@
      "answer": 1
     },
     {
-     "q": "What did Nina do when Nóra stopped?",
+     "q": "Cad a rinne Nina nuair a stop Nóra?",
+     "en": "What did Nina do when Nóra stopped?",
      "options": [
+      "stop sí an ceol",
+      "chan sí féin an véarsa",
+      "dhún sí a súile"
+     ],
+     "optionsEn": [
       "she stopped the music",
       "she took up the verse",
       "she closed her eyes"
@@ -2893,8 +3037,14 @@
      "answer": 2
     },
     {
-     "q": "Róisín practised the verse with Nóra.",
+     "q": "Chleacht Róisín an véarsa le Nóra.",
+     "en": "Róisín practised the verse with Nóra.",
      "options": [
+      "Fíor",
+      "Bréagach",
+      "Ní luaitear"
+     ],
+     "optionsEn": [
       "True",
       "False",
       "Not said"
@@ -2902,8 +3052,14 @@
      "answer": 2
     },
     {
-     "q": "What does Nina think of Fiachra now?",
+     "q": "Cad a cheapann Nina faoi Fhiachra anois?",
+     "en": "What does Nina think of Fiachra now?",
      "options": [
+      "tá maithiúnas tugtha aici dó",
+      "ba mhaith léi é a choinneáil amach",
+      "is cuma léi faoi"
+     ],
+     "optionsEn": [
       "she has forgiven him",
       "she wants him kept out",
       "she doesn't care about him"
@@ -2911,8 +3067,14 @@
      "answer": 0
     },
     {
-     "q": "How long will Nina stay?",
+     "q": "Cá fhad a fhanfaidh Nina?",
+     "en": "How long will Nina stay?",
      "options": [
+      "go dtí go mbeidh an samhradh thart",
+      "bliain nó níos mó",
+      "níl a fhios aici"
+     ],
+     "optionsEn": [
       "until the summer is over",
       "a year or more",
       "she doesn't know"
@@ -2920,15 +3082,22 @@
      "answer": 1
     },
     {
-     "q": "Why won't Nina sing now?",
+     "q": "Cén fáth nach gcanfaidh Nina anois?",
+     "en": "Why won't Nina sing now?",
      "options": [
+      "níl na focail aici",
+      "chaill sí a guth",
+      "tá Nóra ag éisteacht"
+     ],
+     "optionsEn": [
       "she doesn't know the words",
       "she has lost her voice",
       "Nóra is listening"
      ],
      "answer": 2
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

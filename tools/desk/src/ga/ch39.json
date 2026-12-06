@@ -2280,35 +2280,59 @@
    ],
    "questions": [
     {
-     "q": "What did Máire really say?",
+     "q": "Cad a dúirt Máire i ndáiríre?",
+     "en": "What did Máire really say?",
      "options": [
-      "that Nina sold the song",
+      "gur dhíol Nina an t-amhrán le duine",
+      "nach ndíolfadh Nina an t-amhrán go deo",
+      "nach raibh an t-amhrán ar díol riamh"
+     ],
+     "optionsEn": [
+      "that Nina sold the song to somebody",
       "that Nina would never sell the song",
       "that the song had never been for sale"
      ],
      "answer": 1
     },
     {
-     "q": "Why does Seán not want to send the woman to Máire?",
+     "q": "Cén fáth nár mhaith le Seán an bhean a chur chuig Máire?",
+     "en": "Why would Seán not like to send the woman to Máire?",
      "options": [
+      "is custaiméir maith í",
+      "is seanchara le Máire í",
+      "níl aithne aige uirthi"
+     ],
+     "optionsEn": [
       "she is a good customer",
       "she is an old friend of Máire's",
-      "he doesn't know who she is"
+      "he doesn't know her"
      ],
      "answer": 0
     },
     {
-     "q": "What does Nóra do about the gossip?",
+     "q": "Cad a rinne Nóra faoin gcúlchaint?",
+     "en": "What did Nóra do about the gossip?",
      "options": [
-      "she tells people that the money isn't hers",
-      "she tells people that Nina is still with her",
-      "she stops talking to the baker"
+      "dúirt sí nach léi an t-airgead",
+      "dúirt sí go raibh Nina léi fós",
+      "níor labhair sí leis an mbáicéir"
+     ],
+     "optionsEn": [
+      "she said that the money wasn't hers",
+      "she said that Nina was still with her",
+      "she didn't speak to the baker"
      ],
      "answer": 1
     },
     {
-     "q": "Why did Nina put the phone down?",
+     "q": "Cén fáth ar chuir Nina an fón síos?",
+     "en": "Why did Nina put the phone down?",
      "options": [
+      "d'iarr sé airgead uirthi arís",
+      "bhí an líne go dona",
+      "ní raibh freagra aici dó"
+     ],
+     "optionsEn": [
       "he asked her for money again",
       "the line was bad",
       "she had no answer for him"
@@ -2316,8 +2340,14 @@
      "answer": 2
     },
     {
-     "q": "What did Eibhlín say they should bring?",
+     "q": "Dar le hEibhlín, cad ba cheart dóibh a thabhairt leo?",
+     "en": "According to Eibhlín, what should they bring?",
      "options": [
+      "brioscaí",
+      "bláthanna",
+      "cáca"
+     ],
+     "optionsEn": [
       "biscuits",
       "flowers",
       "a cake"
@@ -2325,35 +2355,45 @@
      "answer": 0
     },
     {
-     "q": "Why did they go on the wrong day?",
+     "q": "Cén fáth a ndeachaigh siad ann ar an lá mícheart?",
+     "en": "Why did they go there on the wrong day?",
      "options": [
-      "Eibhlín changed the day after she rang",
-      "Eoin couldn't drive so far on Tuesday",
+      "d'athraigh Eibhlín an lá ina dhiaidh sin",
+      "ní raibh Eoin in ann tiomáint Dé Máirt",
+      "níor scríobh Róisín ach tús an fhocail"
+     ],
+     "optionsEn": [
+      "Eibhlín changed the day afterwards",
+      "Eoin couldn't drive on Tuesday",
       "Róisín wrote only the start of the word"
      ],
      "answer": 2
     },
     {
-     "q": "Why does it seem that Eibhlín won't be home soon?",
+     "q": "Is cosúil nach mbeidh Eibhlín sa bhaile go luath. Cén fáth?",
+     "en": "It seems that Eibhlín won't be home soon. Why?",
      "options": [
-      "she took her biggest bag",
+      "thóg sí a mála mór",
+      "thug sí an cat uaithi",
+      "dhíol sí an teach"
+     ],
+     "optionsEn": [
+      "she took her big bag",
       "she gave away her cat",
       "she sold the house"
      ],
      "answer": 1
     },
     {
-     "q": "In English: what did Eibhlín do on Tuesday night?",
+     "q": "Cad a rinne Eibhlín oíche Dé Máirt?",
+     "en": "What did Eibhlín do on Tuesday night?",
      "accept": [
-      "she waited at the window",
-      "waited at the window",
-      "she waited",
-      "waited",
-      "she stayed at the window",
-      "she waited until midnight",
-      "stayed at the window until midnight",
-      "she waited for them",
-      "waited at the window until midnight"
+      "d'fhan sí ag an bhfuinneog",
+      "d'fhan sí ag an bhfuinneog go dtí meán oíche",
+      "d'fhan sí go dtí meán oíche",
+      "d'fhan sí leo",
+      "d'fhan sí",
+      "bhí sí ag fanacht"
      ]
     }
    ]
@@ -2476,17 +2516,29 @@
    ],
    "questions": [
     {
-     "q": "What will the bus man do tomorrow?",
+     "q": "Cad a dhéanfaidh fear an bhus amárach?",
+     "en": "What will the bus man do tomorrow?",
      "options": [
-      "send the big bus",
-      "ring with a price",
-      "come to the school"
+      "cuirfidh sé an bus mór chucu",
+      "glaofaidh sé leis an bpraghas",
+      "tiocfaidh sé go dtí an scoil"
+     ],
+     "optionsEn": [
+      "he will send them the big bus",
+      "he will ring with the price",
+      "he will come to the school"
      ],
      "answer": 1
     },
     {
-     "q": "Why can't the castle take them on Friday?",
+     "q": "Cén fáth nach n-oireann an Aoine don chaisleán?",
+     "en": "Why doesn't Friday suit the castle?",
      "options": [
+      "tá an treoraí tinn",
+      "tá an caisleán dúnta",
+      "tá an iomarca páistí ann"
+     ],
+     "optionsEn": [
       "the guide is sick",
       "the castle is closed",
       "there are too many children"
@@ -2494,26 +2546,44 @@
      "answer": 0
     },
     {
-     "q": "What cured Ciarán?",
+     "q": "Cén fáth a raibh Ciarán go breá arís go tobann?",
+     "en": "Why was Ciarán suddenly fine again?",
      "options": [
-      "a day in bed",
-      "the doctor",
-      "hearing that he would miss the trip"
+      "chaith sé an mhaidin sa leaba",
+      "chuaigh sé chuig an dochtúir",
+      "chuala sé nach rachadh sé ar an turas"
+     ],
+     "optionsEn": [
+      "he spent the morning in bed",
+      "he went to the doctor",
+      "he heard that he wouldn't go on the trip"
      ],
      "answer": 2
     },
     {
-     "q": "Why doesn't Thursday suit?",
+     "q": "Cén fáth nach n-oireann Déardaoin?",
+     "en": "Why doesn't Thursday suit?",
      "options": [
+      "tá an bóthar dúnta",
+      "ní bheidh aon cheapairí ann",
+      "níl deirfiúr an treoraí ann"
+     ],
+     "optionsEn": [
       "the road is closed",
       "there will be no sandwiches",
-      "the guide's sister is away"
+      "the guide's sister isn't there"
      ],
      "answer": 1
     },
     {
-     "q": "What did Cathal ask them not to do?",
+     "q": "Cad a d'iarr Cathal orthu gan a dhéanamh?",
+     "en": "What did Cathal ask them not to do?",
      "options": [
+      "páirceáil os comhair an gheata",
+      "an bóthar a úsáid",
+      "teacht ar an mbus"
+     ],
+     "optionsEn": [
       "park in front of the gate",
       "use the road",
       "come by bus"
@@ -2521,8 +2591,14 @@
      "answer": 0
     },
     {
-     "q": "When could the trip happen without any of these problems?",
+     "q": "Cathain a d'oirfeadh an turas do gach duine?",
+     "en": "When would the trip suit everyone?",
      "options": [
+      "Déardaoin",
+      "ar an Aoine",
+      "an tseachtain seo chugainn"
+     ],
+     "optionsEn": [
       "on Thursday",
       "on Friday",
       "next week"
@@ -2530,11 +2606,12 @@
      "answer": 2
     },
     {
-     "q": "In English: how many sandwiches will the baker make?",
+     "q": "Cé mhéad ceapaire a dhéanfaidh an báicéir?",
+     "en": "How many sandwiches will the baker make?",
      "accept": [
-      "sixty",
-      "60",
-      "sixty sandwiches"
+      "seasca",
+      "seasca ceapaire",
+      "60"
      ]
     }
    ]
@@ -2669,8 +2746,14 @@
    ],
    "questions": [
     {
-     "q": "Why did Páidí close the shop?",
+     "q": "Cén fáth ar dhún Páidí an siopa?",
+     "en": "Why did Páidí close the shop?",
      "options": [
+      "bhí gnó aige sa bhanc",
+      "bhí fiacail thinn aige",
+      "bhí sé á dhíol"
+     ],
+     "optionsEn": [
       "he had business in the bank",
       "he had a sore tooth",
       "he was selling it"
@@ -2678,58 +2761,87 @@
      "answer": 1
     },
     {
-     "q": "Why did the nurse think that he wasn't ill?",
+     "q": "Cén fáth ar cheap an altra nach raibh Páidí tinn?",
+     "en": "Why did the nurse think that Páidí wasn't ill?",
      "options": [
+      "chonaic sí é in aice leis an mbanc",
+      "níor tháinig sé chuici an lá sin",
+      "dúirt fear an phoist léi é"
+     ],
+     "optionsEn": [
       "she saw him near the bank",
-      "he hadn't come to her that day",
+      "he didn't come to her that day",
       "the postman told her"
      ],
      "answer": 0
     },
     {
-     "q": "Who first said that he was in debt?",
+     "q": "Cé a dúirt ar dtús go raibh Páidí i bhfiacha?",
+     "en": "Who first said that Páidí was in debt?",
      "options": [
-      "the widow at the door",
+      "an bhaintreach",
+      "fear an phoist",
+      "an gruagaire"
+     ],
+     "optionsEn": [
+      "the widow",
       "the postman",
       "the hairdresser"
      ],
      "answer": 2
     },
     {
-     "q": "What did the people at the meeting disagree about?",
+     "q": "Cad a bhí á phlé sa halla?",
+     "en": "What was being discussed in the hall?",
      "options": [
-      "who the owner was",
-      "if the hotel would be good or bad",
-      "if the story was true"
+      "cé hé an t-úinéir nua",
+      "an mbeadh an t-óstán go maith",
+      "an raibh an scéal fíor"
+     ],
+     "optionsEn": [
+      "who the new owner is",
+      "whether the hotel would be good",
+      "whether the story was true"
      ],
      "answer": 1
     },
     {
-     "q": "Why did Páidí not answer the baker?",
+     "q": "Cén fáth nár fhreagair Páidí an báicéir?",
+     "en": "Why did Páidí not answer the baker?",
      "options": [
+      "ní raibh sé in ann labhairt",
+      "bhí fearg air leis an mbáicéir",
+      "níor theastaigh uaidh an rún a insint"
+     ],
+     "optionsEn": [
       "he couldn't speak",
-      "he was angry",
-      "he wanted to keep the secret"
+      "he was angry with the baker",
+      "he didn't want to tell the secret"
      ],
      "answer": 0
     },
     {
-     "q": "How could the rumour have been stopped on Monday?",
+     "q": "Cad a stopfadh an scéal Dé Luain?",
+     "en": "What would have stopped the story on Monday?",
      "options": [
-      "with a meeting",
-      "with a letter to the council",
-      "with a longer note on the door"
+      "cruinniú sa halla",
+      "litir chuig an gcomhairle",
+      "nóta níos faide ar an doras"
+     ],
+     "optionsEn": [
+      "a meeting in the hall",
+      "a letter to the council",
+      "a longer note on the door"
      ],
      "answer": 2
     },
     {
-     "q": "In English: what would be on the roof of the hotel?",
+     "q": "Cad a bheadh ar dhíon an óstáin?",
+     "en": "What would be on the roof of the hotel?",
      "accept": [
-      "a swimming pool",
-      "swimming pool",
-      "a pool",
-      "the swimming pool",
-      "pool"
+      "linn snámha",
+      "an linn snámha",
+      "linn"
      ]
     }
    ]
@@ -2865,8 +2977,14 @@
    ],
    "questions": [
     {
-     "q": "On what day is the meeting in the end?",
+     "q": "Sa deireadh, cén lá a bheidh an cruinniú ar siúl?",
+     "en": "In the end, on what day will the meeting be?",
      "options": [
+      "Dé Céadaoin",
+      "Déardaoin",
+      "Dé hAoine"
+     ],
+     "optionsEn": [
       "Wednesday",
       "Thursday",
       "Friday"
@@ -2874,17 +2992,29 @@
      "answer": 1
     },
     {
-     "q": "At what time is it in the end?",
+     "q": "Sa deireadh, cén t-am a bheidh sé ar siúl?",
+     "en": "In the end, at what time will it be?",
      "options": [
-      "ten",
-      "eleven",
-      "half past eleven"
+      "ag a deich",
+      "ag a haon déag",
+      "ag leathuair tar éis a haon déag"
+     ],
+     "optionsEn": [
+      "at ten",
+      "at eleven",
+      "at half past eleven"
      ],
      "answer": 2
     },
     {
-     "q": "Where is it in the end?",
+     "q": "Sa deireadh, cá mbeidh sé ar siúl?",
+     "en": "In the end, where will it be?",
      "options": [
+      "sa leabharlann",
+      "sa chaife",
+      "i nGaillimh"
+     ],
+     "optionsEn": [
       "in the library",
       "in the café",
       "in Galway"
@@ -2892,17 +3022,29 @@
      "answer": 0
     },
     {
-     "q": "Why was two o'clock mentioned?",
+     "q": "Cén fáth ar luaigh Máire a dó a chlog?",
+     "en": "Why did Máire mention two o'clock?",
      "options": [
+      "d'athraigh Cathal an t-am",
+      "níor chuala sí i gceart é",
+      "tagann bus Eoin ag a dó"
+     ],
+     "optionsEn": [
       "Cathal changed the time",
-      "Máire heard it wrong",
+      "she didn't hear it right",
       "Eoin's bus comes at two"
      ],
      "answer": 1
     },
     {
-     "q": "Who first had the idea that Cathal should come to Nina?",
+     "q": "Cé a mhol ar dtús go dtiocfadh Cathal chuig Nina?",
+     "en": "Who first suggested that Cathal should come to Nina?",
      "options": [
+      "Eoin",
+      "Cathal",
+      "Máire"
+     ],
+     "optionsEn": [
       "Eoin",
       "Cathal",
       "Máire"
@@ -2910,8 +3052,14 @@
      "answer": 2
     },
     {
-     "q": "What should Nina have ready?",
+     "q": "Cad ba cheart do Nina a thabhairt léi?",
+     "en": "What should Nina bring?",
      "options": [
+      "na billí",
+      "an liosta",
+      "an liosta agus na billí"
+     ],
+     "optionsEn": [
       "the bills",
       "the list",
       "the list and the bills"
@@ -2919,15 +3067,22 @@
      "answer": 0
     },
     {
-     "q": "What will Cathal do first?",
+     "q": "Cad a dhéanfaidh Cathal ar dtús?",
+     "en": "What will Cathal do first?",
      "options": [
-      "talk to Máire",
-      "have tea in the café",
-      "look at the list"
+      "labhróidh sé le Máire",
+      "ólfaidh sé cupán tae sa chaife",
+      "féachfaidh sé ar an liosta"
+     ],
+     "optionsEn": [
+      "he will talk to Máire",
+      "he will have a cup of tea in the café",
+      "he will look at the list"
      ],
      "answer": 1
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

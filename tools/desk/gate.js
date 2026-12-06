@@ -19,6 +19,10 @@ if (hasSrc) {
   fs.readdirSync(srcDir).filter(f => /^ch\d+\.json$/.test(f)).sort().forEach(f => {
     try { chapters.push(JSON.parse(fs.readFileSync(srcDir + f, 'utf8'))); } catch (e) { E(f + ' is not valid JSON: ' + e.message); }
   });
+  // reading shelves: library-*.json, each a list of chapters with library:true (checked lightly below)
+  fs.readdirSync(srcDir).filter(f => /^library-.*\.json$/.test(f)).sort().forEach(f => {
+    try { const a = JSON.parse(fs.readFileSync(srcDir + f, 'utf8')); (Array.isArray(a) ? a : [a]).forEach(c => chapters.push(c)); } catch (e) { E(f + ' is not valid JSON: ' + e.message); }
+  });
 } else {
   const dd = R + 'desk/' + lang + '/data/'; source = dd;
   if (!fs.existsSync(dd + 'course.js')) { console.error('no data for ' + lang + ' (looked in ' + srcDir + ' and ' + dd + ')'); process.exit(1); }
@@ -52,6 +56,30 @@ function sent(s, where, needEn, needTr) {
   if (needEn && !str(s.en)) E(where + ': sentence has no en: ' + s.x.slice(0, 40));
   if (needTr && !str(s.tr)) E(where + ': sentence has no tr: ' + s.x.slice(0, 40));
 }
+// exam texts and gaps; English behind a question
+function textExtras(t, where) {
+  const n = (t.paras || []).length, w = where + ' ' + t.id;
+  if (t.exam != null && typeof t.exam !== 'boolean') E(w + ': exam must be true or false');
+  if (t.exam === true && n < 6) E(w + ': an exam text needs at least 6 paragraphs (has ' + n + ')');
+  if (t.gaps != null) {
+    if (!Array.isArray(t.gaps)) { E(w + ': gaps must be an array'); return; }
+    const seen = {};
+    t.gaps.forEach((g, i) => {
+      if (!g || !str(g.id)) { E(w + ' gap ' + i + ': no id'); return; }
+      if (seen[g.id]) E(w + ': duplicate gap id ' + g.id); seen[g.id] = 1;
+      if (!Number.isInteger(g.para) || g.para < 1 || g.para > n) { E(w + ' gap ' + g.id + ': para out of range'); return; }
+      const len = Array.isArray(t.paras[g.para - 1]) ? t.paras[g.para - 1].length : 0;
+      if (!Number.isInteger(g.at) || g.at < 0 || g.at > len) E(w + ' gap ' + g.id + ': at must be 0 to ' + len);
+    });
+  }
+}
+function qEn(q, w) {
+  if (q.en != null && !str(q.en)) E(w + ': empty en');
+  if (q.optionsEn != null) {
+    if (!str(q.en)) E(w + ': optionsEn needs en');
+    if (!Array.isArray(q.options) || !Array.isArray(q.optionsEn) || q.optionsEn.length !== q.options.length || !q.optionsEn.every(str)) E(w + ': optionsEn must be the same length as options');
+  }
+}
 function textObj(t, where, ids) {
   if (!str(t.id)) E(where + ': text has no id'); else { if (ids[t.id]) E(where + ': duplicate id ' + t.id); ids[t.id] = 1; }
   if (!str(t.title)) E(where + ': no title');
@@ -59,7 +87,9 @@ function textObj(t, where, ids) {
   (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && (lang === 'ar' || lang === 'ru'))); });
   if (!Array.isArray(t.gloss)) E(where + ' ' + t.id + ': gloss missing'); else t.gloss.forEach(g => { if (!str(g.x) || !str(g.en)) E(where + ' ' + t.id + ': bad gloss'); });
   if (!Array.isArray(t.questions)) E(where + ' ' + t.id + ': questions missing');
+  textExtras(t, where);
   (t.questions || []).forEach((q, i) => {
+    qEn(q, where + ' ' + t.id + ' q' + i);
     if (!str(q.q)) E(where + ' ' + t.id + ' q' + i + ': no q');
     if (q.options) { if (!Array.isArray(q.options) || q.options.length < 2) E(where + ' ' + t.id + ' q' + i + ': options'); else if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) E(where + ' ' + t.id + ' q' + i + ': answer out of range'); }
     else if (!Array.isArray(q.accept) || !q.accept.length) E(where + ' ' + t.id + ' q' + i + ': needs options+answer or accept');
@@ -136,7 +166,7 @@ const SZ = {
   A1: { lessons: [3, 4], words: [8, 14], block: [90, 480], sets: [3, 5], items: [6, 10], story: [120, 260], texts: [1, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [60, 160], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   A2: { lessons: [3, 3], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B1: { lessons: [3, 4], words: [8, 18], block: [120, 780], sets: [3, 5], items: [6, 12], story: [350, 650], texts: [2, 2], text: [200, 420], dict: [8, 12], dictLen: 14, back: [60, 140], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [150, 380], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
-  B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 600], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
+  B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 750], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 2], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
 };
 const seenCh = {}, seenLesson = {}, seenGlobal = {};
 const minmax = (n, lo, hi, what, hard) => { if (n < lo || n > hi) (hard ? E : W)(what + ' is ' + n + ', want ' + lo + ' to ' + hi); };
@@ -278,6 +308,29 @@ chapters.filter(ch => !ch.library).forEach(ch => {
   }
   const size = Buffer.byteLength(JSON.stringify(ch)); if (size > 400 * 1024) E('chapter data is ' + Math.round(size / 1024) + 'KB, over 400KB');
 });
+// library chapters: only the shape of their texts, unique ids, valid answers and the band's text length
+const libIds = {};
+chapters.filter(ch => ch.library && AUTHORED).forEach(ch => {
+  curCh = ch.id; const Z = SZ[ch.band];
+  if (!str(ch.id) || !Z) { E('library chapter needs an id and a band A1 to B2'); return; }
+  if (libIds[ch.id] || seenCh[ch.id]) E('duplicate chapter id'); libIds[ch.id] = 1;
+  if (!str(ch.title)) E('library chapter needs a title');
+  if (!Array.isArray(ch.texts) || !ch.texts.length) { E('library chapter needs texts'); return; }
+  ch.texts.forEach(t => {
+    const w = 'library text ' + t.id;
+    if (!str(t.id)) E('library text without id'); else { if (libIds['t:' + t.id] || seenGlobal['text' + t.id]) E('duplicate id ' + t.id); libIds['t:' + t.id] = 1; }
+    if (!Array.isArray(t.paras) || !t.paras.length) { E(w + ': no paras'); return; }
+    t.paras.forEach(p => { if (!Array.isArray(p)) E(w + ': para is not an array'); else p.forEach(s => sent(s, w, true, false)); });
+    textExtras(t, 'library');
+    (t.questions || []).forEach((q, i) => {
+      qEn(q, w + ' q' + i);
+      if (q.options) { if (!Array.isArray(q.options) || q.options.length < 2 || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) E(w + ' q' + i + ': options or answer out of range'); }
+      else if (!Array.isArray(q.accept) || !q.accept.length) E(w + ' q' + i + ': needs options+answer or accept');
+    });
+    const n = t.paras.reduce((m, p) => m + (Array.isArray(p) ? p.reduce((k, s) => k + wc(s && s.x), 0) : 0), 0);
+    if (n < Z.text[0] || n > Z.text[1]) E(w + ': ' + n + ' words, want ' + Z.text[0] + ' to ' + Z.text[1]);
+  });
+});
 curCh = '';
 // course.js agrees with chapter data
 if (course) {
@@ -293,7 +346,7 @@ if (course) {
   });
   course.chapters.forEach(c => { if (!Array.isArray(c.storyIndex) || !Array.isArray(c.textIndex)) E('course chapter ' + c.id + ' has no index'); });
 }
-if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1').length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
+if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1' && !c.library).length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
 
 console.log('gate ' + lang + ': ' + chapters.length + ' chapters from ' + source.replace(R, ''));
 warns.slice(0, 40).forEach(w => console.log('  warn: ' + w)); if (warns.length > 40) console.log('  ... ' + (warns.length - 40) + ' more warnings');

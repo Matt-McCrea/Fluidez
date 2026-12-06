@@ -2196,6 +2196,64 @@
      ]
     },
     {
+     "kind": "gap",
+     "title": "Years, weeks, feet and pence",
+     "help": "Put the noun in brackets into the gap in the form it takes after the number.",
+     "items": [
+      {
+       "q": "Tá siad ina gcónaí sa teach seo le seacht ___. (bliain)",
+       "x": "mbliana",
+       "en": "They have lived in this house for seven years.",
+       "why": "Bliana after 3 to 10, with urú after seacht."
+      },
+      {
+       "q": "Bhí sí san ospidéal ar feadh cúig ___ déag. (seachtain)",
+       "x": "seachtaine",
+       "en": "She was in hospital for fifteen weeks.",
+       "why": "Seachtaine after 3 to 6, and no séimhiú on déag after it."
+      },
+      {
+       "q": "D'fhéach mé ar an ríomhphost ocht ___ inné. (uair)",
+       "x": "n-uaire",
+       "en": "I looked at the e-mail eight times yesterday.",
+       "why": "Uaire after 3 to 10, with urú after ocht."
+      },
+      {
+       "q": "Tá an balla nua naoi ___ ar airde. (troigh)",
+       "x": "dtroithe",
+       "en": "The new wall is nine feet high.",
+       "why": "Troithe after 3 to 10, with urú after naoi."
+      },
+      {
+       "q": "Cheannaigh mé dhá ___ acu. (ceann)",
+       "x": "cheann",
+       "en": "I bought two of them.",
+       "why": "After dhá: the singular with séimhiú."
+      },
+      {
+       "q": "Ní chosnaíodh an páipéar ach sé ___ nuair a bhí mé óg. (pingin)",
+       "x": "pingine",
+       "en": "The paper only cost six pence when I was young.",
+       "why": "Pingine after 3 to 6, with no change."
+      },
+      {
+       "q": "Tá an bád fiche ___ ar fad. (troigh)",
+       "x": "troigh",
+       "en": "The boat is twenty feet long.",
+       "why": "After fiche and the other tens: the singular."
+      },
+      {
+       "q": "Bhí sí ___ d'aois nuair a d'fhág sí an baile. (26, bliain)",
+       "x": "sé bliana is fiche",
+       "alts": [
+        "fiche a sé bliain"
+       ],
+       "en": "She was twenty-six when she left home.",
+       "why": "Sé bliana is fiche; in the simple system fiche a sé bliain."
+      }
+     ]
+    },
+    {
      "kind": "personal",
      "title": "Prices where you live",
      "items": [
@@ -2556,81 +2614,124 @@
    ],
    "questions": [
     {
-     "q": "Why did Diarmaid make his own count?",
+     "q": "Cén fáth a ndearna Diarmaid a chomhaireamh féin?",
      "options": [
+      "d'iarr Nina air é",
+      "níor chuir sé muinín in aon choiste",
+      "ba é rúnaí na hoíche sin é"
+     ],
+     "answer": 1,
+     "en": "Why did Diarmaid make his own count?",
+     "optionsEn": [
       "Nina asked him to",
       "he trusted no committee",
       "he was the secretary that night"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Róisín notice about the two results?",
+     "q": "Cad a fheiceann Róisín faoin dá thoradh?",
      "options": [
+      "gur seasca a hocht atá sa dá cheann",
+      "go bhfágtar naonúr amach as an dá cheann",
+      "gur comhaireadh an dá cheann faoi dhó"
+     ],
+     "answer": 0,
+     "en": "What does Róisín notice about the two results?",
+     "optionsEn": [
       "both add up to sixty-eight",
       "both leave out nine names",
       "both were counted twice"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How many people changed sides on paper only?",
+     "q": "Cé mhéad duine nár athraigh taobh ach ar pháipéar?",
      "options": [
+      "beirt",
+      "ocht nduine dhéag",
+      "naonúr"
+     ],
+     "answer": 2,
+     "en": "How many people changed sides on paper only?",
+     "optionsEn": [
       "two",
       "eighteen",
       "nine"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "How did Tadhg vote?",
+     "q": "Conas a vótáil Tadhg?",
      "options": [
+      "in aghaidh an phlean",
+      "ar son an phlean, leis an gcoinníoll",
+      "níor vótáil sé"
+     ],
+     "answer": 1,
+     "en": "How did Tadhg vote?",
+     "optionsEn": [
       "against the plan",
       "for the plan with the condition",
       "he didn't vote"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "How many people would the company employ all year?",
+     "q": "Cé mhéad post a bheadh ann ar feadh na bliana?",
      "options": [
+      "a dó dhéag",
+      "daichead a cúig",
+      "céad fiche"
+     ],
+     "answer": 0,
+     "en": "How many jobs would there be all year?",
+     "optionsEn": [
       "twelve",
       "forty-five",
       "a hundred and twenty"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does Nina say about the company's figures?",
+     "q": "Cad a deir Nina faoi fhigiúirí an chomhlachta?",
      "options": [
+      "gur bréaga iad",
+      "nár sheiceáil aon duine iad",
+      "go bhfuil siad ar fad i gcló"
+     ],
+     "answer": 2,
+     "en": "What does Nina say about the company's figures?",
+     "optionsEn": [
       "they are lies",
       "nobody checked them",
       "they are all in print"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why did the condition matter for the money?",
+     "q": "Cén fáth a raibh an coinníoll tábhachtach don airgead?",
      "options": [
+      "ní íocann an ciste ach as scéimeanna gan choinníollacha",
+      "chosnódh an coinníoll dhá mhilliún go leith",
+      "bhí ar an gcomhairle íoc as an tseanché"
+     ],
+     "answer": 0,
+     "en": "Why did the condition matter for the money?",
+     "optionsEn": [
       "the fund paid only for schemes without conditions",
       "the condition would cost two and a half million",
       "the council had to pay for the old pier"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "In English: when did the fund close?",
+     "q": "Cén lá a dúnadh an ciste?",
      "accept": [
-      "the day after the meeting",
-      "on the fifteenth of March",
-      "the fifteenth of March",
-      "fifteenth of March",
-      "15 March",
-      "March 15",
-      "15th of March",
-      "the 15th of March",
-      "a day after the meeting"
-     ]
+      "an lá i ndiaidh an chruinnithe",
+      "an cúigiú lá déag de Mhárta",
+      "ar an gcúigiú lá déag de Mhárta",
+      "an lá tar éis an chruinnithe",
+      "lá i ndiaidh an chruinnithe",
+      "an 15 Márta",
+      "15 Márta",
+      "an 15ú Márta",
+      "an cúigiú lá déag de mhí an Mhárta"
+     ],
+     "en": "What day did the fund close?"
     }
    ]
   }
@@ -2804,58 +2905,94 @@
    ],
    "questions": [
     {
-     "q": "Why is the first figure for jobs so high?",
+     "q": "Cén fáth a bhfuil an chéad fhigiúr do phoist chomh hard sin?",
      "options": [
+      "comhaireadh poist i mbailte eile",
+      "comhaireadh na poist pháirtaimseartha agus lucht na tógála",
+      "rinneadh botún sa chló"
+     ],
+     "answer": 1,
+     "en": "Why is the first figure for jobs so high?",
+     "optionsEn": [
       "jobs in other towns were counted",
       "part-time jobs and builders were counted",
       "it was an error in the printing"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "How many fishing boats would lose their place?",
+     "q": "Cé mhéad bád iascaigh a chaillfeadh a n-áit?",
      "options": [
+      "cúig cinn",
+      "fiche",
+      "deich gcinn"
+     ],
+     "answer": 2,
+     "en": "How many fishing boats would lose their place?",
+     "optionsEn": [
       "five",
       "twenty",
       "ten"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Where will most of the nine million come from?",
+     "q": "Cá as a dtiocfaidh an chuid is mó den naoi milliún euro?",
      "options": [
+      "ó infheisteoirí",
+      "ó chiste na gcuanta",
+      "ó dhíol na n-árasán"
+     ],
+     "answer": 0,
+     "en": "Where will most of the nine million come from?",
+     "optionsEn": [
       "investors",
       "the harbours fund",
       "the sale of the apartments"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What is wrong with the figure for visitors?",
+     "q": "Cad atá cearr leis an bhfigiúr do chuairteoirí?",
      "options": [
+      "níl ann ach leath den fhigiúr ceart",
+      "comhaireadh sa gheimhreadh é",
+      "baineadh as suirbhé i mbaile níos mó é"
+     ],
+     "answer": 2,
+     "en": "What is wrong with the figure for visitors?",
+     "optionsEn": [
       "it is half of the real figure",
       "it was counted in winter",
       "it was taken from a survey of a bigger town"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "How many of the apartments would be holiday homes?",
+     "q": "Cé mhéad de na hárasáin a bheadh ina dtithe saoire?",
      "options": [
+      "tríocha",
+      "daichead",
+      "deich gcinn"
+     ],
+     "answer": 0,
+     "en": "How many of the apartments would be holiday homes?",
+     "optionsEn": [
       "thirty",
       "forty",
       "ten"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does the paper say about the plan itself?",
+     "q": "Cad a deir an páipéar faoin bplean féin?",
      "options": [
+      "go bhfuil sé go maith don bhaile",
+      "nach socraíonn na figiúirí é sin",
+      "go bhfuil sé go dona do na hiascairí"
+     ],
+     "answer": 1,
+     "en": "What does the paper say about the plan itself?",
+     "optionsEn": [
       "it is good for the town",
       "the figures don't decide that",
       "it is bad for the fishermen"
-     ],
-     "answer": 1
+     ]
     }
    ]
   },
@@ -2878,6 +3015,10 @@
       "en": "Fifty thousand euro comes in per year."
      },
      {
+      "x": "Sin an meán, beagnach go díreach, do theaghlach den mhéid sin sa chontae.",
+      "en": "That is the average, almost exactly, for a family of that size in the county."
+     },
+     {
       "x": "Is tiománaí leoraí é a fear céile, agus oibríonn sise fiche uair sa tseachtain i siopa an phoitigéara.",
       "en": "Her husband is a lorry driver, and she works twenty hours a week in the chemist's shop."
      }
@@ -2888,12 +3029,16 @@
       "en": "A third of the money goes on the house itself."
      },
      {
+      "x": "Cheannaigh siad é ocht mbliana ó shin, nuair nach raibh ar an saol ach an mac ba shine.",
+      "en": "They bought it eight years ago, when only the older son had been born."
+     },
+     {
       "x": "Nuair a fuair siad an iasacht, bhí an ráta úis faoi bhun trí faoin gcéad, ach tá sé beagnach cúig faoin gcéad anois.",
       "en": "When they got the loan, the interest rate was below three percent, but it is almost five percent now."
      },
      {
-      "x": "Is ionann é sin agus trí chéad euro breise gach mí.",
-      "en": "That is equal to three hundred euro extra every month."
+      "x": "Tá fiche bliain eile le híoc acu.",
+      "en": "They have twenty more years to pay."
      }
     ],
     [
@@ -2906,12 +3051,12 @@
       "en": "Muireann used to shop in the city once a month, because everything was cheaper there."
      },
      {
-      "x": "Ach tháinig ardú chomh mór sin ar phraghas an pheitril gur stad sí den turas.",
-      "en": "But the price of petrol rose so much that she stopped making the journey."
-     },
-     {
       "x": "Ceannaíonn sí an méid is féidir léi sa bhaile anois, agus tá níos lú bia á chaitheamh amach aici dá bharr.",
       "en": "She buys as much as she can in the town now, and she is throwing out less food as a result."
+     },
+     {
+      "x": "Is daoire an bia sna siopaí áitiúla, ach caitheann sí níos lú air ar an iomlán, mar ní cheannaíonn sí ach an méid a theastaíonn uaithi.",
+      "en": "Food is dearer in the local shops, but she spends less on it overall, because she buys only what she needs."
      }
     ],
     [
@@ -2926,6 +3071,18 @@
      {
       "x": "Is mó é sin ná an méid a chaitear ar an mbeirt bhuachaillí le chéile.",
       "en": "That is more than what is spent on the two boys together."
+     },
+     {
+      "x": "I mí Feabhra níor úsáid siad ach carr amháin ar feadh trí seachtaine, féachaint an bhféadfaidís an dara carr a dhíol.",
+      "en": "In February they used only one car for three weeks, to see whether they could sell the second car."
+     },
+     {
+      "x": "D'fhágadh a fear céile an teach ag a cúig ar maidin, agus bhíodh Muireann ag brath ar na comharsana chun na buachaillí a thabhairt ar scoil.",
+      "en": "Her husband used to leave the house at five in the morning, and Muireann had to depend on the neighbours to take the boys to school."
+     },
+     {
+      "x": "Níor díoladh an carr.",
+      "en": "The car was not sold."
      }
     ],
     [
@@ -2940,16 +3097,16 @@
      {
       "x": "Níor chaith siad seachtain thar lear le seacht mbliana.",
       "en": "They haven't spent a week abroad for seven years."
+     },
+     {
+      "x": "Téann na buachaillí chuig a seanmháthair i gConamara gach samhradh, agus ní chloistear gearán ar bith uathu.",
+      "en": "The boys go to their grandmother in Connemara every summer, and no complaint is heard from them."
      }
     ],
     [
      {
       "x": "Tá cóipleabhar dá cuid féin ag a máthair, a scríobhadh daichead bliain ó shin.",
       "en": "Her mother has a copybook of her own, which was written forty years ago."
-     },
-     {
-      "x": "Bhíodh naonúr sa teach sin, agus ní bhíodh ach tuarastal amháin ag teacht isteach.",
-      "en": "There used to be nine in that house, and only one salary used to come in."
      },
      {
       "x": "Chaití leath an airgid ar bhia, agus ní cheannaítí ach péire bróg in aghaidh na bliana do gach páiste.",
@@ -2960,8 +3117,34 @@
       "en": "But they had the house paid for within twelve years."
      },
      {
+      "x": "Ní raibh tithe chomh daor an uair sin.",
+      "en": "Houses were not so dear then."
+     },
+     {
       "x": "Beidh Muireann seasca a cúig nuair a bheidh a teach féin íoctha aici.",
       "en": "Muireann will be sixty-five when she has paid for her own house."
+     }
+    ],
+    [
+     {
+      "x": "D'fhiafraíomar di cad a d'fhoghlaim sí i rith na bliana.",
+      "en": "We asked her what she learned during the year."
+     },
+     {
+      "x": "Is iad na rudaí beaga is mó a chosnaíonn, a deir sí.",
+      "en": "It is the small things that cost most, she says."
+     },
+     {
+      "x": "Chaith siad naoi gcéad euro ar chaife agus ar cheapairí ar an mbóthar, beagnach an oiread agus a chaith siad ar éadaí don cheathrar acu.",
+      "en": "They spent nine hundred euro on coffee and sandwiches on the road, almost as much as they spent on clothes for the four of them."
+     },
+     {
+      "x": "Anois déanann a fear céile a lón féin gach maidin, agus tugann sé fleasc tae leis sa leoraí.",
+      "en": "Now her husband makes his own lunch every morning, and he takes a flask of tea with him in the lorry."
+     },
+     {
+      "x": "Ní maith leis é, a deir sé, ach níor thaitin an figiúr leis ach oiread.",
+      "en": "He doesn't like it, he says, but he didn't like the figure either."
      }
     ],
     [
@@ -3024,72 +3207,228 @@
     {
      "x": "i mo dhúiseacht",
      "en": "awake"
+    },
+    {
+     "x": "ba shine",
+     "en": "older, oldest (past)"
+    },
+    {
+     "x": "le híoc",
+     "en": "to be paid"
+    },
+    {
+     "x": "áitiúil",
+     "en": "local"
+    },
+    {
+     "x": "ar an iomlán",
+     "en": "in all, overall"
+    },
+    {
+     "x": "ag brath ar",
+     "en": "depending on"
+    },
+    {
+     "x": "ceapaire",
+     "en": "sandwich"
+    },
+    {
+     "x": "fleasc tae",
+     "en": "a flask of tea"
+    },
+    {
+     "x": "ach oiread",
+     "en": "either (after a negative)"
     }
    ],
    "questions": [
     {
-     "q": "What takes the biggest share of the money?",
+     "q": "Cén t-alt ina ndeirtear nár úsáid an teaghlach ach carr amháin ar feadh tamaill?",
      "options": [
-      "the house",
-      "food",
-      "the cars"
+      "Alt 2",
+      "Alt 4",
+      "Alt 5",
+      "Alt 7"
      ],
-     "answer": 0
-    },
-    {
-     "q": "Why does Muireann shop in the town now?",
-     "options": [
-      "food is cheaper there than in the city",
-      "the journey costs too much",
-      "she works there"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is one good result of that?",
-     "options": [
-      "she uses the bus",
-      "she has more time",
-      "she throws out less food"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why do they need two cars?",
-     "options": [
-      "the boys go to two different schools",
-      "there is no bus in the evening",
-      "her husband works at night"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What most likely happened to the six hundred euro?",
-     "options": [
-      "it went on a washing machine",
-      "it is in the bank",
-      "it was spent in Italy"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What was easier for her mother than for Muireann?",
-     "options": [
-      "feeding a family of nine",
-      "buying shoes",
-      "paying for the house"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In English: how much have they saved for Italy?",
-     "accept": [
-      "eight euro",
-      "8 euro",
-      "eight euros",
-      "€8",
-      "8 euros"
+     "answer": 1,
+     "en": "Which paragraph says that the family used only one car for a while?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 5",
+      "Paragraph 7"
      ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Saol eile, daichead bliain ó shin?",
+     "options": [
+      "Alt 1",
+      "Alt 3",
+      "Alt 6",
+      "Alt 8"
+     ],
+     "answer": 2,
+     "en": "Which paragraph would this title suit best: Another life, forty years ago?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 3",
+      "Paragraph 6",
+      "Paragraph 8"
+     ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear go bhfaigheann teaghlaigh eile den mhéid céanna an oiread céanna airgid, ar an meán?",
+     "options": [
+      "Alt 1",
+      "Alt 2",
+      "Alt 6",
+      "Alt 8"
+     ],
+     "answer": 0,
+     "en": "Which paragraph says that other families of the same size get the same amount of money, on average?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 2",
+      "Paragraph 6",
+      "Paragraph 8"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Bhí an meaisín níocháin sin acu ó phós siad.",
+      "Is ionann é sin agus trí chéad euro breise gach mí.",
+      "Bhíodh naonúr sa teach sin, agus ní bhíodh ach tuarastal amháin ag teacht isteach.",
+      "Ach tháinig ardú chomh mór sin ar phraghas an pheitril gur stad sí den turas."
+     ],
+     "answer": 1,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "They had had that washing machine since they married.",
+      "That is equal to three hundred euro extra every month.",
+      "There used to be nine in that house, and only one salary used to come in.",
+      "But the price of petrol rose so much that she stopped making the journey."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Bhíodh naonúr sa teach sin, agus ní bhíodh ach tuarastal amháin ag teacht isteach.",
+      "Bhí an meaisín níocháin sin acu ó phós siad.",
+      "Is ionann é sin agus trí chéad euro breise gach mí.",
+      "Ach tháinig ardú chomh mór sin ar phraghas an pheitril gur stad sí den turas."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "There used to be nine in that house, and only one salary used to come in.",
+      "They had had that washing machine since they married.",
+      "That is equal to three hundred euro extra every month.",
+      "But the price of petrol rose so much that she stopped making the journey."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Bhíodh naonúr sa teach sin, agus ní bhíodh ach tuarastal amháin ag teacht isteach.",
+      "Ach tháinig ardú chomh mór sin ar phraghas an pheitril gur stad sí den turas.",
+      "Bhí an meaisín níocháin sin acu ó phós siad.",
+      "Is ionann é sin agus trí chéad euro breise gach mí."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "There used to be nine in that house, and only one salary used to come in.",
+      "But the price of petrol rose so much that she stopped making the journey.",
+      "They had had that washing machine since they married.",
+      "That is equal to three hundred euro extra every month."
+     ]
+    },
+    {
+     "q": "Cé mhéad a chosnaíonn an dá charr in aghaidh na bliana?",
+     "options": [
+      "sé chéad euro",
+      "naoi gcéad euro",
+      "seacht míle euro",
+      "caoga míle euro"
+     ],
+     "answer": 2,
+     "en": "How much do the two cars cost a year?",
+     "optionsEn": [
+      "six hundred euro",
+      "nine hundred euro",
+      "seven thousand euro",
+      "fifty thousand euro"
+     ]
+    },
+    {
+     "q": "Cén fáth, is dócha, ar scríobhadh an t-alt seo?",
+     "options": [
+      "chun comhairle a thabhairt faoi iasachtaí bainc",
+      "chun a thaispeáint cá dtéann an t-airgead i dteach amháin",
+      "chun a rá go bhfuil an teaghlach bocht",
+      "chun gearán a dhéanamh faoin mbus"
+     ],
+     "answer": 1,
+     "en": "Why, most likely, was this article written?",
+     "optionsEn": [
+      "to give advice about bank loans",
+      "to show where the money goes in one house",
+      "to say that the family is poor",
+      "to complain about the bus"
+     ]
+    },
+    {
+     "q": "Cad a tharla don sé chéad euro, is dócha?",
+     "options": [
+      "Tá sé sa bhanc.",
+      "Caitheadh ar laethanta saoire san Iodáil é.",
+      "Tugadh do na buachaillí é.",
+      "Caitheadh ar mheaisín níocháin nua é."
+     ],
+     "answer": 3,
+     "en": "What most likely happened to the six hundred euro?",
+     "optionsEn": [
+      "It is in the bank.",
+      "It was spent on holidays in Italy.",
+      "It was given to the boys.",
+      "It was spent on a new washing machine."
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"airgead a fhaigheann tú ó bhanc agus a íocann tú ar ais\"?",
+     "options": [
+      "tuarastal",
+      "árachas",
+      "iasacht",
+      "deisiú"
+     ],
+     "answer": 2,
+     "en": "Which word in the text means \"money you get from a bank and pay back\"?",
+     "optionsEn": [
+      "tuarastal",
+      "árachas",
+      "iasacht",
+      "deisiú"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 3
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 1
     }
    ]
   }
@@ -3267,73 +3606,448 @@
    ],
    "questions": [
     {
-     "q": "What happened to the population of Baile an Chuain in five years?",
+     "q": "Cad a tharla do dhaonra Bhaile an Chuain le cúig bliana anuas?",
      "options": [
+      "tháinig méadú sé faoin gcéad air",
+      "tháinig laghdú céad duine air",
+      "d'fhan sé mar a bhí"
+     ],
+     "answer": 1,
+     "en": "What happened to the population of Baile an Chuain in five years?",
+     "optionsEn": [
       "it rose by six percent",
       "it fell by a hundred",
       "it stayed as it was"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What is true of the town now?",
+     "q": "Cad atá fíor faoin mbaile anois?",
      "options": [
+      "tá níos mó daoine os cionn ochtó ann ná páistí óga",
+      "tá seomra ranga caillte ag an scoil",
+      "tá formhór na ndaoine os cionn ochtó"
+     ],
+     "answer": 0,
+     "en": "What is true of the town now?",
+     "optionsEn": [
       "it has more people over eighty than young children",
       "the school has lost a classroom",
       "most people are over eighty"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How much will the roads get, compared with last time?",
+     "q": "Cé mhéad a gheobhaidh na bóithre, i gcomparáid leis an uair seo caite?",
      "options": [
+      "níos mó",
+      "an méid céanna",
+      "níos lú"
+     ],
+     "answer": 2,
+     "en": "How much will the roads get, compared with last time?",
+     "optionsEn": [
       "more",
       "the same",
       "less"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What happens to the libraries' money?",
+     "q": "Cad a tharlaíonn d'airgead na leabharlann?",
      "options": [
+      "ní bheidh ach a leath acu",
+      "méadaítear faoi dhó é",
+      "cuirtear trian leis"
+     ],
+     "answer": 1,
+     "en": "What happens to the libraries' money?",
+     "optionsEn": [
       "it is halved",
       "it doubles",
       "it grows by a third"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Where did rents rise?",
+     "q": "Cén áit ar tháinig ardú ar chíosanna?",
      "options": [
+      "sa chathair amháin",
+      "sa dá áit",
+      "i mBaile an Chuain amháin"
+     ],
+     "answer": 2,
+     "en": "Where did rents rise?",
+     "optionsEn": [
       "in the city only",
       "in both places",
       "in Baile an Chuain only"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "How many houses were still to rent in the town at lunch time?",
+     "q": "Cé mhéad teach a bhí fós ar cíos ar an mbaile ag am lóin?",
      "options": [
+      "ceann amháin",
+      "dhá cheann",
+      "trí cinn"
+     ],
+     "answer": 0,
+     "en": "How many houses were still to rent in the town at lunch time?",
+     "optionsEn": [
       "one",
       "two",
       "three"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does the new quota mean for Micheál?",
+     "q": "Cad is brí leis an gcuóta nua do Mhicheál?",
      "options": [
+      "maróidh sé níos mó éisc",
+      "maróidh sé níos lú éisc",
+      "ní athraíonn aon rud dó"
+     ],
+     "answer": 1,
+     "en": "What does the new quota mean for Micheál?",
+     "optionsEn": [
       "he will catch more in all",
       "he will catch less in all",
       "nothing changes for him"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "In English: which fish will they be allowed to catch less of?",
+     "q": "Cén t-iasc ar gearradh a chuóta?",
      "accept": [
-      "mackerel",
-      "the mackerel"
+      "ronnach",
+      "an ronnach",
+      "ronnaigh",
+      "na ronnaigh"
+     ],
+     "en": "Which fish had its quota cut?"
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-13-h2",
+   "title": "Nuacht a sé",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "Nina reads the six o'clock news on Raidió an Chuain",
+   "paras": [
+    [
+     {
+      "x": "Seo nuacht a sé ar Raidió an Chuain, agus is mise Nina.",
+      "en": "This is the six o'clock news on Raidió an Chuain, and I'm Nina.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúnfar an mhonarcha éisc ar Bhóthar na Trá ag deireadh na míosa seo chugainn.",
+      "en": "The fish factory on Bóthar na Trá will be closed at the end of next month.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá seachtó duine ag obair inti, agus tá trí cheathrú díobh ina gcónaí ar an mbaile seo.",
+      "en": "Seventy people work in it, and three quarters of them live in this town.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir tuairiscí, tháinig laghdú tríocha faoin gcéad ar an obair sa mhonarcha le dhá bhliain anuas, ó gearradh an cuóta ronnach.",
+      "en": "According to reports, the work in the factory has fallen by thirty percent in the last two years, since the mackerel quota was cut.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní raibh rogha eile acu, a dúirt urlabhraí ón gcomhlacht, agus gheobhaidh gach oibrí íocaíocht iomarcaíochta.",
+      "en": "They had no other choice, a spokesperson for the company said, and every worker will get a redundancy payment.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh cruinniú ag na hoibrithe in Óstán an Chuain oíche amárach.",
+      "en": "The workers will have a meeting in the Harbour Hotel tomorrow night.",
+      "s": "Nina"
+     },
+     {
+      "x": "Is í seo an tríú monarcha sa chontae a dhúnfar i mbliana.",
+      "en": "This is the third factory in the county to close this year.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá na Gardaí ag fiosrú robála in oifig an phoist ar an tSráid Mhór.",
+      "en": "The Gardaí are investigating a robbery at the post office on the Main Street.",
+      "s": "Nina"
+     },
+     {
+      "x": "Briseadh fuinneog ar chúl an fhoirgnimh idir a dó agus a ceathair ar maidin, agus tógadh airgead agus stampaí.",
+      "en": "A window at the back of the building was broken between two and four this morning, and money and stamps were taken.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor gortaíodh aon duine.",
+      "en": "Nobody was hurt.",
+      "s": "Nina"
+     },
+     {
+      "x": "Is í seo an dara robáil ar an tsráid le mí anuas.",
+      "en": "This is the second robbery on the street in the last month.",
+      "s": "Nina"
+     },
+     {
+      "x": "Go dtí seo, níl aon duine gafa.",
+      "en": "So far, nobody has been arrested.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ba mhaith leis na Gardaí labhairt le duine ar bith a chonaic veain bhán ar an tSráid Mhór i rith na hoíche.",
+      "en": "The Gardaí would like to speak to anyone who saw a white van on the Main Street during the night.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh oifig an phoist dúnta go dtí Dé Luain. Go dtí sin, íocfar na pinsin sa leabharlann.",
+      "en": "The post office will be closed until Monday. Until then, pensions will be paid in the library.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Agus ar deireadh, cúrsaí spóirt.",
+      "en": "And finally, sport.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhuaigh foireann peile na mban cluiche ceannais an chontae inné, den chéad uair le fiche bliain.",
+      "en": "The women's football team won the county final yesterday, for the first time in twenty years.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an fhoireann ag teacht abhaile ar an mbus ag a seacht anocht, agus iarrann an club ar mhuintir an bhaile a bheith ar an tSráid Mhór rompu.",
+      "en": "The team will be coming home on the bus at seven tonight, and the club asks the people of the town to be on the Main Street to meet them.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt an bainisteoir, Siobhán Ní Ghallchóir, go raibh an bua tuillte ag na mná.",
+      "en": "The manager, Siobhán Ní Ghallchóir, said that the women had earned the win.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí ceathrar acu ag traenáil gach oíche tar éis lá fada oibre sa mhonarcha éisc.",
+      "en": "Four of them were training every night after a long day of work in the fish factory.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an corn le feiceáil in Óstán an Chuain Dé Sathairn.",
+      "en": "The cup will be on show in the Harbour Hotel on Saturday.",
+      "s": "Nina"
+     },
+     {
+      "x": "Sin í an nuacht. Beidh an aimsir againn i ndiaidh na bhfógraí.",
+      "en": "That's the news. We'll have the weather after the advertisements.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "de réir tuairiscí",
+     "en": "according to reports"
+    },
+    {
+     "x": "a dúirt urlabhraí",
+     "en": "a spokesperson said"
+    },
+    {
+     "x": "tá na Gardaí ag fiosrú",
+     "en": "the Gardaí are investigating"
+    },
+    {
+     "x": "go dtí seo",
+     "en": "so far"
+    },
+    {
+     "x": "monarcha éisc",
+     "en": "fish factory"
+    },
+    {
+     "x": "ó gearradh",
+     "en": "since (it) was cut"
+    },
+    {
+     "x": "íocaíocht iomarcaíochta",
+     "en": "redundancy payment"
+    },
+    {
+     "x": "robáil, robála",
+     "en": "robbery, of a robbery"
+    },
+    {
+     "x": "foirgneamh, an fhoirgnimh",
+     "en": "building, of the building"
+    },
+    {
+     "x": "gafa",
+     "en": "arrested"
+    },
+    {
+     "x": "veain",
+     "en": "van"
+    },
+    {
+     "x": "pinsean, na pinsin",
+     "en": "pension, the pensions"
+    },
+    {
+     "x": "cluiche ceannais",
+     "en": "final (match)"
+    },
+    {
+     "x": "rompu",
+     "en": "to meet them, before them"
+    },
+    {
+     "x": "bainisteoir",
+     "en": "manager"
+    },
+    {
+     "x": "bua tuillte",
+     "en": "a deserved win"
+    },
+    {
+     "x": "corn",
+     "en": "cup (trophy)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cé mhéad duine atá ag obair sa mhonarcha éisc?",
+     "options": [
+      "seacht nduine dhéag",
+      "seachtó",
+      "seacht gcéad",
+      "tríocha"
+     ],
+     "answer": 1,
+     "en": "How many people work in the fish factory?",
+     "optionsEn": [
+      "seventeen",
+      "seventy",
+      "seven hundred",
+      "thirty"
+     ]
+    },
+    {
+     "q": "Cén fáth a bhfuil níos lú oibre sa mhonarcha, de réir tuairiscí?",
+     "options": [
+      "Gearradh an cuóta ronnach.",
+      "Tá an foirgneamh róshean.",
+      "Ní cheannaíonn daoine iasc a thuilleadh.",
+      "Osclaíodh monarcha nua sa chathair."
+     ],
+     "answer": 0,
+     "en": "Why is there less work in the factory, according to reports?",
+     "optionsEn": [
+      "The mackerel quota was cut.",
+      "The building is too old.",
+      "People don't buy fish any more.",
+      "A new factory was opened in the city."
+     ]
+    },
+    {
+     "q": "Cad a gheobhaidh gach oibrí, a dúirt an t-urlabhraí?",
+     "options": [
+      "post sa chathair",
+      "ardú pá",
+      "cúrsa traenála",
+      "íocaíocht iomarcaíochta"
+     ],
+     "answer": 3,
+     "en": "What will every worker get, the spokesperson said?",
+     "optionsEn": [
+      "a job in the city",
+      "a pay rise",
+      "a training course",
+      "a redundancy payment"
+     ]
+    },
+    {
+     "q": "Cad a tógadh as oifig an phoist?",
+     "options": [
+      "litreacha",
+      "ríomhaire agus fón",
+      "airgead agus stampaí",
+      "na pinsin"
+     ],
+     "answer": 2,
+     "en": "What was taken from the post office?",
+     "optionsEn": [
+      "letters",
+      "a computer and a phone",
+      "money and stamps",
+      "the pensions"
+     ]
+    },
+    {
+     "q": "Cad a cheapann na Gardaí, is cosúil?",
+     "options": [
+      "gur duine ón mbaile a rinne é",
+      "gur úsáideadh veain sa robáil",
+      "go raibh an doras ar oscailt",
+      "nár tógadh rud ar bith"
+     ],
+     "answer": 1,
+     "en": "What do the Gardaí seem to think?",
+     "optionsEn": [
+      "that someone from the town did it",
+      "that a van was used in the robbery",
+      "that the door was open",
+      "that nothing was taken"
+     ]
+    },
+    {
+     "q": "Cá bhfaighidh daoine a bpinsin go dtí Dé Luain?",
+     "options": [
+      "in oifig an phoist",
+      "sa bhanc",
+      "sa leabharlann",
+      "san óstán"
+     ],
+     "answer": 2,
+     "en": "Where will people get their pensions until Monday?",
+     "optionsEn": [
+      "in the post office",
+      "in the bank",
+      "in the library",
+      "in the hotel"
+     ]
+    },
+    {
+     "q": "Cathain a bhuaigh foireann na mban an cluiche ceannais roimhe seo?",
+     "options": [
+      "anuraidh",
+      "dhá bhliain ó shin",
+      "níor bhuaigh siad riamh é",
+      "fiche bliain ó shin, nó roimhe sin"
+     ],
+     "answer": 3,
+     "en": "When did the women's team last win the final?",
+     "optionsEn": [
+      "last year",
+      "two years ago",
+      "they never won it",
+      "twenty years ago, or before that"
+     ]
+    },
+    {
+     "q": "Cad a thuigimid faoi cheathrar den fhoireann?",
+     "options": [
+      "go bhfuil siad gortaithe",
+      "go gcaillfidh siad a bpost",
+      "nach mbeidh siad ar an mbus",
+      "gurb iad na traenálaithe iad"
+     ],
+     "answer": 1,
+     "en": "What do we understand about four of the team?",
+     "optionsEn": [
+      "that they are injured",
+      "that they will lose their jobs",
+      "that they won't be on the bus",
+      "that they are the trainers"
      ]
     }
    ]
@@ -3964,6 +4678,38 @@
       {
        "x": "Fágann sin sé chéad euro, agus ba cheart leath de sin a chur i leataobh.",
        "en": "That leaves six hundred euro, and half of that should be put aside."
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: a big supermarket on the edge of a city, with a full car park and rows of trolleys. Picture 2: a small shop on a village street, with a post box outside and a woman talking to the shopkeeper. Compare them. Which do you prefer, and why?",
+     "s": "Eoin",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá ollmhargadh mór ar imeall na cathrach, agus tá an carrchlós lán.",
+       "en": "In the first picture there is a big supermarket on the edge of the city, and the car park is full."
+      },
+      {
+       "x": "Sa dara pictiúr tá siopa beag i sráidbhaile, agus tá bean ag caint leis an siopadóir.",
+       "en": "In the second picture there is a small shop in a village, and a woman is talking to the shopkeeper."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an ollmhargadh ná go bhfuil an bia níos saoire ann, deich nó fiche faoin gcéad uaireanta.",
+       "en": "The advantage of the supermarket is that the food is cheaper there, ten or twenty percent sometimes."
+      },
+      {
+       "x": "Ar an taobh eile, caithfidh carr a bheith agat chun dul ann, agus cosnaíonn an peitreal airgead freisin.",
+       "en": "On the other hand, you need a car to go there, and the petrol costs money too."
+      },
+      {
+       "x": "Is fearr liomsa an siopa beag, mar fanann an t-airgead sa cheantar agus cuireann tú aithne ar na daoine.",
+       "en": "I prefer the small shop, because the money stays in the area and you get to know the people."
       }
      ]
     }

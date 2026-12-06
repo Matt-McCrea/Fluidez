@@ -2238,44 +2238,74 @@
    ],
    "questions": [
     {
-     "q": "Why will Fionnuala not print the story?",
+     "q": "Cén fáth nach bpriontálfaidh Fionnuala an scéal?",
+     "en": "Why will Fionnuala not print the story?",
      "options": [
-      "she doesn't believe Nina",
-      "a memory is not a source",
-      "the copy is too old to use"
+      "Ní chreideann sí Nina.",
+      "Ní foinse í an chuimhne.",
+      "Tá an chóip rósean."
+     ],
+     "optionsEn": [
+      "She doesn't believe Nina.",
+      "A memory is not a source.",
+      "The copy is too old."
      ],
      "answer": 1
     },
     {
-     "q": "What is on the recording?",
+     "q": "Cad atá ar an taifeadadh?",
+     "en": "What is on the recording?",
      "options": [
-      "everything up to eleven minutes before the vote",
-      "the vote, but not the woman who read the line",
-      "only the last eleven minutes of the meeting"
+      "Gach rud go dtí aon nóiméad déag roimh an vóta.",
+      "An vóta, ach ní an bhean a léigh an líne.",
+      "Deireadh an chruinnithe, ach ní an tús."
+     ],
+     "optionsEn": [
+      "Everything up to eleven minutes before the vote.",
+      "The vote, but not the woman who read the line.",
+      "The end of the meeting, but not the beginning."
      ],
      "answer": 0
     },
     {
-     "q": "What does Nina ask the committee for?",
+     "q": "Cad a iarrann Nina ar an gcoiste?",
+     "en": "What does Nina ask the committee for?",
      "options": [
+      "sraith nua miontuairiscí",
+      "ainmneacha na ndaoine a vótáil",
+      "cead leabhar nótaí a fheiceáil"
+     ],
+     "optionsEn": [
       "a new set of minutes",
-      "the names of the voters",
+      "the names of the people who voted",
       "leave to see a notebook"
      ],
      "answer": 2
     },
     {
-     "q": "Why is Nina slow to apply for the job?",
+     "q": "Cén fáth nach gcuireann Nina isteach ar an bpost láithreach?",
+     "en": "Why doesn't Nina apply for the job at once?",
      "options": [
-      "she would have to leave Máire",
-      "she has no qualification in radio",
-      "she is afraid of the interview"
+      "Bheadh uirthi Máire a fhágáil.",
+      "Níl cáilíocht raidió aici.",
+      "Tá eagla uirthi roimh an agallamh."
+     ],
+     "optionsEn": [
+      "She would have to leave Máire.",
+      "She has no qualification in radio.",
+      "She is afraid of the interview."
      ],
      "answer": 0
     },
     {
-     "q": "What did Fionnuala like about the interview?",
+     "q": "Cad a thaitin le Fionnuala faoin agallamh?",
+     "en": "What did Fionnuala like about the interview?",
      "options": [
+      "scéal na n-amhrán",
+      "freagra macánta Nina",
+      "taithí Nina"
+     ],
+     "optionsEn": [
       "the story of the songs",
       "Nina's honest answer",
       "Nina's experience"
@@ -2283,28 +2313,34 @@
      "answer": 1
     },
     {
-     "q": "Why does Nóra stop laughing?",
+     "q": "Cén fáth a stadann Nóra de bheith ag gáire?",
+     "en": "Why does Nóra stop laughing?",
      "options": [
-      "a cup is broken",
-      "Nina will be leaving the house",
-      "the wrong person signed the letter"
+      "Tá cupán briste.",
+      "Beidh Nina ag fágáil an tí.",
+      "Níorbh é an duine ceart a shínigh an litir."
+     ],
+     "optionsEn": [
+      "A cup is broken.",
+      "Nina will be leaving the house.",
+      "The wrong person signed the letter."
      ],
      "answer": 2
     },
     {
-     "q": "In English: what does the committee say about the notebook?",
+     "q": "Cad a deir an coiste faoin leabhar nótaí?",
+     "en": "What does the committee say about the notebook?",
      "accept": [
-      "it cannot be found",
-      "it can't be found",
-      "they can't find it",
-      "they cannot find it",
-      "it is lost",
-      "it's lost",
-      "it is missing",
-      "the notebook cannot be found",
-      "the notebook can't be found",
-      "that it can't be found",
-      "that it cannot be found"
+      "nach féidir teacht air",
+      "ní féidir teacht air",
+      "nach féidir teacht ar an leabhar nótaí",
+      "ní féidir teacht ar an leabhar nótaí",
+      "níl sé le fáil",
+      "nach bhfuil sé le fáil",
+      "tá sé caillte",
+      "go bhfuil sé caillte",
+      "ní féidir é a fháil",
+      "nach féidir é a fháil"
      ]
     }
    ]
@@ -2486,26 +2522,44 @@
    ],
    "questions": [
     {
-     "q": "How long is the contract?",
+     "q": "Cá fhad a mhairfidh an conradh?",
+     "en": "How long is the contract?",
      "options": [
+      "sé mhí",
+      "bliain",
+      "go buan"
+     ],
+     "optionsEn": [
       "six months",
       "a year",
-      "permanent"
+      "for good"
      ],
      "answer": 1
     },
     {
-     "q": "Which of these is desirable, but not essential?",
+     "q": "Cé acu seo atá inmhianaithe, ach nach bhfuil riachtanach?",
+     "en": "Which of these is desirable, but not essential?",
      "options": [
-      "experience of radio",
+      "taithí ar obair raidió",
+      "ceadúnas tiomána",
+      "Gaeilge mhaith"
+     ],
+     "optionsEn": [
+      "experience of radio work",
       "a driving licence",
       "good Irish"
      ],
      "answer": 0
     },
     {
-     "q": "When is the last day to apply?",
+     "q": "Cad é an lá deireanach chun iarratas a chur isteach?",
+     "en": "When is the last day to apply?",
      "options": [
+      "an chéad lá de Mheitheamh",
+      "an chéad lá d'Iúil",
+      "an cúigiú lá de Mheitheamh"
+     ],
+     "optionsEn": [
       "the first of June",
       "the first of July",
       "the fifth of June"
@@ -2513,17 +2567,29 @@
      "answer": 2
     },
     {
-     "q": "What did Nina do for the library?",
+     "q": "Cad a rinne Nina don leabharlann?",
+     "en": "What did Nina do for the library?",
      "options": [
-      "she collected old songs",
-      "she ran a night course",
-      "she taught three languages"
+      "Bhailigh sí seanamhráin.",
+      "Bhí sí i mbun cúrsa oíche.",
+      "Mhúin sí trí theanga."
+     ],
+     "optionsEn": [
+      "She collected old songs.",
+      "She ran a night course.",
+      "She taught three languages."
      ],
      "answer": 0
     },
     {
-     "q": "Which thing in the advertisement does she not mention?",
+     "q": "Cén rud san fhógra nach luann sí ina litir?",
+     "en": "Which thing in the advertisement does she not mention in her letter?",
      "options": [
+      "a cuid Gaeilge",
+      "a cuid oibre raidió",
+      "ceadúnas tiomána"
+     ],
+     "optionsEn": [
       "her Irish",
       "her radio work",
       "a driving licence"
@@ -2531,25 +2597,32 @@
      "answer": 2
     },
     {
-     "q": "Why does she say that a bad memory is useful?",
+     "q": "Cén fáth a ndeir sí gur maith an rud drochchuimhne?",
+     "en": "Why does she say that a bad memory is useful?",
      "options": [
-      "she forgets her mistakes",
-      "it makes her write things down",
-      "it makes her ask more questions"
+      "Déanann sí dearmad ar a botúin.",
+      "Scríobhann sí gach rud síos dá bharr.",
+      "Cuireann sí níos mó ceisteanna dá bharr."
+     ],
+     "optionsEn": [
+      "She forgets her mistakes.",
+      "It makes her write everything down.",
+      "It makes her ask more questions."
      ],
      "answer": 1
     },
     {
-     "q": "In English: what does she do when she makes a mistake on the air?",
+     "q": "Cad a dhéanann Nina nuair a dhéanann sí botún ar an aer?",
+     "en": "What does Nina do when she makes a mistake on the air?",
      "accept": [
-      "she corrects it on the air",
-      "she corrects it on air",
-      "she corrects it",
-      "corrects it on the air",
-      "corrects it",
-      "correct it on the air",
-      "she fixes it on the air",
-      "she corrects it there and then"
+      "Ceartaíonn sí ar an aer é.",
+      "ceartaíonn sí é",
+      "ceartaíonn sí é ar an aer",
+      "ceartaíonn sí an botún",
+      "ceartaíonn sí an botún ar an aer",
+      "é a cheartú ar an aer",
+      "é a cheartú",
+      "ceartaím ar an aer é"
      ]
     }
    ]
@@ -2571,6 +2644,10 @@
      {
       "x": "Seo sé riail a chabhróidh libh más mian libh litir a scríobh a léifear.",
       "en": "Here are six rules that will help you if you want to write a letter that will be read."
+     },
+     {
+      "x": "Níl aon cheann acu deacair, ach is beag duine a leanann iad go léir.",
+      "en": "None of them is hard, but few people follow them all."
      }
     ],
     [
@@ -2585,6 +2662,14 @@
      {
       "x": "\"Is breá liom daoine agus dúshláin\": sin líne nach léann aon duine faoi dhó.",
       "en": "\"I love people and challenges\": that's a line nobody reads twice."
+     },
+     {
+      "x": "Luaigí an post agus an áit a bhfaca sibh an fógra, mar is minic a bhíonn níos mó ná folúntas amháin le líonadh ag an mbainisteoir.",
+      "en": "Mention the post and where you saw the advertisement, because the manager often has more than one vacancy to fill."
+     },
+     {
+      "x": "Ná tosaígí le bhur n-ainm agus bhur n-aois: tá siad sin ag bun an leathanaigh agus ar an CV.",
+      "en": "Don't start with your name and age: those are at the bottom of the page and on the CV."
      }
     ],
     [
@@ -2595,6 +2680,14 @@
      {
       "x": "Smaoinígí ar dhuine tuirseach a bhfuil seasca litir os a chomhair agus a bhfuil a dhinnéar ag éirí fuar.",
       "en": "Think of a tired person who has sixty letters in front of him and whose dinner is getting cold."
+     },
+     {
+      "x": "Má tá níos mó le rá agaibh, cuirfidh sibh in iúl é ag an agallamh.",
+      "en": "If you have more to say, you will say it at the interview."
+     },
+     {
+      "x": "Ní hé fad na litreach a thaispeánann go bhfuil sibh díograiseach.",
+      "en": "It isn't the length of the letter that shows you are keen."
      }
     ],
     [
@@ -2605,6 +2698,22 @@
      {
       "x": "Is fearr trí alt ghearra ná alt fada amháin.",
       "en": "Three short paragraphs are better than one long one."
+     },
+     {
+      "x": "Bíonn spás bán idir na hailt, agus tugann sé sos don tsúil.",
+      "en": "There is white space between the paragraphs, and it gives the eye a rest."
+     },
+     {
+      "x": "San alt tosaigh, an post; sa dara halt, bhur dtaithí; sa tríú halt, cén fáth a bhfuil sibh oiriúnach; agus san alt deireanach, cathain a bheidh sibh ar fáil.",
+      "en": "In the opening paragraph, the post; in the second paragraph, your experience; in the third, why you are suitable; and in the last paragraph, when you will be available."
+     },
+     {
+      "x": "Ná luaigí bhur gcaithimh aimsire mura mbaineann siad leis an bpost.",
+      "en": "Don't mention your hobbies unless they have something to do with the job."
+     },
+     {
+      "x": "Ní hé seo an t-am chun scéal bhur saoil a insint.",
+      "en": "This isn't the time to tell the story of your life."
      }
     ],
     [
@@ -2619,6 +2728,18 @@
      {
       "x": "Abraigí \"d'oscail mé an siopa ag a sé gach maidin ar feadh ceithre bliana\", agus tuigfidh an léitheoir an chuid eile.",
       "en": "Say \"I opened the shop at six every morning for four years\", and the reader will understand the rest."
+     },
+     {
+      "x": "Deir gach iarratasóir go n-oibríonn sé go maith mar chuid d'fhoireann.",
+      "en": "Every applicant says that he works well as part of a team."
+     },
+     {
+      "x": "Insígí don léitheoir cén fhoireann, agus cad a rinne sibh inti.",
+      "en": "Tell the reader which team, and what you did in it."
+     },
+     {
+      "x": "Is fearr sampla amháin fíor ná deich bhfocal mhóra.",
+      "en": "One true example is better than ten big words."
      }
     ],
     [
@@ -2627,12 +2748,20 @@
       "en": "Five: don't complain."
      },
      {
+      "x": "Ná habraigí go raibh an bainisteoir deireanach a bhí agaibh míchothrom, fiú más fíor é.",
+      "en": "Don't say that your last manager was unfair, even if it is true."
+     },
+     {
       "x": "Má briseadh as post sibh, ná ceiligí é, ach ná scríobhaigí trí leathanach faoi.",
       "en": "If you were sacked from a job, don't hide it, but don't write three pages about it."
      },
      {
       "x": "Is oth liom a rá gur léigh mé trí leathanach den sórt sin níos mó ná uair amháin.",
       "en": "I regret to say that I have read three pages of that sort more than once."
+     },
+     {
+      "x": "Níor ghlaoigh mé ar aon duine acu chuig agallamh.",
+      "en": "I didn't call any of them to an interview."
      }
     ],
     [
@@ -2645,8 +2774,20 @@
       "en": "If your tongue stops, the reader's eye will stop too."
      },
      {
+      "x": "Cloisfidh sibh abairtí atá rófhada, agus focail atá in easnamh.",
+      "en": "You will hear sentences that are too long, and words that are missing."
+     },
+     {
       "x": "Seiceálaigí an dáta, an spriocdháta agus ainm an chomhlachta.",
       "en": "Check the date, the deadline and the name of the company."
+     },
+     {
+      "x": "Agus tugaigí an litir do chara le léamh, cara nach bhfuil eagla air an fhírinne a insint daoibh.",
+      "en": "And give the letter to a friend to read, a friend who isn't afraid to tell you the truth."
+     },
+     {
+      "x": "Is fearr botún a chloisteáil ó chara ná ó bhainisteoir pearsanra.",
+      "en": "It is better to hear about a mistake from a friend than from a personnel manager."
      }
     ],
     [
@@ -2663,12 +2804,24 @@
       "en": "He had just sent the same letter to every factory in the city, changing only the address."
      },
      {
+      "x": "Bróga a dhéanadh ár monarcha, ar ndóigh.",
+      "en": "Our factory made shoes, of course."
+     },
+     {
       "x": "Bhí an litir go hálainn, agus scríobh mé ar ais chuige chun buíochas a ghabháil leis.",
       "en": "The letter was beautiful, and I wrote back to him to thank him."
      },
      {
       "x": "Dúirt mé gur chuir mé a litir chuig an mbácús, agus fuair sé post ann.",
       "en": "I said that I had sent his letter to the bakery, and he got a job there."
+     },
+     {
+      "x": "Tá sé ina bhainisteoir ann anois.",
+      "en": "He is a manager there now."
+     },
+     {
+      "x": "Gach Nollaig ó shin, faighim cáca uaidh.",
+      "en": "Every Christmas since, I get a cake from him."
      }
     ]
    ],
@@ -2700,74 +2853,248 @@
     {
      "x": "gan ach ... a athrú",
      "en": "changing only ..."
+    },
+    {
+     "x": "cuimhnigh ar",
+     "en": "to remember, to think of"
+    },
+    {
+     "x": "taobh thiar de",
+     "en": "behind"
+    },
+    {
+     "x": "le líonadh",
+     "en": "to be filled"
+    },
+    {
+     "x": "oiriúnach",
+     "en": "suitable"
+    },
+    {
+     "x": "caithimh aimsire",
+     "en": "hobbies"
+    },
+    {
+     "x": "baineann sé le",
+     "en": "it has to do with"
+    },
+    {
+     "x": "míchothrom",
+     "en": "unfair"
+    },
+    {
+     "x": "is leor",
+     "en": "is enough"
+    },
+    {
+     "x": "an fhírinne",
+     "en": "the truth"
+    },
+    {
+     "x": "ar ndóigh",
+     "en": "of course"
+    },
+    {
+     "x": "ceil",
+     "en": "hide"
+    },
+    {
+     "x": "a chlóscríobh",
+     "en": "to type"
+    },
+    {
+     "x": "de láimh",
+     "en": "by hand"
     }
    ],
    "questions": [
     {
-     "q": "What should be in the first line?",
+     "q": "Cén t-alt ina ndeirtear cad ba cheart a dhéanamh má briseadh as post thú?",
+     "en": "Which paragraph says what you should do if you were sacked from a job?",
      "options": [
-      "who you are",
-      "what you want",
-      "where you saw the job"
+      "Alt 3",
+      "Alt 6",
+      "Alt 8",
+      "Alt 2"
+     ],
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 6",
+      "Paragraph 8",
+      "Paragraph 2"
      ],
      "answer": 1
     },
     {
-     "q": "Why does the writer mention a cold dinner?",
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: An léitheoir tuirseach?",
+     "en": "Which paragraph would best have this title: The tired reader?",
      "options": [
-      "the reader has little patience left",
-      "letters should be read in the evening",
-      "people write badly when they are hungry"
+      "Alt 3",
+      "Alt 4",
+      "Alt 7",
+      "Alt 1"
+     ],
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 7",
+      "Paragraph 1"
      ],
      "answer": 0
     },
     {
-     "q": "Why is the line about opening the shop good?",
+     "q": "Cén t-alt ina bhfuil scéal faoi litir a cuireadh chuig an áit mhícheart?",
+     "en": "Which paragraph has a story about a letter that was sent to the wrong place?",
      "options": [
-      "it is short",
-      "it is polite",
-      "it shows what you are like"
+      "Alt 1",
+      "Alt 5",
+      "Alt 7",
+      "Alt 8"
+     ],
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 5",
+      "Paragraph 7",
+      "Paragraph 8"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "en": "Which sentence goes in gap A?",
+     "options": [
+      "Ní léifidh sé ach an chéad alt de gach litir, agus an dara halt más maith leis an chéad cheann.",
+      "Is leor abairt amháin, agus abairt eile faoin méid a d'fhoghlaim sibh as.",
+      "Ní mar gheall ar na cáilíochtaí a chuimhním orthu, ach mar gheall ar an duine a bhí le feiceáil taobh thiar de na focail.",
+      "Is fearr litir a chlóscríobh ná í a scríobh de láimh."
+     ],
+     "optionsEn": [
+      "He will read only the first paragraph of each letter, and the second paragraph if he likes the first one.",
+      "One sentence is enough, and another one about what you learned from it.",
+      "It isn't because of the qualifications that I remember them, but because of the person who could be seen behind the words.",
+      "It is better to type a letter than to write it by hand."
      ],
      "answer": 2
     },
     {
-     "q": "What should you do if you were sacked?",
+     "q": "Cén abairt a théann i mbearna B?",
+     "en": "Which sentence goes in gap B?",
      "options": [
-      "leave it out of the letter",
-      "say so, and say little",
-      "explain it in full"
+      "Ní léifidh sé ach an chéad alt de gach litir, agus an dara halt más maith leis an chéad cheann.",
+      "Is leor abairt amháin, agus abairt eile faoin méid a d'fhoghlaim sibh as.",
+      "Ní mar gheall ar na cáilíochtaí a chuimhním orthu, ach mar gheall ar an duine a bhí le feiceáil taobh thiar de na focail.",
+      "Is fearr litir a chlóscríobh ná í a scríobh de láimh."
+     ],
+     "optionsEn": [
+      "He will read only the first paragraph of each letter, and the second paragraph if he likes the first one.",
+      "One sentence is enough, and another one about what you learned from it.",
+      "It isn't because of the qualifications that I remember them, but because of the person who could be seen behind the words.",
+      "It is better to type a letter than to write it by hand."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Ní léifidh sé ach an chéad alt de gach litir, agus an dara halt más maith leis an chéad cheann.",
+      "Is leor abairt amháin, agus abairt eile faoin méid a d'fhoghlaim sibh as.",
+      "Ní mar gheall ar na cáilíochtaí a chuimhním orthu, ach mar gheall ar an duine a bhí le feiceáil taobh thiar de na focail.",
+      "Is fearr litir a chlóscríobh ná í a scríobh de láimh."
+     ],
+     "optionsEn": [
+      "He will read only the first paragraph of each letter, and the second paragraph if he likes the first one.",
+      "One sentence is enough, and another one about what you learned from it.",
+      "It isn't because of the qualifications that I remember them, but because of the person who could be seen behind the words.",
+      "It is better to type a letter than to write it by hand."
      ],
      "answer": 1
     },
     {
-     "q": "How do you find out if a sentence is too hard to read?",
+     "q": "Cad ba cheart a bheith san alt deireanach den litir?",
+     "en": "What should be in the last paragraph of the letter?",
      "options": [
-      "read it aloud",
-      "read it the next day",
-      "ask a friend to read it"
+      "bhur dtaithí",
+      "cén fáth a bhfuil sibh oiriúnach",
+      "cathain a bheidh sibh ar fáil",
+      "bhur gcaithimh aimsire"
      ],
-     "answer": 0
-    },
-    {
-     "q": "What was wrong with the letter about the cakes?",
-     "options": [
-      "it was too long",
-      "it was full of mistakes",
-      "it was sent to a shoe factory"
+     "optionsEn": [
+      "your experience",
+      "why you are suitable",
+      "when you will be available",
+      "your hobbies"
      ],
      "answer": 2
     },
     {
-     "q": "In English: where did that man get a job?",
-     "accept": [
-      "in the bakery",
-      "in a bakery",
-      "the bakery",
-      "a bakery",
-      "at the bakery",
-      "at a bakery",
-      "bakery"
-     ]
+     "q": "Cén fáth a n-insíonn an scríbhneoir an scéal faoi na cístí?",
+     "en": "Why does the writer tell the story about the cakes?",
+     "options": [
+      "Chun gearán a dhéanamh faoin bhfear.",
+      "Chun an séú riail a mhíniú le sampla.",
+      "Chun moladh a thabhairt don bhácús.",
+      "Chun a rá go bhfuil litreacha fada go maith."
+     ],
+     "optionsEn": [
+      "To complain about the man.",
+      "To explain the sixth rule with an example.",
+      "To praise the bakery.",
+      "To say that long letters are good."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ní deirtear go díreach é, ach cad a cheapann an scríbhneoir faoin gcuid is mó de na litreacha iarratais?",
+     "en": "It isn't said directly, but what does the writer think of most letters of application?",
+     "options": [
+      "Bhí siad róghearr.",
+      "Bhí siad lán de bhotúin.",
+      "Bhí siad scríofa go maith.",
+      "Ní raibh aon rud iontu a d'fhan i gcuimhne."
+     ],
+     "optionsEn": [
+      "They were too short.",
+      "They were full of mistakes.",
+      "They were well written.",
+      "There was nothing in them that stayed in the memory."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"rud a choinneáil faoi rún\"?",
+     "en": "Which word in the text means \"to keep something secret\"?",
+     "options": [
+      "ceiligí",
+      "seiceálaigí",
+      "luaigí",
+      "smaoinígí"
+     ],
+     "optionsEn": [
+      "ceiligí",
+      "seiceálaigí",
+      "luaigí",
+      "smaoinígí"
+     ],
+     "answer": 0
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 1,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 3
     }
    ]
   }
@@ -2981,8 +3308,14 @@
    ],
    "questions": [
     {
-     "q": "How long did Cormac work in Cork?",
+     "q": "Cá fhad a bhí Cormac ag obair i gCorcaigh?",
+     "en": "How long did Cormac work in Cork?",
      "options": [
+      "dhá bhliain",
+      "dhá bhliain agus cúig mhí",
+      "trí bliana"
+     ],
+     "optionsEn": [
       "two years",
       "two years and five months",
       "three years"
@@ -2990,53 +3323,89 @@
      "answer": 1
     },
     {
-     "q": "Why did he leave?",
+     "q": "Cén fáth ar fhág sé?",
+     "en": "Why did he leave?",
      "options": [
-      "his contract ended",
-      "he made a mistake",
-      "he wanted to move"
+      "Tháinig deireadh lena chonradh.",
+      "Rinne sé botún.",
+      "Bhí sé ag iarraidh bogadh."
+     ],
+     "optionsEn": [
+      "His contract ended.",
+      "He made a mistake.",
+      "He wanted to move."
      ],
      "answer": 0
     },
     {
-     "q": "How did the station learn that the man was alive?",
+     "q": "Conas a fuair an stáisiún amach go raibh an fear beo?",
+     "en": "How did the station learn that the man was alive?",
      "options": [
-      "his family wrote to them",
-      "Cormac met him in the street",
-      "the man himself rang"
+      "Scríobh a mhuintir chucu.",
+      "Bhuail Cormac leis ar an tsráid.",
+      "Chuir an fear féin glao orthu."
+     ],
+     "optionsEn": [
+      "His family wrote to them.",
+      "Cormac met him in the street.",
+      "The man himself rang them."
      ],
      "answer": 2
     },
     {
-     "q": "Why does she ask about the name a second time?",
+     "q": "Cén fáth a gcuireann sí ceist faoin ainm an dara huair?",
+     "en": "Why does she ask about the name a second time?",
      "options": [
-      "she didn't hear what he said",
-      "he hadn't said who was to blame",
-      "she knew the man in the story"
+      "Níor chuala sí a fhreagra.",
+      "Ní raibh sé tar éis a rá cé a bhí ciontach.",
+      "Bhí aithne aici ar an bhfear sa scéal."
+     ],
+     "optionsEn": [
+      "She didn't hear his answer.",
+      "He hadn't said who was to blame.",
+      "She knew the man in the story."
      ],
      "answer": 1
     },
     {
-     "q": "What does she think of his answer about knowing nobody?",
+     "q": "Cad a cheapann sí faoina fhreagra nach bhfuil aithne aige ar aon duine anseo?",
+     "en": "What does she think of his answer that he knows nobody here?",
      "options": [
-      "it isn't enough",
-      "it is a good answer",
-      "it can't be true"
+      "Níl sé maith go leor.",
+      "Is freagra maith é.",
+      "Ní féidir go bhfuil sé fíor."
+     ],
+     "optionsEn": [
+      "It isn't good enough.",
+      "It is a good answer.",
+      "It can't be true."
      ],
      "answer": 0
     },
     {
-     "q": "What would he do with a story about people he knows?",
+     "q": "Cad a dhéanfadh sé le scéal faoi dhaoine a bhfuil aithne aige orthu?",
+     "en": "What would he do with a story about people he knows?",
      "options": [
-      "refuse to write it",
-      "show it to those people",
-      "let someone else read it first"
+      "Dhiúltódh sé é a scríobh.",
+      "Thaispeánfadh sé do na daoine sin é.",
+      "Thabharfadh sé do dhuine eile é le léamh ar dtús."
+     ],
+     "optionsEn": [
+      "He would refuse to write it.",
+      "He would show it to those people.",
+      "He would give it to someone else to read first."
      ],
      "answer": 2
     },
     {
-     "q": "How often would he work on a Saturday night?",
+     "q": "Cé chomh minic is a bheadh sé ag obair oíche Shathairn?",
+     "en": "How often would he work on a Saturday night?",
      "options": [
+      "uair sa tseachtain",
+      "uair sa mhí",
+      "dhá uair sa mhí"
+     ],
+     "optionsEn": [
       "once a week",
       "once a month",
       "twice a month"
@@ -3044,13 +3413,249 @@
      "answer": 1
     },
     {
-     "q": "What does her last line show?",
+     "q": "Cad a léiríonn an líne dheireanach a deir sí?",
+     "en": "What does her last line show?",
      "options": [
-      "she is not quite sure of him yet",
-      "she has forgotten the advertisement",
-      "she has another job for him"
+      "Níl sí cinnte de fós.",
+      "Tá dearmad déanta aici ar an bhfógra.",
+      "Tá post eile aici dó."
+     ],
+     "optionsEn": [
+      "She isn't sure of him yet.",
+      "She has forgotten the advertisement.",
+      "She has another job for him."
      ],
      "answer": 0
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-04-h2",
+   "title": "Aonach san óstán",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Deirdre, who helps people find work, speaking on local radio",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh, a chairde, agus go raibh maith agaibh as cuireadh a thabhairt dom isteach sa stiúideo arís.",
+      "en": "Hello, friends, and thank you for inviting me into the studio again.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Is mise Deirdre, agus bím ag obair le daoine atá ag lorg oibre i gContae na Gaillimhe.",
+      "en": "I'm Deirdre, and I work with people who are looking for work in County Galway.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Tá scéal maith agam daoibh inniu.",
+      "en": "I have good news for you today.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Beidh aonach againn in Óstán an Chuain Dé Sathairn, an t-ochtú lá de Bhealtaine, agus beidh fostóirí ón gceantar ann ag lorg oibrithe.",
+      "en": "We'll have a fair in the Harbour Hotel on Saturday, the eighth of May, and employers from the area will be there looking for workers.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Beidh na doirse ar oscailt óna deich ar maidin go dtí a ceathair a chlog.",
+      "en": "The doors will be open from ten in the morning until four o'clock.",
+      "s": "Deirdre"
+     }
+    ],
+    [
+     {
+      "x": "Tá tríocha fostóir cláraithe againn go dtí seo, agus beidh tuilleadh ann, tá súil agam.",
+      "en": "We have thirty employers registered so far, and there will be more, I hope.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Tá an t-ospidéal ag lorg banaltraí agus cócairí, tá an chomhairle contae ag lorg innealtóra, agus tá trí chomhlacht ann a bhfuil cianobair acu do dhaoine sa cheantar.",
+      "en": "The hospital is looking for nurses and cooks, the county council is looking for an engineer, and there are three companies that have remote work for people in the area.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Is maith an scéal é sin, mar tá a lán daoine óga ag iarraidh fanacht anseo.",
+      "en": "That's good news, because a lot of young people want to stay here.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Ag a haon déag beidh caint ghearr ann faoin agallamh, ó bhainisteoir pearsanra an ospidéil.",
+      "en": "At eleven there will be a short talk about the interview, from the hospital's personnel manager.",
+      "s": "Deirdre"
+     }
+    ],
+    [
+     {
+      "x": "Anois, rud amháin: tugaigí libh deich gcóip de bhur CV, ar a laghad.",
+      "en": "Now, one thing: bring ten copies of your CV with you, at least.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Bhí daoine ann anuraidh a raibh orthu dul abhaile i lár an lae chun tuilleadh a phriontáil.",
+      "en": "There were people there last year who had to go home in the middle of the day to print more.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Má tá cabhair uaibh leis an CV féin, beidh mo chomhghleacaí Pádraic ag bord in aice leis an doras ar feadh an lae.",
+      "en": "If you need help with the CV itself, my colleague Pádraic will be at a table beside the door all day.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Léifidh sé é, agus ceartóidh sé daoibh é saor in aisce.",
+      "en": "He'll read it, and he'll correct it for you free of charge.",
+      "s": "Deirdre"
+     }
+    ],
+    [
+     {
+      "x": "Níl táille ar bith ar an aonach, ach caithfidh sibh clárú roimh ré, mar níl ach trí chéad áit sa halla.",
+      "en": "There is no fee for the fair, but you have to register in advance, because there are only three hundred places in the hall.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Is féidir clárú ar ár suíomh, nó glao a chur ar an oifig.",
+      "en": "You can register on our site, or ring the office.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Agus ná bígí cúthail.",
+      "en": "And don't be shy.",
+      "s": "Deirdre"
+     },
+     {
+      "x": "Fuair bean óg as Ros Dubh post sa bhanc ag an aonach anuraidh, agus ní raibh sí ach ag teacht isteach chun an fhearthainn a sheachaint.",
+      "en": "A young woman from Ros Dubh got a job in the bank at the fair last year, and she was only coming in to keep out of the rain.",
+      "s": "Deirdre"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "aonach",
+     "en": "fair"
+    },
+    {
+     "x": "fostóir",
+     "en": "employer"
+    },
+    {
+     "x": "cláraithe",
+     "en": "registered"
+    },
+    {
+     "x": "banaltraí",
+     "en": "nurses"
+    },
+    {
+     "x": "cócairí",
+     "en": "cooks"
+    },
+    {
+     "x": "innealtóir",
+     "en": "engineer"
+    },
+    {
+     "x": "a phriontáil",
+     "en": "to print"
+    },
+    {
+     "x": "comhghleacaí",
+     "en": "colleague"
+    },
+    {
+     "x": "táille",
+     "en": "fee"
+    },
+    {
+     "x": "clárú roimh ré",
+     "en": "to register in advance"
+    },
+    {
+     "x": "cúthail",
+     "en": "shy"
+    },
+    {
+     "x": "an fhearthainn a sheachaint",
+     "en": "to keep out of the rain"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Beidh an t-aonach ar siúl in ______.",
+     "en": "Gap: the fair will be held in ______.",
+     "accept": [
+      "Óstán an Chuain",
+      "óstán an chuain"
+     ]
+    },
+    {
+     "q": "Beidh an t-aonach ann Dé Sathairn, ______ de Bhealtaine.",
+     "en": "Gap: the fair is on Saturday, ______ of May.",
+     "accept": [
+      "an t-ochtú lá",
+      "an t-ochtú",
+      "ochtú",
+      "an 8ú lá",
+      "an 8ú",
+      "8ú",
+      "8"
+     ]
+    },
+    {
+     "q": "Tá ______ fostóir cláraithe go dtí seo.",
+     "en": "Gap: ______ employers are registered so far.",
+     "accept": [
+      "tríocha",
+      "30"
+     ]
+    },
+    {
+     "q": "Tá an t-ospidéal ag lorg banaltraí agus ______.",
+     "en": "Gap: the hospital is looking for nurses and ______.",
+     "accept": [
+      "cócairí",
+      "cócairí freisin"
+     ]
+    },
+    {
+     "q": "Tugaigí libh ______ de bhur CV.",
+     "en": "Gap: bring ______ of your CV.",
+     "accept": [
+      "deich gcóip",
+      "10 gcóip",
+      "deich gcóip ar a laghad",
+      "deich cinn",
+      "10"
+     ]
+    },
+    {
+     "q": "Ceartóidh ______ bhur CV saor in aisce.",
+     "en": "Gap: ______ will correct your CV free of charge.",
+     "accept": [
+      "Pádraic",
+      "Pádraic, a comhghleacaí",
+      "a comhghleacaí Pádraic"
+     ]
+    },
+    {
+     "q": "Níl ach ______ áit sa halla.",
+     "en": "Gap: there are only ______ places in the hall.",
+     "accept": [
+      "trí chéad",
+      "300"
+     ]
+    },
+    {
+     "q": "Fuair bean óg post sa ______ ag an aonach anuraidh.",
+     "en": "Gap: a young woman got a job in the ______ at the fair last year.",
+     "accept": [
+      "bhanc",
+      "banc",
+      "bhanc ag an aonach"
+     ]
     }
    ]
   }
@@ -3638,6 +4243,38 @@
       {
        "x": "An bhfuil tú cleachta le bheith ag déileáil leis an bpobal?",
        "en": "Are you used to dealing with the public?"
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: a woman working on a laptop at her kitchen table at home, with a dog asleep under the table. Picture 2: a busy open-plan office in the city, with people talking at their desks. Compare them. Which do you prefer, and why?",
+     "s": "Seán",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá bean ag obair ag bord na cistine sa bhaile, agus tá madra ina chodladh faoin mbord.",
+       "en": "In the first picture a woman is working at the kitchen table at home, and a dog is asleep under the table."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an gcianobair ná nach gcaitheann tú dhá uair an chloig sa charr gach lá.",
+       "en": "The advantage of remote work is that you don't spend two hours in the car every day."
+      },
+      {
+       "x": "Ar an taobh eile, sa dara pictiúr tá oifig mhór sa chathair, agus tá daoine ag caint agus ag gáire le chéile.",
+       "en": "On the other hand, in the second picture there's a big office in the city, and people are talking and laughing together."
+      },
+      {
+       "x": "Is fearr liom an oifig, mar foghlaimíonn tú níos mó ó dhaoine eile, go háirithe nuair a bhíonn tú óg.",
+       "en": "I prefer the office, because you learn more from other people, especially when you are young."
+      },
+      {
+       "x": "Mar sin féin, dá mbeinn i mo chónaí faoin tuath, b'fhearr liom obair ón mbaile cúpla lá sa tseachtain.",
+       "en": "All the same, if I lived in the country, I would prefer to work from home a couple of days a week."
       }
      ]
     }

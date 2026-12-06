@@ -437,6 +437,20 @@
   function qLine(q) { var n = D.el('div', 'q', q); if (D.guess(q, true) === 'x') { n.lang = D.lang.bcp; if (D.lang.dir !== 'rtl' || !/[A-Za-z]{2}/.test(q)) n.dir = D.lang.dir; } return n; }
   function optHtml(x, all) { return D.optLang(all) === 'x' ? '<span lang="' + D.lang.bcp + '"' + (/[A-Za-z]/.test(x) ? '' : ' dir="' + D.lang.dir + '"') + '>' + D.esc(x) + '</span>' : D.esc(x); }
   function stop(x) { return D.dot(x) === String(x).trim() ? '' : '.'; }
+  /* English behind a question: q.en (and q.optionsEn, same order as q.options). A small ghost button after the question text
+     opens a muted line, and each option shows its English under it. host: the node the button goes into (the question's line), btns: the option buttons in the order of q.options. */
+  D.qEn = function (q, host, btns) {
+    if (!q || !q.en || !host || !host.parentNode) return;
+    var line = D.el('div', 'muted small qen', q.en), on = false;
+    line.hidden = true;
+    if (q.optionsEn && btns) btns.forEach(function (b, i) { if (b && q.optionsEn[i] != null) b.appendChild(D.el('span', 'opten', String(q.optionsEn[i]))); });
+    var bt = D.btn('English', 'btn small ghost qenbtn', function () {
+      on = !on; line.hidden = !on; bt.textContent = on ? 'Hide English' : 'English'; bt.setAttribute('aria-expanded', on ? 'true' : 'false');
+      (btns || []).forEach(function (b) { if (b) b.classList.toggle('enon', on); });
+    });
+    bt.setAttribute('aria-expanded', 'false');
+    host.appendChild(document.createTextNode(' ')); host.appendChild(bt); host.parentNode.insertBefore(line, host.nextSibling);
+  };
   function mkChoose(it, li) {
     var opts = it.options || [], ans = typeof it.answer === 'number' ? it.answer : opts.indexOf(it.answer), sel = null, btns = [];
     if (it.x) { var xl = D.el('div', 'q'); xl.appendChild(D.target(it.x)); var sb = D.sayBtn(it.x); if (sb) { xl.appendChild(document.createTextNode(' ')); xl.appendChild(sb); } li.appendChild(xl); }
@@ -463,7 +477,8 @@
       reveal: function () { paint(); if (sel != null && sel !== ans && btns[sel]) btns[sel].classList.add('bad'); btns[ans] && btns[ans].classList.add('good'); fbSet(fb, '', (gapSent() ? D.fixLine(it.q, opts[ans], '') : 'Answer: ' + optHtml(opts[ans], opts) + (whyH ? stop(opts[ans]) : '')) + whyH); },
       answerHtml: function () { return gapSent() ? D.fixLine(it.q, opts[ans], sel != null ? opts[sel] : '') : 'Answer: <b>' + optHtml(opts[ans], opts) + '</b>' + stop(opts[ans]); },
       /* a test marks the right option on itself too, as a lesson does after the second try */
-      rightOpt: function () { if (btns[ans]) btns[ans].classList.add('good'); }
+      rightOpt: function () { if (btns[ans]) btns[ans].classList.add('good'); },
+      btns: btns
     };
     function gapSent() { return /_{3,}/.test(String(it.q || '')) && D.optLang(opts) === 'x'; }
     return u;
@@ -682,7 +697,13 @@
     return u;
   }
   /* a question about something heard: options, or a typed answer. True and false stay in the order they were written. */
-  function mkHear(it, li) {
+  function mkHear(it0, li) {
+    var u = mkHear1(it0, li), qs = li.querySelectorAll('.q');
+    if (it0.en) D.qEn(it0, qs[qs.length - 1], u.btns);
+    return u;
+  }
+  function mkHear1(it, li) {
+    if (it.en) { var c = {}; Object.keys(it).forEach(function (k) { if (k !== 'en' && k !== 'optionsEn') c[k] = it[k]; }); it = c; }   /* en here is the English behind the question, not a line shown at once */
     if (!it.options) {
       var t = mkType({ en: it.q, x: (it.accept || [])[0] || '', alts: (it.accept || []).slice(1), why: it.why, label: 'Answer to: ' + it.q }, li), g0 = t.grade;
       t.grade = function (at) { var r = g0(at); if (!r.ok && D.holds(t.get(), it.accept)) { r.ok = true; r.fb = 'Right. The short answer: ' + txh(show((it.accept || [])[0])) + stop((it.accept || [])[0]); } if (!r.ok && at != null && at < 2 && !/spelling|accent|how it ends|verb form/.test(r.fb)) r.fb = 'Not quite. ' + D.esc(it.again || 'Listen again.'); return r; };

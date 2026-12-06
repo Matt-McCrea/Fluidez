@@ -2173,8 +2173,14 @@
    ],
    "questions": [
     {
-     "q": "Where did Nina get the recipe?",
+     "q": "Cá bhfuair Nina an t-oideas?",
+     "en": "Where did Nina get the recipe?",
      "options": [
+      "i leabhar sa leabharlann",
+      "ó Threasa",
+      "ó mháthair Sheáin"
+     ],
+     "optionsEn": [
       "in a library book",
       "from Treasa",
       "from Seán's mother"
@@ -2182,8 +2188,14 @@
      "answer": 1
     },
     {
-     "q": "What does Treasa say about the page?",
+     "q": "Cad a deir Treasa faoin leathanach?",
+     "en": "What does Treasa say about the page?",
      "options": [
+      "ní fhaca sí riamh é",
+      "ghoid duine éigin uaithi é",
+      "is duine eile a scríobh é"
+     ],
+     "optionsEn": [
       "she has never seen it before",
       "somebody stole it from her",
       "somebody else wrote it"
@@ -2191,8 +2203,14 @@
      "answer": 2
     },
     {
-     "q": "What makes it hard to believe her?",
+     "q": "Cad a chuireann amhras ar Nina faoi Threasa?",
+     "en": "What makes Nina doubt her?",
      "options": [
+      "conas a ghearrann sí an t-arán",
+      "a ndeir sí faoin salann",
+      "conas a osclaíonn sí an doras"
+     ],
+     "optionsEn": [
       "how she cuts the bread",
       "what she says about salt",
       "how she opens the door"
@@ -2200,8 +2218,14 @@
      "answer": 0
     },
     {
-     "q": "Why does Nina not show the recipe?",
+     "q": "Cén fáth nach dtaispeánann Nina an t-oideas?",
+     "en": "Why does Nina not show the recipe?",
      "options": [
+      "d'fhág sí sa bhaile é",
+      "ní theastaíonn uaithi é a thaispeáint",
+      "bhain Treasa di é"
+     ],
+     "optionsEn": [
       "she has left it at home",
       "she chooses not to",
       "Treasa takes it from her"
@@ -2209,26 +2233,44 @@
      "answer": 1
     },
     {
-     "q": "Why would Eoin like the marina to come?",
+     "q": "Cén fáth ar mhaith le hEoin go dtiocfadh an mhuiríne?",
+     "en": "Why would Eoin like the marina to come?",
      "options": [
+      "thuillfeadh sé níos mó ar an mbus",
+      "is maith leis lucht na cuideachta",
+      "d'fhéadfadh a iníon fanacht sa bhaile"
+     ],
+     "optionsEn": [
       "he would earn more on the bus",
       "he likes the company's people",
-      "his daughter could have a future there"
+      "his daughter could stay in the town"
      ],
      "answer": 2
     },
     {
-     "q": "What does Eoin say about Nina's opinion?",
+     "q": "Cad a deir Eoin faoi thuairim Nina?",
+     "en": "What does Eoin say about Nina's opinion?",
      "options": [
-      "it may be right, but it costs her little",
-      "it is wrong, and she knows it",
-      "it is right, and he will help her"
+      "b'fhéidir go bhfuil an ceart aici, ach is furasta di é",
+      "níl an ceart aici, agus tá a fhios aici é",
+      "tá an ceart aici, agus cabhróidh sé léi"
+     ],
+     "optionsEn": [
+      "she may be right, but it's easy for her",
+      "she is wrong, and she knows it",
+      "she is right, and he will help her"
      ],
      "answer": 0
     },
     {
-     "q": "How does Nina get home?",
+     "q": "Conas a théann Nina abhaile?",
+     "en": "How does Nina get home?",
      "options": [
+      "tiomáineann Eoin abhaile í",
+      "siúlann sí sa bháisteach",
+      "ar an mbus deireanach"
+     ],
+     "optionsEn": [
       "Eoin drives her",
       "on foot in the rain",
       "on the last bus"
@@ -2236,15 +2278,11 @@
      "answer": 1
     },
     {
-     "q": "In English: what must Nina ask about?",
+     "q": "De réir na teachtaireachta, cad a bhí le seoladh an mhaidin dár gcionn?",
+     "en": "According to the message, what had to be sent the next morning?",
      "accept": [
-      "the form",
-      "a form",
-      "who had to send the form",
-      "who sent the form",
-      "who had to send the form away",
-      "who sent the form away",
-      "who had to send the form the next morning"
+      "an fhoirm",
+      "foirm"
      ]
     }
    ]
@@ -2371,8 +2409,14 @@
    ],
    "questions": [
     {
-     "q": "What is the writer doing this year?",
+     "q": "Cad atá ar siúl ag an scríbhneoir i mbliana?",
+     "en": "What is the writer doing this year?",
      "options": [
+      "ag tógáil tithe",
+      "ag críochnú na scoile",
+      "ag obair sa siopa"
+     ],
+     "optionsEn": [
       "building houses",
       "finishing school",
       "working in the shop"
@@ -2380,8 +2424,14 @@
      "answer": 1
     },
     {
-     "q": "What would happen if the visitors went?",
+     "q": "Cad a tharlódh dá n-imeodh na cuairteoirí?",
+     "en": "What would happen if the visitors went?",
      "options": [
+      "dhúnfadh an scoil",
+      "bheadh na tithe níos daoire",
+      "dhúnfadh an siopa"
+     ],
+     "optionsEn": [
       "the school would close",
       "houses would be dearer",
       "the shop would close"
@@ -2389,8 +2439,14 @@
      "answer": 2
     },
     {
-     "q": "On winter nights, how many of the forty houses have people in them?",
+     "q": "Oíche gheimhridh, cé mhéad teach ar an mbóthar a bhfuil daoine iontu?",
+     "en": "On a winter night, how many houses on the road have people in them?",
      "options": [
+      "naoi gcinn",
+      "deich gcinn",
+      "aon cheann is tríocha"
+     ],
+     "optionsEn": [
       "nine",
       "ten",
       "thirty-one"
@@ -2398,8 +2454,14 @@
      "answer": 0
     },
     {
-     "q": "Why did the writer's sister move?",
+     "q": "Cén fáth ar bhog deirfiúr an scríbhneora?",
+     "en": "Why did the writer's sister move?",
      "options": [
+      "chaill sí a post",
+      "bhí teach ródhaor",
+      "ní raibh scoil ann"
+     ],
+     "optionsEn": [
       "she lost her job",
       "a house was too dear",
       "there was no school"
@@ -2407,17 +2469,29 @@
      "answer": 1
     },
     {
-     "q": "What should be done with the money from the tax?",
+     "q": "Cad ba cheart a dhéanamh leis an airgead ón gcáin?",
+     "en": "What should be done with the money from the tax?",
      "options": [
-      "it should be spent on houses",
-      "it should go to the school",
-      "it should be given to the visitors"
+      "é a chaitheamh ar thithe",
+      "é a thabhairt don scoil",
+      "é a thabhairt do na cuairteoirí"
+     ],
+     "optionsEn": [
+      "spend it on houses",
+      "give it to the school",
+      "give it to the visitors"
      ],
      "answer": 0
     },
     {
-     "q": "What is the writer's own view?",
+     "q": "Cad í tuairim an scríbhneora féin?",
+     "en": "What is the writer's own view?",
      "options": [
+      "ba cheart cosc a chur ar thithe saoire",
+      "tá go leor rialacha ann cheana",
+      "ba cheart líon na dtithe saoire a laghdú"
+     ],
+     "optionsEn": [
       "holiday homes should be banned",
       "there are enough rules already",
       "there should be fewer of them"
@@ -2425,14 +2499,14 @@
      "answer": 2
     },
     {
-     "q": "In English: what does the writer's father do?",
+     "q": "Cén post atá ag athair an scríbhneora?",
+     "en": "What is the writer's father's job?",
      "accept": [
-      "he is a builder",
-      "builder",
-      "a builder",
-      "he builds houses",
-      "he's a builder",
-      "he builds holiday homes"
+      "tógálaí",
+      "is tógálaí é",
+      "tógálaí is ea é",
+      "tógann sé tithe",
+      "tógann sé tithe saoire"
      ]
     }
    ]
@@ -2448,8 +2522,16 @@
       "en": "There are nine people on the Galway bus on a winter morning, and the service loses money every day."
      },
      {
+      "x": "Molann an chomhairle go gcuirfí deireadh leis i mí an Mhárta, agus go gcuirfí tacsaí ar fáil do na paisinéirí ina áit.",
+      "en": "The council recommends that it be ended in March, and that a taxi be provided for the passengers instead."
+     },
+     {
       "x": "Labhair Fionnuala le hEoin, atá á thiomáint le hocht mbliana.",
       "en": "Fionnuala spoke to Eoin, who has been driving it for eight years."
+     },
+     {
+      "x": "Bhí siad ina suí sa bhus féin, agus é stoptha ag an gcé tar éis an turais dheireanaigh.",
+      "en": "They were sitting in the bus itself, stopped at the pier after the last journey."
      }
     ],
     [
@@ -2491,6 +2573,33 @@
     ],
     [
      {
+      "x": "Nach bhfuil an ceart ag an gcomhairle, mar sin? Is airgead poiblí é.",
+      "en": "Isn't the council right, then? It's public money.",
+      "s": "Fionnuala"
+     },
+     {
+      "x": "Tá cuid den cheart acu, agus ní féidir a shéanadh go mbíonn an bus folamh go minic.",
+      "en": "They're partly right, and it can't be denied that the bus is often empty.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ach féach cad a tharlódh dá ndúnfaí é.",
+      "en": "But look at what would happen if it were closed.",
+      "s": "Eoin"
+     },
+     {
+      "x": "De réir mar a imíonn na daoine, imíonn an siopa, an scoil agus an dochtúir ina ndiaidh.",
+      "en": "As the people go, the shop, the school and the doctor go after them.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Is é an bus an ceangal deireanach idir an baile seo agus an chathair.",
+      "en": "The bus is the last link between this town and the city.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
       "x": "Deirtear go mbeadh sé níos saoire tacsaí a chur ar fáil dóibh.",
       "en": "It is said that it would be cheaper to provide them with a taxi.",
       "s": "Fionnuala"
@@ -2498,11 +2607,6 @@
      {
       "x": "Bheadh, cinnte.",
       "en": "It would, certainly.",
-      "s": "Eoin"
-     },
-     {
-      "x": "Ach suíonn duine ina aonar i dtacsaí, agus suíonn daoine le chéile ar bhus.",
-      "en": "But a person sits alone in a taxi, and people sit together on a bus.",
       "s": "Eoin"
      },
      {
@@ -2533,6 +2637,38 @@
     ],
     [
      {
+      "x": "An cuimhin leat turas ar leith?",
+      "en": "Do you remember a particular journey?",
+      "s": "Fionnuala"
+     },
+     {
+      "x": "Is cuimhin. Oíche na stoirme móire anuraidh, ní raibh ach beirt ar an mbus: an t-altra agus seanbhean a bhí ag teacht abhaile ón ospidéal.",
+      "en": "I do. On the night of the big storm last year, there were only two people on the bus: the nurse and an old woman who was coming home from the hospital.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Bhí an oiread sin uisce ar an mbóthar ag an droichead gur stop mé an bus agus gur shiúil mé roimhe le tóirse.",
+      "en": "There was so much water on the road at the bridge that I stopped the bus and walked ahead of it with a torch.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Thóg sé dhá uair an chloig orainn teacht abhaile, agus ní dhearna ceachtar acu gearán.",
+      "en": "It took us two hours to get home, and neither of them complained.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ag a doras, thug an tseanbhean barróg dom.",
+      "en": "At her door, the old woman gave me a hug.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ní rachadh tacsaí amach oíche mar sin.",
+      "en": "A taxi wouldn't go out on a night like that.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
       "x": "Cad a dhéanfá féin?",
       "en": "What would you do yourself?",
       "s": "Fionnuala"
@@ -2548,6 +2684,11 @@
       "s": "Eoin"
      },
      {
+      "x": "Is fearr bus lán ar cheithre euro ná bus folamh ar shé euro.",
+      "en": "A full bus at four euro is better than an empty bus at six euro.",
+      "s": "Eoin"
+     },
+     {
       "x": "Agus mura dtiocfaidh níos mó daoine?",
       "en": "And if more people don't come?",
       "s": "Fionnuala"
@@ -2560,6 +2701,33 @@
      {
       "x": "Ach ní féidir a rá nach bhfuil bus ó dhaoine nuair nach bhfuil bus ann.",
       "en": "But you can't say that people don't want a bus when there is no bus.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
+      "x": "An bhfuil aon duine ar do thaobh?",
+      "en": "Is anyone on your side?",
+      "s": "Fionnuala"
+     },
+     {
+      "x": "Shínigh trí chéad duine achainí an mhí seo caite, agus níl ach míle duine sa pharóiste ar fad.",
+      "en": "Three hundred people signed a petition last month, and there are only a thousand people in the whole parish.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Bhí an t-altra ar dhuine acu, ar ndóigh, agus scríobh páistí na scoile a n-ainmneacha freisin, cé nach bhfuil vóta acu.",
+      "en": "The nurse was one of them, of course, and the school children wrote their names too, although they don't have a vote.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ní raibh orm ach seasamh taobh amuigh den siopa ar feadh dhá Shatharn.",
+      "en": "I only had to stand outside the shop for two Saturdays.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Tabharfaidh mé an achainí don chomhairle Dé Luain, cé nach bhfuil mórán dóchais agam.",
+      "en": "I'll give the petition to the council on Monday, although I haven't much hope.",
       "s": "Eoin"
      }
     ],
@@ -2583,11 +2751,6 @@
       "x": "Mar sin féin, is í an t-altra i mí Eanáir a choinníonn ag obair mé.",
       "en": "Even so, it's the nurse in January who keeps me working.",
       "s": "Eoin"
-     },
-     {
-      "x": "Is í a deir Slán abhaile liom gach oíche, cé gur mise atá á tabhairt abhaile.",
-      "en": "She is the one who says Safe home to me every night, although it's I who am taking her home.",
-      "s": "Eoin"
      }
     ]
    ],
@@ -2607,71 +2770,222 @@
     {
      "x": "muiríne",
      "en": "marina"
+    },
+    {
+     "x": "ina áit",
+     "en": "in its place, instead"
+    },
+    {
+     "x": "ceangal",
+     "en": "link, connection"
+    },
+    {
+     "x": "ar leith",
+     "en": "particular"
+    },
+    {
+     "x": "tóirse",
+     "en": "torch"
+    },
+    {
+     "x": "barróg",
+     "en": "hug"
+    },
+    {
+     "x": "achainí",
+     "en": "petition"
+    },
+    {
+     "x": "paróiste",
+     "en": "parish"
+    },
+    {
+     "x": "bhí sí ar dhuine acu",
+     "en": "she was one of them"
     }
    ],
    "questions": [
     {
-     "q": "What does Eoin say about the council's figure?",
+     "q": "Cén t-alt ina ndeirtear cad a tharlódh don bhaile dá n-imeodh an bus?",
+     "en": "Which paragraph says what would happen to the town if the bus went?",
      "options": [
-      "it is true",
-      "it is too high",
-      "it is out of date"
+      "Alt 2",
+      "Alt 3",
+      "Alt 6",
+      "Alt 8"
      ],
-     "answer": 0
-    },
-    {
-     "q": "What is true of three of the passengers?",
-     "options": [
-      "they are students",
-      "they can no longer drive",
-      "they work in the hospital"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does Eoin say about a taxi?",
-     "options": [
-      "it would cost more",
-      "it would be late",
-      "it would be cheaper, but lonely"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why did the bus lose five passengers?",
-     "options": [
-      "the last bus left too early",
-      "the ticket became dearer",
-      "the shops moved out of town"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What would Eoin charge for a ticket?",
-     "options": [
-      "six euro",
-      "four euro",
-      "seven euro"
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 6",
+      "Paragraph 8"
      ],
      "answer": 1
     },
     {
-     "q": "Who matters most to Eoin?",
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Oíche nach ndéanfaidh sé dearmad uirthi?",
+     "en": "Which paragraph would this title fit best: A night he won't forget?",
      "options": [
-      "the summer visitors",
-      "the married couple",
-      "a passenger he has all year"
+      "Alt 1",
+      "Alt 4",
+      "Alt 5",
+      "Alt 7"
+     ],
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 4",
+      "Paragraph 5",
+      "Paragraph 7"
      ],
      "answer": 2
     },
     {
-     "q": "In English: how long has Eoin been driving the bus?",
-     "accept": [
-      "eight years",
-      "for eight years",
-      "8 years",
-      "for 8 years"
-     ]
+     "q": "Cén t-alt ina ndeirtear go bhfuil daoine eile ag tacú le hEoin?",
+     "en": "Which paragraph says that other people are supporting Eoin?",
+     "options": [
+      "Alt 2",
+      "Alt 4",
+      "Alt 6",
+      "Alt 7"
+     ],
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 6",
+      "Paragraph 7"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "en": "Which sentence goes in gap A?",
+     "options": [
+      "Bheadh ar an altra árasán a fháil i nGaillimh, agus bheadh teach eile folamh ar an mbóthar seo.",
+      "Dá bhrí sin, is é an tacsaí an réiteach is fearr, dar liom.",
+      "Ach suíonn duine ina aonar i dtacsaí, agus suíonn daoine le chéile ar bhus.",
+      "Is í a deir Slán abhaile liom gach oíche, cé gur mise atá á tabhairt abhaile."
+     ],
+     "optionsEn": [
+      "The nurse would have to get a flat in Galway, and there would be another empty house on this road.",
+      "So the taxi is the best solution, in my opinion.",
+      "But a person sits alone in a taxi, and people sit together on a bus.",
+      "She is the one who says Safe home to me every night, although it's I who am taking her home."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "en": "Which sentence goes in gap B?",
+     "options": [
+      "Bheadh ar an altra árasán a fháil i nGaillimh, agus bheadh teach eile folamh ar an mbóthar seo.",
+      "Is í a deir Slán abhaile liom gach oíche, cé gur mise atá á tabhairt abhaile.",
+      "Dá bhrí sin, is é an tacsaí an réiteach is fearr, dar liom.",
+      "Ach suíonn duine ina aonar i dtacsaí, agus suíonn daoine le chéile ar bhus."
+     ],
+     "optionsEn": [
+      "The nurse would have to get a flat in Galway, and there would be another empty house on this road.",
+      "She is the one who says Safe home to me every night, although it's I who am taking her home.",
+      "So the taxi is the best solution, in my opinion.",
+      "But a person sits alone in a taxi, and people sit together on a bus."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Ach suíonn duine ina aonar i dtacsaí, agus suíonn daoine le chéile ar bhus.",
+      "Dá bhrí sin, is é an tacsaí an réiteach is fearr, dar liom.",
+      "Bheadh ar an altra árasán a fháil i nGaillimh, agus bheadh teach eile folamh ar an mbóthar seo.",
+      "Is í a deir Slán abhaile liom gach oíche, cé gur mise atá á tabhairt abhaile."
+     ],
+     "optionsEn": [
+      "But a person sits alone in a taxi, and people sit together on a bus.",
+      "So the taxi is the best solution, in my opinion.",
+      "The nurse would have to get a flat in Galway, and there would be another empty house on this road.",
+      "She is the one who says Safe home to me every night, although it's I who am taking her home."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cé mhéad duine a shínigh an achainí?",
+     "en": "How many people signed the petition?",
+     "options": [
+      "naonúr",
+      "trí chéad duine",
+      "míle duine"
+     ],
+     "optionsEn": [
+      "nine",
+      "three hundred",
+      "a thousand"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cén fáth a n-insíonn Eoin scéal na lánúine?",
+     "en": "Why does Eoin tell the story of the couple?",
+     "options": [
+      "le taispeáint go dtugann an bus daoine le chéile",
+      "le taispeáint go bhfuil an bus ródhaor",
+      "mar is cairde leis iad"
+     ],
+     "optionsEn": [
+      "to show that the bus brings people together",
+      "to show that the bus is too dear",
+      "because they are friends of his"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cad a thugann Eoin le tuiscint faoin gcomhairle?",
+     "en": "What does Eoin suggest about the council?",
+     "options": [
+      "nach bhfuil a figiúirí ceart",
+      "go bhfuil sí ar son na muiríne",
+      "gurb í féin is cúis leis an easpa paisinéirí"
+     ],
+     "optionsEn": [
+      "that its figures are wrong",
+      "that it is for the marina",
+      "that it caused the lack of passengers itself"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn: liosta a insíonn duit cathain a imíonn gach bus?",
+     "en": "Which word in the text means: a list that tells you when each bus leaves?",
+     "options": [
+      "seirbhís",
+      "éileamh",
+      "achainí",
+      "tráthchlár"
+     ],
+     "optionsEn": [
+      "seirbhís",
+      "éileamh",
+      "achainí",
+      "tráthchlár"
+     ],
+     "answer": 3
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 4,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 3
+    },
+    {
+     "id": "C",
+     "para": 8,
+     "at": 4
     }
    ]
   }
@@ -2830,8 +3144,14 @@
    ],
    "questions": [
     {
-     "q": "Why does Caitlín sleep at the back of the house?",
+     "q": "Cén fáth a gcodlaíonn Caitlín i gcúl an tí?",
+     "en": "Why does Caitlín sleep at the back of the house?",
      "options": [
+      "tá radharc níos fearr ann",
+      "bíonn an iomarca torainn ó na leoraithe",
+      "tá an seomra tosaigh rófhuar"
+     ],
+     "optionsEn": [
       "there is a better view",
       "the lorries are too loud",
       "the front room is too cold"
@@ -2839,8 +3159,14 @@
      "answer": 1
     },
     {
-     "q": "Why, for Donncha, would the new road not help?",
+     "q": "Dar le Donncha, cén fáth nach gcabhródh an bóthar nua?",
+     "en": "Why, for Donncha, would the new road not help?",
      "options": [
+      "tá na leoraithe ag dul go dtí an ché",
+      "rachadh na leoraithe níos tapúla",
+      "níl mórán leoraithe ann"
+     ],
+     "optionsEn": [
       "the lorries are going to the pier",
       "the lorries would go faster",
       "there are too few lorries"
@@ -2848,8 +3174,14 @@
      "answer": 0
     },
     {
-     "q": "What does Caitlín say about that?",
+     "q": "Cad a deir Caitlín faoi sin?",
+     "en": "What does Caitlín say about that?",
      "options": [
+      "níl sé fíor faoi aon cheann acu",
+      "tá sé fíor faoin gcuid is mó acu",
+      "tá sé fíor faoi chuid acu"
+     ],
+     "optionsEn": [
       "it is not true of any of them",
       "it is true of most of them",
       "it is true of some of them"
@@ -2857,8 +3189,14 @@
      "answer": 2
     },
     {
-     "q": "What worries Donncha most?",
+     "q": "Cad is mó a chuireann imní ar Dhonncha?",
+     "en": "What worries Donncha most?",
      "options": [
+      "praghas na talún",
+      "an choill",
+      "an pháirc is fearr aige"
+     ],
+     "optionsEn": [
       "the price of the land",
       "the wood",
       "his best field"
@@ -2866,8 +3204,14 @@
      "answer": 1
     },
     {
-     "q": "What is wrong with the path to the school?",
+     "q": "Cad atá cearr leis an gcosán chuig an scoil?",
+     "en": "What is wrong with the path to the school?",
      "options": [
+      "tá sé cúng",
+      "tá sé fliuch",
+      "téann sé tríd an gcoill"
+     ],
+     "optionsEn": [
       "it is narrow",
       "it is wet",
       "it goes through the wood"
@@ -2875,8 +3219,14 @@
      "answer": 0
     },
     {
-     "q": "What does Caitlín think of a lower speed limit?",
+     "q": "Cad a cheapann Caitlín faoi theorainn luais níos ísle?",
+     "en": "What does Caitlín think of a lower speed limit?",
      "options": [
+      "tá sí ina aghaidh",
+      "chosnódh sé an iomarca",
+      "níor oibrigh sé cheana"
+     ],
+     "optionsEn": [
       "she is against it",
       "it would cost too much",
       "it did not work before"
@@ -2884,8 +3234,14 @@
      "answer": 2
     },
     {
-     "q": "Both would accept one thing. What?",
+     "q": "Ghlacfadh an bheirt acu le rud amháin. Cad é?",
+     "en": "Both would accept one thing. What?",
      "options": [
+      "comhartha nua i mbliana",
+      "bóthar timpeall na coille",
+      "cosán níos leithne"
+     ],
+     "optionsEn": [
       "a new sign this year",
       "a road around the wood",
       "a wider path"
@@ -2893,20 +3249,306 @@
      "answer": 1
     },
     {
-     "q": "In English: what would Donncha do tomorrow if that were agreed?",
+     "q": "Cad a dhéanfadh Donncha amárach, dá bhfaighfí bealach timpeall na coille?",
+     "en": "What would Donncha do tomorrow if a way around the wood were found?",
      "accept": [
-      "sell the field",
-      "sell them the field",
-      "he would sell the field",
-      "he would sell them the field",
-      "sell his field",
-      "sell his best field",
-      "sell the land",
-      "sell them his field",
-      "he would sell his field"
+      "dhíolfadh sé an pháirc",
+      "an pháirc a dhíol",
+      "dhíolfadh sé an pháirc leo",
+      "an pháirc a dhíol leo",
+      "dhíolfadh sé an talamh",
+      "an talamh a dhíol",
+      "dhíolfadh sé an pháirc leis an gcomhairle"
      ]
     }
-   ]
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-09-h2",
+   "title": "Nuacht a haon",
+   "band": "B2",
+   "kind": "news",
+   "speakersNote": "Nina reads the one o'clock news on local radio",
+   "paras": [
+    [
+     {
+      "x": "Seo í an nuacht ag a haon a chlog ar Raidió an Chuain.",
+      "en": "This is the news at one o'clock on Raidió an Chuain.",
+      "s": "Nina"
+     },
+     {
+      "x": "Inniu: tithe saoire, timpiste ar an bpríomhshráid, agus drochscéal don chlub seoltóireachta.",
+      "en": "Today: holiday homes, an accident on the main street, and bad news for the sailing club.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Dhiúltaigh an chomhairle contae aréir do chead pleanála do dheich dteach saoire ar an mbóthar cois farraige siar ón mbaile.",
+      "en": "The county council last night refused planning permission for ten holiday homes on the sea road west of the town.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir tuairiscí, is é seo an t-ochtú hiarratas ar an mbóthar sin le dhá bhliain.",
+      "en": "According to reports, this is the eighth application on that road in two years.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt urlabhraí ón gcomhairle go bhfuil an oiread sin tithe saoire sa cheantar cheana féin nach bhfuil suíomh ar bith fágtha do theaghlaigh óga.",
+      "en": "A council spokesperson said that there are already so many holiday homes in the area that there is no site left for young families.",
+      "s": "Nina"
+     },
+     {
+      "x": "Deir an chuideachta a bhí ag iarraidh na tithe a thógáil go ndéanfaidh sí achomharc in aghaidh an chinnidh.",
+      "en": "The company that wanted to build the houses says that it will appeal against the decision.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá fiche teaghlach ar liosta feithimh do thithe sa cheantar, de réir na comhairle.",
+      "en": "Twenty families are on a waiting list for houses in the area, according to the council.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá na Gardaí ag fiosrú timpiste a tharla ar an bpríomhshráid go luath ar maidin.",
+      "en": "The Gardaí are investigating an accident that happened on the main street early this morning.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhuail leoraí in aghaidh balla an tséipéil ag a sé a chlog, agus dúnadh an tsráid ar feadh trí huaire.",
+      "en": "A lorry hit the church wall at six o'clock, and the street was closed for three hours.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor gortaíodh aon duine, ach tá damáiste mór déanta don bhalla.",
+      "en": "Nobody was hurt, but a lot of damage has been done to the wall.",
+      "s": "Nina"
+     },
+     {
+      "x": "Is é seo an tríú timpiste ar an tsráid sin i mbliana.",
+      "en": "This is the third accident on that street this year.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí an leoraí ag dul go dtí an ché, agus bhí ceo trom ann ag an am.",
+      "en": "The lorry was going to the pier, and there was thick fog at the time.",
+      "s": "Nina"
+     },
+     {
+      "x": "Iarrann na Gardaí ar aon duine a chonaic an leoraí teagmháil a dhéanamh leo.",
+      "en": "The Gardaí ask anyone who saw the lorry to contact them.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh cruinniú poiblí faoin mbóthar nua timpeall an bhaile i halla an phobail Dé Máirt.",
+      "en": "There will be a public meeting about the new road around the town in the community hall on Tuesday.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Cuireadh na rásaí bád a bhí le bheith ar siúl Dé Domhnaigh siar go dtí an Satharn seo chugainn de dheasca na gaoithe.",
+      "en": "The boat races that were to be held on Sunday have been put off until next Saturday because of the wind.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá daichead bád cláraithe go dtí seo, an líon is mó le deich mbliana.",
+      "en": "Forty boats have been entered so far, the highest number in ten years.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tosóidh na rásaí ag a deich a chlog ar maidin, mar a bhí socraithe.",
+      "en": "The races will start at ten o'clock in the morning, as arranged.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt urlabhraí ón gclub seoltóireachta go bhfuil díomá ar na foirne, ach nach gcuirfidís saol duine ar bith i mbaol.",
+      "en": "A spokesperson for the sailing club said that the crews are disappointed, but that they would not put anyone's life in danger.",
+      "s": "Nina"
+     },
+     {
+      "x": "Meastar go mbeidh an ghaoth níos laige faoin deireadh seachtaine.",
+      "en": "The wind is expected to be weaker by the weekend.",
+      "s": "Nina"
+     },
+     {
+      "x": "Sin í an nuacht. Beidh tuilleadh againn ag a dó.",
+      "en": "That's the news. We'll have more at two.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "de réir tuairiscí",
+     "en": "according to reports"
+    },
+    {
+     "x": "iarratas",
+     "en": "application"
+    },
+    {
+     "x": "urlabhraí",
+     "en": "spokesperson"
+    },
+    {
+     "x": "achomharc a dhéanamh",
+     "en": "to appeal"
+    },
+    {
+     "x": "ag fiosrú",
+     "en": "investigating"
+    },
+    {
+     "x": "liosta feithimh",
+     "en": "waiting list"
+    },
+    {
+     "x": "ceo",
+     "en": "fog"
+    },
+    {
+     "x": "cláraithe",
+     "en": "entered, registered"
+    },
+    {
+     "x": "club seoltóireachta",
+     "en": "sailing club"
+    },
+    {
+     "x": "foirne",
+     "en": "crews"
+    },
+    {
+     "x": "i mbaol",
+     "en": "in danger"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cén plean a diúltaíodh aréir?",
+     "en": "Which plan was refused last night?",
+     "options": [
+      "plean do bhóthar nua",
+      "plean don chlub seoltóireachta",
+      "plean do dheich dteach saoire"
+     ],
+     "optionsEn": [
+      "a plan for a new road",
+      "a plan for the sailing club",
+      "a plan for ten holiday homes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cén fáth ar diúltaíodh dó, dar leis an urlabhraí?",
+     "en": "Why was it refused, according to the spokesperson?",
+     "options": [
+      "tá an bóthar ródhainséarach",
+      "tá an iomarca tithe saoire ann cheana",
+      "níor íoc an chuideachta an táille"
+     ],
+     "optionsEn": [
+      "the road is too dangerous",
+      "there are too many holiday homes already",
+      "the company didn't pay the fee"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cad a thugann an nuacht le tuiscint faoin mbóthar cois farraige?",
+     "en": "What does the news suggest about the sea road?",
+     "options": [
+      "go bhfuil go leor daoine ag iarraidh tógáil ann",
+      "nach bhfuil aon duine ina chónaí ann",
+      "go bhfuil sé le dúnadh"
+     ],
+     "optionsEn": [
+      "that many people want to build there",
+      "that nobody lives there",
+      "that it is going to be closed"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cén t-am a tharla an timpiste?",
+     "en": "What time did the accident happen?",
+     "options": [
+      "ag a trí a chlog",
+      "ag a naoi a chlog",
+      "ag a sé a chlog"
+     ],
+     "optionsEn": [
+      "at three o'clock",
+      "at nine o'clock",
+      "at six o'clock"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cén fáth, dar leat, a luaitear an cruinniú poiblí sa scéal seo?",
+     "en": "Why, do you think, is the public meeting mentioned in this item?",
+     "options": [
+      "dúnadh an halla",
+      "beidh an timpiste ina hábhar cainte ann",
+      "is iad na Gardaí a d'eagraigh é"
+     ],
+     "optionsEn": [
+      "the hall was closed",
+      "the accident will be talked about there",
+      "the Gardaí organised it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cad a iarrann na Gardaí?",
+     "en": "What do the Gardaí ask?",
+     "options": [
+      "go bhfanfadh daoine amach ón tsráid",
+      "go labhródh aon duine a chonaic an leoraí leo",
+      "go ndéanfaí an balla a dheisiú"
+     ],
+     "optionsEn": [
+      "that people stay away from the street",
+      "that anyone who saw the lorry speak to them",
+      "that the wall be repaired"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cathain a bheidh na rásaí ar siúl anois?",
+     "en": "When will the races be held now?",
+     "options": [
+      "an Satharn seo chugainn",
+      "an Domhnach seo",
+      "an Mháirt seo chugainn"
+     ],
+     "optionsEn": [
+      "next Saturday",
+      "this Sunday",
+      "next Tuesday"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Cad atá neamhghnách faoi na rásaí i mbliana?",
+     "en": "What is unusual about the races this year?",
+     "options": [
+      "is é an chéad cheann le deich mbliana é",
+      "níl aon fhoireann ón gclub ann",
+      "tá níos mó bád cláraithe ná mar is gnách"
+     ],
+     "optionsEn": [
+      "it is the first in ten years",
+      "there is no crew from the club",
+      "more boats are entered than usual"
+     ],
+     "answer": 2
+    }
+   ],
+   "once": true
   }
  ],
  "dictation": [
@@ -3521,6 +4163,38 @@
       {
        "x": "Cad a tharlódh sa gheimhreadh, nuair a bheadh na cuairteoirí imithe?",
        "en": "What would happen in the winter, when the visitors would be gone?"
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr don bhaile, dar leat, agus cén fáth?",
+     "en": "Picture 1: a row of new holiday homes with big windows facing the sea, all shuttered in winter. Picture 2: a small estate of plain houses, with children playing on the green and washing on the lines. Compare them. Which is better for the town, in your opinion, and why?",
+     "s": "Fionnuala",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá tithe saoire nua, agus is áille iad ná na tithe sa dara pictiúr.",
+       "en": "In the first picture there are new holiday homes, and they are more beautiful than the houses in the second picture."
+      },
+      {
+       "x": "Is é an buntáiste atá acu ná an obair agus an t-airgead a thugann siad don cheantar.",
+       "en": "Their advantage is the work and the money they bring to the area."
+      },
+      {
+       "x": "Ar an taobh eile, bíonn siad folamh sa gheimhreadh, agus ní bhíonn solas in aon fhuinneog.",
+       "en": "On the other hand, they're empty in winter, and there's no light in any window."
+      },
+      {
+       "x": "Cé nach bhfuil na tithe sa dara pictiúr chomh deas sin, tá páistí ag súgradh taobh amuigh díobh, agus is é sin a choinníonn scoil ar oscailt.",
+       "en": "Although the houses in the second picture aren't as nice, there are children playing outside them, and that's what keeps a school open."
+      },
+      {
+       "x": "Dá bhrí sin, b'fhearr liomsa an dara pictiúr, fiú dá dtiocfadh níos lú airgid isteach.",
+       "en": "So I would prefer the second picture, even if less money came in."
       }
      ]
     }

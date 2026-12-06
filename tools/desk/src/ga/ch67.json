@@ -3454,67 +3454,109 @@
    ],
    "questions": [
     {
-     "q": "How does Colm feel about the pier at home now?",
+     "q": "Cad a cheapann Colm faoin gcé sa bhaile anois?",
      "options": [
+      "tá sí go hálainn, ach uaigneach",
+      "tá sí go hálainn agus lán de dhaoine i gcónaí",
+      "tá sí chomh dona is a bhí sí riamh"
+     ],
+     "answer": 0,
+     "en": "How does Colm feel about the pier at home now?",
+     "optionsEn": [
       "it's beautiful, but lonely",
       "it's beautiful and always full of people",
       "it's as poor as it was before"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Why did Eibhlín's pier nearly fall down?",
+     "q": "Cén fáth a raibh cé Eibhlín i mbaol titim?",
      "options": [
+      "díoladh le strainséirí í",
+      "ní dheiseodh aon duine í",
+      "bhris stoirm í in oíche amháin"
+     ],
+     "answer": 1,
+     "en": "Why did Eibhlín's pier nearly fall down?",
+     "optionsEn": [
       "it was sold to strangers",
       "nobody would repair it",
       "a storm broke it in one night"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Gráinne mean by her answer about arguing?",
+     "q": "Cad atá i gceist ag Gráinne lena freagra faoin argóint?",
      "options": [
+      "tá na comharsana in achrann go deo",
+      "bhí dul amú orthu an ché a cheannach",
+      "bíonn daoine ag argóint mar is leo féin an ché"
+     ],
+     "answer": 2,
+     "en": "What does Gráinne mean by her answer about arguing?",
+     "optionsEn": [
       "the neighbours have fallen out for ever",
       "they were wrong to buy the pier",
       "people argue because the pier is their own"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Where is Tadhg when Máire sees him?",
+     "q": "Cá raibh Tadhg nuair a chonaic Máire é?",
      "options": [
+      "sa chúinne leis na leabhair do pháistí",
+      "ag an doras in aice leis an mbosca",
+      "sa chistin bheag"
+     ],
+     "answer": 0,
+     "en": "Where is Tadhg when Máire sees him?",
+     "optionsEn": [
       "in the corner with the children's books",
       "at the door beside the box",
       "in the small kitchen"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What tells you that Treasa has heard the page before?",
+     "q": "Cad a thaispeánann gur chuala Treasa an leathanach cheana?",
      "options": [
+      "léann sí in éineacht leis é",
+      "déanann sí gáire san áit a ndéanann seisean gáire",
+      "iarrann sí air é a léamh"
+     ],
+     "answer": 1,
+     "en": "What tells you that Treasa has heard the page before?",
+     "optionsEn": [
       "she reads it with him",
       "she laughs where he laughs",
       "she asks him for it"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does Eibhlín think of Tadhg?",
+     "q": "Cad a cheapann Eibhlín faoi Thadhg?",
      "options": [
+      "níor cheart go mbeadh air an scoil a fhágáil",
+      "léann sé go dona agus labhraíonn sé an iomarca",
+      "léann sé go maith, agus níor cheart go ndéanfaí cathaoirleach de"
+     ],
+     "answer": 2,
+     "en": "What does Eibhlín think of Tadhg?",
+     "optionsEn": [
       "he should never have had to leave the school",
       "he reads badly and talks too much",
       "he reads well, and should not have been chairman"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why does Nina switch the machine off?",
+     "q": "Cén fáth a múchann Nina an taifeadán?",
      "options": [
+      "ba mhaith léi an bheirt acu a fhágáil leo féin",
+      "tá an téip lán agus tá an oíche thart",
+      "d'iarr Tadhg uirthi gan taifeadadh"
+     ],
+     "answer": 0,
+     "en": "Why does Nina switch the machine off?",
+     "optionsEn": [
       "she wants to leave the two of them alone",
       "the tape is full and the night is over",
       "Tadhg has asked her not to record"
-     ],
-     "answer": 0
+     ]
     }
    ]
   }
@@ -3531,11 +3573,27 @@
       "en": "Nuacht an Chuain put three questions to three people who came to us from three provinces."
      },
      {
+      "x": "Is as Conamara Colm, is as Dún Chaoin Eibhlín, agus is as Gaoth Dobhair Gráinne.",
+      "en": "Colm is from Conamara, Eibhlín is from Dún Chaoin, and Gráinne is from Gaoth Dobhair."
+     },
+     {
+      "x": "Tháinig siad go Baile an Chuain Dé Sathairn le haghaidh oíche ar son an chuain sa leabharlann, agus bhí an bosca airgid lán ag deireadh na hoíche.",
+      "en": "They came to Baile an Chuain on Saturday for a night for the harbour in the library, and the money box was full at the end of the night."
+     },
+     {
+      "x": "Tá cé ag gach duine acu sa bhaile, agus tá scéal difriúil ag gach cé.",
+      "en": "Each of them has a pier at home, and each pier has a different story."
+     },
+     {
       "x": "Scríobhadh na freagraí síos mar a dúradh iad, agus tá gluais ag bun an leathanaigh.",
       "en": "The answers were written down as they were said, and there is a glossary at the bottom of the page."
      }
     ],
     [
+     {
+      "x": "Is iascaire é Colm, mar a bhí a athair agus a sheanathair roimhe.",
+      "en": "Colm is a fisherman, as his father and his grandfather were before him."
+     },
      {
       "x": "Cad a tharla don ché sa bhaile?",
       "en": "What happened to the pier at home?",
@@ -3547,8 +3605,8 @@
       "s": "Colm"
      },
      {
-      "x": "Bhí muid bocht ag an am, agus bhí muid sásta an t-airgead a fháil.",
-      "en": "We were poor at the time, and we were happy to get the money.",
+      "x": "Cheannaigh comhlacht as Baile Átha Cliath í ocht mbliana ó shin.",
+      "en": "A company from Dublin bought it eight years ago.",
       "s": "Colm"
      },
      {
@@ -3565,17 +3623,31 @@
       "x": "Céard a dhéanfas na daoine óga? Sin í an cheist a chuireanns mo mhac orm.",
       "en": "What will the young people do? That's the question my son asks me.",
       "s": "Colm"
+     },
+     {
+      "x": "Tá na tithe ar an gcladach díolta freisin, le daoine nach mbíonn ann ach i mí Lúnasa.",
+      "en": "The houses on the shore are sold too, to people who are there only in August.",
+      "s": "Colm"
+     },
+     {
+      "x": "An bhfuil aiféala ort?",
+      "en": "Do you regret it?",
+      "s": "Nina"
+     },
+     {
+      "x": "Uaireanta, sa ngeimhreadh.",
+      "en": "Sometimes, in winter.",
+      "s": "Colm"
      }
     ],
     [
      {
-      "x": "Níor dhíolamair an ché in aon chor.",
-      "en": "We didn't sell the pier at all.",
-      "s": "Eibhlín"
+      "x": "Bhí Eibhlín ina múinteoir scoile i nDún Chaoin ar feadh daichead bliain, agus deir sí i gcónaí an rud a cheapann sí.",
+      "en": "Eibhlín was a schoolteacher in Dún Chaoin for forty years, and she always says what she thinks."
      },
      {
-      "x": "Do choimeádamair í, ach níor dheineamair aon rud léi.",
-      "en": "We kept it, but we did nothing with it.",
+      "x": "Níor dhíolamair an ché in aon chor.",
+      "en": "We didn't sell the pier at all.",
       "s": "Eibhlín"
      },
      {
@@ -3592,9 +3664,23 @@
       "x": "Cad ina thaobh ná fuil éinne á deisiú? Mar bíonn gach éinne ag caint, agus ní bhíonn éinne ag obair.",
       "en": "Why is nobody repairing it? Because everyone talks, and nobody works.",
       "s": "Eibhlín"
+     },
+     {
+      "x": "Cé leis an ché, mar sin?",
+      "en": "Whose is the pier, then?",
+      "s": "Nina"
+     },
+     {
+      "x": "Deir an chomhairle gur leis an stát í, agus deir an stát gur leis an gcomhairle í.",
+      "en": "The council says that it belongs to the state, and the state says that it belongs to the council.",
+      "s": "Eibhlín"
      }
     ],
     [
+     {
+      "x": "Múineann Gráinne an veidhlín i scoil i nGaoth Dobhair, agus thug sí beirt dá daltaí léi.",
+      "en": "Gráinne teaches the fiddle in a school in Gaoth Dobhair, and she brought two of her pupils with her."
+     },
      {
       "x": "Cheannaigh muid féin í.",
       "en": "We bought it ourselves.",
@@ -3619,6 +3705,10 @@
       "x": "Tchím báid ceangailte ann anois nach bhfaca mé le blianta.",
       "en": "I see boats tied up there now that I haven't seen for years.",
       "s": "Gráinne"
+     },
+     {
+      "x": "Tá ceithre bhád déag ag an gcé sin anois, agus ní raibh ach dhá cheann ann deich mbliana ó shin.",
+      "en": "There are fourteen boats at that pier now, and there were only two there ten years ago."
      }
     ],
     [
@@ -3648,6 +3738,11 @@
       "s": "Eibhlín"
      },
      {
+      "x": "Nuair a chuala mé Eibhlín den chéad uair, shíl mé go raibh sí ag canadh.",
+      "en": "When I heard Eibhlín for the first time, I thought she was singing.",
+      "s": "Gráinne"
+     },
+     {
       "x": "Cha bhíonn canúint ar bith doiligh agus cupán tae os do chomhair.",
       "en": "No dialect is difficult with a cup of tea in front of you.",
       "s": "Gráinne"
@@ -3673,6 +3768,36 @@
       "x": "Ceannaígí í, agus bígí ag argóint fúithi go deo.",
       "en": "Buy it, and argue about it for ever.",
       "s": "Gráinne"
+     },
+     {
+      "x": "Ansin thosaigh an ceol sa seomra eile, agus d'imigh an triúr acu amach as an gcistin.",
+      "en": "Then the music started in the other room, and the three of them went out of the kitchen."
+     }
+    ],
+    [
+     {
+      "x": "Trí áit, mar sin, agus trí fhreagra.",
+      "en": "Three places, then, and three answers."
+     },
+     {
+      "x": "Níl aon cheann acu gan locht.",
+      "en": "None of them is without fault."
+     },
+     {
+      "x": "Tá an chéad cheann folamh, tá an dara ceann ag titim, agus tá muintir an tríú háite ag argóint go fóill.",
+      "en": "The first is empty, the second is falling down, and the people of the third place are still arguing."
+     },
+     {
+      "x": "Ach is ionann an cheist i ngach áit: cé leis an ché?",
+      "en": "But the question is the same everywhere: whose is the pier?"
+     },
+     {
+      "x": "Beidh an cruinniú poiblí faoinár gcé féin ar siúl an tseachtain seo chugainn.",
+      "en": "The public meeting about our own pier will be held next week."
+     },
+     {
+      "x": "Is ansin a fheicfimid cén blas a bheidh ar ár bhfreagra féin.",
+      "en": "That is when we will see what taste our own answer will have."
      }
     ]
    ],
@@ -3760,75 +3885,212 @@
     {
      "x": "bodhar",
      "en": "deaf"
+    },
+    {
+     "x": "aiféala",
+     "en": "regret"
+    },
+    {
+     "x": "cé leis an ché?",
+     "en": "whose is the pier?"
+    },
+    {
+     "x": "is ionann",
+     "en": "is the same"
+    },
+    {
+     "x": "blas",
+     "en": "taste; accent"
     }
    ],
    "questions": [
     {
-     "q": "Why did Colm's neighbours sell the pier?",
+     "q": "Cén t-alt ina ndeirtear cén post a bhí ag Eibhlín?",
      "options": [
-      "it was in bad condition",
-      "they needed the money",
-      "the council told them to"
+      "Alt 2",
+      "Alt 5",
+      "Alt 3",
+      "Alt 1"
      ],
-     "answer": 1
-    },
-    {
-     "q": "What does Colm's son want to know?",
-     "options": [
-      "where the young people are to live",
-      "how much was paid for the pier",
-      "what the young people will do"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What happened to Eibhlín a week ago?",
-     "options": [
-      "she had trouble getting back from the pier",
-      "she saw men working on the pier",
-      "she went to a meeting about the pier"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Which of these can Gráinne's neighbours not do?",
-     "options": [
-      "keep boats at the pier",
-      "argue about the pier",
-      "sell the pier"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What did Colm think bomaite was?",
-     "options": [
-      "a kind of boat",
-      "somebody's name",
-      "the name of a place"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does Eibhlín think of the others' Irish?",
-     "options": [
-      "she understands it all, but they are too quiet",
-      "she understands Colm, but not Gráinne",
-      "she hears it well, but doesn't understand it"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "In English: how much does each house in Gráinne's place give a year?",
-     "accept": [
-      "a hundred euro",
-      "100 euro",
-      "€100",
-      "one hundred euro",
-      "a hundred",
-      "100",
-      "a hundred euros",
-      "100 euros"
+     "answer": 2,
+     "en": "In which paragraph are we told what job Eibhlín had?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 5",
+      "Paragraph 3",
+      "Paragraph 1"
      ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear nár thuig duine focal as canúint eile?",
+     "options": [
+      "Alt 5",
+      "Alt 6",
+      "Alt 1",
+      "Alt 3"
+     ],
+     "answer": 0,
+     "en": "In which paragraph are we told that someone did not understand a word from another dialect?",
+     "optionsEn": [
+      "Paragraph 5",
+      "Paragraph 6",
+      "Paragraph 1",
+      "Paragraph 3"
+     ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: \"Airgead gach bliain, cruinniú gach mí\"?",
+     "options": [
+      "Alt 2",
+      "Alt 7",
+      "Alt 6",
+      "Alt 4"
+     ],
+     "answer": 3,
+     "en": "Which paragraph would this title fit best: \"Money every year, a meeting every month\"?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 7",
+      "Paragraph 6",
+      "Paragraph 4"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Ní raibh duine ar bith acu i mBaile an Chuain riamh roimhe sin.",
+      "Bhí muid bocht ag an am, agus bhí muid sásta an t-airgead a fháil.",
+      "Díoladh cé amháin, coinníodh an dara ceann, agus ceannaíodh an tríú ceann.",
+      "Do choimeádamair í, ach níor dheineamair aon rud léi."
+     ],
+     "answer": 1,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "None of them had ever been in Baile an Chuain before that.",
+      "We were poor at the time, and we were happy to get the money.",
+      "One pier was sold, the second was kept, and the third was bought.",
+      "We kept it, but we did nothing with it."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Díoladh cé amháin, coinníodh an dara ceann, agus ceannaíodh an tríú ceann.",
+      "Bhí muid bocht ag an am, agus bhí muid sásta an t-airgead a fháil.",
+      "Ní raibh duine ar bith acu i mBaile an Chuain riamh roimhe sin.",
+      "Do choimeádamair í, ach níor dheineamair aon rud léi."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "One pier was sold, the second was kept, and the third was bought.",
+      "We were poor at the time, and we were happy to get the money.",
+      "None of them had ever been in Baile an Chuain before that.",
+      "We kept it, but we did nothing with it."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Díoladh cé amháin, coinníodh an dara ceann, agus ceannaíodh an tríú ceann.",
+      "Do choimeádamair í, ach níor dheineamair aon rud léi.",
+      "Bhí muid bocht ag an am, agus bhí muid sásta an t-airgead a fháil.",
+      "Ní raibh duine ar bith acu i mBaile an Chuain riamh roimhe sin."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "One pier was sold, the second was kept, and the third was bought.",
+      "We kept it, but we did nothing with it.",
+      "We were poor at the time, and we were happy to get the money.",
+      "None of them had ever been in Baile an Chuain before that."
+     ]
+    },
+    {
+     "q": "Cé mhéad airgid a thugann gach teach in áit Ghráinne gach bliain?",
+     "options": [
+      "deich euro",
+      "caoga euro",
+      "céad euro",
+      "míle euro"
+     ],
+     "answer": 2,
+     "en": "How much money does each house in Gráinne's place give every year?",
+     "optionsEn": [
+      "ten euro",
+      "fifty euro",
+      "a hundred euro",
+      "a thousand euro"
+     ]
+    },
+    {
+     "q": "Cén fáth, is dócha, ar fhoilsigh Nuacht an Chuain an t-alt seo roimh an gcruinniú poiblí?",
+     "options": [
+      "chun canúintí na Gaeilge a mhúineadh",
+      "chun go smaoineodh muintir an bhaile ar a gcé féin",
+      "chun airgead a bhailiú d'iascairí Mhichíl",
+      "chun ceol Ghráinne a mholadh"
+     ],
+     "answer": 1,
+     "en": "Why, probably, did Nuacht an Chuain publish this article before the public meeting?",
+     "optionsEn": [
+      "to teach the dialects of Irish",
+      "so that the people of the town would think about their own pier",
+      "to collect money for Micheál's fishermen",
+      "to praise Gráinne's music"
+     ]
+    },
+    {
+     "q": "Cad a thuigeann tú ón gceist a chuireann mac Choilm air?",
+     "options": [
+      "gur mhaith leis féin an ché a cheannach",
+      "go bhfuil sé ag obair ar na báid mhóra",
+      "go bhfuil sé sásta leis an athrú",
+      "nach bhfuil mórán le déanamh ag daoine óga sa bhaile"
+     ],
+     "answer": 3,
+     "en": "What do you understand from the question that Colm's son asks him?",
+     "optionsEn": [
+      "that he would like to buy the pier himself",
+      "that he works on the big boats",
+      "that he is happy with the change",
+      "that there is not much for young people to do in the village"
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"nach gcloiseann go maith\"?",
+     "options": [
+      "bodhar",
+      "bocht",
+      "ciúin",
+      "íseal"
+     ],
+     "answer": 0,
+     "en": "Which word in the article means \"who does not hear well\"?",
+     "optionsEn": [
+      "bodhar",
+      "bocht",
+      "ciúin",
+      "íseal"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 4
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 7,
+     "at": 1
     }
    ]
   },
@@ -3970,64 +4232,101 @@
    ],
    "questions": [
     {
-     "q": "When did he first see the donkey?",
+     "q": "Cathain a chonaic sé an t-asal den chéad uair?",
      "options": [
+      "lá aonaigh",
+      "oíche fhliuch",
+      "ar a bhealach abhaile"
+     ],
+     "answer": 0,
+     "en": "When did he first see the donkey?",
+     "optionsEn": [
       "on a fair day",
       "on a wet night",
       "on his way home"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How did the donkey and the world get on?",
+     "q": "Conas a bhí cúrsaí idir an t-asal agus an saol?",
      "options": [
+      "bhí eagla ar an asal roimh gach duine",
+      "bhí daoine ag gáire faoin asal",
+      "níor thug ceachtar acu aird ar an gceann eile"
+     ],
+     "answer": 2,
+     "en": "How did the donkey and the world get on?",
+     "optionsEn": [
       "the donkey was afraid of everyone",
       "people were laughing at the donkey",
       "neither took any notice of the other"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why did he want a donkey?",
+     "q": "Cén fáth ar theastaigh asal uaidh?",
      "options": [
+      "bhí trua aige dó",
+      "bhí sé tuirseach den siúl",
+      "bhí málaí le díol aige"
+     ],
+     "answer": 1,
+     "en": "Why did he want a donkey?",
+     "optionsEn": [
       "he was sorry for it",
       "he was tired of walking",
       "he had bags to sell"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "How long will he keep the donkey?",
+     "q": "Cá fhad a choinneoidh sé an t-asal?",
      "options": [
+      "go ndíolfar é",
+      "go dtí an chéad aonach eile",
+      "go bhfaighidh sé bás"
+     ],
+     "answer": 2,
+     "en": "How long will he keep the donkey?",
+     "optionsEn": [
       "until it is sold",
       "until the next fair",
       "until it dies"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Who still has all his bad habits?",
+     "q": "Cé aige a bhfuil a dhrochnósanna go léir fós?",
      "options": [
+      "an t-asal",
+      "an scríbhneoir",
+      "an bheirt acu"
+     ],
+     "answer": 1,
+     "en": "Who still has all his bad habits?",
+     "optionsEn": [
       "the donkey",
       "the writer",
       "both of them"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does the donkey know, in the last line?",
+     "q": "Cad atá a fhios ag an asal, sa líne dheireanach?",
      "options": [
+      "nach bhfuil an fear níos fearr ná mar a bhí",
+      "go bhfuil an bóthar abhaile fada fliuch",
+      "go ndíolfar arís go luath é"
+     ],
+     "answer": 0,
+     "en": "What does the donkey know, in the last line?",
+     "optionsEn": [
       "that the man is no better than he was",
       "that the road home is long and wet",
       "that he will soon be sold again"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Which word does the 1919 page have where we write ach?",
+     "q": "Cén focal atá ar leathanach 1919 san áit a scríobhaimid ach?",
      "accept": [
       "acht"
-     ]
+     ],
+     "en": "Which word does the 1919 page have where we write ach?"
     }
    ]
   }
@@ -4231,76 +4530,467 @@
    ],
    "questions": [
     {
-     "q": "Where is the first speaker from?",
+     "q": "Cad as don chéad chainteoir?",
      "options": [
+      "Cúige Mumhan",
+      "Cúige Chonnacht",
+      "Cúige Uladh"
+     ],
+     "answer": 2,
+     "en": "Where is the first speaker from?",
+     "optionsEn": [
       "Munster",
       "Connacht",
       "Ulster"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Where is the second speaker from?",
+     "q": "Cad as don dara cainteoir?",
      "options": [
+      "Cúige Mumhan",
+      "Cúige Chonnacht",
+      "Cúige Uladh"
+     ],
+     "answer": 1,
+     "en": "Where is the second speaker from?",
+     "optionsEn": [
       "Munster",
       "Connacht",
       "Ulster"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Where is the third speaker from?",
+     "q": "Cad as don tríú cainteoir?",
      "options": [
+      "Cúige Mumhan",
+      "Cúige Chonnacht",
+      "Cúige Uladh"
+     ],
+     "answer": 0,
+     "en": "Where is the third speaker from?",
+     "optionsEn": [
       "Munster",
       "Connacht",
       "Ulster"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What was the first speaker doing when it went dark?",
+     "q": "Cad a bhí ar siúl ag an gcéad chainteoir nuair a chuaigh na soilse as?",
      "options": [
+      "ag canadh amhráin",
+      "ag seinm ar an veidhlín",
+      "ina suí ag cúl an halla"
+     ],
+     "answer": 1,
+     "en": "What was the first speaker doing when it went dark?",
+     "optionsEn": [
       "singing a song",
       "playing the fiddle",
       "sitting at the back of the hall"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "How was the second speaker enjoying the evening before that?",
+     "q": "Ar thaitin an oíche leis an dara cainteoir roimhe sin?",
      "options": [
-      "not very much",
-      "he was delighted with it",
+      "níor thaitin mórán",
+      "thaitin go mór",
+      "bhí sé ina chodladh"
+     ],
+     "answer": 0,
+     "en": "Did the second speaker enjoy the evening before that?",
+     "optionsEn": [
+      "not much",
+      "yes, very much",
       "he was asleep"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What had the singer done by the time the light came back?",
+     "q": "Cad a bhí déanta ag an amhránaí faoin am ar tháinig an solas ar ais?",
      "options": [
+      "d'imigh sí as an halla gan focal",
+      "chuaigh sí suas go barr an halla",
+      "shuigh sí síos agus thosaigh sí ag ithe"
+     ],
+     "answer": 2,
+     "en": "What had the singer done by the time the light came back?",
+     "optionsEn": [
       "left the hall without a word",
       "gone up to the front of the hall",
       "sat down and started to eat"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why did the old woman sing?",
+     "q": "Cén fáth ar chan an tseanbhean?",
      "options": [
+      "d'iarr duine éigin uirthi",
+      "chun leanbh a chur ina thost",
+      "chun an t-am a chaitheamh"
+     ],
+     "answer": 1,
+     "en": "Why did the old woman sing?",
+     "optionsEn": [
       "somebody asked her to",
       "to quiet a child",
       "to pass the time"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Which two people in the story sat side by side?",
+     "q": "Cé hiad an bheirt sa scéal a bhí ina suí taobh le taobh?",
      "options": [
+      "an dara agus an tríú cainteoir",
+      "an chéad agus an tríú cainteoir",
+      "an chéad agus an dara cainteoir"
+     ],
+     "answer": 0,
+     "en": "Which two people in the story sat side by side?",
+     "optionsEn": [
       "the second and the third speaker",
       "the first and the third speaker",
       "the first and the second speaker"
+     ]
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-21-h2",
+   "title": "Nuacht a sé",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "Nina reads the six o'clock news on Raidió an Chuain",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh, agus seo nuacht a sé a chlog ar Raidió an Chuain.",
+      "en": "Good evening, and this is the six o'clock news on Raidió an Chuain.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá na Gardaí ag fiosrú tine a bhris amach sa tseanmhonarcha éisc ar Bhóthar na Trá aréir.",
+      "en": "The Gardaí are investigating a fire that broke out in the old fish factory on the Strand Road last night.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí fir dóiteáin ón mbaile seo agus ó Ghaillimh ag obair ar feadh trí huaire an chloig sular múchadh í.",
+      "en": "Firefighters from this town and from Galway were working for three hours before it was put out.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor gortaíodh aon duine.",
+      "en": "Nobody was injured.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá an foirgneamh folamh le sé bliana, ó dúnadh an mhonarcha.",
+      "en": "The building has been empty for six years, since the factory was closed.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir tuairiscí, chonacthas beirt ar rothair ag imeacht ón áit go gairid roimh mheán oíche.",
+      "en": "According to reports, two people on bicycles were seen leaving the place shortly before midnight.",
+      "s": "Nina"
+     },
+     {
+      "x": "Iarrann na Gardaí ar aon duine a bhí ar Bhóthar na Trá idir a haon déag agus a dó dhéag teagmháil a dhéanamh leo.",
+      "en": "The Gardaí ask anyone who was on the Strand Road between eleven and twelve to contact them.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níl aon duine gafa go dtí seo.",
+      "en": "Nobody has been arrested so far.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá leabharlann an bhaile ag lorg seanchaiséad le hamhráin agus le scéalta ó mhuintir na háite.",
+      "en": "The town library is looking for old cassettes with songs and stories from local people.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tugadh daichead caiséad isteach go dtí seo, agus tá fiche ceann acu curtha ar ríomhaire cheana.",
+      "en": "Forty cassettes have been handed in so far, and twenty of them have been put on a computer already.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ar cheann acu tá amhrán nár chualathas sa cheantar le seasca bliain.",
+      "en": "On one of them there is a song that has not been heard in the area for sixty years.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bean as Cúige Mumhan a chanann é, ach níl a fhios ag aon duine fós cérbh í.",
+      "en": "It is a woman from Munster who sings it, but nobody knows yet who she was.",
+      "s": "Nina"
+     },
+     {
+      "x": "Is cuid de stair an bhaile gach caiséad, a dúirt urlabhraí ón leabharlann, fiú más ag gearán faoin aimsir atá na daoine air.",
+      "en": "Every cassette is part of the town's history, a spokesperson for the library said, even if the people on it are complaining about the weather.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an leabharlann ar oscailt Dé Sathairn ó a deich go dtí a ceathair chun tuilleadh caiséad a ghlacadh.",
+      "en": "The library will be open on Saturday from ten to four to take in more cassettes.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Beidh seirbhís bus nua idir an baile agus Gaillimh ag tosú Dé Luain seo chugainn.",
+      "en": "A new bus service between the town and Galway will start next Monday.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh sé bhus sa lá ann sa dá threo, in áit an dá cheann atá ann anois.",
+      "en": "There will be six buses a day in both directions, instead of the two there are now.",
+      "s": "Nina"
+     },
+     {
+      "x": "Fágfaidh an chéad bhus an chearnóg ag a seacht ar maidin, agus fágfaidh an ceann deireanach Gaillimh ag a sé tráthnóna.",
+      "en": "The first bus will leave the square at seven in the morning, and the last one will leave Galway at six in the evening.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt cathaoirleach chumann na seandaoine go mbeadh sé i bhfad níos éasca anois dul chuig an ospidéal.",
+      "en": "The chairman of the old people's club said that it would be much easier now to go to the hospital.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní raibh ball den chlub óige chomh sásta.",
+      "en": "A member of the youth club was not so happy.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt sé go raibh an bus deireanach go breá do dhaoine a théann a chodladh roimh a naoi.",
+      "en": "He said that the last bus was fine for people who go to bed before nine.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Agus an aimsir: tráthnóna tirim, ach beidh ceo ar an gcósta i rith na hoíche.",
+      "en": "And the weather: a dry evening, but there will be fog on the coast during the night.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an chéad nuacht eile againn ag a seacht.",
+      "en": "We'll have the next news at seven.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ag fiosrú",
+     "en": "investigating"
+    },
+    {
+     "x": "bhris tine amach",
+     "en": "a fire broke out"
+    },
+    {
+     "x": "fir dóiteáin",
+     "en": "firefighters"
+    },
+    {
+     "x": "sular múchadh í",
+     "en": "before it was put out"
+    },
+    {
+     "x": "níor gortaíodh",
+     "en": "was not injured"
+    },
+    {
+     "x": "de réir tuairiscí",
+     "en": "according to reports"
+    },
+    {
+     "x": "chonacthas",
+     "en": "were seen"
+    },
+    {
+     "x": "teagmháil a dhéanamh le",
+     "en": "to contact"
+    },
+    {
+     "x": "gafa",
+     "en": "arrested"
+    },
+    {
+     "x": "go dtí seo",
+     "en": "so far"
+    },
+    {
+     "x": "caiséad",
+     "en": "cassette"
+    },
+    {
+     "x": "nár chualathas",
+     "en": "that has not been heard"
+    },
+    {
+     "x": "cérbh í",
+     "en": "who she was"
+    },
+    {
+     "x": "urlabhraí",
+     "en": "spokesperson"
+    },
+    {
+     "x": "más ag gearán ... atá siad",
+     "en": "if it is complaining ... that they are"
+    },
+    {
+     "x": "seirbhís bus",
+     "en": "bus service"
+    },
+    {
+     "x": "sa dá threo",
+     "en": "in both directions"
+    },
+    {
+     "x": "cearnóg (f)",
+     "en": "square"
+    },
+    {
+     "x": "cumann na seandaoine",
+     "en": "the old people's club"
+    },
+    {
+     "x": "ball",
+     "en": "member"
+    },
+    {
+     "x": "téigh a chodladh",
+     "en": "go to bed"
+    },
+    {
+     "x": "ceo",
+     "en": "fog"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cá raibh an tine?",
+     "options": [
+      "i dteach ar Bhóthar na Trá",
+      "sa tseanmhonarcha éisc",
+      "sa leabharlann"
      ],
-     "answer": 0
+     "answer": 1,
+     "en": "Where was the fire?",
+     "optionsEn": [
+      "in a house on the Strand Road",
+      "in the old fish factory",
+      "in the library"
+     ]
+    },
+    {
+     "q": "Cé chomh fada a bhí na fir dóiteáin ag obair?",
+     "options": [
+      "uair an chloig",
+      "an oíche ar fad",
+      "trí huaire an chloig"
+     ],
+     "answer": 2,
+     "en": "How long were the firefighters working?",
+     "optionsEn": [
+      "an hour",
+      "the whole night",
+      "three hours"
+     ]
+    },
+    {
+     "q": "Cad is dócha a cheapann na Gardaí faoin tine?",
+     "options": [
+      "gur chuir duine éigin tús léi d'aon ghnó",
+      "gur thosaigh sí as féin",
+      "gur thosaigh tintreach í"
+     ],
+     "answer": 0,
+     "en": "What do the Gardaí probably think about the fire?",
+     "optionsEn": [
+      "that somebody started it on purpose",
+      "that it started by itself",
+      "that lightning started it"
+     ]
+    },
+    {
+     "q": "Cad atá á lorg ag an leabharlann?",
+     "options": [
+      "amhránaithe sean-nóis",
+      "seanchaiséid le hamhráin agus scéalta",
+      "leabhair faoi na canúintí"
+     ],
+     "answer": 1,
+     "en": "What is the library looking for?",
+     "optionsEn": [
+      "sean-nós singers",
+      "old cassettes with songs and stories",
+      "books about the dialects"
+     ]
+    },
+    {
+     "q": "Cad atá ar eolas faoin mbean a chanann an t-amhrán?",
+     "options": [
+      "is as an mbaile seo í",
+      "tá a hainm ag gach duine",
+      "is as Cúige Mumhan í"
+     ],
+     "answer": 2,
+     "en": "What is known about the woman who sings the song?",
+     "optionsEn": [
+      "she is from this town",
+      "everybody knows her name",
+      "she is from Munster"
+     ]
+    },
+    {
+     "q": "Cén lá a bheidh an leabharlann ar oscailt chun caiséid a ghlacadh?",
+     "options": [
+      "Dé Sathairn",
+      "Dé Luain",
+      "Dé hAoine"
+     ],
+     "answer": 0,
+     "en": "On what day will the library be open to take in cassettes?",
+     "optionsEn": [
+      "on Saturday",
+      "on Monday",
+      "on Friday"
+     ]
+    },
+    {
+     "q": "Cé mhéad bus a bheidh ann sa lá i ngach treo?",
+     "options": [
+      "dhá cheann",
+      "sé cinn",
+      "seacht gcinn"
+     ],
+     "answer": 1,
+     "en": "How many buses will there be a day in each direction?",
+     "optionsEn": [
+      "two",
+      "six",
+      "seven"
+     ]
+    },
+    {
+     "q": "Cad a thuigeann tú ón bhfear ón gclub óige?",
+     "options": [
+      "is maith leis an tseirbhís nua",
+      "tá an bus ródhaor do dhaoine óga",
+      "fágann an bus deireanach ró-luath do dhaoine óga"
+     ],
+     "answer": 2,
+     "en": "What do you understand from the man from the youth club?",
+     "optionsEn": [
+      "he likes the new service",
+      "the bus is too dear for young people",
+      "the last bus leaves too early for young people"
+     ]
     }
    ]
   }
@@ -4872,6 +5562,38 @@
       {
        "x": "Conas a deirtear é sin sa chaighdeán?",
        "en": "How is that said in the standard?"
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr chun canúint a fhoghlaim, agus cén fáth?",
+     "en": "Picture 1: teenagers at a summer Irish college in the Gaeltacht, dancing at a céilí in a hall. Picture 2: a woman at her kitchen table with headphones on, listening to Raidió na Gaeltachta. Compare them. Which is better for learning a dialect, and why?",
+     "s": "Fionnuala",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá déagóirí ag damhsa i halla i gcoláiste samhraidh sa Ghaeltacht.",
+       "en": "In the first picture teenagers are dancing in a hall at a summer college in the Gaeltacht."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an gcoláiste go gcloiseann siad an chanúint ó mhaidin go hoíche, ó mhuintir an tí agus ó mhuintir an tsiopa.",
+       "en": "The advantage of the college is that they hear the dialect from morning till night, from the family they stay with and from the people in the shop."
+      },
+      {
+       "x": "Ar an taobh eile, ní mhaireann an cúrsa ach trí seachtaine, agus labhraíonn na déagóirí Béarla lena chéile nuair nach mbíonn an múinteoir ag éisteacht.",
+       "en": "On the other hand, the course lasts only three weeks, and the teenagers speak English to each other when the teacher isn't listening."
+      },
+      {
+       "x": "Sa dara pictiúr tá bean ag éisteacht le Raidió na Gaeltachta ina cistin féin, agus is féidir léi é sin a dhéanamh gach lá den bhliain.",
+       "en": "In the second picture a woman is listening to Raidió na Gaeltachta in her own kitchen, and she can do that every day of the year."
+      },
+      {
+       "x": "Dá mbeinn ag iarraidh canúint a fhoghlaim, b'fhearr liom an coláiste, mar ní fhreagraíonn an raidió thú.",
+       "en": "If I wanted to learn a dialect, I'd prefer the college, because the radio doesn't answer you."
       }
      ]
     }

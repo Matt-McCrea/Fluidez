@@ -2335,8 +2335,14 @@
    ],
    "questions": [
     {
-     "q": "Why has the hall been closed?",
+     "q": "Cén fáth ar dúnadh an halla?",
+     "en": "Why was the hall closed?",
      "options": [
+      "ba mhaith leis an gcomhairle é a dhíol",
+      "níl an díon sábháilte",
+      "cuireadh an cheolchoirm ar ceal"
+     ],
+     "optionsEn": [
       "the council wants to sell it",
       "the roof isn't safe",
       "the concert was cancelled"
@@ -2344,17 +2350,29 @@
      "answer": 1
     },
     {
-     "q": "What does the council's answer not say?",
+     "q": "Cad nach bhfuil i bhfreagra na comhairle?",
+     "en": "What is not in the council's answer?",
      "options": [
-      "who will look into it",
+      "go n-iniúchfar an scéal",
+      "go ndéanfar cinneadh",
+      "cathain a dhéanfar cinneadh"
+     ],
+     "optionsEn": [
+      "that it will be looked into",
       "that there will be a decision",
       "when there will be a decision"
      ],
      "answer": 2
     },
     {
-     "q": "What did Nóra want Nina to do about the pain?",
+     "q": "Cad a d'iarr Nóra ar Nina a dhéanamh?",
+     "en": "What did Nóra ask Nina to do?",
      "options": [
+      "gan aon rud a rá",
+      "glaoch ar Liam",
+      "í a thiomáint go dtí Áine"
+     ],
+     "optionsEn": [
       "say nothing",
       "ring Liam",
       "drive her to Áine"
@@ -2362,17 +2380,29 @@
      "answer": 0
     },
     {
-     "q": "What would happen on Sunday, according to the nurse?",
+     "q": "Cad a dhéanfaí Dé Domhnaigh, de réir an altra?",
+     "en": "What would be done on Sunday, according to the nurse?",
      "options": [
-      "a blood test",
+      "dhéanfaí scrúdú fola",
+      "scaoilfí abhaile í",
+      "ní dhéanfaí aon rud"
+     ],
+     "optionsEn": [
+      "a blood test would be done",
       "she would be let home",
-      "nothing"
+      "nothing would be done"
      ],
      "answer": 2
     },
     {
-     "q": "Why does the list end with don't say it?",
+     "q": "Cén fáth a bhfuil ná habair ag bun an liosta?",
+     "en": "Why is don't say it at the bottom of the list?",
      "options": [
+      "deir Nóra i gcónaí go bhfuil sí ag dul abhaile",
+      "bíonn Nóra ag gearán faoin anraith",
+      "bíonn Nóra ag caint faoin véarsa"
+     ],
+     "optionsEn": [
       "Nóra keeps saying she is going home",
       "Nóra complains about the soup",
       "Nóra talks about the verse"
@@ -2380,18 +2410,30 @@
      "answer": 0
     },
     {
-     "q": "When does Nóra turn to the wall?",
+     "q": "Cathain a d'iompaigh Nóra i dtreo an bhalla?",
+     "en": "When did Nóra turn to the wall?",
      "options": [
-      "when she hears Colm's line",
-      "when she hears the three words",
-      "when Nina asks about the school"
+      "nuair a chuala sí líne Choilm",
+      "nuair a chuala sí na trí fhocal",
+      "nuair a chuir Nina ceist faoin scoil"
+     ],
+     "optionsEn": [
+      "when she heard Colm's line",
+      "when she heard the three words",
+      "when Nina asked about the school"
      ],
      "answer": 1
     },
     {
-     "q": "Why won't Áine tell Nina what she heard?",
+     "q": "Cén fáth nach n-inseoidh Áine do Nina cad a dúirt Nóra?",
+     "en": "Why won't Áine tell Nina what Nóra said?",
      "options": [
-      "she didn't understand it",
+      "níor thuig sí na focail",
+      "d'iarr Nóra uirthi gan é a rá",
+      "is í dochtúir Nóra í"
+     ],
+     "optionsEn": [
+      "she didn't understand the words",
       "Nóra asked her not to",
       "she is Nóra's doctor"
      ],
@@ -2567,17 +2609,29 @@
    ],
    "questions": [
     {
-     "q": "Four people want to visit one patient at three o'clock. What must they do?",
+     "q": "Tá ceathrar ag dul ar cuairt chuig othar ag a trí. Cad a chaithfidh siad a dhéanamh?",
+     "en": "Four people are going to visit a patient at three. What must they do?",
      "options": [
-      "wait until after four",
+      "fanacht go dtí a ceathair",
+      "dul isteach beirt ag an am céanna",
+      "a n-ainm a scríobh ag an doras"
+     ],
+     "optionsEn": [
+      "wait until four",
       "go in two at a time",
-      "leave their names at the door"
+      "write their names at the door"
      ],
      "answer": 1
     },
     {
-     "q": "You have an apple for your friend in hospital. What is the rule?",
+     "q": "Tá úll agat do chara san ospidéal. Cad í an riail?",
+     "en": "You have an apple for a friend in hospital. What is the rule?",
      "options": [
+      "ní cheadaítear bia sna bardaí",
+      "ceadaítear bia go dtí a ceathair",
+      "ní cheadaítear ach torthaí"
+     ],
+     "optionsEn": [
       "no food in the wards",
       "food is allowed until four",
       "only fruit is allowed"
@@ -2585,8 +2639,14 @@
      "answer": 0
     },
     {
-     "q": "When can you bring a dog to the beach?",
+     "q": "Cathain is féidir madra a thabhairt go dtí an trá?",
+     "en": "When can you bring a dog to the beach?",
      "options": [
+      "ag meán lae",
+      "ag a sé tráthnóna",
+      "ag a naoi ar maidin"
+     ],
+     "optionsEn": [
       "at noon",
       "at six in the evening",
       "at nine in the morning"
@@ -2594,8 +2654,14 @@
      "answer": 2
     },
     {
-     "q": "Where will the bus stop on Tuesday?",
+     "q": "Cá stopfaidh an bus Dé Máirt?",
+     "en": "Where will the bus stop on Tuesday?",
      "options": [
+      "ag an droichead",
+      "sa chearnóg",
+      "ag an leabharlann"
+     ],
+     "optionsEn": [
       "at the bridge",
       "in the square",
       "at the library"
@@ -2603,8 +2669,14 @@
      "answer": 1
     },
     {
-     "q": "The library is closed and you have a book to give back. Where do you put it?",
+     "q": "Tá an leabharlann dúnta, agus tá leabhar agat le tabhairt ar ais. Cá gcuirfidh tú é?",
+     "en": "The library is closed and you have a book to give back. Where do you put it?",
      "options": [
+      "sa bhosca dearg",
+      "ar an urlár ag an doras",
+      "ar an tseilf sa halla"
+     ],
+     "optionsEn": [
       "in the red box",
       "on the floor at the door",
       "on the shelf in the hall"
@@ -2612,8 +2684,14 @@
      "answer": 0
     },
     {
-     "q": "How must you show that the purse is yours?",
+     "q": "Conas a thaispeánfaidh tú gur leatsa an sparán?",
+     "en": "How will you show that the purse is yours?",
      "options": [
+      "abair cé mhéad airgid atá ann",
+      "abair cén lá a chaill tú é",
+      "abair cén dath atá air"
+     ],
+     "optionsEn": [
       "say how much is in it",
       "say what day you lost it",
       "say what colour it is"
@@ -2621,12 +2699,12 @@
      "answer": 2
     },
     {
-     "q": "In English: what can you drink in the café today?",
+     "q": "Cad is féidir leat a ól sa chaife inniu?",
+     "en": "What can you drink in the café today?",
      "accept": [
-      "tea",
-      "only tea",
-      "just tea",
-      "tea only"
+      "tae",
+      "tae amháin",
+      "níl ach tae"
      ]
     }
    ]
@@ -2769,8 +2847,14 @@
    ],
    "questions": [
     {
-     "q": "How many of Máire's five letters were answered?",
+     "q": "Scríobh Máire cúig litir. Cé mhéad acu a freagraíodh?",
+     "en": "Máire wrote five letters. How many of them were answered?",
      "options": [
+      "náid",
+      "ceann amháin",
+      "ceithre cinn"
+     ],
+     "optionsEn": [
       "none",
       "one",
       "four"
@@ -2778,8 +2862,14 @@
      "answer": 1
     },
     {
-     "q": "What was she promised?",
+     "q": "Cad a gealladh di?",
+     "en": "What was she promised?",
      "options": [
+      "go ndeiseofaí an poll roimh an gCáisc",
+      "go mbeadh an cheolchoirm sa halla",
+      "go dtiocfadh fear le dréimire"
+     ],
+     "optionsEn": [
       "that the hole would be repaired before Easter",
       "that the concert would be in the hall",
       "that a man would come with a ladder"
@@ -2787,17 +2877,29 @@
      "answer": 0
     },
     {
-     "q": "What does she ask for now?",
+     "q": "Cad a iarrann sí anois?",
+     "en": "What does she ask for now?",
      "options": [
+      "airgead do dhíon nua",
+      "go n-osclófaí an halla",
+      "go n-iniúchfaí an díon"
+     ],
+     "optionsEn": [
       "money for a new roof",
-      "that the hall be opened",
-      "that the roof be inspected"
+      "that the hall would be opened",
+      "that the roof would be inspected"
      ],
      "answer": 2
     },
     {
-     "q": "Why was the work not done in March?",
+     "q": "Cén fáth nach ndearnadh an obair i mí an Mhárta?",
+     "en": "Why was the work not done in March?",
      "options": [
+      "ní raibh tógálaí ar fáil",
+      "níor ceadaíodh an t-airgead",
+      "bhí an aimsir go dona"
+     ],
+     "optionsEn": [
       "there was no builder",
       "the money was not approved",
       "the weather was bad"
@@ -2805,8 +2907,14 @@
      "answer": 1
     },
     {
-     "q": "Will the roof be repaired?",
+     "q": "An ndeiseofar an díon?",
+     "en": "Will the roof be repaired?",
      "options": [
+      "Deiseofar, roimh dheireadh na míosa",
+      "Ní féidir é a dheisiú",
+      "Ní féidir le Cathal a rá"
+     ],
+     "optionsEn": [
       "Yes, before the end of the month",
       "No, it can't be repaired",
       "Cathal can't say"
@@ -2814,11 +2922,17 @@
      "answer": 2
     },
     {
-     "q": "What do you think Cathal would like people to do?",
+     "q": "Cad a mholann Cathal, i do thuairim?",
+     "en": "What is Cathal suggesting, in your opinion?",
      "options": [
-      "have the concert in the café",
-      "write to the county again",
-      "wait until the autumn"
+      "an cheolchoirm a chur ar siúl sa chaife",
+      "scríobh chuig an gcontae arís",
+      "fanacht go dtí an fómhar"
+     ],
+     "optionsEn": [
+      "to have the concert in the café",
+      "to write to the county again",
+      "to wait until the autumn"
      ],
      "answer": 0
     }
@@ -2948,8 +3062,14 @@
    ],
    "questions": [
     {
-     "q": "What will be done on Friday?",
+     "q": "Cad a dhéanfar Dé hAoine?",
+     "en": "What will be done on Friday?",
      "options": [
+      "dúnfar an halla",
+      "iniúchfar an díon",
+      "leagfar an halla"
+     ],
+     "optionsEn": [
       "the hall will be closed",
       "the roof will be inspected",
       "the hall will be knocked down"
@@ -2957,8 +3077,14 @@
      "answer": 1
     },
     {
-     "q": "When might the hall be knocked down?",
+     "q": "Cathain a d'fhéadfaí an halla a leagan?",
+     "en": "When could the hall be knocked down?",
      "options": [
+      "má chosnaíonn sé níos mó ná daichead míle euro",
+      "mura ndéantar aon rud roimh an Aoine",
+      "mura bhfuil airgead ag an gcomhairle i mbliana"
+     ],
+     "optionsEn": [
       "if it costs more than forty thousand euro",
       "if nothing is done before Friday",
       "if the council has no money this year"
@@ -2966,8 +3092,14 @@
      "answer": 0
     },
     {
-     "q": "Why was the new ward not opened in April?",
+     "q": "Cén fáth nár osclaíodh an barda nua i mí Aibreáin?",
+     "en": "Why was the new ward not opened in April?",
      "options": [
+      "níor tógadh in am é",
+      "caitheadh an t-airgead",
+      "ní raibh go leor altraí ann"
+     ],
+     "optionsEn": [
       "it wasn't built in time",
       "the money was spent",
       "there weren't enough nurses"
@@ -2975,8 +3107,14 @@
      "answer": 2
     },
     {
-     "q": "How many more nurses are needed?",
+     "q": "Cé mhéad altra eile atá ag teastáil?",
+     "en": "How many more nurses are needed?",
      "options": [
+      "cúigear",
+      "naonúr",
+      "ceithre dhuine dhéag"
+     ],
+     "optionsEn": [
       "five",
       "nine",
       "fourteen"
@@ -2984,8 +3122,14 @@
      "answer": 0
     },
     {
-     "q": "What does one nurse think the real problem is?",
+     "q": "Cad í an fhadhb mhór, dar le haltra amháin?",
+     "en": "What is the big problem, according to one nurse?",
      "options": [
+      "an pá",
+      "tithe",
+      "na huaireanta"
+     ],
+     "optionsEn": [
       "the pay",
       "housing",
       "the hours"
@@ -2993,8 +3137,14 @@
      "answer": 1
     },
     {
-     "q": "Why was the boat lost?",
+     "q": "Cén fáth a raibh an bád ar iarraidh?",
+     "en": "Why was the boat missing?",
      "options": [
+      "goideadh é",
+      "bhí an ghaoth ró-láidir",
+      "níor ceanglaíodh go maith é"
+     ],
+     "optionsEn": [
       "it was stolen",
       "the wind was too strong",
       "it wasn't tied well"
@@ -3002,15 +3152,22 @@
      "answer": 2
     },
     {
-     "q": "Will the ferry go this evening?",
+     "q": "An rachaidh an bád farantóireachta amach tráthnóna?",
+     "en": "Will the ferry go out this evening?",
      "options": [
+      "Rachaidh",
+      "Ní rachaidh",
+      "Níor socraíodh fós"
+     ],
+     "optionsEn": [
       "Yes",
       "No",
       "It hasn't been decided"
      ],
      "answer": 2
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

@@ -22,6 +22,12 @@
     "b2-22-h1"
    ],
    [
+    "Listening",
+    "a talk with gaps, heard once",
+    "hear",
+    "b2-22-h2"
+   ],
+   [
     "Reading",
     "a news report, with questions",
     "texts",
@@ -2763,76 +2769,117 @@
    ],
    "questions": [
     {
-     "q": "Why does Ciarán speak best?",
+     "q": "Cén fáth arbh é Ciarán ab fhearr a labhair?",
      "options": [
+      "níl sé ag labhairt ach ar a shon féin anois",
+      "tá gach rud scríofa síos aige",
+      "tá sé ag labhairt ar son na cuideachta arís"
+     ],
+     "answer": 0,
+     "en": "Why does Ciarán speak best?",
+     "optionsEn": [
       "he speaks only for himself now",
       "he has written everything down",
       "he speaks for the company again"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does Tadhg admit?",
+     "q": "Cad a admhaíonn Tadhg?",
      "options": [
+      "nach raibh an scoil i mbaol riamh",
+      "nach raibh na seanmhiontuairiscí fíor riamh",
+      "go raibh an aidhm go maith, ach go ndearna sé rudaí míchearta"
+     ],
+     "answer": 2,
+     "en": "What does Tadhg admit?",
+     "optionsEn": [
       "that the school was never in danger",
       "that the old minutes were never true",
       "that his aim was good but his actions were wrong"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Which plan is carried?",
+     "q": "Cén plean a nglactar leis?",
      "options": [
+      "plean na cuideachta, le hathrú",
+      "tríú plean, le coinníoll",
+      "plean na n-iascairí, le balla níos faide"
+     ],
+     "answer": 1,
+     "en": "Which plan is carried?",
+     "optionsEn": [
       "the company's plan, with a change",
       "a third plan with a condition",
       "the fishermen's plan, with a longer wall"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What will the school lose?",
+     "q": "Cad a chaillfidh an scoil?",
      "options": [
+      "múinteoir amháin",
+      "beirt mhúinteoirí",
+      "a foirgneamh"
+     ],
+     "answer": 0,
+     "en": "What will the school lose?",
+     "optionsEn": [
       "one teacher",
       "two teachers",
       "its building"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How long does Ciarán take to decide?",
+     "q": "Cá fhad a chaitheann Ciarán ag smaoineamh air?",
      "options": [
+      "seachtain",
+      "uair an chloig",
+      "lá"
+     ],
+     "answer": 2,
+     "en": "How long does Ciarán take to decide?",
+     "optionsEn": [
       "a week",
       "an hour",
       "a day"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Who has put the blue book through the door?",
+     "q": "Cé a chuir an leabhar gorm isteach tríd an doras?",
      "options": [
       "Treasa",
       "Nina",
       "Nóra"
      ],
-     "answer": 1
+     "answer": 1,
+     "en": "Who has put the blue book through the door?",
+     "optionsEn": [
+      "Treasa",
+      "Nina",
+      "Nóra"
+     ]
     },
     {
-     "q": "In English: what is Nina's answer to Dublin?",
+     "q": "Cén freagra, is dócha, a thabharfaidh Nina ar Bhaile Átha Cliath?",
      "accept": [
-      "no",
-      "she is staying",
-      "she's staying",
-      "she stays",
-      "she will stay",
-      "she'll stay",
-      "she says no",
-      "no, she is staying",
-      "no, she's staying",
-      "I am staying",
-      "she refuses",
-      "she is not going",
-      "she isn't going"
-     ]
+      "ní rachaidh sí",
+      "níl sí ag imeacht",
+      "tá sí ag fanacht",
+      "fanfaidh sí",
+      "tá sí ag fanacht anseo",
+      "fanfaidh sí anseo",
+      "tá mé ag fanacht",
+      "níl",
+      "ní ghlacfaidh sí leis",
+      "ní ghlacfaidh sí leis an bpost",
+      "diúltóidh sí",
+      "diúltóidh sí don phost",
+      "ní ghlacann sí leis",
+      "ní ghlacann sí leis an bpost",
+      "diúltaíonn sí",
+      "ní rachaidh",
+      "ní ghlacfaidh"
+     ],
+     "en": "What answer, probably, will Nina give to Dublin?"
     }
    ]
   }
@@ -2980,67 +3027,109 @@
    ],
    "questions": [
     {
-     "q": "How many boats will there be room for?",
+     "q": "Cé mhéad bád a mbeidh spás dóibh?",
      "options": [
+      "tríocha",
+      "daichead",
+      "seachtó a haon"
+     ],
+     "answer": 1,
+     "en": "How many boats will there be room for?",
+     "optionsEn": [
       "thirty",
       "forty",
       "seventy-one"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Who will own the new company?",
+     "q": "Cé leis a mbeidh an comhlacht nua?",
      "options": [
+      "leis an gcomhairle contae",
+      "leis na hiascairí",
+      "le muintir an bhaile"
+     ],
+     "answer": 2,
+     "en": "Who will own the new company?",
+     "optionsEn": [
       "the county council",
       "the fishermen",
       "the people of the town"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What will the company do about the vote?",
+     "q": "Cad a dhéanfaidh an chuideachta faoin vóta?",
      "options": [
+      "glacfaidh sí leis gan dul chun cúirte",
+      "iarrfaidh sí tríú cruinniú",
+      "rachaidh sí chun cúirte san fhómhar"
+     ],
+     "answer": 0,
+     "en": "What will the company do about the vote?",
+     "optionsEn": [
       "accept it without going to court",
       "ask for a third meeting",
       "go to court in the autumn"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What is true of the minutes that were published?",
+     "q": "Cad atá fíor faoi na miontuairiscí a foilsíodh?",
      "options": [
+      "bhí na figiúirí cearta iontu, ach ní raibh an coinníoll iontu",
+      "bhí na figiúirí agus an coinníoll mícheart",
+      "bhí coinníoll iontu nár iarr aon duine"
+     ],
+     "answer": 1,
+     "en": "What is true of the minutes that were published?",
+     "optionsEn": [
       "they had the right figures but no condition",
       "both the figures and the condition were wrong",
       "they had a condition that nobody asked for"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What did Tadhg admit?",
+     "q": "Cad a d'admhaigh Tadhg?",
      "options": [
+      "gur scríobh sé féin an fhoirm",
+      "nach bhfaca sé na chéad mhiontuairiscí riamh",
+      "gur iarr sé go bhfágfaí an coinníoll ar lár"
+     ],
+     "answer": 2,
+     "en": "What did Tadhg admit?",
+     "optionsEn": [
       "that he wrote the form himself",
       "that he never saw the first minutes",
       "that he asked for the condition to be left out"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Whose view is it that the first plan would have saved the teacher?",
+     "q": "Cé a deir go gcoinneodh an scoil an múinteoir faoin gcéad phlean?",
      "options": [
+      "lucht na cuideachta",
+      "lucht na scoile",
+      "Nina"
+     ],
+     "answer": 0,
+     "en": "Whose view is it that the first plan would have saved the teacher?",
+     "optionsEn": [
       "the company's",
       "the school's",
       "Nina's"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Which of these does Nina say about herself?",
+     "q": "Cad a deir Nina fúithi féin?",
      "options": [
+      "bhí an fhírinne ar eolas aici ón tús",
+      "bhí amhras aici ar an duine mícheart",
+      "thóg sí líne amach as tuairisc"
+     ],
+     "answer": 1,
+     "en": "Which of these does Nina say about herself?",
+     "optionsEn": [
       "she knew the truth from the start",
       "she suspected the wrong person",
       "she took a line out of a report"
-     ],
-     "answer": 1
+     ]
     }
    ]
   },
@@ -3055,12 +3144,24 @@
       "en": "An Cuan Folamh (The Empty Harbour) is the first film by Ailbhe Ní Néill, and it won an award in Cork last year."
      },
      {
+      "x": "Chaith sí deich mbliana ag déanamh clár faisnéise do TG4 roimhe sin, agus is léir é sin ón gcéad radharc.",
+      "en": "She spent ten years making documentaries for TG4 before that, and that is clear from the first scene."
+     },
+     {
       "x": "Maireann sé beagnach dhá uair an chloig, agus is i nGaeilge atá formhór na cainte.",
       "en": "It lasts nearly two hours, and most of the talk is in Irish."
      },
      {
+      "x": "Tá fotheidil Bhéarla air, ach ní bheidh mórán gá leo ag duine a bhfuil Gaeilge mhaith aige.",
+      "en": "It has English subtitles, but someone with good Irish won't need them much."
+     },
+     {
       "x": "Beidh sé le feiceáil i nGaillimh go deireadh na míosa.",
       "en": "It can be seen in Galway until the end of the month."
+     },
+     {
+      "x": "Ní raibh mé ag súil le mórán ag dul isteach dom: scannán mall faoi oileán agus faoin mbáisteach, chonaic mé fiche ceann acu cheana.",
+      "en": "I wasn't expecting much going in: a slow film about an island and the rain, I have seen twenty of them already."
      }
     ],
     [
@@ -3075,6 +3176,10 @@
      {
       "x": "Ní theastaíonn an bád ó dhuine ar bith, agus níl duine ar bith sásta a rá léi cén fáth.",
       "en": "Nobody wants the boat, and nobody is willing to tell her why."
+     },
+     {
+      "x": "Tugann siad tae agus cáca di, cuireann siad ceist uirthi faoina post, agus labhraíonn siad faoin aimsir.",
+      "en": "They give her tea and cake, they ask her about her job, and they talk about the weather."
      },
      {
       "x": "Ní inseoidh mise an chuid eile.",
@@ -3095,6 +3200,10 @@
       "en": "The lead actor, Máirín Nic Fhloinn, is excellent."
      },
      {
+      "x": "Chonaic mé ar an stáitse í cúpla uair, ach níor thuig mé go dtí seo cé chomh maith is atá sí.",
+      "en": "I had seen her on the stage a couple of times, but I didn't understand until now how good she is."
+     },
+     {
       "x": "Ní gá di ach féachaint ar chathaoir, agus tuigeann tú cé a shuíodh inti.",
       "en": "She needs only look at a chair, and you understand who used to sit in it."
      },
@@ -3105,12 +3214,42 @@
     ],
     [
      {
+      "x": "Tá an chuid eile den fhoireann go maith freisin.",
+      "en": "The rest of the cast are good too."
+     },
+     {
+      "x": "Is as an oileán cuid acu, agus ní raibh siad os comhair ceamara riamh roimhe seo.",
+      "en": "Some of them are from the island, and they had never been in front of a camera before."
+     },
+     {
+      "x": "Is é an duine is fearr acu ná Peadar Ó Flaithearta, iascaire atá ochtó bliain d'aois.",
+      "en": "The best of them is Peadar Ó Flaithearta, a fisherman who is eighty years old."
+     },
+     {
+      "x": "Ní deir sé ach trí abairt sa scannán ar fad, agus is leis an madra a deir sé dhá cheann acu.",
+      "en": "He says only three sentences in the whole film, and it is to the dog that he says two of them."
+     },
+     {
+      "x": "Tá an ceamara gar do na daoine i gcónaí, agus is minic nach bhfeiceann tú ach lámh, cupán nó cúl cinn.",
+      "en": "The camera is always close to the people, and often you see only a hand, a cup or the back of a head."
+     },
+     {
+      "x": "Is beag ceol atá ann.",
+      "en": "There is little music in it."
+     }
+    ],
+    [
+     {
       "x": "Ní scannán gan locht é, áfach.",
       "en": "It isn't a film without faults, however."
      },
      {
       "x": "Tá an dara leath rófhada, agus tagann an bhuaic sula mbíonn tú ag súil léi.",
       "en": "The second half is too long, and the climax comes before you expect it."
+     },
+     {
+      "x": "Tá radharc amháin ar an trá a mhaireann cúig nóiméad, agus níl a fhios agam fós cén fáth a bhfuil sé ann.",
+      "en": "There is one scene on the beach that lasts five minutes, and I still don't know why it is there."
      },
      {
       "x": "Níl san fhear ón gcomhairle ach scigaithris: caimiléir a bhfuil hata air.",
@@ -3131,9 +3270,27 @@
       "en": "All the same, the ending is one of the best that I have seen this year."
      },
      {
+      "x": "Ní déarfaidh mé ach go bhfuil bád ann, agus go bhfuil an fharraige ciúin den chéad uair sa scannán.",
+      "en": "I will only say that there is a boat in it, and that the sea is calm for the first time in the film."
+     },
+     {
+      "x": "Nuair a lasadh na soilse sa phictiúrlann, níor éirigh duine ar bith ar feadh tamaill.",
+      "en": "When the lights went on in the cinema, nobody got up for a while."
+     },
+     {
+      "x": "Chuala mé bean taobh thiar díom ag caoineadh go ciúin.",
+      "en": "I heard a woman behind me crying quietly."
+     },
+     {
       "x": "Dúirt léirmheastóir amháin go raibh sé róchiúin, ach ní aontaím leis.",
       "en": "One reviewer said that it was too quiet, but I don't agree with him."
      },
+     {
+      "x": "Sa scannán seo, is é an ciúnas an scéal.",
+      "en": "In this film, the silence is the story."
+     }
+    ],
+    [
      {
       "x": "Mholfainn an scannán d'aon duine ar maith leis an fharraige, agus d'aon duine ar maith leis fanacht amach uaithi.",
       "en": "I'd recommend the film to anyone who likes the sea, and to anyone who likes to keep away from it."
@@ -3141,6 +3298,14 @@
      {
       "x": "Ní mholfainn é d'aon duine a bhfuil deifir abhaile air.",
       "en": "I wouldn't recommend it to anyone who is in a hurry home."
+     },
+     {
+      "x": "Tá sé rómhall do pháistí, agus níl sé greannmhar ach in áit nó dhó.",
+      "en": "It is too slow for children, and it is funny only in a place or two."
+     },
+     {
+      "x": "Agus ná tabhair grán rósta isteach leat, mar cloisfidh gach duine sa phictiúrlann thú.",
+      "en": "And don't bring popcorn in with you, because everyone in the cinema will hear you."
      },
      {
       "x": "Ar scála ó a haon go dtí a cúig, thabharfainn a ceathair dó.",
@@ -3168,76 +3333,244 @@
     {
      "x": "léirmheastóir",
      "en": "reviewer"
+    },
+    {
+     "x": "clár faisnéise",
+     "en": "documentary"
+    },
+    {
+     "x": "fotheidil",
+     "en": "subtitles"
+    },
+    {
+     "x": "gá le",
+     "en": "need for"
+    },
+    {
+     "x": "ag dul isteach dom",
+     "en": "as I went in"
+    },
+    {
+     "x": "radharc",
+     "en": "scene"
+    },
+    {
+     "x": "foireann",
+     "en": "cast"
+    },
+    {
+     "x": "cúl cinn",
+     "en": "the back of a head"
+    },
+    {
+     "x": "lasadh na soilse",
+     "en": "the lights were turned on"
+    },
+    {
+     "x": "pictiúrlann (f)",
+     "en": "cinema"
+    },
+    {
+     "x": "grán rósta",
+     "en": "popcorn"
+    },
+    {
+     "x": "díolta",
+     "en": "sold"
+    },
+    {
+     "x": "ar intinn aige",
+     "en": "in his mind, intended"
     }
    ],
    "questions": [
     {
-     "q": "Why does Sorcha come home?",
+     "q": "Cén t-alt ina ndeirtear cén obair a bhí ag Ailbhe Ní Néill roimh an scannán seo?",
      "options": [
-      "to bury her father",
-      "to sell a boat",
-      "to buy a house"
+      "Alt 3",
+      "Alt 2",
+      "Alt 1",
+      "Alt 4"
      ],
-     "answer": 1
-    },
-    {
-     "q": "What does the reviewer like most?",
-     "options": [
-      "the silence",
-      "the music",
-      "the climax"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What can the lead actor do?",
-     "options": [
-      "make every room seem empty",
-      "speak like a poet about a chair",
-      "show a whole person with one look"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What does the reviewer think of the man from the council?",
-     "options": [
-      "he's too frightening",
-      "he isn't believable",
-      "he's the best of the cast"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why does the reviewer mention bread?",
-     "options": [
-      "nobody in the film talks in an ordinary way",
-      "everyone in the film is poor and hungry",
-      "the film shows too much cooking"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What is the reviewer's opinion on the whole?",
-     "options": [
-      "bad, with one good scene",
-      "good, with nothing wrong",
-      "good, with some faults"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In English: who should not go to see the film?",
-     "accept": [
-      "anyone in a hurry",
-      "people in a hurry",
-      "somebody in a hurry",
-      "someone in a hurry",
-      "anyone in a hurry home",
-      "people who are in a hurry",
-      "anyone who is in a hurry",
-      "anyone who is in a hurry home",
-      "someone who is in a hurry"
+     "answer": 2,
+     "en": "In which paragraph are we told what work Ailbhe Ní Néill did before this film?",
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 2",
+      "Paragraph 1",
+      "Paragraph 4"
      ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear go bhfuil daoine sa scannán nach aisteoirí iad?",
+     "options": [
+      "Alt 4",
+      "Alt 3",
+      "Alt 6",
+      "Alt 7"
+     ],
+     "answer": 0,
+     "en": "In which paragraph are we told that there are people in the film who are not actors?",
+     "optionsEn": [
+      "Paragraph 4",
+      "Paragraph 3",
+      "Paragraph 6",
+      "Paragraph 7"
+     ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: \"Rudaí nár thaitin liom\"?",
+     "options": [
+      "Alt 2",
+      "Alt 6",
+      "Alt 7",
+      "Alt 5"
+     ],
+     "answer": 3,
+     "en": "Which paragraph would this title fit best: \"Things I did not like\"?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 6",
+      "Paragraph 7",
+      "Paragraph 5"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Rinneadh an scannán ar fad taobh istigh de shé seachtaine, i lár an gheimhridh.",
+      "Ceapann sí go mbeidh sé díolta aici i gceann seachtaine.",
+      "Is léir ón gcéad nóiméad cad atá ar intinn aige, agus ní athraíonn sé ina dhiaidh sin.",
+      "Níl ann ach fonn mall amháin ar an veidhlín, agus ní chloistear é go dtí an radharc deireanach."
+     ],
+     "answer": 1,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "The whole film was made within six weeks, in the middle of winter.",
+      "She thinks she will have it sold in a week.",
+      "It is clear from the first minute what he has in mind, and he does not change after that.",
+      "There is only one slow air on the fiddle, and it is not heard until the last scene."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Is léir ón gcéad nóiméad cad atá ar intinn aige, agus ní athraíonn sé ina dhiaidh sin.",
+      "Ceapann sí go mbeidh sé díolta aici i gceann seachtaine.",
+      "Rinneadh an scannán ar fad taobh istigh de shé seachtaine, i lár an gheimhridh.",
+      "Níl ann ach fonn mall amháin ar an veidhlín, agus ní chloistear é go dtí an radharc deireanach."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "It is clear from the first minute what he has in mind, and he does not change after that.",
+      "She thinks she will have it sold in a week.",
+      "The whole film was made within six weeks, in the middle of winter.",
+      "There is only one slow air on the fiddle, and it is not heard until the last scene."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Is léir ón gcéad nóiméad cad atá ar intinn aige, agus ní athraíonn sé ina dhiaidh sin.",
+      "Níl ann ach fonn mall amháin ar an veidhlín, agus ní chloistear é go dtí an radharc deireanach.",
+      "Ceapann sí go mbeidh sé díolta aici i gceann seachtaine.",
+      "Rinneadh an scannán ar fad taobh istigh de shé seachtaine, i lár an gheimhridh."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "It is clear from the first minute what he has in mind, and he does not change after that.",
+      "There is only one slow air on the fiddle, and it is not heard until the last scene.",
+      "She thinks she will have it sold in a week.",
+      "The whole film was made within six weeks, in the middle of winter."
+     ]
+    },
+    {
+     "q": "Cé mhéad abairt a deir Peadar Ó Flaithearta leis an madra?",
+     "options": [
+      "abairt amháin",
+      "trí abairt",
+      "dhá abairt",
+      "ceann ar bith"
+     ],
+     "answer": 2,
+     "en": "How many sentences does Peadar Ó Flaithearta say to the dog?",
+     "optionsEn": [
+      "one sentence",
+      "three sentences",
+      "two sentences",
+      "none"
+     ]
+    },
+    {
+     "q": "Cad a cheapann an léirmheastóir faoin gciúnas sa scannán?",
+     "options": [
+      "tá an iomarca de ann",
+      "is é an rud is fearr sa scannán é",
+      "ní thugann sé faoi deara é",
+      "b'fhearr leis níos mó ceoil"
+     ],
+     "answer": 1,
+     "en": "What does the reviewer think of the silence in the film?",
+     "optionsEn": [
+      "there is too much of it",
+      "it is the best thing in the film",
+      "he does not notice it",
+      "he would prefer more music"
+     ]
+    },
+    {
+     "q": "Cad a thuigeann tú ón méid a tharla nuair a lasadh na soilse?",
+     "options": [
+      "bhí an lucht féachana ina gcodladh",
+      "bhí fearg ar an lucht féachana",
+      "bhí an scannán rófhada dóibh",
+      "chuaigh an deireadh i bhfeidhm go mór ar an lucht féachana"
+     ],
+     "answer": 3,
+     "en": "What do you understand from what happened when the lights went on?",
+     "optionsEn": [
+      "the audience was asleep",
+      "the audience was angry",
+      "the film was too long for them",
+      "the ending moved the audience deeply"
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"an pointe is airde i scéal\"?",
+     "options": [
+      "buaic",
+      "clabhsúr",
+      "cúlbhrat",
+      "radharc"
+     ],
+     "answer": 0,
+     "en": "Which word in the review means \"the highest point in a story\"?",
+     "optionsEn": [
+      "buaic",
+      "clabhsúr",
+      "cúlbhrat",
+      "radharc"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 6
+    },
+    {
+     "id": "C",
+     "para": 5,
+     "at": 4
     }
    ]
   },
@@ -3401,58 +3734,94 @@
    ],
    "questions": [
     {
-     "q": "Where do most of his mistakes come from?",
+     "q": "Cad as a dtagann formhór a chuid meancóg?",
      "options": [
+      "ón mBéarla",
+      "óna chomharsana",
+      "ó sheanleabhair"
+     ],
+     "answer": 0,
+     "en": "Where do most of his mistakes come from?",
+     "optionsEn": [
       "English",
       "his neighbours",
       "old books"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What did the singer's joke mean?",
+     "q": "Cad a bhí i gceist ag an amhránaí lena mhagadh?",
      "options": [
+      "níor thuig sé an abairt",
+      "níor thaitin an ceol leis riamh",
+      "dúirt an abairt an rud droim ar ais"
+     ],
+     "answer": 2,
+     "en": "What did the singer's joke mean?",
+     "optionsEn": [
       "he had not understood the sentence",
       "he had never liked the music",
       "the sentence said it the wrong way round"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What did the man in the garage pretend to think?",
+     "q": "Cad a lig fear an gharáiste air?",
      "options": [
+      "gur cheannaigh an carr rud éigin",
+      "nach raibh an carr íoctha",
+      "go raibh an carr ar díol"
+     ],
+     "answer": 0,
+     "en": "What did the man in the garage pretend to think?",
+     "optionsEn": [
       "that the car had bought something",
       "that the car was not paid for",
       "that the car was for sale"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Which of these is not one of the three questions?",
+     "q": "Cé acu seo nach ceann de na trí cheist é?",
      "options": [
+      "an é réamhfhocal an Bhéarla é?",
+      "an bhfuil an litriú ceart?",
+      "an bhfuil briathar níos simplí ann?"
+     ],
+     "answer": 1,
+     "en": "Which of these is not one of the three questions?",
+     "optionsEn": [
       "is it the English preposition?",
       "is the spelling right?",
       "is there a simpler verb?"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What was wrong with the careful friend?",
+     "q": "Cad a bhí cearr leis an gcara cúramach?",
      "options": [
+      "bhí a chuid gramadaí go dona",
+      "scríobh sé gach rud síos",
+      "níor labhair sé riamh"
+     ],
+     "answer": 2,
+     "en": "What was wrong with the careful friend?",
+     "optionsEn": [
       "his grammar was poor",
       "he wrote everything down",
       "he never spoke"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Why does the writer not write down the last mistake?",
+     "q": "Cén fáth nár scríobh sé síos an mheancóg dheireanach?",
      "options": [
+      "níor thug sé faoi deara í",
+      "bhí sé buíoch as a ndúirt sí",
+      "bhí a leabhar nótaí lán"
+     ],
+     "answer": 1,
+     "en": "Why does the writer not write down the last mistake?",
+     "optionsEn": [
       "he doesn't notice it",
       "he's grateful for what she said",
       "his notebook is full"
-     ],
-     "answer": 1
+     ]
     }
    ]
   }
@@ -3662,121 +4031,396 @@
    ],
    "questions": [
     {
-     "q": "When will the road be open?",
+     "q": "Cathain a bheidh an bóthar oscailte?",
      "options": [
+      "Dé Luain",
+      "Dé hAoine",
+      "i gceann coicíse"
+     ],
+     "answer": 1,
+     "en": "When will the road be open?",
+     "optionsEn": [
       "on Monday",
       "on Friday",
       "in a fortnight"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does the newsreader think of the council's reason?",
+     "q": "Cad a cheapann an léitheoir nuachta faoin bhfáth a thug an chomhairle?",
      "options": [
+      "ní chreideann sí é",
+      "is fáth maith é, dar léi",
+      "ní thugann sí le fios cad a cheapann sí"
+     ],
+     "answer": 0,
+     "en": "What does the newsreader think of the council's reason?",
+     "optionsEn": [
       "she doesn't believe it",
       "she thinks it's a good one",
       "she gives no hint"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Which book do half of the visitors come to read?",
+     "q": "Cén leabhar a dtagann leath na gcuairteoirí chun é a léamh?",
      "options": [
+      "leabhar filíochta",
+      "leabhar faoi bháid",
+      "na seanmhiontuairiscí"
+     ],
+     "answer": 2,
+     "en": "Which book do half of the visitors come to read?",
+     "optionsEn": [
       "a book of poetry",
       "a book about boats",
       "the old minutes"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In English: at what time will the bus leave?",
-     "accept": [
-      "ten",
-      "at ten",
-      "10",
-      "ten o'clock",
-      "at ten o'clock",
-      "10 o'clock",
-      "at 10"
      ]
     },
     {
-     "q": "What is wrong with the form?",
+     "q": "Cén t-am a fhágfaidh an bus?",
+     "accept": [
+      "ag a deich",
+      "a deich",
+      "ag a deich a chlog",
+      "a deich a chlog",
+      "deich",
+      "ag 10",
+      "10",
+      "10 a chlog",
+      "ag 10 a chlog"
+     ],
+     "en": "At what time will the bus leave?"
+    },
+    {
+     "q": "Cad atá cearr leis an bhfoirm?",
      "options": [
+      "tháinig sí rómhall",
+      "níl sí sínithe",
+      "is í an fhoirm mhícheart í"
+     ],
+     "answer": 1,
+     "en": "What is wrong with the form?",
+     "optionsEn": [
       "it came too late",
       "it isn't signed",
       "it's the wrong form"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Why did one person not pay for the dinner?",
+     "q": "Cén fáth nár íoc duine amháin as an dinnéar?",
      "options": [
+      "ní raibh airgead aici",
+      "d'íoc sí roimhe sin",
+      "is í máthair an úinéara í"
+     ],
+     "answer": 2,
+     "en": "Why did one person not pay for the dinner?",
+     "optionsEn": [
       "she had no money with her",
       "she had paid before",
       "she's the owner's mother"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What does Liam advise?",
+     "q": "Cad a mholann Liam?",
      "options": [
+      "an bád a fhágáil ceangailte",
+      "dul amach sula n-iompaíonn an ghaoth",
+      "rópa níos láidre a cheannach"
+     ],
+     "answer": 0,
+     "en": "What does Liam advise?",
+     "optionsEn": [
       "leave the boat tied up",
       "go out before the wind turns",
       "buy a stronger rope"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Does Cathal think that it will be built in time?",
+     "q": "An gceapann Cathal go mbeidh sé tógtha in am?",
      "options": [
+      "ceapann",
+      "ní cheapann",
+      "deir sé nach bhfuil a fhios aige"
+     ],
+     "answer": 1,
+     "en": "Does Cathal think that it will be built in time?",
+     "optionsEn": [
       "Yes",
       "No",
       "He says he doesn't know"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "In English: how many letters had Cathal got before he opened one?",
-     "accept": [
-      "three",
-      "3",
-      "three letters",
-      "3 letters"
      ]
     },
     {
-     "q": "How does Máire get people to read?",
+     "q": "Cé mhéad litir a fuair Cathal sular oscail sé ceann acu?",
+     "accept": [
+      "trí cinn",
+      "trí",
+      "3",
+      "trí litir",
+      "3 cinn",
+      "3 litir",
+      "trí cinn acu"
+     ],
+     "en": "How many letters had Cathal got before he opened one?"
+    },
+    {
+     "q": "Conas a mheallann Máire daoine chun léamh?",
      "options": [
+      "insíonn sí dóibh faoi leabhar le linn tae",
+      "fiafraíonn sí díobh cé na leabhair is maith leo",
+      "fágann sí leabhar ar oscailt agus ní deir sí focal"
+     ],
+     "answer": 2,
+     "en": "How does Máire get people to read?",
+     "optionsEn": [
       "she tells them about a book over tea",
       "she asks them which books they like",
       "she leaves a book open and says nothing"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Máire's talk. Write the missing word: ní raibh agam ach ceithre chéad leabhar agus ___",
+     "q": "Caint Mháire: ní raibh agam ach ceithre chéad leabhar agus ______",
      "accept": [
       "citeal"
-     ]
+     ],
+     "en": "Gap (Máire's talk): I had only four hundred books and a ______"
     },
     {
-     "q": "Máire's talk. Write the missing word: Is é an citeal a ___ é",
+     "q": "Caint Mháire: Is é an citeal a ______ é",
      "accept": [
       "rinne"
-     ]
+     ],
+     "en": "Gap (Máire's talk): it was the kettle that ______ it"
     },
     {
-     "q": "Máire's talk. Write the missing words: Tagann siad isteach ar ___",
+     "q": "Caint Mháire: Tagann siad isteach ar ______",
      "accept": [
       "thóir tae"
-     ]
+     ],
+     "en": "Gap (Máire's talk): they come in ______ (two words)"
     },
     {
-     "q": "Máire's talk. Write the missing word: agus téann siad ___ le leabhar",
+     "q": "Caint Mháire: agus téann siad ______ le leabhar",
      "accept": [
       "abhaile"
-     ]
+     ],
+     "en": "Gap (Máire's talk): and they go ______ with a book"
+    }
+   ]
+  },
+  {
+   "id": "b2-22-h2",
+   "title": "Na meancóga céanna",
+   "band": "B2",
+   "kind": "talk",
+   "once": true,
+   "speakersNote": "Síle, who teaches Irish to adults, on local radio",
+   "paras": [
+    [
+     {
+      "x": "Dia daoibh. Is mise Síle, agus tá mé ag múineadh Gaeilge do dhaoine fásta le dhá bhliain is fiche.",
+      "en": "Hello. I'm Síle, and I've been teaching Irish to adults for twenty-two years.",
+      "s": "Síle"
+     },
+     {
+      "x": "Bíonn rang agam sa leabharlann gach Máirt ag leathuair tar éis a seacht, agus tá ocht nduine dhéag sa rang i mbliana.",
+      "en": "I have a class in the library every Tuesday at half past seven, and there are eighteen people in the class this year.",
+      "s": "Síle"
+     },
+     {
+      "x": "D'iarr Raidió an Chuain orm labhairt faoi na meancóga is coitianta a fheicim.",
+      "en": "Raidió an Chuain asked me to talk about the commonest mistakes I see.",
+      "s": "Síle"
+     },
+     {
+      "x": "Is iad na meancóga céanna a fheicim gach bliain, agus is ón mBéarla a thagann a bhformhór.",
+      "en": "It's the same mistakes I see every year, and most of them come from English.",
+      "s": "Síle"
+     }
+    ],
+    [
+     {
+      "x": "An chéad cheann: cuireann daoine tá san áit ar cheart is a bheith.",
+      "en": "The first one: people put tá where is should be.",
+      "s": "Síle"
+     },
+     {
+      "x": "Deir siad tá mé múinteoir, nuair ba cheart dóibh is múinteoir mé a rá.",
+      "en": "They say tá mé múinteoir, when they should say is múinteoir mé.",
+      "s": "Síle"
+     },
+     {
+      "x": "An dara ceann: na réamhfhocail.",
+      "en": "The second one: the prepositions.",
+      "s": "Síle"
+     },
+     {
+      "x": "Bhí fear sa rang anuraidh a dúirt liom gach seachtain gur thaitin sé leis an gcúrsa.",
+      "en": "There was a man in the class last year who told me every week that he pleased the course.",
+      "s": "Síle"
+     },
+     {
+      "x": "Bhí an cúrsa an-sásta leis, is dóigh liom.",
+      "en": "The course was very pleased with him, I think.",
+      "s": "Síle"
+     },
+     {
+      "x": "An tríú ceann: na huimhreacha, mar shampla dhá chairde in áit beirt chairde.",
+      "en": "The third one: the numbers, for example dhá chairde instead of beirt chairde.",
+      "s": "Síle"
+     }
+    ],
+    [
+     {
+      "x": "Mar sin, seo mo chomhairle.",
+      "en": "So, here is my advice.",
+      "s": "Síle"
+     },
+     {
+      "x": "Léigh gach abairt faoi dhó, agus cuir ceist ort féin: an mar seo a déarfadh cainteoir dúchais é?",
+      "en": "Read every sentence twice, and ask yourself: is this how a native speaker would say it?",
+      "s": "Síle"
+     },
+     {
+      "x": "Sa scrúdú B2 tá teorainn le líon na bhfocal, agus má scríobhann tú céad focal níos mó ná mar a iarradh, caillfidh tú marcanna.",
+      "en": "In the B2 exam there is a limit on the number of words, and if you write a hundred words more than were asked for, you'll lose marks.",
+      "s": "Síle"
+     },
+     {
+      "x": "I litir fhoirmiúil, ná scríobh Dia duit: scríobh A chara.",
+      "en": "In a formal letter, don't write Dia duit: write A chara.",
+      "s": "Síle"
+     },
+     {
+      "x": "Éist leis an raidió gach lá, fiú mura bhfuil agat ach deich nóiméad.",
+      "en": "Listen to the radio every day, even if you only have ten minutes.",
+      "s": "Síle"
+     },
+     {
+      "x": "Agus labhair. Is fearr meancóg a dhéanamh ná a bheith i do thost.",
+      "en": "And speak. It's better to make a mistake than to stay silent.",
+      "s": "Síle"
+     }
+    ],
+    [
+     {
+      "x": "Tosóidh an rang nua Dé Máirt seo chugainn.",
+      "en": "The new class will start next Tuesday.",
+      "s": "Síle"
+     },
+     {
+      "x": "Is é an táille ná seasca euro don téarma, agus tá an tae saor in aisce.",
+      "en": "The fee is sixty euro for the term, and the tea is free.",
+      "s": "Síle"
+     },
+     {
+      "x": "Agus an mac léinn is sine atá agam? Tá sí seacht mbliana is ochtó d'aois, agus níor chaill sí rang riamh.",
+      "en": "And my oldest student? She's eighty-seven, and she has never missed a class.",
+      "s": "Síle"
+     },
+     {
+      "x": "Deir sí go bhfuil a cuid Gaeilge níos fearr anois ná mar a bhí sí riamh.",
+      "en": "She says that her Irish is better now than it ever was.",
+      "s": "Síle"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "daoine fásta",
+     "en": "adults"
+    },
+    {
+     "x": "a bhformhór",
+     "en": "most of them"
+    },
+    {
+     "x": "thaitin sé leis an gcúrsa",
+     "en": "he pleased the course (he meant thaitin an cúrsa leis: he liked the course)"
+    },
+    {
+     "x": "cainteoir dúchais",
+     "en": "native speaker"
+    },
+    {
+     "x": "teorainn",
+     "en": "limit"
+    },
+    {
+     "x": "líon na bhfocal",
+     "en": "the number of words"
+    },
+    {
+     "x": "táille",
+     "en": "fee"
+    },
+    {
+     "x": "téarma",
+     "en": "term"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bíonn rang agam sa ______ gach Máirt.",
+     "accept": [
+      "leabharlann"
+     ],
+     "en": "Gap: I have a class in the ______ every Tuesday."
+    },
+    {
+     "q": "Bíonn an rang ann ag ______ tar éis a seacht.",
+     "accept": [
+      "leathuair"
+     ],
+     "en": "Gap: the class is on at ______ past seven."
+    },
+    {
+     "q": "Tá ______ sa rang i mbliana.",
+     "accept": [
+      "ocht nduine dhéag",
+      "18",
+      "ochtar déag",
+      "18 nduine"
+     ],
+     "en": "Gap: there are ______ in the class this year."
+    },
+    {
+     "q": "Is ón ______ a thagann formhór na meancóg.",
+     "accept": [
+      "mBéarla",
+      "Béarla"
+     ],
+     "en": "Gap: most of the mistakes come from ______."
+    },
+    {
+     "q": "Bhí an ______ an-sásta leis, is dóigh liom.",
+     "accept": [
+      "cúrsa"
+     ],
+     "en": "Gap: the ______ was very pleased with him, I think."
+    },
+    {
+     "q": "Má scríobhann tú ______ focal níos mó ná mar a iarradh, caillfidh tú marcanna.",
+     "accept": [
+      "céad",
+      "100"
+     ],
+     "en": "Gap: if you write ______ words more than were asked for, you'll lose marks."
+    },
+    {
+     "q": "Éist leis an ______ gach lá.",
+     "accept": [
+      "raidió"
+     ],
+     "en": "Gap: listen to the ______ every day."
+    },
+    {
+     "q": "Is é an táille ná ______ euro don téarma.",
+     "accept": [
+      "seasca",
+      "60"
+     ],
+     "en": "Gap: the fee is ______ euro for the term."
     }
    ]
   }
@@ -4384,6 +5028,38 @@
       {
        "x": "Ar an iomlán, ceapaim gur fiú é, mar ní féidir teanga a cheannach ar ais.",
        "en": "On the whole, I think it's worth it, because a language can't be bought back."
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr chun Gaeilge a fhoghlaim, agus cén fáth?",
+     "en": "Picture 1: an evening class, with adults at desks and a teacher writing grammar rules on the board. Picture 2: a group of learners chatting in Irish over coffee in a café, with no teacher. Compare them. Which is better for learning Irish, and why?",
+     "s": "Nóra",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá rang oíche ar siúl, agus tá an múinteoir ag scríobh rialacha gramadaí ar an gclár.",
+       "en": "In the first picture an evening class is on, and the teacher is writing grammar rules on the board."
+      },
+      {
+       "x": "Is é an buntáiste atá ag rang mar sin go gceartaíonn duine éigin do chuid meancóg, agus go bhfoghlaimíonn tú na rialacha i gceart.",
+       "en": "The advantage of a class like that is that somebody corrects your mistakes, and you learn the rules properly."
+      },
+      {
+       "x": "Ar an taobh eile, is beag seans a fhaigheann tú labhairt, mar bíonn an múinteoir ag caint formhór an ama.",
+       "en": "On the other hand, you get little chance to speak, because the teacher is talking most of the time."
+      },
+      {
+       "x": "Sa dara pictiúr níl múinteoir ar bith ann, ach tá gach duine ag caint, agus tá cuma shona orthu.",
+       "en": "In the second picture there's no teacher at all, but everyone is talking, and they look happy."
+      },
+      {
+       "x": "Is fearr liom an caife, mar is ag caint a fhoghlaimíonn tú teanga, fiú le meancóga.",
+       "en": "I prefer the café, because it's by talking that you learn a language, even with mistakes."
       }
      ]
     }

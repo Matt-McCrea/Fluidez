@@ -2338,83 +2338,118 @@
    ],
    "questions": [
     {
-     "q": "What does Ciarán say would be the worst result?",
+     "q": "Cad é an toradh is measa, dar le Ciarán?",
      "options": [
+      "go n-imeodh na báid",
+      "nach ndéanfaí faic",
+      "go stopfadh an obair sa samhradh"
+     ],
+     "answer": 1,
+     "en": "What does Ciarán say would be the worst result?",
+     "optionsEn": [
       "that the boats would leave",
       "that nothing would be done",
       "that the work would end in summer"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why does Tadhg mention Perth?",
-     "options": [
-      "his grandchildren live there",
-      "the company is from there",
-      "he is going to live there"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "How does Nina feel about what Tadhg says of the young?",
-     "options": [
-      "she thinks he is hiding something",
-      "she thinks he has said it too often",
-      "she believes him and wishes she didn't"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What does Tadhg tell Micheál to do about the condition?",
-     "options": [
-      "write to the committee",
-      "read the minutes",
-      "ask the company"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What had Tadhg to do with Micheál long ago?",
-     "options": [
-      "he fished with his father",
-      "he sat on a committee with him",
-      "he taught him in school"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What makes Ciarán's answer about the notes interesting?",
-     "options": [
-      "who he looks at",
-      "how long he waits",
-      "how angry he is"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "In English: what does the woman on the phone say about the writer of the minutes?",
-     "accept": [
-      "was not at the meeting she was at",
-      "wasn't at the meeting she was at",
-      "was not at the meeting that she was at",
-      "was not at the same meeting",
-      "wasn't at the same meeting",
-      "was not at the meeting",
-      "wasn't at the meeting",
-      "they were not at the meeting she was at",
-      "they were not at the same meeting",
-      "was at a different meeting",
-      "that the person was not at the meeting she was at"
      ]
     },
     {
-     "q": "What is strange at the end?",
+     "q": "Cén fáth a luann Tadhg Perth?",
      "options": [
+      "tá a gharpháistí ina gcónaí ann",
+      "is as sin an chuideachta",
+      "tá sé ag aistriú ann"
+     ],
+     "answer": 0,
+     "en": "Why does Tadhg mention Perth?",
+     "optionsEn": [
+      "his grandchildren live there",
+      "the company is from there",
+      "he is going to live there"
+     ]
+    },
+    {
+     "q": "Cad a cheapann Nina faoin méid a deir Tadhg faoin aos óg?",
+     "options": [
+      "ceapann sí go bhfuil sé ag ceilt ruda éigin",
+      "ceapann sí go ndúirt sé é rómhinic",
+      "creideann sí é, ach ba mhaith léi gan é a chreidiúint"
+     ],
+     "answer": 2,
+     "en": "How does Nina feel about what Tadhg says of the young?",
+     "optionsEn": [
+      "she thinks he is hiding something",
+      "she thinks he has said it too often",
+      "she believes him and wishes she didn't"
+     ]
+    },
+    {
+     "q": "Cad a iarrann Tadhg ar Mhicheál a dhéanamh faoin gcoinníoll?",
+     "options": [
+      "litir a scríobh chuig an gcoiste",
+      "na miontuairiscí a léamh",
+      "ceist a chur ar an gcuideachta"
+     ],
+     "answer": 1,
+     "en": "What does Tadhg tell Micheál to do about the condition?",
+     "optionsEn": [
+      "write to the committee",
+      "read the minutes",
+      "ask the company"
+     ]
+    },
+    {
+     "q": "Cén bhaint a bhí ag Tadhg le Micheál fadó?",
+     "options": [
+      "bhí sé ag iascaireacht lena athair",
+      "bhí sé ar choiste leis",
+      "mhúin sé ar scoil é"
+     ],
+     "answer": 2,
+     "en": "What had Tadhg to do with Micheál long ago?",
+     "optionsEn": [
+      "he fished with his father",
+      "he sat on a committee with him",
+      "he taught him in school"
+     ]
+    },
+    {
+     "q": "Cad atá suimiúil faoi fhreagra Chiaráin faoi na nótaí?",
+     "options": [
+      "cé air a bhféachann sé",
+      "cé chomh fada is a fhanann sé",
+      "cé chomh feargach is atá sé"
+     ],
+     "answer": 0,
+     "en": "What makes Ciarán's answer about the notes interesting?",
+     "optionsEn": [
+      "who he looks at",
+      "how long he waits",
+      "how angry he is"
+     ]
+    },
+    {
+     "q": "Dar leis an mbean ar an bhfón, ní raibh an duine a scríobh na miontuairiscí ag an ______ céanna léi.",
+     "accept": [
+      "gcruinniú",
+      "cruinniú",
+      "gcruinniú céanna"
+     ],
+     "en": "According to the woman on the phone, the person who wrote the minutes was not at the same ______ as her."
+    },
+    {
+     "q": "Cad atá aisteach ag an deireadh?",
+     "options": [
+      "d'fhág Tadhg a chóta ina dhiaidh",
+      "tá glao fós ar líne a dó",
+      "tá na micreafóin ar siúl fós"
+     ],
+     "answer": 1,
+     "en": "What is strange at the end?",
+     "optionsEn": [
       "Tadhg has left his coat",
       "the line still shows a call",
       "the microphones are still on"
-     ],
-     "answer": 1
+     ]
     }
    ]
   }
@@ -2591,70 +2626,107 @@
    ],
    "questions": [
     {
-     "q": "What does the writer think of the panel in the city?",
+     "q": "Cad a cheapann an scríbhneoir faoin bpainéal sa chathair?",
      "options": [
+      "bhí an freagra acu roimh ré",
+      "ba iad na daoine cearta iad chun an cheist a fhreagairt",
+      "níor aontaigh siad faoi rud ar bith"
+     ],
+     "answer": 0,
+     "en": "What does the writer think of the panel in the city?",
+     "optionsEn": [
       "they had made up their minds before",
       "they were the right people to ask",
       "they couldn't agree about anything"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does the writer admit?",
+     "q": "Cad a admhaíonn an scríbhneoir?",
      "options": [
+      "go bhfuil na stáisiúin á reáchtáil go dona",
+      "go bhfuil níos lú éisteoirí agus fógraí ann",
+      "gur fearr le hiriseoirí óga an chathair"
+     ],
+     "answer": 1,
+     "en": "What does the writer admit?",
+     "optionsEn": [
       "that the stations are badly run",
       "that there are fewer listeners and advertisements",
       "that young journalists prefer the city"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What does the writer say about getting a story early?",
+     "q": "Cad a deir an scríbhneoir faoi scéal a fháil go luath?",
      "options": [
+      "éistimid níos fearr dá bharr",
+      "bíonn tuilleadh uainn ansin",
+      "smaoinímid níos lú air"
+     ],
+     "answer": 2,
+     "en": "What does the writer say about getting a story early?",
+     "optionsEn": [
       "it makes us listen better",
       "it makes us want more of it",
       "it makes us think about it less"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What did Muireann ask people to do in the snow?",
+     "q": "Cad a d'iarr Muireann ar dhaoine a dhéanamh sa sneachta?",
      "options": [
+      "glaoch ar an stáisiún",
+      "cuairt a thabhairt ar dhaoine a bhí ina n-aonar",
+      "fanacht sa bhaile"
+     ],
+     "answer": 1,
+     "en": "What did Muireann ask people to do in the snow?",
+     "optionsEn": [
       "ring the station",
       "call on people who lived alone",
       "stay in their houses"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "According to the writer, what is the difference between the phone and the radio?",
+     "q": "Cad é an difríocht idir an fón agus an raidió, dar leis an scríbhneoir?",
      "options": [
+      "ar an raidió cloiseann tú daoine nach n-aontaíonn leat",
+      "ar an bhfón tagann an nuacht níos moille",
+      "ar an raidió bíonn daoine níos múinte"
+     ],
+     "answer": 0,
+     "en": "According to the writer, what is the difference between the phone and the radio?",
+     "optionsEn": [
       "on the radio you hear people who don't agree with you",
       "on the phone the news comes more slowly",
       "on the radio people are more polite"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Who does the writer blame in the end?",
+     "q": "Cé air a gcuireann an scríbhneoir an milleán ag an deireadh?",
      "options": [
+      "na fógróirí",
+      "na comhlachtaí fóin",
+      "sinn féin"
+     ],
+     "answer": 2,
+     "en": "Who does the writer blame in the end?",
+     "optionsEn": [
       "the advertisers",
       "the phone companies",
       "ourselves"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "In English: what was seen in the snow in the morning?",
+     "q": "Cad a chonacthas sa sneachta ar maidin?",
      "accept": [
-      "footprints",
-      "foot prints",
-      "footsteps",
-      "tracks",
-      "footprints between the houses",
-      "footprints between every two houses",
-      "footmarks"
-     ]
+      "lorg cos",
+      "lorg cos sa sneachta",
+      "lorg cos idir gach dá theach",
+      "lorg cos idir na tithe",
+      "lorg coise",
+      "loirg chos",
+      "rianta cos"
+     ],
+     "en": "What was seen in the snow in the morning?"
     }
    ]
   },
@@ -2671,6 +2743,10 @@
      {
       "x": "Labhair sí le Nuacht an Chuain faoi na laethanta ab fhearr agus faoi na laethanta ba mheasa.",
       "en": "She spoke to Nuacht an Chuain about the best days and the worst days."
+     },
+     {
+      "x": "Beidh sí seasca bliain d'aois i mí an Mhárta, ach níl sí ag smaoineamh ar éirí as.",
+      "en": "She will be sixty in March, but she isn't thinking of retiring."
      }
     ],
     [
@@ -2692,11 +2768,6 @@
      {
       "x": "Dúirt an léiritheoir liom suí síos agus réamhaisnéis na haimsire a léamh.",
       "en": "The producer told me to sit down and read the weather forecast.",
-      "s": "Muireann"
-     },
-     {
-      "x": "Bhí an oiread sin eagla orm gur léigh mé réamhaisnéis an lae roimhe sin.",
-      "en": "I was so afraid that I read the forecast of the day before.",
       "s": "Muireann"
      },
      {
@@ -2745,6 +2816,11 @@
       "x": "Fuair mé dhá chéad litir an tseachtain dár gcionn.",
       "en": "I got two hundred letters the following week.",
       "s": "Muireann"
+     },
+     {
+      "x": "Bhí ceann acu ón bhfear féin. Ní raibh inti ach líne amháin: go raibh maith agat as fanacht i do dhúiseacht liom.",
+      "en": "One of them was from the man himself. There was only one line in it: thank you for staying awake with me.",
+      "s": "Muireann"
      }
     ],
     [
@@ -2756,11 +2832,6 @@
      {
       "x": "Léigh mé fógra báis a raibh an t-ainm mícheart air.",
       "en": "I read a death notice that had the wrong name on it.",
-      "s": "Muireann"
-     },
-     {
-      "x": "An fear ar léigh mé a ainm, bhí sé ina shuí ag an mbord agus é ag éisteacht liom.",
-      "en": "The man whose name I read was sitting at the table listening to me.",
       "s": "Muireann"
      },
      {
@@ -2777,6 +2848,11 @@
       "x": "Rug sé greim láimhe orm, agus d'fhiafraigh sé díom ar mhaith liom dul chuig a shochraid.",
       "en": "He took me by the hand, and he asked me whether I would like to go to his funeral.",
       "s": "Muireann"
+     },
+     {
+      "x": "Chuaigh mé chuici, sé bliana ina dhiaidh sin. An mhaidin sin, léigh mé an fógra báis ceart.",
+      "en": "I went to it, six years later. That morning, I read the right death notice.",
+      "s": "Muireann"
      }
     ],
     [
@@ -2791,11 +2867,6 @@
       "s": "Muireann"
      },
      {
-      "x": "Is é an freagra a thugainn orthu ná go raibh mé deas leo cheana.",
-      "en": "The answer I used to give them was that I had already been nice to them.",
-      "s": "Muireann"
-     },
-     {
       "x": "Ar chaill an stáisiún airgead dá bharr sin?",
       "en": "Did the station lose money because of that?",
       "s": "Nina"
@@ -2803,6 +2874,53 @@
      {
       "x": "Chaill, ar feadh bliana. Ansin tháinig siad ar ais, mar bhí an chuid is mó den lucht éisteachta ag an gclár sin.",
       "en": "It did, for a year. Then they came back, because that programme had most of the listeners.",
+      "s": "Muireann"
+     },
+     {
+      "x": "Agus cinsireacht? Ar iarr aon duine ort riamh gan rud a chraoladh?",
+      "en": "And censorship? Did anyone ever ask you not to broadcast something?",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor iarr an rialtas ná an chomhairle riamh é. Ba iad mo chairde féin a d'iarr orm é, uaireanta, agus ba dheacra é sin.",
+      "en": "The government and the council never asked it. It was my own friends who asked me, sometimes, and that was harder.",
+      "s": "Muireann"
+     },
+     {
+      "x": "Chraol mé an scéal gach uair, ach d'inis mé dóibh roimh ré go raibh mé chun é a dhéanamh.",
+      "en": "I broadcast the story every time, but I told them beforehand that I was going to do it.",
+      "s": "Muireann"
+     }
+    ],
+    [
+     {
+      "x": "Cad é an t-athrú is mó a chonaic tú le tríocha bliain?",
+      "en": "What's the biggest change you've seen in thirty years?",
+      "s": "Nina"
+     },
+     {
+      "x": "Na fóin. Fadó, scríobhadh daoine litir chugainn, agus bhíodh seachtain acu le smaoineamh uirthi.",
+      "en": "The phones. Long ago people used to write us a letter, and they had a week to think about it.",
+      "s": "Muireann"
+     },
+     {
+      "x": "Anois cuireann siad téacs isteach agus an clár fós ar siúl, agus bíonn fearg orthu sula mbíonn an abairt críochnaithe agam.",
+      "en": "Now they send in a text while the programme is still on, and they're angry before I've finished the sentence.",
+      "s": "Muireann"
+     },
+     {
+      "x": "An éisteann daoine óga leis an raidió in aon chor?",
+      "en": "Do young people listen to the radio at all?",
+      "s": "Nina"
+     },
+     {
+      "x": "Éisteann, ach ní ag an am céanna linne. Éisteann siad leis an gclár mar phodchraoladh, sa charr nó ar an traein, trí lá ina dhiaidh sin.",
+      "en": "They do, but not at the same time as us. They listen to the programme as a podcast, in the car or on the train, three days later.",
+      "s": "Muireann"
+     },
+     {
+      "x": "Is cuma liom cathain a éisteann siad. Is é an rud nach dtaitníonn liom ná nach féidir leo glaoch isteach, mar ní comhrá é podchraoladh.",
+      "en": "I don't mind when they listen. What I don't like is that they can't ring in, because a podcast isn't a conversation.",
       "s": "Muireann"
      }
     ],
@@ -2877,75 +2995,212 @@
     {
      "x": "logainm, logainmneacha",
      "en": "place name, place names"
+    },
+    {
+     "x": "éirí as",
+     "en": "to retire"
+    },
+    {
+     "x": "roimh ré",
+     "en": "beforehand"
+    },
+    {
+     "x": "críochnaithe",
+     "en": "finished"
+    },
+    {
+     "x": "in aon chor",
+     "en": "at all"
     }
    ],
    "questions": [
     {
-     "q": "Why did Muireann first go on the air?",
+     "q": "Cén t-alt ina ndeirtear gur trí thimpiste a chuaigh sí ar an aer den chéad uair?",
      "options": [
-      "she asked for the job",
-      "the presenter missed a boat",
-      "the producer was sick"
+      "Alt 2",
+      "Alt 3",
+      "Alt 5",
+      "Alt 7"
      ],
-     "answer": 1
-    },
-    {
-     "q": "Why did the fishermen ring?",
-     "options": [
-      "she had read the wrong forecast",
-      "they liked her voice",
-      "they wanted to know her name"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What did the man at the foot of the mountain want?",
-     "options": [
-      "a doctor",
-      "news of the roads",
-      "to know that someone else was awake"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "How do we know that other people heard the conversation?",
-     "options": [
-      "they came to the studio",
-      "they rang at daybreak",
-      "they wrote to her"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "How did the man in the death notice take it?",
-     "options": [
-      "he was angry for years",
-      "he joked about it",
-      "he never listened again"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why did the advertisers come back?",
-     "options": [
-      "most listeners were on her programme",
-      "she was nicer to them",
-      "the station asked them to"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "In English: what should a young broadcaster learn first?",
-     "accept": [
-      "place names",
-      "the place names",
-      "placenames",
-      "the placenames",
-      "names of places",
-      "the names of places",
-      "the names of the places",
-      "the names of the towns"
+     "answer": 0,
+     "en": "Which paragraph says that she first went on the air by accident?",
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 5",
+      "Paragraph 7"
      ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Ní raibh sé ina aonar an oíche sin?",
+     "options": [
+      "Alt 1",
+      "Alt 3",
+      "Alt 4",
+      "Alt 6"
+     ],
+     "answer": 1,
+     "en": "Which paragraph would this title suit best: He wasn't alone that night?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 3",
+      "Paragraph 4",
+      "Paragraph 6"
+     ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear go n-éisteann daoine óga leis an gclár cúpla lá ina dhiaidh sin?",
+     "options": [
+      "Alt 1",
+      "Alt 4",
+      "Alt 5",
+      "Alt 6"
+     ],
+     "answer": 3,
+     "en": "Which paragraph says that young people listen to the programme a few days later?",
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 4",
+      "Paragraph 5",
+      "Paragraph 6"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "Ní raibh aon duine eile sa stiúideo an oíche sin, fiú an léiritheoir.",
+      "An fear ar léigh mé a ainm, bhí sé ina shuí ag an mbord agus é ag éisteacht liom.",
+      "Bhí an oiread sin eagla orm gur léigh mé réamhaisnéis an lae roimhe sin.",
+      "Is é an freagra a thugainn orthu ná go raibh mé deas leo cheana."
+     ],
+     "answer": 2,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "There was nobody else in the studio that night, not even the producer.",
+      "The man whose name I read was sitting at the table listening to me.",
+      "I was so afraid that I read the forecast of the day before.",
+      "The answer I used to give them was that I had already been nice to them."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "An fear ar léigh mé a ainm, bhí sé ina shuí ag an mbord agus é ag éisteacht liom.",
+      "Is é an freagra a thugainn orthu ná go raibh mé deas leo cheana.",
+      "Ní raibh aon duine eile sa stiúideo an oíche sin, fiú an léiritheoir.",
+      "Bhí an oiread sin eagla orm gur léigh mé réamhaisnéis an lae roimhe sin."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "The man whose name I read was sitting at the table listening to me.",
+      "The answer I used to give them was that I had already been nice to them.",
+      "There was nobody else in the studio that night, not even the producer.",
+      "I was so afraid that I read the forecast of the day before."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Bhí an oiread sin eagla orm gur léigh mé réamhaisnéis an lae roimhe sin.",
+      "Ní raibh aon duine eile sa stiúideo an oíche sin, fiú an léiritheoir.",
+      "An fear ar léigh mé a ainm, bhí sé ina shuí ag an mbord agus é ag éisteacht liom.",
+      "Is é an freagra a thugainn orthu ná go raibh mé deas leo cheana."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "I was so afraid that I read the forecast of the day before.",
+      "There was nobody else in the studio that night, not even the producer.",
+      "The man whose name I read was sitting at the table listening to me.",
+      "The answer I used to give them was that I had already been nice to them."
+     ]
+    },
+    {
+     "q": "Cad a bhí sa litir ón bhfear ag bun an tsléibhe?",
+     "options": [
+      "gearán faoin gclár",
+      "ceist faoin sneachta",
+      "focal buíochais",
+      "iarratas ar amhrán"
+     ],
+     "answer": 2,
+     "en": "What was in the letter from the man at the foot of the mountain?",
+     "optionsEn": [
+      "a complaint about the programme",
+      "a question about the snow",
+      "a word of thanks",
+      "a request for a song"
+     ]
+    },
+    {
+     "q": "Cad a cheapann Muireann faoin bpodchraoladh?",
+     "options": [
+      "Is fuath léi é, agus ní éisteann sí leis.",
+      "Is cuma léi cathain a éistear, ach is trua léi nach comhrá é.",
+      "Is é an rud is fearr a tharla don raidió riamh.",
+      "Tá sé ag cur deireadh leis an raidió áitiúil."
+     ],
+     "answer": 1,
+     "en": "What does Muireann think of the podcast?",
+     "optionsEn": [
+      "She hates it, and she doesn't listen to it.",
+      "She doesn't mind when people listen, but she's sorry it isn't a conversation.",
+      "It's the best thing that ever happened to radio.",
+      "It is putting an end to local radio."
+     ]
+    },
+    {
+     "q": "Cad a thuigimid faoin bhfear san fhógra báis, cé nach ndeirtear go díreach é?",
+     "options": [
+      "gur duine greannmhar a bhí ann",
+      "gur fhan fearg air go ceann i bhfad",
+      "nár éist sé leis an stáisiún arís",
+      "gur scríobh sé chuig an bpáipéar"
+     ],
+     "answer": 0,
+     "en": "What do we understand about the man in the death notice, though it isn't said directly?",
+     "optionsEn": [
+      "that he was a funny man",
+      "that he stayed angry for a long time",
+      "that he never listened to the station again",
+      "that he wrote to the paper"
+     ]
+    },
+    {
+     "q": "Cén frása san alt a chiallaíonn \"an t-am a dtagann an solas ar maidin\"?",
+     "options": [
+      "oíche an tsneachta",
+      "an tseachtain dár gcionn",
+      "ag a trí a chlog",
+      "breacadh an lae"
+     ],
+     "answer": 3,
+     "en": "Which phrase in the text means \"the time when the light comes in the morning\"?",
+     "optionsEn": [
+      "oíche an tsneachta",
+      "an tseachtain dár gcionn",
+      "ag a trí a chlog",
+      "breacadh an lae"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 4
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 2
+    },
+    {
+     "id": "C",
+     "para": 5,
+     "at": 2
     }
    ]
   }
@@ -3147,67 +3402,416 @@
    ],
    "questions": [
     {
-     "q": "Why do Áine's patients read the death notices first?",
+     "q": "Cén fáth a léann othair Áine na fógraí báis ar dtús?",
      "options": [
+      "le fáil amach cé a bhfuil cúnamh ag teastáil uaidh",
+      "le cuimhneamh ar sheanchairde",
+      "le fáil amach cén t-am a bheidh an tsochraid ann"
+     ],
+     "answer": 0,
+     "en": "Why do Áine's patients read the death notices first?",
+     "optionsEn": [
       "to see who needs their help",
       "to grieve for old friends",
       "to know what time the funeral is"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How many papers does Eoin bring back on Mondays, about?",
+     "q": "Cé mhéad páipéar, timpeall, a thugann Eoin ar ais Dé Luain?",
      "options": [
+      "caoga",
+      "céad",
+      "fiche a cúig"
+     ],
+     "answer": 2,
+     "en": "How many papers does Eoin bring back on Mondays, about?",
+     "optionsEn": [
       "fifty",
       "a hundred",
       "twenty-five"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "Who does Micheál say he agrees with?",
+     "q": "Cé leis a n-aontaíonn Micheál, dar leis féin?",
      "options": [
+      "le hEoin",
+      "le hÁine",
+      "ní aontaíonn sé le ceachtar acu"
+     ],
+     "answer": 1,
+     "en": "Who does Micheál say he agrees with?",
+     "optionsEn": [
       "Eoin",
       "Áine",
       "neither of them"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What do Micheál's examples show?",
+     "q": "Cad a léiríonn samplaí Mhichíl?",
      "options": [
+      "go n-éiríonn go maith leis gan an páipéar",
+      "go gcabhraíonn an páipéar lena ghnó",
+      "go léann sé é nuair a bhíonn am aige"
+     ],
+     "answer": 0,
+     "en": "What do Micheál's examples show?",
+     "optionsEn": [
       "that he gets on without the paper",
       "that the paper helps his business",
       "that he reads it when he has time"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "Why did Micheál buy a paper at Christmas?",
+     "q": "Cén fáth ar cheannaigh Micheál páipéar faoi Nollaig?",
      "options": [
+      "chun a bhád a dhíol",
+      "chun an aimsir a léamh",
+      "mar bhí sé féin ann"
+     ],
+     "answer": 2,
+     "en": "Why did Micheál buy a paper at Christmas?",
+     "optionsEn": [
       "to sell his boat",
       "to read the weather",
       "because he was in it"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What happened with the bridge, according to Eoin?",
+     "q": "Cad a tharla faoin droichead, dar le hEoin?",
      "options": [
+      "d'fhreagair an chomhairle a thríú litir",
+      "deisíodh é tar éis don scéal a bheith sa pháipéar",
+      "níor luaigh an páipéar riamh é"
+     ],
+     "answer": 1,
+     "en": "What happened with the bridge, according to Eoin?",
+     "optionsEn": [
       "the council answered his third letter",
       "it was repaired after the story was printed",
       "the paper never mentioned it"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "How has Eoin's attitude changed by the end?",
+     "q": "Conas atá dearcadh Eoin athraithe faoin deireadh?",
      "options": [
+      "ba mhaith leis go mbeadh an páipéar ann, cé nach léann sé é",
+      "tá sé chun tosú á léamh arís",
+      "ceapann sé níos mó ná riamh gur cheart é a dhúnadh"
+     ],
+     "answer": 0,
+     "en": "How has Eoin's attitude changed by the end?",
+     "optionsEn": [
       "he wants the paper to exist though he doesn't read it",
       "he is going to start reading it again",
       "he thinks more than before that it should close"
+     ]
+    }
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-07-h2",
+   "title": "An nuacht ar a haon",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "Nina reads the one o'clock news on Raidió an Chuain",
+   "paras": [
+    [
+     {
+      "x": "Seo í an nuacht ó Raidió an Chuain, ar a haon a chlog.",
+      "en": "This is the news from Raidió an Chuain, at one o'clock.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Dúnfar An Tuairisceoir, nuachtán seachtainiúil an chontae, ag deireadh na míosa, tar éis nócha bliain.",
+      "en": "An Tuairisceoir, the county's weekly newspaper, will close at the end of the month, after ninety years.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor chaill an páipéar eagrán riamh, fiú le linn an chogaidh.",
+      "en": "The paper never missed an issue, even during the war.",
+      "s": "Nina"
+     },
+     {
+      "x": "Cuirfear an t-eagrán deireanach i gcló Déardaoin seo chugainn, agus caillfear dhá phost déag.",
+      "en": "The last issue will be printed next Thursday, and twelve jobs will be lost.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir tuairiscí, ní dhíoltar ach sé mhíle cóip gach seachtain anois, i gcomparáid le dhá mhíle dhéag deich mbliana ó shin.",
+      "en": "According to reports, only six thousand copies are sold every week now, compared with twelve thousand ten years ago.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá grúpa léitheoirí ag iarraidh an páipéar a cheannach, ach níor tugadh aon fhreagra orthu go dtí seo.",
+      "en": "A group of readers is trying to buy the paper, but they have been given no answer so far.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá na Gardaí ag fiosrú timpiste a tharla ar Dhroichead an Mhuilinn aréir.",
+      "en": "The Gardaí are investigating an accident that happened on the Mill Bridge last night.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhuail leoraí mór balla an droichid timpeall a haon déag a chlog, agus thit cuid den bhalla isteach san abhainn.",
+      "en": "A big lorry hit the wall of the bridge at about eleven o'clock, and part of the wall fell into the river.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor gortaíodh an tiománaí, a dúirt urlabhraí ó na Gardaí, ach ní raibh sé ar an mbóthar sin riamh cheana, agus bhí sé ag leanúint na dtreoracha ar a fhón.",
+      "en": "The driver was not hurt, a Garda spokesperson said, but he had never been on that road before, and he was following the directions on his phone.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní cheadaítear leoraithe móra ar an mbóthar cúng sin.",
+      "en": "Big lorries are not allowed on that narrow road.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá an trácht á chur timpeall, rud a chuireann fiche nóiméad leis an turas go dtí an baile mór.",
+      "en": "The traffic is being sent round, which adds twenty minutes to the journey to the town.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an droichead dúnta ar feadh míosa ar a laghad, agus níl a fhios go dtí seo cé a íocfaidh as an damáiste.",
+      "en": "The bridge will be closed for at least a month, and so far it isn't known who will pay for the damage.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Agus dea-scéal do mhuintir an bhaile: beidh seirbhís bus nua ann idir an chearnóg agus ospidéal an chontae ó thús na míosa seo chugainn.",
+      "en": "And good news for the people of the town: there will be a new bus service between the square and the county hospital from the start of next month.",
+      "s": "Nina"
+     },
+     {
+      "x": "Fágfaidh an bus an chearnóg trí huaire sa lá, seacht lá na seachtaine.",
+      "en": "The bus will leave the square three times a day, seven days a week.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí muintir na háite ag lorg na seirbhíse le dhá bhliain, ó cuireadh deireadh leis an seanbhus.",
+      "en": "Local people had been looking for the service for two years, since the old bus was stopped.",
+      "s": "Nina"
+     },
+     {
+      "x": "Is mór an faoiseamh é do dhaoine scothaosta nach bhfuil carr acu, a dúirt urlabhraí ón gcomhairle.",
+      "en": "It is a great relief for older people who have no car, a council spokesperson said.",
+      "s": "Nina"
+     },
+     {
+      "x": "Beidh an chéad turas saor in aisce.",
+      "en": "The first journey will be free.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Sin í an nuacht. Beidh tuilleadh nuachta againn ar a dó a chlog.",
+      "en": "That is the news. We'll have more news at two o'clock.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "de réir tuairiscí",
+     "en": "according to reports"
+    },
+    {
+     "x": "a dúirt urlabhraí",
+     "en": "a spokesperson said"
+    },
+    {
+     "x": "tá na Gardaí ag fiosrú",
+     "en": "the Gardaí are investigating"
+    },
+    {
+     "x": "go dtí seo",
+     "en": "so far"
+    },
+    {
+     "x": "le linn an chogaidh",
+     "en": "during the war"
+    },
+    {
+     "x": "i gcomparáid le",
+     "en": "compared with"
+    },
+    {
+     "x": "leoraí, leoraithe",
+     "en": "lorry, lorries"
+    },
+    {
+     "x": "ag leanúint na dtreoracha",
+     "en": "following the directions"
+    },
+    {
+     "x": "cúng",
+     "en": "narrow"
+    },
+    {
+     "x": "trácht",
+     "en": "traffic"
+    },
+    {
+     "x": "damáiste",
+     "en": "damage"
+    },
+    {
+     "x": "faoiseamh",
+     "en": "relief"
+    },
+    {
+     "x": "scothaosta",
+     "en": "elderly"
+    },
+    {
+     "x": "saor in aisce",
+     "en": "free of charge"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cathain a bheidh an t-eagrán deireanach den Tuairisceoir ann?",
+     "options": [
+      "inniu",
+      "Déardaoin seo chugainn",
+      "ag deireadh na bliana",
+      "i gceann nócha lá"
      ],
-     "answer": 0
+     "answer": 1,
+     "en": "When will the last issue of An Tuairisceoir be?",
+     "optionsEn": [
+      "today",
+      "next Thursday",
+      "at the end of the year",
+      "in ninety days"
+     ]
+    },
+    {
+     "q": "Cé mhéad cóip a dhíoltar gach seachtain anois?",
+     "options": [
+      "sé chéad",
+      "dhá mhíle dhéag",
+      "dhá mhíle",
+      "sé mhíle"
+     ],
+     "answer": 3,
+     "en": "How many copies are sold every week now?",
+     "optionsEn": [
+      "six hundred",
+      "twelve thousand",
+      "two thousand",
+      "six thousand"
+     ]
+    },
+    {
+     "q": "Cad is féidir a rá faoi phlean na léitheoirí?",
+     "options": [
+      "Níl a fhios fós an éireoidh leis.",
+      "Tá an páipéar ceannaithe acu cheana.",
+      "Dhiúltaigh na húinéirí dóibh.",
+      "Tá siad chun páipéar nua a bhunú."
+     ],
+     "answer": 0,
+     "en": "What can be said about the readers' plan?",
+     "optionsEn": [
+      "It isn't known yet whether it will succeed.",
+      "They have already bought the paper.",
+      "The owners refused them.",
+      "They are going to start a new paper."
+     ]
+    },
+    {
+     "q": "Cad a tharla don droichead?",
+     "options": [
+      "Dúnadh é ar feadh seachtaine.",
+      "Thit cuid den bhalla isteach san abhainn.",
+      "Briseadh an bóthar air.",
+      "Tógadh balla nua air."
+     ],
+     "answer": 1,
+     "en": "What happened to the bridge?",
+     "optionsEn": [
+      "It was closed for a week.",
+      "Part of the wall fell into the river.",
+      "The road on it was broken.",
+      "A new wall was built on it."
+     ]
+    },
+    {
+     "q": "Cén fáth, is dócha, a raibh an leoraí ar an mbóthar sin?",
+     "options": [
+      "Bhí an tiománaí ag teacht abhaile.",
+      "Bhí an bóthar mór dúnta.",
+      "Chuir a fhón ar an mbóthar mícheart é.",
+      "Bhí sé ag seachadadh earraí sa bhaile."
+     ],
+     "answer": 2,
+     "en": "Why, probably, was the lorry on that road?",
+     "optionsEn": [
+      "The driver was coming home.",
+      "The main road was closed.",
+      "His phone sent him onto the wrong road.",
+      "He was delivering goods in the town."
+     ]
+    },
+    {
+     "q": "Cad nach bhfuil a fhios go fóill?",
+     "options": [
+      "cé a bhí ag tiomáint",
+      "an raibh duine gortaithe",
+      "cé a íocfaidh as an damáiste",
+      "cathain a tharla an timpiste"
+     ],
+     "answer": 2,
+     "en": "What isn't known yet?",
+     "optionsEn": [
+      "who was driving",
+      "whether anyone was hurt",
+      "who will pay for the damage",
+      "when the accident happened"
+     ]
+    },
+    {
+     "q": "Cé mhéad uair sa lá a fhágfaidh an bus an chearnóg?",
+     "options": [
+      "trí huaire",
+      "uair amháin",
+      "dhá uair",
+      "seacht n-uaire"
+     ],
+     "answer": 0,
+     "en": "How many times a day will the bus leave the square?",
+     "optionsEn": [
+      "three times",
+      "once",
+      "twice",
+      "seven times"
+     ]
+    },
+    {
+     "q": "Cé a bhainfidh an tairbhe is mó as an mbus, dar leis an urlabhraí?",
+     "options": [
+      "daltaí scoile",
+      "daoine scothaosta gan charr",
+      "lucht an ospidéil",
+      "turasóirí"
+     ],
+     "answer": 1,
+     "en": "Who will get the most benefit from the bus, according to the spokesperson?",
+     "optionsEn": [
+      "schoolchildren",
+      "older people without a car",
+      "the hospital staff",
+      "tourists"
+     ]
     }
    ]
   }
@@ -3821,6 +4425,38 @@
       "Fáilte romhaibh isteach",
       "Is é an cheist",
       "Cuirfidh mé an chéad cheist ortsa"
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu is fearr leat, agus cén fáth?",
+     "en": "Picture 1: a family at breakfast in a kitchen, with the radio on the shelf. Picture 2: a young man on a train with earphones, listening to a podcast on his phone. Compare them. Which do you prefer, and why?",
+     "s": "Eoin",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá teaghlach ag ithe a mbricfeasta agus an raidió ar siúl sa chistin.",
+       "en": "In the first picture a family is eating breakfast with the radio on in the kitchen."
+      },
+      {
+       "x": "Sa dara pictiúr tá fear óg ar an traein agus é ag éisteacht le podchraoladh ar a fhón.",
+       "en": "In the second picture a young man is on the train listening to a podcast on his phone."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an raidió ná go gcloiseann gach duine an rud céanna ag an am céanna, agus go mbíonn siad ag caint faoi.",
+       "en": "The advantage of the radio is that everyone hears the same thing at the same time, and they talk about it."
+      },
+      {
+       "x": "Ar an taobh eile, roghnaíonn an fear óg féin cad a chloiseann sé agus cathain.",
+       "en": "On the other hand, the young man chooses himself what he hears and when."
+      },
+      {
+       "x": "Is fearr liomsa an chéad phictiúr, mar is breá liom an comhrá a bhíonn ann ag bord na cistine.",
+       "en": "I prefer the first picture, because I love the conversation at the kitchen table."
+      }
      ]
     }
    ]

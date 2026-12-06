@@ -2280,26 +2280,44 @@
    ],
    "questions": [
     {
-     "q": "Why doesn't Eibhlín know the surname?",
+     "q": "Cén fáth nach bhfuil sloinne Shorcha ar eolas ag Eibhlín?",
+     "en": "Why doesn't Eibhlín know Sorcha's surname?",
      "options": [
+      "tá dearmad déanta aici air",
+      "níor inis Sorcha d'aon duine é",
+      "ní raibh gá leis ag an obair"
+     ],
+     "optionsEn": [
       "she has forgotten it",
-      "Sorcha kept it secret",
-      "they never needed it at work"
+      "Sorcha told nobody",
+      "there was no need for it at work"
      ],
      "answer": 2
     },
     {
-     "q": "What does Nina ask the people of Donegal for?",
+     "q": "Cad a iarrann Nina ar dhaoine i dTír Chonaill?",
+     "en": "What does Nina ask people in Donegal for?",
      "options": [
+      "eolas faoi altra darb ainm Sorcha",
+      "an líne dheireanach den amhrán",
+      "seoladh Eibhlín i nDún Chaoin"
+     ],
+     "optionsEn": [
       "news of a nurse called Sorcha",
       "the last line of the song",
-      "Eibhlín's address"
+      "Eibhlín's address in Dún Chaoin"
      ],
      "answer": 0
     },
     {
-     "q": "Why isn't the first caller's mother the right woman?",
+     "q": "Cén fáth nach í máthair an chéad fhir an bhean cheart?",
+     "en": "Why isn't the first man's mother the right woman?",
      "options": [
+      "ní raibh sí ina haltra",
+      "bhí sí ag obair i nGlaschú",
+      "bhí ainm eile uirthi"
+     ],
+     "optionsEn": [
       "she wasn't a nurse",
       "she worked in Glasgow",
       "she had another name"
@@ -2307,8 +2325,14 @@
      "answer": 1
     },
     {
-     "q": "Who has a tree but isn't a person?",
+     "q": "Tá crann ag Róisín do rud nach duine é. Cad é?",
+     "en": "Róisín has a tree for something that isn't a person. What is it?",
      "options": [
+      "capall",
+      "bád",
+      "bó"
+     ],
+     "optionsEn": [
       "a horse",
       "a boat",
       "a cow"
@@ -2316,43 +2340,58 @@
      "answer": 2
     },
     {
-     "q": "What does Colm really want this time?",
+     "q": "Cad atá ó Cholm i ndáiríre an uair seo?",
+     "en": "What does Colm really want this time?",
      "options": [
-      "a dancing partner",
+      "bean a dhéanfadh damhsa leis",
+      "praghas níos fearr ar an lampa",
+      "leabhar faoi sheanbháid"
+     ],
+     "optionsEn": [
+      "a woman who would dance with him",
       "a better price for the lamp",
-      "a book about boats"
+      "a book about old boats"
      ],
      "answer": 0
     },
     {
-     "q": "What shows that Máire is upset or pleased by his question?",
+     "q": "Conas atá a fhios againn go bhfuil Máire corraithe?",
+     "en": "How do we know that Máire is moved?",
      "options": [
-      "she shouts at him",
+      "tá fearg uirthi",
+      "fágann sí an seomra",
+      "tá a héadan dearg"
+     ],
+     "optionsEn": [
+      "she is angry",
       "she leaves the room",
-      "she has no answer and her face is red"
+      "her face is red"
      ],
      "answer": 2
     },
     {
-     "q": "Whose notebook was it?",
+     "q": "Cé aige a raibh an leabhar nótaí?",
+     "en": "Who had the notebook?",
      "options": [
-      "Sorcha's",
-      "Sorcha's father's",
-      "Gráinne's father's"
+      "Sorcha",
+      "athair Shorcha",
+      "athair Ghráinne"
+     ],
+     "optionsEn": [
+      "Sorcha",
+      "Sorcha's father",
+      "Gráinne's father"
      ],
      "answer": 1
     },
     {
-     "q": "In English: who sold the house?",
+     "q": "Cé a dhíol an teach?",
+     "en": "Who sold the house?",
      "accept": [
-      "Gráinne's family",
-      "Grainne's family",
-      "Gráinne's people",
-      "Grainne's people",
-      "her family",
-      "Sorcha's family",
-      "the family",
-      "her people"
+      "muintir Ghráinne",
+      "a muintir",
+      "teaghlach Ghráinne",
+      "muintir Shorcha"
      ]
     }
    ]
@@ -2483,8 +2522,14 @@
    ],
    "questions": [
     {
-     "q": "Who was Úna?",
+     "q": "Cérbh í Úna?",
+     "en": "Who was Úna?",
      "options": [
+      "aintín an scríbhneora",
+      "máthair an tseanathar",
+      "bean an strainséara"
+     ],
+     "optionsEn": [
       "the writer's aunt",
       "the grandfather's mother",
       "the stranger's wife"
@@ -2492,35 +2537,59 @@
      "answer": 1
     },
     {
-     "q": "How did the stranger come to buy the boat?",
+     "q": "Conas a cheannaigh an strainséir an bád?",
+     "en": "How did the stranger come to buy the boat?",
      "options": [
-      "he spoke to the wrong Seosamh",
+      "dhíol Seosamh Óg é, ní a athair",
+      "bhí an t-athair ag iarraidh é a dhíol",
+      "dhíol athair an scríbhneora é"
+     ],
+     "optionsEn": [
+      "Young Seosamh sold it, not his father",
       "the father wanted to sell it",
       "the writer's father sold it"
      ],
      "answer": 0
     },
     {
-     "q": "Why did the uncle go to America?",
+     "q": "Cén fáth ar imigh an t-uncail go Meiriceá?",
+     "en": "Why did the uncle go to America?",
      "options": [
+      "bhí post aige ann",
+      "bhí muintir a mhná ann",
+      "níor labhair a athair leis"
+     ],
+     "optionsEn": [
       "he had a job there",
       "his wife's people were there",
-      "his father wouldn't speak to him"
+      "his father didn't speak to him"
      ],
      "answer": 2
     },
     {
-     "q": "Who wrote the letter last year?",
+     "q": "Cé a scríobh an litir anuraidh?",
+     "en": "Who wrote the letter last year?",
      "options": [
+      "bean chéile an uncail",
+      "mac fir a raibh an bád aige",
+      "fear a bhí ag obair sa mhonarcha"
+     ],
+     "optionsEn": [
       "the uncle's wife",
       "the son of a man who had the boat",
-      "a worker in the factory"
+      "a man who worked in the factory"
      ],
      "answer": 1
     },
     {
-     "q": "Who does the uncle look like now?",
+     "q": "Cé leis a bhfuil dealramh ag an uncail anois?",
+     "en": "Who does the uncle look like now?",
      "options": [
+      "lena dheartháir",
+      "le mac an scríbhneora",
+      "lena athair"
+     ],
+     "optionsEn": [
       "his brother",
       "the writer's son",
       "his father"
@@ -2528,18 +2597,14 @@
      "answer": 2
     },
     {
-     "q": "In English: whose name is written under Úna on the boat?",
+     "q": "Cé a bhfuil a ainm scríofa faoi Úna ar an mbád?",
+     "en": "Whose name is written under Úna on the boat?",
      "accept": [
-      "the writer's son's",
-      "the writer's son",
-      "his son's",
-      "his son",
-      "the son's",
-      "Seosamh's",
+      "mac an scríbhneora",
       "Seosamh",
-      "Seosamh, the writer's son",
-      "the writer's son, Seosamh",
-      "the writer's son Seosamh"
+      "a mhac",
+      "an mac",
+      "Seosamh, mac an scríbhneora"
      ]
     }
    ]
@@ -2668,26 +2733,44 @@
    ],
    "questions": [
     {
-     "q": "What kind of fiddle player does the group want?",
+     "q": "Cén sórt fidléara atá ón ngrúpa?",
+     "en": "What kind of fiddle player does the group want?",
      "options": [
-      "one with a certificate",
-      "a patient one who can come every week",
-      "one who plays in hotels"
+      "duine a bhfuil teastas ceoil aige",
+      "duine foighneach atá saor gach seachtain",
+      "duine a sheinneann in óstáin mhóra"
+     ],
+     "optionsEn": [
+      "someone with a music certificate",
+      "a patient person who is free every week",
+      "someone who plays in big hotels"
      ],
      "answer": 1
     },
     {
-     "q": "Who is the choir looking for?",
+     "q": "Cé atá á lorg ag an gcór?",
+     "en": "Who is the choir looking for?",
      "options": [
-      "women who read music",
-      "anyone with a guitar",
-      "men with low voices"
+      "mná atá in ann ceol a léamh",
+      "duine ar bith a bhfuil giotár aige",
+      "fir a bhfuil guth íseal acu"
+     ],
+     "optionsEn": [
+      "women who can read music",
+      "anyone who has a guitar",
+      "men who have a low voice"
      ],
      "answer": 2
     },
     {
-     "q": "What do the young singer's housemates think?",
+     "q": "Cad a cheapann na daoine eile sa teach ina gcónaíonn an t-amhránaí óg?",
+     "en": "What do the other people in the house where the young singer lives think?",
      "options": [
+      "go bhfuil na hamhráin róshean",
+      "go bhfuil an guth ró-ard",
+      "go bhfuil an giotár ródhaor"
+     ],
+     "optionsEn": [
       "that the songs are too old",
       "that the voice is too loud",
       "that the guitar is too dear"
@@ -2695,31 +2778,43 @@
      "answer": 0
     },
     {
-     "q": "Why is everyone happy about the teacher's accordion?",
+     "q": "Cén fáth a bhfuil gach duine sásta faoi bhosca ceoil an mhúinteora?",
+     "en": "Why is everyone happy about the teacher's accordion?",
      "options": [
-      "it was cheap",
-      "nobody lives near enough to hear it",
+      "ní raibh sé daor",
+      "níl aon chomharsa aige",
+      "seinneann an múinteoir go maith"
+     ],
+     "optionsEn": [
+      "it wasn't dear",
+      "he has no neighbour",
       "the teacher plays well"
      ],
      "answer": 1
     },
     {
-     "q": "You're shy, you've just started an instrument and you play badly. Whom do you write to?",
+     "q": "Thosaigh tú ag seinm ceoil le déanaí, agus seinneann tú go dona. Cén fógra a d'fhreagrófá?",
+     "en": "You started playing music recently, and you play badly. Which notice would you answer?",
      "options": [
-      "the teacher",
-      "the choir",
-      "the group in the hotel"
+      "an ceann ón múinteoir",
+      "an ceann ón gcór",
+      "an ceann ón ngrúpa san óstán"
+     ],
+     "optionsEn": [
+      "the one from the teacher",
+      "the one from the choir",
+      "the one from the group in the hotel"
      ],
      "answer": 0
     },
     {
-     "q": "In English: what does the whistle player want to know about the woman?",
+     "q": "Cad ba mhaith leis an duine leis an bhfeadóg a fháil amach faoin mbean?",
+     "en": "What does the whistle player want to find out about the woman?",
      "accept": [
-      "her name",
-      "name",
-      "what her name is",
-      "her name is",
-      "who she is"
+      "a hainm",
+      "ainm",
+      "cén t-ainm atá uirthi",
+      "cé hí"
      ]
     }
    ]
@@ -2878,8 +2973,14 @@
    ],
    "questions": [
     {
-     "q": "Who did Treasa stay with at the weekend?",
+     "q": "Cé leis a bhfanadh Treasa ag an deireadh seachtaine?",
+     "en": "Who did Treasa stay with at the weekend?",
      "options": [
+      "lena huncail",
+      "lena seanmháthair",
+      "lena hathair"
+     ],
+     "optionsEn": [
       "her uncle",
       "her grandmother",
       "her father"
@@ -2887,17 +2988,29 @@
      "answer": 0
     },
     {
-     "q": "Who was the woman she called Mam?",
+     "q": "Cérbh í an bhean a dtugadh sí Mam uirthi?",
+     "en": "Who was the woman she called Mam?",
      "options": [
-      "her mother",
+      "a máthair féin",
+      "dara bean chéile a hathar",
+      "bean chéile a huncail"
+     ],
+     "optionsEn": [
+      "her own mother",
       "her father's second wife",
       "her uncle's wife"
      ],
      "answer": 2
     },
     {
-     "q": "Where did her brother live?",
+     "q": "Cá raibh a deartháir ina chónaí?",
+     "en": "Where did her brother live?",
      "options": [
+      "sa bhaile mór",
+      "in Albain",
+      "i gCeanada"
+     ],
+     "optionsEn": [
       "in the town",
       "in Scotland",
       "in Canada"
@@ -2905,42 +3018,67 @@
      "answer": 1
     },
     {
-     "q": "Who was the speaker in love with?",
+     "q": "Cé leis a raibh an bhean i ngrá?",
+     "en": "Who was the woman in love with?",
      "options": [
+      "fear ar chuala sí a litreacha",
+      "buachaill a bhí ar scoil léi",
+      "mac an uncail"
+     ],
+     "optionsEn": [
       "a man whose letters she heard",
-      "a boy at her school",
+      "a boy who was at school with her",
       "the uncle's son"
      ],
      "answer": 0
     },
     {
-     "q": "Why are the twenty letters still in a box?",
+     "q": "Cén fáth a bhfuil na litreacha a scríobh sí fós i mbosca?",
+     "en": "Why are the letters she wrote still in a box?",
      "options": [
+      "chuir Treasa ar ais iad",
+      "chuir a fear céile i bhfolach iad",
+      "níl seoladh Threasa aici"
+     ],
+     "optionsEn": [
       "Treasa sent them back",
       "her husband hid them",
-      "she has no address for Treasa"
+      "she hasn't Treasa's address"
      ],
      "answer": 2
     },
     {
-     "q": "What is the speaker's daughter called?",
+     "q": "Cén t-ainm atá ar a hiníon?",
+     "en": "What is her daughter called?",
      "options": [
-      "we aren't told",
+      "níl a fhios againn",
       "Treasa",
-      "she has her grandmother's name"
+      "an t-ainm a bhí ar a seanmháthair"
+     ],
+     "optionsEn": [
+      "we don't know",
+      "Treasa",
+      "her grandmother's name"
      ],
      "answer": 1
     },
     {
-     "q": "Why does she say nothing to the man who wrote the letters?",
+     "q": "Cén fáth nach ndéarfadh sí tada leis an bhfear?",
+     "en": "Why would she say nothing to the man?",
      "options": [
-      "she is angry with him",
+      "tá fearg uirthi leis",
+      "ceapann sí go bhfuil sé marbh",
+      "is dócha go bhfuil an bheirt acu pósta"
+     ],
+     "optionsEn": [
+      "she's angry with him",
       "she thinks he is dead",
-      "both of them are probably married now"
+      "both of them are probably married"
      ],
      "answer": 2
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

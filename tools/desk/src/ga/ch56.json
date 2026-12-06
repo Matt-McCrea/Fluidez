@@ -2174,53 +2174,89 @@
    ],
    "questions": [
     {
-     "q": "What does Fionnuala want Nina to do?",
+     "q": "Cad a iarrann Fionnuala ar Nina?",
+     "en": "What does Fionnuala ask Nina to do?",
      "options": [
+      "fanacht le foinse eile",
+      "an scéal a thabhairt do pháipéar eile",
+      "dearmad a dhéanamh ar an vóta go deo"
+     ],
+     "optionsEn": [
       "wait for a second source",
       "give the story to another paper",
-      "leave the vote alone for good"
+      "forget about the vote for good"
      ],
      "answer": 0
     },
     {
-     "q": "What do neither of them mention?",
+     "q": "Cad nach luann ceachtar acu?",
+     "en": "What does neither of them mention?",
      "options": [
-      "the copied page",
+      "an chóip den leathanach",
+      "fógraíocht na cuideachta",
+      "costas an pháipéir"
+     ],
+     "optionsEn": [
+      "the copy of the page",
       "the company's advertising",
       "the cost of the paper"
      ],
      "answer": 1
     },
     {
-     "q": "Why did the boats stop landing their crab in the town?",
+     "q": "Cén fáth ar stop na báid ag tabhairt portán isteach sa bhaile?",
+     "en": "Why did the boats stop bringing crab into the town?",
      "options": [
-      "the factory paid too little",
-      "there were no more crabs",
-      "the big boats had no place there"
+      "ní raibh an mhonarcha ag íoc a dhóthain",
+      "ní raibh portán ar bith fágtha",
+      "ní raibh áit ag na báid mhóra ag an gcé"
+     ],
+     "optionsEn": [
+      "the factory was paying too little",
+      "there were no crabs left",
+      "the big boats had no place at the pier"
      ],
      "answer": 2
     },
     {
-     "q": "How does Micheál answer the woman?",
+     "q": "Conas a fhreagraíonn Micheál an bhean?",
+     "en": "How does Micheál answer the woman?",
      "options": [
-      "he is honest that he can't help with the rent",
+      "insíonn sé an fhírinne: níl an t-airgead aige",
+      "geallann sé an t-airgead di",
+      "deir sé léi an páipéar a shíniú"
+     ],
+     "optionsEn": [
+      "he tells the truth: he hasn't got the money",
       "he promises her the money",
       "he tells her to sign the paper"
      ],
      "answer": 0
     },
     {
-     "q": "What does the young man want Nina to report?",
+     "q": "Cad a iarrann an fear óg ar Nina a scríobh síos?",
+     "en": "What does the young man ask Nina to write down?",
      "options": [
+      "go bhfuil an ceart ag Micheál",
+      "go bhféadfadh an ché nua na poist a shábháil",
+      "gur shínigh sé an páipéar cheana"
+     ],
+     "optionsEn": [
       "that Micheál is right",
-      "that the plan might have saved the jobs",
-      "that he has signed already"
+      "that the new pier could have saved the jobs",
+      "that he has signed the paper already"
      ],
      "answer": 1
     },
     {
-     "q": "What did Seán do at the meeting in March?",
+     "q": "Cad a rinne Seán ag an gcruinniú i mí an Mhárta?",
+     "en": "What did Seán do at the meeting in March?",
      "options": [
+      "vótáil sé in aghaidh an choinníll",
+      "labhair sé ar son na cuideachta",
+      "chuidigh sé leis an gcoinníoll"
+     ],
+     "optionsEn": [
       "he voted against the condition",
       "he spoke for the company",
       "he seconded the condition"
@@ -2228,25 +2264,29 @@
      "answer": 2
     },
     {
-     "q": "Why did he take the company's money?",
+     "q": "Cén fáth ar ghlac sé airgead na cuideachta?",
+     "en": "Why did he take the company's money?",
      "options": [
-      "he needed it to pay the bank",
+      "bhí air an banc a íoc",
+      "d'athraigh sé a intinn faoin gcé",
+      "theastaigh uaidh an baile a fhágáil"
+     ],
+     "optionsEn": [
+      "he had to pay the bank",
       "he had changed his mind about the pier",
       "he wanted to leave the town"
      ],
      "answer": 0
     },
     {
-     "q": "In English: whose cup is he drying?",
+     "q": "Cé leis an cupán atá á thriomú aige?",
+     "en": "Whose cup is he drying?",
      "accept": [
-      "Nina's",
-      "Nina's cup",
-      "Ninas",
-      "it is Nina's",
-      "it's Nina's",
-      "hers",
-      "her own cup",
-      "her cup"
+      "le Nina",
+      "Nina",
+      "is le Nina é",
+      "cupán Nina",
+      "a cupán féin"
      ]
     }
    ]
@@ -2363,8 +2403,14 @@
    ],
    "questions": [
     {
-     "q": "Both papers agree on one thing. What?",
+     "q": "Aontaíonn an bhileog agus an litir faoi rud amháin. Cad é?",
+     "en": "The leaflet and the letter agree about one thing. What?",
      "options": [
+      "cén fáth ar dúnadh an mhonarcha",
+      "coicís pá in aghaidh na bliana",
+      "cad a tharla Dé Céadaoin"
+     ],
+     "optionsEn": [
       "why the factory closed",
       "a fortnight's pay per year",
       "what happened on Wednesday"
@@ -2372,17 +2418,29 @@
      "answer": 1
     },
     {
-     "q": "What does the leaflet say the form would cost a worker?",
+     "q": "Dar leis an mbileog, cad a chaillfeadh oibrí dá síneodh sé an fhoirm?",
+     "en": "According to the leaflet, what would a worker lose if he signed the form?",
      "options": [
+      "an ceart dul chun dlí",
+      "post i Ros an Mhíl",
+      "seachtain pá"
+     ],
+     "optionsEn": [
       "the right to go to law",
-      "a place in Ros an Mhíl",
+      "a job in Ros an Mhíl",
       "a week's pay"
      ],
      "answer": 0
     },
     {
-     "q": "Why does the leaflet mention Galway?",
+     "q": "Cén fáth a luann an bhileog Gaillimh?",
+     "en": "Why does the leaflet mention Galway?",
      "options": [
+      "tá an mhonarcha ag bogadh ann",
+      "tá bus ar fáil as sin",
+      "fuair na hoibrithe ansin níos mó"
+     ],
+     "optionsEn": [
       "the factory is moving there",
       "there is a bus from there",
       "the workers there got more"
@@ -2390,8 +2448,14 @@
      "answer": 2
     },
     {
-     "q": "What does the letter add that the leaflet leaves out?",
+     "q": "Cad a luann an litir nach luann an bhileog?",
+     "en": "What does the letter mention that the leaflet leaves out?",
      "options": [
+      "an bónas",
+      "an dáta",
+      "an obair i Ros an Mhíl"
+     ],
+     "optionsEn": [
       "the bonus",
       "the date",
       "the work in Ros an Mhíl"
@@ -2399,17 +2463,29 @@
      "answer": 0
     },
     {
-     "q": "Who can get the package, according to the letter?",
+     "q": "Dar leis an litir, cé a gheobhaidh an pacáiste?",
+     "en": "According to the letter, who will get the package?",
      "options": [
+      "na tríocha oibrí ar fad",
+      "an fiche oibrí lánaimseartha",
+      "an deichniúr a bhí ag obair don samhradh"
+     ],
+     "optionsEn": [
       "all thirty workers",
       "the twenty full-time workers",
-      "the ten summer workers"
+      "the ten who were working for the summer"
      ],
      "answer": 1
     },
     {
-     "q": "What reason does the company give for closing?",
+     "q": "Cén chúis a thugann an chuideachta leis an dúnadh?",
+     "en": "What reason does the company give for the closure?",
      "options": [
+      "an stailc",
+      "praghas na bportán",
+      "tá an ché róbheag"
+     ],
+     "optionsEn": [
       "the strike",
       "the price of crab",
       "the pier is too small"
@@ -2417,12 +2493,14 @@
      "answer": 2
     },
     {
-     "q": "In English: how many jobs are there in Ros an Mhíl?",
+     "q": "Cé mhéad post atá le líonadh i Ros an Mhíl?",
+     "en": "How many jobs are to be filled in Ros an Mhíl?",
      "accept": [
-      "six",
+      "sé",
+      "sé cinn",
       "6",
-      "six jobs",
-      "6 jobs"
+      "sé phost",
+      "6 phost"
      ]
     }
    ]
@@ -2438,12 +2516,24 @@
       "en": "I have been working as a mediator for fifteen years."
      },
      {
+      "x": "Oibrím le ceardchumainn agus le lucht bainistíochta, le comharsana a bhfuil achrann eatarthu, agus le teaghlaigh nach bhfuil ag labhairt le chéile.",
+      "en": "I work with trade unions and management, with neighbours who have quarrelled, and with families who aren't speaking to one another."
+     },
+     {
       "x": "Is annamh a athraíonn duine a intinn toisc gur chaill sé argóint.",
       "en": "A person rarely changes his mind because he lost an argument."
      },
      {
       "x": "Athraíonn sé í tar éis do dhuine eile éisteacht leis.",
       "en": "He changes it after someone else has listened to him."
+     },
+     {
+      "x": "Ní hé an duine is cliste sa seomra a bhuann, ach an duine is fearr a éisteann.",
+      "en": "It isn't the cleverest person in the room who wins, but the person who listens best."
+     },
+     {
+      "x": "Seo iad na seacht gcomhairle is fearr atá agam, agus is ó mo bhotúin féin a d'fhoghlaim mé a bhformhór.",
+      "en": "Here are the seven best pieces of advice I have, and I learnt most of them from my own mistakes."
      }
     ],
     [
@@ -2464,12 +2554,30 @@
       "en": "Ask him to explain the matter, but don't ask him to defend himself."
      },
      {
+      "x": "Ní éisteann duine ar bith fad is atá sé á chosaint féin.",
+      "en": "Nobody listens while he is defending himself."
+     },
+     {
+      "x": "Fiafraigh de: Cad a theastaíonn uait anois? Ná fiafraigh de: Cén fáth a ndearna tú é sin?",
+      "en": "Ask him: What do you want now? Don't ask him: Why did you do that?"
+     }
+    ],
+    [
+     {
       "x": "A trí: géill rud éigin.",
       "en": "Three: give way on something."
      },
      {
       "x": "Is éard is comhréiteach ann ná dhá ghéilleadh, agus is fearr duit tosú leis an gceann beag.",
       "en": "A compromise is two concessions, and you had better start with the small one."
+     },
+     {
+      "x": "Má ghéilleann tusa ar dtús, is éasca don duine eile an rud céanna a dhéanamh.",
+      "en": "If you give way first, it is easier for the other person to do the same."
+     },
+     {
+      "x": "Ná geall rud nach féidir leat a thabhairt, áfach: is measa gealltanas briste ná gan aon ghealltanas.",
+      "en": "Don't promise something you can't give, however: a broken promise is worse than no promise."
      }
     ],
     [
@@ -2482,13 +2590,19 @@
       "en": "You can force a person to sign a form, but you can't force him to believe it."
      },
      {
+      "x": "Agus an rud a shínítear faoi bhagairt, ní sheasann sé i bhfad.",
+      "en": "And what is signed under a threat doesn't last long."
+     },
+     {
       "x": "Bhí aithne agam ar bhainisteoir a bhagair an áit a dhúnadh mura nglacfaí lena phlean.",
       "en": "I knew a manager who threatened to close the place if his plan wasn't accepted."
      },
      {
       "x": "Ghlac gach duine leis, agus faoi Nollaig bhí na hoibrithe ab fhearr imithe.",
       "en": "Everyone accepted it, and by Christmas the best workers were gone."
-     },
+     }
+    ],
+    [
      {
       "x": "A cúig: labhair fút féin.",
       "en": "Five: talk about yourself."
@@ -2496,6 +2610,14 @@
      {
       "x": "Ná habair: Ní éisteann tusa riamh. Abair: Ba mhaith liom go n-éistfeá liom.",
       "en": "Don't say: You never listen. Say: I'd like you to listen to me."
+     },
+     {
+      "x": "Is féidir le duine argóint a dhéanamh faoina ndearna sé, ach ní féidir leis argóint a dhéanamh faoin rud a bhraitheann tusa.",
+      "en": "A person can argue about what he did, but he can't argue about what you feel."
+     },
+     {
+      "x": "Agus nuair nach mbíonn air é féin a chosaint, bíonn sé in ann éisteacht.",
+      "en": "And when he doesn't have to defend himself, he is able to listen."
      }
     ],
     [
@@ -2512,18 +2634,30 @@
       "en": "Whoever agrees quickly backs out quickly too."
      },
      {
+      "x": "Seasann cinneadh a dhéantar an lá dár gcionn níos faide.",
+      "en": "A decision made the next day lasts longer."
+     },
+     {
       "x": "A seacht: fág an cinneadh faoi.",
       "en": "Seven: leave the decision to him."
      },
      {
       "x": "Nuair a deir duine gurbh é féin a smaoinigh ar an réiteach, ná ceartaigh é.",
       "en": "When a person says that it was he himself who thought of the solution, don't correct him."
+     },
+     {
+      "x": "Is cuma cé leis an smaoineamh, fad is a chuirtear i bhfeidhm é.",
+      "en": "It doesn't matter whose idea it is, as long as it is put into practice."
      }
     ],
     [
      {
       "x": "Uair amháin tháinig beirt deartháireacha chugam nár labhair le chéile le dhá bhliain déag de bharr geata.",
       "en": "Once two brothers came to me who hadn't spoken to one another for twelve years because of a gate."
+     },
+     {
+      "x": "D'fhág duine acu an geata idir an dá fheirm ar oscailt oíche amháin, agus chuaigh caoirigh an duine eile amach ar an mbóthar.",
+      "en": "One of them left the gate between the two farms open one night, and the other one's sheep went out on the road."
      },
      {
       "x": "D'iarr mé orthu gan an geata a lua ar feadh uair an chloig, agus labhair siad faoina máthair.",
@@ -2541,6 +2675,24 @@
       "x": "Cinnte, arsa mise.",
       "en": "Certainly, I said."
      }
+    ],
+    [
+     {
+      "x": "Ní réiteoidh na comhairlí seo gach aighneas, ar ndóigh.",
+      "en": "These pieces of advice won't settle every dispute, of course."
+     },
+     {
+      "x": "Uaireanta bíonn an difríocht idir an dá thaobh rómhór, agus níl le déanamh ach cinneadh an eadránaí a iarraidh.",
+      "en": "Sometimes the difference between the two sides is too great, and all you can do is ask for the arbitrator's decision."
+     },
+     {
+      "x": "Ach is minic a chonaic mé beirt a tháinig isteach ar buile ag imeacht le chéile, agus iad ag caint faoin aimsir.",
+      "en": "But I have often seen two people who came in furious leaving together, talking about the weather."
+     },
+     {
+      "x": "Ní réitíonn sé sin an t-aighneas, ach is tús é.",
+      "en": "That doesn't settle the dispute, but it's a start."
+     }
     ]
    ],
    "gloss": [
@@ -2555,71 +2707,234 @@
     {
      "x": "arsa mise",
      "en": "I said"
+    },
+    {
+     "x": "botún, pl. botúin",
+     "en": "mistake"
+    },
+    {
+     "x": "gealltanas",
+     "en": "promise"
+    },
+    {
+     "x": "is measa",
+     "en": "is worse"
+    },
+    {
+     "x": "locht",
+     "en": "fault"
+    },
+    {
+     "x": "mill",
+     "en": "ruin"
+    },
+    {
+     "x": "faoina ndearna sé",
+     "en": "about what he did"
+    },
+    {
+     "x": "braith",
+     "en": "feel"
+    },
+    {
+     "x": "an lá dár gcionn",
+     "en": "the next day"
+    },
+    {
+     "x": "caora, pl. caoirigh",
+     "en": "sheep"
+    },
+    {
+     "x": "ag gáire",
+     "en": "laughing"
+    },
+    {
+     "x": "ar buile",
+     "en": "furious"
     }
    ],
    "questions": [
     {
-     "q": "When, in the writer's experience, do people change their minds?",
+     "q": "Cén t-alt ina moltar duit scéal an duine eile a rá ar ais leis?",
+     "en": "Which paragraph advises you to tell the other person's story back to him?",
      "options": [
-      "when they lose an argument",
-      "when somebody has listened to them",
-      "when they have had a rest"
+      "Alt 2",
+      "Alt 3",
+      "Alt 5",
+      "Alt 7"
      ],
-     "answer": 1
-    },
-    {
-     "q": "What should you not ask the other person to do?",
-     "options": [
-      "explain the matter",
-      "say it again",
-      "defend himself"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What happened to the manager who threatened people?",
-     "options": [
-      "he lost his best workers",
-      "he had to close the place",
-      "his plan was refused"
+     "optionsEn": [
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 5",
+      "Paragraph 7"
      ],
      "answer": 0
     },
     {
-     "q": "What should you say instead of You never listen?",
+     "q": "Cén t-alt ina ndeirtear gur cuma cé a smaoinigh ar an réiteach?",
+     "en": "Which paragraph says that it doesn't matter who thought of the solution?",
      "options": [
-      "what the other person said",
-      "what you would like",
-      "what others think"
+      "Alt 1",
+      "Alt 4",
+      "Alt 6",
+      "Alt 8"
      ],
-     "answer": 1
-    },
-    {
-     "q": "Why should you not hurry someone to agree?",
-     "options": [
-      "he may ask for more",
-      "you may be tired yourself",
-      "he may change his mind as fast"
+     "optionsEn": [
+      "Paragraph 1",
+      "Paragraph 4",
+      "Paragraph 6",
+      "Paragraph 8"
      ],
      "answer": 2
     },
     {
-     "q": "How did the brothers begin to talk?",
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: Ní réitítear gach rud?",
+     "en": "Which paragraph would this title fit best: Not everything is settled?",
      "options": [
-      "they spoke of something else",
-      "they looked at the gate together",
-      "their mother asked them to"
+      "Alt 3",
+      "Alt 5",
+      "Alt 7",
+      "Alt 8"
+     ],
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 5",
+      "Paragraph 7",
+      "Paragraph 8"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "en": "Which sentence goes in gap A?",
+     "options": [
+      "Ná lig don duine eile labhairt go dtí go mbeidh do scéal féin inste agat.",
+      "Nuair a chloiseann sé a scéal féin uait, tuigeann sé gur éist tú, agus bíonn sé níos sásta éisteacht leatsa ansin.",
+      "Faoi dheireadh na huaire sin, bhí an bheirt acu ag gáire faoi rud éigin a dúirt sí leo nuair a bhí siad óg.",
+      "Ní raibh aon locht ar an bplean féin; ba í an bhagairt a mhill é."
+     ],
+     "optionsEn": [
+      "Don't let the other person speak until you have told your own story.",
+      "When he hears his own story from you, he understands that you listened, and he is more willing to listen to you then.",
+      "By the end of that hour, the two of them were laughing about something she had said to them when they were young.",
+      "There was nothing wrong with the plan itself; it was the threat that ruined it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "en": "Which sentence goes in gap B?",
+     "options": [
+      "Faoi dheireadh na huaire sin, bhí an bheirt acu ag gáire faoi rud éigin a dúirt sí leo nuair a bhí siad óg.",
+      "Ná lig don duine eile labhairt go dtí go mbeidh do scéal féin inste agat.",
+      "Nuair a chloiseann sé a scéal féin uait, tuigeann sé gur éist tú, agus bíonn sé níos sásta éisteacht leatsa ansin.",
+      "Ní raibh aon locht ar an bplean féin; ba í an bhagairt a mhill é."
+     ],
+     "optionsEn": [
+      "By the end of that hour, the two of them were laughing about something she had said to them when they were young.",
+      "Don't let the other person speak until you have told your own story.",
+      "When he hears his own story from you, he understands that you listened, and he is more willing to listen to you then.",
+      "There was nothing wrong with the plan itself; it was the threat that ruined it."
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "en": "Which sentence goes in gap C?",
+     "options": [
+      "Faoi dheireadh na huaire sin, bhí an bheirt acu ag gáire faoi rud éigin a dúirt sí leo nuair a bhí siad óg.",
+      "Ní raibh aon locht ar an bplean féin; ba í an bhagairt a mhill é.",
+      "Ná lig don duine eile labhairt go dtí go mbeidh do scéal féin inste agat.",
+      "Nuair a chloiseann sé a scéal féin uait, tuigeann sé gur éist tú, agus bíonn sé níos sásta éisteacht leatsa ansin."
+     ],
+     "optionsEn": [
+      "By the end of that hour, the two of them were laughing about something she had said to them when they were young.",
+      "There was nothing wrong with the plan itself; it was the threat that ruined it.",
+      "Don't let the other person speak until you have told your own story.",
+      "When he hears his own story from you, he understands that you listened, and he is more willing to listen to you then."
      ],
      "answer": 0
     },
     {
-     "q": "Which piece of advice does the writer follow at the end?",
+     "q": "Cé chomh fada is a bhí na deartháireacha gan labhairt le chéile?",
+     "en": "How long had the brothers not spoken to each other?",
      "options": [
+      "cúig bliana déag",
+      "dhá bhliain déag",
+      "uair an chloig"
+     ],
+     "optionsEn": [
+      "fifteen years",
+      "twelve years",
+      "an hour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cén fáth a n-insíonn an scríbhneoir scéal an bhainisteora?",
+     "en": "Why does the writer tell the story of the manager?",
+     "options": [
+      "le taispeáint go raibh an plean go dona",
+      "le rá go raibh na hoibrithe falsa",
+      "le taispeáint nach n-oibríonn bagairt"
+     ],
+     "optionsEn": [
+      "to show that the plan was bad",
+      "to say that the workers were lazy",
+      "to show that threats don't work"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cén chomhairle a leanann an scríbhneoir féin ag deireadh scéal na ndeartháireacha?",
+     "en": "Which piece of advice does the writer follow himself at the end of the brothers' story?",
+     "options": [
+      "an seachtú ceann",
+      "an chéad cheann",
+      "an ceathrú ceann"
+     ],
+     "optionsEn": [
+      "the seventh",
       "the first",
-      "the fourth",
-      "the seventh"
+      "the fourth"
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn: socrú ina ngéilleann gach taobh rud éigin?",
+     "en": "Which word in the text means: an agreement in which each side gives way on something?",
+     "options": [
+      "cinneadh",
+      "comhréiteach",
+      "réiteach",
+      "bagairt"
+     ],
+     "optionsEn": [
+      "cinneadh",
+      "comhréiteach",
+      "réiteach",
+      "bagairt"
+     ],
+     "answer": 1
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 2
+    },
+    {
+     "id": "B",
+     "para": 4,
+     "at": 5
+    },
+    {
+     "id": "C",
+     "para": 7,
+     "at": 3
     }
    ]
   }
@@ -2747,8 +3062,14 @@
    ],
    "questions": [
     {
-     "q": "What did the union refuse?",
+     "q": "Cén tairiscint ar dhiúltaigh an ceardchumann di?",
+     "en": "Which offer did the union refuse?",
      "options": [
+      "sé faoin gcéad le hobair Domhnaigh",
+      "ocht faoin gcéad gan obair Domhnaigh",
+      "deich faoin gcéad gach dara bliain"
+     ],
+     "optionsEn": [
       "six per cent with Sunday work",
       "eight per cent with no Sunday work",
       "ten per cent every second year"
@@ -2756,8 +3077,14 @@
      "answer": 0
     },
     {
-     "q": "Who has not yet answered the mediator?",
+     "q": "Cé nár thug freagra don idirghabhálaí fós?",
+     "en": "Who has not answered the mediator yet?",
      "options": [
+      "an ceardchumann",
+      "na paisinéirí",
+      "an chuideachta"
+     ],
+     "optionsEn": [
       "the union",
       "the passengers",
       "the company"
@@ -2765,8 +3092,14 @@
      "answer": 2
     },
     {
-     "q": "How many jobs from the crab factory could be saved?",
+     "q": "Cé mhéad post ón monarcha portán a d'fhéadfaí a shábháil?",
+     "en": "How many jobs from the crab factory could be saved?",
      "options": [
+      "tríocha",
+      "sé cinn",
+      "ceithre cinn is fiche"
+     ],
+     "optionsEn": [
       "thirty",
       "six",
       "twenty-four"
@@ -2774,8 +3107,14 @@
      "answer": 1
     },
     {
-     "q": "What does the union say about Wednesday's meeting?",
+     "q": "Cad a deir an ceardchumann faoi chruinniú Dé Céadaoin?",
+     "en": "What does the union say about Wednesday's meeting?",
      "options": [
+      "níor tugadh cuireadh dó",
+      "dhiúltaigh sé dul ann",
+      "chuaigh sé ann, ach níor tháinig aon duine"
+     ],
+     "optionsEn": [
       "it was not invited",
       "it refused to go",
       "it went, but nobody came"
@@ -2783,8 +3122,14 @@
      "answer": 0
     },
     {
-     "q": "What did six workers do?",
+     "q": "Cad a rinne seisear oibrithe?",
+     "en": "What did six workers do?",
      "options": [
+      "fuair siad poist nua",
+      "chuaigh siad isteach sa cheardchumann",
+      "ní dhearna siad mar a mhol Micheál"
+     ],
+     "optionsEn": [
       "they got new jobs",
       "they joined the union",
       "they went against Micheál's advice"
@@ -2792,8 +3137,14 @@
      "answer": 2
     },
     {
-     "q": "How many people will work in the new factory when it opens?",
+     "q": "Cé mhéad duine a bheidh ag obair sa mhonarcha nua nuair a osclófar í?",
+     "en": "How many people will work in the new factory when it opens?",
      "options": [
+      "caoga",
+      "fiche",
+      "tríocha"
+     ],
+     "optionsEn": [
       "fifty",
       "twenty",
       "thirty"
@@ -2801,8 +3152,14 @@
      "answer": 1
     },
     {
-     "q": "Who was refused permission?",
+     "q": "Cé nach bhfuair cead?",
+     "en": "Who did not get permission?",
      "options": [
+      "an chuideachta nua",
+      "na tuismitheoirí",
+      "an scoil"
+     ],
+     "optionsEn": [
       "the new company",
       "the parents",
       "the school"
@@ -2810,17 +3167,210 @@
      "answer": 0
     },
     {
-     "q": "In English: where will the new factory be?",
+     "q": "Ní bheidh an mhonarcha nua in aice leis an scoil. Cá mbeidh sí?",
+     "en": "The new factory won't be beside the school. Where will it be?",
      "accept": [
-      "on the other side of the river",
-      "the other side of the river",
-      "across the river",
-      "over the river",
-      "beyond the river",
-      "other side of the river"
+      "ar an taobh eile den abhainn",
+      "an taobh eile den abhainn",
+      "taobh eile den abhainn",
+      "trasna na habhann",
+      "ar an taobh thall den abhainn"
      ]
     }
-   ]
+   ],
+   "once": true
+  },
+  {
+   "id": "b2-10-h2",
+   "title": "An stailc sa mhonarcha cniotála",
+   "band": "B2",
+   "kind": "talk",
+   "speakersNote": "Pádraic, a retired union representative, on local radio",
+   "paras": [
+    [
+     {
+      "x": "Tráthnóna maith daoibh. Pádraic is ainm dom, agus bhí mé i m'ionadaí ceardchumainn sa mhonarcha cniotála anseo ar feadh fiche bliain.",
+      "en": "Good evening. My name is Pádraic, and I was a union representative in the knitting factory here for twenty years.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "D'iarr Nina orm labhairt libh faoin stailc a bhí againn sa bhliain 1983, ós rud é go bhfuil an baile ag caint ar stailceanna arís.",
+      "en": "Nina asked me to talk to you about the strike we had in 1983, since the town is talking about strikes again.",
+      "s": "Pádraic"
+     }
+    ],
+    [
+     {
+      "x": "Bhí ceithre chéad duine ag obair sa mhonarcha an uair sin, mná den chuid is mó.",
+      "en": "Four hundred people worked in the factory then, women mostly.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Ní raibh ardú pá faighte acu le sé bliana, agus nuair a d'iarramar ar an mbainisteoir suí síos linn, dhiúltaigh sé.",
+      "en": "They hadn't had a pay rise for six years, and when we asked the manager to sit down with us, he refused.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Chinneamar ar dhul ar stailc i mí Feabhra, agus sneachta ar an talamh.",
+      "en": "We decided to go on strike in February, with snow on the ground.",
+      "s": "Pádraic"
+     }
+    ],
+    [
+     {
+      "x": "Ní raibh sé éasca. Bhí clann ag a bhformhór, agus gan pá ag teacht isteach.",
+      "en": "It wasn't easy. Most of them had children, and no pay coming in.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Thug na feirmeoirí prátaí agus bainne dúinn, agus thug an siopa earraí dúinn ar cairde.",
+      "en": "The farmers gave us potatoes and milk, and the shop gave us goods on credit.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Ach tar éis cúig seachtaine, bhí cuid de na hoibrithe ag iarraidh dul ar ais ag obair.",
+      "en": "But after five weeks, some of the workers wanted to go back to work.",
+      "s": "Pádraic"
+     }
+    ],
+    [
+     {
+      "x": "Ba í Peig Ní Mhaoláin a choinnigh le chéile sinn.",
+      "en": "It was Peig Ní Mhaoláin who kept us together.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Ní raibh sí ach fiche bliain d'aois, ach sheas sí ar bhosca ag an ngeata gach maidin agus d'impigh sí orainn gan géilleadh.",
+      "en": "She was only twenty, but she stood on a box at the gate every morning and begged us not to give in.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Má ghéillimid anois, a deireadh sí, ní éistfidh siad linn go deo arís.",
+      "en": "If we give in now, she used to say, they will never listen to us again.",
+      "s": "Pádraic"
+     }
+    ],
+    [
+     {
+      "x": "Sa deireadh tháinig idirghabhálaí ó Bhaile Átha Cliath, agus thug sé an dá thaobh chuig an mbord céanna.",
+      "en": "In the end a mediator came from Dublin, and he brought the two sides to the same table.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Thairg an bainisteoir seacht faoin gcéad, agus ghlacamar leis, ar choinníoll nach scaoilfí duine ar bith a bhí ar stailc.",
+      "en": "The manager offered seven per cent, and we accepted it, on condition that nobody who had been on strike would be let go.",
+      "s": "Pádraic"
+     }
+    ],
+    [
+     {
+      "x": "Ní insím an scéal seo daoibh chun a rá libh dul ar stailc.",
+      "en": "I'm not telling you this story to tell you to go on strike.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Insím é ionas go mbeidh a fhios agaibh gur buadh an stailc sin toisc gur fhan daoine le chéile, agus ní toisc go raibh an ceart againn.",
+      "en": "I tell it so that you will know that that strike was won because people stayed together, and not because we were right.",
+      "s": "Pádraic"
+     },
+     {
+      "x": "Agus is í Peig a chuir é sin ina luí orainn.",
+      "en": "And it was Peig who convinced us of that.",
+      "s": "Pádraic"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ionadaí ceardchumainn",
+     "en": "union representative"
+    },
+    {
+     "x": "monarcha cniotála",
+     "en": "knitting factory"
+    },
+    {
+     "x": "earraí",
+     "en": "goods"
+    },
+    {
+     "x": "ar cairde",
+     "en": "on credit"
+    },
+    {
+     "x": "a deireadh sí",
+     "en": "she used to say"
+    },
+    {
+     "x": "buaigh, buadh",
+     "en": "win, was won"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bhí an stailc ann sa bhliain ______.",
+     "en": "Gap: the strike was in ______.",
+     "accept": [
+      "1983",
+      "naoi déag ochtó a trí"
+     ]
+    },
+    {
+     "q": "Bhí ______ duine ag obair sa mhonarcha an uair sin.",
+     "en": "Gap: ______ people worked in the factory then.",
+     "accept": [
+      "ceithre chéad",
+      "400"
+     ]
+    },
+    {
+     "q": "Chuaigh siad ar stailc i mí ______.",
+     "en": "Gap: they went on strike in ______.",
+     "accept": [
+      "Feabhra"
+     ]
+    },
+    {
+     "q": "Thug na feirmeoirí ______ agus bainne dóibh.",
+     "en": "Gap: the farmers gave them ______ and milk.",
+     "accept": [
+      "prátaí"
+     ]
+    },
+    {
+     "q": "Tar éis ______, bhí cuid de na hoibrithe ag iarraidh dul ar ais ag obair.",
+     "en": "Gap: after ______, some of the workers wanted to go back to work.",
+     "accept": [
+      "cúig seachtaine",
+      "5 seachtaine"
+     ]
+    },
+    {
+     "q": "Ba í ______ a choinnigh le chéile iad.",
+     "en": "Gap: it was ______ who kept them together.",
+     "accept": [
+      "Peig Ní Mhaoláin",
+      "Peig"
+     ]
+    },
+    {
+     "q": "Tháinig idirghabhálaí ó ______.",
+     "en": "Gap: a mediator came from ______.",
+     "accept": [
+      "Bhaile Átha Cliath",
+      "Baile Átha Cliath"
+     ]
+    },
+    {
+     "q": "Thairg an bainisteoir ______ faoin gcéad.",
+     "en": "Gap: the manager offered ______ per cent.",
+     "accept": [
+      "seacht",
+      "7"
+     ]
+    }
+   ],
+   "once": true
   }
  ],
  "dictation": [
@@ -3428,6 +3978,38 @@
       {
        "x": "Nach fiú duit triail a bhaint as?",
        "en": "Isn't it worth your while to try it?"
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu bealach is fearr chun aighneas oibre a réiteach, dar leat, agus cén fáth?",
+     "en": "Picture 1: workers with placards on a picket line at a factory gate in the rain. Picture 2: the union and the management sitting at one table with a mediator, cups of tea in front of them. Compare them. Which is the better way to settle a dispute at work, in your opinion, and why?",
+     "s": "Fionnuala",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá na hoibrithe ar stailc ag geata na monarchan, agus é ag cur báistí.",
+       "en": "In the first picture the workers are on strike at the factory gate, and it's raining."
+      },
+      {
+       "x": "Is é an buntáiste atá ag stailc ná go gcloiseann gach duine faoin aighneas.",
+       "en": "The advantage of a strike is that everybody hears about the dispute."
+      },
+      {
+       "x": "Ar an taobh eile, ní fhaigheann na hoibrithe pá fad is atá siad ar an bpicéad.",
+       "en": "On the other hand, the workers get no pay while they're on the picket."
+      },
+      {
+       "x": "Sa dara pictiúr tá an dá thaobh ag caint le chéile, agus is fearr liom é sin, cé go dtógann sé níos mó ama.",
+       "en": "In the second picture the two sides are talking to each other, and I prefer that, although it takes more time."
+      },
+      {
+       "x": "Uaireanta, áfach, ní thagann lucht bainistíochta chuig an mbord go dtí go mbíonn stailc ann.",
+       "en": "Sometimes, however, management don't come to the table until there is a strike."
       }
      ]
     }

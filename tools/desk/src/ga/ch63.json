@@ -2590,68 +2590,104 @@
    ],
    "questions": [
     {
-     "q": "In what way does Cathal go to the university?",
+     "q": "Cén ról atá ag Cathal nuair a théann sé go dtí an ollscoil?",
      "options": [
+      "oifigeach de chuid na comhairle",
+      "duine príobháideach ar a lá saor",
+      "finné ón gcruinniú"
+     ],
+     "answer": 1,
+     "en": "In what role does Cathal go to the university?",
+     "optionsEn": [
       "as an officer of the council",
       "as a private person on his day off",
       "as a witness from the meeting"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What can Oisín say about the notebook and the list?",
+     "q": "Cad is féidir le hOisín a rá faoin leabhar nótaí agus faoin liosta?",
      "options": [
+      "scríobh an duine céanna iad",
+      "cóipeáladh iad ó leathanach amháin",
+      "scríobhadh iad sa tseachtain chéanna"
+     ],
+     "answer": 2,
+     "en": "What can Oisín say about the notebook and the list?",
+     "optionsEn": [
       "the same person wrote them",
       "they were copied from one page",
       "they were written in the same week"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What is the matter with the line that Cathal draws?",
+     "q": "Cad atá cearr leis an líne a tharraingíonn Cathal?",
      "options": [
+      "téann sí tríd an móinéar ó cheann ceann",
+      "tá sí níos giorra ná mar a deir an plean",
+      "tá sí taobh amuigh den bhá"
+     ],
+     "answer": 0,
+     "en": "What is the matter with the line that Cathal draws?",
+     "optionsEn": [
       "it goes right through the meadow",
       "it is shorter than the plan says",
       "it is outside the bay"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "How does Úna know when the divers went down?",
+     "q": "Conas atá a fhios ag Úna cathain a chuaigh na tumadóirí síos?",
      "options": [
+      "tá sé ina tuarascáil",
+      "is í féin a bhí ag tiomáint an bháid",
+      "tá an dáta ag Cathal ina mhála"
+     ],
+     "answer": 1,
+     "en": "How does Úna know when the divers went down?",
+     "optionsEn": [
       "it is in her report",
       "she was driving the boat",
       "Cathal has the date in his bag"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Why did Ciarán want the survey?",
+     "q": "Cén fáth ar theastaigh an suirbhé ó Chiarán?",
      "options": [
+      "d'iarr an ciste é",
+      "dúirt an chuideachta leis é a cheannach",
+      "bádh a athair ann"
+     ],
+     "answer": 2,
+     "en": "Why did Ciarán want the survey?",
+     "optionsEn": [
       "the fund asked for it",
       "the company told him to buy it",
       "his father was drowned there"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What makes Nina doubt again at the very end?",
+     "q": "Cad a chuireann amhras ar Nina arís ag an deireadh ar fad?",
      "options": [
-      "he is on the phone at once",
+      "tá an fón ina lámh aige cheana féin",
+      "tá an solas múchta aige",
+      "tá an pictiúr bainte den bhalla aige"
+     ],
+     "answer": 0,
+     "en": "What makes Nina doubt again at the very end?",
+     "optionsEn": [
+      "he already has the phone in his hand",
       "he has put out the light",
       "he has taken the picture down"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "In English: how long does Ciarán ask her to wait?",
+     "q": "Cá fhad a iarrann Ciarán uirthi fanacht?",
      "accept": [
-      "one day",
-      "a day",
-      "1 day",
-      "one day before she prints it",
-      "a single day"
-     ]
+      "lá amháin",
+      "aon lá amháin",
+      "lá",
+      "1 lá"
+     ],
+     "en": "How long does Ciarán ask her to wait?"
     }
    ]
   }
@@ -2678,6 +2714,28 @@
      {
       "x": "De réir eolaithe, d'fhás a shinsir ar an talamh uair amháin, agus d'fhill siad ar an bhfarraige na milliúin bliain ó shin.",
       "en": "According to scientists, its ancestors once grew on land, and they went back to the sea millions of years ago."
+     },
+     {
+      "x": "Fásann sé i go leor áiteanna ar chósta na hÉireann, ach is beag duine a d'aithneodh é.",
+      "en": "It grows in a lot of places on the coast of Ireland, but few people would recognise it."
+     }
+    ],
+    [
+     {
+      "x": "Fásann féar mara in uisce éadomhain, mar go dteastaíonn solas na gréine uaidh.",
+      "en": "Sea grass grows in shallow water, because it needs sunlight."
+     },
+     {
+      "x": "Ní ar charraig a fhásann sé, mar a dhéanann an fheamainn, ach i ngaineamh agus i láib.",
+      "en": "It doesn't grow on rock, as seaweed does, but in sand and mud."
+     },
+     {
+      "x": "Bíonn bláthanna beaga air gach samhradh, agus iompraíonn an sruth a chuid síolta ó áit go háit.",
+      "en": "It has small flowers every summer, and the current carries its seeds from place to place."
+     },
+     {
+      "x": "Is mar sin a fhásann móinéar mór as cúpla planda, beagán ar bheagán, thar na blianta.",
+      "en": "That is how a big meadow grows from a few plants, little by little, over the years."
      }
     ],
     [
@@ -2694,12 +2752,12 @@
       "en": "It has been found that there are usually far more fish in the meadow than on the bare sand beside it."
      },
      {
-      "x": "Ina theannta sin, moillíonn na duilleoga na tonnta, agus coinníonn na fréamhacha an gaineamh le chéile, sa chaoi nach ndéanann na stoirmeacha an oiread sin dochair don chósta.",
-      "en": "Besides that, the leaves slow the waves, and the roots hold the sand together, so that the storms don't do so much harm to the coast."
+      "x": "Caitheann an trosc óg a chéad samhradh ann, mar shampla, i bhfolach ó na héisc mhóra.",
+      "en": "Young cod spend their first summer there, for example, hidden from the big fish."
      },
      {
-      "x": "Glanann siad an t-uisce freisin, mar titeann an salachar go dtí an grinneall nuair a mhoillítear an sruth.",
-      "en": "They clean the water too, because the dirt falls to the bottom when the current is slowed."
+      "x": "Ina theannta sin, moillíonn na duilleoga na tonnta, agus coinníonn na fréamhacha an gaineamh le chéile, sa chaoi nach ndéanann na stoirmeacha an oiread sin dochair don chósta.",
+      "en": "Besides that, the leaves slow the waves, and the roots hold the sand together, so that the storms don't do so much harm to the coast."
      }
     ],
     [
@@ -2712,12 +2770,20 @@
       "en": "The grass takes carbon from the water, and it is hidden in the sea bed under the roots."
      },
      {
+      "x": "De réir roinnt taighdeoirí, coinníonn móinéar mara níos mó carbóin ná foraois den mhéid céanna ar an talamh.",
+      "en": "According to some researchers, a sea meadow holds more carbon than a forest of the same size on land."
+     },
+     {
       "x": "Má fhágtar an móinéar mar atá, fanann an carbón ann ar feadh na gcéadta bliain.",
       "en": "If the meadow is left as it is, the carbon stays there for hundreds of years."
      },
      {
       "x": "Má scriostar é, scaoiltear an carbón amach arís.",
       "en": "If it is destroyed, the carbon is released again."
+     },
+     {
+      "x": "Sin é an fáth a bhfuil rialtais ag cur suime ann anois, cé nár chuir siad suim ar bith ann fiche bliain ó shin.",
+      "en": "That is why governments are taking an interest in it now, although they took no interest in it at all twenty years ago."
      }
     ],
     [
@@ -2730,9 +2796,19 @@
       "en": "Dirty water pollutes it, the anchors of boats cut a way through it, and walls and ports are built on top of it."
      },
      {
+      "x": "Sna tríochaidí, mharaigh galar an chuid is mó den fhéar mara ar dhá thaobh an Atlantaigh, agus níor tháinig sé ar ais riamh i roinnt áiteanna.",
+      "en": "In the thirties a disease killed most of the sea grass on both sides of the Atlantic, and in some places it never came back."
+     },
+     {
       "x": "Is é an rud is measa faoi ná go bhfuil sé dofheicthe: ní dhéanann aon duine agóid ar son áite nach bhfaca sé riamh.",
       "en": "The worst thing about it is that it's invisible: nobody protests for a place he has never seen."
      },
+     {
+      "x": "Má leagtar crann i bpáirc, bíonn litreacha sa nuachtán an tseachtain dár gcionn; má scriostar heicteár féir mara, ní thugann aon duine faoi deara é.",
+      "en": "If a tree is cut down in a park, there are letters in the paper the following week; if a hectare of sea grass is destroyed, nobody notices."
+     }
+    ],
+    [
      {
       "x": "Fásann sé go han-mhall, agus tá sé an-deacair é a athphlandáil.",
       "en": "It grows very slowly, and it is very hard to replant."
@@ -2740,6 +2816,14 @@
      {
       "x": "Nuair a cuireadh plandaí óga le triail, ba bheag díobh a bhí beo tar éis bliana.",
       "en": "When young plants were planted as a trial, few of them were alive after a year."
+     },
+     {
+      "x": "I stát Virginia, scaipeadh na milliúin síol san fharraige ó bháid bheaga, in áit plandaí a chur ceann ar cheann.",
+      "en": "In the state of Virginia, millions of seeds were scattered in the sea from small boats, instead of planting one plant at a time."
+     },
+     {
+      "x": "Fiche bliain ina dhiaidh sin, tá na mílte heicteár de mhóinéar faoi bhláth ann, agus tá na héisc ar ais.",
+      "en": "Twenty years later, thousands of hectares of meadow are flourishing there, and the fish are back."
      }
     ],
     [
@@ -2801,72 +2885,256 @@
     {
      "x": "athphlandáil",
      "en": "replant"
+    },
+    {
+     "x": "d'aithneodh",
+     "en": "would recognise"
+    },
+    {
+     "x": "éadomhain",
+     "en": "shallow"
+    },
+    {
+     "x": "láib (f)",
+     "en": "mud"
+    },
+    {
+     "x": "síol, síolta",
+     "en": "seed, seeds"
+    },
+    {
+     "x": "scaipeann",
+     "en": "spreads, scatters"
+    },
+    {
+     "x": "beagán ar bheagán",
+     "en": "little by little"
+    },
+    {
+     "x": "trosc",
+     "en": "cod"
+    },
+    {
+     "x": "foraois (f)",
+     "en": "forest"
+    },
+    {
+     "x": "rialtais",
+     "en": "governments"
+    },
+    {
+     "x": "sna tríochaidí",
+     "en": "in the thirties"
+    },
+    {
+     "x": "an tAtlantach, an Atlantaigh",
+     "en": "the Atlantic"
+    },
+    {
+     "x": "heicteár",
+     "en": "hectare"
+    },
+    {
+     "x": "tionscadal",
+     "en": "project"
+    },
+    {
+     "x": "ceann ar cheann",
+     "en": "one at a time"
+    },
+    {
+     "x": "tochtanna",
+     "en": "mattresses"
     }
    ],
    "questions": [
     {
-     "q": "What is sea grass?",
+     "q": "Cén t-alt ina mínítear conas a scaipeann an féar mara?",
      "options": [
-      "a kind of seaweed",
-      "a plant with roots and flowers",
-      "a plant that lives on the beach"
+      "Alt 3",
+      "Alt 2",
+      "Alt 5",
+      "Alt 7"
      ],
-     "answer": 1
-    },
-    {
-     "q": "How does it help the coast?",
-     "options": [
-      "it slows the waves and holds the sand",
-      "it keeps boats away from the shore",
-      "it makes the water deeper"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What happens to the carbon if the meadow is destroyed?",
-     "options": [
-      "it stays under the roots",
-      "it turns into fuel",
-      "it gets out again"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "According to the writer, why does nobody protest about it?",
-     "options": [
-      "it isn't valuable",
-      "nobody can see it",
-      "there's too much of it"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What did the trial with the young plants show?",
-     "options": [
-      "the meadow grows fast",
-      "the plants need dirty water",
-      "it's hard to replace a meadow"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "How sure are they of the age of the meadow in Baile an Chuain?",
-     "options": [
-      "it's an opinion, not proved",
-      "it has been proved by a test",
-      "they have no idea at all"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "In English: what did the researchers measure last year?",
-     "accept": [
-      "the roots",
-      "roots",
-      "the roots of the grass",
-      "the roots of the sea grass",
-      "the plant's roots"
+     "answer": 1,
+     "en": "In which paragraph is it explained how sea grass spreads?",
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 2",
+      "Paragraph 5",
+      "Paragraph 7"
      ]
+    },
+    {
+     "q": "Cén t-alt ina ndeirtear gur cailleadh an chuid is mó den fhéar mara uair amháin?",
+     "options": [
+      "Alt 4",
+      "Alt 6",
+      "Alt 1",
+      "Alt 5"
+     ],
+     "answer": 3,
+     "en": "In which paragraph are we told that most of the sea grass was once lost?",
+     "optionsEn": [
+      "Paragraph 4",
+      "Paragraph 6",
+      "Paragraph 1",
+      "Paragraph 5"
+     ]
+    },
+    {
+     "q": "Cén t-alt is fearr a mbeadh an teideal seo air: \"Dídean do na héisc óga\"?",
+     "options": [
+      "Alt 3",
+      "Alt 2",
+      "Alt 4",
+      "Alt 7"
+     ],
+     "answer": 0,
+     "en": "Which paragraph would this title fit best: \"Shelter for the young fish\"?",
+     "optionsEn": [
+      "Paragraph 3",
+      "Paragraph 2",
+      "Paragraph 4",
+      "Paragraph 7"
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna A?",
+     "options": [
+      "D'úsáidtí an féar tirim fadó chun tochtanna a líonadh, mar bhí sé bog agus saor.",
+      "Glanann siad an t-uisce freisin, mar titeann an salachar go dtí an grinneall nuair a mhoillítear an sruth.",
+      "Ach is faoin ngaineamh is mó a scaipeann sé: fásann fréamhacha nua amach ó na seanfhréamhacha, agus fásann planda nua as gach ceann acu.",
+      "Ní hé sin deireadh an scéil, áfach, mar d'éirigh go hiontach le tionscadal amháin i Meiriceá."
+     ],
+     "answer": 2,
+     "en": "Which sentence goes in gap A?",
+     "optionsEn": [
+      "In the old days the dried grass was used to fill mattresses, because it was soft and cheap.",
+      "They clean the water too, because the dirt falls to the bottom when the current is slowed.",
+      "But it spreads mostly under the sand: new roots grow out from the old roots, and a new plant grows from each of them.",
+      "That isn't the end of the story, however, because one project in America has been a great success."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna B?",
+     "options": [
+      "Glanann siad an t-uisce freisin, mar titeann an salachar go dtí an grinneall nuair a mhoillítear an sruth.",
+      "Ní hé sin deireadh an scéil, áfach, mar d'éirigh go hiontach le tionscadal amháin i Meiriceá.",
+      "D'úsáidtí an féar tirim fadó chun tochtanna a líonadh, mar bhí sé bog agus saor.",
+      "Ach is faoin ngaineamh is mó a scaipeann sé: fásann fréamhacha nua amach ó na seanfhréamhacha, agus fásann planda nua as gach ceann acu."
+     ],
+     "answer": 0,
+     "en": "Which sentence goes in gap B?",
+     "optionsEn": [
+      "They clean the water too, because the dirt falls to the bottom when the current is slowed.",
+      "That isn't the end of the story, however, because one project in America has been a great success.",
+      "In the old days the dried grass was used to fill mattresses, because it was soft and cheap.",
+      "But it spreads mostly under the sand: new roots grow out from the old roots, and a new plant grows from each of them."
+     ]
+    },
+    {
+     "q": "Cén abairt a théann i mbearna C?",
+     "options": [
+      "Ach is faoin ngaineamh is mó a scaipeann sé: fásann fréamhacha nua amach ó na seanfhréamhacha, agus fásann planda nua as gach ceann acu.",
+      "D'úsáidtí an féar tirim fadó chun tochtanna a líonadh, mar bhí sé bog agus saor.",
+      "Glanann siad an t-uisce freisin, mar titeann an salachar go dtí an grinneall nuair a mhoillítear an sruth.",
+      "Ní hé sin deireadh an scéil, áfach, mar d'éirigh go hiontach le tionscadal amháin i Meiriceá."
+     ],
+     "answer": 3,
+     "en": "Which sentence goes in gap C?",
+     "optionsEn": [
+      "But it spreads mostly under the sand: new roots grow out from the old roots, and a new plant grows from each of them.",
+      "In the old days the dried grass was used to fill mattresses, because it was soft and cheap.",
+      "They clean the water too, because the dirt falls to the bottom when the current is slowed.",
+      "That isn't the end of the story, however, because one project in America has been a great success."
+     ]
+    },
+    {
+     "q": "Cad a rinneadh i Virginia in áit plandaí óga a chur?",
+     "options": [
+      "tógadh ballaí nua sa bhá",
+      "glanadh an t-uisce ar dtús",
+      "scaipeadh síolta ó bháid",
+      "cuireadh cosc ar ancairí"
+     ],
+     "answer": 2,
+     "en": "What was done in Virginia instead of planting young plants?",
+     "optionsEn": [
+      "new walls were built in the bay",
+      "the water was cleaned first",
+      "seeds were scattered from boats",
+      "anchors were banned"
+     ]
+    },
+    {
+     "q": "Cad is mó atá an scríbhneoir ag iarraidh a dhéanamh san alt?",
+     "options": [
+      "a rá nach féidir móinéar a shábháil",
+      "a thaispeáint gur fiú rud a chosaint cé nach bhfeictear é",
+      "a mholadh do dhaoine féar mara a phlandáil sa ghairdín",
+      "gearán a dhéanamh faoi na rialtais"
+     ],
+     "answer": 1,
+     "en": "What is the writer mainly trying to do in the article?",
+     "optionsEn": [
+      "to say that a meadow can't be saved",
+      "to show that a thing is worth protecting although it isn't seen",
+      "to advise people to plant sea grass in the garden",
+      "to complain about the governments"
+     ]
+    },
+    {
+     "q": "Cad a thugann an t-alt le tuiscint faoi mhóinéar Bhaile an Chuain?",
+     "options": [
+      "tá sé ag fás níos tapúla ná riamh",
+      "cuireadh ann é fiche bliain ó shin",
+      "níl aon iasc ann",
+      "ní bheadh sé éasca é a fhás arís dá scriosfaí é"
+     ],
+     "answer": 3,
+     "en": "What does the article suggest about the meadow in Baile an Chuain?",
+     "optionsEn": [
+      "it's growing faster than ever",
+      "it was planted there twenty years ago",
+      "there are no fish in it",
+      "it wouldn't be easy to grow it again if it were destroyed"
+     ]
+    },
+    {
+     "q": "Cén focal san alt a chiallaíonn \"an talamh atá faoin bhfarraige\"?",
+     "options": [
+      "grinneall",
+      "cósta",
+      "trá",
+      "calafort"
+     ],
+     "answer": 0,
+     "en": "Which word in the article means \"the ground under the sea\"?",
+     "optionsEn": [
+      "grinneall",
+      "cósta",
+      "trá",
+      "calafort"
+     ]
+    }
+   ],
+   "exam": true,
+   "gaps": [
+    {
+     "id": "A",
+     "para": 2,
+     "at": 3
+    },
+    {
+     "id": "B",
+     "para": 3,
+     "at": 5
+    },
+    {
+     "id": "C",
+     "para": 6,
+     "at": 2
     }
    ]
   },
@@ -3042,70 +3310,106 @@
    ],
    "questions": [
     {
-     "q": "What does the leaflet say about the symptoms?",
+     "q": "Cad a deir an bhileog faoi na siomptóim?",
      "options": [
+      "imíonn siad leo féin",
+      "níor cheart fanacht go n-imeoidh siad",
+      "bíonn siad tromchúiseach i gcónaí"
+     ],
+     "answer": 1,
+     "en": "What does the leaflet say about the symptoms?",
+     "optionsEn": [
       "they go away by themselves",
       "you shouldn't wait for them to go",
       "they are always serious"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What should you do if you want to stop taking a medicine?",
+     "q": "Cad ba cheart duit a dhéanamh más mian leat stad de chógas?",
      "options": [
+      "labhairt leis an dochtúir sula stadann tú",
+      "stad de ar feadh coicíse",
+      "níos lú de a ghlacadh gach lá"
+     ],
+     "answer": 0,
+     "en": "What should you do if you want to stop taking a medicine?",
+     "optionsEn": [
       "speak to the doctor before you stop",
       "stop it for a fortnight",
       "take less of it every day"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What does it say about alcohol?",
+     "q": "Cad a deir an bhileog faoin alcól?",
      "options": [
+      "is leigheas maith é beagán de",
+      "ní ligeann sé duit titim i do chodladh",
+      "briseann sé do chodladh"
+     ],
+     "answer": 2,
+     "en": "What does the leaflet say about alcohol?",
+     "optionsEn": [
       "a little of it is a good cure",
       "it keeps you from falling asleep",
       "it breaks your sleep"
-     ],
-     "answer": 2
+     ]
     },
     {
-     "q": "What did Eoin think of the fish?",
+     "q": "Cad a cheap Eoin faoin iasc?",
      "options": [
+      "bhí sé róbhog",
+      "bhí sé an-mhaith",
+      "bhí sé rómhór"
+     ],
+     "answer": 1,
+     "en": "What did Eoin think of the fish?",
+     "optionsEn": [
       "it was too soft",
       "it was very good",
       "it was too big"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Did he get potatoes?",
+     "q": "An bhfuair sé prátaí?",
      "options": [
+      "Fuair",
+      "Ní bhfuair",
+      "Ní deirtear"
+     ],
+     "answer": 1,
+     "en": "Did he get potatoes?",
+     "optionsEn": [
       "Yes",
       "No",
       "Not said"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "What is his opinion of the restaurant as a whole?",
+     "q": "Cad é a thuairim faoin mbialann tríd is tríd?",
      "options": [
+      "bia maith, ach níl a dhóthain de ann",
+      "drochbhia agus daoine drochbhéasacha",
+      "daor, ach is fiú an t-airgead é"
+     ],
+     "answer": 0,
+     "en": "What is his opinion of the restaurant as a whole?",
+     "optionsEn": [
       "good food, but not enough of it",
       "bad food and rude people",
       "dear, but worth the money"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "In English: where did he go afterwards?",
+     "q": "Cá ndeachaigh sé ina dhiaidh sin?",
      "accept": [
-      "the chip shop",
-      "to the chip shop",
-      "a chip shop",
-      "chip shop",
-      "to a chip shop",
-      "the chipper",
-      "to the chipper"
-     ]
+      "go dtí siopa na sceallóg",
+      "siopa na sceallóg",
+      "chuig siopa na sceallóg",
+      "go dtí siopa sceallóg",
+      "siopa sceallóg",
+      "chuig siopa sceallóg"
+     ],
+     "en": "Where did he go afterwards?"
     }
    ]
   }
@@ -3287,81 +3591,401 @@
    ],
    "questions": [
     {
-     "q": "Which animals interest her most?",
+     "q": "Cé na hainmhithe is mó a bhfuil suim aici iontu?",
      "options": [
+      "na cinn a itheann daoine",
+      "na cinn nach bhfuil suim ag aon duine iontu",
+      "na cinn atá i mbaol"
+     ],
+     "answer": 1,
+     "en": "Which animals interest her most?",
+     "optionsEn": [
       "the ones that people eat",
       "the ones nobody cares about",
       "the ones that are in danger"
-     ],
-     "answer": 1
+     ]
     },
     {
-     "q": "Why did she not go in for surgery?",
+     "q": "Cén fáth nach ndeachaigh sí le máinliacht?",
      "options": [
+      "ní fhéadfadh sí féachaint ar fhuil",
+      "theip uirthi sa scrúdú",
+      "ghortaigh sí a lámh féin"
+     ],
+     "answer": 0,
+     "en": "Why did she not go in for surgery?",
+     "optionsEn": [
       "she couldn't look at blood",
       "she failed the examination",
       "she hurt her own hand"
-     ],
-     "answer": 0
+     ]
     },
     {
-     "q": "What is special about her notebook?",
+     "q": "Cad atá speisialta faoina leabhar nótaí?",
      "options": [
+      "is leis an ollscoil é",
+      "ní féidir le haon duine eile é a léamh",
+      "is féidir é a úsáid faoi uisce"
+     ],
+     "answer": 2,
+     "en": "What is special about her notebook?",
+     "optionsEn": [
       "it belongs to the university",
       "nobody else can read it",
       "it can be used under water"
+     ]
+    },
+    {
+     "q": "Cad leis a scríobhann sí?",
+     "accept": [
+      "peann luaidhe",
+      "le peann luaidhe",
+      "le peann luaidhe a scríobhann sí"
      ],
-     "answer": 2
+     "en": "What does she write with?"
     },
     {
-     "q": "In English: what does she write with?",
+     "q": "Cé a bhíonn in éineacht léi faoi uisce i gcónaí?",
      "accept": [
-      "a pencil",
-      "pencil",
-      "with a pencil"
-     ]
+      "comhthumadóir",
+      "a comhthumadóir",
+      "tumadóir eile",
+      "comhthumadóir léi"
+     ],
+     "en": "Who is always with her under water?"
     },
     {
-     "q": "In English: who is always with her under water?",
-     "accept": [
-      "another diver",
-      "a fellow diver",
-      "a second diver",
-      "a diver",
-      "her fellow diver",
-      "a diving partner",
-      "a co-diver",
-      "another woman diver"
-     ]
-    },
-    {
-     "q": "What does she do if she hasn't seen that person for a minute?",
+     "q": "Cad a dhéanann sí mura bhfeiceann sí an duine sin ar feadh nóiméid?",
      "options": [
+      "cuardaíonn sí í",
+      "téann sí suas",
+      "leanann sí ar aghaidh ag obair léi féin"
+     ],
+     "answer": 1,
+     "en": "What does she do if she hasn't seen that person for a minute?",
+     "optionsEn": [
       "she looks for her",
       "she goes up",
       "she works on alone"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "In English: what was she looking for when she made the discovery?",
-     "accept": [
-      "her glove",
-      "a glove",
-      "glove",
-      "her own glove",
-      "a lost glove",
-      "her lost glove"
      ]
     },
     {
-     "q": "Which of these would she never do?",
+     "q": "Cad a bhí á lorg aici nuair a rinne sí an fhionnachtain?",
+     "accept": [
+      "a lámhainn",
+      "lámhainn",
+      "a lámhainn féin",
+      "ar thóir a lámhainne"
+     ],
+     "en": "What was she looking for when she made the discovery?"
+    },
+    {
+     "q": "Cé acu seo nach ndéanfadh sí riamh?",
      "options": [
+      "tuarascáil a scríobh faoi áit gan dul síos",
+      "dul síos an dara huair chun comhaireamh",
+      "tuarascáil fhada a sheoladh isteach"
+     ],
+     "answer": 0,
+     "en": "Which of these would she never do?",
+     "optionsEn": [
       "write a report about a place without going down",
       "go down a second time to count",
       "send in a long report"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-17-h2",
+   "title": "Nuacht a sé a chlog",
+   "band": "B2",
+   "kind": "news",
+   "once": true,
+   "speakersNote": "Nina reads the six o'clock news on Raidió an Chuain",
+   "paras": [
+    [
+     {
+      "x": "Seo í an nuacht ag a sé a chlog ar Raidió an Chuain.",
+      "en": "This is the news at six o'clock on Raidió an Chuain.",
+      "s": "Nina"
+     },
+     {
+      "x": "Anocht: clinic nua don cheantar, glaonna bréagacha chuig seandaoine, agus fionnachtain ar an trá.",
+      "en": "Tonight: a new clinic for the area, false calls to old people, and a find on the beach.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Beidh clinic soghluaiste ag teacht go Baile an Chuain gach Máirt ó thús mhí Eanáir.",
+      "en": "A mobile clinic will come to Baile an Chuain every Tuesday from the start of January.",
+      "s": "Nina"
+     },
+     {
+      "x": "Déanfar tástálacha ann le haghaidh diaibéitis agus asma, agus beidh banaltra ann chun vacsaíní a thabhairt.",
+      "en": "Tests for diabetes and asthma will be done there, and there will be a nurse there to give vaccines.",
+      "s": "Nina"
+     },
+     {
+      "x": "Níl dochtúir ar bith sa bhaile ó d'éirigh an Dochtúir de Búrca as an obair i mí an Mheithimh.",
+      "en": "There has been no doctor in the town since Dr de Búrca retired in June.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir tuairiscí, tá ar othair taisteal seasca ciliméadar go dtí an t-ospidéal is gaire ó shin.",
+      "en": "According to reports, patients have had to travel sixty kilometres to the nearest hospital since then.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt urlabhraí ón tseirbhís sláinte gur réiteach sealadach é an clinic, agus go bhfuiltear fós ag lorg dochtúra don bhaile.",
+      "en": "A spokeswoman for the health service said that the clinic is a temporary solution, and that a doctor is still being sought for the town.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní raibh sí in ann a rá cathain a bheadh duine ar fáil.",
+      "en": "She couldn't say when someone would be available.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tá na Gardaí ag fiosrú glaonna bréagacha a fuair seandaoine sa cheantar an tseachtain seo.",
+      "en": "The Gardaí are investigating false calls that old people in the area got this week.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt an duine a bhí ag glaoch gur ón ospidéal a bhí sé, agus d'iarr sé uimhir chárta bainc chun coinne a dhéanamh don vacsaín.",
+      "en": "The caller said that he was from the hospital, and he asked for a bank card number to make an appointment for the vaccine.",
+      "s": "Nina"
+     },
+     {
+      "x": "Fuair seachtar ar a laghad glao den chineál sin go dtí seo, agus thug beirt acu na sonraí uathu.",
+      "en": "At least seven people have had a call of that kind so far, and two of them gave the details.",
+      "s": "Nina"
+     },
+     {
+      "x": "Meabhraíonn na Gardaí do dhaoine nach n-iarrann an t-ospidéal sonraí bainc ar an bhfón riamh.",
+      "en": "The Gardaí remind people that the hospital never asks for bank details on the phone.",
+      "s": "Nina"
+     },
+     {
+      "x": "Iarrtar ar aon duine a fuair glao den sórt sin teagmháil a dhéanamh leis na Gardaí.",
+      "en": "Anyone who got such a call is asked to contact the Gardaí.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Agus ar deireadh: fuair beirt pháistí ón mbunscoil iontaise ar an trá Dé Sathairn.",
+      "en": "And finally: two children from the primary school found a fossil on the beach on Saturday.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí siad ag cuardach sliogán nuair a chonaic siad cruth aisteach i gcloch mhór ag bun na haille.",
+      "en": "They were looking for shells when they saw a strange shape in a big stone at the foot of the cliff.",
+      "s": "Nina"
+     },
+     {
+      "x": "De réir taighdeoirí ón ollscoil, is iontaise d'ainmhí mara í a mhair trí chéad milliún bliain ó shin, nuair a bhí an tír seo faoin bhfarraige.",
+      "en": "According to researchers from the university, it is the fossil of a sea animal that lived three hundred million years ago, when this country was under the sea.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tabharfar don mhúsaem i mBaile Átha Cliath í, ach beidh sí ar taispeáint sa scoil ar feadh míosa ar dtús.",
+      "en": "It will be given to the museum in Dublin, but it will be on show in the school for a month first.",
+      "s": "Nina"
+     },
+     {
+      "x": "Dúirt duine den bheirt go mbeadh sí féin ina heolaí lá éigin.",
+      "en": "One of the two said that she would be a scientist herself some day.",
+      "s": "Nina"
+     },
+     {
+      "x": "Sin í an nuacht. Beidh an aimsir agaibh i gceann nóiméid.",
+      "en": "That is the news. You'll have the weather in a minute.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "clinic (m)",
+     "en": "clinic"
+    },
+    {
+     "x": "tástálacha",
+     "en": "tests"
+    },
+    {
+     "x": "d'éirigh sé as an obair",
+     "en": "he retired"
+    },
+    {
+     "x": "othair",
+     "en": "patients"
+    },
+    {
+     "x": "sealadach",
+     "en": "temporary"
+    },
+    {
+     "x": "ag lorg dochtúra",
+     "en": "looking for a doctor"
+    },
+    {
+     "x": "glaonna bréagacha",
+     "en": "false calls"
+    },
+    {
+     "x": "sonraí",
+     "en": "details"
+    },
+    {
+     "x": "meabhraíonn",
+     "en": "remind, reminds"
+    },
+    {
+     "x": "sliogán",
+     "en": "shells"
+    },
+    {
+     "x": "cruth",
+     "en": "shape"
+    },
+    {
+     "x": "aill (f), na haille",
+     "en": "cliff, of the cliff"
+    },
+    {
+     "x": "músaem",
+     "en": "museum"
+    },
+    {
+     "x": "ar taispeáint",
+     "en": "on show"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cén lá a mbeidh an clinic sa bhaile?",
+     "options": [
+      "gach Luan",
+      "gach Satharn",
+      "gach Máirt"
      ],
-     "answer": 0
+     "answer": 2,
+     "en": "On what day will the clinic be in the town?",
+     "optionsEn": [
+      "every Monday",
+      "every Saturday",
+      "every Tuesday"
+     ]
+    },
+    {
+     "q": "Cén fáth a bhfuil an clinic ag teacht?",
+     "options": [
+      "níl dochtúir sa bhaile",
+      "dúnadh an t-ospidéal",
+      "tá an iomarca daoine tinn"
+     ],
+     "answer": 0,
+     "en": "Why is the clinic coming?",
+     "optionsEn": [
+      "there's no doctor in the town",
+      "the hospital was closed",
+      "too many people are ill"
+     ]
+    },
+    {
+     "q": "Cad a thugann an urlabhraí le tuiscint faoi dhochtúir nua don bhaile?",
+     "options": [
+      "tosóidh sé i mí Eanáir",
+      "ní bheidh duine ann go luath",
+      "ní bheidh dochtúir ag teastáil a thuilleadh"
+     ],
+     "answer": 1,
+     "en": "What does the spokeswoman suggest about a new doctor for the town?",
+     "optionsEn": [
+      "one will start in January",
+      "there won't be one soon",
+      "a doctor won't be needed any more"
+     ]
+    },
+    {
+     "q": "Cad a d'iarr an duine ar an bhfón?",
+     "options": [
+      "uimhir chárta bainc",
+      "airgead don ospidéal",
+      "seoladh an othair"
+     ],
+     "answer": 0,
+     "en": "What did the person on the phone ask for?",
+     "optionsEn": [
+      "a bank card number",
+      "money for the hospital",
+      "the patient's address"
+     ]
+    },
+    {
+     "q": "Cé mhéad duine a thug a sonraí don duine a bhí ag glaoch?",
+     "options": [
+      "seachtar",
+      "duine ar bith",
+      "beirt"
+     ],
+     "answer": 2,
+     "en": "How many people gave their details to the caller?",
+     "optionsEn": [
+      "seven",
+      "nobody",
+      "two"
+     ]
+    },
+    {
+     "q": "Cad atá le tuiscint ón nuacht faoin duine a bhí ag glaoch?",
+     "options": [
+      "is san ospidéal atá sé ag obair",
+      "gadaí atá ann",
+      "garda atá ann"
+     ],
+     "answer": 1,
+     "en": "What can be understood from the news about the caller?",
+     "optionsEn": [
+      "he works in the hospital",
+      "he's a thief",
+      "he's a guard"
+     ]
+    },
+    {
+     "q": "Cad a bhí ar siúl ag na páistí nuair a fuair siad an iontaise?",
+     "options": [
+      "ag snámh",
+      "ag dreapadh na haille",
+      "ag cuardach sliogán"
+     ],
+     "answer": 2,
+     "en": "What were the children doing when they found the fossil?",
+     "optionsEn": [
+      "swimming",
+      "climbing the cliff",
+      "looking for shells"
+     ]
+    },
+    {
+     "q": "Cá mbeidh an iontaise ar dtús?",
+     "options": [
+      "sa scoil",
+      "sa mhúsaem",
+      "ar an trá"
+     ],
+     "answer": 0,
+     "en": "Where will the fossil be first?",
+     "optionsEn": [
+      "in the school",
+      "in the museum",
+      "on the beach"
+     ]
     }
    ]
   }
@@ -3949,6 +4573,38 @@
       {
        "x": "Bain triail as ar feadh seachtaine, agus mura mbeidh tú níos fearr, ceannóidh mé dinnéar duit.",
        "en": "Try it for a week, and if you aren't better, I'll buy you dinner."
+      }
+     ]
+    },
+    {
+     "x": "Cuir an dá phictiúr i gcomparáid. Cé acu ab fhearr leat dá mbeifeá tinn, agus cén fáth?",
+     "en": "Picture 1: a large new hospital in the city, with scanners and a long queue in the waiting room. Picture 2: a small doctor's surgery in a village, where one doctor knows every patient by name. Compare them. Which would you prefer if you were ill, and why?",
+     "s": "Áine",
+     "hints": [
+      "sa chéad phictiúr",
+      "ar an taobh eile",
+      "is é an buntáiste atá ag"
+     ],
+     "model": [
+      {
+       "x": "Sa chéad phictiúr tá ospidéal mór nua sa chathair, agus scuaine fhada sa seomra feithimh.",
+       "en": "In the first picture there's a big new hospital in the city, and a long queue in the waiting room."
+      },
+      {
+       "x": "Is é an buntáiste atá ag an ospidéal go bhfuil gach ionstraim agus gach saineolaí ann le chéile.",
+       "en": "The advantage of the hospital is that every instrument and every specialist is there together."
+      },
+      {
+       "x": "Ar an taobh eile, b'fhéidir go mbeifeá ag fanacht ar feadh an lae, agus níl aithne ag aon duine ort.",
+       "en": "On the other hand, you might be waiting all day, and nobody knows you."
+      },
+      {
+       "x": "Sa dara pictiúr tá dochtúir an tsráidbhaile, a bhfuil aithne aici ar gach othar ó rugadh iad.",
+       "en": "In the second picture there's the village doctor, who has known every patient since they were born."
+      },
+      {
+       "x": "Le haghaidh slaghdáin nó casachta b'fhearr liom dochtúir an tsráidbhaile, ach dá mbeadh orm dul faoi scian, rachainn go dtí an t-ospidéal.",
+       "en": "For a cold or a cough I'd prefer the village doctor, but if I had to have an operation, I'd go to the hospital."
       }
      ]
     }

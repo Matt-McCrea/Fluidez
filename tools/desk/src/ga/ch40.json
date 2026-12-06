@@ -2442,8 +2442,14 @@
    ],
    "questions": [
     {
-     "q": "When did Eibhlín expect Nina and Eoin?",
+     "q": "Cathain a bhí súil ag Eibhlín le Nina agus Eoin?",
+     "en": "When was Eibhlín expecting Nina and Eoin?",
      "options": [
+      "Dé Domhnaigh",
+      "Dé Máirt",
+      "Dé Céadaoin"
+     ],
+     "optionsEn": [
       "on Sunday",
       "on Tuesday",
       "on Wednesday"
@@ -2451,35 +2457,59 @@
      "answer": 1
     },
     {
-     "q": "What did Eibhlín think of the priest's sermon?",
+     "q": "Cad a cheap Eibhlín faoi sheanmóir an tsagairt?",
+     "en": "What did Eibhlín think of the priest's sermon?",
      "options": [
+      "bhí sí go hálainn",
+      "níor chuala sí í",
+      "bhí sí rófhada"
+     ],
+     "optionsEn": [
       "it was beautiful",
-      "she couldn't hear it",
+      "she didn't hear it",
       "it was too long"
      ],
      "answer": 2
     },
     {
-     "q": "What makes Nina think of the hospital?",
+     "q": "Conas a fuair siad amach go raibh sí san ospidéal?",
+     "en": "How did they find out that she was in the hospital?",
      "options": [
-      "Róisín's message",
-      "what the priest says",
-      "a photograph"
+      "ó theachtaireacht Róisín",
+      "ón rud a dúirt an sagart",
+      "ó ghrianghraf sa teach"
+     ],
+     "optionsEn": [
+      "from Róisín's message",
+      "from what the priest said",
+      "from a photograph in the house"
      ],
      "answer": 0
     },
     {
-     "q": "What is Eibhlín doing in the ward?",
+     "q": "Cad atá ar siúl ag Eibhlín sa bharda?",
+     "en": "What is Eibhlín doing in the ward?",
      "options": [
+      "ag fanacht le dochtúir",
+      "ag caint leis na seandaoine",
+      "ag obair ann istoíche"
+     ],
+     "optionsEn": [
       "waiting for a doctor",
-      "visiting old people",
-      "working at night"
+      "talking to the old people",
+      "working there at night"
      ],
      "answer": 1
     },
     {
-     "q": "Why did she leave London?",
+     "q": "Cén fáth ar fhág Eibhlín Londain?",
+     "en": "Why did Eibhlín leave London?",
      "options": [
+      "bhí a cara imithe",
+      "chaill sí a post",
+      "bhí sí tinn"
+     ],
+     "optionsEn": [
       "her friend had gone",
       "she lost her job",
       "she was ill"
@@ -2487,8 +2517,14 @@
      "answer": 0
     },
     {
-     "q": "Why does Nina say the second line again and again?",
+     "q": "Cén fáth a ndeir Nina an dara líne arís agus arís eile?",
+     "en": "Why does Nina say the second line again and again?",
      "options": [
+      "tá an fear sa leaba bodhar",
+      "ní cuimhin léi na focail",
+      "ní deir sí dhá fhocal i gceart"
+     ],
+     "optionsEn": [
       "the man in the bed is deaf",
       "she can't remember the words",
       "she doesn't say two words right"
@@ -2496,8 +2532,14 @@
      "answer": 2
     },
     {
-     "q": "Why can't Eibhlín give them the fourth line?",
+     "q": "Cén fáth nach dtugann Eibhlín an ceathrú líne dóibh?",
+     "en": "Why doesn't Eibhlín give them the fourth line?",
      "options": [
+      "tá dearmad déanta aici uirthi",
+      "níor chan a cara os ard riamh í",
+      "tá fearg uirthi le Nina"
+     ],
+     "optionsEn": [
       "she has forgotten it",
       "her friend never sang it aloud",
       "she is angry with Nina"
@@ -2505,13 +2547,12 @@
      "answer": 1
     },
     {
-     "q": "In English: what letter can still be read on the photograph?",
+     "q": "Cén litir is féidir a léamh fós ar an ngrianghraf?",
+     "en": "What letter can still be read on the photograph?",
      "accept": [
       "S",
-      "the letter S",
-      "a capital S",
-      "a big S",
-      "capital S"
+      "S mór",
+      "an litir S"
      ]
     }
    ]
@@ -2630,8 +2671,14 @@
    ],
    "questions": [
     {
-     "q": "Why should you go west in the morning?",
+     "q": "Cén fáth a bhfuil sé níos fearr dul siar ar maidin?",
+     "en": "Why is it better to go west in the morning?",
      "options": [
+      "bíonn an bóthar ciúin ansin",
+      "ní bhíonn an ghrian i do shúile",
+      "bíonn na rónta ann ansin"
+     ],
+     "optionsEn": [
       "the road is quiet then",
       "the sun isn't in your eyes",
       "the seals are there then"
@@ -2639,8 +2686,14 @@
      "answer": 1
     },
     {
-     "q": "Where are the seals?",
+     "q": "Cá mbíonn na rónta?",
+     "en": "Where are the seals?",
      "options": [
+      "in aice leis an bhfógra dearg",
+      "faoi bhun an túir",
+      "ar charraigeacha ag ceann na trá"
+     ],
+     "optionsEn": [
       "beside the red notice",
       "below the tower",
       "on rocks at the end of the beach"
@@ -2648,17 +2701,29 @@
      "answer": 2
     },
     {
-     "q": "Why does the tower have its name?",
+     "q": "Cén fáth a dtugann daoine Túr an Lampa air?",
+     "en": "Why do people call it Túr an Lampa?",
      "options": [
-      "there was a light in it at night",
-      "a man called Lampa built it",
+      "bhíodh solas ann san oíche",
+      "thóg an tUasal Lampa é",
+      "tá sé bán agus geal"
+     ],
+     "optionsEn": [
+      "there used to be a light in it at night",
+      "Mr Lampa built it",
       "it is white and bright"
      ],
      "answer": 0
     },
     {
-     "q": "What was in the place where the community centre is?",
+     "q": "Cad a bhí san áit a bhfuil an t-ionad pobail anois?",
+     "en": "What was in the place where the community centre is now?",
      "options": [
+      "teach an mháistir",
+      "an scoil",
+      "brú óige"
+     ],
+     "optionsEn": [
       "the schoolmaster's house",
       "the school",
       "a youth hostel"
@@ -2666,23 +2731,27 @@
      "answer": 1
     },
     {
-     "q": "Siobhán gave one reason for coming home. What do her neighbours think of it?",
+     "q": "Dúirt Siobhán gur fhill sí mar gheall ar an gciúnas. Cad a cheapann muintir na háite faoi sin?",
+     "en": "Siobhán said that she came back because of the quiet. What do the local people think of that?",
      "options": [
+      "creideann siad í",
+      "níl a fhios acu",
+      "ní chreideann siad í"
+     ],
+     "optionsEn": [
       "they believe her",
-      "they think she came for the school",
+      "they don't know",
       "they don't believe her"
      ],
      "answer": 2
     },
     {
-     "q": "In English: what should you book early?",
+     "q": "Cad ba cheart duit a chur in áirithe go luath?",
+     "en": "What should you book early?",
      "accept": [
-      "a bed",
-      "a bed in the youth hostel",
-      "the youth hostel",
-      "a bed in the hostel",
-      "the hostel",
-      "bed"
+      "leaba",
+      "leaba sa bhrú óige",
+      "an brú óige"
      ]
     }
    ]
@@ -2836,26 +2905,44 @@
    ],
    "questions": [
     {
-     "q": "Why did Síle leave at twenty?",
+     "q": "Cén fáth ar imigh Síle nuair a bhí sí fiche bliain d'aois?",
+     "en": "Why did Síle leave when she was twenty?",
      "options": [
-      "her mother was ill",
-      "she had a friend in Scotland",
-      "she had no job and the place was too small"
+      "bhí a máthair tinn san ospidéal",
+      "bhí cara mór aici in Albain",
+      "ní raibh post ann, bhí an áit róbheag"
+     ],
+     "optionsEn": [
+      "her mother was ill in hospital",
+      "she had a close friend in Scotland",
+      "there was no job, the place was too small"
      ],
      "answer": 2
     },
     {
-     "q": "What was hard in Scotland at first?",
+     "q": "Cad a bhí deacair in Albain ar dtús?",
+     "en": "What was hard in Scotland at first?",
      "options": [
-      "she and the people didn't understand each other",
+      "níor thuig sí na daoine, ná iadsan í",
+      "ní raibh aon leaba sa bharda",
+      "bhí na hothair go léir dall"
+     ],
+     "optionsEn": [
+      "she didn't understand the people, nor they her",
       "there were no beds in the ward",
-      "the patients were blind"
+      "all the patients were blind"
      ],
      "answer": 0
     },
     {
-     "q": "How did the blind man know the nurses?",
+     "q": "Conas a d'aithníodh an fear dall na haltraí?",
+     "en": "How did the blind man use to know the nurses?",
      "options": [
+      "óna nguthanna",
+      "ón gcaoi a siúlaidís",
+      "óna lámha"
+     ],
+     "optionsEn": [
       "by their voices",
       "by the way they walked",
       "by their hands"
@@ -2863,8 +2950,14 @@
      "answer": 1
     },
     {
-     "q": "Who didn't want Síle to know about the operation?",
+     "q": "Cé a d'iarr gan an obráid a lua le Síle?",
+     "en": "Who asked that the operation should not be mentioned to Síle?",
      "options": [
+      "a máthair",
+      "a deartháir",
+      "a hathair"
+     ],
+     "optionsEn": [
       "her mother",
       "her brother",
       "her father"
@@ -2872,23 +2965,28 @@
      "answer": 0
     },
     {
-     "q": "What do people do when they are ill?",
+     "q": "Cad a dhéanann daoine nuair a bhíonn siad tinn?",
+     "en": "What do people do when they are ill?",
      "options": [
+      "glaonn siad ar an ionad sláinte",
+      "fanann siad ar feadh míosa",
+      "tagann siad go dtí a doras"
+     ],
+     "optionsEn": [
       "they ring the health centre",
       "they wait for a month",
-      "they come to her house"
+      "they come to her door"
      ],
      "answer": 2
     },
     {
-     "q": "In English: how long would Síle go to Australia for now?",
+     "q": "Cá fhad a d'fhanfadh Síle san Astráil anois?",
+     "en": "How long would Síle stay in Australia now?",
      "accept": [
-      "a fortnight",
-      "two weeks",
-      "for a fortnight",
-      "for two weeks",
-      "fortnight",
-      "2 weeks"
+      "coicís",
+      "ar feadh coicíse",
+      "dhá sheachtain",
+      "ar feadh dhá sheachtain"
      ]
     }
    ]
@@ -3037,8 +3135,14 @@
    ],
    "questions": [
     {
-     "q": "Where did the schoolmaster live?",
+     "q": "Cá raibh an máistir scoile ina chónaí?",
+     "en": "Where did the schoolmaster live?",
      "options": [
+      "sa teach leis an simléar mór",
+      "san áit a bhfuil an crann",
+      "in aice leis an tobar"
+     ],
+     "optionsEn": [
       "in the house with the big chimney",
       "where the tree is",
       "beside the well"
@@ -3046,8 +3150,14 @@
      "answer": 0
     },
     {
-     "q": "Who wrote the letters?",
+     "q": "Cé a scríobhadh na litreacha?",
+     "en": "Who used to write the letters?",
      "options": [
+      "an máistir scoile",
+      "seanmháthair an treoraí",
+      "bean an tsiopa"
+     ],
+     "optionsEn": [
       "the schoolmaster",
       "the guide's grandmother",
       "the woman in the shop"
@@ -3055,8 +3165,14 @@
      "answer": 2
     },
     {
-     "q": "Where were the letters written?",
+     "q": "Cén áit a scríobhadh sí na litreacha?",
+     "en": "Where did she use to write the letters?",
      "options": [
+      "san áit a mbíodh an t-aonach",
+      "san áit a bhfuil an crann ag fás",
+      "ag an simléar mór"
+     ],
+     "optionsEn": [
       "where the fair used to be",
       "where the tree is growing",
       "at the big chimney"
@@ -3064,42 +3180,67 @@
      "answer": 1
     },
     {
-     "q": "Why did people call the well a newspaper?",
+     "q": "Cén fáth ar thug seanmháthair an treoraí nuachtán ar an tobar?",
+     "en": "Why did the guide's grandmother call the well a newspaper?",
      "options": [
-      "there was a notice on it",
-      "people heard the news there",
-      "newspapers were sold there"
+      "bhíodh fógra air gach lá",
+      "chloiseadh daoine an nuacht ann",
+      "bhíodh nuachtáin ar díol ann"
+     ],
+     "optionsEn": [
+      "there was a notice on it every day",
+      "people used to hear the news there",
+      "newspapers used to be sold there"
      ],
      "answer": 1
     },
     {
-     "q": "Why did the people leave?",
+     "q": "Cén fáth ar imigh na daoine?",
+     "en": "Why did the people leave?",
      "options": [
-      "the Great Famine",
+      "bhí an Gorta Mór ann",
+      "dhún an scoil",
+      "tháinig tuile"
+     ],
+     "optionsEn": [
+      "there was the Great Famine",
       "the school closed",
-      "a flood"
+      "a flood came"
      ],
      "answer": 2
     },
     {
-     "q": "The new houses had water. Why did the guide's grandmother walk back with a bucket every morning?",
+     "q": "Bhí uisce sna tithe nua. Cén fáth a dtagadh seanmháthair an treoraí anseo gach maidin le buicéad?",
+     "en": "The new houses had water. Why did the guide's grandmother come here every morning with a bucket?",
      "options": [
-      "to meet people, or for the sake of the old place",
-      "because the new water was bad",
-      "because she had animals there"
+      "le daoine a fheiceáil, nó le grá don áit",
+      "ní raibh an t-uisce nua go maith",
+      "bhí ainmhithe fós aici anseo"
+     ],
+     "optionsEn": [
+      "to see people, or out of love for the place",
+      "the new water wasn't good",
+      "she still had animals here"
      ],
      "answer": 0
     },
     {
-     "q": "Where are the new houses?",
+     "q": "Cá bhfuil na tithe nua?",
+     "en": "Where are the new houses?",
      "options": [
+      "laisteas den seanbhóthar",
+      "in aice leis an abhainn",
+      "ar an taobh eile den chnoc"
+     ],
+     "optionsEn": [
       "to the south of the old road",
       "beside the river",
       "on the other side of the hill"
      ],
      "answer": 2
     }
-   ]
+   ],
+   "once": true
   }
  ],
  "dictation": [

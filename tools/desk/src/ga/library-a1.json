@@ -1,0 +1,1099 @@
+[
+ {
+  "id": "lib-a1-town",
+  "band": "A1",
+  "n": 0,
+  "library": true,
+  "title": "Around town",
+  "goal": "",
+  "canDo": [],
+  "lessons": [],
+  "story": [],
+  "texts": [
+   {
+    "id": "lib-a1-town-1",
+    "title": "Ar oscailt nó dúnta?",
+    "band": "A1",
+    "paras": [
+     [
+      {
+       "x": "An bácús: ar oscailt gach lá óna hocht ar maidin go dtí a cúig.",
+       "en": "The bakery: open every day from eight in the morning to five."
+      },
+      {
+       "x": "Dé Domhnaigh: óna naoi go dtí a haon.",
+       "en": "Sunday: from nine to one."
+      },
+      {
+       "x": "Arán úr gach maidin ag a hocht.",
+       "en": "Fresh bread every morning at eight."
+      }
+     ],
+     [
+      {
+       "x": "An chógaslann: ar oscailt Luan go Satharn, óna naoi go dtí a sé.",
+       "en": "The chemist: open Monday to Saturday, from nine to six."
+      },
+      {
+       "x": "Dúnta Dé Domhnaigh.",
+       "en": "Closed on Sunday."
+      },
+      {
+       "x": "San oíche, cuir glao ar an dochtúir: 099 21 555.",
+       "en": "At night, ring the doctor: 099 21 555."
+      }
+     ],
+     [
+      {
+       "x": "An linn snámha: ar oscailt gach lá óna seacht ar maidin go dtí a naoi san oíche.",
+       "en": "The swimming pool: open every day from seven in the morning to nine at night."
+      },
+      {
+       "x": "Páistí: Dé Sathairn agus Dé Domhnaigh amháin, óna deich go dtí a dó.",
+       "en": "Children: Saturday and Sunday only, from ten to two."
+      },
+      {
+       "x": "Ná rith!",
+       "en": "Don't run!"
+      }
+     ],
+     [
+      {
+       "x": "Tá brón orainn, tá an siopa dúnta inniu.",
+       "en": "We're sorry, the shop is closed today."
+      },
+      {
+       "x": "Tá slaghdán ar Lorcán.",
+       "en": "Lorcán has a cold."
+      },
+      {
+       "x": "Beidh an siopa ar oscailt arís Dé hAoine ag a naoi.",
+       "en": "The shop will be open again on Friday at nine."
+      },
+      {
+       "x": "Go raibh maith agaibh!",
+       "en": "Thank you!"
+      }
+     ],
+     [
+      {
+       "x": "Leithris: fir ar chlé, mná ar dheis.",
+       "en": "Toilets: men on the left, women on the right."
+      },
+      {
+       "x": "Ná páirceáil anseo.",
+       "en": "Don't park here."
+      }
+     ]
+    ],
+    "gloss": [
+     {
+      "x": "ar oscailt",
+      "en": "open"
+     },
+     {
+      "x": "dúnta",
+      "en": "closed"
+     },
+     {
+      "x": "bácús (m)",
+      "en": "bakery"
+     },
+     {
+      "x": "úr",
+      "en": "fresh"
+     },
+     {
+      "x": "cógaslann (f)",
+      "en": "chemist's, pharmacy"
+     },
+     {
+      "x": "Luan go Satharn",
+      "en": "Monday to Saturday"
+     },
+     {
+      "x": "cuir glao ar",
+      "en": "ring, phone"
+     },
+     {
+      "x": "linn snámha (f)",
+      "en": "swimming pool"
+     },
+     {
+      "x": "ná rith",
+      "en": "don't run"
+     },
+     {
+      "x": "slaghdán (m)",
+      "en": "a cold"
+     },
+     {
+      "x": "leithris",
+      "en": "toilets"
+     },
+     {
+      "x": "fir, mná",
+      "en": "men, women"
+     },
+     {
+      "x": "ná páirceáil",
+      "en": "don't park"
+     }
+    ],
+    "questions": [
+     {
+      "q": "It is Sunday, eleven in the morning. Where can you buy bread?",
+      "options": [
+       "at the bakery",
+       "at the chemist",
+       "at the shop"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "When can children use the pool?",
+      "options": [
+       "every morning",
+       "Saturday and Sunday",
+       "Monday to Friday"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In English: what time does the pool close?",
+      "accept": [
+       "nine",
+       "9",
+       "at nine",
+       "nine o'clock",
+       "9 o'clock",
+       "nine at night",
+       "nine in the evening",
+       "9 pm",
+       "9pm",
+       "21:00",
+       "21.00"
+      ]
+     },
+     {
+      "q": "What must you not do at the pool?",
+      "options": [
+       "run",
+       "eat",
+       "swim after nine"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Why is the shop closed today?",
+      "options": [
+       "it is Sunday",
+       "Lorcán is on holiday",
+       "Lorcán has a cold"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "When will the shop open again?",
+      "options": [
+       "tomorrow at nine",
+       "Friday at five",
+       "Friday at nine"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Where is the women's toilet?",
+      "options": [
+       "on the left",
+       "on the right",
+       "upstairs"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In Irish: on which day is the chemist closed?",
+      "accept": [
+       "Dé Domhnaigh",
+       "an Domhnach",
+       "Domhnach",
+       "Dúnta Dé Domhnaigh"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lib-a1-town-2",
+    "title": "Biachlár: An Taephota Gorm",
+    "band": "A1",
+    "paras": [
+     [
+      {
+       "x": "Fáilte isteach!",
+       "en": "Welcome in!"
+      },
+      {
+       "x": "Ar oscailt gach lá óna hocht ar maidin go dtí a ceathair.",
+       "en": "Open every day from eight in the morning to four."
+      }
+     ],
+     [
+      {
+       "x": "Bricfeasta: go dtí a haon déag.",
+       "en": "Breakfast: until eleven."
+      },
+      {
+       "x": "Bricfeasta mór: dhá ubh, bagún, ispíní agus tósta, €12.",
+       "en": "Big breakfast: two eggs, bacon, sausages and toast, €12."
+      },
+      {
+       "x": "Leite le bainne nó le huachtar, €5.",
+       "en": "Porridge with milk or cream, €5."
+      },
+      {
+       "x": "Tósta agus subh, €3.50.",
+       "en": "Toast and jam, €3.50."
+      }
+     ],
+     [
+      {
+       "x": "Lón: óna dó dhéag go dtí a trí.",
+       "en": "Lunch: from twelve to three."
+      },
+      {
+       "x": "Anraith an lae le harán donn, €6.",
+       "en": "Soup of the day with brown bread, €6."
+      },
+      {
+       "x": "Ceapaire sicín nó ceapaire cáise, €7.",
+       "en": "Chicken sandwich or cheese sandwich, €7."
+      },
+      {
+       "x": "Iasc agus sceallóga, €14.",
+       "en": "Fish and chips, €14."
+      },
+      {
+       "x": "Sailéad glas, €8.",
+       "en": "Green salad, €8."
+      }
+     ],
+     [
+      {
+       "x": "Deochanna: tae €2.50, caife €3, seacláid the €3.50, uisce €2.",
+       "en": "Drinks: tea €2.50, coffee €3, hot chocolate €3.50, water €2."
+      },
+      {
+       "x": "Gloine fíona, €6.",
+       "en": "A glass of wine, €6."
+      },
+      {
+       "x": "Píosa cáca, €4.",
+       "en": "A piece of cake, €4."
+      }
+     ],
+     [
+      {
+       "x": "Níl aon fheoil san anraith.",
+       "en": "There is no meat in the soup."
+      },
+      {
+       "x": "Íoc ag an gcuntar, le do thoil.",
+       "en": "Pay at the counter, please."
+      },
+      {
+       "x": "Níl Wi-Fi againn.",
+       "en": "We don't have Wi-Fi."
+      },
+      {
+       "x": "Labhraígí le chéile!",
+       "en": "Talk to each other!"
+      }
+     ]
+    ],
+    "gloss": [
+     {
+      "x": "biachlár (m)",
+      "en": "menu"
+     },
+     {
+      "x": "taephota (m)",
+      "en": "teapot"
+     },
+     {
+      "x": "fáilte isteach",
+      "en": "welcome in"
+     },
+     {
+      "x": "ispíní",
+      "en": "sausages"
+     },
+     {
+      "x": "leite (f)",
+      "en": "porridge"
+     },
+     {
+      "x": "uachtar (m)",
+      "en": "cream"
+     },
+     {
+      "x": "subh (f)",
+      "en": "jam"
+     },
+     {
+      "x": "anraith an lae",
+      "en": "soup of the day"
+     },
+     {
+      "x": "cáise",
+      "en": "of cheese"
+     },
+     {
+      "x": "sceallóga",
+      "en": "chips"
+     },
+     {
+      "x": "seacláid the",
+      "en": "hot chocolate"
+     },
+     {
+      "x": "gloine fíona",
+      "en": "a glass of wine"
+     },
+     {
+      "x": "aon fheoil",
+      "en": "any meat"
+     },
+     {
+      "x": "cuntar (m)",
+      "en": "counter"
+     },
+     {
+      "x": "bagún (m)",
+      "en": "bacon"
+     },
+     {
+      "x": "tósta (m)",
+      "en": "toast"
+     },
+     {
+      "x": "lón (m)",
+      "en": "lunch"
+     },
+     {
+      "x": "arán donn",
+      "en": "brown bread"
+     },
+     {
+      "x": "sicín (m)",
+      "en": "chicken"
+     },
+     {
+      "x": "iasc (m)",
+      "en": "fish"
+     },
+     {
+      "x": "sailéad (m)",
+      "en": "salad"
+     },
+     {
+      "x": "deochanna",
+      "en": "drinks"
+     },
+     {
+      "x": "íoc",
+      "en": "pay"
+     },
+     {
+      "x": "labhraígí le chéile",
+      "en": "talk to each other (to several)"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Until what time can you get breakfast?",
+      "options": [
+       "eight",
+       "eleven",
+       "twelve"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How much is the big breakfast?",
+      "options": [
+       "€12",
+       "€14",
+       "€5"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What comes with the soup?",
+      "options": [
+       "salad",
+       "chips",
+       "brown bread"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "You don't eat meat. What can you have for lunch?",
+      "options": [
+       "the chicken sandwich",
+       "the soup",
+       "the big breakfast"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Where do you pay?",
+      "options": [
+       "at the table",
+       "at the door",
+       "at the counter"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What does the café want you to do instead of using Wi-Fi?",
+      "options": [
+       "talk to each other",
+       "read a book",
+       "pay first"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "In English: how much is a glass of wine?",
+      "accept": [
+       "€6",
+       "6",
+       "six",
+       "six euro",
+       "6 euro",
+       "€6.00",
+       "6 euros",
+       "six euros"
+      ]
+     },
+     {
+      "q": "Which day is the café closed?",
+      "options": [
+       "Sunday",
+       "Monday",
+       "none: it opens every day"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "lib-a1-town-3",
+    "title": "An aimsir don tseachtain",
+    "band": "A1",
+    "paras": [
+     [
+      {
+       "x": "Seo an aimsir don tseachtain seo chugainn.",
+       "en": "Here is the weather for the coming week."
+      }
+     ],
+     [
+      {
+       "x": "Dé Luain: grian ar maidin, scamaill tráthnóna, 14°.",
+       "en": "Monday: sun in the morning, clouds in the evening, 14°."
+      },
+      {
+       "x": "Dé Máirt: báisteach throm ar maidin agus gaoth láidir.",
+       "en": "Tuesday: heavy rain in the morning and a strong wind."
+      },
+      {
+       "x": "Tabhair cóta leat!",
+       "en": "Take a coat with you!"
+      },
+      {
+       "x": "Dé Céadaoin: tirim ach fuar, 9°.",
+       "en": "Wednesday: dry but cold, 9°."
+      },
+      {
+       "x": "Déardaoin: ceo cois farraige ar maidin, agus grian tráthnóna.",
+       "en": "Thursday: fog by the sea in the morning, and sun in the evening."
+      }
+     ],
+     [
+      {
+       "x": "Dé hAoine: lá breá, grian ó mhaidin go hoíche, 17°.",
+       "en": "Friday: a fine day, sun from morning to night, 17°."
+      },
+      {
+       "x": "Dé Sathairn: stoirm!",
+       "en": "Saturday: a storm!"
+      },
+      {
+       "x": "Gaoth an-láidir agus báisteach.",
+       "en": "A very strong wind and rain."
+      },
+      {
+       "x": "Ná téigh amach ar an bhfarraige.",
+       "en": "Don't go out on the sea."
+      },
+      {
+       "x": "Dé Domhnaigh: ciúin agus scamallach, 12°.",
+       "en": "Sunday: calm and cloudy, 12°."
+      }
+     ]
+    ],
+    "gloss": [
+     {
+      "x": "aimsir (f)",
+      "en": "weather"
+     },
+     {
+      "x": "grian (f)",
+      "en": "sun"
+     },
+     {
+      "x": "scamaill",
+      "en": "clouds"
+     },
+     {
+      "x": "báisteach throm",
+      "en": "heavy rain"
+     },
+     {
+      "x": "gaoth láidir",
+      "en": "strong wind"
+     },
+     {
+      "x": "tabhair cóta leat",
+      "en": "take a coat with you"
+     },
+     {
+      "x": "tirim",
+      "en": "dry"
+     },
+     {
+      "x": "ceo (m)",
+      "en": "fog"
+     },
+     {
+      "x": "cois farraige",
+      "en": "by the sea"
+     },
+     {
+      "x": "stoirm (f)",
+      "en": "storm"
+     },
+     {
+      "x": "scamallach",
+      "en": "cloudy"
+     },
+     {
+      "x": "ó mhaidin go hoíche",
+      "en": "from morning to night"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Which day is best for the beach?",
+      "options": [
+       "Friday",
+       "Saturday",
+       "Tuesday"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "When is there fog by the sea?",
+      "options": [
+       "Wednesday morning",
+       "Thursday morning",
+       "Sunday evening"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What is Wednesday like?",
+      "options": [
+       "wet and windy",
+       "sunny and warm",
+       "dry and cold"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What should you take with you on Tuesday?",
+      "options": [
+       "a hat",
+       "a coat",
+       "sun cream"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What should you not do on Saturday?",
+      "options": [
+       "go out on the sea",
+       "walk in the town",
+       "go to the shop"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "In English: how warm will it be on Monday?",
+      "accept": [
+       "14",
+       "14°",
+       "14 degrees",
+       "fourteen",
+       "fourteen degrees"
+      ]
+     },
+     {
+      "q": "Which day is the warmest?",
+      "options": [
+       "Monday",
+       "Sunday",
+       "Friday"
+      ],
+      "answer": 2
+     }
+    ]
+   }
+  ],
+  "dictation": [],
+  "translate": [],
+  "back": [],
+  "scenes": [],
+  "writing": [],
+  "test": []
+ },
+ {
+  "id": "lib-a1-messages",
+  "band": "A1",
+  "n": 0,
+  "library": true,
+  "title": "Messages",
+  "goal": "",
+  "canDo": [],
+  "lessons": [],
+  "story": [],
+  "texts": [
+   {
+    "id": "lib-a1-messages-1",
+    "title": "Cárta poist ó Chonamara",
+    "band": "A1",
+    "paras": [
+     [
+      {
+       "x": "A Úna, a chara,",
+       "en": "Dear Úna,"
+      },
+      {
+       "x": "Dia duit ó Chonamara!",
+       "en": "Hello from Connemara!"
+      },
+      {
+       "x": "Tá mé ar chúrsa Gaeilge anseo.",
+       "en": "I'm on an Irish course here."
+      },
+      {
+       "x": "Tá mé ag fanacht i dteach anseo, agus Peigí is ainm do bhean an tí.",
+       "en": "I'm staying in a house here, and the woman of the house is called Peigí."
+      },
+      {
+       "x": "Tá sí an-deas, agus labhraíonn sí Gaeilge liom i gcónaí.",
+       "en": "She's very nice, and she always speaks Irish to me."
+      }
+     ],
+     [
+      {
+       "x": "Bíonn ranganna againn ar maidin, óna naoi go dtí a haon.",
+       "en": "We have classes in the morning, from nine to one."
+      },
+      {
+       "x": "Tráthnóna téimid ag snámh nó ag siúl ar an trá.",
+       "en": "In the afternoon we go swimming or walking on the beach."
+      },
+      {
+       "x": "Aréir bhí céilí sa halla, agus dhamhsaigh mé go dtí a haon a chlog!",
+       "en": "Last night there was a céilí in the hall, and I danced until one o'clock!"
+      },
+      {
+       "x": "Inné labhair mé Gaeilge sa siopa, agus thuig an fear mé!",
+       "en": "Yesterday I spoke Irish in the shop, and the man understood me!"
+      }
+     ],
+     [
+      {
+       "x": "Tá an aimsir go hálainn, ach tá an fharraige an-fhuar.",
+       "en": "The weather is lovely, but the sea is very cold."
+      },
+      {
+       "x": "Beidh mé sa bhaile Dé Sathairn.",
+       "en": "I'll be home on Saturday."
+      },
+      {
+       "x": "Feicfidh mé thú ansin.",
+       "en": "I'll see you then."
+      },
+      {
+       "x": "Slán go fóill, Darach",
+       "en": "Bye for now, Darach"
+      }
+     ]
+    ],
+    "gloss": [
+     {
+      "x": "cárta poist (m)",
+      "en": "postcard"
+     },
+     {
+      "x": "Conamara",
+      "en": "Connemara"
+     },
+     {
+      "x": "ar chúrsa",
+      "en": "on a course"
+     },
+     {
+      "x": "ag fanacht",
+      "en": "staying"
+     },
+     {
+      "x": "bean an tí",
+      "en": "the woman of the house (who takes in learners)"
+     },
+     {
+      "x": "ranganna",
+      "en": "classes"
+     },
+     {
+      "x": "trá (f)",
+      "en": "beach"
+     },
+     {
+      "x": "céilí (m)",
+      "en": "evening of Irish dancing"
+     },
+     {
+      "x": "halla (m)",
+      "en": "hall"
+     },
+     {
+      "x": "dhamhsaigh mé",
+      "en": "I danced"
+     },
+     {
+      "x": "thuig",
+      "en": "understood"
+     },
+     {
+      "x": "farraige (f)",
+      "en": "sea"
+     },
+     {
+      "x": "slán go fóill",
+      "en": "bye for now"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where is Darach?",
+      "options": [
+       "at home",
+       "in Connemara",
+       "in Dublin"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Who is Peigí?",
+      "options": [
+       "the woman of the house",
+       "his teacher",
+       "his sister"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "When are the classes?",
+      "options": [
+       "in the morning",
+       "in the afternoon",
+       "at night"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What did Darach do last night?",
+      "options": [
+       "he swam in the sea",
+       "he danced at a céilí",
+       "he went to the shop"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In English: until what time did he dance?",
+      "accept": [
+       "one",
+       "1",
+       "one o'clock",
+       "1 o'clock",
+       "until one",
+       "until 1",
+       "1am",
+       "1 am",
+       "one in the morning"
+      ]
+     },
+     {
+      "q": "What happened in the shop yesterday?",
+      "options": [
+       "he bought a card",
+       "the man spoke English to him",
+       "the man understood his Irish"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What is very cold?",
+      "options": [
+       "the sea",
+       "the weather",
+       "the hall"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "When will Darach be home?",
+      "options": [
+       "on Friday",
+       "on Sunday",
+       "on Saturday"
+      ],
+      "answer": 2
+     }
+    ]
+   },
+   {
+    "id": "lib-a1-messages-2",
+    "title": "Ríomhphost ó Mharta",
+    "band": "A1",
+    "paras": [
+     [
+      {
+       "x": "A Neasa agus a Oisín, Dia daoibh!",
+       "en": "Neasa and Oisín, hello!"
+      },
+      {
+       "x": "Is mise Marta, agus beidh mé ag fanacht in bhur dteach i mí Iúil.",
+       "en": "I'm Marta, and I'll be staying in your house in July."
+      },
+      {
+       "x": "Is as an Spáinn mé, agus tá mé i mo chónaí i Maidrid.",
+       "en": "I'm from Spain, and I live in Madrid."
+      },
+      {
+       "x": "Tá mé daichead bliain d'aois, agus is altra mé.",
+       "en": "I'm forty years old, and I'm a nurse."
+      }
+     ],
+     [
+      {
+       "x": "Tiocfaidh mé Dé Sathairn, an cúigiú lá d'Iúil.",
+       "en": "I'll come on Saturday, the fifth of July."
+      },
+      {
+       "x": "Beidh mé ar an mbus ó Bhaile Átha Cliath, agus beidh sé ag an séipéal ag a sé tráthnóna.",
+       "en": "I'll be on the bus from Dublin, and it will be at the church at six in the evening."
+      },
+      {
+       "x": "An féidir le duine éigin bualadh liom ag an mbus?",
+       "en": "Can someone meet me at the bus?"
+      }
+     ],
+     [
+      {
+       "x": "Is maith liom siúl agus ceol traidisiúnta.",
+       "en": "I like walking and traditional music."
+      },
+      {
+       "x": "Ní ithim feoil, ach ithim iasc.",
+       "en": "I don't eat meat, but I eat fish."
+      },
+      {
+       "x": "Ní ólaim caife, ach is breá liom tae!",
+       "en": "I don't drink coffee, but I love tea!"
+      },
+      {
+       "x": "Tá beirt pháistí agam, ach ní bheidh siad liom.",
+       "en": "I have two children, but they won't be with me."
+      },
+      {
+       "x": "Níl mórán Gaeilge agam fós, ach beidh mé ag foghlaim gach lá.",
+       "en": "I don't have much Irish yet, but I'll be learning every day."
+      }
+     ],
+     [
+      {
+       "x": "Le dea-mhéin,",
+       "en": "Best wishes,"
+      },
+      {
+       "x": "Marta",
+       "en": "Marta"
+      }
+     ]
+    ],
+    "gloss": [
+     {
+      "x": "ríomhphost (m)",
+      "en": "email"
+     },
+     {
+      "x": "in bhur dteach",
+      "en": "in your house (to several)"
+     },
+     {
+      "x": "an Spáinn",
+      "en": "Spain"
+     },
+     {
+      "x": "Maidrid",
+      "en": "Madrid"
+     },
+     {
+      "x": "altra (m)",
+      "en": "nurse"
+     },
+     {
+      "x": "séipéal (m)",
+      "en": "church"
+     },
+     {
+      "x": "duine éigin",
+      "en": "someone"
+     },
+     {
+      "x": "bualadh le",
+      "en": "meet"
+     },
+     {
+      "x": "traidisiúnta",
+      "en": "traditional"
+     },
+     {
+      "x": "mórán",
+      "en": "much"
+     },
+     {
+      "x": "fós",
+      "en": "yet, still"
+     },
+     {
+      "x": "ag foghlaim",
+      "en": "learning"
+     },
+     {
+      "x": "le dea-mhéin",
+      "en": "best wishes"
+     },
+     {
+      "x": "i mí Iúil",
+      "en": "in July"
+     },
+     {
+      "x": "feoil (f)",
+      "en": "meat"
+     },
+     {
+      "x": "iasc (m)",
+      "en": "fish"
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where does Marta live?",
+      "options": [
+       "in Madrid",
+       "in Dublin",
+       "in Galway"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What is her job?",
+      "options": [
+       "teacher",
+       "doctor",
+       "nurse"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "When will she arrive?",
+      "options": [
+       "Saturday morning",
+       "Saturday evening",
+       "Sunday evening"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How is she travelling from Dublin?",
+      "options": [
+       "by train",
+       "by car",
+       "by bus"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "What should the family not cook for her?",
+      "options": [
+       "fish",
+       "meat",
+       "eggs"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Who is coming with her?",
+      "options": [
+       "nobody",
+       "her two children",
+       "her husband"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does she ask the family?",
+      "options": [
+       "is there a church near the house",
+       "can she bring her children",
+       "can someone meet her at the bus"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "In English: how old is Marta?",
+      "accept": [
+       "forty",
+       "40",
+       "forty years old",
+       "40 years old"
+      ]
+     }
+    ]
+   }
+  ],
+  "dictation": [],
+  "translate": [],
+  "back": [],
+  "scenes": [],
+  "writing": [],
+  "test": []
+ }
+]

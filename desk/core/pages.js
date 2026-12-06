@@ -137,17 +137,31 @@
 
       var sents = flat(it), spans = [], paras2 = [], hasEn = sents.some(function (s) { return s.en; });
       var reading = D.el('div', 'reading');
-      (it.paras || []).forEach(function (para) {
-        var blk = D.el('div', 'para'), p = null, last = null, en = [];
-        para.forEach(function (s) {
+      (it.paras || []).forEach(function (para, pi) {
+        var blk = D.el('div', 'para'), p = null, last = null, en = [], gp = (Array.isArray(it.gaps) ? it.gaps : []).filter(function (g) { return g && g.para === pi + 1; });
+        /* an exam text numbers its paragraphs; a gap is a blank at a point between sentences, not a sentence (not spoken, not counted, not in the sentence list) */
+        function newP() {
+          p = D.el('p'); blk.appendChild(p);
+          if (it.exam && blk.querySelectorAll('p').length === 1) { var nm = D.el('span', 'pnum', String(pi + 1)); nm.setAttribute('aria-label', 'Paragraph ' + (pi + 1)); p.appendChild(nm); p.appendChild(document.createTextNode(' ')); }
+        }
+        function gapsAt(k) {
+          gp.forEach(function (g) {
+            if (g.at !== k) return;
+            if (!p) newP();
+            p.appendChild(D.el('span', 'gapmark', '[' + g.id + '] \u2026\u2026\u2026\u2026\u2026')); p.appendChild(document.createTextNode(' '));
+          });
+        }
+        para.forEach(function (s, si) {
+          gapsAt(si);
           if (!p || (s.s || '') !== (last || '')) {
-            p = D.el('p'); blk.appendChild(p);
+            newP();
             if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(spk(s.s)); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
           }
           var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x)); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
           spans.push(sp); if (s.en) en.push(s);
         });
+        gapsAt(para.length);
         if (en.length) {
           var d = enBlock(en); d.hidden = true;
           var entry = { d: d, b: null };
@@ -243,8 +257,10 @@
           lock = function () { bs.forEach(function (b) { b.disabled = true; }); var sh = opts.querySelector('.btn'); if (sh) sh.remove(); };
           bs.slice().sort(function (a, b) { return D.hash(q.q + a.textContent) < D.hash(q.q + b.textContent) ? -1 : 1; }).forEach(function (b) { opts.appendChild(b); });
           bx.appendChild(opts);
+          D.qEn(q, p, bs);
           if (saved[i]) { bs[q.answer].classList.add('good'); lock(); if (saved[i].ok) { fb.className = 'fb good'; fb.textContent = 'Right.'; } }
         } else {
+          D.qEn(q, p, null);
           var f = box({ label: 'Answer to question ' + (i + 1) }), r = D.el('div', 'row'), tries = 0, shown, acc = q.accept || [];
           var keptLook = function () { f.value = saved[i].given || ''; f.readOnly = true; go.disabled = true; f.classList.remove('good', 'bad'); fb.className = 'fb'; fb.innerHTML = D.keptText(acc[0] || ''); if (shown) shown.remove(); };
           var go = D.btn('Check', 'btn small', function () {
