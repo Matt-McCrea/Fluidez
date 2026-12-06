@@ -8,6 +8,8 @@
      bands:   { top, foot, rail, head: html string or function(pieceId) }  top under the header, foot along the bottom of the page, rail down the rail,
               head at the top of the pages in headOn (data-part names)
      slots:   { home: 1, plate: 1 }  home: the plate in Home's right column; plate: on every other page (side, or corner on stories and texts)
+     also:    function(parts, pieceId, part) -> [pieceId...]   optional, more plates on Home after the main one (placed by the desk's CSS; class look-also)
+     mapfor:  function(piece) -> html   optional, drawn under each caption (a small map); a piece may also have cls, a class for its plate
      choose:  function(parts, pieceId, part) -> pieceId   optional, lets a desk pick by more than the page (a verb, a kind of practice)
      bands may be functions(pieceId, part, parts): a band is drawn again when the page it is for changes
      defs:    svg defs (patterns) a band or frame refers to       frame: function(svgString, piece) -> html, the frame round a piece (and what hangs from it)
@@ -38,12 +40,14 @@
   function html(v, id) { return typeof v === 'function' ? v(id) : v; }
   function plate(id) {
     var c = L.cfg, p = c.pieces[id], svg = /^\s*</.test(p.svg) ? p.svg.replace(/@@/g, 'k' + (++uid) + '_') : '', f = D.el('figure', 'look-plate');
-    f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
+    if (p.cls) f.classList.add(p.cls); f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
     var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); f.appendChild(pic);
     var draw = function (t) { pic.innerHTML = c.frame ? c.frame(t.replace(/@@/g, 'k' + (++uid) + '_'), p) : t.replace(/@@/g, 'k' + (++uid) + '_'); pic.classList.remove('look-wait'); };
     if (/^\s*</.test(p.svg)) pic.innerHTML = c.frame ? c.frame(svg, p) : svg;
     else { pic.classList.add('look-wait'); L.svg(p.svg).then(draw, function () { /* no picture: the caption stands alone */ }); }
-    var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; if (p.native) { var nv = D.el('span', null, p.native); nv.lang = p.nlang || c.nlang || ''; nv.setAttribute('data-nosnd', '1'); tb.appendChild(document.createTextNode(' ')); tb.appendChild(nv); } cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
+    var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; if (p.native) { var nv = D.el('span', null, p.native); nv.lang = p.nlang || c.nlang || ''; nv.setAttribute('data-nosnd', '1'); tb.appendChild(document.createTextNode(' ')); tb.appendChild(nv); } cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap);
+    if (c.mapfor) { var mh = ''; try { mh = c.mapfor(p) || ''; } catch (e) { /* no map */ } if (mh) { var mp = D.el('div', 'look-map'); mp.setAttribute('aria-hidden', 'true'); mp.innerHTML = mh; f.appendChild(mp); } }
+    return f;
   }
   function band(name, id) {
     var v = (L.cfg.bands || {})[name], h = typeof v === 'function' ? v(id, cur && cur.part, D.parts()) : v; if (!h) return null;
@@ -60,7 +64,7 @@
     var next = null; try { next = (D.parts()[0] || 'home') === 'home' && D.nextStep ? D.nextStep() : null; } catch (e) { /* none */ }
     cur = L.pick(D.parts(), next);
     ['part', 'unit', 'piece', 'n'].forEach(function (k) { if (cur && cur[k]) b.dataset[k === 'piece' ? 'piece' : k] = cur[k]; else delete b.dataset[k]; });
-    var o = document.querySelector('.look-plate'); if (o) o.parentNode.removeChild(o);
+    [].forEach.call(document.querySelectorAll('.look-plate'), function (o) { o.parentNode.removeChild(o); });
     var host = document.getElementById('page'); if (!host || obs.length) { dress(); return; }
     var go = function () { if (!tick) tick = requestAnimationFrame(function () { tick = 0; dress(); }); };
     [host, document.getElementById('rail')].forEach(function (n) { if (n && window.MutationObserver) { var m = new MutationObserver(go); m.observe(n, { childList: true, subtree: n === host }); obs.push(m); } });
@@ -79,7 +83,9 @@
     var home = cur.part === 'home' && s.home, grid = host.querySelector('.homegrid');
     if (home || s.plate) {
       f = f || plate(id);
-      if (home && grid) { grid.classList.add('looked'); f.classList.add('look-home'); put(f, grid, grid.firstChild); }
+      if (home && grid) { grid.classList.add('looked'); f.classList.add('look-home'); put(f, grid, grid.firstChild);
+        var al = []; if (c.also) { try { al = c.also(D.parts(), id, cur.part) || []; } catch (e) { al = []; } }
+        al.forEach(function (aid) { if (!c.pieces[aid] || grid.querySelector('.look-also[data-for="' + aid + '"]')) return; var g = plate(aid); g.classList.add('look-home', 'look-also'); g.dataset.for = aid; grid.appendChild(g); }); }
       else if (!home && (cur.part === 'story' || cur.part === 'texts') && host.querySelector('.split > .stick')) { f.classList.remove('look-home'); f.classList.add('look-col'); put(f, host.querySelector('.split > .stick'), null); }
       else { f.classList.remove('look-home', 'look-col'); put(f, mid, host.nextSibling); }
     }
