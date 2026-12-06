@@ -57,7 +57,7 @@ body:not([data-part=home]) .face{display:none}
 .look-home .look-pic svg{overflow:visible}
 .look-home figcaption{text-align:center;margin-inline:auto}
 [data-theme=dark] .look-pic svg,[data-theme=dark] .look-rail svg,[data-theme=dark] .look-foot svg{filter:brightness(.9) saturate(.92)}
-body[data-part=grammar] .look-plate{display:none}
+body[data-part=grammar] .look-plate{display:none}body[data-part=grammar]{--look-gut:0px}
 
 /* the foot of Grammar, Verbs and My work stands at the end of the page, not stuck to the window */
 body[data-part=grammar] .look-foot,body[data-part=verbs] .look-foot,body[data-part=mywork] .look-foot{position:static;height:auto;overflow:hidden;margin-top:auto}

@@ -40,8 +40,10 @@ LANGS.forEach(l => {
     ok(p.title && p.caption && p.svg, l + ': piece ' + id + ' has a title, a caption and a picture');
     ok(!DASH.test(p.title + ' ' + p.caption + ' ' + (p.place || '')), l + ': piece ' + id + ' has a dash in its title or caption');
     ok(p.caption.length <= 260 && p.title.length <= 60, l + ': piece ' + id + ' caption or title is long');
-    ok(/^<svg[^>]+viewBox="[^"]+"/.test(p.svg) && /<\/svg>$/.test(p.svg), l + ': piece ' + id + ' is one svg with a viewBox');
-    BAD_SVG.forEach(b => ok(!b[0].test(p.svg), l + ': piece ' + id + ' svg has ' + b[1]));
+    /* an svg is a string, or a path to a file in the desk's folder */
+    let sv = p.svg; if (!/^\s*</.test(sv)) { const f = R + l + '/' + sv; ok(fs.existsSync(f), l + ': piece ' + id + ' svg file ' + sv + ' exists'); sv = fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim() : ''; }
+    ok(/^<svg[^>]+viewBox="[^"]+"/.test(sv) && /<\/svg>$/.test(sv), l + ': piece ' + id + ' is one svg with a viewBox');
+    BAD_SVG.forEach(b => ok(!b[0].test(sv), l + ': piece ' + id + ' svg has ' + b[1]));
     ok(!used[id] ? (console.log('  note: ' + l + ' piece ' + id + ' is not used by any page'), true) : true, '');
   });
   [['defs', cfg.defs || ''], ['frame', typeof cfg.frame === 'function' ? cfg.frame('<svg viewBox="0 0 1 1"></svg>') : '']].concat(Object.keys(cfg.bands || {}).map(k => ['band ' + k, typeof cfg.bands[k] === 'function' ? cfg.bands[k]('x') : cfg.bands[k]])).forEach(([n, s]) =>

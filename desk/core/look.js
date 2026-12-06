@@ -2,7 +2,7 @@
    A desk with no look.js is untouched. This file picks the piece for the page being shown, sets data-part, data-unit, data-n (the unit's number) and data-piece on
    body for the CSS, and puts the captioned piece and the bands where the layout allows (look.css). Pieces are decorative, never read.
    set({
-     pieces: { id: { title, caption, place, svg, native?, nlang? } }  native: the title in the language taught, set in a span (lang nlang, or cfg.nlang)  svg is a whole <svg viewBox> string; the token @@ in its ids is made unique per use
+     pieces: { id: { title, caption, place, svg, native?, nlang? } }  native: the title in the language taught, set in a span (lang nlang, or cfg.nlang)  svg is a whole <svg viewBox> string, or a path to an svg file ('look/elk.svg', fetched on demand and kept in memory); the token @@ in its ids is made unique per use
      units:   { chapterId: pieceId }   stories: { itemId: pieceId }   texts: { itemId or library chapterId: pieceId }
      parts:   { home, lessons, grammar, verbs, reading, practice, mywork, settings: pieceId }   (home is the fallback of every other page)
      bands:   { top, foot, rail, head: html string or function(pieceId) }  top under the header, foot along the bottom of the page, rail down the rail,
@@ -32,11 +32,17 @@
     return c.pieces[id] ? { id: id, part: part, unit: unit, n: n } : null;
   };
 
+  /* a piece's svg may be a path ('look/elk.svg', relative to the desk) instead of a string: fetched when first wanted, kept in memory (the service worker keeps the file) */
+  var files = {};
+  L.svg = function (path) { if (!files[path]) files[path] = fetch(path).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).catch(function (e) { delete files[path]; throw e; }); return files[path]; };
   function html(v, id) { return typeof v === 'function' ? v(id) : v; }
   function plate(id) {
-    var c = L.cfg, p = c.pieces[id], svg = p.svg.replace(/@@/g, 'k' + (++uid) + '_'), f = D.el('figure', 'look-plate');
+    var c = L.cfg, p = c.pieces[id], svg = /^\s*</.test(p.svg) ? p.svg.replace(/@@/g, 'k' + (++uid) + '_') : '', f = D.el('figure', 'look-plate');
     f.setAttribute('role', 'group'); f.setAttribute('aria-label', 'Picture: ' + p.title);
-    var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); pic.innerHTML = c.frame ? c.frame(svg, p) : svg; f.appendChild(pic);
+    var pic = D.el('div', 'look-pic'); pic.setAttribute('aria-hidden', 'true'); f.appendChild(pic);
+    var draw = function (t) { pic.innerHTML = c.frame ? c.frame(t.replace(/@@/g, 'k' + (++uid) + '_'), p) : t.replace(/@@/g, 'k' + (++uid) + '_'); pic.classList.remove('look-wait'); };
+    if (/^\s*</.test(p.svg)) pic.innerHTML = c.frame ? c.frame(svg, p) : svg;
+    else { pic.classList.add('look-wait'); L.svg(p.svg).then(draw, function () { /* no picture: the caption stands alone */ }); }
     var cap = D.el('figcaption'); var tb = D.el('b', null, p.title); if (p.lang) tb.lang = p.lang; if (p.native) { var nv = D.el('span', null, p.native); nv.lang = p.nlang || c.nlang || ''; nv.setAttribute('data-nosnd', '1'); tb.appendChild(document.createTextNode(' ')); tb.appendChild(nv); } cap.appendChild(tb); cap.appendChild(document.createTextNode(' ' + p.caption)); f.appendChild(cap); return f;
   }
   function band(name, id) {

@@ -22,18 +22,21 @@ body.looks .topbar{position:sticky}
 .look-home{grid-column:2;grid-row:1;margin:6px 0 22px;width:100%}
 /* a story or text: in the right column, under the words of the text, where it rides along as the page is read */
 .look-col{width:100%;max-width:var(--look-w,208px);margin:22px 0 0}
-/* other pages: a plate after the page. Where there is room beside it (no dock, a window of 1300 or more) it stands in the right margin of a page
-   that is not wide (a tall plate, at the top), or, on a wide page, as a small plate with its caption in the top right corner */
+/* other pages: a plate after the page, at its foot (a window of 1180 or less, or the notes open). In a wider window with no notes the plate stands fixed at the right edge of the
+   window, in a gutter the page keeps clear (padding), so it never shares space with the words, the greeting slab or a control. A desk that wants no plate on a page, or a different
+   size, sets --look-gut (the gutter, 0 for none) and --look-w for that page in its theme. */
 .mid>.look-plate{margin:6px 38px 24px var(--edge);align-self:flex-start}
-@media (min-width:1300px){
-  body.looks .mid{position:relative}
-  body.nodock #page:not(.wide)~.look-plate{position:fixed;right:34px;top:108px;margin:0;z-index:3;width:var(--look-w,200px)}
-  body.nodock #page.wide~.look-plate{position:absolute;right:48px;top:104px;margin:0;width:312px;display:grid;grid-template-columns:1fr 112px;gap:0 12px;align-items:end}
-  body.nodock #page.wide~.look-plate .look-pic{order:2}body.nodock #page.wide~.look-plate figcaption{order:1;margin:0;text-align:right;max-width:none}
-  body.nodock.looks #page.wide>h1{max-width:calc(100% - 340px)}
+@media (min-width:1181px){
+  :where(body.nodock){--look-gut:calc(var(--look-w,208px) + 62px)}
+  body.nodock #page~.look-plate{position:fixed;right:34px;top:108px;margin:0;z-index:3;width:var(--look-w,208px)}
+  body.nodock .mid:has(>#page~.look-plate) #page{padding-right:var(--look-gut);max-width:calc(var(--edge) + 760px + var(--look-gut))}
+  body.nodock .mid:has(>#page~.look-plate) #page.wide{max-width:calc(var(--edge) + 1094px + var(--look-gut))}
 }
-/* a window of 1180 to 1299: the tall plate is smaller, in the same margin */
-@media (min-width:1180px) and (max-width:1299px){body.nodock #page:not(.wide)~.look-plate{position:fixed;right:8px;top:108px;margin:0;z-index:3;width:136px}}
+/* a window of 1181 to 1299: the plate is smaller, in a narrower gutter */
+@media (min-width:1181px) and (max-width:1299px){
+  :where(body.nodock){--look-gut:calc(var(--look-ws,136px) + 28px)}
+  body.nodock #page~.look-plate{right:8px;width:var(--look-ws,136px)}
+}
 @media (max-width:1180px){.look-home{grid-column:1;grid-row:auto;order:5;max-width:288px;margin:0 0 22px}.homegrid.looked>.homemain{grid-row:auto}}
 @media (max-width:820px){.look-plate,.look-rail,.look-foot,.look-top{display:none}}
 @media print{.look-plate,.look-band,.look-defs{display:none!important}}

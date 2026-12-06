@@ -80,15 +80,8 @@ body[data-screen=ch] #page,body[data-screen=lessons] #page,body[data-screen=read
 body[data-part=grammar] .look-foot{height:40px;overflow:hidden}.look-foot .palm{display:block;width:1600px;max-width:none}
 @media (max-width:820px){.look-foot .cn{display:none}}
 
-/* Grammar and the lesson list are wide pages: here they keep the tall bay in the right margin too, and give it room */
-@media (min-width:1300px){
-  body.nodock[data-part=grammar] #page.wide,body.nodock[data-part=lessons] #page.wide,body.nodock[data-part=reading] #page.wide{max-width:calc(var(--edge) + 800px)}
-  body.nodock[data-part=grammar] #page.wide~.look-plate,body.nodock[data-part=lessons] #page.wide~.look-plate,body.nodock[data-part=reading] #page.wide~.look-plate{position:fixed;right:34px;top:108px;margin:0;z-index:3;width:var(--look-w);display:block}
-  body.nodock[data-part=grammar] #page.wide~.look-plate figcaption,body.nodock[data-part=lessons] #page.wide~.look-plate figcaption,body.nodock[data-part=reading] #page.wide~.look-plate figcaption{text-align:left;margin-top:9px}
-  body.nodock[data-part=grammar].looks #page.wide>h1,body.nodock[data-part=lessons].looks #page.wide>h1,body.nodock[data-part=reading].looks #page.wide>h1{max-width:none}
-}
-@media (min-width:1180px) and (max-width:1299px){
-  body.nodock[data-part=grammar] #page.wide,body.nodock[data-part=lessons] #page.wide,body.nodock[data-part=reading] #page.wide{max-width:calc(var(--edge) + 740px)}
-  body.nodock[data-part=grammar] #page.wide~.look-plate,body.nodock[data-part=lessons] #page.wide~.look-plate,body.nodock[data-part=reading] #page.wide~.look-plate{position:fixed;right:8px;top:108px;margin:0;z-index:3;width:136px}
-}
+/* the plate's place on wide pages is the engine's: a fixed bay in the right gutter (look.css) */
 @media (max-width:820px){#rail .nav a.on::after{display:none}}
+/* in the foot of a page (a window of 1180 or less, or the notes open) the plate stands to the right of the foot's corner flourish, not on it */
+.mid>.look-plate{margin-left:calc(var(--edge) + 200px)}
+@media (max-width:820px){.mid>.look-plate{margin-left:var(--edge)}}
