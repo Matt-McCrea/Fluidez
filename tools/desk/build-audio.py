@@ -49,6 +49,7 @@ async def one(x, e, alt, sem, st):
     if good(clip(x, e)): return
     async with sem:
         order = (e,) * 6 + (alt, e) * 4 if L == 'ru' else (e,) * 3 + (alt,) * 3
+        order += ((e[0], e[1]) + BASE,) * 3   # last resort: the same voice at its plain pitch and pace (the service refuses some variant requests for hours)
         for a, t in enumerate(order):
             try:
                 await asyncio.wait_for(edge_tts.Communicate(spoken(x), t[0], rate=t[3], pitch=t[2]).save(clip(x, e)), 40)
